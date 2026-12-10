@@ -160,6 +160,7 @@ Plain files and pages, open to read. Nothing needs a key.
 
 - get_city_heat_profilea covered city's heat profile: kind of heat, heat action plan status, groups at risk, cycles, Signals and trigger levels
 - search_solutionsthe solutions library, by words, setting and minimum evidence level
+- get_solutionone solution in full, as its card shows it, with the card's own words for every field (page_fields)
 - get_vicious_cyclesthe vicious cycles, with consequences, break points and institutional levers
 - search_indian_hapsthe India heat action plan archive, by state and words
 - get_signalsdevelopments on heat, with the furthest step their sources show
@@ -177,7 +178,7 @@ Plain files and pages, open to read. Nothing needs a key.
 
 - /v1/metacounts, licence, endpoints and caveats
 - /v1/citiescovered cities; /v1/cities/{id} for one profile
-- /v1/solutionssolutions, filtered by q, setting, evidence, cost and cycle
+- /v1/solutionssolutions, filtered by q, setting, evidence, cost and cycle; /v1/solutions/{id} for one in full
 - /v1/cyclesvicious cycles; /v1/cycles/{id} for one
 - /v1/hapsIndia heat action plans, by state and q
 - /v1/signalsSignals, by place, kind, status and since

@@ -42,6 +42,13 @@ export function createServer() {
   }, async ({ query, setting, evidence_level, max_results }) => wrap(() =>
     reply(take(C.searchSolutions({ q: query, setting, evidence: evidence_level }).map(C.solutionLite), max_results), `${C.SITE}/solutions/`, [C.CAVEATS.solutions])));
 
+  s.registerTool("get_solution", {
+    title: "One heat solution in full",
+    description: "One solution from the library in full, as its card on /solutions/ shows it: how it works, what makes it work, what could stop it, cost, upkeep, who pays, fairness and risks, evidence, examples and, for active cooling and policy, their own fields. page_fields carries the card's words for every field the structured fields do not already hold in full. Get ids from search_solutions.",
+    inputSchema: z.object({ id: z.string().min(2).max(120).describe("Solution id, for example from search_solutions") }).strict(),
+    annotations: RO
+  }, async ({ id }) => wrap(() => { const x = C.solutionById(id); return reply(x, x.url, [C.CAVEATS.solutions]); }));
+
   s.registerTool("get_vicious_cycles", {
     title: "Vicious cycles of heat",
     description: "The map's vicious cycles (how heat harms feed each other), with their consequences, break points and institutional levers. Give a cycle id for its full detail, a keyword or system (for example 'water', 'health', 'sleep') to search, or nothing for the overview.",

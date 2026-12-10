@@ -48,6 +48,10 @@ describe("REST /v1", () => {
     const cyc = await body("/v1/solutions?cycle=sleep&limit=100");
     for (const s of cyc.j.results) expect(s.loops).toContain("sleep");
     const q = await body("/v1/solutions?q=fan"); expect(q.j.total).toBeGreaterThan(0);
+    const pol = B.solutions.find((s: any) => s.type === "policy_and_finance") || B.solutions.find((s: any) => (s.page_fields || []).length);
+    const one = await body(`/v1/solutions/${pol.id}`); envelope(one.r, one.j);
+    expect(one.j.id).toBe(pol.id); expect(one.j.url).toMatch(/\/solutions\/#/); expect(Array.isArray(one.j.page_fields)).toBe(true);
+    const nope = await body("/v1/solutions/no-such-solution"); envelope(nope.r, nope.j, 404); expect(nope.j.error.hint).toMatch(/search_solutions/);
     expect(q.j._meta.caveats.join(" ")).toMatch(/not quotes/);
     const bad = await body("/v1/solutions?evidence=great"); envelope(bad.r, bad.j, 400);
     const badLimit = await body("/v1/solutions?limit=500"); expect(badLimit.r.status).toBe(400);
@@ -235,10 +239,10 @@ describe("MCP /mcp", () => {
     const m = await rpc("initialize", { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "test", version: "1" } });
     expect(m.result.serverInfo.name).toBe("common-shade"); expect(m.result.capabilities.tools).toBeTruthy();
   });
-  it("tools/list: fourteen read-only tools with strict schemas", async () => {
+  it("tools/list: fifteen read-only tools with strict schemas", async () => {
     const m = await rpc("tools/list");
     const names = m.result.tools.map((t: any) => t.name).sort();
-    expect(names).toEqual(["get_city_heat_profile", "get_city_water_pulse", "get_country_scaffold", "get_csr_rules", "get_practical_actions", "get_signals", "get_underwriter_basis_risk", "get_vicious_cycles", "search_aidmi_corpus", "search_finance_sources", "search_indian_haps", "list_city_water_pulse", "search_solutions", "search_system_lens_sources"].sort());
+    expect(names).toEqual(["get_city_heat_profile", "get_city_water_pulse", "get_country_scaffold", "get_csr_rules", "get_practical_actions", "get_signals", "get_solution", "get_underwriter_basis_risk", "get_vicious_cycles", "search_aidmi_corpus", "search_finance_sources", "search_indian_haps", "list_city_water_pulse", "search_solutions", "search_system_lens_sources"].sort());
     for (const t of m.result.tools) { expect(t.annotations.readOnlyHint).toBe(true); expect(t.inputSchema.additionalProperties).toBe(false); }
   });
   it("get_csr_rules: list, one country, a protection, and 'not found' kept apart from 'no'", async () => {
@@ -253,6 +257,7 @@ describe("MCP /mcp", () => {
     expect(city.id).toBe("bangkok"); expect(city._meta.license).toBe("CC BY 4.0");
     const sol = parsed(await call("search_solutions", { query: "roof", evidence_level: "measured", max_results: 3 }));
     expect(sol.results.length).toBeLessThanOrEqual(3); for (const s of sol.results) expect(s.url).toMatch(/\/solutions\/#/);
+    const full = parsed(await call("get_solution", { id: sol.results[0].id })); expect(full.id).toBe(sol.results[0].id); expect(full.page_fields).toBeTruthy();
     const cyc = parsed(await call("get_vicious_cycles", { system_or_keyword: "sleep" })); expect(cyc.id).toBe("sleep");
     const all = parsed(await call("get_vicious_cycles", {})); expect(all.counts.cycles).toBe(N.cycles);
     const hap = parsed(await call("search_indian_haps", { state: "Odisha", max_results: 2 })); expect(hap.total).toBeGreaterThan(0);

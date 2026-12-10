@@ -4,4 +4,6 @@
 // "not documented" is not "none", "no" or "not published".
 "use strict";
 const NOT_DOC = "Not documented in the sources read.";
-module.exports = { NOT_DOC, gap: cls => `<p class="${cls || "sol-na"}">${NOT_DOC}</p>` };
+// an action (/actions/) with no side effect documented for itself: said on the page, in llms-full.txt and in the partner API
+const NO_WATCH = { text: "No side effect is documented for this action itself in the sources read so far.", see: "What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions:", more: n => `and ${n} more in the solutions library` };
+module.exports = { NOT_DOC, NO_WATCH, gap: cls => `<p class="${cls || "sol-na"}">${NOT_DOC}</p>` };

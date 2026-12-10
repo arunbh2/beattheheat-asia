@@ -20,7 +20,7 @@ const fail = (status: number, message: string, hint?: string) =>
 
 const mcp = createMcpHandler(() => createServer(), { route: "/mcp", allowedOriginHostnames: "*" });
 
-const ENDPOINTS = ["/v1/meta", "/v1/cities", "/v1/cities/{id}", "/v1/solutions", "/v1/cycles", "/v1/cycles/{id}", "/v1/haps", "/v1/signals", "/v1/basis-risk", "/v1/actions", "/v1/aidmi-corpus", "/v1/system-lens-sources", "/v1/finance-sources", "/v1/water/pulse.json", "/v1/country-scaffold", "/v1/country-scaffold/{id}", "/v1/csr-rules", "/v1/csr-rules/{id}", "/v1/openapi.json", "/mcp"];
+const ENDPOINTS = ["/v1/meta", "/v1/cities", "/v1/cities/{id}", "/v1/solutions", "/v1/solutions/{id}", "/v1/cycles", "/v1/cycles/{id}", "/v1/haps", "/v1/signals", "/v1/basis-risk", "/v1/actions", "/v1/aidmi-corpus", "/v1/system-lens-sources", "/v1/finance-sources", "/v1/water/pulse.json", "/v1/country-scaffold", "/v1/country-scaffold/{id}", "/v1/csr-rules", "/v1/csr-rules/{id}", "/v1/openapi.json", "/mcp"];
 
 function route(url: URL): Response {
   const g = (k: string) => url.searchParams.get(k) || undefined;
@@ -34,7 +34,9 @@ function route(url: URL): Response {
     case "cities":
       if (id) { const c = C.cityProfile(id); return send(c, c.url || `${C.SITE}/cities/`, [C.CAVEATS.city_live, C.CAVEATS.signals]); }
       return send(pg(C.listCities({ country: g("country"), q: g("q") })), `${C.SITE}/cities/`);
-    case "solutions": if (!id) return send(pg(C.searchSolutions({ q: g("q"), setting: g("setting"), evidence: g("evidence"), cost: g("cost"), cycle: g("cycle") })), `${C.SITE}/solutions/`, [C.CAVEATS.solutions]); break;
+    case "solutions":
+      if (id) { const s = C.solutionById(id); return send(s, s.url, [C.CAVEATS.solutions]); }
+      return send(pg(C.searchSolutions({ q: g("q"), setting: g("setting"), evidence: g("evidence"), cost: g("cost"), cycle: g("cycle") })), `${C.SITE}/solutions/`, [C.CAVEATS.solutions]);
     case "cycles":
       if (id) { const c = C.cycleById(id); return send(c, c.url); }
       return send(C.searchCycles(g("q")), `${C.SITE}/loops/`);

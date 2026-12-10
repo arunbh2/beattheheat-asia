@@ -11,6 +11,7 @@ const list = x => Array.isArray(x) ? x : (x && typeof x === "object" ? Object.va
 const urlOf = (s) => (s && typeof s === "object" ? s.url : s) || null;
 const src = s => s && typeof s === "object" ? { label: s.label || s.title || null, url: s.url || null } : { label: null, url: s || null };
 const txt = x => x == null ? null : (typeof x === "string" ? x : (x.text || null));
+const { NO_WATCH } = require("./gap-words.js");
 
 // ---- cities: live list + profiles + basis-risk records ----
 const LIVE = read("data/core/LIVE_CITIES.json"), PROF = list(read("data/core/CITY_PROFILES.json"));
@@ -55,6 +56,14 @@ const solutions = SOL.map(s => {
     url: `${SITE}/solutions/#${s.id}`
   };
 });
+// the card's own words for every field the structured fields above do not already carry in full (tools/api-page-fields.js),
+// so a record an AI assistant receives never says less than the card a person reads (tools/check-api-fields.js)
+const PF = require("./api-page-fields.js");
+const SOL_HTML = path.join(ROOT, "solutions/index.html");
+const solCards = fs.existsSync(SOL_HTML) ? PF.solutionCards(fs.readFileSync(SOL_HTML, "utf8")) : {};
+solutions.forEach(s => {
+  s.page_fields = (solCards[s.id] || []).filter(f => f.text && PF.lost(f.text, s[PF.SOLUTION_FIELD[f.label]]).length).map(f => ({ field: f.field, label: f.label, text: f.text }));
+});
 
 // ---- cycles: loops, consequences, levers (break points), institutions, links ----
 const LOOPS = read("data/core/LOOPS.json"), CONS = read("data/core/CONSEQUENCES.json"), LEV = read("data/core/LEVERS.json"),
@@ -69,6 +78,9 @@ const levers = LEV.map(v => ({
   id: v.id, title: v.title, breaks_link: v.edge, who: v.who, when: v.when, measure: v.measure || null, text: v.text,
   example: v.example || null, example_sources: (v.exampleSources || []).map(src),
   watch_for: (v.watch || []).map(w => typeof w === "string" ? { text: w } : { text: w.text || null, sources: (w.sources || []).map(src) }),
+  // as on /actions/: an action with no documented side effect says so and names the linked solutions whose cards record their limits
+  watch_for_note: (v.watch || []).length ? null : (x => ({ text: NO_WATCH.text, see: x.length ? NO_WATCH.see : null, solutions: x.map(o => ({ id: o.id, name: o.name, url: `${SITE}/solutions/#${o.id}` })) }))(SOL.filter(o => (o.levers || []).includes(v.id))),
+  guides: (v.guides || []).map(g => ({ title: g.title || null, by: g.by || null, url: g.url || null })),
   url: `${SITE}/actions/#${v.id}`
 }));
 const institutions = INST.map(i => ({ id: i.id, name: i.name, description: i.desc }));

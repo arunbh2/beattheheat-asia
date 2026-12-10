@@ -257,7 +257,7 @@ if(rm){b.hidden=true;}else{b.textContent="Play again";b.focus();requestAnimation
 // actions
 // symmetry: every action shows what to watch for. Where no side effect is documented for the action itself, it says so
 // and points to the linked solutions, whose cards record what could stop each (never copied across as the action's own).
-const NO_WATCH = { text: "No side effect is documented for this action itself in the sources read so far.", see: "What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions:", more: n => `and ${n} more in the solutions library` };
+const { NO_WATCH } = require("./gap-words.js");
 const LEVER_SOLS = [["active", "active_solutions"], ["passive", "passive_solutions"], ["policy_and_finance", "policy_and_finance_solutions"]]
   .flatMap(([f, k]) => JSON.parse(fs.readFileSync(path.join(ROOT, `research/2026-10/${f}_solutions.json`), "utf8"))[k]);
 const leverSols = id => LEVER_SOLS.filter(o => (o.levers || []).includes(id));

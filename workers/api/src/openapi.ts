@@ -34,6 +34,7 @@ export function openapi(base: string = C.API) {
         q("evidence", "Minimum evidence level (each includes the stronger levels before it)", { type: "string", enum: [...C.EVIDENCE] }),
         q("cost", "'known', 'unknown', or a maximum upfront cost in US dollars per unit, as converted by each record's own rate and date"),
         q("cycle", "A cycle id the solution acts on"), ...PAGE], "A page of solutions"),
+      "/v1/solutions/{id}": op("getSolution", "One solution as its card on /solutions/ shows it: the structured fields, plus page_fields, the card's own words for every field those do not already carry in full", [p("id", "Solution id, as search results give it")], "The solution", true),
       "/v1/cycles": op("listCycles", "Vicious cycles, with counts of consequences, break points and institutional levers", [q("q", "Keyword or system to search")], "Cycles"),
       "/v1/cycles/{id}": op("getCycle", "One cycle with its consequences, links, break points and solutions", [p("id", "Cycle id")], "The cycle", true),
       "/v1/haps": op("searchHaps", "Indian heat action plans", [q("state", "State or union territory"), q("q", "Words to match"), q("level", "national, state, district or city"), q("year", "Year as printed"), ...PAGE], "A page of plan documents"),
