@@ -1,8 +1,18 @@
 {
- "updated": "2026-12-10T03:22:16.646Z",
+ "updated": "2026-12-10T23:10:09.499Z",
  "days": 120,
  "source": "Europe PMC",
  "items": [
+  {
+   "title": "Beetroot ameliorates heat-stress-induced brain dysfunction through an eNOS/NO-dependent mechanism.",
+   "journal": "International journal of biometeorology",
+   "date": "2026-12-09",
+   "doi": "10.1007/s00484-026-03395-y",
+   "pmid": "43158896",
+   "preprint": false,
+   "url": "https://doi.org/10.1007/s00484-026-03395-y",
+   "firstAuthor": "Jaswal P"
+  },
   {
    "title": "Heat Force: A new operational 0–10 scale for environmental heat stress",
    "journal": "Temperature: Multidisciplinary Biomedical Journal",
@@ -364,6 +374,16 @@
    "firstAuthor": "Costales KR"
   },
   {
+   "title": "Marine heat waves in vulnerable coral reef regions are skillfully predictable on multi-year timescales.",
+   "journal": "Nature communications",
+   "date": "2026-10-27",
+   "doi": "10.1038/s41467-026-78279-1",
+   "pmid": "43149586",
+   "preprint": false,
+   "url": "https://doi.org/10.1038/s41467-026-78279-1",
+   "firstAuthor": "Karwat A"
+  },
+  {
    "title": "Integrating heat stress tolerance indices based on grain yield for the selection of resilient wheat genotypes.",
    "journal": "Frontiers in plant science",
    "date": "2026-10-27",
@@ -582,26 +602,6 @@
    "preprint": false,
    "url": "https://doi.org/10.1371/journal.pgen.1012336",
    "firstAuthor": "Zang D"
-  },
-  {
-   "title": "Integrative transcriptomic analysis reveals tissue associated molecular responses to heat stress in chickens.",
-   "journal": "Poultry science",
-   "date": "2026-10-05",
-   "doi": "10.1016/j.psj.2026.107884",
-   "pmid": "42854502",
-   "preprint": false,
-   "url": "https://doi.org/10.1016/j.psj.2026.107884",
-   "firstAuthor": "Nawaz AH"
-  },
-  {
-   "title": "New horizons in adaptive capacity and heat-related health in older people: integrating frailty, energy insecurity and social resources.",
-   "journal": "Age and ageing",
-   "date": "2026-10-01",
-   "doi": "10.1093/ageing/afag315",
-   "pmid": "42967228",
-   "preprint": false,
-   "url": "https://doi.org/10.1093/ageing/afag315",
-   "firstAuthor": "Petraglia L"
   }
  ]
 }

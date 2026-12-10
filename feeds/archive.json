@@ -235,6 +235,14 @@
  ],
  "research": [
   {
+   "title": "Beetroot ameliorates heat-stress-induced brain dysfunction through an eNOS/NO-dependent mechanism.",
+   "url": "https://doi.org/10.1007/s00484-026-03395-y",
+   "journal": "International journal of biometeorology",
+   "date": "2026-12-09",
+   "firstAuthor": "Jaswal P",
+   "preprint": false
+  },
+  {
    "title": "A brief self-report scale for screening heat illness risk in heat-exposed young men: development and multicentre validation in China",
    "url": "https://europepmc.org/article/PMC/PMC13830292",
    "journal": "Frontiers in public health",
@@ -592,6 +600,14 @@
    "journal": "Frontiers in physiology",
    "date": "2026-10-27",
    "firstAuthor": "Gutiérrez-Arroyo J",
+   "preprint": false
+  },
+  {
+   "title": "Marine heat waves in vulnerable coral reef regions are skillfully predictable on multi-year timescales.",
+   "url": "https://doi.org/10.1038/s41467-026-78279-1",
+   "journal": "Nature communications",
+   "date": "2026-10-27",
+   "firstAuthor": "Karwat A",
    "preprint": false
   },
   {
@@ -1604,5 +1620,5 @@
    "issue": "2027-07-28"
   }
  ],
- "updated": "2026-12-09T11:44:54.643Z"
+ "updated": "2026-12-10T23:10:09.609Z"
 }
