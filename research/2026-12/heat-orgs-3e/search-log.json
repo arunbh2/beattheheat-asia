@@ -1,0 +1,24 @@
+{
+ "batch": "2026-12-heat-orgs-3e",
+ "date": "2026-12-10",
+ "searches": [
+  { "query": "IBM CSR Mahila Housing Trust Jalgaon climate action plan", "engine": "web search (extended)", "result": "MHT's Jalgaon plan pages and articles on MHT; nothing names IBM" },
+  { "query": "IBM India CSR annual action plan heat Mahila Housing Trust", "engine": "web search", "result": "IBM India CSR policy and 2022 report (read: no heat work, no MHT); an India CSR article on the IBM and C40 heat project; MHT pages; nothing links IBM and MHT" },
+  { "query": "site search: IBM", "engine": "mahilahousingtrust.org", "result": "nothing matched" }
+ ],
+ "read": [
+  "https://www.ibm.com/responsibility/programs/ibm-impact-accelerator",
+  "https://newsroom.ibm.com/blog-ai-powered-social-innovation-to-build-more-resilient-cities",
+  "https://earthobservations.org/news/ibm-c40-cities-and-group-earth-observations-collaborate-new-ai-project-resilient-cities",
+  "https://www.ibm.com/think/insights/ai-battle-extreme-heat",
+  "https://www.ibm.com/think/insights/exploring-heat-island-effect",
+  "https://ibm.com/downloads/cas/NVPGNXGE",
+  "https://ibm.com/downloads/cas/L9MDKBBW",
+  "https://www.mahilahousingtrust.org/wp-content/uploads/2026/08/Jalgaon_CAP_14082026pdf.pdf",
+  "https://www.mahilahousingtrust.org/knowledgehub/jalgaon-climate-action-plan/",
+  "https://www.mahilahousingtrust.org/knowledgehub/12064/",
+  "https://www.mahilahousingtrust.org/wp-content/uploads/2026/02/FINAL-MHT-Annual-report-2025.pdf",
+  "https://www.mahilahousingtrust.org/wp-content/uploads/2026/09/MHT-AR-2022-2024.pdf",
+  "https://www.mahilahousingtrust.org/wp-content/uploads/2026/11/MHT-ANNUAL-REPORT-2024-25.pdf"
+ ]
+}
