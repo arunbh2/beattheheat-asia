@@ -121,7 +121,7 @@ for (const r of CAT.records) {
   if (!fs.existsSync(f)) { bad.push(`/heat-tools/${r.id}/ is not built`); continue; }
   const text = visible(f);
   ok(/\btested\b/i.test(text) === false, `/heat-tools/${r.id}/: says "tested"`);
-  ["What decision it helps with", "What you need to provide", "What you get", "Coverage, scale and time horizon", "What it cannot tell you", "Access, registration, reuse licence and integration", "Sources, and what was actually reviewed", "What to do next"]
+  ["What decision it helps with", "What it asks of you", "What you get", "Coverage, scale and time horizon", "What it cannot tell you", "Access, registration, reuse licence and integration", "Sources, and what was actually reviewed", "What to do next"]
     .forEach(h => ok(text.includes(h), `/heat-tools/${r.id}/: no "${h}" section`));
   if (r.origin === "external") ok(text.includes("View source / access information") && !text.includes("Open tool"), `/heat-tools/${r.id}/: the source button is not labelled "View source / access information"`);
   if (r.publication.status === "caution_listing") ok(/Maintenance or coverage caution/.test(text) && /not an operational recommendation/.test(text), `/heat-tools/${r.id}/: the caution is not visible`);

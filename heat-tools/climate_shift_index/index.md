@@ -1,7 +1,7 @@
 ---
 title: "Climate Shift Index: Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/climate_shift_index/
-updated: 2026-12-05
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -26,7 +26,7 @@ Understand future heat; Check official warnings. A daily estimate of how much cl
 
 Suits: Researchers, NGOs and community groups, City and district teams.
 
-## What you need to provide
+## What it asks of you
 
 - None; the provider publishes the index.
 

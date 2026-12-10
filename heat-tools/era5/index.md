@@ -1,7 +1,7 @@
 ---
 title: "Copernicus ERA5-HEAT: Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/era5/
-updated: 2026-10-01
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -26,7 +26,7 @@ Analyse heat exposure. Analyse historical outdoor thermal conditions.
 
 Suits: Researchers, City and district teams.
 
-## What you need to provide
+## What it asks of you
 
 - Area or point, dates and variable; technical data workflow.
 

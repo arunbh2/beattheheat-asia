@@ -1,7 +1,7 @@
 ---
 title: "CEEW District Heat Risk Assessment: Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/ceew/
-updated: 2026-10-01
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -26,7 +26,7 @@ Decide where to focus. District screening using hazard, exposure and vulnerabili
 
 Suits: City and district teams, Funders, Researchers.
 
-## What you need to provide
+## What it asks of you
 
 - Choose an Indian district.
 

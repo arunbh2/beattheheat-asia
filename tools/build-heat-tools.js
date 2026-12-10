@@ -67,7 +67,7 @@ module.exports = function heatTools({ page, write, esc, hero, V, D }) {
     <p class="ht-route"><a href="#el-nino">I need to prepare for El Niño-related seasonal risk</a>: tools from Pacific monitoring to local warnings, by decision horizon.</p>
     <p class="ht-note">Reading a seasonal El Niño signal? A probability for the Pacific is not a heatwave forecast for a city: <a href="/el-nino-and-cities/#outlook">El Niño and India's smaller cities</a> explains what it can and cannot tell a municipality, with the latest dated outlooks and a route to your own district's warning. How El Niño reaches Asia, region by region: <a href="/el-nino/">El Niño and heat in Asia</a>.</p>
     <form class="ht-form" id="ht-form" role="search" aria-label="Find a heat tool" hidden>
-      <fieldset class="ht-fs ht-decide"><legend class="ht-legend">What do you need to do?</legend><div class="ht-opts ht-opts--chips">${opt(CAT.design.decisions.map(d => [d.id, d.label]), "decision")}</div></fieldset>
+      <fieldset class="ht-fs ht-decide"><legend class="ht-legend">What are you deciding?</legend><div class="ht-opts ht-opts--chips">${opt(CAT.design.decisions.map(d => [d.id, d.label]), "decision")}</div></fieldset>
       <div class="ht-row">
         <label class="ht-field"><span>Country</span><select name="country"><option value="">Any country</option>${H.COUNTRIES.map(([c, n]) => `<option value="${c}">${esc(n)}</option>`).join("")}</select></label>
         <label class="ht-field ht-field--q"><span>Search names, providers and decisions</span><input type="search" name="q" maxlength="80" autocomplete="off"></label>
@@ -138,7 +138,7 @@ module.exports = function heatTools({ page, write, esc, hero, V, D }) {
     <p class="ht-prof__acts">${r.origin === "common_shade" ? `<a class="ht-btn" href="${esc(r.links.primary_url.replace(SITE, ""))}" data-ev="plan_click">Open ${esc(pageName(r.links.primary_url.replace(SITE, "")))}</a>` : `<a class="ht-btn" href="${esc(H.safeUrl(r.links.primary_url))}" target="_blank" rel="noopener" data-ev="source_click">View source / access information<span class="visually-hidden"> (opens in a new tab)</span></a>`}
       <a class="ht-btn ht-btn--quiet" href="/${SLUG}/?compare=${esc(r.id)}#compare">Add to a comparison</a></p>
     <section class="ht-sec"><h2 class="ht-h3">What decision it helps with</h2><p>${esc(H.decisionLabel(r))}. ${esc(r.summary)}</p><p class="ht-small">Suits: ${esc(r.user_roles.map(x => H.label(H.ROLES, x)).join(", "))}.</p></section>
-    <section class="ht-sec"><h2 class="ht-h3">What you need to provide</h2><ul>${r.inputs.map(x => `<li>${esc(x)}</li>`).join("")}</ul></section>
+    <section class="ht-sec"><h2 class="ht-h3">What it asks of you</h2><ul>${r.inputs.map(x => `<li>${esc(x)}</li>`).join("")}</ul></section>
     <section class="ht-sec"><h2 class="ht-h3">What you get</h2><ul>${r.outputs.map(x => `<li>${esc(x)}</li>`).join("")}</ul></section>
     <section class="ht-sec"><h2 class="ht-h3">Coverage, scale and time horizon</h2><dl class="ht-dl">
       ${kv("Coverage", esc(H.coverage(r)))}${kv("How it applies in Asia", esc(H.APPLIC[r.geography.asia_applicability] || ""))}${kv("Local validation", esc(H.LOCAL[r.evidence.local_validation_status] || r.evidence.local_validation_status))}

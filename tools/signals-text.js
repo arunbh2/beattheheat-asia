@@ -40,7 +40,7 @@ const EMPTY = "No record matches these filters. This describes the records track
 const METHOD = [
   "One canonical record per initiative, with stable identifiers for each record, deliverable and milestone; later developments are added to the same record, and nothing inconvenient is deleted.",
   "A commitment is tracked deliverable by deliverable. Funding announced, committed, paid out and spent are separate steps, as are a rule's adoption, the date it takes effect, and evidence that it is applied.",
-  "Each milestone names its sources and what each one establishes. Whether it is confirmed comes from the site's source check (data/inbox/*/link-check.json): a page that merely opens is not evidence, and a secondary report is shown as reported until the original is checked.",
+  "Each milestone names its sources and what each one establishes. Whether it is confirmed comes from the site's source check (data/inbox/*/link-check.json): a page that only opens is not evidence, and a secondary report is shown as reported until the original is checked.",
   "An evaluation is recorded with its findings, positive, mixed or negative, and is not treated as proof of cause.",
   "Interpretation is labelled as Common Shade's reading and kept apart from what sources say. Broad climate or health funding is never shown as money for heat unless the source says so.",
   "Maintenance: node tools/signals-review.js lists records due for review and what each source's check found, and turns a proposed milestone into a record only with its evidence. Nothing is published without review."

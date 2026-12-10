@@ -1,7 +1,7 @@
 ---
 title: "NOAA ENSO Diagnostic Discussion and probabilities: Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/noaa_enso/
-updated: 2026-10-01
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -26,7 +26,7 @@ Prepare for El Niño and seasonal risk. The official US monthly ENSO status, wit
 
 Suits: City and district teams, NGOs and community groups, Health workers and agencies, Funders.
 
-## What you need to provide
+## What it asks of you
 
 - Read the current discussion and its issue date.
 - Read the probability table for the season you plan for.

@@ -41,7 +41,7 @@ const TIERS = {
 const TIER_SHORT = { 1: "Official", 2: "Multilateral or industry", 3: "Independent" };
 const READ = {
   h: "How to read these pages",
-  body: "Each line rests on one document, named beside it with its kind: official documents, multilateral, industry or company reports, and independent research. A rule is described as binding only where its own words make it so. A line appears only where the document's own words were found. A document that does not mention heat is not a sign that an institution ignores it: much risk work and spending is not published, and what is missing from public papers may still happen inside institutions.",
+  body: "Each line rests on one document, named beside it with its kind: official documents, multilateral, industry or company reports, and independent research. A rule is described as binding only where its own words make it so. A line appears only where the document's own words were found. A document that does not mention heat does not show how an institution weighs heat: much risk work and spending is not published, and what is missing from public papers may still happen inside institutions.",
   advice: "These pages read published documents for understanding. They are not financial, legal, regulatory, credit or investment advice, and nothing here is an offer, a rating or a recommendation to buy, lend or insure.",
 };
 

@@ -1,7 +1,7 @@
 ---
 title: "Investment Prospectus Guide for Heat and Cooling Action Plans: Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/seforall_investment_prospectus_guide/
-updated: 2026-10-01
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -26,7 +26,7 @@ Build a heat response; Explore financial protection. A step-by-step guide for su
 
 Suits: City and district teams, Funders.
 
-## What you need to provide
+## What it asks of you
 
 - The priority actions in a heat action plan, local budget and cost data, or stated benchmarks where data are missing.
 

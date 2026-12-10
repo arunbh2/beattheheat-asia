@@ -1,7 +1,7 @@
 ---
 title: "Common Shade: Paying when heat strikes: Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/cs_finance/
-updated: 2026-10-01
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -28,7 +28,7 @@ Explore financial protection. Compare types of financial protection and inspect 
 
 Suits: Funders, City and district teams, NGOs and community groups.
 
-## What you need to provide
+## What it asks of you
 
 - Geography, instrument and evidence questions.
 

@@ -1,7 +1,7 @@
 ---
 title: "ARTPARK heat-risk forecasting (Karnataka): Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/artpark_heat_forecast/
-updated: 2026-11-28
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -26,7 +26,7 @@ Decide where to focus; Build a heat response. Sub-district heat-risk predictions
 
 Suits: City and district teams, Health workers and agencies.
 
-## What you need to provide
+## What it asks of you
 
 - Not documented on the provider's page.
 

@@ -1,7 +1,7 @@
 ---
 title: "WHO Heat–Health Action Plans Guidance (2026): Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/who_hhap/
-updated: 2026-11-26
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -26,7 +26,7 @@ Build a heat response. Structure a coordinated heat–health action plan.
 
 Suits: City and district teams, Health workers and agencies, NGOs and community groups.
 
-## What you need to provide
+## What it asks of you
 
 - Local institutions, vulnerable groups, services and preparedness context.
 

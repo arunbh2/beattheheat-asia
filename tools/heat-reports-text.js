@@ -43,7 +43,7 @@ const LAN_KEY = [
   C("With further warming, the limits of what the human body can tolerate in heat will be reached regularly.", ["physiological limits related to heat tolerance (survival) will be reached regularly"], S.lan),
 ];
 const LAN_BODY = [
-  C("Heart and blood-vessel illness of every kind is the main cause of death during heatwaves, which puts any densely populated place at risk when extreme heat arrives.", ["all-cause cardio", "primary cause of death during heatwaves"], S.lan),
+  C("The review describes heart and blood-vessel illness of every kind as the main cause of death during heatwaves, which puts any densely populated place at risk when extreme heat arrives.", ["all-cause cardio", "primary cause of death during heatwaves"], S.lan),
   C("Sweating without enough water strains the heart and can injure the kidneys. Repeated dehydration can lead to chronic kidney disease, a concern for outdoor workers in India, Mesoamerica and other regions.", ["outdoor workers in Mesoamerica, India"], S.lan),
   C("Harm from heat does not always end when the heat does: after a severe heat injury, damage to thinking and to organs can last for years, and the person can carry a two to three times greater risk of death for decades.", ["two to three-times greater risk of death"], S.lan),
   C("Heat is also linked to adverse pregnancy outcomes and to poorer motor and thinking performance.", ["adverse pregnancy outcomes", "motor-cognitive performances"], S.abs),

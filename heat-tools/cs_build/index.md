@@ -1,7 +1,7 @@
 ---
 title: "Common Shade: Build protection: Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/cs_build/
-updated: 2026-10-01
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -28,7 +28,7 @@ Build a heat response. Assemble a package of protection and explore possible sys
 
 Suits: City and district teams, NGOs and community groups, Funders, Employers and workplaces.
 
-## What you need to provide
+## What it asks of you
 
 - Setting and selected actions.
 

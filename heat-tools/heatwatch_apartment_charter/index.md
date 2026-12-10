@@ -1,7 +1,7 @@
 ---
 title: "Heat Safety Charter for Apartment Workers (Bengaluru): Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/heatwatch_apartment_charter/
-updated: 2026-11-28
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -26,7 +26,7 @@ Plan worker protection; Check who protection misses. Practical heat safety measu
 
 Suits: Employers and workplaces, NGOs and community groups, City and district teams.
 
-## What you need to provide
+## What it asks of you
 
 - None: read and adapt.
 

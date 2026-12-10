@@ -1,7 +1,7 @@
 ---
 title: "Cooling options by place, and what keeps them working | Common Shade"
 url: https://beattheheat.asia/cooling-options/
-updated: 2026-12-09
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -111,7 +111,7 @@ How you will know: Vendors with shade and water at their stall, and vendors stil
 - **Cool waiting points.** Shade, a bench, drinking water and a board showing the heat alert, at bus stops, clinics and ration shops. Keeps working with: Access for older persons and persons with disabilities, and someone who refills the water. Avoid: Counting shelters built instead of people protected. Rough cost: about US$530–US$6,300 per site (₹50,000–₹6,00,000 at Indian prices, converted at ₹95 per US dollar, mid-2026; planning estimate, medium confidence)
 - **Planted bus stops.** Climbers on a frame that shade the stop more each year. Keeps working with: Watering and pruning. Avoid: Living shade with no water plan. Rough cost: No range solid enough to share: get local quotes.
 - **Trees where queues form.** Canopy over the places people wait every day. Keeps working with: Root space, water and three years of care. Avoid: Planting where the queue isn’t. Rough cost: about US$21–US$84 per tree, with 2–3 years’ care (₹2,000–₹8,000 at Indian prices, converted at ₹95 per US dollar, mid-2026; planning estimate, medium confidence)
-- **Shorter waits.** Appointment slots, token systems and timed services so fewer people stand in the sun at midday. Keeps working with: Agreement from the clinic, office or transport operator. Avoid: Assuming shade is the only answer. Rough cost: No range solid enough to share: get local quotes.
+- **Shorter waits.** Appointment slots, token systems and timed services so fewer people stand in the sun at midday. Keeps working with: Agreement from the clinic, office or transport operator. Avoid: Assuming shade is the only option. Rough cost: No range solid enough to share: get local quotes.
 
 Measuring how hot people actually feel on summer days in Tempe, Arizona, researchers found shade from buildings cooled most by day, then trees, then light structures such as sails. Air temperature barely differed between them, and every kind of shade held heat after sunset. [Middel et al., 50 Grades of Shade, Bulletin of the American Meteorological Society](https://par.nsf.gov/biblio/10230332-grades-shade)
 

@@ -1,7 +1,7 @@
 ---
 title: "Banks, microfinance and regulators: how financial supervision sees extreme heat"
 url: https://beattheheat.asia/fund/banks-regulators/
-updated: 2026-12-07
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -23,7 +23,7 @@ How do central banks, lenders, microfinance institutions and insurance regulator
 
 How to read these pages
 
-Each line rests on one document, named beside it with its kind: official documents, multilateral, industry or company reports, and independent research. A rule is described as binding only where its own words make it so. A line appears only where the document's own words were found. A document that does not mention heat is not a sign that an institution ignores it: much risk work and spending is not published, and what is missing from public papers may still happen inside institutions.
+Each line rests on one document, named beside it with its kind: official documents, multilateral, industry or company reports, and independent research. A rule is described as binding only where its own words make it so. A line appears only where the document's own words were found. A document that does not mention heat does not show how an institution weighs heat: much risk work and spending is not published, and what is missing from public papers may still happen inside institutions.
 
 - Official: Official document: a budget, a finance commission report, a regulator's circular or rules, a standard-setter's framework, or a project record
 - Multilateral or industry: Multilateral, industry or company report: a development bank, the IMF or ILO, a rating agency, a reinsurer or a bank's own disclosure

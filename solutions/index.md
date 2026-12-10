@@ -1,7 +1,7 @@
 ---
 title: "Solutions library"
 url: https://beattheheat.asia/solutions/
-updated: 2026-12-06
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -6041,7 +6041,7 @@ Integrated dehumidification with separate sensible coolingActive coolingDry and 
 
 #### How it works
 
-A dedicated subsystem removes moisture while another handles sensible heat. This can avoid using excessive sensible cooling merely to control humidity; dehumidification requires energy and standalone units reject heat.
+A dedicated subsystem removes moisture while another handles sensible heat. This can avoid using excessive sensible cooling only to control humidity; dehumidification requires energy and standalone units reject heat.
 
 #### Dry or humid heat
 
@@ -12569,7 +12569,7 @@ Transport, meals, childcare and learning needs considered.
 
 #### What could stop it
 
-Shorter hours increase exclusion or merely move exposure to home.
+Shorter hours increase exclusion or only move exposure to home.
 
 #### Rough cost
 
@@ -13955,7 +13955,7 @@ Harms that are rarely counted, and what to measure so they are not missed.
 New ideas, labelled honestly by how far they have got.
 
 - Simulation or test **Radiative-cooling paint with transparent negative findings** (2024). Outdoor aluminium-box experiments; no observed subambient cooling. Watch for: Occupied-building heat and health, humidity/cloud effects, weathering, material safety and installed cost. [Radiative-cooling paint experimental preprint ](https://arxiv.org/abs/2401.11765)
-- Simulation or test **Anticipatory social-protection delivery rehearsal** (2025). Actual institutional simulation rather than a proven heat-emergency impact. Watch for: Real-event payment timing, false alarms, excluded residents and income adequacy. [Rajshahi anticipatory social-protection simulation ](https://www.anticipation-hub.org/Documents/Reports/0_RCCC_SRSP_simulation_Rajshahi_Advocacy_brief_V3.pdf)
+- Simulation or test **Anticipatory social-protection delivery rehearsal** (2025). Actual institutional simulation rather than a measured heat-emergency impact. Watch for: Real-event payment timing, false alarms, excluded residents and income adequacy. [Rajshahi anticipatory social-protection simulation ](https://www.anticipation-hub.org/Documents/Reports/0_RCCC_SRSP_simulation_Rajshahi_Advocacy_brief_V3.pdf)
 - Simulation or test **Technical assistance linked to incremental home adaptation** (Pilot launched 2025; account 2026). Programme pilot reported by implementer; not independent outcome evaluation. Watch for: Indebtedness, tenant reach, thermal performance, repayment during lost income and maintenance. [Build Change/KOMIDA incremental heat adaptation ](https://buildchange.org/extreme-heat-climate-resilient-housing-for-low-income-women-in-indonesia)
 - Design concept **Cooling finance for informal food vendors** (2026 announcement). Funded project design; deployment and results not verified in announcement. Watch for: Worker agency, demand, food safety, maintenance, trigger failure and repayment affordability. [ClimateWorks extreme-heat grantee announcement ](https://www.climateworks.org/blog/meet-the-grantees-from-our-global-call-for-extreme-heat-solutions/)
 - Design concept **Participatory structural heat adaptation trial** (Listed ongoing at October 2026 check; start date not verified). Trial design officially listed; recruitment or installed intervention status not established here. Watch for: Confirm registration, dates, protocol, measured outcomes and adverse-event reporting before changing label. [SHAPES structural adaptation trial ](https://www.aku.edu/mrtc-pk/research/Pages/Projects/Structural-Heat-Adaptation.aspx)

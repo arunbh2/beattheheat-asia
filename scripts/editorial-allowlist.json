@@ -1,0 +1,13 @@
+{
+ "about": "Verbatim quotes, published titles and URLs that the editorial lint may not reword. Each entry names the text, the files it may appear in, and why it stays as written. Anything in the site's own voice is reworded in its source instead.",
+ "allow": [
+  {"text": "Communities affected by extreme heat must make the most of their local environment", "files": ["data/static/aidmi_heat_corpus_kg.json", "workers/api/src/data/bundle.json", "llms-full.txt"], "reason": "Verbatim AIDMI quote, kept word for word with its page and credit."},
+  {"text": "communities most affected by climate stress must not remain excluded", "files": ["data/static/aidmi_heat_corpus_kg.json", "workers/api/src/data/bundle.json", "llms-full.txt"], "reason": "Verbatim AIDMI quote, kept word for word with its page and credit."},
+  {"text": "Why India’s heat plans and funding must go beyond crisis response", "files": ["llms-full.txt"], "reason": "Published title of a Behanbox article (2025), cited as a source title."},
+  {"text": "Urgent call to action:", "files": ["llms-full.txt"], "reason": "Published title of a UNEP Copenhagen Climate Centre piece (2024), cited as a source title."},
+  {"text": "More workers than ever are losing the fight against heat stress", "files": ["llms-full.txt"], "reason": "Published ILO news title (2024), cited as a source title."},
+  {"text": "as Korea's workplaces battle heat", "files": ["llms-full.txt"], "reason": "Published headline in The Star (2026), cited as a source title."},
+  {"text": "mumbai-is-ignoring-a-quick-fix", "files": ["llms-full.txt"], "reason": "Part of a cited Scroll.in URL; URLs are never altered."},
+  {"text": "the financial system needs to move from financing vulnerability to financing resilience", "reason": "Attributed restatement of the Mongabay India commentary (FINANCE.lenders), gated by its checked terms; the sentence follows \"The commentary’s central point:\", so the modal is the commentary's, not the site's."}
+ ]
+}

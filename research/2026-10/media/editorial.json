@@ -27,7 +27,7 @@
   "not_found": "Not found in the reviewed material",
   "not_assessed": "Not assessed"
  },
- "trail_note": "These describe what the review found in the article, not what happened in the world. \"Not found\" means the reviewer did not find it in the text read, not that a journalist left something out or that an institution failed. \"Not assessed\" means the review did not look.",
+ "trail_note": "These describe what the review found in the article, not what happened in the world. \"Not found\" means the reviewer did not find it in the text read, not that a journalist left something out or that an institution did not act. \"Not assessed\" means the review did not look.",
  "formats": {
   "news": "News report",
   "feature": "Feature",

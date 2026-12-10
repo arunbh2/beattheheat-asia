@@ -1,7 +1,7 @@
 ---
 title: "Global Cooling Access Dashboard: Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/seforall_cooling_access_dashboard/
-updated: 2026-10-01
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -26,7 +26,7 @@ Decide where to focus; Check who protection misses. Tracks how many people are a
 
 Suits: City and district teams, NGOs and community groups, Funders, Researchers.
 
-## What you need to provide
+## What it asks of you
 
 - Choose a country or region to explore.
 

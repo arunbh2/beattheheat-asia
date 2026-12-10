@@ -1,7 +1,7 @@
 ---
 title: "OSHA–NIOSH Heat Safety Tool: Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/niosh/
-updated: 2026-10-01
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -26,7 +26,7 @@ Plan worker protection. Understand a widely cited occupational heat-index app an
 
 Suits: Employers and workplaces, NGOs and community groups.
 
-## What you need to provide
+## What it asks of you
 
 - Location or manually entered conditions.
 

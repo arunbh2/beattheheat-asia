@@ -1,7 +1,7 @@
 ---
 title: "BMD Heat Wave Warnings: Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/bmd/
-updated: 2026-11-26
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -26,7 +26,7 @@ Check official warnings. Find Bangladesh's official heat-wave warning service.
 
 Suits: City and district teams, Employers and workplaces, NGOs and community groups, Health workers and agencies.
 
-## What you need to provide
+## What it asks of you
 
 - Open the heat-wave warning from the official directory.
 

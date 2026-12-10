@@ -1,7 +1,7 @@
 ---
 title: "ClimateCHIP WorkHeat: Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/workheat/
-updated: 2026-10-01
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -26,7 +26,7 @@ Plan worker protection. Explore modelled heat challenges for work today and in f
 
 Suits: Employers and workplaces, NGOs and community groups, Funders, Researchers.
 
-## What you need to provide
+## What it asks of you
 
 - Location, work type and selected period/scenario.
 

@@ -6,7 +6,8 @@
     "build": "node tools/build-static.js",
     "check": "node tools/check-all.js",
     "check:fast": "node tools/check-all.js --fast",
-    "check:hap": "node tools/check-hap-archive.js"
+    "check:hap": "node tools/check-hap-archive.js",
+    "lint:editorial": "node scripts/editorial-lint.mjs"
   },
   "devDependencies": {
     "qrcode": "1.5.4"

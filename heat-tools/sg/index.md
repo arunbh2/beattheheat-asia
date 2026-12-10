@@ -1,7 +1,7 @@
 ---
 title: "Singapore Heat Stress Advisory: Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/sg/
-updated: 2026-11-26
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -26,7 +26,7 @@ Check official warnings. Consult Singapore's outdoor heat-stress readings and pu
 
 Suits: City and district teams, Employers and workplaces, NGOs and community groups, Health workers and agencies.
 
-## What you need to provide
+## What it asks of you
 
 - Select sensor location and inspect observation time.
 

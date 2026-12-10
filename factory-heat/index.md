@@ -1,7 +1,7 @@
 ---
 title: "Heat inside factories"
 url: https://beattheheat.asia/factory-heat/
-updated: 2026-12-09
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -401,7 +401,7 @@ Women are often concentrated in seated, target-paced sewing and finishing work, 
 
 - Targets, piece rates and attendance bonuses
 
-Where pay depends on pieces completed or on a perfect attendance record, a break or a sick day costs money. In a study at two garment factories in Dhaka, quota pressures restricted workers' use of drinking water. Protection that ignores this may exist on paper and go unused.
+Where pay depends on pieces completed or on a perfect attendance record, a break or a sick day costs money. In a study at two garment factories in Dhaka, quota pressures restricted workers' use of drinking water. Protection that leaves this out may exist on paper and go unused.
 
 - Water and toilets
 
