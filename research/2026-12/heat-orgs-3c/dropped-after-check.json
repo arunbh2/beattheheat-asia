@@ -1,0 +1,25 @@
+[
+ {
+  "id": "c3AseanTarget",
+  "page": "cooling-trap",
+  "src": "w3c-ace-cool",
+  "text": "ASEAN's regional policy roadmap for room air conditioners sets a minimum efficiency target of CSPF 6.09; at a June 2025 workshop hosted by the Philippines' Department of Energy, eight member states reviewed their progress, testing and the mutual recognition of test results.",
+  "missing": [
+   "10 - 11 June 2025",
+   "MEPS) target of CSPF 6.09 for Room Air Conditioners (RACs)",
+   "hosted by the Department of Energy (DOE) Philippines",
+   "eight (8) ASEAN Member States",
+   "Mutual Recognition Agreement (MRA)"
+  ]
+ },
+ {
+  "id": "c3AseanPrice",
+  "page": "cooling-trap",
+  "src": "w3c-ace-path",
+  "text": "The ASEAN Centre for Energy notes that higher standards lower running costs over an air conditioner's life, but that higher purchase prices could burden households if standards rise too quickly; Cambodia, Lao PDR and Myanmar have no mandatory minimum yet.",
+  "missing": [
+   "initial higher purchase prices could potentially burden consumers if implemented too rapidly",
+   "Cambodia, Lao PDR, and Myanmar have some enabling environments in the absence of mandatory measures for MEPS"
+  ]
+ }
+]

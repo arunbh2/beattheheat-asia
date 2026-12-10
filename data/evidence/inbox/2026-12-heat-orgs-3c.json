@@ -1,0 +1,25 @@
+{
+ "week": "2026-12-heat-orgs-3c",
+ "note": "Documents from the institutions that set cooling standards, read on the owner's request of 10 December 2026; sources checked in data/inbox/2026-12-heat-orgs-3c/; findings written from the documents themselves, each organisation's figures kept as its own; reviewed in a Claude Code session; merging the pull request is the sign-off. No expert has reviewed these entries.",
+ "candidates": [
+  {
+   "id": "w3c-ieefa-bd",
+   "decision": "accept",
+   "title": "Household space cooling in Bangladesh: Role of energy-efficient fans",
+   "url": "https://ieefa.org/sites/default/files/2026-11/Household%20space%20cooling%20energy%20demand%20in%20Bangladesh.pdf",
+   "first_author": "Institute for Energy Economics and Financial Analysis (IEEFA)",
+   "venue": "Report (household survey and estimates)",
+   "date": "2026-11",
+   "review": {
+    "cycle": "cooling",
+    "grade": "other",
+    "where": "Bangladesh",
+    "finding": "In a survey of 435 households, fewer than 2% used efficient brushless (BLDC) fans; an efficient fan cost BDT 5,000 to 6,300 against about BDT 2,000 for an ordinary one, and the report suggests finalising standards and labels for fans.",
+    "limit": "A survey and modelled estimates of savings; the suggestion on standards is the report's own.",
+    "outcome": "efficient fans and their price",
+    "result_kind": "participant-reported experience",
+    "transfer": "local"
+   }
+  }
+ ]
+}

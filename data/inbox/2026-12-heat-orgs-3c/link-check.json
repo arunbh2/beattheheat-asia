@@ -1,0 +1,59 @@
+{
+ "_terms": {
+  "https://esdm.go.id/en/media-center/news-archives/tingkatkan-efisiensi-energi-pemerintah-terus-perbarui-nilai-skem": {
+   "Tingkatkan Efisiensi Energi, Pemerintah Terus Perbarui Nilai SKEM": true,
+   "sejak tahun 2015 melalui Permen ESDM 7/2015": true,
+   "diteken pada tanggal 23 Oktober 2023": true,
+   "minimal 3,4": true,
+   "dumping AC": true
+  },
+  "https://www.egat.co.th/home/en/?p=19566": {
+   "30 years of Energy-saving Label No.5": true,
+   "combine these two labels": true,
+   "DEDE’s Energy Efficiency Label": true,
+   "The new version of Label No.5 covers 45 products": true,
+   "launched to the market on January 16, 2026": true
+  },
+  "https://asiacleanenergyforum.adb.org/wp-content/uploads/2025/06/1.3_ACEF-Korea-Sri-Lanka-Cooperation-02Jun2025.pdf": {
+   "Sri Lanka Sustainable Energy Authority": true,
+   "Lack of test facility to test energy efficiency of air conditioners": true,
+   "Standards are already published": true,
+   "The test facility was opened in November 2024": true,
+   "mandatory labelling programme is expected to be initiated": true
+  },
+  "https://ieefa.org/sites/default/files/2026-11/Household%20space%20cooling%20energy%20demand%20in%20Bangladesh.pdf": {
+   "Household space cooling in Bangladesh": true,
+   "surveys 435 households": true,
+   "less than 2% of the households use energy-efficient Brushless Direct Current (BLDC) fans": true,
+   "BLDC fans cost between BDT5,000 (USD40.7) and BDT6,300": true,
+   "BDT2,000 (USD16.3) cost of an energy-inefficient fan": true,
+   "finalise standards and labels for fans": true
+  },
+  "https://aseanenergy.org/articles/2nd-regional-workshop-asean-cool-initiative": {
+   "ASEAN Cool Initiative": false,
+   "10 - 11 June 2025": false,
+   "MEPS) target of CSPF 6.09 for Room Air Conditioners (RACs)": false,
+   "hosted by the Department of Energy (DOE) Philippines": false,
+   "eight (8) ASEAN Member States": false,
+   "Mutual Recognition Agreement (MRA)": false
+  },
+  "https://aseanenergy.org/blogs/aseans-path-to-harmonised-air-conditioner-standards-progress-challenges-and-economic-implications": {
+   "Harmonised Air Conditioner Standards": false,
+   "initial higher purchase prices could potentially burden consumers if implemented too rapidly": false,
+   "Cambodia, Lao PDR, and Myanmar have some enabling environments in the absence of mandatory measures for MEPS": false
+  },
+  "https://beeindia.gov.in/sites/default/files/Schedule_24_LCAC.pdf": {
+   "Light Commercial Air conditioners": true,
+   "8th September, 2021": true,
+   "All star labelled room air conditioners": true,
+   "shall have a default setting of 24": true
+  }
+ },
+ "https://esdm.go.id/en/media-center/news-archives/tingkatkan-efisiensi-energi-pemerintah-terus-perbarui-nilai-skem": "OK",
+ "https://www.egat.co.th/home/en/?p=19566": "OK",
+ "https://asiacleanenergyforum.adb.org/wp-content/uploads/2025/06/1.3_ACEF-Korea-Sri-Lanka-Cooperation-02Jun2025.pdf": "OK",
+ "https://ieefa.org/sites/default/files/2026-11/Household%20space%20cooling%20energy%20demand%20in%20Bangladesh.pdf": "OK",
+ "https://aseanenergy.org/articles/2nd-regional-workshop-asean-cool-initiative": "BLOCKED",
+ "https://aseanenergy.org/blogs/aseans-path-to-harmonised-air-conditioner-standards-progress-challenges-and-economic-implications": "BLOCKED",
+ "https://beeindia.gov.in/sites/default/files/Schedule_24_LCAC.pdf": "OK"
+}

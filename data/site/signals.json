@@ -2185,6 +2185,116 @@
    "sources": [
     {"id":"src","type":"original","label":"Directorate General of Health Services, Bangladesh, with UNICEF, National Guideline on Heat-Related Illness","url":"https://heathealth.info/wp-content/uploads/National-Guideline-on-Heat-Related-Illness_FINAL.pdf"}
    ]
+  },
+  {
+   "group": "year",
+   "review": {"reviewed":"2026-12-10","due":"2027-03-10"},
+   "id": "sig-indonesia-ac-meps-2023",
+   "kind": "commitment",
+   "date": "2023-10-23",
+   "title": "Indonesia raises its minimum efficiency standard for air conditioners",
+   "summary": "Indonesia's energy ministry, which has set a minimum energy performance standard (SKEM) for air conditioners since 2015, raised it by a decree signed on 23 October 2023 to a seasonal efficiency (CSPF) of at least 3.4, and says it reviews the level partly so that low-efficiency units are not dumped on its market. A label or a minimum is a rule for what is sold; it does not show that households can afford or reach a cooler room.",
+   "who": "Ministry of Energy and Mineral Resources (ESDM), Indonesia",
+   "places": ["indonesia"],
+   "levers": ["efficientac"],
+   "topics": ["cooling"],
+   "where": "Indonesia",
+   "next": "The date the raised minimum applies to units on sale, and reports of how the market shifted.",
+   "relevance": {"basis":"interpreted","note":"An efficiency rule for air conditioners; heat is not named in the ministry's announcement, and cooling is the lever it moves."},
+   "read": "/understand/cooling-trap/#standards",
+   "sources": [
+    {"id":"src","type":"original","label":"Ministry of Energy and Mineral Resources (ESDM), Indonesia, Tingkatkan Efisiensi Energi, Pemerintah Terus Perbarui Nilai SKEM","url":"https://esdm.go.id/en/media-center/news-archives/tingkatkan-efisiensi-energi-pemerintah-terus-perbarui-nilai-skem"}
+   ],
+   "deliverables": [
+    {
+     "id": "d-meps",
+     "what": "A raised minimum energy performance standard for air conditioners (CSPF at least 3.4)",
+     "type": "rule",
+     "milestones": [
+      {"id":"m-adopted","step":"adopted","date":"2023-10-23","note":"Ministerial decree signed","evidence":[{"source":"src","establishes":"The ministry reports the decree's signing date, the new minimum and the standard in place since 2015.","terms":["sejak tahun 2015 melalui Permen ESDM 7/2015","diteken pada tanggal 23 Oktober 2023","minimal 3,4"]}]}
+     ],
+     "unknown": ["The date the raised minimum applies to units on sale: not found in the sources checked"],
+     "next": "The raised minimum applied to units on sale."
+    }
+   ],
+   "stage": "adopted",
+   "history": [
+    {"date":"2023-10-23","stage":"adopted","note":"Ministerial decree signed"}
+   ]
+  },
+  {
+   "group": "year",
+   "review": {"reviewed":"2026-12-10","due":"2027-03-10"},
+   "id": "sig-thailand-label-no5-merged-2026",
+   "kind": "commitment",
+   "date": "2025-09-24",
+   "title": "Thailand combines its two energy-saving labels into one",
+   "summary": "Thailand's energy ministry decided to combine EGAT's Energy-saving Label No.5, in use for 30 years, with the energy department's (DEDE) own efficiency label; EGAT said the new label covers 45 products and would reach the market on 16 January 2026. A label or a minimum is a rule for what is sold; it does not show that households can afford or reach a cooler room.",
+   "who": "Electricity Generating Authority of Thailand (EGAT) and the Department of Alternative Energy Development and Efficiency (DEDE)",
+   "places": ["thailand"],
+   "levers": ["efficientac"],
+   "topics": ["cooling"],
+   "where": "Thailand",
+   "next": "Reports that the combined label is on products in shops, and of what it covers.",
+   "relevance": {"basis":"interpreted","note":"An efficiency label covering cooling appliances among 45 products; heat is not named in the release."},
+   "read": "/understand/cooling-trap/#standards",
+   "sources": [
+    {"id":"src","type":"original","label":"Electricity Generating Authority of Thailand (EGAT), 30 years of Energy-saving Label No.5 to drive Thailand toward a green and sustainable future","url":"https://www.egat.co.th/home/en/?p=19566"}
+   ],
+   "deliverables": [
+    {
+     "id": "d-label",
+     "what": "One combined energy-saving label (Label No.5 with DEDE's label) covering 45 products",
+     "type": "rule",
+     "milestones": [
+      {"id":"m-announced","step":"announced","date":"2025-09-24","note":"EGAT news release","evidence":[{"source":"src","establishes":"EGAT reports the decision to combine the two labels and the products the new label covers.","terms":["combine these two labels","DEDE’s Energy Efficiency Label","The new version of Label No.5 covers 45 products"]}]},
+      {"id":"m-effective","step":"effective","date":"2026-01-16","note":"Market date set in the September 2025 release; a date passing shows no use in shops","evidence":[{"source":"src","establishes":"The release sets the market date.","terms":["launched to the market on January 16, 2026"]}]}
+     ],
+     "unknown": ["Whether the combined label reached shops on that date: not found in the sources checked"],
+     "next": "The combined label observed on products in shops."
+    }
+   ],
+   "stage": "adopted",
+   "history": [
+    {"date":"2025-09-24","stage":"announced","note":"EGAT news release"},
+    {"date":"2026-01-16","stage":"adopted","note":"Market date set in the September 2025 release; a date passing shows no use in shops"}
+   ]
+  },
+  {
+   "group": "year",
+   "review": {"reviewed":"2026-12-10","due":"2027-03-10"},
+   "id": "sig-sri-lanka-ac-test-lab-2024",
+   "kind": "commitment",
+   "date": "2024-11",
+   "title": "Sri Lanka opens a test laboratory for air conditioner efficiency",
+   "summary": "Sri Lanka had published air conditioner efficiency standards but had no facility to test against them; the Sri Lanka Sustainable Energy Authority reports that a test laboratory opened in November 2024 and that it expects a mandatory label for air conditioners to follow. A label or a minimum is a rule for what is sold; it does not show that households can afford or reach a cooler room.",
+   "who": "Sri Lanka Sustainable Energy Authority (SLSEA)",
+   "places": ["sri-lanka"],
+   "levers": ["efficientac"],
+   "topics": ["cooling"],
+   "where": "Sri Lanka",
+   "next": "A mandatory air conditioner label announced, with its date.",
+   "relevance": {"basis":"interpreted","note":"Testing capacity for an efficiency rule on air conditioners; heat is not named in the presentation."},
+   "read": "/understand/cooling-trap/#standards",
+   "sources": [
+    {"id":"src","type":"original","label":"Sri Lanka Sustainable Energy Authority (SLSEA), A Korea - Sri Lanka Cooperation Model for Sustainable Energy Transition","url":"https://asiacleanenergyforum.adb.org/wp-content/uploads/2025/06/1.3_ACEF-Korea-Sri-Lanka-Cooperation-02Jun2025.pdf"}
+   ],
+   "deliverables": [
+    {
+     "id": "d-lab",
+     "what": "A laboratory to test the energy efficiency of air conditioners",
+     "type": "office",
+     "milestones": [
+      {"id":"m-delivered","step":"delivered","date":"2024-11","note":"Opened, as the energy authority reports","evidence":[{"source":"src","establishes":"The authority reports the gap, the laboratory's opening and the label it expects to follow.","terms":["Lack of test facility to test energy efficiency of air conditioners","The test facility was opened in November 2024","mandatory labelling programme is expected to be initiated"]}]}
+     ],
+     "unknown": ["A mandatory label for air conditioners: expected by the authority, with no date found in the sources checked"],
+     "next": "Tests run against the published standards, and a mandatory label adopted."
+    }
+   ],
+   "stage": "delivered",
+   "history": [
+    {"date":"2024-11","stage":"delivered","note":"Opened, as the energy authority reports"}
+   ]
   }
  ]
 }

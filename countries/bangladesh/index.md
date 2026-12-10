@@ -621,7 +621,10 @@ Companies describe their own products; being listed is not a recommendation. A s
 
 ## Read on the newest pages
 
-The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 7 of the 14 newest pages name Bangladesh.
+The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 8 of the 14 newest pages name Bangladesh.
+
+- [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+- In a survey of 435 households in Bangladesh, IEEFA found fewer than 2% using efficient brushless (BLDC) fans; an efficient fan cost BDT 5,000 to 6,300 against about BDT 2,000 for an ordinary one, and the report suggests the energy authority finalise standards and labels for fans. Its savings figures are estimates. Source: [Institute for Energy Economics and Financial Analysis (IEEFA), 2026](https://ieefa.org/sites/default/files/2026-11/Household%20space%20cooling%20energy%20demand%20in%20Bangladesh.pdf)
 
 - [From seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)
 - Poultry, Roof coatings: An experiment in Bangladesh found that coating the corrugated-iron roof sheets of poultry sheds with red rust-proofing significantly reduced heat accumulation, and proposes the paint as a mitigation measure for poultry farms; it measured the sheets' surface temperatures, not the birds or the air inside a working shed. Source: [Journal of Development and Social Engineering, via Crossref, 2023](https://api.crossref.org/works/10.3126/jdse.v9i01.70609)

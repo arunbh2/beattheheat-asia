@@ -7646,6 +7646,55 @@
    "/heat-risk-assessment/"
   ],
   "links": []
+ },
+ {
+  "id": "g-heat-orgs-3c",
+  "kind": "evidence",
+  "root": "evidence",
+  "added": "2026-12-10",
+  "pr": 477,
+  "title": "Cooling standards in Bangladesh, India, Indonesia, Sri Lanka and Thailand, followed step by step",
+  "why": "The institutions that set efficiency rules for air conditioners and fans decide which cooling reaches shops. Their steps now sit on the cooling trap's standards list, three of them followed as Signals records from adoption to delivery, with a Bangladesh survey on the price gap for efficient fans.",
+  "places": [
+   "bangladesh",
+   "india",
+   "indonesia",
+   "sri-lanka",
+   "thailand"
+  ],
+  "people": [
+   "excluded"
+  ],
+  "topics": [],
+  "event": {
+   "what": "Standard-setting institutions' documents on cooling labels and minimum efficiency read into the cooling trap and Signals",
+   "date": "2026-12-10"
+  },
+  "review": "Each line shows only when the terms it rests on were found in its source. Each institution's levels are its own, never compared across countries; a label or a minimum is a rule for what is sold, not proof that households can reach a cooler room, and an effective date passing shows no use in shops.",
+  "effort": {
+   "asked": "Which institutions set cooling standards in the places Common Shade covers, what have they decided, and how far has each step gone?",
+   "inbox": "data/inbox/2026-12-heat-orgs-3c",
+   "open": "The ASEAN Centre for Energy's workshop report and blog, whose site refused the source check; the Philippines' own labelling rules; Bangladesh's fan standards in the authority's own text."
+  },
+  "pages": [
+   [
+    "/understand/cooling-trap/",
+    "The cooling trap"
+   ],
+   [
+    "/signals/",
+    "Signals"
+   ],
+   [
+    "/evidence-map/",
+    "Evidence map"
+   ]
+  ],
+  "action": [
+   "See the standards on the cooling trap",
+   "/understand/cooling-trap/#standards"
+  ],
+  "links": []
  }
  ]
 }
