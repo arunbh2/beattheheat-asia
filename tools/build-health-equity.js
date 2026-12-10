@@ -13,6 +13,8 @@
 "use strict";
 const H = require("./health-equity-text.js"), G = require("./source-gate.js"), EQ = require("./equity-taxonomy.js");
 const HS = require("./heat-interactives-sources.js");
+// later organisation waves' lines for the three pages (tools/org-lines.js), after the keys typed below
+const OL = require("./org-lines.js");
 
 module.exports = function healthEquity({ page, write, esc, hero, V }) {
   const ext = (u, t) => `<a href="${esc(u)}" target="_blank" rel="noopener">${t}<span class="visually-hidden"> (opens in a new tab)</span></a>`;
@@ -47,7 +49,7 @@ module.exports = function healthEquity({ page, write, esc, hero, V }) {
   shell("home-is-also-the-workplace", "When home is also the workplace", "Where do you recover when the place you earn, cook, care and sleep stays hot? Home-based work, housing, tenure, electricity and night-time recovery, with what could change and who decides.", "Heat, health and the ability to act", "When home is also the workplace",
     "Where do you recover when the place you earn, cook, care and sleep remains hot?", `${route}
     <p class="hub-p">For many home-based workers, the room is also the workshop, the kitchen and the bedroom. Heat from the roof, the walls, a stove and machines builds through the day and is still there at night, when the body would normally recover. Weather forecasts describe the air outside; the heat that matters here is indoors.</p>
-    ${evList(["hnsa", "wiegoBkk", "cookIndoors", "housing", "fans", "chakaria", "gujaratIndoor", "madhesh", "acIndia", "dhOutages", "adraOneRoom", "adraSewing", "adraBills", "adraTenure", "foSeedsTin", "foSeedsCost", "h2GliHome"])}
+    ${evList(["hnsa", "wiegoBkk", "cookIndoors", "housing", "fans", "chakaria", "gujaratIndoor", "madhesh", "acIndia", "dhOutages", "adraOneRoom", "adraSewing", "adraBills", "adraTenure", "foSeedsTin", "foSeedsCost", "h2GliHome", ...OL.later("home").map(l => l.key)])}
     ${day}
     <section class="he-sec" id="what-could-change" aria-labelledby="hw-ch"><h2 class="hub-h" id="hw-ch">What could change, and on what it depends</h2>
       <ul class="he-acts">${lever("coolhousing", "Roof and ceiling improvements, external shading and ventilation lower indoor heat; they work differently by climate, building and season.")}${lever("affordablecool", "Suitable cooling and electricity people can afford to run, with reliable supply.")}${lever("coolnights", "Support for cooler nights, so recovery is possible.")}${lever("heatcash")}</ul>
@@ -68,7 +70,7 @@ module.exports = function healthEquity({ page, write, esc, hero, V }) {
   shell("care-through-heat", "Care that continues through heat", "Who takes on the work when someone becomes ill or a service closes? Childcare, eldercare, disability support, care workers, pregnancy and newborn care, schools, and what keeps care going in heat.", "Heat, health and the ability to act", "Care that continues through heat",
     "Who takes on the work when someone becomes ill or a service closes?", `${route}
     <p class="hub-p">Heat adds care: a child home from a closed school, an older relative who needs checking, a clinic visit that takes half a day. Who absorbs it depends on the household and on the services around it. Where services close or cannot be reached, the work does not disappear; it moves, often onto women and girls, but not always and not only.</p>
-    ${evList(["serviceLoss", "disability", "olderFamily", "fansOlder", "homeBirths", "heatEd", "cccp", "ipv", "adraAsha", "adraAnganwadi", "adraSubcentre", "adraPowerBackup", "h2CdriJodhpur"])}
+    ${evList(["serviceLoss", "disability", "olderFamily", "fansOlder", "homeBirths", "heatEd", "cccp", "ipv", "adraAsha", "adraAnganwadi", "adraSubcentre", "adraPowerBackup", "h2CdriJodhpur", ...OL.later("care").map(l => l.key)])}
     ${closes}
     <section class="he-sec" id="pregnancy" aria-labelledby="pr-h"><h2 class="hub-h" id="pr-h">Pregnancy, postpartum, newborns and access to care</h2>
       <p class="hub-p">Home, work, the journey and the clinic all matter together. This page gives no personal medical advice and asks nothing about anyone’s pregnancy; people who are pregnant follow their health worker’s advice.</p>
@@ -100,7 +102,7 @@ module.exports = function healthEquity({ page, write, esc, hero, V }) {
   shell("rest-without-losing-income", "Rest without losing income", "What would make advice to stop working possible to follow? Pay, permission, targets, care and travel for vendors, day-wage, home-based and agricultural workers, with water, toilets and dignity at work.", "Heat, health and the ability to act", "Rest without losing income",
     "What would make advice to stop working possible to follow?", `${route}
     <p class="hub-p">“Take a break in the shade” is good advice that many people cannot follow. Street vendors, day-wage and contract workers, home-based pieceworkers and agricultural labourers often lose earnings for every hour they stop. Whether rest is possible depends on how people are paid, who sets the schedule and the targets, whether breaks are paid, and whether reporting feeling unwell is safe.</p>
-    ${evList(["whoWork", "heatIsOnRest", "heatIsOnCare", "eis", "bils", "sewa", "rmgTrial", "tnOutput", "bdBreaks", "dayWage", "brickCare", "pickers", "adraChowk", "adraRiders", "adraWomenRiders", "adraSheds", "seIncome", "foWriiRiders", "foWriiSurat", "foSocratusGig", "foIccMigrants", "h2GliSeasons", "h2GliPayback", "h2PciSlow"])}
+    ${evList(["whoWork", "heatIsOnRest", "heatIsOnCare", "eis", "bils", "sewa", "rmgTrial", "tnOutput", "bdBreaks", "dayWage", "brickCare", "pickers", "adraChowk", "adraRiders", "adraWomenRiders", "adraSheds", "seIncome", "foWriiRiders", "foWriiSurat", "foSocratusGig", "foIccMigrants", "h2GliSeasons", "h2GliPayback", "h2PciSlow", ...OL.later("rest").map(l => l.key)])}
     ${use}
     <section class="he-sec" id="what-could-change" aria-labelledby="rw-ch"><h2 class="hub-h" id="rw-ch">Arrangements that make rest possible</h2>
       <ul class="he-acts">${lever("heatrules", "Paid rest, adjusted targets and schedules negotiated with workers, with shade, water and sanitation.")}${lever("heatcash", "Income support or cash when heat stops work; forecast-triggered help arrives before the heat.")}${lever("socialprotection")}${lever("anticipatory")}</ul>
