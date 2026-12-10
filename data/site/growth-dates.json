@@ -13281,6 +13281,12 @@
    "how": "meta"
   },
   {
+   "url": "https://www.ibm.com/responsibility/programs/ibm-impact-accelerator",
+   "label": "IBM",
+   "root": "institutions",
+   "org": true
+  },
+  {
    "url": "https://www.icar-crida.res.in/assets/img/Technicalblletins/Heat%20wave%202022%20-%20Causes%20Impacts%20and%20way%20forward%20for%20Indian%20Agriculture.pdf",
    "label": "ICAR-CRIDA, 2022: Heat Wave 2022: Causes, Impacts and Way Forward for Indian Agriculture (Technical Bulletin No. 01/2022)",
    "root": "evidence",

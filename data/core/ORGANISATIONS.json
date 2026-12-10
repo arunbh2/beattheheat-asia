@@ -3086,5 +3086,13 @@
     "url": "https://www.path.org/our-impact/media-center/join-the-climate-x-health-challenge/",
     "does": "Runs the Climate x Health Challenge for climate solutions in public health settings in India; its winners include a low-power cooling system for health facilities and for emergency use during heat waves.",
     "levers": ["readyclinics"]
+  },
+  {
+    "id": "ibm",
+    "role": "global",
+    "name": "IBM",
+    "url": "https://www.ibm.com/responsibility/programs/ibm-impact-accelerator",
+    "does": "With C40 Cities, the Global Covenant of Mayors for Climate and Energy and the Group on Earth Observations, built the Heat Insights Tool, a free and publicly available AI platform that helps governments find neighbourhoods with high heat exposure and plan adaptation; IBM's page says it was piloted in India and Brazil.",
+    "levers": ["hap"]
   }
 ]

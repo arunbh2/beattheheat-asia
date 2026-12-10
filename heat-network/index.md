@@ -5,7 +5,7 @@ updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
-> 386 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
+> 387 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
 
 Who could we work with?
 
@@ -21,7 +21,7 @@ Organisations already at work, by the part they play.
 
 **Watch: The heat network** · 0:32 · narrated, captions in the picture
 
-386 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
+387 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
 
 [Open the interactive network](https://beattheheat.asia/#network)
 
@@ -176,6 +176,9 @@ Non-profit organisationBangladesh
 - [PATH](https://www.path.org/our-impact/media-center/join-the-climate-x-health-challenge/) (Supply): Runs the Climate x Health Challenge for climate solutions in public health settings in India; its winners include a low-power cooling system for health facilities and for emergency use during heat waves.
 Non-profit organisationIndiaClimate, weather and urban heatPublic healthBuildings, cities and cooling
 Works on: [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)
+- [IBM](https://www.ibm.com/responsibility/programs/ibm-impact-accelerator) (Supply): With C40 Cities, the Global Covenant of Mayors for Climate and Energy and the Group on Earth Observations, built the Heat Insights Tool, a free and publicly available AI platform that helps governments find neighbourhoods with high heat exposure and plan adaptation; IBM's page says it was piloted in India and Brazil.
+Non-profit organisationIndiaClimate, weather and urban heatPolicy and governance
+Works on: [Heat action plans](https://beattheheat.asia/actions/#hap)
 
 ## Governments and regional bodies in Asia
 

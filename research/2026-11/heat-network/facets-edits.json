@@ -692,5 +692,11 @@
    "IN"
   ],
   "why": "the checked challenge page lists winners in India"
+ },
+ "ibm": {
+  "countries": [
+   "IN"
+  ],
+  "why": "IBM's page says the Heat Insights Tool was piloted in India"
  }
 }

@@ -17,7 +17,7 @@ Jobs, individual consultancies, fellowships and research posts for people; grant
 
 [Jobs and consultancies8 open now · Paid roles and individual consultancies, each linked to the employer's own listing.](?view=jobs)[Funding and RFPs7 open now · Grants, research calls, tenders and challenges for organisations.](?view=funding)[Fellowships and research7 open now · Fellowships, studentships, internships, research posts and research funding calls.](?view=research)
 
-Checked 8 of 386 network organisations in the latest review cycle (5 December 2026 to 10 December 2026). [How complete is this?](https://beattheheat.asia/opportunities/coverage/)
+Checked 9 of 387 network organisations in the latest review cycle (5 December 2026 to 10 December 2026). [How complete is this?](https://beattheheat.asia/opportunities/coverage/)
 
 22 open opportunities with direct or related heat relevance; 4 more at heat-network organisations; 15 in the archive.
 
