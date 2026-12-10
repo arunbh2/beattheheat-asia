@@ -10,25 +10,6 @@
   ]
  },
  {
-  "id": "a3ThaiDeaths",
-  "page": "assessment",
-  "src": "w3a-dcj-th",
-  "text": "Thailand's Department of Disease Control keeps a surveillance database of heat-related deaths; a study of it for 2018 to 2023 counted 139 deaths, about seven men for every woman, reported mostly among men, outdoor workers, older people and people with underlying conditions, and rising year on year with temperature.",
-  "missing": [
-   "with a male-to-female ratio of 7",
-   "Males, outdoor workers, the elderly, and those with underlying health conditions were predominantly reported"
-  ]
- },
- {
-  "id": "a3ThaiCane",
-  "page": "rest",
-  "src": "w3a-cane-th",
-  "text": "Sugarcane workers measured over the 2023 harvest in Thailand's Nakhon Sawan Province worked in unsafe heat, against international occupational guidelines, for 73% of working time in the cooler months and 91% in the hottest period, Naresuan University and the University of Manchester report; fewer stalks were cut per hour as heat rose, which means lower income for workers paid by output.",
-  "missing": [
-   "Compared with international occupational guidelines"
-  ]
- },
- {
   "id": "a3CsfColombo",
   "page": "rest",
   "src": "w3a-csf",

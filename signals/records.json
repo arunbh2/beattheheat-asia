@@ -577,6 +577,20 @@
    "url": "https://beattheheat.asia/signals/#sig-eu-omnibus-csddd-2026"
   },
   {
+   "id": "sig-indonesia-health-climate-action-plan-2025",
+   "title": "Indonesia adopts a climate action plan for the health sector",
+   "kind": "Commitment",
+   "who": "Ministry of Health, Indonesia",
+   "where": "Indonesia",
+   "places": "indonesia",
+   "latest_development": "2026-01-22",
+   "furthest_step_with_evidence": "Adopted",
+   "evidence_for_that_step": "Checked against an original source",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-10",
+   "url": "https://beattheheat.asia/signals/#sig-indonesia-health-climate-action-plan-2025"
+  },
+  {
    "id": "sig-adaptation-gap-2026",
    "title": "Adaptation finance covers a fraction of what is needed",
    "kind": "Finding",
@@ -981,6 +995,20 @@
    "next_scheduled_step": "",
    "review_due": "2027-03-06",
    "url": "https://beattheheat.asia/signals/#sig-wheat-distress-sales-2025"
+  },
+  {
+   "id": "sig-bangladesh-heat-illness-guideline-2024",
+   "title": "Bangladesh issues a national clinical guideline on heat-related illness",
+   "kind": "Guidance",
+   "who": "Directorate General of Health Services, Bangladesh",
+   "where": "Bangladesh",
+   "places": "bangladesh",
+   "latest_development": "2024",
+   "furthest_step_with_evidence": "",
+   "evidence_for_that_step": "",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-10",
+   "url": "https://beattheheat.asia/signals/#sig-bangladesh-heat-illness-guideline-2024"
   }
  ]
 }

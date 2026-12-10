@@ -5,7 +5,7 @@ updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
-> How sure we are, cycle by cycle: 186 studies graded by kind, where evidence looks stronger than the funding we traced, and 60 questions nobody has answered yet.
+> How sure we are, cycle by cycle: 197 studies graded by kind, where evidence looks stronger than the funding we traced, and 60 questions nobody has answered yet.
 
 What is still unknown?
 
@@ -35,7 +35,7 @@ A map of what the evidence shows firmly, what it suggests, and what nobody has m
 
 ## Cycle by cycle
 
-22 vicious cycles, 186 studies. 13 cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.
+22 vicious cycles, 197 studies. 13 cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.
 
 - **Peer-reviewed
 - **Modelled or projected
@@ -303,8 +303,8 @@ Open question: [When Asian cities add parks and trees, do rents rise and do resi
 [See this cycle on the map](https://beattheheat.asia/#loop-greendisplace)
 
 The reactive-spending loopEvidence emerging
-*A******A**A**A**A**A**A*****
-11 studies · 4 peer-reviewed · 7 from the region
+*A******A**A**A**A**A**A**A**A*****
+13 studies · 4 peer-reviewed · 9 from the region
 
 Stretched budgets skimp on prevention. Emergencies multiply, and costly emergency response stretches budgets further.
 
@@ -325,6 +325,12 @@ Its limit: A rule change; how money flows in practice is still to be seen.
 - Peer-reviewed **[Implementing a climate-resilient and inclusive WASH guidance in Indonesia: A mixed-methods case study](https://pmc.ncbi.nlm.nih.gov/articles/PMC13618932/)** Landa et al., PLoS ONE, 2026 · 12 villages in Manggarai and Sumbawa, Indonesia · Sample: 1,243 household surveys; 29 interviews
 In Indonesian villages hit by floods, landslides and drought, inclusive water and sanitation guidance was adapted rather than adopted whole, and household changes helped access but could not replace investment in the wider system. **What was measured:** institutional uptake and sustained operation, service use and access **Kind of result:** measured result **How far it travels:** Evidence from the place studied
 Its limit: No baseline; programme monitoring data; floods, landslides and drought rather than heat.
+- Other studies and reports **[Extreme Heat in Nepal: Risks and Response](https://europe.mercycorps.org/sites/default/files/2025-09/extreme-heat-nepal-policy-brief.pdf)** Mercy Corps, Policy brief, 2025 · Nepal ·
+Proposes pre-approved, dedicated resources for heat preparedness at every level of government and extending the Disaster Management Fund to heat; notes that local and provincial governments often lack staff to interpret weather information. **What was measured:** financing heat preparedness **Kind of result:** author interpretation **How far it travels:** Evidence from the place studied
+Its limit: A policy brief; its proposals are recommendations, not adopted policy.
+- Other studies and reports **[The Increasing Impacts of Heat in Thailand and Southeast Asia: Challenges and Emerging Solutions](https://www.adb.org/publications/heat-crisis-thailand-southeast-asia)** Asian Development Bank, Report, 2026 · Thailand and Southeast Asia ·
+Climate finance for heat-specific measures such as cooling centres and green roofs remains scarce; the report suggests consistent budget allocations written into five-year plans and proposes a road map toward a heat action plan for Thailand. **What was measured:** financing heat action **Kind of result:** author interpretation **How far it travels:** Evidence from a comparable setting
+Its limit: A report; its road map is a proposal.
 - Peer-reviewed **[How are Indian cities adapting to extreme heat? Insights on heat risk governance and incremental adaptation from ten urban Heat Action Plans](https://doi.org/10.1371/journal.pclm.0000484)** Singh et al., PLOS Climate, 2024 · ten Indian cities with Heat Action Plans · Sample: ten Heat Action Plans; 25 in-depth interviews with plan designers, funders and implementers
 A review of ten city Heat Action Plans and 25 interviews finds heat planning in Indian cities largely incremental: governance, capacities and finance carry the institutional thinness of climate governance and a hangover of relief-oriented disaster management, and actions such as water kiosks and awareness campaigns are rarely joined by system-wide measures such as heat-resilient building codes. **What was measured:** institutional uptake and sustained operation **Kind of result:** author interpretation **How far it travels:** Evidence from a comparable setting
 Its limit: A document review and interviews; describes plans and governance, not health outcomes.
@@ -346,8 +352,8 @@ Open question: [Does money spent on prevention before summer reduce what is spen
 [See this cycle on the map](https://beattheheat.asia/#loop-reactive)
 
 The invisible-deaths loopEvidence emerging
-*A**A**A**A**A******A********A**A**A**A**A**A**A**A**A**A*
-21 studies · 10 peer-reviewed · 16 from the region
+*A**A**A**A**A******A********A**A**A**A**A**A**A**A**A**A**A**A**A*
+24 studies · 10 peer-reviewed · 19 from the region
 
 Heat deaths go uncounted, so heat protection goes unfunded, so more people die uncounted.
 
@@ -395,6 +401,15 @@ Its limit: A commentary on WRI India's own assessment; methods are described els
 - Other studies and reports **[Urban Cooling: Green Spaces and Water Bodies' Effectiveness in Nepal](https://cdri.world/fellowship/urban-cooling-green-spaces-and-water-bodies-effectiveness-in-nepal/)** Coalition for Disaster Resilient Infrastructure (CDRI) (Fellowship Programme), Fellowship project summary, 2025 · Kathmandu Valley, Nepal ·
 A fellowship project reads heatwave patterns from satellite land surface temperature for 2003 to 2020 and estimates the cooling from urban parks, ponds and forests with machine learning. **What was measured:** urban green and blue cooling **Kind of result:** modelled result **How far it travels:** Evidence from the place studied
 Its limit: A project summary; land surface temperature is not the air temperature people feel.
+- Other studies and reports **[Living with Heat in Bangladesh: Heat-health Risks, Vulnerability, and Emerging Responses](https://www.ceew.in/sites/default/files/ceew-living-with-heat-bangladesh-heat-health.pdf)** Global Heat Health Information Network (GHHIN) South Asia Hub, Report, 2026 · Bangladesh ·
+Bangladesh has no national heat action plan or central body for heat risk yet, with responsibilities spread across institutions; the Narayanganj City Corporation heat action plan combines early warning, preparedness, urban planning, community awareness and identifying who is most exposed. **What was measured:** heat governance and plans **Kind of result:** author interpretation **How far it travels:** Evidence from the place studied
+Its limit: A hub report drawing on published work and documents; not an evaluation of any plan.
+- Other studies and reports **[Living with Heat in Nepal: Heat-health Risks, Vulnerability, and Emerging Responses](https://www.ceew.in/sites/default/files/ceew-nepal-warming-world-heat-health-action.pdf)** Global Heat Health Information Network (GHHIN) South Asia Hub, Report, 2026 · Nepal ·
+Heat has no established local warning thresholds or sector advisories in Nepal and no data in the national disaster information portal; in one study cited, only 14.3 per cent of people with heat illness sought care at a health facility. **What was measured:** heat warnings and surveillance **Kind of result:** author interpretation **How far it travels:** Evidence from the place studied
+Its limit: A hub report; the care-seeking figure comes from one cited study.
+- Other studies and reports **[Heat Perception Study for Medan, Indonesia](https://preparecenter.org/wp-content/uploads/2026/04/IFRC-RCCC-Heat-perception-report-Indonesia-Medan_V2.pdf)** Indonesian Red Cross (PMI), American Red Cross, Red Cross Red Crescent Climate Centre and IFRC, Household survey report, 2025 · Medan, Indonesia ·
+In a household survey, only 22 per cent of respondents consistently changed their behaviour in extreme heat, and almost 80 per cent took no action on the warnings they received. **What was measured:** acting on heat warnings **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
+Its limit: Self-reported survey answers in one city.
 - Peer-reviewed **[Seasonality in mortality and its relationship to temperature among the older population in Hanoi, Vietnam](https://pmc.ncbi.nlm.nih.gov/articles/PMC4265647/)** Xuan et al., Global Health Action, 2014 · Hanoi (Viet Nam) · Sample: deaths in Hanoi's surveillance population (numbers in the article)
 Among older people in Hanoi, deaths peaked in the coldest month of the study, February 2008; monthly temperature and mortality were clearly linked. Heat is not the only temperature risk in northern Viet Nam. **What was measured:** clinical health outcome **Kind of result:** observational association **How far it travels:** Evidence from the place studied
 Its limit: Monthly data hide short heat waves; one city.
@@ -419,8 +434,8 @@ Open question: [How many heat deaths go uncounted, and which ways of counting cl
 [See this cycle on the map](https://beattheheat.asia/#loop-invisible)
 
 The overwhelmed-clinic loopEvidence emerging
-***A******************************A**A******A**A******A**A**A**A**A**A**A*
-31 studies · 29 peer-reviewed · 12 from the region
+***A******************************A**A******A**A**A******A**A**A**A**A**A**A*
+32 studies · 29 peer-reviewed · 13 from the region
 
 Heat illness floods clinics. Overwhelmed clinics treat people later, and more cases become severe.
 
@@ -489,6 +504,9 @@ Its limit: Crises broadly, not heat.
 - Other studies and reports **[Adaptation Roadmap: Human Health. Measuring the impact of rising temperatures on mortality to target adaptation planning](https://impactlab.org/research/human-health-measuring-the-impact-of-rising-temperatures-on-mortality-to-target-adaptation-planning/)** Climate Impact Lab, Research report (modelled projections), 2026 · Global, with country projections (Pakistan among them) ·
 Projects temperature-related mortality in 2050, with deaths rising in hotter, lower-income regions; Pakistan is projected to see a net increase of 51 deaths per 100,000 people by 2050. **What was measured:** temperature-related mortality projections **Kind of result:** modelled result **How far it travels:** Needs local assessment before use
 Its limit: Modelled projections under the report's own assumptions about adaptation and income; not observed deaths.
+- Other studies and reports **[Surveillance of heat related deaths in Thailand during 2018-2023](https://he01.tci-thaijo.org/index.php/DCJ/article/view/280686)** Disease Control Journal (Department of Disease Control, Thailand), Peer-reviewed article (surveillance data), 2025 · Thailand ·
+The national surveillance database recorded 139 heat-related deaths from 2018 to 2023, with a male-to-female ratio of about 7, mostly among men, outdoor workers, older people and people with underlying conditions, rising each year with temperature. **What was measured:** heat-related deaths **Kind of result:** observational association **How far it travels:** Evidence from the place studied
+Its limit: Surveillance counts, which miss deaths not recorded as heat-related.
 - Peer-reviewed **[Effects of Extreme Temperatures on Mortality and Hospitalization in Ho Chi Minh City, Vietnam](https://doi.org/10.3390/ijerph16030432)** Dang et al., International Journal of Environmental Research and Public Health, 2019 · Ho Chi Minh City, Viet Nam ·
 In a time-series study of Viet Nam's most populous city, heatwaves significantly raised the risk of death from all causes studied; their effect on hospital admissions was significant only for older people and people with respiratory diseases. **Effect:** heatwave main effect on hospitalisation: relative risk 1.28 for older people and 1.3 (95% CI 1.19 to 1.42) for respiratory diseases **What was measured:** clinical health outcome **Kind of result:** observational association **How far it travels:** Evidence from the place studied
 Its limit: One city and its records; a time-series association, not a measure of individual exposure.
@@ -771,8 +789,8 @@ Open question: [Does moving air conditioner condensers lower street heat and lat
 [See this cycle on the map](https://beattheheat.asia/#loop-cooling)
 
 The poverty–heat trapWell established
-*A****A******A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A****A*
-23 studies · 11 peer-reviewed · 19 from the region
+*A****A******A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A****A*
+28 studies · 11 peer-reviewed · 24 from the region
 
 People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable.
 
@@ -807,6 +825,21 @@ Its limit: A report summary; the revenue and payback figures are the researchers
 - Other studies and reports **[Cooling Investments in Apparel Factories Can Pay for Themselves](https://ilr.cornell.edu/news/research/cooling-investments-apparel-factories-can-pay-themselves)** Cornell University ILR School, Global Labor Institute, University news report on its research, 2026 · Dhaka region, Bangladesh (garment workers' homes) ·
 Most workers also faced rising heat stress at home, limiting recovery, and surveyed workers reported borrowing money, pawning belongings or cutting spending to afford fans, electricity and healthcare in the hottest months. **What was measured:** heat at home and household costs **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
 Its limit: A university news report on the study; survey responses as reported.
+- Other studies and reports **[Impacts of heat stress on jobs and productivity in Sri Lanka](https://ilo.org/resource/brief/impacts-heat-stress-jobs-and-productivity-sri-lanka)** International Labour Organization, Brief (factsheet, modelled estimates), 2026 · Sri Lanka ·
+Workplace heat stress cost the equivalent of over 120,000 more full-time jobs in 2023 than in an average reference year, 48 per cent of them in agriculture; air temperature alone may understate heat risk, and WBGT is suggested as the basis for occupational guidelines. **What was measured:** labour productivity in heat **Kind of result:** modelled result **How far it travels:** Evidence from the place studied
+Its limit: Modelled estimates in a brief; not counted job losses.
+- Other studies and reports **[Extreme heat impacts on urban informal settlements and the rural handloom sector in Sri Lanka](https://knowledge.slycantrust.org/post/extreme-heat-impacts-on-urban-informal-settlements-and-the-rural-handloom-sector-in-sri-lanka)** SLYCAN Trust, Article on two case studies, 2026 · Maruthamunai and Colombo, Sri Lanka ·
+Home-based handloom weavers cut their working hours in the April to July heat, with only 36 per cent of surveyed workers having natural ventilation and 23 per cent using electric fans; households in Colombo's informal settlements, many in one or two rooms under asbestos or tin roofs, spend more on electricity and water to cope. **What was measured:** heat at home and in home-based work **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
+Its limit: Two case studies with small surveys, as the article reports them.
+- Other studies and reports **[Life in a heatwave: what it's like, and what we need to do](https://www.bracusa.org/news/life-in-a-heatwave-what-its-like-and-what-we-need-to-do/)** BRAC (BRAC USA), News report on a rapid survey and seminar, 2024 · Urban Bangladesh ·
+In a rapid survey in May 2024, rickshaw pullers, electric rickshaw drivers and street vendors could not work their usual hours in the heat; pedal rickshaw pullers worked about two hours less a day, a 22 per cent loss in income. **What was measured:** income lost to heat in informal work **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
+Its limit: A news report on a rapid survey; the full survey method is not set out.
+- Other studies and reports **[Extreme Heat in Bangladesh: A study about heat wave exposure, vulnerability, impact and response options](https://admin.concern.org.uk/sites/default/files/documents/2025-08/HEAT%20study%20v%2017072025%20FINAL%20with%20frontpage.pdf)** Concern Worldwide (study by Associates for Innovative Research and Development), Study (survey, focus groups and interviews), 2025 · Gaibandha and Lalmonirhat, Bangladesh ·
+Farmers working outdoors with little shade or cooling lose productivity and labour capacity in heat, and with them yields; rural respondents lived an average of 4.48 km from the nearest health facility, some up to 28 km. **What was measured:** farm work, income and access to care in heat **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
+Its limit: A survey of 576 people, focus groups and interviews in two districts.
+- Other studies and reports **[Protecting Thailand's sugarcane workers from dangerous heat](https://www.bmh.manchester.ac.uk/stories/protecting-thailand-sugarcane-workers/)** Naresuan University and The University of Manchester, University research story (field measurements in 2023) · Nakhon Sawan Province, Thailand ·
+Measured over the 2023 harvest, sugarcane workers were exposed to unsafe heat against international occupational guidelines for 73 per cent of working time in the cooler months and 91 per cent in the hottest period, and cut fewer stalks per hour as heat rose. **What was measured:** heat exposure and output in farm work **Kind of result:** measured result **How far it travels:** Evidence from the place studied
+Its limit: A university story on field measurements; the full study is not reproduced here.
 - Peer-reviewed **[Effects of occupational heat exposure on female brick workers in West Bengal, India](https://doi.org/10.3402/gha.v7.21923)** Sett et al., Global Health Action, 2014 · brickfields in West Bengal, India · Sample: 120 women (questionnaire); 40 (cardiac strain and walking speed)
 Over eight months in brickfields, women moulding bricks showed higher cardiac strain on hotter days; women carrying bricks slowed their walking to cope, and so lost part of their piece-rate earnings. **Effect:** about 2% of productivity lost for every degree of temperature rise; weekly productivity fell linearly above a maximum air temperature of 34.9°C **What was measured:** physiological strain, income and financial security **Kind of result:** measured result **How far it travels:** Evidence from the place studied
 Its limit: A small sample in one district's brickfields; productivity from weekly records, not wages paid.
@@ -1644,7 +1677,7 @@ Know of a study that answers one of these, or a better question? [Tell us](https
 
 This map keeps growing. Each week, a harvest asks open research services for new studies on heat and health, passive cooling and heat finance in South and Southeast Asia: Europe PMC (which includes PubMed and preprints), Crossref (including SSRN, World Bank and ADB papers), arXiv, OpenAlex (including university repositories), the World Bank’s document library and WHO’s repository. Studies set in the region that report new data are queued, with their sample size, place, climate zone, effect size, unit cost and shortcomings copied from the abstract where the abstract states them.
 
-Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 108 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
+Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 119 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
 
 - **[Threads of Transformation: Fashion, energy and women at the intersection of climate action](https://www.seforall.org/publications/threads-of-transformation-fashion-energy-women-at-the-intersection-of-climate-action)** Working paper or research report · Garment-producing countries, including Bangladesh · [The poverty–heat trap](#ev-poverty) · 2026-12-seforall-heat
 - **[Investment Prospectus Guide for Heat and Cooling Action Plans](https://www.seforall.org/publications/investment-prospectus-guide-for-heat-and-cooling-action-plans)** Working paper or research report · County and city governments; informed by work in Kenya · [The reactive-spending loop](#ev-reactive) · 2026-12-seforall-heat

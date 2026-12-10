@@ -3,13 +3,15 @@
  "cycle": "2026-12-04 to 2026-12-10",
  "from": "2026-12-05",
  "to": "2026-12-10",
- "total": 379,
- "checked": 5,
+ "total": 383,
+ "checked": 7,
  "by": {
   "unchecked": 367,
-  "none": 5,
+  "none": 6,
   "manual": 5,
-  "blocked": 2
+  "blocked": 3,
+  "unavailable": 1,
+  "candidates": 1
  },
  "organisations": [
   {
@@ -2663,6 +2665,34 @@
    "name": "Indian Institute of Technology Kharagpur",
    "status": "manual",
    "attempted": "2026-12-05",
+   "last_success": null
+  },
+  {
+   "id": "rimes",
+   "name": "Regional Integrated Multi-Hazard Early Warning System (RIMES)",
+   "status": "unavailable",
+   "attempted": "2026-12-10",
+   "last_success": null
+  },
+  {
+   "id": "slycantrust",
+   "name": "SLYCAN Trust",
+   "status": "candidates",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
+  },
+  {
+   "id": "palangmerahindonesia",
+   "name": "Indonesian Red Cross (Palang Merah Indonesia, PMI)",
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
+  },
+  {
+   "id": "concernworldwide",
+   "name": "Concern Worldwide",
+   "status": "blocked",
+   "attempted": "2026-12-10",
    "last_success": null
   }
  ]

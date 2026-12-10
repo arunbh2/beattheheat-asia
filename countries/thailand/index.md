@@ -628,7 +628,7 @@ Companies describe their own products; being listed is not a recommendation. A s
 
 ## Read on the newest pages
 
-The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 3 of the 14 newest pages name Thailand.
+The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 4 of the 14 newest pages name Thailand.
 
 - [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
 - Thailand subsidised 70% of equipment and installation costs to replace cooling equipment in 284 hospitals. Source: [DEDE, Ministry of Energy, Thailand (via UNEP U4E), 2024](https://united4efficiency.org/wp-content/uploads/2024/11/1-DEDE-Financial-Incentive-for-EE-Thailand.pdf)
@@ -636,6 +636,9 @@ The lines on Common Shade's newest pages that name this place, each in its docum
 - [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
 - In January 2022, Thailand amended its requirements on how heat, noise and lighting at work are measured, an environmental compliance service records. Source: [Enviliance ASIA, 2022](https://enviliance.com/regions/southeast-asia/th/report_5312)
 - Thailand's Ministerial Regulation of B.E. 2559 (2016) on heat, light and noise requires employers to provide an appropriate working environment related to heat, noise and lighting, kept within the standards set by notification, the same service's summary records. Source: [Enviliance ASIA, 2026](https://enviliance.com/regions/southeast-asia/th/th-osh/th-osh-heat)
+
+- [Public finance and procurement](https://beattheheat.asia/fund/public-finance/)
+- For Thailand, an ADB report (June 2026) notes that climate finance for heat-specific measures such as cooling centres and green roofs remains scarce, and suggests consistent budget allocations written into five-year plans, added to by development, philanthropic and climate funds; it closes with a proposed road map toward a national heat action plan. Source: [Asian Development Bank, 2026](https://www.adb.org/sites/default/files/publication/1155851/heat-crisis-thailand-southeast-asia.pdf)
 
 - [Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/)
 - Thailand, Bank of Thailand, annual report, 2024: Its first pilot test in 2024 focused on physical risk with 11 banks, preparing for a scenario of severe and sudden major flooding in 2030. Source: [Bank of Thailand (BOT), 2024](https://www.bot.or.th/content/dam/bot/documents/en/research-and-publications/reports/annual-report/AnnualReport_2024Eng.pdf)

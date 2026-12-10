@@ -30,7 +30,7 @@ const RECS = [
 const O = J(FO), S = J(FS), E = J(FE), done = [], held = [];
 for (const r of RECS) {
   if (!G.found(r.src, r.rests)) { held.push(r.org.id); continue; }
-  const rec = Object.assign({ id: r.org.id, role: r.org.role, name: r.org.name, url: T.source(r.src).url, does: r.org.does }, r.org.levers.length ? { levers: r.org.levers } : {});
+  const rec = Object.assign({ id: r.org.id, role: r.org.role, name: r.org.name, url: T.source(r.src).url, does: r.org.does }, { levers: r.org.levers });
   const i = O.findIndex(o => o.id === rec.id); i >= 0 ? (O[i] = rec) : O.push(rec);
   S[rec.id] = r.side; E[rec.id] = r.facet; done.push(rec.id);
 }

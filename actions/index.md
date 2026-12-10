@@ -318,7 +318,7 @@ Sources: [Thomson Reuters Foundation, via Eco-Business: Brahmaputra boat clinic 
 
 [See it on the map](https://beattheheat.asia/#break-readyclinics) · [Who works on this](https://beattheheat.asia/heat-network/?action=readyclinics)
 
-Moving now [The Antalya Initiative for Health Resilience (AIR) launches on Health Day](https://beattheheat.asia/signals/#sig-cop31-air-2026) (Announced, original checked, 9 November 2026); [WHO responds to El Niño's health risks at Grade 3](https://beattheheat.asia/signals/#sig-who-el-nino-response-2026) (Adopted, original checked, November 2026) · [All 6 on Signals](https://beattheheat.asia/signals/?lever=readyclinics)
+Moving now [The Antalya Initiative for Health Resilience (AIR) launches on Health Day](https://beattheheat.asia/signals/#sig-cop31-air-2026) (Announced, original checked, 9 November 2026); [WHO responds to El Niño's health risks at Grade 3](https://beattheheat.asia/signals/#sig-who-el-nino-response-2026) (Adopted, original checked, November 2026) · [All 8 on Signals](https://beattheheat.asia/signals/?lever=readyclinics)
 
 ## Heat-safe work
 

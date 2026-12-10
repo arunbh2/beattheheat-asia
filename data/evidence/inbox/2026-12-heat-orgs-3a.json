@@ -155,6 +155,44 @@
    }
   },
   {
+   "id": "w3a-dcj-th",
+   "decision": "accept",
+   "title": "Surveillance of heat related deaths in Thailand during 2018-2023",
+   "url": "https://he01.tci-thaijo.org/index.php/DCJ/article/view/280686",
+   "first_author": "Disease Control Journal (Department of Disease Control, Thailand)",
+   "venue": "Peer-reviewed article (surveillance data)",
+   "date": "2025-12-29",
+   "review": {
+    "cycle": "clinic",
+    "grade": "other",
+    "where": "Thailand",
+    "finding": "The national surveillance database recorded 139 heat-related deaths from 2018 to 2023, with a male-to-female ratio of about 7, mostly among men, outdoor workers, older people and people with underlying conditions, rising each year with temperature.",
+    "limit": "Surveillance counts, which miss deaths not recorded as heat-related.",
+    "outcome": "heat-related deaths",
+    "result_kind": "observational association",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "w3a-cane-th",
+   "decision": "accept",
+   "title": "Protecting Thailand's sugarcane workers from dangerous heat",
+   "url": "https://www.bmh.manchester.ac.uk/stories/protecting-thailand-sugarcane-workers/",
+   "first_author": "Naresuan University and The University of Manchester",
+   "venue": "University research story (field measurements in 2023)",
+   "date": "",
+   "review": {
+    "cycle": "poverty",
+    "grade": "other",
+    "where": "Nakhon Sawan Province, Thailand",
+    "finding": "Measured over the 2023 harvest, sugarcane workers were exposed to unsafe heat against international occupational guidelines for 73 per cent of working time in the cooler months and 91 per cent in the hottest period, and cut fewer stalks per hour as heat rose.",
+    "limit": "A university story on field measurements; the full study is not reproduced here.",
+    "outcome": "heat exposure and output in farm work",
+    "result_kind": "measured result",
+    "transfer": "local"
+   }
+  },
+  {
    "id": "w3a-adb-th",
    "decision": "accept",
    "title": "The Increasing Impacts of Heat in Thailand and Southeast Asia: Challenges and Emerging Solutions",

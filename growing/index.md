@@ -5,7 +5,7 @@ updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 166 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 167 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-166 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+167 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -189,6 +189,42 @@ See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-1
 [Public finance](https://beattheheat.asia/fund/public-finance/)[Community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)[Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)[Care that continues through heat](https://beattheheat.asia/care-through-heat/)[Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/)[Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)[Heat futures](https://beattheheat.asia/heat-futures/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20work%20by%20Climate%20Group%2C%20CDRI%2C%20CLASP%2C%20Cornell%2C%20PCI%20and%20Climate%20Impact%20Lab%2C%20read%20into%20existing%20pages&ref=g-heat-orgs-2#way-share)
+
+Evidence added · Evidence
+
+### Heat work in Bangladesh, Indonesia, Nepal, the Philippines, Sri Lanka and Thailand, read into existing pages
+
+Added 10 December 2026 · Findings from organisations working in Southeast Asia and the thinner South Asian countries read into existing pages 10 December 2026
+
+Why it matters our readingOrganisations working in six covered countries have documented heat warnings people do not act on, the lack of heat budget lines and plans, income lost by rickshaw pullers, weavers and cane cutters, and clinics far from rural homes. Their findings now sit beside the evidence on six pages, with two new Signals records and four organisations added to the heat network.
+
+- Bangladesh
+- Indonesia
+- Nepal
+- Philippines
+- Sri Lanka
+- Thailand
+- Workers in heat-exposed jobs
+- Older people
+- Smallholder and rainfed farming households
+
+ReviewEach line shows only when the terms it rests on were found in its source. Each organisation's figures are labelled as its own and never added together or compared; estimates, proposals and guidance say so, and no staff member is named.. 19 checked · 17 confirmed · 2 not confirmed, each recorded.
+
+What it took to add this
+
+- **The question.** What have organisations in Bangladesh, Indonesia, Nepal, the Philippines, Sri Lanka and Thailand documented on extreme heat since December 2020, and where would a reader meet it on Common Shade?
+- **The search.** 19 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 17 confirmed, and 2 could not be (2 blocked automated reading).
+
+- **What is still open.** The Philippines heat early warning case study and a Colombo policy brief, whose sites refused the source check; the heat measures inside Indonesia's health-sector plan.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-heat-orgs-3a/link-check.json)
+
+[See what the city assessment guide adds](https://beattheheat.asia/heat-risk-assessment/)
+[Public finance](https://beattheheat.asia/fund/public-finance/)[Community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)[Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/)[Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)[Care that continues through heat](https://beattheheat.asia/care-through-heat/)[Heat network](https://beattheheat.asia/heat-network/)[Signals](https://beattheheat.asia/signals/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20work%20in%20Bangladesh%2C%20Indonesia%2C%20Nepal%2C%20the%20Philippines%2C%20Sri%20Lanka%20and%20Thailand%2C%20read%20into%20existing%20pages&ref=g-heat-orgs-3a#way-share)
 
 Tool improved · Institutions and plans
 
@@ -5015,7 +5051,7 @@ Steps toward protection this year: [Bangkok opens 304 cooling centres](https://b
 - Institutions and plans136
 - Financing230
 
-Not yet dated: 808 works whose records carry no date, and 25 known only to have been online by a certain date. 488 links to organisations are counted apart and never dated. History before October 2026 is reconstructed only from these publication dates; Common Shade's own record of changes begins on 23 October 2026.
+Not yet dated: 808 works whose records carry no date, and 25 known only to have been online by a certain date. 492 links to organisations are counted apart and never dated. History before October 2026 is reconstructed only from these publication dates; Common Shade's own record of changes begins on 23 October 2026.
 
 ## What we've revised
 

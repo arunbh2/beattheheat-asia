@@ -3044,7 +3044,8 @@
     "role": "research",
     "name": "SLYCAN Trust",
     "url": "https://knowledge.slycantrust.org/post/extreme-heat-impacts-on-urban-informal-settlements-and-the-rural-handloom-sector-in-sri-lanka",
-    "does": "Documents how extreme heat reaches home-based handloom weavers in Maruthamunai and households in Colombo's informal settlements, in two case studies with small surveys."
+    "does": "Documents how extreme heat reaches home-based handloom weavers in Maruthamunai and households in Colombo's informal settlements, in two case studies with small surveys.",
+    "levers": []
   },
   {
     "id": "palangmerahindonesia",
@@ -3059,6 +3060,7 @@
     "role": "global",
     "name": "Concern Worldwide",
     "url": "https://admin.concern.org.uk/sites/default/files/documents/2025-08/HEAT%20study%20v%2017072025%20FINAL%20with%20frontpage.pdf",
-    "does": "Commissioned a 2025 study of heat exposure, impacts and responses in Gaibandha and Lalmonirhat, Bangladesh, from a survey of 576 people, focus groups and interviews."
+    "does": "Commissioned a 2025 study of heat exposure, impacts and responses in Gaibandha and Lalmonirhat, Bangladesh, from a survey of 576 people, focus groups and interviews.",
+    "levers": []
   }
 ]

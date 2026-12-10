@@ -7574,6 +7574,78 @@
     "/understand/cooling-trap/"
   ],
   "links": []
+ },
+ {
+  "id": "g-heat-orgs-3a",
+  "kind": "evidence",
+  "root": "evidence",
+  "added": "2026-12-10",
+  "pr": 476,
+  "title": "Heat work in Bangladesh, Indonesia, Nepal, the Philippines, Sri Lanka and Thailand, read into existing pages",
+  "why": "Organisations working in six covered countries have documented heat warnings people do not act on, the lack of heat budget lines and plans, income lost by rickshaw pullers, weavers and cane cutters, and clinics far from rural homes. Their findings now sit beside the evidence on six pages, with two new Signals records and four organisations added to the heat network.",
+  "places": [
+   "bangladesh",
+   "indonesia",
+   "nepal",
+   "philippines",
+   "sri-lanka",
+   "thailand"
+  ],
+  "people": [
+   "workers",
+   "older",
+   "farmers"
+  ],
+  "topics": [],
+  "event": {
+   "what": "Findings from organisations working in Southeast Asia and the thinner South Asian countries read into existing pages",
+   "date": "2026-12-10"
+  },
+  "review": "Each line shows only when the terms it rests on were found in its source. Each organisation's figures are labelled as its own and never added together or compared; estimates, proposals and guidance say so, and no staff member is named.",
+  "effort": {
+   "asked": "What have organisations in Bangladesh, Indonesia, Nepal, the Philippines, Sri Lanka and Thailand documented on extreme heat since December 2020, and where would a reader meet it on Common Shade?",
+   "inbox": "data/inbox/2026-12-heat-orgs-3a",
+   "open": "The Philippines heat early warning case study and a Colombo policy brief, whose sites refused the source check; the heat measures inside Indonesia's health-sector plan."
+  },
+  "pages": [
+   [
+    "/heat-risk-assessment/",
+    "Assessing a city's heat risk"
+   ],
+   [
+    "/fund/public-finance/",
+    "Public finance"
+   ],
+   [
+    "/community-cooling-spaces/",
+    "Community cooling spaces"
+   ],
+   [
+    "/home-is-also-the-workplace/",
+    "Home is also the workplace"
+   ],
+   [
+    "/rest-without-losing-income/",
+    "Rest without losing income"
+   ],
+   [
+    "/care-through-heat/",
+    "Care that continues through heat"
+   ],
+   [
+    "/heat-network/",
+    "Heat network"
+   ],
+   [
+    "/signals/",
+    "Signals"
+   ]
+  ],
+  "action": [
+   "See what the city assessment guide adds",
+   "/heat-risk-assessment/"
+  ],
+  "links": []
  }
  ]
 }

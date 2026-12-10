@@ -30,6 +30,8 @@ const FIX = "Run node research/2026-11/heat-network/apply.js (reviewed correctio
 {
   const noSide = ORGS.filter(o => !SIDE[o.id]).map(o => o.id), badLever = ORGS.flatMap(o => (o.levers || []).filter(l => !LEVERS.has(l)).map(l => `${o.id}: ${l}`));
   noSide.length ? no(`organisations with no side in data/core/ORG_SIDE.json: ${noSide.join(", ")}`) : ok("every organisation has a side (demand, supply or platform)");
+  const noLevers = ORGS.filter(o => !Array.isArray(o.levers)).map(o => o.id);
+  noLevers.length ? no(`records without a levers list (the map and /who-holds-it/ read it; write "levers": [] when none applies): ${noLevers.join(", ")}`) : ok("every organisation has a levers list, empty where none applies");
   badLever.length ? no(`levers that are not in data/core/LEVERS.json: ${badLever.join("; ")}`) : ok("every lever an organisation works on exists");
   const badUrl = ORGS.filter(o => { try { return new URL(o.url).protocol !== "https:"; } catch (e) { return true; } }).map(o => o.id);
   badUrl.length ? no(`links that are not https addresses: ${badUrl.join(", ")}`) : ok("every link is an https address");

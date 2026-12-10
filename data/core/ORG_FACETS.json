@@ -377,5 +377,9 @@
  "manilaobservatory": {"countries":["PH"],"basis":"edit","type":"research","scale":"city","link":"third","checked":"2026-12-05"},
  "elrha": {"countries":["PK"],"basis":"edit","type":"funder","scale":"country","link":"third","checked":"2026-12-05"},
  "prayas": {"countries":["IN"],"basis":"edit","type":"research","scale":"country","link":"work","checked":"2026-12-05"},
- "iitkharagpur": {"countries":["IN"],"basis":"edit","type":"research","scale":"country","link":"third","year":2024,"checked":"2026-12-05"}
+ "iitkharagpur": {"countries":["IN"],"basis":"edit","type":"research","scale":"country","link":"third","year":2024,"checked":"2026-12-05"},
+ "rimes": {"countries":["BD"],"basis":"edit","type":"government","scale":"country","link":"work","year":2026},
+ "slycantrust": {"countries":["LK"],"basis":"edit","type":"research","scale":"country","link":"work"},
+ "palangmerahindonesia": {"countries":["ID"],"basis":"edit","type":"redcross","scale":"city","link":"work"},
+ "concernworldwide": {"countries":["BD"],"basis":"edit","type":"ngo","scale":"country","link":"work","year":2025}
 }
