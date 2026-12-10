@@ -1,0 +1,120 @@
+{
+ "week": "2026-12-five-orgs-heat",
+ "note": "Documents on extreme heat by CEEW (with the GHHIN South Asia Hub it hosts), WRI and WRI India, read on the owner's request of 10 December 2026; sources checked in data/inbox/2026-12-five-orgs-heat/; findings written from the documents themselves, each organisation's figures kept as its own; reviewed in a Claude Code session; merging the pull request is the sign-off. No expert has reviewed these entries.",
+ "candidates": [
+  {
+   "id": "fo-ceew-hri",
+   "decision": "accept",
+   "title": "How Extreme Heat is Impacting India: Assessing District-level Heat Risk",
+   "url": "https://www.ceew.in/publications/mapping-climate-risks-and-impacts-of-extreme-heatwave-disaster-in-indian-districts",
+   "first_author": "Council on Energy, Environment and Water (CEEW)",
+   "venue": "Research report",
+   "date": "2025-05",
+   "review": {
+    "cycle": "invisible",
+    "grade": "other",
+    "where": "India, all 734 districts",
+    "finding": "A district heat risk index from 35 open-data indicators places 417 of 734 districts at high or very high risk; over 2012 to 2022, nearly 70 percent of districts gained five or more very warm nights a summer against about 28 percent gaining five or more very hot days; of 15 public state and union territory heat action plans, only 2 had a heat risk and vulnerability assessment.",
+    "limit": "CEEW's own index from open data, without state government data; its authors note state findings are still to be ground-truthed.",
+    "outcome": "district heat risk and warming nights",
+    "result_kind": "modelled result",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "fo-ceew-lwh",
+   "decision": "accept",
+   "title": "Living with Heat in India: Heat-health Risks, Vulnerability, and Emerging Responses",
+   "url": "https://www.ceew.in/sites/default/files/ceew-india-warming-world-heat-health-action.pdf",
+   "first_author": "Global Heat Health Information Network South Asia Hub, hosted by CEEW",
+   "venue": "Country synthesis report",
+   "date": "2026-10",
+   "review": {
+    "cycle": "invisible",
+    "grade": "other",
+    "where": "India",
+    "finding": "A country synthesis for the GHHIN South Asia Hub records about 71,880 suspected heatstroke cases and 381 heatstroke deaths under national surveillance from 2021 to 2024, reads them as serious underestimates, and records heatwaves declared a nationally notified natural disaster in August 2026.",
+    "limit": "A synthesis of other studies and official records, not new measurement.",
+    "outcome": "heat-health risk and India's response",
+    "result_kind": "author interpretation",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "fo-wrii-surat",
+   "decision": "accept",
+   "title": "Addressing humid heat inside Surat's textile MSMEs",
+   "url": "https://wri-india.org/perspectives/addressing-humid-heat-inside-surats-textile-msmes",
+   "first_author": "WRI India",
+   "venue": "Commentary with field measurements",
+   "date": "2025-08-04",
+   "review": {
+    "cycle": "poverty",
+    "grade": "other",
+    "where": "Surat, India (textile processing units)",
+    "finding": "Preliminary measurements in four textile processing units in June 2025 found indoor temperatures of 26 to 40 °C and humidity of 30 to 99 percent; units reported summer absenteeism rising to 35 percent.",
+    "limit": "Preliminary measurements in four units and what units reported; not a study of health outcomes.",
+    "outcome": "humid heat in small factories",
+    "result_kind": "measured result",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "fo-wrii-riders",
+   "decision": "accept",
+   "title": "Rising heat's invisible burden on delivery workers",
+   "url": "https://wri-india.org/perspectives/rising-heats-invisible-burden-delivery-workers",
+   "first_author": "WRI India",
+   "venue": "Commentary from worker conversations",
+   "date": "2026-05-28",
+   "review": {
+    "cycle": "poverty",
+    "grade": "other",
+    "where": "Delhi, India (delivery workers)",
+    "finding": "Delivery riders described peak hours falling in the hottest part of the day, phones overheating and apps freezing, and penalties for heat-caused delays.",
+    "limit": "Conversations with workers reported in a commentary; not a survey.",
+    "outcome": "heat and platform delivery work",
+    "result_kind": "participant-reported experience",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "fo-wrii-mp",
+   "decision": "accept",
+   "title": "How Madhya Pradesh can tackle rising heat",
+   "url": "https://wri-india.org/perspectives/how-madhya-pradesh-can-tackle-rising-heat",
+   "first_author": "WRI India",
+   "venue": "Commentary on a city heat assessment",
+   "date": "2026",
+   "review": {
+    "cycle": "invisible",
+    "grade": "other",
+    "where": "Five cities in Madhya Pradesh, India",
+    "finding": "Extreme heat stress persists about 5 to 7 hours a day across the five cities; in Bhopal, sparsely shaded, densely built informal settlements run 4 to 6 °C hotter than nearby residential areas.",
+    "limit": "A commentary on WRI India's own assessment; methods are described elsewhere.",
+    "outcome": "where heat lands within cities",
+    "result_kind": "modelled result",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "fo-wri-ccl-release",
+   "decision": "accept",
+   "title": "New Global Platform Maps Urban Heat Risks Block by Block, and Shows Cities How to Cool Them",
+   "url": "https://www.wri.org/news/release-new-global-platform-maps-urban-heat-risks-block-block-and-shows-cities-how-cool-them",
+   "first_author": "World Resources Institute (WRI)",
+   "venue": "News release",
+   "date": "2026-03-18",
+   "review": {
+    "cycle": "cooling",
+    "grade": "other",
+    "where": "Over 25 cities on five continents, including Bhopal, Gwalior, Indore, Jabalpur and Jakarta",
+    "finding": "Launches a free, open-source platform that maps heat risk block by block from open data and models cooling from trees, shade structures and cool roofs; reports examples from elsewhere, such as Atlanta's 2025 cool roof ordinance, expected to lower citywide temperatures by 1.4 °C.",
+    "limit": "WRI's own release; cooling figures are modelled projections, and examples outside Asia are learning from elsewhere.",
+    "outcome": "block-level heat mapping and cooling options",
+    "result_kind": "modelled result",
+    "transfer": "global"
+   }
+  }
+ ]
+}

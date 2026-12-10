@@ -21,7 +21,7 @@ A navigation and comparison service. Inclusion is not endorsement or certificati
 
 Reading a seasonal El Niño signal? A probability for the Pacific is not a heatwave forecast for a city: [El Niño and India's smaller cities](https://beattheheat.asia/el-nino-and-cities/#outlook) explains what it can and cannot tell a municipality, with the latest dated outlooks and a route to your own district's warning. How El Niño reaches Asia, region by region: [El Niño and heat in Asia](https://beattheheat.asia/el-nino/).
 
-32 outside resources and 5 Common Shade pages, in groups by how they apply.
+33 outside resources and 5 Common Shade pages, in groups by how they apply.
 
 ### Country services and assessments 15
 
@@ -267,7 +267,7 @@ Public description reviewed · 2026-12-05
 
 [View profile](https://beattheheat.asia/heat-tools/iitd_heat_vulnerability_zones/)
 
-### Broader tools to assess locally 14
+### Broader tools to assess locally 15
 
 Global or multi-region coverage. Not validated for a particular place in Asia: check it against local conditions.
 
@@ -334,6 +334,22 @@ Global · 0.5-degree grid · Access terms not verified
 Public description reviewed · 2026-11-10
 
 [View profile](https://beattheheat.asia/heat-tools/workheat/)
+
+Tool: modellingSource description found; further checks needed
+
+#### [Cool Cities Lab](https://beattheheat.asia/heat-tools/wri_cool_cities_lab/)
+
+World Resources Institute (WRI)
+
+**Helps you:** decide where to focus; design cooler places; analyse heat exposure. A free, open-source platform that maps urban heat risk block by block from globally available open data and lets a city test how street trees, shade structures and cool roofs could lower heat stress and air temperatures nearby.
+
+Global · City block and street · Free to read
+
+**Important limit:** Covers a set of cities that WRI is extending; at launch its Asian cities were Bhopal, Gwalior, Indore and Jabalpur in India, and Jakarta.
+
+Public description reviewed · 2026-12-10
+
+[View profile](https://beattheheat.asia/heat-tools/wri_cool_cities_lab/)
 
 DatasetPublic documentation reviewed
 
@@ -892,7 +908,7 @@ Illustrative workflow, by decision horizon; not an official procedure
 
 ## How this catalogue works
 
-It lists 33 outside resources and 5 Common Shade pages, researched up to 2026-11-10. That number describes this starter catalogue only, not the size of the field or how well heat protection works.
+It lists 34 outside resources and 5 Common Shade pages, researched up to 2026-11-10. That number describes this starter catalogue only, not the size of the field or how well heat protection works.
 
 **Public description reviewed**: The provider's public description was read.
 

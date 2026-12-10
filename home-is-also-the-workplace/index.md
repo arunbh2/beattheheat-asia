@@ -1,7 +1,7 @@
 ---
 title: "When home is also the workplace"
 url: https://beattheheat.asia/home-is-also-the-workplace/
-updated: 2026-12-09
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -31,6 +31,8 @@ For many home-based workers, the room is also the workshop, the kitchen and the 
 - Field assessment (focus groups and interviews) SEWA told the assessment that women sewing at home lose productivity in high heat, and that electricity costs rising in peak heat fall on home-based workers. (What participants reported) [GIZ India with ADRA India (Integrated Climate Risk Management in India project)](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf), 2026
 - Field assessment (focus groups and interviews) With no power subsidy in peak summer, residents said rising electricity bills pushed many to sit in the shade of trees, even during the day, rather than stay indoors. (What participants reported) [GIZ India with ADRA India (Integrated Climate Risk Management in India project)](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf), 2026
 - Field assessment (focus groups and interviews) Residents saw eviction as a more serious risk than any natural hazard, and the assessment found that tenancy and home ownership shape whether people invest in a cooler home. (What participants reported) [GIZ India with ADRA India (Integrated Climate Risk Management in India project)](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf), 2026
+- Implementer or industry report SEEDS has measured how much hotter Delhi's slums run than the rest of the city; its co-founder described a tin shack reaching about 45 °C indoors on a 38 °C day, with older people and young children, who stay indoors, suffering most. The figures are SEEDS' own, reported in a partner's feature. (What participants reported) [Microsoft (a partner in the work)](https://news.microsoft.com/source/asia/features/ai-is-helping-vulnerable-communities-in-india-better-understand-heat-wave-dangers/), 2022
+- Implementer or industry report When SEEDS laid an insulation sheet on a tin roof, neighbours copied it, but not everyone could afford the cost of around INR 15,000; one resident used jute bags on a bamboo roof instead. (What participants reported) [Microsoft (a partner in the work)](https://news.microsoft.com/source/asia/features/ai-is-helping-vulnerable-communities-in-india-better-understand-heat-wave-dangers/), 2022
 
 Each line says what kind of evidence it is. Guidance recommends; a study observes; a report describes what an organisation did. None of them alone shows that a measure improved health.
 

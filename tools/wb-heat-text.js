@@ -275,9 +275,13 @@ const QUESTIONS = [
 ];
 // Sustainable Energy for All's Chilling Prospects work on counting and mapping heat risk where records are thin
 // (research/2026-12/seforall-heat/claims.js, batch 2026-12-seforall-heat); each line shows only when its terms were found
+// The five organisations' work on mapping heat risk (research/2026-12/five-orgs/claims.js, batch
+// 2026-12-five-orgs-heat) joins the same list: CEEW's district assessment, WRI and WRI India's mapping, SEEDS' house-level
+// risk scores, and C40's Cool Cities Accelerator
 const SE = require("../research/2026-12/seforall-heat/claims.js");
-const THIN = { h: "Where records are thin", lede: "Most heat deaths in the region are not recorded as heat. Sustainable Energy for All's Chilling Prospects work, read beside the note, describes ways to count and map heat risk when records are thin.",
-  list: SE.on("assessment").map(l => C(l.text, l.terms, l.src)) };
+const FO = require("../research/2026-12/five-orgs/claims.js");
+const THIN = { h: "Where records are thin", lede: "Most heat deaths in the region are not recorded as heat. Work read beside the note describes ways to count and map heat risk when records are thin; each line names whose work it is, and an example from outside Asia is labelled as learning from elsewhere.",
+  list: [...SE.on("assessment"), ...FO.on("assessment")].map(l => C(l.text, l.terms, l.src)) };
 const TN_LIMIT = "The note offers methods, not a standard, and describes cities as examples. Where Common Shade suggests a starting point, that is the site's own reading: its data are city-wide or modelled and do not replace a local assessment.";
 
 // the lines a page may show (each claim checked); the build names what was held back

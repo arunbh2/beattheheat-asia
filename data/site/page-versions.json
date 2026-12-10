@@ -13668,7 +13668,7 @@
   "changed": "2026-10-01"
  },
  "/cities/bengaluru/": {
-  "hash": "5e2e34c05866a31a",
+  "hash": "88aba85ef78bc74d",
   "changed": "2026-12-10"
  },
  "/cities/bengaluru/who-is-doing-what/": {
@@ -13768,7 +13768,7 @@
   "changed": "2026-12-10"
  },
  "/cities/mumbai/": {
-  "hash": "087357a79424cb6a",
+  "hash": "8f918e0aa21ceeae",
   "changed": "2026-12-10"
  },
  "/cities/mumbai/who-is-doing-what/": {
@@ -13800,8 +13800,8 @@
   "changed": "2026-12-10"
  },
  "/community-cooling-spaces/": {
-  "hash": "226d709812ead83d",
-  "changed": "2026-12-09"
+  "hash": "53242ead0dac000e",
+  "changed": "2026-12-10"
  },
  "/construction-heat/": {
   "hash": "facc4bbb90f9dcad",
@@ -13836,7 +13836,7 @@
   "changed": "2026-12-10"
  },
  "/countries/india/": {
-  "hash": "1aac40524866c1a8",
+  "hash": "66216fa3bdb20e60",
   "changed": "2026-12-10"
  },
  "/countries/indonesia/": {
@@ -13868,7 +13868,7 @@
   "changed": "2026-12-10"
  },
  "/evidence-map/": {
-  "hash": "a53976250d7283f9",
+  "hash": "2e2308e58b80e18e",
   "changed": "2026-12-10"
  },
  "/evidence/": {
@@ -13888,12 +13888,12 @@
   "changed": "2026-12-04"
  },
  "/for-ai/": {
-  "hash": "f09dc71f24b35eea",
+  "hash": "7eab65b691a1c504",
   "changed": "2026-12-10"
  },
  "/fund/": {
-  "hash": "5b026f2cca461fdb",
-  "changed": "2026-12-06"
+  "hash": "5758cb827ff7ee52",
+  "changed": "2026-12-10"
  },
  "/fund/banks-regulators/": {
   "hash": "9c919892c602d353",
@@ -13904,7 +13904,7 @@
   "changed": "2026-12-10"
  },
  "/fund/public-finance/": {
-  "hash": "7b738de3c74989f6",
+  "hash": "4c9b6034ca2ff59f",
   "changed": "2026-12-10"
  },
  "/glossary/": {
@@ -13912,7 +13912,7 @@
   "changed": "2026-12-06"
  },
  "/growing/": {
-  "hash": "36a363f47adde66e",
+  "hash": "4618977fa7a507af",
   "changed": "2026-12-10"
  },
  "/guide/": {
@@ -14764,15 +14764,15 @@
   "changed": "2026-12-10"
  },
  "/heat-network/": {
-  "hash": "c13e80e806d902fb",
+  "hash": "7efd6b30f0492a03",
   "changed": "2026-12-10"
  },
  "/heat-risk-assessment/": {
-  "hash": "0d1b15cf9c4f12ac",
-  "changed": "2026-12-09"
+  "hash": "8f77118b6b222bc3",
+  "changed": "2026-12-10"
  },
  "/heat-tools/": {
-  "hash": "3a0de44b5c531a1d",
+  "hash": "f36a4de446b6fb3e",
   "changed": "2026-12-10"
  },
  "/heat-tools/artpark_heat_forecast/": {
@@ -14927,13 +14927,17 @@
   "hash": "fdac8f3a9764ea44",
   "changed": "2026-12-10"
  },
+ "/heat-tools/wri_cool_cities_lab/": {
+  "hash": "e71197f0d0eb37d6",
+  "changed": "2026-12-10"
+ },
  "/heatwaves/": {
   "hash": "a0b2e4a97acb5add",
   "changed": "2026-11-26"
  },
  "/home-is-also-the-workplace/": {
-  "hash": "9a154ffaa6436f5f",
-  "changed": "2026-12-09"
+  "hash": "e5c4698c5dd23dc9",
+  "changed": "2026-12-10"
  },
  "/how-heat-became-visible/": {
   "hash": "7e676883564528a5",
@@ -15432,11 +15436,11 @@
   "changed": "2026-11-30"
  },
  "/news/": {
-  "hash": "a3e0b2964daf2583",
+  "hash": "8d2b10cd9615e3ab",
   "changed": "2026-12-10"
  },
  "/opportunities/": {
-  "hash": "6f4a83d6a87f40b5",
+  "hash": "17a1752cd2a09402",
   "changed": "2026-12-10"
  },
  "/opportunities/car-clasp-associate-india/": {
@@ -15532,8 +15536,8 @@
   "changed": "2026-12-05"
  },
  "/opportunities/coverage/": {
-  "hash": "c9981456ac29d871",
-  "changed": "2026-12-05"
+  "hash": "5c67e1c5d526705c",
+  "changed": "2026-12-10"
  },
  "/opportunities/opp-apcrda-district-cooling-seed-road-2026/": {
   "hash": "a5446e9e3670ef13",
@@ -15628,8 +15632,8 @@
   "changed": "2026-10-01"
  },
  "/paths/funder/": {
-  "hash": "7258e479ec68b123",
-  "changed": "2026-12-09"
+  "hash": "9689b1fc407d3ab9",
+  "changed": "2026-12-10"
  },
  "/paths/health/": {
   "hash": "7515e4902dde7982",
@@ -15868,8 +15872,8 @@
   "changed": "2026-12-10"
  },
  "/print/cooling-trap/": {
-  "hash": "742b459c91930f0f",
-  "changed": "2026-12-09"
+  "hash": "74de14eee465ac8a",
+  "changed": "2026-12-10"
  },
  "/print/cooling-waiting/": {
   "hash": "edcf68c7c4ac2f01",
@@ -16008,8 +16012,8 @@
   "changed": "2026-11-30"
  },
  "/rest-without-losing-income/": {
-  "hash": "40f43868a69fb737",
-  "changed": "2026-12-09"
+  "hash": "f7fec4f76b3f3435",
+  "changed": "2026-12-10"
  },
  "/rising-heat-rising-risk/": {
   "hash": "c8a1d882fe6ab9d5",
@@ -16036,7 +16040,7 @@
   "changed": "2026-12-10"
  },
  "/sources/": {
-  "hash": "27952b2ba6664051",
+  "hash": "6716aaaa8ac21a42",
   "changed": "2026-12-10"
  },
  "/sources/open-data/": {
@@ -16056,7 +16060,7 @@
   "changed": "2026-12-09"
  },
  "/understand/cooling-trap/": {
-  "hash": "27ae4080083bdad3",
+  "hash": "166bd448e7e8481e",
   "changed": "2026-12-10"
  },
  "/understand/corporate-esg/": {

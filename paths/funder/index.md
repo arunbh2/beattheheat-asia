@@ -1,7 +1,7 @@
 ---
 title: "Funders and philanthropy: a path through Common Shade"
 url: https://beattheheat.asia/paths/funder/
-updated: 2026-12-09
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -61,7 +61,7 @@ Where support could matter most, what works, and who could carry it to people.
 
 For each action, who could permit it, pay for it, deliver it and check it, with the organisations already at work and the parts where we found no one yet.
 
-**Then:** [See all 376 organisations](https://beattheheat.asia/heat-network/)
+**Then:** [See all 377 organisations](https://beattheheat.asia/heat-network/)
 
 - 6
 

@@ -1,7 +1,7 @@
 ---
 title: "Fund and build"
 url: https://beattheheat.asia/fund/
-updated: 2026-12-06
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -32,7 +32,7 @@ Where money for protection comes from, where it reaches, and what to ask before 
 - [Questions to askBefore you buy, fund or start something](https://beattheheat.asia/heat-economy/conditions/)
 - [Ideas to explore32 ideas, one or more for every cycle](https://beattheheat.asia/heat-economy/opportunities/)
 - [Businesses192 businesses offering protectionOn the path for: Employers](https://beattheheat.asia/heat-economy/businesses/)
-- [The heat network376 organisations already at workOn the path for: Communities](https://beattheheat.asia/heat-network/)
+- [The heat network377 organisations already at workOn the path for: Communities](https://beattheheat.asia/heat-network/)
 - [Paying for protection, as textCases and instruments in plain text](https://beattheheat.asia/paying-for-protection/)
 
 ## Paths through this group

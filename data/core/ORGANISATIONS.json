@@ -299,9 +299,17 @@
     "id": "wriindia",
     "role": "research",
     "name": "WRI India",
-    "url": "https://india.mongabay.com/2025/04/safeguarding-indian-cities-from-heat-in-conversation-with-sudeshna-chatterjee-interview/",
-    "does": "Works on heat mitigation planning with Indian cities, including greening and cooling pilots in Kochi and Mumbai and the Bengaluru Heat Collective.",
+    "url": "https://wri-india.org/initiatives/heat",
+    "does": "Works on heat with Indian cities and workplaces: heat assessments of five Madhya Pradesh cities, humid heat in Surat's textile units, delivery workers' heat in Delhi, greening and cooling pilots in Kochi and Mumbai, and the Bengaluru Heat Collective.",
     "levers": ["greencity","hap"]
+  },
+  {
+    "id": "wri",
+    "role": "global",
+    "name": "World Resources Institute (WRI)",
+    "url": "https://www.wri.org/data/cool-cities-lab",
+    "does": "Its Cool Cities Lab, a free, open-source platform launched in March 2026, maps urban heat risk block by block from open data and models how trees, shade structures and cool roofs would cool a street; its first cities include Bhopal, Gwalior, Indore and Jabalpur in India, and Jakarta. Its work in India runs through WRI India.",
+    "levers": ["greencity","coolbydesign"]
   },
   {
     "id": "gbl",

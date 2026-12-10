@@ -7450,6 +7450,64 @@
    "/understand/csr/#prepare"
   ],
   "links": []
+ },
+ {
+  "id": "g-five-orgs-heat",
+  "kind": "evidence",
+  "root": "evidence",
+  "added": "2026-12-10",
+  "pr": 472,
+  "title": "Heat work by SEEDS, CEEW, WRI, C40 and Socratus, read into existing pages",
+  "why": "Five organisations working on heat in the region have published district heat risk assessments, heat index mapping, a city cooling platform, shelter and housing work and studies of delivery riders. Their findings now sit beside the evidence already on six pages: counting and mapping heat risk where records are thin, public money for heat, air conditioners and building codes, shared cooling spaces, homes that are also workplaces, and rest without losing income.",
+  "places": [
+   "region"
+  ],
+  "people": [
+   "workers",
+   "settlements"
+  ],
+  "topics": [],
+  "event": {
+   "what": "Findings from five organisations' heat work read into existing pages",
+   "date": "2026-12-10"
+  },
+  "review": "Each line shows only when the terms it rests on were found in its source. Each organisation's figures are labelled as its own and never added together or compared; an example from outside Asia is labelled as learning from elsewhere, and no staff member is named.",
+  "effort": {
+   "asked": "What have SEEDS, CEEW, WRI, C40 and Socratus done on extreme heat since December 2020, and where would a reader meet it on Common Shade?",
+   "inbox": "data/inbox/2026-12-five-orgs-heat",
+   "open": "Independent evaluations of the shelter, cool roof and rider programmes described; C40's own guidance, whose pages the source check could not read."
+  },
+  "pages": [
+   [
+    "/heat-risk-assessment/",
+    "Assessing a city's heat risk"
+   ],
+   [
+    "/fund/public-finance/",
+    "Public finance"
+   ],
+   [
+    "/understand/cooling-trap/",
+    "The cooling trap"
+   ],
+   [
+    "/community-cooling-spaces/",
+    "Community cooling spaces"
+   ],
+   [
+    "/home-is-also-the-workplace/",
+    "Home is also the workplace"
+   ],
+   [
+    "/rest-without-losing-income/",
+    "Rest without losing income"
+   ]
+  ],
+  "action": [
+   "Find Cool Cities Lab in the Tool Finder",
+   "/heat-tools/wri_cool_cities_lab/"
+  ],
+  "links": []
  }
  ]
 }

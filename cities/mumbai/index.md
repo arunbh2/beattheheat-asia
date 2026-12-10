@@ -232,7 +232,7 @@ City deep dive[Mumbai: who is doing what about heat?](https://beattheheat.asia/c
 
 ## Already at work here
 
-- [WRI India](https://india.mongabay.com/2025/04/safeguarding-indian-cities-from-heat-in-conversation-with-sudeshna-chatterjee-interview/): Works on heat mitigation planning with Indian cities, including greening and cooling pilots in Kochi and Mumbai and the Bengaluru Heat Collective.
+- [WRI India](https://wri-india.org/initiatives/heat): Works on heat with Indian cities and workplaces: heat assessments of five Madhya Pradesh cities, humid heat in Surat's textile units, delivery workers' heat in Delhi, greening and cooling pilots in Kochi and Mumbai, and the Bengaluru Heat Collective.
 - [C40 Cities](https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-joins-global-coalition-to-beat-extreme-heat-3786724): Its Cool Cities Accelerator brings together cities including Ahmedabad, Bengaluru, Mumbai and Singapore on early warnings, building standards and tree cover.
 - [HDFC Life (Swabhimaan CSR)](https://www.hdfclife.com/hdfc-careers/csr.html): Funds city forests and waterbody revival in Sikkim, Maharashtra and Gujarat alongside livelihoods and health work. Heat-specific funding is not confirmed.
 - [ICLEI South Asia](https://southasia.iclei.org/news/extreme-heat-new-knowledge-products-highlight-need-to-build-resilience-adaptation/): Supports cities with heat risk assessments, heat action plans, urban greening and preparedness tools in India, Nepal and Bangladesh.

@@ -1,6 +1,6 @@
 # What five organisations have done on extreme heat, read into the site
 
-**Implementation brief, written for the agent that will carry it out. Status: drafted on 10 December 2026 at the owner's request ("learn everything that these organisations have done on extreme heat, use it to enhance every aspect of the site to which it is relevant, reference them, add to the evidence base; no separate page for any of them"). The decisions in section 8 wait for the owner. Everything before them can start.**
+**Implementation brief, written for the agent that will carry it out. Status: drafted on 10 December 2026 at the owner's request ("learn everything that these organisations have done on extreme heat, use it to enhance every aspect of the site to which it is relevant, reference them, add to the evidence base; no separate page for any of them"). The owner answered section 8 on 10 December 2026 and asked for every phase to proceed; the decisions are recorded there.**
 
 The five, as the owner gave them:
 - SEEDS, https://www.seedsindia.org/
@@ -188,16 +188,14 @@ Done means:
 - The partner API and llms-full.txt say the same as the pages.
 - A second reading of every new line against its source passage, by a person, before Phase 3 merges. The merge is the sign-off, and no AI pass stands in for it.
 
-## 8. Decisions for the owner
+## 8. The owner's decisions (10 December 2026)
 
-Each has a recommendation. Until answered, the work does the recommended thing where it is reversible, and stops where it is not.
-
-- **D1. Socratus.** If socratus.org is not shown to be the Bengaluru organisation in the heat network, which one is meant? *Recommendation:* research only the organisation at socratus.org. Leave the existing Bengaluru record as it is, with a note in `MAP.md`, until you say.
-- **D2. WRI as its own network record.** *Recommendation:* add WRI (global) as a record beside WRI India, since they publish separately and their work sits in different places. Each `does` line describes only its own checked work.
-- **D3. Work outside Asia.** C40 and WRI publish guidance from cities elsewhere. *Recommendation:* use it only where a covered place applied it, or under "Learning from elsewhere" labels where a surface already has them (Living Knowledge, the solution cards' examples). It is never presented as Asian evidence.
-- **D4. Self-reported outcome figures** (for example, how many roofs were installed or how many people were reached). *Recommendation:* show them as the organisation's own report, with the date, never summed or compared, and only where the figure helps a reader judge the scale of a tested option.
-- **D5. A new section on an existing page,** if one surface needs it to hold this material well. *Recommendation:* ask case by case, with the page and the reason, before building.
-- **D6. How far back.** *Recommendation:* all years, each item dated, with the most weight on work from 2019 onwards, where most heat action plans and city programmes in the region sit.
+- **D1. Socratus.** socratus.org is the same Bengaluru organisation already in the heat network. Phase 0 records the passage from its own site that shows its work, and its record may now rest on its own pages.
+- **D2. WRI.** WRI (global) gets its own heat network record beside WRI India. Each `does` line describes only its own checked work.
+- **D3. Work outside Asia** (left to judgement, "maybe around learning"). C40 and WRI guidance drawn from cities elsewhere is used as learning: on the learning agenda, as "Learning from elsewhere" where a surface already has that label, and as method or guidance a team can adapt (the Tool Finder). It is never presented as Asian evidence, and an example from elsewhere always names its place.
+- **D4. The organisations' own outcome figures** (left to judgement). A figure an organisation reports about its own programme is shown only as its own report ("SEEDS reports …"), with the date and the kind of figure, never summed, compared or set beside another organisation's figure. It is used only where it helps a reader judge the scale of a tested option. A modelled or assessed figure (for example, a district risk assessment) stays in its source's frame, with what it is not.
+- **D5. A new section on an existing page** (left to judgement). Material goes into existing sections first. A new section is added only where a page has no place for a kind of evidence it now holds, and it uses the page's existing pattern. Each one is named in `MAP.md` with its reason.
+- **D6. How far back.** The last six years: work published or dated from December 2020 to December 2026. Older work is recorded in `dropped.md` as out of the window, unless a newer item rests on it.
 
 ## 9. Files this work creates or touches
 

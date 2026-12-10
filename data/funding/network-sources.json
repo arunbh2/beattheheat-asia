@@ -610,6 +610,22 @@
    "notes": ""
   },
   {
+   "id": "wri",
+   "name": "World Resources Institute (WRI)",
+   "aliases": [],
+   "domain": "wri.org",
+   "domain_source": "network record's own link",
+   "domain_confirmed": false,
+   "careers": null,
+   "procurement": null,
+   "grants": null,
+   "research": null,
+   "ats": null,
+   "feed": null,
+   "funder_id": null,
+   "notes": ""
+  },
+  {
    "id": "gbl",
    "name": "Good Business Lab",
    "aliases": [],

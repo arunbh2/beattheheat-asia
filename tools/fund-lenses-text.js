@@ -32,7 +32,9 @@ function gate(list) {
 // the three kinds of document, shown beside every line (the tiers in the shared lists)
 // Sustainable Energy for All's heat work (research/2026-12/seforall-heat/claims.js, batch 2026-12-seforall-heat)
 const SE = require("../research/2026-12/seforall-heat/claims.js");
-const SE_AT = (page, at) => SE.on(page).filter(l => l.at === at).map(l => C(l.text, l.terms, l.src));
+// and the five organisations' heat work (research/2026-12/five-orgs/claims.js, batch 2026-12-five-orgs-heat)
+const FO = require("../research/2026-12/five-orgs/claims.js");
+const SE_AT = (page, at) => [...SE.on(page), ...FO.on(page)].filter(l => l.at === at).map(l => C(l.text, l.terms, l.src));
 const TIERS = {
   1: "Official document: a budget, a finance commission report, a regulator's circular or rules, a standard-setter's framework, or a project record",
   2: "Multilateral, industry or company report: a development bank, the IMF or ILO, a rating agency, a reinsurer or a bank's own disclosure",

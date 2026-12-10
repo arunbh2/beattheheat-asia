@@ -1,7 +1,7 @@
 ---
 title: "Community cooling spaces: a masterclass in cool hours"
 url: https://beattheheat.asia/community-cooling-spaces/
-updated: 2026-12-09
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -92,6 +92,7 @@ A fixed centre asks workers for what they cannot give. Shade and rest brought to
 - Its trigger was set as a percentile for each of the 23 places covered, so it follows each place's own climate. [Swiss Re, 2024](https://www.swissre.com/our-business/public-sector-solutions/insights/parametric-structure-for-sewa-in-south-east-asia.html)
 - For outdoor workers, SEforALL's data story names simple measures (hydration stations, shaded rest areas and cooled public rooms) and markets and stalls designed with passive cooling: reflective white roofs, natural ventilation and shade. [Sustainable Energy for All (SEforALL), 2026](https://www.seforall.org/data-stories/chilling-prospects-data-story-addressing-the-dangers-of-heat-for-outdoor-workers)
 - Over the longer term, it adds, social protection such as financial support or income guarantees during heatwaves can help workers manage lost earnings. [Sustainable Energy for All (SEforALL), 2026](https://www.seforall.org/data-stories/chilling-prospects-data-story-addressing-the-dangers-of-heat-for-outdoor-workers)
+- In Kishan Kunj, East Delhi, SEEDS built a cooling shelter from eco-friendly materials where rickshaw pullers and construction workers can rest, and women from the community made street shade from old sarees and plastic bottles, a 2024 feature on the work reports. [India Water Portal, 2024](https://www.indiawaterportal.org/climate-change/climate/climate-action-urban-spaces-seeds-cool-roof-solutions-delhi-slums)
 
 Lesson 5
 
@@ -586,6 +587,7 @@ Parks, temples, water points and camps can join indoor centres into a network of
 - Community-level cooling, such as shaded public spaces, cooling centres and tree canopy, can be more inclusive than household solutions because it does not depend on what a household can buy or on an electricity connection, SEforALL's review argues. [Sustainable Energy for All (SEforALL), 2026](https://www.seforall.org/chilling-prospects-special-edition-data-story/passive-and-nature-based-cooling)
 - The review cites experience from Jodhpur, India: people used community cooling more when the spaces were familiar, accessible, community managed, linked to trusted community organisations and tied to everyday services. [Sustainable Energy for All (SEforALL), 2026](https://www.seforall.org/chilling-prospects-special-edition-data-story/passive-and-nature-based-cooling)
 - SEforALL's guide to turning heat action plans into finance-ready projects asks for the running years to be costed too: servicing cooling centres, staff, and the electricity and water they use, estimated each year over the asset's whole life. [Sustainable Energy for All (SEforALL), 2026](https://www.seforall.org/publications/investment-prospectus-guide-for-heat-and-cooling-action-plans)
+- In Bengaluru, Jan Sahas and the Migrants Resilience Collaborative report that over 20 cooling centres are expected to reach more than 20,000 workers this year, alongside hydration pilots; these are the implementer's own planned figures, not an evaluation. [India Climate Collaborative, 2026](https://indiaclimatecollaborative.org/blog/centering-workers-in-heat-resilience-from-lived-experience-to-systemic-action)
 
 ## Two pilots to propose
 
@@ -640,7 +642,7 @@ Read beside this: [Cooling options by place](https://beattheheat.asia/cooling-op
 
 ## Sources, checked one by one
 
-A source is linked once it opened and the words its lines rest on were found there. 36 of 38 are checked so far.
+A source is linked once it opened and the words its lines rest on were found there. 38 of 40 are checked so far.
 
 - [Cooling Centers and Heat Waves: Can Current Data Inform Guidance?](https://pmc.ncbi.nlm.nih.gov/articles/PMC10234499/) Environmental Health Perspectives · 2023 · Peer-reviewed commentary on a laboratory trial · Opened and checked
 - No Reprieve: Extreme Heat at Night Contributes to Heat Wave Mortality Environmental Health Perspectives · 2023 · Research summary of a national study in Japan · Not yet confirmed
@@ -680,6 +682,8 @@ A source is linked once it opened and the words its lines rest on were found the
 - [Chilling Prospects data story: Addressing the dangers of heat for outdoor workers](https://www.seforall.org/data-stories/chilling-prospects-data-story-addressing-the-dangers-of-heat-for-outdoor-workers) Sustainable Energy for All (SEforALL) · 2026 · Data analysis · Opened and checked
 - [Chilling Prospects Special: Passive and nature-based cooling](https://www.seforall.org/chilling-prospects-special-edition-data-story/passive-and-nature-based-cooling) Sustainable Energy for All (SEforALL) · 2026 · Data analysis · Opened and checked
 - [Investment Prospectus Guide for Heat and Cooling Action Plans](https://www.seforall.org/publications/investment-prospectus-guide-for-heat-and-cooling-action-plans) Sustainable Energy for All (SEforALL) · 2026 · Guide (knowledge brief) · Opened and checked
+- [Climate action in urban spaces: SEEDS cool roof solutions in Delhi slums](https://www.indiawaterportal.org/climate-change/climate/climate-action-urban-spaces-seeds-cool-roof-solutions-delhi-slums) India Water Portal · 2024 · News feature on SEEDS' work · Opened and checked
+- [Centering workers in heat resilience: from lived experience to systemic action](https://indiaclimatecollaborative.org/blog/centering-workers-in-heat-resilience-from-lived-experience-to-systemic-action) India Climate Collaborative · 2026 · Implementer's article (Jan Sahas and the Migrants Resilience Collaborative) · Opened and checked
 
 ---
 Human edition: https://beattheheat.asia/community-cooling-spaces/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

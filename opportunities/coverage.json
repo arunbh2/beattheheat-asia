@@ -1,15 +1,15 @@
 {
  "about": "Coverage of the heat network by the opportunities sweep in the latest review cycle. 'none' means none found in the pages reviewed, not that the organisation has no opportunities anywhere.",
- "cycle": "2026-11-29 to 2026-12-05",
+ "cycle": "2026-12-04 to 2026-12-10",
  "from": "2026-12-05",
- "to": "2026-12-05",
- "total": 376,
- "checked": 2,
+ "to": "2026-12-10",
+ "total": 377,
+ "checked": 3,
  "by": {
   "unchecked": 367,
+  "none": 3,
   "manual": 5,
-  "blocked": 2,
-  "none": 2
+  "blocked": 2
  },
  "organisations": [
   {
@@ -277,6 +277,13 @@
    "status": "unchecked",
    "attempted": null,
    "last_success": null
+  },
+  {
+   "id": "wri",
+   "name": "World Resources Institute (WRI)",
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
   },
   {
    "id": "gbl",
