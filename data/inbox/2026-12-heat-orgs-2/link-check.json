@@ -1,0 +1,99 @@
+{
+ "_terms": {
+  "https://www.theclimategroup.org/our-work/publications/telanganas-cool-roof-policy-pilot-demonstration-policy-implementation": {
+   "Under2 Coalition signatory state": true,
+   "Cool Roof Policy 2023-28": true,
+   "The policy mandates cool roofs for all the government, non-residential, and commercial buildings": true,
+   "initial pilot in Hyderabad city": true,
+   "2.1°C to 4.3°C": true
+  },
+  "https://cdri.world/navigating-the-indian-power-sector-in-the-face-of-extreme-heat-a-scoping-note/": {
+   "This document by CDRI and Prayas (Energy Group)": true,
+   "Extreme heat drives higher electricity demand, especially for cooling": true,
+   "Transmission and distribution networks suffer reduced capacity, faults, and costly maintenance needs": true,
+   "Power generation efficiency declines in thermal, solar, and wind plants": true,
+   "₹6.48 lakh crore": true,
+   "hinder resilience investments": true,
+   "urging cost-benefit analyses and multi-ministerial coordination": true
+  },
+  "https://cdri.world/fellowship/comprehensive-heat-risk-framework-for-elderly-commuters-in-jodhpur-india/": {
+   "HEAT SAFE": true,
+   "elderly commuters in Jodhpur": true,
+   "shaded walkways, cooling zones, and schedule adjustments": true
+  },
+  "https://cdri.world/community-of-practice-for-extreme-heat-management-in-public-transport-systems-policymakers-summary/": {
+   "Upgrade transit stops with shade, cooling, and real-time data": true,
+   "Retrofit vehicles with cooling": true,
+   "heat-resilient urban planning for vulnerable populations": true
+  },
+  "https://cdri.world/fellowship/urban-cooling-green-spaces-and-water-bodies-effectiveness-in-nepal/": {
+   "satellite land surface temperature data from 2003–2020": true,
+   "urban parks, ponds, and forests": true,
+   "heatwave patterns in Kathmandu Valley": true,
+   "assesses the cooling benefits of urban parks, ponds, and forests": true
+  },
+  "https://www.clasp.ngo/about/insights/to-combat-extreme-heat-india-is-becoming-a-global-leader-in-ac-efficiency/": {
+   "AC penetration in Indian homes is only about 13%": true,
+   "average price of an air conditioner in India is ₹35,000 INR": true,
+   "median household income is roughly ₹14,000 INR": true,
+   "Starting in 2028, the minimum efficiency requirement for ACs will rise": true,
+   "Cooling appliances are one of the largest contributors to India’s peak demand": true,
+   "this only occurs for a few hours in a year": true,
+   "paid as part of people’s electricity tariffs": true
+  },
+  "https://www.clasp.ngo/updates/increasing-access-to-air-conditioners-in-a-heating-india/": {
+   "from less than 1% in 2000 to only 8% in 2021": true,
+   "increased the market share of energy-efficient inverter ACs from 1% in 2015 to close to 60% in 2019": true
+  },
+  "https://www.clasp.ngo/updates/cooling-india-energy-efficient-fans-for-a-greener-tomorrow/": {
+   "nearly 41 million units of ceiling fans are sold every year": true,
+   "only three in every 100 households use energy-efficient ceiling fans": true,
+   "made it mandatory in 2022 for ceiling fans to be manufactured with star-rating labels": true,
+   "up to 50% less power": true
+  },
+  "https://www.clasp.ngo/research/all/bridging-the-cooling-gap/": {
+   "India, Indonesia, and Nigeria": true,
+   "Avoid more than 420,000 premature deaths": true
+  },
+  "https://ilr.cornell.edu/news/research/cooling-investments-apparel-factories-can-pay-themselves": {
+   "most workers also experience rising heat stress at home, limiting recovery time": true,
+   "borrowing money, pawning belongings or cutting spending to afford fans, electricity and healthcare": true
+  },
+  "https://ilr.cornell.edu/global-labor-institute/report-summary/six-seasons-four-summers-how-solve-fashions-high-heat-problem": {
+   "seven-month heat stress season": true,
+   "factory heat stress consistently exceeding outdoor temperatures": true,
+   "eight Dhaka-region apparel factories and three dozen workers’ homes": true,
+   "cutting and ironing / finishing sections": true,
+   "lost an estimated 4.1 percent of its annual revenue to high heat stress": true,
+   "average payback period of one to four years": true
+  },
+  "https://peoplescourageinternational.org/global-climate-resilience-collective": {
+   "climate-affected informal workers": true,
+   "interventions mostly focus on responses to climate extremes": true,
+   "limited focus on slow onset events (e.g., heat, droughts)": true,
+   "climate-responsi": true
+  },
+  "https://impactlab.org/research/human-health-measuring-the-impact-of-rising-temperatures-on-mortality-to-target-adaptation-planning/": {
+   "Pakistan is projected to see a net increase in mortality of 51 deaths per 100,000 people by 2050": true
+  },
+  "https://planetarycomputer.microsoft.com/api/stac/v1/collections/cil-gdpcir-cc-by": {
+   "trend-preserving bias correction and downscaling": true,
+   "25 global climate models on a 1/4-degree regular global grid": true,
+   "Climate Impact Lab": true
+  }
+ },
+ "https://www.theclimategroup.org/our-work/publications/telanganas-cool-roof-policy-pilot-demonstration-policy-implementation": "OK",
+ "https://cdri.world/navigating-the-indian-power-sector-in-the-face-of-extreme-heat-a-scoping-note/": "OK",
+ "https://cdri.world/fellowship/comprehensive-heat-risk-framework-for-elderly-commuters-in-jodhpur-india/": "OK",
+ "https://cdri.world/community-of-practice-for-extreme-heat-management-in-public-transport-systems-policymakers-summary/": "OK",
+ "https://cdri.world/fellowship/urban-cooling-green-spaces-and-water-bodies-effectiveness-in-nepal/": "OK",
+ "https://www.clasp.ngo/about/insights/to-combat-extreme-heat-india-is-becoming-a-global-leader-in-ac-efficiency/": "OK",
+ "https://www.clasp.ngo/updates/increasing-access-to-air-conditioners-in-a-heating-india/": "OK",
+ "https://www.clasp.ngo/updates/cooling-india-energy-efficient-fans-for-a-greener-tomorrow/": "OK",
+ "https://www.clasp.ngo/research/all/bridging-the-cooling-gap/": "OK",
+ "https://ilr.cornell.edu/news/research/cooling-investments-apparel-factories-can-pay-themselves": "REDIRECT",
+ "https://ilr.cornell.edu/global-labor-institute/report-summary/six-seasons-four-summers-how-solve-fashions-high-heat-problem": "REDIRECT",
+ "https://peoplescourageinternational.org/global-climate-resilience-collective": "REDIRECT",
+ "https://impactlab.org/research/human-health-measuring-the-impact-of-rising-temperatures-on-mortality-to-target-adaptation-planning/": "OK",
+ "https://planetarycomputer.microsoft.com/api/stac/v1/collections/cil-gdpcir-cc-by": "OK"
+}
