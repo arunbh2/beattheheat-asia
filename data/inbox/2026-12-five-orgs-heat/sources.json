@@ -1,0 +1,322 @@
+[
+ {
+  "type": "source",
+  "id": "fo-ceew-hri",
+  "title": "How Extreme Heat is Impacting India: Assessing District-level Heat Risk",
+  "publisher": "Council on Energy, Environment and Water (CEEW)",
+  "year": 2025,
+  "date": "2025-05",
+  "kind": "Research report",
+  "tier": 3,
+  "url": "https://www.ceew.in/sites/default/files/ceew-madrehow-extreme-heat-is-impacting-india-final-web-file.pdf",
+  "read": "https://www.ceew.in/publications/mapping-climate-risks-and-impacts-of-extreme-heatwave-disaster-in-indian-districts",
+  "expect": [
+   "covers 734 districts across all Indian states",
+   "based entirely on open-access data",
+   "417 out of 734 Indian districts",
+   "based on 35 indicators",
+   "will be validated through further ground-truthing",
+   "nearly 70 per cent of districts experienced an additional five",
+   "only ~28 per cent of",
+   "rising faster than that of very hot days",
+   "We reviewed 15 publicly available state and UT-level heat action plans",
+   "only 2 had undertaken heat risk and vulnerability assessments",
+   "Utilise the state disaster mitigation fund (SDMF) for heat risk reduction",
+   "constitutes",
+   "20 per cent of the overall disaster management fund",
+   "such as cooling shelters",
+   "significant regional coherence within and",
+   "we recommend developing regional parametric insurance mechanisms"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fo-ceew-lwh",
+  "title": "Living with Heat in India: Heat-health Risks, Vulnerability, and Emerging Responses",
+  "publisher": "Global Heat Health Information Network South Asia Hub, hosted by CEEW",
+  "year": 2026,
+  "date": "2026-10",
+  "kind": "Country synthesis report",
+  "tier": 3,
+  "url": "https://www.ceew.in/sites/default/files/ceew-india-warming-world-heat-health-action.pdf",
+  "expect": [
+   "GHHIN South Asia Hub, hosted by the Council on Energy, Environment and Water (CEEW)",
+   "71,880 suspected heatstroke",
+   "381 heatstroke deaths",
+   "seriously",
+   "underestimate the greater and variable impact of heat",
+   "heatwaves",
+   "were declared a nationally notified natural",
+   "disaster in August 2026"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fo-ceew-lcaw",
+  "title": "Thriving in a Warming World: Improving Climate Intelligence for Resilient Global Cities",
+  "publisher": "Council on Energy, Environment and Water (CEEW)",
+  "year": 2026,
+  "date": "2026-09",
+  "kind": "Discussion brief (roundtable synthesis)",
+  "tier": 3,
+  "url": "https://www.ceew.in/sites/default/files/ceew-thriving-warming-world-climate-intelligence-extreme-heat.pdf",
+  "expect": [
+   "convened during the London Climate Action Week 2026"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fo-wri-ccl-release",
+  "title": "New Global Platform Maps Urban Heat Risks Block by Block, and Shows Cities How to Cool Them",
+  "publisher": "World Resources Institute (WRI)",
+  "year": 2026,
+  "date": "2026-03-18",
+  "kind": "News release",
+  "tier": 3,
+  "url": "https://www.wri.org/news/release-new-global-platform-maps-urban-heat-risks-block-block-and-shows-cities-how-cool-them",
+  "expect": [
+   "free, open-source platform",
+   "built on globally available open data",
+   "trees, shade structures and cool roofs",
+   "Bhopal, Gwalior, Indore, Jabalpur",
+   "Jakarta",
+   "2025 Cool Roof Ordinance",
+   "expected to lower citywide temperatures by 1.4 degrees C",
+   "C40 Cities’ Cool Cities Accelerator",
+   "Beat the Heat Implementation Drive"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fo-wri-ccl",
+  "title": "Cool Cities Lab",
+  "publisher": "World Resources Institute (WRI)",
+  "year": 2026,
+  "date": "2026-03-17",
+  "kind": "Data platform page",
+  "tier": 3,
+  "url": "https://www.wri.org/data/cool-cities-lab",
+  "expect": [
+   "co-designed with city decision-makers"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fo-wrii-heat",
+  "title": "Heat",
+  "publisher": "WRI India",
+  "year": 2026,
+  "kind": "Programme page",
+  "tier": 3,
+  "url": "https://wri-india.org/initiatives/heat",
+  "expect": [
+   "acknowledge extreme heat as the new normal"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fo-wrii-mapped",
+  "title": "Heat, mapped",
+  "publisher": "WRI India",
+  "year": 2026,
+  "date": "2026-05-26",
+  "kind": "Data story",
+  "tier": 3,
+  "url": "https://wri-india.org/data/heat-mapped",
+  "expect": [
+   "There is no single index that captures heat stress accurately across all contexts",
+   "Jaisalmer must monitor frequent hot and dry winds"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fo-wrii-surat",
+  "title": "Addressing humid heat inside Surat's textile MSMEs",
+  "publisher": "WRI India",
+  "year": 2025,
+  "date": "2025-08-04",
+  "kind": "Commentary with field measurements",
+  "tier": 3,
+  "url": "https://wri-india.org/perspectives/addressing-humid-heat-inside-surats-textile-msmes",
+  "expect": [
+   "preliminary measurements in four textile processing MSMEs in Surat in June 2025",
+   "worker absenteeism can rise to 35%"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fo-wrii-riders",
+  "title": "Rising heat's invisible burden on delivery workers",
+  "publisher": "WRI India",
+  "year": 2026,
+  "date": "2026-05-28",
+  "kind": "Commentary from worker conversations",
+  "tier": 3,
+  "url": "https://wri-india.org/perspectives/rising-heats-invisible-burden-delivery-workers",
+  "expect": [
+   "coincide with the hottest parts of the day",
+   "phones often shut down automatically",
+   "penalised for delayed or missed deliveries"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fo-wrii-mp",
+  "title": "How Madhya Pradesh can tackle rising heat",
+  "publisher": "WRI India",
+  "year": 2026,
+  "kind": "Commentary on a city heat assessment",
+  "tier": 3,
+  "url": "https://wri-india.org/perspectives/how-madhya-pradesh-can-tackle-rising-heat",
+  "expect": [
+   "extreme heat stress persists for approximately 5–7 hours each day",
+   "informal settlements experience 4–6°C higher temperatures"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fo-wrii-divide",
+  "title": "India's heat divide: rethinking thermal comfort and equity",
+  "publisher": "WRI India",
+  "year": 2026,
+  "date": "2026-05-12",
+  "kind": "Commentary",
+  "tier": 3,
+  "url": "https://wri-india.org/perspectives/indias-heat-divide-rethinking-thermal-comfort-equity",
+  "expect": [
+   "Air conditioners transfer heat outside",
+   "trigger distribution grid equipment failures",
+   "backup power is rare",
+   "Brushless Direct Current (BLDC) fans",
+   "DISCOM level appliance distribution and replacement programmes",
+   "remain limited and inconsistent"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fo-c40-acc",
+  "title": "Cool Cities Accelerator",
+  "publisher": "C40 Cities",
+  "year": 2025,
+  "kind": "Programme page",
+  "tier": 2,
+  "url": "https://www.c40.org/accelerators/cool-cities/",
+  "expect": [
+   "Cool Cities Accelerator",
+   "life-saving",
+   "long-term"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fo-c40-news",
+  "title": "Global cities unite to tackle the risks of extreme heat",
+  "publisher": "C40 Cities",
+  "year": 2025,
+  "date": "2025-11",
+  "kind": "News release",
+  "tier": 2,
+  "url": "https://www.c40.org/news/global-cities-unite-to-tackle-the-risks-of-extreme-heat/",
+  "expect": [
+   "extreme heat"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fo-seeds-iwp",
+  "title": "Climate action in urban spaces: SEEDS cool roof solutions in Delhi slums",
+  "publisher": "India Water Portal",
+  "year": 2024,
+  "date": "2024-05-31",
+  "kind": "News feature on SEEDS' work",
+  "tier": 3,
+  "url": "https://www.indiawaterportal.org/climate-change/climate/climate-action-urban-spaces-seeds-cool-roof-solutions-delhi-slums",
+  "expect": [
+   "cooling shelter made from eco-friendly materials",
+   "rickshaw pullers and construction workers",
+   "repurposing old sarees and plastic bottles"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fo-seeds-ms",
+  "title": "AI is helping vulnerable communities in India better understand heat wave dangers",
+  "publisher": "Microsoft (a partner in the work)",
+  "year": 2022,
+  "date": "2022-09-01",
+  "kind": "Partner's feature on SEEDS' work",
+  "tier": 2,
+  "url": "https://news.microsoft.com/source/asia/features/ai-is-helping-vulnerable-communities-in-india-better-understand-heat-wave-dangers/",
+  "expect": [
+   "Built-up density, vegetation, proximity of the building to a water body, roof-type classification",
+   "around 125,000 people living in slums in New Delhi",
+   "measured the temperature disparity between the slums and other parts of the city",
+   "the indoor temperature can be as high as 45°C",
+   "not everyone could afford the cost, which was around INR 15,000",
+   "jute bags on top of her bamboo roof"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fo-socratus-home",
+  "title": "Socratus",
+  "publisher": "Socratus",
+  "year": 2026,
+  "kind": "Organisation's own site",
+  "tier": 3,
+  "url": "https://socratus.org/",
+  "expect": [
+   "Climate Recipes"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fo-socratus-grp",
+  "title": "Art for Resilience in Bengaluru",
+  "publisher": "Global Resilience Partnership (Socratus' funder)",
+  "year": 2025,
+  "date": "2025-04-01",
+  "kind": "Funder's story of the project",
+  "tier": 2,
+  "url": "https://www.globalresiliencepartnership.org/art-for-resilience-in-bengaluru/",
+  "expect": [
+   "eight Focus Group Discussions (FGDs) had been conducted",
+   "Climate Charche",
+   "gig workers adjust their schedules to escape extreme heat"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "fo-icc-blr",
+  "title": "Centering workers in heat resilience: from lived experience to systemic action",
+  "publisher": "India Climate Collaborative",
+  "year": 2026,
+  "kind": "Implementer's article (Jan Sahas and the Migrants Resilience Collaborative)",
+  "tier": 3,
+  "url": "https://indiaclimatecollaborative.org/blog/centering-workers-in-heat-resilience-from-lived-experience-to-systemic-action",
+  "expect": [
+   "over 20 cooling centres are expected to reach more than 20,000 workers",
+   "hydration pilots",
+   "89% identifying heat as the primary stressor",
+   "83% report wage loss"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ }
+]
