@@ -1,0 +1,31 @@
+{
+ "_terms": {
+  "https://www.ibm.com/responsibility/programs/ibm-impact-accelerator": {
+   "Heat Insights Tool": true,
+   "worked together to create the Heat Insights Tool, a free and publicly available solution that helps governments understand and mitigate urban heat risk": true,
+   "identify neighborhoods facing high heat exposure and support adaptation planning": true,
+   "Piloted in India and Brazil": true,
+   "IBM and MGB developed Heat Alert": true,
+   "helps healthcare systems forecast heat events and identify at-risk patient groups": true,
+   "reach those patients with timely information before a heat wave hits": true,
+   "Massachusetts, United States": true
+  },
+  "https://earthobservations.org/news/ibm-c40-cities-and-group-earth-observations-collaborate-new-ai-project-resilient-cities": {
+   "IBM Sustainability Accelerator": true,
+   "IBM (NYSE: IBM), C40 Cities and the Group on Earth Observations today announced a new collaboration through the IBM Sustainability Accelerator": true,
+   "help cities analyze potential risks that may arise as a result of extreme heat and the urban heat island effect": true,
+   "test initial ideas from GEO's Global Heat Resilience Service": true,
+   "Each organization will receive up to $3 million in cash and in-kind donations of technology and services": true
+  },
+  "https://www.ibm.com/think/insights/ai-battle-extreme-heat": {
+   "extreme heat": true,
+   "Heat and Health African Transdisciplinary Center": true,
+   "leveraging IBM's Earth Observation foundation models to develop a system that can characterize surface urban heat islands": true,
+   "issue alerts about when and where extreme heat hotspots appear within a city": true,
+   "developing an early warning system for extreme heat events": true
+  }
+ },
+ "https://www.ibm.com/responsibility/programs/ibm-impact-accelerator": "OK",
+ "https://earthobservations.org/news/ibm-c40-cities-and-group-earth-observations-collaborate-new-ai-project-resilient-cities": "OK",
+ "https://www.ibm.com/think/insights/ai-battle-extreme-heat": "OK"
+}
