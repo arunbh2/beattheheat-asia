@@ -1,7 +1,7 @@
 ---
 title: "Rest without losing income"
 url: https://beattheheat.asia/rest-without-losing-income/
-updated: 2026-12-09
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -34,6 +34,10 @@ What would make advice to stop working possible to follow?
 - Field assessment (focus groups and interviews) Women delivery riders and cab drivers described locked or waterless toilets and urinary tract infections; some riders go home to use a bathroom and lose orders. (What participants reported) [GIZ India with ADRA India (Integrated Climate Risk Management in India project)](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf), 2026
 - Field assessment (focus groups and interviews) In Amravati district, eight women working under MGNREGS built five shade sheds on their fields with their own money and materials; absence through illness can cost scheme workers their wages. (What participants reported) [GIZ India with ADRA India (Integrated Climate Risk Management in India project)](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf), 2026
 - Implementer or industry report SEforALL's data story on outdoor workers proposes social protection, such as financial support or income guarantees during heatwaves, to help workers manage lost earnings, and notes that data on outdoor workers is still lacking, especially in low-income countries. [Sustainable Energy for All (SEforALL)](https://www.seforall.org/data-stories/chilling-prospects-data-story-addressing-the-dangers-of-heat-for-outdoor-workers), 2026
+- Implementer or industry report Delivery riders in Delhi told WRI India that peak hours coincide with the hottest part of the day, that phones overheat and apps freeze in direct sun, and that some were penalised for delays the heat caused. (What participants reported) [WRI India](https://wri-india.org/perspectives/rising-heats-invisible-burden-delivery-workers), 2026
+- Implementer or industry report In Surat's textile processing units, WRI India's preliminary measurements in four units in June 2025 found indoor temperatures of 26 to 40 °C and humidity of 30 to 99 percent; units said summer absenteeism can rise to 35 percent. (What participants reported) [WRI India](https://wri-india.org/perspectives/addressing-humid-heat-inside-surats-textile-msmes), 2025
+- Implementer or industry report In eight focus groups Socratus ran with the Bengaluru Sustainability Forum's Climate Charche by February 2025, with women from slums, migrant workers, food delivery workers, pourakarmikas and others often left out of city planning, gig workers described changing their schedules to escape extreme heat. (What participants reported) [Global Resilience Partnership (Socratus' funder)](https://www.globalresiliencepartnership.org/art-for-resilience-in-bengaluru/), 2025
+- Implementer or industry report A Migrants Resilience Collaborative study cited by Jan Sahas found that 89 percent of migrant workers named heat as their main weather stressor, and 83 percent reported lost wages. (What participants reported) [India Climate Collaborative](https://indiaclimatecollaborative.org/blog/centering-workers-in-heat-resilience-from-lived-experience-to-systemic-action), 2026
 
 Each line says what kind of evidence it is. Guidance recommends; a study observes; a report describes what an organisation did. None of them alone shows that a measure improved health.
 

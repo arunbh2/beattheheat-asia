@@ -8046,7 +8046,45 @@
    "identity_ok": true,
    "candidates": 0,
    "notes": []
+  },
+  "wri": {
+   "cycle": "2026-11-28",
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10",
+   "last_success_status": "none",
+   "pages": [
+    {
+     "url": "https://www.wri.org/careers",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://www.wri.org/join-us",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://www.wri.org/careers?utm_source=short.io&utm_medium=domain-redirect&utm_campaign=careers.wri.org",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://world-resources-institute.public-portal.us.workdayspend.com/",
+     "status": "thin",
+     "http": 200
+    },
+    {
+     "url": "https://www.wri.org/internships",
+     "status": "read",
+     "http": 200
+    }
+   ],
+   "identity": "names \"WRI\"",
+   "identity_ok": true,
+   "candidates": 0,
+   "notes": []
   }
  },
- "updated": "2026-12-05"
+ "updated": "2026-12-10"
 }

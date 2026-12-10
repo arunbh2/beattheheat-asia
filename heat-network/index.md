@@ -68,7 +68,7 @@ Works on: [Affordable cooling for the poorest](https://beattheheat.asia/actions/
 UN or multilateral bodyGlobalBuildings, cities and coolingPolicy and governanceLink not confirmed: the site turned the check away
 Works on: [Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool)
 - [World Resources Institute (WRI)](https://www.wri.org/data/cool-cities-lab) (Supply): Its Cool Cities Lab, a free, open-source platform launched in March 2026, maps urban heat risk block by block from open data and models how trees, shade structures and cool roofs would cool a street; its first cities include Bhopal, Gwalior, Indore and Jabalpur in India, and Jakarta. Its work in India runs through WRI India.
-Non-profit organisationIndia, IndonesiaBuildings, cities and cooling
+Research bodyIndia, IndonesiaBuildings, cities and cooling
 Works on: [Green, cool cities](https://beattheheat.asia/actions/#greencity), [Cool by design](https://beattheheat.asia/actions/#coolbydesign)
 - [Practical Action](https://practicalaction.org/news-stories/zurich-climate-resilience-alliance-to-expand-focus-on-destructive-extreme-heat/) (Supply): Connects heat risk intelligence, local action, practical technology, institutions and finance, following a Sense → Decide → Act → Sustain logic. In Nepal, Dhangadhi’s heat action plan links temperature, humidity and health data, hotspot mapping and community views to thresholds and set municipal responses. In Bangladesh, heat is being built into early warning and livelihood work. A partner in the Zurich Climate Resilience Alliance.
 Non-profit organisationBangladesh, NepalClimate, weather and urban heatPublic healthPolicy and governance

@@ -1,7 +1,7 @@
 ---
 title: "The cooling trap: the two-page sheet | Common Shade two-page sheet"
 url: https://beattheheat.asia/print/cooling-trap/
-updated: 2026-12-09
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -34,9 +34,9 @@ The first lines of the page, each with its source number. The page holds the res
 - Worldwide, installed cooling capacity could more than triple to 68 TW by 2050; a passive-first pathway would cut projected emissions by 64 per cent and bring US$17 trillion in electricity savings, UNEP's Global Cooling Watch estimates. **[13]**
 - Low-income families who are most exposed to heat can use as much electricity as higher-income families, or more, and are less able to afford it, the same review notes. **[5]**
 - SEforALL's Global Cooling Access Dashboard estimates that 1.09 billion people, the rural and urban poor in 77 countries, were at high risk of lacking viable cooling in 2025, and that a further 2.43 billion face limited purchasing choices; these are its own estimates and risk groups. **[14]**
-- By 2030, India's new air conditioner efficiency standards could reduce peak electricity load by 8–10 GW, CLASP estimates. **[15]**
-- The ASEAN regional roadmap set a target equivalent to 6.09 Wh/Wh CSPF by 2025, and models meeting it are already available, with more than 400 qualifying models in several segments, the ASEAN Centre for Energy finds. **[16]**
-- Electricity demand from room air conditioners in ASEAN is projected to grow from 193 TWh in 2025 to 304 TWh in 2040. **[16]**
+- Air conditioners move heat outside, raising local temperatures in densely built settlements, and surging demand from cooling appliances can strain distribution grids and cause outages, WRI India notes; power cuts fall hardest on lower-income households, where backup power is rare. **[15]**
+- By 2030, India's new air conditioner efficiency standards could reduce peak electricity load by 8–10 GW, CLASP estimates. **[16]**
+- The ASEAN regional roadmap set a target equivalent to 6.09 Wh/Wh CSPF by 2025, and models meeting it are already available, with more than 400 qualifying models in several segments, the ASEAN Centre for Energy finds. **[17]**
 
 ## Questions to bring
 
@@ -71,6 +71,7 @@ The first lines of the page, each with its source number. The page holds the res
 - Ministry of Environment, Forest and Climate Change (MoEFCC), India, 2019. [ozonecell.nic.in/wp-content/uploads/2019/03/INDIA-COOLING-ACTION-PLAN-e-circulation-version080319.pdf](https://ozonecell.nic.in/wp-content/uploads/2019/03/INDIA-COOLING-ACTION-PLAN-e-circulation-version080319.pdf)
 - UNEP & Cool Coalition, 2025. [uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf](https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf)
 - Sustainable Energy for All (SEforALL), 2026. [seforall.org/global-cooling-access](https://www.seforall.org/global-cooling-access)
+- WRI India, 2026. [wri-india.org/perspectives/indias-heat-divide-rethinking-thermal-comfort-equity](https://wri-india.org/perspectives/indias-heat-divide-rethinking-thermal-comfort-equity)
 - CLASP, 2025. [clasp.ngo/about/insights/india-raises-ac-efficiency-amid-growing-demand](https://www.clasp.ngo/about/insights/india-raises-ac-efficiency-amid-growing-demand/)
 - ASEAN Centre for Energy (ACE), 2026. [storage.googleapis.com/aceweb-bucket-261225/pdf/publication/Transforming%20ASEAN%E2%80%99s%20Room%20Air-Conditioner%20Market%20through%20Green%20Public%20Procurement_NWJsYdaMRRkCOfkeT7F6n00Nt07Gagztc4TQO4UK.pdf](https://storage.googleapis.com/aceweb-bucket-261225/pdf/publication/Transforming%20ASEAN%E2%80%99s%20Room%20Air-Conditioner%20Market%20through%20Green%20Public%20Procurement_NWJsYdaMRRkCOfkeT7F6n00Nt07Gagztc4TQO4UK.pdf)
 

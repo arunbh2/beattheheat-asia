@@ -1,1 +1,147 @@
-[]
+[
+ {
+  "id": "foCeewDistricts",
+  "page": "assessment",
+  "src": "fo-ceew-hri",
+  "text": "CEEW's district-level assessment, built entirely from open data across 35 indicators of hazard, exposure and vulnerability, places 417 of India's 734 districts at high or very high heat risk. It is CEEW's own index, not an official classification, and its authors note that state findings are still to be ground-truthed."
+ },
+ {
+  "id": "foCeewNights",
+  "page": "assessment",
+  "src": "fo-ceew-hri",
+  "text": "Between 2012 and 2022, nearly 70 percent of districts had five or more additional very warm nights each summer against a 1982 to 2011 baseline, while about 28 percent had five or more additional very hot days, the same CEEW report finds: nights are warming faster than days."
+ },
+ {
+  "id": "foCeewHaps",
+  "page": "assessment",
+  "src": "fo-ceew-hri",
+  "text": "Of 15 state and union territory heat action plans publicly available in November 2024, CEEW found that only 2 had undertaken a heat risk and vulnerability assessment."
+ },
+ {
+  "id": "foLwhCount",
+  "page": "assessment",
+  "src": "fo-ceew-lwh",
+  "text": "India's national heat illness and death surveillance recorded about 71,880 suspected heatstroke cases and 381 heatstroke deaths between 2021 and 2024; the GHHIN South Asia Hub's 2026 country report reads these as serious underestimates of heat's full impact."
+ },
+ {
+  "id": "foWriiIndex",
+  "page": "assessment",
+  "src": "fo-wrii-mapped",
+  "text": "No single index captures heat stress well everywhere, WRI India's data story argues: Mumbai needs to follow humid heat, while Jaisalmer needs to follow hot, dry winds."
+ },
+ {
+  "id": "foWriiMp",
+  "page": "assessment",
+  "src": "fo-wrii-mp",
+  "text": "Across five Madhya Pradesh cities, WRI India's assessment finds extreme heat stress lasting about 5 to 7 hours a day; in Bhopal, sparsely shaded, densely built informal settlements run 4 to 6 °C hotter than nearby residential areas."
+ },
+ {
+  "id": "foCcl",
+  "page": "assessment",
+  "src": "fo-wri-ccl-release",
+  "text": "WRI's Cool Cities Lab, launched in March 2026 as a free, open-source platform, maps heat risk block by block from globally available open data and lets a city model how trees, shade structures and cool roofs could lower heat stress nearby. Its first cities include Bhopal, Gwalior, Indore and Jabalpur in India, and Jakarta."
+ },
+ {
+  "id": "foCclElsewhere",
+  "page": "assessment",
+  "src": "fo-wri-ccl-release",
+  "text": "Learning from elsewhere: in Atlanta, United States, WRI reports that Cool Cities Lab data on reflective roofs helped spur the city's 2025 Cool Roof Ordinance, which is expected (a projection, not a measurement) to lower citywide temperatures by 1.4 °C."
+ },
+ {
+  "id": "foCclNetworks",
+  "page": "assessment",
+  "src": "fo-wri-ccl-release",
+  "text": "WRI says it is offering Cool Cities Lab data and support to cities through networks including C40 Cities' Cool Cities Accelerator and the UN Environment Programme-led Cool Coalition's Beat the Heat Implementation Drive."
+ },
+ {
+  "id": "foSeedsRisk",
+  "page": "assessment",
+  "src": "fo-seeds-ms",
+  "text": "SEEDS' AI model, developed with Microsoft, scores the heat risk of each house from built-up density, vegetation, nearness to water and roof type, and had produced heat risk information for about 125,000 people in slums in New Delhi and Nagpur by 2022, as Microsoft's feature on the work reports."
+ },
+ {
+  "id": "foCeewSdmf",
+  "page": "public-finance",
+  "src": "fo-ceew-hri",
+  "text": "In 2024 heatwaves became eligible for project funding from India's state disaster mitigation funds, which CEEW counts as 20 percent of overall disaster management funding; CEEW's 2025 report proposes using them for heat risk reduction, from cooling shelters to early warning and nature-based solutions."
+ },
+ {
+  "id": "foLwhNotified",
+  "page": "public-finance",
+  "src": "fo-ceew-lwh",
+  "text": "Heatwaves were declared a nationally notified natural disaster in August 2026, the GHHIN South Asia Hub's country report records; CEEW's 2025 report had noted that, as of March 2025, heatwaves were not among the disasters eligible for full funding from India's disaster response funds."
+ },
+ {
+  "id": "foCeewParametric",
+  "page": "public-finance",
+  "src": "fo-ceew-hri",
+  "text": "Because heat risk clusters across neighbouring districts and states, CEEW proposes regional parametric insurance to pay out quickly after extreme heat, with a focus on outdoor workers' lost livelihoods. This is a proposal, not an existing scheme."
+ },
+ {
+  "id": "foWriiAcStreet",
+  "page": "cooling-trap",
+  "src": "fo-wrii-divide",
+  "text": "Air conditioners move heat outside, raising local temperatures in densely built settlements, and surging demand from cooling appliances can strain distribution grids and cause outages, WRI India notes; power cuts fall hardest on lower-income households, where backup power is rare."
+ },
+ {
+  "id": "foWriiBldc",
+  "page": "cooling-trap",
+  "src": "fo-wrii-divide",
+  "text": "High upfront costs keep energy-efficient fans out of reach of many vulnerable households; WRI India points to distribution company appliance programmes as a way to bring costs down through scale, and notes that such programmes for fans, air conditioners and refrigerators remain limited and inconsistent."
+ },
+ {
+  "id": "foSeedsShelter",
+  "page": "cooling-spaces",
+  "src": "fo-seeds-iwp",
+  "text": "In Kishan Kunj, East Delhi, SEEDS built a cooling shelter from eco-friendly materials where rickshaw pullers and construction workers can rest, and women from the community made street shade from old sarees and plastic bottles, a 2024 feature on the work reports."
+ },
+ {
+  "id": "foIccCentres",
+  "page": "cooling-spaces",
+  "src": "fo-icc-blr",
+  "text": "In Bengaluru, Jan Sahas and the Migrants Resilience Collaborative report that over 20 cooling centres are expected to reach more than 20,000 workers this year, alongside hydration pilots; these are the implementer's own planned figures, not an evaluation."
+ },
+ {
+  "id": "foSeedsTin",
+  "page": "home",
+  "src": "fo-seeds-ms",
+  "text": "SEEDS has measured how much hotter Delhi's slums run than the rest of the city; its co-founder described a tin shack reaching about 45 °C indoors on a 38 °C day, with older people and young children, who stay indoors, suffering most. The figures are SEEDS' own, reported in a partner's feature."
+ },
+ {
+  "id": "foSeedsCost",
+  "page": "home",
+  "src": "fo-seeds-ms",
+  "text": "When SEEDS laid an insulation sheet on a tin roof, neighbours copied it, but not everyone could afford the cost of around INR 15,000; one resident used jute bags on a bamboo roof instead."
+ },
+ {
+  "id": "foWriiRiders",
+  "page": "rest",
+  "src": "fo-wrii-riders",
+  "text": "Delivery riders in Delhi told WRI India that peak hours coincide with the hottest part of the day, that phones overheat and apps freeze in direct sun, and that some were penalised for delays the heat caused."
+ },
+ {
+  "id": "foWriiSurat",
+  "page": "rest",
+  "src": "fo-wrii-surat",
+  "text": "In Surat's textile processing units, WRI India's preliminary measurements in four units in June 2025 found indoor temperatures of 26 to 40 °C and humidity of 30 to 99 percent; units said summer absenteeism can rise to 35 percent."
+ },
+ {
+  "id": "foSocratusGig",
+  "page": "rest",
+  "src": "fo-socratus-grp",
+  "text": "In eight focus groups Socratus ran with the Bengaluru Sustainability Forum's Climate Charche by February 2025, with women from slums, migrant workers, food delivery workers, pourakarmikas and others often left out of city planning, gig workers described changing their schedules to escape extreme heat."
+ },
+ {
+  "id": "foIccMigrants",
+  "page": "rest",
+  "src": "fo-icc-blr",
+  "text": "A Migrants Resilience Collaborative study cited by Jan Sahas found that 89 percent of migrant workers named heat as their main weather stressor, and 83 percent reported lost wages."
+ },
+ {
+  "id": "c-tool-ccl",
+  "sources": [
+   "fo-wri-ccl",
+   "fo-wri-ccl-release"
+  ]
+ }
+]
