@@ -62,12 +62,12 @@ function landscape() {
         <div class="sol-f"><h4>What it funds</h4><p>${esc(factText(p.remit))}</p></div>
         <div class="sol-f"><h4>How it connects to heat</h4><p><span class="fo-reading">Common Shade's reading.</span> ${esc(rel.why || "")}</p></div>
         <div class="sol-f"><h4>How to reach it</h4><p>${esc((p.access || []).map(a => C.ACCESS_LABEL[a] || a).join("; "))}. ${esc(factText(p.access_note))}</p></div>
-        <div class="sol-f"><h4>Who can receive money</h4><p>${esc(factText(p.recipients) || "Not published")}</p></div>
-        <div class="sol-f"><h4>Kind of money</h4><p>${esc((p.instruments || []).map(i => C.INSTRUMENT[i] || i).join(", ") || "Not stated")}</p></div>
+        <div class="sol-f"><h4>Who can receive money</h4><p>${esc(factText(p.recipients) || require("./gap-words.js").NOT_DOC)}</p></div>
+        <div class="sol-f"><h4>Kind of money</h4><p>${esc((p.instruments || []).map(i => C.INSTRUMENT[i] || i).join(", ") || require("./gap-words.js").NOT_DOC)}</p></div>
         ${p.geography ? `<div class="sol-f"><h4>Where</h4><p>${esc(factText(p.geography))}</p></div>` : ""}
         ${(p.activities || []).length ? `<div class="sol-f"><h4>What it could support</h4><p>${esc(p.activities.map(a => (C.ACTIVITIES.find(([k]) => k === a) || [, a])[1]).join(", "))}</p></div>` : ""}
         <div class="sol-f"><h4>Calls and rounds</h4>${opps.length ? `<ul class="sol-ul">${opps.map(o => `<li><a href="/opportunities/${esc(o.id)}/">${esc(o.title)}</a> · ${esc(C.applicationStatus(o, today()).label)}</li>`).join("")}</ul>` : `<p>No current call recorded here. ${p.access && p.access.includes("periodic-call") ? "Calls have been periodic; the next one is not announced." : ""}</p>`}</div>
-        ${past ? `<div class="sol-f"><h4>Past support (not money available now)</h4><ul class="sol-ul">${past}</ul></div>` : ""}
+        <div class="sol-f"><h4>Past support (not money available now)</h4>${past ? `<ul class="sol-ul">${past}</ul>` : `<p>${require("./gap-words.js").NOT_DOC}</p>`}</div>
         ${sig(p)}
         ${require("./equity-reach.js").programme(p, { esc, text: factText, orgName: org.name || "the funder" })}
         ${p.limits_note ? `<div class="sol-f"><h4>Limits of what we know</h4><p>${esc(factText(p.limits_note))}</p></div>` : ""}
