@@ -5,7 +5,7 @@ updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
-> How sure we are, cycle by cycle: 179 studies graded by kind, where evidence looks stronger than the funding we traced, and 60 questions nobody has answered yet.
+> How sure we are, cycle by cycle: 186 studies graded by kind, where evidence looks stronger than the funding we traced, and 60 questions nobody has answered yet.
 
 What is still unknown?
 
@@ -35,7 +35,7 @@ A map of what the evidence shows firmly, what it suggests, and what nobody has m
 
 ## Cycle by cycle
 
-22 vicious cycles, 179 studies. 13 cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.
+22 vicious cycles, 186 studies. 13 cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.
 
 - **Peer-reviewed
 - **Modelled or projected
@@ -346,8 +346,8 @@ Open question: [Does money spent on prevention before summer reduce what is spen
 [See this cycle on the map](https://beattheheat.asia/#loop-reactive)
 
 The invisible-deaths loopEvidence emerging
-*A**A**A**A**A******A********A**A**A**A**A**A**A**A**A*
-20 studies · 10 peer-reviewed · 15 from the region
+*A**A**A**A**A******A********A**A**A**A**A**A**A**A**A**A*
+21 studies · 10 peer-reviewed · 16 from the region
 
 Heat deaths go uncounted, so heat protection goes unfunded, so more people die uncounted.
 
@@ -392,6 +392,9 @@ Its limit: A synthesis of other studies and official records, not new measuremen
 - Other studies and reports **[How Madhya Pradesh can tackle rising heat](https://wri-india.org/perspectives/how-madhya-pradesh-can-tackle-rising-heat)** WRI India, Commentary on a city heat assessment, 2026 · Five cities in Madhya Pradesh, India ·
 Extreme heat stress persists about 5 to 7 hours a day across the five cities; in Bhopal, sparsely shaded, densely built informal settlements run 4 to 6 °C hotter than nearby residential areas. **What was measured:** where heat lands within cities **Kind of result:** modelled result **How far it travels:** Evidence from the place studied
 Its limit: A commentary on WRI India's own assessment; methods are described elsewhere.
+- Other studies and reports **[Urban Cooling: Green Spaces and Water Bodies' Effectiveness in Nepal](https://cdri.world/fellowship/urban-cooling-green-spaces-and-water-bodies-effectiveness-in-nepal/)** Coalition for Disaster Resilient Infrastructure (CDRI) (Fellowship Programme), Fellowship project summary, 2025 · Kathmandu Valley, Nepal ·
+A fellowship project reads heatwave patterns from satellite land surface temperature for 2003 to 2020 and estimates the cooling from urban parks, ponds and forests with machine learning. **What was measured:** urban green and blue cooling **Kind of result:** modelled result **How far it travels:** Evidence from the place studied
+Its limit: A project summary; land surface temperature is not the air temperature people feel.
 - Peer-reviewed **[Seasonality in mortality and its relationship to temperature among the older population in Hanoi, Vietnam](https://pmc.ncbi.nlm.nih.gov/articles/PMC4265647/)** Xuan et al., Global Health Action, 2014 · Hanoi (Viet Nam) · Sample: deaths in Hanoi's surveillance population (numbers in the article)
 Among older people in Hanoi, deaths peaked in the coldest month of the study, February 2008; monthly temperature and mortality were clearly linked. Heat is not the only temperature risk in northern Viet Nam. **What was measured:** clinical health outcome **Kind of result:** observational association **How far it travels:** Evidence from the place studied
 Its limit: Monthly data hide short heat waves; one city.
@@ -416,8 +419,8 @@ Open question: [How many heat deaths go uncounted, and which ways of counting cl
 [See this cycle on the map](https://beattheheat.asia/#loop-invisible)
 
 The overwhelmed-clinic loopEvidence emerging
-***A******************************A**A******A******A**A**A**A**A**A**A*
-30 studies · 29 peer-reviewed · 11 from the region
+***A******************************A**A******A**A******A**A**A**A**A**A**A*
+31 studies · 29 peer-reviewed · 12 from the region
 
 Heat illness floods clinics. Overwhelmed clinics treat people later, and more cases become severe.
 
@@ -483,6 +486,9 @@ Its limit: Cross-sectional; cold climate province.
 - Peer-reviewed **[Crisis affected people with intellectual disabilities: experiences of conflict, natural hazard related disaster, and public health emergencies](https://pmc.ncbi.nlm.nih.gov/articles/PMC13381846/)** Rohwerder et al., Frontiers in Psychiatry, 2026 · global · Sample: reviewed literature
 A review finds little research focused on people with intellectual disabilities in crises, and describes disproportionate impacts and disrupted support before, during and after them. **What was measured:** service use and access **Kind of result:** author interpretation **How far it travels:** Needs local assessment before use
 Its limit: Crises broadly, not heat.
+- Other studies and reports **[Adaptation Roadmap: Human Health. Measuring the impact of rising temperatures on mortality to target adaptation planning](https://impactlab.org/research/human-health-measuring-the-impact-of-rising-temperatures-on-mortality-to-target-adaptation-planning/)** Climate Impact Lab, Research report (modelled projections), 2026 · Global, with country projections (Pakistan among them) ·
+Projects temperature-related mortality in 2050, with deaths rising in hotter, lower-income regions; Pakistan is projected to see a net increase of 51 deaths per 100,000 people by 2050. **What was measured:** temperature-related mortality projections **Kind of result:** modelled result **How far it travels:** Needs local assessment before use
+Its limit: Modelled projections under the report's own assumptions about adaptation and income; not observed deaths.
 - Peer-reviewed **[Effects of Extreme Temperatures on Mortality and Hospitalization in Ho Chi Minh City, Vietnam](https://doi.org/10.3390/ijerph16030432)** Dang et al., International Journal of Environmental Research and Public Health, 2019 · Ho Chi Minh City, Viet Nam ·
 In a time-series study of Viet Nam's most populous city, heatwaves significantly raised the risk of death from all causes studied; their effect on hospital admissions was significant only for older people and people with respiratory diseases. **Effect:** heatwave main effect on hospitalisation: relative risk 1.28 for older people and 1.3 (95% CI 1.19 to 1.42) for respiratory diseases **What was measured:** clinical health outcome **Kind of result:** observational association **How far it travels:** Evidence from the place studied
 Its limit: One city and its records; a time-series association, not a measure of individual exposure.
@@ -613,8 +619,8 @@ Its limit: An older period; it measures water lost, not the heat link itself.
 [See this cycle on the map](https://beattheheat.asia/#loop-pumping)
 
 The energy–water loopWell established
-*A**A**A***********
-8 studies · 4 peer-reviewed · 3 from the region
+*A**A**A******A*******
+9 studies · 4 peer-reviewed · 4 from the region
 
 Water systems need power and power plants need water. In a heatwave, each failure deepens the other.
 
@@ -635,6 +641,9 @@ Its limit: US grid; equipment use at county level.
 - Peer-reviewed **[A cross-sectional study characterizing the prevalence of utility service outages across demographic characteristics and health correlates in New York City](https://pmc.ncbi.nlm.nih.gov/articles/PMC11723689/)** Do et al., Environmental Epidemiology, 2025 · New York City · Sample: representative 2022 survey
 In New York City, residents with mental health conditions reported more electricity outages than others; the survey also looked at people who rely on electricity-dependent medical equipment. **What was measured:** energy and water use **Kind of result:** measured result **How far it travels:** Needs local assessment before use
 Its limit: One city; self-reported outages.
+- Other studies and reports **[Navigating the Indian Power Sector in the Face of Extreme Heat: A Scoping Note](https://cdri.world/navigating-the-indian-power-sector-in-the-face-of-extreme-heat-a-scoping-note/)** Coalition for Disaster Resilient Infrastructure (CDRI) with Prayas (Energy Group), Scoping note (summary page), 2025 · India (power sector) ·
+Extreme heat raises electricity demand, especially for cooling, cuts transmission and distribution capacity and causes faults, and lowers generation efficiency in thermal, solar and wind plants; distribution company deficits, put at ₹6.48 lakh crore, hold back resilience investment. **What was measured:** heat and power system reliability **Kind of result:** author interpretation **How far it travels:** Evidence from the place studied
+Its limit: The summary page of a scoping note; the note's own analysis is not reproduced here.
 - Modelled or projected **[How Blackouts during Heat Waves Amplify Mortality and Morbidity Risk](https://pmc.ncbi.nlm.nih.gov/articles/PMC10249403/)** Stone et al., Environmental Science & Technology, 2023 · Atlanta, Detroit and Phoenix (United States) · Sample: three cities
 In a model of three US cities, a multiday blackout during a heat wave more than doubled estimated heat-related deaths and would leave between 3% and over half of residents needing medical attention, depending on the city. **What was measured:** physiological strain, clinical health outcome **Kind of result:** modelled result **How far it travels:** Needs local assessment before use
 Its limit: Modelled exposure in US housing stock; health responses come from reference data, one of them a whole warm season rather than a single heat wave.
@@ -648,63 +657,6 @@ Its limit: One storm in one US state; power loss was recorded by facility, and h
 Open question: [How much extra heat do people face when the power fails during a hot, low-water spell?](#q-outage-heat)
 
 [See this cycle on the map](https://beattheheat.asia/#loop-energywater)
-
-The cooling trapWell established
-*****A**A**A**A**A**A**A**A**A**A**A**A**A**A*
-16 studies · 4 peer-reviewed · 14 from the region
-
-Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners.
-
-**A street vendor in a dense neighbourhood**Air conditioners hum above her stall, blowing their heat into the lane where she works. The hotter the lane gets, the more of them switch on, and the afternoon becomes harder to bear.
-
-A composite, drawn from the evidence for this cycle. Not a real person.
-
-- Modelled or projected **[Excess heat from air conditioners causes higher nighttime temperatures](https://news.asu.edu/content/excess-heat-air-conditioners-causes-higher-nighttime-temperatures)** Salamanca et al., Journal of Geophysical Research, 2014 (summary by Arizona State University) · Phoenix, United States · One city, simulated heatwave
-Its limit: A desert city outside Asia; the size of the effect in humid Asian cities is not measured here.
-- Modelled or projected **[The Future of Cooling](https://www.iea.org/reports/the-future-of-cooling)** International Energy Agency, 2018 · Global · Global energy model
-Its limit: A projection to 2050 that assumes current trends.
-- Official and agency **[Beating the Heat: Tamil Nadu Heat Mitigation Strategy](https://spc.tn.gov.in/wp-content/uploads/Heat_Mitigation_Strategy.pdf)** Tamil Nadu State Planning Commission, 2024 · Chennai and Tamil Nadu, India · State-wide, satellite land surface temperature
-Its limit: Land surface temperature, not the air temperature people breathe; the two differ.
-- Peer-reviewed **[Cooling Singapore: digital urban climate twin](https://www.thegpsc.org/sites/gpsc/files/cooling_singapore_-_digital_urban_climate_twin.pdf)** Cooling Singapore, citing Chow and Roth, 2006 · Singapore · City-wide measurements
-Its limit: The 7 °C is a maximum on calm, clear nights, not a typical night.
-- Other studies and reports **[Pathways to Prevent Dumping of Climate-Harming Air Conditioners in Southeast Asia](https://ozone.unep.org/system/files/documents/Pathways-to-Prevent-Dumping-of-Climate-Harming-ACs-in-SEA-Sep-2023.pdf)** UNEP Ozone Secretariat and CLASP, 2023 · Six Southeast Asian markets · National sales data, 2021
-Its limit: Measures what was sold, not how units run or the heat they reject.
-- Modelled or projected **[Beating the Heat: How Air Conditioner Efficiency Standards Help India Avert Power Shortages and Cut Consumer Bills](https://iecc.gspp.berkeley.edu/resources/reports/beating-the-heat-ac-efficiency-standards/)** India Energy and Climate Center, UC Berkeley, 2026 · India · National projection to 2030
-Its limit: A projection that depends on its assumptions about sales and standards.
-- Modelled or projected **[Quantifying the impact of air conditioner waste heat on neighbourhood scale microclimate and building energy demand in hypothetical urban blocks](https://www.nature.com/articles/s41598-026-62477-4)** Verma et al., Scientific Reports, 2026 · Hypothetical blocks in Rajkot, India · Sample: 16 buildings, six condenser placements
-In a model of city blocks, condensers on outside walls warmed the street air and raised the buildings' cooling demand, closing the cooling loop on paper.
-Its limit: Hypothetical blocks and separate models, not measured in a real neighbourhood.
-- Other studies and reports **[New Global Platform Maps Urban Heat Risks Block by Block, and Shows Cities How to Cool Them](https://www.wri.org/news/release-new-global-platform-maps-urban-heat-risks-block-block-and-shows-cities-how-cool-them)** World Resources Institute (WRI), News release, 2026 · Over 25 cities on five continents, including Bhopal, Gwalior, Indore, Jabalpur and Jakarta ·
-Launches a free, open-source platform that maps heat risk block by block from open data and models cooling from trees, shade structures and cool roofs; reports examples from elsewhere, such as Atlanta's 2025 cool roof ordinance, expected to lower citywide temperatures by 1.4 °C. **What was measured:** block-level heat mapping and cooling options **Kind of result:** modelled result **How far it travels:** Needs local assessment before use
-Its limit: WRI's own release; cooling figures are modelled projections, and examples outside Asia are learning from elsewhere.
-- Peer-reviewed **[Green and Social Regulation of Second Hand Appliance Markets: the Case of Air Conditioners in the Philippines](https://pmc.ncbi.nlm.nih.gov/articles/PMC9483484/)** Never et al., Circular Economy and Sustainability, 2022 · Metro Manila (Philippines) · Sample: 10 experts and 29 retailers and technicians
-In Metro Manila, a sizeable semi-formal market sells used room air conditioners, with repair and refrigerant practices that matter for energy and climate. The authors argue that regulating it has to weigh environmental goals against the households and technicians who depend on it. **What was measured:** energy and water consumption, income and financial security **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
-Its limit: Interviews with sellers and experts, not buyers; no measurement of energy use or indoor heat.
-- Modelled or projected **[Shared insights for heat health risk adaptation in metropolitan areas of developing countries](https://pmc.ncbi.nlm.nih.gov/articles/PMC11068638/)** Yu et al., iScience, 2024 · Beijing, Cairo, Jakarta, Mumbai, Rio de Janeiro and Tehran · Sample: six metropolitan areas
-Across six metropolitan areas including Jakarta and Mumbai, a heat health risk index was about 31% higher in compact built-up areas than in open ones; low vegetation inside the city and trees in the suburbs lowered it. **Effect:** 30.67% difference **What was measured:** surface temperature **Kind of result:** modelled result **How far it travels:** Evidence from the place studied
-Its limit: An index from satellite and census data, not observed health outcomes; a lower index does not establish a health benefit.
-- Peer-reviewed **[Sustainable cooling strategies for workers in the ready-made garment factory industry in Bangladesh under simulated extreme heat: a randomised crossover trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC7618560/)** Smallcombe et al., The Lancet Planetary Health, 2025 · climate chamber in Sydney, simulating a Bangladesh garment factory · Sample: 42 participants, 247 trials
-In a simulated garment factory, fans with drinking water and a cooler roof lowered heart rate for men and women, but only air conditioning lowered women's core temperature. Low-energy options helped; they did not do everything, and they did not do the same for everyone. **Effect:** 99% confidence intervals for each contrast **What was measured:** physiological strain **Kind of result:** measured result **How far it travels:** Evidence from a comparable setting
-Its limit: Healthy volunteers in a laboratory, 3-hour sessions, sewing and ironing tasks only; not a factory trial.
-- Modelled or projected **[Retrofitting passive cooling strategies to combat heat stress in the face of climate change: A case study of a ready-made garment factory in Dhaka, Bangladesh](https://pmc.ncbi.nlm.nih.gov/articles/PMC7614966/)** Bach et al., Energy and Buildings, 2023 · a typical mid-sized factory in Dhaka, Bangladesh (modelled) · Sample: one modelled building, four roof retrofits
-A building model of a Dhaka garment factory found that roof retrofits cut indoor air temperature by about 2 °C on average and reduced hours above work heat limits. These are modelled hours, not measured health or output. **What was measured:** indoor air temperature, learning or work performance **Kind of result:** modelled result **How far it travels:** Evidence from the place studied
-Its limit: One typical building, simulated; no workers measured.
-- Modelled or projected **[Air-conditioning adoption and electricity demand highlight climate change mitigation-adaptation tradeoffs](https://pmc.ncbi.nlm.nih.gov/articles/PMC10023814/)** Colelli et al., Scientific Reports, 2023 · states of India and countries of Europe · Sample: not applicable
-A projection finds AC in India could reach around 40% of households by 2050 in a high-warming scenario, cutting heat exposure while adding about 15% to today's electricity use. Cooling that protects people can also add to the emissions that warm the climate. **What was measured:** energy and water use **Kind of result:** modelled result **How far it travels:** Evidence from the place studied
-Its limit: Projection under one high-warming scenario; emissions assume today's power mix.
-- Peer-reviewed **[I cannot live without air conditioning! The role of identity, values and situational factors on cooling consumption patterns in India](https://pmc.ncbi.nlm.nih.gov/articles/PMC7274127/)** Osunmuyiwa et al., Energy Research & Social Science, 2020 · an intentional community in India · Sample: 20 interviews
-Even residents with strong environmental views described comfort and sleep as reasons to use air conditioning, with cost and function deciding which machine they chose. Sleep is part of why cooling demand is hard to shift. **What was measured:** energy and water use, sleep and recovery **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
-Its limit: 20 people in one unusual community.
-- Other studies and reports **[Chilling Prospects Special: Low-energy and mechanical solutions](https://www.seforall.org/chilling-prospects-special-edition-data-story/low-energy-solutions)** Sustainable Energy for All (SEforALL), Data analysis, 2026 · Global, with India, West Africa and Mexico examples ·
-Electric fans cool at less than 5 percent of the energy of air conditioning and 90 percent of India's population rely on fans alone; the cheapest fans and air conditioners in low-income markets are often the least efficient, and grid failures during heatwaves amplify harm. **What was measured:** fans, air conditioning, efficiency and grids **Kind of result:** author interpretation **How far it travels:** Needs local assessment before use
-Its limit: A review of other studies; projections are scenario-based.
-- Other studies and reports **[Chilling Prospects Special: Passive and nature-based cooling](https://www.seforall.org/chilling-prospects-special-edition-data-story/passive-and-nature-based-cooling)** Sustainable Energy for All (SEforALL), Data analysis, 2026 · Global, with Jodhpur (India), Manila and Rio de Janeiro examples ·
-Argues that community-level cooling (shaded public space, cooling centres, tree canopy) can be more inclusive than household solutions, and cites Jodhpur, where uptake of community cooling was higher when spaces were familiar, accessible, community managed and tied to everyday services. **What was measured:** passive and community cooling **Kind of result:** author interpretation **How far it travels:** Needs local assessment before use
-Its limit: A review chapter; the Jodhpur finding is cited from another study.
-
-Open question: [Does moving air conditioner condensers lower street heat and later electricity use in real neighbourhoods?](#q-waste-heat)
-
-[See this cycle on the map](https://beattheheat.asia/#loop-cooling)
 
 The sleepless-nights loopWell established
 *A******A**A**A**A**A**A**A**A**A***
@@ -755,9 +707,72 @@ Open question: [Does a practical cooling package for workers' dormitories improv
 
 [See this cycle on the map](https://beattheheat.asia/#loop-sleep)
 
+The cooling trapWell established
+*****A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A*
+18 studies · 4 peer-reviewed · 16 from the region
+
+Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners.
+
+**A street vendor in a dense neighbourhood**Air conditioners hum above her stall, blowing their heat into the lane where she works. The hotter the lane gets, the more of them switch on, and the afternoon becomes harder to bear.
+
+A composite, drawn from the evidence for this cycle. Not a real person.
+
+- Modelled or projected **[Excess heat from air conditioners causes higher nighttime temperatures](https://news.asu.edu/content/excess-heat-air-conditioners-causes-higher-nighttime-temperatures)** Salamanca et al., Journal of Geophysical Research, 2014 (summary by Arizona State University) · Phoenix, United States · One city, simulated heatwave
+Its limit: A desert city outside Asia; the size of the effect in humid Asian cities is not measured here.
+- Modelled or projected **[The Future of Cooling](https://www.iea.org/reports/the-future-of-cooling)** International Energy Agency, 2018 · Global · Global energy model
+Its limit: A projection to 2050 that assumes current trends.
+- Official and agency **[Beating the Heat: Tamil Nadu Heat Mitigation Strategy](https://spc.tn.gov.in/wp-content/uploads/Heat_Mitigation_Strategy.pdf)** Tamil Nadu State Planning Commission, 2024 · Chennai and Tamil Nadu, India · State-wide, satellite land surface temperature
+Its limit: Land surface temperature, not the air temperature people breathe; the two differ.
+- Peer-reviewed **[Cooling Singapore: digital urban climate twin](https://www.thegpsc.org/sites/gpsc/files/cooling_singapore_-_digital_urban_climate_twin.pdf)** Cooling Singapore, citing Chow and Roth, 2006 · Singapore · City-wide measurements
+Its limit: The 7 °C is a maximum on calm, clear nights, not a typical night.
+- Other studies and reports **[Pathways to Prevent Dumping of Climate-Harming Air Conditioners in Southeast Asia](https://ozone.unep.org/system/files/documents/Pathways-to-Prevent-Dumping-of-Climate-Harming-ACs-in-SEA-Sep-2023.pdf)** UNEP Ozone Secretariat and CLASP, 2023 · Six Southeast Asian markets · National sales data, 2021
+Its limit: Measures what was sold, not how units run or the heat they reject.
+- Modelled or projected **[Beating the Heat: How Air Conditioner Efficiency Standards Help India Avert Power Shortages and Cut Consumer Bills](https://iecc.gspp.berkeley.edu/resources/reports/beating-the-heat-ac-efficiency-standards/)** India Energy and Climate Center, UC Berkeley, 2026 · India · National projection to 2030
+Its limit: A projection that depends on its assumptions about sales and standards.
+- Modelled or projected **[Quantifying the impact of air conditioner waste heat on neighbourhood scale microclimate and building energy demand in hypothetical urban blocks](https://www.nature.com/articles/s41598-026-62477-4)** Verma et al., Scientific Reports, 2026 · Hypothetical blocks in Rajkot, India · Sample: 16 buildings, six condenser placements
+In a model of city blocks, condensers on outside walls warmed the street air and raised the buildings' cooling demand, closing the cooling loop on paper.
+Its limit: Hypothetical blocks and separate models, not measured in a real neighbourhood.
+- Other studies and reports **[New Global Platform Maps Urban Heat Risks Block by Block, and Shows Cities How to Cool Them](https://www.wri.org/news/release-new-global-platform-maps-urban-heat-risks-block-block-and-shows-cities-how-cool-them)** World Resources Institute (WRI), News release, 2026 · Over 25 cities on five continents, including Bhopal, Gwalior, Indore, Jabalpur and Jakarta ·
+Launches a free, open-source platform that maps heat risk block by block from open data and models cooling from trees, shade structures and cool roofs; reports examples from elsewhere, such as Atlanta's 2025 cool roof ordinance, expected to lower citywide temperatures by 1.4 °C. **What was measured:** block-level heat mapping and cooling options **Kind of result:** modelled result **How far it travels:** Needs local assessment before use
+Its limit: WRI's own release; cooling figures are modelled projections, and examples outside Asia are learning from elsewhere.
+- Other studies and reports **[To Combat Extreme Heat, India Is Becoming a Global Leader in AC Efficiency](https://www.clasp.ngo/about/insights/to-combat-extreme-heat-india-is-becoming-a-global-leader-in-ac-efficiency/)** CLASP, Interview with its India programme, 2026 · India ·
+Air conditioner ownership is put at about 13 percent of homes, against an average price of about ₹35,000 and a median household income of about ₹14,000 a month; cooling appliances are among the largest contributors to peak demand, which peaks for a few hours a year; the minimum efficiency requirement rises from 2028. **What was measured:** cooling access and efficiency **Kind of result:** author interpretation **How far it travels:** Evidence from the place studied
+Its limit: An interview with CLASP's India programme; figures are CLASP's own.
+- Other studies and reports **[Bridging the Cooling Gap: Energy Efficiency as a Driver for Appliance Access](https://www.clasp.ngo/research/all/bridging-the-cooling-gap/)** CLASP, Research paper (preprint, modelled), 2025 · India, Indonesia and Nigeria ·
+Modelling of doubled efficiency for fans, refrigerators and room air conditioners by 2030 finds lower lifetime costs, wider access and more than 420,000 premature deaths avoided by 2050 in the three countries. **What was measured:** efficient cooling appliances and access **Kind of result:** modelled result **How far it travels:** Evidence from a comparable setting
+Its limit: A modelled scenario in a preprint; not a measurement, and the access and health figures depend on its assumptions.
+- Peer-reviewed **[Green and Social Regulation of Second Hand Appliance Markets: the Case of Air Conditioners in the Philippines](https://pmc.ncbi.nlm.nih.gov/articles/PMC9483484/)** Never et al., Circular Economy and Sustainability, 2022 · Metro Manila (Philippines) · Sample: 10 experts and 29 retailers and technicians
+In Metro Manila, a sizeable semi-formal market sells used room air conditioners, with repair and refrigerant practices that matter for energy and climate. The authors argue that regulating it has to weigh environmental goals against the households and technicians who depend on it. **What was measured:** energy and water consumption, income and financial security **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
+Its limit: Interviews with sellers and experts, not buyers; no measurement of energy use or indoor heat.
+- Modelled or projected **[Shared insights for heat health risk adaptation in metropolitan areas of developing countries](https://pmc.ncbi.nlm.nih.gov/articles/PMC11068638/)** Yu et al., iScience, 2024 · Beijing, Cairo, Jakarta, Mumbai, Rio de Janeiro and Tehran · Sample: six metropolitan areas
+Across six metropolitan areas including Jakarta and Mumbai, a heat health risk index was about 31% higher in compact built-up areas than in open ones; low vegetation inside the city and trees in the suburbs lowered it. **Effect:** 30.67% difference **What was measured:** surface temperature **Kind of result:** modelled result **How far it travels:** Evidence from the place studied
+Its limit: An index from satellite and census data, not observed health outcomes; a lower index does not establish a health benefit.
+- Peer-reviewed **[Sustainable cooling strategies for workers in the ready-made garment factory industry in Bangladesh under simulated extreme heat: a randomised crossover trial](https://pmc.ncbi.nlm.nih.gov/articles/PMC7618560/)** Smallcombe et al., The Lancet Planetary Health, 2025 · climate chamber in Sydney, simulating a Bangladesh garment factory · Sample: 42 participants, 247 trials
+In a simulated garment factory, fans with drinking water and a cooler roof lowered heart rate for men and women, but only air conditioning lowered women's core temperature. Low-energy options helped; they did not do everything, and they did not do the same for everyone. **Effect:** 99% confidence intervals for each contrast **What was measured:** physiological strain **Kind of result:** measured result **How far it travels:** Evidence from a comparable setting
+Its limit: Healthy volunteers in a laboratory, 3-hour sessions, sewing and ironing tasks only; not a factory trial.
+- Modelled or projected **[Retrofitting passive cooling strategies to combat heat stress in the face of climate change: A case study of a ready-made garment factory in Dhaka, Bangladesh](https://pmc.ncbi.nlm.nih.gov/articles/PMC7614966/)** Bach et al., Energy and Buildings, 2023 · a typical mid-sized factory in Dhaka, Bangladesh (modelled) · Sample: one modelled building, four roof retrofits
+A building model of a Dhaka garment factory found that roof retrofits cut indoor air temperature by about 2 °C on average and reduced hours above work heat limits. These are modelled hours, not measured health or output. **What was measured:** indoor air temperature, learning or work performance **Kind of result:** modelled result **How far it travels:** Evidence from the place studied
+Its limit: One typical building, simulated; no workers measured.
+- Modelled or projected **[Air-conditioning adoption and electricity demand highlight climate change mitigation-adaptation tradeoffs](https://pmc.ncbi.nlm.nih.gov/articles/PMC10023814/)** Colelli et al., Scientific Reports, 2023 · states of India and countries of Europe · Sample: not applicable
+A projection finds AC in India could reach around 40% of households by 2050 in a high-warming scenario, cutting heat exposure while adding about 15% to today's electricity use. Cooling that protects people can also add to the emissions that warm the climate. **What was measured:** energy and water use **Kind of result:** modelled result **How far it travels:** Evidence from the place studied
+Its limit: Projection under one high-warming scenario; emissions assume today's power mix.
+- Peer-reviewed **[I cannot live without air conditioning! The role of identity, values and situational factors on cooling consumption patterns in India](https://pmc.ncbi.nlm.nih.gov/articles/PMC7274127/)** Osunmuyiwa et al., Energy Research & Social Science, 2020 · an intentional community in India · Sample: 20 interviews
+Even residents with strong environmental views described comfort and sleep as reasons to use air conditioning, with cost and function deciding which machine they chose. Sleep is part of why cooling demand is hard to shift. **What was measured:** energy and water use, sleep and recovery **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
+Its limit: 20 people in one unusual community.
+- Other studies and reports **[Chilling Prospects Special: Low-energy and mechanical solutions](https://www.seforall.org/chilling-prospects-special-edition-data-story/low-energy-solutions)** Sustainable Energy for All (SEforALL), Data analysis, 2026 · Global, with India, West Africa and Mexico examples ·
+Electric fans cool at less than 5 percent of the energy of air conditioning and 90 percent of India's population rely on fans alone; the cheapest fans and air conditioners in low-income markets are often the least efficient, and grid failures during heatwaves amplify harm. **What was measured:** fans, air conditioning, efficiency and grids **Kind of result:** author interpretation **How far it travels:** Needs local assessment before use
+Its limit: A review of other studies; projections are scenario-based.
+- Other studies and reports **[Chilling Prospects Special: Passive and nature-based cooling](https://www.seforall.org/chilling-prospects-special-edition-data-story/passive-and-nature-based-cooling)** Sustainable Energy for All (SEforALL), Data analysis, 2026 · Global, with Jodhpur (India), Manila and Rio de Janeiro examples ·
+Argues that community-level cooling (shaded public space, cooling centres, tree canopy) can be more inclusive than household solutions, and cites Jodhpur, where uptake of community cooling was higher when spaces were familiar, accessible, community managed and tied to everyday services. **What was measured:** passive and community cooling **Kind of result:** author interpretation **How far it travels:** Needs local assessment before use
+Its limit: A review chapter; the Jodhpur finding is cited from another study.
+
+Open question: [Does moving air conditioner condensers lower street heat and later electricity use in real neighbourhoods?](#q-waste-heat)
+
+[See this cycle on the map](https://beattheheat.asia/#loop-cooling)
+
 The poverty–heat trapWell established
-*A****A******A**A**A**A**A**A**A**A**A**A**A**A**A**A****A*
-21 studies · 11 peer-reviewed · 17 from the region
+*A****A******A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A****A*
+23 studies · 11 peer-reviewed · 19 from the region
 
 People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable.
 
@@ -786,6 +801,12 @@ Its limit: Preliminary measurements in four units and what units reported; not a
 - Other studies and reports **[Rising heat's invisible burden on delivery workers](https://wri-india.org/perspectives/rising-heats-invisible-burden-delivery-workers)** WRI India, Commentary from worker conversations, 2026 · Delhi, India (delivery workers) ·
 Delivery riders described peak hours falling in the hottest part of the day, phones overheating and apps freezing, and penalties for heat-caused delays. **What was measured:** heat and platform delivery work **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
 Its limit: Conversations with workers reported in a commentary; not a survey.
+- Other studies and reports **[Six Seasons, Four Summers: How to solve fashion's high heat problem](https://ilr.cornell.edu/global-labor-institute/report-summary/six-seasons-four-summers-how-solve-fashions-high-heat-problem)** Cornell University ILR School, Global Labor Institute, Report summary, 2026 · Dhaka region, Bangladesh (eight apparel factories and three dozen workers' homes) ·
+A year-long study found a seven-month heat stress season in 2025, factory heat stress consistently above the outdoor reading, and workers in cutting and ironing or finishing sections spending all their working time in the hottest months in the caution, high and severe zones; it estimates one factory lost about 4.1 percent of annual revenue to heat stress and that cooling investments pay back in one to four years on average. **What was measured:** heat stress in garment factories and its cost **Kind of result:** measured result **How far it travels:** Evidence from the place studied
+Its limit: A report summary; the revenue and payback figures are the researchers' estimates, and no health outcome was measured.
+- Other studies and reports **[Cooling Investments in Apparel Factories Can Pay for Themselves](https://ilr.cornell.edu/news/research/cooling-investments-apparel-factories-can-pay-themselves)** Cornell University ILR School, Global Labor Institute, University news report on its research, 2026 · Dhaka region, Bangladesh (garment workers' homes) ·
+Most workers also faced rising heat stress at home, limiting recovery, and surveyed workers reported borrowing money, pawning belongings or cutting spending to afford fans, electricity and healthcare in the hottest months. **What was measured:** heat at home and household costs **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
+Its limit: A university news report on the study; survey responses as reported.
 - Peer-reviewed **[Effects of occupational heat exposure on female brick workers in West Bengal, India](https://doi.org/10.3402/gha.v7.21923)** Sett et al., Global Health Action, 2014 · brickfields in West Bengal, India · Sample: 120 women (questionnaire); 40 (cardiac strain and walking speed)
 Over eight months in brickfields, women moulding bricks showed higher cardiac strain on hotter days; women carrying bricks slowed their walking to cope, and so lost part of their piece-rate earnings. **Effect:** about 2% of productivity lost for every degree of temperature rise; weekly productivity fell linearly above a maximum air temperature of 34.9°C **What was measured:** physiological strain, income and financial security **Kind of result:** measured result **How far it travels:** Evidence from the place studied
 Its limit: A small sample in one district's brickfields; productivity from weekly records, not wages paid.
@@ -1623,7 +1644,7 @@ Know of a study that answers one of these, or a better question? [Tell us](https
 
 This map keeps growing. Each week, a harvest asks open research services for new studies on heat and health, passive cooling and heat finance in South and Southeast Asia: Europe PMC (which includes PubMed and preprints), Crossref (including SSRN, World Bank and ADB papers), arXiv, OpenAlex (including university repositories), the World Bank’s document library and WHO’s repository. Studies set in the region that report new data are queued, with their sample size, place, climate zone, effect size, unit cost and shortcomings copied from the abstract where the abstract states them.
 
-Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 101 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
+Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 108 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
 
 - **[Threads of Transformation: Fashion, energy and women at the intersection of climate action](https://www.seforall.org/publications/threads-of-transformation-fashion-energy-women-at-the-intersection-of-climate-action)** Working paper or research report · Garment-producing countries, including Bangladesh · [The poverty–heat trap](#ev-poverty) · 2026-12-seforall-heat
 - **[Investment Prospectus Guide for Heat and Cooling Action Plans](https://www.seforall.org/publications/investment-prospectus-guide-for-heat-and-cooling-action-plans)** Working paper or research report · County and city governments; informed by work in Kenya · [The reactive-spending loop](#ev-reactive) · 2026-12-seforall-heat

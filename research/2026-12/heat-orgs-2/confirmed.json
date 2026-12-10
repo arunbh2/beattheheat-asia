@@ -1,0 +1,92 @@
+[
+ {
+  "id": "h2CgTelangana",
+  "page": "cooling-trap",
+  "src": "h2-cg-telangana",
+  "text": "Telangana's Cool Roof Policy 2023-28 mandates cool roofs for all government, non-residential and commercial buildings, growing out of an earlier pilot in Hyderabad, Climate Group's Under2 Coalition case study records; it cites indoor air temperatures as much as 2.1 to 4.3 °C lower than under traditional roofs."
+ },
+ {
+  "id": "h2ClaspFans",
+  "page": "cooling-trap",
+  "src": "h2-clasp-fans",
+  "text": "India sells nearly 41 million ceiling fans a year, but only three in every 100 households use an energy-efficient one, CLASP notes; the Bureau of Energy Efficiency made star-rating labels mandatory for ceiling fans in 2022, and a 5-star fan uses up to 50 percent less power than an unlabelled or lower-rated one."
+ },
+ {
+  "id": "h2ClaspAc22",
+  "page": "cooling-trap",
+  "src": "h2-clasp-ac22",
+  "text": "Air conditioner access in India grew slowly, from less than 1 percent of households in 2000 to 8 percent in 2021, CLASP reported in 2022; mandatory efficiency policies raised the market share of energy-efficient inverter air conditioners from 1 percent in 2015 to close to 60 percent in 2019."
+ },
+ {
+  "id": "h2ClaspAc26",
+  "page": "cooling-trap",
+  "src": "h2-clasp-ac26",
+  "text": "In a 2026 interview, CLASP's India programme put air conditioner ownership in Indian homes at about 13 percent, against an average price of about ₹35,000 and a median household income of roughly ₹14,000 a month; from 2028, India's minimum efficiency requirement for air conditioners rises to what CLASP describes as among the highest levels anywhere."
+ },
+ {
+  "id": "h2ClaspPeak",
+  "page": "cooling-trap",
+  "src": "h2-clasp-ac26",
+  "text": "Cooling appliances are among the largest contributors to India's peak electricity demand, CLASP notes, and the sharpest peaks come for only a few hours a year during heat waves; building capacity for them is paid for through tariffs, a hidden cost of inefficient air conditioners."
+ },
+ {
+  "id": "h2CdriGrid",
+  "page": "cooling-trap",
+  "src": "h2-cdri-power",
+  "text": "Extreme heat raises electricity demand, especially for cooling, while transmission and distribution networks lose capacity and suffer faults, and thermal, solar and wind plants all generate less efficiently, a CDRI and Prayas (Energy Group) scoping note on India's power sector finds."
+ },
+ {
+  "id": "h2CdriDeficit",
+  "page": "public-finance",
+  "src": "h2-cdri-power",
+  "text": "Weak distribution company finances, with a deficit the CDRI and Prayas (Energy Group) scoping note puts at ₹6.48 lakh crore, hold back investment in a power system that keeps working through heat; the note calls for cost-benefit analyses and coordination across ministries."
+ },
+ {
+  "id": "h2CdriStops",
+  "page": "cooling-spaces",
+  "src": "h2-cdri-transport",
+  "text": "Upgrading transit stops with shade, cooling and real-time information is one of the actions a CDRI community of practice on extreme heat in public transport puts to policymakers, beside retrofitting vehicles with cooling and planning for vulnerable passengers."
+ },
+ {
+  "id": "h2CdriNepal",
+  "page": "assessment",
+  "src": "h2-cdri-nepal",
+  "text": "A CDRI fellowship project reads heatwave patterns in Kathmandu Valley from satellite land surface temperature data for 2003 to 2020, and uses machine learning to estimate how much urban parks, ponds and forests cool their surroundings, as a guide for planning green infrastructure."
+ },
+ {
+  "id": "h2CdriJodhpur",
+  "page": "care",
+  "src": "h2-cdri-jodhpur",
+  "text": "In Jodhpur, a CDRI fellowship project built HEAT SAFE, a heat risk framework for older people who use public transport, from travel patterns, microclimate, gaps in infrastructure and heat-health vulnerability; it proposes shaded walkways, cooling zones and adjusted schedules. These are proposals, not evaluated results."
+ },
+ {
+  "id": "h2GliHome",
+  "page": "home",
+  "src": "h2-gli-news",
+  "text": "Garment workers in the Dhaka region found little relief at home, Cornell's Global Labor Institute reports: most also faced rising heat stress there, limiting recovery, and surveyed workers described borrowing money, pawning belongings or cutting spending to pay for fans, electricity and healthcare in the hottest months."
+ },
+ {
+  "id": "h2GliSeasons",
+  "page": "rest",
+  "src": "h2-gli-six",
+  "text": "Dhaka had a seven-month heat stress season in 2025, and heat stress inside garment factories consistently exceeded the outdoor reading, a year-long study in eight Dhaka-region factories and three dozen workers' homes by Cornell's Global Labor Institute found; in cutting and ironing or finishing sections, workers spent all their working time in the hottest months in the caution, high and severe heat stress zones."
+ },
+ {
+  "id": "h2GliPayback",
+  "page": "rest",
+  "src": "h2-gli-six",
+  "text": "The same study estimates that one participating factory lost about 4.1 percent of its annual revenue to high heat stress, and that cooling investments in Bangladesh's apparel factories pay back in one to four years on average. These are the researchers' estimates, not a measured health outcome."
+ },
+ {
+  "id": "h2PciSlow",
+  "page": "rest",
+  "src": "h2-pci-gcrc",
+  "text": "Climate responses for informal workers mostly focus on sudden extremes, with limited attention to slow-onset events such as heat and drought, People's Courage International observes; its Global Climate Resilience Collective works on climate-responsive social protection for informal workers in South and Southeast Asia."
+ },
+ {
+  "id": "c-tool-gdpcir",
+  "sources": [
+   "h2-gdpcir"
+  ]
+ }
+]

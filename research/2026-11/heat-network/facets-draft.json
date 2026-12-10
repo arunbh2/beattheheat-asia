@@ -37,6 +37,8 @@
 "salata":{"countries":["IN"],"basis":"text","scale":"country","type":"research","link":"work","year":2026},
 "wriindia":{"countries":["IN"],"basis":"text","scale":"country","type":"research","link":"work"},
 "wri":{"countries":["IN","ID"],"basis":"text","scale":"multi-country","type":"ngo","link":"work","year":2026},
+"climategroup":{"countries":["IN"],"basis":"text","scale":"country","type":"network","link":"work","year":2023},
+"cdri":{"countries":["IN","NP"],"basis":"text","scale":"multi-country","type":"network","link":"work"},
 "gbl":{"countries":["IN","BD"],"basis":"text","scale":"multi-country","type":"research","link":"work","year":2027},
 "irade":{"countries":["IN","BD","LK"],"basis":"text","scale":"multi-country","type":"research","link":"work"},
 "iihs":{"countries":["IN"],"basis":"text","scale":"country","type":"research","link":"work"},

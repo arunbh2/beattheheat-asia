@@ -9,6 +9,10 @@
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, ".."), SLUG = "heat-futures";
 const F = require("../heat-futures/futures-core.js"), HS = require("./heat-interactives-sources.js");
+// another downscaled CMIP6 dataset, named as an alternative only once its own description passed the source check
+// (research/2026-12/heat-orgs-2/claims.js, batch 2026-12-heat-orgs-2); nothing on the page is computed from it
+const SG = require("./source-gate.js"), H2 = require("../research/2026-12/heat-orgs-2/claims.js");
+const GDP = SG.found("h2-gdpcir", H2.ABOUT["h2-gdpcir"]) ? H2.source("h2-gdpcir") : null;
 const D = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "heat-futures.json"), "utf8"));
 
 module.exports = function heatFutures({ page, write, esc, hero, V }) {
@@ -63,6 +67,7 @@ module.exports = function heatFutures({ page, write, esc, hero, V }) {
     <tr><th scope="row">Models and processing</th><td>The multi-model ensemble of the World Bank Climate Change Knowledge Portal’s CMIP6 collection, downscaled and bias-adjusted at 0.25°${ok("cckp") ? ` (${ext(cck.url, "collection documentation")})` : ""}. Values are the files’ own annual climatologies, read at one grid cell by ${`<a href="https://github.com/arunbh2/beattheheat-asia/blob/main/research/2026-11/heat-futures/extract.py">extract.py</a>`}.</td></tr>
     <tr><th scope="row">Uncertainty shown</th><td>The 10th, 50th and 90th percentiles across the models; not a probability range, and not natural year-to-year variability.</td></tr>
     <tr><th scope="row">Source and retrieval</th><td>World Bank CCKP public bulk files, ${ext(D.source.bulk, "wbg-cckp")}, retrieved ${esc(D.source.retrieved)}.</td></tr>
+    ${GDP ? `<tr><th scope="row">Other downscaled projections</th><td>Climate Impact Lab’s Global Downscaled Projections for Climate Impacts Research (GDPCIR) offer daily minimum and maximum temperature and precipitation from 25 CMIP6 models on the same 0.25° grid, with trend-preserving bias correction and downscaling, hosted on the Microsoft Planetary Computer (${ext(GDP.read || GDP.url, "dataset")}). This page does not use them; they suit readers who need daily values rather than the annual climatologies shown here.</td></tr>` : ""}
     <tr><th scope="row">Limitations</th><td>Outdoor air at about 2 m over a 28 km cell; city heat islands, indoor heat and humidity are not in these indicators. Hot-day counts use a fixed 35 °C, which means little in a city where it is rarely reached (Jakarta, Mumbai) and is not a health threshold anywhere.</td></tr>
   </tbody></table>`;
 

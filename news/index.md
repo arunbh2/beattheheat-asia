@@ -30,9 +30,9 @@ How the region’s media covers heat, and what it leaves less visible: [How heat
 
 ## Behind the newest pages: reports, laws, policies and briefings
 
-The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 9 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 169 documents in all.
+The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 9 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 173 documents in all.
 
-**Understand** 70 documents
+**Understand** 71 documents
 
 Read on: [Heat and security: what defence documents see, and what they miss](https://beattheheat.asia/heat-and-security/) · [The cooling trap: air conditioners, refrigerants and passive cooling across South and Southeast Asia](https://beattheheat.asia/understand/cooling-trap/) · [Corporate ESG and supply chains: who counts heat?](https://beattheheat.asia/understand/corporate-esg/) · [Company giving and heat: what CSR can fund](https://beattheheat.asia/understand/csr/) · [From seed to plate: extreme heat across South and Southeast Asia's food system](https://beattheheat.asia/understand/food-and-agriculture/)
 
@@ -62,6 +62,7 @@ Read on: [Heat and security: what defence documents see, and what they miss](htt
 - [Starred Question No. 25: Pending Claims of PMFBY (July 2026)](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS25_tpFUNy.pdf?source=lsapps) Policy, plan or guidance · Lok Sabha / Ministry of Agriculture & Farmers Welfare, India · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-pmfby-pending-claims-2026)
 - [The Inland Revenue (Amendment) Act, June 2026](https://assets.kpmg.com/content/dam/kpmgsites/lk/pdf/kpmg-tax-news/2026/june/The_Inland_Revenue_Amending_Act_June_2026.pdf) Law, regulation or standard · KPMG Sri Lanka · 2026
 - [Time to move beyond ceremonial CSR](https://kathmandupost.com/columns/2026/10/08/time-to-move-beyond-ceremonial-csr-for-the-private-sector-s-greater-development-engagement) Report or briefing · The Kathmandu Post · 2026
+- [To Combat Extreme Heat, India Is Becoming a Global Leader in AC Efficiency](https://www.clasp.ngo/about/insights/to-combat-extreme-heat-india-is-becoming-a-global-leader-in-ac-efficiency/) Policy, plan or guidance · CLASP · 2026
 - [Too Hot to Ignore: Extreme Heat in Garment Supply Chains](https://bhr.stern.nyu.edu/publication/too-hot-to-ignore-extreme-heat-in-garment-supply-chains/) Report or briefing · NYU Stern Center for Business and Human Rights · 2026
 - [Too Hot to Ignore: Extreme Heat in Garment Supply Chains (full report)](https://bhr.stern.nyu.edu/wp-content/uploads/2026/06/NYU-CBHR-Extreme-Heat-in-Garment-Suppy-Chains_FINAL-UPDATED-June-9.pdf) Report or briefing · NYU Stern Center for Business and Human Rights · 2026
 - [Too Hot to Work, Too Poor to Rest: Extreme Heat Costing Indian Workers Billions in Lost Wages](https://www.iied.org/extreme-heat-costing-indian-workers-billions-lost-wages) Report or briefing · International Institute for Environment and Development (IIED) · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-iied-heat-wages-kidney-2026)
@@ -107,7 +108,7 @@ Read on: [Heat and security: what defence documents see, and what they miss](htt
 - [Voltas Limited Annual Report 2024-2025](https://www.voltas.in/file-uploads/financial-snapshot/Annual-reports/VoltasAnnualReport2024-2025.pdf) Report or briefing · Voltas Limited · 2025
 - [Year-end corporate income tax review: deductions and incentives](https://www.forvismazars.com/th/en/insights/doing-business-in-thailand/tax/year-end-tax-review-key-deductions-and-incentives) Report or briefing · Forvis Mazars Thailand · 2025
 
-**Act** 48 documents
+**Act** 50 documents
 
 Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asia/act/workplace-heat-law/) · [Community cooling spaces: a masterclass in cool hours](https://beattheheat.asia/community-cooling-spaces/) · [Heat on construction sites](https://beattheheat.asia/construction-heat/) · [Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/) · [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/) · [Heat at brick kilns](https://beattheheat.asia/kiln-heat/) · [National heat plan workbook](https://beattheheat.asia/plan/national/) · [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
 
@@ -151,6 +152,7 @@ Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asi
 - [Too Hot to Handle? Legal Realities of Workplace Heat Stress](https://www.rajahtannasia.com/viewpoints/too-hot-to-handle-legal-realities-of-workplace-heat-stress/) Report or briefing · Rajah & Tann Asia · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-my-heat-stress-employer-liability-2026)
 - [Urban Heat: Assessing Risks and Identifying Interventions (Technical Note)](https://documents.worldbank.org/curated/en/099031726234541428/pdf/P505939-032b4045-c67e-4040-888a-da710e1d9f76.pdf) Report or briefing · World Bank (City Climate Finance Gap Fund) · 2026
 - [Climate change and workplace heat stress (WHO and WMO, reported by UN News)](https://news.un.org/en/story/2025/08/1165704) News or commentary · UN News · 2025
+- [Community of Practice for Extreme Heat Management in Public Transport Systems: Policymakers' Summary](https://cdri.world/community-of-practice-for-extreme-heat-management-in-public-transport-systems-policymakers-summary/) Report or briefing · Coalition for Disaster Resilient Infrastructure (CDRI) (Community of Practice) · 2025
 - [Evaluating indoor thermal resilience of passive and low-power cooling shelters for outdoor workers in India](https://eta-publications.lbl.gov/publications/evaluating-indoor-thermal-resilience) Study · Building Simulation · 2025
 - [Fans not enough for elderly in heat waves](https://www.sciencedaily.com/releases/2025/01/250131110453.htm) Report or briefing · Griffith University (on a 2024 JAMA trial) · 2025
 - [Good measures, poor implementation, no legal teeth: Can Delhi's heat action plan face the heat?](https://www.newslaundry.com/2025/04/25/good-measures-poor-implementation-no-legal-teeth-can-delhis-heat-action-plan-face-the-heat) Policy, plan or guidance · Newslaundry · 2025
@@ -158,9 +160,10 @@ Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asi
 - [How an innovative portable shelter could help India's outdoor workers beat the heat](https://www.ksat.com/health/2025/06/07/how-an-innovative-portable-shelter-could-help-indias-outdoor-workers-beat-the-heat/) News or commentary · Associated Press · 2025
 - [Platform Workers Act: what it covers](https://www.mom.gov.sg/employment-practices/platform-workers-act/what-it-covers) Law, regulation or standard · Ministry of Manpower, Singapore · 2025 · [Followed on Signals](https://beattheheat.asia/signals/#sig-singapore-platform-workers-act-2025)
 - [Staying cool: experiences and challenges using cooling centres in Metro Vancouver](https://heathealth.info/wp-content/uploads/Yoon_2025_Environ._Res.__Health_3_015011.pdf) Study · Environmental Research: Health · 2025
+- [Urban Cooling: Green Spaces and Water Bodies' Effectiveness in Nepal](https://cdri.world/fellowship/urban-cooling-green-spaces-and-water-bodies-effectiveness-in-nepal/) Policy, plan or guidance · Coalition for Disaster Resilient Infrastructure (CDRI) (Fellowship Programme) · 2025
 - [Workplace heat stress (questions and answers)](https://www.who.int/news-room/questions-and-answers/item/workplace-heat-stress) Policy, plan or guidance · World Health Organization · 2025
 
-**Fund** 45 documents
+**Fund** 46 documents
 
 Read on: [Banks, microfinance and regulators: how financial supervision sees extreme heat](https://beattheheat.asia/fund/banks-regulators/) · [Private capital and extreme heat: what investors price, and what they cannot yet see](https://beattheheat.asia/fund/private-capital/) · [Public finance and extreme heat: what budgets show, and what they do not yet see](https://beattheheat.asia/fund/public-finance/) · [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/)
 
@@ -207,6 +210,7 @@ Read on: [Banks, microfinance and regulators: how financial supervision sees ext
 - [Master Directions — Priority Sector Lending (PSL) – Targets and Classification Directions, 2025 (updated Sep 2026)](https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12799) Report or briefing · Reserve Bank of India (RBI) · 2025
 - [Micro Matters — Macro View FY2024-25](https://mfinindia.org/assets/upload_image/publications/Studies/MFIN%20Micro%20Matter%20-%20Macro%20View%202024-25.pdf) Report or briefing · Microfinance Institutions Network (MFIN) · 2025
 - [National Adaptation Plan (NAP) of Indonesia (2025)](https://unfccc.int/sites/default/files/resource/NAP_Indonesia__2025__.pdf) Policy, plan or guidance · Government of Indonesia · 2025
+- [Navigating the Indian Power Sector in the Face of Extreme Heat: A Scoping Note](https://cdri.world/navigating-the-indian-power-sector-in-the-face-of-extreme-heat-a-scoping-note/) Report or briefing · Coalition for Disaster Resilient Infrastructure (CDRI) with Prayas (Energy Group) · 2025
 - [PIDG and August Energy $30M Southeast Asia EaaS/CaaS Platform (expanded with $25M India commitment in Dec 2026)](https://pidg.org/pidg-august-energy-30-million-platform-eaas/) Report or briefing · Private Infrastructure Development Group (PIDG) & August Energy · 2025
 - [Vietnam National Cooling Action Plan (NCAP) Summary](https://www.energytransitionpartnership.org/wp-content/uploads/2025/08/NCAP_Final_National-Cooling-Action-Plan-Summary_EN.pdf) Policy, plan or guidance · Government of Viet Nam & Energy Transition Partnership · 2025 · [Followed on Signals](https://beattheheat.asia/signals/#sig-vn-cooling-plan-2025)
 

@@ -1,0 +1,139 @@
+{
+ "week": "2026-12-heat-orgs-2",
+ "note": "Documents on extreme heat by Cornell ILR's Global Labor Institute, CDRI, CLASP and Climate Impact Lab, read on the owner's request of 10 December 2026; sources checked in data/inbox/2026-12-heat-orgs-2/; findings written from the documents themselves, each organisation's figures kept as its own; reviewed in a Claude Code session; merging the pull request is the sign-off. No expert has reviewed these entries.",
+ "candidates": [
+  {
+   "id": "h2-gli-six",
+   "decision": "accept",
+   "title": "Six Seasons, Four Summers: How to solve fashion's high heat problem",
+   "url": "https://ilr.cornell.edu/global-labor-institute/report-summary/six-seasons-four-summers-how-solve-fashions-high-heat-problem",
+   "first_author": "Cornell University ILR School, Global Labor Institute",
+   "venue": "Report summary",
+   "date": "2026",
+   "review": {
+    "cycle": "poverty",
+    "grade": "other",
+    "where": "Dhaka region, Bangladesh (eight apparel factories and three dozen workers' homes)",
+    "finding": "A year-long study found a seven-month heat stress season in 2025, factory heat stress consistently above the outdoor reading, and workers in cutting and ironing or finishing sections spending all their working time in the hottest months in the caution, high and severe zones; it estimates one factory lost about 4.1 percent of annual revenue to heat stress and that cooling investments pay back in one to four years on average.",
+    "limit": "A report summary; the revenue and payback figures are the researchers' estimates, and no health outcome was measured.",
+    "outcome": "heat stress in garment factories and its cost",
+    "result_kind": "measured result",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "h2-gli-news",
+   "decision": "accept",
+   "title": "Cooling Investments in Apparel Factories Can Pay for Themselves",
+   "url": "https://ilr.cornell.edu/news/research/cooling-investments-apparel-factories-can-pay-themselves",
+   "first_author": "Cornell University ILR School, Global Labor Institute",
+   "venue": "University news report on its research",
+   "date": "2026-09-23",
+   "review": {
+    "cycle": "poverty",
+    "grade": "other",
+    "where": "Dhaka region, Bangladesh (garment workers' homes)",
+    "finding": "Most workers also faced rising heat stress at home, limiting recovery, and surveyed workers reported borrowing money, pawning belongings or cutting spending to afford fans, electricity and healthcare in the hottest months.",
+    "limit": "A university news report on the study; survey responses as reported.",
+    "outcome": "heat at home and household costs",
+    "result_kind": "participant-reported experience",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "h2-cdri-power",
+   "decision": "accept",
+   "title": "Navigating the Indian Power Sector in the Face of Extreme Heat: A Scoping Note",
+   "url": "https://cdri.world/navigating-the-indian-power-sector-in-the-face-of-extreme-heat-a-scoping-note/",
+   "first_author": "Coalition for Disaster Resilient Infrastructure (CDRI) with Prayas (Energy Group)",
+   "venue": "Scoping note (summary page)",
+   "date": "2025",
+   "review": {
+    "cycle": "energywater",
+    "grade": "other",
+    "where": "India (power sector)",
+    "finding": "Extreme heat raises electricity demand, especially for cooling, cuts transmission and distribution capacity and causes faults, and lowers generation efficiency in thermal, solar and wind plants; distribution company deficits, put at ₹6.48 lakh crore, hold back resilience investment.",
+    "limit": "The summary page of a scoping note; the note's own analysis is not reproduced here.",
+    "outcome": "heat and power system reliability",
+    "result_kind": "author interpretation",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "h2-clasp-ac26",
+   "decision": "accept",
+   "title": "To Combat Extreme Heat, India Is Becoming a Global Leader in AC Efficiency",
+   "url": "https://www.clasp.ngo/about/insights/to-combat-extreme-heat-india-is-becoming-a-global-leader-in-ac-efficiency/",
+   "first_author": "CLASP",
+   "venue": "Interview with its India programme",
+   "date": "2026-08-12",
+   "review": {
+    "cycle": "cooling",
+    "grade": "other",
+    "where": "India",
+    "finding": "Air conditioner ownership is put at about 13 percent of homes, against an average price of about ₹35,000 and a median household income of about ₹14,000 a month; cooling appliances are among the largest contributors to peak demand, which peaks for a few hours a year; the minimum efficiency requirement rises from 2028.",
+    "limit": "An interview with CLASP's India programme; figures are CLASP's own.",
+    "outcome": "cooling access and efficiency",
+    "result_kind": "author interpretation",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "h2-clasp-gap",
+   "decision": "accept",
+   "title": "Bridging the Cooling Gap: Energy Efficiency as a Driver for Appliance Access",
+   "url": "https://www.clasp.ngo/research/all/bridging-the-cooling-gap/",
+   "first_author": "CLASP",
+   "venue": "Research paper (preprint, modelled)",
+   "date": "2025-01-27",
+   "review": {
+    "cycle": "cooling",
+    "grade": "other",
+    "where": "India, Indonesia and Nigeria",
+    "finding": "Modelling of doubled efficiency for fans, refrigerators and room air conditioners by 2030 finds lower lifetime costs, wider access and more than 420,000 premature deaths avoided by 2050 in the three countries.",
+    "limit": "A modelled scenario in a preprint; not a measurement, and the access and health figures depend on its assumptions.",
+    "outcome": "efficient cooling appliances and access",
+    "result_kind": "modelled result",
+    "transfer": "comparable"
+   }
+  },
+  {
+   "id": "h2-cil-health",
+   "decision": "accept",
+   "title": "Adaptation Roadmap: Human Health. Measuring the impact of rising temperatures on mortality to target adaptation planning",
+   "url": "https://impactlab.org/research/human-health-measuring-the-impact-of-rising-temperatures-on-mortality-to-target-adaptation-planning/",
+   "first_author": "Climate Impact Lab",
+   "venue": "Research report (modelled projections)",
+   "date": "2026-03-25",
+   "review": {
+    "cycle": "clinic",
+    "grade": "other",
+    "where": "Global, with country projections (Pakistan among them)",
+    "finding": "Projects temperature-related mortality in 2050, with deaths rising in hotter, lower-income regions; Pakistan is projected to see a net increase of 51 deaths per 100,000 people by 2050.",
+    "limit": "Modelled projections under the report's own assumptions about adaptation and income; not observed deaths.",
+    "outcome": "temperature-related mortality projections",
+    "result_kind": "modelled result",
+    "transfer": "global"
+   }
+  },
+  {
+   "id": "h2-cdri-nepal",
+   "decision": "accept",
+   "title": "Urban Cooling: Green Spaces and Water Bodies' Effectiveness in Nepal",
+   "url": "https://cdri.world/fellowship/urban-cooling-green-spaces-and-water-bodies-effectiveness-in-nepal/",
+   "first_author": "Coalition for Disaster Resilient Infrastructure (CDRI) (Fellowship Programme)",
+   "venue": "Fellowship project summary",
+   "date": "2025",
+   "review": {
+    "cycle": "invisible",
+    "grade": "other",
+    "where": "Kathmandu Valley, Nepal",
+    "finding": "A fellowship project reads heatwave patterns from satellite land surface temperature for 2003 to 2020 and estimates the cooling from urban parks, ponds and forests with machine learning.",
+    "limit": "A project summary; land surface temperature is not the air temperature people feel.",
+    "outcome": "urban green and blue cooling",
+    "result_kind": "modelled result",
+    "transfer": "local"
+   }
+  }
+ ]
+}

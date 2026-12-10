@@ -207,7 +207,7 @@ Cuts the link: Water shortages → Power plants cut output. How soon it works: A
 
 **Watch for:** No side effect is documented for this action itself in the sources read so far.
 
-[See it on the map](https://beattheheat.asia/#break-drypower)
+[See it on the map](https://beattheheat.asia/#break-drypower) · [Who works on this](https://beattheheat.asia/heat-network/?action=drypower)
 
 ## Backup power for water
 

@@ -42,7 +42,9 @@ function gate(list) {
 const SE = require("../research/2026-12/seforall-heat/claims.js");
 // and the five organisations' heat work (research/2026-12/five-orgs/claims.js, batch 2026-12-five-orgs-heat)
 const FO = require("../research/2026-12/five-orgs/claims.js");
-const SE_AT = (page, at) => [...SE.on(page), ...FO.on(page)].filter(l => l.at === at).map(l => l.cells ? R(l.cells, l.text, l.terms, l.src) : C(l.text, l.terms, l.src));
+// and the second set of organisations (research/2026-12/heat-orgs-2/claims.js, batch 2026-12-heat-orgs-2)
+const H2 = require("../research/2026-12/heat-orgs-2/claims.js");
+const SE_AT = (page, at) => [...SE.on(page), ...FO.on(page), ...H2.on(page)].filter(l => l.at === at).map(l => l.cells ? R(l.cells, l.text, l.terms, l.src) : C(l.text, l.terms, l.src));
 const TIERS = {
   1: "Official document: a ministry, regulator or standards body, a national research institute, a central bank, a UN technical agency, or a company's audited report",
   2: "Multilateral or research-network report: a development bank, a UN programme, an intergovernmental centre or a CGIAR or international institute synthesis",

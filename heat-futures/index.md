@@ -1,7 +1,7 @@
 ---
 title: "Heat futures: 2035–2050"
 url: https://beattheheat.asia/heat-futures/
-updated: 2026-12-06
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -439,6 +439,8 @@ Models and processing | The multi-model ensemble of the World Bank Climate Chang
 Uncertainty shown | The 10th, 50th and 90th percentiles across the models; not a probability range, and not natural year-to-year variability. |
 
 Source and retrieval | World Bank CCKP public bulk files, [wbg-cckp](https://wbg-cckp.s3.amazonaws.com/data/cmip6-x0.25/), retrieved 2026-12-06. |
+
+Other downscaled projections | Climate Impact Lab’s Global Downscaled Projections for Climate Impacts Research (GDPCIR) offer daily minimum and maximum temperature and precipitation from 25 CMIP6 models on the same 0.25° grid, with trend-preserving bias correction and downscaling, hosted on the Microsoft Planetary Computer ([dataset](https://planetarycomputer.microsoft.com/dataset/group/cil-gdpcir)). This page does not use them; they suit readers who need daily values rather than the annual climatologies shown here. |
 
 Limitations | Outdoor air at about 2 m over a 28 km cell; city heat islands, indoor heat and humidity are not in these indicators. Hot-day counts use a fixed 35 °C, which means little in a city where it is rarely reached (Jakarta, Mumbai) and is not a health threshold anywhere. |
 

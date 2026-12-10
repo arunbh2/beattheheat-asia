@@ -3,11 +3,11 @@
  "cycle": "2026-12-04 to 2026-12-10",
  "from": "2026-12-05",
  "to": "2026-12-10",
- "total": 377,
- "checked": 3,
+ "total": 379,
+ "checked": 5,
  "by": {
   "unchecked": 367,
-  "none": 3,
+  "none": 5,
   "manual": 5,
   "blocked": 2
  },
@@ -281,6 +281,20 @@
   {
    "id": "wri",
    "name": "World Resources Institute (WRI)",
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
+  },
+  {
+   "id": "climategroup",
+   "name": "Climate Group (Under2 Coalition)",
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
+  },
+  {
+   "id": "cdri",
+   "name": "Coalition for Disaster Resilient Infrastructure (CDRI)",
    "status": "none",
    "attempted": "2026-12-10",
    "last_success": "2026-12-10"

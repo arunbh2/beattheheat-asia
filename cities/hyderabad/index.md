@@ -318,7 +318,10 @@ No record names this city; these are listed for India as a whole. Companies desc
 
 ## Read on the newest pages
 
-The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 1 of the 14 newest pages name Hyderabad.
+The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 2 of the 14 newest pages name Hyderabad.
+
+- [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+- Telangana's Cool Roof Policy 2023-28 mandates cool roofs for all government, non-residential and commercial buildings, growing out of an earlier pilot in Hyderabad, Climate Group's Under2 Coalition case study records; it cites indoor air temperatures as much as 2.1 to 4.3 °C lower than under traditional roofs. Source: [Climate Group (Under2 Coalition), 2024](https://www.theclimategroup.org/our-work/publications/telanganas-cool-roof-policy-pilot-demonstration-policy-implementation)
 
 - [Public finance and procurement](https://beattheheat.asia/fund/public-finance/)
 - The same document records a 32-year concession, secured in 2023, for 125,000 RT of district cooling at Hyderabad. Source: [IKI India & Andhra Pradesh Energy Transition Partners, 2024](https://iki-india.com/public/uploads/resources_attachments/1727691362_Amaravati%20DCS%20Report_web.pdf)
