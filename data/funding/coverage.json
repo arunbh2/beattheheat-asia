@@ -8191,6 +8191,115 @@
    "notes": [
     "robots.txt disallows the homepage."
    ]
+  },
+  "socialalpha": {
+   "cycle": "2026-11-28",
+   "status": "manual",
+   "attempted": "2026-12-10",
+   "last_success": null,
+   "last_success_status": null,
+   "pages": [
+    {
+     "url": "https://www.wri.org/careers",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://www.wri.org/join-us",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://www.wri.org/careers?utm_source=short.io&utm_medium=domain-redirect&utm_campaign=careers.wri.org",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://world-resources-institute.public-portal.us.workdayspend.com/",
+     "status": "thin",
+     "http": 200
+    },
+    {
+     "url": "https://www.wri.org/internships",
+     "status": "read",
+     "http": 200
+    }
+   ],
+   "identity": "homepage did not name social, alpha",
+   "identity_ok": false,
+   "candidates": 0,
+   "notes": [
+    "Identity not confirmed: homepage did not name social, alpha."
+   ]
+  },
+  "upaya": {
+   "cycle": "2026-11-28",
+   "status": "manual",
+   "attempted": "2026-12-10",
+   "last_success": null,
+   "last_success_status": null,
+   "pages": [
+    {
+     "url": "https://www.wri.org/careers",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://www.wri.org/join-us",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://www.wri.org/careers?utm_source=short.io&utm_medium=domain-redirect&utm_campaign=careers.wri.org",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://world-resources-institute.public-portal.us.workdayspend.com/",
+     "status": "thin",
+     "http": 200
+    },
+    {
+     "url": "https://www.wri.org/internships",
+     "status": "read",
+     "http": 200
+    }
+   ],
+   "identity": "homepage did not name upaya, social, ventures",
+   "identity_ok": false,
+   "candidates": 0,
+   "notes": [
+    "Identity not confirmed: homepage did not name upaya, social, ventures."
+   ]
+  },
+  "path": {
+   "cycle": "2026-11-28",
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10",
+   "last_success_status": "none",
+   "pages": [
+    {
+     "url": "https://www.path.org/who-we-are/careers/",
+     "status": "read",
+     "http": 200,
+     "ats": "https://path.wd1.myworkdayjobs.com/External"
+    },
+    {
+     "url": "https://www.path.org/get_involved/individuals/",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://www.path.org/who-we-are/current-request-proposal/",
+     "status": "read",
+     "http": 200
+    }
+   ],
+   "identity": "names path",
+   "identity_ok": true,
+   "candidates": 0,
+   "notes": []
   }
  },
  "updated": "2026-12-10"

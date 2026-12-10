@@ -3,12 +3,12 @@
  "cycle": "2026-12-04 to 2026-12-10",
  "from": "2026-12-05",
  "to": "2026-12-10",
- "total": 383,
- "checked": 7,
+ "total": 386,
+ "checked": 8,
  "by": {
   "unchecked": 367,
-  "none": 6,
-  "manual": 5,
+  "none": 7,
+  "manual": 7,
   "blocked": 3,
   "unavailable": 1,
   "candidates": 1
@@ -2694,6 +2694,27 @@
    "status": "blocked",
    "attempted": "2026-12-10",
    "last_success": null
+  },
+  {
+   "id": "socialalpha",
+   "name": "Social Alpha",
+   "status": "manual",
+   "attempted": "2026-12-10",
+   "last_success": null
+  },
+  {
+   "id": "upaya",
+   "name": "Upaya Social Ventures",
+   "status": "manual",
+   "attempted": "2026-12-10",
+   "last_success": null
+  },
+  {
+   "id": "path",
+   "name": "PATH",
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
   }
  ]
 }

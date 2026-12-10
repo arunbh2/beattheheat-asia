@@ -380,4 +380,7 @@
 "rimes":{"countries":["BD"],"basis":"text","scale":"country","type":"government","link":"work","year":2026},
 "slycantrust":{"countries":["LK"],"basis":"text","scale":"country","type":"research","link":"work"},
 "palangmerahindonesia":{"countries":["ID"],"basis":"text","scale":"country","type":"redcross","link":"work"},
-"concernworldwide":{"countries":["BD"],"basis":"text","scale":"country","type":"ngo","link":"work","year":2025}}
+"concernworldwide":{"countries":["BD"],"basis":"text","scale":"country","type":"ngo","link":"work","year":2025},
+"socialalpha":{"countries":["IN"],"basis":"text","scale":"country","type":"company","link":"work","year":2026},
+"upaya":{"countries":["IN"],"basis":"text","scale":"country","type":"finance","link":"work","year":2026},
+"path":{"countries":["IN"],"basis":"text","scale":"country","type":"ngo","link":"work"}}

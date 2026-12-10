@@ -1,0 +1,35 @@
+{
+ "_terms": {
+  "https://www.wri.org/initiatives/keep-cool-innovation-challenge-cool-solutions-warming-world": {
+   "Keep Cool Innovation Challenge": true,
+   "WRI India, along with Social Alpha, ACT Grants, Upaya and the Center for Advanced Research in Building Science and Energy (CARBSE) at CEPT University": true,
+   "In its first phase (April 2026 to December 2026)": true,
+   "gig workers and outdoor workers, small and marginal farmers, public health facilities": true,
+   "adaptability to off-grid and weak-grid environments": true
+  },
+  "https://www.path.org/our-impact/media-center/join-the-climate-x-health-challenge/": {
+   "Climate x Health Challenge": true,
+   "solutions in public health settings": true,
+   "cooling system for health care facilities and emergency use during heat waves": true,
+   "Temperate Technologies Private Limited (India)": true
+  },
+  "https://www.indiawaterportal.org/climate-change/rethinking-indias-heat-action-plans-protect-people-workers-and-livestock": {
+   "Impact of Heat on Human and Animal Health in India: A Landscape Review": true,
+   "59% of construction workers reported heat-related symptoms in summer, compared with 41% in winter": true,
+   "those exposed to high heat had 2.3 times the odds of reporting adverse health outcomes": true,
+   "For daily-wage workers, taking a break can mean losing income": true,
+   "heat stress may cause annual milk losses of 1.8 million tonnes in India, equivalent to almost 2% of total production": true,
+   "The review suggests that research on animals is limited": true
+  },
+  "https://www.indiawaterportal.org/agriculture/food-water-and-livelihoods-how-extreme-heat-is-reshaping-indias-agrifood-system": {
+   "risk multiplier": true,
+   "Wheat yields plummeted by 9 to 34 percent across affected states like Punjab and Haryana": true,
+   "milk yield reductions of up to 15 percent": true,
+   "mortality rates for layers spiked to nearly eight times the regular monthly average": true
+  }
+ },
+ "https://www.wri.org/initiatives/keep-cool-innovation-challenge-cool-solutions-warming-world": "OK",
+ "https://www.path.org/our-impact/media-center/join-the-climate-x-health-challenge/": "OK",
+ "https://www.indiawaterportal.org/climate-change/rethinking-indias-heat-action-plans-protect-people-workers-and-livestock": "OK",
+ "https://www.indiawaterportal.org/agriculture/food-water-and-livelihoods-how-extreme-heat-is-reshaping-indias-agrifood-system": "OK"
+}

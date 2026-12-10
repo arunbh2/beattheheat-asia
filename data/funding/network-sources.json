@@ -6128,6 +6128,54 @@
    "feed": null,
    "funder_id": null,
    "notes": ""
+  },
+  {
+   "id": "socialalpha",
+   "name": "Social Alpha",
+   "aliases": [],
+   "domain": "wri.org",
+   "domain_source": "network record's own link",
+   "domain_confirmed": false,
+   "careers": null,
+   "procurement": null,
+   "grants": null,
+   "research": null,
+   "ats": null,
+   "feed": null,
+   "funder_id": null,
+   "notes": ""
+  },
+  {
+   "id": "upaya",
+   "name": "Upaya Social Ventures",
+   "aliases": [],
+   "domain": "wri.org",
+   "domain_source": "network record's own link",
+   "domain_confirmed": false,
+   "careers": null,
+   "procurement": null,
+   "grants": null,
+   "research": null,
+   "ats": null,
+   "feed": null,
+   "funder_id": null,
+   "notes": ""
+  },
+  {
+   "id": "path",
+   "name": "PATH",
+   "aliases": [],
+   "domain": "path.org",
+   "domain_source": "network record's own link",
+   "domain_confirmed": false,
+   "careers": null,
+   "procurement": null,
+   "grants": null,
+   "research": null,
+   "ats": null,
+   "feed": null,
+   "funder_id": null,
+   "notes": ""
   }
  ]
 }

@@ -3062,5 +3062,29 @@
     "url": "https://admin.concern.org.uk/sites/default/files/documents/2025-08/HEAT%20study%20v%2017072025%20FINAL%20with%20frontpage.pdf",
     "does": "Commissioned a 2025 study of heat exposure, impacts and responses in Gaibandha and Lalmonirhat, Bangladesh, from a survey of 576 people, focus groups and interviews.",
     "levers": []
+  },
+  {
+    "id": "socialalpha",
+    "role": "cooling",
+    "name": "Social Alpha",
+    "url": "https://www.wri.org/initiatives/keep-cool-innovation-challenge-cool-solutions-warming-world",
+    "does": "A partner, with WRI India, ACT Grants, Upaya and CARBSE at CEPT University, in the Keep Cool Innovation Challenge, a nationwide call in India for affordable cooling and thermal comfort for people most exposed to heat; its first phase runs April to December 2026.",
+    "levers": ["affordablecool"]
+  },
+  {
+    "id": "upaya",
+    "role": "finance",
+    "name": "Upaya Social Ventures",
+    "url": "https://www.wri.org/initiatives/keep-cool-innovation-challenge-cool-solutions-warming-world",
+    "does": "A partner, with WRI India, Social Alpha, ACT Grants and CARBSE at CEPT University, in the Keep Cool Innovation Challenge, a nationwide call in India for affordable cooling and thermal comfort for people most exposed to heat; its first phase runs April to December 2026.",
+    "levers": ["affordablecool"]
+  },
+  {
+    "id": "path",
+    "role": "global",
+    "name": "PATH",
+    "url": "https://www.path.org/our-impact/media-center/join-the-climate-x-health-challenge/",
+    "does": "Runs the Climate x Health Challenge for climate solutions in public health settings in India; its winners include a low-power cooling system for health facilities and for emergency use during heat waves.",
+    "levers": ["readyclinics"]
   }
 ]

@@ -1,0 +1,11 @@
+{
+ "about": "Searches for wave D (10 December 2026): a web search engine, then each lead read with read.js (named user agent). Leads only; nothing here is evidence until the source check passes it.",
+ "searches": [
+  { "date": "2026-12-10", "where": "web search", "query": "Keep Cool Innovation Challenge WRI India Social Alpha Upaya", "kept": ["w3d-wri-keepcool"], "note": "WRI's initiative page names every partner and the first phase." },
+  { "date": "2026-12-10", "where": "web search", "query": "Social Alpha \"Keep Cool\" heat cooling challenge 2026", "kept": [], "note": "No Social Alpha page on the challenge surfaced." },
+  { "date": "2026-12-10", "where": "web search", "query": "PATH India heat health facilities heatwave cooling project", "kept": ["w3d-path-cxh"], "note": "Climate x Health Challenge winners; SACH page read, no heat wording." },
+  { "date": "2026-12-10", "where": "web search", "query": "PATH \"Climate x Health Challenge\" winners", "kept": [], "note": "Brochure PDF read for the call date (25 November 2022)." },
+  { "date": "2026-12-10", "where": "web search", "query": "IBM extreme heat India OR Asia project AI heat island 2025", "kept": [], "note": "Only global or African work found; see dropped.md." },
+  { "date": "2026-12-10", "where": "web search", "query": "India Water Portal extreme heat 2026", "kept": ["w3d-iwp-hap", "w3d-iwp-agri"], "note": "Three articles read; the 2025 explainer left out." }
+ ]
+}

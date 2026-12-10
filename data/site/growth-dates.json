@@ -15468,6 +15468,12 @@
    "org": false
   },
   {
+   "url": "https://www.path.org/our-impact/media-center/join-the-climate-x-health-challenge/",
+   "label": "PATH",
+   "root": "institutions",
+   "org": true
+  },
+  {
    "url": "https://www.pattayamail.com/news/thai-government-expands-social-security-section-40-benefits-for-over-500000-informal-workers-533510",
    "label": "Pattaya Mail, 2025",
    "root": "experience",
@@ -18415,8 +18421,8 @@
   },
   {
    "url": "https://www.wri.org/initiatives/keep-cool-innovation-challenge-cool-solutions-warming-world",
-   "label": "WRI Keep Cool Innovation Challenge",
-   "root": "financing",
+   "label": "Social Alpha",
+   "root": "institutions",
    "org": false
   },
   {

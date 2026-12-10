@@ -125,6 +125,7 @@ CT.SECTIONS = [
       ["15,413 crores"], "cool-2025-voltas-annual-report"),
     C("District cooling at GIFT City, Gandhinagar, has a planned capacity of 180,000 TR, which India's district cooling roadmap cites as a proof of concept; planned capacity is not capacity in use.",
       ["planned capacity of 180,000 TR"], "cool-2025-bee-dcs-roadmap"),
+    ...SE_AT("cooling-trap", "markets"),
   ] },
 ];
 CT.READING = [
@@ -201,6 +202,7 @@ FA.SECTIONS = [
       ["US$78 billion in lost wages", "equivalent to 1.99% of India"], "agri-2026-iied-informal-wages-kidney", { key: "iied-wages" }),
     C("Extrapolated nationally, heat exposure costs India's informal workforce 15.59 billion workdays and US$78.02 billion in lost wages each year, close to 2% of GDP, IIED estimates.",
       ["15.59 billion workdays and US$78.02 billion in lost wages each year", "close to 2% of GDP"], "nx-iied-too-hot", { over: "iied-wages" }),
+    ...SE_AT("food-and-agriculture", "farm"),
   ] },
   { id: "seeds", h: "Seeds, and why a good variety is not enough", lede: "Heat-tolerant varieties exist; whether farmers grow them depends on water, markets, taste and the seed system.", list: [
     C("Farmers in Odisha choosing rice look for medium slender grains, good straw quality and fewer broken grains, and for taste, market demand and cooking time, a CGIAR study of varietal change finds.",
