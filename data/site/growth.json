@@ -7695,6 +7695,60 @@
    "/understand/cooling-trap/#standards"
   ],
   "links": []
+ },
+ {
+  "id": "g-heat-orgs-3d",
+  "kind": "evidence",
+  "root": "evidence",
+  "added": "2026-12-10",
+  "pr": 478,
+  "title": "A cooling challenge, a clinic cooling award and India's 2022 farm losses, read into existing pages",
+  "why": "In India, research institutes, incubators and a health organisation have put challenges behind cooling for people with little access to it. The Keep Cool Innovation Challenge now sits on the cooling trap, PATH's award for a low-power cooling system on Care through heat, and India Water Portal's reporting on heat at work and on farms beside the evidence on rest and on food.",
+  "places": [
+   "india"
+  ],
+  "people": [
+   "workers",
+   "farmers"
+  ],
+  "topics": [],
+  "event": {
+   "what": "The heat work of PATH, Upaya, Social Alpha and India Water Portal read into existing pages and the heat network",
+   "date": "2026-12-10"
+  },
+  "review": "Each line shows only when the terms it rests on were found in its source. A challenge selects solutions to test and an award is not a record of use; India Water Portal's lines are what the outlet reports, credited to it.",
+  "effort": {
+   "asked": "What are IBM, PATH, Upaya, Social Alpha and India Water Portal doing about extreme heat in the places Common Shade covers?",
+   "inbox": "data/inbox/2026-12-heat-orgs-3d",
+   "open": "IBM's heat work in a covered country; Social Alpha's other programmes named in the request; the landscape review India Water Portal reports on, read in its own text."
+  },
+  "pages": [
+   [
+    "/understand/cooling-trap/",
+    "The cooling trap"
+   ],
+   [
+    "/care-through-heat/",
+    "Care through heat"
+   ],
+   [
+    "/rest-without-losing-income/",
+    "Rest without losing income"
+   ],
+   [
+    "/understand/food-and-agriculture/",
+    "From seed to plate"
+   ],
+   [
+    "/heat-network/",
+    "Heat network"
+   ]
+  ],
+  "action": [
+   "See where money in cooling goes",
+   "/understand/cooling-trap/#markets"
+  ],
+  "links": []
  }
  ]
 }
