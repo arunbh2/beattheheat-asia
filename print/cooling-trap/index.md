@@ -35,7 +35,7 @@ The first lines of the page, each with its source number. The page holds the res
 - Low-income families who are most exposed to heat can use as much electricity as higher-income families, or more, and are less able to afford it, the same review notes. **[5]**
 - SEforALL's Global Cooling Access Dashboard estimates that 1.09 billion people, the rural and urban poor in 77 countries, were at high risk of lacking viable cooling in 2025, and that a further 2.43 billion face limited purchasing choices; these are its own estimates and risk groups. **[14]**
 - Air conditioners move heat outside, raising local temperatures in densely built settlements, and surging demand from cooling appliances can strain distribution grids and cause outages, WRI India notes; power cuts fall hardest on lower-income households, where backup power is rare. **[15]**
-- Cooling appliances are among the largest contributors to India's peak electricity demand, CLASP notes, and the sharpest peaks come for only a few hours a year during heat waves; building capacity for them is paid for through tariffs, a hidden cost of inefficient air conditioners. **[16]**
+- Cooling appliances drive much of India's peak electricity demand, CLASP notes, and the sharpest peaks come for only a few hours a year during heat waves; building capacity for them is paid for through tariffs, a hidden cost of inefficient air conditioners. **[16]**
 - Extreme heat raises electricity demand, especially for cooling, while transmission and distribution networks lose capacity and suffer faults, and thermal, solar and wind plants all generate less efficiently, a CDRI and Prayas (Energy Group) scoping note on India's power sector finds. **[17]**
 
 ## Questions to bring

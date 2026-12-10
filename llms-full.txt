@@ -10911,7 +10911,7 @@ See what we are learning, what is changing, and how it connects to protection fr
 
 ### How the work behind the commons grew
 
-Dated by the publication date of the work Common Shade draws on (1166 of 1999 works dated; 808 have no established date yet, 25 only an "online by" date; 487 links to organisations are counted apart and never dated). Common Shade began gathering this work in October 2026; the dates below are when the work was published, not when it was added.
+Dated by the publication date of the work Common Shade draws on (1166 of 1999 works dated; 808 have no established date yet, 25 only an "online by" date; 488 links to organisations are counted apart and never dated). Common Shade began gathering this work in October 2026; the dates below are when the work was published, not when it was added.
 
 - Before 2024: 482 works. Financing: 81; Institutions and plans: 64; Practical measures: 102; Experience: 25; Evidence: 210.
 
@@ -13505,6 +13505,7 @@ Read on: [Heat and security: what defence documents see, and what they miss](htt
 - [Starred Question No. 25: Pending Claims of PMFBY (July 2026)](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS25_tpFUNy.pdf?source=lsapps): Policy, plan or guidance, Lok Sabha / Ministry of Agriculture & Farmers Welfare, India, 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-pmfby-pending-claims-2026
 - [The Inland Revenue (Amendment) Act, June 2026](https://assets.kpmg.com/content/dam/kpmgsites/lk/pdf/kpmg-tax-news/2026/june/The_Inland_Revenue_Amending_Act_June_2026.pdf): Law, regulation or standard, KPMG Sri Lanka, 2026
 - [Time to move beyond ceremonial CSR](https://kathmandupost.com/columns/2026/10/08/time-to-move-beyond-ceremonial-csr-for-the-private-sector-s-greater-development-engagement): Report or briefing, The Kathmandu Post, 2026
+- [To Combat Extreme Heat, India Is Becoming a Global Leader in AC Efficiency](https://www.clasp.ngo/about/insights/to-combat-extreme-heat-india-is-becoming-a-global-leader-in-ac-efficiency/): Policy, plan or guidance, CLASP, 2026
 - [Too Hot to Ignore: Extreme Heat in Garment Supply Chains](https://bhr.stern.nyu.edu/publication/too-hot-to-ignore-extreme-heat-in-garment-supply-chains/): Report or briefing, NYU Stern Center for Business and Human Rights, 2026
 - [Too Hot to Ignore: Extreme Heat in Garment Supply Chains (full report)](https://bhr.stern.nyu.edu/wp-content/uploads/2026/06/NYU-CBHR-Extreme-Heat-in-Garment-Suppy-Chains_FINAL-UPDATED-June-9.pdf): Report or briefing, NYU Stern Center for Business and Human Rights, 2026
 - [Too Hot to Work, Too Poor to Rest: Extreme Heat Costing Indian Workers Billions in Lost Wages](https://www.iied.org/extreme-heat-costing-indian-workers-billions-lost-wages): Report or briefing, International Institute for Environment and Development (IIED), 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-iied-heat-wages-kidney-2026
@@ -13594,6 +13595,7 @@ Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asi
 - [Too Hot to Handle? Legal Realities of Workplace Heat Stress](https://www.rajahtannasia.com/viewpoints/too-hot-to-handle-legal-realities-of-workplace-heat-stress/): Report or briefing, Rajah & Tann Asia, 2026; Followed on Signals: https://beattheheat.asia/signals/#sig-my-heat-stress-employer-liability-2026
 - [Urban Heat: Assessing Risks and Identifying Interventions (Technical Note)](https://documents.worldbank.org/curated/en/099031726234541428/pdf/P505939-032b4045-c67e-4040-888a-da710e1d9f76.pdf): Report or briefing, World Bank (City Climate Finance Gap Fund), 2026
 - [Climate change and workplace heat stress (WHO and WMO, reported by UN News)](https://news.un.org/en/story/2025/08/1165704): News or commentary, UN News, 2025
+- [Community of Practice for Extreme Heat Management in Public Transport Systems: Policymakers' Summary](https://cdri.world/community-of-practice-for-extreme-heat-management-in-public-transport-systems-policymakers-summary/): Report or briefing, Coalition for Disaster Resilient Infrastructure (CDRI) (Community of Practice), 2025
 - [Evaluating indoor thermal resilience of passive and low-power cooling shelters for outdoor workers in India](https://eta-publications.lbl.gov/publications/evaluating-indoor-thermal-resilience): Study, Building Simulation, 2025
 - [Fans not enough for elderly in heat waves](https://www.sciencedaily.com/releases/2025/01/250131110453.htm): Report or briefing, Griffith University (on a 2024 JAMA trial), 2025
 - [Good measures, poor implementation, no legal teeth: Can Delhi's heat action plan face the heat?](https://www.newslaundry.com/2025/04/25/good-measures-poor-implementation-no-legal-teeth-can-delhis-heat-action-plan-face-the-heat): Policy, plan or guidance, Newslaundry, 2025
@@ -13601,6 +13603,7 @@ Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asi
 - [How an innovative portable shelter could help India's outdoor workers beat the heat](https://www.ksat.com/health/2025/06/07/how-an-innovative-portable-shelter-could-help-indias-outdoor-workers-beat-the-heat/): News or commentary, Associated Press, 2025
 - [Platform Workers Act: what it covers](https://www.mom.gov.sg/employment-practices/platform-workers-act/what-it-covers): Law, regulation or standard, Ministry of Manpower, Singapore, 2025; Followed on Signals: https://beattheheat.asia/signals/#sig-singapore-platform-workers-act-2025
 - [Staying cool: experiences and challenges using cooling centres in Metro Vancouver](https://heathealth.info/wp-content/uploads/Yoon_2025_Environ._Res.__Health_3_015011.pdf): Study, Environmental Research: Health, 2025
+- [Urban Cooling: Green Spaces and Water Bodies' Effectiveness in Nepal](https://cdri.world/fellowship/urban-cooling-green-spaces-and-water-bodies-effectiveness-in-nepal/): Policy, plan or guidance, Coalition for Disaster Resilient Infrastructure (CDRI) (Fellowship Programme), 2025
 - [Workplace heat stress (questions and answers)](https://www.who.int/news-room/questions-and-answers/item/workplace-heat-stress): Policy, plan or guidance, World Health Organization, 2025
 
 ### Fund
@@ -13650,6 +13653,7 @@ Read on: [Banks, microfinance and regulators: how financial supervision sees ext
 - [Master Directions — Priority Sector Lending (PSL) – Targets and Classification Directions, 2025 (updated Sep 2026)](https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12799): Report or briefing, Reserve Bank of India (RBI), 2025
 - [Micro Matters — Macro View FY2024-25](https://mfinindia.org/assets/upload_image/publications/Studies/MFIN%20Micro%20Matter%20-%20Macro%20View%202024-25.pdf): Report or briefing, Microfinance Institutions Network (MFIN), 2025
 - [National Adaptation Plan (NAP) of Indonesia (2025)](https://unfccc.int/sites/default/files/resource/NAP_Indonesia__2025__.pdf): Policy, plan or guidance, Government of Indonesia, 2025
+- [Navigating the Indian Power Sector in the Face of Extreme Heat: A Scoping Note](https://cdri.world/navigating-the-indian-power-sector-in-the-face-of-extreme-heat-a-scoping-note/): Report or briefing, Coalition for Disaster Resilient Infrastructure (CDRI) with Prayas (Energy Group), 2025
 - [PIDG and August Energy $30M Southeast Asia EaaS/CaaS Platform (expanded with $25M India commitment in Dec 2026)](https://pidg.org/pidg-august-energy-30-million-platform-eaas/): Report or briefing, Private Infrastructure Development Group (PIDG) & August Energy, 2025
 - [Vietnam National Cooling Action Plan (NCAP) Summary](https://www.energytransitionpartnership.org/wp-content/uploads/2025/08/NCAP_Final_National-Cooling-Action-Plan-Summary_EN.pdf): Policy, plan or guidance, Government of Viet Nam & Energy Transition Partnership, 2025; Followed on Signals: https://beattheheat.asia/signals/#sig-vn-cooling-plan-2025
 
@@ -13841,7 +13845,7 @@ Heat pushed into the street and the night:
 - Low-income families who are most exposed to heat can use as much electricity as higher-income families, or more, and are less able to afford it, the same review notes.
 - SEforALL's Global Cooling Access Dashboard estimates that 1.09 billion people, the rural and urban poor in 77 countries, were at high risk of lacking viable cooling in 2025, and that a further 2.43 billion face limited purchasing choices; these are its own estimates and risk groups.
 - Air conditioners move heat outside, raising local temperatures in densely built settlements, and surging demand from cooling appliances can strain distribution grids and cause outages, WRI India notes; power cuts fall hardest on lower-income households, where backup power is rare.
-- Cooling appliances are among the largest contributors to India's peak electricity demand, CLASP notes, and the sharpest peaks come for only a few hours a year during heat waves; building capacity for them is paid for through tariffs, a hidden cost of inefficient air conditioners.
+- Cooling appliances drive much of India's peak electricity demand, CLASP notes, and the sharpest peaks come for only a few hours a year during heat waves; building capacity for them is paid for through tariffs, a hidden cost of inefficient air conditioners.
 - Extreme heat raises electricity demand, especially for cooling, while transmission and distribution networks lose capacity and suffer faults, and thermal, solar and wind plants all generate less efficiently, a CDRI and Prayas (Energy Group) scoping note on India's power sector finds.
 Standards, refrigerants and servicing:
 - By 2030, India's new air conditioner efficiency standards could reduce peak electricity load by 8–10 GW, CLASP estimates.
@@ -13856,7 +13860,7 @@ Standards, refrigerants and servicing:
 - Telangana's Cool Roof Policy 2023-28 mandates cool roofs for all government, non-residential and commercial buildings, growing out of an earlier pilot in Hyderabad, Climate Group's Under2 Coalition case study records; it cites indoor air temperatures as much as 2.1 to 4.3 °C lower than under traditional roofs.
 - India sells nearly 41 million ceiling fans a year, but only three in every 100 households use an energy-efficient one, CLASP notes; the Bureau of Energy Efficiency made star-rating labels mandatory for ceiling fans in 2022, and a 5-star fan uses up to 50 percent less power than an unlabelled or lower-rated one.
 - Air conditioner access in India grew slowly, from less than 1 percent of households in 2000 to 8 percent in 2021, CLASP reported in 2022; mandatory efficiency policies raised the market share of energy-efficient inverter air conditioners from 1 percent in 2015 to close to 60 percent in 2019.
-- In a 2026 interview, CLASP's India programme put air conditioner ownership in Indian homes at about 13 percent, against an average price of about ₹35,000 and a median household income of roughly ₹14,000 a month; from 2028, India's minimum efficiency requirement for air conditioners rises to what CLASP describes as among the highest levels anywhere.
+- In a 2026 interview, CLASP's India programme put air conditioner ownership in Indian homes at about 13 percent, against an average price of about ₹35,000 and a median household income of roughly ₹14,000 a month; from 2028, India's minimum efficiency requirement for air conditioners rises, which CLASP expects to raise the efficiency of models in Indian stores sharply.
 Where money in cooling goes:
 - Voltas, an Indian air conditioner maker, reported consolidated revenue from operations of ₹15,413 crores in 2024-25, according to its annual report.
 - District cooling at GIFT City, Gandhinagar, has a planned capacity of 180,000 TR, which India's district cooling roadmap cites as a proof of concept; planned capacity is not capacity in use.
