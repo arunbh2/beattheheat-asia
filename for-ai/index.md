@@ -133,6 +133,7 @@ Plain files and pages, open to read. Nothing needs a key.
 - [/data/static/finance-and-banking-sources.json](https://beattheheat.asia/data/static/finance-and-banking-sources.json)the documents read on Banks, microfinance and regulators and on Private capital and markets, each with its kind and checkJSON
 - [/data/static/cooling-trap-sources.json](https://beattheheat.asia/data/static/cooling-trap-sources.json)the documents read on The cooling trap (air-conditioner markets, standards, refrigerants, passive cooling), each with its kind and checkJSON
 - [/data/static/food-and-agriculture-sources.json](https://beattheheat.asia/data/static/food-and-agriculture-sources.json)the documents read on Food, seeds and cold chains, each with its kind and checkJSON
+- [/data/static/csr-rules.json](https://beattheheat.asia/data/static/csr-rules.json)the checked lines on company giving (CSR) rules in the seven covered countries, each with its source and check, the heat protections it speaks to (Common Shade's reading) and four common questions answered only from checked lines; no company, score or spending figureJSON
 - [/v1/water/pulse.json](https://beattheheat.asia/v1/water/pulse.json)the water pulse: modelled rain, drying power, soil moisture and river flow for every covered city, read daily, with local reports and data credits; figures only, never rankedJSON
 - [/data/core/LOOPS.json](https://beattheheat.asia/data/core/LOOPS.json)the vicious cyclesJSON
 - [/data/core/CONSEQUENCES.json](https://beattheheat.asia/data/core/CONSEQUENCES.json)the consequences of heatJSON
@@ -170,6 +171,7 @@ Plain files and pages, open to read. Nothing needs a key.
 - get_city_water_pulsemodelled water figures for one covered city (rain, drying power, soil moisture, river flow), dated, with any local report; figures only, with citation and canonical_url
 - list_city_water_pulsethe water pulse for every covered city, or one country's, alphabetical and never ranked, with citation and canonical_url
 - get_country_scaffoldheat resilience stage by stage for one covered country (projections, city heat stress, levers with their checked lines and who holds the next decision), or the list of countries; never a score
+- get_csr_rulescompany giving (CSR) rules for one covered country, as checked lines with sources, filtered by heat protection, with four common questions answered only from checked lines ('not found in the sources read' is not a no), or the list of countries; no company named, no score, not legal advice
 
 ### REST routes
 
@@ -186,6 +188,7 @@ Plain files and pages, open to read. Nothing needs a key.
 - /v1/system-lens-sourcesdocuments on cooling markets and the food system under heat, by q, page, kind, check and place
 - /v1/water/pulse.jsonthe daily water pulse for every covered city, figures only
 - /v1/country-scaffoldcovered countries; /v1/country-scaffold/{id} for one country's records, stage by stage
+- /v1/csr-rulescovered countries; /v1/csr-rules/{id} for one country's CSR rules, by protection
 - /v1/openapi.jsonOpenAPI 3.1 description
 
 **Every answer carries** _meta: source, licence (CC BY 4.0), the date the data was built, the canonical page url to cite, and its caveats (not financial, insurance or medical advice; a step without checked evidence reads not verified).

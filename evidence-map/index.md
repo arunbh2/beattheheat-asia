@@ -1,7 +1,7 @@
 ---
 title: "Evidence map"
 url: https://beattheheat.asia/evidence-map/
-updated: 2026-12-09
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -1581,7 +1581,7 @@ Opened 7 December 2026. [How the commons is growing](https://beattheheat.asia/gr
 
 ### When company CSR money pays for heat protection, does anyone keep it running once the CSR period ends?
 
-Opened 9 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+Opened 9 December 2026 · Opened 10 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
 
 **What we have**: Rules on what CSR can fund; few published accounts of what happens to the protection afterwards. [The studies](#ev-squeeze)
 

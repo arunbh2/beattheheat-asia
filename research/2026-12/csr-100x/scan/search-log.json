@@ -1,0 +1,1743 @@
+{
+ "about": "Targeted evidence scan for company-funded heat protection in the seven covered countries. Not a systematic review: two indexes, fixed queries, first 25 records each, relevance order.",
+ "date": "2026-12-10",
+ "searches": [
+  {
+   "id": "csr-heat",
+   "index": "Europe PMC",
+   "query": "(\"corporate social responsibility\" OR CSR) AND (heat OR heatwave OR \"heat wave\" OR \"extreme heat\" OR \"heat stress\" OR \"high temperature\") AND (India OR Bangladesh OR Nepal OR \"Sri Lanka\" OR Indonesia OR Thailand OR Philippines OR \"South Asia\" OR \"Southeast Asia\")",
+   "filters": "relevance, first 25",
+   "hits": 849,
+   "ok": true,
+   "records": [
+    {
+     "id": "PMID:39817480",
+     "doi": "10.1242/jeb.246503",
+     "title": "Ecophysiological responses to heat waves in the marine intertidal zone.",
+     "year": "2025",
+     "journal": "J Exp Biol"
+    },
+    {
+     "id": "PMID:41157744",
+     "doi": "10.3390/plants14203188",
+     "title": "Advances in Research on the Biological Characteristics of Weedy Rice.",
+     "year": "2025",
+     "journal": "Plants (Basel)"
+    },
+    {
+     "id": "PMID:41092926",
+     "doi": "10.1016/s0140-6736(25)01637-x",
+     "title": "Burden of 375 diseases and injuries, risk-attributable burden of 88 risk factors, and healthy life expectancy in 204 countries and territories, including 660 subnational locations, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023.",
+     "year": "2025",
+     "journal": "Lancet"
+    },
+    {
+     "id": "PMID:41964151",
+     "doi": "10.4103/aian.aian_1064_25",
+     "title": "Community Informal Care for Neurological Disorders: Viewpoint for India.",
+     "year": "2026",
+     "journal": "Ann Indian Acad Neurol"
+    },
+    {
+     "id": "PMID:38354890",
+     "doi": "10.1016/j.envres.2024.118436",
+     "title": "Impact of extreme weather events on mental health in South and Southeast Asia: A two decades of systematic review of observational studies.",
+     "year": "2024",
+     "journal": "Environ Res"
+    },
+    {
+     "id": "PMID:41569168",
+     "doi": "10.31557/apjcp.2026.27.1.29",
+     "title": "Appeals of Deceit from the Tobacco Companies: Rejecting Tobacco Industry Influence in Thailand.",
+     "year": "2026",
+     "journal": "Asian Pac J Cancer Prev"
+    },
+    {
+     "id": "PMC13439031",
+     "doi": null,
+     "title": "Special Collection: Abstracts from IUNS-ICN Paris 2025",
+     "journal": "J Nutr Sci"
+    },
+    {
+     "id": "PMID:42413546",
+     "doi": "10.1088/1361-648x/ae8731",
+     "title": "Insights into structural, magnetic, and crystal electric field effects of Yb&lt;sup&gt;3+&lt;/sup&gt;(&lt;i&gt;j&lt;/i&gt;&lt;sub&gt;eff&lt;/sub&gt;= 1/2) in double perovskites Ba&lt;sub&gt;2&lt;/sub&gt;YbBO&lt;sub&gt;6&lt;/sub&gt;(B = Sb, Nb) with edge-sharing tetrahedral geometry.",
+     "year": "2026",
+     "journal": "J Phys Condens Matter"
+    },
+    {
+     "id": "PMID:40230606",
+     "doi": "10.3389/fpls.2025.1561280",
+     "title": "A comprehensive review on rice responses and tolerance to salt stress.",
+     "year": "2025",
+     "journal": "Front Plant Sci"
+    },
+    {
+     "id": "PMID:39904721",
+     "doi": "10.1136/bmjgh-2024-015982",
+     "title": "A scoping review on the impact of women's global leadership: evidence to inform health leadership.",
+     "year": "2025",
+     "journal": "BMJ Glob Health"
+    },
+    {
+     "id": "PMID:42660200",
+     "doi": "10.1088/1361-648x/ae9fa7",
+     "title": "Coexisting long-range zigzag antiferromagnetic order and glassy dynamics in spin-1 honeycomb lattice Na&lt;sub&gt;3&lt;/sub&gt;Ni&lt;sub&gt;2&lt;/sub&gt;SbO&lt;sub&gt;6&lt;/sub&gt;.",
+     "year": "2026",
+     "journal": "J Phys Condens Matter"
+    },
+    {
+     "id": "PMID:42009658",
+     "doi": "10.1038/s41467-026-72189-y",
+     "title": "Dramatic increase in ecosystem respiration causes record-breaking atmospheric CO&lt;sub&gt;2&lt;/sub&gt; growth rate in 2024.",
+     "year": "2026",
+     "journal": "Nat Commun"
+    },
+    {
+     "id": "PMID:42052283",
+     "doi": "10.3389/fpls.2026.1780147",
+     "title": "Agronomic biofortification in crops with Zn: the zinc-iron interaction dilemma.",
+     "year": "2026",
+     "journal": "Front Plant Sci"
+    },
+    {
+     "id": "PMID:42781168",
+     "doi": "10.1002/puh2.70386",
+     "title": "The Role of Supply Chain Management in Healthcare Waste Management: A Scoping Review on Reverse Logistics, Inventory Control, and Environmental Health Impacts.",
+     "year": "2026",
+     "journal": "Public Health Chall"
+    },
+    {
+     "id": "PMID:42164783",
+     "doi": "10.3389/fpls.2026.1798946",
+     "title": "Palm oil: a review on nutritional composition, processing, contaminants, and sustainability frameworks in the food system.",
+     "year": "2026",
+     "journal": "Front Plant Sci"
+    },
+    {
+     "id": "PMID:40070924",
+     "doi": "10.1057/s41291-025-00287-8",
+     "title": "Negotiating the ethical terrain in global value chains on the road towards the SDGs.",
+     "year": "2025",
+     "journal": "Asian Bus Manag"
+    },
+    {
+     "id": "PMID:42271215",
+     "doi": "10.1186/s12870-026-09087-4",
+     "title": "Regulatory dynamics of molecular determinants in divergent rice varieties under the influence of nano-structured Zinc: an integrative study of OsbZIP genes and their targeting miRNAs.",
+     "year": "2026",
+     "journal": "BMC Plant Biol"
+    },
+    {
+     "id": "PMID:41623435",
+     "doi": "10.5334/aogh.5096",
+     "title": "Building India's Low-Carbon Healthcare System: A Comprehensive Review of National Policies, Operational Frameworks, and Decarbonization Strategies.",
+     "year": "2026",
+     "journal": "Ann Glob Health"
+    },
+    {
+     "id": "PMID:41350346",
+     "doi": "10.1038/s41598-025-27398-8",
+     "title": "The role of N185D substitution in enhancing activity of BaqA∆C α-amylase.",
+     "year": "2025",
+     "journal": "Sci Rep"
+    },
+    {
+     "id": "PMID:41803292",
+     "doi": "10.1038/s41598-026-40259-2",
+     "title": "Investigating the impact of carbamazepine on tomato plant metabolism using genome-scale metabolic modelling.",
+     "year": "2026",
+     "journal": "Sci Rep"
+    },
+    {
+     "id": "PMID:42719290",
+     "doi": "10.34133/csbj.0141",
+     "title": "PatternExtract: A Facile, Scalable Pipeline for Point Pattern Generation from Spatial Imaging Data.",
+     "year": "2026",
+     "journal": "Comput Struct Biotechnol J"
+    },
+    {
+     "id": "PMID:42402637",
+     "doi": "10.1038/s41598-026-60856-5",
+     "title": "Sub-basin sea level budget analysis in the North Indian Ocean (2003-2024).",
+     "year": "2026",
+     "journal": "Sci Rep"
+    },
+    {
+     "id": "PMID:38557680",
+     "doi": "10.1371/journal.pone.0300262",
+     "title": "Diversity of returnee executives' foreign experience and corporate social responsibility performance.",
+     "year": "2024",
+     "journal": "PLoS One"
+    },
+    {
+     "id": "PMID:42621130",
+     "doi": "10.1016/j.isci.2026.117053",
+     "title": "Low latency global carbon budget reveals land sink decline during 2023 to 2024 El Niño.",
+     "year": "2026",
+     "journal": "iScience"
+    },
+    {
+     "id": "PMID:39077438",
+     "doi": "10.14202/vetworld.2024.1238-1250",
+     "title": "Effect of different synbiotic administration methods on growth, carcass characteristics, ileum histomorphometry, and blood biochemistry of Cobb-500 broilers.",
+     "year": "2024",
+     "journal": "Vet World"
+    }
+   ]
+  },
+  {
+   "id": "csr-climate-adapt",
+   "index": "Europe PMC",
+   "query": "(\"corporate social responsibility\" OR CSR) AND (\"climate adaptation\" OR \"climate resilience\" OR \"disaster risk\") AND (India OR Bangladesh OR Nepal OR \"Sri Lanka\" OR Indonesia OR Thailand OR Philippines OR \"South Asia\" OR \"Southeast Asia\")",
+   "filters": "relevance, first 25",
+   "hits": 115,
+   "ok": true,
+   "records": [
+    {
+     "id": "PMID:41500632",
+     "doi": "10.1136/bmjopen-2025-099842",
+     "title": "Tobacco use in the context of natural disasters: a scoping review pertinent to tobacco control in Indonesia.",
+     "year": "2026",
+     "journal": "BMJ Open"
+    },
+    {
+     "id": "PMID:43094464",
+     "doi": "10.12688/f1000research.174908.3",
+     "title": "Empowering the Community-based Bamboo Utilization to Advance Sustainable Coastal Ecosystem in East Lampung Regency.",
+     "year": "2026",
+     "journal": "F1000Res"
+    },
+    {
+     "id": "PMID:42699927",
+     "doi": "10.4103/ijcm.ijcm_938_25",
+     "title": "Tobacco Industry's Corporate Diversification in the Evolving Landscape of Tobacco Control Laws in India - A Comparative Time-Series Analysis.",
+     "year": "2026",
+     "journal": "Indian J Community Med"
+    },
+    {
+     "id": "PMID:42804463",
+     "doi": "10.1371/journal.pone.0359266",
+     "title": "Implementing a climate-resilient and inclusive WASH guidance in Indonesia: A mixed-methods case study.",
+     "year": "2026",
+     "journal": "PLoS One"
+    },
+    {
+     "id": "PMID:42435116",
+     "doi": "10.1007/s13280-026-02432-9",
+     "title": "Institutional readiness for payments for ecosystem services: Stakeholder perspectives from Sri Lanka.",
+     "year": "2027",
+     "journal": "Ambio"
+    },
+    {
+     "id": "PMID:42995761",
+     "doi": "10.12688/f1000research.184973.1",
+     "title": "Bibliometric Analysis of Sustainable Practices in Hotels and Homestays: Trends, Themes, and Future Research Directions.",
+     "year": "2026",
+     "journal": "F1000Res"
+    },
+    {
+     "id": "PMID:43011143",
+     "doi": "10.4102/jamba.v18i1.1953",
+     "title": "Regulatory dynamic inconsistencies affecting the reluctance of Indonesia disaster budget agents to disburse expenditures.",
+     "year": "2026",
+     "journal": "Jamba"
+    },
+    {
+     "id": "PMC13439031",
+     "doi": null,
+     "title": "Special Collection: Abstracts from IUNS-ICN Paris 2025",
+     "journal": "J Nutr Sci"
+    },
+    {
+     "id": "PMID:41410401",
+     "doi": "10.1093/pubmed/fdaf122",
+     "title": "USA's exit from the WHO and freeze on USAID funds globally: its perils and possible opportunities.",
+     "year": "2025",
+     "journal": "J Public Health (Oxf)"
+    },
+    {
+     "id": "PMID:38684957",
+     "doi": "10.1186/s12889-024-18591-x",
+     "title": "Definition and characteristics of climate-adaptive cities: a systematic review.",
+     "year": "2024",
+     "journal": "BMC Public Health"
+    },
+    {
+     "id": "PMID:41623435",
+     "doi": "10.5334/aogh.5096",
+     "title": "Building India's Low-Carbon Healthcare System: A Comprehensive Review of National Policies, Operational Frameworks, and Decarbonization Strategies.",
+     "year": "2026",
+     "journal": "Ann Glob Health"
+    },
+    {
+     "id": "PMID:42368332",
+     "doi": "10.12688/f1000research.174615.2",
+     "title": "Social Innovation in Entrepreneurship: A Strategic Pathway to Poverty Reduction for Sustainable Development: A systematic Literature Review.",
+     "year": "2025",
+     "journal": "F1000Res"
+    },
+    {
+     "id": "PMID:37103699",
+     "doi": "10.1007/s11356-023-27076-0",
+     "title": "Assessing the role of sustainable strategies in alleviating energy poverty: an environmental sustainability paradigm.",
+     "year": "2023",
+     "journal": "Environ Sci Pollut Res Int"
+    },
+    {
+     "id": "PMID:42164783",
+     "doi": "10.3389/fpls.2026.1798946",
+     "title": "Palm oil: a review on nutritional composition, processing, contaminants, and sustainability frameworks in the food system.",
+     "year": "2026",
+     "journal": "Front Plant Sci"
+    },
+    {
+     "id": "PMID:41970963",
+     "doi": "10.5334/aogh.5074",
+     "title": "Frontlines of Climate Change and Global Health Inequity: How Recurring Cyclones Undermine Health, Livelihoods, and Development in the Indian Sundarbans.",
+     "year": "2026",
+     "journal": "Ann Glob Health"
+    },
+    {
+     "id": "PPR606559",
+     "doi": "10.2139/ssrn.4062021",
+     "title": "The New Southern Policy Plus Progress and Way Forward",
+     "year": "2022",
+     "journal": "SSRN"
+    },
+    {
+     "id": "PMID:38769579",
+     "doi": "10.1186/s13071-024-06300-x",
+     "title": "Fine-scale adaptive divergence and population genetic structure of Aedes aegypti in Metropolitan Manila, Philippines.",
+     "year": "2024",
+     "journal": "Parasit Vectors"
+    },
+    {
+     "id": "PMID:35342230",
+     "doi": "10.1016/j.polgeo.2022.102646",
+     "title": "Selective border permeability: Governing complex environmental issues through and beyond COVID-19.",
+     "year": "2022",
+     "journal": "Polit Geogr"
+    },
+    {
+     "id": "PMID:41688678",
+     "doi": "10.1038/s41598-026-39404-8",
+     "title": "Future projections of glacier mass change in High Mountain Asia using GRACE and climatemodel data.",
+     "year": "2026",
+     "journal": "Sci Rep"
+    },
+    {
+     "id": "PMID:41779788",
+     "doi": "10.1073/pnas.2519345123",
+     "title": "Nine changes needed to deliver a radical transformation in biodiversity measurement.",
+     "year": "2026",
+     "journal": "Proc Natl Acad Sci U S A"
+    },
+    {
+     "id": "PMID:41268415",
+     "doi": "10.3389/fpubh.2025.1595034",
+     "title": "Natural disaster emergency response from a public policy perspective: a four-party evolutionary game among government, international organizations, healthcare institutions, and enterprises.",
+     "year": "2025",
+     "journal": "Front Public Health"
+    },
+    {
+     "id": "PMC9212218",
+     "doi": null,
+     "title": "National perspectives of COVID-19: case of Sri Lanka",
+     "year": "2022",
+     "journal": "Pandemic Risk, Response, and Resilience"
+    },
+    {
+     "id": "PMID:42846016",
+     "doi": "10.3389/fpubh.2026.1954722",
+     "title": "Corporate climate risk and public health disclosure: does digital transformation matter?",
+     "year": "2026",
+     "journal": "Front Public Health"
+    },
+    {
+     "id": "PMID:36032314",
+     "doi": "10.1007/s11625-022-01204-0",
+     "title": "Barriers to institutional social sustainability.",
+     "year": "2022",
+     "journal": "Sustain Sci"
+    },
+    {
+     "id": "PMID:36251664",
+     "doi": "10.1371/journal.pbio.3001836",
+     "title": "Tackling the mangrove restoration challenge.",
+     "year": "2022",
+     "journal": "PLoS Biol"
+    }
+   ]
+  },
+  {
+   "id": "csr-water-health",
+   "index": "Europe PMC",
+   "query": "(\"corporate social responsibility\" OR CSR) AND (\"drinking water\" OR \"public health\" OR \"health camp\") AND (India OR Bangladesh OR Nepal OR \"Sri Lanka\" OR Indonesia OR Thailand OR Philippines OR \"South Asia\" OR \"Southeast Asia\")",
+   "filters": "relevance, first 25",
+   "hits": 2530,
+   "ok": true,
+   "records": [
+    {
+     "id": "PMID:42935959",
+     "doi": "10.1016/j.lansea.2026.100812",
+     "title": "Challenges in access to novel IgA nephropathy therapeutics in South Asia.",
+     "year": "2026",
+     "journal": "Lancet Reg Health Southeast Asia"
+    },
+    {
+     "id": "PMID:41951246",
+     "doi": "10.1136/bmjgh-2024-018082",
+     "title": "Confronting corporate power: addressing commercial determinants of health and the rising non-communicable disease epidemic in South-East Asia.",
+     "year": "2026",
+     "journal": "BMJ Glob Health"
+    },
+    {
+     "id": "PMID:42206221",
+     "doi": "10.1016/j.lansea.2026.100777",
+     "title": "The case for an integrated biobanking initiative in South Asia.",
+     "year": "2026",
+     "journal": "Lancet Reg Health Southeast Asia"
+    },
+    {
+     "id": "PMID:41459841",
+     "doi": "10.31557/apjcp.2025.26.12.4269",
+     "title": "Prevalence of Cervical Cancer Screening in Asia: A Systematic Review and Meta-Analysis.",
+     "year": "2025",
+     "journal": "Asian Pac J Cancer Prev"
+    },
+    {
+     "id": "PMID:42082365",
+     "doi": "10.1136/tc-2025-059671",
+     "title": "Chambers of secrets: how the US Chamber of Commerce advances tobacco industry agendas.",
+     "year": "2026",
+     "journal": "Tob Control"
+    },
+    {
+     "id": "PMID:42609562",
+     "doi": "10.1016/j.lansea.2026.100791",
+     "title": "Strategies for strengthening eye care in India: a consensus-based recommendations.",
+     "year": "2026",
+     "journal": "Lancet Reg Health Southeast Asia"
+    },
+    {
+     "id": "PMID:39371218",
+     "doi": "10.3389/fpubh.2024.1358834",
+     "title": "Is India on a path to reduce the tobacco industry's influence in tobacco control? Insights from the Global Tobacco Industry Interference Index (2019-2023).",
+     "year": "2024",
+     "journal": "Front Public Health"
+    },
+    {
+     "id": "PMID:41500632",
+     "doi": "10.1136/bmjopen-2025-099842",
+     "title": "Tobacco use in the context of natural disasters: a scoping review pertinent to tobacco control in Indonesia.",
+     "year": "2026",
+     "journal": "BMJ Open"
+    },
+    {
+     "id": "PMID:38966677",
+     "doi": "10.1016/j.lansea.2024.100435",
+     "title": "Health transition and eye care policy planning for people with diabetic retinopathy in south Asia.",
+     "year": "2024",
+     "journal": "Lancet Reg Health Southeast Asia"
+    },
+    {
+     "id": "PMID:41257678",
+     "doi": "10.1186/s12889-025-25399-w",
+     "title": "Breaking the cycle: long-term socio economic determinants of child labour in SAARC countries.",
+     "year": "2025",
+     "journal": "BMC Public Health"
+    },
+    {
+     "id": "PMID:42255063",
+     "doi": "10.1002/hsr2.72584",
+     "title": "Strategic Reform for the Non-Communicable Disease Crisis in Bangladesh: A Narrative Review of Policy Drivers and Systemic Solutions.",
+     "year": "2026",
+     "journal": "Health Sci Rep"
+    },
+    {
+     "id": "PMID:39280756",
+     "doi": "10.1177/1179173x241271543",
+     "title": "Trends in Level of Implementation of the WHO FCTC Article 5.3 in India.",
+     "year": "2024",
+     "journal": "Tob Use Insights"
+    },
+    {
+     "id": "PMID:39581634",
+     "doi": "10.1136/bmjgh-2024-016093",
+     "title": "Assessing alcohol industry penetration and government safeguards: the International Alcohol Control Study.",
+     "year": "2024",
+     "journal": "BMJ Glob Health"
+    },
+    {
+     "id": "PMID:42699927",
+     "doi": "10.4103/ijcm.ijcm_938_25",
+     "title": "Tobacco Industry's Corporate Diversification in the Evolving Landscape of Tobacco Control Laws in India - A Comparative Time-Series Analysis.",
+     "year": "2026",
+     "journal": "Indian J Community Med"
+    },
+    {
+     "id": "PMID:41450745",
+     "doi": "10.12688/f1000research.165762.2",
+     "title": "Digital Technologies in a Post-Pandemic Southeast Asia: Measures for Enhancing Regional Approaches.",
+     "year": "2025",
+     "journal": "F1000Res"
+    },
+    {
+     "id": "PMID:42767721",
+     "doi": "10.1136/bmjopen-2026-118755",
+     "title": "Strategies used by tobacco companies to circumvent tobacco-control regulations across regulatory environments - a scoping review protocol.",
+     "year": "2026",
+     "journal": "BMJ Open"
+    },
+    {
+     "id": "PMID:42676431",
+     "doi": "10.3389/phrs.2026.1609720",
+     "title": "Integrating ESG indicators into public health governance as a policy innovation for institutional accountability: a scoping review.",
+     "year": "2026",
+     "journal": "Public Health Rev"
+    },
+    {
+     "id": "PMID:42707560",
+     "doi": "10.1155/ipid/4901627",
+     "title": "Proactive Initiative to Establish a Dengue-Free Factory Assessment Framework in Dengue High-Risk Industrial Areas: A Narrative Review.",
+     "year": "2026",
+     "journal": "Interdiscip Perspect Infect Dis"
+    },
+    {
+     "id": "PMID:42435116",
+     "doi": "10.1007/s13280-026-02432-9",
+     "title": "Institutional readiness for payments for ecosystem services: Stakeholder perspectives from Sri Lanka.",
+     "year": "2027",
+     "journal": "Ambio"
+    },
+    {
+     "id": "PMID:42935141",
+     "doi": "10.1027/0227-5910/a001077",
+     "title": "The Cost-Of-Living Crisis and Suicide Rates.",
+     "year": "2026",
+     "journal": "Crisis"
+    },
+    {
+     "id": "PMID:42804463",
+     "doi": "10.1371/journal.pone.0359266",
+     "title": "Implementing a climate-resilient and inclusive WASH guidance in Indonesia: A mixed-methods case study.",
+     "year": "2026",
+     "journal": "PLoS One"
+    },
+    {
+     "id": "PMID:41092926",
+     "doi": "10.1016/s0140-6736(25)01637-x",
+     "title": "Burden of 375 diseases and injuries, risk-attributable burden of 88 risk factors, and healthy life expectancy in 204 countries and territories, including 660 subnational locations, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023.",
+     "year": "2025",
+     "journal": "Lancet"
+    },
+    {
+     "id": "PMID:41801697",
+     "doi": "10.20529/ijme.2026.010",
+     "title": "Tobacco-related health harms among Indigenous communities in India: Commercial determinants of health perspective.",
+     "year": "2026",
+     "journal": "Indian J Med Ethics"
+    },
+    {
+     "id": "PMID:42006037",
+     "doi": "10.3389/frhs.2026.1750156",
+     "title": "Mobilizing the banking sector for universal health coverage: a new frontier for public-private partnerships.",
+     "year": "2026",
+     "journal": "Front Health Serv"
+    },
+    {
+     "id": "PPR1109937",
+     "doi": "10.12688/wellcomeopenres.24926.1",
+     "title": "Strengthening the continuum of care and multisectoral action for non-communicable diseases in Chamarajanagar district, India: an implementation research protocol (IMPACT NCD)",
+     "year": "2025",
+     "journal": "Wellcome Open Res"
+    }
+   ]
+  },
+  {
+   "id": "csr-mandate-india",
+   "index": "Europe PMC",
+   "query": "(\"mandatory CSR\" OR \"section 135\" OR \"Companies Act 2013\") AND (spending OR expenditure) AND India",
+   "filters": "relevance, first 25",
+   "hits": 33,
+   "ok": true,
+   "records": [
+    {
+     "id": "PPR1383713",
+     "doi": "10.21203/rs.3.rs-11908362/v1",
+     "title": "How CSR Implementation Mode Shapes CSR Portfolio Dispersion: Evidence from Mandatory CSR in India",
+     "year": "2026",
+     "journal": "Research Square"
+    },
+    {
+     "id": "PPR605744",
+     "doi": "10.2139/ssrn.4289018",
+     "title": "Mandatory CSR in India – A Trailblazer from the East",
+     "year": "2022",
+     "journal": "SSRN"
+    },
+    {
+     "id": "PPR1130284",
+     "doi": "10.21203/rs.3.rs-8256379/v1",
+     "title": "The Role of Businesses in Supporting Non-Governmental Organisation for Cancer Care in India: Priorities, Barriers, and Facilitators",
+     "year": "2025",
+     "journal": "Research Square"
+    },
+    {
+     "id": "PMID:40511433",
+     "doi": "10.4103/ijcm.ijcm_638_24",
+     "title": "Protecting Children from Tobacco Industry Interference in India.",
+     "year": "2025",
+     "journal": "Indian J Community Med"
+    },
+    {
+     "id": "PMID:42448630",
+     "doi": "10.1002/ajim.70115",
+     "title": "Occupational Zoonotic Risk at India's Human-Animal Interface: Statutory Origins and a Regulatory Pathway for the Compensation-Prevention Disconnect.",
+     "year": "2026",
+     "journal": "Am J Ind Med"
+    },
+    {
+     "id": "PMID:42699927",
+     "doi": "10.4103/ijcm.ijcm_938_25",
+     "title": "Tobacco Industry's Corporate Diversification in the Evolving Landscape of Tobacco Control Laws in India - A Comparative Time-Series Analysis.",
+     "year": "2026",
+     "journal": "Indian J Community Med"
+    },
+    {
+     "id": "PPR295318",
+     "doi": "10.2139/ssrn.3759989",
+     "title": "CSR in Times of COVID-19: Notifications Issued by the Ministry of Corporate Affairs With Regard to Schedule VII of the Companies Act, 2013",
+     "year": "2021",
+     "journal": "SSRN"
+    },
+    {
+     "id": "PMC9617243",
+     "doi": null,
+     "title": "Does the Practice of Employee Volunteerism Affect Workforce Reduction and Defective Product Issues? Evidence from India",
+     "year": "2022",
+     "journal": "Public Organization Review"
+    },
+    {
+     "id": "PMID:37151661",
+     "doi": "10.1016/j.heliyon.2023.e15439",
+     "title": "The moderating effect of liquidity on the relationship between sustainability and firms' specifics: Empirical evidence from indian manufacturing sector.",
+     "year": "2023",
+     "journal": "Heliyon"
+    },
+    {
+     "id": "PPR244548",
+     "doi": "10.2139/ssrn.3690805",
+     "title": "COVID-19 and Corporate Governance (India): Practical Issues, Implications and New Relief Measures",
+     "year": "2020",
+     "journal": "SSRN"
+    },
+    {
+     "id": "PMID:39371218",
+     "doi": "10.3389/fpubh.2024.1358834",
+     "title": "Is India on a path to reduce the tobacco industry's influence in tobacco control? Insights from the Global Tobacco Industry Interference Index (2019-2023).",
+     "year": "2024",
+     "journal": "Front Public Health"
+    },
+    {
+     "id": "PPR704072",
+     "doi": "10.2139/ssrn.4539405",
+     "title": "Relevance of Sustainable Marketing Practices in the Green Economy of the Indian Dairy Sector: Quantitative Assessment of Customer Awareness",
+     "year": "2023",
+     "journal": "SSRN"
+    },
+    {
+     "id": "PMC9360684",
+     "doi": null,
+     "title": "Do women on boards enhance firm performance? Evidence from top Indian companies",
+     "year": "2022",
+     "journal": "International Journal of Disclosure and Governance"
+    },
+    {
+     "id": "PMID:30532271",
+     "doi": "10.1371/journal.pone.0208298",
+     "title": "Sub-national health accounts: Experience from Punjab State in India.",
+     "year": "2018",
+     "journal": "PLoS One"
+    },
+    {
+     "id": "PPR342359",
+     "doi": "10.2139/ssrn.3844230",
+     "title": "Government-Citizen Pandemic Relief Efforts: Case of India's PM CARES Fund",
+     "year": "2021",
+     "journal": "SSRN"
+    },
+    {
+     "id": "PMID:35017868",
+     "doi": "10.4103/ijoy.ijoy_106_21",
+     "title": "Yogic Principles of <i>Artha</i> and <i>Dāna</i> with Reference to Individual and Corporate Social Responsibility.",
+     "year": "2021",
+     "journal": "Int J Yoga"
+    },
+    {
+     "id": "PMC8319709",
+     "doi": null,
+     "title": "Mandatory CSR and sustainability reporting: economic analysis and literature review",
+     "year": "2021",
+     "journal": "Rev Acc Stud"
+    },
+    {
+     "id": "PMC8436375",
+     "doi": null,
+     "title": "An orderly curriculum for a messy field? Classroom-field tensions in community organization in India",
+     "year": "2021",
+     "journal": "Community Dev J"
+    },
+    {
+     "id": "PMID:37103699",
+     "doi": "10.1007/s11356-023-27076-0",
+     "title": "Assessing the role of sustainable strategies in alleviating energy poverty: an environmental sustainability paradigm.",
+     "year": "2023",
+     "journal": "Environ Sci Pollut Res Int"
+    },
+    {
+     "id": "PPR289224",
+     "doi": "10.2139/ssrn.3785553",
+     "title": "COVID-19 – Law and Policy Response in India: A Prologue",
+     "year": "2021",
+     "journal": "SSRN"
+    },
+    {
+     "id": "PMID:34629999",
+     "doi": "10.1007/s10784-021-09551-6",
+     "title": "Development of corporate investment funds as a tool to achieve the goals of international treaties in the field of climate change.",
+     "year": "2022",
+     "journal": "Int Environ Agreem"
+    },
+    {
+     "id": "PMC9349622",
+     "doi": null,
+     "title": "Corporate social responsibility and COVID‐19: Prior reporting experience and assurance",
+     "year": "2022",
+     "journal": "Business Ethics, the Environment & Responsibility"
+    },
+    {
+     "id": "PPR263871",
+     "doi": "10.2139/ssrn.3760921",
+     "title": "NPCI: Chartering a Payment Freeway",
+     "year": "2021",
+     "journal": "SSRN"
+    },
+    {
+     "id": "PMID:32707638",
+     "doi": "10.3390/ijerph17145206",
+     "title": "Does Water, Waste, and Energy Consumption Influence Firm Performance? Panel Data Evidence from S&P 500 Information Technology Sector.",
+     "year": "2020",
+     "journal": "Int J Environ Res Public Health"
+    },
+    {
+     "id": "PPR274877",
+     "doi": "10.2139/ssrn.3772965",
+     "title": "COVID-19 and Comparative Corporate Governance",
+     "year": "2021",
+     "journal": "SSRN"
+    }
+   ]
+  },
+  {
+   "id": "philanthropy-heat",
+   "index": "Europe PMC",
+   "query": "(\"corporate philanthropy\" OR \"private sector\" OR employer*) AND (\"heat action plan\" OR \"cool roof\" OR \"heat stress\") AND (India OR Bangladesh OR Nepal OR \"Sri Lanka\" OR Indonesia OR Thailand OR Philippines OR \"South Asia\" OR \"Southeast Asia\")",
+   "filters": "relevance, first 25",
+   "hits": 545,
+   "ok": true,
+   "records": [
+    {
+     "id": "PMID:42905195",
+     "doi": "10.1007/s40572-026-00567-1",
+     "title": "Trends in Occupational Heat-Health Research in Low-and Middle-Income Countries: A Mapping Review.",
+     "year": "2026",
+     "journal": "Curr Environ Health Rep"
+    },
+    {
+     "id": "PMID:42281717",
+     "doi": "10.7759/cureus.108607",
+     "title": "Heat Stress and Non-Traditional Chronic Kidney Disease (CKDnt) Among Nepali Migrant Workers: A Climate-Sensitive Global Health Perspective.",
+     "year": "2026",
+     "journal": "Cureus"
+    },
+    {
+     "id": "PMID:42455601",
+     "doi": "10.1111/bioe.70162",
+     "title": "Who Pays the Heat Debt? Ethics, Labour, and Governance in a Warming World.",
+     "year": "2026",
+     "journal": "Bioethics"
+    },
+    {
+     "id": "PMID:42688018",
+     "doi": "10.3389/fsoc.2026.1865798",
+     "title": "Structured vulnerability: nationality stratifies wages, working conditions, and labor rights among migrant workers in Malaysian oil palm plantations.",
+     "year": "2026",
+     "journal": "Front Sociol"
+    },
+    {
+     "id": "PMID:41559604",
+     "doi": "10.1186/s12889-026-26344-1",
+     "title": "Workplace health and safety under climate stress in Sri Lankan apparel SMEs.",
+     "year": "2026",
+     "journal": "BMC Public Health"
+    },
+    {
+     "id": "PMID:43068091",
+     "doi": "10.1016/j.vas.2026.100940",
+     "title": "Buffalo farming in Nepal: current status, sustainability, value chains, and future development opportunities.",
+     "year": "2026",
+     "journal": "Vet Anim Sci"
+    },
+    {
+     "id": "PMID:39357915",
+     "doi": "10.1136/bmjgh-2024-015550",
+     "title": "Projected impact of climate change on human health in low- and middle-income countries: a systematic review.",
+     "year": "2024",
+     "journal": "BMJ Glob Health"
+    },
+    {
+     "id": "PMID:43042444",
+     "doi": "10.1111/area.70080",
+     "title": "What Difference Does Language Make? Comparing Systematic Evidence Reviews of Vietnamese and English Language Literatures on Climate Change and the Health of Outdoor Workers.",
+     "year": "2026",
+     "journal": "Area (Oxf)"
+    },
+    {
+     "id": "PMID:40225402",
+     "doi": "10.1016/j.ekir.2025.01.016",
+     "title": "World Kidney Day: Detecting Kidney Disease in Low- and Middle-Income Countries.",
+     "year": "2025",
+     "journal": "Kidney Int Rep"
+    },
+    {
+     "id": "PMID:42676982",
+     "doi": "10.2471/blt.26.295639",
+     "title": "Occupational heat protection policies.",
+     "year": "2026",
+     "journal": "Bull World Health Organ"
+    },
+    {
+     "id": "PMID:43084200",
+     "doi": "10.1007/s44197-026-00661-5",
+     "title": "Advancing Food Security and Nutrition in the Era of Climate Change through the One Health Framework.",
+     "year": "2026",
+     "journal": "J Epidemiol Glob Health"
+    },
+    {
+     "id": "PMID:41650003",
+     "doi": "10.1371/journal.pgph.0005888",
+     "title": "The impacts of climate change on occupational health and work among outdoor workers: A scoping review.",
+     "year": "2026",
+     "journal": "PLOS Glob Public Health"
+    },
+    {
+     "id": "PMID:43078551",
+     "doi": "10.1136/bmjgh-2026-025763",
+     "title": "Climate hazards, conflict-related displacement and health: a scoping review of impacts and mediators.",
+     "year": "2026",
+     "journal": "BMJ Glob Health"
+    },
+    {
+     "id": "PMID:41278250",
+     "doi": "10.1136/bmjph-2024-002537",
+     "title": "Integrating gender in health interventions for adapting to extreme heat in low- and middle-income countries: a scoping review.",
+     "year": "2025",
+     "journal": "BMJ Public Health"
+    },
+    {
+     "id": "PMID:41907817",
+     "doi": "10.1016/j.ekir.2026.106379",
+     "title": "Scoping Review of Interventions to Prevent CKD of Unknown Origin in Working Populations.",
+     "year": "2026",
+     "journal": "Kidney Int Rep"
+    },
+    {
+     "id": "PMC13439031",
+     "doi": null,
+     "title": "Special Collection: Abstracts from IUNS-ICN Paris 2025",
+     "journal": "J Nutr Sci"
+    },
+    {
+     "id": "PMID:41440666",
+     "doi": "10.3390/jof11120840",
+     "title": "Silent Saboteurs: Decoding Mycotoxins-From Chemistry and Prevalence to Health Risks, Detection, Management and Emerging Frontiers.",
+     "year": "2025",
+     "journal": "J Fungi (Basel)"
+    },
+    {
+     "id": "PMID:42532304",
+     "doi": "10.1016/j.ihj.2026.07.008",
+     "title": "Response to Letter to the Editor, \"Cardiovascular Risk Profile Among Industrial Workers in North India: A Cross-Sectional Study\".",
+     "year": "2026",
+     "journal": "Indian Heart J"
+    },
+    {
+     "id": "PMID:41130225",
+     "doi": "10.1016/j.lanplh.2025.101317",
+     "title": "Sustainable cooling strategies for workers in the ready-made garment factory industry in Bangladesh under simulated extreme heat: a randomised crossover trial.",
+     "year": "2025",
+     "journal": "Lancet Planet Health"
+    },
+    {
+     "id": "PMID:41585940",
+     "doi": "10.5334/aogh.5016",
+     "title": "Temperature-Related Health Impacts: A Scoping Review and Benchmarking Exercise to Inform a Heat Action Plan.",
+     "year": "2026",
+     "journal": "Ann Glob Health"
+    },
+    {
+     "id": "PMID:39154186",
+     "doi": "10.1186/s12936-024-05062-2",
+     "title": "Report of the 2023 Asia Pacific Conference on Mosquito and Vector Control: \"reimagining vector control-innovations for a changed world\".",
+     "year": "2024",
+     "journal": "Malar J"
+    },
+    {
+     "id": "PMID:37034243",
+     "doi": "10.1016/j.jmh.2023.100180",
+     "title": "Pandemic, precarity and health of migrants in South Asia: Mapping multiple dimensions of precarity and pathways to states of health and well-being.",
+     "year": "2023",
+     "journal": "J Migr Health"
+    },
+    {
+     "id": "PMID:41585888",
+     "doi": "10.3389/fphar.2025.1712917",
+     "title": "Integrating traditional and herbal medicine into heatwave resilience and care.",
+     "year": "2025",
+     "journal": "Front Pharmacol"
+    },
+    {
+     "id": "PMID:43024639",
+     "doi": "10.1371/journal.pgph.0007624",
+     "title": "Occupational health outcomes among migrant and non-migrant construction workers: A systematic review and narrative synthesis.",
+     "year": "2026",
+     "journal": "PLOS Glob Public Health"
+    },
+    {
+     "id": "PMID:42905761",
+     "doi": "10.1371/journal.pone.0361296",
+     "title": "Occupational health risks from climate-related and infectious-disease stressors: A scoping review of worker safety and resilience.",
+     "year": "2026",
+     "journal": "PLoS One"
+    }
+   ]
+  },
+  {
+   "id": "workplace-heat-employer",
+   "index": "Europe PMC",
+   "query": "employer* AND \"heat stress\" AND (intervention OR programme OR program) AND (India OR Bangladesh OR Nepal OR \"Sri Lanka\" OR Indonesia OR Thailand OR Philippines OR \"South Asia\" OR \"Southeast Asia\")",
+   "filters": "relevance, first 25",
+   "hits": 242,
+   "ok": true,
+   "records": [
+    {
+     "id": "PMID:42905195",
+     "doi": "10.1007/s40572-026-00567-1",
+     "title": "Trends in Occupational Heat-Health Research in Low-and Middle-Income Countries: A Mapping Review.",
+     "year": "2026",
+     "journal": "Curr Environ Health Rep"
+    },
+    {
+     "id": "PMID:42281717",
+     "doi": "10.7759/cureus.108607",
+     "title": "Heat Stress and Non-Traditional Chronic Kidney Disease (CKDnt) Among Nepali Migrant Workers: A Climate-Sensitive Global Health Perspective.",
+     "year": "2026",
+     "journal": "Cureus"
+    },
+    {
+     "id": "PMID:41559604",
+     "doi": "10.1186/s12889-026-26344-1",
+     "title": "Workplace health and safety under climate stress in Sri Lankan apparel SMEs.",
+     "year": "2026",
+     "journal": "BMC Public Health"
+    },
+    {
+     "id": "PMID:39357915",
+     "doi": "10.1136/bmjgh-2024-015550",
+     "title": "Projected impact of climate change on human health in low- and middle-income countries: a systematic review.",
+     "year": "2024",
+     "journal": "BMJ Glob Health"
+    },
+    {
+     "id": "PMID:42688018",
+     "doi": "10.3389/fsoc.2026.1865798",
+     "title": "Structured vulnerability: nationality stratifies wages, working conditions, and labor rights among migrant workers in Malaysian oil palm plantations.",
+     "year": "2026",
+     "journal": "Front Sociol"
+    },
+    {
+     "id": "PMID:41907817",
+     "doi": "10.1016/j.ekir.2026.106379",
+     "title": "Scoping Review of Interventions to Prevent CKD of Unknown Origin in Working Populations.",
+     "year": "2026",
+     "journal": "Kidney Int Rep"
+    },
+    {
+     "id": "PMID:43078551",
+     "doi": "10.1136/bmjgh-2026-025763",
+     "title": "Climate hazards, conflict-related displacement and health: a scoping review of impacts and mediators.",
+     "year": "2026",
+     "journal": "BMJ Glob Health"
+    },
+    {
+     "id": "PMID:41650003",
+     "doi": "10.1371/journal.pgph.0005888",
+     "title": "The impacts of climate change on occupational health and work among outdoor workers: A scoping review.",
+     "year": "2026",
+     "journal": "PLOS Glob Public Health"
+    },
+    {
+     "id": "PMID:42991102",
+     "doi": "10.1136/bmjph-2025-004059",
+     "title": "Climate-resilient health systems barriers and challenges in Bangladesh: a systematic scoping review.",
+     "year": "2026",
+     "journal": "BMJ Public Health"
+    },
+    {
+     "id": "PMID:42905761",
+     "doi": "10.1371/journal.pone.0361296",
+     "title": "Occupational health risks from climate-related and infectious-disease stressors: A scoping review of worker safety and resilience.",
+     "year": "2026",
+     "journal": "PLoS One"
+    },
+    {
+     "id": "PMID:42344057",
+     "doi": "10.1136/bmjph-2025-003288",
+     "title": "Perfect storm: a scoping review of interventions and preparedness strategies at the intersections of climate change, migrant worker health and health systems.",
+     "year": "2026",
+     "journal": "BMJ Public Health"
+    },
+    {
+     "id": "PMID:41278250",
+     "doi": "10.1136/bmjph-2024-002537",
+     "title": "Integrating gender in health interventions for adapting to extreme heat in low- and middle-income countries: a scoping review.",
+     "year": "2025",
+     "journal": "BMJ Public Health"
+    },
+    {
+     "id": "PMID:40980669",
+     "doi": "10.1016/j.ekir.2025.06.053",
+     "title": "Ethical Considerations for Research in CKD of Unknown Etiology: Reflections From an Ethics Panel at the Fourth International Workshop on CKD of Unknown Etiology.",
+     "year": "2025",
+     "journal": "Kidney Int Rep"
+    },
+    {
+     "id": "PMID:42524492",
+     "doi": "10.4103/ijoem.ijoem_422_25",
+     "title": "Workers' Safety and Health in a Changing Climate: Proceedings from the National Strategic Workshop at the All India Institute of Hygiene and Public Health, Kolkata.",
+     "year": "2026",
+     "journal": "Indian J Occup Environ Med"
+    },
+    {
+     "id": "PMID:41320785",
+     "doi": "10.1186/s44263-025-00224-z",
+     "title": "International migrant workers, heat exposure, and climate change: a systematic review of health risks and protective interventions.",
+     "year": "2025",
+     "journal": "BMC Glob Public Health"
+    },
+    {
+     "id": "PMID:41130225",
+     "doi": "10.1016/j.lanplh.2025.101317",
+     "title": "Sustainable cooling strategies for workers in the ready-made garment factory industry in Bangladesh under simulated extreme heat: a randomised crossover trial.",
+     "year": "2025",
+     "journal": "Lancet Planet Health"
+    },
+    {
+     "id": "PMC13235003",
+     "doi": null,
+     "title": "Abstracts from the Globesync Community Research and Sustainability 2025 (GlobeCoReS 2025)",
+     "year": "2026",
+     "journal": "BMC Proc"
+    },
+    {
+     "id": "PMID:37034243",
+     "doi": "10.1016/j.jmh.2023.100180",
+     "title": "Pandemic, precarity and health of migrants in South Asia: Mapping multiple dimensions of precarity and pathways to states of health and well-being.",
+     "year": "2023",
+     "journal": "J Migr Health"
+    },
+    {
+     "id": "PMID:42156915",
+     "doi": "10.1038/s41598-026-53118-x",
+     "title": "Occupational heat risk perceptions and behavioral adaptation strategies among construction and welding workers in Bangladesh.",
+     "year": "2026",
+     "journal": "Sci Rep"
+    },
+    {
+     "id": "PMID:42403577",
+     "doi": "10.1136/bmjph-2025-004475",
+     "title": "Building heat resilience through district-wide training of frontline health workers in India: a pre-post evaluation of the climate care champions programme in Ananthapuramu district.",
+     "year": "2026",
+     "journal": "BMJ Public Health"
+    },
+    {
+     "id": "PMID:42745801",
+     "doi": "10.3389/fpubh.2026.1867796",
+     "title": "Leveraging wearables to safeguard workers in a hotter climate.",
+     "year": "2026",
+     "journal": "Front Public Health"
+    },
+    {
+     "id": "PMID:38429747",
+     "doi": "10.1186/s12912-024-01770-x",
+     "title": "Poor personal protective equipment practices were associated with heat-related symptoms among Asian healthcare workers: a large-scale multi-national questionnaire survey.",
+     "year": "2024",
+     "journal": "BMC Nurs"
+    },
+    {
+     "id": "PMID:43024639",
+     "doi": "10.1371/journal.pgph.0007624",
+     "title": "Occupational health outcomes among migrant and non-migrant construction workers: A systematic review and narrative synthesis.",
+     "year": "2026",
+     "journal": "PLOS Glob Public Health"
+    },
+    {
+     "id": "PMID:39842863",
+     "doi": "10.1136/bmjpo-2024-002883",
+     "title": "Exceeding the limits of paediatric heat stress tolerance: the risk of losing a generation to climate inaction.",
+     "year": "2025",
+     "journal": "BMJ Paediatr Open"
+    },
+    {
+     "id": "PMID:41585940",
+     "doi": "10.5334/aogh.5016",
+     "title": "Temperature-Related Health Impacts: A Scoping Review and Benchmarking Exercise to Inform a Heat Action Plan.",
+     "year": "2026",
+     "journal": "Ann Glob Health"
+    }
+   ]
+  },
+  {
+   "id": "cr-csr-heat",
+   "index": "Crossref",
+   "query": "corporate social responsibility heat India Bangladesh Indonesia Thailand Philippines Nepal Sri Lanka",
+   "filters": "query.bibliographic, first 25",
+   "hits": 248969,
+   "ok": true,
+   "records": [
+    {
+     "id": "DOI:10.4324/9780203878187.ch8",
+     "doi": "10.4324/9780203878187.ch8",
+     "title": "Politics and governance in post-independence Sri Lanka",
+     "year": null,
+     "journal": "Routledge Handbook of South Asian Politics",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.4324/9780203878187.ch3",
+     "doi": "10.4324/9780203878187.ch3",
+     "title": "Sri Lanka’s independence",
+     "year": null,
+     "journal": "Routledge Handbook of South Asian Politics",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.4324/9780203878187.ch20",
+     "doi": "10.4324/9780203878187.ch20",
+     "title": "Ethnic conflict and the civil war in Sri Lanka",
+     "year": null,
+     "journal": "Routledge Handbook of South Asian Politics",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.56178/eh.v15i2.939",
+     "doi": "10.56178/eh.v15i2.939",
+     "title": "Una guía de las aves de India, Pakistán, Nepal, Bangladesh, Bután, Sri Lanka y las Maldivas",
+     "year": 2000,
+     "journal": "El Hornero",
+     "type": "journal-article"
+    },
+    {
+     "id": "DOI:10.4324/9780203878187.ch9",
+     "doi": "10.4324/9780203878187.ch9",
+     "title": "Nepal",
+     "year": null,
+     "journal": "Routledge Handbook of South Asian Politics",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.4324/9780203878187.ch2",
+     "doi": "10.4324/9780203878187.ch2",
+     "title": "India and Pakistan",
+     "year": null,
+     "journal": "Routledge Handbook of South Asian Politics",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.37966/ijkiu2026062094",
+     "doi": "10.37966/ijkiu2026062094",
+     "title": "Mandatory vs Voluntary Corporate Social Responsibility: A Comparative Analysis of Corporate Social Responsibility Practices in India and Sri Lanka",
+     "year": 2026,
+     "journal": "International Journal of KIU",
+     "type": "journal-article"
+    },
+    {
+     "id": "DOI:10.1515/9780691278971-058",
+     "doi": "10.1515/9780691278971-058",
+     "title": "Honeyguides",
+     "year": 2026,
+     "journal": "Birds of India",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1515/9780691278971-008",
+     "doi": "10.1515/9780691278971-008",
+     "title": "CLIMATE",
+     "year": 2026,
+     "journal": "Birds of India",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1515/9780691278971-090",
+     "doi": "10.1515/9780691278971-090",
+     "title": "Wrens",
+     "year": 2026,
+     "journal": "Birds of India",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1515/9780691278971-002",
+     "doi": "10.1515/9780691278971-002",
+     "title": "INTRODUCTION",
+     "year": 2026,
+     "journal": "Birds of India",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1515/9780691278971-099",
+     "doi": "10.1515/9780691278971-099",
+     "title": "Munias",
+     "year": 2026,
+     "journal": "Birds of India",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1515/9780691278971-016",
+     "doi": "10.1515/9780691278971-016",
+     "title": "Flamingos",
+     "year": 2026,
+     "journal": "Birds of India",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.4324/9780203878187.ch23",
+     "doi": "10.4324/9780203878187.ch23",
+     "title": "Economic development and sociopolitical change in Sri Lanka since Independence",
+     "year": null,
+     "journal": "Routledge Handbook of South Asian Politics",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1515/9780691278971-031",
+     "doi": "10.1515/9780691278971-031",
+     "title": "Ibisbill",
+     "year": 2026,
+     "journal": "Birds of India",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1515/9780691278971-019",
+     "doi": "10.1515/9780691278971-019",
+     "title": "Sandgrouse",
+     "year": 2026,
+     "journal": "Birds of India",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1515/9780691278971-067",
+     "doi": "10.1515/9780691278971-067",
+     "title": "Woodswallows",
+     "year": 2026,
+     "journal": "Birds of India",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1515/9780691278971-060",
+     "doi": "10.1515/9780691278971-060",
+     "title": "Falcons",
+     "year": 2026,
+     "journal": "Birds of India",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1515/9780691278971-036",
+     "doi": "10.1515/9780691278971-036",
+     "title": "Buttonquails",
+     "year": 2026,
+     "journal": "Birds of India",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1515/9780691278971-097",
+     "doi": "10.1515/9780691278971-097",
+     "title": "Leafbirds",
+     "year": 2026,
+     "journal": "Birds of India",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1515/9780691278971-007",
+     "doi": "10.1515/9780691278971-007",
+     "title": "GLOSSARY",
+     "year": 2026,
+     "journal": "Birds of India",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1515/9780691278971-032",
+     "doi": "10.1515/9780691278971-032",
+     "title": "Oystercatchers",
+     "year": 2026,
+     "journal": "Birds of India",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1515/9780691278971-106",
+     "doi": "10.1515/9780691278971-106",
+     "title": "REFERENCES",
+     "year": 2026,
+     "journal": "Birds of India",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1515/9780691278971-100",
+     "doi": "10.1515/9780691278971-100",
+     "title": "Accentors",
+     "year": 2026,
+     "journal": "Birds of India",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1515/9780691278971-048",
+     "doi": "10.1515/9780691278971-048",
+     "title": "Pelicans",
+     "year": 2026,
+     "journal": "Birds of India",
+     "type": "book-chapter"
+    }
+   ]
+  },
+  {
+   "id": "cr-csr-climate-adapt",
+   "index": "Crossref",
+   "query": "corporate social responsibility climate adaptation South Asia Southeast Asia",
+   "filters": "query.bibliographic, first 25",
+   "hits": 5930678,
+   "ok": true,
+   "records": [
+    {
+     "id": "DOI:10.1355/9789812308245-014",
+     "doi": "10.1355/9789812308245-014",
+     "title": "9. Corporate Social Responsibility in Southeast Asia",
+     "year": 2009,
+     "journal": "Southeast Asia in the Global Economy",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.32657/10356/70665",
+     "doi": "10.32657/10356/70665",
+     "title": "A tale of two states : explaining corporate social responsibility weaknesses of Chinese investments in Southeast Asia",
+     "year": null,
+     "journal": null,
+     "type": "dissertation"
+    },
+    {
+     "id": "DOI:10.1163/9789004273221_012",
+     "doi": "10.1163/9789004273221_012",
+     "title": "10 Institutional Dynamics of Climate Change Adaptation in Southeast Asia: The Role of ASEAN",
+     "year": 2014,
+     "journal": "Environmental and Climate Change in South and Southeast Asia",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.4324/9781315720180-9",
+     "doi": "10.4324/9781315720180-9",
+     "title": "Human rights and corporate social responsibility in Southeast Asia",
+     "year": 2018,
+     "journal": "Routledge Handbook of Human Rights in Asia",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1080/09584935.2016.1213541",
+     "doi": "10.1080/09584935.2016.1213541",
+     "title": "Corporate social responsibility and development in Pakistan",
+     "year": 2016,
+     "journal": "Contemporary South Asia",
+     "type": "journal-article"
+    },
+    {
+     "id": "DOI:10.1016/b978-0-85709-464-3.50006-4",
+     "doi": "10.1016/b978-0-85709-464-3.50006-4",
+     "title": "Globalization and corporate social responsibility: perspectives from South Asia",
+     "year": 2013,
+     "journal": "Globalization, Change and Learning in South Asia",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1177/02627280211034865",
+     "doi": "10.1177/02627280211034865",
+     "title": "The State, Business and Corporate Social Responsibility in India",
+     "year": 2021,
+     "journal": "South Asia Research",
+     "type": "journal-article"
+    },
+    {
+     "id": "DOI:10.4324/9781315734668",
+     "doi": "10.4324/9781315734668",
+     "title": "Corporate Social Responsibility, Public Relations and Community Engagement",
+     "year": 2018,
+     "journal": null,
+     "type": "monograph"
+    },
+    {
+     "id": "DOI:10.4324/9781003765417-3",
+     "doi": "10.4324/9781003765417-3",
+     "title": "Climate Disasters, Credit Risk, and Social Vulnerability in South Asia",
+     "year": 2026,
+     "journal": "Climate Change and Social Vulnerability in Asia",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.58837/chula.the.2016.1873",
+     "doi": "10.58837/chula.the.2016.1873",
+     "title": "LOCALIZATION OF CORPORATE SOCIAL RESPONSIBILITY STRATEGY OF KOREAN MULTINATIONAL CORPORATIONS IN SOUTHEAST ASIA: A COMPARATIVE STUDY OF THAILAND AND VIETNAM",
+     "year": null,
+     "journal": null,
+     "type": "dissertation"
+    },
+    {
+     "id": "DOI:10.4324/9780203864210",
+     "doi": "10.4324/9780203864210",
+     "title": "Corporate Social Responsibility in Asia",
+     "year": 2009,
+     "journal": null,
+     "type": "monograph"
+    },
+    {
+     "id": "DOI:10.1017/9781009783217",
+     "doi": "10.1017/9781009783217",
+     "title": "Adaptation of Southeast Asia to Climate Change",
+     "year": 2026,
+     "journal": null,
+     "type": "monograph"
+    },
+    {
+     "id": "DOI:10.1017/9781009783217.008",
+     "doi": "10.1017/9781009783217.008",
+     "title": "Conclusions",
+     "year": 2026,
+     "journal": "Adaptation of Southeast Asia to Climate Change",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1017/9781009783217.010",
+     "doi": "10.1017/9781009783217.010",
+     "title": "Index",
+     "year": 2026,
+     "journal": "Adaptation of Southeast Asia to Climate Change",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1017/9781009783217.009",
+     "doi": "10.1017/9781009783217.009",
+     "title": "References",
+     "year": 2026,
+     "journal": "Adaptation of Southeast Asia to Climate Change",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1017/9781009783217.007",
+     "doi": "10.1017/9781009783217.007",
+     "title": "Health",
+     "year": 2026,
+     "journal": "Adaptation of Southeast Asia to Climate Change",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1017/9781009783217.001",
+     "doi": "10.1017/9781009783217.001",
+     "title": "Introduction",
+     "year": 2026,
+     "journal": "Adaptation of Southeast Asia to Climate Change",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1017/9781009783217.004",
+     "doi": "10.1017/9781009783217.004",
+     "title": "Conservation",
+     "year": 2026,
+     "journal": "Adaptation of Southeast Asia to Climate Change",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1355/cs29-2c",
+     "doi": "10.1355/cs29-2c",
+     "title": "Climate Change, Weak States and the “ War on Terrorism” in South and Southeast Asia",
+     "year": 2007,
+     "journal": "Contemporary Southeast Asia",
+     "type": "journal-article"
+    },
+    {
+     "id": "DOI:10.1332/policypress/9781529200720.003.0001",
+     "doi": "10.1332/policypress/9781529200720.003.0001",
+     "title": "Towards an Ethos of Responsibility in Southeast Asia",
+     "year": 2019,
+     "journal": "The Responsibility to Provide in Southeast Asia",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.51600/jass.2022.7.3.33",
+     "doi": "10.51600/jass.2022.7.3.33",
+     "title": "Terrorism Situation and Counter-Terrorism Police Cooperation in South Asia and Southeast Asia",
+     "year": 2022,
+     "journal": "Asia Social Science Academy",
+     "type": "journal-article"
+    },
+    {
+     "id": "DOI:10.1017/9781009783217.002",
+     "doi": "10.1017/9781009783217.002",
+     "title": "The Political Economy of Adaptation",
+     "year": 2026,
+     "journal": "Adaptation of Southeast Asia to Climate Change",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.4324/9781315734668-1",
+     "doi": "10.4324/9781315734668-1",
+     "title": "Introduction",
+     "year": 2018,
+     "journal": "Corporate Social Responsibility, Public Relations and Community Engagement",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1177/09721509221123204",
+     "doi": "10.1177/09721509221123204",
+     "title": "Corporate Social Responsibility Towards Purchase Intention Across Regional Identity: A Comparison Between South Asia and Southeast Asia During COVID-19",
+     "year": 2022,
+     "journal": "Global Business Review",
+     "type": "journal-article"
+    },
+    {
+     "id": "DOI:10.4324/9781315734668-8",
+     "doi": "10.4324/9781315734668-8",
+     "title": "Conclusion",
+     "year": 2018,
+     "journal": "Corporate Social Responsibility, Public Relations and Community Engagement",
+     "type": "book-chapter"
+    }
+   ]
+  },
+  {
+   "id": "cr-csr-mandate",
+   "index": "Crossref",
+   "query": "mandatory corporate social responsibility India spending section 135",
+   "filters": "query.bibliographic, first 25",
+   "hits": 5562384,
+   "ok": true,
+   "records": [
+    {
+     "id": "DOI:10.2139/ssrn.5299041",
+     "doi": "10.2139/ssrn.5299041",
+     "title": "Customer Response to Corporate Social Responsibility: Evidence from Mandatory CSR Spending",
+     "year": 2025,
+     "journal": null,
+     "type": "posted-content"
+    },
+    {
+     "id": "DOI:10.47611/harp.101",
+     "doi": "10.47611/harp.101",
+     "title": "Section 135 and Corporate Social Responsibility in India: Analyzing Issues and Suggesting Reforms through a Global Lens",
+     "year": 2021,
+     "journal": null,
+     "type": "posted-content"
+    },
+    {
+     "id": "DOI:10.37966/ijkiu2026062094",
+     "doi": "10.37966/ijkiu2026062094",
+     "title": "Mandatory vs Voluntary Corporate Social Responsibility: A Comparative Analysis of Corporate Social Responsibility Practices in India and Sri Lanka",
+     "year": 2026,
+     "journal": "International Journal of KIU",
+     "type": "journal-article"
+    },
+    {
+     "id": "DOI:10.2139/ssrn.2898552",
+     "doi": "10.2139/ssrn.2898552",
+     "title": "Mandatory Corporate Social Responsibility: The India Experience",
+     "year": 2017,
+     "journal": "SSRN Electronic Journal",
+     "type": "journal-article"
+    },
+    {
+     "id": "DOI:10.1007/978-3-031-25984-5_300340",
+     "doi": "10.1007/978-3-031-25984-5_300340",
+     "title": "Companies Act of 2013, Section 135, Corporate Social Responsibility Voluntary Guidelines, Corporate Social Responsibility Policy Rules, 2014, Schedule VII",
+     "year": 2023,
+     "journal": "Encyclopedia of Sustainable Management",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.4324/9780203805343-8",
+     "doi": "10.4324/9780203805343-8",
+     "title": "Trajectory of corporate social responsibility in India",
+     "year": 2012,
+     "journal": "Corporate Social Responsibility in India",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.58837/chula.the.2025.598",
+     "doi": "10.58837/chula.the.2025.598",
+     "title": "From voluntary corporate social responsibility (CSR) to mandatory corporate responsibility: a comparative legal analysis of regulatory approaches in the mining sector in Indonesia, India, and the European Union, and implications for Myanmar",
+     "year": null,
+     "journal": null,
+     "type": "dissertation"
+    },
+    {
+     "id": "DOI:10.1007/s43621-026-04484-z",
+     "doi": "10.1007/s43621-026-04484-z",
+     "title": "Analysing the impact of mandatory Corporate Social Responsibility on manufacturing firms in India",
+     "year": 2026,
+     "journal": "Discover Sustainability",
+     "type": "journal-article"
+    },
+    {
+     "id": "DOI:10.1108/srj-04-2021-0174",
+     "doi": "10.1108/srj-04-2021-0174",
+     "title": "Customers’ response to mandatory corporate social responsibility in India: an empirical evidence",
+     "year": 2022,
+     "journal": "Social Responsibility Journal",
+     "type": "journal-article"
+    },
+    {
+     "id": "DOI:10.4324/9780203805343-11",
+     "doi": "10.4324/9780203805343-11",
+     "title": "Corporate social responsibility and public–private partnership in India",
+     "year": 2012,
+     "journal": "Corporate Social Responsibility in India",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.2139/ssrn.4499400",
+     "doi": "10.2139/ssrn.4499400",
+     "title": "Debt Markets Retort to Mandatory Corporate Social Responsibility",
+     "year": 2023,
+     "journal": null,
+     "type": "posted-content"
+    },
+    {
+     "id": "DOI:10.4324/9780203805343-10",
+     "doi": "10.4324/9780203805343-10",
+     "title": "Corporate social responsibility and small and medium enterprises in India",
+     "year": 2012,
+     "journal": "Corporate Social Responsibility in India",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.2139/ssrn.3617821",
+     "doi": "10.2139/ssrn.3617821",
+     "title": "Mandatory Corporate Social Responsibility in India: A Serious Endeavour to Make Corporations ‘Social Institutions’ or a Cruel Joke?",
+     "year": 2017,
+     "journal": "SSRN Electronic Journal",
+     "type": "journal-article"
+    },
+    {
+     "id": "DOI:10.4018/978-1-6684-5590-6.ch081",
+     "doi": "10.4018/978-1-6684-5590-6.ch081",
+     "title": "Mandatory Corporate Social Responsibility and After That?",
+     "year": 2022,
+     "journal": "Research Anthology on Developing Socially Responsible Businesses",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1177/0970238520150301",
+     "doi": "10.1177/0970238520150301",
+     "title": "Mandatory Corporate Social Responsibility Obligation in India: Issues, Challenges and Opportunities",
+     "year": 2015,
+     "journal": "Abhigyan",
+     "type": "journal-article"
+    },
+    {
+     "id": "DOI:10.1007/978-981-10-5323-8_9",
+     "doi": "10.1007/978-981-10-5323-8_9",
+     "title": "Social Media Marketing, Corporate Social Responsibility, and Social Change in India",
+     "year": 2018,
+     "journal": "Social Media Marketing",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1017/9781108579360.011",
+     "doi": "10.1017/9781108579360.011",
+     "title": "The Dynamics of CSR, Mandatory CSR Laws, and Corporate Social Performance in India",
+     "year": 2019,
+     "journal": "Corporate Social Responsibility in Developing and Emerging Markets",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1007/978-3-642-28036-8_101032",
+     "doi": "10.1007/978-3-642-28036-8_101032",
+     "title": "Mandatory Social and Environmental Standard",
+     "year": 2013,
+     "journal": "Encyclopedia of Corporate Social Responsibility",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1007/978-3-031-81469-3_2",
+     "doi": "10.1007/978-3-031-81469-3_2",
+     "title": "What Influences Companies to Go Beyond Mandatory Corporate Social Responsibility Rule? Empirical Evidence from India",
+     "year": 2025,
+     "journal": "World Sustainability Series",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1002/joe.22291",
+     "doi": "10.1002/joe.22291",
+     "title": "Corporate Social Responsibility Expenditure and Financial Performance: The Case of Optional Spending and Mandatory Reporting in India",
+     "year": 2025,
+     "journal": "Global Business and Organizational Excellence",
+     "type": "journal-article"
+    },
+    {
+     "id": "DOI:10.1016/j.bar.2024.101356",
+     "doi": "10.1016/j.bar.2024.101356",
+     "title": "Mandatory corporate social responsibility spending, family control, and the cost of debt",
+     "year": 2025,
+     "journal": "The British Accounting Review",
+     "type": "journal-article"
+    },
+    {
+     "id": "DOI:10.2139/ssrn.4473198",
+     "doi": "10.2139/ssrn.4473198",
+     "title": "Should We Regulate Corporate Social Responsibility Spending?",
+     "year": 2023,
+     "journal": null,
+     "type": "posted-content"
+    },
+    {
+     "id": "DOI:10.4324/9780203805343-9",
+     "doi": "10.4324/9780203805343-9",
+     "title": "Corporate social responsibility: articulation of Gandhian Trusteeship",
+     "year": 2012,
+     "journal": "Corporate Social Responsibility in India",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.9774/gleaf.9781783534821_8",
+     "doi": "10.9774/gleaf.9781783534821_8",
+     "title": "Policy discourse and mandatory CSR in India",
+     "year": null,
+     "journal": "Development-Oriented Corporate Social Responsibility Volume 2: Locally Led Initiatives in Developing Economies",
+     "type": "book-chapter"
+    },
+    {
+     "id": "DOI:10.1007/978-3-642-28036-8_700",
+     "doi": "10.1007/978-3-642-28036-8_700",
+     "title": "Mandatory CSR",
+     "year": 2013,
+     "journal": "Encyclopedia of Corporate Social Responsibility",
+     "type": "book-chapter"
+    }
+   ]
+  }
+ ]
+}

@@ -163,5 +163,12 @@ export function createServer() {
     annotations: RO
   }, async ({ country }) => wrap(() => { if (!country) return reply({ results: C.listScaffold() }, C.SCAFFOLD_URL, [C.CAVEATS.scaffold]); const r = C.countryScaffold(country); return reply(r, r.url, [C.CAVEATS.scaffold]); }));
 
+  s.registerTool("get_csr_rules", {
+    title: "Company giving (CSR) rules and heat, for a covered country",
+    description: "Common Shade's checked lines on corporate social responsibility (CSR) rules in one covered country in South or Southeast Asia (Bangladesh, India, Indonesia, Nepal, the Philippines, Sri Lanka, Thailand), each with its source and check, the heat protections and implementers it speaks to (Common Shade's reading), and four common questions (running costs, public bodies, staff costs, more than one year) answered only from checked lines, otherwise 'not found in the sources read', which is not a no. Give a protection (water, shade, cooling, warn, health, income, green, data) to keep only the lines that speak to it. Give no country for the list. No company named, no score, no eligibility verdict, no spending figure; not legal or tax advice.",
+    inputSchema: z.object({ country: z.string().min(2).max(40).optional().describe("Country code or name, for example 'in', 'India' or 'Sri Lanka'"), protection: z.string().max(20).optional().describe("A heat protection id, for example 'water' or 'cooling'") }).strict(),
+    annotations: RO
+  }, async ({ country, protection }) => wrap(() => { if (!country) return reply(C.listCsr(), C.CSR_URL, [C.CAVEATS.csr]); const r = C.csrRules(country, protection); return reply(r, r.url, [C.CAVEATS.csr]); }));
+
   return s;
 }

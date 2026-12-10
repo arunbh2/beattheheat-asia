@@ -125,6 +125,25 @@ ok(read("llms.txt").includes("/understand/csr/"), "listed in llms.txt");
   ok(sig.length > 0 && sig.every(s => s.relevance && s.read && s.read.startsWith(`/${T.PAGE.slug}/`)), `Signals records under "csr" (${sig.length}) state their heat relevance and link the page`, "node research/2026-12/csr-100x/signals.js");
   ok(fs.existsSync(path.join(ROOT, "research/2026-12/csr-100x/BASELINE.md")), "the baseline is written", "node research/2026-12/csr-100x/baseline.js"); }
 
+// Phase 4: open data, API and MCP, country sheets, translation drafts kept off the site, the evidence scan
+{ const J = JSON.parse(read("data/static/csr-rules.json")), raw = read("data/static/csr-rules.json");
+  ok(raw.length < 100000, `csr-rules.json is under 100 KB (${raw.length} bytes)`, BUILD);
+  const names = J.countries.map(c => c.name);
+  ok(names.join() === [...names].sort((a, b) => a.localeCompare(b)).join() && names.length === Object.keys(T.COUNTRIES).length, "open data lists every covered country, alphabetically");
+  ok(J.countries.every(c => { const sh = T.gate(T.COUNTRIES[c.code].lines).shown; return c.lines.length === sh.length && c.lines.every((l, i) => l.line === sh[i].text && l.source && l.source.check === "checked"); }), "open data holds only shown lines, each with its checked source", BUILD);
+  ok(J.countries.every(c => c.common.length === W.COMMON.length && c.common.every(q => (q.answer === "found") === (q.lines.length > 0) && ["found", "not found in the sources read"].includes(q.answer))), "open data keeps \"found\" and \"not found in the sources read\" apart, never a no");
+  ok(!/"(score|rank|eligib\w*|spend\w*_amount)"\s*:/i.test(raw) && J.not_advice === W.NOT_ADVICE, "open data has no score, rank or eligibility field, and carries the not-advice note");
+  const bundle = path.join(ROOT, "workers/api/src/data/bundle.json");
+  ok(read("workers/api/src/index.ts").includes('case "csr-rules"') && read("workers/api/src/mcp.ts").includes('"get_csr_rules"') && read("workers/api/src/openapi.ts").includes('"/v1/csr-rules/{id}"') && require("./for-ai-text.js").API_TOOLS.some(t => t[0] === "get_csr_rules"), "the partner API serves /v1/csr-rules and the MCP tool get_csr_rules, listed on /for-ai/");
+  ok(!fs.existsSync(bundle) || !!JSON.parse(fs.readFileSync(bundle, "utf8")).csr_rules, "the API bundle carries the CSR rules", "node tools/build-api-bundle.js");
+  const missing = Object.entries(T.COUNTRIES).filter(([code, c]) => { const f = path.join(ROOT, "print", `csr-${code}`, "index.html"); if (!fs.existsSync(f)) return true; const h = fs.readFileSync(f, "utf8"), e = x => x.replace(/&/g, "&amp;").replace(/"/g, "&quot;");
+    return !h.includes(e(W.COMMON_W.h)) || !h.includes(e(W.NOT_ADVICE)) || !T.answers(code).every(a => h.includes(e(a.q))) || !H.includes(`/print/csr-${code}/`); }).map(([, c]) => c.name);
+  ok(!missing.length, `each country has a two-page sheet with its common questions and the not-advice note, linked from its box${missing.length ? ` (missing: ${missing.join(", ")})` : ""}`, BUILD);
+  const dr = JSON.parse(read("research/2026-12/csr-100x/translations/drafts.json")), pub = H + read("llms-full.txt") + read("print/csr/index.html");
+  ok(/^\s*- research\/2026-12\/csr-100x\/translations$/m.test(read("_config.yml")) && Object.values(dr.drafts).every(d => !pub.includes(d.short) && !pub.includes(d.none)), "the translation drafts stay off the site until a speaker reviews them");
+  const scan = JSON.parse(read("research/2026-12/csr-100x/scan/search-log.json"));
+  ok(scan.searches.length > 0 && scan.searches.every(x => x.ok) && fs.existsSync(path.join(ROOT, "research/2026-12/csr-100x/scan/screen.json")), "the evidence scan is logged and screened", "NODE_USE_ENV_PROXY=1 node research/2026-12/csr-100x/scan/search.js"); }
+
 // voice: no should/must or em dashes in Common Shade's own words; no named person
 const own = JSON.stringify([W, W.PLACE.city("X", "Y"), T.PAGE, Object.values(T.COUNTRIES).map(c => [c.kind, c.fit, c.reading, c.questions, c.checklist])]);
 ok(!/\b(should|must)\b/i.test(own) && !/—/.test(own + JSON.stringify(T.ALL().map(c => c.text))), "voice: no should or must in Common Shade's own words, no em dashes");

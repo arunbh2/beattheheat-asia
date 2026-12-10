@@ -22,6 +22,7 @@ export const CAVEATS = {
   finance: "An index of documents read on Common Shade's Fund lenses, with each document's check: 'checked' means it opened and its own words were found, not that Common Shade endorses it. Not financial, regulatory or investment advice.",
   water: "Modelled figures for one grid point near each city centre, not measurements and not a reading of water supply in any ward or home. They are not a stress level, a forecast of shortage or a ranking of cities; cities are listed alphabetically. null means not available, never zero.",
   scaffold: "Common Shade's checked records for one country, stage by stage: a record shows only what its sources were found to say. 'Not found in the sources read' describes the records, not the country. Projections are country averages of a model ensemble and city heat-stress figures are modelled estimates, not measurements. Countries are never compared, scored or ranked. Not legal, financial or investment advice.",
+  csr: "Checked lines on company giving (CSR) rules, country by country: a line shows only once its source opened and its words were found. 'Not found in the sources read' describes the lines read, not the country's rules: it is not a no. Protections and implementers are Common Shade's reading of each line. No company is named, nothing is scored, no eligibility is judged and no spending figure is given. Countries are never compared or ranked. Not legal, tax or investment advice.",
   city_live: "Live heat stress (WBGT) is estimated in the reader's browser from Open-Meteo on the city page and is not stored; air quality (PM2.5) is not part of Common Shade's data."
 };
 
@@ -268,4 +269,30 @@ export function countryScaffold(q: string) {
   const c = S.countries.find((x: any) => norm(x.slug) === k || norm(x.name) === k || norm(x.iso3) === k);
   if (!c) throw new ApiError(404, `No covered country '${q}'`, `Countries: ${S.countries.map((x: any) => x.slug).join(", ")}`);
   return { ...c, url: `${SITE}/countries/${c.slug}/#stage-by-stage`, workbook: `${SCAFFOLD_URL}?country=${c.slug}`, stages: S.stages, types: S.types, levers: Object.fromEntries(S.levers.map((l: any) => [l.id, { ...l, ...(c.levers[l.id] || {}) }])), finance_questions: S.finance_questions };
+}
+
+// ---- company giving and heat: data/static/csr-rules.json, bundled at build ----
+export const CSR_URL = `${SITE}/understand/csr/`;
+function needCsr() {
+  const R = data.csr_rules;
+  if (!R || !Array.isArray(R.countries)) throw new ApiError(503, "The CSR rules are not in this build", `See ${CSR_URL}`);
+  return R;
+}
+// every covered country, alphabetical, with its kind of rule and how many checked lines (never a score)
+export function listCsr() {
+  const R = needCsr();
+  return { results: R.countries.map((c: any) => ({ id: c.code, name: c.name, kind: c.kind, lines: c.lines.length, url: c.url })), protections: R.protections, implementers: R.implementers, not_advice: R.not_advice };
+}
+// one country's checked lines, optionally only those that speak to one protection ("all" lines always stay)
+export function csrRules(q: string, protection?: string) {
+  const R = needCsr(), k = norm(q);
+  const c = R.countries.find((x: any) => norm(x.code) === k || norm(x.name) === k);
+  if (!c) throw new ApiError(404, `No covered country '${q}'`, `Countries: ${R.countries.map((x: any) => x.code + " (" + x.name + ")").join(", ")}`);
+  let lines = c.lines;
+  if (protection) {
+    const p = norm(protection), ids = R.protections.map((x: any) => x.id);
+    if (!ids.includes(p)) throw new ApiError(400, `No protection '${protection}'`, `Protections: ${ids.join(", ")}`);
+    lines = lines.filter((l: any) => l.protections.includes("all") || l.protections.includes(p));
+  }
+  return { ...c, lines, protection: protection ? norm(protection) : null, not_advice: R.not_advice, not_found: R.not_found, reading: R.reading, evidence: R.evidence };
 }

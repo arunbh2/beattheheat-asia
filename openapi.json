@@ -619,6 +619,37 @@
         }
       }
     },
+    "/data/static/csr-rules.json": {
+      "get": {
+        "operationId": "getDataStaticCsrRulesJson",
+        "summary": "the checked lines on company giving (CSR) rules in the seven covered countries, each with its source and check, the heat protections it speaks to (Common Shade's reading) and four common questions answered only from checked lines; no company, score or spending figure",
+        "description": "the checked lines on company giving (CSR) rules in the seven covered countries, each with its source and check, the heat protections it speaks to (Common Shade's reading) and four common questions answered only from checked lines; no company, score or spending figure. A plain static file: no key, no login.",
+        "tags": [
+          "data"
+        ],
+        "responses": {
+          "200": {
+            "description": "The file.",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": [
+                    "object",
+                    "array"
+                  ]
+                },
+                "example": {
+                  "about": "Company giving and heat: what CSR can fund: the checked lines on corporate social responsibility (CSR) rules in the seven covered countries, as read on https://beattheheat.asia/understand/csr/.",
+                  "licence": "CC BY 4.0 (Common Shade's words); sources remain their owners'",
+                  "page": "https://beattheheat.asia/understand/csr/",
+                  "reading": "protections and implementers are Common Shade's reading of each line's own words; kind and reading are Common Shade's, labelled."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "/v1/water/pulse.json": {
       "get": {
         "operationId": "getV1WaterPulseJson",

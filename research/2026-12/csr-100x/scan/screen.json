@@ -1,0 +1,16 @@
+{
+ "about": "Screening of every record in search-log.json, by title (and abstract where the title left it open). Include: a study of company money (CSR, corporate philanthropy, employer-funded programmes) reaching heat protection in a covered country. A record is screened, not graded; exclusion says nothing about its quality.",
+ "date": "2026-12-10",
+ "screened": 198,
+ "included": [],
+ "notes": [
+  "No record returned by these searches reads company money and heat protection together in a covered country.",
+  "Records on mandatory CSR in India (spending patterns, firm performance, cost of debt, customer response) are out of scope by the owner decision of 10 December 2026: no company spending figures.",
+  "PPR295318 (2021) reads the Ministry of Corporate Affairs notifications on Schedule VII during COVID-19; the page already rests that point on the Press Information Bureau release (line inWages), so it was not staged.",
+  "Records on employer heat-stress programmes speak of workplace measures, which the workplace heat law page covers; none names CSR or company giving as the source of the money.",
+  "Tobacco-industry records matched the word CSR and are unrelated to heat."
+ ],
+ "excluded_reason": {
+  "off-topic (no company money and heat together)": 198
+ }
+}

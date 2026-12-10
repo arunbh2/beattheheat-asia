@@ -1,0 +1,1255 @@
+{
+ "about": "Company giving and heat: what CSR can fund: the checked lines on corporate social responsibility (CSR) rules in the seven covered countries, as read on https://beattheheat.asia/understand/csr/.",
+ "licence": "CC BY 4.0 (Common Shade's words); sources remain their owners'",
+ "page": "https://beattheheat.asia/understand/csr/",
+ "not_advice": "This page explains how corporate social responsibility rules are written and where heat protection could sit among them. It is not legal, tax, accounting or financial advice, it does not say whether any spending qualifies under any rule, and it rates no company. Rules change; check the current text, and ask a qualified adviser and the company's own CSR team before acting.",
+ "reading": "protections and implementers are Common Shade's reading of each line's own words; kind and reading are Common Shade's, labelled.",
+ "not_found": "\"Not found in the sources read\" describes the lines read here, not the country's rules. It is not a no.",
+ "protections": [
+  {
+   "id": "water",
+   "label": "Drinking water points and refill"
+  },
+  {
+   "id": "shade",
+   "label": "Shade, cool roofs and cooler buildings"
+  },
+  {
+   "id": "cooling",
+   "label": "Cooling spaces open by day and night"
+  },
+  {
+   "id": "warn",
+   "label": "Heat warnings that reach people"
+  },
+  {
+   "id": "health",
+   "label": "Health facilities ready for heat"
+  },
+  {
+   "id": "income",
+   "label": "Rest without losing a day's income"
+  },
+  {
+   "id": "green",
+   "label": "Trees, green and blue spaces"
+  },
+  {
+   "id": "data",
+   "label": "Heat risk mapping and local data"
+  }
+ ],
+ "implementers": [
+  {
+   "id": "company",
+   "label": "The company itself"
+  },
+  {
+   "id": "ngo",
+   "label": "A registered NGO, trust or foundation"
+  },
+  {
+   "id": "public",
+   "label": "A government department or disaster authority"
+  },
+  {
+   "id": "city",
+   "label": "A city or local body"
+  }
+ ],
+ "countries": [
+  {
+   "code": "bd",
+   "name": "Bangladesh",
+   "kind": "A rule for banks and financial institutions; reporting for listed companies",
+   "url": "https://beattheheat.asia/understand/csr/#c-bd",
+   "tool": "https://beattheheat.asia/understand/csr/?c=bd#prepare",
+   "lines": [
+    {
+     "line": "Bangladesh Bank's 2022 guideline sets out how banks and financial institutions are to use their CSR funds, naming education, health, and climate and environment, with disaster among the uses.",
+     "source": {
+      "id": "csr-bd-ds-delineates",
+      "title": "BB delineates CSR fund use",
+      "publisher": "The Daily Star",
+      "year": 2022,
+      "url": "https://www.thedailystar.net/node/2936676",
+      "check": "checked"
+     },
+     "protections": [
+      "health",
+      "green",
+      "warn"
+     ],
+     "implementers": [
+      "ngo",
+      "public",
+      "city"
+     ]
+    },
+    {
+     "line": "Bangladesh Bank now asks banks and financial institutions to submit an annual CSR budget to it, by February.",
+     "source": {
+      "id": "csr-bd-unb-budget",
+      "title": "Bangladesh Bank mandates annual CSR budget submission for banks and financial institutions",
+      "publisher": "United News of Bangladesh",
+      "year": 2025,
+      "url": "https://unb.com.bd/category/Business/bangladesh-bank-mandates-annual-csr-budget-submission-for-banks-and-financial-institutions/167821",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "all"
+     ]
+    },
+    {
+     "line": "In 2022, The Business Standard reported banks overspending by 73% on disaster management, bypassing the CSR directives.",
+     "source": {
+      "id": "csr-bd-tbs-disaster",
+      "title": "Banks overspend on disaster management, bypassing CSR directives",
+      "publisher": "The Business Standard",
+      "year": 2022,
+      "url": "https://www.tbsnews.net/economy/banking/banks-overspend-73-disaster-management-bypassing-csr-directives-521026",
+      "check": "checked"
+     },
+     "protections": [
+      "warn",
+      "health"
+     ],
+     "implementers": [
+      "public"
+     ]
+    },
+    {
+     "line": "The IFRS Foundation's profile of Bangladesh describes how the Financial Reporting Council and Bangladesh Bank approach IFRS S1 and IFRS S2 sustainability disclosure for listed companies and banks.",
+     "source": {
+      "id": "csr-bd-ifrs",
+      "title": "Jurisdictional profile: Bangladesh",
+      "publisher": "IFRS Foundation",
+      "year": 2025,
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/bangladesh-ifrs-profile.pdf",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "company"
+     ]
+    },
+    {
+     "line": "Bangladesh Bank's sustainability rating of banks and financial institutions counts their CSR spending on health, education and the Climate Risk Fund, and names humanitarian relief and disaster response among CSR engagements.",
+     "source": {
+      "id": "cx-bd-sbfn-sfd04",
+      "title": "SFD Circular No. 04 of 2023: sustainability rating of banks and financial institutions (copy)",
+      "publisher": "Bangladesh Bank (copy held by the Sustainable Banking and Finance Network)",
+      "year": 2023,
+      "url": "https://data.sbfnetwork.org/sites/default/files/oct222023sfd04new.pdf",
+      "check": "checked"
+     },
+     "protections": [
+      "health",
+      "warn"
+     ],
+     "implementers": [
+      "company"
+     ]
+    }
+   ],
+   "common": [
+    {
+     "id": "running",
+     "question": "Can CSR money pay running costs, such as upkeep, water or power?",
+     "answer": "not found in the sources read",
+     "lines": []
+    },
+    {
+     "id": "public",
+     "question": "Can it go through a government body or a city?",
+     "answer": "not found in the sources read",
+     "lines": []
+    },
+    {
+     "id": "staff",
+     "question": "Can it pay staff?",
+     "answer": "not found in the sources read",
+     "lines": []
+    },
+    {
+     "id": "years",
+     "question": "Can it cover several years?",
+     "answer": "not found in the sources read",
+     "lines": []
+    }
+   ],
+   "reading": "Bangladesh's CSR rule is written for banks and financial institutions. For other companies, the rules read here ask for reporting rather than spending."
+  },
+  {
+   "code": "in",
+   "name": "India",
+   "kind": "A share of profit, by law, under the Companies Act",
+   "url": "https://beattheheat.asia/understand/csr/#c-in",
+   "tool": "https://beattheheat.asia/understand/csr/?c=in#prepare",
+   "lines": [
+    {
+     "line": "Schedule VII of the Companies Act lists the activities CSR money can fund. They include preventive health care, sanitation and safe drinking water; environmental sustainability, ecological balance and agroforestry; rural development and slum area development; and disaster management, including relief, rehabilitation and reconstruction.",
+     "source": {
+      "id": "csr-in-sched7",
+      "title": "Schedule VII to the Companies Act, 2013 (consolidated)",
+      "publisher": "ca2013.com",
+      "year": 2024,
+      "url": "https://ca2013.com/?p=1551",
+      "check": "checked"
+     },
+     "protections": [
+      "water",
+      "shade",
+      "cooling",
+      "warn",
+      "health",
+      "income",
+      "green",
+      "data"
+     ],
+     "implementers": [
+      "all"
+     ]
+    },
+    {
+     "line": "The 2021 amendment rules say who can carry out CSR work for a company: the company itself, or an implementing agency such as a registered trust, society or section 8 company, which registers with Form CSR-1.",
+     "source": {
+      "id": "csr-in-rules-2021-copy",
+      "title": "Companies (Corporate Social Responsibility Policy) Amendment Rules, 2021 (copy)",
+      "publisher": "Ministry of Corporate Affairs, India",
+      "year": 2021,
+      "url": "https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "company",
+      "ngo"
+     ]
+    },
+    {
+     "line": "The same rules limit administrative overheads, ask for an impact assessment of larger projects, and send unspent money from an ongoing project to an Unspent CSR Account.",
+     "source": {
+      "id": "csr-in-rules-2021-copy",
+      "title": "Companies (Corporate Social Responsibility Policy) Amendment Rules, 2021 (copy)",
+      "publisher": "Ministry of Corporate Affairs, India",
+      "year": 2021,
+      "url": "https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "all"
+     ]
+    },
+    {
+     "line": "RSM's summary of the revised rules covers the five percent limit on overheads, impact assessment, ongoing projects, unspent money and capital assets created through CSR.",
+     "source": {
+      "id": "csr-in-rsm",
+      "title": "Corporate Social Responsibility: the revised regime",
+      "publisher": "RSM India",
+      "year": 2021,
+      "url": "https://www.rsm.global/india/sites/default/files/media/RSM%20India/Publications/2021/rsm_newsflash_-_corporate_social_responsibility_csr_the_revised_regime_-_february_2021.pdf",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "all"
+     ]
+    },
+    {
+     "line": "A capital asset created with CSR money is to be held by the implementing agency, a public authority or the beneficiaries, as the rules list, and the CSR committee draws up an Annual Action Plan for the board.",
+     "source": {
+      "id": "csr-in-rules-2021-copy",
+      "title": "Companies (Corporate Social Responsibility Policy) Amendment Rules, 2021 (copy)",
+      "publisher": "Ministry of Corporate Affairs, India",
+      "year": 2021,
+      "url": "https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf",
+      "check": "checked"
+     },
+     "protections": [
+      "water",
+      "shade",
+      "cooling",
+      "green"
+     ],
+     "implementers": [
+      "all"
+     ]
+    },
+    {
+     "line": "In 2020, the government clarified that contributions to State Disaster Management Authorities for COVID-19 count as CSR spending under Schedule VII's item on disaster management.",
+     "source": {
+      "id": "csr-in-pib-sdma",
+      "title": "Clarification on CSR contributions to State Disaster Management Authorities",
+      "publisher": "Press Information Bureau, India",
+      "year": 2020,
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1613404",
+      "check": "checked"
+     },
+     "protections": [
+      "warn",
+      "health",
+      "cooling"
+     ],
+     "implementers": [
+      "public"
+     ]
+    },
+    {
+     "line": "Invest India's summary of the same clarifications covers PM CARES, Chief Minister relief funds and ex-gratia payments, showing that what counts in a disaster is set out by clarification as well as by the Act.",
+     "source": {
+      "id": "csr-in-ndma-faq",
+      "title": "Frequently asked questions on CSR (COVID-19)",
+      "publisher": "Invest India",
+      "year": 2020,
+      "url": "https://www.investindia.gov.in/team-india-blogs/frequently-asked-questions-faqs-csr-clarification-mca",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "public"
+     ]
+    },
+    {
+     "line": "The ministry's 2021 answers to common questions class salary and training for staff in a company's CSR division as administrative overheads, within the overheads limit, while the salaries of staff such as teachers on a project count as the project's cost.",
+     "source": {
+      "id": "cx-in-faq-taxguru",
+      "title": "MCA issues updated FAQs on corporate social responsibility (CSR): General Circular No. 14/2021 (text)",
+      "publisher": "TaxGuru",
+      "year": 2021,
+      "url": "https://taxguru.in/company-law/mca-issues-updated-faqs-corporate-social-responsibility-csr.html",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "all"
+     ]
+    },
+    {
+     "line": "In 2020, asked whether salaries and wages paid during the lockdown could count as CSR spending, the government called them a contractual and statutory obligation of the company, and a moral obligation of employers during the lockdown.",
+     "source": {
+      "id": "csr-in-pib-sdma",
+      "title": "Clarification on CSR contributions to State Disaster Management Authorities",
+      "publisher": "Press Information Bureau, India",
+      "year": 2020,
+      "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=1613404",
+      "check": "checked"
+     },
+     "protections": [
+      "income"
+     ],
+     "implementers": [
+      "all"
+     ]
+    },
+    {
+     "line": "An overview of the 2021 rules records that an ongoing project is a multi-year project with timelines of up to three years, not counting the financial year in which it began.",
+     "source": {
+      "id": "cx-in-rules-jica",
+      "title": "CSR compliance in India: an overview of the Act, the 2014 Rules and the 2021 Amendment Rules",
+      "publisher": "JICA India office",
+      "year": 2021,
+      "url": "https://www.jica.go.jp/india/office/others/ku57pq00003tsps1-att/20210922_03.pdf",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "all"
+     ]
+    },
+    {
+     "line": "The same overview records that a company can carry out CSR through a section 8 company, a registered public trust or a registered society, including one established by the Central or State Government, or through an entity set up by an Act of Parliament or a state legislature.",
+     "source": {
+      "id": "cx-in-rules-jica",
+      "title": "CSR compliance in India: an overview of the Act, the 2014 Rules and the 2021 Amendment Rules",
+      "publisher": "JICA India office",
+      "year": 2021,
+      "url": "https://www.jica.go.jp/india/office/others/ku57pq00003tsps1-att/20210922_03.pdf",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "public",
+      "ngo"
+     ]
+    }
+   ],
+   "common": [
+    {
+     "id": "running",
+     "question": "Can CSR money pay running costs, such as upkeep, water or power?",
+     "answer": "not found in the sources read",
+     "lines": []
+    },
+    {
+     "id": "public",
+     "question": "Can it go through a government body or a city?",
+     "answer": "found",
+     "lines": [
+      "The same overview records that a company can carry out CSR through a section 8 company, a registered public trust or a registered society, including one established by the Central or State Government, or through an entity set up by an Act of Parliament or a state legislature.",
+      "In 2020, the government clarified that contributions to State Disaster Management Authorities for COVID-19 count as CSR spending under Schedule VII's item on disaster management."
+     ]
+    },
+    {
+     "id": "staff",
+     "question": "Can it pay staff?",
+     "answer": "found",
+     "lines": [
+      "The ministry's 2021 answers to common questions class salary and training for staff in a company's CSR division as administrative overheads, within the overheads limit, while the salaries of staff such as teachers on a project count as the project's cost.",
+      "In 2020, asked whether salaries and wages paid during the lockdown could count as CSR spending, the government called them a contractual and statutory obligation of the company, and a moral obligation of employers during the lockdown."
+     ]
+    },
+    {
+     "id": "years",
+     "question": "Can it cover several years?",
+     "answer": "found",
+     "lines": [
+      "An overview of the 2021 rules records that an ongoing project is a multi-year project with timelines of up to three years, not counting the financial year in which it began."
+     ]
+    }
+   ],
+   "reading": "In India, heat protection is eligible through several Schedule VII items rather than one. A State Disaster Management Authority, which often leads the heat action plan, can be a CSR partner."
+  },
+  {
+   "code": "id",
+   "name": "Indonesia",
+   "kind": "A duty for companies working with natural resources",
+   "url": "https://beattheheat.asia/understand/csr/#c-id",
+   "tool": "https://beattheheat.asia/understand/csr/?c=id#prepare",
+   "lines": [
+    {
+     "line": "Article 74 of Law No. 40 of 2007 on limited liability companies requires companies doing business in, or related to, natural resources to carry out social and environmental responsibility.",
+     "source": {
+      "id": "csr-id-ii",
+      "title": "Company law in Indonesia",
+      "publisher": "Indonesia Investments",
+      "year": 2020,
+      "url": "https://www.indonesia-investments.com/business/foreign-investment/company-law-indonesia/item8311",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "all"
+     ]
+    },
+    {
+     "line": "Government Regulation 47 of 2012 says this responsibility is planned in the company's annual work plan, budgeted as a company cost with regard to propriety and fairness, and reported in the annual report.",
+     "source": {
+      "id": "csr-id-pp47-html",
+      "title": "PP 47/2012 tentang Tanggung Jawab Sosial dan Lingkungan Perseroan Terbatas (full text)",
+      "publisher": "Ministry of Finance, Indonesia (JDIH)",
+      "year": 2012,
+      "url": "https://jdih.kemenkeu.go.id/fulltext/2012/47tahun2012pp.htm",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "all"
+     ]
+    },
+    {
+     "line": "The regulation provides for sanctions where companies do not carry out the responsibility, and for recognition of those that do.",
+     "source": {
+      "id": "csr-id-pp47-html",
+      "title": "PP 47/2012 tentang Tanggung Jawab Sosial dan Lingkungan Perseroan Terbatas (full text)",
+      "publisher": "Ministry of Finance, Indonesia (JDIH)",
+      "year": 2012,
+      "url": "https://jdih.kemenkeu.go.id/fulltext/2012/47tahun2012pp.htm",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "all"
+     ]
+    },
+    {
+     "line": "Surabaya's regional regulation No. 2 of 2021 on company social and environmental responsibility gives a forum set up under it the role of mediator and facilitator between the parties.",
+     "source": {
+      "id": "cx-id-surabaya-perda",
+      "title": "Peraturan Daerah Kota Surabaya tentang penyelenggaraan tanggung jawab sosial dan lingkungan perusahaan",
+      "publisher": "Pemerintah Kota Surabaya (JDIH)",
+      "year": 2021,
+      "url": "https://jdih.surabaya.go.id/peraturan/3913",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "city",
+      "public"
+     ]
+    },
+    {
+     "line": "Under Cirebon regency's CSR regulation, the local government can propose priority needs and companies carry them out, a news report records.",
+     "source": {
+      "id": "cx-id-hukumonline-cirebon",
+      "title": "Pemkab Cirebon terapkan perda CSR untuk percepat pembangunan daerah",
+      "publisher": "Hukumonline",
+      "year": 2025,
+      "url": "https://www.hukumonline.com/berita/a/pemkab-cirebon-terapkan-perda-csr-untuk-percepat-pembangunan-daerah-lt68c134ac8d9ff",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "city",
+      "public"
+     ]
+    }
+   ],
+   "common": [
+    {
+     "id": "running",
+     "question": "Can CSR money pay running costs, such as upkeep, water or power?",
+     "answer": "not found in the sources read",
+     "lines": []
+    },
+    {
+     "id": "public",
+     "question": "Can it go through a government body or a city?",
+     "answer": "found",
+     "lines": [
+      "Surabaya's regional regulation No. 2 of 2021 on company social and environmental responsibility gives a forum set up under it the role of mediator and facilitator between the parties.",
+      "Under Cirebon regency's CSR regulation, the local government can propose priority needs and companies carry them out, a news report records."
+     ]
+    },
+    {
+     "id": "staff",
+     "question": "Can it pay staff?",
+     "answer": "not found in the sources read",
+     "lines": []
+    },
+    {
+     "id": "years",
+     "question": "Can it cover several years?",
+     "answer": "not found in the sources read",
+     "lines": []
+    }
+   ],
+   "reading": "Indonesia's rule is a duty rather than a fixed share of profit; how much is spent is left to the company's plan and its sense of what is proper and fair."
+  },
+  {
+   "code": "np",
+   "name": "Nepal",
+   "kind": "A share of profit, by law, under the Industrial Enterprises Act; a rule for banks",
+   "url": "https://beattheheat.asia/understand/csr/#c-np",
+   "tool": "https://beattheheat.asia/understand/csr/?c=np#prepare",
+   "lines": [
+    {
+     "line": "Section 54 of the Industrial Enterprises Act requires medium and large industries, and smaller ones with an annual turnover above one hundred fifty million rupees, to set aside at least one percent of annual net profit for corporate social responsibility, spent through an annual plan.",
+     "source": {
+      "id": "csr-np-iea-54",
+      "title": "Industrial Enterprises Act 2076, Section 54: provisions relating to corporate social responsibility",
+      "publisher": "Nepal Laws",
+      "year": 2020,
+      "url": "https://nepallaws.com/Laws/industrial-enterprises-act-2076/chapter-9-miscellaneous/section-54-provisions-relating-to-corporate-social-responsibility/",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "all"
+     ]
+    },
+    {
+     "line": "The Act lets the amount spent on corporate social responsibility be deducted as an expense.",
+     "source": {
+      "id": "csr-np-iea-pdf",
+      "title": "Industrial Enterprises Act, 2020 (English)",
+      "publisher": "Government of Nepal (copy held by the Ministry of Foreign Affairs, Thailand)",
+      "year": 2020,
+      "url": "https://image.mfa.go.th/mfa/0/5bdN9SBnCZ/File_PDF/Industrial_Enterprises_Act__2020.pdf",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "all"
+     ]
+    },
+    {
+     "line": "Nepal Rastra Bank's research on banking describes its rule that banks set aside 1 percent of net profit for corporate social responsibility.",
+     "source": {
+      "id": "csr-np-nrb",
+      "title": "Corporate social responsibility in the Nepalese banking industry",
+      "publisher": "Nepal Rastra Bank",
+      "year": 2020,
+      "url": "https://nrb.org.np/red/corporate-social-responsibility-in-nepalese-banking-industry",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "all"
+     ]
+    },
+    {
+     "line": "In July 2025, Nepal's Supreme Court said CSR money is meant to benefit the poor, not private interests.",
+     "source": {
+      "id": "csr-np-sc-2025",
+      "title": "CSR must benefit the poor, not private interests, says Supreme Court",
+      "publisher": "The Kathmandu Post",
+      "year": 2025,
+      "url": "https://kathmandupost.com/national/2025/07/09/csr-must-benefit-the-poor-not-private-interests-says-supreme-court",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "ngo",
+      "public",
+      "city"
+     ]
+    },
+    {
+     "line": "In May 2026, the private sector opposed a government plan to centralise CSR funds.",
+     "source": {
+      "id": "csr-np-central-2026",
+      "title": "Private sector opposes government plan to centralise CSR funds",
+      "publisher": "The Kathmandu Post",
+      "year": 2026,
+      "url": "https://kathmandupost.com/money/2026/05/27/private-sector-opposes-government-plan-to-centralise-csr-funds",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "public"
+     ]
+    },
+    {
+     "line": "Banks and financial institutions set aside at least 1 percent of net profit for CSR; in 2025, after a court ruling, Nepal Rastra Bank amended its CSR guidelines so that the funds go to the welfare of poor, disadvantaged and targeted groups, a news report records.",
+     "source": {
+      "id": "cx-np-nba-csr",
+      "title": "Nepal Rastra Bank tightens rules on CSR fund spending",
+      "publisher": "New Business Age",
+      "year": 2025,
+      "url": "https://newbusinessage.com/news/45266/nepal-rastra-bank-tightens-rules-on-csr-fund-spending",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "all"
+     ]
+    },
+    {
+     "line": "Each bank submits a half-yearly CSR spending plan to Nepal Rastra Bank; money spent outside the targeted groups, or for employees' personal benefit, can lead to action under the banking law, and rebuilding school buildings in disaster-affected areas can count, a news report records.",
+     "source": {
+      "id": "cx-np-nepse-csr",
+      "title": "Nepal Rastra Bank issues new CSR guidelines",
+      "publisher": "NEPSE Trading",
+      "year": 2025,
+      "url": "https://nepsetrading.com/news/nepal-rastra-bank-issues-new-csr-guidelines",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "all"
+     ]
+    },
+    {
+     "line": "Nepal Rastra Bank directed banks to keep a CSR fund and spend what is collected in one financial year on projects in the next; the areas listed include education, health, natural disaster management and environmental conservation, a 2017 news report records.",
+     "source": {
+      "id": "cx-np-kp-2017",
+      "title": "BFIs told to spend 1 percent of profit on CSR activities",
+      "publisher": "The Kathmandu Post",
+      "year": 2017,
+      "url": "https://kathmandupost.com/money/2017/01/28/bfis-told-to-spend-1-percent-of-profit-on-csr-activities",
+      "check": "checked"
+     },
+     "protections": [
+      "health",
+      "warn",
+      "green"
+     ],
+     "implementers": [
+      "all"
+     ]
+    },
+    {
+     "line": "A legal note on the Industrial Enterprises Act records that industries allocate at least one percent of annual profit to CSR, and that their annual plans and programmes for the money need no prior approval from government authorities.",
+     "source": {
+      "id": "cx-np-pioneer",
+      "title": "Legal note: corporate social responsibility under the Industrial Enterprises Act",
+      "publisher": "Pioneer Law Associates",
+      "year": 2022,
+      "url": "https://pioneerlaw.com/wp-content/uploads/2022/02/legal-note-csr-iea.pdf",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "all"
+     ]
+    },
+    {
+     "line": "Banks are to spend 5 percent of their CSR fund on financial literacy, a news report records.",
+     "source": {
+      "id": "cx-np-republica-literacy",
+      "title": "Banks now required to spend 5 percent out of total CSR fund on financial literacy",
+      "publisher": "Republica",
+      "year": 2023,
+      "url": "https://myrepublica.nagariknetwork.com/news/banks-now-required-to-spend-5-percent-out-of-total-csr-fund-on-financial-literacy",
+      "check": "checked"
+     },
+     "protections": [
+      "warn",
+      "data"
+     ],
+     "implementers": [
+      "all"
+     ]
+    }
+   ],
+   "common": [
+    {
+     "id": "running",
+     "question": "Can CSR money pay running costs, such as upkeep, water or power?",
+     "answer": "not found in the sources read",
+     "lines": []
+    },
+    {
+     "id": "public",
+     "question": "Can it go through a government body or a city?",
+     "answer": "not found in the sources read",
+     "lines": []
+    },
+    {
+     "id": "staff",
+     "question": "Can it pay staff?",
+     "answer": "found",
+     "lines": [
+      "Each bank submits a half-yearly CSR spending plan to Nepal Rastra Bank; money spent outside the targeted groups, or for employees' personal benefit, can lead to action under the banking law, and rebuilding school buildings in disaster-affected areas can count, a news report records."
+     ]
+    },
+    {
+     "id": "years",
+     "question": "Can it cover several years?",
+     "answer": "found",
+     "lines": [
+      "Nepal Rastra Bank directed banks to keep a CSR fund and spend what is collected in one financial year on projects in the next; the areas listed include education, health, natural disaster management and environmental conservation, a 2017 news report records."
+     ]
+    }
+   ],
+   "reading": "Nepal's rules are a share of profit for industries and for banks. Whether CSR money is pooled by the government or spent by each company was an open question in 2026."
+  },
+  {
+   "code": "ph",
+   "name": "Philippines",
+   "kind": "A duty for mining companies; reporting for listed companies",
+   "url": "https://beattheheat.asia/understand/csr/#c-ph",
+   "tool": "https://beattheheat.asia/understand/csr/?c=ph#prepare",
+   "lines": [
+    {
+     "line": "Under DENR Administrative Order 2010-21, mining companies set aside 1.5% of operating cost for community programmes, including a Social Development and Management Program (SDMP) for host and neighbouring communities.",
+     "source": {
+      "id": "csr-ph-inq-sdmp",
+      "title": "DENR to miners: include UN sustainability goals in development plans",
+      "publisher": "Philippine Daily Inquirer",
+      "year": 2025,
+      "url": "https://newsinfo.inquirer.net/2035538/denr-to-miners-include-un-sustainability-goals-in-devt-plans",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "company",
+      "city"
+     ]
+    },
+    {
+     "line": "SEC Memorandum Circular No. 16 of 2025 adopts PFRS S1 and PFRS S2, sustainability and climate-related disclosure standards, for publicly listed companies.",
+     "source": {
+      "id": "csr-ph-mc16",
+      "title": "SEC Memorandum Circular No. 16, Series of 2025: adoption of PFRS on sustainability disclosures",
+      "publisher": "Securities and Exchange Commission, Philippines (Grant Thornton copy)",
+      "year": 2025,
+      "url": "https://www.grantthornton.com.ph/contentassets/2960c737e3264797a043e6918bc117b2/2026mc_sec-mc-no-16-s-of-2025-adoption-of-philippine-financial-reporting-standards-pfrs-on-sustainability-disclosures.pdf",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "company"
+     ]
+    },
+    {
+     "line": "A news report described the December 2025 memorandum circular as tightening the SEC's CSR reporting rules.",
+     "source": {
+      "id": "csr-ph-tribune",
+      "title": "SEC tightens CSR reporting rules",
+      "publisher": "Daily Tribune",
+      "year": 2025,
+      "url": "https://tribune.net.ph/2025/12/27/sec-tightens-csr-reporting-rules",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "company"
+     ]
+    },
+    {
+     "line": "The IFRS Foundation's profile of the Philippines describes the Securities and Exchange Commission's adoption of IFRS S1 and IFRS S2 for publicly listed companies.",
+     "source": {
+      "id": "csr-ph-ifrs",
+      "title": "Jurisdictional profile: Philippines",
+      "publisher": "IFRS Foundation",
+      "year": 2025,
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/philippines-ifrs-profile.pdf",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "company"
+     ]
+    },
+    {
+     "line": "Memorandum Circular No. 16 of 2025 took effect on 8 January 2026 and replaced Memorandum Circular No. 4 of 2019; it extends sustainability reporting to large non-listed companies, a law firm's bulletin records.",
+     "source": {
+      "id": "cx-ph-sycip",
+      "title": "SEC adopts revised sustainability reporting requirements; large non-listed entities now covered",
+      "publisher": "SyCip Salazar Hernandez & Gatmaitan",
+      "year": 2026,
+      "url": "https://syciplaw.com/sec-adopts-revised-sustainability-reporting-requirements-large-non-listed-entities-now-covered/",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "company"
+     ]
+    }
+   ],
+   "common": [
+    {
+     "id": "running",
+     "question": "Can CSR money pay running costs, such as upkeep, water or power?",
+     "answer": "not found in the sources read",
+     "lines": []
+    },
+    {
+     "id": "public",
+     "question": "Can it go through a government body or a city?",
+     "answer": "not found in the sources read",
+     "lines": []
+    },
+    {
+     "id": "staff",
+     "question": "Can it pay staff?",
+     "answer": "not found in the sources read",
+     "lines": []
+    },
+    {
+     "id": "years",
+     "question": "Can it cover several years?",
+     "answer": "not found in the sources read",
+     "lines": []
+    }
+   ],
+   "reading": "In the Philippines, most companies are asked to report rather than to spend; the mining rule is the clearest spending duty read here."
+  },
+  {
+   "code": "lk",
+   "name": "Sri Lanka",
+   "kind": "Reporting for listed companies; tax relief for donations",
+   "url": "https://beattheheat.asia/understand/csr/#c-lk",
+   "tool": "https://beattheheat.asia/understand/csr/?c=lk#prepare",
+   "lines": [
+    {
+     "line": "The IFRS Foundation's profile of Sri Lanka describes SLFRS S1 and SLFRS S2, the national sustainability disclosure standards issued by CA Sri Lanka, for listed companies.",
+     "source": {
+      "id": "csr-lk-ifrs",
+      "title": "Jurisdictional profile: Sri Lanka",
+      "publisher": "IFRS Foundation",
+      "year": 2025,
+      "url": "https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/sri-lanka-ifrs-profile.pdf",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "company"
+     ]
+    },
+    {
+     "line": "The Colombo Stock Exchange has offered listed companies voluntary guidance on sustainability reporting.",
+     "source": {
+      "id": "csr-lk-cse",
+      "title": "Communicating sustainability: six recommendations for listed companies",
+      "publisher": "Colombo Stock Exchange",
+      "year": 2015,
+      "url": "https://umbraco-prod.globalreporting.org/media/ulhp2n2y/cse-sustainability-reporting-guidance.pdf",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "company"
+     ]
+    },
+    {
+     "line": "Under the Inland Revenue Act, a donation to an approved charitable institution can count as a qualifying payment for tax relief.",
+     "source": {
+      "id": "csr-lk-kpmg-2026",
+      "title": "The Inland Revenue (Amendment) Act, June 2026",
+      "publisher": "KPMG Sri Lanka",
+      "year": 2026,
+      "url": "https://assets.kpmg.com/content/dam/kpmgsites/lk/pdf/kpmg-tax-news/2026/june/The_Inland_Revenue_Amending_Act_June_2026.pdf",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "ngo"
+     ]
+    },
+    {
+     "line": "Donations by companies to the Rebuilding Sri Lanka Fund qualify for a tax deduction.",
+     "source": {
+      "id": "csr-lk-rsf",
+      "title": "Rebuilding Sri Lanka Fund: donations qualify for tax deduction",
+      "publisher": "TaxAdvisor.lk",
+      "year": 2026,
+      "url": "https://www.taxadvisor.lk/article/rsf",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "public"
+     ]
+    },
+    {
+     "line": "A tax adviser's answers on the Inland Revenue Act list, among qualifying payments, a donation in money or otherwise to the Government of Sri Lanka or to a local authority.",
+     "source": {
+      "id": "cx-lk-ira-faq",
+      "title": "FAQ on the new Inland Revenue Act",
+      "publisher": "TaxAdvisor.lk",
+      "year": 2018,
+      "url": "https://www.taxadvisor.lk/data/files/PDF/FAQ/FAQ-New%20IR%20Act%20-%201-10.pdf",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "public",
+      "city"
+     ]
+    }
+   ],
+   "common": [
+    {
+     "id": "running",
+     "question": "Can CSR money pay running costs, such as upkeep, water or power?",
+     "answer": "not found in the sources read",
+     "lines": []
+    },
+    {
+     "id": "public",
+     "question": "Can it go through a government body or a city?",
+     "answer": "found",
+     "lines": [
+      "A tax adviser's answers on the Inland Revenue Act list, among qualifying payments, a donation in money or otherwise to the Government of Sri Lanka or to a local authority."
+     ]
+    },
+    {
+     "id": "staff",
+     "question": "Can it pay staff?",
+     "answer": "not found in the sources read",
+     "lines": []
+    },
+    {
+     "id": "years",
+     "question": "Can it cover several years?",
+     "answer": "not found in the sources read",
+     "lines": []
+    }
+   ],
+   "reading": "Sri Lanka's rules read here ask for reporting and reward giving through tax; they do not set how much a company gives."
+  },
+  {
+   "code": "th",
+   "name": "Thailand",
+   "kind": "Reporting for listed companies; an industry certification",
+   "url": "https://beattheheat.asia/understand/csr/#c-th",
+   "tool": "https://beattheheat.asia/understand/csr/?c=th#prepare",
+   "lines": [
+    {
+     "line": "Listed companies report on sustainability in Form 56-1 One Report, which asks about environmental and social matters including community, human rights and climate.",
+     "source": {
+      "id": "csr-th-onereport",
+      "title": "One Report: environmental, social and governance disclosure",
+      "publisher": "Securities and Exchange Commission, Thailand",
+      "year": 2022,
+      "url": "https://www.sec.or.th/TH/Documents/OneReport/OneReport-ESG.pdf",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "company"
+     ]
+    },
+    {
+     "line": "The SEC's One Report replaced separate annual filings for listed companies from 2022.",
+     "source": {
+      "id": "csr-th-tilleke",
+      "title": "Thailand's SEC unifies annual reporting for listed companies",
+      "publisher": "Tilleke & Gibbins",
+      "year": 2021,
+      "url": "https://www.tilleke.com/insights/thailands-sec-unifies-annual-report-listed-companies/35/",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "company"
+     ]
+    },
+    {
+     "line": "Disclosure based on the ISSB standards is being phased in, beginning with the SET50 companies, with dates in 2026 and 2027.",
+     "source": {
+      "id": "csr-th-sm",
+      "title": "ESG in APAC 2026: Thailand",
+      "publisher": "Slaughter and May",
+      "year": 2026,
+      "url": "https://www.slaughterandmay.com/services/practices/environmental-social-and-governance/esg-in-apac-2026/thailand/",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "company"
+     ]
+    },
+    {
+     "line": "The Department of Industrial Works certifies Green Industry at five levels, up to Green Culture and Green Network, and links it to its CSR-DIW standard for social responsibility.",
+     "source": {
+      "id": "csr-th-diw-gi",
+      "title": "Green Industry (brochure)",
+      "publisher": "Department of Industrial Works, Thailand",
+      "year": 2022,
+      "url": "https://greenindustry.diw.go.th/webgi/wp-content/uploads/2022/05/Brochrure_eng.pdf",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "company"
+     ]
+    },
+    {
+     "line": "The Revenue Department's guide lists donations for public charity, to public hospitals and public educational institutions among them, as deductible up to 2% of net profit.",
+     "source": {
+      "id": "cx-th-rd-donation",
+      "title": "Donation (company)",
+      "publisher": "The Revenue Department, Thailand",
+      "year": 2024,
+      "url": "https://www.rd.go.th/fileadmin/user_upload/kormor/15_Donation_company.pdf",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "public"
+     ]
+    },
+    {
+     "line": "The same guide lists the cost of building and maintaining a playfield, park or sports field for a double deduction.",
+     "source": {
+      "id": "cx-th-rd-donation",
+      "title": "Donation (company)",
+      "publisher": "The Revenue Department, Thailand",
+      "year": 2024,
+      "url": "https://www.rd.go.th/fileadmin/user_upload/kormor/15_Donation_company.pdf",
+      "check": "checked"
+     },
+     "protections": [
+      "green",
+      "shade"
+     ],
+     "implementers": [
+      "all"
+     ]
+    },
+    {
+     "line": "Some donations made through the e-Donation system qualify for a 200% deduction for set periods, capped at 10% of net profits, a tax adviser's year-end review records.",
+     "source": {
+      "id": "cx-th-forvis",
+      "title": "Year-end corporate income tax review: deductions and incentives",
+      "publisher": "Forvis Mazars Thailand",
+      "year": 2025,
+      "url": "https://www.forvismazars.com/th/en/insights/doing-business-in-thailand/tax/year-end-tax-review-key-deductions-and-incentives",
+      "check": "checked"
+     },
+     "protections": [
+      "all"
+     ],
+     "implementers": [
+      "all"
+     ]
+    }
+   ],
+   "common": [
+    {
+     "id": "running",
+     "question": "Can CSR money pay running costs, such as upkeep, water or power?",
+     "answer": "found",
+     "lines": [
+      "The same guide lists the cost of building and maintaining a playfield, park or sports field for a double deduction."
+     ]
+    },
+    {
+     "id": "public",
+     "question": "Can it go through a government body or a city?",
+     "answer": "found",
+     "lines": [
+      "The Revenue Department's guide lists donations for public charity, to public hospitals and public educational institutions among them, as deductible up to 2% of net profit."
+     ]
+    },
+    {
+     "id": "staff",
+     "question": "Can it pay staff?",
+     "answer": "not found in the sources read",
+     "lines": []
+    },
+    {
+     "id": "years",
+     "question": "Can it cover several years?",
+     "answer": "not found in the sources read",
+     "lines": []
+    }
+   ],
+   "reading": "In Thailand, the rules read here shape what companies report, and a certification rewards social responsibility in industry; spending is voluntary."
+  }
+ ],
+ "evidence": [
+  {
+   "line": "India Development Review describes heat action plans and cool roofs as needing steadier funding, and names CSR and philanthropy among the possible sources.",
+   "source": {
+    "id": "csr-in-idr-heat",
+    "title": "Extreme heat in India needs funds to fix",
+    "publisher": "India Development Review",
+    "year": 2024,
+    "url": "https://idronline.org/article/climate-emergency/extreme-heat-in-india-needs-funds-to-fix/",
+    "check": "checked"
+   },
+   "protections": [
+    "shade",
+    "warn"
+   ],
+   "implementers": [
+    "all"
+   ]
+  },
+  {
+   "line": "The Centre for Policy Research's Finding the Finance maps centrally sponsored schemes, such as MGNREGS, that can fund heat resilience, including cool roofs, through convergence with a heat action plan.",
+   "source": {
+    "id": "csr-in-cpr-pdf",
+    "title": "Finding the Finance: a guide to identifying centrally sponsored schemes to fund heat resilience solutions",
+    "publisher": "Centre for Policy Research",
+    "year": 2023,
+    "url": "https://cprindia.org/wp-content/uploads/2023/12/CPR_Final_Finding-the-Finance_04th-Dec-2023-1.pdf",
+    "check": "checked"
+   },
+   "protections": [
+    "shade",
+    "green",
+    "water"
+   ],
+   "implementers": [
+    "all"
+   ]
+  },
+  {
+   "line": "A 2026 review of extreme heat in India from Harvard Law School's Center on Labor and a Just Economy discusses heat action plans, employers, informal workers and funding.",
+   "source": {
+    "id": "csr-in-harvard",
+    "title": "Critical Perspectives on Extreme Heat in India",
+    "publisher": "Harvard Law School Center on Labor and a Just Economy",
+    "year": 2026,
+    "url": "https://clje.law.harvard.edu/app/uploads/2026/04/April-2026-Critical-Perspectives-on-Extreme-Heat-in-India_web.pdf",
+    "check": "checked"
+   },
+   "protections": [
+    "income",
+    "warn"
+   ],
+   "implementers": [
+    "all"
+   ]
+  },
+  {
+   "line": "A 2026 column in The Kathmandu Post calls for moving beyond ceremonial CSR toward the private sector's greater part in development.",
+   "source": {
+    "id": "csr-np-column-2026",
+    "title": "Time to move beyond ceremonial CSR",
+    "publisher": "The Kathmandu Post",
+    "year": 2026,
+    "url": "https://kathmandupost.com/columns/2026/10/08/time-to-move-beyond-ceremonial-csr-for-the-private-sector-s-greater-development-engagement",
+    "check": "checked"
+   },
+   "protections": [
+    "all"
+   ],
+   "implementers": [
+    "all"
+   ]
+  }
+ ]
+}

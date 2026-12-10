@@ -13868,8 +13868,8 @@
   "changed": "2026-12-10"
  },
  "/evidence-map/": {
-  "hash": "7ca6611723e57777",
-  "changed": "2026-12-09"
+  "hash": "a53976250d7283f9",
+  "changed": "2026-12-10"
  },
  "/evidence/": {
   "hash": "5c56658acefa6401",
@@ -13888,7 +13888,7 @@
   "changed": "2026-12-04"
  },
  "/for-ai/": {
-  "hash": "228d18b95c5f2a71",
+  "hash": "4a51b3a7bfb399b0",
   "changed": "2026-12-10"
  },
  "/fund/": {
@@ -13912,7 +13912,7 @@
   "changed": "2026-12-06"
  },
  "/growing/": {
-  "hash": "bcf91615822200e7",
+  "hash": "36a363f47adde66e",
   "changed": "2026-12-10"
  },
  "/guide/": {
@@ -15696,7 +15696,7 @@
   "changed": "2026-12-07"
  },
  "/print/": {
-  "hash": "62baf707c8c3475c",
+  "hash": "b6d743d715e92bac",
   "changed": "2026-12-10"
  },
  "/print/a-livable-future/": {
@@ -15883,6 +15883,34 @@
   "hash": "ffbea7b76aa41b21",
   "changed": "2026-12-07"
  },
+ "/print/csr-bd/": {
+  "hash": "eb8a71cbe3b0df7b",
+  "changed": "2026-12-10"
+ },
+ "/print/csr-id/": {
+  "hash": "4335934812723d5c",
+  "changed": "2026-12-10"
+ },
+ "/print/csr-in/": {
+  "hash": "e22392ed08e4b0bc",
+  "changed": "2026-12-10"
+ },
+ "/print/csr-lk/": {
+  "hash": "c743f41b20cacab5",
+  "changed": "2026-12-10"
+ },
+ "/print/csr-np/": {
+  "hash": "5f52ad64a0137f45",
+  "changed": "2026-12-10"
+ },
+ "/print/csr-ph/": {
+  "hash": "42494420a60015c1",
+  "changed": "2026-12-10"
+ },
+ "/print/csr-th/": {
+  "hash": "1b085d59e41d0d63",
+  "changed": "2026-12-10"
+ },
  "/print/csr/": {
   "hash": "545b9495ff48fe25",
   "changed": "2026-12-10"
@@ -16036,7 +16064,7 @@
   "changed": "2026-12-07"
  },
  "/understand/csr/": {
-  "hash": "7f4259d7f00a5e57",
+  "hash": "ed8b44701f2581cd",
   "changed": "2026-12-10"
  },
  "/understand/food-and-agriculture/": {

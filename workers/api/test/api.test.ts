@@ -168,6 +168,22 @@ describe("REST /v1/system-lens-sources", () => {
   });
 });
 
+describe("REST /v1/csr-rules", () => {
+  it("lists the covered countries alphabetically and answers one, keeping 'not found' apart from 'no'", async () => {
+    const { r, j } = await body("/v1/csr-rules"); envelope(r, j);
+    const names = j.results.map((c: any) => c.name); expect(names).toEqual([...names].sort((a: string, b: string) => a.localeCompare(b)));
+    expect(j.results.length).toBe(B.csr_rules.countries.length);
+    const one = await body("/v1/csr-rules/india"); envelope(one.r, one.j);
+    expect(one.j.code).toBe("in"); expect(one.j.common.length).toBe(4);
+    for (const q of one.j.common) expect(["found", "not found in the sources read"]).toContain(q.answer);
+    expect(one.j._meta.caveats.join(" ")).toMatch(/not a no/);
+    const w = await body("/v1/csr-rules/in?protection=water"); envelope(w.r, w.j);
+    for (const l of w.j.lines) expect(l.protections.includes("all") || l.protections.includes("water")).toBe(true);
+    const bad = await body("/v1/csr-rules/in?protection=money"); envelope(bad.r, bad.j, 400);
+    const miss = await body("/v1/csr-rules/moon"); envelope(miss.r, miss.j, 404);
+  });
+});
+
 describe("REST /v1/country-scaffold", () => {
   it("lists every covered country alphabetically and answers one by slug, name or ISO3", async () => {
     const { r, j } = await body("/v1/country-scaffold"); envelope(r, j);
@@ -219,11 +235,18 @@ describe("MCP /mcp", () => {
     const m = await rpc("initialize", { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "test", version: "1" } });
     expect(m.result.serverInfo.name).toBe("common-shade"); expect(m.result.capabilities.tools).toBeTruthy();
   });
-  it("tools/list: thirteen read-only tools with strict schemas", async () => {
+  it("tools/list: fourteen read-only tools with strict schemas", async () => {
     const m = await rpc("tools/list");
     const names = m.result.tools.map((t: any) => t.name).sort();
-    expect(names).toEqual(["get_city_heat_profile", "get_city_water_pulse", "get_country_scaffold", "get_practical_actions", "get_signals", "get_underwriter_basis_risk", "get_vicious_cycles", "search_aidmi_corpus", "search_finance_sources", "search_indian_haps", "list_city_water_pulse", "search_solutions", "search_system_lens_sources"].sort());
+    expect(names).toEqual(["get_city_heat_profile", "get_city_water_pulse", "get_country_scaffold", "get_csr_rules", "get_practical_actions", "get_signals", "get_underwriter_basis_risk", "get_vicious_cycles", "search_aidmi_corpus", "search_finance_sources", "search_indian_haps", "list_city_water_pulse", "search_solutions", "search_system_lens_sources"].sort());
     for (const t of m.result.tools) { expect(t.annotations.readOnlyHint).toBe(true); expect(t.inputSchema.additionalProperties).toBe(false); }
+  });
+  it("get_csr_rules: list, one country, a protection, and 'not found' kept apart from 'no'", async () => {
+    const list = parsed(await call("get_csr_rules", {})); expect(list.results.length).toBe(B.csr_rules.countries.length);
+    const lk = parsed(await call("get_csr_rules", { country: "Sri Lanka", protection: "cooling" }));
+    expect(lk.code).toBe("lk"); expect(lk.url).toMatch(/\/understand\/csr\/#c-lk$/);
+    for (const q of lk.common) expect(["found", "not found in the sources read"]).toContain(q.answer);
+    expect(JSON.stringify(lk)).not.toMatch(/eligib(le|ility) verdict|score:/i);
   });
   it("tools/call: every tool answers with _meta and citation URLs", async () => {
     const city = parsed(await call("get_city_heat_profile", { city: "Bangkok" }));

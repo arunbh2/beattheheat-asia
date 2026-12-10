@@ -5,7 +5,7 @@ updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 163 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 164 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,11 +13,39 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-163 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 15 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+164 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
 ## Updates, newest first
+
+Connection documented · Financing
+
+### Company giving rules for heat, as open data, through the partner API and on paper by country
+
+Added 10 December 2026 · Connection added 10 December 2026
+
+Why it matters our readingThe checked lines on CSR rules in seven countries are now one open file, an API route and a tool for AI assistants, each keeping 'not found in the sources read' apart from 'no', and each country prints on two pages with its four common questions. A logged scan of two indexes found no study of company money and heat protection together, so the open question stays open.
+
+- South and Southeast Asia
+
+ReviewThe open file holds only shown lines with checked sources; the API and MCP answers are tested; the country sheets are checked for their common questions and the not-advice note; draft translations stay off the site.. 39 checked · 26 confirmed · 13 not confirmed, each recorded.
+
+What it took to add this
+
+- **The question.** Can a city team, a CSR team or an AI assistant read the CSR rules for one country without the page?
+- **The search.** 39 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 26 confirmed, and 13 could not be (6 blocked automated reading, 5 did not respond, 2 did not show the expected text).
+
+- **What is still open.** When company CSR money pays for heat protection, does anyone keep it running once the CSR period ends?
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-csr-100x/link-check.json)
+
+[Print a country](https://beattheheat.asia/print/)
+[CSR rules, open data](https://beattheheat.asia/data/static/csr-rules.json)[India on two pages](https://beattheheat.asia/print/csr-in/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Company%20giving%20rules%20for%20heat%2C%20as%20open%20data%2C%20through%20the%20partner%20API%20and%20on%20paper%20by%20country&ref=g-csr-open#way-share)
 
 Evidence added · Financing
 
