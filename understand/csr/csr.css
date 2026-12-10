@@ -8,7 +8,7 @@
 .wl-lab{margin-top:var(--s-3)}
 .ask-list{padding-left:22px;margin:var(--s-2) 0 var(--s-3)}.ask-list>li+li{margin-top:var(--s-3)}.ask-q{font-weight:700}
 @media print{html.wl-print .wbh>:not(.wl-tool),html.wl-print .wl-tool>:not([data-wl]):not([data-ask]),html.wl-print .wl-tool form,html.wl-print .wl-acts{display:none!important}html.wl-print .wl-other{display:block}html.wl-print .wl-other>*{display:block}}
-.csr-check{list-style:none;padding:0;margin:var(--s-2) 0}.csr-check li{display:flex;gap:10px;align-items:flex-start;padding:6px 0}.csr-check input{width:22px;height:22px;margin-top:2px;flex:none}
+.sol-note a{display:inline-block;padding-block:3px}.csr-check{list-style:none;padding:0;margin:var(--s-2) 0}.csr-check li{display:flex;gap:10px;align-items:flex-start;padding:6px 0}.csr-check input{width:22px;height:22px;margin-top:2px;flex:none}
 .csr-kind{font-weight:700}
 .csr-q{margin:var(--s-2) 0}.csr-q dt{font-weight:700;margin-top:var(--s-2)}.csr-q dd{margin:4px 0 0}.csr-nf{color:var(--grey-700)}
 .csr-plan .wl-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:var(--s-2)}.csr-plan input{font-size:16px;min-height:44px;width:100%;box-sizing:border-box}
