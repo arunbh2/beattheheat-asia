@@ -1773,6 +1773,10 @@ Window area and orientation change solar exposure, while openable area affects v
 
 **Dry and humid heat**. Both: use local sun path and ventilation needs; reducing glazing indiscriminately may worsen daylight and airflow, especially in humid crowded rooms.
 
+#### What it has done
+
+Not documented in the sources read.
+
 #### What makes it work
 
 Design is checked against sun exposure, construction and use; safe installation and continuing access are agreed.
@@ -1828,6 +1832,10 @@ No transferable service life or maintenance interval verified. More under “Upk
 - **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
 
 Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+
+#### Where it has been tried
+
+Not documented in the sources read.
 
 #### Evidence
 
@@ -7219,6 +7227,10 @@ Solar and suitably designed backup supply can support essential electrical loads
 
 **Dry and humid heat**. Both, subject to site-specific design. System measures have no intrinsic temperature reduction; equipment would ideally be rated for actual ambient heat/humidity and the service it supports.
 
+#### What it has done
+
+Not documented in the sources read.
+
 #### Energy
 
 No critical cooling-load wattage, daily energy or battery autonomy verified for these examples. System size would ideally follow a load audit, not the label solar-powered.
@@ -9347,19 +9359,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 City and local governments, National governments, Health authorities, Weather and climate services, Community and civil society groups. Suggested, not commitments.
 
+#### Who pays
+
+- **Ahmedabad, India:** Not publicly disclosed in reviewed source.
+- **Dhangadhi, Nepal:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Do not equate adoption or document completion with protection.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Named lead, departmental acceptance and usable operating budgets. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “{"specific":"Do not equate adoption or document completion with protection.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Do not equate adoption or document completion with protection. More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -9458,19 +9485,35 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 City and local governments, National governments, Health authorities, Community and civil society groups. Suggested, not commitments.
 
+#### Who pays
+
+- **Ahmedabad, India:** Not publicly disclosed in reviewed source.
+- **Freetown and Athens:** Not publicly disclosed in reviewed source.
+- **Phoenix, United States:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Do not infer current officeholders or legal powers from an old CHO announcement.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Written mandate, budget, continuity and authority to convene/escalate. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “{"specific":"Do not infer current officeholders or legal powers from an old CHO announcement.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Do not infer current officeholders or legal powers from an old CHO announcement. More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -9563,19 +9606,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Weather and climate services, Health authorities, City and local governments, Employers and businesses. Suggested, not commitments.
 
+#### Who pays
+
+- **Dhangadhi, Nepal:** Not publicly disclosed in reviewed source.
+- **Singapore:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Avoid a district risk score or temperature-only message being treated as individual safety clearance.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Forecast skill, local impact data and agreed action owners. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “{"specific":"Avoid a district risk score or temperature-only message being treated as individual safety clearance.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Avoid a district risk score or temperature-only message being treated as individual safety clearance. More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -9670,19 +9728,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Community and civil society groups, Weather and climate services, City and local governments, Health authorities. Suggested, not commitments.
 
+#### Who pays
+
+- **Gaur, Siraha and Jaleshwar, Nepal:** UK International Development/FCDO-supported RAIN
+- **Jodhpur, India:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Fund messenger safety and time; reaching someone is not evidence they can stop work.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Accessible language, trusted messengers, redundancy and receipt feedback. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “reaching someone is not evidence they can stop work.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Fund messenger safety and time; More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -9776,19 +9849,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 City and local governments, Health authorities, Weather and climate services, Community and civil society groups, National governments. Suggested, not commitments.
 
+#### Who pays
+
+- **India districts:** Not publicly disclosed in reviewed source.
+- **Rajshahi, Bangladesh:** EU and German Federal Foreign Office support
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Avoid public release of named health or poverty registers.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Ground-truthing, consent, updated lists and accessible appeals. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “{"specific":"Avoid public release of named health or poverty registers.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Avoid public release of named health or poverty registers. More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -9884,19 +9972,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 City and local governments, Health authorities, Community and civil society groups, National governments. Suggested, not commitments.
 
+#### Who pays
+
+- **Rajshahi, Bangladesh:** EU/GFFO
+- **Sindh, Pakistan:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Simulation success does not validate heat thresholds or prove lives saved.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Test real bottlenecks, document failures and assign corrections. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “{"specific":"Simulation success does not validate heat thresholds or prove lives saved.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Simulation success does not validate heat thresholds or prove lives saved. More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -9989,19 +10092,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 City and local governments, Health authorities, Community and civil society groups, Development banks, donors and climate funds. Suggested, not commitments.
 
+#### Who pays
+
+- **Brooklyn, New York, United States:** Not publicly disclosed in reviewed source.
+- **India:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Describe findings neutrally and retain the historical audit scope; do not rank organisations.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Access to records, community testimony and funded corrections. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “do not rank organisations.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Describe findings neutrally and retain the historical audit scope; More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -10094,19 +10212,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 National governments, Employers and businesses, Worker organisations and unions, Health authorities. Suggested, not commitments.
 
+#### Who pays
+
+- **Qatar:** Not publicly disclosed in reviewed source.
+- **Singapore:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+No legal transfer to another country; pay and protection details need the actual rule.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Clear scope, employer responsibility and worker-accessible information. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “pay and protection details need the actual rule.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: No legal transfer to another country; More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -10200,19 +10333,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 National governments, Employers and businesses, Worker organisations and unions. Suggested, not commitments.
 
+#### Who pays
+
+- **Qatar:** Not publicly disclosed in reviewed source.
+- **Indian national-highway worksites:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Protect workers from retaliation and avoid displacement of violations to uninspected sites.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Inspector capacity, records, proportionate remedies and follow-up. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “{"specific":"Protect workers from retaliation and avoid displacement of violations to uninspected sites.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Protect workers from retaliation and avoid displacement of violations to uninspected sites. More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -10308,6 +10456,20 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Employers and businesses, Worker organisations and unions, Health authorities, National governments. Suggested, not commitments.
 
+#### Who pays
+
+- **Singapore:** Employer-paid working time
+- **Construction/agriculture sites, Qatar:** Not publicly disclosed in reviewed source.
+- **Chichigalpa, Nicaragua:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Do not call all documented rest programmes paid; the Qatar study does not establish that fact. Nicaragua provides transferable field implementation evidence, not a universal effect size or proof of pay status.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Pay rules, suitable space/water and supervisor compliance. More under “What makes it work”.
@@ -10316,13 +10478,15 @@ Can people actually use this?
 
 On earnings: “Paid rest, shade and drinking-water protocols”
 
-**Who does the additional work**: “Nicaragua provides transferable field implementation evidence, not a universal effect size or proof of pay status.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Do not call all documented rest programmes paid; More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -10420,19 +10584,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Employers and businesses, Worker organisations and unions, National governments. Suggested, not commitments.
 
+#### Who pays
+
+- **India national-highway construction/toll work:** Not publicly disclosed in reviewed source.
+- **Qatar:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+A cooler clock time is not necessarily a safe WBGT or adequate sleep opportunity.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Revised workload, pay, transport and sleep assessment. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “{"specific":"A cooler clock time is not necessarily a safe WBGT or adequate sleep opportunity.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: A cooler clock time is not necessarily a safe WBGT or adequate sleep opportunity. More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -10528,19 +10707,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Employers and businesses, Worker organisations and unions, Health authorities. Suggested, not commitments.
 
+#### Who pays
+
+- **Singapore:** Not publicly disclosed in reviewed source.
+- **United States; transferable occupational guidance:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+No fixed schedule is prescribed by this library; different official schedules cannot fairly be blended.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Paid time, qualified supervision and workload/health assessment. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “different official schedules cannot fairly be blended.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: No fixed schedule is prescribed by this library; More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -10634,6 +10828,19 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Employers and businesses, Worker organisations and unions, Health authorities. Suggested, not commitments.
 
+#### Who pays
+
+- **India highway workforce:** Not publicly disclosed in reviewed source.
+- **Qatar:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Assess behaviour and permission to act, not attendance alone.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Training in usable languages, paid attendance and real response authority. More under “What makes it work”.
@@ -10642,13 +10849,15 @@ Can people actually use this?
 
 On earnings: “Training substitutes for engineering controls or lost-income protection.”
 
-**Who does the additional work**: “{"specific":"Assess behaviour and permission to act, not attendance alone.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Assess behaviour and permission to act, not attendance alone. More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -10742,19 +10951,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Worker organisations and unions, Employers and businesses, National governments. Suggested, not commitments.
 
+#### Who pays
+
+- **Qatar:** Not publicly disclosed in reviewed source.
+- **Singapore:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Do not equate a complaint channel with an enforceable universal right to paid stoppage.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Confidential, multilingual, non-punitive escalation and timely response. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “{"specific":"Do not equate a complaint channel with an enforceable universal right to paid stoppage.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Do not equate a complaint channel with an enforceable universal right to paid stoppage. More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -10849,19 +11073,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Banks, insurers and financial regulators, Worker organisations and unions, Employers and businesses, Community and civil society groups, Development banks, donors and climate funds. Suggested, not commitments.
 
+#### Who pays
+
+- **SEWA member districts, India:** Not publicly disclosed in reviewed source.
+- **Hong Kong SAR, China:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+A payout does not establish income replacement adequacy, permission to rest or clinical protection.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Transparent terms, basis-risk assessment, premium support and prompt beneficiary payment. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “{"specific":"A payout does not establish income replacement adequacy, permission to rest or clinical protection.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: A payout does not establish income replacement adequacy, permission to rest or clinical protection. More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -10956,6 +11195,19 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Community and civil society groups, Worker organisations and unions, City and local governments, Development banks, donors and climate funds. Suggested, not commitments.
 
+#### Who pays
+
+- **SEWA, India:** Donor-funded support in described policy phases
+- **Dhaka, Bangladesh:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Recipient control and adequacy matter; never assume cash alone provides a cooler place.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Pre-arranged grant funds, accessible enrolment and cash-out routes. More under “What makes it work”.
@@ -10964,13 +11216,15 @@ Can people actually use this?
 
 On earnings: “Payments arrive after lost income or exclude those without IDs/accounts.”
 
-**Who does the additional work**: “never assume cash alone provides a cooler place.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Recipient control and adequacy matter; More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -11067,19 +11321,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 National governments, City and local governments, Community and civil society groups, Development banks, donors and climate funds. Suggested, not commitments.
 
+#### Who pays
+
+- **Rajshahi, Bangladesh:** EU/GFFO-backed simulation
+- **Nepal Terai:** FCDO-supported programme
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Do not present the Nepal objective or Bangladesh rehearsal as nationally operational heat-linked benefits.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Legal route, scalable payments, contingency funding and grievance handling. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “{"specific":"Do not present the Nepal objective or Bangladesh rehearsal as nationally operational heat-linked benefits.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Do not present the Nepal objective or Bangladesh rehearsal as nationally operational heat-linked benefits. More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -11179,19 +11448,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Weather and climate services, City and local governments, Health authorities, Community and civil society groups, Development banks, donors and climate funds. Suggested, not commitments.
 
+#### Who pays
+
+- **Dhaka, Bangladesh:** IFRC-DREF
+- **Gaur, Siraha and Jaleshwar, Nepal:** FCDO-supported RAIN
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Preventive actions work best when they stay useful even when the forecast event is milder than expected.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Enough lead time, readiness finance, staffed delivery and fallback for misses. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “{"specific":"Preventive actions work best when they stay useful even when the forecast event is milder than expected.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Preventive actions work best when they stay useful even when the forecast event is milder than expected. More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -11288,19 +11572,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 City and local governments, National governments, Development banks, donors and climate funds. Suggested, not commitments.
 
+#### Who pays
+
+- **Phoenix, United States:** Municipal, county, federal and other named funds; see report
+- **Miami-Dade, United States:** General Fund reimbursement and departmental budget
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+High-income budget scales are not Asian unit-cost benchmarks.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Named budget holder, recurring provision and transparent expenditure reporting. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “{"specific":"High-income budget scales are not Asian unit-cost benchmarks.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: High-income budget scales are not Asian unit-cost benchmarks. More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -11396,19 +11695,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 National governments, City and local governments, Development banks, donors and climate funds. Suggested, not commitments.
 
+#### Who pays
+
+- **India: SDRF/NDRF response-finance route:** SDRF/NDRF, subject to approved rules
+- **India: disaster-mitigation-fund route:** Disaster mitigation funds, subject to project approvals
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Two fund routes within one Indian framework, not two countries or independent deployments. Verify the current guidelines and approval norms; legacy 2021–26web summaries do not establish current heat eligibility.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Current dated legal/fund documents, application route and implementation capacity. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “legacy 2021–26web summaries do not establish current heat eligibility.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Two fund routes within one Indian framework, not two countries or independent deployments. More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -11506,19 +11820,35 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Banks, insurers and financial regulators, Community and civil society groups, Development banks, donors and climate funds, City and local governments. Suggested, not commitments.
 
+#### Who pays
+
+- **Vadodara and Surat, India:** Not publicly disclosed in reviewed source.
+- **MHT climate-resilience work, India:** Not publicly disclosed in reviewed source.
+- **Senegal/Ghana/Rwanda:** Consumer loans; technical assistance supported by Clean Cooling Collaborative
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Housing and appliance credit have different repayment/service risks. U4E reports modest loan uptake and end-of-life barriers; on-wage finance can exclude informal workers. No Asian heat-loan access or thermal benefit is inferred from African cases.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Technical advice, full loan terms, affordability checks and consumer protection. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “No Asian heat-loan access or thermal benefit is inferred from African cases.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Housing and appliance credit have different repayment/service risks. More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -11615,19 +11945,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Development banks, donors and climate funds, Community and civil society groups, Weather and climate services, International bodies. Suggested, not commitments.
 
+#### Who pays
+
+- **Pakistan, May 2025:** Start Ready pooled donor capital
+- **Pakistan, April 2026:** Same pooled fund; not an additional institution
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Reported portfolio reach is not heat-only reach or an independent impact estimate.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Risk model, liquidity, local decision process and last-mile funds transfer. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “{"specific":"Reported portfolio reach is not heat-only reach or an independent impact estimate.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Reported portfolio reach is not heat-only reach or an independent impact estimate. More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -11722,19 +12067,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Development banks, donors and climate funds, Banks, insurers and financial regulators, Community and civil society groups, Weather and climate services. Suggested, not commitments.
 
+#### Who pays
+
+- **Philippines cyclone response withinStartReady:** Global basis-risk reserve
+- **SEWA, India:** Non-insurance cash support
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+The cyclone example transfers reserve governance, not evidence of verified heat-specific reserve payout.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Transparent exception rules, sufficient capital and independent grievance route. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “{"specific":"The cyclone example transfers reserve governance, not evidence of verified heat-specific reserve payout.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: The cyclone example transfers reserve governance, not evidence of verified heat-specific reserve payout. More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -11830,19 +12190,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Development banks, donors and climate funds, Banks, insurers and financial regulators, Worker organisations and unions, Community and civil society groups. Suggested, not commitments.
 
+#### Who pays
+
+- **SEWA, India:** Climate Resilience Center grant in described2023phase
+- **MHT communities, Gujarat, India:** Member premiums and partial philanthropic funding
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Premium support is not proof of adequate benefits, fair claims or poorest-user affordability.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Clear subsidy duration, informed consent and sustainable renewal plan. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “{"specific":"Premium support is not proof of adequate benefits, fair claims or poorest-user affordability.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Premium support is not proof of adequate benefits, fair claims or poorest-user affordability. More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -11937,19 +12312,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Health authorities, National governments, City and local governments. Suggested, not commitments.
 
+#### Who pays
+
+- **India CHCs and district hospitals:** Not publicly disclosed in reviewed source.
+- **Bangladesh:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Clinical content requires local clinical oversight; this library does not reproduce treatment prescriptions.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Trained staff, referral routes and replenished supplies. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “this library does not reproduce treatment prescriptions.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Clinical content requires local clinical oversight; More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -12044,19 +12434,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Health authorities, City and local governments, National governments. Suggested, not commitments.
 
+#### Who pays
+
+- **India:** Not publicly disclosed in reviewed source.
+- **Sindh, Pakistan:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Protect routine maternal/chronic care; a surge response can displace other essential services.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Staff coverage, dispatch coordination and receiving-facility acceptance. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “a surge response can displace other essential services.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Protect routine maternal/chronic care; More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -12151,19 +12556,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Health authorities, National governments, Banks, insurers and financial regulators, Community and civil society groups. Suggested, not commitments.
 
+#### Who pays
+
+- **Philippines:** PhilHealth coverage
+- **India:** NHM/state health financing
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+A universal heat-specific free-treatment entitlement was not verified; do not advertise one.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Published entitlements, supplies, trained enrolment/referral support and grievance handling. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “do not advertise one.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: A universal heat-specific free-treatment entitlement was not verified; More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -12259,19 +12679,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Health authorities, National governments, Weather and climate services. Suggested, not commitments.
 
+#### Who pays
+
+- **India:** Not publicly disclosed in reviewed source.
+- **Sindh, Pakistan:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Use aggregate data and protect patient privacy; zero reports may mean missing detection.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Clear definitions, trained staff and usable data feedback. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “zero reports may mean missing detection.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Use aggregate data and protect patient privacy; More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -12366,19 +12801,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Health authorities, National governments, City and local governments. Suggested, not commitments.
 
+#### Who pays
+
+- **Ten Indian cities:** Not publicly disclosed in reviewed source.
+- **Ahmedabad, India:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Separate observed deaths from modelled excess/attributable deaths; do not add overlapping estimates.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Timely mortality/weather data, appropriate models and uncertainty reporting. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “do not add overlapping estimates.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Separate observed deaths from modelled excess/attributable deaths; More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -12473,6 +12923,19 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Health authorities, National governments, Worker organisations and unions. Suggested, not commitments.
 
+#### Who pays
+
+- **India:** Not publicly disclosed in reviewed source.
+- **United States:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Both sources address certification; the US case is illustrative guidance, not evidence of a second evaluated programme. Preserve clinical/civil registration context.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Trained certifiers and compatible clinical/civil-registration records. More under “What makes it work”.
@@ -12481,13 +12944,15 @@ Can people actually use this?
 
 On earnings: “No autopsy assumed to mean no heat contribution, or payout criteria drive scientific definitions.”
 
-**Who does the additional work**: “Preserve clinical/civil registration context.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Both sources address certification; More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -12583,19 +13048,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Schools and education authorities, Health authorities, City and local governments. Suggested, not commitments.
 
+#### Who pays
+
+- **Philippines:** Not publicly disclosed in reviewed source.
+- **England:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Do not copy foreign timetables or a single temperature threshold.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Transport, meals, childcare and learning needs considered. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “{"specific":"Do not copy foreign timetables or a single temperature threshold.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Do not copy foreign timetables or a single temperature threshold. More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -12691,19 +13171,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Schools and education authorities, City and local governments, National governments, Community and civil society groups. Suggested, not commitments.
 
+#### Who pays
+
+- **Philippines:** Not publicly disclosed in reviewed source.
+- **Bangladesh:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Closure can transfer heat exposure and unpaid care to households; do not assume an educational benefit.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Offline materials, teacher follow-up, safeguarding and return-to-school planning. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “{"specific":"Closure can transfer heat exposure and unpaid care to households;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “Closure can transfer heat exposure and unpaid care to households;” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Closure can transfer heat exposure and unpaid care to households; More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -12799,19 +13294,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Schools and education authorities, Health authorities, Water authorities, City and local governments. Suggested, not commitments.
 
+#### Who pays
+
+- **Philippines:** Not publicly disclosed in reviewed source.
+- **Sindh, Pakistan:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Children need setting-specific protection; adult office comfort evidence is not a child safety threshold.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Named staff, accessible water/toilets, referral and maintenance budget. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “adult office comfort evidence is not a child safety threshold.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Children need setting-specific protection; More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -12909,19 +13419,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Community and civil society groups, Health authorities, City and local governments. Suggested, not commitments.
 
+#### Who pays
+
+- **Low-income Karachi communities, Pakistan:** Not publicly disclosed in reviewed source.
+- **Nepal Terai municipalities:** FCDO-supported RAIN
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Do not infer mortality reduction from improved knowledge or fewer visits.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Training, safe travel, paid/supported time and referral services. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “{"specific":"Do not infer mortality reduction from improved knowledge or fewer visits.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Do not infer mortality reduction from improved knowledge or fewer visits. More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -13016,19 +13541,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 City and local governments, Community and civil society groups, Health authorities. Suggested, not commitments.
 
+#### Who pays
+
+- **New York City, United States:** Not publicly disclosed in reviewed source.
+- **Phoenix, United States:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Both examples are high-income; transfer the hours/access function, not budgets or policing practices.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Overnight staffing, transport, consent and reachable spaces. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “transfer the hours/access function, not budgets or policing practices.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Both examples are high-income; More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -13125,6 +13665,19 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Worker organisations and unions, Community and civil society groups, City and local governments, Development banks, donors and climate funds. Suggested, not commitments.
 
+#### Who pays
+
+- **Gujarat, India:** Not publicly disclosed in reviewed source.
+- **Karachi and Matiari, Pakistan:** Wellcome Trust
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Protect against unpaid care/volunteer burdens and elite capture; do not claim formal shared governance from a workshop.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Accessible participation, compensation for time and clear decision rights. More under “What makes it work”.
@@ -13133,13 +13686,15 @@ Can people actually use this?
 
 On earnings: “Accessible participation, compensation for time and clear decision rights.”
 
-**Who does the additional work**: “{"specific":"Protect against unpaid care/volunteer burdens and elite capture;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “Protect against unpaid care/volunteer burdens and elite capture;” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Protect against unpaid care/volunteer burdens and elite capture; More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -13237,19 +13792,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Community and civil society groups, City and local governments, Water authorities, Development banks, donors and climate funds. Suggested, not commitments.
 
+#### Who pays
+
+- **Darba/Dhamtari, India:** JalJeevanMission/service model; user-tariff collection described
+- **Dhangadhi, Nepal:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+A committee is not proof of equitable fees or reliable supply; respect water-source sustainability.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Repair finance, spare parts, safe water testing and accountable service support. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “respect water-source sustainability.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: A committee is not proof of equitable fees or reliable supply; More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -13344,19 +13914,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Community and civil society groups, Health authorities, City and local governments, National governments. Suggested, not commitments.
 
+#### Who pays
+
+- **Dhaka, Bangladesh:** Not publicly disclosed in reviewed source.
+- **Sindh, Pakistan:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Do not infer equal access from aggregate inclusion counts; avoid sharing identifiable health/disability data.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Co-design with disabled people, accessible formats and non-digital alternatives. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “avoid sharing identifiable health/disability data.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Do not infer equal access from aggregate inclusion counts; More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -13452,19 +14037,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Worker organisations and unions, Community and civil society groups, Employers and businesses, City and local governments. Suggested, not commitments.
 
+#### Who pays
+
+- **Qatar:** Not publicly disclosed in reviewed source.
+- **Nepal Terai:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Local-language communication is not proof that migrants have equal eligibility or protection.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Trusted translators, accessible complaints and offline contact routes. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “{"specific":"Local-language communication is not proof that migrants have equal eligibility or protection.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Local-language communication is not proof that migrants have equal eligibility or protection. More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -13561,19 +14161,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Community and civil society groups, Health authorities, City and local governments. Suggested, not commitments.
 
+#### Who pays
+
+- **French communes:** Not publicly disclosed in reviewed source.
+- **England:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Avoid surveillance or coercive checks; both examples transfer process rather than Asian eligibility rules.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Consent, secure updating, alternative contacts and actual response capacity. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “both examples transfer process rather than Asian eligibility rules.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Avoid surveillance or coercive checks; More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -13667,19 +14282,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 Utilities and energy regulators, Water authorities, National governments, City and local governments. Suggested, not commitments.
 
+#### Who pays
+
+- **Arizona, United States:** Not publicly disclosed in reviewed source.
+- **Washington, United States:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Debt can accumulate through a moratorium; avoid disconnection immediately afterwards without support.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Legally defined scope, prompt reconnection and affordable arrears handling. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “avoid disconnection immediately afterwards without support.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Debt can accumulate through a moratorium; More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 
@@ -13774,19 +14404,34 @@ Institutional arrangements require continued staffing, records, operating funds 
 
 City and local governments, Employers and businesses, Development banks, donors and climate funds, Community and civil society groups. Suggested, not commitments.
 
+#### Who pays
+
+- **Phoenix, United States:** Not publicly disclosed in reviewed source.
+- **India highway construction/maintenance:** Not publicly disclosed in reviewed source.
+
+Proposed in the research, not a commitment: Budget the responsible public service, employer, insurer or programme separately; do not assume users can pay or that an NGO has accepted a role.
+
+#### Fairness and risks
+
+Protect access when grants/contracts end; avoid counting pilot assets as durable services.
+
+Questions to review: gendered access and unpaid care/volunteer burden; disability access and reasonable accommodation; migrant language, documentation and employment barriers; tenant permissions, rent increases and displacement; water quality/availability, hygiene and maintenance; electricity demand, peak load, emissions and refrigerant management for dependent cooling assets; affordability, debt, benefit adequacy and grievance access. Researcher due-diligence questions; not allegations about every named programme.
+
 Can people actually use this?
 
 **Access requirements**: Clear service levels, paid upkeep and a public route to report failures. More under “What makes it work”.
 
 **Costs in time, money or lost earnings**: See “Rough cost”.
 
-**Who does the additional work**: “avoid counting pilot assets as durable services.","cross_cutting_review":["gendered access and unpaid care/volunteer burden","disability access and reasonable accommodation","migrant language, documentation and employment barriers","tenant permissions, rent increases and displacement","water quality/availability, hygiene and maintenance","electricity demand, peak load, emissions and refrigerant management for dependent cooling assets","affordability, debt, benefit adequacy and grievance access"],"basis":"Researcher due-diligence questions;” Whether that work is paid is not recorded here.
+**Who does the additional work**: “no universal service life or quantified upkeep interval verified.” Whether that work is paid is not recorded here.
 
-**Who may be left out**: Evidence on equitable access is limited
+**Who may be left out**: Protect access when grants/contracts end; More under “Fairness and risks”.
 
 **Who decides**: See “Who acts” (suggested, not commitments).
 
-**Who pays and maintains it**: Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
+**Who pays and maintains it**: Budget the responsible public service, employer, insurer or programme separately; More under “Who pays”.
+
+Institutional arrangements require continued staffing, records, operating funds and review; More under “Upkeep”.
 
 **Evidence and uncertainties**: See “Known, inferred, uncertain”.
 

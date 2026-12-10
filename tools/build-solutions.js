@@ -12,7 +12,7 @@ const D = ctx, J = f => JSON.parse(fs.readFileSync(path.join(R, f), "utf8"));
 const STATUS = fs.existsSync(path.join(R, "link-status.json")) ? J("link-status.json") : {};
 const live = u => !!u && STATUS[u] !== "FAIL" && !/^https?:\/\/(www\.)?beattheheat\.asia/.test(u); // never cite the site to itself
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const T = x => x == null ? "" : typeof x === "string" ? x : x.text || x.result || x.risk || x.logic || "";
+const T = x => x == null ? "" : typeof x === "string" ? x : x.text || x.result || x.risk || x.logic || x.specific || x.proposed || "";
 const ext = (u, l) => live(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l || u)}<span class="visually-hidden"> (opens in a new tab)</span>&nbsp;<span aria-hidden="true">↗</span></a>` : "";
 const EQ = require("./equity-taxonomy.js");
 const SL = require("./system-lenses-text.js");
@@ -96,8 +96,16 @@ function costHTML(c) {
   return `<ul class="sol-cost">${parts.join("")}</ul><p class="sol-note">${c.year ? `Prices from ${esc(c.year)}. ` : ""}${esc(note)} ${src}</p>`;
 }
 const field = (label, html) => html && String(html).trim() ? `<div class="sol-f"><h4>${esc(label)}</h4>${html}</div>` : "";
+// a core field the sources read do not cover says so, rather than disappearing (tools/gap-words.js)
+const GAP = require("./gap-words.js").gap();
+const core = (label, html) => field(label, html && String(html).trim() ? html : GAP);
 // paragraphs carry no links of their own; each card lists its sources once, at the end
 const para = (rec, x) => { const t = T(x); return t ? `<p>${esc(t)}</p>` : ""; };
+// policy records hold who pays and fairness as structure: what the sources published place by place, and a proposal
+const payHTML = x => !x || typeof x === "string" || x.text ? para(null, x) : [(x.published || []).length ? `<ul class="sol-ul">${x.published.map(o => `<li><b>${esc(o.place)}:</b> ${esc(o.source || o.basis || "")}</li>`).join("")}</ul>` : "",
+  x.proposed ? `<p class="sol-note">Proposed in the research, not a commitment: ${esc(x.proposed)}</p>` : ""].join("");
+const fairHTML = x => !x || typeof x === "string" || x.text ? para(null, x) : [x.specific ? `<p>${esc(x.specific)}</p>` : "",
+  (x.cross_cutting_review || []).length ? `<p class="sol-note">Questions to review: ${esc(x.cross_cutting_review.join("; "))}.${x.basis ? ` ${esc(x.basis)}` : ""}</p>` : ""].join("");
 function cardSources(rec, shown) {
   const seen = new Map(), already = new Set((shown.match(/href="([^"]+)"/g) || []).map(x => x.slice(6, -1).replace(/&amp;/g, "&")));
   (Array.isArray(rec.sources) ? rec.sources : []).forEach(x => { if (x && x.url && live(x.url) && !seen.has(x.url) && !already.has(x.url)) seen.set(x.url, x.label || x.url); });
@@ -165,20 +173,20 @@ function card(rec, lib) {
       <div class="sol-body">
         ${field("How it works", para(rec, rec.mechanism))}
         ${field("Dry or humid heat", rec.suits ? `<p><b>${esc(climLabel(cl) || "")}</b>${climLabel(cl) ? ". " : ""}${esc(rec.suits.reason || (typeof rec.suits === "string" ? rec.suits : ""))}</p>` : "")}
-        ${field("What it has done", ef ? `<ul class="sol-ul">${ef}</ul>` : "")}
+        ${core("What it has done", ef ? `<ul class="sol-ul">${ef}</ul>` : "")}
         ${lib.type === "active" ? activeBits(rec) : ""}${lib.type === "policy" ? policyBits(rec) : ""}
-        ${field("What makes it work", para(rec, rec.works_if))}
-        ${field("What could stop it", para(rec, rec.stops_it))}
-        ${field("Rough cost", costHTML(rec.cost))}
-        ${field("Upkeep", para(rec, rec.lifespan_and_upkeep))}
+        ${core("What makes it work", para(rec, rec.works_if))}
+        ${core("What could stop it", para(rec, rec.stops_it))}
+        ${core("Rough cost", costHTML(rec.cost))}
+        ${core("Upkeep", para(rec, rec.lifespan_and_upkeep))}
         ${field("Who acts", (rec.who_acts || []).length ? `<p>${esc(rec.who_acts.map(inst).join(", "))}. <span class="sol-note">Suggested, not commitments.</span></p>` : "")}
-        ${field("Who pays", para(rec, rec.who_pays))}
-        ${field("Fairness and risks", para(rec, rec.equity_and_risks))}
+        ${core("Who pays", payHTML(rec.who_pays))}
+        ${core("Fairness and risks", fairHTML(rec.equity_and_risks))}
         ${(t => t ? `<p class="sol-go"><b>Cooling tier: ${esc(t.label)}.</b> ${esc(SL.TIER_NOTE)} <a href="/understand/cooling-trap/#tiers">The three tiers of cooling</a></p>` : "")(SL.tierOfSolution(rec))}
         ${usePanel}
-        ${field("Where it has been tried", ex ? `<ul class="sol-ul">${ex}</ul>` : "")}
-        ${field("Evidence", ev ? `<ul class="sol-ul">${ev}</ul>` : "")}
-        ${field("Moving it elsewhere", para(rec, rec.transferability))}
+        ${core("Where it has been tried", ex ? `<ul class="sol-ul">${ex}</ul>` : "")}
+        ${core("Evidence", ev ? `<ul class="sol-ul">${ev}</ul>` : "")}
+        ${core("Moving it elsewhere", para(rec, rec.transferability))}
         ${(src => src ? `<div class="sol-f"><h4>Other sources</h4><ul class="sol-srcs">${src}</ul></div>` : "")(cardSources(rec, ev + ex + ef))}
         ${u.known || u.uncertain ? `<div class="sol-f sol-kiu"><h4>Known, inferred, uncertain</h4><p><b>Known:</b> ${esc(u.known || "")}</p>${u.inferred ? `<p><b>Inferred:</b> ${esc(u.inferred)}</p>` : ""}<p><b>Uncertain:</b> ${esc(u.uncertain || "")}</p></div>` : ""}
         ${BREAKS[rec.id] ? `<p class="sol-go">On the map, it can help break: ${BREAKS[rec.id].map(l => `<a href="/#loop-${l}">${esc(loopName(l))}</a>`).join(" · ")}</p>` : ""}

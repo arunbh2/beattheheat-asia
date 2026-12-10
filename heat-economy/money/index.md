@@ -58,6 +58,10 @@ Community organising and participation, Pilots and demonstrations, Recurring del
 
 No current call recorded here.
 
+#### Past support (not money available now)
+
+Not documented in the sources read.
+
 Health and equity reach
 
 **Intended beneficiaries**: Not assessed
@@ -113,6 +117,10 @@ Pilots and demonstrations, Policy and institutional capacity
 #### Calls and rounds
 
 - [IKI Medium Grants 2026](https://beattheheat.asia/opportunities/opp-iki-medium-2026/) · Closed
+
+#### Past support (not money available now)
+
+Not documented in the sources read.
 
 Health and equity reach
 
@@ -170,6 +178,10 @@ Community organising and participation
 
 No current call recorded here.
 
+#### Past support (not money available now)
+
+Not documented in the sources read.
+
 Health and equity reach
 
 **Intended beneficiaries**: Not assessed
@@ -225,6 +237,10 @@ Community organising and participation, Policy and institutional capacity
 #### Calls and rounds
 
 - [Commonwealth Foundation open grants call 2026 to 2027](https://beattheheat.asia/opportunities/opp-cwf-2026/) · Closed
+
+#### Past support (not money available now)
+
+Not documented in the sources read.
 
 Health and equity reach
 
@@ -282,6 +298,10 @@ Research and evidence
 
 No current call recorded here. Calls have been periodic; the next one is not announced.
 
+#### Past support (not money available now)
+
+Not documented in the sources read.
+
 Health and equity reach
 
 **Intended beneficiaries**: Not assessed
@@ -337,6 +357,10 @@ Research and evidence, Policy and institutional capacity
 #### Calls and rounds
 
 No current call recorded here. Calls have been periodic; the next one is not announced.
+
+#### Past support (not money available now)
+
+Not documented in the sources read.
 
 Health and equity reach
 
@@ -394,6 +418,10 @@ Research and evidence
 
 - [Horizon Europe: integrating climate-related exposures into the human exposome (HORIZON-HLTH-2027-01-ENVHLTH-02)](https://beattheheat.asia/opportunities/opp-he-envhlth-02-2027/) · Upcoming
 
+#### Past support (not money available now)
+
+Not documented in the sources read.
+
 Health and equity reach
 
 **Intended beneficiaries**: Not assessed
@@ -449,6 +477,10 @@ Pilots and demonstrations, Scaling and replication
 #### Calls and rounds
 
 No current call recorded here. Calls have been periodic; the next one is not announced.
+
+#### Past support (not money available now)
+
+Not documented in the sources read.
 
 Health and equity reach
 
@@ -510,6 +542,10 @@ Scaling and replication, Pilots and demonstrations
 
 - [Nexa Lighthouse: Transition to Scale funding for climate and health innovation in Asia and the Pacific](https://beattheheat.asia/opportunities/opp-gcc-nexa-lighthouse-2026/) · Closed
 
+#### Past support (not money available now)
+
+Not documented in the sources read.
+
 Health and equity reach
 
 **Intended beneficiaries**: Not assessed
@@ -565,6 +601,10 @@ Research and evidence
 #### Calls and rounds
 
 No current call recorded here. Calls have been periodic; the next one is not announced.
+
+#### Past support (not money available now)
+
+Not documented in the sources read.
 
 #### On Signals
 
@@ -747,6 +787,10 @@ Community organising and participation, Policy and institutional capacity
 
 No current call recorded here. Calls have been periodic; the next one is not announced.
 
+#### Past support (not money available now)
+
+Not documented in the sources read.
+
 Health and equity reach
 
 **Intended beneficiaries**: Not assessed
@@ -802,6 +846,10 @@ Recurring delivery and maintenance
 #### Calls and rounds
 
 No current call recorded here.
+
+#### Past support (not money available now)
+
+Not documented in the sources read.
 
 Health and equity reach
 
@@ -859,6 +907,10 @@ Scaling and replication
 
 No current call recorded here.
 
+#### Past support (not money available now)
+
+Not documented in the sources read.
+
 Health and equity reach
 
 **Intended beneficiaries**: Not assessed
@@ -914,6 +966,10 @@ Pilots and demonstrations
 #### Calls and rounds
 
 No current call recorded here. Calls have been periodic; the next one is not announced.
+
+#### Past support (not money available now)
+
+Not documented in the sources read.
 
 Health and equity reach
 
@@ -971,6 +1027,10 @@ Pilots and demonstrations, Scaling and replication
 
 - [GRP Innovation Challenge 2026](https://beattheheat.asia/opportunities/opp-grp-2026/) · Closed
 
+#### Past support (not money available now)
+
+Not documented in the sources read.
+
 Health and equity reach
 
 **Intended beneficiaries**: Not assessed
@@ -1026,6 +1086,10 @@ Pilots and demonstrations
 #### Calls and rounds
 
 - [UNICEF Venture Fund: funding frontier climate tech for children's health](https://beattheheat.asia/opportunities/opp-unicef-climate-health-2026/) · Closed
+
+#### Past support (not money available now)
+
+Not documented in the sources read.
 
 Health and equity reach
 
@@ -1083,6 +1147,10 @@ Infrastructure and equipment, Community organising and participation
 
 No current call recorded here.
 
+#### Past support (not money available now)
+
+Not documented in the sources read.
+
 Health and equity reach
 
 **Intended beneficiaries**: Not assessed
@@ -1138,6 +1206,10 @@ Community organising and participation, Pilots and demonstrations
 #### Calls and rounds
 
 No current call recorded here. Calls have been periodic; the next one is not announced.
+
+#### Past support (not money available now)
+
+Not documented in the sources read.
 
 Health and equity reach
 
@@ -1195,6 +1267,10 @@ Community organising and participation, Pilots and demonstrations
 
 - [IKI Small Grants: eighth call](https://beattheheat.asia/opportunities/opp-iki-small-2026/) · Open
 
+#### Past support (not money available now)
+
+Not documented in the sources read.
+
 Health and equity reach
 
 **Intended beneficiaries**: Not assessed
@@ -1250,6 +1326,10 @@ Policy and institutional capacity, Research and evidence
 #### Calls and rounds
 
 No current call recorded here.
+
+#### Past support (not money available now)
+
+Not documented in the sources read.
 
 Health and equity reach
 
@@ -1307,6 +1387,10 @@ Infrastructure and equipment, Scaling and replication, Policy and institutional 
 
 No current call recorded here.
 
+#### Past support (not money available now)
+
+Not documented in the sources read.
+
 Health and equity reach
 
 **Intended beneficiaries**: Not assessed
@@ -1362,6 +1446,10 @@ Policy and institutional capacity
 #### Calls and rounds
 
 - [GCF Readiness support: proposals accepted at any time, recommended by 31 March 2027](https://beattheheat.asia/opportunities/opp-gcf-readiness-2027/) · Rolling
+
+#### Past support (not money available now)
+
+Not documented in the sources read.
 
 Health and equity reach
 
@@ -1419,6 +1507,10 @@ Pilots and demonstrations
 
 - [Global EbA Fund: small-size grants, eighth call](https://beattheheat.asia/opportunities/opp-global-eba-small-2026/) · Closed
 
+#### Past support (not money available now)
+
+Not documented in the sources read.
+
 Health and equity reach
 
 **Intended beneficiaries**: Not assessed
@@ -1475,6 +1567,10 @@ Policy and institutional capacity, Scaling and replication
 
 No current call recorded here.
 
+#### Past support (not money available now)
+
+Not documented in the sources read.
+
 Health and equity reach
 
 **Intended beneficiaries**: Not assessed
@@ -1530,6 +1626,10 @@ Policy and institutional capacity, Infrastructure and equipment
 #### Calls and rounds
 
 No current call recorded here.
+
+#### Past support (not money available now)
+
+Not documented in the sources read.
 
 Health and equity reach
 
