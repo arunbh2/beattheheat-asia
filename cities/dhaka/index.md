@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Dhaka: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/dhaka/
-updated: 2026-12-09
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -223,6 +223,19 @@ The lines on Common Shade's newest pages that name this place, each in its docum
 - [A Livable Future, read for action](https://beattheheat.asia/a-livable-future/)
 - Dhaka North appointed a Chief Heat Officer, a step the report sets beside Ahmedabad's. Source: [World Bank, 2026](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
 
+## Company giving rules in Bangladesh
+
+What the corporate social responsibility (CSR) rules read on Common Shade ask of companies here, in their own checked words, and a tool to prepare a proposal for heat protection. These are Bangladesh's national rules. They say nothing specific about Dhaka; a city or district team can use them to prepare a proposal.
+
+**Kind of rule, as Common Shade reads it:** A rule for banks and financial institutions; reporting for listed companies
+
+- Bangladesh Bank's 2022 guideline sets out how banks and financial institutions are to use their CSR funds, naming education, health, and climate and environment, with disaster among the uses. Source: [The Daily Star, 2022](https://www.thedailystar.net/node/2936676)
+- Bangladesh Bank now asks banks and financial institutions to submit an annual CSR budget to it, by February. Source: [United News of Bangladesh, 2025](https://unb.com.bd/category/Business/bangladesh-bank-mandates-annual-csr-budget-submission-for-banks-and-financial-institutions/167821)
+
+**Common Shade's reading, not the sources':** Bangladesh's CSR rule is written for banks and financial institutions. For other companies, the rules read here ask for reporting rather than spending.
+
+[Prepare a CSR proposal for heat in Bangladesh](https://beattheheat.asia/understand/csr/?c=bd#prepare) · [Read Bangladesh's rules](https://beattheheat.asia/understand/csr/#c-bd) (2 more lines on the page). Not legal, tax or financial advice.
+
 **Find tools for this decision.** Official warnings, heat risk and cooler places in Bangladesh: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=BD)
 
 **Who is already working here.** Organisations whose listed heat work is in Bangladesh, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=BD)
@@ -233,6 +246,7 @@ Developments in Bangladesh tracked on Signals, newest first, with the furthest s
 
 - [Bangladesh adopts its Health National Adaptation Plan](https://beattheheat.asia/signals/#sig-bangladesh-hnap-2026) Adopted, original checked · latest development 31 March 2026
 - [Bangladesh's first urban heatwave action plan, for Narayanganj](https://beattheheat.asia/signals/#sig-narayanganj-hap) Adopted, original checked · latest development 22 September 2025
+- [Bangladesh Bank asks lenders for an annual CSR budget](https://beattheheat.asia/signals/#sig-bd-bank-csr-budget-2025) Adopted, reported · latest development September 2025
 - [Bangladesh's climate budget report names heat-related diseases](https://beattheheat.asia/signals/#sig-bangladesh-climate-budget-2025) Finding · latest development 2025
 
 [On Signals, with the evidence](https://beattheheat.asia/signals/?place=bangladesh) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)

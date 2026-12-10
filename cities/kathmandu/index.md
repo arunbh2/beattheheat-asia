@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Kathmandu: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/kathmandu/
-updated: 2026-12-09
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -184,15 +184,30 @@ No record names this city; these are listed for Nepal as a whole. Companies desc
 
 The lines on Common Shade's newest pages that name this place, each in its document's own checked words. None of the 14 newest pages names Kathmandu yet.
 
+## Company giving rules in Nepal
+
+What the corporate social responsibility (CSR) rules read on Common Shade ask of companies here, in their own checked words, and a tool to prepare a proposal for heat protection. These are Nepal's national rules. They say nothing specific about Kathmandu; a city or district team can use them to prepare a proposal.
+
+**Kind of rule, as Common Shade reads it:** A share of profit, by law, under the Industrial Enterprises Act; a rule for banks
+
+- Section 54 of the Industrial Enterprises Act requires medium and large industries, and smaller ones with an annual turnover above one hundred fifty million rupees, to set aside at least one percent of annual net profit for corporate social responsibility, spent through an annual plan. Source: [Nepal Laws, 2020](https://nepallaws.com/Laws/industrial-enterprises-act-2076/chapter-9-miscellaneous/section-54-provisions-relating-to-corporate-social-responsibility/)
+- The Act lets the amount spent on corporate social responsibility be deducted as an expense. Source: [Government of Nepal (copy held by the Ministry of Foreign Affairs, Thailand), 2020](https://image.mfa.go.th/mfa/0/5bdN9SBnCZ/File_PDF/Industrial_Enterprises_Act__2020.pdf)
+
+**Common Shade's reading, not the sources':** Nepal's rules are a share of profit for industries and for banks. Whether CSR money is pooled by the government or spent by each company was an open question in 2026.
+
+[Prepare a CSR proposal for heat in Nepal](https://beattheheat.asia/understand/csr/?c=np#prepare) · [Read Nepal's rules](https://beattheheat.asia/understand/csr/#c-np) (3 more lines on the page). Not legal, tax or financial advice.
+
 **Find tools for this decision.** Official warnings, heat risk and cooler places in Nepal: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=NP)
 
 **Who is already working here.** Organisations whose listed heat work is in Nepal, by the part each plays. [The heat network](https://beattheheat.asia/heat-network/?country=NP)
 
 ## What is moving here
 
-No development in Nepal is tracked on Signals yet. This describes the records kept here, not what is happening in Nepal.
+Developments in Nepal tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
-[22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+- [Nepal's plan to pool CSR funds meets opposition](https://beattheheat.asia/signals/#sig-np-csr-centralise-2026) Announced, reported · latest development May 2026
+
+[On Signals, with the evidence](https://beattheheat.asia/signals/?place=nepal) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ---
 Human edition: https://beattheheat.asia/cities/kathmandu/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

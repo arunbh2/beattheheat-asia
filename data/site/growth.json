@@ -7270,6 +7270,49 @@
   "links": []
  },
   {
+   "id": "g-csr-follow",
+   "kind": "connection",
+   "root": "financing",
+   "added": "2026-12-10",
+   "pr": 466,
+   "title": "Company giving rules reach country and city pages, and CSR rule changes are followed",
+   "why": "Each covered country's page, and the page of every city in it, now shows what its company giving rules ask, in checked lines, with a link to prepare a proposal for heat. The CSR page gains a fifty-word opening to share, a two-page printed sheet, a feed and Moving now, and changes to CSR rules are followed on Signals.",
+   "places": [
+    "region"
+   ],
+   "people": [],
+   "topics": [],
+   "event": {
+    "what": "Connections added",
+    "date": "2026-12-10"
+   },
+   "review": "Lines show only when their terms were found in their source. Signals records under the new topic say how heat relates to each rule, as Common Shade's reading. City blocks say the rules are national.",
+   "effort": {
+    "asked": "How can a city team or an organisation find its country's company giving rules where it already looks, and see when they change?",
+    "inbox": "data/inbox/2026-12-csr-heat",
+    "open": "Whether CSR money reaches heat protection after the rule changes followed here."
+   },
+   "pages": [
+    [
+     "/understand/csr/",
+     "Company giving and heat"
+    ],
+    [
+     "/signals/?topic=csr",
+     "Signals: company giving rules"
+    ],
+    [
+     "/print/csr/",
+     "Company giving and heat: the two-page sheet"
+    ]
+   ],
+   "action": [
+    "Prepare a CSR proposal for heat",
+    "/understand/csr/#prepare"
+   ],
+   "links": []
+  },
+  {
   "id": "g-csr-heat",
   "kind": "tool",
   "root": "financing",

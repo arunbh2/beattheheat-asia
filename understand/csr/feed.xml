@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Changes to Company giving and heat</title>
+  <subtitle>Each reviewed change to this page on Common Shade, from its record of changes</subtitle>
+  <link href="https://beattheheat.asia/understand/csr/feed.xml" rel="self" type="application/atom+xml"/>
+  <link href="https://beattheheat.asia/understand/csr/" rel="alternate" type="text/html"/>
+  <id>https://beattheheat.asia/understand/csr/</id>
+  <updated>2026-12-10T00:00:00Z</updated>
+  <rights>CC BY 4.0</rights>
+  <entry>
+    <title>Company giving rules reach country and city pages, and CSR rule changes are followed</title>
+    <link href="https://beattheheat.asia/growing/#g-csr-follow" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-csr-follow</id>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <summary>Each covered country's page, and the page of every city in it, now shows what its company giving rules ask, in checked lines, with a link to prepare a proposal for heat. The CSR page gains a fifty-word opening to share, a two-page printed sheet, a feed and Moving now, and changes to CSR rules are followed on Signals.</summary>
+  </entry>
+  <entry>
+    <title>Company giving and heat: what CSR can fund, in seven countries</title>
+    <link href="https://beattheheat.asia/growing/#g-csr-heat" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-csr-heat</id>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <summary>Corporate social responsibility money rarely reaches heat protection by name. A new page sets out the CSR rules of all seven covered countries in their own checked words, and a tool helps organisations seeking CSR money and companies' CSR teams prepare a concept note and a checklist for a CSR committee.</summary>
+  </entry>
+</feed>

@@ -1,5 +1,5 @@
 Common Shade evidence pack: Bangladesh
-Country · https://beattheheat.asia/countries/bangladesh/ · built 2026-12-09
+Country · https://beattheheat.asia/countries/bangladesh/ · built 2026-12-10
 Licence: CC BY 4.0. Credit Common Shade and link to beattheheat.asia; cite each figure's original source too.
 
 HOW TO USE THIS PACK
@@ -664,6 +664,19 @@ On the page: [3 more lines](https://beattheheat.asia/a-livable-future/)
 - [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
 - Counting disasters in 2024 from the EM-DAT database, the event that affected the most people in the region was the April-May heatwave in Bangladesh, with around 33 million people affected and many schools closed; heatwaves in India and Pakistan followed among the deadliest events, with around 700 and roughly 550 deaths. Source: [United Nations Economic and Social Commission for Asia and the Pacific (ESCAP), 2025](https://repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download)
 
+## Company giving rules in Bangladesh
+
+What the corporate social responsibility (CSR) rules read on Common Shade ask of companies here, in their own checked words, and a tool to prepare a proposal for heat protection.
+
+**Kind of rule, as Common Shade reads it:** A rule for banks and financial institutions; reporting for listed companies
+
+- Bangladesh Bank's 2022 guideline sets out how banks and financial institutions are to use their CSR funds, naming education, health, and climate and environment, with disaster among the uses. Source: [The Daily Star, 2022](https://www.thedailystar.net/node/2936676)
+- Bangladesh Bank now asks banks and financial institutions to submit an annual CSR budget to it, by February. Source: [United News of Bangladesh, 2025](https://unb.com.bd/category/Business/bangladesh-bank-mandates-annual-csr-budget-submission-for-banks-and-financial-institutions/167821)
+
+**Common Shade's reading, not the sources':** Bangladesh's CSR rule is written for banks and financial institutions. For other companies, the rules read here ask for reporting rather than spending.
+
+[Prepare a CSR proposal for heat in Bangladesh](https://beattheheat.asia/understand/csr/?c=bd#prepare) · [Read Bangladesh's rules](https://beattheheat.asia/understand/csr/#c-bd) (2 more lines on the page). Not legal, tax or financial advice.
+
 **Background figures from open data.** National context from open public sources, each with its year. They describe the country, not heat risk, and not any city or group within it.
 
 - Annual mean fine particulate matter (PM2.5), whole country: 43.9 µg/m³ (2023) World Health Organization
@@ -685,6 +698,7 @@ Developments in Bangladesh tracked on Signals, newest first, with the furthest s
 
 - [Bangladesh adopts its Health National Adaptation Plan](https://beattheheat.asia/signals/#sig-bangladesh-hnap-2026) Adopted, original checked · latest development 31 March 2026
 - [Bangladesh's first urban heatwave action plan, for Narayanganj](https://beattheheat.asia/signals/#sig-narayanganj-hap) Adopted, original checked · latest development 22 September 2025
+- [Bangladesh Bank asks lenders for an annual CSR budget](https://beattheheat.asia/signals/#sig-bd-bank-csr-budget-2025) Adopted, reported · latest development September 2025
 - [Bangladesh's climate budget report names heat-related diseases](https://beattheheat.asia/signals/#sig-bangladesh-climate-budget-2025) Finding · latest development 2025
 
 [On Signals, with the evidence](https://beattheheat.asia/signals/?place=bangladesh) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)

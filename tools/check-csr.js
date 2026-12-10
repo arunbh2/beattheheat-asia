@@ -70,8 +70,28 @@ const full = read("llms-full.txt"), md = T.md();
 ok(full.includes(md.split("\n").slice(0, 4).join("\n")) && T.gate(all).shown.every(c => full.includes(c.text)), "llms-full.txt carries the same words", BUILD);
 ok(read("llms.txt").includes("/understand/csr/"), "listed in llms.txt");
 
+// Phases 3 and 4 of briefs/csr-100x-prompt.md: "Company giving rules here" on country and city pages, the page's
+// "In short", printed sheet and feed (tools/build-page-follow.js), and Signals records under the topic "csr"
+{ const regions = require("./open-data/regions.json").countries, cities = JSON.parse(read("data/core/LIVE_CITIES.json"));
+  const names = Object.fromEntries(Object.entries(T.COUNTRIES).map(([k, c]) => [c.name, k]));
+  const block = f => { const h = fs.existsSync(path.join(ROOT, f)) ? read(f) : ""; return (h.match(/<!--csr-ctx-->([\s\S]*?)<!--\/csr-ctx-->/) || [])[1] || ""; };
+  const bad = [];
+  for (const r of regions) { const code = names[r.name]; if (!code) continue; const b = block(`countries/${r.slug}/index.html`);
+    const sh = T.gate(T.COUNTRIES[code].lines).shown.slice(0, 2);
+    if (!b || !sh.every(l => b.includes(l.text.replace(/&/g, "&amp;").replace(/'/g, "'"))) || !b.includes(`?c=${code}#${W.TOOL.id}`) || !b.includes(W.PLACE.note)) bad.push(r.name); }
+  ok(!bad.length, `each covered country's page carries its company giving rules, two checked lines, the tool link and the not-advice note${bad.length ? ` (missing: ${bad.join(", ")})` : ""}`, BUILD);
+  const cb = cities.filter(c => names[c.country]).filter(c => { const b = block(`cities/${c.id}/index.html`); return !b || !b.includes(W.PLACE.city(c.name, c.country).replace(/'/g, "'")); }).map(c => c.name);
+  ok(!cb.length, `each city in a covered country carries its country's block, saying the rules are national${cb.length ? ` (missing: ${cb.join(", ")})` : ""}`, BUILD);
+  ok(cities.filter(c => !names[c.country]).every(c => !block(`cities/${c.id}/index.html`)), "cities outside the seven countries carry no block"); }
+{ const PF = require("./page-follow-text.js"), p = PF.PAGES.find(x => x.slug === T.PAGE.slug);
+  ok(!!p && p.place === false && p.topics.includes("csr"), "the page is in the page-follow list (In short, sheet, feed), with Moving now under csr, and stays out of \"Read on the newest pages\"");
+  ok(H.includes("<!--pfs-->") && H.includes(PF.SHORT[T.PAGE.slug]) && fs.existsSync(path.join(ROOT, "print", "csr", "index.html")) && fs.existsSync(path.join(ROOT, T.PAGE.slug, "feed.xml")), "In short at the opening, a printed sheet at /print/csr/ and a feed", BUILD);
+  const sig = JSON.parse(read("data/site/signals.json")).signals.filter(s => (s.topics || []).includes("csr"));
+  ok(sig.length > 0 && sig.every(s => s.relevance && s.read && s.read.startsWith(`/${T.PAGE.slug}/`)), `Signals records under "csr" (${sig.length}) state their heat relevance and link the page`, "node research/2026-12/csr-100x/signals.js");
+  ok(fs.existsSync(path.join(ROOT, "research/2026-12/csr-100x/BASELINE.md")), "the baseline is written", "node research/2026-12/csr-100x/baseline.js"); }
+
 // voice: no should/must or em dashes in Common Shade's own words; no named person
-const own = JSON.stringify([W, T.PAGE, Object.values(T.COUNTRIES).map(c => [c.kind, c.fit, c.reading, c.questions, c.checklist])]);
+const own = JSON.stringify([W, W.PLACE.city("X", "Y"), T.PAGE, Object.values(T.COUNTRIES).map(c => [c.kind, c.fit, c.reading, c.questions, c.checklist])]);
 ok(!/\b(should|must)\b/i.test(own) && !/—/.test(own + JSON.stringify(T.ALL().map(c => c.text))), "voice: no should or must in Common Shade's own words, no em dashes");
 
 console.log(fails ? `\n${fails} check(s) failed` : "\nCSR page: all checks passed");

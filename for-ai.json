@@ -5,7 +5,7 @@
   "also_known_as": "BeatTheHeat.Asia (the name it was first published under; the site is moving to commonshade.asia)",
   "summary": "A free, open, non-commercial evidence base on extreme heat in South and Southeast Asia: how heat harms health, income and homes, how one harm leads to the next, what helps, and who could act and who could pay. Every claim links to its source and says how sure the evidence is.",
   "status": "beta",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "cost": "free",
   "account_required": false,
   "visitor_data": "What a visitor chooses stays in their own browser.",
@@ -47,8 +47,8 @@
     "businesses": 192,
     "funders": 78,
     "organisations": 376,
-    "signals": 66,
-    "commitments_tracked": 34
+    "signals": 69,
+    "commitments_tracked": 37
   },
   "evidence_labels": {
     "known": "Measured in a study, or set out in an official record.",

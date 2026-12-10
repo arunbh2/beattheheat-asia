@@ -1,11 +1,11 @@
 ---
 title: "Watch Common Shade grow"
 url: https://beattheheat.asia/growing/
-updated: 2026-12-09
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 160 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 161 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,11 +13,39 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-160 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 14 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+161 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 15 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
 ## Updates, newest first
+
+Connection documented · Financing
+
+### Company giving rules reach country and city pages, and CSR rule changes are followed
+
+Added 10 December 2026 · Connections added 10 December 2026
+
+Why it matters our readingEach covered country's page, and the page of every city in it, now shows what its company giving rules ask, in checked lines, with a link to prepare a proposal for heat. The CSR page gains a fifty-word opening to share, a two-page printed sheet, a feed and Moving now, and changes to CSR rules are followed on Signals.
+
+- South and Southeast Asia
+
+ReviewLines show only when their terms were found in their source. Signals records under the new topic say how heat relates to each rule, as Common Shade's reading. City blocks say the rules are national.. 70 checked · 45 confirmed · 25 not confirmed, each recorded.
+
+What it took to add this
+
+- **The question.** How can a city team or an organisation find its country's company giving rules where it already looks, and see when they change?
+- **The search.** 70 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 45 confirmed, and 25 could not be (14 blocked automated reading, 8 did not respond, 3 did not show the expected text).
+
+- **What is still open.** Whether CSR money reaches heat protection after the rule changes followed here.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-csr-heat/link-check.json)
+
+[Prepare a CSR proposal for heat](https://beattheheat.asia/understand/csr/#prepare)
+[Company giving and heat](https://beattheheat.asia/understand/csr/)[Signals: company giving rules](https://beattheheat.asia/signals/?topic=csr)[Company giving and heat: the two-page sheet](https://beattheheat.asia/print/csr/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Company%20giving%20rules%20reach%20country%20and%20city%20pages%2C%20and%20CSR%20rule%20changes%20are%20followed&ref=g-csr-follow#way-share)
 
 Tool improved · Institutions and plans
 

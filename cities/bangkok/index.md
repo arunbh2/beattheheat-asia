@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Bangkok: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/bangkok/
-updated: 2026-12-09
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -297,6 +297,19 @@ The lines on Common Shade's newest pages that name this place, each in its docum
 
 - [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
 - Nighttime temperatures in some dense Bangkok neighbourhoods reach up to 6°C higher than in outlying green rural areas, the World Bank finds. Source: [World Bank, 2025](https://documents1.worldbank.org/curated/en/099032525024532810/pdf/P181082-9cc5dd2a-bc60-49ed-a145-c3a8621dc1f4.pdf)
+
+## Company giving rules in Thailand
+
+What the corporate social responsibility (CSR) rules read on Common Shade ask of companies here, in their own checked words, and a tool to prepare a proposal for heat protection. These are Thailand's national rules. They say nothing specific about Bangkok; a city or district team can use them to prepare a proposal.
+
+**Kind of rule, as Common Shade reads it:** Reporting for listed companies; an industry certification
+
+- Listed companies report on sustainability in Form 56-1 One Report, which asks about environmental and social matters including community, human rights and climate. Source: [Securities and Exchange Commission, Thailand, 2022](https://www.sec.or.th/TH/Documents/OneReport/OneReport-ESG.pdf)
+- The SEC's One Report replaced separate annual filings for listed companies from 2022. Source: [Tilleke & Gibbins, 2021](https://www.tilleke.com/insights/thailands-sec-unifies-annual-report-listed-companies/35/)
+
+**Common Shade's reading, not the sources':** In Thailand, the rules read here shape what companies report, and a certification rewards social responsibility in industry; spending is voluntary.
+
+[Prepare a CSR proposal for heat in Thailand](https://beattheheat.asia/understand/csr/?c=th#prepare) · [Read Thailand's rules](https://beattheheat.asia/understand/csr/#c-th) (2 more lines on the page). Not legal, tax or financial advice.
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in Thailand: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=TH)
 

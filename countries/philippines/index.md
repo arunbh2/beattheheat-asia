@@ -1,7 +1,7 @@
 ---
 title: "Philippines: heat country snapshot"
 url: https://beattheheat.asia/countries/philippines/
-updated: 2026-12-09
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -741,6 +741,19 @@ The lines on Common Shade's newest pages that name this place, each in its docum
 - [Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/)
 - Philippines, Insurance Commission, Circular Letter 2015-53: Its rules for parametric microinsurance allow triggers built on temperature and relative humidity, require a fallback mechanism if the primary data source fails, and require claims to be paid within ten working days of a complete submission. Source: [Insurance Commission (Republic of the Philippines), 2015](https://www.insurance.gov.ph/wp-content/uploads/2022/11/CL2015_53.pdf)
 
+## Company giving rules in Philippines
+
+What the corporate social responsibility (CSR) rules read on Common Shade ask of companies here, in their own checked words, and a tool to prepare a proposal for heat protection.
+
+**Kind of rule, as Common Shade reads it:** A duty for mining companies; reporting for listed companies
+
+- Under DENR Administrative Order 2010-21, mining companies set aside 1.5% of operating cost for community programmes, including a Social Development and Management Program (SDMP) for host and neighbouring communities. Source: [Philippine Daily Inquirer, 2025](https://newsinfo.inquirer.net/2035538/denr-to-miners-include-un-sustainability-goals-in-devt-plans)
+- SEC Memorandum Circular No. 16 of 2025 adopts PFRS S1 and PFRS S2, sustainability and climate-related disclosure standards, for publicly listed companies. Source: [Securities and Exchange Commission, Philippines (Grant Thornton copy), 2025](https://www.grantthornton.com.ph/contentassets/2960c737e3264797a043e6918bc117b2/2026mc_sec-mc-no-16-s-of-2025-adoption-of-philippine-financial-reporting-standards-pfrs-on-sustainability-disclosures.pdf)
+
+**Common Shade's reading, not the sources':** In the Philippines, most companies are asked to report rather than to spend; the mining rule is the clearest spending duty read here.
+
+[Prepare a CSR proposal for heat in Philippines](https://beattheheat.asia/understand/csr/?c=ph#prepare) · [Read Philippines's rules](https://beattheheat.asia/understand/csr/#c-ph) (2 more lines on the page). Not legal, tax or financial advice.
+
 **Background figures from open data.** National context from open public sources, each with its year. They describe the country, not heat risk, and not any city or group within it.
 
 - Annual mean fine particulate matter (PM2.5), whole country: 16.7 µg/m³ (2023) World Health Organization
@@ -761,6 +774,7 @@ Developments in the Philippines tracked on Signals, newest first, with the furth
 
 - [A heat-tolerant hybrid rice line in IRRI's trials](https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) Finding · latest development December 2026
 - [The Philippines issues guidelines on heat stress at work and on compensation for heat illness](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) Adopted, reported · latest development 27 October 2026
+- [The Philippines' SEC tightens CSR reporting](https://beattheheat.asia/signals/#sig-ph-sec-csr-reporting-2025) Adopted, reported · latest development December 2025
 
 [On Signals, with the evidence](https://beattheheat.asia/signals/?place=philippines) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 

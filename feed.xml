@@ -5,8 +5,15 @@
   <link href="https://beattheheat.asia/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://beattheheat.asia/growing/" rel="alternate" type="text/html"/>
   <id>https://beattheheat.asia/</id>
-  <updated>2026-12-09T00:00:00Z</updated>
+  <updated>2026-12-10T00:00:00Z</updated>
   <rights>CC BY 4.0</rights>
+  <entry>
+    <title>Company giving rules reach country and city pages, and CSR rule changes are followed</title>
+    <link href="https://beattheheat.asia/growing/#g-csr-follow" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-csr-follow</id>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <summary>Each covered country's page, and the page of every city in it, now shows what its company giving rules ask, in checked lines, with a link to prepare a proposal for heat. The CSR page gains a fifty-word opening to share, a two-page printed sheet, a feed and Moving now, and changes to CSR rules are followed on Signals.</summary>
+  </entry>
   <entry>
     <title>Who is doing what about heat: Singapore, Bangkok and Jakarta, and deeper Delhi and Mumbai</title>
     <link href="https://beattheheat.asia/growing/#g-city-ecosystems-five" rel="alternate" type="text/html"/>
@@ -209,12 +216,5 @@
     <id>https://beattheheat.asia/growing/#g-research-ecosystem-2</id>
     <updated>2026-12-05T00:00:00Z</updated>
     <summary>The heat network can now be narrowed by the focus of each listing's work, read from its own words. The Tool Finder gains four tools, Signals follows a funders' coalition that names extreme heat, two studies that disagree on fans in dry heat sit side by side, and the learning agenda asks whether heat plans beyond Ahmedabad changed health.</summary>
-  </entry>
-  <entry>
-    <title>A small-business heat insurance pilot, school guidance in four languages, and cotton farmers' heatwaves</title>
-    <link href="https://beattheheat.asia/growing/#g-aidmi-1" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-aidmi-1</id>
-    <updated>2026-12-05T00:00:00Z</updated>
-    <summary>An Ahmedabad institute's 2026 heat insurance pilot for small businesses now appears among heat insurance products, with what was not disclosed said plainly. Schools gain a card on heat guidance in the languages families read, the cotton page adds what farmers in Gujarat and Maharashtra report, and the learning agenda asks which plan measures were designed for heat.</summary>
   </entry>
 </feed>

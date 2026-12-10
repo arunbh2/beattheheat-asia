@@ -1,6 +1,6 @@
 # Company giving and heat, 100x
 
-**Implementation brief, written for the agent that will carry it out. Status: drafted on 10 December 2026; waiting for the owner's go. Nothing in it is built yet. The page it extends is `/understand/csr/` (first published on 9 December 2026, `tools/build-csr.js`, `tools/csr-text.js`, `tools/csr-words.js`, batch `2026-12-csr-heat`).**
+**Implementation brief, written for the agent that will carry it out. Status: drafted on 10 December 2026; the owner answered section 7 on 10 December 2026 and left the rest to judgement, so the work is under way (see section 7 for the decisions). The page it extends is `/understand/csr/` (first published on 9 December 2026, `tools/build-csr.js`, `tools/csr-text.js`, `tools/csr-words.js`, batch `2026-12-csr-heat`).**
 
 ---
 
@@ -98,10 +98,13 @@ Each phase merges once `node tools/check-all.js` passes, and records its change 
 - **Voice.** No should or must, no em dashes, no ranking, no wrongdoing words and no named people. No company is named as better or worse, and no company is rated. Countries are listed alphabetically and never compared in a table. Readings and proposals are labelled. The not-advice note travels with every output: sheets, tool results, films, translations and API answers.
 - **UX, DX and AX at once.** The page stays fast on 3G, with any weight change recorded deliberately. It works without JavaScript. Its words match llms-full.txt through one text module. Each check says what to fix when it fails.
 
-## 7. Stop and ask the owner
-- National CSR Portal data, or any figures on company spending. The owner left these out on 9 December 2026, and they stay out until the owner says otherwise.
+## 7. The owner's decisions (10 December 2026)
+The owner said no to each of these, and they stay out of every phase:
+- National CSR Portal data, or any figures on company spending.
 - Naming a company in Common Shade's own words, even as a positive example.
 - Any score, match rating or eligibility verdict.
-- Adding a country beyond the seven covered.
-- A new library, account or third-party call (the /privacy/ rule applies).
 - Publishing any translation before a speaker has reviewed it.
+
+The owner left the rest to judgement. The judgement taken:
+- **The seven covered countries only.** A new country would break the equal-depth promise before it is kept for the seven.
+- **No new library, account or third-party call.** Everything here is built from staged sources, the existing source check and plain browser code, so /privacy/ does not change.

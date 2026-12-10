@@ -1,7 +1,7 @@
 ---
 title: "El Niño and heat in Asia"
 url: https://beattheheat.asia/el-nino/
-updated: 2026-12-02
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -247,7 +247,7 @@ El Niño watch
 
 **Forecast period**: Strength: January to March 2027. Phase odds: January to March 2027 to April to June 2027.
 
-**Next scheduled bulletin**: 10 December 2026
+**Next scheduled bulletin**: 10 December 2026 (due; not yet checked here)
 
 **What changed?** No substantive change in NOAA's outlook since its discussion of 12 November 2026; the next is due 10 December 2026. Since then: NOAA's weekly update of 30 November keeps the El Niño Advisory, with a weekly Niño 3.4 departure of +2.4 °C; IMD's winter outlook of 30 November says very strong El Niño conditions prevail and are likely to persist till May 2027; ASMC's status of 20 November predicts a peak during November to December 2026. Press reports of IMD's briefing on 30 November describe November's Niño 3.4 value as unprecedented but differ on the peak: one reports +2.46 °C and a peak in November, another quotes IMD as saying the event peaked between August and October. IMD's written outlook gives neither the figure nor the month; read them as reports until IMD's November bulletin is published. WMO's update of 20 November 2026 is a project update on preparedness, not a new forecast.
 
@@ -273,7 +273,7 @@ The odds favour El Niño persisting into the start of the hot season in much of 
 
 A Pacific probability is not any town's chance of a heatwave, a water shortage or a flood. NOAA's strength odds describe the Pacific index, not the strength of local impacts. Local outcomes depend on the season, geography, other drivers such as the Indian Ocean Dipole, long-term warming and local conditions; national seasonal outlooks and official local warnings carry that detail.
 
-This panel reflects NOAA Climate Prediction Center's discussion of 12 November 2026. The next discussion is scheduled for 10 December 2026.
+This panel reflects NOAA Climate Prediction Center's discussion of 12 November 2026. The next discussion was scheduled for 10 December 2026 and has not yet been checked here; until it is, the bulletin above stays the latest one verified.
 
 ### Four probabilities that are easy to confuse
 

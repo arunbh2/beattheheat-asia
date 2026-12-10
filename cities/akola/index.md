@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Akola: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/akola/
-updated: 2026-12-09
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -205,6 +205,19 @@ The lines on Common Shade's newest pages that name this place, each in its docum
 - Answering in Parliament in July 2026, the agriculture ministry listed Rs. 223.24 crore of PMFBY claims pending in Maharashtra, for crop damage caused by heavy rainfall, drought and hailstorms. Source: [Lok Sabha / Ministry of Agriculture & Farmers Welfare, India, 2026](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS25_tpFUNy.pdf?source=lsapps)
 
 Not found yet: the checked lines on these pages do not name Akola, Vidarbha or Maharashtra. This describes the pages, not the place. [The cooling trap](https://beattheheat.asia/understand/cooling-trap/) · [Heat and security](https://beattheheat.asia/heat-and-security/) · [Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/) · [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/) · [Public finance and procurement](https://beattheheat.asia/fund/public-finance/) · [Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/) · [Private capital and markets](https://beattheheat.asia/fund/private-capital/) · [A Livable Future, read for action](https://beattheheat.asia/a-livable-future/) · [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/) · [How heat harms health, read for action](https://beattheheat.asia/heat-health-risks/) · [Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/) · [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/) · [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
+
+## Company giving rules in India
+
+What the corporate social responsibility (CSR) rules read on Common Shade ask of companies here, in their own checked words, and a tool to prepare a proposal for heat protection. These are India's national rules. They say nothing specific about Akola; a city or district team can use them to prepare a proposal.
+
+**Kind of rule, as Common Shade reads it:** A share of profit, by law, under the Companies Act
+
+- Schedule VII of the Companies Act lists the activities CSR money can fund. They include preventive health care, sanitation and safe drinking water; environmental sustainability, ecological balance and agroforestry; rural development and slum area development; and disaster management, including relief, rehabilitation and reconstruction. Source: [ca2013.com, 2024](https://ca2013.com/?p=1551)
+- The 2021 amendment rules say who can carry out CSR work for a company: the company itself, or an implementing agency such as a registered trust, society or section 8 company, which registers with Form CSR-1. Source: [Ministry of Corporate Affairs, India, 2021](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf)
+
+**Common Shade's reading, not the sources':** In India, heat protection is eligible through several Schedule VII items rather than one. A State Disaster Management Authority, which often leads the heat action plan, can be a CSR partner.
+
+[Prepare a CSR proposal for heat in India](https://beattheheat.asia/understand/csr/?c=in#prepare) · [Read India's rules](https://beattheheat.asia/understand/csr/#c-in) (5 more lines on the page). Not legal, tax or financial advice.
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in India: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=IN)
 

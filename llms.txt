@@ -161,6 +161,7 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 - [Cooling India, read for action: the two-page sheet](https://beattheheat.asia/print/cooling-investment-india/index.md)
 - [Heat as an economic risk, read for action: the two-page sheet](https://beattheheat.asia/print/heat-economic-risk/index.md)
 - [Rising heat across Asia and the Pacific, read for action: the two-page sheet](https://beattheheat.asia/print/rising-heat-rising-risk/index.md)
+- [Company giving and heat: the two-page sheet](https://beattheheat.asia/print/csr/index.md)
 - [Bangladesh: heat resilience, stage by stage](https://beattheheat.asia/print/stage-by-stage-bangladesh/index.md)
 - [India: heat resilience, stage by stage](https://beattheheat.asia/print/stage-by-stage-india/index.md)
 

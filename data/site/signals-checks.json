@@ -350,6 +350,29 @@
     }
    }
   ],
+  "https://kathmandupost.com/money/2026/05/27/private-sector-opposes-government-plan-to-centralise-csr-funds": [
+   {
+    "kind": "content",
+    "batch": "2026-12-csr-heat",
+    "checked": "2026-12-09",
+    "status": "OK",
+    "terms": {
+     "CSR": true,
+     "centralise": true,
+     "fund": true,
+     "private sector": true,
+     "one percent": true,
+     "1 percent": false,
+     "government": true
+    },
+    "passages": {
+     "centralise": "The government plans to centralise CSR allocations made by industries, and banks and financial institutions (BFIs) by requiring them to deposit the money into a designated fund.",
+     "private sector": "…es from directly spending money allocated under corporate social responsibility (CSR), a move that has created uncertainty in the private sector.",
+     "one percent": "In Nepal, Section 54 of the Industrial Enterprises Act, 2020 requires medium and large industries, as well as cottage and small industries with annual turnover exceeding Rs150 million, to allocate at least one percent of their annual net profit to fulfil CSR obligations.",
+     "government": "…d image bookmark facebook twitter Whatsapp mail Hom Karki Published at: May 27, 2026 Updated at: May 27, 2026 09:46 Kathmandu The government is preparing to introduce a provision that would prevent industrial enterprises from directly spending money allocated under corp…"
+    }
+   }
+  ],
   "https://news.mongabay.com/short-article/2026/05/climate-change-triples-chance-of-deadly-2026-south-asia-pre-monsoon-heatwave-report/": [
    {
     "kind": "link",
@@ -746,6 +769,26 @@
     }
    }
   ],
+  "https://tribune.net.ph/2025/12/27/sec-tightens-csr-reporting-rules": [
+   {
+    "kind": "content",
+    "batch": "2026-12-csr-heat",
+    "checked": "2026-12-09",
+    "status": "OK",
+    "terms": {
+     "CSR": true,
+     "SEC": true,
+     "reporting": true,
+     "sustainability": true,
+     "Memorandum Circular": true
+    },
+    "passages": {
+     "reporting": "And look where we are, we re still down here,” Management Association… Toby Magsaysay · 8 hours ago Load more SEC tightens CSR reporting rules | Daily Tribune Skip to content Welcome, Katribu!",
+     "sustainability": "…ular (MC) 16, series of 2025, issued on 22 December, the regulator adopted the Philippine Financial Reporting Standards (PFRS) on Sustainability Disclosures, requiring both publicly listed companies and large non-listed entities to comply with internationally aligned sustai…",
+     "Memorandum Circular": "In SEC Memorandum Circular (MC) 16, series of 2025, issued on 22 December, the regulator adopted the Philippine Financial Reporting Standards (PFRS) on Sust…"
+    }
+   }
+  ],
   "https://tribune.net.ph/2026/10/24/dole-sets-compensation-rules-for-heat-related-illnesses": [
    {
     "kind": "content",
@@ -770,6 +813,29 @@
     "terms": {
      "heat": true,
      "Labor Advisory": true
+    }
+   }
+  ],
+  "https://unb.com.bd/category/Business/bangladesh-bank-mandates-annual-csr-budget-submission-for-banks-and-financial-institutions/167821": [
+   {
+    "kind": "content",
+    "batch": "2026-12-csr-heat",
+    "checked": "2026-12-09",
+    "status": "OK",
+    "terms": {
+     "CSR": true,
+     "budget": true,
+     "February": true,
+     "Bangladesh Bank": true,
+     "climate risk fund": false,
+     "Climate Risk Fund": false,
+     "10 percent": false,
+     "10%": false
+    },
+    "passages": {
+     "budget": "The notification also stated that these institutions have to submit their CSR budget, along with a board memorandum, by the end of February each year.",
+     "February": "The notification also stated that these institutions have to submit their CSR budget, along with a board memorandum, by the end of February each year.",
+     "Bangladesh Bank": "Bangladesh Bank has taken this measure is intended to ensure the proper use of CSR funds, as per the established policy guidelines, said in the directive."
     }
    }
   ],
@@ -1881,6 +1947,31 @@
     "passages": {
      "rhabdomyolysis": "Other heat-related illnesses may also qualify, including heat syncope (fainting and dizziness), heat rash (bungang araw), rhabdomyolysis (muscle damage), neurological disorders that affect normal nervous system function and dehydration that leads to kidney injury.",
      "syncope": "Other heat-related illnesses may also qualify, including heat syncope (fainting and dizziness), heat rash (bungang araw), rhabdomyolysis (muscle damage), neurological disorders that affect normal nervous system function and dehydration that leads to kidney injury."
+    }
+   }
+  ],
+  "https://www.thedailystar.net/business/news/lenders-asked-file-annual-csr-budget-feb-3981751": [
+   {
+    "kind": "content",
+    "batch": "2026-12-csr-heat",
+    "checked": "2026-12-09",
+    "status": "OK",
+    "terms": {
+     "CSR": true,
+     "budget": true,
+     "February": true,
+     "Bangladesh Bank": true,
+     "climate risk fund": false,
+     "Climate Risk Fund": false,
+     "10 percent": false,
+     "education": true,
+     "health": true,
+     "disaster": false
+    },
+    "passages": {
+     "budget": "…Amitav Ghosh: The unbounded Bengal of the Sundarbans, seas and stories 7 December 2026 In Focus Lenders asked to file annual CSR budget by Feb Published: 9 September 2025 Updated: 10 September 2025, 00:08 BUSINESS SHARE Star Business Report The Bangladesh Bank has…",
+     "February": "…ncial institutions (NBFIs) to submit their annual corporate social responsibility (CSR) budgets, along with related documents, by February each year.",
+     "Bangladesh Bank": "…le annual CSR budget by Feb Published: 9 September 2025 Updated: 10 September 2025, 00:08 BUSINESS SHARE Star Business Report The Bangladesh Bank has directed all scheduled banks and non-bank financial institutions (NBFIs) to submit their annual corporate social responsibili…"
     }
    }
   ],

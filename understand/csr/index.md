@@ -1,7 +1,7 @@
 ---
 title: "Company giving and heat: what CSR can fund"
 url: https://beattheheat.asia/understand/csr/
-updated: 2026-12-09
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -16,6 +16,12 @@ In several covered countries, the law asks companies to spend part of their prof
 Not advice
 
 This page explains how corporate social responsibility rules are written and where heat protection could sit among them. It is not legal, tax, accounting or financial advice, it does not say whether any spending qualifies under any rule, and it rates no company. Rules change; check the current text, and ask a qualified adviser and the company's own CSR team before acting.
+
+In short
+
+Company giving rules rarely name heat, yet heat protection can sit under health, water, environment and disaster. This page reads the CSR rules of seven countries in their own checked words, and helps prepare a concept note and a checklist for a CSR committee. Not legal, tax or financial advice.
+
+[Open in WhatsApp](https://wa.me/?text=Company%20giving%20rules%20rarely%20name%20heat%2C%20yet%20heat%20protection%20can%20sit%20under%20health%2C%20water%2C%20environment%20and%20disaster.%20This%20page%20reads%20the%20CSR%20rules%20of%20seven%20countries%20in%20their%20own%20checked%20words%2C%20and%20helps%20prepare%20a%20concept%20note%20and%20a%20checklist%20for%20a%20CSR%20committee.%20Not%20legal%2C%20tax%20or%20financial%20advice.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Funderstand%2Fcsr%2F)[Print a two-page sheet](https://beattheheat.asia/print/csr/)
 
 ## Prepare a CSR proposal for heat
 
@@ -183,22 +189,68 @@ Common Shade's reading, not the sources'
 - Reporting rules, as in Sri Lanka and Thailand, ask companies what they did, not what they gave. A heat line in a sustainability report can be a place to start a conversation, not a commitment. [Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/)
 - Running costs are where heat protection most often fails. A proposal that names who pays from year two is more likely to last than one that only builds. [Community cooling spaces](https://beattheheat.asia/community-cooling-spaces/) · [Who keeps it running](https://beattheheat.asia/heat-economy/who-keeps-it-running/)
 
-## Moving now
-
-Signals records on corporate reporting and ESG.
-
-- [The EU narrows its corporate due diligence directive](https://beattheheat.asia/signals/#sig-eu-omnibus-csddd-2026) Adopted, reported · latest development February 2026
-- [Indonesia's bank climate risk assessment](https://beattheheat.asia/signals/#sig-ojk-climate-risk-banking-2026) Guidance · latest development 2026
-- [Singapore extends most climate reporting timelines](https://beattheheat.asia/signals/#sig-singapore-climate-reporting-timelines-2025) Adopted, original checked · latest development August 2025
-- [India eases BRSR Core value-chain reporting](https://beattheheat.asia/signals/#sig-sebi-brsr-core-value-chain-2025) Adopted, original checked · latest development March 2025
-
-[All 4 on Signals](https://beattheheat.asia/signals/?topic=esg)
-
 ## An open question
 
 When company CSR money pays for heat protection, does anyone keep it running once the CSR period ends?
 
 On the [learning agenda](https://beattheheat.asia/evidence-map/#q-csr-heat): Rules on what CSR can fund; few published accounts of what happens to the protection afterwards.
+
+## In numbers, for your country
+
+Background figures from open data read on a schedule, one country at a time. Each keeps its own year and source, and says what it is not. They sit beside the documents above; they are not findings of those documents, and they do not compare countries.
+
+Every country's figures are listed below; with JavaScript on, choose one.
+
+### Bangladesh
+
+- **Informal employment, share of all employment:** 84% (2024) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Urban population:** 33.2% (2025) World Bank. Each country defines urban in its own way.
+
+### India
+
+- **Informal employment, share of all employment:** 87.2% (2025) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Urban population:** 35.7% (2025) World Bank. Each country defines urban in its own way.
+
+### Indonesia
+
+- **Informal employment, share of all employment:** 88.3% (2024) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Urban population:** 59.4% (2025) World Bank. Each country defines urban in its own way.
+
+### Nepal
+
+- **Informal employment, share of all employment:** 78.3% (2022) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Urban population:** 67% (2025) World Bank. Each country defines urban in its own way.
+
+### Philippines
+
+- **Informal employment, share of all employment:** Not reported in this source. International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Urban population:** 55.8% (2025) World Bank. Each country defines urban in its own way.
+
+### Sri Lanka
+
+- **Informal employment, share of all employment:** 64.4% (2025) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Urban population:** 20.5% (2025) World Bank. Each country defines urban in its own way.
+
+### Thailand
+
+- **Informal employment, share of all employment:** 63.2% (2024) International Labour Organization. A national share of all employment, not a count of who works in heat.
+- **Urban population:** 62.8% (2025) World Bank. Each country defines urban in its own way.
+
+[Open data feeds: sources, dates and what they miss](https://beattheheat.asia/sources/open-data/) · [Country snapshots](https://beattheheat.asia/countries/)
+
+## Moving now
+
+Developments Common Shade follows on Signals under Company giving (CSR) rules and Corporate ESG and reporting, newest step first, each with how far its evidence reaches.
+
+- [Nepal's plan to pool CSR funds meets opposition](https://beattheheat.asia/signals/#sig-np-csr-centralise-2026) Announced, reported · latest development May 2026
+- [The Philippines' SEC tightens CSR reporting](https://beattheheat.asia/signals/#sig-ph-sec-csr-reporting-2025) Adopted, reported · latest development December 2025
+- [Bangladesh Bank asks lenders for an annual CSR budget](https://beattheheat.asia/signals/#sig-bd-bank-csr-budget-2025) Adopted, reported · latest development September 2025
+
+- [The EU narrows its corporate due diligence directive](https://beattheheat.asia/signals/#sig-eu-omnibus-csddd-2026) Adopted, reported · latest development February 2026
+- [Indonesia's bank climate risk assessment](https://beattheheat.asia/signals/#sig-ojk-climate-risk-banking-2026) Guidance · latest development 2026
+- [Singapore extends most climate reporting timelines](https://beattheheat.asia/signals/#sig-singapore-climate-reporting-timelines-2025) Adopted, original checked · latest development August 2025
+
+[Company giving (CSR) rules on Signals](https://beattheheat.asia/signals/?topic=csr) · [Corporate ESG and reporting on Signals](https://beattheheat.asia/signals/?topic=esg)
 
 ## Limits
 

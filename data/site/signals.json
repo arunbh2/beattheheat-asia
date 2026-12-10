@@ -2021,6 +2021,115 @@
    "sources": [
     {"id":"src","type":"original","label":"Finance Division, Ministry of Finance, Bangladesh, Climate Financing for Sustainable Development: Budget Report 2025-26 (8th Edition)","url":"https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-mof/2026/4/c8f5d5d0-3c86-4325-9a90-90821aef088d.pdf"}
    ]
+  },
+  {
+   "group": "year",
+   "review": {"reviewed":"2026-12-10","due":"2027-03-10"},
+   "topics": ["csr"],
+   "id": "sig-bd-bank-csr-budget-2025",
+   "kind": "commitment",
+   "date": "2025-09",
+   "title": "Bangladesh Bank asks lenders for an annual CSR budget",
+   "summary": "Bangladesh Bank asked banks and financial institutions to submit their annual CSR budget to it, by February, news reports record. The rule shapes when a heat proposal to a bank's CSR desk can be planned in.",
+   "who": "Bangladesh Bank",
+   "places": ["bangladesh"],
+   "levers": ["heatcash"],
+   "where": "Bangladesh",
+   "next": "Effective with each year's February budget: watch whether heat or disaster preparedness appears in the budgets banks report.",
+   "relevance": {"basis":"interpreted","note":"The budget rule shapes when CSR money for heat protection can be planned; the reports do not name heat."},
+   "read": "/understand/csr/#c-bd",
+   "sources": [
+    {"id":"unb","type":"secondary","label":"United News of Bangladesh, Bangladesh Bank mandates annual CSR budget submission for banks and financial institutions","url":"https://unb.com.bd/category/Business/bangladesh-bank-mandates-annual-csr-budget-submission-for-banks-and-financial-institutions/167821"},
+    {"id":"ds","type":"secondary","label":"The Daily Star, Lenders asked to file annual CSR budget by Feb","url":"https://www.thedailystar.net/business/news/lenders-asked-file-annual-csr-budget-feb-3981751"}
+   ],
+   "deliverables": [
+    {
+     "id": "d-budget",
+     "what": "An annual CSR budget filed with Bangladesh Bank by February",
+     "type": "rule",
+     "milestones": [
+      {"id":"m-adopted","step":"adopted","date":"2025-09","note":"Instruction to banks and financial institutions reported","evidence":[{"source":"unb","establishes":"The report records the instruction to submit an annual CSR budget.","terms":["CSR","budget","February","Bangladesh Bank"]},{"source":"ds","establishes":"A second report records the same instruction.","terms":["CSR","budget","February","Bangladesh Bank"]}]}
+     ],
+     "unknown": ["How much of the budgets goes to heat or disaster preparedness: not found in the sources checked"],
+     "next": "Budgets filed and reported."
+    }
+   ],
+   "stage": "adopted",
+   "history": [
+    {"date":"2025-09","stage":"adopted","note":"Instruction to banks and financial institutions reported"}
+   ]
+  },
+  {
+   "group": "year",
+   "review": {"reviewed":"2026-12-10","due":"2027-03-10"},
+   "topics": ["csr"],
+   "id": "sig-np-csr-centralise-2026",
+   "kind": "commitment",
+   "date": "2026-05",
+   "title": "Nepal's plan to pool CSR funds meets opposition",
+   "summary": "In May 2026, Nepal's private sector opposed a government plan to centralise CSR funds, a news report records. Where the money is pooled decides who a heat proposal is written for: each company, or a government fund.",
+   "who": "Government of Nepal",
+   "places": ["nepal"],
+   "levers": ["heatcash"],
+   "where": "Nepal",
+   "next": "Announced and contested: watch whether a rule or budget instrument pools CSR funds, and what it lists as eligible.",
+   "relevance": {"basis":"interpreted","note":"Pooling would change who decides on CSR spending, heat protection included; the report does not name heat."},
+   "read": "/understand/csr/#c-np",
+   "sources": [
+    {"id":"src","type":"secondary","label":"The Kathmandu Post, Private sector opposes government plan to centralise CSR funds","url":"https://kathmandupost.com/money/2026/05/27/private-sector-opposes-government-plan-to-centralise-csr-funds"}
+   ],
+   "deliverables": [
+    {
+     "id": "d-pool",
+     "what": "A government plan to centralise CSR funds",
+     "type": "funding",
+     "milestones": [
+      {"id":"m-announced","step":"announced","date":"2026-05","note":"Plan reported, with the private sector's opposition","evidence":[{"source":"src","establishes":"The report records the plan and the opposition to it.","terms":["CSR","centralise","government","private sector"]}]}
+     ],
+     "unknown": ["Whether the plan was adopted: not found in the sources checked"],
+     "next": "A decision on the plan."
+    }
+   ],
+   "stage": "announced",
+   "history": [
+    {"date":"2026-05","stage":"announced","note":"Plan reported, with the private sector's opposition"}
+   ]
+  },
+  {
+   "group": "year",
+   "review": {"reviewed":"2026-12-10","due":"2027-03-10"},
+   "topics": ["csr"],
+   "id": "sig-ph-sec-csr-reporting-2025",
+   "kind": "commitment",
+   "date": "2025-12",
+   "title": "The Philippines' SEC tightens CSR reporting",
+   "summary": "In December 2025, the Philippines' Securities and Exchange Commission tightened its CSR reporting rules by memorandum circular, a news report records. Reporting rules decide what a listed company tells the public about its community work.",
+   "who": "Securities and Exchange Commission, Philippines",
+   "places": ["philippines"],
+   "levers": ["heatcash"],
+   "where": "Philippines",
+   "next": "Adopted: watch whether companies' CSR reports name heat protection for workers or communities.",
+   "relevance": {"basis":"interpreted","note":"CSR reports are where company work on heat protection would become visible; the report does not name heat."},
+   "read": "/understand/csr/#c-ph",
+   "sources": [
+    {"id":"src","type":"secondary","label":"Daily Tribune, SEC tightens CSR reporting rules","url":"https://tribune.net.ph/2025/12/27/sec-tightens-csr-reporting-rules"}
+   ],
+   "deliverables": [
+    {
+     "id": "d-reporting",
+     "what": "Tighter CSR reporting rules for companies the SEC regulates",
+     "type": "rule",
+     "milestones": [
+      {"id":"m-adopted","step":"adopted","date":"2025-12","note":"Memorandum circular reported","evidence":[{"source":"src","establishes":"The report records the tightened CSR reporting rules.","terms":["CSR","SEC","reporting","Memorandum Circular"]}]}
+     ],
+     "unknown": ["Whether reports under the rules name heat: not found in the sources checked"],
+     "next": "First reports under the rules."
+    }
+   ],
+   "stage": "adopted",
+   "history": [
+    {"date":"2025-12","stage":"adopted","note":"Memorandum circular reported"}
+   ]
   }
  ]
 }

@@ -1,7 +1,7 @@
 ---
 title: "Signals: which way heat policy is moving"
 url: https://beattheheat.asia/signals/
-updated: 2026-12-09
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -26,13 +26,7 @@ Steps dated in the last 45 days, newest first: when each happened, not when Comm
 
 6 more dated in the same 45 days are in the records below.
 
-### Coming up
-
-- 10 December 2026Next bulletin[NOAA Climate Prediction Center, ENSO Diagnostic Discussion](#el-nino-watch)
-
-A scheduled date is when a rule or plan is due to apply. Reaching it does not, by itself, show that it is applied.
-
-Follow without an account[Feed of records (Atom)](https://beattheheat.asia/signals/feed.xml)[Calendar of scheduled dates (1)](https://beattheheat.asia/signals/calendar.ics)[The monthly briefing](https://beattheheat.asia/whats-new/)
+Follow without an account[Feed of records (Atom)](https://beattheheat.asia/signals/feed.xml)[Calendar of scheduled dates (0)](https://beattheheat.asia/signals/calendar.ics)[The monthly briefing](https://beattheheat.asia/whats-new/)
 
 Every record
 
@@ -525,7 +519,7 @@ Read by script from this record's own summary and its derived stage. Progress is
 
 Explore on Common Shade[Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)[Heat action plans](https://beattheheat.asia/actions/#hap)
 
-Showing the 8 newest of 66 records. [See all 66 records on one page](https://beattheheat.asia/signals/all/)
+Showing the 8 newest of 69 records. [See all 69 records on one page](https://beattheheat.asia/signals/all/)
 
 Older records, newest first. Each opens here with its evidence; without JavaScript, on the page of every record.
 
@@ -552,6 +546,7 @@ Older records, newest first. Each opens here with its evidence; without JavaScri
 - [A Convention on decent work in the platform economy](https://beattheheat.asia/signals/all/#sig-ilo-platform-economy-convention-2026) Commitment · latest development June 2026
 - [Nearly all outdoor workers surveyed in Viet Nam's two largest cities report heat-related health problems](https://beattheheat.asia/signals/all/#sig-viet-nam-outdoor-workers-2026) Finding · latest development June 2026
 - [Extreme heat and agriculture: the FAO-WMO joint report](https://beattheheat.asia/signals/all/#sig-fao-wmo-extreme-heat-agriculture-2026) Finding · latest development May 2026
+- [Nepal's plan to pool CSR funds meets opposition](https://beattheheat.asia/signals/all/#sig-np-csr-centralise-2026) Commitment · latest development May 2026
 - [April's pre-monsoon heatwave was made three times more likely](https://beattheheat.asia/signals/all/#sig-south-asia-pre-monsoon-2026) Finding · latest development May 2026
 - [India's labour ministry issues a nationwide heatwave advisory for workers](https://beattheheat.asia/signals/all/#sig-india-labour-heatwave-advisory-2026) Guidance · latest development 28 April 2026
 - [Haryana's first cold-chain development policy](https://beattheheat.asia/signals/all/#sig-haryana-cold-chain-policy-2026) Commitment · latest development April 2026
@@ -574,8 +569,10 @@ Older records, newest first. Each opens here with its evidence; without JavaScri
 - [Indonesia's bank climate risk assessment](https://beattheheat.asia/signals/all/#sig-ojk-climate-risk-banking-2026) Guidance · latest development 2026
 - [Singapore's buildings and the energy efficiency target](https://beattheheat.asia/signals/all/#sig-singapore-bca-efficiency-2026) Finding · latest development 2026
 - [A Five Eyes assessment of cascading climate security risks](https://beattheheat.asia/signals/all/#sig-uk-climate-security-five-eyes-2026) Commitment · latest development 2026
+- [The Philippines' SEC tightens CSR reporting](https://beattheheat.asia/signals/all/#sig-ph-sec-csr-reporting-2025) Commitment · latest development December 2025
 - [Tamil Nadu and the UK set up a Heat Resilience Centre for the state](https://beattheheat.asia/signals/all/#sig-tamil-nadu-heat-resilience-centre) Commitment · latest development November 2025
 - [Bangladesh's first urban heatwave action plan, for Narayanganj](https://beattheheat.asia/signals/all/#sig-narayanganj-hap) Commitment · latest development 22 September 2025
+- [Bangladesh Bank asks lenders for an annual CSR budget](https://beattheheat.asia/signals/all/#sig-bd-bank-csr-budget-2025) Commitment · latest development September 2025
 - [Singapore extends most climate reporting timelines](https://beattheheat.asia/signals/all/#sig-singapore-climate-reporting-timelines-2025) Commitment · latest development August 2025
 - [Viet Nam's National Cooling Action Plan](https://beattheheat.asia/signals/all/#sig-vn-cooling-plan-2025) Commitment · latest development August 2025
 - [Delhi's rebate for efficient air conditioners and fans](https://beattheheat.asia/signals/all/#sig-delhi-ac-rebate-2025) Commitment · latest development June 2025
@@ -594,12 +591,12 @@ Where the commitments stand
 
 ## From promise to proof, deliverable by deliverable
 
-Of 46 deliverables in 34 commitments tracked here, among 66 records in all (34 commitments, 2 gatherings, 23 findings, 7 guidances). This is a selection of developments the site has checked, not a census of the region.
+Of 49 deliverables in 37 commitments tracked here, among 69 records in all (37 commitments, 2 gatherings, 23 findings, 7 guidances). This is a selection of developments the site has checked, not a census of the region.
 
-- 12
-**Announced** Said in public. A weak signal on its own: announcements happen whether or not anything follows. 1 of these rests on secondary reports only.
-- 21
-**Adopted** Made formal: a plan approved, a rule changed, an office set up. 5 of these rest on secondary reports only. 1 not verified by a content check.
+- 13
+**Announced** Said in public. A weak signal on its own: announcements happen whether or not anything follows. 2 of these rest on secondary reports only.
+- 23
+**Adopted** Made formal: a plan approved, a rule changed, an office set up. 7 of these rest on secondary reports only. 1 not verified by a content check.
 - 8
 **Funded** Money committed to it, whether or not the amount is public. 4 of these rest on secondary reports only.
 - 5
@@ -617,16 +614,16 @@ Commitment Something an institution has promised or started; it climbs the ladde
 
 Records tracked here for each place, in alphabetical order, and when the weekly search of public feeds last looked for new developments. A low number describes the records kept here, not what a place is doing.
 
-- [3 Bangladesh](https://beattheheat.asia/signals/?place=bangladesh)Searched 21 November 2026
+- [4 Bangladesh](https://beattheheat.asia/signals/?place=bangladesh)Searched 21 November 2026
 - [2 Cambodia](https://beattheheat.asia/signals/?place=cambodia)Searched 21 November 2026
 - [24 India](https://beattheheat.asia/signals/?place=india)Searched 21 November 2026
 - [2 Indonesia](https://beattheheat.asia/signals/?place=indonesia)Searched 21 November 2026
 - [0 Lao PDR](https://beattheheat.asia/signals/?place=lao)Searched 21 November 2026
 - [1 Malaysia](https://beattheheat.asia/signals/?place=malaysia)Searched 21 November 2026
 - [0 Myanmar](https://beattheheat.asia/signals/?place=myanmar)Searched 21 November 2026
-- [0 Nepal](https://beattheheat.asia/signals/?place=nepal)Searched 21 November 2026
+- [1 Nepal](https://beattheheat.asia/signals/?place=nepal)Searched 21 November 2026
 - [0 Pakistan](https://beattheheat.asia/signals/?place=pakistan)Searched 21 November 2026
-- [2 Philippines](https://beattheheat.asia/signals/?place=philippines)Searched 21 November 2026
+- [3 Philippines](https://beattheheat.asia/signals/?place=philippines)Searched 21 November 2026
 - [5 Singapore](https://beattheheat.asia/signals/?place=singapore)Searched 21 November 2026
 - [0 Sri Lanka](https://beattheheat.asia/signals/?place=sri-lanka)Searched 21 November 2026
 - [4 Thailand](https://beattheheat.asia/signals/?place=thailand)Searched 21 November 2026
@@ -652,7 +649,7 @@ El Niño watch
 
 **Forecast period**: Strength: January to March 2027. Phase odds: January to March 2027 to April to June 2027.
 
-**Next scheduled bulletin**: 10 December 2026
+**Next scheduled bulletin**: 10 December 2026 (due; not yet checked here)
 
 **What changed?** No substantive change in NOAA's outlook since its discussion of 12 November 2026; the next is due 10 December 2026. Since then: NOAA's weekly update of 30 November keeps the El Niño Advisory, with a weekly Niño 3.4 departure of +2.4 °C; IMD's winter outlook of 30 November says very strong El Niño conditions prevail and are likely to persist till May 2027; ASMC's status of 20 November predicts a peak during November to December 2026. Press reports of IMD's briefing on 30 November describe November's Niño 3.4 value as unprecedented but differ on the peak: one reports +2.46 °C and a peak in November, another quotes IMD as saying the event peaked between August and October. IMD's written outlook gives neither the figure nor the month; read them as reports until IMD's November bulletin is published. WMO's update of 20 November 2026 is a project update on preparedness, not a new forecast.
 
@@ -678,7 +675,7 @@ The odds favour El Niño persisting into the start of the hot season in much of 
 
 A Pacific probability is not any town's chance of a heatwave, a water shortage or a flood. NOAA's strength odds describe the Pacific index, not the strength of local impacts. Local outcomes depend on the season, geography, other drivers such as the Indian Ocean Dipole, long-term warming and local conditions; national seasonal outlooks and official local warnings carry that detail.
 
-This panel reflects NOAA Climate Prediction Center's discussion of 12 November 2026. The next discussion is scheduled for 10 December 2026.
+This panel reflects NOAA Climate Prediction Center's discussion of 12 November 2026. The next discussion was scheduled for 10 December 2026 and has not yet been checked here; until it is, the bulletin above stays the latest one verified.
 
 [NOAA's discussion](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml) · [NOAA's ENSO probabilities](https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/probabilities/) · [Bureau of Meteorology's update](https://www.bom.gov.au/climate/enso/) · [ASMC's El Niño status](https://asmc.asean.org/asmc-el-nino/) · [IMD's winter outlook](https://mausam.imd.gov.in/Forecast/marquee_data/Press_release_LRF_DJF_2026-27.pdf) · [IMD's ENSO and IOD bulletin](https://mausam.imd.gov.in/ClimateInformation/imdweb/CLIMATE_FCST/Bulletin/ENSO_IOD_Update_Bulletin.pdf) · [WMO's seasonal update](https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-ndj2026) · [ASMC's regional outlook](https://asmc.asean.org/asmc-seasonal-outlook/) · [El Niño and heat in Asia, explained](https://beattheheat.asia/el-nino/) · [Printable briefing (A4)](https://beattheheat.asia/print/el-nino-briefing/)
 

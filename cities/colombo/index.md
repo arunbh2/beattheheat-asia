@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Colombo: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/colombo/
-updated: 2026-12-09
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -182,6 +182,19 @@ The lines on Common Shade's newest pages that name this place, each in its docum
 
 - [A Livable Future, read for action](https://beattheheat.asia/a-livable-future/)
 - Colombo: in one assessment, the city's restored wetlands measured some 10°C cooler than nearby built-up areas at the hottest time of day. Source: [World Bank, 2026](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
+
+## Company giving rules in Sri Lanka
+
+What the corporate social responsibility (CSR) rules read on Common Shade ask of companies here, in their own checked words, and a tool to prepare a proposal for heat protection. These are Sri Lanka's national rules. They say nothing specific about Colombo; a city or district team can use them to prepare a proposal.
+
+**Kind of rule, as Common Shade reads it:** Reporting for listed companies; tax relief for donations
+
+- The IFRS Foundation's profile of Sri Lanka describes SLFRS S1 and SLFRS S2, the national sustainability disclosure standards issued by CA Sri Lanka, for listed companies. Source: [IFRS Foundation, 2025](https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/sri-lanka-ifrs-profile.pdf)
+- The Colombo Stock Exchange has offered listed companies voluntary guidance on sustainability reporting. Source: [Colombo Stock Exchange, 2015](https://umbraco-prod.globalreporting.org/media/ulhp2n2y/cse-sustainability-reporting-guidance.pdf)
+
+**Common Shade's reading, not the sources':** Sri Lanka's rules read here ask for reporting and reward giving through tax; they do not set how much a company gives.
+
+[Prepare a CSR proposal for heat in Sri Lanka](https://beattheheat.asia/understand/csr/?c=lk#prepare) · [Read Sri Lanka's rules](https://beattheheat.asia/understand/csr/#c-lk) (2 more lines on the page). Not legal, tax or financial advice.
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in Sri Lanka: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=LK)
 
