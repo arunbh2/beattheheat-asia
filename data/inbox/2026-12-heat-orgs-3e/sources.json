@@ -1,0 +1,62 @@
+[
+ {
+  "type": "source",
+  "id": "w3e-ibm-impact",
+  "title": "IBM Impact Accelerator",
+  "publisher": "IBM",
+  "year": 2026,
+  "date": "2026",
+  "kind": "Programme page (IBM Impact Accelerator)",
+  "tier": 2,
+  "url": "https://www.ibm.com/responsibility/programs/ibm-impact-accelerator",
+  "expect": [
+   "Heat Insights Tool",
+   "worked together to create the Heat Insights Tool, a free and publicly available solution that helps governments understand and mitigate urban heat risk",
+   "identify neighborhoods facing high heat exposure and support adaptation planning",
+   "Piloted in India and Brazil",
+   "IBM and MGB developed Heat Alert",
+   "helps healthcare systems forecast heat events and identify at-risk patient groups",
+   "reach those patients with timely information before a heat wave hits",
+   "Massachusetts, United States"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "w3e-geo-c40",
+  "title": "IBM, C40 Cities and the Group on Earth Observations collaborate on a new AI project for resilient cities",
+  "publisher": "Group on Earth Observations",
+  "year": 2025,
+  "date": "2025-02-11",
+  "kind": "News release",
+  "tier": 2,
+  "url": "https://earthobservations.org/news/ibm-c40-cities-and-group-earth-observations-collaborate-new-ai-project-resilient-cities",
+  "expect": [
+   "IBM Sustainability Accelerator",
+   "IBM (NYSE: IBM), C40 Cities and the Group on Earth Observations today announced a new collaboration through the IBM Sustainability Accelerator",
+   "help cities analyze potential risks that may arise as a result of extreme heat and the urban heat island effect",
+   "test initial ideas from GEO's Global Heat Resilience Service",
+   "Each organization will receive up to $3 million in cash and in-kind donations of technology and services"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "w3e-ibm-think-heat",
+  "title": "How AI is helping to battle extreme heat",
+  "publisher": "IBM",
+  "year": 2024,
+  "date": "2024-07-22",
+  "kind": "Article (IBM Think)",
+  "tier": 2,
+  "url": "https://www.ibm.com/think/insights/ai-battle-extreme-heat",
+  "expect": [
+   "extreme heat",
+   "Heat and Health African Transdisciplinary Center",
+   "leveraging IBM's Earth Observation foundation models to develop a system that can characterize surface urban heat islands",
+   "issue alerts about when and where extreme heat hotspots appear within a city",
+   "developing an early warning system for extreme heat events"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ }
+]
