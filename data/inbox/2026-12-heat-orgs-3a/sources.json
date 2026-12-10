@@ -1,0 +1,348 @@
+[
+ {
+  "type": "source",
+  "id": "w3a-rimes-bd",
+  "title": "Bangladesh Strengthens Heatwave Preparedness through Impact-Based Forecasting and Sectoral Advisory Development",
+  "publisher": "Regional Integrated Multi-Hazard Early Warning System (RIMES), with the Bangladesh Meteorological Department",
+  "year": 2026,
+  "date": "2026-05",
+  "kind": "Event report",
+  "tier": 2,
+  "url": "https://www.rimes.int/bangladesh-strengthens-heatwave-preparedness-through-impact-based-forecasting-and-sectoral-advisory-development/",
+  "expect": [
+   "Heatwave Impact-Based Forecasting and Sectoral Advisory Development",
+   "translate temperature forecasts into sector-specific, action-oriented advisories",
+   "percentile-based threshold calculations",
+   "heatwave thresholds need to be updated and region-specific"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "w3a-ghhin-bd",
+  "title": "Living with Heat in Bangladesh: Heat-health Risks, Vulnerability, and Emerging Responses",
+  "publisher": "Global Heat Health Information Network (GHHIN) South Asia Hub",
+  "year": 2026,
+  "date": "2026-10",
+  "kind": "Report",
+  "tier": 3,
+  "url": "https://www.ceew.in/sites/default/files/ceew-living-with-heat-bangladesh-heat-health.pdf",
+  "expect": [
+   "Living with Heat in Bangladesh",
+   "does not yet have a national heat action plan or a centralised governance mechanism specifically dedicated to heat risk",
+   "The Narayanganj City Corporation Heat Action Plan combines early warning, preparedness"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "w3a-dghs-hri",
+  "title": "National Guideline on Heat-Related Illness",
+  "publisher": "Directorate General of Health Services, Bangladesh, with UNICEF",
+  "year": 2024,
+  "date": "2024-04",
+  "kind": "National clinical guideline",
+  "tier": 1,
+  "url": "https://heathealth.info/wp-content/uploads/National-Guideline-on-Heat-Related-Illness_FINAL.pdf",
+  "expect": [
+   "National Guideline on Heat",
+   "clinicians, nurses, community health workers and midwives",
+   "trained to prevent, diagnose, and treat heat-related illnesses",
+   "higher admission rates to emergency wards"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "w3a-concern-bd",
+  "title": "Extreme Heat in Bangladesh: A study about heat wave exposure, vulnerability, impact and response options",
+  "publisher": "Concern Worldwide (study by Associates for Innovative Research and Development)",
+  "year": 2025,
+  "date": "2025-08",
+  "kind": "Study (survey, focus groups and interviews)",
+  "tier": 3,
+  "url": "https://admin.concern.org.uk/sites/default/files/documents/2025-08/HEAT%20study%20v%2017072025%20FINAL%20with%20frontpage.pdf",
+  "expect": [
+   "Extreme Heat in Bangladesh",
+   "prolonged exposure affects farmers working outdoors with limited shade or cooling options",
+   "a survey with 576 participants",
+   "Rural respondents live an average of 4.48 km from the nearest healthcare facility",
+   "ranging up to 28 km"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "w3a-brac-survey",
+  "title": "Life in a heatwave: what it's like, and what we need to do",
+  "publisher": "BRAC (BRAC USA)",
+  "year": 2024,
+  "date": "2024-05-20",
+  "kind": "News report on a rapid survey and seminar",
+  "tier": 3,
+  "url": "https://www.bracusa.org/news/life-in-a-heatwave-what-its-like-and-what-we-need-to-do/",
+  "expect": [
+   "Life in a heatwave",
+   "were unable to work their usual hours because of the heat",
+   "an average of two hours less per day, resulting in a 22% loss in income"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "w3a-brac-emergency",
+  "title": "Bangladesh heat emergency: BRAC schools closed for the week; 50,000 community health workers mobilized",
+  "publisher": "BRAC (BRAC USA)",
+  "year": 2024,
+  "date": "2024-04-24",
+  "kind": "Press release",
+  "tier": 3,
+  "url": "https://bracusa.org/bangladesh_heat_emergency/",
+  "expect": [
+   "Bangladesh heat emergency",
+   "50,000 community health workers are spreading awareness, particularly among families with pregnant mothers",
+   "closures have impacted more than 200,000 children and young people"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "w3a-pmi-medan",
+  "title": "Heat Perception Study for Medan, Indonesia",
+  "publisher": "Indonesian Red Cross (PMI), American Red Cross, Red Cross Red Crescent Climate Centre and IFRC",
+  "year": 2025,
+  "date": "2025-10",
+  "kind": "Household survey report",
+  "tier": 3,
+  "url": "https://preparecenter.org/wp-content/uploads/2026/04/IFRC-RCCC-Heat-perception-report-Indonesia-Medan_V2.pdf",
+  "expect": [
+   "HEAT PERCEPTION STUDY FOR MEDAN",
+   "only 22 per cent of respondents consistently change their behaviour",
+   "Almost 80 per cent of respondents did not take any action based on the warnings they received"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "w3a-kemkes",
+  "title": "National Action Plan for Climate Change Mitigation and Adaptation in the Health Sector 2025-2030",
+  "publisher": "Ministry of Health, Indonesia",
+  "year": 2026,
+  "date": "2026-01-22",
+  "kind": "Ministry announcement of a national action plan",
+  "tier": 1,
+  "url": "https://kemkes.go.id/eng/national-action-plan-for-climate-change-mitigation-and-adaptation-in-the-health-sector-2025-2030",
+  "expect": [
+   "National Action Plan for Climate Change Mitigation and Adaptation in the Health Sector 2025-2030",
+   "HK.01.07-MENKES-777-2025",
+   "heat-related illnesses"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "w3a-ghhin-np",
+  "title": "Living with Heat in Nepal: Heat-health Risks, Vulnerability, and Emerging Responses",
+  "publisher": "Global Heat Health Information Network (GHHIN) South Asia Hub",
+  "year": 2026,
+  "date": "2026-10",
+  "kind": "Report",
+  "tier": 3,
+  "url": "https://www.ceew.in/sites/default/files/ceew-nepal-warming-world-heat-health-action.pdf",
+  "expect": [
+   "Living with Heat in Nepal",
+   "Heat has no established localised warning thresholds",
+   "Building Information Platform Against Disaster (BIPAD)",
+   "only 14.3 per cent sought care at a health facility",
+   "capture cases that may not reach health facilities",
+   "dedicated financing line within the Disaster Management Fund",
+   "committing 5 per cent of sectoral budgets to adaptation and disaster risk reduction",
+   "Nepalgunj Heat Action Plan, the country’s first city-level heat action plan",
+   "community-level cooling centres, restoration of green spaces"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "w3a-mc-np",
+  "title": "Extreme Heat in Nepal: Risks and Response",
+  "publisher": "Mercy Corps",
+  "year": 2025,
+  "date": "2025-09",
+  "kind": "Policy brief",
+  "tier": 3,
+  "url": "https://europe.mercycorps.org/sites/default/files/2025-09/extreme-heat-nepal-policy-brief.pdf",
+  "expect": [
+   "Extreme Heat in Nepal",
+   "pre-approved, dedicated resources",
+   "should be expanded to include heat-related hazards",
+   "lack the adequate and skilled human resources necessary to interpret weather information"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "w3a-pagasa",
+  "title": "DOST-PAGASA Launches iHeatMap: An Online Heat Index Monitoring Platform",
+  "publisher": "PAGASA (Department of Science and Technology), Philippines",
+  "year": 2025,
+  "date": "2025-04-04",
+  "kind": "Press release on a public platform",
+  "tier": 1,
+  "url": "https://pagasa.dost.gov.ph/press-release/174",
+  "expect": [
+   "iHeatMap",
+   "Interactive Heat Index Mapping and Prediction (iHeatMap)",
+   "High-resolution, gridded heat index information",
+   "Hourly forecasts",
+   "outdoor workers, such as traffic enforcers and street sweepers, are provided heat breaks"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "w3a-ph-hews",
+  "title": "Heat early warning system in the Philippines: Current status and recommendations",
+  "publisher": "Zurich Climate Resilience Alliance and Red Cross Red Crescent Climate Centre (PreventionWeb record)",
+  "year": 2026,
+  "kind": "Case study (publication record)",
+  "tier": 3,
+  "url": "https://www.preventionweb.net/quick/104209",
+  "expect": [
+   "Heat early warning system in the Philippines",
+   "national Heat Index-based monitoring system",
+   "rather than unified under a national Heat Action Plan"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "w3a-ilo-lk",
+  "title": "Impacts of heat stress on jobs and productivity in Sri Lanka",
+  "publisher": "International Labour Organization",
+  "year": 2026,
+  "date": "2026-10",
+  "kind": "Brief (factsheet, modelled estimates)",
+  "tier": 2,
+  "url": "https://www.ilo.org/sites/default/files/2026-10/SriLanka_Factsheet.pdf",
+  "read": "https://ilo.org/resource/brief/impacts-heat-stress-jobs-and-productivity-sri-lanka",
+  "expect": [
+   "Impacts of heat stress on jobs and productivity in Sri Lanka",
+   "Relying solely on ambient temperature data may understate heat risks",
+   "Employing WBGT as a heat assessment measure",
+   "Over 120,000 more full-time jobs were lost due to workplace heat stress during 2023",
+   "48% in agriculture",
+   "regulated work-rest cycles, access to cooling measures"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "w3a-slycan",
+  "title": "Extreme heat impacts on urban informal settlements and the rural handloom sector in Sri Lanka",
+  "publisher": "SLYCAN Trust",
+  "year": 2026,
+  "date": "2026-04-08",
+  "kind": "Article on two case studies",
+  "tier": 3,
+  "url": "https://knowledge.slycantrust.org/post/extreme-heat-impacts-on-urban-informal-settlements-and-the-rural-handloom-sector-in-sri-lanka",
+  "expect": [
+   "rural handloom sector in Sri Lanka",
+   "handloom production is typically carried out in home-based or small workshop environments",
+   "forces weavers to reduce their total working hours",
+   "only 36% of surveyed workers had access to natural ventilation, and 23% used electric fans",
+   "small dwellings consisting of only one or two rooms",
+   "asbestos sheets for roofing",
+   "families are compelled to spend more on electricity and water"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "w3a-csf",
+  "title": "Heat Stress in Colombo: Understanding Impacts and Planning for the Future",
+  "publisher": "Centre for a Smart Future (Colombo Urban Lab)",
+  "year": 2025,
+  "date": "2025-07-01",
+  "kind": "Policy brief (qualitative interviews)",
+  "tier": 3,
+  "url": "https://www.csf-asia.org/heat-stress-in-colombo/",
+  "expect": [
+   "Heat Stress in Colombo",
+   "50 qualitative interviews conducted from May 2024 - March 2025",
+   "simply do not earn an income if they do not go out to work"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "w3a-adb-th",
+  "title": "The Increasing Impacts of Heat in Thailand and Southeast Asia: Challenges and Emerging Solutions",
+  "publisher": "Asian Development Bank",
+  "year": 2026,
+  "date": "2026-06",
+  "kind": "Report",
+  "tier": 2,
+  "url": "https://www.adb.org/sites/default/files/publication/1155851/heat-crisis-thailand-southeast-asia.pdf",
+  "read": "https://www.adb.org/publications/heat-crisis-thailand-southeast-asia",
+  "expect": [
+   "Thailand and Southeast Asia",
+   "Climate finance for heat-specific interventions (e.g., cooling centers, green roofs) remains scarce",
+   "enshrined in 5-year plans",
+   "proposing a road map for developing a heat action plan for Thailand"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "w3a-dcj-th",
+  "title": "Surveillance of heat related deaths in Thailand during 2018-2023",
+  "publisher": "Disease Control Journal (Department of Disease Control, Thailand)",
+  "year": 2025,
+  "date": "2025-12-29",
+  "kind": "Peer-reviewed article (surveillance data)",
+  "tier": 1,
+  "url": "https://he01.tci-thaijo.org/index.php/DCJ/article/view/280686",
+  "expect": [
+   "Surveillance of heat related deaths in Thailand during 2018-2023",
+   "surveillance database of heat-related deaths at the Epidemiology Division, Department of Disease Control",
+   "There were 139 heat-related deaths",
+   "Occupations involving outdoor work",
+   "increased each year with rising temperatures"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "w3a-cane-th",
+  "title": "Protecting Thailand's sugarcane workers from dangerous heat",
+  "publisher": "Naresuan University and The University of Manchester",
+  "kind": "University research story (field measurements in 2023)",
+  "tier": 3,
+  "url": "https://www.bmh.manchester.ac.uk/stories/protecting-thailand-sugarcane-workers/",
+  "expect": [
+   "sugarcane workers",
+   "300 sugarcane workers in Thailand's Nakhon Sawan Province",
+   "73% of working time during the cooler months, rising to 91% during the hottest period",
+   "For workers paid according to output, this can mean lower income"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "w3a-ghhin-sea",
+  "title": "First GHHIN Southeast Asia Heat Health Forum: Summary Report",
+  "publisher": "GHHIN Southeast Asia Hub (National University of Singapore)",
+  "year": 2025,
+  "kind": "Forum summary report",
+  "tier": 3,
+  "url": "https://heathealth.info/wp-content/uploads/First-GHHIN-Southeast-Asia-Heat-Health-Forum-Summary-Report.pdf",
+  "expect": [
+   "Southeast Asia Heat Health Forum",
+   "7-10 January 2025",
+   "standardised metrics for heat stress",
+   "Early Warning Systems & Heat Governance"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ }
+]
