@@ -9,6 +9,7 @@
 "use strict";
 const CHECKS = [
   { name: "voice", cmd: "node tools/check-voice.js", guards: "no instructing voice, no words that suggest wrongdoing, no em dashes, on every page" },
+  { name: "card-fields", cmd: "node tools/check-card-fields.js", guards: "a card never hides what its record holds: every field a solution record or funding programme record has content for shows on its built card, not missing and not \"Not documented in the sources read.\"" },
   { name: "editorial", cmd: "node scripts/editorial-lint.mjs", guards: "editorial neutrality on the compiled output (pages, meta and JSON-LD, llms.txt, llms-full.txt, open JSON and the API bundle): no blame words, no advocacy or deontic modality in the site's voice, no loaded framing, no unattributed evaluative claims; verbatim titles and quotes only through scripts/editorial-allowlist.json with a reason" },
   { name: "data", cmd: "node tools/check-data.js", guards: "knowledge-base records keep their schema and sources" },
   { name: "build-data", cmd: "node tools/build-data.js --check", guards: "data.js matches data/core; no typed counts in the menu; homepage story rules" },
