@@ -1,0 +1,245 @@
+[
+ {
+  "type": "source",
+  "id": "h2-cg-telangana",
+  "title": "Telangana's cool roof policy: pilot demonstration to policy implementation",
+  "publisher": "Climate Group (Under2 Coalition)",
+  "year": 2024,
+  "date": "2024-01-16",
+  "kind": "Case study of a state policy",
+  "tier": 3,
+  "url": "https://www.theclimategroup.org/our-work/publications/telanganas-cool-roof-policy-pilot-demonstration-policy-implementation",
+  "expect": [
+   "Under2 Coalition signatory state",
+   "Cool Roof Policy 2023-28",
+   "The policy mandates cool roofs for all the government, non-residential, and commercial buildings",
+   "initial pilot in Hyderabad city",
+   "2.1°C to 4.3°C"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "h2-cdri-power",
+  "title": "Navigating the Indian Power Sector in the Face of Extreme Heat: A Scoping Note",
+  "publisher": "Coalition for Disaster Resilient Infrastructure (CDRI) with Prayas (Energy Group)",
+  "year": 2025,
+  "kind": "Scoping note (summary page)",
+  "tier": 2,
+  "url": "https://cdri.world/navigating-the-indian-power-sector-in-the-face-of-extreme-heat-a-scoping-note/",
+  "expect": [
+   "This document by CDRI and Prayas (Energy Group)",
+   "Extreme heat drives higher electricity demand, especially for cooling",
+   "Transmission and distribution networks suffer reduced capacity, faults, and costly maintenance needs",
+   "Power generation efficiency declines in thermal, solar, and wind plants",
+   "₹6.48 lakh crore",
+   "hinder resilience investments",
+   "urging cost-benefit analyses and multi-ministerial coordination"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "h2-cdri-jodhpur",
+  "title": "Comprehensive Heat Risk Framework for Elderly Commuters in Jodhpur, India",
+  "publisher": "Coalition for Disaster Resilient Infrastructure (CDRI) (Fellowship Programme)",
+  "year": 2025,
+  "kind": "Fellowship project summary",
+  "tier": 2,
+  "url": "https://cdri.world/fellowship/comprehensive-heat-risk-framework-for-elderly-commuters-in-jodhpur-india/",
+  "expect": [
+   "HEAT SAFE",
+   "elderly commuters in Jodhpur",
+   "shaded walkways, cooling zones, and schedule adjustments"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "h2-cdri-transport",
+  "title": "Community of Practice for Extreme Heat Management in Public Transport Systems: Policymakers' Summary",
+  "publisher": "Coalition for Disaster Resilient Infrastructure (CDRI) (Community of Practice)",
+  "year": 2025,
+  "kind": "Policymakers' summary of a community of practice",
+  "tier": 2,
+  "url": "https://cdri.world/community-of-practice-for-extreme-heat-management-in-public-transport-systems-policymakers-summary/",
+  "expect": [
+   "Upgrade transit stops with shade, cooling, and real-time data",
+   "Retrofit vehicles with cooling",
+   "heat-resilient urban planning for vulnerable populations"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "h2-cdri-nepal",
+  "title": "Urban Cooling: Green Spaces and Water Bodies' Effectiveness in Nepal",
+  "publisher": "Coalition for Disaster Resilient Infrastructure (CDRI) (Fellowship Programme)",
+  "year": 2025,
+  "kind": "Fellowship project summary",
+  "tier": 2,
+  "url": "https://cdri.world/fellowship/urban-cooling-green-spaces-and-water-bodies-effectiveness-in-nepal/",
+  "expect": [
+   "satellite land surface temperature data from 2003–2020",
+   "urban parks, ponds, and forests",
+   "heatwave patterns in Kathmandu Valley",
+   "assesses the cooling benefits of urban parks, ponds, and forests"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "h2-clasp-ac26",
+  "title": "To Combat Extreme Heat, India Is Becoming a Global Leader in AC Efficiency",
+  "publisher": "CLASP",
+  "year": 2026,
+  "date": "2026-08-12",
+  "kind": "Interview with its India programme",
+  "tier": 3,
+  "url": "https://www.clasp.ngo/about/insights/to-combat-extreme-heat-india-is-becoming-a-global-leader-in-ac-efficiency/",
+  "expect": [
+   "AC penetration in Indian homes is only about 13%",
+   "average price of an air conditioner in India is ₹35,000 INR",
+   "median household income is roughly ₹14,000 INR",
+   "Starting in 2028, the minimum efficiency requirement for ACs will rise",
+   "Cooling appliances are one of the largest contributors to India’s peak demand",
+   "this only occurs for a few hours in a year",
+   "paid as part of people’s electricity tariffs"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "h2-clasp-ac22",
+  "title": "Increasing Access to Air Conditioners in a Heating India",
+  "publisher": "CLASP",
+  "year": 2022,
+  "date": "2022-10-19",
+  "kind": "News article",
+  "tier": 3,
+  "url": "https://www.clasp.ngo/updates/increasing-access-to-air-conditioners-in-a-heating-india/",
+  "expect": [
+   "from less than 1% in 2000 to only 8% in 2021",
+   "increased the market share of energy-efficient inverter ACs from 1% in 2015 to close to 60% in 2019"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "h2-clasp-fans",
+  "title": "Cooling India: Energy-efficient fans for a greener tomorrow",
+  "publisher": "CLASP",
+  "year": 2023,
+  "date": "2023-11-21",
+  "kind": "Article (first published in an EESL newsletter)",
+  "tier": 3,
+  "url": "https://www.clasp.ngo/updates/cooling-india-energy-efficient-fans-for-a-greener-tomorrow/",
+  "expect": [
+   "nearly 41 million units of ceiling fans are sold every year",
+   "only three in every 100 households use energy-efficient ceiling fans",
+   "made it mandatory in 2022 for ceiling fans to be manufactured with star-rating labels",
+   "up to 50% less power"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "h2-clasp-gap",
+  "title": "Bridging the Cooling Gap: Energy Efficiency as a Driver for Appliance Access",
+  "publisher": "CLASP",
+  "year": 2025,
+  "date": "2025-01-27",
+  "kind": "Research paper (preprint, modelled)",
+  "tier": 3,
+  "url": "https://www.clasp.ngo/research/all/bridging-the-cooling-gap/",
+  "expect": [
+   "India, Indonesia, and Nigeria",
+   "Avoid more than 420,000 premature deaths"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "h2-gli-news",
+  "title": "Cooling Investments in Apparel Factories Can Pay for Themselves",
+  "publisher": "Cornell University ILR School, Global Labor Institute",
+  "year": 2026,
+  "date": "2026-09-23",
+  "kind": "University news report on its research",
+  "tier": 3,
+  "url": "https://ilr.cornell.edu/news/research/cooling-investments-apparel-factories-can-pay-themselves",
+  "expect": [
+   "most workers also experience rising heat stress at home, limiting recovery time",
+   "borrowing money, pawning belongings or cutting spending to afford fans, electricity and healthcare"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "h2-gli-six",
+  "title": "Six Seasons, Four Summers: How to solve fashion's high heat problem",
+  "publisher": "Cornell University ILR School, Global Labor Institute",
+  "year": 2026,
+  "kind": "Report summary",
+  "tier": 3,
+  "url": "https://ilr.cornell.edu/global-labor-institute/report-summary/six-seasons-four-summers-how-solve-fashions-high-heat-problem",
+  "expect": [
+   "seven-month heat stress season",
+   "factory heat stress consistently exceeding outdoor temperatures",
+   "eight Dhaka-region apparel factories and three dozen workers’ homes",
+   "cutting and ironing / finishing sections",
+   "lost an estimated 4.1 percent of its annual revenue to high heat stress",
+   "average payback period of one to four years"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "h2-pci-gcrc",
+  "title": "Global Climate Resilience Collective",
+  "publisher": "People's Courage International",
+  "year": 2026,
+  "kind": "Programme page",
+  "tier": 3,
+  "url": "https://peoplescourageinternational.org/global-climate-resilience-collective",
+  "expect": [
+   "climate-affected informal workers",
+   "interventions mostly focus on responses to climate extremes",
+   "limited focus on slow onset events (e.g., heat, droughts)",
+   "climate-responsi"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "h2-cil-health",
+  "title": "Adaptation Roadmap: Human Health. Measuring the impact of rising temperatures on mortality to target adaptation planning",
+  "publisher": "Climate Impact Lab",
+  "year": 2026,
+  "date": "2026-03-25",
+  "kind": "Research report (modelled projections)",
+  "tier": 3,
+  "url": "https://impactlab.org/research/human-health-measuring-the-impact-of-rising-temperatures-on-mortality-to-target-adaptation-planning/",
+  "expect": [
+   "Pakistan is projected to see a net increase in mortality of 51 deaths per 100,000 people by 2050"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "h2-gdpcir",
+  "title": "CIL Global Downscaled Projections for Climate Impacts Research (GDPCIR)",
+  "publisher": "Climate Impact Lab (data), hosted on the Microsoft Planetary Computer",
+  "year": 2022,
+  "kind": "Dataset description (CC BY 4.0 collection)",
+  "tier": 3,
+  "url": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/cil-gdpcir-cc-by",
+  "read": "https://planetarycomputer.microsoft.com/dataset/group/cil-gdpcir",
+  "expect": [
+   "trend-preserving bias correction and downscaling",
+   "25 global climate models on a 1/4-degree regular global grid",
+   "Climate Impact Lab"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ }
+]
