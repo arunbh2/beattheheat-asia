@@ -7749,6 +7749,51 @@
    "/understand/cooling-trap/#markets"
   ],
   "links": []
+ },
+ {
+  "id": "g-heat-orgs-3e",
+  "kind": "evidence",
+  "root": "evidence",
+  "added": "2026-12-10",
+  "pr": 479,
+  "title": "A free heat risk tool piloted in India, with labelled learning from Africa and the United States",
+  "why": "IBM's heat work joins the lists pages already have: the Heat Insights Tool, which IBM built with C40 Cities, the Global Covenant of Mayors and the Group on Earth Observations and piloted in India, beside other ways to count heat risk when records are thin; and, labelled as learning from elsewhere, an early-warning system in development with the HE2AT Center in Africa and Heat Alert for patients in Massachusetts.",
+  "places": [
+   "india"
+  ],
+  "people": [
+   "excluded"
+  ],
+  "topics": [],
+  "event": {
+   "what": "IBM's heat work read into the heat risk assessment page, Care through heat and the heat network",
+   "date": "2026-12-10"
+  },
+  "review": "Each line shows only when the terms it rests on were found in its source. Work outside Asia is labelled learning from elsewhere; an accelerator's offer is not money spent, and a pilot or a tool in development is not a record of use.",
+  "effort": {
+   "asked": "What is IBM doing about extreme heat, with C40 Cities and the Group on Earth Observations, in Africa, and through its CSR funding?",
+   "inbox": "data/inbox/2026-12-heat-orgs-3e",
+   "open": "Whether IBM's CSR funded the Jalgaon Climate Action Plan: no document read says so; IBM India's CSR action plan or a Mahila Housing Trust document naming IBM would settle it."
+  },
+  "pages": [
+   [
+    "/heat-risk-assessment/",
+    "Assessing a city's heat risk"
+   ],
+   [
+    "/care-through-heat/",
+    "Care through heat"
+   ],
+   [
+    "/heat-network/",
+    "Heat network"
+   ]
+  ],
+  "action": [
+   "See how cities count heat risk when records are thin",
+   "/heat-risk-assessment/#thin-records"
+  ],
+  "links": []
  }
  ]
 }

@@ -30,7 +30,7 @@ How the region’s media covers heat, and what it leaves less visible: [How heat
 
 ## Behind the newest pages: reports, laws, policies and briefings
 
-The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 9 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 188 documents in all.
+The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 9 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 190 documents in all.
 
 **Understand** 77 documents
 
@@ -114,7 +114,7 @@ Read on: [Heat and security: what defence documents see, and what they miss](htt
 - [Voltas Limited Annual Report 2024-2025](https://www.voltas.in/file-uploads/financial-snapshot/Annual-reports/VoltasAnnualReport2024-2025.pdf) Report or briefing · Voltas Limited · 2025
 - [Year-end corporate income tax review: deductions and incentives](https://www.forvismazars.com/th/en/insights/doing-business-in-thailand/tax/year-end-tax-review-key-deductions-and-incentives) Report or briefing · Forvis Mazars Thailand · 2025
 
-**Act** 57 documents
+**Act** 59 documents
 
 Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asia/act/workplace-heat-law/) · [Community cooling spaces: a masterclass in cool hours](https://beattheheat.asia/community-cooling-spaces/) · [Heat on construction sites](https://beattheheat.asia/construction-heat/) · [Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/) · [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/) · [Heat at brick kilns](https://beattheheat.asia/kiln-heat/) · [National heat plan workbook](https://beattheheat.asia/plan/national/) · [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
 
@@ -145,6 +145,7 @@ Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asi
 - [Heat, mapped](https://wri-india.org/data/heat-mapped) News or commentary · WRI India · 2026
 - [Heatwave cuts working hours for 90 per cent of Delhi street vendors, survey finds](https://www.downtoearth.org.in/governance/heatwave-cuts-working-hours-for-90-per-cent-of-delhi-street-vendors-survey-finds) News or commentary · Down To Earth · 2026
 - [How Madhya Pradesh can tackle rising heat](https://wri-india.org/perspectives/how-madhya-pradesh-can-tackle-rising-heat) News or commentary · WRI India · 2026
+- [IBM Impact Accelerator](https://www.ibm.com/responsibility/programs/ibm-impact-accelerator) Policy, plan or guidance · IBM · 2026
 - [Landscape Assessment and Gap Analysis for Heatwave Management](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf) Report or briefing · GIZ India with ADRA India (Integrated Climate Risk Management in India project) · 2026
 - [Living with Heat in Bangladesh: Heat-health Risks, Vulnerability, and Emerging Responses](https://www.ceew.in/sites/default/files/ceew-living-with-heat-bangladesh-heat-health.pdf) Report or briefing · Global Heat Health Information Network (GHHIN) South Asia Hub · 2026
 - [Living with Heat in Nepal: Heat-health Risks, Vulnerability, and Emerging Responses](https://www.ceew.in/sites/default/files/ceew-nepal-warming-world-heat-health-action.pdf) Report or briefing · Global Heat Health Information Network (GHHIN) South Asia Hub · 2026
@@ -170,6 +171,7 @@ Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asi
 - [Government of India announces implementation of four Labour Codes](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2192463) Law, regulation or standard · Press Information Bureau, Ministry of Labour and Employment, India · 2025
 - [Heat Perception Study for Medan, Indonesia](https://preparecenter.org/wp-content/uploads/2026/04/IFRC-RCCC-Heat-perception-report-Indonesia-Medan_V2.pdf) Report or briefing · Indonesian Red Cross (PMI), American Red Cross, Red Cross Red Crescent Climate Centre and IFRC · 2025
 - [How an innovative portable shelter could help India's outdoor workers beat the heat](https://www.ksat.com/health/2025/06/07/how-an-innovative-portable-shelter-could-help-indias-outdoor-workers-beat-the-heat/) News or commentary · Associated Press · 2025
+- [IBM, C40 Cities and the Group on Earth Observations collaborate on a new AI project for resilient cities](https://earthobservations.org/news/ibm-c40-cities-and-group-earth-observations-collaborate-new-ai-project-resilient-cities) News or commentary · Group on Earth Observations · 2025
 - [Platform Workers Act: what it covers](https://www.mom.gov.sg/employment-practices/platform-workers-act/what-it-covers) Law, regulation or standard · Ministry of Manpower, Singapore · 2025 · [Followed on Signals](https://beattheheat.asia/signals/#sig-singapore-platform-workers-act-2025)
 - [Staying cool: experiences and challenges using cooling centres in Metro Vancouver](https://heathealth.info/wp-content/uploads/Yoon_2025_Environ._Res.__Health_3_015011.pdf) Study · Environmental Research: Health · 2025
 - [Surveillance of heat related deaths in Thailand during 2018-2023](https://he01.tci-thaijo.org/index.php/DCJ/article/view/280686) Study · Disease Control Journal (Department of Disease Control, Thailand) · 2025

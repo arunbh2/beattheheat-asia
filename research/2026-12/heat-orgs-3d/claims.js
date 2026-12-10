@@ -6,8 +6,8 @@
 // shows only when found() in tools/source-gate.js confirms every term it names in batch 2026-12-heat-orgs-3d
 // (stage.js stages every document below; verify-sources.yml checks them).
 // India Water Portal is a knowledge and news portal: its lines are what it reports, credited to the outlet, with no
-// writer named. Descriptions pasted with the request were leads, never evidence. IBM's checked heat work was found
-// outside the places the site covers, so it has no line here (dropped.md). No person is named (institutions only).
+// writer named. Descriptions pasted with the request were leads, never evidence. IBM's heat work is read in wave E
+// (research/2026-12/heat-orgs-3e). No person is named (institutions only).
 // Lines are in the site's words. What was read and left out is in MAP.md and dropped.md beside this file.
 "use strict";
 const IWP = "India Water Portal";

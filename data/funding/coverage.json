@@ -8300,6 +8300,24 @@
    "identity_ok": true,
    "candidates": 0,
    "notes": []
+  },
+  "ibm": {
+   "cycle": "2026-11-28",
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10",
+   "last_success_status": "none",
+   "pages": [
+    {
+     "url": "https://www.ibm.com/careers",
+     "status": "read",
+     "http": 200
+    }
+   ],
+   "identity": "names ibm",
+   "identity_ok": true,
+   "candidates": 0,
+   "notes": []
   }
  },
  "updated": "2026-12-10"

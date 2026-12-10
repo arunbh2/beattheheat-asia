@@ -6176,6 +6176,22 @@
    "feed": null,
    "funder_id": null,
    "notes": ""
+  },
+  {
+   "id": "ibm",
+   "name": "IBM",
+   "aliases": [],
+   "domain": "ibm.com",
+   "domain_source": "network record's own link",
+   "domain_confirmed": false,
+   "careers": null,
+   "procurement": null,
+   "grants": null,
+   "research": null,
+   "ats": null,
+   "feed": null,
+   "funder_id": null,
+   "notes": ""
   }
  ]
 }

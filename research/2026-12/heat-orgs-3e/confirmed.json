@@ -1,0 +1,26 @@
+[
+ {
+  "id": "e3HeatInsights",
+  "page": "assessment",
+  "src": "w3e-ibm-impact",
+  "text": "IBM and C40 Cities, with the Global Covenant of Mayors for Climate and Energy and the Group on Earth Observations, built the Heat Insights Tool, a free and publicly available AI platform that combines demographic, environmental and other data to find neighbourhoods with high heat exposure and support adaptation planning. IBM's page says it was piloted in India and Brazil; a pilot is not a record of how a city used it."
+ },
+ {
+  "id": "e3GeoService",
+  "page": "assessment",
+  "src": "w3e-geo-c40",
+  "text": "The collaboration behind it was announced in February 2025 through the IBM Sustainability Accelerator, to help cities analyse risks from extreme heat and the urban heat island effect; the Group on Earth Observations said it would test initial ideas from its Global Heat Resilience Service. Each organisation selected for the accelerator was to receive up to US$3 million in cash and in-kind technology and services, the release says; that is an offer, not money spent."
+ },
+ {
+  "id": "e3He2at",
+  "page": "assessment",
+  "src": "w3e-ibm-think-heat",
+  "text": "Learning from elsewhere: in Africa, researchers in the Heat and Health African Transdisciplinary Center (HE2AT Center) are using IBM's Earth Observation foundation models to develop a system that maps surface urban heat islands and alerts people to when and where extreme heat hotspots appear within a city, part of a consortium developing an early warning system for extreme heat, IBM reports. A system in development is not one in use."
+ },
+ {
+  "id": "e3HeatAlert",
+  "page": "care",
+  "src": "w3e-ibm-impact",
+  "text": "Learning from elsewhere: in Massachusetts, United States, IBM and the health system Mass General Brigham developed Heat Alert, an AI tool that helps health systems forecast heat events and find the patient groups most at risk, so that providers can reach those patients with timely information before a heat wave, IBM reports. IBM's page describes the tool; it is not an evaluation."
+ }
+]

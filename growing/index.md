@@ -5,7 +5,7 @@ updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 169 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 170 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-169 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+170 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -288,6 +288,35 @@ See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-1
 [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)[Care through heat](https://beattheheat.asia/care-through-heat/)[Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)[From seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)[Heat network](https://beattheheat.asia/heat-network/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20cooling%20challenge%2C%20a%20clinic%20cooling%20award%20and%20India's%202022%20farm%20losses%2C%20read%20into%20existing%20pages&ref=g-heat-orgs-3d#way-share)
+
+Evidence added · Evidence
+
+### A free heat risk tool piloted in India, with labelled learning from Africa and the United States
+
+Added 10 December 2026 · IBM's heat work read into the heat risk assessment page, Care through heat and the heat network 10 December 2026
+
+Why it matters our readingIBM's heat work joins the lists pages already have: the Heat Insights Tool, which IBM built with C40 Cities, the Global Covenant of Mayors and the Group on Earth Observations and piloted in India, beside other ways to count heat risk when records are thin; and, labelled as learning from elsewhere, an early-warning system in development with the HE2AT Center in Africa and Heat Alert for patients in Massachusetts.
+
+- India
+- Migrants, prisoners and other excluded groups
+
+ReviewEach line shows only when the terms it rests on were found in its source. Work outside Asia is labelled learning from elsewhere; an accelerator's offer is not money spent, and a pilot or a tool in development is not a record of use.. 3 checked · 3 confirmed.
+
+What it took to add this
+
+- **The question.** What is IBM doing about extreme heat, with C40 Cities and the Group on Earth Observations, in Africa, and through its CSR funding?
+- **The search.** 3 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 3 confirmed.
+
+- **What is still open.** Whether IBM's CSR funded the Jalgaon Climate Action Plan: no document read says so; IBM India's CSR action plan or a Mahila Housing Trust document naming IBM would settle it.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-heat-orgs-3e/link-check.json)
+
+[See how cities count heat risk when records are thin](https://beattheheat.asia/heat-risk-assessment/#thin-records)
+[Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)[Care through heat](https://beattheheat.asia/care-through-heat/)[Heat network](https://beattheheat.asia/heat-network/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20free%20heat%20risk%20tool%20piloted%20in%20India%2C%20with%20labelled%20learning%20from%20Africa%20and%20the%20United%20States&ref=g-heat-orgs-3e#way-share)
 
 Tool improved · Institutions and plans
 
@@ -5114,7 +5143,7 @@ Steps toward protection this year: [Bangkok opens 304 cooling centres](https://b
 - Institutions and plans136
 - Financing230
 
-Not yet dated: 808 works whose records carry no date, and 25 known only to have been online by a certain date. 493 links to organisations are counted apart and never dated. History before October 2026 is reconstructed only from these publication dates; Common Shade's own record of changes begins on 23 October 2026.
+Not yet dated: 808 works whose records carry no date, and 25 known only to have been online by a certain date. 494 links to organisations are counted apart and never dated. History before October 2026 is reconstructed only from these publication dates; Common Shade's own record of changes begins on 23 October 2026.
 
 ## What we've revised
 

@@ -268,3 +268,4 @@ Rows where the record's own words did not settle the draft. Decisions go in `fac
 | socialalpha | Social Alpha | IN | country | company | type from its group |
 | upaya | Upaya Social Ventures | IN | country | finance | type from its group |
 | path | PATH | IN | country | ngo | type from its group |
+| ibm | IBM | IN | country | ngo | type from its group |

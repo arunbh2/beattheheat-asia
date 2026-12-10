@@ -384,5 +384,6 @@
  "concernworldwide": {"countries":["BD"],"basis":"edit","type":"ngo","scale":"country","link":"work","year":2025},
  "socialalpha": {"countries":["IN"],"basis":"edit","type":"company","scale":"country","link":"work","year":2026},
  "upaya": {"countries":["IN"],"basis":"edit","type":"finance","scale":"country","link":"work","year":2026},
- "path": {"countries":["IN"],"basis":"edit","type":"ngo","scale":"country","link":"work"}
+ "path": {"countries":["IN"],"basis":"edit","type":"ngo","scale":"country","link":"work"},
+ "ibm": {"countries":["IN"],"basis":"edit","type":"ngo","scale":"country","link":"work"}
 }
