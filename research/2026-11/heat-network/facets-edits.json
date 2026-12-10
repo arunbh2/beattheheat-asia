@@ -648,5 +648,31 @@
   ],
   "type": "research",
   "why": "the checked report places the study in India"
+ },
+ "rimes": {
+  "countries": [
+   "BD"
+  ],
+  "why": "the checked event report covers work with Bangladesh's meteorological department"
+ },
+ "slycantrust": {
+  "countries": [
+   "LK"
+  ],
+  "type": "research",
+  "why": "the checked article reports two case studies in Sri Lanka"
+ },
+ "palangmerahindonesia": {
+  "countries": [
+   "ID"
+  ],
+  "scale": "city",
+  "why": "the checked survey is from Medan"
+ },
+ "concernworldwide": {
+  "countries": [
+   "BD"
+  ],
+  "why": "the checked study covers two districts in Bangladesh"
  }
 }

@@ -301,6 +301,30 @@
     }
    }
   ],
+  "https://heathealth.info/wp-content/uploads/National-Guideline-on-Heat-Related-Illness_FINAL.pdf": [
+   {
+    "kind": "content",
+    "batch": "2026-12-heat-orgs-3a",
+    "checked": "2026-12-10",
+    "status": "OK",
+    "terms": {
+     "National Guideline on Heat": true,
+     "clinicians, nurses, community health workers and midwives": true,
+     "trained to prevent, diagnose, and treat heat-related illnesses": true,
+     "higher admission rates to emergency wards": true
+    },
+    "passages": {
+     "National Guideline on Heat": "…on of the Health Services Division of the Ministry of Health and Family Welfare, has undertaken a vital initiative to develop the National Guideline on Heat-Related Illness.",
+     "higher admission rates to emergency wards": "In addition, health facilities will need to prepare for higher admission rates to emergency wards during extreme heat periods and adapt spaces appropriately."
+    }
+   },
+   {
+    "kind": "link",
+    "batch": "research/2026-11/go-live",
+    "checked": "2026-11-07",
+    "status": "OK"
+   }
+  ],
   "https://iecc.gspp.berkeley.edu/resources/reports/beating-the-heat-ac-efficiency-standards/": [
    {
     "kind": "content",
@@ -370,6 +394,22 @@
      "private sector": "…es from directly spending money allocated under corporate social responsibility (CSR), a move that has created uncertainty in the private sector.",
      "one percent": "In Nepal, Section 54 of the Industrial Enterprises Act, 2020 requires medium and large industries, as well as cottage and small industries with annual turnover exceeding Rs150 million, to allocate at least one percent of their annual net profit to fulfil CSR obligations.",
      "government": "…d image bookmark facebook twitter Whatsapp mail Hom Karki Published at: May 27, 2026 Updated at: May 27, 2026 09:46 Kathmandu The government is preparing to introduce a provision that would prevent industrial enterprises from directly spending money allocated under corp…"
+    }
+   }
+  ],
+  "https://kemkes.go.id/eng/national-action-plan-for-climate-change-mitigation-and-adaptation-in-the-health-sector-2025-2030": [
+   {
+    "kind": "content",
+    "batch": "2026-12-heat-orgs-3a",
+    "checked": "2026-12-10",
+    "status": "OK",
+    "terms": {
+     "National Action Plan for Climate Change Mitigation and Adaptation in the Health Sector 2025-2030": true,
+     "HK.01.07-MENKES-777-2025": true,
+     "heat-related illnesses": true
+    },
+    "passages": {
+     "heat-related illnesses": "Rising temperatures may lead to more frequent and severe heat-related illnesses, particularly among elderly people, with heat-related mortality projected to increase to around 53 deaths per 100,000 population by 2080."
     }
    }
   ],
