@@ -157,7 +157,7 @@ const LINES = [
   { key: "foWriiSurat", page: "rest", src: "fo-wrii-surat", kind: "report", result: "reported",
     text: "In Surat's textile processing units, WRI India's preliminary measurements in four units in June 2025 found indoor temperatures of 26 to 40 °C and humidity of 30 to 99 percent; units said summer absenteeism can rise to 35 percent.",
     terms: ["preliminary measurements in four textile processing MSMEs in Surat in June 2025", "worker absenteeism can rise to 35%"] },
-  { key: "foSocratusGig", page: "rest", src: "fo-socratus-grp", kind: "qual", result: "reported",
+  { key: "foSocratusGig", page: "rest", src: "fo-socratus-grp", kind: "report", result: "reported",
     text: "In eight focus groups Socratus ran with the Bengaluru Sustainability Forum's Climate Charche by February 2025, with women from slums, migrant workers, food delivery workers, pourakarmikas and others often left out of city planning, gig workers described changing their schedules to escape extreme heat.",
     terms: ["eight Focus Group Discussions (FGDs) had been conducted", "Climate Charche", "gig workers adjust their schedules to escape extreme heat"] },
   { key: "foIccMigrants", page: "rest", src: "fo-icc-blr", kind: "report", result: "reported",

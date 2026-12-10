@@ -13668,7 +13668,7 @@
   "changed": "2026-10-01"
  },
  "/cities/bengaluru/": {
-  "hash": "5e2e34c05866a31a",
+  "hash": "88aba85ef78bc74d",
   "changed": "2026-12-10"
  },
  "/cities/bengaluru/who-is-doing-what/": {
@@ -13768,7 +13768,7 @@
   "changed": "2026-12-10"
  },
  "/cities/mumbai/": {
-  "hash": "087357a79424cb6a",
+  "hash": "8f918e0aa21ceeae",
   "changed": "2026-12-10"
  },
  "/cities/mumbai/who-is-doing-what/": {
@@ -13800,8 +13800,8 @@
   "changed": "2026-12-10"
  },
  "/community-cooling-spaces/": {
-  "hash": "226d709812ead83d",
-  "changed": "2026-12-09"
+  "hash": "76d3ba43af3ec757",
+  "changed": "2026-12-10"
  },
  "/construction-heat/": {
   "hash": "facc4bbb90f9dcad",
@@ -13888,12 +13888,12 @@
   "changed": "2026-12-04"
  },
  "/for-ai/": {
-  "hash": "f09dc71f24b35eea",
+  "hash": "17807b556454dadd",
   "changed": "2026-12-10"
  },
  "/fund/": {
-  "hash": "5b026f2cca461fdb",
-  "changed": "2026-12-06"
+  "hash": "5758cb827ff7ee52",
+  "changed": "2026-12-10"
  },
  "/fund/banks-regulators/": {
   "hash": "9c919892c602d353",
@@ -13912,7 +13912,7 @@
   "changed": "2026-12-06"
  },
  "/growing/": {
-  "hash": "36a363f47adde66e",
+  "hash": "1f719dc851ee3b90",
   "changed": "2026-12-10"
  },
  "/guide/": {
@@ -14764,12 +14764,12 @@
   "changed": "2026-12-10"
  },
  "/heat-network/": {
-  "hash": "c13e80e806d902fb",
+  "hash": "037a28d6350b18da",
   "changed": "2026-12-10"
  },
  "/heat-risk-assessment/": {
-  "hash": "0d1b15cf9c4f12ac",
-  "changed": "2026-12-09"
+  "hash": "b01854127c89b071",
+  "changed": "2026-12-10"
  },
  "/heat-tools/": {
   "hash": "3a0de44b5c531a1d",
@@ -15436,7 +15436,7 @@
   "changed": "2026-12-10"
  },
  "/opportunities/": {
-  "hash": "6f4a83d6a87f40b5",
+  "hash": "675c60b15047f8ea",
   "changed": "2026-12-10"
  },
  "/opportunities/car-clasp-associate-india/": {
@@ -15532,8 +15532,8 @@
   "changed": "2026-12-05"
  },
  "/opportunities/coverage/": {
-  "hash": "c9981456ac29d871",
-  "changed": "2026-12-05"
+  "hash": "f10ba4042dcfd52f",
+  "changed": "2026-12-10"
  },
  "/opportunities/opp-apcrda-district-cooling-seed-road-2026/": {
   "hash": "a5446e9e3670ef13",
@@ -15628,8 +15628,8 @@
   "changed": "2026-10-01"
  },
  "/paths/funder/": {
-  "hash": "7258e479ec68b123",
-  "changed": "2026-12-09"
+  "hash": "9689b1fc407d3ab9",
+  "changed": "2026-12-10"
  },
  "/paths/health/": {
   "hash": "7515e4902dde7982",
@@ -16036,7 +16036,7 @@
   "changed": "2026-12-10"
  },
  "/sources/": {
-  "hash": "27952b2ba6664051",
+  "hash": "1db7846d92c06bf9",
   "changed": "2026-12-10"
  },
  "/sources/open-data/": {

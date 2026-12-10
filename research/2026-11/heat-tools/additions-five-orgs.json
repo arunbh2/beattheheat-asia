@@ -1,0 +1,146 @@
+{
+ "about": "WRI's Cool Cities Lab (10 December 2026), read when the owner asked for five organisations' heat work to strengthen existing pages; kept only where the provider's own words passed the source check (research/2026-12/five-orgs, confirmed.json). Not a validated or tested product.",
+ "sources": [
+  {
+   "id": "wri_ccl",
+   "title": "Cool Cities Lab",
+   "publisher": "World Resources Institute (WRI)",
+   "url": "https://www.wri.org/data/cool-cities-lab",
+   "review_depth": "source_page_reviewed",
+   "accessed_on": "2026-12-10",
+   "scope": "Public page checked by Common Shade's source check (batch 2026-12-five-orgs-heat); no live tool execution or independent validation."
+  },
+  {
+   "id": "wri_ccl_release",
+   "title": "New Global Platform Maps Urban Heat Risks Block by Block, and Shows Cities How to Cool Them",
+   "publisher": "World Resources Institute (WRI)",
+   "url": "https://www.wri.org/news/release-new-global-platform-maps-urban-heat-risks-block-block-and-shows-cities-how-cool-them",
+   "review_depth": "source_page_reviewed",
+   "accessed_on": "2026-12-10",
+   "scope": "Public page checked by Common Shade's source check (batch 2026-12-five-orgs-heat); no live tool execution or independent validation."
+  }
+ ],
+ "confirm": {
+  "wri_ccl": [
+   "c-tool-ccl"
+  ],
+  "wri_ccl_release": [
+   "c-tool-ccl"
+  ]
+ },
+ "records": [
+  {
+   "origin": "external",
+   "id": "wri_cool_cities_lab",
+   "name": "Cool Cities Lab",
+   "provider": "World Resources Institute (WRI)",
+   "resource_type": "modelling_tool",
+   "decision_tags": [
+    "prioritise_places",
+    "design_cooling",
+    "analyse_exposure"
+   ],
+   "user_roles": [
+    "city",
+    "ngo",
+    "researcher"
+   ],
+   "summary": "A free, open-source platform that maps urban heat risk block by block from globally available open data and lets a city test how street trees, shade structures and cool roofs could lower heat stress and air temperatures nearby.",
+   "inputs": [
+    "Choose a covered city and an area; choose interventions such as street trees, cool roofs or shade structures to model."
+   ],
+   "outputs": [
+    "Block-level maps of heat exposure combined with population and built-environment data, and modelled changes in heat stress and air temperature for the interventions chosen."
+   ],
+   "geography": {
+    "country_codes": [
+     "IN",
+     "ID"
+    ],
+    "scope": "global",
+    "asia_applicability": "editorial_relevance_not_local_validation",
+    "local_validation_countries": [],
+    "spatial_scale": "City block and street"
+   },
+   "time_horizons": [
+    "design_scenario"
+   ],
+   "heat_metrics": [
+    "multiple_not_interchangeable"
+   ],
+   "method_summary": "WRI Ross Center for Sustainable Cities and WRI Data Lab models built on globally available open data, co-designed with city decision-makers; the cooling figures are modelled, not measured.",
+   "limitations": [
+    "Covers a set of cities that WRI is extending; at launch its Asian cities were Bhopal, Gwalior, Indore and Jabalpur in India, and Jakarta.",
+    "Cooling from trees, roofs and shade is modelled; it is not a measurement and depends on the model and the data behind it.",
+    "Built on global open data, which may miss local conditions such as informal roofing or water access."
+   ],
+   "src": [
+    "wri_ccl",
+    "wri_ccl_release"
+   ],
+   "url": "https://www.wri.org/data/cool-cities-lab",
+   "next": "/heat-risk-assessment/#thin-records",
+   "unknown": [
+    "access.licence"
+   ],
+   "access": {
+    "mode": "public_read",
+    "registration_required": false,
+    "price_amount": null,
+    "currency": null,
+    "licence": null,
+    "licence_status": "not_verified",
+    "rehosting_allowed": null
+   },
+   "follow": [
+    "Check whether your city is covered, or ask WRI to add it, before planning around the platform.",
+    "Check the data licence and model assumptions before reusing modelled cooling figures."
+   ],
+   "technical": {
+    "api_status": "not_checked",
+    "api_docs_url": null,
+    "integration_mode": "link_out",
+    "live_execution_tested": false
+   },
+   "evidence": {
+    "review_depth": "source_page_reviewed",
+    "reviewed_on": "2026-12-10",
+    "local_validation_status": "not_assessed",
+    "source_ids": [
+     "wri_ccl",
+     "wri_ccl_release"
+    ],
+    "classification_basis": "Provider description plus editorial categorisation; not independent certification."
+   },
+   "publication": {
+    "status": "provisional_listing",
+    "featured": false,
+    "maintenance_status": "not_verified",
+    "next_review_due": "2027-03-10"
+   },
+   "links": {
+    "primary_url": "https://www.wri.org/data/cool-cities-lab",
+    "common_shade_next_step": "/heat-risk-assessment/#thin-records"
+   },
+   "field_provenance": {
+    "provider_facts_source_ids": [
+     "wri_ccl",
+     "wri_ccl_release"
+    ],
+    "editorial_fields": [
+     "decision_tags",
+     "user_roles",
+     "limitations",
+     "links.common_shade_next_step"
+    ],
+    "unknown_fields": [
+     "access.licence"
+    ]
+   },
+   "follow_up_checks": [
+    "Check whether your city is covered, or ask WRI to add it, before planning around the platform.",
+    "Check the data licence and model assumptions before reusing modelled cooling figures."
+   ]
+  }
+ ]
+}

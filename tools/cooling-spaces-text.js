@@ -61,8 +61,10 @@ const EARLIER = ["hi-a-sr-structure", "src-ce-del-wiego"];
 // Sustainable Energy for All's heat work (batch 2026-12-seforall-heat): its lines live in
 // research/2026-12/seforall-heat/claims.js and join the lists below by `at`; each shows only when its terms were found
 const SE = require("../research/2026-12/seforall-heat/claims.js");
-const SE_AT = at => SE.on("cooling-spaces").filter(l => l.at === at).map(l => C(l.text, l.terms, l.src));
-EARLIER.push(...[...new Set(SE.on("cooling-spaces").map(l => l.src))]);
+// the five organisations' heat work (research/2026-12/five-orgs/claims.js, batch 2026-12-five-orgs-heat) joins the same lists
+const FO = require("../research/2026-12/five-orgs/claims.js");
+const SE_AT = at => [...SE.on("cooling-spaces"), ...FO.on("cooling-spaces")].filter(l => l.at === at).map(l => C(l.text, l.terms, l.src));
+EARLIER.push(...[...new Set([...SE.on("cooling-spaces"), ...FO.on("cooling-spaces")].map(l => l.src))]);
 
 // ---------- the evidence, line by line ----------
 const RELIEF = [

@@ -1,7 +1,7 @@
 ---
 title: "Community cooling spaces: a masterclass in cool hours"
 url: https://beattheheat.asia/community-cooling-spaces/
-updated: 2026-12-09
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -640,7 +640,7 @@ Read beside this: [Cooling options by place](https://beattheheat.asia/cooling-op
 
 ## Sources, checked one by one
 
-A source is linked once it opened and the words its lines rest on were found there. 36 of 38 are checked so far.
+A source is linked once it opened and the words its lines rest on were found there. 36 of 40 are checked so far.
 
 - [Cooling Centers and Heat Waves: Can Current Data Inform Guidance?](https://pmc.ncbi.nlm.nih.gov/articles/PMC10234499/) Environmental Health Perspectives · 2023 · Peer-reviewed commentary on a laboratory trial · Opened and checked
 - No Reprieve: Extreme Heat at Night Contributes to Heat Wave Mortality Environmental Health Perspectives · 2023 · Research summary of a national study in Japan · Not yet confirmed
@@ -680,6 +680,8 @@ A source is linked once it opened and the words its lines rest on were found the
 - [Chilling Prospects data story: Addressing the dangers of heat for outdoor workers](https://www.seforall.org/data-stories/chilling-prospects-data-story-addressing-the-dangers-of-heat-for-outdoor-workers) Sustainable Energy for All (SEforALL) · 2026 · Data analysis · Opened and checked
 - [Chilling Prospects Special: Passive and nature-based cooling](https://www.seforall.org/chilling-prospects-special-edition-data-story/passive-and-nature-based-cooling) Sustainable Energy for All (SEforALL) · 2026 · Data analysis · Opened and checked
 - [Investment Prospectus Guide for Heat and Cooling Action Plans](https://www.seforall.org/publications/investment-prospectus-guide-for-heat-and-cooling-action-plans) Sustainable Energy for All (SEforALL) · 2026 · Guide (knowledge brief) · Opened and checked
+- Climate action in urban spaces: SEEDS cool roof solutions in Delhi slums India Water Portal · 2024 · News feature on SEEDS' work · Not yet confirmed
+- Centering workers in heat resilience: from lived experience to systemic action India Climate Collaborative · 2026 · Implementer's article (Jan Sahas and the Migrants Resilience Collaborative) · Not yet confirmed
 
 ---
 Human edition: https://beattheheat.asia/community-cooling-spaces/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

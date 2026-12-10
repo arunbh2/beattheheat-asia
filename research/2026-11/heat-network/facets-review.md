@@ -20,6 +20,7 @@ Rows where the record's own words did not settle the draft. Decisions go in `fac
 | usyd | Heat and Health Research Centre, University of Sydney | BD | country | research | type from its group |
 | salata | Salata Institute, Harvard University | IN | country | research | type from its group |
 | wriindia | WRI India | IN | country | research | type from its group |
+| wri | World Resources Institute (WRI) | IN ID | multi-country | ngo | type from its group |
 | gbl | Good Business Lab | IN BD | multi-country | research | type from its group |
 | irade | Integrated Research and Action for Development (IRADe) | IN BD LK | multi-country | research | type from its group |
 | iihs | Indian Institute for Human Settlements (IIHS) | IN | country | research | type from its group |

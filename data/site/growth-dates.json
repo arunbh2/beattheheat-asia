@@ -5664,15 +5664,6 @@
    "how": "url"
   },
   {
-   "url": "https://india.mongabay.com/2025/04/safeguarding-indian-cities-from-heat-in-conversation-with-sudeshna-chatterjee-interview/",
-   "label": "WRI India",
-   "root": "institutions",
-   "org": true,
-   "date": "2025-04",
-   "precision": "month",
-   "how": "url"
-  },
-  {
    "url": "https://india.mongabay.com/2025/07/how-informal-workers-made-weather-warnings-more-effective-this-summer/",
    "label": "Mongabay India, July 2025",
    "root": "practical",
@@ -10144,6 +10135,12 @@
    "label": "",
    "root": "evidence",
    "org": false
+  },
+  {
+   "url": "https://wri-india.org/initiatives/heat",
+   "label": "WRI India",
+   "root": "institutions",
+   "org": true
   },
   {
    "url": "https://wri-india.org/media/eleven-organisations-launch-bengaluru-heat-collective-city-records-its-highest-july",
@@ -18373,6 +18370,12 @@
    "date": "2022",
    "precision": "year",
    "how": "label"
+  },
+  {
+   "url": "https://www.wri.org/data/cool-cities-lab",
+   "label": "World Resources Institute (WRI)",
+   "root": "institutions",
+   "org": true
   },
   {
    "url": "https://www.wri.org/initiatives/keep-cool-innovation-challenge-cool-solutions-warming-world",

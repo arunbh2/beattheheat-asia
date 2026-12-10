@@ -1,7 +1,7 @@
 ---
 title: "Assessing a city's heat risk"
 url: https://beattheheat.asia/heat-risk-assessment/
-updated: 2026-12-09
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -148,7 +148,7 @@ Questions and methods: the note, pages 12 and 13.
 
 ## Where records are thin
 
-Most heat deaths in the region are not recorded as heat. Sustainable Energy for All's Chilling Prospects work, read beside the note, describes ways to count and map heat risk when records are thin.
+Most heat deaths in the region are not recorded as heat. Work read beside the note describes ways to count and map heat risk when records are thin; each line names whose work it is, and an example from outside Asia is labelled as learning from elsewhere.
 
 - Because heat deaths are routinely recorded under other causes, such as cardiac arrest or kidney failure, the burden decision-makers see is a fraction of the true toll; SEforALL calls better measurement an intervention in itself. [Chilling Prospects Special: Measuring heat-related mortality](https://www.seforall.org/chilling-prospects-special-edition-data-story/measuring-heat-related-mortality)
 - A scoping review SEforALL cites found 116 different definitions of extreme heat in use across 237 studies, and thresholds set on European or North American populations misrepresent risk when used elsewhere. [Chilling Prospects Special: Measuring heat-related mortality](https://www.seforall.org/chilling-prospects-special-edition-data-story/measuring-heat-related-mortality)

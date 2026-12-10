@@ -2986,7 +2986,7 @@ From interviews with city officials in October and November 2024 and published m
 
 ## Organisations working on extreme heat
 
-376 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
+377 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
 
 Each organisation is marked with its main side in a heat alliance. Demand: Holds the need or the duty to protect people: governments and public agencies, employers, and organisations of the workers and communities affected. Supply: Provides what protection needs: technology, services and delivery on the ground, insurance, lending and grants, research and data. Platform: Connects demand and supply: networks, alliances and conveners, and the bodies that set shared rules or standards for a market. Many play more than one part; this is the main one.
 
@@ -3015,6 +3015,8 @@ Focus is an editorial reading of each listing's own words, matched by keyword an
 - Sustainable Energy for All (Platform; Non-profit organisation; Global; focus: Public health, Work and the body, Buildings, cities and cooling, Policy and governance): Measures who lacks access to cooling through its Chilling Prospects series and its Global Cooling Access Dashboard, and publishes analysis of heat mortality, outdoor workers and heat vulnerability assessments, with a guide to turning heat action plans into finance-ready projects. (https://www.seforall.org/our-work/research-analysis/chilling-prospects-series/chilling-prospects-global-access-to-cooling-gaps-2023)
 
 - International Energy Agency (Platform; UN or multilateral body; Global; focus: Buildings, cities and cooling, Policy and governance): Analyses cooling demand and how efficiency standards can cut it. (https://www.iea.org/reports/the-future-of-cooling)
+
+- World Resources Institute (WRI) (Supply; Non-profit organisation; India, Indonesia; focus: Buildings, cities and cooling): Its Cool Cities Lab, a free, open-source platform launched in March 2026, maps urban heat risk block by block from open data and models how trees, shade structures and cool roofs would cool a street; its first cities include Bhopal, Gwalior, Indore and Jabalpur in India, and Jakarta. Its work in India runs through WRI India. (https://www.wri.org/data/cool-cities-lab)
 
 - Practical Action (Supply; Non-profit organisation; Bangladesh, Nepal; focus: Climate, weather and urban heat, Public health, Policy and governance): Connects heat risk intelligence, local action, practical technology, institutions and finance, following a Sense → Decide → Act → Sustain logic. In Nepal, Dhangadhi’s heat action plan links temperature, humidity and health data, hotspot mapping and community views to thresholds and set municipal responses. In Bangladesh, heat is being built into early warning and livelihood work. A partner in the Zurich Climate Resilience Alliance. (https://practicalaction.org/news-stories/zurich-climate-resilience-alliance-to-expand-focus-on-destructive-extreme-heat/)
 
@@ -3248,7 +3250,7 @@ Focus is an editorial reading of each listing's own words, matched by keyword an
 
 - Salata Institute, Harvard University (Supply; Research body; India; focus: Policy and governance): Published Critical Perspectives on Extreme Heat in India in 2026, covering heat action plans, insurance and informal work. (https://salatainstitute.harvard.edu/wp-content/uploads/2026/04/April-2026-Critical-Perspectives-on-Extreme-Heat-in-India_web.pdf)
 
-- WRI India (Supply; Research body; India; focus: Buildings, cities and cooling): Works on heat mitigation planning with Indian cities, including greening and cooling pilots in Kochi and Mumbai and the Bengaluru Heat Collective. (https://india.mongabay.com/2025/04/safeguarding-indian-cities-from-heat-in-conversation-with-sudeshna-chatterjee-interview/)
+- WRI India (Supply; Research body; India; focus: Work and the body, Buildings, cities and cooling): Works on heat with Indian cities and workplaces: heat assessments of five Madhya Pradesh cities, humid heat in Surat's textile units, delivery workers' heat in Delhi, greening and cooling pilots in Kochi and Mumbai, and the Bengaluru Heat Collective. (https://wri-india.org/initiatives/heat)
 
 - Good Business Lab (Supply; Research body; India, Bangladesh; focus: Public health): Researching heat, health and gender in India’s and Bangladesh’s garment sector, 2025–2027. (https://lirneasia.net/futureworksasia/projects/heat-health-and-gender/)
 
@@ -11955,7 +11957,7 @@ Find work, research and funding opportunities to help protect people from extrem
 
 https://beattheheat.asia/opportunities/ · feed https://beattheheat.asia/opportunities/feed.xml · data https://beattheheat.asia/opportunities/opportunities.json · coverage https://beattheheat.asia/opportunities/coverage.json
 
-Coverage: checked 2 of 376 heat network organisations in review cycle 2026-11-29 to 2026-12-05. "None found" means none in the pages reviewed, not that the organisation has no opportunities anywhere.
+Coverage: checked 2 of 377 heat network organisations in review cycle 2026-11-29 to 2026-12-05. "None found" means none in the pages reviewed, not that the organisation has no opportunities anywhere.
 
 Open (direct or related heat relevance):
 - Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC), NRDC India (Individual consultancy; Direct heat relevance). Nagpur, Maharashtra, India. The listing also asks for the ability to work based in Mumbai or Nagpur, prefers candidates based in Nagpur and in Maharashtra, and mentions about 30% travel.. Deadline day; deadline: 11 December 2026 (cut-off time not published). https://beattheheat.asia/opportunities/car-nrdcin-cehsc-analyst-2026/
@@ -12679,7 +12681,7 @@ Questions, methods and where to start:
 - Work: How much might the city's economic output fall because of heat-related productivity loss? Methods: Economic modelling. On Common Shade: Where heat's costs land https://beattheheat.asia/heat-economy/where-costs-land/
 - Infrastructure: How were key infrastructure assets affected in past heatwaves? Methods: Review of infrastructure operator data; key informant interviews. On Common Shade: Who keeps it running https://beattheheat.asia/heat-economy/who-keeps-it-running/
 - Infrastructure: What is the impact and likelihood of heat damage to the city's infrastructure in future? Methods: Infrastructure risk assessment (the relevant fields of engineering). On Common Shade: Not covered on Common Shade yet.
-Where records are thin: Most heat deaths in the region are not recorded as heat. Sustainable Energy for All's Chilling Prospects work, read beside the note, describes ways to count and map heat risk when records are thin.
+Where records are thin: Most heat deaths in the region are not recorded as heat. Work read beside the note describes ways to count and map heat risk when records are thin; each line names whose work it is, and an example from outside Asia is labelled as learning from elsewhere.
 - Because heat deaths are routinely recorded under other causes, such as cardiac arrest or kidney failure, the burden decision-makers see is a fraction of the true toll; SEforALL calls better measurement an intervention in itself. (Chilling Prospects Special: Measuring heat-related mortality)
 - A scoping review SEforALL cites found 116 different definitions of extreme heat in use across 237 studies, and thresholds set on European or North American populations misrepresent risk when used elsewhere. (Chilling Prospects Special: Measuring heat-related mortality)
 - In India, the Mahila Housing Trust has reported that networks of community health workers and local women's groups can identify and document heat-related illness and death where formal cause-of-death systems miss them. (Chilling Prospects Special: Measuring heat-related mortality)

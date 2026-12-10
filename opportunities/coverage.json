@@ -3,10 +3,10 @@
  "cycle": "2026-11-29 to 2026-12-05",
  "from": "2026-12-05",
  "to": "2026-12-05",
- "total": 376,
+ "total": 377,
  "checked": 2,
  "by": {
-  "unchecked": 367,
+  "unchecked": 368,
   "manual": 5,
   "blocked": 2,
   "none": 2
@@ -274,6 +274,13 @@
   {
    "id": "wriindia",
    "name": "WRI India",
+   "status": "unchecked",
+   "attempted": null,
+   "last_success": null
+  },
+  {
+   "id": "wri",
+   "name": "World Resources Institute (WRI)",
    "status": "unchecked",
    "attempted": null,
    "last_success": null
