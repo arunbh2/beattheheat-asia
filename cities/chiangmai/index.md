@@ -264,10 +264,10 @@ Developments in Thailand tracked on Signals, newest first, with the furthest ste
 
 - [Support for the Southeast Asia Heat Health Hub's next stage](https://beattheheat.asia/signals/#sig-sea-heat-health-hub-2026) Funded, original checked · latest development 8 October 2026
 - [The first Global Heat Forum, in Bangkok](https://beattheheat.asia/signals/#sig-global-heat-forum-2026) Gathering · latest development 6 October 2026
+- [Thailand combines its two energy-saving labels into one](https://beattheheat.asia/signals/#sig-thailand-label-no5-merged-2026) Adopted, original checked · latest development 16 January 2026
 - [Bangkok's heat plan opens 304 cooling centres](https://beattheheat.asia/signals/#sig-bangkok-heat-plan-2026) Delivered, original checked · latest development 2026
-- [GFDRR moves into the World Bank's infrastructure work and scales up support on extreme heat](https://beattheheat.asia/signals/#sig-gfdrr-annual-report-2025) Finding · latest development 2026
 
-[On Signals, with the evidence](https://beattheheat.asia/signals/?place=thailand) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[All 5 for Thailand on Signals](https://beattheheat.asia/signals/?place=thailand) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ---
 Human edition: https://beattheheat.asia/cities/chiangmai/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

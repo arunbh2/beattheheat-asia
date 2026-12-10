@@ -635,7 +635,7 @@ Intervention type, as SEforALL's guide groups them: Public good or social protec
 
 What each lever is expected to change comes from its own source; an evaluation, where one is found, is not proof of cause.
 
-- What is moving here: [Signals](https://beattheheat.asia/signals/).
+- What is moving here: [the records Signals follows for Sri Lanka](#sg-ctx-h).
 - An open question: Where a national heat plan names who holds each lever, do warnings turn into action faster than where holders are not named? [On the learning agenda](https://beattheheat.asia/evidence-map/#q-national-handoffs).
 
 [Turn this into budget lines: the national workbook](https://beattheheat.asia/plan/national/?country=sri-lanka)
@@ -661,7 +661,10 @@ Companies describe their own products; being listed is not a recommendation. A s
 
 ## Read on the newest pages
 
-The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 3 of the 14 newest pages name Sri Lanka.
+The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 4 of the 14 newest pages name Sri Lanka.
+
+- [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+- Sri Lanka had air conditioner efficiency standards but no facility to test against them; a test laboratory opened in November 2024, and the energy authority expects a mandatory label for air conditioners to follow. Source: [Sri Lanka Sustainable Energy Authority (SLSEA), 2025](https://asiacleanenergyforum.adb.org/wp-content/uploads/2025/06/1.3_ACEF-Korea-Sri-Lanka-Cooperation-02Jun2025.pdf)
 
 - [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
 - Sri Lanka's Factories Ordinance requires effective provision for securing and maintaining a reasonable temperature in each workroom, and lets the Minister prescribe a standard of reasonable temperature and direct that thermometers be provided. Source: [Department of Labour, Sri Lanka, 1942](https://labourdept.gov.lk/downloads/labour_code/42.pdf)
@@ -702,9 +705,11 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 ## What is moving here
 
-No development in Sri Lanka is tracked on Signals yet. This describes the records kept here, not what is happening in Sri Lanka.
+Developments in Sri Lanka tracked on Signals, newest first, with the furthest step each has evidence for.
 
-[22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+- [Sri Lanka opens a test laboratory for air conditioner efficiency](https://beattheheat.asia/signals/#sig-sri-lanka-ac-test-lab-2024) Delivered, original checked · latest development November 2024
+
+[On Signals, with the evidence](https://beattheheat.asia/signals/?place=sri-lanka) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ---
 Human edition: https://beattheheat.asia/countries/sri-lanka/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

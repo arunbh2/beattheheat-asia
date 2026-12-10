@@ -653,6 +653,7 @@ The lines on Common Shade's newest pages that name this place, each in its docum
 
 - [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
 - High-energy active, What is sold: In 2021, 6.2 million low-efficiency room air conditioners were sold across six Southeast Asian markets, 74% of total sales; in Indonesia, low-efficiency units were 97% of the market. Source: [UNEP Ozone Secretariat & CLASP, 2023](https://ozone.unep.org/system/files/documents/Pathways-to-Prevent-Dumping-of-Climate-Harming-ACs-in-SEA-Sep-2023.pdf)
+- Indonesia has set a minimum energy performance standard for air conditioners since 2015; a ministerial decree signed on 23 October 2023 raised it to a seasonal efficiency (CSPF) of at least 3.4, and the energy ministry says it reviews the level from time to time partly so that low-efficiency units are not dumped on its market. Source: [Ministry of Energy and Mineral Resources (ESDM), Indonesia, 2023](https://esdm.go.id/en/media-center/news-archives/tingkatkan-efisiensi-energi-pemerintah-terus-perbarui-nilai-skem)
 
 - [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
 - Indonesia's Minister of Manpower Regulation No. 5 of 2018 on occupational safety and health in the working environment sets heat exposure limits using a wet-bulb globe temperature index. Source: [Ministry of Manpower, Indonesia, 2018](https://jdih.kemnaker.go.id/asset/data_puu/Permen_5_2018.pdf)
@@ -698,6 +699,7 @@ Developments in Indonesia tracked on Signals, newest first, with the furthest st
 - [Support for the Southeast Asia Heat Health Hub's next stage](https://beattheheat.asia/signals/#sig-sea-heat-health-hub-2026) Funded, original checked · latest development 8 October 2026
 - [Indonesia adopts a climate action plan for the health sector](https://beattheheat.asia/signals/#sig-indonesia-health-climate-action-plan-2025) Adopted, original checked · latest development 22 January 2026
 - [Indonesia's bank climate risk assessment](https://beattheheat.asia/signals/#sig-ojk-climate-risk-banking-2026) Guidance · latest development 2026
+- [Indonesia raises its minimum efficiency standard for air conditioners](https://beattheheat.asia/signals/#sig-indonesia-ac-meps-2023) Adopted, original checked · latest development 23 October 2023
 
 [On Signals, with the evidence](https://beattheheat.asia/signals/?place=indonesia) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 

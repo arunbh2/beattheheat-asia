@@ -5,7 +5,7 @@ updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 167 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 168 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-167 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+168 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -225,6 +225,39 @@ See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-1
 [Public finance](https://beattheheat.asia/fund/public-finance/)[Community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)[Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/)[Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)[Care that continues through heat](https://beattheheat.asia/care-through-heat/)[Heat network](https://beattheheat.asia/heat-network/)[Signals](https://beattheheat.asia/signals/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20work%20in%20Bangladesh%2C%20Indonesia%2C%20Nepal%2C%20the%20Philippines%2C%20Sri%20Lanka%20and%20Thailand%2C%20read%20into%20existing%20pages&ref=g-heat-orgs-3a#way-share)
+
+Evidence added · Evidence
+
+### Cooling standards in Bangladesh, India, Indonesia, Sri Lanka and Thailand, followed step by step
+
+Added 10 December 2026 · Standard-setting institutions' documents on cooling labels and minimum efficiency read into the cooling trap and Signals 10 December 2026
+
+Why it matters our readingThe institutions that set efficiency rules for air conditioners and fans decide which cooling reaches shops. Their steps now sit on the cooling trap's standards list, three of them followed as Signals records from adoption to delivery, with a Bangladesh survey on the price gap for efficient fans.
+
+- Bangladesh
+- India
+- Indonesia
+- Sri Lanka
+- Thailand
+- Migrants, prisoners and other excluded groups
+
+ReviewEach line shows only when the terms it rests on were found in its source. Each institution's levels are its own, never compared across countries; a label or a minimum is a rule for what is sold, not proof that households can reach a cooler room, and an effective date passing shows no use in shops.. 7 checked · 5 confirmed · 2 not confirmed, each recorded.
+
+What it took to add this
+
+- **The question.** Which institutions set cooling standards in the places Common Shade covers, what have they decided, and how far has each step gone?
+- **The search.** 7 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 5 confirmed, and 2 could not be (2 blocked automated reading).
+
+- **What is still open.** The ASEAN Centre for Energy's workshop report and blog, whose site refused the source check; the Philippines' own labelling rules; Bangladesh's fan standards in the authority's own text.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-heat-orgs-3c/link-check.json)
+
+[See the standards on the cooling trap](https://beattheheat.asia/understand/cooling-trap/#standards)
+[The cooling trap](https://beattheheat.asia/understand/cooling-trap/)[Signals](https://beattheheat.asia/signals/)[Evidence map](https://beattheheat.asia/evidence-map/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Cooling%20standards%20in%20Bangladesh%2C%20India%2C%20Indonesia%2C%20Sri%20Lanka%20and%20Thailand%2C%20followed%20step%20by%20step&ref=g-heat-orgs-3c#way-share)
 
 Tool improved · Institutions and plans
 

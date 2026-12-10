@@ -86,6 +86,11 @@ Efficiency is set by standards, decided at the shop counter and kept or lost in 
 - India sells nearly 41 million ceiling fans a year, but only three in every 100 households use an energy-efficient one, CLASP notes; the Bureau of Energy Efficiency made star-rating labels mandatory for ceiling fans in 2022, and a 5-star fan uses up to 50 percent less power than an unlabelled or lower-rated one. [CLASP, 2023](https://www.clasp.ngo/updates/cooling-india-energy-efficient-fans-for-a-greener-tomorrow/)
 - Air conditioner access in India grew slowly, from less than 1 percent of households in 2000 to 8 percent in 2021, CLASP reported in 2022; mandatory efficiency policies raised the market share of energy-efficient inverter air conditioners from 1 percent in 2015 to close to 60 percent in 2019. [CLASP, 2022](https://www.clasp.ngo/updates/increasing-access-to-air-conditioners-in-a-heating-india/)
 - In a 2026 interview, CLASP's India programme put air conditioner ownership in Indian homes at about 13 percent, against an average price of about ₹35,000 and a median household income of roughly ₹14,000 a month; from 2028, India's minimum efficiency requirement for air conditioners rises, which CLASP expects to raise the efficiency of models in Indian stores sharply. [CLASP, 2026](https://www.clasp.ngo/about/insights/to-combat-extreme-heat-india-is-becoming-a-global-leader-in-ac-efficiency/)
+- Indonesia has set a minimum energy performance standard for air conditioners since 2015; a ministerial decree signed on 23 October 2023 raised it to a seasonal efficiency (CSPF) of at least 3.4, and the energy ministry says it reviews the level from time to time partly so that low-efficiency units are not dumped on its market. [Ministry of Energy and Mineral Resources (ESDM), Indonesia, 2023](https://esdm.go.id/en/media-center/news-archives/tingkatkan-efisiensi-energi-pemerintah-terus-perbarui-nilai-skem)
+- Thailand's energy ministry decided to combine EGAT's Energy-saving Label No.5, in use for 30 years, with the energy department's own efficiency label; the new label covers 45 products and was set to reach the market on 16 January 2026. [Electricity Generating Authority of Thailand (EGAT), 2025](https://www.egat.co.th/home/en/?p=19566)
+- Sri Lanka had air conditioner efficiency standards but no facility to test against them; a test laboratory opened in November 2024, and the energy authority expects a mandatory label for air conditioners to follow. [Sri Lanka Sustainable Energy Authority (SLSEA), 2025](https://asiacleanenergyforum.adb.org/wp-content/uploads/2025/06/1.3_ACEF-Korea-Sri-Lanka-Cooperation-02Jun2025.pdf)
+- In a survey of 435 households in Bangladesh, IEEFA found fewer than 2% using efficient brushless (BLDC) fans; an efficient fan cost BDT 5,000 to 6,300 against about BDT 2,000 for an ordinary one, and the report suggests the energy authority finalise standards and labels for fans. Its savings figures are estimates. [Institute for Energy Economics and Financial Analysis (IEEFA), 2026](https://ieefa.org/sites/default/files/2026-11/Household%20space%20cooling%20energy%20demand%20in%20Bangladesh.pdf)
+- India's star labelling rules require every star-labelled room air conditioner to ship with a default temperature setting of 24 °C, as BEE's 2021 schedule for light commercial air conditioners restates. [Bureau of Energy Efficiency (BEE), India, 2021](https://beeindia.gov.in/sites/default/files/Schedule_24_LCAC.pdf)
 
 ## Where money in cooling goes
 
@@ -123,11 +128,11 @@ Developments on Signals that bear on this lens, newest first, with the furthest 
 - [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026) Delivered, original checked · latest development August 2026
 - [Green public procurement for room air conditioners in ASEAN](https://beattheheat.asia/signals/#sig-ace-asean-ac-green-procurement-2026) Guidance · latest development July 2026
 - [Haryana's first cold-chain development policy](https://beattheheat.asia/signals/#sig-haryana-cold-chain-policy-2026) Adopted, original checked · latest development April 2026
+- [Thailand combines its two energy-saving labels into one](https://beattheheat.asia/signals/#sig-thailand-label-no5-merged-2026) Adopted, original checked · latest development 16 January 2026
 - [Air conditioners and India's coming peak](https://beattheheat.asia/signals/#sig-iecc-india-ac-peak-2026) Finding · latest development 2026
 - [Singapore's buildings and the energy efficiency target](https://beattheheat.asia/signals/#sig-singapore-bca-efficiency-2026) Finding · latest development 2026
-- [Viet Nam's National Cooling Action Plan](https://beattheheat.asia/signals/#sig-vn-cooling-plan-2025) Announced, original checked · latest development August 2025
 
-[All 10 on Signals](https://beattheheat.asia/signals/?topic=cooling)
+[All 13 on Signals](https://beattheheat.asia/signals/?topic=cooling)
 
 ## What these documents do not yet see
 

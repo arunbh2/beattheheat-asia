@@ -591,6 +591,20 @@
    "url": "https://beattheheat.asia/signals/#sig-indonesia-health-climate-action-plan-2025"
   },
   {
+   "id": "sig-thailand-label-no5-merged-2026",
+   "title": "Thailand combines its two energy-saving labels into one",
+   "kind": "Commitment",
+   "who": "Electricity Generating Authority of Thailand (EGAT) and the Department of Alternative Energy Development and Efficiency (DEDE)",
+   "where": "Thailand",
+   "places": "thailand",
+   "latest_development": "2026-01-16",
+   "furthest_step_with_evidence": "Adopted",
+   "evidence_for_that_step": "Checked against an original source",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-10",
+   "url": "https://beattheheat.asia/signals/#sig-thailand-label-no5-merged-2026"
+  },
+  {
    "id": "sig-adaptation-gap-2026",
    "title": "Adaptation finance covers a fraction of what is needed",
    "kind": "Finding",
@@ -997,6 +1011,20 @@
    "url": "https://beattheheat.asia/signals/#sig-wheat-distress-sales-2025"
   },
   {
+   "id": "sig-sri-lanka-ac-test-lab-2024",
+   "title": "Sri Lanka opens a test laboratory for air conditioner efficiency",
+   "kind": "Commitment",
+   "who": "Sri Lanka Sustainable Energy Authority (SLSEA)",
+   "where": "Sri Lanka",
+   "places": "sri-lanka",
+   "latest_development": "2024-11",
+   "furthest_step_with_evidence": "Delivered",
+   "evidence_for_that_step": "Checked against an original source",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-10",
+   "url": "https://beattheheat.asia/signals/#sig-sri-lanka-ac-test-lab-2024"
+  },
+  {
    "id": "sig-bangladesh-heat-illness-guideline-2024",
    "title": "Bangladesh issues a national clinical guideline on heat-related illness",
    "kind": "Guidance",
@@ -1009,6 +1037,20 @@
    "next_scheduled_step": "",
    "review_due": "2027-03-10",
    "url": "https://beattheheat.asia/signals/#sig-bangladesh-heat-illness-guideline-2024"
+  },
+  {
+   "id": "sig-indonesia-ac-meps-2023",
+   "title": "Indonesia raises its minimum efficiency standard for air conditioners",
+   "kind": "Commitment",
+   "who": "Ministry of Energy and Mineral Resources (ESDM), Indonesia",
+   "where": "Indonesia",
+   "places": "indonesia",
+   "latest_development": "2023-10-23",
+   "furthest_step_with_evidence": "Adopted",
+   "evidence_for_that_step": "Checked against an original source",
+   "next_scheduled_step": "",
+   "review_due": "2027-03-10",
+   "url": "https://beattheheat.asia/signals/#sig-indonesia-ac-meps-2023"
   }
  ]
 }

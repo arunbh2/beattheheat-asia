@@ -1690,7 +1690,7 @@ The kinds of work heat protection needs, and how many records in this curated da
 
 ## Health and equity reach
 
-Within the records tracked by Common Shade: 27 funding programmes and 38 policy commitments on Signals. A record can sit under more than one kind of protection, so the counts do not add up to a total, and no money is summed: the records do not track amounts in a way that can be compared. Being absent here does not mean no funding exists.
+Within the records tracked by Common Shade: 27 funding programmes and 41 policy commitments on Signals. A record can sit under more than one kind of protection, so the counts do not add up to a total, and no money is summed: the records do not track amounts in a way that can be compared. Being absent here does not mean no funding exists.
 
 Records by the kind of protection they name (a record can count more than once)Kind of protection | Funding programmes | Policy commitments |
 Care-service continuity | 1 | 0 |

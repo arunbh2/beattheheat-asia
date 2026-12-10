@@ -733,7 +733,7 @@ Sources: [Energy Efficiency Services Limited, 2026: EESL Corporate Presentation 
 
 [See it on the map](https://beattheheat.asia/#break-efficientac)
 
-Moving now [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026) (Delivered, original checked, August 2026); [Green public procurement for room air conditioners in ASEAN](https://beattheheat.asia/signals/#sig-ace-asean-ac-green-procurement-2026) (Guidance, July 2026) · [All 8 on Signals](https://beattheheat.asia/signals/?lever=efficientac)
+Moving now [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026) (Delivered, original checked, August 2026); [Green public procurement for room air conditioners in ASEAN](https://beattheheat.asia/signals/#sig-ace-asean-ac-green-procurement-2026) (Guidance, July 2026) · [All 11 on Signals](https://beattheheat.asia/signals/?lever=efficientac)
 
 ## Heat-tolerant seed that farmers can get and want
 

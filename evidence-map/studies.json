@@ -2271,6 +2271,20 @@
   {
    "cycle": "cooling",
    "cycle_name": "The cooling trap",
+   "title": "Household space cooling in Bangladesh: Role of energy-efficient fans",
+   "by": "Institute for Energy Economics and Financial Analysis (IEEFA), Report (household survey and estimates)",
+   "year": "2026",
+   "kind": "Other studies and reports",
+   "grade": "other",
+   "from_region": "yes",
+   "where": "Bangladesh",
+   "url": "https://ieefa.org/sites/default/files/2026-11/Household%20space%20cooling%20energy%20demand%20in%20Bangladesh.pdf",
+   "limit": "A survey and modelled estimates of savings; the suggestion on standards is the report's own.",
+   "bib": "@misc{institute2026,\n  title = {Household space cooling in Bangladesh: Role of energy-efficient fans},\n  author = {{Institute for Energy Economics and Financial Analysis (IEEFA), Report (household survey and estimates)}},\n  year = {2026},\n  howpublished = {\\url{https://ieefa.org/sites/default/files/2026-11/Household%20space%20cooling%20energy%20demand%20in%20Bangladesh.pdf}},\n  note = {Other studies and reports. Listed on Common Shade's evidence map: The cooling trap}\n}"
+  },
+  {
+   "cycle": "cooling",
+   "cycle_name": "The cooling trap",
    "title": "Green and Social Regulation of Second Hand Appliance Markets: the Case of Air Conditioners in the Philippines",
    "by": "Never et al., Circular Economy and Sustainability",
    "year": "2022",

@@ -5,7 +5,7 @@ updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
-> All 71 records on Signals, newest first, on one page.
+> All 74 records on Signals, newest first, on one page.
 
 Signals
 
@@ -2100,6 +2100,75 @@ Read by script from this record's own summary and its derived stage. Progress is
 
 Explore on Common Shade[Read beside it](https://beattheheat.asia/heat-health-risks/)[Indonesia](https://beattheheat.asia/countries/indonesia/)[Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)
 
+CommitmentLatest development 16 January 2026
+
+### [Thailand combines its two energy-saving labels into one](https://beattheheat.asia/signals/#sig-thailand-label-no5-merged-2026)
+
+Electricity Generating Authority of Thailand (EGAT) and the Department of Alternative Energy Development and Efficiency (DEDE) Thailand
+
+Thailand's energy ministry decided to combine EGAT's Energy-saving Label No.5, in use for 30 years, with the energy department's (DEDE) own efficiency label; EGAT said the new label covers 45 products and would reach the market on 16 January 2026. A label or a minimum is a rule for what is sold; it does not show that households can afford or reach a cooler room.
+
+Heat link: Common Shade's reading An efficiency label covering cooling appliances among 45 products; heat is not named in the release.
+
+What is tracked (1 deliverable)
+
+#### One combined energy-saving label (Label No.5 with DEDE's label) covering 45 products Rule or guideline
+
+- AnnouncedAnnounced, 24 September 2025: original checked
+- AdoptedTakes effect, 16 January 2026: original checked
+
+Delivered: not verified in the sources checked. No evaluation found. Funded: not tracked for this kind of deliverable.
+
+Next step, as the sources describe itThe combined label observed on products in shops. Commitment made by Electricity Generating Authority of Thailand (EGAT) and the Department of Alternative Energy Development and Efficiency (DEDE).
+
+Evidence, history and what is not known
+
+#### One combined energy-saving label (Label No.5 with DEDE's label) covering 45 products
+
+Dated path, as far as the evidence showsAnnounced 24 September 2025 Takes effect 16 January 2026
+
+- 24 September 2025 **Announced**. EGAT news release
+
+- [Electricity Generating Authority of Thailand (EGAT), 30 years of Energy-saving Label No.5 to drive Thailand toward a green and sustainable future](https://www.egat.co.th/home/en/?p=19566) Original
+EGAT reports the decision to combine the two labels and the products the new label covers. original checked: checked 10 December 2026 for “combine these two labels”, “DEDE’s Energy Efficiency Label”, “The new version of Label No.5 covers 45 products”From the checked pageThe new version of Label No.5 covers 45 products, including electrical appliances and other related items.
+
+- 16 January 2026 **Takes effect**. Market date set in the September 2025 release; a date passing shows no use in shops
+
+- [Electricity Generating Authority of Thailand (EGAT), 30 years of Energy-saving Label No.5 to drive Thailand toward a green and sustainable future](https://www.egat.co.th/home/en/?p=19566) Original
+The release sets the market date. original checked: checked 10 December 2026 for “launched to the market on January 16, 2026”From the checked pageThey will be launched to the market on January 16, 2026.
+
+Not known yet
+
+- Whether the combined label reached shops on that date: not found in the sources checked
+
+What would change this recordThe combined label observed on products in shops.
+
+ReviewRecord last reviewed 10 December 2026. Sources last checked 10 December 2026. Next review due 10 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Health and equity reach
+
+**Intended beneficiaries**: Not assessed
+
+**Setting and geography**: Thailand
+
+**Type of protection**: Other or unclear
+
+**Equity provisions**: Not assessed
+
+**Who delivers**: Electricity Generating Authority of Thailand (EGAT) and the Department of Alternative Energy Development and Efficiency (DEDE)
+
+**Participation or governance**: Not assessed
+
+**Funding stage**: No funding milestone recorded: a policy step is not funded action
+
+**Implementation stage**: Approved or adopted
+
+**Evidence of actual reach**: Not assessed
+
+Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
+
+Explore on Common Shade[The cooling trap](https://beattheheat.asia/understand/cooling-trap/#standards)[Thailand](https://beattheheat.asia/countries/thailand/)[Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac)
+
 Finding[COP31 watch](https://beattheheat.asia/signals/#cop31)Latest development 2026
 
 ### [Adaptation finance covers a fraction of what is needed](https://beattheheat.asia/signals/#sig-adaptation-gap-2026)
@@ -3340,6 +3409,67 @@ ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026
 
 Explore on Common Shade[Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/#cold)[India](https://beattheheat.asia/countries/india/)[Shared cold rooms and storage at the farm gate](https://beattheheat.asia/actions/#farmgatecold)[Crop insurance and fair credit](https://beattheheat.asia/actions/#farmcredit)
 
+CommitmentLatest development November 2024
+
+### [Sri Lanka opens a test laboratory for air conditioner efficiency](https://beattheheat.asia/signals/#sig-sri-lanka-ac-test-lab-2024)
+
+Sri Lanka Sustainable Energy Authority (SLSEA) Sri Lanka
+
+Sri Lanka had published air conditioner efficiency standards but had no facility to test against them; the Sri Lanka Sustainable Energy Authority reports that a test laboratory opened in November 2024 and that it expects a mandatory label for air conditioners to follow. A label or a minimum is a rule for what is sold; it does not show that households can afford or reach a cooler room.
+
+Heat link: Common Shade's reading Testing capacity for an efficiency rule on air conditioners; heat is not named in the presentation.
+
+What is tracked (1 deliverable)
+
+#### A laboratory to test the energy efficiency of air conditioners Office or body
+
+- DeliveredDelivered, November 2024: original checked
+
+Announced, Adopted and Funded: no separate evidence recorded. No evaluation found.
+
+Next step, as the sources describe itTests run against the published standards, and a mandatory label adopted. Commitment made by Sri Lanka Sustainable Energy Authority (SLSEA).
+
+Evidence, history and what is not known
+
+#### A laboratory to test the energy efficiency of air conditioners
+
+- November 2024 **Delivered**. Opened, as the energy authority reports
+
+- [Sri Lanka Sustainable Energy Authority (SLSEA), A Korea - Sri Lanka Cooperation Model for Sustainable Energy Transition](https://asiacleanenergyforum.adb.org/wp-content/uploads/2025/06/1.3_ACEF-Korea-Sri-Lanka-Cooperation-02Jun2025.pdf) Original
+The authority reports the gap, the laboratory's opening and the label it expects to follow. original checked: checked 10 December 2026 for “Lack of test facility to test energy efficiency of air conditioners”, “The test facility was opened in November 2024”, “mandatory labelling programme is expected to be initiated”From the checked pageAnnual imports of air conditioners 2022 2021 2020 2019 2018 2017 2016 Lack of test facility to test energy efficiency of air conditioners 2015 160,000 140,000 120,000 100,000 80,000 60,000 40,000 20,000 0 Appliance Energy Labelling Programme in Sri Lanka Air conditio…
+
+Not known yet
+
+- A mandatory label for air conditioners: expected by the authority, with no date found in the sources checked
+
+What would change this recordTests run against the published standards, and a mandatory label adopted.
+
+ReviewRecord last reviewed 10 December 2026. Sources last checked 10 December 2026. Next review due 10 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Health and equity reach
+
+**Intended beneficiaries**: Not assessed
+
+**Setting and geography**: Sri Lanka
+
+**Type of protection**: Other or unclear
+
+**Equity provisions**: Not assessed
+
+**Who delivers**: Sri Lanka Sustainable Energy Authority (SLSEA)
+
+**Participation or governance**: Not assessed
+
+**Funding stage**: No funding milestone recorded: a policy step is not funded action
+
+**Implementation stage**: Reported delivered
+
+**Evidence of actual reach**: Not assessed
+
+Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
+
+Explore on Common Shade[The cooling trap](https://beattheheat.asia/understand/cooling-trap/#standards)[Sri Lanka](https://beattheheat.asia/countries/sri-lanka/)[Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac)
+
 GuidanceLatest development 2024
 
 ### [Bangladesh issues a national clinical guideline on heat-related illness](https://beattheheat.asia/signals/#sig-bangladesh-heat-illness-guideline-2024)
@@ -3357,6 +3487,67 @@ Sources and review
 ReviewRecord last reviewed 10 December 2026. Sources last checked 10 December 2026. Next review due 10 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
 Explore on Common Shade[Read beside it](https://beattheheat.asia/care-through-heat/)[Bangladesh](https://beattheheat.asia/countries/bangladesh/)[Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)
+
+CommitmentLatest development 23 October 2023
+
+### [Indonesia raises its minimum efficiency standard for air conditioners](https://beattheheat.asia/signals/#sig-indonesia-ac-meps-2023)
+
+Ministry of Energy and Mineral Resources (ESDM), Indonesia Indonesia
+
+Indonesia's energy ministry, which has set a minimum energy performance standard (SKEM) for air conditioners since 2015, raised it by a decree signed on 23 October 2023 to a seasonal efficiency (CSPF) of at least 3.4, and says it reviews the level partly so that low-efficiency units are not dumped on its market. A label or a minimum is a rule for what is sold; it does not show that households can afford or reach a cooler room.
+
+Heat link: Common Shade's reading An efficiency rule for air conditioners; heat is not named in the ministry's announcement, and cooling is the lever it moves.
+
+What is tracked (1 deliverable)
+
+#### A raised minimum energy performance standard for air conditioners (CSPF at least 3.4) Rule or guideline
+
+- AdoptedAdopted, 23 October 2023: original checked
+
+Announced: no separate evidence recorded. Delivered: not verified in the sources checked. No evaluation found. Funded: not tracked for this kind of deliverable.
+
+Next step, as the sources describe itThe raised minimum applied to units on sale. Commitment made by Ministry of Energy and Mineral Resources (ESDM), Indonesia.
+
+Evidence, history and what is not known
+
+#### A raised minimum energy performance standard for air conditioners (CSPF at least 3.4)
+
+- 23 October 2023 **Adopted**. Ministerial decree signed
+
+- [Ministry of Energy and Mineral Resources (ESDM), Indonesia, Tingkatkan Efisiensi Energi, Pemerintah Terus Perbarui Nilai SKEM](https://esdm.go.id/en/media-center/news-archives/tingkatkan-efisiensi-energi-pemerintah-terus-perbarui-nilai-skem) Original
+The ministry reports the decree's signing date, the new minimum and the standard in place since 2015. original checked: checked 10 December 2026 for “sejak tahun 2015 melalui Permen ESDM 7/2015”, “diteken pada tanggal 23 Oktober 2023”, “minimal 3,4”From the checked pageYudo menambahkan, pembaruan nilai SKEM terkini adalah melalui Keputusan Menteri ESDM yang diteken pada tanggal 23 Oktober 2023, dimana nilai SKEM berdasar nilai CSPF (Cooling Performance Seasonal Factor) yang diterapkan di Indonesia minimal 3,4 atau lebih…
+
+Not known yet
+
+- The date the raised minimum applies to units on sale: not found in the sources checked
+
+What would change this recordThe raised minimum applied to units on sale.
+
+ReviewRecord last reviewed 10 December 2026. Sources last checked 10 December 2026. Next review due 10 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Health and equity reach
+
+**Intended beneficiaries**: Not assessed
+
+**Setting and geography**: Indonesia
+
+**Type of protection**: Other or unclear
+
+**Equity provisions**: Not assessed
+
+**Who delivers**: Ministry of Energy and Mineral Resources (ESDM), Indonesia
+
+**Participation or governance**: Not assessed
+
+**Funding stage**: No funding milestone recorded: a policy step is not funded action
+
+**Implementation stage**: Approved or adopted
+
+**Evidence of actual reach**: Not assessed
+
+Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
+
+Explore on Common Shade[The cooling trap](https://beattheheat.asia/understand/cooling-trap/#standards)[Indonesia](https://beattheheat.asia/countries/indonesia/)[Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac)
 
 [Back to Signals](https://beattheheat.asia/signals/), with what moved, the filters and the watches.
 

@@ -5,7 +5,7 @@ updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
-> How sure we are, cycle by cycle: 197 studies graded by kind, where evidence looks stronger than the funding we traced, and 60 questions nobody has answered yet.
+> How sure we are, cycle by cycle: 198 studies graded by kind, where evidence looks stronger than the funding we traced, and 60 questions nobody has answered yet.
 
 What is still unknown?
 
@@ -35,7 +35,7 @@ A map of what the evidence shows firmly, what it suggests, and what nobody has m
 
 ## Cycle by cycle
 
-22 vicious cycles, 197 studies. 13 cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.
+22 vicious cycles, 198 studies. 13 cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.
 
 - **Peer-reviewed
 - **Modelled or projected
@@ -726,8 +726,8 @@ Open question: [Does a practical cooling package for workers' dormitories improv
 [See this cycle on the map](https://beattheheat.asia/#loop-sleep)
 
 The cooling trapWell established
-*****A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A*
-18 studies · 4 peer-reviewed · 16 from the region
+*****A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A*
+19 studies · 4 peer-reviewed · 17 from the region
 
 Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners.
 
@@ -759,6 +759,9 @@ Its limit: An interview with CLASP's India programme; figures are CLASP's own.
 - Other studies and reports **[Bridging the Cooling Gap: Energy Efficiency as a Driver for Appliance Access](https://www.clasp.ngo/research/all/bridging-the-cooling-gap/)** CLASP, Research paper (preprint, modelled), 2025 · India, Indonesia and Nigeria ·
 Modelling of doubled efficiency for fans, refrigerators and room air conditioners by 2030 finds lower lifetime costs, wider access and more than 420,000 premature deaths avoided by 2050 in the three countries. **What was measured:** efficient cooling appliances and access **Kind of result:** modelled result **How far it travels:** Evidence from a comparable setting
 Its limit: A modelled scenario in a preprint; not a measurement, and the access and health figures depend on its assumptions.
+- Other studies and reports **[Household space cooling in Bangladesh: Role of energy-efficient fans](https://ieefa.org/sites/default/files/2026-11/Household%20space%20cooling%20energy%20demand%20in%20Bangladesh.pdf)** Institute for Energy Economics and Financial Analysis (IEEFA), Report (household survey and estimates), 2026 · Bangladesh ·
+In a survey of 435 households, fewer than 2% used efficient brushless (BLDC) fans; an efficient fan cost BDT 5,000 to 6,300 against about BDT 2,000 for an ordinary one, and the report suggests finalising standards and labels for fans. **What was measured:** efficient fans and their price **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
+Its limit: A survey and modelled estimates of savings; the suggestion on standards is the report's own.
 - Peer-reviewed **[Green and Social Regulation of Second Hand Appliance Markets: the Case of Air Conditioners in the Philippines](https://pmc.ncbi.nlm.nih.gov/articles/PMC9483484/)** Never et al., Circular Economy and Sustainability, 2022 · Metro Manila (Philippines) · Sample: 10 experts and 29 retailers and technicians
 In Metro Manila, a sizeable semi-formal market sells used room air conditioners, with repair and refrigerant practices that matter for energy and climate. The authors argue that regulating it has to weigh environmental goals against the households and technicians who depend on it. **What was measured:** energy and water consumption, income and financial security **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
 Its limit: Interviews with sellers and experts, not buyers; no measurement of energy use or indoor heat.
@@ -1677,7 +1680,7 @@ Know of a study that answers one of these, or a better question? [Tell us](https
 
 This map keeps growing. Each week, a harvest asks open research services for new studies on heat and health, passive cooling and heat finance in South and Southeast Asia: Europe PMC (which includes PubMed and preprints), Crossref (including SSRN, World Bank and ADB papers), arXiv, OpenAlex (including university repositories), the World Bank’s document library and WHO’s repository. Studies set in the region that report new data are queued, with their sample size, place, climate zone, effect size, unit cost and shortcomings copied from the abstract where the abstract states them.
 
-Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 119 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
+Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 120 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
 
 - **[Threads of Transformation: Fashion, energy and women at the intersection of climate action](https://www.seforall.org/publications/threads-of-transformation-fashion-energy-women-at-the-intersection-of-climate-action)** Working paper or research report · Garment-producing countries, including Bangladesh · [The poverty–heat trap](#ev-poverty) · 2026-12-seforall-heat
 - **[Investment Prospectus Guide for Heat and Cooling Action Plans](https://www.seforall.org/publications/investment-prospectus-guide-for-heat-and-cooling-action-plans)** Working paper or research report · County and city governments; informed by work in Kenya · [The reactive-spending loop](#ev-reactive) · 2026-12-seforall-heat
