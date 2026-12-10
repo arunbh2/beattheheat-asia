@@ -774,7 +774,7 @@ Developments in the Philippines tracked on Signals, newest first, with the furth
 
 - [A heat-tolerant hybrid rice line in IRRI's trials](https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) Finding · latest development December 2026
 - [The Philippines issues guidelines on heat stress at work and on compensation for heat illness](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) Adopted, reported · latest development 27 October 2026
-- [The Philippines' SEC tightens CSR reporting](https://beattheheat.asia/signals/#sig-ph-sec-csr-reporting-2025) Adopted, reported · latest development December 2025
+- [The Philippines' SEC adopts sustainability disclosure standards](https://beattheheat.asia/signals/#sig-ph-sec-sustainability-2025) Adopted, original checked · latest development December 2025
 
 [On Signals, with the evidence](https://beattheheat.asia/signals/?place=philippines) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 

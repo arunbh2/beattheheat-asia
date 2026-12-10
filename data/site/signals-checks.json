@@ -1479,6 +1479,27 @@
     }
    }
   ],
+  "https://www.grantthornton.com.ph/contentassets/2960c737e3264797a043e6918bc117b2/2026mc_sec-mc-no-16-s-of-2025-adoption-of-philippine-financial-reporting-standards-pfrs-on-sustainability-disclosures.pdf": [
+   {
+    "kind": "content",
+    "batch": "2026-12-csr-heat",
+    "checked": "2026-12-09",
+    "status": "OK",
+    "terms": {
+     "Memorandum Circular No. 16": true,
+     "PFRS S1": true,
+     "PFRS S2": true,
+     "sustainability": true,
+     "publicly listed": true,
+     "climate-related": true
+    },
+    "passages": {
+     "PFRS S1": "The tiered approach is intended solely to determine the timing of the first adoption of PFRS S1 and S2.",
+     "sustainability": "Once classified under a tier, the entity shall be required to prepare and submit an annual sustainability report on an ongoing basis.",
+     "climate-related": "Permitted to disclose information on only climate-related risks and opportunities: one (1) year for Tiers 1 & 2, two (2) years for Tier 3; 2."
+    }
+   }
+  ],
   "https://www.ifrc.org/sites/default/files/2026-10/IFRC%20COP31%20Call%20to%20Action.pdf": [
    {
     "kind": "content",

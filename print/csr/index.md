@@ -1,7 +1,7 @@
 ---
 title: "Company giving and heat: the two-page sheet | Common Shade two-page sheet"
 url: https://beattheheat.asia/print/csr/
-updated: 2026-10-01
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -48,7 +48,7 @@ The first lines of the page, each with its source number. The page holds the res
 ## Moving now, on Signals
 
 - Nepal's plan to pool CSR funds meets opposition
-- The Philippines' SEC tightens CSR reporting
+- The Philippines' SEC adopts sustainability disclosure standards
 - Bangladesh Bank asks lenders for an annual CSR budget
 
 **Read this first.** This page explains how corporate social responsibility rules are written and where heat protection could sit among them. It is not legal, tax, accounting or financial advice, it does not say whether any spending qualifies under any rule, and it rates no company. Rules change; check the current text, and ask a qualified adviser and the company's own CSR team before acting.

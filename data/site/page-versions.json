@@ -13764,7 +13764,7 @@
   "changed": "2026-12-09"
  },
  "/cities/manila/": {
-  "hash": "845fd8403b74f017",
+  "hash": "6bb218ae0481d2cd",
   "changed": "2026-12-10"
  },
  "/cities/mumbai/": {
@@ -13784,7 +13784,7 @@
   "changed": "2026-12-09"
  },
  "/cities/quezoncity/": {
-  "hash": "c457f0fa142d3e14",
+  "hash": "05a3256161917bcd",
   "changed": "2026-12-10"
  },
  "/cities/singapore/": {
@@ -13848,7 +13848,7 @@
   "changed": "2026-12-10"
  },
  "/countries/philippines/": {
-  "hash": "686f415b72d59661",
+  "hash": "7a0e53bd762b7b8c",
   "changed": "2026-12-10"
  },
  "/countries/sri-lanka/": {
@@ -15432,7 +15432,7 @@
   "changed": "2026-11-30"
  },
  "/news/": {
-  "hash": "d4e383727d03985f",
+  "hash": "ca5d06f53061eb11",
   "changed": "2026-12-10"
  },
  "/opportunities/": {
@@ -15884,8 +15884,8 @@
   "changed": "2026-12-07"
  },
  "/print/csr/": {
-  "hash": "6454dc132afcb389",
-  "changed": "2026-10-01"
+  "hash": "7d4363728c8f6b6c",
+  "changed": "2026-12-10"
  },
  "/print/dry-and-humid-heat/": {
   "hash": "dffd7f702476c025",
@@ -15992,11 +15992,11 @@
   "changed": "2026-11-19"
  },
  "/signals/": {
-  "hash": "eaf9d17367f3be6e",
+  "hash": "a3f27e8cc50a7c2e",
   "changed": "2026-12-10"
  },
  "/signals/all/": {
-  "hash": "bbd7bbede54820d9",
+  "hash": "3a17d2770b3e0122",
   "changed": "2026-12-10"
  },
  "/social-protection/": {
@@ -16036,7 +16036,7 @@
   "changed": "2026-12-07"
  },
  "/understand/csr/": {
-  "hash": "3fb08a90d4ef6bee",
+  "hash": "1a8e0c771fa57bbb",
   "changed": "2026-12-10"
  },
  "/understand/food-and-agriculture/": {

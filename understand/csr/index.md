@@ -118,7 +118,7 @@ A duty for mining companies; reporting for listed companies
 
 - Under DENR Administrative Order 2010-21, mining companies set aside 1.5% of operating cost for community programmes, including a Social Development and Management Program (SDMP) for host and neighbouring communities. [Philippine Daily Inquirer, 2025](https://newsinfo.inquirer.net/2035538/denr-to-miners-include-un-sustainability-goals-in-devt-plans)
 - SEC Memorandum Circular No. 16 of 2025 adopts PFRS S1 and PFRS S2, sustainability and climate-related disclosure standards, for publicly listed companies. [Securities and Exchange Commission, Philippines (Grant Thornton copy), 2025](https://www.grantthornton.com.ph/contentassets/2960c737e3264797a043e6918bc117b2/2026mc_sec-mc-no-16-s-of-2025-adoption-of-philippine-financial-reporting-standards-pfrs-on-sustainability-disclosures.pdf)
-- In December 2025, the SEC tightened its CSR reporting rules by memorandum circular. [Daily Tribune, 2025](https://tribune.net.ph/2025/12/27/sec-tightens-csr-reporting-rules)
+- A news report described the December 2025 memorandum circular as tightening the SEC's CSR reporting rules. [Daily Tribune, 2025](https://tribune.net.ph/2025/12/27/sec-tightens-csr-reporting-rules)
 - The IFRS Foundation's profile of the Philippines describes the Securities and Exchange Commission's adoption of IFRS S1 and IFRS S2 for publicly listed companies. [IFRS Foundation, 2025](https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/philippines-ifrs-profile.pdf)
 
 Common Shade's reading, not the sources'
@@ -243,7 +243,7 @@ Every country's figures are listed below; with JavaScript on, choose one.
 Developments Common Shade follows on Signals under Company giving (CSR) rules and Corporate ESG and reporting, newest step first, each with how far its evidence reaches.
 
 - [Nepal's plan to pool CSR funds meets opposition](https://beattheheat.asia/signals/#sig-np-csr-centralise-2026) Announced, reported · latest development May 2026
-- [The Philippines' SEC tightens CSR reporting](https://beattheheat.asia/signals/#sig-ph-sec-csr-reporting-2025) Adopted, reported · latest development December 2025
+- [The Philippines' SEC adopts sustainability disclosure standards](https://beattheheat.asia/signals/#sig-ph-sec-sustainability-2025) Adopted, original checked · latest development December 2025
 - [Bangladesh Bank asks lenders for an annual CSR budget](https://beattheheat.asia/signals/#sig-bd-bank-csr-budget-2025) Adopted, reported · latest development September 2025
 
 - [The EU narrows its corporate due diligence directive](https://beattheheat.asia/signals/#sig-eu-omnibus-csddd-2026) Adopted, reported · latest development February 2026

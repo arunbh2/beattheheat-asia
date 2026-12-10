@@ -569,7 +569,7 @@ Older records, newest first. Each opens here with its evidence; without JavaScri
 - [Indonesia's bank climate risk assessment](https://beattheheat.asia/signals/all/#sig-ojk-climate-risk-banking-2026) Guidance · latest development 2026
 - [Singapore's buildings and the energy efficiency target](https://beattheheat.asia/signals/all/#sig-singapore-bca-efficiency-2026) Finding · latest development 2026
 - [A Five Eyes assessment of cascading climate security risks](https://beattheheat.asia/signals/all/#sig-uk-climate-security-five-eyes-2026) Commitment · latest development 2026
-- [The Philippines' SEC tightens CSR reporting](https://beattheheat.asia/signals/all/#sig-ph-sec-csr-reporting-2025) Commitment · latest development December 2025
+- [The Philippines' SEC adopts sustainability disclosure standards](https://beattheheat.asia/signals/all/#sig-ph-sec-sustainability-2025) Commitment · latest development December 2025
 - [Tamil Nadu and the UK set up a Heat Resilience Centre for the state](https://beattheheat.asia/signals/all/#sig-tamil-nadu-heat-resilience-centre) Commitment · latest development November 2025
 - [Bangladesh's first urban heatwave action plan, for Narayanganj](https://beattheheat.asia/signals/all/#sig-narayanganj-hap) Commitment · latest development 22 September 2025
 - [Bangladesh Bank asks lenders for an annual CSR budget](https://beattheheat.asia/signals/all/#sig-bd-bank-csr-budget-2025) Commitment · latest development September 2025
@@ -596,7 +596,7 @@ Of 49 deliverables in 37 commitments tracked here, among 69 records in all (37 c
 - 13
 **Announced** Said in public. A weak signal on its own: announcements happen whether or not anything follows. 2 of these rest on secondary reports only.
 - 23
-**Adopted** Made formal: a plan approved, a rule changed, an office set up. 7 of these rest on secondary reports only. 1 not verified by a content check.
+**Adopted** Made formal: a plan approved, a rule changed, an office set up. 6 of these rest on secondary reports only. 1 not verified by a content check.
 - 8
 **Funded** Money committed to it, whether or not the amount is public. 4 of these rest on secondary reports only.
 - 5

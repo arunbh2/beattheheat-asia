@@ -36,15 +36,15 @@ add({ id: "sig-np-csr-centralise-2026", kind: "commitment", date: "2026-05", tit
     milestones: [{ id: "m-announced", step: "announced", date: "2026-05", note: "Plan reported, with the private sector's opposition", evidence: [ev("src", "The report records the plan and the opposition to it.", ["CSR", "centralise", "government", "private sector"])] }],
     unknown: ["Whether the plan was adopted: not found in the sources checked"], next: "A decision on the plan." }] });
 
-add({ id: "sig-ph-sec-csr-reporting-2025", kind: "commitment", date: "2025-12", title: "The Philippines' SEC tightens CSR reporting",
-  summary: "In December 2025, the Philippines' Securities and Exchange Commission tightened its CSR reporting rules by memorandum circular, a news report records. Reporting rules decide what a listed company tells the public about its community work.",
+add({ id: "sig-ph-sec-sustainability-2025", kind: "commitment", date: "2025-12", title: "The Philippines' SEC adopts sustainability disclosure standards",
+  summary: "In December 2025, the Philippines' Securities and Exchange Commission adopted PFRS S1 and PFRS S2, sustainability and climate-related disclosure standards, by Memorandum Circular No. 16 of 2025; a news report described the change as tightening CSR reporting. Disclosure rules decide what a company tells the public about climate risk and its community work.",
   who: "Securities and Exchange Commission, Philippines", places: ["philippines"], levers: ["heatcash"], where: "Philippines",
-  next: "Adopted: watch whether companies' CSR reports name heat protection for workers or communities.",
-  relevance: interp("CSR reports are where company work on heat protection would become visible; the report does not name heat."), read: "/understand/csr/#c-ph",
-  sources: [src("csr-ph-tribune", "secondary")],
-  deliverables: [{ id: "d-reporting", what: "Tighter CSR reporting rules for companies the SEC regulates", type: "rule",
-    milestones: [{ id: "m-adopted", step: "adopted", date: "2025-12", note: "Memorandum circular reported", evidence: [ev("src", "The report records the tightened CSR reporting rules.", ["CSR", "SEC", "reporting", "Memorandum Circular"])] }],
-    unknown: ["Whether reports under the rules name heat: not found in the sources checked"], next: "First reports under the rules." }] });
+  next: "Adopted: watch whether disclosures under the standards name heat risk to workers or communities.",
+  relevance: interp("Climate-related disclosures are where a company's exposure to heat, and its work on heat protection, would become visible; the circular does not name heat."), read: "/understand/csr/#c-ph",
+  sources: [src("csr-ph-mc16", "original", "mc"), src("csr-ph-tribune", "secondary", "news")],
+  deliverables: [{ id: "d-disclosure", what: "Sustainability and climate-related disclosure standards (PFRS S1 and S2) for companies the SEC regulates", type: "rule",
+    milestones: [{ id: "m-adopted", step: "adopted", date: "2025-12", note: "Memorandum Circular No. 16 of 2025", evidence: [ev("mc", "The circular adopts PFRS S1 and PFRS S2 for publicly listed companies.", ["Memorandum Circular No. 16", "PFRS S1", "PFRS S2", "publicly listed", "climate-related"]), ev("news", "A news report describes the change as tightening CSR reporting.", ["CSR", "SEC", "reporting", "Memorandum Circular"])] }],
+    unknown: ["Whether disclosures under the standards name heat: not found in the sources checked"], next: "First disclosures under the standards." }] });
 
 const problems = [];
 for (const r of R) {
@@ -53,6 +53,7 @@ for (const r of R) {
   r.sources.forEach(s => delete s._sid);
 }
 if (problems.length) { console.error("Nothing written:\n- " + problems.join("\n- ")); process.exit(1); }
+S.signals = S.signals.filter(x => x.id !== "sig-ph-sec-csr-reporting-2025"); // replaced before publication by the record above
 let added = 0, updated = 0;
 for (const r of R) { const i = S.signals.findIndex(x => x.id === r.id); if (i >= 0) { S.signals[i] = r; updated++; } else { S.signals.push(r); added++; } }
 fs.writeFileSync(F, JSON.stringify(S, null, 1) + "\n");

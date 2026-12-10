@@ -2639,38 +2639,40 @@ Explore on Common Shade[Read beside it](https://beattheheat.asia/heat-and-securi
 
 CommitmentLatest development December 2025
 
-### [The Philippines' SEC tightens CSR reporting](https://beattheheat.asia/signals/#sig-ph-sec-csr-reporting-2025)
+### [The Philippines' SEC adopts sustainability disclosure standards](https://beattheheat.asia/signals/#sig-ph-sec-sustainability-2025)
 
 Securities and Exchange Commission, Philippines Philippines
 
-In December 2025, the Philippines' Securities and Exchange Commission tightened its CSR reporting rules by memorandum circular, a news report records. Reporting rules decide what a listed company tells the public about its community work.
+In December 2025, the Philippines' Securities and Exchange Commission adopted PFRS S1 and PFRS S2, sustainability and climate-related disclosure standards, by Memorandum Circular No. 16 of 2025; a news report described the change as tightening CSR reporting. Disclosure rules decide what a company tells the public about climate risk and its community work.
 
-Heat link: Common Shade's reading CSR reports are where company work on heat protection would become visible; the report does not name heat.
+Heat link: Common Shade's reading Climate-related disclosures are where a company's exposure to heat, and its work on heat protection, would become visible; the circular does not name heat.
 
 What is tracked (1 deliverable)
 
-#### Tighter CSR reporting rules for companies the SEC regulates Rule or guideline
+#### Sustainability and climate-related disclosure standards (PFRS S1 and S2) for companies the SEC regulates Rule or guideline
 
-- AdoptedAdopted, December 2025: reported
+- AdoptedAdopted, December 2025: original checked
 
 Announced: no separate evidence recorded. Delivered: not verified in the sources checked. No evaluation found. Funded: not tracked for this kind of deliverable.
 
-Next step, as the sources describe itFirst reports under the rules. Commitment made by Securities and Exchange Commission, Philippines.
+Next step, as the sources describe itFirst disclosures under the standards. Commitment made by Securities and Exchange Commission, Philippines.
 
 Evidence, history and what is not known
 
-#### Tighter CSR reporting rules for companies the SEC regulates
+#### Sustainability and climate-related disclosure standards (PFRS S1 and S2) for companies the SEC regulates
 
-- December 2025 **Adopted**. Memorandum circular reported
+- December 2025 **Adopted**. Memorandum Circular No. 16 of 2025
 
+- [Securities and Exchange Commission, Philippines (Grant Thornton copy), SEC Memorandum Circular No. 16, Series of 2025: adoption of PFRS on sustainability disclosures](https://www.grantthornton.com.ph/contentassets/2960c737e3264797a043e6918bc117b2/2026mc_sec-mc-no-16-s-of-2025-adoption-of-philippine-financial-reporting-standards-pfrs-on-sustainability-disclosures.pdf) Original
+The circular adopts PFRS S1 and PFRS S2 for publicly listed companies. original checked: checked 9 December 2026 for “Memorandum Circular No. 16”, “PFRS S1”, “PFRS S2”, “publicly listed”, “climate-related”From the checked pagePermitted to disclose information on only climate-related risks and opportunities: one (1) year for Tiers 1 & 2, two (2) years for Tier 3; 2.
 - [Daily Tribune, SEC tightens CSR reporting rules](https://tribune.net.ph/2025/12/27/sec-tightens-csr-reporting-rules) Secondary
-The report records the tightened CSR reporting rules. reported: checked 9 December 2026 for “CSR”, “SEC”, “reporting”, “Memorandum Circular”From the checked pageIn SEC Memorandum Circular (MC) 16, series of 2025, issued on 22 December, the regulator adopted the Philippine Financial Reporting Standards (PFRS) on Sust…
+A news report describes the change as tightening CSR reporting. reported: checked 9 December 2026 for “CSR”, “SEC”, “reporting”, “Memorandum Circular”From the checked pageIn SEC Memorandum Circular (MC) 16, series of 2025, issued on 22 December, the regulator adopted the Philippine Financial Reporting Standards (PFRS) on Sust…
 
 Not known yet
 
-- Whether reports under the rules name heat: not found in the sources checked
+- Whether disclosures under the standards name heat: not found in the sources checked
 
-What would change this recordFirst reports under the rules.
+What would change this recordFirst disclosures under the standards.
 
 ReviewRecord last reviewed 10 December 2026. Sources last checked 9 December 2026. Next review due 10 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 

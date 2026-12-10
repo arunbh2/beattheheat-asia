@@ -82,7 +82,7 @@ const COUNTRIES = {
     lines: [
       C("Under DENR Administrative Order 2010-21, mining companies set aside 1.5% of operating cost for community programmes, including a Social Development and Management Program (SDMP) for host and neighbouring communities.", ["Social Development and Management Program", "1.5", "operating", "host"], ["csr-ph-mgb-sdmp", "csr-ph-denr-sdmp", "csr-ph-inq-sdmp", "csr-ph-trib-sdmp", "csr-ph-dao-leap", "csr-ph-dao-2010-21"], { i: ["company", "city"] }),
       C("SEC Memorandum Circular No. 16 of 2025 adopts PFRS S1 and PFRS S2, sustainability and climate-related disclosure standards, for publicly listed companies.", ["Memorandum Circular No. 16", "PFRS S1", "PFRS S2", "publicly listed", "climate-related"], "csr-ph-mc16", { i: ["company"] }),
-      C("In December 2025, the SEC tightened its CSR reporting rules by memorandum circular.", ["CSR", "SEC", "reporting", "Memorandum Circular"], "csr-ph-tribune", { i: ["company"] }),
+      C("A news report described the December 2025 memorandum circular as tightening the SEC's CSR reporting rules.", ["CSR", "SEC", "reporting", "Memorandum Circular"], "csr-ph-tribune", { i: ["company"] }),
       C("The IFRS Foundation's profile of the Philippines describes the Securities and Exchange Commission's adoption of IFRS S1 and IFRS S2 for publicly listed companies.", ["IFRS S1", "IFRS S2", "Securities and Exchange Commission", "publicly listed"], "csr-ph-ifrs", { i: ["company"] }),
     ],
     fit: { all: "The spending rule is written for mining companies and the communities around their sites; for listed companies the rules ask for reporting. A heat proposal to a listed company can point to the climate-related risks it now reports." },
