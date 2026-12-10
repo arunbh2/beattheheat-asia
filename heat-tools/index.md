@@ -343,7 +343,7 @@ World Resources Institute (WRI)
 
 **Helps you:** decide where to focus; design cooler places; analyse heat exposure. A free, open-source platform that maps urban heat risk block by block from globally available open data and lets a city test how street trees, shade structures and cool roofs could lower heat stress and air temperatures nearby.
 
-Global: India, Indonesia · City block and street · Free to read
+Global · City block and street · Free to read
 
 **Important limit:** Covers a set of cities that WRI is extending; at launch its Asian cities were Bhopal, Gwalior, Indore and Jabalpur in India, and Jakarta.
 

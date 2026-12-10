@@ -5,8 +5,15 @@
   <link href="https://beattheheat.asia/heat-risk-assessment/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://beattheheat.asia/heat-risk-assessment/" rel="alternate" type="text/html"/>
   <id>https://beattheheat.asia/heat-risk-assessment/</id>
-  <updated>2026-12-09T00:00:00Z</updated>
+  <updated>2026-12-10T00:00:00Z</updated>
   <rights>CC BY 4.0</rights>
+  <entry>
+    <title>Heat work by SEEDS, CEEW, WRI, C40 and Socratus, read into existing pages</title>
+    <link href="https://beattheheat.asia/growing/#g-five-orgs-heat" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-five-orgs-heat</id>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <summary>Five organisations working on heat in the region have published district heat risk assessments, heat index mapping, a city cooling platform, shelter and housing work and studies of delivery riders. Their findings now sit beside the evidence already on six pages: counting and mapping heat risk where records are thin, public money for heat, air conditioners and building codes, shared cooling spaces, homes that are also workplaces, and rest without losing income.</summary>
+  </entry>
   <entry>
     <title>Sustainable Energy for All's work on extreme heat, read into existing pages</title>
     <link href="https://beattheheat.asia/growing/#g-seforall-heat" rel="alternate" type="text/html"/>

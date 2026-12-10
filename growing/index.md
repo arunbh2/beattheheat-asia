@@ -5,7 +5,7 @@ updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 164 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 165 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-164 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+165 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -129,6 +129,36 @@ See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-1
 [Company giving and heat](https://beattheheat.asia/understand/csr/)[Signals: company giving rules](https://beattheheat.asia/signals/?topic=csr)[Company giving and heat: the two-page sheet](https://beattheheat.asia/print/csr/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Company%20giving%20rules%20reach%20country%20and%20city%20pages%2C%20and%20CSR%20rule%20changes%20are%20followed&ref=g-csr-follow#way-share)
+
+Evidence added · Evidence
+
+### Heat work by SEEDS, CEEW, WRI, C40 and Socratus, read into existing pages
+
+Added 10 December 2026 · Findings from five organisations' heat work read into existing pages 10 December 2026
+
+Why it matters our readingFive organisations working on heat in the region have published district heat risk assessments, heat index mapping, a city cooling platform, shelter and housing work and studies of delivery riders. Their findings now sit beside the evidence already on six pages: counting and mapping heat risk where records are thin, public money for heat, air conditioners and building codes, shared cooling spaces, homes that are also workplaces, and rest without losing income.
+
+- South and Southeast Asia
+- Workers in heat-exposed jobs
+- People in informal settlements
+
+ReviewEach line shows only when the terms it rests on were found in its source. Each organisation's figures are labelled as its own and never added together or compared; an example from outside Asia is labelled as learning from elsewhere, and no staff member is named.. 18 checked · 16 confirmed · 2 not confirmed, each recorded.
+
+What it took to add this
+
+- **The question.** What have SEEDS, CEEW, WRI, C40 and Socratus done on extreme heat since December 2020, and where would a reader meet it on Common Shade?
+- **The search.** 18 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 16 confirmed, and 2 could not be (2 blocked automated reading).
+
+- **What is still open.** Independent evaluations of the shelter, cool roof and rider programmes described; C40's own guidance, whose pages the source check could not read.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-five-orgs-heat/link-check.json)
+
+[Find Cool Cities Lab in the Tool Finder](https://beattheheat.asia/heat-tools/wri_cool_cities_lab/)
+[Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)[Public finance](https://beattheheat.asia/fund/public-finance/)[The cooling trap](https://beattheheat.asia/understand/cooling-trap/)[Community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)[Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/)[Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20work%20by%20SEEDS%2C%20CEEW%2C%20WRI%2C%20C40%20and%20Socratus%2C%20read%20into%20existing%20pages&ref=g-five-orgs-heat#way-share)
 
 Tool improved · Institutions and plans
 

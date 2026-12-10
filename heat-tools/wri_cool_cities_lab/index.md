@@ -1,7 +1,7 @@
 ---
 title: "Cool Cities Lab: Heat Tool Finder"
 url: https://beattheheat.asia/heat-tools/wri_cool_cities_lab/
-updated: 2026-10-01
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -36,7 +36,7 @@ Suits: City and district teams, NGOs and community groups, Researchers.
 
 ## Coverage, scale and time horizon
 
-**Coverage**: Global: India, Indonesia
+**Coverage**: Global
 
 **How it applies in Asia**: Relevant by editorial judgement. Not validated locally.
 
@@ -95,7 +95,7 @@ From the provider's sources: the description, inputs, outputs and access. Common
 
 ## What to do next
 
-Carry what you learn into [/heat-risk-assessment/#thin-records](https://beattheheat.asia/heat-risk-assessment/#thin-records) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
+Carry what you learn into [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/) on Common Shade, or go back to [the Heat Tool Finder](https://beattheheat.asia/heat-tools/) to compare it with others.
 
 ---
 Human edition: https://beattheheat.asia/heat-tools/wri_cool_cities_lab/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

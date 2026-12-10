@@ -53,10 +53,7 @@
     "Block-level maps of heat exposure combined with population and built-environment data, and modelled changes in heat stress and air temperature for the interventions chosen."
    ],
    "geography": {
-    "country_codes": [
-     "IN",
-     "ID"
-    ],
+    "country_codes": [],
     "scope": "global",
     "asia_applicability": "editorial_relevance_not_local_validation",
     "local_validation_countries": [],
@@ -79,7 +76,7 @@
     "wri_ccl_release"
    ],
    "url": "https://www.wri.org/data/cool-cities-lab",
-   "next": "/heat-risk-assessment/#thin-records",
+   "next": "/heat-risk-assessment/",
    "unknown": [
     "access.licence"
    ],
@@ -120,7 +117,7 @@
    },
    "links": {
     "primary_url": "https://www.wri.org/data/cool-cities-lab",
-    "common_shade_next_step": "/heat-risk-assessment/#thin-records"
+    "common_shade_next_step": "/heat-risk-assessment/"
    },
    "field_provenance": {
     "provider_facts_source_ids": [

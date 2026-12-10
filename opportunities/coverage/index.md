@@ -11,16 +11,16 @@ licence: CC BY 4.0
 
 # Coverage of the heat network
 
-Checked 2 of 377 network organisations in the latest review cycle (5 December 2026).
+Checked 3 of 377 network organisations in the latest review cycle (5 December 2026 to 10 December 2026).
 
 Listings are not exhaustive. Common Shade checks the public opportunity pages of every organisation in its heat network, plus a few official feeds; many organisations publish on portals that need a login or JavaScript, which a person reviews by hand.
 
 An organisation's coverage status says whether its pages were read in this review cycle. It is separate from how fresh each listing is: every listing carries its own "Source checked" date. "None found" means none in the pages reviewed, not that the organisation has no opportunities anywhere.
 
-- **2** Checked; none found in the reviewed sources
+- **3** Checked; none found in the reviewed sources
 - **5** Manual review required
 - **2** Login or access blocked
-- **368** Not yet checked
+- **367** Not yet checked
 
 [All heat opportunities](https://beattheheat.asia/opportunities/) · [Coverage as data (JSON)](https://beattheheat.asia/opportunities/coverage.json)
 
