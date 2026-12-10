@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:44:13.341Z",
+ "updated": "2026-12-10T03:21:47.583Z",
  "keepDays": 14,
  "sources": [
   {
@@ -45,14 +45,6 @@
    "url": "https://newsinfo.inquirer.net/2347779/dangerous-heat-index-hits-5-areas-on-thursday",
    "domain": "newsinfo.inquirer.net",
    "date": "2026-11-26T21:09:00Z",
-   "place": "Philippines",
-   "via": "Inquirer"
-  },
-  {
-   "title": "5 areas reach danger-level heat index amid El Niño on Nov. 25",
-   "url": "https://newsinfo.inquirer.net/2347145/5-areas-reach-danger-level-heat-index-amid-el-nino-on-nov-25",
-   "domain": "newsinfo.inquirer.net",
-   "date": "2026-11-25T21:50:25Z",
    "place": "Philippines",
    "via": "Inquirer"
   }
