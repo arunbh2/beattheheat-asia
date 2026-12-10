@@ -5,7 +5,7 @@ updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
-> 383 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
+> 386 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
 
 Who could we work with?
 
@@ -21,7 +21,7 @@ Organisations already at work, by the part they play.
 
 **Watch: The heat network** · 0:32 · narrated, captions in the picture
 
-383 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
+386 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
 
 [Open the interactive network](https://beattheheat.asia/#network)
 
@@ -173,6 +173,9 @@ Works on: [Heat action plans](https://beattheheat.asia/actions/#hap), [Cool by d
 [Open opportunities listed on Common Shade (3)](https://beattheheat.asia/opportunities/?org=nrdc-india&rel=all)
 - [Concern Worldwide](https://admin.concern.org.uk/sites/default/files/documents/2025-08/HEAT%20study%20v%2017072025%20FINAL%20with%20frontpage.pdf) (Supply): Commissioned a 2025 study of heat exposure, impacts and responses in Gaibandha and Lalmonirhat, Bangladesh, from a survey of 576 people, focus groups and interviews.
 Non-profit organisationBangladesh
+- [PATH](https://www.path.org/our-impact/media-center/join-the-climate-x-health-challenge/) (Supply): Runs the Climate x Health Challenge for climate solutions in public health settings in India; its winners include a low-power cooling system for health facilities and for emergency use during heat waves.
+Non-profit organisationIndiaClimate, weather and urban heatPublic healthBuildings, cities and cooling
+Works on: [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)
 
 ## Governments and regional bodies in Asia
 
@@ -839,6 +842,9 @@ Works on: [Affordable cooling for the poorest](https://beattheheat.asia/actions/
 - [Nippon Paint India](https://nipponpaint.co.in) (Supply): Lists a reflective roof-coating product for the Indian market.
 CompanyIndiaBuildings, cities and coolingLink opens the homepage only
 Works on: [Cool, affordable housing](https://beattheheat.asia/actions/#coolhousing), [Cool by design](https://beattheheat.asia/actions/#coolbydesign)
+- [Social Alpha](https://www.wri.org/initiatives/keep-cool-innovation-challenge-cool-solutions-warming-world) (Supply): A partner, with WRI India, ACT Grants, Upaya and CARBSE at CEPT University, in the Keep Cool Innovation Challenge, a nationwide call in India for affordable cooling and thermal comfort for people most exposed to heat; its first phase runs April to December 2026.
+CompanyIndiaBuildings, cities and cooling
+Works on: [Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool)
 
 ## Insurance and finance
 
@@ -949,6 +955,9 @@ Works on: [Income protection in heatwaves](https://beattheheat.asia/actions/#hea
 - [Cities Climate Finance Leadership Alliance](https://citiesclimatefinance.org/publications/hot-cities-chilled-economies-impacts-of-extreme-heat-on-global-cities) (Platform): Co-organises training connecting extreme heat risk and urban finance.
 Network or alliancePlace not stated in the listingClimate, weather and urban heat
 Works on: [Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget), [Heat-smart lending](https://beattheheat.asia/actions/#heatlending)
+- [Upaya Social Ventures](https://www.wri.org/initiatives/keep-cool-innovation-challenge-cool-solutions-warming-world) (Supply): A partner, with WRI India, Social Alpha, ACT Grants and CARBSE at CEPT University, in the Keep Cool Innovation Challenge, a nationwide call in India for affordable cooling and thermal comfort for people most exposed to heat; its first phase runs April to December 2026.
+Insurer, lender or finance bodyIndiaBuildings, cities and cooling
+Works on: [Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool)
 
 ## Banks, regulators and microfinance
 

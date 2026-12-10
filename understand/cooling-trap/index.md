@@ -98,6 +98,7 @@ Most private money in cooling follows air conditioners and large buildings; pass
 
 - Voltas, an Indian air conditioner maker, reported consolidated revenue from operations of ₹15,413 crores in 2024-25, according to its annual report. [Voltas Limited, 2025](https://www.voltas.in/file-uploads/financial-snapshot/Annual-reports/VoltasAnnualReport2024-2025.pdf) · Official
 - District cooling at GIFT City, Gandhinagar, has a planned capacity of 180,000 TR, which India's district cooling roadmap cites as a proof of concept; planned capacity is not capacity in use. [Bureau of Energy Efficiency (BEE) & GIZ India, 2025](https://beeindia.gov.in/WriteReadData/L45218/0610832472181383.pdf) · Official
+- WRI India, with Social Alpha, ACT Grants, Upaya and CARBSE at CEPT University, launched the Keep Cool Innovation Challenge, a nationwide call in India for affordable cooling and thermal comfort for the people most exposed to heat. Its first phase, April to December 2026, tests solutions with low-income and informal settlements, gig and outdoor workers, small and marginal farmers, public health facilities and small enterprises, judged on how far they reduce heat stress, their price, whether they work off-grid or on a weak grid, and their potential for scale. A challenge selects solutions to test; it is not an evaluation. [World Resources Institute (WRI India, with Social Alpha, ACT Grants, Upaya and CARBSE at CEPT University), 2026](https://www.wri.org/initiatives/keep-cool-innovation-challenge-cool-solutions-warming-world)
 
 ## On the map
 

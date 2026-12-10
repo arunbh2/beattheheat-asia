@@ -265,3 +265,6 @@ Rows where the record's own words did not settle the draft. Decisions go in `fac
 | rimes | Regional Integrated Multi-Hazard Early Warning System (RIMES) | BD | country | government | type from its group |
 | slycantrust | SLYCAN Trust | LK | country | research | type from its group |
 | concernworldwide | Concern Worldwide | BD | country | ngo | type from its group |
+| socialalpha | Social Alpha | IN | country | company | type from its group |
+| upaya | Upaya Social Ventures | IN | country | finance | type from its group |
+| path | PATH | IN | country | ngo | type from its group |

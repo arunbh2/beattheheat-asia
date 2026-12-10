@@ -5,7 +5,7 @@ updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 168 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 169 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-168 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+169 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -258,6 +258,36 @@ See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-1
 [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)[Signals](https://beattheheat.asia/signals/)[Evidence map](https://beattheheat.asia/evidence-map/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Cooling%20standards%20in%20Bangladesh%2C%20India%2C%20Indonesia%2C%20Sri%20Lanka%20and%20Thailand%2C%20followed%20step%20by%20step&ref=g-heat-orgs-3c#way-share)
+
+Evidence added · Evidence
+
+### A cooling challenge, a clinic cooling award and India's 2022 farm losses, read into existing pages
+
+Added 10 December 2026 · The heat work of PATH, Upaya, Social Alpha and India Water Portal read into existing pages and the heat network 10 December 2026
+
+Why it matters our readingIn India, research institutes, incubators and a health organisation have put challenges behind cooling for people with little access to it. The Keep Cool Innovation Challenge now sits on the cooling trap, PATH's award for a low-power cooling system on Care through heat, and India Water Portal's reporting on heat at work and on farms beside the evidence on rest and on food.
+
+- India
+- Workers in heat-exposed jobs
+- Smallholder and rainfed farming households
+
+ReviewEach line shows only when the terms it rests on were found in its source. A challenge selects solutions to test and an award is not a record of use; India Water Portal's lines are what the outlet reports, credited to it.. 4 checked · 4 confirmed.
+
+What it took to add this
+
+- **The question.** What are IBM, PATH, Upaya, Social Alpha and India Water Portal doing about extreme heat in the places Common Shade covers?
+- **The search.** 4 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 4 confirmed.
+
+- **What is still open.** IBM's heat work in a covered country; Social Alpha's other programmes named in the request; the landscape review India Water Portal reports on, read in its own text.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-heat-orgs-3d/link-check.json)
+
+[See where money in cooling goes](https://beattheheat.asia/understand/cooling-trap/#markets)
+[The cooling trap](https://beattheheat.asia/understand/cooling-trap/)[Care through heat](https://beattheheat.asia/care-through-heat/)[Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)[From seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)[Heat network](https://beattheheat.asia/heat-network/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20cooling%20challenge%2C%20a%20clinic%20cooling%20award%20and%20India's%202022%20farm%20losses%2C%20read%20into%20existing%20pages&ref=g-heat-orgs-3d#way-share)
 
 Tool improved · Institutions and plans
 
@@ -5084,7 +5114,7 @@ Steps toward protection this year: [Bangkok opens 304 cooling centres](https://b
 - Institutions and plans136
 - Financing230
 
-Not yet dated: 808 works whose records carry no date, and 25 known only to have been online by a certain date. 492 links to organisations are counted apart and never dated. History before October 2026 is reconstructed only from these publication dates; Common Shade's own record of changes begins on 23 October 2026.
+Not yet dated: 808 works whose records carry no date, and 25 known only to have been online by a certain date. 493 links to organisations are counted apart and never dated. History before October 2026 is reconstructed only from these publication dates; Common Shade's own record of changes begins on 23 October 2026.
 
 ## What we've revised
 
