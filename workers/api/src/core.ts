@@ -90,6 +90,11 @@ export function searchSolutions(f: { q?: string; setting?: string; evidence?: st
     (!f.cost || (f.cost === "known" ? !!s.cost : f.cost === "unknown" ? !s.cost : (s.cost?.usd?.value != null && s.cost.usd.value <= (maxUsd as number)))) &&
     matches(f.q, s.name, s.family, s.how_it_works, s.systems, s.levers));
 }
+export function solutionById(id: string) {
+  const s = data.solutions.find((x: any) => x.id === String(id || "").trim());
+  if (!s) throw new ApiError(404, `No solution '${id}'`, "Find ids with /v1/solutions?q=... (or the MCP tool search_solutions); each result carries its id.");
+  return s;
+}
 export const solutionLite = (s: any) => ({ id: s.id, name: s.name, type: s.type, family: s.family, settings: s.settings, strongest_evidence: s.strongest_evidence, how_it_works: s.how_it_works, cost: s.cost, works_if: s.works_if, url: s.url });
 
 // ---- cycles ----

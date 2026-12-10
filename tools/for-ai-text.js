@@ -73,6 +73,7 @@ const API_STATUS = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "data/s
 const API_TOOLS = [
   ["get_city_heat_profile", "a covered city's heat profile: kind of heat, heat action plan status, groups at risk, cycles, Signals and trigger levels"],
   ["search_solutions", "the solutions library, by words, setting and minimum evidence level"],
+  ["get_solution", "one solution in full, as its card shows it, with the card's own words for every field (page_fields)"],
   ["get_vicious_cycles", "the vicious cycles, with consequences, break points and institutional levers"],
   ["search_indian_haps", "the India heat action plan archive, by state and words"],
   ["get_signals", "developments on heat, with the furthest step their sources show"],
@@ -88,7 +89,7 @@ const API_TOOLS = [
 ];
 const API_ROUTES = [
   ["/v1/meta", "counts, licence, endpoints and caveats"], ["/v1/cities", "covered cities; /v1/cities/{id} for one profile"],
-  ["/v1/solutions", "solutions, filtered by q, setting, evidence, cost and cycle"], ["/v1/cycles", "vicious cycles; /v1/cycles/{id} for one"],
+  ["/v1/solutions", "solutions, filtered by q, setting, evidence, cost and cycle; /v1/solutions/{id} for one in full"], ["/v1/cycles", "vicious cycles; /v1/cycles/{id} for one"],
   ["/v1/haps", "India heat action plans, by state and q"], ["/v1/signals", "Signals, by place, kind, status and since"],
   ["/v1/basis-risk", "trigger levels by country or city"], ["/v1/actions", "practical actions for a setting"], ["/v1/aidmi-corpus", "AIDMI's heat issues, by q, theme, intervention and group"], ["/v1/finance-sources", "documents on public finance, banks and private capital for heat, by q, page, kind and check"], ["/v1/system-lens-sources", "documents on cooling markets and the food system under heat, by q, page, kind, check and place"], ["/v1/water/pulse.json", "the daily water pulse for every covered city, figures only"], ["/v1/country-scaffold", "covered countries; /v1/country-scaffold/{id} for one country's records, stage by stage"], ["/v1/csr-rules", "covered countries; /v1/csr-rules/{id} for one country's CSR rules, by protection"], ["/v1/openapi.json", "OpenAPI 3.1 description"]
 ];

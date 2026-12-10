@@ -397,6 +397,10 @@
         "what": "the solutions library, by words, setting and minimum evidence level"
       },
       {
+        "name": "get_solution",
+        "what": "one solution in full, as its card shows it, with the card's own words for every field (page_fields)"
+      },
+      {
         "name": "get_vicious_cycles",
         "what": "the vicious cycles, with consequences, break points and institutional levers"
       },
@@ -456,7 +460,7 @@
       },
       {
         "route": "/v1/solutions",
-        "what": "solutions, filtered by q, setting, evidence, cost and cycle"
+        "what": "solutions, filtered by q, setting, evidence, cost and cycle; /v1/solutions/{id} for one in full"
       },
       {
         "route": "/v1/cycles",

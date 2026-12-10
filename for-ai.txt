@@ -117,6 +117,7 @@ status: prepared, not yet live
 A read-only partner API and remote MCP server over the same data as the site: no key, no account, nothing stored about what is asked.
 - tool get_city_heat_profile: a covered city's heat profile: kind of heat, heat action plan status, groups at risk, cycles, Signals and trigger levels
 - tool search_solutions: the solutions library, by words, setting and minimum evidence level
+- tool get_solution: one solution in full, as its card shows it, with the card's own words for every field (page_fields)
 - tool get_vicious_cycles: the vicious cycles, with consequences, break points and institutional levers
 - tool search_indian_haps: the India heat action plan archive, by state and words
 - tool get_signals: developments on heat, with the furthest step their sources show
@@ -131,7 +132,7 @@ A read-only partner API and remote MCP server over the same data as the site: no
 - tool get_csr_rules: company giving (CSR) rules for one covered country, as checked lines with sources, filtered by heat protection, with four common questions answered only from checked lines ('not found in the sources read' is not a no), or the list of countries; no company named, no score, not legal advice
 - /v1/meta: counts, licence, endpoints and caveats
 - /v1/cities: covered cities; /v1/cities/{id} for one profile
-- /v1/solutions: solutions, filtered by q, setting, evidence, cost and cycle
+- /v1/solutions: solutions, filtered by q, setting, evidence, cost and cycle; /v1/solutions/{id} for one in full
 - /v1/cycles: vicious cycles; /v1/cycles/{id} for one
 - /v1/haps: India heat action plans, by state and q
 - /v1/signals: Signals, by place, kind, status and since
