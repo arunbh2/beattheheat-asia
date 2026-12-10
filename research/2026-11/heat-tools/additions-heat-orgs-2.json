@@ -1,0 +1,124 @@
+{
+ "about": "Climate Impact Lab's Global Downscaled Projections for Climate Impacts Research (10 December 2026), read when the owner asked for a second set of organisations' heat work to strengthen existing pages; kept only where the provider's own words passed the source check (research/2026-12/heat-orgs-2, confirmed.json). Not a validated or tested product.",
+ "sources": [
+  {
+   "id": "cil_gdpcir",
+   "title": "CIL Global Downscaled Projections for Climate Impacts Research (GDPCIR)",
+   "publisher": "Climate Impact Lab (data), hosted on the Microsoft Planetary Computer",
+   "url": "https://planetarycomputer.microsoft.com/dataset/group/cil-gdpcir",
+   "review_depth": "source_page_reviewed",
+   "accessed_on": "2026-12-10",
+   "scope": "The dataset's public description, checked by Common Shade's source check (batch 2026-12-heat-orgs-2); no data downloaded, no independent validation."
+  }
+ ],
+ "confirm": {
+  "cil_gdpcir": [
+   "c-tool-gdpcir"
+  ]
+ },
+ "records": [
+  {
+   "origin": "external",
+   "id": "cil_gdpcir",
+   "name": "Global Downscaled Projections for Climate Impacts Research (GDPCIR)",
+   "provider": "Climate Impact Lab",
+   "resource_type": "dataset",
+   "decision_tags": [
+    "understand_future_heat"
+   ],
+   "user_roles": [
+    "researcher"
+   ],
+   "summary": "Daily minimum and maximum air temperature and daily precipitation from 25 CMIP6 climate models, bias-corrected and downscaled to a 0.25-degree global grid for the historical period and several emissions scenarios, hosted on the Microsoft Planetary Computer.",
+   "inputs": [
+    "Choose a model, a scenario and a variable, and read the gridded files with code (the data are large cloud-hosted arrays, not a map to browse)."
+   ],
+   "outputs": [
+    "Daily gridded values that a team can turn into its own heat indicators, such as counts of hot days or warm nights near a place."
+   ],
+   "geography": {
+    "country_codes": [],
+    "scope": "global",
+    "asia_applicability": "editorial_relevance_not_local_validation",
+    "local_validation_countries": [],
+    "spatial_scale": "0.25-degree grid cell (about 28 km)"
+   },
+   "time_horizons": [
+    "historical_and_future"
+   ],
+   "heat_metrics": [
+    "air_temperature"
+   ],
+   "method_summary": "CMIP6 model output with trend-preserving bias correction and downscaling, as Climate Impact Lab describes it; projections are modelled, not observed.",
+   "limitations": [
+    "Needs programming skills and computing to use; there is no ready-made view for a city.",
+    "Temperature at a 28 km grid cell misses city heat islands, indoor heat and humidity.",
+    "Model output under named scenarios, not a forecast; no probability is attached to a scenario."
+   ],
+   "src": [
+    "cil_gdpcir"
+   ],
+   "url": "https://planetarycomputer.microsoft.com/dataset/group/cil-gdpcir",
+   "next": "/heat-futures/",
+   "unknown": [
+    "access.licence"
+   ],
+   "access": {
+    "mode": "public_read",
+    "registration_required": false,
+    "price_amount": null,
+    "currency": null,
+    "licence": null,
+    "licence_status": "not_verified",
+    "rehosting_allowed": null
+   },
+   "follow": [
+    "Check the licence of each model you use: the dataset is split into collections by data licence.",
+    "Compare with the World Bank Climate Change Knowledge Portal figures on Heat futures before relying on one source."
+   ],
+   "technical": {
+    "api_status": "not_checked",
+    "api_docs_url": null,
+    "integration_mode": "link_out",
+    "live_execution_tested": false
+   },
+   "evidence": {
+    "review_depth": "source_page_reviewed",
+    "reviewed_on": "2026-12-10",
+    "local_validation_status": "not_assessed",
+    "source_ids": [
+     "cil_gdpcir"
+    ],
+    "classification_basis": "Provider description plus editorial categorisation; not independent certification."
+   },
+   "publication": {
+    "status": "provisional_listing",
+    "featured": false,
+    "maintenance_status": "not_verified",
+    "next_review_due": "2027-03-10"
+   },
+   "links": {
+    "primary_url": "https://planetarycomputer.microsoft.com/dataset/group/cil-gdpcir",
+    "common_shade_next_step": "/heat-futures/"
+   },
+   "field_provenance": {
+    "provider_facts_source_ids": [
+     "cil_gdpcir"
+    ],
+    "editorial_fields": [
+     "decision_tags",
+     "user_roles",
+     "limitations",
+     "links.common_shade_next_step"
+    ],
+    "unknown_fields": [
+     "access.licence"
+    ]
+   },
+   "follow_up_checks": [
+    "Check the licence of each model you use: the dataset is split into collections by data licence.",
+    "Compare with the World Bank Climate Change Knowledge Portal figures on Heat futures before relying on one source."
+   ]
+  }
+ ]
+}

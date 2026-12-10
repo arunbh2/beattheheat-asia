@@ -1296,6 +1296,12 @@
    "how": "record"
   },
   {
+   "url": "https://cdri.world/navigating-the-indian-power-sector-in-the-face-of-extreme-heat-a-scoping-note/",
+   "label": "Coalition for Disaster Resilient Infrastructure (CDRI)",
+   "root": "institutions",
+   "org": true
+  },
+  {
    "url": "https://cds.climate.copernicus.eu/datasets/derived-utci-historical?tab=overview",
    "label": "guidance",
    "root": "financing",

@@ -1,4 +1,12 @@
 {
+ "climategroup": {
+  "type": "network",
+  "why": "a coalition of states and regions by its own description (the Under2 Coalition)"
+ },
+ "cdri": {
+  "type": "multilateral",
+  "why": "a coalition of national governments and international bodies by its own name"
+ },
  "wri": {
   "type": "research",
   "why": "an independent research organisation by its own description, as WRI India is listed"

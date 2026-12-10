@@ -1,7 +1,7 @@
 ---
 title: "Care that continues through heat"
 url: https://beattheheat.asia/care-through-heat/
-updated: 2026-12-09
+updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
@@ -29,6 +29,7 @@ Heat adds care: a child home from a closed school, an older relative who needs c
 - Field assessment (focus groups and interviews) Anganwadi workers described tin-roofed centres made hotter by frequent power cuts; on-grid solar panels stopped working after damage by monkeys, some parents held children back, and some workers took prepared food to children's homes. (What participants reported) [GIZ India with ADRA India (Integrated Climate Risk Management in India project)](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf), 2026
 - Field assessment (focus groups and interviews) Sub-centres were often closed by the time farm workers came back from the fields, and heat illness treated as outpatient care meant out-of-pocket costs, even for holders of an Ayushman (PM-JAY) card. (What participants reported) [GIZ India with ADRA India (Integrated Climate Risk Management in India project)](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf), 2026
 - Field assessment (focus groups and interviews) Power cuts during heatwaves left equipment at rural sub-health centres unusable, as they had no adequate power backup at the time of the assessment. (What participants reported) [GIZ India with ADRA India (Integrated Climate Risk Management in India project)](https://adraindia.org/wp-content/uploads/2026/04/Landscape-Assessment-and-Gap-Analysis-for-Heatwave-Management.pdf), 2026
+- Implementer or industry report In Jodhpur, a CDRI fellowship project built HEAT SAFE, a heat risk framework for older people who use public transport, from travel patterns, microclimate, gaps in infrastructure and heat-health vulnerability; it proposes shaded walkways, cooling zones and adjusted schedules. These are proposals, not evaluated results. [Coalition for Disaster Resilient Infrastructure (CDRI) (Fellowship Programme)](https://cdri.world/fellowship/comprehensive-heat-risk-framework-for-elderly-commuters-in-jodhpur-india/), 2025
 
 Each line says what kind of evidence it is. Guidance recommends; a study observes; a report describes what an organisation did. None of them alone shows that a measure improved health.
 

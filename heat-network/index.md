@@ -5,7 +5,7 @@ updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
-> 377 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
+> 379 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
 
 Who could we work with?
 
@@ -21,7 +21,7 @@ Organisations already at work, by the part they play.
 
 **Watch: The heat network** · 0:32 · narrated, captions in the picture
 
-377 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
+379 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
 
 [Open the interactive network](https://beattheheat.asia/#network)
 
@@ -70,6 +70,12 @@ Works on: [Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool
 - [World Resources Institute (WRI)](https://www.wri.org/data/cool-cities-lab) (Supply): Its Cool Cities Lab, a free, open-source platform launched in March 2026, maps urban heat risk block by block from open data and models how trees, shade structures and cool roofs would cool a street; its first cities include Bhopal, Gwalior, Indore and Jabalpur in India, and Jakarta. Its work in India runs through WRI India.
 Research bodyIndia, IndonesiaBuildings, cities and cooling
 Works on: [Green, cool cities](https://beattheheat.asia/actions/#greencity), [Cool by design](https://beattheheat.asia/actions/#coolbydesign)
+- [Climate Group (Under2 Coalition)](https://www.theclimategroup.org/our-work/publications/telanganas-cool-roof-policy-pilot-demonstration-policy-implementation) (Supply): Its Under2 Coalition of states and regions documents Telangana's Cool Roof Policy 2023-28, which mandates cool roofs for government, non-residential and commercial buildings and grew out of a pilot in Hyderabad.
+Network or allianceIndiaClimate, weather and urban heatBuildings, cities and coolingPolicy and governance
+Works on: [Cool by design](https://beattheheat.asia/actions/#coolbydesign)
+- [Coalition for Disaster Resilient Infrastructure (CDRI)](https://cdri.world/navigating-the-indian-power-sector-in-the-face-of-extreme-heat-a-scoping-note/) (Supply): Works on infrastructure that keeps running in heat: a scoping note with Prayas (Energy Group) on extreme heat and India's power sector, a community of practice on heat in public transport, and fellowship projects on older commuters in Jodhpur and on parks and ponds cooling Kathmandu Valley.
+UN or multilateral bodyIndia, NepalBuildings, cities and cooling
+Works on: [Cool by design](https://beattheheat.asia/actions/#coolbydesign), [Power that doesn’t need water](https://beattheheat.asia/actions/#drypower)
 - [Practical Action](https://practicalaction.org/news-stories/zurich-climate-resilience-alliance-to-expand-focus-on-destructive-extreme-heat/) (Supply): Connects heat risk intelligence, local action, practical technology, institutions and finance, following a Sense → Decide → Act → Sustain logic. In Nepal, Dhangadhi’s heat action plan links temperature, humidity and health data, hotspot mapping and community views to thresholds and set municipal responses. In Bangladesh, heat is being built into early warning and livelihood work. A partner in the Zurich Climate Resilience Alliance.
 Non-profit organisationBangladesh, NepalClimate, weather and urban heatPublic healthPolicy and governance
 Works on: [Heat action plans](https://beattheheat.asia/actions/#hap), [Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget), [Cool by design](https://beattheheat.asia/actions/#coolbydesign), [Green, cool cities](https://beattheheat.asia/actions/#greencity)

@@ -35,8 +35,8 @@ The first lines of the page, each with its source number. The page holds the res
 - Low-income families who are most exposed to heat can use as much electricity as higher-income families, or more, and are less able to afford it, the same review notes. **[5]**
 - SEforALL's Global Cooling Access Dashboard estimates that 1.09 billion people, the rural and urban poor in 77 countries, were at high risk of lacking viable cooling in 2025, and that a further 2.43 billion face limited purchasing choices; these are its own estimates and risk groups. **[14]**
 - Air conditioners move heat outside, raising local temperatures in densely built settlements, and surging demand from cooling appliances can strain distribution grids and cause outages, WRI India notes; power cuts fall hardest on lower-income households, where backup power is rare. **[15]**
-- By 2030, India's new air conditioner efficiency standards could reduce peak electricity load by 8–10 GW, CLASP estimates. **[16]**
-- The ASEAN regional roadmap set a target equivalent to 6.09 Wh/Wh CSPF by 2025, and models meeting it are already available, with more than 400 qualifying models in several segments, the ASEAN Centre for Energy finds. **[17]**
+- Cooling appliances drive much of India's peak electricity demand, CLASP notes, and the sharpest peaks come for only a few hours a year during heat waves; building capacity for them is paid for through tariffs, a hidden cost of inefficient air conditioners. **[16]**
+- Extreme heat raises electricity demand, especially for cooling, while transmission and distribution networks lose capacity and suffer faults, and thermal, solar and wind plants all generate less efficiently, a CDRI and Prayas (Energy Group) scoping note on India's power sector finds. **[17]**
 
 ## Questions to bring
 
@@ -72,8 +72,8 @@ The first lines of the page, each with its source number. The page holds the res
 - UNEP & Cool Coalition, 2025. [uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf](https://www.uncclearn.org/wp-content/uploads/library/Global_Cooling_Watch_2025.pdf)
 - Sustainable Energy for All (SEforALL), 2026. [seforall.org/global-cooling-access](https://www.seforall.org/global-cooling-access)
 - WRI India, 2026. [wri-india.org/perspectives/indias-heat-divide-rethinking-thermal-comfort-equity](https://wri-india.org/perspectives/indias-heat-divide-rethinking-thermal-comfort-equity)
-- CLASP, 2025. [clasp.ngo/about/insights/india-raises-ac-efficiency-amid-growing-demand](https://www.clasp.ngo/about/insights/india-raises-ac-efficiency-amid-growing-demand/)
-- ASEAN Centre for Energy (ACE), 2026. [storage.googleapis.com/aceweb-bucket-261225/pdf/publication/Transforming%20ASEAN%E2%80%99s%20Room%20Air-Conditioner%20Market%20through%20Green%20Public%20Procurement_NWJsYdaMRRkCOfkeT7F6n00Nt07Gagztc4TQO4UK.pdf](https://storage.googleapis.com/aceweb-bucket-261225/pdf/publication/Transforming%20ASEAN%E2%80%99s%20Room%20Air-Conditioner%20Market%20through%20Green%20Public%20Procurement_NWJsYdaMRRkCOfkeT7F6n00Nt07Gagztc4TQO4UK.pdf)
+- CLASP, 2026. [clasp.ngo/about/insights/to-combat-extreme-heat-india-is-becoming-a-global-leader-in-ac-efficiency](https://www.clasp.ngo/about/insights/to-combat-extreme-heat-india-is-becoming-a-global-leader-in-ac-efficiency/)
+- Coalition for Disaster Resilient Infrastructure (CDRI) with Prayas (Energy Group), 2025. [cdri.world/navigating-the-indian-power-sector-in-the-face-of-extreme-heat-a-scoping-note](https://cdri.world/navigating-the-indian-power-sector-in-the-face-of-extreme-heat-a-scoping-note/)
 
 **Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/understand/cooling-trap
 

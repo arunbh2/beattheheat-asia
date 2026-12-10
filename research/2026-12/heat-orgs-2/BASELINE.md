@@ -1,0 +1,3 @@
+# Baseline before wave 2 (10 December 2026)
+
+Counted from the repository before this batch: heat network records existed for Jan Sahas, the ILO, Cornell's Global Labor Institute and CLASP; none for Palladium, Climate Group, People's Courage International, CDRI, Climate Impact Lab or Tufts. Cornell's Global Labor Institute documents already staged: `src-fh-gli-warming`, `src-fh-gli-cooling` (factory heat) and `fin-2026-cornell-gli-garments` (Fund lenses); CLASP's `cool-2025-clasp-india-iseer-2026` (system lenses). The discovery log is `search-log.json` (sitemaps read with robots.txt respected) and `leads-sitemaps.json`.

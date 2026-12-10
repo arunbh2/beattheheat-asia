@@ -82,7 +82,7 @@
     {
       "url": "https://beattheheat.asia/care-through-heat/",
       "markdown": "https://beattheheat.asia/care-through-heat/index.md",
-      "updated": "2026-12-09"
+      "updated": "2026-12-10"
     },
     {
       "url": "https://beattheheat.asia/cite/",
@@ -1467,7 +1467,7 @@
     {
       "url": "https://beattheheat.asia/heat-futures/",
       "markdown": "https://beattheheat.asia/heat-futures/index.md",
-      "updated": "2026-12-06"
+      "updated": "2026-12-10"
     },
     {
       "url": "https://beattheheat.asia/heat-health-and-equity/",
@@ -1538,6 +1538,11 @@
       "url": "https://beattheheat.asia/heat-tools/chirts_era5/",
       "markdown": "https://beattheheat.asia/heat-tools/chirts_era5/index.md",
       "updated": "2026-12-10"
+    },
+    {
+      "url": "https://beattheheat.asia/heat-tools/cil_gdpcir/",
+      "markdown": "https://beattheheat.asia/heat-tools/cil_gdpcir/index.md",
+      "updated": "2026-10-01"
     },
     {
       "url": "https://beattheheat.asia/heat-tools/climate_shift_index/",

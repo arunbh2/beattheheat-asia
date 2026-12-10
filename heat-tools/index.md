@@ -21,7 +21,7 @@ A navigation and comparison service. Inclusion is not endorsement or certificati
 
 Reading a seasonal El Niño signal? A probability for the Pacific is not a heatwave forecast for a city: [El Niño and India's smaller cities](https://beattheheat.asia/el-nino-and-cities/#outlook) explains what it can and cannot tell a municipality, with the latest dated outlooks and a route to your own district's warning. How El Niño reaches Asia, region by region: [El Niño and heat in Asia](https://beattheheat.asia/el-nino/).
 
-33 outside resources and 5 Common Shade pages, in groups by how they apply.
+34 outside resources and 5 Common Shade pages, in groups by how they apply.
 
 ### Country services and assessments 15
 
@@ -267,7 +267,7 @@ Public description reviewed · 2026-12-05
 
 [View profile](https://beattheheat.asia/heat-tools/iitd_heat_vulnerability_zones/)
 
-### Broader tools to assess locally 15
+### Broader tools to assess locally 16
 
 Global or multi-region coverage. Not validated for a particular place in Asia: check it against local conditions.
 
@@ -398,6 +398,22 @@ Global · Country and region · Free to read
 Public description reviewed · 2026-12-09
 
 [View profile](https://beattheheat.asia/heat-tools/seforall_cooling_access_dashboard/)
+
+DatasetSource description found; further checks needed
+
+#### [Global Downscaled Projections for Climate Impacts Research (GDPCIR)](https://beattheheat.asia/heat-tools/cil_gdpcir/)
+
+Climate Impact Lab
+
+**Helps you:** understand future heat. Daily minimum and maximum air temperature and daily precipitation from 25 CMIP6 climate models, bias-corrected and downscaled to a 0.25-degree global grid for the historical period and several emissions scenarios, hosted on the Microsoft Planetary Computer.
+
+Global · 0.25-degree grid cell (about 28 km) · Free to read
+
+**Important limit:** Needs programming skills and computing to use; there is no ready-made view for a city.
+
+Public description reviewed · 2026-12-10
+
+[View profile](https://beattheheat.asia/heat-tools/cil_gdpcir/)
 
 Tool: modellingPublic documentation reviewed
 
@@ -908,7 +924,7 @@ Illustrative workflow, by decision horizon; not an official procedure
 
 ## How this catalogue works
 
-It lists 34 outside resources and 5 Common Shade pages, researched up to 2026-11-10. That number describes this starter catalogue only, not the size of the field or how well heat protection works.
+It lists 35 outside resources and 5 Common Shade pages, researched up to 2026-11-10. That number describes this starter catalogue only, not the size of the field or how well heat protection works.
 
 **Public description reviewed**: The provider's public description was read.
 

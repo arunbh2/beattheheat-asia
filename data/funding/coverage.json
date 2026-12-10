@@ -8084,6 +8084,53 @@
    "identity_ok": true,
    "candidates": 0,
    "notes": []
+  },
+  "climategroup": {
+   "cycle": "2026-11-28",
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10",
+   "last_success_status": "none",
+   "pages": [
+    {
+     "url": "https://www.theclimategroup.org/join-us",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://www.theclimategroup.org/careers",
+     "status": "read",
+     "http": 200
+    }
+   ],
+   "identity": "names climate, group",
+   "identity_ok": true,
+   "candidates": 0,
+   "notes": []
+  },
+  "cdri": {
+   "cycle": "2026-11-28",
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10",
+   "last_success_status": "none",
+   "pages": [
+    {
+     "url": "https://cdri.world/work-with-us/",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://cdri.world/fellowship/",
+     "status": "read",
+     "http": 200,
+     "heat": 2
+    }
+   ],
+   "identity": "names \"CDRI\"",
+   "identity_ok": true,
+   "candidates": 0,
+   "notes": []
   }
  },
  "updated": "2026-12-10"

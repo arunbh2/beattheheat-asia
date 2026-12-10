@@ -588,6 +588,7 @@ Parks, temples, water points and camps can join indoor centres into a network of
 - The review cites experience from Jodhpur, India: people used community cooling more when the spaces were familiar, accessible, community managed, linked to trusted community organisations and tied to everyday services. [Sustainable Energy for All (SEforALL), 2026](https://www.seforall.org/chilling-prospects-special-edition-data-story/passive-and-nature-based-cooling)
 - SEforALL's guide to turning heat action plans into finance-ready projects asks for the running years to be costed too: servicing cooling centres, staff, and the electricity and water they use, estimated each year over the asset's whole life. [Sustainable Energy for All (SEforALL), 2026](https://www.seforall.org/publications/investment-prospectus-guide-for-heat-and-cooling-action-plans)
 - In Bengaluru, Jan Sahas and the Migrants Resilience Collaborative report that over 20 cooling centres are expected to reach more than 20,000 workers this year, alongside hydration pilots; these are the implementer's own planned figures, not an evaluation. [India Climate Collaborative, 2026](https://indiaclimatecollaborative.org/blog/centering-workers-in-heat-resilience-from-lived-experience-to-systemic-action)
+- Upgrading transit stops with shade, cooling and real-time information is one of the actions a CDRI community of practice on extreme heat in public transport puts to policymakers, beside retrofitting vehicles with cooling and planning for vulnerable passengers. [Coalition for Disaster Resilient Infrastructure (CDRI) (Community of Practice), 2025](https://cdri.world/community-of-practice-for-extreme-heat-management-in-public-transport-systems-policymakers-summary/)
 
 ## Two pilots to propose
 
@@ -642,7 +643,7 @@ Read beside this: [Cooling options by place](https://beattheheat.asia/cooling-op
 
 ## Sources, checked one by one
 
-A source is linked once it opened and the words its lines rest on were found there. 38 of 40 are checked so far.
+A source is linked once it opened and the words its lines rest on were found there. 39 of 41 are checked so far.
 
 - [Cooling Centers and Heat Waves: Can Current Data Inform Guidance?](https://pmc.ncbi.nlm.nih.gov/articles/PMC10234499/) Environmental Health Perspectives · 2023 · Peer-reviewed commentary on a laboratory trial · Opened and checked
 - No Reprieve: Extreme Heat at Night Contributes to Heat Wave Mortality Environmental Health Perspectives · 2023 · Research summary of a national study in Japan · Not yet confirmed
@@ -684,6 +685,7 @@ A source is linked once it opened and the words its lines rest on were found the
 - [Investment Prospectus Guide for Heat and Cooling Action Plans](https://www.seforall.org/publications/investment-prospectus-guide-for-heat-and-cooling-action-plans) Sustainable Energy for All (SEforALL) · 2026 · Guide (knowledge brief) · Opened and checked
 - [Climate action in urban spaces: SEEDS cool roof solutions in Delhi slums](https://www.indiawaterportal.org/climate-change/climate/climate-action-urban-spaces-seeds-cool-roof-solutions-delhi-slums) India Water Portal · 2024 · News feature on SEEDS' work · Opened and checked
 - [Centering workers in heat resilience: from lived experience to systemic action](https://indiaclimatecollaborative.org/blog/centering-workers-in-heat-resilience-from-lived-experience-to-systemic-action) India Climate Collaborative · 2026 · Implementer's article (Jan Sahas and the Migrants Resilience Collaborative) · Opened and checked
+- [Community of Practice for Extreme Heat Management in Public Transport Systems: Policymakers' Summary](https://cdri.world/community-of-practice-for-extreme-heat-management-in-public-transport-systems-policymakers-summary/) Coalition for Disaster Resilient Infrastructure (CDRI) (Community of Practice) · 2025 · Policymakers' summary of a community of practice · Opened and checked
 
 ---
 Human edition: https://beattheheat.asia/community-cooling-spaces/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

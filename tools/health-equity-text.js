@@ -68,7 +68,9 @@ require("../research/2026-12/seforall-heat/claims.js").on("rest").forEach(l => {
 // the five organisations' heat work (research/2026-12/five-orgs/claims.js, batch 2026-12-five-orgs-heat); each line
 // is placed by key in tools/build-health-equity.js and shows only when every term it names was found
 const FO = require("../research/2026-12/five-orgs/claims.js");
-[...FO.on("home"), ...FO.on("rest")].forEach(l => { CLAIMS[l.key] = Object.assign(E(l.src, l.kind, l.text, "", l.result), { terms: l.terms }); });
+// and the second set of organisations (research/2026-12/heat-orgs-2/claims.js, batch 2026-12-heat-orgs-2)
+const H2 = require("../research/2026-12/heat-orgs-2/claims.js");
+[...FO.on("home"), ...FO.on("rest"), ...H2.on("home"), ...H2.on("rest"), ...H2.on("care")].forEach(l => { CLAIMS[l.key] = Object.assign(E(l.src, l.kind, l.text, "", l.result), { terms: l.terms }); });
 // the nine parts of heat risk, physiology kept apart from social conditions
 const FRAME = [["Environmental exposure", "social"], ["Workload and activity", "social"], ["Physiological susceptibility", "body"], ["Housing and infrastructure", "social"], ["Income and employment arrangements", "social"], ["Care responsibilities", "social"], ["Access to services", "social"], ["Decision-making power", "social"], ["The ability to recover", "both"]];
 

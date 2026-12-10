@@ -312,6 +312,22 @@
     "levers": ["greencity","coolbydesign"]
   },
   {
+    "id": "climategroup",
+    "role": "global",
+    "name": "Climate Group (Under2 Coalition)",
+    "url": "https://www.theclimategroup.org/our-work/publications/telanganas-cool-roof-policy-pilot-demonstration-policy-implementation",
+    "does": "Its Under2 Coalition of states and regions documents Telangana's Cool Roof Policy 2023-28, which mandates cool roofs for government, non-residential and commercial buildings and grew out of a pilot in Hyderabad.",
+    "levers": ["coolbydesign"]
+  },
+  {
+    "id": "cdri",
+    "role": "global",
+    "name": "Coalition for Disaster Resilient Infrastructure (CDRI)",
+    "url": "https://cdri.world/navigating-the-indian-power-sector-in-the-face-of-extreme-heat-a-scoping-note/",
+    "does": "Works on infrastructure that keeps running in heat: a scoping note with Prayas (Energy Group) on extreme heat and India's power sector, a community of practice on heat in public transport, and fellowship projects on older commuters in Jodhpur and on parks and ponds cooling Kathmandu Valley.",
+    "levers": ["coolbydesign","drypower"]
+  },
+  {
     "id": "gbl",
     "role": "research",
     "name": "Good Business Lab",

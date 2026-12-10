@@ -5,7 +5,7 @@ updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 165 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 166 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-165 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+166 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -159,6 +159,36 @@ See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-1
 [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)[Public finance](https://beattheheat.asia/fund/public-finance/)[The cooling trap](https://beattheheat.asia/understand/cooling-trap/)[Community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)[Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/)[Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20work%20by%20SEEDS%2C%20CEEW%2C%20WRI%2C%20C40%20and%20Socratus%2C%20read%20into%20existing%20pages&ref=g-five-orgs-heat#way-share)
+
+Evidence added · Evidence
+
+### Heat work by Climate Group, CDRI, CLASP, Cornell, PCI and Climate Impact Lab, read into existing pages
+
+Added 10 December 2026 · Findings from a second set of organisations' heat work read into existing pages 10 December 2026
+
+Why it matters our readingA second set of organisations has documented a state cool roof policy, how heat strains India's power system, fans and air conditioners within reach of households, heat inside garment factories and workers' homes, and transit for older people in heat. Their findings now sit beside the evidence on nine pages, from building standards and public money to care, rest and future heat.
+
+- South and Southeast Asia
+- Workers in heat-exposed jobs
+- Older people
+
+ReviewEach line shows only when the terms it rests on were found in its source. Each organisation's figures are labelled as its own and never added together or compared; estimates and proposals say so, and no staff member is named.. 14 checked · 14 confirmed.
+
+What it took to add this
+
+- **The question.** What have Palladium, Climate Group, Jan Sahas, People's Courage International, the ILO, Cornell ILR, CDRI, CLASP, Tufts and Climate Impact Lab done on extreme heat since December 2020, and where would a reader meet it on Common Shade?
+- **The search.** 14 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 14 confirmed.
+
+- **What is still open.** Independent evaluations of the cool roof policy, the transit proposals and the factory cooling estimates; People's Courage International's own heat survey, not found in its own words.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-heat-orgs-2/link-check.json)
+
+[See the cooling trap](https://beattheheat.asia/understand/cooling-trap/)
+[Public finance](https://beattheheat.asia/fund/public-finance/)[Community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)[Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)[Care that continues through heat](https://beattheheat.asia/care-through-heat/)[Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/)[Rest without losing income](https://beattheheat.asia/rest-without-losing-income/)[Heat futures](https://beattheheat.asia/heat-futures/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20work%20by%20Climate%20Group%2C%20CDRI%2C%20CLASP%2C%20Cornell%2C%20PCI%20and%20Climate%20Impact%20Lab%2C%20read%20into%20existing%20pages&ref=g-heat-orgs-2#way-share)
 
 Tool improved · Institutions and plans
 
@@ -4985,7 +5015,7 @@ Steps toward protection this year: [Bangkok opens 304 cooling centres](https://b
 - Institutions and plans136
 - Financing230
 
-Not yet dated: 808 works whose records carry no date, and 25 known only to have been online by a certain date. 487 links to organisations are counted apart and never dated. History before October 2026 is reconstructed only from these publication dates; Common Shade's own record of changes begins on 23 October 2026.
+Not yet dated: 808 works whose records carry no date, and 25 known only to have been online by a certain date. 488 links to organisations are counted apart and never dated. History before October 2026 is reconstructed only from these publication dates; Common Shade's own record of changes begins on 23 October 2026.
 
 ## What we've revised
 

@@ -7508,6 +7508,72 @@
    "/heat-tools/wri_cool_cities_lab/"
   ],
   "links": []
+ },
+ {
+  "id": "g-heat-orgs-2",
+  "kind": "evidence",
+  "root": "evidence",
+  "added": "2026-12-10",
+  "pr": 475,
+  "title": "Heat work by Climate Group, CDRI, CLASP, Cornell, PCI and Climate Impact Lab, read into existing pages",
+  "why": "A second set of organisations has documented a state cool roof policy, how heat strains India's power system, fans and air conditioners within reach of households, heat inside garment factories and workers' homes, and transit for older people in heat. Their findings now sit beside the evidence on nine pages, from building standards and public money to care, rest and future heat.",
+  "places": [
+   "region"
+  ],
+  "people": [
+   "workers",
+   "older"
+  ],
+  "topics": [],
+  "event": {
+   "what": "Findings from a second set of organisations' heat work read into existing pages",
+   "date": "2026-12-10"
+  },
+  "review": "Each line shows only when the terms it rests on were found in its source. Each organisation's figures are labelled as its own and never added together or compared; estimates and proposals say so, and no staff member is named.",
+  "effort": {
+   "asked": "What have Palladium, Climate Group, Jan Sahas, People's Courage International, the ILO, Cornell ILR, CDRI, CLASP, Tufts and Climate Impact Lab done on extreme heat since December 2020, and where would a reader meet it on Common Shade?",
+   "inbox": "data/inbox/2026-12-heat-orgs-2",
+   "open": "Independent evaluations of the cool roof policy, the transit proposals and the factory cooling estimates; People's Courage International's own heat survey, not found in its own words."
+  },
+  "pages": [
+   [
+    "/understand/cooling-trap/",
+    "The cooling trap"
+   ],
+   [
+    "/fund/public-finance/",
+    "Public finance"
+   ],
+   [
+    "/community-cooling-spaces/",
+    "Community cooling spaces"
+   ],
+   [
+    "/heat-risk-assessment/",
+    "Assessing a city's heat risk"
+   ],
+   [
+    "/care-through-heat/",
+    "Care that continues through heat"
+   ],
+   [
+    "/home-is-also-the-workplace/",
+    "Home is also the workplace"
+   ],
+   [
+    "/rest-without-losing-income/",
+    "Rest without losing income"
+   ],
+   [
+    "/heat-futures/",
+    "Heat futures"
+   ]
+  ],
+  "action": [
+    "See the cooling trap",
+    "/understand/cooling-trap/"
+  ],
+  "links": []
  }
  ]
 }

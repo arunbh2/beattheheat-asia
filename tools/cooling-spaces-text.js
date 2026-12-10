@@ -63,8 +63,10 @@ const EARLIER = ["hi-a-sr-structure", "src-ce-del-wiego"];
 const SE = require("../research/2026-12/seforall-heat/claims.js");
 // the five organisations' heat work (research/2026-12/five-orgs/claims.js, batch 2026-12-five-orgs-heat) joins the same lists
 const FO = require("../research/2026-12/five-orgs/claims.js");
-const SE_AT = at => [...SE.on("cooling-spaces"), ...FO.on("cooling-spaces")].filter(l => l.at === at).map(l => C(l.text, l.terms, l.src));
-EARLIER.push(...[...new Set([...SE.on("cooling-spaces"), ...FO.on("cooling-spaces")].map(l => l.src))]);
+// and the second set of organisations (research/2026-12/heat-orgs-2/claims.js, batch 2026-12-heat-orgs-2)
+const H2 = require("../research/2026-12/heat-orgs-2/claims.js");
+const SE_AT = at => [...SE.on("cooling-spaces"), ...FO.on("cooling-spaces"), ...H2.on("cooling-spaces")].filter(l => l.at === at).map(l => C(l.text, l.terms, l.src));
+EARLIER.push(...[...new Set([...SE.on("cooling-spaces"), ...FO.on("cooling-spaces"), ...H2.on("cooling-spaces")].map(l => l.src))]);
 
 // ---------- the evidence, line by line ----------
 const RELIEF = [
