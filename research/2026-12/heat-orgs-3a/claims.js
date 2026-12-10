@@ -20,7 +20,7 @@ const SOURCES = [
   { id: "w3a-ghhin-bd", publisher: GSA, tier: 3, year: 2026, date: "2026-10", kind: "Report",
     title: "Living with Heat in Bangladesh: Heat-health Risks, Vulnerability, and Emerging Responses",
     url: "https://www.ceew.in/sites/default/files/ceew-living-with-heat-bangladesh-heat-health.pdf" },
-  { id: "w3a-dghs-hri", publisher: "Directorate General of Health Services, Bangladesh, with UNICEF", tier: 1, year: 2024, date: "2024-04", kind: "National clinical guideline",
+  { id: "w3a-dghs-hri", publisher: "Directorate General of Health Services, Bangladesh, with UNICEF", tier: 1, year: 2024, date: "2024", kind: "National clinical guideline",
     title: "National Guideline on Heat-Related Illness", url: "https://heathealth.info/wp-content/uploads/National-Guideline-on-Heat-Related-Illness_FINAL.pdf" },
   { id: "w3a-concern-bd", publisher: "Concern Worldwide (study by Associates for Innovative Research and Development)", tier: 3, year: 2025, date: "2025-08", kind: "Study (survey, focus groups and interviews)",
     title: "Extreme Heat in Bangladesh: A study about heat wave exposure, vulnerability, impact and response options",
