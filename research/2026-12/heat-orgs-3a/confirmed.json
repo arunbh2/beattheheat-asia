@@ -1,0 +1,128 @@
+[
+ {
+  "id": "a3RimesThresholds",
+  "page": "assessment",
+  "src": "w3a-rimes-bd",
+  "text": "In Bangladesh, the meteorological department, with technical help from RIMES, held district consultations in Lalmonirhat and Rajshahi and a training in Dhaka in May 2026 to turn temperature forecasts into advisories for each sector; the sessions worked on percentile-based thresholds and noted that heatwave thresholds need updating region by region, because impacts differ across places."
+ },
+ {
+  "id": "a3BdNoPlan",
+  "page": "assessment",
+  "src": "w3a-ghhin-bd",
+  "text": "Bangladesh has no national heat action plan or central body for heat risk yet, with responsibilities spread across institutions, a 2026 GHHIN South Asia Hub report records; the Narayanganj City Corporation's heat action plan combines early warning, preparedness, urban planning, community awareness and identifying who is most exposed."
+ },
+ {
+  "id": "a3NepalGaps",
+  "page": "assessment",
+  "src": "w3a-ghhin-np",
+  "text": "In Nepal, heat has no established local warning thresholds, no sector advisories like those for floods, and no data in the national disaster information portal (BIPAD), a 2026 GHHIN South Asia Hub report finds; in one study it cites, only 14.3 per cent of people with heat illness sought care at a health facility, which is why it suggests heat-health surveillance that reaches cases clinics never see."
+ },
+ {
+  "id": "a3MedanWarnings",
+  "page": "assessment",
+  "src": "w3a-pmi-medan",
+  "text": "A household survey in Medan by the Indonesian Red Cross (PMI), with the American Red Cross, the Climate Centre and the IFRC, found that only 22 per cent of respondents consistently took protective action in extreme heat, and almost 80 per cent took no action on the warnings they received. A warning that arrives is not yet protection."
+ },
+ {
+  "id": "a3PagasaMap",
+  "page": "assessment",
+  "src": "w3a-pagasa",
+  "text": "In the Philippines, PAGASA's iHeatMap, launched in April 2025, gives nationwide, high-resolution gridded heat index information with colour-coded alerts and hourly forecasts, for decisions such as class schedules, road works and heat breaks for outdoor workers."
+ },
+ {
+  "id": "a3IloLankaWbgt",
+  "page": "assessment",
+  "src": "w3a-ilo-lk",
+  "text": "Air temperature alone may understate heat risk in south-western Sri Lanka, where Colombo is, an ILO brief finds, and it suggests WBGT as a sounder basis for occupational safety guidelines in agriculture, construction and transport."
+ },
+ {
+  "id": "a3ThaiDeaths",
+  "page": "assessment",
+  "src": "w3a-dcj-th",
+  "text": "Thailand's Department of Disease Control keeps a surveillance database of heat-related deaths; a study of it for 2018 to 2023 counted 139 deaths, about seven men for every woman, reported mostly among men, outdoor workers, older people and people with underlying conditions, and rising year on year with temperature."
+ },
+ {
+  "id": "a3GhhinSea",
+  "page": "assessment",
+  "src": "w3a-ghhin-sea",
+  "text": "The first GHHIN Southeast Asia Heat Health Forum, held in Singapore in January 2025, named standardised metrics for heat stress and localised climate data among its priorities for early warning and heat governance in the region."
+ },
+ {
+  "id": "a3NepalFundLine",
+  "page": "public-finance",
+  "src": "w3a-ghhin-np",
+  "text": "Nepal's Disaster Management Fund has no dedicated financing line for heat, the GHHIN South Asia Hub report notes; it records that Madhesh Province and five municipalities committed 5 per cent of sectoral budgets to adaptation and disaster risk reduction, with support from the Zurich Climate Resilience Alliance through Practical Action and Mercy Corps."
+ },
+ {
+  "id": "a3NepalMcBudget",
+  "page": "public-finance",
+  "src": "w3a-mc-np",
+  "text": "Mercy Corps' 2025 policy brief on extreme heat in Nepal proposes that governments at all levels set aside pre-approved, dedicated resources for heat preparedness and response, and that the Disaster Management Fund, often used for floods, be expanded to heat-related hazards; it notes that local and provincial governments often lack staff to interpret weather information."
+ },
+ {
+  "id": "a3AdbThaiFinance",
+  "page": "public-finance",
+  "src": "w3a-adb-th",
+  "text": "For Thailand, an ADB report (June 2026) notes that climate finance for heat-specific measures such as cooling centres and green roofs remains scarce, and suggests consistent budget allocations written into five-year plans, added to by development, philanthropic and climate funds; it closes with a proposed road map toward a national heat action plan."
+ },
+ {
+  "id": "a3Nepalgunj",
+  "page": "cooling-spaces",
+  "src": "w3a-ghhin-np",
+  "text": "Nepalgunj's heat action plan, Nepal's first at city level, was developed in 2023 by the sub-metropolitan city with the Nepal Red Cross Society; its measures include community-level cooling centres and restored green spaces."
+ },
+ {
+  "id": "a3SlycanLoom",
+  "page": "home",
+  "src": "w3a-slycan",
+  "text": "In Maruthamunai, Sri Lanka, handloom weaving happens in homes and small workshops, and the April to July heat forces weavers to cut their working hours; only 36% of surveyed workers had natural ventilation and 23% used electric fans, a SLYCAN Trust case study found."
+ },
+ {
+  "id": "a3SlycanColombo",
+  "page": "home",
+  "src": "w3a-slycan",
+  "text": "In Colombo's informal settlements, most surveyed households live in one or two rooms, many under asbestos or tin roofs, and families spend more on electricity and water to cope with the heat, the same organisation's second case study found."
+ },
+ {
+  "id": "a3BracRickshaw",
+  "page": "rest",
+  "src": "w3a-brac-survey",
+  "text": "In a rapid survey in May 2024, BRAC found rickshaw pullers, electric rickshaw drivers and street vendors in urban Bangladesh unable to work their usual hours in the heat; pedal rickshaw pullers worked an average of two hours less a day, a 22% loss in income."
+ },
+ {
+  "id": "a3IloLankaJobs",
+  "page": "rest",
+  "src": "w3a-ilo-lk",
+  "text": "Workplace heat stress cost Sri Lanka the equivalent of over 120,000 more full-time jobs in 2023 than in an average year of the reference period, the ILO estimates, nearly half of them in agriculture; the brief points to regulated work-rest cycles and access to cooling. These are modelled estimates."
+ },
+ {
+  "id": "a3ThaiCane",
+  "page": "rest",
+  "src": "w3a-cane-th",
+  "text": "Sugarcane workers measured over the 2023 harvest in Thailand's Nakhon Sawan Province worked in unsafe heat, against international occupational guidelines, for 73% of working time in the cooler months and 91% in the hottest period, Naresuan University and the University of Manchester report; fewer stalks were cut per hour as heat rose, which means lower income for workers paid by output."
+ },
+ {
+  "id": "a3ConcernFarm",
+  "page": "rest",
+  "src": "w3a-concern-bd",
+  "text": "In Gaibandha and Lalmonirhat, farmers working outdoors with little shade or cooling lose productivity and labour capacity in the heat, and with them crop yields, a 2025 study for Concern Worldwide found from a survey of 576 people, focus groups and interviews."
+ },
+ {
+  "id": "a3DghsTraining",
+  "page": "care",
+  "src": "w3a-dghs-hri",
+  "text": "Bangladesh's National Guideline on Heat-Related Illness (Directorate General of Health Services, with UNICEF, 2024) asks for clinicians, nurses, community health workers and midwives to be trained before the predictable hot months to prevent, diagnose and treat heat illness, and for facilities to prepare for more emergency admissions. This is guidance, not a record of training done."
+ },
+ {
+  "id": "a3ConcernDistance",
+  "page": "care",
+  "src": "w3a-concern-bd",
+  "text": "Rural respondents in the same Bangladesh study lived an average of 4.48 km from the nearest health facility, some up to 28 km, with delays from limited transport that weigh most on older people and children."
+ },
+ {
+  "id": "a3BracChw",
+  "page": "care",
+  "src": "w3a-brac-emergency",
+  "text": "During the April 2024 heat emergency in Bangladesh, BRAC's 50,000 community health workers spread awareness, particularly among families with pregnant mothers, and BRAC's own schools and centres closed for more than 200,000 children and young people."
+ }
+]

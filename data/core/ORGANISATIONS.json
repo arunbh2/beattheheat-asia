@@ -3030,5 +3030,37 @@
     "url": "https://www.downtoearth.org.in/climate-change/heatwaves-may-have-driven-ozone-exposure-linked-to-26500-deaths-in-india-in-2024-finds-iit-study",
     "does": "Researchers linked ground-level ozone during India's 2024 heatwaves to deaths, in a study published in npj Clean Air, showing heat and air pollution working together.",
     "levers": ["readyclinics"]
+  },
+  {
+    "id": "rimes",
+    "role": "asia",
+    "name": "Regional Integrated Multi-Hazard Early Warning System (RIMES)",
+    "url": "https://www.rimes.int/bangladesh-strengthens-heatwave-preparedness-through-impact-based-forecasting-and-sectoral-advisory-development/",
+    "does": "Gives technical help to Bangladesh's meteorological department on impact-based heatwave forecasts: in 2026, district consultations and a training worked on percentile-based thresholds and advisories for each sector.",
+    "levers": ["anticipatory"]
+  },
+  {
+    "id": "slycantrust",
+    "role": "research",
+    "name": "SLYCAN Trust",
+    "url": "https://knowledge.slycantrust.org/post/extreme-heat-impacts-on-urban-informal-settlements-and-the-rural-handloom-sector-in-sri-lanka",
+    "does": "Documents how extreme heat reaches home-based handloom weavers in Maruthamunai and households in Colombo's informal settlements, in two case studies with small surveys.",
+    "levers": []
+  },
+  {
+    "id": "palangmerahindonesia",
+    "role": "asia",
+    "name": "Indonesian Red Cross (Palang Merah Indonesia, PMI)",
+    "url": "https://preparecenter.org/wp-content/uploads/2026/04/IFRC-RCCC-Heat-perception-report-Indonesia-Medan_V2.pdf",
+    "does": "Surveyed households in Medan on how they perceive heat and act on warnings, with the American Red Cross, the Climate Centre and the IFRC.",
+    "levers": ["anticipatory"]
+  },
+  {
+    "id": "concernworldwide",
+    "role": "global",
+    "name": "Concern Worldwide",
+    "url": "https://admin.concern.org.uk/sites/default/files/documents/2025-08/HEAT%20study%20v%2017072025%20FINAL%20with%20frontpage.pdf",
+    "does": "Commissioned a 2025 study of heat exposure, impacts and responses in Gaibandha and Lalmonirhat, Bangladesh, from a survey of 576 people, focus groups and interviews.",
+    "levers": []
   }
 ]

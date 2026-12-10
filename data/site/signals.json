@@ -2131,6 +2131,60 @@
    "history": [
     {"date":"2025-12","stage":"adopted","note":"Memorandum Circular No. 16 of 2025"}
    ]
+  },
+  {
+   "group": "year",
+   "review": {"reviewed":"2026-12-10","due":"2027-03-10"},
+   "id": "sig-indonesia-health-climate-action-plan-2025",
+   "kind": "commitment",
+   "date": "2026-01-22",
+   "title": "Indonesia adopts a climate action plan for the health sector",
+   "summary": "Indonesia's Ministry of Health published its National Action Plan for Climate Change Mitigation and Adaptation in the Health Sector 2025-2030, set by ministerial decree HK.01.07/MENKES/777/2025; its announcement names more frequent and severe heat-related illnesses among the risks the health system prepares for.",
+   "who": "Ministry of Health, Indonesia",
+   "places": ["indonesia"],
+   "levers": ["readyclinics"],
+   "where": "Indonesia",
+   "next": "Delivery: heat-health measures in the plan funded, carried out and reported.",
+   "relevance": {"basis":"interpreted","note":"A climate and health plan; heat-related illness is named in the announcement, and the plan's heat measures were not read here."},
+   "read": "/heat-health-risks/",
+   "sources": [
+    {"id":"src","type":"original","label":"Ministry of Health, Indonesia, National Action Plan for Climate Change Mitigation and Adaptation in the Health Sector 2025-2030","url":"https://kemkes.go.id/eng/national-action-plan-for-climate-change-mitigation-and-adaptation-in-the-health-sector-2025-2030"}
+   ],
+   "deliverables": [
+    {
+     "id": "d-plan",
+     "what": "A national climate action plan for the health sector, 2025-2030",
+     "type": "plan",
+     "milestones": [
+      {"id":"m-adopted","step":"adopted","date":"2026-01-22","note":"Published by the ministry with its decree","evidence":[{"source":"src","establishes":"The announcement names the plan, its decree and heat-related illness among the risks.","terms":["National Action Plan for Climate Change Mitigation and Adaptation in the Health Sector 2025-2030","HK.01.07-MENKES-777-2025","heat-related illnesses"]}]}
+     ],
+     "unknown": ["Heat-specific measures in the plan, their budgets and delivery: not found in the sources checked"],
+     "next": "Heat measures reported as carried out."
+    }
+   ],
+   "stage": "adopted",
+   "history": [
+    {"date":"2026-01-22","stage":"adopted","note":"Published by the ministry with its decree"}
+   ]
+  },
+  {
+   "group": "year",
+   "review": {"reviewed":"2026-12-10","due":"2027-03-10"},
+   "id": "sig-bangladesh-heat-illness-guideline-2024",
+   "kind": "guidance",
+   "date": "2024",
+   "title": "Bangladesh issues a national clinical guideline on heat-related illness",
+   "summary": "Bangladesh's Directorate General of Health Services, with UNICEF, published a National Guideline on Heat-Related Illness, which asks for clinicians, nurses, community health workers and midwives to be trained to prevent, diagnose and treat heat illness, and for facilities to prepare for more emergency admissions. Guidance, not a record of training done.",
+   "who": "Directorate General of Health Services, Bangladesh",
+   "places": ["bangladesh"],
+   "levers": ["readyclinics"],
+   "where": "Bangladesh",
+   "next": "Guidance, not a commitment: watch for training rounds before the hot season, and facilities reporting their preparation.",
+   "relevance": {"basis":"explicit"},
+   "read": "/care-through-heat/",
+   "sources": [
+    {"id":"src","type":"original","label":"Directorate General of Health Services, Bangladesh, with UNICEF, National Guideline on Heat-Related Illness","url":"https://heathealth.info/wp-content/uploads/National-Guideline-on-Heat-Related-Illness_FINAL.pdf"}
+   ]
   }
  ]
 }

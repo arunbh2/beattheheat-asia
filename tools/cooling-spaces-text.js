@@ -65,8 +65,10 @@ const SE = require("../research/2026-12/seforall-heat/claims.js");
 const FO = require("../research/2026-12/five-orgs/claims.js");
 // and the second set of organisations (research/2026-12/heat-orgs-2/claims.js, batch 2026-12-heat-orgs-2)
 const H2 = require("../research/2026-12/heat-orgs-2/claims.js");
-const SE_AT = at => [...SE.on("cooling-spaces"), ...FO.on("cooling-spaces"), ...H2.on("cooling-spaces")].filter(l => l.at === at).map(l => C(l.text, l.terms, l.src));
-EARLIER.push(...[...new Set([...SE.on("cooling-spaces"), ...FO.on("cooling-spaces"), ...H2.on("cooling-spaces")].map(l => l.src))]);
+// every organisation wave in order (tools/org-lines.js), so a later wave needs no change here
+const OL = require("./org-lines.js");
+const SE_AT = at => [...SE.on("cooling-spaces"), ...OL.on("cooling-spaces")].filter(l => l.at === at).map(l => C(l.text, l.terms, l.src));
+EARLIER.push(...[...new Set([...SE.on("cooling-spaces"), ...OL.on("cooling-spaces")].map(l => l.src))]);
 
 // ---------- the evidence, line by line ----------
 const RELIEF = [

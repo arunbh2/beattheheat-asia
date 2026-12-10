@@ -1,0 +1,25 @@
+{
+ "about": "Searches for wave A of briefs/heat-organisations-wave-3-prompt.md (10 December 2026): a web search engine, then each lead read with read.js (named user agent). Leads only; nothing here is evidence until the source check passes it.",
+ "searches": [
+  { "date": "2026-12-10", "where": "web search", "query": "Manila Observatory urban heat Metro Manila study 2024", "kept": [], "note": "Peer-reviewed modelling papers behind publisher paywalls; one already staged (re-manilaobservatory)." },
+  { "date": "2026-12-10", "where": "web search", "query": "IWMI extreme heat Sri Lanka farmers heat stress report", "kept": ["w3a-ilo-lk", "w3a-slycan"], "note": "No IWMI heat document found." },
+  { "date": "2026-12-10", "where": "web search", "query": "ICIMOD heatwave Terai Nepal heat stress 2024", "kept": ["w3a-ghhin-np", "w3a-mc-np"] },
+  { "date": "2026-12-10", "where": "web search", "query": "BRAC heatwave response Bangladesh 2024 heat programme", "kept": ["w3a-brac-emergency", "w3a-brac-survey", "w3a-ghhin-bd"] },
+  { "date": "2026-12-10", "where": "web search", "query": "ADPC urban heat Southeast Asia heat health early warning project", "kept": ["w3a-adb-th", "w3a-ghhin-sea"] },
+  { "date": "2026-12-10", "where": "web search", "query": "RIMES heat early warning Bangladesh Sri Lanka heat index forecast", "kept": ["w3a-rimes-bd"] },
+  { "date": "2026-12-10", "where": "web search", "query": "Philippines heat health action plan Department of Health heat-related illness guidelines 2024 2025", "kept": ["w3a-ph-hews"] },
+  { "date": "2026-12-10", "where": "web search", "query": "Indonesia extreme heat workers study 2024 2025 report heat stress Jakarta outdoor workers", "kept": [], "note": "Conference paper refused automated reading (403)." },
+  { "date": "2026-12-10", "where": "web search", "query": "Thailand heat stress workers TDRI OR Thai Health heat 2024 report", "kept": ["w3a-cane-th"] },
+  { "date": "2026-12-10", "where": "web search", "query": "ISET International urban heat Vietnam OR Thailand OR Indonesia heat resilience report", "kept": [], "note": "No ISET heat document found; Vietnam is not a covered country." },
+  { "date": "2026-12-10", "where": "web search", "query": "Sri Lanka heat index advisory Department of Meteorology heatwave plan National Disaster Management Centre heat 2024", "kept": [], "note": "News reports of advisories only." },
+  { "date": "2026-12-10", "where": "web search", "query": "ZCRA Heat early warning system in Bangladesh current status recommendations pdf", "kept": ["w3a-concern-bd", "w3a-dghs-hri"], "note": "PreventionWeb record refused automated reading (403); a campaigning organisation's issue brief was left out (D1)." },
+  { "date": "2026-12-10", "where": "web search", "query": "icimod.org heat stress heatwave Hindu Kush Himalaya publication", "kept": [], "note": "A 2023 press release quoting named staff; no heat study." },
+  { "date": "2026-12-10", "where": "web search", "query": "Indonesia heat action plan rencana aksi panas ekstrem kota 2025", "kept": ["w3a-kemkes", "w3a-pmi-medan"] },
+  { "date": "2026-12-10", "where": "web search", "query": "Thailand Department of Disease Control heat-related deaths 2024 heatstroke surveillance report", "kept": ["w3a-dcj-th"] },
+  { "date": "2026-12-10", "where": "web search", "query": "iwmi.org heat extreme heat South Asia agriculture water heatwave 2024 2025", "kept": [] },
+  { "date": "2026-12-10", "where": "web search", "query": "UNDRR Country heat policy review Philippines OR Indonesia OR Nepal OR Sri Lanka OR Thailand", "kept": [], "note": "UNDRR pages refused automated reading (403)." },
+  { "date": "2026-12-10", "where": "web search", "query": "Department Memorandum No. 2025-0114 doh.gov.ph heat", "kept": ["w3a-pagasa"], "note": "The memorandum's own text was not found online; news reports only." },
+  { "date": "2026-12-10", "where": "web search", "query": "Philippines DOLE labor advisory heat stress workplace 2024 OR 2025", "kept": [], "note": "Already a Signals record (sig-philippines-heat-stress-advisories-2026)." },
+  { "date": "2026-12-10", "where": "web search", "query": "Sri Lanka extreme heat study 2025 2026 report heat health Colombo", "kept": ["w3a-csf"] }
+ ]
+}

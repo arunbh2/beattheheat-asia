@@ -282,8 +282,10 @@ const SE = require("../research/2026-12/seforall-heat/claims.js");
 const FO = require("../research/2026-12/five-orgs/claims.js");
 // and the second set of organisations (research/2026-12/heat-orgs-2/claims.js, batch 2026-12-heat-orgs-2): CDRI's fellowship on Kathmandu Valley
 const H2 = require("../research/2026-12/heat-orgs-2/claims.js");
+// every organisation wave in order (tools/org-lines.js), so a later wave needs no change here
+const OL = require("./org-lines.js");
 const THIN = { h: "Where records are thin", lede: "Most heat deaths in the region are not recorded as heat. Work read beside the note describes ways to count and map heat risk when records are thin; each line names whose work it is, and an example from outside Asia is labelled as learning from elsewhere.",
-  list: [...SE.on("assessment"), ...FO.on("assessment"), ...H2.on("assessment")].map(l => C(l.text, l.terms, l.src)) };
+  list: [...SE.on("assessment"), ...OL.on("assessment")].map(l => C(l.text, l.terms, l.src)) };
 const TN_LIMIT = "The note offers methods, not a standard, and describes cities as examples. Where Common Shade suggests a starting point, that is the site's own reading: its data are city-wide or modelled and do not replace a local assessment.";
 
 // the lines a page may show (each claim checked); the build names what was held back

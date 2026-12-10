@@ -36,7 +36,9 @@ const SE = require("../research/2026-12/seforall-heat/claims.js");
 const FO = require("../research/2026-12/five-orgs/claims.js");
 // and the second set of organisations (research/2026-12/heat-orgs-2/claims.js, batch 2026-12-heat-orgs-2)
 const H2 = require("../research/2026-12/heat-orgs-2/claims.js");
-const SE_AT = (page, at) => [...SE.on(page), ...FO.on(page), ...H2.on(page)].filter(l => l.at === at).map(l => C(l.text, l.terms, l.src));
+// every organisation wave in order (tools/org-lines.js), so a later wave needs no change here
+const OL = require("./org-lines.js");
+const SE_AT = (page, at) => [...SE.on(page), ...OL.on(page)].filter(l => l.at === at).map(l => C(l.text, l.terms, l.src));
 const TIERS = {
   1: "Official document: a budget, a finance commission report, a regulator's circular or rules, a standard-setter's framework, or a project record",
   2: "Multilateral, industry or company report: a development bank, the IMF or ILO, a rating agency, a reinsurer or a bank's own disclosure",

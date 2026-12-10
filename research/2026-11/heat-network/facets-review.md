@@ -262,3 +262,6 @@ Rows where the record's own words did not settle the draft. Decisions go in `fac
 | elrha | Elrha | PK | country | funder | type from its group |
 | prayas | Prayas (Energy Group) | IN | country | research | type from its group |
 | iitkharagpur | Indian Institute of Technology Kharagpur | IN | country | research | type from its group |
+| rimes | Regional Integrated Multi-Hazard Early Warning System (RIMES) | BD | country | government | type from its group |
+| slycantrust | SLYCAN Trust | LK | country | research | type from its group |
+| concernworldwide | Concern Worldwide | BD | country | ngo | type from its group |

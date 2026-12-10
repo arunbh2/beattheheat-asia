@@ -208,7 +208,7 @@ Developments in Bangladesh tracked on Signals, newest first, with the furthest s
 - [Bangladesh Bank asks lenders for an annual CSR budget](https://beattheheat.asia/signals/#sig-bd-bank-csr-budget-2025) Adopted, reported · latest development September 2025
 - [Bangladesh's climate budget report names heat-related diseases](https://beattheheat.asia/signals/#sig-bangladesh-climate-budget-2025) Finding · latest development 2025
 
-[On Signals, with the evidence](https://beattheheat.asia/signals/?place=bangladesh) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[All 5 for Bangladesh on Signals](https://beattheheat.asia/signals/?place=bangladesh) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ---
 Human edition: https://beattheheat.asia/cities/chattogram/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

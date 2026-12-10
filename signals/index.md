@@ -519,7 +519,7 @@ Read by script from this record's own summary and its derived stage. Progress is
 
 Explore on Common Shade[Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)[Heat action plans](https://beattheheat.asia/actions/#hap)
 
-Showing the 8 newest of 69 records. [See all 69 records on one page](https://beattheheat.asia/signals/all/)
+Showing the 8 newest of 71 records. [See all 71 records on one page](https://beattheheat.asia/signals/all/)
 
 Older records, newest first. Each opens here with its evidence; without JavaScript, on the page of every record.
 
@@ -555,6 +555,7 @@ Older records, newest first. Each opens here with its evidence; without JavaScri
 - [Singapore sets up a Heat Resilience Policy Office and funds heat research](https://beattheheat.asia/signals/all/#sig-singapore-heat-office-2026) Commitment · latest development March 2026
 - [A South Asia climate-health desk and a heat research consortium](https://beattheheat.asia/signals/all/#sig-south-asia-climate-health-desk-2026) Commitment · latest development 20 February 2026
 - [The EU narrows its corporate due diligence directive](https://beattheheat.asia/signals/all/#sig-eu-omnibus-csddd-2026) Commitment · latest development February 2026
+- [Indonesia adopts a climate action plan for the health sector](https://beattheheat.asia/signals/all/#sig-indonesia-health-climate-action-plan-2025) Commitment · latest development 22 January 2026
 - [Adaptation finance covers a fraction of what is needed](https://beattheheat.asia/signals/all/#sig-adaptation-gap-2026) Finding · latest development 2026
 - [Bangkok's heat plan opens 304 cooling centres](https://beattheheat.asia/signals/all/#sig-bangkok-heat-plan-2026) Commitment · latest development 2026
 - [The presidency's health theme: Dynamic and Resilient Health Systems](https://beattheheat.asia/signals/all/#sig-cop31-health-theme-2026) Commitment · latest development 2026
@@ -584,6 +585,7 @@ Older records, newest first. Each opens here with its evidence; without JavaScri
 - [Singapore's Platform Workers Act brings work injury compensation to platform workers](https://beattheheat.asia/signals/all/#sig-singapore-platform-workers-act-2025) Guidance · latest development 2025
 - [A passive-first path for the world's cooling](https://beattheheat.asia/signals/all/#sig-unep-global-cooling-watch-2025) Finding · latest development 2025
 - [Debt, storage and wheat sold below the support price](https://beattheheat.asia/signals/all/#sig-wheat-distress-sales-2025) Finding · latest development 2025
+- [Bangladesh issues a national clinical guideline on heat-related illness](https://beattheheat.asia/signals/all/#sig-bangladesh-heat-illness-guideline-2024) Guidance · latest development 2024
 
 Every record as data: [records.csv](https://beattheheat.asia/signals/records.csv) · [records.json](https://beattheheat.asia/signals/records.json) · the full record with sources, [signals.json](https://beattheheat.asia/data/site/signals.json).
 
@@ -591,11 +593,11 @@ Where the commitments stand
 
 ## From promise to proof, deliverable by deliverable
 
-Of 49 deliverables in 37 commitments tracked here, among 69 records in all (37 commitments, 2 gatherings, 23 findings, 7 guidances). This is a selection of developments the site has checked, not a census of the region.
+Of 50 deliverables in 38 commitments tracked here, among 71 records in all (38 commitments, 2 gatherings, 23 findings, 8 guidances). This is a selection of developments the site has checked, not a census of the region.
 
 - 13
 **Announced** Said in public. A weak signal on its own: announcements happen whether or not anything follows. 2 of these rest on secondary reports only.
-- 23
+- 24
 **Adopted** Made formal: a plan approved, a rule changed, an office set up. 6 of these rest on secondary reports only. 1 not verified by a content check.
 - 8
 **Funded** Money committed to it, whether or not the amount is public. 4 of these rest on secondary reports only.
@@ -614,10 +616,10 @@ Commitment Something an institution has promised or started; it climbs the ladde
 
 Records tracked here for each place, in alphabetical order, and when the weekly search of public feeds last looked for new developments. A low number describes the records kept here, not what a place is doing.
 
-- [4 Bangladesh](https://beattheheat.asia/signals/?place=bangladesh)Searched 21 November 2026
+- [5 Bangladesh](https://beattheheat.asia/signals/?place=bangladesh)Searched 21 November 2026
 - [2 Cambodia](https://beattheheat.asia/signals/?place=cambodia)Searched 21 November 2026
 - [24 India](https://beattheheat.asia/signals/?place=india)Searched 21 November 2026
-- [2 Indonesia](https://beattheheat.asia/signals/?place=indonesia)Searched 21 November 2026
+- [3 Indonesia](https://beattheheat.asia/signals/?place=indonesia)Searched 21 November 2026
 - [0 Lao PDR](https://beattheheat.asia/signals/?place=lao)Searched 21 November 2026
 - [1 Malaysia](https://beattheheat.asia/signals/?place=malaysia)Searched 21 November 2026
 - [0 Myanmar](https://beattheheat.asia/signals/?place=myanmar)Searched 21 November 2026

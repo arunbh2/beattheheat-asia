@@ -5,7 +5,7 @@ updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
-> All 69 records on Signals, newest first, on one page.
+> All 71 records on Signals, newest first, on one page.
 
 Signals
 
@@ -2039,6 +2039,67 @@ Read by script from this record's own summary and its derived stage. Progress is
 
 Explore on Common Shade[Read beside it](https://beattheheat.asia/understand/corporate-esg/#rules)[Heat-safe work](https://beattheheat.asia/actions/#heatrules)
 
+CommitmentLatest development 22 January 2026
+
+### [Indonesia adopts a climate action plan for the health sector](https://beattheheat.asia/signals/#sig-indonesia-health-climate-action-plan-2025)
+
+Ministry of Health, Indonesia Indonesia
+
+Indonesia's Ministry of Health published its National Action Plan for Climate Change Mitigation and Adaptation in the Health Sector 2025-2030, set by ministerial decree HK.01.07/MENKES/777/2025; its announcement names more frequent and severe heat-related illnesses among the risks the health system prepares for.
+
+Heat link: Common Shade's reading A climate and health plan; heat-related illness is named in the announcement, and the plan's heat measures were not read here.
+
+What is tracked (1 deliverable)
+
+#### A national climate action plan for the health sector, 2025-2030 Plan
+
+- AdoptedAdopted, 22 January 2026: original checked
+
+Announced: no separate evidence recorded. Funded and Delivered: not verified in the sources checked. No evaluation found.
+
+Next step, as the sources describe itHeat measures reported as carried out. Commitment made by Ministry of Health, Indonesia.
+
+Evidence, history and what is not known
+
+#### A national climate action plan for the health sector, 2025-2030
+
+- 22 January 2026 **Adopted**. Published by the ministry with its decree
+
+- [Ministry of Health, Indonesia, National Action Plan for Climate Change Mitigation and Adaptation in the Health Sector 2025-2030](https://kemkes.go.id/eng/national-action-plan-for-climate-change-mitigation-and-adaptation-in-the-health-sector-2025-2030) Original
+The announcement names the plan, its decree and heat-related illness among the risks. original checked: checked 10 December 2026 for “National Action Plan for Climate Change Mitigation and Adaptation in the Health Sector 2025-2030”, “HK.01.07-MENKES-777-2025”, “heat-related illnesses”From the checked pageRising temperatures may lead to more frequent and severe heat-related illnesses, particularly among elderly people, with heat-related mortality projected to increase to around 53 deaths per 100,000 population by 2080.
+
+Not known yet
+
+- Heat-specific measures in the plan, their budgets and delivery: not found in the sources checked
+
+What would change this recordHeat measures reported as carried out.
+
+ReviewRecord last reviewed 10 December 2026. Sources last checked 10 December 2026. Next review due 10 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Health and equity reach
+
+**Intended beneficiaries**: Not assessed
+
+**Setting and geography**: Indonesia
+
+**Type of protection**: Healthcare and maternal services
+
+**Equity provisions**: Not assessed
+
+**Who delivers**: Ministry of Health, Indonesia
+
+**Participation or governance**: Not assessed
+
+**Funding stage**: No funding milestone recorded: a policy step is not funded action
+
+**Implementation stage**: Approved or adopted
+
+**Evidence of actual reach**: Not assessed
+
+Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
+
+Explore on Common Shade[Read beside it](https://beattheheat.asia/heat-health-risks/)[Indonesia](https://beattheheat.asia/countries/indonesia/)[Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)
+
 Finding[COP31 watch](https://beattheheat.asia/signals/#cop31)Latest development 2026
 
 ### [Adaptation finance covers a fraction of what is needed](https://beattheheat.asia/signals/#sig-adaptation-gap-2026)
@@ -3278,6 +3339,24 @@ Sources and review
 ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
 Explore on Common Shade[Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/#cold)[India](https://beattheheat.asia/countries/india/)[Shared cold rooms and storage at the farm gate](https://beattheheat.asia/actions/#farmgatecold)[Crop insurance and fair credit](https://beattheheat.asia/actions/#farmcredit)
+
+GuidanceLatest development 2024
+
+### [Bangladesh issues a national clinical guideline on heat-related illness](https://beattheheat.asia/signals/#sig-bangladesh-heat-illness-guideline-2024)
+
+Directorate General of Health Services, Bangladesh Bangladesh
+
+Bangladesh's Directorate General of Health Services, with UNICEF, published a National Guideline on Heat-Related Illness, which asks for clinicians, nurses, community health workers and midwives to be trained to prevent, diagnose and treat heat illness, and for facilities to prepare for more emergency admissions. Guidance, not a record of training done.
+
+What to watchGuidance, not a commitment: watch for training rounds before the hot season, and facilities reporting their preparation.
+
+Sources and review
+
+- [Directorate General of Health Services, Bangladesh, with UNICEF, National Guideline on Heat-Related Illness](https://heathealth.info/wp-content/uploads/National-Guideline-on-Heat-Related-Illness_FINAL.pdf) Originalchecked 10 December 2026
+
+ReviewRecord last reviewed 10 December 2026. Sources last checked 10 December 2026. Next review due 10 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Explore on Common Shade[Read beside it](https://beattheheat.asia/care-through-heat/)[Bangladesh](https://beattheheat.asia/countries/bangladesh/)[Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)
 
 [Back to Signals](https://beattheheat.asia/signals/), with what moved, the filters and the watches.
 

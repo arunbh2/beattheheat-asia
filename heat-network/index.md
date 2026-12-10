@@ -5,7 +5,7 @@ updated: 2026-12-10
 licence: CC BY 4.0
 ---
 
-> 379 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
+> 383 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
 
 Who could we work with?
 
@@ -21,7 +21,7 @@ Organisations already at work, by the part they play.
 
 **Watch: The heat network** · 0:32 · narrated, captions in the picture
 
-379 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
+383 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
 
 [Open the interactive network](https://beattheheat.asia/#network)
 
@@ -171,6 +171,8 @@ Works on: [Heat-safe work](https://beattheheat.asia/actions/#heatrules)
 Non-profit organisationIndiaPublic healthPolicy and governance
 Works on: [Heat action plans](https://beattheheat.asia/actions/#hap), [Cool by design](https://beattheheat.asia/actions/#coolbydesign), [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres)
 [Open opportunities listed on Common Shade (3)](https://beattheheat.asia/opportunities/?org=nrdc-india&rel=all)
+- [Concern Worldwide](https://admin.concern.org.uk/sites/default/files/documents/2025-08/HEAT%20study%20v%2017072025%20FINAL%20with%20frontpage.pdf) (Supply): Commissioned a 2025 study of heat exposure, impacts and responses in Gaibandha and Lalmonirhat, Bangladesh, from a survey of 576 people, focus groups and interviews.
+Non-profit organisationBangladesh
 
 ## Governments and regional bodies in Asia
 
@@ -389,6 +391,12 @@ City or district governmentIndiaPolicy and governance
 - [Asian Disaster Preparedness Center (ADPC)](https://www.adpc.net/urbanheat) (Platform): Works with Southeast Asian cities and governments on urban heat, including a flagship report on urban heat resilience linking science, policy and design.
 UN or multilateral bodyAcross the regionPolicy and governance
 Works on: [Heat action plans](https://beattheheat.asia/actions/#hap), [Green, cool cities](https://beattheheat.asia/actions/#greencity)
+- [Regional Integrated Multi-Hazard Early Warning System (RIMES)](https://www.rimes.int/bangladesh-strengthens-heatwave-preparedness-through-impact-based-forecasting-and-sectoral-advisory-development/) (Supply): Gives technical help to Bangladesh's meteorological department on impact-based heatwave forecasts: in 2026, district consultations and a training worked on percentile-based thresholds and advisories for each sector.
+Government bodyBangladeshClimate, weather and urban heat
+Works on: [Anticipatory action](https://beattheheat.asia/actions/#anticipatory)
+- [Indonesian Red Cross (Palang Merah Indonesia, PMI)](https://preparecenter.org/wp-content/uploads/2026/04/IFRC-RCCC-Heat-perception-report-Indonesia-Medan_V2.pdf) (Supply): Surveyed households in Medan on how they perceive heat and act on warnings, with the American Red Cross, the Climate Centre and the IFRC.
+Red Cross or Red CrescentIndonesiaClimate, weather and urban heat
+Works on: [Anticipatory action](https://beattheheat.asia/actions/#anticipatory)
 
 ## Research and evidence
 
@@ -622,6 +630,8 @@ Works on: [Affordable cooling for the poorest](https://beattheheat.asia/actions/
 - [Indian Institute of Technology Kharagpur](https://www.downtoearth.org.in/climate-change/heatwaves-may-have-driven-ozone-exposure-linked-to-26500-deaths-in-india-in-2024-finds-iit-study) (Supply): Researchers linked ground-level ozone during India's 2024 heatwaves to deaths, in a study published in npj Clean Air, showing heat and air pollution working together.
 Research bodyIndiaPublic healthLink opens a page by someone else
 Works on: [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)
+- [SLYCAN Trust](https://knowledge.slycantrust.org/post/extreme-heat-impacts-on-urban-informal-settlements-and-the-rural-handloom-sector-in-sri-lanka) (Supply): Documents how extreme heat reaches home-based handloom weavers in Maruthamunai and households in Colombo's informal settlements, in two case studies with small surveys.
+Research bodySri LankaBuildings, cities and cooling
 
 ## Working on the ground
 

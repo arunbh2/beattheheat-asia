@@ -105,6 +105,15 @@
    "how": "online"
   },
   {
+   "url": "https://admin.concern.org.uk/sites/default/files/documents/2025-08/HEAT%20study%20v%2017072025%20FINAL%20with%20frontpage.pdf",
+   "label": "Concern Worldwide",
+   "root": "institutions",
+   "org": true,
+   "date": "2025-08",
+   "precision": "month",
+   "how": "url"
+  },
+  {
    "url": "https://adore.ifrc.org/Download.aspx?FileId=724054",
    "label": "Bangladesh Red Crescent Society",
    "root": "financing",
@@ -6093,6 +6102,12 @@
    "org": false
   },
   {
+   "url": "https://knowledge.slycantrust.org/post/extreme-heat-impacts-on-urban-informal-settlements-and-the-rural-handloom-sector-in-sri-lanka",
+   "label": "SLYCAN Trust",
+   "root": "institutions",
+   "org": true
+  },
+  {
    "url": "https://kotakita.org",
    "label": "Kota Kita Foundation",
    "root": "institutions",
@@ -8078,6 +8093,15 @@
    "root": "experience",
    "org": false,
    "date": "2023-07",
+   "precision": "month",
+   "how": "url"
+  },
+  {
+   "url": "https://preparecenter.org/wp-content/uploads/2026/04/IFRC-RCCC-Heat-perception-report-Indonesia-Medan_V2.pdf",
+   "label": "Indonesian Red Cross (Palang Merah Indonesia, PMI)",
+   "root": "institutions",
+   "org": true,
+   "date": "2026-04",
    "precision": "month",
    "how": "url"
   },
@@ -15985,6 +16009,12 @@
    "date": "2024",
    "precision": "year",
    "how": "record"
+  },
+  {
+   "url": "https://www.rimes.int/bangladesh-strengthens-heatwave-preparedness-through-impact-based-forecasting-and-sectoral-advisory-development/",
+   "label": "Regional Integrated Multi-Hazard Early Warning System (RIMES)",
+   "root": "institutions",
+   "org": true
   },
   {
    "url": "https://www.rivm.nl/en/news/national-heatwave-plan-evaluation-substantial-attenuation-in-risk-of-dying-from-heat-since",
