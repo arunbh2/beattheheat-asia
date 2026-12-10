@@ -1,6 +1,6 @@
 # What a second set of organisations has done on extreme heat, read into the site
 
-**Implementation brief, written for the agent that will carry it out. Status: drafted on 10 December 2026 at the owner's request ("learn everything that these organisations have done on extreme heat, use it to enhance every aspect of the site to which it is relevant, reference them, add to the evidence base; no separate page for any of them"; and "see if you can add from the Climate Impact Lab's El Niño heat mortality tracker into the El Niño tracker and El Niño sections"). Section 8 holds the decisions the owner is asked to make before Phase 1. Nothing here reaches a page until they are answered.**
+**Implementation brief, written for the agent that will carry it out. Status: drafted on 10 December 2026 at the owner's request ("learn everything that these organisations have done on extreme heat, use it to enhance every aspect of the site to which it is relevant, reference them, add to the evidence base; no separate page for any of them"; and "see if you can add from the Climate Impact Lab's El Niño heat mortality tracker into the El Niño tracker and El Niño sections"). The owner answered section 8 on 10 December 2026: D1, D5 and D6 agreed; D2, D3, D4, D7 and D8 set aside for now, so the work that depends on them is on hold (section 8); Tufts University added to group A.**
 
 It follows the first wave, `briefs/five-organisations-heat-prompt.md` (SEEDS, CEEW, WRI, C40, Socratus; merged as PR 472). Its rules, pipeline and decisions D3 to D6 carry over unless section 8 says otherwise.
 
@@ -15,6 +15,7 @@ The organisations, as the owner gave them, in four groups:
 - Cornell University ILR School, https://www.ilr.cornell.edu (its Global Labor Institute is already in the heat network)
 - Coalition for Disaster Resilient Infrastructure (CDRI), https://cdri.world/
 - CLASP, https://www.clasp.ngo
+- Tufts University, https://www.tufts.edu/ (added by the owner on 10 December 2026; its schools and centres, such as those working on humanitarian response, nutrition and food systems, global health or the environment, are read only where their published work names heat)
 
 **B. Climate Impact Lab and its data**
 - Climate Impact Lab, https://impactlab.org/
@@ -72,6 +73,7 @@ Phase 0 counts this with `research/2026-12/heat-orgs-2/baseline.js` into `BASELI
 | GDPCIR dataset | none | none | Tool Finder has no record |
 | Parliament of India | n/a | several batches | Signals records cite it |
 | NDMA and SDMAs | Kerala and Karnataka SDMAs have records | several batches | Tool Finder has one; Signals records cite them; the India HAP archive holds the plans |
+| Tufts University | none | none found | none found |
 | Gavi, PEPFAR, Global Fund | none (a "Global Fund for Community Foundations" record is a different body) | one batch mentions Gavi | none |
 
 What this suggests:
@@ -128,6 +130,7 @@ Everything dated December 2020 to December 2026 (the first wave's D6), on heat, 
 | Climate Group | state and regional government networks and their heat or adaptation commitments in covered countries; India programmes |
 | CDRI | infrastructure resilience to extreme heat (power, transport, health facilities); fellowships and studies; member country commitments |
 | CLASP | fans, air conditioners and efficient cooling in covered countries; market and standards studies; off-grid cooling |
+| Tufts University | heat in the work of its schools and centres in covered countries: humanitarian and livelihood studies, nutrition and food systems under heat, heat and health, urban and environmental research; peer-reviewed papers with a Tufts affiliation (Europe PMC, Crossref) |
 | Climate Impact Lab | heat mortality and labour estimates; the Adaptation Inventory; the El Niño tracker (4.6); methods papers (with Europe PMC for the peer-reviewed ones) |
 | GDPCIR | the dataset's scope, resolution, scenarios, licences and documented limits, for a Tool Finder record and for Heat futures' sources section |
 | Parliament | questions and answers on heatwaves, heat stroke deaths, heat action plans, notified disaster status, labour and heat, cooling; standing committee reports that name heat |
@@ -192,7 +195,7 @@ The page wording "Super El Niño" is the lab's term. The site uses the outlook r
 
 | Surface | What goes there (likely sources) | How |
 |---|---|---|
-| Workplace heat law (`/act/workplace-heat-law/`), factory, construction, kiln, market and cotton guides | ILO conventions, codes and guidance that name heat; Cornell and ILO studies of heat at work; Jan Sahas and People's Courage International on informal and migrant workers | text-module lines with terms, `{ over: key }` where an ILO primary text replaces a summary; the guides' `claims.json` with `checked` ids |
+| Workplace heat law (`/act/workplace-heat-law/`), factory, construction, kiln, market and cotton guides | ILO conventions, codes and guidance that name heat; Cornell, ILO and Tufts studies of heat at work; Jan Sahas and People's Courage International on informal and migrant workers | text-module lines with terms, `{ over: key }` where an ILO primary text replaces a summary; the guides' `claims.json` with `checked` ids |
 | Health and equity pages (`/rest-without-losing-income/`, `/home-is-also-the-workplace/`, `/care-through-heat/`) | worker-voice findings, helplines, income loss | `CLAIMS` in `tools/health-equity-text.js` |
 | The cooling trap and India's cooling sector | CLASP on fans, air conditioners and standards | `SE_AT` in `tools/system-lenses-text.js`; `tools/heat-reports-text.js` |
 | Heat and security, heat economy (`/heat-economy/`) | CDRI on infrastructure (power, health facilities) under heat; Climate Impact Lab cost and labour estimates as modelled | text modules; a flows or protections file for the economy, figures in their frame |
@@ -201,7 +204,7 @@ The page wording "Super El Niño" is the lab's term. The site uses the outlook r
 | How heat became visible | Parliament questions as a record of heat entering public account, by year | the `HEAT_VISIBILITY` pipeline (`convert.js` and its `edits.json`), never by hand |
 | Heat futures and the Tool Finder | GDPCIR as a dataset record and a named source beside the CCKP ensemble (not replacing it); Climate Impact Lab tools; the El Niño tracker | `research/2026-11/heat-tools/additions-heat-orgs-2.json` through `apply.js`; Heat futures' sources section only |
 | El Niño pages | section 4.6 | `data/site/enso-outlook.json`, `tools/enso-outlook.js`, `tools/check-enso.js` |
-| Evidence map | peer-reviewed papers (Climate Impact Lab, Cornell, ILO-affiliated) with `result_kind` and `transfer` | `data/evidence/inbox/2026-12-heat-orgs-2.json` by `apply.js`, passed sources only |
+| Evidence map | peer-reviewed papers (Climate Impact Lab, Cornell, Tufts, ILO-affiliated) with `result_kind` and `transfer` | `data/evidence/inbox/2026-12-heat-orgs-2.json` by `apply.js`, passed sources only |
 | Heat network | records for organisations with checked heat work in a covered country (D5); `does` lines from their own words | `ORGANISATIONS.json`, `ORG_SIDE.json`, `facets-edits.json`, then `research/2026-11/heat-network/apply.js` and `research/2026-11/opportunities/registry.js` |
 | Learning agenda and gaps tracker | open questions they name | `data/site/learning.json`, by hand, dated |
 | India HAP archive | not here: plans found are listed in `MAP.md` for the next replacement | none |
@@ -212,11 +215,11 @@ No new page, hub entry or menu item. A new section on an existing page only wher
 1. **Phase 0.** Identity, `BASELINE.md`, the People's Courage International check, licences for GDPCIR. Research files only.
 2. **Phase 1.** Discovery by organisation, logged and screened.
 3. **Phase 2.** Stage, verify, gate, outcomes.
-4. **Phase 3a.** El Niño (section 4.6), first, since it is time-bound: the current event runs to about April 2027.
-5. **Phase 3b.** Work and workers (ILO, Cornell, Jan Sahas, People's Courage International).
-6. **Phase 3c.** Cooling, infrastructure and futures (CLASP, CDRI, Climate Impact Lab, GDPCIR).
-7. **Phase 3d.** Indian public record (Parliament, NDMA, SDMAs) into Signals, public finance, the national scaffold and heat visibility.
-8. **Phase 3e.** Delivery models and remaining organisations (Climate Group, Palladium, group D), heat network, evidence map.
+4. **Phase 3a.** El Niño (section 4.6). **On hold** while D3 is set aside; when the owner returns to it, it goes first, since the current event runs to about April 2027.
+5. **Phase 3b.** Work and workers (ILO, Cornell, Jan Sahas, People's Courage International, and Tufts where its work is on heat at work).
+6. **Phase 3c.** Cooling, infrastructure, food and futures (CLASP, CDRI, Climate Impact Lab, GDPCIR, and Tufts where its work is on food, health or cities under heat).
+7. **Phase 3d.** Indian public record (Parliament, NDMA, SDMAs). **On hold** while D2 and D4 are set aside.
+8. **Phase 3e.** Remaining organisations (Climate Group, Palladium), heat network, evidence map. Group D is **on hold** while D7 and D8 are set aside.
 9. **Phase 4.** `MAP.md`, `dropped.md`, the baseline difference, growth entries and a report with live links.
 
 Each PR runs `node tools/build-static.js`, then the full `node tools/check-all.js` before merging, and `cd workers/api && npm test` where an API record changed. Merge once checks pass, wait for the Pages deploy, check the live pages. Don't push while a workflow that commits its results back is running.
@@ -230,18 +233,25 @@ Each PR runs `node tools/build-static.js`, then the full `node tools/check-all.j
 - `npm run lint:editorial`, `check-enso`, the card-field and API-field checks, the Signals checks and the full check-all pass.
 - A person reads every new line against its source passage before each Phase 3 merge. The merge is the sign-off.
 
-## 8. Decisions for the owner (open)
+## 8. The owner's decisions (10 December 2026)
 
-Each has a recommendation the agent follows if the owner agrees.
-- **D1. People's Courage International.** Confirm it is the organisation at peoplescourageinternational.org that you mean, with no other body of the same name in mind. *Recommendation: confirm from its own site in Phase 0 and stop if anything is unclear.*
-- **D2. Which SDMAs.** All states and union territories, or the heat-exposed states first. *Recommendation: start with the states whose plans are in the India HAP archive, then widen.*
-- **D3. The El Niño tracker's country figures.** Show each covered country's modelled figure on its own (as in 4.6), or only the lab's global statement with a link. *Recommendation: per country, one at a time, labelled modelled, with the limits; no figure on city pages unless stated for the state.*
-- **D4. Parliament.** Answers to questions and committee reports only, with no member named. *Recommendation: yes; debates left out.*
-- **D5. New heat network records** (Palladium, Climate Group, People's Courage International, CDRI, Climate Impact Lab). *Recommendation: a record only where its checked heat work is in a covered country.*
-- **D6. Scope inside large institutions** (ILO, Cornell, CDRI). *Recommendation: heat-specific outputs, plus general work only where a heat document rests on it.*
-- **D7. Global health delivery models.** Where they may appear. *Recommendation: one labelled note, "Learning from another field: how global health organised delivery", on the national heat plan workbook and the public finance lens, with each programme's features in its own words and what it is not; no figures; no claim that heat copy it.*
-- **D8. The deck.** Share it if slide 10 holds more than the names, so lines can rest on its exact words.
-- **D9. Time window.** Keep December 2020 to December 2026, as in the first wave. *Recommendation: yes; the tracker and Parliament answers will mostly be 2024 to 2026.*
+Agreed:
+- **D1. People's Courage International.** It is the organisation at peoplescourageinternational.org. Phase 0 records the passage from its own site that says what it does.
+- **D5. New heat network records.** A record only where an organisation's checked heat work is in a covered country. Its `does` line comes from its own checked words.
+- **D6. Scope inside large institutions** (ILO, Cornell, CDRI, and Tufts, added). Heat-specific outputs, plus general work only where a heat document rests on it.
+- **Tufts University** joins group A.
+
+Set aside for now (the owner's words: "ignore this for now"). The work that depends on each stays on hold. Discovery may log what it meets, but nothing is staged or reaches a page for these until the owner returns to them:
+- **D2. Which SDMAs** (Phase 3d).
+- **D3. The El Niño tracker's figures** (section 4.6 and Phase 3a, including its Tool Finder record and any change to `data/site/enso-outlook.json`).
+- **D4. Parliament** (Phase 3d).
+- **D7. Gavi, PEPFAR and the Global Fund** (group D).
+- **D8. The deck** (group D).
+
+Not raised again:
+- **D9. Time window.** Carries over from the first wave: December 2020 to December 2026.
+
+In scope now: group A (Palladium, Climate Group, Jan Sahas, People's Courage International, the ILO, Cornell ILR, CDRI, CLASP, Tufts), and group B without the tracker (Climate Impact Lab's other research and tools, and the GDPCIR dataset for the Tool Finder and Heat futures' sources).
 
 ## 9. Files this work creates or touches
 - New research folder: `research/2026-12/heat-orgs-2/` (`baseline.js`, `BASELINE.md`, `search-log.json`, `items.json`, `claims.js`, `stage.js`, `gate.js`, `outcome.js`, `apply.js`, `signals.js`, `MAP.md`, `dropped.md`).
