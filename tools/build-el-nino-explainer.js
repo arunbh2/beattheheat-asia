@@ -60,7 +60,7 @@ module.exports = function elNinoExplainer({ page, write, esc, hero, V }) {
   const today = new Date().toISOString().slice(0, 10);
   const e = s => esc(s);
   const ext = (u, l) => `<a href="${e(u)}" target="_blank" rel="noopener">${e(l)}<span class="visually-hidden"> (opens in a new tab)</span></a>`;
-  const C = JSON.parse(fs.readFileSync(path.join(ROOT, "research", "2026-11", "enso-asia", "claims.json"), "utf8"));
+  const C = EO.load().C; // both shared El Niño batches (enso-asia, enso-update)
   const claimSrc = id => { const c = C.claims.find(x => x.id === id); if (c) return [...new Set(c.rests_on.map(r => r[0]))].map(k => SRC[k]);
     const cc = require(path.join(ROOT, "research", "2026-11", "el-nino-cities", "claims.json")).claims.find(x => x.id === id); return cc ? [...new Set(cc.rests_on.map(r => r[0]))].map(k => SRCc[k]) : []; };
   const cite = ids => { const seen = new Set(), list = ids.flatMap(claimSrc).filter(s => s && !seen.has(s.url) && seen.add(s.url));
