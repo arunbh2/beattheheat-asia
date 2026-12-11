@@ -13604,7 +13604,7 @@
   "changed": "2026-12-11"
  },
  "/actions/": {
-  "hash": "090a7eaf50260cc7",
+  "hash": "0228de054d38cada",
   "changed": "2026-12-11"
  },
  "/approach/": {
@@ -13820,8 +13820,8 @@
   "changed": "2026-12-10"
  },
  "/corrections/": {
-  "hash": "f3e5aed4fc5a95bd",
-  "changed": "2026-12-10"
+  "hash": "93c9779b5c778771",
+  "changed": "2026-12-11"
  },
  "/cotton-and-heat/": {
   "hash": "b365ae719b168c7b",
@@ -13932,7 +13932,7 @@
   "changed": "2026-12-11"
  },
  "/heat-assembly/": {
-  "hash": "a087009514eb9a7c",
+  "hash": "e1a3635e4ec4e64b",
   "changed": "2026-12-11"
  },
  "/heat-economic-risk/": {
@@ -14764,7 +14764,7 @@
   "changed": "2026-12-11"
  },
  "/heat-network/": {
-  "hash": "b98c4bb2fefa90e0",
+  "hash": "e58d1a75cc3b5abe",
   "changed": "2026-12-11"
  },
  "/heat-risk-assessment/": {
@@ -14956,8 +14956,8 @@
   "changed": "2026-11-30"
  },
  "/join/": {
-  "hash": "150465899076b4c9",
-  "changed": "2026-11-14"
+  "hash": "a8f60c954d645f85",
+  "changed": "2026-12-11"
  },
  "/kiln-heat/": {
   "hash": "d1c40f2786166263",
@@ -14972,7 +14972,7 @@
   "changed": "2026-11-26"
  },
  "/live-through-a-heatwave/": {
-  "hash": "175fe76f512d0fc1",
+  "hash": "aef0e3542ac05b5b",
   "changed": "2026-12-11"
  },
  "/living-knowledge/": {
@@ -16028,8 +16028,8 @@
   "changed": "2026-12-11"
  },
  "/privacy/": {
-  "hash": "d5d663658ec132b2",
-  "changed": "2026-12-06"
+  "hash": "56f06e13aafb42a8",
+  "changed": "2026-12-11"
  },
  "/resources/": {
   "hash": "a08671d2bf20c1da",
@@ -16056,7 +16056,7 @@
   "changed": "2026-11-19"
  },
  "/signals/": {
-  "hash": "c66cdae0f4b051d1",
+  "hash": "c0203acdc8a4245c",
   "changed": "2026-12-11"
  },
  "/signals/all/": {

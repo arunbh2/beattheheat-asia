@@ -18,8 +18,7 @@ Every decision elevates the reader's experience (UX), the maintainer's experienc
 ## Hard rules
 1. **Zero budget.** GitHub Pages only: no paid APIs, servers, databases or accounts.
 2. **No new dependencies without asking.** Pages are plain HTML, CSS and vanilla JS. The Node scripts in `tools/` generate the pages, and the output is committed. Ask before adding any library to pages or tools.
-3. **Privacy first.** Visitor input stays in the browser (localStorage or the URL). Already in use, and nothing else without asking:
-   - Google Fonts
+3. **Privacy first.** Visitor input stays in the browser (localStorage or the URL). Fonts are served from the site itself (`/fonts/`: WOFF2 files and `fonts.css` for Anton, Hanken Grotesk and Newsreader, `noto.css` for the Arabic, Sinhala and Thai titles on /how-heat-is-reported/, each family's OFL licence beside them); no page loads a font service (the owner's decision, 11 December 2026, after a GDPR review). Already in use, and nothing else without asking:
    - GoatCounter, cookieless analytics (`SITE_ANALYTICS` in data.js)
    - Open-Meteo and data.gov.sg (live heat)
    - Europe PMC (recent papers on /news/, a fixed search in `news.js`)
