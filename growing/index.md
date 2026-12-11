@@ -5,7 +5,7 @@ updated: 2026-12-11
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 172 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 173 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-172 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+173 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -79,6 +79,23 @@ See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-1
 [See what moved on Signals](https://beattheheat.asia/signals/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Signals%20brought%20up%20to%20date%3A%20ILO%20experts'%20conclusions%2C%20the%20Lancet%20Countdown%2C%20a%20garment%20factory%20heat%20pilot%2C%20Singapore's%20measures%20in%20force&ref=g-signals-update-2026-12#way-share)
+
+Tool improved · Institutions and plans
+
+### A watch on Signals for the 2027 hot season
+
+Added 11 December 2026 · The 2027 hot season watch opened on Signals 11 December 2026
+
+Why it matters our readingSignals opens a watch for South and Southeast Asia's 2027 hot season, with El Niño conditions forecast to continue into it: heat warnings, heat action plans, workplace rules, payouts, health and care services, and power and water, each added at the step its source shows, with dated check-ins to the end of June 2027.
+
+- South and Southeast Asia
+
+ReviewA plan, a warning system or a rule in force is not protection reached; each item enters at the step its source shows, and the closing synthesis follows a review after the cut-off..
+
+[Follow the hot season watch](https://beattheheat.asia/signals/#hot-season-2027)
+[Signals](https://beattheheat.asia/signals/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20watch%20on%20Signals%20for%20the%202027%20hot%20season&ref=g-hot-season-watch-2027#way-share)
 
 Connection documented · Financing
 

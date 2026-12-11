@@ -119,6 +119,15 @@ ok(psg.every(r => r.kind === "content" && Object.keys(r.passages).every(t => r.t
     ok(read("llms-full.txt").includes(cop.synthesis.text.slice(0, 80)), "COP31 watch: llms-full.txt carries the closing synthesis");
   }
 }
+// every open watch has its own section after the El Niño watch, and every record a check-in names exists and is linked
+for (const g of R.groups.filter(x => x.checkins && !x.synthesis)) {
+  const sec = main.match(new RegExp(`<section class="sg-cop" id="${g.id}"[\\s\\S]*?</div></section>`));
+  ok(sec, `${g.label}: a section with id ${g.id} (tools/build-signals.js)`);
+  ok(main.indexOf('id="el-nino-watch"') < main.indexOf(`id="${g.id}"`), `${g.label}: sits below the El Niño watch`);
+  ok(g.scope && g.cutoff && (g.watching || []).length, `${g.label}: has a scope, a cut-off and what it follows`);
+  ok([...(g.follows || []), ...g.checkins.flatMap(c => c.added)].every(id => R.signals.some(s => s.id === id) && sec && sec[0].includes(`href="#${id}"`)), `${g.label}: every record it names exists and is linked`);
+  ok(main.includes(`<a href="#${g.id}">`), `${g.label}: in the jump links under What moved`);
+}
 // the next step on a card restates the record's own fields
 ok((all.match(/class="sg-nextstep"/g) || []).length > 0, "cards: open deliverables show their next step");
 const feedX = read("signals/feed.xml"), cal = read("signals/calendar.ics");

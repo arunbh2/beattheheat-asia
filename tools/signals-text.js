@@ -77,9 +77,11 @@ function md(SITE) {
     if (g.when) L.push(g.when + ".");
     if (g.scope) L.push(`Scope: ${g.scope} Review cut-off: ${date(g.cutoff)}.`);
     if (g.watching) L.push("Following: " + g.watching.join(", ") + ".");
+    if ((g.follows || []).length) L.push(`Already followed: ${g.follows_note || ""} (${g.follows.join(", ")})`);
     if (g.reading) L.push(`${g.reading.label}: ${g.reading.text}`);
     if (g.checkins) L.push("Check-ins: " + g.checkins.map(c => `${date(c.date)}, ${c.label}: ${c.note} (${c.added.join(", ")})`).join("; "));
-    if (g.checkins) L.push("Closing synthesis: " + (g.synthesis ? g.synthesis.text : NO_SYNTHESIS));
+    if (g.checkins) L.push("Closing synthesis: " + (g.synthesis ? g.synthesis.text : (g.pending || NO_SYNTHESIS)));
+    if (g.note) L.push(g.note);
     for (const s of D.byGroup[g.id]) L.push(record(s, C, today));
   }
   return L.join("\n\n");

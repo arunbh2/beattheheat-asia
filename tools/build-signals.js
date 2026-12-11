@@ -3,7 +3,7 @@
 // filled bar: evidence at one step does not stand in for the steps before it), then, folded, every milestone with the
 // sources it rests on, what each source establishes and whether the site's source check confirmed it, what is unknown,
 // the next evidence that would change the record, and when it was reviewed. Findings, gatherings and guidance keep their
-// own shape and never climb the ladder. The COP31 watch keeps its scope, cut-off and dated check-ins, and links to records
+// own shape and never climb the ladder. Each watch (COP31, the 2027 hot season) keeps its scope, cut-off and dated check-ins, and links to records
 // rather than repeating them. Every record and milestone has a stable anchor.
 // With no script, everything is on the page in order of latest development. signals/signals.js adds the finder (search,
 // filters and views kept in the URL), saved records (this browser only), a print briefing and a text download.
@@ -27,6 +27,7 @@ const PLACE = { region: "South and Southeast Asia", bangladesh: "Bangladesh", in
 const STATE_MARK = { confirmed: "✓", reported: "◐", unverified: "○", scheduled: "◷", none: "–", na: "·" };
 
 function render(esc, ctx) {
+  const WATCHES = Object.fromEntries(J("data/site/signals.json").groups.filter(g => g.checkins).map(g => [g.id, g.label]));
   const ENSO_FINDING = JSON.parse(require("fs").readFileSync(require("path").join(__dirname, "..", "data", "site", "enso-outlook.json"), "utf8")).finding;
   const e = s => esc(s).replace(/ °C/g, " °C");   // a figure and its unit stay on one line
   const ext = (u, l) => `<a href="${e(u)}" target="_blank" rel="noopener">${e(l)}<span class="visually-hidden"> (opens in a new tab)</span></a>`;
@@ -99,7 +100,7 @@ function render(esc, ctx) {
     for (const d of ds) for (const c of SM.checklist(d, s, ctx.CHECKS, ctx.today)) if (/confirmed|reported|unverified/.test(c.status)) { rungs.add(c.rung); states.add(c.status); }
     const nextMs = up.find(u => u.kind === "milestone"), checked = lastChecked(s);
     return `<article class="sg-card sg-card--${s.kind}" id="${e(s.id)}" data-kind="${e(s.kind)}" data-group="${e(s.group)}" data-places="${e((s.places || []).join(" "))}" data-levers="${e((s.levers || []).join(" "))}" data-topics="${e((s.topics || []).join(" "))}" data-pops="${e((s.populations || []).join(" "))}" data-latest="${e(latest)}" data-due="${e((s.review || {}).due || "")}" data-up="${e(nextMs ? nextMs.date : "")}" data-rungs="${[...rungs].join(" ")}" data-states="${[...states].join(" ")}">
-      <p class="sg-meta"><span class="sg-kind sg-kind--${s.kind}">${e(k.label)}</span>${s.group === "cop31" ? `<a class="sg-tag sg-tag--watch" href="#cop31">COP31 watch</a>` : ""}<span class="sg-meta__d">Latest development ${time(latest)}</span></p>
+      <p class="sg-meta"><span class="sg-kind sg-kind--${s.kind}">${e(k.label)}</span>${WATCHES[s.group] ? `<a class="sg-tag sg-tag--watch" href="#${e(s.group)}">${e(WATCHES[s.group])}</a>` : ""}<span class="sg-meta__d">Latest development ${time(latest)}</span></p>
       <h3 class="sg-h"><a href="#${e(s.id)}">${e(s.title)}</a></h3>
       <p class="sg-who">${e(s.who)} <span aria-hidden="true">·</span> ${e(s.where)}</p>
       <p class="sg-sum">${e(s.summary)}</p>
@@ -126,7 +127,8 @@ module.exports = function signals({ page, write, esc, hero }) {
   const D = T.load(), today = new Date().toISOString().slice(0, 10), ctx = context(today), card = render(esc, ctx), e = s => esc(s);
   const O = SM.overview(D, ctx.CHECKS, today), B = O.buckets;
   const sorted = D.signals.slice().sort((a, b) => SM.key(SM.latest(b, today)).localeCompare(SM.key(SM.latest(a, today))) || a.id.localeCompare(b.id));
-  const cop = D.groups.find(g => g.id === "cop31");
+  // event and season watches: every group with dated check-ins, open ones first, a closed one folded below
+  const watches = D.groups.filter(g => g.checkins).sort((a, b) => (a.synthesis ? 1 : 0) - (b.synthesis ? 1 : 0));
   // what moved, and the feed and calendar for following it (tools/signals-feeds.js)
   const F = require("./signals-feeds.js"), MV = F.moved(D, today, s => T.kindOf(s).label), ENSO = J("data/site/enso-outlook.json");
   fs.writeFileSync(path.join(ROOT, "signals", "feed.xml"), F.atom(D, today, T.LEDE));
@@ -155,7 +157,7 @@ module.exports = function signals({ page, write, esc, hero }) {
     ${MV.past.length ? `<ol class="sg-mv">${MV.past.slice(0, MAXMV).map(mvItem).join("")}</ol>${MV.past.length > MAXMV ? `<p class="sg-small">${MV.past.length - MAXMV} more dated in the same ${F.WINDOW} days are in the records below.</p>` : ""}` : `<p>${e(T.MOVED_NONE(F.WINDOW))}</p>`}
     ${MV.ahead.length || enNext ? `<h3 class="sg-h3">Coming up</h3><ol class="sg-mv sg-mv--ahead">${MV.ahead.map(m => mvItem(Object.assign({}, m, { what: m.what + " (scheduled)" }))).join("")}${enNext ? `<li><time datetime="${e(enNext.next)}">${e(SM.date(enNext.next))}</time><span class="sg-mv__what">Next bulletin</span><a href="#el-nino-watch">${e(enNext.issuer)}, ${e(enNext.bulletin)}</a></li>` : ""}</ol><p class="sg-small">${e(T.AHEAD_NOTE)}</p>` : ""}
     <p class="sg-follow"><span class="sg-lab">Follow without an account</span><a href="/signals/feed.xml" type="application/atom+xml">Feed of records (Atom)</a><a href="/signals/calendar.ics" type="text/calendar">Calendar of scheduled dates (${CAL.n})</a><a href="/whats-new/">The monthly briefing</a></p>
-    <nav class="sg-jump" aria-label="On this page"><a href="#records">Every record</a><a href="#where">Where commitments stand</a><a href="#el-nino-watch">El Niño watch</a><a href="#cop31">${cop.synthesis ? "COP31 watch (closed)" : "COP31 watch"}</a><a href="#sg-method">How records are kept</a></nav>
+    <nav class="sg-jump" aria-label="On this page"><a href="#records">Every record</a><a href="#where">Where commitments stand</a><a href="#el-nino-watch">El Niño watch</a>${watches.map(g => `<a href="#${e(g.id)}">${e(g.label)}${g.synthesis ? " (closed)" : ""}</a>`).join("")}<a href="#sg-method">How records are kept</a></nav>
   </div></section>`;
   const opt = (v, l) => `<option value="${e(v)}">${e(l)}</option>`;
   const placesUsed = [...new Set([...D.signals.flatMap(s => s.places || []), ...Object.keys(require("./signals-harvest.js").PLACES)])].sort((a, b) => a === "region" ? -1 : b === "region" ? 1 : (PLACE[a] || a).localeCompare(PLACE[b] || b)).filter((p, i, a) => a.indexOf(p) === i);
@@ -172,7 +174,20 @@ module.exports = function signals({ page, write, esc, hero }) {
       <li><a href="/signals/?place=region"><b>${D.signals.filter(s => (s.places || []).includes("region")).length}</b> ${e(T.COV_REGION)}</a><span>${LS.region ? `${e(T.COV_SEARCHED)} ${e(SM.date(LS.region))}` : e(T.COV_NOT_YET)}</span></li></ul></div>`;
   const overview = `<ol class="sg-ov">${[...SM.RUNGS, "none"].filter(r => r !== "none" || B.none.n).map(r => `<li${B[r].n ? "" : ' class="is-empty"'}><span class="sg-ov__n">${B[r].n}</span>
         <span class="sg-ov__l"><b>${r === "none" ? "No step with evidence yet" : e(SM.RUNG_LABEL[r])}</b>${r === "none" ? "" : ` <span>${e(D.ladder.find(l => l.id === r).means)}</span>`}${B[r].reportedOnly ? ` <span class="sg-ov__f">${B[r].reportedOnly} of these rest${B[r].reportedOnly === 1 ? "s" : ""} on secondary reports only.</span>` : ""}${B[r].unverified ? ` <span class="sg-ov__f">${B[r].unverified} not verified by a content check.</span>` : ""}</span></li>`).join("")}</ol>`;
-  const checkins = (cop.checkins || []).map(c => `<li><p><b>${time2(c.date)} · ${e(c.label)}</b> ${e(c.note)}</p><ul>${c.added.map(id => { const s = D.signals.find(x => x.id === id); return `<li><a href="#${e(id)}">${e(s.title)}</a> <span class="sg-tag">${e(T.kindOf(s).label)}</span></li>`; }).join("")}</ul></li>`).join("");
+  const checkinsOf = g => (g.checkins || []).map(c => `<li><p><b>${time2(c.date)} · ${e(c.label)}</b> ${e(c.note)}</p><ul>${c.added.map(id => { const s = D.signals.find(x => x.id === id); return `<li><a href="#${e(id)}">${e(s.title)}</a> <span class="sg-tag">${e(T.kindOf(s).label)}</span></li>`; }).join("")}</ul></li>`).join("");
+  const watchSection = g => `<section class="sg-cop" id="${e(g.id)}" aria-labelledby="${e(g.id)}-h"><div class="container">
+    ${g.synthesis ? `<details class="sg-cop__fold" id="${e(g.id)}-fold"><summary><span class="sg-cop__when">${e(g.when || "")}</span><h2 class="sg-h2" id="${e(g.id)}-h">${e(g.label)} (closed)</h2><span class="sg-cop__hint">${e(g.fold_hint ? g.fold_hint : T.FOLD_HINT((g.checkins || []).length))}</span></summary>` : `<p class="sg-cop__when">${e(g.when || "")}</p>
+    <h2 class="sg-h2" id="${e(g.id)}-h">${e(g.label)}</h2>`}
+    <p class="sg-cop__p">${e(g.intro)}</p>
+    <dl class="sg-cop__dl"><dt>Scope</dt><dd>${e(g.scope)}</dd><dt>Review cut-off</dt><dd>${time2(g.cutoff)}. Developments after this date are not yet reflected.</dd>
+      <dt>Following</dt><dd>${g.watching.map(w => `<span class="sg-chip">${e(w)}</span>`).join(" ")}</dd></dl>
+    ${(g.follows || []).length ? `<p class="sg-cop__p"><b>Already followed.</b> ${e(g.follows_note || "")}</p><div class="sg-checkins"><ul>${g.follows.map(id => { const s = D.signals.find(x => x.id === id); return `<li><a href="#${e(id)}">${e(s.title)}</a> <span class="sg-tag">${e(T.kindOf(s).label)}</span></li>`; }).join("")}</ul></div>` : ""}
+    ${g.reading ? `<p class="sg-cop__p"><b>${e(g.reading.label)}.</b> ${e(g.reading.text)}</p>` : ""}
+    <details class="sg-cop__ci"><summary>Dated check-ins (${(g.checkins || []).length}), latest ${time2((g.checkins || []).slice(-1)[0].date)}</summary><ol class="sg-checkins">${checkinsOf(g)}</ol></details>
+    <p class="sg-cop__p"><b>Closing synthesis.</b> ${g.synthesis ? `${e(g.synthesis.text)} (reviewed ${time2(g.synthesis.reviewed)})` : e(g.pending || T.NO_SYNTHESIS)}</p>
+    <p class="sg-cop__p sg-small">${e(g.note || T.WATCH_NOTE)}</p>
+    ${g.synthesis ? "</details>" : ""}
+  </div></section>`;
   function time2(d) { return `<time datetime="${e(d)}">${e(SM.date(d))}</time>`; }
   const body = `${hero("News and evidence", T.TITLE, e(T.LEDE))}
   ${movedHtml}
@@ -221,18 +236,7 @@ module.exports = function signals({ page, write, esc, hero }) {
     <p class="sg-small">A hot, dry season can strain water, power, work, schools and care at once, in the same households. <a href="/el-nino/#daily">How these pathways connect</a>, and why the outlook alone cannot say which matters where.</p>
     <p class="sg-small">An outlook is a finding, not a commitment, so it stays outside the commitments above. The finding is tracked as <a href="#${e(EOD.finding)}">${e((D.signals.find(x => x.id === EOD.finding) || {}).title || "the El Niño record")}</a>; preparedness commitments made in response are tracked as their own records: ${EOD.commitments.map(id => { const x = D.signals.find(r => r.id === id); return x ? `<a href="#${e(id)}">${e(x.title)}</a>` : ""; }).filter(Boolean).join(" · ")}.</p>
   </div></section>
-  <section class="sg-cop" id="cop31" aria-labelledby="cop31-h"><div class="container">
-    ${cop.synthesis ? `<details class="sg-cop__fold" id="cop31-fold"><summary><span class="sg-cop__when">${e(cop.when || "")}</span><h2 class="sg-h2" id="cop31-h">${e(cop.label)} (closed)</h2><span class="sg-cop__hint">${e(T.FOLD_HINT((cop.checkins || []).length))}</span></summary>` : `<p class="sg-cop__when">${e(cop.when || "")}</p>
-    <h2 class="sg-h2" id="cop31-h">${e(cop.label)}</h2>`}
-    <p class="sg-cop__p">${e(cop.intro)}</p>
-    <dl class="sg-cop__dl"><dt>Scope</dt><dd>${e(cop.scope)}</dd><dt>Review cut-off</dt><dd>${time2(cop.cutoff)}. Developments after this date are not yet reflected.</dd>
-      <dt>Following</dt><dd>${cop.watching.map(w => `<span class="sg-chip">${e(w)}</span>`).join(" ")}</dd></dl>
-    ${cop.reading ? `<p class="sg-cop__p"><b>${e(cop.reading.label)}.</b> ${e(cop.reading.text)}</p>` : ""}
-    <details class="sg-cop__ci"><summary>Dated check-ins (${(cop.checkins || []).length}), latest ${time2((cop.checkins || []).slice(-1)[0].date)}</summary><ol class="sg-checkins">${checkins}</ol></details>
-    <p class="sg-cop__p"><b>Closing synthesis.</b> ${cop.synthesis ? `${e(cop.synthesis.text)} (reviewed ${time2(cop.synthesis.reviewed)})` : e(T.NO_SYNTHESIS)}</p>
-    <p class="sg-cop__p sg-small">${e(T.WATCH_NOTE)}</p>
-    ${cop.synthesis ? "</details>" : ""}
-  </div></section>
+  ${watches.map(watchSection).join("\n")}
   <section class="sg-method" id="sg-method" aria-labelledby="sg-method-h"><div class="container">
     <h2 class="sg-h2" id="sg-method-h">How records are kept</h2>
     <h3 class="sg-h3">What this page is for</h3>

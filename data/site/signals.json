@@ -35,6 +35,22 @@
    "synthesis": {"reviewed":"2026-11-26","text":"COP31 closed on 22 November without the presidency's cover decision, the Antalya Pact, though separate negotiated decisions were adopted. For heat, the clearest steps came beside the negotiations rather than in them: governments backed a voluntary roadmap on heat resilience and sustainable cooling, with new support announced for it, and a health platform was launched on Health Day. In the negotiations, parties set up a task force to refine the adaptation indicators and let the Adaptation Fund receive a share of carbon-market proceeds. No figure was set for tripling adaptation finance, and the health paragraph in the draft cover decision was not agreed. We found no negotiated decision specific to heat, and no new heat commitment by India, Bangladesh, the Philippines or Thailand in the coverage we reviewed. Each step is recorded at the rung its source shows: backed is not adopted, a decision is not money received, and announced support is not yet committed or paid. This is a reading of what the watch found."}
   },
   {
+   "id": "hot-season-2027",
+   "label": "2027 hot season watch",
+   "when": "December 2026 to June 2027",
+   "intro": "What we are watching for heat in South and Southeast Asia's 2027 hot season, with El Niño conditions forecast to continue into it (see the El Niño watch above). Each item is added only after its source passes the site's check, on the rung it has truly reached; a plan announced before the season is not a plan applied during it.",
+   "watching": ["Heat warnings","Heat action plans","Workplace rules","Payouts and cash support","Health and care services","Power and water"],
+   "scope": "Heat in the 2027 hot season in the places this page covers: warnings issued, heat action plans activated or revised, workplace rules applied, insurance and cash payouts, health and care services, and strain on power and water. Each item enters only after its source passes the site's check.",
+   "cutoff": "2027-06-30",
+   "checkins": [
+    {"date":"2026-12-11","label":"Opening, before the season","added":[],"note":"The watch opens before the season. Nothing in it has happened yet; the records it starts from are listed under Already followed."}
+   ],
+   "pending": "Not written yet. It will follow a review of what the season's records show after the cut-off, not the end of the season alone.",
+   "note": "A plan, a warning system or a rule in force is not protection reached: each enters at the step its source shows, and later developments are added to the same record rather than as new cards.",
+   "follows": ["sig-el-nino-2026-2027","sig-who-el-nino-response-2026","sig-singapore-mandatory-heat-measures-2026","sig-philippines-heat-stress-advisories-2026","sig-hera-materna-heat-pregnancy-insurance-2026","sig-fao-cambodia-drought-advisories-2026"],
+   "follows_note": "Records kept before the season that reach into it: El Niño and WHO's response to its health risks, workplace heat rules in force in Singapore and issued in the Philippines, heat insurance for pregnancy due to launch in the 2027 heat season, and planting advisories in Cambodia ahead of El Niño. Each is followed in its own record."
+  },
+  {
    "id": "year",
    "label": "Signals of the year",
    "intro": "This year's signals already on Common Shade, each with the source the site checked."
