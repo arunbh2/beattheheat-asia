@@ -49,6 +49,49 @@ const PAGE = {
   start: "Start from a country"
 };
 
+// the workbook's money map, unit costs and planning views (briefs/national-workbook-100x-prompt.md, Phases 1 to 3)
+const WORKBOOK = {
+  moneyH: "How public money can reach a heat action",
+  moneyLede: "Country by country, what the laws, finance commission reports, budget calendars and charts of accounts read so far say about where money for a heat action sits. Each line rests on the words a source check found in the document itself.",
+  moneyNote: "Countries are read one at a time and never set side by side. A country with few lines describes the documents read, not its public finances. \"Heat is not named in the rules read\" means the text read lists hazards without heat; it says nothing about how a fund is used in practice.",
+  linesN: n => `${n} checked line${n === 1 ? "" : "s"}`,
+  print: "Print two pages for",
+  cofogH: "Where each lever's spending usually sits (COFOG, Common Shade's reading)",
+  costH: "What things have cost in awarded public contracts",
+  costLede: "Unit costs read from awarded public contracts that governments and civil society publish as open contracting data: the award value divided by the count the tender title states. They sit beside a cost field as a reference to accept, change or ignore. They are never filled in for a team.",
+  costFrom: "Read from",
+  costData: "The figures as open data (JSON)",
+  costLimitL: "What these figures are, and are not",
+  costLimit: "Awarded values, not prices paid in the end. Scope differs between tenders (depth, materials, site), so a range is wide. A median shows only where three or more awards share an item, a currency and a three-year band; with fewer, each award is listed. Nothing is converted between currencies or adjusted for inflation. Buyers are shown as a level of government and suppliers are not named. Open contracting data was found for India and Indonesia; for the other covered countries, none with a reuse licence was found in the registry read.",
+  pefaH: "Questions on how public finance treats heat",
+  importL: "Read a JSON file from this workbook",
+  importH: "It replaces the entries in this browser, after you confirm. The file is read here and sent nowhere.",
+  js: {
+    money: "How public money can reach a heat action in",
+    moneyNote: "Read from the laws and budget documents checked so far. A reference, not legal advice.",
+    cofog: "Where this lever's spending usually sits in COFOG (Common Shade's reading):",
+    basis: "As the law reads",
+    basisHint: "Name the rule, fund or budget head the team expects to use. The checked lines below are a reference, not a ruling.",
+    lines: "Build costs up line by line: quantity times unit cost, times months for a running cost. The totals sit beside your capital and running cost; they do not replace them.",
+    ref: "Reference from awarded contracts",
+    refNote: "A reference, never a default: accept, change or ignore it.",
+    rangeH: "Low and high figures, if the team has them",
+    sens: "Which of your figures moves the lifecycle cost most:",
+    contH: "After the grant",
+    flowH: "Money out by budget year",
+    flowNone: "Give an action its first month of spending and its costs to see money out by budget year.",
+    crosses: "The hot season you named runs across the start of the budget year, so one season's spending sits in two budget years.",
+    pefaH: "Questions on how public finance treats heat",
+    pefaNote: "From the PEFA climate framework, asked of heat. Your notes stay in this browser. Nothing is scored.",
+    sharedH: "An action shared with you",
+    taken: "The shared action was added to your workbook.",
+    copied: "Link copied. It holds this one action and nothing else.",
+    copyFail: "Copy this link by hand:",
+    tooLong: "This action is too long to fit in a link. Download it as JSON instead.",
+    nostore: "This browser is not keeping entries (a private window, or storage is off). The workbook still works for this visit; download a JSON file to keep your work."
+  }
+};
+
 const QUESTION = "q-national-handoffs";
 
 // country-average projections for one country, as rows
@@ -104,4 +147,4 @@ function md(site = SITE) {
   return L.join("\n");
 }
 
-module.exports = { SECTION, PAGE, QUESTION, SITE, know, see, record, records, stateWord, cityLine, span, fig, md };
+module.exports = { SECTION, PAGE, WORKBOOK, QUESTION, SITE, know, see, record, records, stateWord, cityLine, span, fig, md };

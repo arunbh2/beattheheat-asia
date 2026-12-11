@@ -38,3 +38,15 @@
 .nhs .sol-note a { position: relative; }
 .nhs .sol-note a::after { content: ""; position: absolute; inset: -4px -2px; }
 .nhs .he-list .sol-note a { display: inline-block; min-height: 24px; line-height: 24px; }
+/* workbook v2: money map, budget lines, ranges, cash flow (briefs/national-workbook-100x-prompt.md) */
+.nhs-state--none { color: var(--grey-700); background: white; }
+.nhs-page .nhs-money { margin: 0 0 var(--s-3); }
+.nhs-page .nhs-money > summary { cursor: pointer; list-style: none; min-height: 44px; display: flex; align-items: center; }
+.nhs-page .nhs-money > summary::-webkit-details-marker { display: none; }
+.nhs-lines { list-style: none; padding: 0; margin: 0 0 var(--s-2); display: grid; gap: var(--s-2); }
+.nhs-line { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 160px), 1fr)); gap: 0 var(--s-3); margin: 0; }
+.nhs-line > div, .nhs-line > p:last-child { grid-column: 1 / -1; }
+.nhs-more { margin: 0 0 var(--s-3); }
+.nhs-more > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 700; font-size: var(--fs-14); }
+.nhs-page .cs-note--watch { margin: var(--s-2) 0; }
+@media print { .nhs-more > *:not(summary), .nhs-page .nhs-money > *:not(summary) { display: block; } }
