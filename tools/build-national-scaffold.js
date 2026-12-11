@@ -9,7 +9,7 @@
 // the end of tools/build-static.js (context).
 "use strict";
 const fs = require("fs"), path = require("path");
-const M = require("./national-model.js"), T = require("./national-text.js"), G = require("./source-gate.js");
+const M = require("./national-model.js"), T = require("./national-text.js"), G = require("./source-gate.js"), MO = require("./national-money.js");
 const ROOT = path.join(__dirname, "..");
 const REGIONS = require(path.join(ROOT, "tools", "open-data", "regions.json")).countries;
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;" })[c]);
@@ -58,6 +58,7 @@ function section(r) {
     ${h3("see", 2)}${see}
     ${h3("protect", 3)}<p>${esc(S.protect)}</p>${levers("protect")}
     ${h3("act", 4)}<p>${esc(S.act)}</p>${levers("act")}${money}
+    <p class="sol-note">${esc(T.WORKBOOK.moneyH)} in ${esc(r.name)}: <a href="/plan/national/?country=${esc(r.slug)}#nhs-money-h">${esc((n => n ? T.WORKBOOK.linesN(n) : MO.NONE)(MO.country(r.slug).lines.length))}</a>${fs.existsSync(path.join(ROOT, "print", `heat-money-${r.slug}`, "index.html")) ? ` · <a href="/print/heat-money-${esc(r.slug)}/">Print two pages</a>` : ""}</p>
     ${h3("learn", 5)}<p>${esc(S.learn.lede)}</p>
     <ul class="he-list"><li>${esc(S.learn.moving)}: ${sig ? `<a href="#sg-ctx-h">the records Signals follows for ${esc(r.name)}</a>` : `<a href="/signals/">Signals</a>`}.</li><li>${esc(S.learn.question)}: ${esc(q.q)} <a href="/evidence-map/#${esc(q.id)}">On the learning agenda</a>.</li></ul>
     ${r.examined ? `<p class="sol-note"><b>${esc(S.read)}</b> (${esc(r.date)}): ${esc(r.read)}</p>` : ""}
@@ -68,14 +69,30 @@ function section(r) {
 // /plan/national/
 function page({ page: pg, write }) {
   const P = T.PAGE, R = T.records(), N = require(path.join(ROOT, "plan", "national", "national-core.js"));
-  const data = { levers: M.LEVERS.map(l => ({ id: l.id, name: l.name })), countries: R.map(r => ({ slug: r.slug, name: r.name, levers: Object.fromEntries(Object.entries(r.levers).map(([k, v]) => [k, { state: v.state, entries: v.entries.map(e => ({ text: e.text, holder: e.holder })) }])) })),
-    words: { none: M.STATE.none + ".", unexamined: T.SECTION.unexamined, checked: "Checked records for this lever", held: T.SECTION.held + ":", see: "Stage by stage for", currency: "Write the currency you budget in. Figures are never converted." } };
+  const W = T.WORKBOOK, cof = MO.cofog(), pef = MO.pefa();
+  const srcLabel = l => l.sources.map(x => `${x.publisher || x.title}${x.year ? ", " + x.year : ""}`).join("; ");
+  const money = R.map(r => Object.assign({ slug: r.slug, name: r.name }, MO.country(r.slug)));
+  const costs = Object.fromEntries(R.map(r => { const c = MO.costs(r.slug); return [r.slug, c && !c.held ? { items: c.items.map(({ records, ...it }) => it) } : null]; }));
+  const data = { levers: M.LEVERS.map(l => ({ id: l.id, name: l.name })),
+    countries: R.map(r => ({ slug: r.slug, name: r.name, levers: Object.fromEntries(Object.entries(r.levers).map(([k, v]) => [k, { state: v.state, entries: v.entries.map(e => ({ text: e.text, holder: e.holder })) }])),
+      money: money.find(m => m.slug === r.slug).lines.map(l => ({ kind: l.kind, heat: l.heat, text: l.text, src: srcLabel(l) })), costs: costs[r.slug] })),
+    kinds: Object.entries(MO.KINDS), cofog: cof ? cof.levers : null, pefa: pef ? pef.questions : null,
+    words: Object.assign({ none: M.STATE.none + ".", unexamined: T.SECTION.unexamined, checked: "Checked records for this lever", held: T.SECTION.held + ":", see: "Stage by stage for", currency: "Write the currency you budget in. Figures are never converted." }, W.js, { heat: MO.HEAT, moneyNone: MO.NONE }) };
+  const moneyHTML = money.map(m => `<li class="cs-row nhs-lever"><details><summary class="nhs-lever__h"><b>${esc(m.name)}</b> <span class="sol-note">${m.lines.length ? esc(W.linesN(m.lines.length)) : esc(MO.NONE)}</span></summary>
+      ${Object.entries(MO.KINDS).map(([k, name]) => { const ls = m.by[k]; return ls.length ? `<h4 class="nhs-sub">${esc(name)}</h4><ul class="he-list">${ls.map(l => `<li>${l.heat ? `<span class="nhs-state nhs-state--${l.heat === "named" ? "found" : "none"}">${esc(MO.HEAT[l.heat])}</span> ` : ""}${esc(l.text)} <span class="sol-note">${l.sources.map(x => x.url ? ext(x.url, esc(`${x.publisher || x.title}${x.year ? ", " + x.year : ""}`)) : esc(x.title)).join(" · ")}</span></li>`).join("")}</ul>` : ""; }).join("")}
+      ${fs.existsSync(path.join(ROOT, "print", `heat-money-${m.slug}`, "index.html")) ? `<p class="sol-note"><a href="/print/heat-money-${esc(m.slug)}/">${esc(W.print)} ${esc(m.name)}</a></p>` : ""}</details></li>`).join("");
+  const costHTML = R.map(r => { const c = MO.costs(r.slug); return c && !c.held ? `<h3 class="nhs-sub">${esc(r.name)}</h3><ul class="he-list">${c.items.map(it => `<li><b>${esc(it.name)}</b>, ${esc(it.unit)}: ${it.ranges.map(g => `${esc(g.years)}, ${g.awards} award${g.awards === 1 ? "" : "s"}: ${g.median != null ? `median ${esc(N.fmt(g.median, g.currency))}, ` : ""}${esc(N.fmt(g.low, g.currency))}${g.high !== g.low ? ` to ${esc(N.fmt(g.high, g.currency))}` : ""} ${esc(g.currency)}`).join("; ")}.</li>`).join("")}</ul><p class="sol-note">${esc(W.costFrom)} ${c.feeds.map(f => `${ext(f.url, esc(f.publisher))} (${esc(f.licence)})`).join(" · ")}. <a href="/data/static/heat-unit-costs-${esc(r.slug)}.json">${esc(W.costData)}</a></p>` : ""; }).join("");
   const blank = `<div id="nhs-blank"><div class="cs-note cs-note--watch"><p class="cs-note__label">Without JavaScript</p><p>${esc(P.noscript)}</p></div>
     <ol class="he-list"><li>What the action is, and the lever it belongs to (${M.LEVERS.map(l => esc(l.name)).join("; ")}).</li>
     <li>Main intervention type and a second if mixed: ${N.TYPES.map(t => esc(N.TYPE_NAME[t])).join("; ")}.</li>
     <li>Readiness, as the team sees it: ${N.READY.map(r => esc(N.READY_NAME[r])).join(", ")}.</li>
     <li>Costs on the team's own figures: capital cost, running cost a year, years it runs, people it is expected to cover. Lifecycle cost is capital cost plus running cost times years; cost per person covered is lifecycle cost divided by people covered.</li>
     <li>Who does what: ${N.RACI.map(r => esc(r[1])).join(", ")}.</li>
+    <li>As the law reads: the rule, fund or budget head the action rests on.</li>
+    <li>Budget lines, built up: for each line, what it is, capital or running, quantity, unit, unit cost and months; the line total is quantity times unit cost times months.</li>
+    <li>Low and high figures for capital and running cost, if the team has them.</li>
+    <li>When the money goes out: the first month of spending and the months the capital cost is spread over; the budget year's first month and the hot season's months.</li>
+    <li>After the grant: the years of running cost a grant covers, and what pays after that.</li>
     <li>Budget and planning integration: ${N.CHECK.map(c => `${esc(c[1])} (${esc(c[2])})`).join("; ")}.</li></ol></div>`;
   const guide = M.guideSays("types") && M.guideSays("readiness") && M.guideSays("checklist") && M.guideSays("public");
   const se = G.get(M.GUIDE) || {};
@@ -92,9 +109,16 @@ function page({ page: pg, write }) {
     <section class="br-s" aria-labelledby="nhs-wb"><h2 id="nhs-wb">Your actions</h2>
       <div id="nhs-app"></div>${blank}
       <div id="nhs-tools" class="cs-card nhs-tools" hidden><p class="nhs-f"><label for="nhs-aud">Outline for</label><select id="nhs-aud">${Object.entries(N.AUDIENCES).map(([k, a]) => `<option value="${k}">${esc(a.name)}</option>`).join("")}</select></p>
-        <p class="nhs-row"><button type="button" class="btn" id="nhs-md">Download as Markdown</button> <button type="button" class="btn btn--ghost" id="nhs-json">Download as JSON</button> <button type="button" class="btn btn--ghost" id="nhs-print">Print</button> <button type="button" class="btn btn--ghost" id="nhs-clear">Clear</button></p>
+        <p class="nhs-row"><button type="button" class="btn" id="nhs-md">Download as Markdown</button> <button type="button" class="btn btn--ghost" id="nhs-csv">Download budget lines as CSV</button> <button type="button" class="btn btn--ghost" id="nhs-json">Download as JSON</button> <button type="button" class="btn btn--ghost" id="nhs-print">Print</button> <button type="button" class="btn btn--ghost" id="nhs-clear">Clear</button></p>
+        <p class="nhs-f"><label for="nhs-import">${esc(W.importL)}</label><input id="nhs-import" type="file" accept="application/json,.json" aria-describedby="nhs-import-h"><span class="sol-note" id="nhs-import-h">${esc(W.importH)}</span></p>
         <p class="sol-note" id="nhs-status" role="status" aria-live="polite"></p>
         <p class="sol-note">${esc(N.NO_GUARANTEE)}</p></div></section>
+    <section class="br-s" aria-labelledby="nhs-money-h"><h2 id="nhs-money-h">${esc(W.moneyH)}</h2><p>${esc(W.moneyLede)}</p>
+      <ul class="nhs-levers">${moneyHTML}</ul><p class="sol-note">${esc(W.moneyNote)}</p>
+      ${cof ? `<div class="cs-row nhs-lever"><details><summary class="nhs-lever__h"><b>${esc(W.cofogH)}</b></summary><p class="sol-note">${esc(cof.about)} ${ext(cof.source.url, "Eurostat, 2019")}</p><ul class="he-list">${M.LEVERS.map(l => cof.levers[l.id] ? `<li>${esc(l.name)}: ${esc(cof.levers[l.id].join(" "))}</li>` : "").join("")}</ul></details></div>` : ""}</section>
+    <section class="br-s" aria-labelledby="nhs-cost-h"><h2 id="nhs-cost-h">${esc(W.costH)}</h2><p>${esc(W.costLede)}</p>${costHTML || `<p>${esc(MO.NONE)}</p>`}
+      <div class="cs-note cs-note--limit"><p class="cs-note__label">${esc(W.costLimitL)}</p><p>${esc(W.costLimit)}</p></div></section>
+    ${pef ? `<section class="br-s" aria-labelledby="nhs-pefa-h"><h2 id="nhs-pefa-h">${esc(W.pefaH)}</h2><p>${esc(pef.about)}</p><ul class="he-list">${pef.questions.map(x => `<li><b>${esc(x.indicator)}</b>: ${esc(x.q)}</li>`).join("")}</ul><p class="sol-note">${ext(pef.source.url, esc(pef.source.publisher + ", " + pef.source.year))}</p></section>` : ""}
     <section class="br-s" aria-labelledby="nhs-lend"><h2 id="nhs-lend">${esc(P.lenders)}</h2>
       <p>${esc(N.LENDERS_ASK)}</p><div class="cs-note cs-note--limit"><p class="cs-note__label">Public good is not judged by revenue</p><p>${esc(P.public)}</p></div></section>
     <section class="br-s" aria-labelledby="nhs-src"><h2 id="nhs-src">Where this comes from</h2>
@@ -103,9 +127,12 @@ function page({ page: pg, write }) {
   </article>`;
   const HEAD = `<link rel="stylesheet" href="/a-livable-future/wb-heat.css?v=${V()}"><link rel="stylesheet" href="/plan/national/national.css?v=${V()}"><script>window.NHS=${JSON.stringify(data).replace(/</g, "\\u003c")}</script><script src="/plan/national/national-core.js?v=${V()}" defer></script><script src="/plan/national/national.js?v=${V()}" defer></script>`;
   write(P.slug, pg(P.slug, P.title, P.desc, html, HEAD));
-  fs.writeFileSync(path.join(ROOT, "plan", "national", "scaffold.json"), JSON.stringify({ about: "Common Shade's national heat resilience scaffold: each covered country's checked records, stage by stage. Countries are listed alphabetically and never compared, scored or ranked. CC BY 4.0.", site: T.SITE + "/plan/national/", stages: M.STAGES, types: M.TYPES, levers: M.LEVERS.map(({ go, ...l }) => l), finance_questions: M.FQ.map(({ terms, ...q }) => q), countries: R }, null, 1) + "\n");
+  fs.writeFileSync(path.join(ROOT, "plan", "national", "scaffold.json"), JSON.stringify({ about: "Common Shade's national heat resilience scaffold: each covered country's checked records, stage by stage. Countries are listed alphabetically and never compared, scored or ranked. CC BY 4.0.", site: T.SITE + "/plan/national/", stages: M.STAGES, types: M.TYPES, levers: M.LEVERS.map(({ go, ...l }) => l), finance_questions: M.FQ.map(({ terms, ...q }) => q),
+    money_kinds: MO.KINDS, money_note: W.moneyNote, cofog: cof, pefa: pef,
+    countries: R.map(r => Object.assign({}, r, { money: money.find(m => m.slug === r.slug).lines, unit_costs: costs[r.slug] ? `${T.SITE}/data/static/heat-unit-costs-${r.slug}.json` : null })) }, null, 1) + "\n");
   const held = R.flatMap(r => r.held);
-  console.log(`  plan/national: ${R.length} countries, ${R.filter(r => r.examined).length} examined${held.length ? `; held back until their terms are found: ${held.join(" | ")}` : ""}`);
+  const mheld = money.flatMap(m => m.held.map(h => `${m.slug}: ${h}`)).concat(R.flatMap(r => MO.HELD_COSTS(r.slug).map(f => `${r.slug} unit costs (${f})`)));
+  console.log(`  plan/national: ${R.length} countries, ${R.filter(r => r.examined).length} examined, ${money.reduce((n, m) => n + m.lines.length, 0)} money lines${held.length ? `; held back until their terms are found: ${held.join(" | ")}` : ""}${mheld.length ? `; money lines held: ${mheld.join(" | ")}` : ""}${pef && pef.held ? `; ${pef.held} PEFA question(s) held` : ""}`);
 }
 
 // "Heat resilience, stage by stage" on each country page
@@ -141,4 +168,23 @@ function sheets() {
   });
 }
 
-module.exports = { page, context, section, sheets };
+// two pages per covered country: how public money can reach a heat action (/print/heat-money-<slug>/)
+function moneySheets() {
+  const W = T.WORKBOOK, cof = MO.cofog(), pef = MO.pefa();
+  return T.records().map(r => {
+    const m = MO.country(r.slug), src = [], num = x => { let i = src.findIndex(y => y.url === x.url); if (i < 0) { src.push({ label: `${x.publisher || x.title}${x.year ? ", " + x.year : ""}: ${x.title}`, url: x.url }); i = src.length - 1; } return i + 1; };
+    const kinds = Object.entries(MO.KINDS).map(([k, name]) => m.by[k].length ? `<h2>${esc(name)}</h2><ul>${m.by[k].map(l => `<li>${l.heat ? `<b>${esc(MO.HEAT[l.heat])}.</b> ` : ""}${esc(l.text)} ${[...new Set(l.sources.filter(x => x.url).map(num))].map(n => `[${n}]`).join(" ")}</li>`).join("")}</ul>` : "").join("");
+    const c = MO.costs(r.slug), costs = c && !c.held ? `<h2>${esc(W.costH)}</h2><ul>${c.items.map(it => `<li><b>${esc(it.name)}</b>, ${esc(it.unit)}: ${it.ranges.map(g => `${esc(g.years)}, ${g.awards} award${g.awards === 1 ? "" : "s"}: ${g.median != null ? `median ${esc(N().fmt(g.median, g.currency))}, ` : ""}${esc(N().fmt(g.low, g.currency))}${g.high !== g.low ? ` to ${esc(N().fmt(g.high, g.currency))}` : ""} ${esc(g.currency)}`).join("; ")}.</li>`).join("")}</ul><p style="font-size:7.6pt;color:#5E6570">${esc(W.costLimit)}</p>` : "";
+    if (c && !c.held) for (const f of c.feeds) src.push({ label: `${f.publisher} (${f.licence})`, url: f.url });
+    const q = pef ? `<h2>${esc(W.pefaH)}</h2><table><tbody>${pef.questions.map(x => `<tr><td><b>${esc(x.indicator)}</b><br>${esc(x.q)}</td><td style="width:42%"></td></tr>`).join("")}</tbody></table>` : "";
+    if (pef) src.push({ label: `${pef.source.publisher}, ${pef.source.year}: ${pef.source.title}`, url: pef.source.url });
+    const cofog = cof ? `<h2>${esc(W.cofogH)}</h2><p style="font-size:8pt">${M.LEVERS.filter(l => cof.levers[l.id]).map(l => `${esc(l.name)}: ${esc(cof.levers[l.id].join(" "))}`).join(". ")}.</p>` : "";
+    if (cof) src.push({ label: "Eurostat, 2019: Manual on sources and methods for the compilation of COFOG statistics", url: cof.source.url });
+    const body = `${kinds || `<p>${esc(MO.NONE)}</p>`}${costs}${cofog}${q}
+  <div class="box" style="margin-top:8px;break-inside:avoid">${esc(W.moneyNote)} Nothing here is legal or financial advice. ${esc(T.SECTION.workbook)}: ${esc(T.SITE.replace(/^https?:\/\//, ""))}/plan/national/?country=${esc(r.slug)}</div>`;
+    return { slug: `heat-money-${r.slug}`, title: `${r.name}: how public money can reach a heat action`, lede: W.moneyLede, body, live: `/plan/national/?country=${r.slug}`, sources: src };
+  });
+}
+const N = () => require(path.join(ROOT, "plan", "national", "national-core.js"));
+
+module.exports = { page, context, section, sheets, moneySheets };

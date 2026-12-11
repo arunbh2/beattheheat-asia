@@ -176,6 +176,119 @@
    "q": "Which planning and budget steps come before public money is committed?"
   }
  ],
+ "money_kinds": {
+  "fund": "Where money sits",
+  "law": "As the law reads",
+  "calendar": "When the budget is made",
+  "code": "Where it sits in the accounts",
+  "recurrent": "Running costs"
+ },
+ "money_note": "Countries are read one at a time and never set side by side. A country with few lines describes the documents read, not its public finances. \"Heat is not named in the rules read\" means the text read lists hazards without heat; it says nothing about how a fund is used in practice.",
+ "cofog": {
+  "about": "Common Shade's reading of where each lever's spending would usually sit in the UN Classification of the Functions of Government (COFOG), with names from Eurostat's 2019 manual. A reading to check against the country's own chart of accounts, never a ruling.",
+  "levers": {
+   "warning": [
+    "02.2",
+    "Civil defence"
+   ],
+   "plan-national": [
+    "02.2",
+    "Civil defence"
+   ],
+   "plan-city": [
+    "02.2",
+    "Civil defence"
+   ],
+   "health": [
+    "07.4",
+    "Public health services"
+   ],
+   "cooling-centres": [
+    "10.9",
+    "Social protection n.e.c."
+   ],
+   "social-protection": [
+    "10.9",
+    "Social protection n.e.c."
+   ],
+   "insurance": [
+    "10.9",
+    "Social protection n.e.c."
+   ],
+   "work": [
+    "04.1",
+    "General economic, commercial and labour affairs"
+   ],
+   "cooling-plan": [
+    "05.3",
+    "Pollution abatement"
+   ],
+   "appliances": [
+    "04.3",
+    "Fuel and energy"
+   ],
+   "building-code": [
+    "04.4",
+    "Mining, manufacturing and construction"
+   ],
+   "cool-surfaces": [
+    "06.2",
+    "Community development"
+   ],
+   "budget": [
+    "01.1",
+    "Executive and legislative organs, financial and fiscal affairs, external affairs"
+   ],
+   "research": [
+    "07.5",
+    "R&D Health"
+   ]
+  },
+  "source": {
+   "id": "nw-cofog",
+   "title": "Manual on sources and methods for the compilation of COFOG statistics (2019 edition)",
+   "publisher": "Eurostat",
+   "year": 2019,
+   "url": "https://ec.europa.eu/eurostat/documents/3859598/10142242/KS-GQ-19-010-EN-N.pdf"
+  }
+ },
+ "pefa": {
+  "about": "Questions from the PEFA supplementary framework for assessing climate responsive public financial management, asked of heat. Common Shade asks them; nothing is scored.",
+  "questions": [
+   {
+    "indicator": "Budget alignment with climate change strategies",
+    "q": "Do the team's heat actions appear in the budget in line with the heat plan or climate strategy they come from?"
+   },
+   {
+    "indicator": "Tracking climate-related expenditure",
+    "q": "Could someone find the heat spending afterwards: is it tagged or coded so it can be traced?"
+   },
+   {
+    "indicator": "Climate-responsive budget circular",
+    "q": "Does the budget call circular ask departments to show heat or climate actions?"
+   },
+   {
+    "indicator": "Climate-responsive public investment management",
+    "q": "Are heat risks considered when capital projects are appraised and selected?"
+   },
+   {
+    "indicator": "Climate-responsive public procurement",
+    "q": "Does procurement for these actions name heat-related requirements, such as cool roofs or shade?"
+   },
+   {
+    "indicator": "Climate-responsive fiscal decentralisation",
+    "q": "Do transfers to cities and districts allow, or encourage, spending on heat?"
+   }
+  ],
+  "held": 0,
+  "source": {
+   "id": "nw-pefa-climate",
+   "title": "Supplementary Framework for Assessing Climate Responsive Public Financial Management (PEFA Climate), First Edition",
+   "publisher": "PEFA Secretariat",
+   "year": 2024,
+   "url": "https://www.pefa.org/sites/default/files/resources/downloads/20240501-PEFA%20Climate%20supplementary%20Framework%20for%20publication%20-%20Clean.pdf"
+  }
+ },
  "countries": [
   {
    "slug": "bangladesh",
@@ -680,7 +793,55 @@
      "entries": []
     }
    },
-   "held": []
+   "held": [],
+   "money": [
+    {
+     "kind": "law",
+     "heat": "named",
+     "recurrent": "",
+     "text": "The Disaster Management Act, 2012 counts heat wave among the disasters it covers, beside cold wave and long-term water logging.",
+     "sources": [
+      {
+       "id": "nw-bd-dma2012",
+       "title": "Disaster Management Act, 2012 (Act No. 34 of 2012)",
+       "publisher": "Government of Bangladesh (English text published by FAOLEX)",
+       "year": 2012,
+       "url": "https://faolex.fao.org/docs/pdf/bgd167044.pdf"
+      }
+     ]
+    },
+    {
+     "kind": "fund",
+     "heat": "named",
+     "recurrent": "",
+     "text": "The Act sets up a National Disaster Management Fund and a District Disaster Management Fund; the district fund is kept under the supervision of the District Disaster Management Committee.",
+     "sources": [
+      {
+       "id": "nw-bd-dma2012",
+       "title": "Disaster Management Act, 2012 (Act No. 34 of 2012)",
+       "publisher": "Government of Bangladesh (English text published by FAOLEX)",
+       "year": 2012,
+       "url": "https://faolex.fao.org/docs/pdf/bgd167044.pdf"
+      }
+     ]
+    },
+    {
+     "kind": "fund",
+     "heat": "",
+     "recurrent": "",
+     "text": "Among the sources of money it lists for these funds is a grant given by any local authority.",
+     "sources": [
+      {
+       "id": "nw-bd-dma2012",
+       "title": "Disaster Management Act, 2012 (Act No. 34 of 2012)",
+       "publisher": "Government of Bangladesh (English text published by FAOLEX)",
+       "year": 2012,
+       "url": "https://faolex.fao.org/docs/pdf/bgd167044.pdf"
+      }
+     ]
+    }
+   ],
+   "unit_costs": null
   },
   {
    "slug": "india",
@@ -1455,7 +1616,85 @@
    },
    "held": [
     "india/plan-national: National guidelines for preparing heat wave action plans."
-   ]
+   ],
+   "money": [
+    {
+     "kind": "law",
+     "heat": "named",
+     "recurrent": "",
+     "text": "The Sixteenth Finance Commission notes that eleven States have already notified heat wave as a State-specific disaster, which lets them use up to 10 per cent of their State Disaster Response Fund (SDRF) allocation for it, under norms approved by the State Executive Committee.",
+     "sources": [
+      {
+       "id": "nw-in-fc16",
+       "title": "Report of the Sixteenth Finance Commission, Volume I (award period 2026-27 to 2030-31)",
+       "publisher": "Sixteenth Finance Commission, Government of India",
+       "year": 2025,
+       "url": "https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/reports/Vol1-Main-Report.pdf"
+      }
+     ]
+    },
+    {
+     "kind": "law",
+     "heat": "named",
+     "recurrent": "",
+     "text": "The Commission recommends that heatwave and lightning be added to the national list of notified disasters under the SDRF. The Explanatory Memorandum read does not say in so many words whether this recommendation was accepted.",
+     "sources": [
+      {
+       "id": "nw-in-fc16",
+       "title": "Report of the Sixteenth Finance Commission, Volume I (award period 2026-27 to 2030-31)",
+       "publisher": "Sixteenth Finance Commission, Government of India",
+       "year": 2025,
+       "url": "https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/reports/Vol1-Main-Report.pdf"
+      }
+     ]
+    },
+    {
+     "kind": "fund",
+     "heat": "named",
+     "recurrent": "",
+     "text": "The Commission records that the Union Government has allowed States to undertake mitigation related to heat waves through the State and National Disaster Mitigation Funds (SDMF and NDMF).",
+     "sources": [
+      {
+       "id": "nw-in-fc16",
+       "title": "Report of the Sixteenth Finance Commission, Volume I (award period 2026-27 to 2030-31)",
+       "publisher": "Sixteenth Finance Commission, Government of India",
+       "year": 2025,
+       "url": "https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/reports/Vol1-Main-Report.pdf"
+      }
+     ]
+    },
+    {
+     "kind": "fund",
+     "heat": "",
+     "recurrent": "",
+     "text": "For 2026-27 to 2030-31 the Commission recommends dividing the State disaster corpus between the SDRF and the SDMF in the ratio 80:20, with preparedness and capacity building covered under the SDMF and the National Disaster Mitigation Fund.",
+     "sources": [
+      {
+       "id": "nw-in-fc16-em",
+       "title": "Explanatory Memorandum as to the action taken on the recommendations of the Sixteenth Finance Commission",
+       "publisher": "Government of India",
+       "year": 2026,
+       "url": "https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/16fc-EM.pdf"
+      }
+     ]
+    },
+    {
+     "kind": "code",
+     "heat": "",
+     "recurrent": "",
+     "text": "In the chart of accounts, relief sits under Major Head 2245 (Relief on account of Natural Calamities), which carries a sub-major head 08 for the State Disaster Mitigation Fund; correction slips of October 2026 revamp 2245 and open a new Major Head 2246 (Disaster Risk Mitigation).",
+     "sources": [
+      {
+       "id": "nw-in-cga-lmmh",
+       "title": "Correction slips to the List of Major and Minor Heads of Account of Union and States",
+       "publisher": "Controller General of Accounts, Ministry of Finance, Government of India",
+       "year": 2026,
+       "url": "https://cga.gov.in/Book/CorrectionSlip/Published/List-of-Major-and-Minor-Heads-of-Account-of-Union-and-States-LMMH.aspx"
+      }
+     ]
+    }
+   ],
+   "unit_costs": "https://beattheheat.asia/data/static/heat-unit-costs-india.json"
   },
   {
    "slug": "indonesia",
@@ -1716,7 +1955,55 @@
      "entries": []
     }
    },
-   "held": []
+   "held": [],
+   "money": [
+    {
+     "kind": "law",
+     "heat": "not-named",
+     "recurrent": "",
+     "text": "Law No. 24 of 2007 defines natural disasters as events caused by nature such as earthquake, tsunami, volcanic eruption, flood and drought; heat is not among the examples, and the list is open.",
+     "sources": [
+      {
+       "id": "nw-id-law24",
+       "title": "Law of the Republic of Indonesia No. 24 of 2007 concerning Disaster Management",
+       "publisher": "Government of Indonesia (English text published by the IFRC Disaster Law database)",
+       "year": 2007,
+       "url": "https://disasterlaw.ifrc.org/sites/default/files/media/disaster_law/2020-08/956EN.pdf"
+      }
+     ]
+    },
+    {
+     "kind": "law",
+     "heat": "",
+     "recurrent": "",
+     "text": "Regional governments' responsibilities include the allocation of sufficient disaster management budget in the regional budget (APBD).",
+     "sources": [
+      {
+       "id": "nw-id-law24",
+       "title": "Law of the Republic of Indonesia No. 24 of 2007 concerning Disaster Management",
+       "publisher": "Government of Indonesia (English text published by the IFRC Disaster Law database)",
+       "year": 2007,
+       "url": "https://disasterlaw.ifrc.org/sites/default/files/media/disaster_law/2020-08/956EN.pdf"
+      }
+     ]
+    },
+    {
+     "kind": "fund",
+     "heat": "not-named",
+     "recurrent": "",
+     "text": "Government Regulation No. 22 of 2008 defines a disaster contingency fund, reserved for potential disasters, and a ready fund for emergency response, which a regional government may provide from its own budget. Ready fund spending covers goods and services such as necessary water supply and sanitation.",
+     "sources": [
+      {
+       "id": "nw-id-gr22",
+       "title": "Government Regulation No. 22 of 2008 concerning Disaster Aid Financing and Management",
+       "publisher": "Government of Indonesia (English text published by FAOLEX)",
+       "year": 2008,
+       "url": "https://faolex.fao.org/docs/pdf/ins115000.pdf"
+      }
+     ]
+    }
+   ],
+   "unit_costs": "https://beattheheat.asia/data/static/heat-unit-costs-indonesia.json"
   },
   {
    "slug": "nepal",
@@ -1956,7 +2243,70 @@
      "entries": []
     }
    },
-   "held": []
+   "held": [],
+   "money": [
+    {
+     "kind": "law",
+     "heat": "named",
+     "recurrent": "",
+     "text": "The Disaster Risk Reduction and Management Act, 2074 (2017) counts heat wave among natural disasters, beside cold wave.",
+     "sources": [
+      {
+       "id": "nw-np-drrm",
+       "title": "Disaster Risk Reduction and Management Act, 2074 (2017) and Rules, 2076 (2019)",
+       "publisher": "Government of Nepal (English text published by the Disaster Preparedness Network-Nepal)",
+       "year": 2017,
+       "url": "https://dpnet.org.np/uploads/files/DRRM_Act_and_Regulation_english%202022-04-13%2007-11-33.pdf"
+      }
+     ]
+    },
+    {
+     "kind": "fund",
+     "heat": "named",
+     "recurrent": "",
+     "text": "The Act sets up a Disaster Management Fund at the central level, and a disaster management fund in every province, district and local level.",
+     "sources": [
+      {
+       "id": "nw-np-drrm",
+       "title": "Disaster Risk Reduction and Management Act, 2074 (2017) and Rules, 2076 (2019)",
+       "publisher": "Government of Nepal (English text published by the Disaster Preparedness Network-Nepal)",
+       "year": 2017,
+       "url": "https://dpnet.org.np/uploads/files/DRRM_Act_and_Regulation_english%202022-04-13%2007-11-33.pdf"
+      }
+     ]
+    },
+    {
+     "kind": "recurrent",
+     "heat": "",
+     "recurrent": "not-admin",
+     "text": "The central fund's money is not to be used for regular administrative functions.",
+     "sources": [
+      {
+       "id": "nw-np-drrm",
+       "title": "Disaster Risk Reduction and Management Act, 2074 (2017) and Rules, 2076 (2019)",
+       "publisher": "Government of Nepal (English text published by the Disaster Preparedness Network-Nepal)",
+       "year": 2017,
+       "url": "https://dpnet.org.np/uploads/files/DRRM_Act_and_Regulation_english%202022-04-13%2007-11-33.pdf"
+      }
+     ]
+    },
+    {
+     "kind": "law",
+     "heat": "named",
+     "recurrent": "",
+     "text": "The 2024 Plan of Action for Risk Reduction and Response on Measures for Protection from Heat Wave assigns actions to agencies, with local levels and health offices responsible for keeping local health posts on standby, and house owners for measures such as ceramic white paint on galvanised iron sheets.",
+     "sources": [
+      {
+       "id": "nw-np-heatplan",
+       "title": "Plan of Action for Risk Reduction and Response on Measures for Protection from Heat Wave 2024",
+       "publisher": "National Disaster Risk Reduction and Management Authority, Ministry of Home Affairs, Government of Nepal",
+       "year": 2024,
+       "url": "https://dpnet.org.np/uploads/files/Heatwavd%20related%202081In%20english%202024-06-11%2009-40-14.pdf"
+      }
+     ]
+    }
+   ],
+   "unit_costs": null
   },
   {
    "slug": "philippines",
@@ -2217,7 +2567,70 @@
      "entries": []
     }
    },
-   "held": []
+   "held": [],
+   "money": [
+    {
+     "kind": "fund",
+     "heat": "",
+     "recurrent": "",
+     "text": "Republic Act No. 10121 sets aside not less than 5 per cent of a local government's estimated revenue from regular sources as its Local Disaster Risk Reduction and Management Fund (LDRRMF).",
+     "sources": [
+      {
+       "id": "nw-ph-ra10121",
+       "title": "Republic Act No. 10121: Philippine Disaster Risk Reduction and Management Act of 2010",
+       "publisher": "Congress of the Philippines (text published by the Lawphil Project)",
+       "year": 2010,
+       "url": "https://lawphil.net/statutes/repacts/ra2010/ra_10121_2010.html"
+      }
+     ]
+    },
+    {
+     "kind": "fund",
+     "heat": "",
+     "recurrent": "",
+     "text": "Of that fund, 30 per cent goes to a Quick Response Fund, a stand-by fund for relief and recovery programmes.",
+     "sources": [
+      {
+       "id": "nw-ph-ra10121",
+       "title": "Republic Act No. 10121: Philippine Disaster Risk Reduction and Management Act of 2010",
+       "publisher": "Congress of the Philippines (text published by the Lawphil Project)",
+       "year": 2010,
+       "url": "https://lawphil.net/statutes/repacts/ra2010/ra_10121_2010.html"
+      }
+     ]
+    },
+    {
+     "kind": "recurrent",
+     "heat": "",
+     "recurrent": "carry-over",
+     "text": "Unexpended LDRRMF money accrues to a special trust fund rather than lapsing.",
+     "sources": [
+      {
+       "id": "nw-ph-ra10121",
+       "title": "Republic Act No. 10121: Philippine Disaster Risk Reduction and Management Act of 2010",
+       "publisher": "Congress of the Philippines (text published by the Lawphil Project)",
+       "year": 2010,
+       "url": "https://lawphil.net/statutes/repacts/ra2010/ra_10121_2010.html"
+      }
+     ]
+    },
+    {
+     "kind": "calendar",
+     "heat": "",
+     "recurrent": "",
+     "text": "Under the Local Government Code, department heads submit budget proposals to the local chief executive on or before 15 July; the executive budget goes to the local council (sanggunian) not later than 16 October; and the council passes the budget by ordinance on or before the end of the fiscal year.",
+     "sources": [
+      {
+       "id": "nw-ph-ra7160",
+       "title": "Republic Act No. 7160: The Local Government Code of 1991",
+       "publisher": "Congress of the Philippines (text published by the Lawphil Project)",
+       "year": 1991,
+       "url": "https://lawphil.net/statutes/repacts/ra1991/ra_7160_1991.html"
+      }
+     ]
+    }
+   ],
+   "unit_costs": null
   },
   {
    "slug": "sri-lanka",
@@ -2457,7 +2870,40 @@
      "entries": []
     }
    },
-   "held": []
+   "held": [],
+   "money": [
+    {
+     "kind": "law",
+     "heat": "not-named",
+     "recurrent": "",
+     "text": "The Disaster Management Act, No. 13 of 2005 defines a disaster as an event that endangers the safety or health of any person and includes a list (drought among them); heat is not in the list read, and the definition is open.",
+     "sources": [
+      {
+       "id": "nw-lk-dma2005",
+       "title": "Sri Lanka Disaster Management Act, No. 13 of 2005",
+       "publisher": "Parliament of Sri Lanka (text published by Laws of Sri Lanka)",
+       "year": 2005,
+       "url": "https://www.srilankalaw.lk/sri-lanka-disaster-management-act/"
+      }
+     ]
+    },
+    {
+     "kind": "fund",
+     "heat": "not-named",
+     "recurrent": "",
+     "text": "The National Council for Disaster Management has its own Fund, and recommends the allocation of funds for disaster management.",
+     "sources": [
+      {
+       "id": "nw-lk-dma2005",
+       "title": "Sri Lanka Disaster Management Act, No. 13 of 2005",
+       "publisher": "Parliament of Sri Lanka (text published by Laws of Sri Lanka)",
+       "year": 2005,
+       "url": "https://www.srilankalaw.lk/sri-lanka-disaster-management-act/"
+      }
+     ]
+    }
+   ],
+   "unit_costs": null
   },
   {
    "slug": "thailand",
@@ -2718,7 +3164,40 @@
      "entries": []
     }
    },
-   "held": []
+   "held": [],
+   "money": [
+    {
+     "kind": "law",
+     "heat": "not-named",
+     "recurrent": "",
+     "text": "The Disaster Prevention and Mitigation Act B.E. 2550 (2007) defines a disaster as fire, storm, strong wind, flood, drought, epidemic and other public disaster; heat is not named, and the definition is open.",
+     "sources": [
+      {
+       "id": "nw-th-dpma2007",
+       "title": "Disaster Prevention and Mitigation Act B.E. 2550 (2007)",
+       "publisher": "Government of Thailand (English text published by the IFRC Disaster Law database)",
+       "year": 2007,
+       "url": "https://disasterlaw.ifrc.org/sites/default/files/media/disaster_law/2020-08/Thailand_DMAct_2007.pdf"
+      }
+     ]
+    },
+    {
+     "kind": "fund",
+     "heat": "not-named",
+     "recurrent": "",
+     "text": "The disaster prevention and mitigation plan the Act provides for includes an adequate budget to support disaster prevention and mitigation.",
+     "sources": [
+      {
+       "id": "nw-th-dpma2007",
+       "title": "Disaster Prevention and Mitigation Act B.E. 2550 (2007)",
+       "publisher": "Government of Thailand (English text published by the IFRC Disaster Law database)",
+       "year": 2007,
+       "url": "https://disasterlaw.ifrc.org/sites/default/files/media/disaster_law/2020-08/Thailand_DMAct_2007.pdf"
+      }
+     ]
+    }
+   ],
+   "unit_costs": null
   }
  ]
 }

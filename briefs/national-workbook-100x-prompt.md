@@ -197,6 +197,14 @@ Each phase merges on its own once its checks pass (subject to the owner's go).
 5. **Sharing.** Keep JSON import and export only, or also share one action through the address? The recommendation is JSON first, with the address only if the state stays short.
 6. **The practitioner review.** Prepare the route only (recommended), or also draft an invitation for the owner to send?
 
+**The owner's decisions (11 December 2026).** All six as recommended, and question 3 widened:
+1. Yes: a reference range from awarded contracts beside a cost field, never filled in, within one country, with the count of awards and a median only from three awards.
+2. Yes: a fund's published rate per item, quoted as published with its year, where a checked source gives one.
+3. All seven covered countries, read one at a time, alphabetical and never compared.
+4. CSV in a country's published template where one is checked; otherwise Common Shade's own layout, named as such.
+5. JSON import and export first; one action in the address only while it stays short.
+6. The practitioner review route prepared only, with no invitation drafted.
+
 ## 9. Quality bar
 
 - UX, DX and AX at once. Works without JavaScript (the blank worksheet and every country's money map readable as HTML), fast on 3G, AA contrast, 24px targets, and no sideways scroll at 320px with text at 200%.

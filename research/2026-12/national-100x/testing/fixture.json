@@ -1,0 +1,14 @@
+{
+ "country": "india",
+ "place": "A district (fixture)",
+ "currency": "INR",
+ "fy_start": 4,
+ "season_from": 3,
+ "season_to": 6,
+ "actions": [
+  { "name": "Drinking water points near markets (fixture)", "lever": "cooling-centres", "type1": "infra", "ready": "defined",
+    "capex": 1800000, "opex": 120000, "years": 5, "people": 6000, "start": "2027-02", "build": 3, "grant_years": 2,
+    "lines": [ { "what": "Hand pumps installed", "kind": "capital", "qty": 10, "unit": "hand pump", "cost": 180000, "ref": "hand-pump" },
+               { "what": "Caretaker", "kind": "running", "qty": 1, "unit": "person", "cost": 10000, "months": 12 } ] }
+ ]
+}

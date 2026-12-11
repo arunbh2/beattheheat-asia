@@ -170,6 +170,13 @@ export function createServer() {
     annotations: RO
   }, async ({ country }) => wrap(() => { if (!country) return reply({ results: C.listScaffold() }, C.SCAFFOLD_URL, [C.CAVEATS.scaffold]); const r = C.countryScaffold(country); return reply(r, r.url, [C.CAVEATS.scaffold]); }));
 
+  s.registerTool("get_unit_costs", {
+    title: "Unit costs from awarded public contracts, for a covered country",
+    description: "What things a heat plan budgets (for example a hand pump or a borehole) have cost in awarded public contracts in one covered country, read from open contracting data with a reuse licence: the award value divided by the count the tender title states, as ranges by currency and three-year band, with a median only from three awards and each award listed otherwise. Give no country for the list of countries that have a library (India and Indonesia so far); a country absent has no open contracting data with a reuse licence found, which is not a zero. A reference for a team's own figures, never a default, a price or a quote; nothing converted between currencies; suppliers not named; never a comparison between countries.",
+    inputSchema: z.object({ country: z.string().min(2).max(40).optional().describe("Country id, for example 'india' or 'indonesia'"), item: z.string().max(40).optional().describe("Item id, for example 'hand-pump' or 'borehole'") }).strict(),
+    annotations: RO
+  }, async ({ country, item }) => wrap(() => { if (!country) return reply(C.listUnitCosts(), C.COSTS_URL, [C.CAVEATS.costs]); const r = C.unitCosts(country, item); return reply(r, r.url, [C.CAVEATS.costs]); }));
+
   s.registerTool("get_csr_rules", {
     title: "Company giving (CSR) rules and heat, for a covered country",
     description: "Common Shade's checked lines on corporate social responsibility (CSR) rules in one covered country in South or Southeast Asia (Bangladesh, India, Indonesia, Nepal, the Philippines, Sri Lanka, Thailand), each with its source and check, the heat protections and implementers it speaks to (Common Shade's reading), and four common questions (running costs, public bodies, staff costs, more than one year) answered only from checked lines, otherwise 'not found in the sources read', which is not a no. Give a protection (water, shade, cooling, warn, health, income, green, data) to keep only the lines that speak to it. Give no country for the list. No company named, no score, no eligibility verdict, no spending figure; not legal or tax advice.",

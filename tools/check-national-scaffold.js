@@ -73,6 +73,61 @@ ok(!/\b(score|rank|ranked|ranking|best|worst|leader|laggard)\b/i.test(md), "the 
 const J = JSON.parse(read("plan/national/scaffold.json"));
 ok(J.countries.length === recs.length && J.stages.length === 5, "plan/national/scaffold.json lists every country and five stages", BUILD);
 
+// 7. the money map, unit costs and workbook v2 (briefs/national-workbook-100x-prompt.md, Phases 1 to 4)
+const MO = require("./national-money.js"), MD = MO.load();
+for (const c of REGIONS) {
+  const m = MO.country(c.slug), raw = MD.countries[c.slug] || [];
+  ok(raw.every(l => MO.KINDS[l.kind] && l.text && l.sources.length && l.sources.every(x => x.id && x.terms && x.terms.length)), `${c.slug}: every money line has a kind, words and a source with terms`, "see data/national/money.json about");
+  ok(m.lines.every(l => l.sources.every(x => x.url)), `${c.slug}: every money line shown links its source`);
+}
+ok(!MO.gate([MO.fixtures.heldLine]).lines.length, "a money line whose term was not found is held back (fixture)");
+const nh = MO.gate([Object.assign({}, MO.fixtures.fundNotNamingHeat, { sources: [{ id: "nw-in-fc16", terms: ["eleven States have already notified heat wave as a State"] }] })]).lines[0];
+ok(nh && nh.heat === "not-named" && MO.HEAT["not-named"] === "Heat is not named in the rules read", "a fund that does not name heat reads \"Heat is not named in the rules read\" (fixture)");
+ok(W.includes(MO.HEAT["not-named"]) || !REGIONS.some(c => MO.country(c.slug).lines.some(l => l.heat === "not-named")), "the workbook shows the not-named label where a line carries it", BUILD);
+ok(REGIONS.every(c => W.includes(`<b>${c.name}</b>`)), "every covered country has a money map entry on /plan/national/, readable without JavaScript", BUILD);
+// unit costs: a median only from three awards; one award is listed alone
+const H = require("../research/2026-12/national-100x/costs/harvest.js");
+const one = H.build({ awards: [{ item: "hand-pump", country: "india", pub: 77, ocid: "fx-1", title: "fixture", count: 2, amount: 300, currency: "INR", year: 2016, level: "State government department" }] }).india.items[0];
+ok(one.ranges[0].median === null && one.ranges[0].list.length === 1 && one.ranges[0].list[0].unit_price === 150, "a cost with one award shows that award alone, with no median (fixture)");
+const three = H.build({ awards: [100, 200, 900].map((v, k) => ({ item: "hand-pump", country: "india", pub: 77, ocid: "fx-" + k, title: "fixture", count: 1, amount: v, currency: "INR", year: 2016, level: "x" })) }).india.items[0];
+ok(three.ranges[0].median === 200 && !three.ranges[0].list, "three awards give a median (fixture: 100, 200, 900 gives 200)");
+for (const c of ["india", "indonesia"]) { const f = `data/static/heat-unit-costs-${c}.json`; ok(fs.existsSync(path.join(ROOT, f)) && fs.statSync(path.join(ROOT, f)).size < 100 * 1024, `${f} exists and is under 100 KB`, "node research/2026-12/national-100x/costs/harvest.js"); }
+ok(!/"(suppliers?|tenderers?)"\s*:|\b(Pvt\.?|Ltd\.?|Limited|PT\.?|CV\.?)\s/.test(read("data/static/heat-unit-costs-india.json") + read("data/static/heat-unit-costs-indonesia.json")), "the unit-cost files name no supplier");
+const rep = require("child_process").spawnSync(process.execPath, ["research/2026-12/national-100x/costs/reproduce.js"], { cwd: ROOT, encoding: "utf8" });
+ok(rep.status === 0, `the unit costs reproduce from the cached awards${rep.status ? "; " + (rep.stderr || "").trim().split("\n")[0] : ""}`, "node research/2026-12/national-100x/costs/harvest.js, then review");
+// a team figure far outside the range is shown and never blocked
+const farNote = N.far(5000, { low: 100, high: 200 });
+const kept = N.clean({ actions: [{ lines: [{ what: "x", qty: 1, cost: 5000 }] }] }).actions[0].lines[0].cost;
+ok(farNote && kept === 5000, "a team figure far outside the reference range gets a note and stays as entered (fixture)");
+// bottom-up lines, ranges, sensitivity
+const b = N.clean({ actions: [{ capex: 1000, opex: 100, years: 5, capex_low: 800, capex_high: 1500, opex_high: 300, lines: [{ qty: 4, cost: 25 }, { kind: "running", qty: 2, cost: 10, months: 12 }] }] }).actions[0];
+ok(N.lineTotal(b.lines[0]) === 100 && N.lineTotal(b.lines[1]) === 240 && N.lineSums(b).capital === 100 && N.lineSums(b).running === 240, "a budget line is quantity x unit cost x months (fixture: 4 x 25 = 100; 2 x 10 x 12 = 240)");
+const rg = N.range(b);
+ok(rg.low === 1300 && rg.central === 1500 && rg.high === 3000, "low, central and high lifecycle cost on the team's figures (fixture: 1300, 1500, 3000)");
+ok(N.sensitivity(b)[0].input === "Running cost a year", "sensitivity lists the figure that moves the total most first (fixture)");
+// a currency with no decimals
+ok(N.fmt(1234.56, "VND") === "1,235" && N.fmt(1234.56, "INR") === "1,234.56", "a currency with no minor unit is shown in whole units (fixture: VND)");
+// a season crossing the budget year
+ok(N.seasonCrosses({ fy_start: 4, season_from: 3, season_to: 6 }) && !N.seasonCrosses({ fy_start: 7, season_from: 3, season_to: 6 }) && N.seasonCrosses({ fy_start: 1, season_from: 11, season_to: 2 }), "a hot season that runs across the start of the budget year is flagged (fixtures: April, July, January)");
+const cf = N.cashflow({ fy_start: 4, actions: [{ capex: 1200, opex: 120, years: 1, start: "2027-02", build: 2 }] });
+ok(cf.years.length === 2 && cf.years[0].fy === "2026-27" && Math.round(cf.years[0].amount) === 1200 && Math.round(cf.years[1].amount) === 120, "money out falls into the right budget years (fixture: capital Feb-Mar 2027 in 2026-27, running after)");
+// continuation
+const k = N.continuation(N.clean({ actions: [{ opex: 50, years: 5, grant_years: 2 }] }).actions[0]);
+ok(k.covered === 2 && k.uncovered === 3 && k.cost === 150, "years a grant covers and the running cost left after it (fixture: 2 of 5, 150)");
+// templates: a column that merges fields joins them in one cell
+N.TEMPLATES.fx = { name: "fixture", cols: [["Action / lever", ["name", "lever"]], ["Total", ["line.total"]]] };
+const csvx = N.csv({ actions: [{ name: "Shade", lever: "cool-surfaces", lines: [{ qty: 2, cost: 5 }] }] }, "fx"); delete N.TEMPLATES.fx;
+ok(csvx.split("\r\n")[1] === "Shade / cool-surfaces,10", "a template column that merges two fields carries both in one cell (fixture)");
+ok(N.csv({ actions: [{ name: 'A "quoted", name' }] }, "common").includes('"A ""quoted"", name"'), "CSV quotes a cell holding commas and quotation marks");
+// import and sharing
+ok(N.parse("not json").error && N.parse('{"x":1}').error && N.parse(JSON.stringify(s)).state.actions.length === 2, "JSON import refuses a file that is not this workbook's and reads one that is");
+const tok = N.share(s.actions[0]);
+ok(tok && N.unshare(tok).name === "Shade" && N.unshare("%%%") === null, "one action round-trips through the address; a broken token is refused");
+ok(N.share({ note: "x".repeat(600), name: "y".repeat(160), basis: "z".repeat(400), lines: Array.from({ length: 30 }, () => ({ what: "w".repeat(160) })) }) === null, "a long action is not put in the address (JSON instead)");
+ok(!/\b(score|rank|ranked|ranking)\b/i.test(N.markdown({ actions: [{ name: "x" }], pefa: { "Tracking climate-related expenditure": "yes" } })), "the outline with PEFA notes carries no score");
+const PF = MO.pefa();
+ok(!PF || W.includes(PF.questions[0].indicator), "the PEFA questions that passed are on the page", BUILD);
+
 // 6. llms, menu, voice
 const L = read("llms-full.txt");
 ok(L.includes(T.PAGE.title) && recs.filter(r => r.examined).every(r => L.includes(r.name)), "llms-full.txt carries the workbook and the examined countries", BUILD);

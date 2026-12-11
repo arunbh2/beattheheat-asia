@@ -30,7 +30,7 @@ How the region’s media covers heat, and what it leaves less visible: [How heat
 
 ## Behind the newest pages: reports, laws, policies and briefings
 
-The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 9 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 197 documents in all.
+The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 9 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 203 documents in all.
 
 **Understand** 77 documents
 
@@ -114,7 +114,7 @@ Read on: [Heat and security: what defence documents see, and what they miss](htt
 - [Voltas Limited Annual Report 2024-2025](https://www.voltas.in/file-uploads/financial-snapshot/Annual-reports/VoltasAnnualReport2024-2025.pdf) Report or briefing · Voltas Limited · 2025
 - [Year-end corporate income tax review: deductions and incentives](https://www.forvismazars.com/th/en/insights/doing-business-in-thailand/tax/year-end-tax-review-key-deductions-and-incentives) Report or briefing · Forvis Mazars Thailand · 2025
 
-**Act** 65 documents
+**Act** 71 documents
 
 Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asia/act/workplace-heat-law/) · [Community cooling spaces: a masterclass in cool hours](https://beattheheat.asia/community-cooling-spaces/) · [Heat on construction sites](https://beattheheat.asia/construction-heat/) · [Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/) · [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/) · [Heat at brick kilns](https://beattheheat.asia/kiln-heat/) · [National heat plan workbook](https://beattheheat.asia/plan/national/) · [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
 
@@ -135,10 +135,12 @@ Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asi
 - [Confronting the climate and health nexus: lessons from SEWA (case study)](https://www.cgap.org/sites/default/files/publications/Case%20Study_SEWA_Final.pdf) Report or briefing · CGAP · 2026
 - [Convention concerning decent work in the platform economy (C193)](https://www.ilo.org/sites/default/files/2026-06/ILC114-Instrument%20C.193-EN.pdf) Law, regulation or standard · International Labour Organization · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-ilo-platform-economy-convention-2026)
 - [Cooling kits help Bengaluru workers combat heat stress](https://citizenmatters.in/cooling-kits-help-bengaluru-workers-combat-heat-stress/) News or commentary · Citizen Matters · 2026
+- [Correction slips to the List of Major and Minor Heads of Account of Union and States](https://cga.gov.in/Book/CorrectionSlip/Published/List-of-Major-and-Minor-Heads-of-Account-of-Union-and-States-LMMH.aspx) Report or briefing · Controller General of Accounts, Ministry of Finance, Government of India · 2026
 - [DOLE releases advisory on safety protocols during El Nino](https://www.newswatchplus.ph/2026/10/28/dole-releases-advisory-on-safety-protocols-during-el-nino/) Policy, plan or guidance · NewsWatch Plus · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026)
 - [DOLE sets compensation rules for heat-related illnesses](https://tribune.net.ph/2026/10/24/dole-sets-compensation-rules-for-heat-related-illnesses) Law, regulation or standard · Daily Tribune · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026)
 - [Eight in ten Seoul heat shelters closed on a Sunday](https://biz.heraldcorp.com/article/10833459) News or commentary · The Herald Business · 2026
 - [Enhancements to heat stress framework (from 1 December 2026)](https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework) Policy, plan or guidance · Ministry of Manpower, Singapore · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026)
+- [Explanatory Memorandum as to the action taken on the recommendations of the Sixteenth Finance Commission](https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/16fc-EM.pdf) Report or briefing · Government of India · 2026
 - [Extreme heat costing poor women workers over $57 billion in earnings a year (Counting the Cost of Heat)](https://heranow.org/extreme-heat-costing-poor-women-workers-over-57-billion-in-earnings-a-year/) News or commentary · HERA (Heat Resilience Action) · 2026
 - [Gangseo District to operate 161 senior heat shelters](https://view.asiae.co.kr/en/article/2026072807531043764) News or commentary · Asia Economy · 2026
 - [Gig Workers Act 2025 (Act 872), in the ILO database of platform work legislation](https://digitallabour.ilo.org/legislation/gig-workers-act-2025) Law, regulation or standard · International Labour Organization · 2026
@@ -155,6 +157,9 @@ Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asi
 - [Malaysia's Gig Workers Act](https://www.isis.org.my/wp-content/uploads/2026/07/Gig-Workers-Bill-Malaysia_090726_online.pdf) Law, regulation or standard · Institute of Strategic and International Studies (ISIS) Malaysia · 2026
 - [New Global Platform Maps Urban Heat Risks Block by Block, and Shows Cities How to Cool Them](https://www.wri.org/news/release-new-global-platform-maps-urban-heat-risks-block-block-and-shows-cities-how-cool-them) News or commentary · World Resources Institute (WRI) · 2026
 - [Occupational Safety and Health in Malaysia: what every SME needs to know](https://www.ktp.com.my/blog/osh-2024/22oct26) Report or briefing · KTP Consulting · 2026
+- [OCP Data Registry: Assam State Government Finance Department](https://data.open-contracting.org/en/publication/131) Report or briefing · Open Contracting Partnership (OCP Data Registry) · 2026
+- [OCP Data Registry: CivicDataLab (Himachal Pradesh e-procurement)](https://data.open-contracting.org/en/publication/77) Report or briefing · Open Contracting Partnership (OCP Data Registry) · 2026
+- [OCP Data Registry: Indonesia Corruption Watch (opentender.net)](https://data.open-contracting.org/en/publication/101) Report or briefing · Open Contracting Partnership (OCP Data Registry) · 2026
 - [Odisha heatwave: state government bars outdoor labour work from 11 am to 3 pm](https://www.newindianexpress.com/states/odisha/2026/Mar/24/odisha-heatwave-state-govt-bars-outdoor-labour-work-from-11-am-to-3-pm) News or commentary · The New Indian Express · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-odisha-midday-outdoor-work-2026)
 - [Policy Brief 34: street vendors and extreme heat in Delhi](https://www.wiego.org/wp-content/uploads/2026/02/WIEGO-Policy-Brief-34.pdf) Policy, plan or guidance · WIEGO · 2026
 - [SEWA's journey towards climate resilience (ILO case study)](https://social-justice-coalition.ilo.org/sites/default/files/2026-06/SEWAs%20journey%20towards%20climate%20resilience%20final%20-%20ILO%20Case%20Study%20.pdf) Report or briefing · International Labour Organization · 2026
@@ -179,6 +184,7 @@ Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asi
 - [How an innovative portable shelter could help India's outdoor workers beat the heat](https://www.ksat.com/health/2025/06/07/how-an-innovative-portable-shelter-could-help-indias-outdoor-workers-beat-the-heat/) News or commentary · Associated Press · 2025
 - [IBM, C40 Cities and the Group on Earth Observations collaborate on a new AI project for resilient cities](https://earthobservations.org/news/ibm-c40-cities-and-group-earth-observations-collaborate-new-ai-project-resilient-cities) News or commentary · Group on Earth Observations · 2025
 - [Platform Workers Act: what it covers](https://www.mom.gov.sg/employment-practices/platform-workers-act/what-it-covers) Law, regulation or standard · Ministry of Manpower, Singapore · 2025 · [Followed on Signals](https://beattheheat.asia/signals/#sig-singapore-platform-workers-act-2025)
+- [Report of the Sixteenth Finance Commission, Volume I (award period 2026-27 to 2030-31)](https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/reports/Vol1-Main-Report.pdf) Report or briefing · Sixteenth Finance Commission, Government of India · 2025
 - [Staying cool: experiences and challenges using cooling centres in Metro Vancouver](https://heathealth.info/wp-content/uploads/Yoon_2025_Environ._Res.__Health_3_015011.pdf) Study · Environmental Research: Health · 2025
 - [Surveillance of heat related deaths in Thailand during 2018-2023](https://he01.tci-thaijo.org/index.php/DCJ/article/view/280686) Study · Disease Control Journal (Department of Disease Control, Thailand) · 2025
 - [Urban Cooling: Green Spaces and Water Bodies' Effectiveness in Nepal](https://cdri.world/fellowship/urban-cooling-green-spaces-and-water-bodies-effectiveness-in-nepal/) Policy, plan or guidance · Coalition for Disaster Resilient Infrastructure (CDRI) (Fellowship Programme) · 2025

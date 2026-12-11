@@ -5,7 +5,7 @@ updated: 2026-12-11
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 173 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 174 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-173 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+174 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -96,6 +96,28 @@ ReviewA plan, a warning system or a rule in force is not protection reached; eac
 [Signals](https://beattheheat.asia/signals/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20watch%20on%20Signals%20for%20the%202027%20hot%20season&ref=g-hot-season-watch-2027#way-share)
+
+Tool improved · Institutions and plans
+
+### The national heat plan workbook, with the money map and unit costs
+
+Added 11 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingCity and county teams turning a heat plan into budget lines can see, country by country, how public money can reach a heat action as the law reads, build costs line by line beside published contract prices, set a range, see money out by budget year and plan who keeps a protection running after a grant.
+
+- Bangladesh
+- India
+- Indonesia
+- Nepal
+- Philippines
+- Sri Lanka
+- Thailand
+
+ReviewThe law opening a fund is not money reaching a heat action; contract prices are past awards in a few places, not a quote; nothing is scored or compared across countries..
+
+[Open the workbook](https://beattheheat.asia/plan/national/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20national%20heat%20plan%20workbook%2C%20with%20the%20money%20map%20and%20unit%20costs&ref=g-national-workbook-v2#way-share)
 
 Connection documented · Financing
 
@@ -4791,7 +4813,7 @@ Know something that would improve this? [Share evidence, experience or a correct
 
 Question opened · Evidence
 
-### A learning agenda: the questions the evidence has not yet answered (59 questions)
+### A learning agenda: the questions the evidence has not yet answered (61 questions)
 
 Added 31 October 2026 · Questions drawn from the limits studies state: dates vary; each source shows its own
 

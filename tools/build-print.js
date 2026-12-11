@@ -456,6 +456,12 @@ async function build() {
       await sheet({ slug: d.slug, kind: "Heat resilience, stage by stage", title: d.title, lede: d.lede, body: d.body, live: d.live, sources: d.sources, undated: true, pages: 2 }));
   }
 
+  // how public money can reach a heat action, by country: two pages each (tools/build-national-scaffold.js moneySheets)
+  for (const d of require("./build-national-scaffold.js").moneySheets()) {
+    add(d.slug, { kind: "Heat plan money", title: d.title, for: "Two pages, for city, county and finance teams", group: "money" },
+      await sheet({ slug: d.slug, kind: "How public money can reach a heat action", title: d.title, lede: d.lede, body: d.body, live: d.live, sources: d.sources, undated: true, pages: 2 }));
+  }
+
   // company giving (CSR) and heat, by country: two pages each (tools/build-csr.js)
   for (const d of require("./build-csr.js").sheets()) {
     add(d.slug, { kind: "Company giving (CSR)", title: d.title, for: "Two pages, for NGOs, city teams and CSR teams", group: "csr" },
@@ -479,7 +485,7 @@ h1{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;
 footer{margin-top:40px;font-size:.85rem;color:#5E6570;border-top:1px solid #E6DFD4;padding-top:12px}</style></head>
 <body><main><a class="brand" href="/"><i></i>COMMON SHADE</a>
 <h1>Printable one-pagers</h1><p>Single A4 pages from the map, for meetings, briefings and noticeboards. Each one is generated from the same sourced data as the site, lists its sources, and links back to the live page with a QR code. Open one and choose <b>Print or save as PDF</b>.</p>
-${group("newest", "The newest pages, read for action (two pages each)")}${group("national", "Heat resilience, stage by stage, by country (two pages each)")}${group("csr", "Company giving (CSR) and heat, by country (two pages each)")}${group("actions", "Practical actions, by setting")}${group("", "Briefs")}${group("city", "City briefs")}${group("cooling", "Cooling options, by place")}
+${group("newest", "The newest pages, read for action (two pages each)")}${group("national", "Heat resilience, stage by stage, by country (two pages each)")}${group("money", "How public money can reach a heat action, by country (two pages each)")}${group("csr", "Company giving (CSR) and heat, by country (two pages each)")}${group("actions", "Practical actions, by setting")}${group("", "Briefs")}${group("city", "City briefs")}${group("cooling", "Cooling options, by place")}
 <footer><p>Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.</p>
 <p>© Common Shade contributors. Shared under <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: copy, adapt, translate and share, with credit and a link to beattheheat.asia. Sources cited remain their owners’. Generated ${TODAY}.</p></footer></main></body></html>
 `);

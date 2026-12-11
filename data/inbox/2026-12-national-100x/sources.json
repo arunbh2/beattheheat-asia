@@ -1,0 +1,273 @@
+[
+ {
+  "type": "source",
+  "id": "nw-in-fc16",
+  "title": "Report of the Sixteenth Finance Commission, Volume I (award period 2026-27 to 2030-31)",
+  "publisher": "Sixteenth Finance Commission, Government of India",
+  "year": 2025,
+  "kind": "Finance Commission report",
+  "url": "https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/reports/Vol1-Main-Report.pdf",
+  "expect": [
+   "eleven States have already notified heat wave as a State",
+   "Heatwave and Lightning be added to the national list of notified disasters under the SDRF",
+   "allowed States to undertake mitigation efforts related to heat waves through the SDMF and NDMF",
+   "flexibility to use 10 per cent of SDRF allocations for State",
+   "duly approved by the State Executive Committee"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "nw-in-fc16-em",
+  "title": "Explanatory Memorandum as to the action taken on the recommendations of the Sixteenth Finance Commission",
+  "publisher": "Government of India",
+  "year": 2026,
+  "kind": "Explanatory memorandum (action taken)",
+  "url": "https://fincomindia.nic.in/asset/doc/commission-reports/16th-FC/16fc-EM.pdf",
+  "expect": [
+   "divided between the SDRF and SDMF in the ratio of 80:20",
+   "Preparedness and Capacity Building has been recommended to be covered under SDMF and National Disaster Mitigation Fund",
+   "The Government has accepted the above recommendations"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "nw-in-cga-lmmh",
+  "title": "Correction slips to the List of Major and Minor Heads of Account of Union and States",
+  "publisher": "Controller General of Accounts, Ministry of Finance, Government of India",
+  "year": 2026,
+  "kind": "Chart of accounts (correction slips)",
+  "url": "https://cga.gov.in/Book/CorrectionSlip/Published/List-of-Major-and-Minor-Heads-of-Account-of-Union-and-States-LMMH.aspx",
+  "expect": [
+   "Major Head-2245-Relief on account of Natural Calamities",
+   "opening of new Major Heads 2246-Disaster Risk Mitigation",
+   "08-State Disaster Mitigation Fund"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "nw-bd-dma2012",
+  "title": "Disaster Management Act, 2012 (Act No. 34 of 2012)",
+  "publisher": "Government of Bangladesh (English text published by FAOLEX)",
+  "year": 2012,
+  "kind": "Statute (English translation)",
+  "url": "https://faolex.fao.org/docs/pdf/bgd167044.pdf",
+  "expect": [
+   "heat wave, cold wave, long term water logging",
+   "National Disaster Management Fund",
+   "District Disaster Management Fund",
+   "maintained under supervision of District Disaster Management Committee",
+   "Grant given by any local authority"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "nw-id-gr22",
+  "title": "Government Regulation No. 22 of 2008 concerning Disaster Aid Financing and Management",
+  "publisher": "Government of Indonesia (English text published by FAOLEX)",
+  "year": 2008,
+  "kind": "Government regulation (English translation)",
+  "url": "https://faolex.fao.org/docs/pdf/ins115000.pdf",
+  "expect": [
+   "Ready fund means funds available and reserved by the Government for use during disaster emergency response",
+   "Disaster contingency fund means a fund reserved for potential disasters",
+   "Regional government may provide ready fund",
+   "necessary water supply and sanitation"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "nw-id-law24",
+  "title": "Law of the Republic of Indonesia No. 24 of 2007 concerning Disaster Management",
+  "publisher": "Government of Indonesia (English text published by the IFRC Disaster Law database)",
+  "year": 2007,
+  "kind": "Statute (English translation)",
+  "url": "https://disasterlaw.ifrc.org/sites/default/files/media/disaster_law/2020-08/956EN.pdf",
+  "expect": [
+   "earthquake, tsunami, volcanic eruption, flood, drought",
+   "caused by nature such as earthquake",
+   "allocation of sufficient disaster management budget in APBD"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261211181825/https://disasterlaw.ifrc.org/sites/default/files/media/disaster_law/2020-08/956EN.pdf"
+ },
+ {
+  "type": "source",
+  "id": "nw-np-drrm",
+  "title": "Disaster Risk Reduction and Management Act, 2074 (2017) and Rules, 2076 (2019)",
+  "publisher": "Government of Nepal (English text published by the Disaster Preparedness Network-Nepal)",
+  "year": 2017,
+  "kind": "Statute and rules (English translation)",
+  "url": "https://dpnet.org.np/uploads/files/DRRM_Act_and_Regulation_english%202022-04-13%2007-11-33.pdf",
+  "expect": [
+   "cold wave, heat wave",
+   "A separate fund to be called a Disaster Management Fund shall be established at the central level",
+   "shall not be used for regular administrative functions",
+   "There shall be established a disaster management fund in every province, district and local level"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "nw-np-heatplan",
+  "title": "Plan of Action for Risk Reduction and Response on Measures for Protection from Heat Wave 2024",
+  "publisher": "National Disaster Risk Reduction and Management Authority, Ministry of Home Affairs, Government of Nepal",
+  "year": 2024,
+  "kind": "Plan of action",
+  "url": "https://dpnet.org.np/uploads/files/Heatwavd%20related%202081In%20english%202024-06-11%2009-40-14.pdf",
+  "expect": [
+   "Plan of Action for Risk Reduction and Response on Measures for Protection from Heat Wave",
+   "Keep local health posts",
+   "Ceramic white paint on G. I. sheets"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "nw-ph-ra10121",
+  "title": "Republic Act No. 10121: Philippine Disaster Risk Reduction and Management Act of 2010",
+  "publisher": "Congress of the Philippines (text published by the Lawphil Project)",
+  "year": 2010,
+  "kind": "Statute",
+  "url": "https://lawphil.net/statutes/repacts/ra2010/ra_10121_2010.html",
+  "expect": [
+   "Not less than five percent (5%) of the estimated revenue from regular sources shall be set aside as the LDRRMF",
+   "thirty percent (30%) shall be allocated as Quick Response Fund (QRF) or stand-by fund for relief and recovery programs",
+   "Unexpended LDRRMF shall accrue to a special trust fund"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "nw-ph-ra7160",
+  "title": "Republic Act No. 7160: The Local Government Code of 1991",
+  "publisher": "Congress of the Philippines (text published by the Lawphil Project)",
+  "year": 1991,
+  "kind": "Statute",
+  "url": "https://lawphil.net/statutes/repacts/ra1991/ra_7160_1991.html",
+  "expect": [
+   "budget proposal for his department or office to the local chief executive on or before the fifteenth (15th) of July of each year",
+   "not later than the sixteenth (16th) of October of the current fiscal year",
+   "On or before the end of the current fiscal year, the sanggunian concerned shall, through an ordinance"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "nw-lk-dma2005",
+  "title": "Sri Lanka Disaster Management Act, No. 13 of 2005",
+  "publisher": "Parliament of Sri Lanka (text published by Laws of Sri Lanka)",
+  "year": 2005,
+  "kind": "Statute",
+  "url": "https://www.srilankalaw.lk/sri-lanka-disaster-management-act/",
+  "expect": [
+   "a drought",
+   "endangers or threatens to endanger the safety or health of any person",
+   "The Council shall have its own Fund",
+   "recommend the allocation of funds for disaster management"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261211181845/https://www.srilankalaw.lk/sri-lanka-disaster-management-act/"
+ },
+ {
+  "type": "source",
+  "id": "nw-th-dpma2007",
+  "title": "Disaster Prevention and Mitigation Act B.E. 2550 (2007)",
+  "publisher": "Government of Thailand (English text published by the IFRC Disaster Law database)",
+  "year": 2007,
+  "kind": "Statute (English translation)",
+  "url": "https://disasterlaw.ifrc.org/sites/default/files/media/disaster_law/2020-08/Thailand_DMAct_2007.pdf",
+  "expect": [
+   "fire, storm, strong wind, flood, drought, epidemic",
+   "other public disaster",
+   "adequate budget to support disaster prevention and mitigation"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260219144045/https://disasterlaw.ifrc.org/sites/default/files/media/disaster_law/2020-08/Thailand_DMAct_2007.pdf"
+ },
+ {
+  "type": "source",
+  "id": "nw-cofog",
+  "title": "Manual on sources and methods for the compilation of COFOG statistics (2019 edition)",
+  "publisher": "Eurostat",
+  "year": 2019,
+  "kind": "Statistical manual",
+  "url": "https://ec.europa.eu/eurostat/documents/3859598/10142242/KS-GQ-19-010-EN-N.pdf",
+  "expect": [
+   "Public health services",
+   "Civil defence",
+   "Social protection n.e.c.",
+   "General economic, commercial and labour",
+   "Fuel and energy",
+   "Mining, manufacturing and construction",
+   "Community development",
+   "Pollution abatement",
+   "financial and fiscal affairs",
+   "R&D Health",
+   "social protection n.e.c. (10.9), economic affairs (04), civil defence (02.2)"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "nw-pefa-climate",
+  "title": "Supplementary Framework for Assessing Climate Responsive Public Financial Management (PEFA Climate), First Edition",
+  "publisher": "PEFA Secretariat",
+  "year": 2024,
+  "kind": "Assessment framework",
+  "url": "https://www.pefa.org/sites/default/files/resources/downloads/20240501-PEFA%20Climate%20supplementary%20Framework%20for%20publication%20-%20Clean.pdf",
+  "expect": [
+   "Budget alignment with climate change strategies",
+   "Tracking climate-related expenditure",
+   "Climate-responsive budget circular",
+   "framework for public investment management",
+   "Climate-responsive public procurement",
+   "fiscal decentralization"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20240530080116/https://www.pefa.org/sites/default/files/resources/downloads/20240501-PEFA%20Climate%20supplementary%20Framework%20for%20publication%20-%20Clean.pdf"
+ },
+ {
+  "type": "source",
+  "id": "nw-ocds-77",
+  "title": "OCP Data Registry: CivicDataLab (Himachal Pradesh e-procurement)",
+  "publisher": "Open Contracting Partnership (OCP Data Registry)",
+  "year": 2026,
+  "kind": "Open contracting data registry entry",
+  "url": "https://data.open-contracting.org/en/publication/77",
+  "expect": [
+   "Publisher's license: Creative Commons Attribution 4.0 International (CC BY 4.0)"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "nw-ocds-131",
+  "title": "OCP Data Registry: Assam State Government Finance Department",
+  "publisher": "Open Contracting Partnership (OCP Data Registry)",
+  "year": 2026,
+  "kind": "Open contracting data registry entry",
+  "url": "https://data.open-contracting.org/en/publication/131",
+  "expect": [
+   "Publisher's license: Government Open Data License - India"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "nw-ocds-101",
+  "title": "OCP Data Registry: Indonesia Corruption Watch (opentender.net)",
+  "publisher": "Open Contracting Partnership (OCP Data Registry)",
+  "year": 2026,
+  "kind": "Open contracting data registry entry",
+  "url": "https://data.open-contracting.org/en/publication/101",
+  "expect": [
+   "Publisher's license: Open Data Commons Open Database License (ODbL)"
+  ],
+  "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
+ }
+]

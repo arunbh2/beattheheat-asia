@@ -7922,6 +7922,38 @@
    "/signals/#hot-season-2027"
   ],
   "links": []
+ },
+ {
+  "id": "g-national-workbook-v2",
+  "kind": "tool",
+  "root": "institutions",
+  "added": "2026-12-11",
+  "pr": 488,
+  "title": "The national heat plan workbook, with the money map and unit costs",
+  "why": "City and county teams turning a heat plan into budget lines can see, country by country, how public money can reach a heat action as the law reads, build costs line by line beside published contract prices, set a range, see money out by budget year and plan who keeps a protection running after a grant.",
+  "places": [
+   "bangladesh",
+   "india",
+   "indonesia",
+   "nepal",
+   "philippines",
+   "sri-lanka",
+   "thailand"
+  ],
+  "people": [],
+  "topics": [],
+  "review": "The law opening a fund is not money reaching a heat action; contract prices are past awards in a few places, not a quote; nothing is scored or compared across countries.",
+  "pages": [
+   [
+    "/plan/national/",
+    "National heat plan workbook"
+   ]
+  ],
+  "action": [
+   "Open the workbook",
+   "/plan/national/"
+  ],
+  "links": []
  }
  ]
 }

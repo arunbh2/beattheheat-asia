@@ -29,6 +29,7 @@ function parentOf(p) {
   if (/^\/print\/actions-/.test(p)) return "/practical-actions/";
   if (/^\/print\/cooling-/.test(p)) return "/cooling-options/";
   if (/^\/print\/csr-[a-z]{2}\/$/.test(p)) return "/understand/csr/";
+  if (/^\/print\/heat-money-[a-z-]+\/$/.test(p)) return "/plan/national/";
   const nw = NEWEST.find(x => p === `/print/${x.slug.split("/").pop()}/`); if (nw) return `/${nw.slug}/`;
   return { "/print/el-nino-briefing/": "/el-nino/", "/print/paying-for-protection/": "/paying-for-protection/", "/print/heatwaves/": "/heatwaves/", "/print/el-nino-worksheet/": "/el-nino-and-cities/" }[p] || "";
 }

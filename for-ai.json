@@ -37,9 +37,9 @@
     "city_profiles": 25,
     "country_snapshots": 7,
     "heatwaves": 10,
-    "sources": 2804,
+    "sources": 2810,
     "studies_graded": 200,
-    "learning_questions": 60,
+    "learning_questions": 62,
     "solutions": 131,
     "heat_action_plans_verified": 147,
     "schemes": 98,
@@ -59,7 +59,7 @@
   "why_it_helps_you": [
     {
       "title": "You can check it instead of trusting it.",
-      "text": "2,804 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back."
+      "text": "2,810 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back."
     },
     {
       "title": "It says how sure it is.",
@@ -67,7 +67,7 @@
     },
     {
       "title": "Gaps are marked, not filled.",
-      "text": "Where the research found nothing, the site says so, and 60 learning questions are listed as not yet answered. An honest \"nobody has measured this yet\" is more useful than a confident guess."
+      "text": "Where the research found nothing, the site says so, and 62 learning questions are listed as not yet answered. An honest \"nobody has measured this yet\" is more useful than a confident guess."
     },
     {
       "title": "It is open and light.",
@@ -441,6 +441,10 @@
         "what": "the water pulse for every covered city, or one country's, alphabetical and never ranked, with citation and canonical_url"
       },
       {
+        "name": "get_unit_costs",
+        "what": "what things a heat plan budgets have cost in awarded public contracts in a covered country (India and Indonesia so far), as ranges with a median only from three awards; a reference, never a price; or the list of countries with a library"
+      },
+      {
         "name": "get_country_scaffold",
         "what": "heat resilience stage by stage for one covered country (projections, city heat stress, levers with their checked lines and who holds the next decision), or the list of countries; never a score"
       },
@@ -500,7 +504,11 @@
       },
       {
         "route": "/v1/country-scaffold",
-        "what": "covered countries; /v1/country-scaffold/{id} for one country's records, stage by stage"
+        "what": "covered countries; /v1/country-scaffold/{id} for one country's records, stage by stage, with how public money can reach a heat action"
+      },
+      {
+        "route": "/v1/unit-costs",
+        "what": "countries with unit costs from awarded public contracts; /v1/unit-costs/{id} for one country's ranges"
       },
       {
         "route": "/v1/csr-rules",

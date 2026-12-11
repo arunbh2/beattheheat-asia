@@ -145,6 +145,9 @@ const water_pulse = fs.existsSync(path.join(ROOT, "v1/water/pulse.json")) ? read
 
 // ---- the national heat resilience scaffold (tools/build-national-scaffold.js writes plan/national/scaffold.json) ----
 const country_scaffold = fs.existsSync(path.join(ROOT, "plan/national/scaffold.json")) ? read("plan/national/scaffold.json") : null;
+// the national workbook's unit-cost library (research/2026-12/national-100x/costs/harvest.js), only where its registry entries passed
+const MO = require("./national-money.js");
+const unit_costs = (country_scaffold ? country_scaffold.countries : []).map(c => [c.slug, MO.costs(c.slug)]).filter(([, d]) => d && !d.held).map(([slug, d]) => Object.assign({ slug }, d));
 
 // ---- company giving and heat (tools/build-csr.js writes data/static/csr-rules.json) ----
 const csr_rules = fs.existsSync(path.join(ROOT, "data/static/csr-rules.json")) ? read("data/static/csr-rules.json") : null;
@@ -156,10 +159,10 @@ const bundle = {
   counts: {
     cities: cities.length, solutions: solutions.length, cycles: cycles.length, consequences: consequences.length,
     break_points: levers.length, institutional_levers: institutions.length, haps: haps.length, signals: signals.length,
-    basis_risk_cities: basis_risk.length, action_settings: actions.length, aidmi_issues: aidmi.issues.length, finance_sources: finance_sources.length, lens_sources: lens_sources.length, water_pulse_cities: water_pulse ? water_pulse.cities.length : 0, scaffold_countries: country_scaffold ? country_scaffold.countries.length : 0, csr_countries: csr_rules ? csr_rules.countries.length : 0,
+    basis_risk_cities: basis_risk.length, action_settings: actions.length, aidmi_issues: aidmi.issues.length, finance_sources: finance_sources.length, lens_sources: lens_sources.length, water_pulse_cities: water_pulse ? water_pulse.cities.length : 0, scaffold_countries: country_scaffold ? country_scaffold.countries.length : 0, unit_cost_countries: unit_costs.length, csr_countries: csr_rules ? csr_rules.countries.length : 0,
     site: { solutions: counts.solutions, loops: counts.loops, levers: counts.levers, hapVerified: counts.hapVerified, cities: counts.cities }
   },
-  cities, solutions, cycles, consequences, levers, institutions, links, haps, signals, signal_kinds: SG.kinds, basis_risk, basis_meta, actions, aidmi, finance_sources, lens_sources, water_pulse, country_scaffold, csr_rules
+  cities, solutions, cycles, consequences, levers, institutions, links, haps, signals, signal_kinds: SG.kinds, basis_risk, basis_meta, actions, aidmi, finance_sources, lens_sources, water_pulse, country_scaffold, unit_costs, csr_rules
 };
 const OUT = path.join(ROOT, "workers/api/src/data/bundle.json");
 fs.mkdirSync(path.dirname(OUT), { recursive: true });

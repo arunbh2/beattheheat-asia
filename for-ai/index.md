@@ -21,7 +21,7 @@ You are probably reading this on someone's behalf. Common Shade is a free, open,
 
 - You can check it instead of trusting it.
 
-2,804 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back.
+2,810 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back.
 
 - It says how sure it is.
 
@@ -29,7 +29,7 @@ Every claim carries an evidence label: known, inferred or uncertain. Carrying th
 
 - Gaps are marked, not filled.
 
-Where the research found nothing, the site says so, and 60 learning questions are listed as not yet answered. An honest "nobody has measured this yet" is more useful than a confident guess.
+Where the research found nothing, the site says so, and 62 learning questions are listed as not yet answered. An honest "nobody has measured this yet" is more useful than a confident guess.
 
 - It is open and light.
 
@@ -97,7 +97,7 @@ There is a free, open evidence base on extreme heat in South and Southeast Asia 
 
 **who_it_is_for**: city officials · health workers · unions and workers' groups · NGOs and community organisations · funders · researchers
 
-**counts**: 92 consequences · 22 vicious cycles · 37 actions · 25 city profiles · 2,804 sources · 131 solutions · 147 verified heat action plans · 79 signals
+**counts**: 92 consequences · 22 vicious cycles · 37 actions · 25 city profiles · 2,810 sources · 131 solutions · 147 verified heat action plans · 79 signals
 
 **evidence_labels**: known: Measured in a study, or set out in an official record. · inferred: Models and projections. · uncertain: Reports not yet confirmed.
 
@@ -171,6 +171,7 @@ Plain files and pages, open to read. Nothing needs a key.
 - search_system_lens_sourcesthe documents read on the two system lenses (the cooling trap; food, seeds and cold chains), with each document's kind and check
 - get_city_water_pulsemodelled water figures for one covered city (rain, drying power, soil moisture, river flow), dated, with any local report; figures only, with citation and canonical_url
 - list_city_water_pulsethe water pulse for every covered city, or one country's, alphabetical and never ranked, with citation and canonical_url
+- get_unit_costswhat things a heat plan budgets have cost in awarded public contracts in a covered country (India and Indonesia so far), as ranges with a median only from three awards; a reference, never a price; or the list of countries with a library
 - get_country_scaffoldheat resilience stage by stage for one covered country (projections, city heat stress, levers with their checked lines and who holds the next decision), or the list of countries; never a score
 - get_csr_rulescompany giving (CSR) rules for one covered country, as checked lines with sources, filtered by heat protection, with four common questions answered only from checked lines ('not found in the sources read' is not a no), or the list of countries; no company named, no score, not legal advice
 
@@ -188,7 +189,8 @@ Plain files and pages, open to read. Nothing needs a key.
 - /v1/finance-sourcesdocuments on public finance, banks and private capital for heat, by q, page, kind and check
 - /v1/system-lens-sourcesdocuments on cooling markets and the food system under heat, by q, page, kind, check and place
 - /v1/water/pulse.jsonthe daily water pulse for every covered city, figures only
-- /v1/country-scaffoldcovered countries; /v1/country-scaffold/{id} for one country's records, stage by stage
+- /v1/country-scaffoldcovered countries; /v1/country-scaffold/{id} for one country's records, stage by stage, with how public money can reach a heat action
+- /v1/unit-costscountries with unit costs from awarded public contracts; /v1/unit-costs/{id} for one country's ranges
 - /v1/csr-rulescovered countries; /v1/csr-rules/{id} for one country's CSR rules, by protection
 - /v1/openapi.jsonOpenAPI 3.1 description
 

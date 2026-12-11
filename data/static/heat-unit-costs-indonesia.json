@@ -1,0 +1,107 @@
+{
+ "about": "Unit costs read from awarded public contracts published as open contracting data: the award value divided by the count the tender title states. A reference for a team to accept, change or ignore, never a default, a price list or a quote. Nothing is converted between currencies or adjusted for inflation. A median shows only where three or more awards share an item, currency and three-year band. Buyers are shown as a level of government; suppliers are not named.",
+ "method": "research/2026-12/national-100x/costs/harvest.js (rerun by reproduce.js)",
+ "country": "indonesia",
+ "feeds": [
+  {
+   "source": "nw-ocds-101",
+   "publisher": "Indonesia Corruption Watch (opentender.net)",
+   "licence": "Open Data Commons Open Database License (ODbL)",
+   "url": "https://data.open-contracting.org/en/publication/101"
+  }
+ ],
+ "items": [
+  {
+   "id": "borehole",
+   "name": "Borehole built for water (sumur bor)",
+   "unit": "per borehole",
+   "awards": 6,
+   "ranges": [
+    {
+     "currency": "IDR",
+     "years": "2019-2021",
+     "awards": 3,
+     "median": 156401721,
+     "low": 126832170,
+     "high": 162554795
+    },
+    {
+     "currency": "IDR",
+     "years": "2022-2024",
+     "awards": 3,
+     "median": 1440000000,
+     "low": 53530879,
+     "high": 1452501522
+    }
+   ],
+   "records": [
+    {
+     "ocid": "ocds-20h3g7-18995027",
+     "pub": 101,
+     "year": 2021,
+     "level": "Provincial government",
+     "count": 2,
+     "amount": 253664339.59,
+     "currency": "IDR",
+     "unit_price": 126832170,
+     "title": "Pembangunan Sumur Bor Dalam 2 Unit"
+    },
+    {
+     "ocid": "ocds-20h3g7-2331585",
+     "pub": 101,
+     "year": 2023,
+     "level": "District (regency) government",
+     "count": 14,
+     "amount": 749432303.92,
+     "currency": "IDR",
+     "unit_price": 53530879,
+     "title": "Hibah Bangunan Fasum Asrama Kantor Polres - Sumur Bor 14 Titik Asrama Polres"
+    },
+    {
+     "ocid": "ocds-20h3g7-3538343",
+     "pub": 101,
+     "year": 2021,
+     "level": "District (regency) government",
+     "count": 2,
+     "amount": 312803441.05,
+     "currency": "IDR",
+     "unit_price": 156401721,
+     "title": "Pembangunan Sumur Bor 2 Titik Desa Telanai Kec. Banding Agung"
+    },
+    {
+     "ocid": "ocds-20h3g7-40315106",
+     "pub": 101,
+     "year": 2021,
+     "level": "Provincial government",
+     "count": 6,
+     "amount": 975328767.91,
+     "currency": "IDR",
+     "unit_price": 162554795,
+     "title": "Pengadaan 6 Unit Sumur Bor Pemukiman Di Beberapa Kecamatan Kab. Pidie"
+    },
+    {
+     "ocid": "ocds-20h3g7-82796064",
+     "pub": 101,
+     "year": 2023,
+     "level": "National government or other public body",
+     "count": 1,
+     "amount": 1452501522.3,
+     "currency": "IDR",
+     "unit_price": 1452501522,
+     "title": "Pembangunan Sumur Bor di Kalteng; Kab. Gunung Mas; Kalimantan tengah; 1 Titik; 0002 M3/dtk; F; K; SYC"
+    },
+    {
+     "ocid": "ocds-20h3g7-84436064",
+     "pub": 101,
+     "year": 2023,
+     "level": "National government or other public body",
+     "count": 1,
+     "amount": 1440000000,
+     "currency": "IDR",
+     "unit_price": 1440000000,
+     "title": "Pembangunan Sumur Bor Kawasan Pesantren Roudlotul Khuffadz Aimas Di Kabupaten Sorong; Papua Barat; 1 Titik; 1.5 Liter/detik; F; K; SYC"
+    }
+   ]
+  }
+ ]
+}
