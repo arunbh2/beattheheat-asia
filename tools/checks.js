@@ -67,6 +67,7 @@ const CHECKS = [
   { name: "media", cmd: "node tools/check-media.js", guards: "How heat is reported: unique records, quotes, links, downloads" },
   { name: "heat-assembly", cmd: "node tools/check-heat-assembly.js", guards: "The Heat Assembly: budget, staff and consent rules, delayed effects, replay, the lesson's design guards, words and sources" },
   { name: "stripes", cmd: "node tools/check-stripes.js", guards: "no accent stripes outside the allowed list" },
+  { name: "fonts", cmd: "node tools/check-fonts.js", guards: "fonts come from the site itself: no page, page script or builder asks a font service, and every @font-face file and its OFL licence is in /fonts/" },
   { name: "cards", cmd: "node tools/check-cards.js", guards: "the shared card scale" },
   { name: "type", cmd: "node tools/check-type.js", guards: "the type scale and the 12px floor" },
   { name: "colours", cmd: "node tools/check-colours.js", guards: "colour meanings and the link style" },

@@ -68,12 +68,10 @@ const LOCAL_TEXT = {
   "ph-labour-day-2024": "Time off in extreme heat stays unpaid unless a collective agreement between workers and their company changes that.",
   "th-outdoor-rights-2025": "Whether an outdoor or platform worker is protected depends on their employment status, and the article sets out the rules that apply.",
 };
-// Scripts that many phones and desktops lack a font for: Noto loads on this page only, subset to the letters the titles use
-// (Google Fonts text=), with display=swap so the title shows in a fallback at once.
+// Scripts that many phones and desktops lack a font for: Noto loads on this page only, from the site's own /fonts/ (each file
+// carries a unicode-range, so a reader downloads only the scripts a title uses), with display=swap so the title shows in a fallback at once.
 const NOTO = { ur: "Noto Sans Arabic", si: "Noto Sans Sinhala", th: "Noto Sans Thai" };
-const NOTO_HREF = (() => { const fams = Object.keys(NOTO).filter(l => R.some(r => r.language === l)); if (!fams.length) return "";
-  const chars = [...new Set(R.filter(r => NOTO[r.language]).map(r => r.title).join(""))].filter(c => /[^\x00-\x7F]/.test(c)).join("");
-  return `https://fonts.googleapis.com/css2?${fams.map(l => `family=${NOTO[l].replace(/ /g, "+")}`).join("&")}&display=swap&text=${encodeURIComponent(chars)}`; })();
+const NOTO_HREF = Object.keys(NOTO).some(l => R.some(r => r.language === l)) ? "/fonts/noto.css?v=1" : "";
 const NOTO_CSS = Object.entries(NOTO).map(([l, f]) => `[lang="${l}"]{font-family:"${f}",var(--font-body)}`).join("") + `[dir="rtl"]{unicode-bidi:isolate}`;
 const EXJ = Object.fromEntries(M.pilot().filter(a => a.exemplar).map(a => [a.id, a.exemplar]));
 
@@ -289,8 +287,7 @@ const html = `<!DOCTYPE html>
   <meta property="og:url" content="${SITE}/${SLUG}/"><meta property="og:title" content="${esc(TITLE)}"><meta property="og:description" content="${esc(DESC)}">
   <meta property="og:image" content="${SITE}/images/social-share-cs.jpg"><meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="${ICON}">
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Hanken+Grotesk:wght@400;500;600;700;800&family=Newsreader:ital,wght@0,400;0,500;1,400&display=swap">
+  <link rel="stylesheet" href="/fonts/fonts.css?v=1">
   <link rel="stylesheet" href="/styles.css?v=${V}">
   <link rel="stylesheet" href="/${SLUG}/media.css?v=${V}">${NOTO_HREF ? `\n  <link rel="stylesheet" href="${esc(NOTO_HREF)}"><style>${NOTO_CSS}</style>` : ""}
   <script src="/${SLUG}/media.js?v=${V}" defer></script>

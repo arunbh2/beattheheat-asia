@@ -1,7 +1,7 @@
 ---
 title: "Corrections"
 url: https://beattheheat.asia/corrections/
-updated: 2026-12-10
+updated: 2026-12-11
 licence: CC BY 4.0
 ---
 
@@ -32,6 +32,8 @@ We look at the evidence together, and where we got it wrong, we say so plainly.
 The page changes, the change is listed below, and older figures are kept as superseded, so anyone can trace what changed and why.
 
 [Suggest a correction](https://beattheheat.asia/join/#join-form)
+
+If you hold the rights to something shown on the site and have a concern about how it is used, the same form reaches us: name the page and the material. We will look at it promptly and, where the concern holds, remove the material or correct its credit.
 
 ## What we have corrected
 

@@ -1,7 +1,7 @@
 ---
 title: "Help build Common Shade"
 url: https://beattheheat.asia/join/
-updated: 2026-11-14
+updated: 2026-12-11
 licence: CC BY 4.0
 ---
 
@@ -184,7 +184,7 @@ When you are ready
 
 ## Tell us a little about yourself
 
-It takes a few minutes. Share as much or as little as you like; a rough idea is a good start.
+It takes a few minutes. Share as much or as little as you like; a rough idea is a good start. The form is for adults, aged 18 or over.
 
 **Only want to stay informed?** Choose “Staying informed” as your contribution. **Want to share or build something?** Describe it in the last question.
 
@@ -192,7 +192,7 @@ The registration form needs JavaScript, and opens in Microsoft Forms.
 
 How your answers are used
 
-The form runs on Microsoft Forms, so your answers are stored by Microsoft on behalf of the team coordinating the Common Shade collaborative, who read and manage them. We use them only to reply to you about the collaborative. We send general updates only if you tick the box that asks for them. We do not sell your answers or pass them to anyone else.
+The form runs on Microsoft Forms, so your answers are stored by Microsoft on behalf of the team coordinating the Common Shade collaborative, who read and manage them. We use them only to reply to you about the collaborative. We send general updates only if you tick the box that asks for them. We do not sell your answers or pass them to anyone else. The form is for people aged 18 or over; if answers reach us from a child, we delete them.
 
 Not ready yet? That is fine.
 

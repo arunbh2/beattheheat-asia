@@ -21,7 +21,7 @@ let fails = 0; const ok = (c, m) => { console.log(`  ${c ? "ok  " : "FAIL"} ${m}
   for (const vp of [{ width: 375, height: 812 }, { width: 1280, height: 800 }]) {
     for (const u of PAGES) {
       const p = await b.newPage({ viewport: vp });
-      await p.route(/fonts\.gstatic\.com/, async r => { await new Promise(z => setTimeout(z, 1500)); r.continue().catch(() => {}); });
+      await p.route(/\/fonts\/[^?]*\.woff2/, async r => { await new Promise(z => setTimeout(z, 1500)); r.continue().catch(() => {}); });
       await p.route(/open-meteo\.com|data\.gov\.sg/, r => r.abort());
       await p.addInitScript(() => {
         window.__cls = 0; window.__src = [];

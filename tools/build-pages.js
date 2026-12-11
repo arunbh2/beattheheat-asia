@@ -37,8 +37,7 @@ function page(slug, title, desc, body, extraHead = "") {
   <meta property="og:type" content="website"><meta property="og:site_name" content="Common Shade">
   <meta property="og:url" content="${url}"><meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}">
   <meta property="og:image" content="${SITE}/images/social-share-cs.jpg"><meta name="twitter:card" content="summary_large_image">
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Hanken+Grotesk:wght@400;500;600;700;800&family=Newsreader:ital,wght@0,400;1,400&display=swap">
+  <link rel="stylesheet" href="/fonts/fonts.css?v=1">
   <link rel="stylesheet" href="/styles.css?v=${V}">${extraHead}
 </head>
 <body class="cs-pg">
@@ -423,6 +422,7 @@ write("corrections", page("corrections", "Corrections", "Common Shade is built t
         <li><span class="path-n">3</span><div><h3>We correct it in the open</h3><p>The page changes, the change is listed below, and older figures are kept as superseded, so anyone can trace what changed and why.</p></div></li>
       </ol>
       <p class="corr-cta"><a class="hub-btn" href="/join/#join-form">Suggest a correction <span aria-hidden="true">→</span></a></p>
+      <p class="hub-p">If you hold the rights to something shown on the site and have a concern about how it is used, the same form reaches us: name the page and the material. We will look at it promptly and, where the concern holds, remove the material or correct its credit.</p>
       <h2 class="hub-h" id="log">What we have corrected</h2>
       ${allCorr.length ? `<ol class="corr-log">${allCorr.map(c => `<li class="corr"><p class="corr-d">${fmtDate(c.date)} · ${(c.where || []).map(esc).join(", ")}</p><p><b>What was wrong.</b> ${esc(c.what)}</p><p><b>What changed.</b> ${esc(c.change)}</p>${c.sorry ? `<p class="corr-sorry">${esc(c.sorry)}</p>` : ""}${c.credit ? `<p class="corr-credit">With thanks to ${esc(c.credit)}, who pointed it out.</p>` : ""}</li>`).join("")}</ol>` : `<p class="hub-p">No corrections yet.</p>`}
     </section>`));
