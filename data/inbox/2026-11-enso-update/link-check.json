@@ -177,6 +177,65 @@
    "background warming": true,
    "too confidently stated": true,
    "known to be flawed in many ways": true
+  },
+  "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml": {
+   "DIAGNOSTIC DISCUSSION": true,
+   "10 December 2026": true,
+   "ENSO Alert System Status": true,
+   "Advisory": true,
+   "likely through January-March 2027": true,
+   "remaining greater than an 81": true,
+   "before weakening through the Northern Hemisphere spring": true,
+   "scheduled for 14 January 2027": true,
+   "During November": true,
+   "continued to strengthen in the eastern equatorial Pacific": true,
+   "increased to +3.6": true,
+   "+5.0": true,
+   "index was at +2.3": true,
+   "a slight decrease from the month prior": true,
+   "suppressed conditions continued over Indonesia": true,
+   "will likely peak in the next month or two": true,
+   "before beginning to weaken": true,
+   "decreased to 1 in 4 in the November-January season": true,
+   "+2.5": true,
+   "in RONI": true,
+   "already rivals the strongest events": true
+  },
+  "https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/probabilities/": {
+   "ENSO Probabilities": true,
+   "Issued December 2026": true,
+   "JFM Jan Feb Mar 0 0 100": true,
+   "FMA Feb Mar Apr 0 1 99": true,
+   "MAM Mar Apr May 0 15 85": true,
+   "AMJ Apr May Jun 1 58 41": true,
+   "-/+ 0.5 degree Celsius thresholds": true
+  },
+  "https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/strengths/": {
+   "Strength Probabilities": true,
+   "Issued December 2026": true,
+   "MAM Mar Apr May 0 0 0 0 15 53 30 2 0": true,
+   "does not necessarily correspond with the strength of the influence or expected impact": true
+  },
+  "https://wmo.int/resources/publication-series/el-ninola-nina-updates/november-2026": {
+   "El Niño/La Niña Update (November 2026)": true,
+   "3 December 2026": true,
+   "near-100 % probability of El Niño conditions during December–February 2026/27 and January–March 2027": true,
+   "probabilities of 90 % and 80 % respectively": true
+  },
+  "https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027": {
+   "Global Seasonal Climate Update": true,
+   "Global Seasonal Climate Update for December 2026 - February 2027": true,
+   "3 December 2026": true,
+   "approximately +3.7°C during DJF 2026–27": true,
+   "peaking between December 2026 and January 2027": true,
+   "positive IOD is predicted to decline toward climatology": true
+  },
+  "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027": {
+   "El Niño": true,
+   "3 December 2026": true,
+   "does not determine the severity of impacts in every country": true,
+   "Southeast Asia and Pacific": true,
+   "Warmer conditions and rainfall deficits in large parts of the region": true
   }
  },
  "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_nov2026/ensodisc.pdf": "OK",
@@ -202,5 +261,11 @@
  "https://thepamphlet.in/imd-confirms-el-nino-peak-a-hotter-pre-monsoon-season-may-be-ahead/": "OK",
  "https://iopscience.iop.org/article/10.1088/1748-9326/aec3c1": "OK",
  "https://api.crossref.org/works/10.1088/1748-9326/aec3c1": "OK",
- "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely": "OK"
+ "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely": "OK",
+ "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml": "OK",
+ "https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/probabilities/": "OK",
+ "https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/strengths/": "OK",
+ "https://wmo.int/resources/publication-series/el-ninola-nina-updates/november-2026": "OK",
+ "https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027": "OK",
+ "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027": "OK"
 }

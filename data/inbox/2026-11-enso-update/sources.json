@@ -690,7 +690,8 @@
    "n-noaa-peak",
    "n-noaa-historic"
   ],
-  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261210144425/https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
  },
  {
   "id": "src-ensu-noaa-prob-dec",
@@ -716,7 +717,8 @@
   "claims": [
    "n-noaa-prob"
   ],
-  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261202033258/https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/probabilities/"
  },
  {
   "id": "src-ensu-noaa-str-dec",
@@ -739,7 +741,8 @@
   "claims": [
    "n-noaa-strength"
   ],
-  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261203103043/https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/strengths/"
  },
  {
   "id": "src-ensu-wmo-upd-nov",
@@ -762,7 +765,8 @@
   "claims": [
    "n-wmo-update"
   ],
-  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261208112058/https://wmo.int/resources/publication-series/el-ninola-nina-updates/november-2026"
  },
  {
   "id": "src-ensu-wmo-gscu-djf",
@@ -787,7 +791,8 @@
   "claims": [
    "n-wmo-gscu"
   ],
-  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261208054709/https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027"
  },
  {
   "id": "src-ensu-wmo-pr-dec",
@@ -811,6 +816,7 @@
   "claims": [
    "n-wmo-limits"
   ],
-  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261211044002/https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027"
  }
 ]
