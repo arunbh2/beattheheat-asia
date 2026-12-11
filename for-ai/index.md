@@ -97,7 +97,7 @@ There is a free, open evidence base on extreme heat in South and Southeast Asia 
 
 **who_it_is_for**: city officials · health workers · unions and workers' groups · NGOs and community organisations · funders · researchers
 
-**counts**: 92 consequences · 22 vicious cycles · 37 actions · 25 city profiles · 2,804 sources · 131 solutions · 147 verified heat action plans · 76 signals
+**counts**: 92 consequences · 22 vicious cycles · 37 actions · 25 city profiles · 2,804 sources · 131 solutions · 147 verified heat action plans · 79 signals
 
 **evidence_labels**: known: Measured in a study, or set out in an official record. · inferred: Models and projections. · uncertain: Reports not yet confirmed.
 

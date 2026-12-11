@@ -7852,6 +7852,46 @@
    "/rest-without-losing-income/"
   ],
   "links": []
+ },
+ {
+  "id": "g-signals-update-2026-12",
+  "kind": "evidence",
+  "root": "institutions",
+  "added": "2026-12-11",
+  "pr": 485,
+  "title": "Signals brought up to date: ILO experts' conclusions, the Lancet Countdown, a garment factory heat pilot, Singapore's measures in force",
+  "why": "Three records join Signals: the ILO experts' first conclusions on safety and health at work in extreme weather, the 2026 Lancet Countdown, and the International Accord's heat stress pilot at garment factories in Bangladesh and Pakistan. Singapore's heat stress measures are recorded as in force from 1 December 2026, from the ministry's own page; the Philippines record adds a reported advisory for delivery riders; the COP31 and El Niño records follow how the conference closed and the December outlooks.",
+  "places": [
+   "region",
+   "bangladesh",
+   "singapore",
+   "philippines"
+  ],
+  "people": [
+   "workers"
+  ],
+  "topics": [],
+  "event": {
+   "what": "Signals reviewed and updated",
+   "date": "2026-12-11"
+  },
+  "review": "Each new step rests on terms found in its source. An effective date passing shows no compliance; a reported advisory is marked as reported; a pilot is not a record of protection in factories; the El Niño figures are each issuer's own.",
+  "effort": {
+   "asked": "What has moved on heat since the Signals records were last reviewed?",
+   "inbox": "data/inbox/2026-12-signals-update",
+   "open": "The ILO Governing Body's decision on the conclusions, the Accord pilot's findings, the Philippine riders advisory's own text and inspection reports in Singapore were not found; a trade report on the Accord pilot did not open in the source check."
+  },
+  "pages": [
+   [
+    "/signals/",
+    "Signals"
+   ]
+  ],
+  "action": [
+   "See what moved on Signals",
+   "/signals/"
+  ],
+  "links": []
  }
  ]
 }

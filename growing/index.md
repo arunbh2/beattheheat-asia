@@ -5,7 +5,7 @@ updated: 2026-12-11
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 171 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 172 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-171 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+172 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -48,6 +48,37 @@ See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-1
 [Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/)[Care through heat](https://beattheheat.asia/care-through-heat/)[Community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)[Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)[Public finance](https://beattheheat.asia/fund/public-finance/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20insurance%20for%20women%20workers%2C%20pregnancy%20cover%20and%20a%20regional%20heat%20insurance%20accelerator%2C%20credited%20to%20HERA&ref=g-heat-orgs-3f#way-share)
+
+Evidence added · Institutions and plans
+
+### Signals brought up to date: ILO experts' conclusions, the Lancet Countdown, a garment factory heat pilot, Singapore's measures in force
+
+Added 11 December 2026 · Signals reviewed and updated 11 December 2026
+
+Why it matters our readingThree records join Signals: the ILO experts' first conclusions on safety and health at work in extreme weather, the 2026 Lancet Countdown, and the International Accord's heat stress pilot at garment factories in Bangladesh and Pakistan. Singapore's heat stress measures are recorded as in force from 1 December 2026, from the ministry's own page; the Philippines record adds a reported advisory for delivery riders; the COP31 and El Niño records follow how the conference closed and the December outlooks.
+
+- South and Southeast Asia
+- Bangladesh
+- Singapore
+- Philippines
+- Workers in heat-exposed jobs
+
+ReviewEach new step rests on terms found in its source. An effective date passing shows no compliance; a reported advisory is marked as reported; a pilot is not a record of protection in factories; the El Niño figures are each issuer's own.. 14 checked · 13 confirmed · 1 not confirmed, each recorded.
+
+What it took to add this
+
+- **The question.** What has moved on heat since the Signals records were last reviewed?
+- **The search.** 14 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 13 confirmed, and 1 could not be (1 blocked automated reading).
+
+- **What is still open.** The ILO Governing Body's decision on the conclusions, the Accord pilot's findings, the Philippine riders advisory's own text and inspection reports in Singapore were not found; a trade report on the Accord pilot did not open in the source check.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-signals-update/link-check.json)
+
+[See what moved on Signals](https://beattheheat.asia/signals/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Signals%20brought%20up%20to%20date%3A%20ILO%20experts'%20conclusions%2C%20the%20Lancet%20Countdown%2C%20a%20garment%20factory%20heat%20pilot%2C%20Singapore's%20measures%20in%20force&ref=g-signals-update-2026-12#way-share)
 
 Connection documented · Financing
 

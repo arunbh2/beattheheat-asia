@@ -46,18 +46,20 @@
    "group": "cop31",
    "kind": "gathering",
    "date": "2026-11-09",
-   "title": "COP31 opens in Antalya",
-   "summary": "COP31, the UN climate conference, is held in Antalya from 9 to 20 November 2026.",
+   "title": "COP31 in Antalya",
+   "summary": "COP31, the UN climate conference, was held in Antalya from 9 November 2026 and ran past its scheduled end; Carbon Brief describes it as the longest in history. It closed without its cover decision, while texts were agreed on other items, including the global goal on adaptation. IIED writes that governments backed a roadmap on heat resilience and sustainable cooling and an Antalya-to-Addis declaration that carries the agenda towards COP32.",
    "who": "UNFCCC",
    "places": ["region"],
    "levers": ["hap","heatbudget","anticipatory"],
-   "next": "Watch for heat in its outcomes on adaptation, health, finance, cooling and early warnings; each enters this page on the rung it has truly reached.",
+   "next": "Watch how the heat resilience and cooling roadmap and the agenda towards COP32 carry heat forward; each step enters this page on the rung it has truly reached.",
    "sources": [
-    {"id":"unfccc","type":"original","label":"UNFCCC: UN Climate Change Conference, Antalya, November 2026","url":"https://unfccc.int/cop31"}
+    {"id":"unfccc","type":"original","label":"UNFCCC: UN Climate Change Conference, Antalya, November 2026","url":"https://unfccc.int/cop31"},
+    {"id":"iied","type":"secondary","label":"International Institute for Environment and Development (IIED), 2026: COP31: What happened and what next?","url":"https://www.iied.org/cop31-what-happened-what-next"},
+    {"id":"carbonbrief","type":"secondary","label":"Carbon Brief, 2026: COP31: Key outcomes agreed at the UN climate talks in Antalya","url":"https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya"}
    ],
    "where": "Global (UN climate process)",
    "relevance": {"basis":"interpreted","note":"The conference covers climate change broadly; following it for heat is Common Shade's choice."},
-   "review": {"reviewed":"2026-11-16","due":"2026-11-27"}
+   "review": {"reviewed":"2026-12-11","due":"2027-03-11"}
   },
   {
    "id": "sig-wmo-state-of-climate-2026",
@@ -77,7 +79,7 @@
    ],
    "where": "Global",
    "relevance": {"basis":"explicit"},
-   "review": {"reviewed":"2026-11-17","due":"2026-11-27"}
+   "review": {"reviewed":"2026-12-11","due":"2027-03-11"}
   },
   {
    "id": "sig-el-nino-2026-2027",
@@ -85,12 +87,14 @@
    "kind": "finding",
    "date": "2026-11-09",
    "title": "El Niño set to bring more heat into 2027",
-   "summary": "By mid-August 2026 El Niño had become firmly established. WMO's State of the Climate release says it has been intensifying since August and is expected to be the strongest on record by December. That is a forecast, not an observed record: NOAA's discussion of 12 November 2026 put the chance of a historic event (a three-month RONI of +2.5 °C or more) at about 60% for October to December 2026 and for November 2026 to January 2027. WMO calls El Niño a risk multiplier for health and writes that WHO has, for the first time, classified the anticipated health impacts as a health emergency. WHO's own plan describes a Grade 3 response, its internal grading of its operational response; no declaration of a public health emergency under the International Health Regulations was found.",
+   "summary": "WMO's release of 3 December 2026 calls this El Niño the strongest event since the start of modern records in 1950 and puts the likelihood of El Niño conditions through March 2027 at near 100%. NOAA's discussion of 10 December 2026 expects a strong-to-very strong El Niño through January to March 2027, and says the chance of a historic event (a three-month RONI of +2.5 °C or more) has decreased to 1 in 4 for November 2026 to January 2027, down from about 60% in its November discussion. WMO calls El Niño a risk multiplier for health and writes that WHO has, for the first time, classified the anticipated health impacts as a health emergency. WHO's own plan describes a Grade 3 response, its internal grading of its operational response; no declaration of a public health emergency under the International Health Regulations was found.",
    "who": "World Meteorological Organization",
    "places": ["region"],
    "levers": ["anticipatory","hap"],
    "next": "Early warnings and heat plans ready for the 2027 hot season, above all in Southeast Asia, where El Niño and warming broke records in April 2016.",
    "sources": [
+    {"id":"wmo-dec","type":"original","label":"World Meteorological Organization, 2026: Record-breaking El Niño set to continue until at least March 2027","url":"https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027"},
+    {"id":"noaa-dec","type":"original","label":"NOAA Climate Prediction Center, 2026: ENSO Diagnostic Discussion, 10 December 2026","url":"https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.pdf"},
     {"id":"wmo-press","type":"original","label":"WMO, 2026: State of the climate in 2026 gives new meaning to phrase 'off the charts'","url":"https://wmo.int/news/media-centre/state-of-climate-2026-gives-new-meaning-phrase-charts"},
     {"id":"wmo-enso","type":"original","label":"WMO: El Niño/La Niña Update, August 2026","url":"https://wmo.int/node/38928"},
     {"id":"noaa-disc","type":"original","label":"NOAA Climate Prediction Center, 12 November 2026: ENSO Diagnostic Discussion (archived copy)","url":"https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_nov2026/ensodisc.pdf"},
@@ -98,7 +102,7 @@
    ],
    "where": "Global",
    "relevance": {"basis":"explicit"},
-   "review": {"reviewed":"2026-11-26","due":"2026-12-11"},
+   "review": {"reviewed":"2026-12-11","due":"2027-01-15"},
    "corrections": [
     {"date":"2026-11-26","note":"An earlier summary said, without qualification, that El Niño was expected to be the strongest on record by December and that WHO had classified its anticipated health impacts as a health emergency. Both are WMO's words. The first is a forecast, now shown beside NOAA's estimate of a historic event; the second is now set beside WHO's own description of a Grade 3 response, an internal operational grading rather than a declaration under the International Health Regulations."}
    ]
@@ -119,7 +123,7 @@
    ],
    "where": "Global",
    "relevance": {"basis":"interpreted","note":"A projection of warming; what it means for heat exposure is Common Shade's reading."},
-   "review": {"reviewed":"2026-11-16","due":"2026-11-27"}
+   "review": {"reviewed":"2026-12-11","due":"2027-03-11"}
   },
   {
    "id": "sig-cop31-air-2026",
@@ -155,7 +159,7 @@
      "next": "A country announcing that it will take part, or the platform's first published output."
     }
    ],
-   "review": {"reviewed":"2026-11-16","due":"2026-11-27"}
+   "review": {"reviewed":"2026-12-11","due":"2027-02-11"}
   },
   {
    "id": "sig-cop31-antalya-compact-2026",
@@ -190,7 +194,7 @@
      "next": "Endorsements by countries in South and Southeast Asia, and building codes there that name cooling and indoor heat."
     }
    ],
-   "review": {"reviewed":"2026-11-16","due":"2026-11-27"}
+   "review": {"reviewed":"2026-12-11","due":"2027-02-11"}
   },
   {
    "id": "sig-cop31-health-theme-2026",
@@ -224,7 +228,7 @@
      "next": "A target or a reporting route for the theme, with heat named in it."
     }
    ],
-   "review": {"reviewed":"2026-11-16","due":"2026-11-27"}
+   "review": {"reviewed":"2026-12-11","due":"2027-02-11"}
   },
   {
    "id": "sig-ifrc-heat-warnings-2026",
@@ -242,7 +246,7 @@
    ],
    "where": "Global",
    "relevance": {"basis":"explicit"},
-   "review": {"reviewed":"2026-11-16","due":"2026-11-27"}
+   "review": {"reviewed":"2026-12-11","due":"2027-03-11"}
   },
   {
    "id": "sig-adaptation-gap-2026",
@@ -260,7 +264,7 @@
    ],
    "where": "Developing countries",
    "relevance": {"basis":"interpreted","note":"The figures are for adaptation finance as a whole; no share for heat is given, and none is implied here."},
-   "review": {"reviewed":"2026-11-16","due":"2026-11-27"}
+   "review": {"reviewed":"2026-12-11","due":"2027-03-11"}
   },
   {
    "id": "sig-belem-adaptation-indicators-2025",
@@ -386,7 +390,7 @@
      "next": "Grants signed or paid out, and work funded in South and Southeast Asia."
     }
    ],
-   "review": {"reviewed":"2026-11-18","due":"2026-11-27"}
+   "review": {"reviewed":"2026-12-11","due":"2027-02-11"}
   },
   {
    "id": "sig-who-el-nino-response-2026",
@@ -421,7 +425,7 @@
      "next": "Support under the plan reaching countries in South and Southeast Asia."
     }
    ],
-   "review": {"reviewed":"2026-11-18","due":"2026-11-27"}
+   "review": {"reviewed":"2026-12-11","due":"2027-01-15"}
   },
   {
    "id": "sig-clinicians-heat-pregnancy-2026",
@@ -442,7 +446,7 @@
    ],
    "where": "Australia, Brazil, India, the UK and Zimbabwe",
    "relevance": {"basis":"explicit"},
-   "review": {"reviewed":"2026-11-19","due":"2026-11-27"}
+   "review": {"reviewed":"2026-12-11","due":"2027-03-11"}
   },
   {
    "id": "sig-india-heatwave-calamity-2026",
@@ -859,12 +863,15 @@
    "levers": ["heatrules"],
    "stage": "adopted",
    "history": [
-    {"date":"2026-08-28","stage":"adopted","note":"Enhancements to the heat stress framework announced"}
+    {"date":"2026-08-28","stage":"adopted","note":"Enhancements to the heat stress framework announced"},
+    {"date":"2026-12-01","stage":"adopted","note":"In force from 1 December 2026; this date alone does not show compliance"}
    ],
-   "next": "Delivered: the measures in force from 1 December 2026, and inspections reporting how workplaces meet them.",
+   "next": "Implementation observed: inspections reporting how workplaces meet the measures in force since 1 December 2026.",
    "sources": [
     {"id":"mom","type":"original","label":"Ministry of Manpower, Singapore, 2026: Enhancements to heat stress framework (from 1 December 2026)","url":"https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework"},
-    {"id":"rajah-tann","type":"secondary","label":"Rajah & Tann Asia, 2026: Heat stress management framework to be enhanced from 1 December 2026","url":"https://www.rajahtannasia.com/viewpoints/heat-stress-management-framework-to-be-enhanced-from-1-december-2026/"}
+    {"id":"rajah-tann","type":"secondary","label":"Rajah & Tann Asia, 2026: Heat stress management framework to be enhanced from 1 December 2026","url":"https://www.rajahtannasia.com/viewpoints/heat-stress-management-framework-to-be-enhanced-from-1-december-2026/"},
+    {"id":"mom-measures","type":"original","label":"Ministry of Manpower, Singapore, 2026: Heat stress measures for outdoor work","url":"https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work"},
+    {"id":"wshc","type":"original","label":"Workplace Safety and Health Council, Singapore, 2026: Enhanced Heat Stress Measures for Outdoor Work","url":"https://www.tal.sg/wshc/media/announcements/2026/enhanced-heat-stress-measures-for-outdoor-work"}
    ],
    "where": "Singapore",
    "populations": ["workers"],
@@ -876,14 +883,14 @@
      "type": "rule",
      "milestones": [
       {"id":"m-announced","step":"adopted","date":"2026-08-28","note":"Enhancements to the heat stress framework announced","evidence":[{"source":"mom","establishes":"The Ministry of Manpower announced the enhancements on 28 August 2026.","terms":["28 August 2026"]},{"source":"rajah-tann","establishes":"A legal update describing the measures, including drinking water, from 1 December 2026.","terms":["1 December 2026","drinking water"]}]},
-      {"id":"m-effective","step":"effective","date":"2026-12-01","scheduled":true,"note":"The measures become mandatory; this date alone does not show compliance","evidence":[{"source":"mom","establishes":"States that the measures take effect on 1 December 2026.","terms":["1 December 2026"]}]}
+      {"id":"m-effective","step":"effective","date":"2026-12-01","note":"In force from 1 December 2026; this date alone does not show compliance","evidence":[{"source":"mom","establishes":"States that the measures take effect on 1 December 2026.","terms":["1 December 2026"]},{"source":"mom-measures","establishes":"The ministry's guidance page states that the enhanced measures are effective from 1 December 2026.","terms":["enhancements made to the heat stress measures which are effective from 1 December 2026","Provide suitable clothing that can mitigate or protect workers from excessive heat stress"]},{"source":"wshc","establishes":"The Workplace Safety and Health Council sets out the four measures employers are required to implement from 1 December 2026.","terms":["Employers will be required to implement four enhanced measures for workers exposed to heat"]}]}
      ],
-     "unknown": ["How compliance will be inspected and reported: not assessed in this record","Implementation after 1 December 2026: not yet possible to verify"],
-     "next": "Inspection or enforcement reports after 1 December 2026."
+     "unknown": ["How compliance is inspected and reported: not found in the sources read","Inspection or enforcement reports since 1 December 2026: not found in the sources read (11 December 2026)"],
+     "next": "Inspection or enforcement reports since 1 December 2026."
     }
    ],
    "reading": {"changed":"Heat stress measures for outdoor work, including drinking water, move from advice to requirements, announced on 28 August 2026 to apply from 1 December 2026.","matters":"A requirement, rather than advice, can give workers, worker organisations and inspectors a common standard to refer to.","decisions":"How employers prepare before 1 December; how worker organisations explain the new duties; what inspections cover.","uncertain":"How compliance will be inspected and reported, and how far the measures reach subcontracted and migrant workers, are not assessed in this record.","examine":"Inspection or enforcement reports after 1 December 2026, and the legal text that sets the duties.","reviewed":"2026-11-16"},
-   "review": {"reviewed":"2026-11-16","due":"2026-12-02"},
+   "review": {"reviewed":"2026-12-11","due":"2027-03-11"},
    "topics": ["labour"]
   },
   {
@@ -891,22 +898,24 @@
    "group": "year",
    "kind": "commitment",
    "date": "2026-10-27",
-   "title": "The Philippines issues guidelines on heat stress at work and on compensation for heat illness",
-   "summary": "In October 2026 the Department of Labor and Employment issued a labour advisory setting out steps for employers as the heat index rises during El Niño and other periods of extreme heat, and a second advisory on when heat-related illness at work may be compensated.",
+   "title": "The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders",
+   "summary": "In October 2026 the Department of Labor and Employment issued a labour advisory setting out steps for employers as the heat index rises during El Niño and other periods of extreme heat, and a second advisory on when heat-related illness at work may be compensated. In November 2026 a further advisory, reported as Labor Advisory No. 22, set out heat protections for delivery riders.",
    "who": "Department of Labor and Employment, Philippines",
    "places": ["philippines"],
    "levers": ["heatrules","heatcash"],
    "stage": "adopted",
    "history": [
     {"date":"2026-10-24","stage":"adopted","note":"Guidelines on compensation for heat-related illness issued; the copy read is stamped 23 October 2026"},
-    {"date":"2026-10-27","stage":"adopted","note":"Workplace heat stress guidelines issued"}
+    {"date":"2026-10-27","stage":"adopted","note":"Workplace heat stress guidelines issued"},
+    {"date":"2026-11-12","stage":"adopted","note":"Reported on 12 November 2026; the date is the report's"}
    ],
    "next": "Delivered: workplaces applying the guidelines, and compensation claims for heat illness being filed and paid.",
    "sources": [
     {"id":"tribune-guidelines","type":"secondary","label":"Daily Tribune, 2026: DOLE issues workplace heat stress guidelines","url":"https://tribune.net.ph/2026/10/27/dole-issues-workplace-heat-stress-guidelines"},
     {"id":"tribune-compensation","type":"secondary","label":"Daily Tribune, 2026: DOLE sets compensation rules for heat-related illnesses","url":"https://tribune.net.ph/2026/10/24/dole-sets-compensation-rules-for-heat-related-illnesses"},
     {"id":"newswatch-guidelines","type":"secondary","label":"NewsWatch Plus, 2026: DOLE releases advisory on safety protocols during El Niño","url":"https://www.newswatchplus.ph/2026/10/28/dole-releases-advisory-on-safety-protocols-during-el-nino/"},
-    {"id":"sunstar-compensation","type":"secondary","label":"SunStar Cebu, 2026: workers who fall ill from heat amid El Niño may qualify for benefits","url":"https://www.sunstar.com.ph/cebu/dole-workers-who-fall-ill-from-heat-amid-el-ni%C3%B1o-may-qualify-for-benefits"}
+    {"id":"sunstar-compensation","type":"secondary","label":"SunStar Cebu, 2026: workers who fall ill from heat amid El Niño may qualify for benefits","url":"https://www.sunstar.com.ph/cebu/dole-workers-who-fall-ill-from-heat-amid-el-ni%C3%B1o-may-qualify-for-benefits"},
+    {"id":"tribune-riders","type":"secondary","label":"Daily Tribune, 2026: DOLE orders heat protection for delivery riders","url":"https://tribune.net.ph/2026/11/12/dole-orders-heat-protection-for-delivery-riders"}
    ],
    "where": "Philippines",
    "populations": ["workers"],
@@ -931,9 +940,19 @@
      ],
      "unknown": ["The advisory text: read from a copy supplied by the site owner; not checked automatically, as the Department's pages turn away automated readers","Five further conditions: as read, the advisory recognises them as associated with extreme heat, and the Employees' Compensation Commission resolution attached to it places them under technical review for possible inclusion; news reports differ","Other heat-related illnesses: as read, may be compensable where working conditions raised the risk, shown by substantial evidence","Claims filed or paid: not verified"],
      "next": "The technical review's recommendation, and compensation claims for heat illness being filed and paid."
+    },
+    {
+     "id": "d-riders",
+     "what": "Labour advisory on heat protection for delivery riders",
+     "type": "rule",
+     "milestones": [
+      {"id":"m-issued","step":"adopted","date":"2026-11-12","note":"Reported on 12 November 2026; the date is the report's","evidence":[{"source":"tribune-riders","establishes":"Reports Labor Advisory No. 22, Series of 2026: companies reduce, reschedule or suspend delivery assignments in extreme heat, and may not penalise riders who take safety breaks.","terms":["Labor Advisory No. 22, Series of 2026","reduce, reschedule or suspend delivery assignments","prohibits employers from imposing deductions"]}]}
+     ],
+     "unknown": ["The advisory text: not read; known from a news report only","Its effective date: not found in the sources read","Riders' use of the protections: not verified"],
+     "next": "The advisory text, and platforms applying it."
     }
    ],
-   "review": {"reviewed":"2026-11-16","due":"2027-02-16"},
+   "review": {"reviewed":"2026-12-11","due":"2027-02-16"},
    "topics": ["labour"]
   },
   {
@@ -2364,6 +2383,86 @@
    "stage": "announced",
    "history": [
     {"date":"2026-06-23","stage":"announced","note":"Announced in London; launch planned for the 2027 heat season"}
+   ]
+  },
+  {
+   "id": "sig-ilo-osh-extreme-weather-2026",
+   "group": "year",
+   "kind": "guidance",
+   "date": "2026-04-24",
+   "title": "ILO experts adopt the first conclusions on safety and health at work in extreme weather",
+   "summary": "On 24 April 2026 a tripartite meeting of experts convened by the International Labour Organization adopted the first-ever conclusions on occupational safety and health in extreme weather and changing weather patterns, covering hazards that include heatwaves. The ILO's release says more than 2.4 billion workers are exposed to excessive heat alone. The ILO's record page says the conclusions will be submitted to its Governing Body for consideration; a decision by the Governing Body was not found in the sources read.",
+   "who": "International Labour Organization (meeting of experts from governments, employers and workers)",
+   "places": ["global"],
+   "levers": ["heatrules"],
+   "topics": ["labour"],
+   "populations": ["workers"],
+   "where": "Global",
+   "next": "The Governing Body's decision on the conclusions, and national rules or guidance in South and Southeast Asia that draw on them.",
+   "relevance": {"basis":"explicit"},
+   "read": "/act/workplace-heat-law/",
+   "review": {"reviewed":"2026-12-11","due":"2027-03-11"},
+   "sources": [
+    {"id":"ilo-news","type":"original","label":"International Labour Organization, 2026: Tripartite experts agree on measures to protect workers and enterprises from weather-related risks","url":"https://www.ilo.org/resource/news/tripartite-experts-agree-measures-protect-workers-and-enterprises-weather"},
+    {"id":"ilo-conclusions","type":"original","label":"International Labour Organization, 2026: Conclusions, Meeting of Experts on Occupational Safety and Health in Extreme Weather Events and Changing Weather Patterns","url":"https://www.ilo.org/sites/default/files/2026-06/MEEWE_AdoptedConclusion-EN.pdf"},
+    {"id":"ilo-record","type":"original","label":"International Labour Organization, 2026: Conclusions - Meeting of experts on occupational safety and health in extreme weather events and changing weather patterns","url":"https://www.ilo.org/resource/record-decisions/conclusions-meeting-experts-occupational-safety-and-health-extreme-weather"}
+   ]
+  },
+  {
+   "id": "sig-lancet-countdown-2026",
+   "group": "year",
+   "kind": "finding",
+   "date": "2026-10-27",
+   "title": "The 2026 Lancet Countdown links a record 710,000 deaths in 2023 to heat",
+   "summary": "The 2026 report of the Lancet Countdown, by 146 experts from 71 collaborating institutions tracking 54 indicators, was published on 27 October 2026. Its release says that in 2023 heat was linked to a record 710,000 estimated deaths, and that potential income lost to heat in 2025 was equivalent to 3.9% of GDP in South-East Asia. These are the report's estimates, as its release gives them.",
+   "who": "Lancet Countdown on health and climate change",
+   "places": ["region"],
+   "levers": ["hap","heatrules"],
+   "populations": ["workers"],
+   "where": "Global, with figures for South-East Asia",
+   "next": "A finding, not a commitment: watch whether national heat and health plans in South and Southeast Asia draw on its indicators.",
+   "relevance": {"basis":"explicit"},
+   "review": {"reviewed":"2026-12-11","due":"2027-03-11"},
+   "sources": [
+    {"id":"lancet-page","type":"original","label":"Lancet Countdown, 2026: The 2026 Global Report of the Lancet Countdown","url":"https://lancetcountdown.org/2026-report/"},
+    {"id":"lancet-release","type":"original","label":"The Lancet, via EurekAlert!, 2026: The Lancet: Experts call for climate change to be declared a global health emergency, as many health impacts outpace climate action","url":"https://eurekalert.org/news-releases/1148895"}
+   ]
+  },
+  {
+   "id": "sig-accord-heat-stress-pilot-2026",
+   "group": "year",
+   "kind": "commitment",
+   "date": "2026-11-18",
+   "title": "The International Accord pilots heat stress assessments at garment factories",
+   "summary": "The International Accord for Health and Safety in the Textile and Garment Industry reports that it implemented a heat stress pilot between September and October 2026, assessing heat stress risks at garment factories in Bangladesh and Pakistan. Its findings, and whether heat enters the Accord's routine factory inspections, were not found in the sources read.",
+   "who": "International Accord for Health and Safety in the Textile and Garment Industry",
+   "places": ["bangladesh"],
+   "levers": ["heatrules"],
+   "topics": ["labour"],
+   "populations": ["workers"],
+   "where": "Bangladesh and Pakistan",
+   "next": "The pilot's findings published, and heat stress in the Accord's routine factory inspections.",
+   "relevance": {"basis":"explicit"},
+   "read": "/factory-heat/",
+   "review": {"reviewed":"2026-12-11","due":"2027-03-11"},
+   "sources": [
+    {"id":"accord","type":"original","label":"International Accord for Health and Safety in the Textile and Garment Industry, 2026: Updates: Accord Pilot Assesses Heat Stress Risks at Garment Factories in Bangladesh and Pakistan","url":"https://internationalaccord.org/author/newday"}
+   ],
+   "deliverables": [
+    {
+     "id": "d-pilot",
+     "what": "A pilot assessing heat stress risks at garment factories",
+     "type": "framework",
+     "milestones": [
+      {"id":"m-pilot","step":"delivered","date":"2026-11-18","note":"Reported on 18 November 2026 as implemented between September and October 2026; the date is the report's","evidence":[{"source":"accord","establishes":"The Accord's own update on the heat stress pilot, where it ran and when.","terms":["Accord Pilot Assesses Heat Stress Risks at Garment Factories in Bangladesh and Pakistan","implemented a Heat Stress Pilot between September and October 2026"]}]}
+     ],
+     "unknown": ["The pilot's findings and method: not found in the sources read","How many factories, and whether heat checks enter routine inspections: not found in the sources read"],
+     "next": "The findings published, and heat checks in routine inspections."
+    }
+   ],
+   "stage": "delivered",
+   "history": [
+    {"date":"2026-11-18","stage":"delivered","note":"Reported on 18 November 2026 as implemented between September and October 2026; the date is the report's"}
    ]
   }
  ]

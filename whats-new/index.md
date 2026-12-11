@@ -1,7 +1,7 @@
 ---
 title: "State of the field"
 url: https://beattheheat.asia/whats-new/
-updated: 2026-12-07
+updated: 2026-12-11
 licence: CC BY 4.0
 ---
 
@@ -27,7 +27,7 @@ Latest published editionNovember 2026
 
 Updated on Signals since this editionSteps that the Signals records cited here date after this edition's evidence cut-off, as Signals reads them today. The edition's own text stays as published.
 
-- **1 December 2026** · Takes effect: Mandatory heat stress measures for outdoor work, including drinking water The scheduled date has passed. Reaching it does not, by itself, show the rule is being followed. [See the current record](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026--d-rule)
+- **1 December 2026** · Takes effect: Mandatory heat stress measures for outdoor work, including drinking water [See the current record](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026--d-rule)
 
 ### The argument
 

@@ -146,8 +146,8 @@ Developments Common Shade follows on Signals under Corporate ESG and reporting a
 - [Singapore extends most climate reporting timelines](https://beattheheat.asia/signals/#sig-singapore-climate-reporting-timelines-2025) Adopted, original checked · latest development August 2025
 
 - [Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026) Adopted, original checked · latest development 1 December 2026
-- [The Philippines issues guidelines on heat stress at work and on compensation for heat illness](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) Adopted, reported · latest development 27 October 2026
-- [Employers in Malaysia advised on heat stress at work](https://beattheheat.asia/signals/#sig-my-heat-stress-employer-liability-2026) Guidance · latest development 24 September 2026
+- [The International Accord pilots heat stress assessments at garment factories](https://beattheheat.asia/signals/#sig-accord-heat-stress-pilot-2026) Delivered, original checked · latest development 18 November 2026
+- [The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) Adopted, reported · latest development 12 November 2026
 
 [Corporate ESG and reporting on Signals](https://beattheheat.asia/signals/?topic=esg) · [Labour and cities on Signals](https://beattheheat.asia/signals/?topic=labour)
 
