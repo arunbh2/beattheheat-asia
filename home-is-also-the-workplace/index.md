@@ -1,7 +1,7 @@
 ---
 title: "When home is also the workplace"
 url: https://beattheheat.asia/home-is-also-the-workplace/
-updated: 2026-12-10
+updated: 2026-12-11
 licence: CC BY 4.0
 ---
 
@@ -36,6 +36,7 @@ For many home-based workers, the room is also the workshop, the kitchen and the 
 - Implementer or industry report Garment workers in the Dhaka region found little relief at home, Cornell's Global Labor Institute reports: most also faced rising heat stress there, limiting recovery, and surveyed workers described borrowing money, pawning belongings or cutting spending to pay for fans, electricity and healthcare in the hottest months. (What participants reported) [Cornell University ILR School, Global Labor Institute](https://ilr.cornell.edu/news/research/cooling-investments-apparel-factories-can-pay-themselves), 2026
 - Implementer or industry report In Maruthamunai, Sri Lanka, handloom weaving happens in homes and small workshops, and the April to July heat forces weavers to cut their working hours; only 36% of surveyed workers had natural ventilation and 23% used electric fans, a SLYCAN Trust case study found. (What participants reported) [SLYCAN Trust](https://knowledge.slycantrust.org/post/extreme-heat-impacts-on-urban-informal-settlements-and-the-rural-handloom-sector-in-sri-lanka), 2026
 - Implementer or industry report In Colombo's informal settlements, most surveyed households live in one or two rooms, many under asbestos or tin roofs, and families spend more on electricity and water to cope with the heat, the same organisation's second case study found. (What participants reported) [SLYCAN Trust](https://knowledge.slycantrust.org/post/extreme-heat-impacts-on-urban-informal-settlements-and-the-rural-handloom-sector-in-sri-lanka), 2026
+- Implementer or industry report In Khyber Pakhtunkhwa, Pakistan, HERA with Khwendo Kor and UK Frok has set up or strengthened 30 women's and men's community organisations that act as hubs for planning around heat, HERA reports; emerging work includes heat early warning, solar panels, fans and batteries through Shariah-compliant microfinance, and support for women-led home enterprises. (What participants reported) [HERA (Heat Resilience Action)](https://heranow.org/case-studies/pakistan/), 2026
 
 Each line says what kind of evidence it is. Guidance recommends; a study observes; a report describes what an organisation did. None of them alone shows that a measure improved health.
 

@@ -5271,6 +5271,12 @@
    "org": true
   },
   {
+   "url": "https://heranow.org/case-studies/india/",
+   "label": "Heat Resilience Action (HERA), formerly Climate Resilience for All",
+   "root": "institutions",
+   "org": true
+  },
+  {
    "url": "https://heranow.org/hera-and-seadrif-partner-to-accelerate-solutions-to-extreme-heat-across-southeast-asia/",
    "label": "SEADRIF Insurance Company",
    "root": "financing",
@@ -5296,12 +5302,6 @@
    "date": "2026-01-14",
    "precision": "day",
    "how": "meta"
-  },
-  {
-   "url": "https://heranow.org/resources/as-extreme-heat-threats-grow-can-heat-insurance-offer-protection/",
-   "label": "Heat Resilience Action (HERA), formerly Climate Resilience for All",
-   "root": "institutions",
-   "org": true
   },
   {
    "url": "https://heranow.org/wp-content/uploads/2026/02/Insurance-to-Impact.pdf",

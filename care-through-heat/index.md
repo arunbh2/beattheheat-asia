@@ -1,7 +1,7 @@
 ---
 title: "Care that continues through heat"
 url: https://beattheheat.asia/care-through-heat/
-updated: 2026-12-10
+updated: 2026-12-11
 licence: CC BY 4.0
 ---
 
@@ -35,6 +35,7 @@ Heat adds care: a child home from a closed school, an older relative who needs c
 - Implementer or industry report During the April 2024 heat emergency in Bangladesh, BRAC's 50,000 community health workers spread awareness, particularly among families with pregnant mothers, and BRAC's own schools and centres closed for more than 200,000 children and young people. [BRAC (BRAC USA)](https://bracusa.org/bangladesh_heat_emergency/), 2024
 - Implementer or industry report PATH's Climate x Health Challenge, a platform for climate solutions in public health settings in India, named among its winners an Indian company's low-power cooling system for health facilities and for emergency use during heat waves. A challenge award is not a record of use in clinics. [PATH](https://www.path.org/our-impact/media-center/join-the-climate-x-health-challenge/), 2023
 - Implementer or industry report Learning from elsewhere: in Massachusetts, United States, IBM and the health system Mass General Brigham developed Heat Alert, an AI tool that helps health systems forecast heat events and find the patient groups most at risk, so that providers can reach those patients with timely information before a heat wave, IBM reports. IBM's page describes the tool; it is not an evaluation. [IBM](https://www.ibm.com/responsibility/programs/ibm-impact-accelerator), 2026
+- Implementer or industry report HERA Materna, announced by HERA in June 2026, is heat insurance for pregnancy: payouts are set to trigger at lower temperatures than standard heat cover, alongside early warnings, solar-powered fans and maternal health education. HERA says it will launch in the 2027 heat season with Mahila Housing Trust and its members in Gujarat and Delhi, with women enrolling through the clinics where they receive prenatal care. Announced, not yet in use. [HERA (Heat Resilience Action)](https://heranow.org/hera-launches-the-worlds-first-heat-pregnancy-insurance-to-protect-expectant-mothers-from-extreme-heat/), 2026
 
 Each line says what kind of evidence it is. Guidance recommends; a study observes; a report describes what an organisation did. None of them alone shows that a measure improved health.
 

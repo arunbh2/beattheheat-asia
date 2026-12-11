@@ -7794,6 +7794,64 @@
    "/heat-risk-assessment/#thin-records"
   ],
   "links": []
+ },
+ {
+  "id": "g-heat-orgs-3f",
+  "kind": "evidence",
+  "root": "evidence",
+  "added": "2026-12-11",
+  "pr": 484,
+  "title": "Heat insurance for women workers, pregnancy cover and a regional heat insurance accelerator, credited to HERA",
+  "why": "HERA's heat work joins the pages that already discuss its subject: heat insurance with SEWA and its evaluation on Rest without losing income, community organisations in Pakistan on Home is also the workplace, insurance for pregnancy on Care through heat, the City Heat Solutions Calculator and the Heat Science Hotline on the heat risk assessment page, and the Extreme Heat Insurance Accelerator with SEADRIF on public finance. Work in Africa is labelled learning from elsewhere.",
+  "places": [
+   "india",
+   "thailand"
+  ],
+  "people": [
+   "excluded"
+  ],
+  "topics": [],
+  "event": {
+   "what": "HERA's heat work read into six pages, the heat network and Signals",
+   "date": "2026-12-11"
+  },
+  "review": "Each line shows only when the terms it rests on were found in its source. An evaluation's findings are reported as its authors and HERA describe them; an announced product is not a record of payouts; work outside Asia is labelled learning from elsewhere.",
+  "effort": {
+   "asked": "How can HERA's heat work strengthen the pages that cover its subject, with credit wherever it is used?",
+   "inbox": "data/inbox/2026-12-heat-orgs-3f",
+   "open": "Counting the Cost of Heat in full and HERA's 2025 programme counts were not read line by line; they would follow from the full report and an annual report."
+  },
+  "pages": [
+   [
+    "/rest-without-losing-income/",
+    "Rest without losing income"
+   ],
+   [
+    "/home-is-also-the-workplace/",
+    "Home is also the workplace"
+   ],
+   [
+    "/care-through-heat/",
+    "Care through heat"
+   ],
+   [
+    "/community-cooling-spaces/",
+    "Community cooling spaces"
+   ],
+   [
+    "/heat-risk-assessment/",
+    "Assessing a city's heat risk"
+   ],
+   [
+    "/fund/public-finance/",
+    "Public finance"
+   ]
+  ],
+  "action": [
+   "See heat insurance beside rest and income",
+   "/rest-without-losing-income/"
+  ],
+  "links": []
  }
  ]
 }

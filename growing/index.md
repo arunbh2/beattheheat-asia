@@ -5,7 +5,7 @@ updated: 2026-12-11
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 170 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 171 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,11 +13,41 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-170 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+171 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
 ## Updates, newest first
+
+Evidence added · Evidence
+
+### Heat insurance for women workers, pregnancy cover and a regional heat insurance accelerator, credited to HERA
+
+Added 11 December 2026 · HERA's heat work read into six pages, the heat network and Signals 11 December 2026
+
+Why it matters our readingHERA's heat work joins the pages that already discuss its subject: heat insurance with SEWA and its evaluation on Rest without losing income, community organisations in Pakistan on Home is also the workplace, insurance for pregnancy on Care through heat, the City Heat Solutions Calculator and the Heat Science Hotline on the heat risk assessment page, and the Extreme Heat Insurance Accelerator with SEADRIF on public finance. Work in Africa is labelled learning from elsewhere.
+
+- India
+- Thailand
+- Migrants, prisoners and other excluded groups
+
+ReviewEach line shows only when the terms it rests on were found in its source. An evaluation's findings are reported as its authors and HERA describe them; an announced product is not a record of payouts; work outside Asia is labelled learning from elsewhere.. 15 checked · 15 confirmed.
+
+What it took to add this
+
+- **The question.** How can HERA's heat work strengthen the pages that cover its subject, with credit wherever it is used?
+- **The search.** 15 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 15 confirmed.
+
+- **What is still open.** Counting the Cost of Heat in full and HERA's 2025 programme counts were not read line by line; they would follow from the full report and an annual report.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-heat-orgs-3f/link-check.json)
+
+[See heat insurance beside rest and income](https://beattheheat.asia/rest-without-losing-income/)
+[Home is also the workplace](https://beattheheat.asia/home-is-also-the-workplace/)[Care through heat](https://beattheheat.asia/care-through-heat/)[Community cooling spaces](https://beattheheat.asia/community-cooling-spaces/)[Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)[Public finance](https://beattheheat.asia/fund/public-finance/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20insurance%20for%20women%20workers%2C%20pregnancy%20cover%20and%20a%20regional%20heat%20insurance%20accelerator%2C%20credited%20to%20HERA&ref=g-heat-orgs-3f#way-share)
 
 Connection documented · Financing
 

@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Kathmandu: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/kathmandu/
-updated: 2026-12-10
+updated: 2026-12-11
 licence: CC BY 4.0
 ---
 
@@ -207,7 +207,7 @@ Developments in Nepal tracked on Signals, newest first, with the furthest step e
 
 - [Nepal's plan to pool CSR funds meets opposition](https://beattheheat.asia/signals/#sig-np-csr-centralise-2026) Announced, reported · latest development May 2026
 
-[On Signals, with the evidence](https://beattheheat.asia/signals/?place=nepal) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[On Signals, with the evidence](https://beattheheat.asia/signals/?place=nepal) · [23 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ---
 Human edition: https://beattheheat.asia/cities/kathmandu/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

@@ -20,6 +20,7 @@ const WAVES = [
   { id: "c3", claims: require("../research/2026-12/heat-orgs-3c/claims.js") },
   { id: "d3", claims: require("../research/2026-12/heat-orgs-3d/claims.js") },
   { id: "e3", claims: require("../research/2026-12/heat-orgs-3e/claims.js") },
+  { id: "f3", claims: require("../research/2026-12/heat-orgs-3f/claims.js") },
 ];
 const on = page => WAVES.flatMap(w => w.claims.on(page));
 const later = page => WAVES.filter(w => !w.typed).flatMap(w => w.claims.on(page)).filter(l => G.found(l.src, l.terms));

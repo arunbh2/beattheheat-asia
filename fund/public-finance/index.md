@@ -1,7 +1,7 @@
 ---
 title: "Public finance and extreme heat: what budgets show, and what they do not yet see"
 url: https://beattheheat.asia/fund/public-finance/
-updated: 2026-12-10
+updated: 2026-12-11
 licence: CC BY 4.0
 ---
 
@@ -80,6 +80,7 @@ Money allocated is not money spent. Audits and reviews show where it slows.
 - Nepal's Disaster Management Fund has no dedicated financing line for heat, the GHHIN South Asia Hub report notes; it records that Madhesh Province and five municipalities committed 5 per cent of sectoral budgets to adaptation and disaster risk reduction, with support from the Zurich Climate Resilience Alliance through Practical Action and Mercy Corps. [Global Heat Health Information Network (GHHIN) South Asia Hub, 2026](https://www.ceew.in/sites/default/files/ceew-nepal-warming-world-heat-health-action.pdf)
 - Mercy Corps' 2025 policy brief on extreme heat in Nepal proposes that governments at all levels set aside pre-approved, dedicated resources for heat preparedness and response, and that the Disaster Management Fund, often used for floods, be expanded to heat-related hazards; it notes that local and provincial governments often lack staff to interpret weather information. [Mercy Corps, 2025](https://europe.mercycorps.org/sites/default/files/2025-09/extreme-heat-nepal-policy-brief.pdf)
 - For Thailand, an ADB report (June 2026) notes that climate finance for heat-specific measures such as cooling centres and green roofs remains scarce, and suggests consistent budget allocations written into five-year plans, added to by development, philanthropic and climate funds; it closes with a proposed road map toward a national heat action plan. [Asian Development Bank, 2026](https://www.adb.org/sites/default/files/publication/1155851/heat-crisis-thailand-southeast-asia.pdf)
+- In October 2026 HERA and the SEADRIF Insurance Company, part of a regional platform established and owned by ASEAN+3 countries, announced an Extreme Heat Insurance Accelerator to develop parametric insurance for extreme heat, drawing on HERA's HERInsura work and SEADRIF's experience placing parametric disaster insurance for ASEAN governments. An announcement describes intent; it is not a record of insurance placed. [HERA (Heat Resilience Action), 2026](https://heranow.org/hera-and-seadrif-partner-to-accelerate-solutions-to-extreme-heat-across-southeast-asia/)
 
 ## Buying cooling at public scale
 

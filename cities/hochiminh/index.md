@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Ho Chi Minh City: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/hochiminh/
-updated: 2026-12-10
+updated: 2026-12-11
 licence: CC BY 4.0
 ---
 
@@ -267,7 +267,7 @@ Developments in Viet Nam tracked on Signals, newest first, with the furthest ste
 
 - [Viet Nam's National Cooling Action Plan](https://beattheheat.asia/signals/#sig-vn-cooling-plan-2025) Announced, original checked · latest development August 2025
 
-[On Signals, with the evidence](https://beattheheat.asia/signals/?place=viet-nam) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[On Signals, with the evidence](https://beattheheat.asia/signals/?place=viet-nam) · [23 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ---
 Human edition: https://beattheheat.asia/cities/hochiminh/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

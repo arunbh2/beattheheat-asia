@@ -1,0 +1,44 @@
+{
+ "week": "2026-12-heat-orgs-3f",
+ "note": "Documents on the heat work of HERA (Heat Resilience Action, formerly Climate Resilience for All), read on the owner's request of 11 December 2026; sources checked in data/inbox/2026-12-heat-orgs-3f/; findings written from the documents themselves, each organisation's figures kept as its own; reviewed in a Claude Code session; merging the pull request is the sign-off. No expert has reviewed these entries.",
+ "candidates": [
+  {
+   "id": "w3f-hera-eval",
+   "decision": "accept",
+   "title": "HERInsura evaluation study",
+   "url": "https://heranow.org/wp-content/uploads/2026/11/HERInsura-Evaluation-Study.pdf",
+   "first_author": "George Washington University Center of Excellence in Maternal and Child Health, for HERA",
+   "venue": "Evaluation report",
+   "date": "2026-11",
+   "review": {
+    "cycle": "poverty",
+    "grade": "other",
+    "where": "Gujarat and Rajasthan, India",
+    "finding": "Compared 584 women in HERInsura (parametric heat insurance and direct cash support, built by HERA with SEWA) during the 2025 heat season with 438 women who received no heat-related financial help; fewer participants reported stopping mandatory household payments in extreme heat (8.7% against 14.9%), and most who received cash used it for heat-adaptation measures.",
+    "limit": "A quasi-experimental case-control design at one point in time, mostly self-reported; published by HERA, whose programme it evaluates.",
+    "outcome": "income protection in heat",
+    "result_kind": "participant-reported experience",
+    "transfer": "local"
+   }
+  },
+  {
+   "id": "w3f-cgap-sewa",
+   "decision": "accept",
+   "title": "Confronting the climate and health nexus: lessons from SEWA",
+   "url": "https://www.cgap.org/sites/default/files/publications/Case%20Study_SEWA_Final.pdf",
+   "first_author": "CGAP",
+   "venue": "Case study",
+   "date": "2026-05",
+   "review": {
+    "cycle": "poverty",
+    "grade": "other",
+    "where": "Gujarat, Rajasthan and Maharashtra, India",
+    "finding": "Traces SEWA's heat insurance through three phases: the 2024-25 season, co-designed and funded by SEWA and HERA, covered 50,000 women in 22 districts with payouts after two consecutive days of extreme heat, reaching around 92 percent of insured women; the programme then grew and led to SEWA's Climate Welfare Facility.",
+    "limit": "A case study by CGAP drawing on programme records; not an impact evaluation.",
+    "outcome": "heat insurance for women informal workers",
+    "result_kind": "author interpretation",
+    "transfer": "comparable"
+   }
+  }
+ ]
+}

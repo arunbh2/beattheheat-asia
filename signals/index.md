@@ -525,7 +525,7 @@ Read by script from this record's own summary and its derived stage. Progress is
 
 Explore on Common Shade[Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)[Heat action plans](https://beattheheat.asia/actions/#hap)
 
-Showing the 8 newest of 74 records. [See all 74 records on one page](https://beattheheat.asia/signals/all/)
+Showing the 8 newest of 76 records. [See all 76 records on one page](https://beattheheat.asia/signals/all/)
 
 Older records, newest first. Each opens here with its evidence; without JavaScript, on the page of every record.
 
@@ -534,6 +534,7 @@ Older records, newest first. Each opens here with its evidence; without JavaScri
 - [WHO responds to El Niño's health risks at Grade 3](https://beattheheat.asia/signals/all/#sig-who-el-nino-response-2026) Commitment · latest development November 2026
 - [The Antalya Compact for Energy Efficient Buildings opens for endorsement](https://beattheheat.asia/signals/all/#sig-cop31-antalya-compact-2026) Commitment · latest development 29 October 2026
 - [The Philippines issues guidelines on heat stress at work and on compensation for heat illness](https://beattheheat.asia/signals/all/#sig-philippines-heat-stress-advisories-2026) Commitment · latest development 27 October 2026
+- [HERA and SEADRIF announce an Extreme Heat Insurance Accelerator for Southeast Asia](https://beattheheat.asia/signals/all/#sig-hera-seadrif-heat-insurance-accelerator-2026) Commitment · latest development 8 October 2026
 - [Support for the Southeast Asia Heat Health Hub's next stage](https://beattheheat.asia/signals/all/#sig-sea-heat-health-hub-2026) Commitment · latest development 8 October 2026
 - [The first Global Heat Forum, in Bangkok](https://beattheheat.asia/signals/all/#sig-global-heat-forum-2026) Gathering · latest development 6 October 2026
 - [Only 35% of countries report health early warning systems for heat-related illness](https://beattheheat.asia/signals/all/#sig-ifrc-heat-warnings-2026) Finding · latest development October 2026
@@ -548,6 +549,7 @@ Older records, newest first. Each opens here with its evidence; without JavaScri
 - [Green public procurement for room air conditioners in ASEAN](https://beattheheat.asia/signals/all/#sig-ace-asean-ac-green-procurement-2026) Guidance · latest development July 2026
 - [Heat, lost wages and kidney symptoms among informal workers in India](https://beattheheat.asia/signals/all/#sig-iied-heat-wages-kidney-2026) Finding · latest development July 2026
 - [Crop insurance claims still pending](https://beattheheat.asia/signals/all/#sig-pmfby-pending-claims-2026) Finding · latest development July 2026
+- [HERA announces heat insurance for pregnancy, to start in Gujarat and Delhi](https://beattheheat.asia/signals/all/#sig-hera-materna-heat-pregnancy-insurance-2026) Commitment · latest development 23 June 2026
 - [Heat and food prices in India: effects that last for months](https://beattheheat.asia/signals/all/#sig-cetex-india-food-inflation-2026) Finding · latest development June 2026
 - [A Convention on decent work in the platform economy](https://beattheheat.asia/signals/all/#sig-ilo-platform-economy-convention-2026) Commitment · latest development June 2026
 - [Nearly all outdoor workers surveyed in Viet Nam's two largest cities report heat-related health problems](https://beattheheat.asia/signals/all/#sig-viet-nam-outdoor-workers-2026) Finding · latest development June 2026
@@ -602,9 +604,9 @@ Where the commitments stand
 
 ## From promise to proof, deliverable by deliverable
 
-Of 53 deliverables in 41 commitments tracked here, among 74 records in all (41 commitments, 2 gatherings, 23 findings, 8 guidances). This is a selection of developments the site has checked, not a census of the region.
+Of 55 deliverables in 43 commitments tracked here, among 76 records in all (43 commitments, 2 gatherings, 23 findings, 8 guidances). This is a selection of developments the site has checked, not a census of the region.
 
-- 13
+- 15
 **Announced** Said in public. A weak signal on its own: announcements happen whether or not anything follows. 2 of these rest on secondary reports only.
 - 26
 **Adopted** Made formal: a plan approved, a rule changed, an office set up. 6 of these rest on secondary reports only. 1 not verified by a content check.
@@ -627,7 +629,7 @@ Records tracked here for each place, in alphabetical order, and when the weekly 
 
 - [5 Bangladesh](https://beattheheat.asia/signals/?place=bangladesh)Searched 21 November 2026
 - [2 Cambodia](https://beattheheat.asia/signals/?place=cambodia)Searched 21 November 2026
-- [24 India](https://beattheheat.asia/signals/?place=india)Searched 21 November 2026
+- [25 India](https://beattheheat.asia/signals/?place=india)Searched 21 November 2026
 - [4 Indonesia](https://beattheheat.asia/signals/?place=indonesia)Searched 21 November 2026
 - [0 Lao PDR](https://beattheheat.asia/signals/?place=lao)Searched 21 November 2026
 - [1 Malaysia](https://beattheheat.asia/signals/?place=malaysia)Searched 21 November 2026
@@ -637,10 +639,10 @@ Records tracked here for each place, in alphabetical order, and when the weekly 
 - [3 Philippines](https://beattheheat.asia/signals/?place=philippines)Searched 21 November 2026
 - [5 Singapore](https://beattheheat.asia/signals/?place=singapore)Searched 21 November 2026
 - [1 Sri Lanka](https://beattheheat.asia/signals/?place=sri-lanka)Searched 21 November 2026
-- [5 Thailand](https://beattheheat.asia/signals/?place=thailand)Searched 21 November 2026
+- [6 Thailand](https://beattheheat.asia/signals/?place=thailand)Searched 21 November 2026
 - [1 Viet Nam](https://beattheheat.asia/signals/?place=viet-nam)Searched 21 November 2026
 
-- [22 Region-wide](https://beattheheat.asia/signals/?place=region)Searched 21 November 2026
+- [23 Region-wide](https://beattheheat.asia/signals/?place=region)Searched 21 November 2026
 
 Questions to bring to a commitmentAn announcement is a start, not protection. These questions help read one; the record shows only what its evidence shows.
 

@@ -1,7 +1,7 @@
 ---
 title: "Heat in the news, and new research | Common Shade"
 url: https://beattheheat.asia/news/
-updated: 2026-12-10
+updated: 2026-12-11
 licence: CC BY 4.0
 ---
 
@@ -30,7 +30,7 @@ How the region’s media covers heat, and what it leaves less visible: [How heat
 
 ## Behind the newest pages: reports, laws, policies and briefings
 
-The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 9 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 190 documents in all.
+The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 9 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 197 documents in all.
 
 **Understand** 77 documents
 
@@ -114,7 +114,7 @@ Read on: [Heat and security: what defence documents see, and what they miss](htt
 - [Voltas Limited Annual Report 2024-2025](https://www.voltas.in/file-uploads/financial-snapshot/Annual-reports/VoltasAnnualReport2024-2025.pdf) Report or briefing · Voltas Limited · 2025
 - [Year-end corporate income tax review: deductions and incentives](https://www.forvismazars.com/th/en/insights/doing-business-in-thailand/tax/year-end-tax-review-key-deductions-and-incentives) Report or briefing · Forvis Mazars Thailand · 2025
 
-**Act** 59 documents
+**Act** 65 documents
 
 Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asia/act/workplace-heat-law/) · [Community cooling spaces: a masterclass in cool hours](https://beattheheat.asia/community-cooling-spaces/) · [Heat on construction sites](https://beattheheat.asia/construction-heat/) · [Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/) · [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/) · [Heat at brick kilns](https://beattheheat.asia/kiln-heat/) · [National heat plan workbook](https://beattheheat.asia/plan/national/) · [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
 
@@ -129,6 +129,7 @@ Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asi
 - [Chilling Prospects Special: How heat kills and who is at risk](https://www.seforall.org/chilling-prospects-special-edition-data-story/how-heat-kills-who-is-at-risk) Report or briefing · Sustainable Energy for All (SEforALL) · 2026
 - [Chilling Prospects Special: Measuring heat-related mortality](https://www.seforall.org/chilling-prospects-special-edition-data-story/measuring-heat-related-mortality) Report or briefing · Sustainable Energy for All (SEforALL) · 2026
 - [Chilling Prospects Special: Passive and nature-based cooling](https://www.seforall.org/chilling-prospects-special-edition-data-story/passive-and-nature-based-cooling) Report or briefing · Sustainable Energy for All (SEforALL) · 2026
+- [City Heat Solutions Calculator](https://heat-cba-tool.heranow.org/) Report or briefing · HERA (Heat Resilience Action) · 2026
 - [Climate change, heat and health (fact sheet)](https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health) Policy, plan or guidance · World Health Organization · 2026
 - [Climate shelters network](https://www.barcelona.cat/barcelona-pel-clima/en/specific-actions/climate-shelters-network) Report or briefing · Barcelona City Council · 2026
 - [Confronting the climate and health nexus: lessons from SEWA (case study)](https://www.cgap.org/sites/default/files/publications/Case%20Study_SEWA_Final.pdf) Report or briefing · CGAP · 2026
@@ -138,9 +139,11 @@ Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asi
 - [DOLE sets compensation rules for heat-related illnesses](https://tribune.net.ph/2026/10/24/dole-sets-compensation-rules-for-heat-related-illnesses) Law, regulation or standard · Daily Tribune · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026)
 - [Eight in ten Seoul heat shelters closed on a Sunday](https://biz.heraldcorp.com/article/10833459) News or commentary · The Herald Business · 2026
 - [Enhancements to heat stress framework (from 1 December 2026)](https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework) Policy, plan or guidance · Ministry of Manpower, Singapore · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026)
+- [Extreme heat costing poor women workers over $57 billion in earnings a year (Counting the Cost of Heat)](https://heranow.org/extreme-heat-costing-poor-women-workers-over-57-billion-in-earnings-a-year/) News or commentary · HERA (Heat Resilience Action) · 2026
 - [Gangseo District to operate 161 senior heat shelters](https://view.asiae.co.kr/en/article/2026072807531043764) News or commentary · Asia Economy · 2026
 - [Gig Workers Act 2025 (Act 872), in the ILO database of platform work legislation](https://digitallabour.ilo.org/legislation/gig-workers-act-2025) Law, regulation or standard · International Labour Organization · 2026
 - [Heat inside informal settlement dwellings (pilot study)](https://www.iied.org/sites/default/files/pdfs/2026-02/22697iied.pdf) Report or briefing · IIED · 2026
+- [Heat Science Hotline: expert answers for a hotter world](https://heranow.org/heat-science-hotline-expert-answers-for-a-hotter-world/) Report or briefing · HERA (Heat Resilience Action) · 2026
 - [Heat Stress Risk of Construction Workers in Semi-Arid Coastal Areas: Evidence from East Sumba, Indonesia](https://riset.unisma.ac.id/index.php/JICE/article/download/24468/17730) Study · Journal of Infrastructure and Civil Engineering (JICE), Universitas Islam Malang · 2026
 - [Heat, mapped](https://wri-india.org/data/heat-mapped) News or commentary · WRI India · 2026
 - [Heatwave cuts working hours for 90 per cent of Delhi street vendors, survey finds](https://www.downtoearth.org.in/governance/heatwave-cuts-working-hours-for-90-per-cent-of-delhi-street-vendors-survey-finds) News or commentary · Down To Earth · 2026
@@ -155,18 +158,21 @@ Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asi
 - [Odisha heatwave: state government bars outdoor labour work from 11 am to 3 pm](https://www.newindianexpress.com/states/odisha/2026/Mar/24/odisha-heatwave-state-govt-bars-outdoor-labour-work-from-11-am-to-3-pm) News or commentary · The New Indian Express · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-odisha-midday-outdoor-work-2026)
 - [Policy Brief 34: street vendors and extreme heat in Delhi](https://www.wiego.org/wp-content/uploads/2026/02/WIEGO-Policy-Brief-34.pdf) Policy, plan or guidance · WIEGO · 2026
 - [SEWA's journey towards climate resilience (ILO case study)](https://social-justice-coalition.ilo.org/sites/default/files/2026-06/SEWAs%20journey%20towards%20climate%20resilience%20final%20-%20ILO%20Case%20Study%20.pdf) Report or briefing · International Labour Organization · 2026
+- [Sierra Leone: cooling Freetown's markets](https://heranow.org/case-studies/sierra-leone/) Policy, plan or guidance · HERA (Heat Resilience Action) · 2026
 - [Temporary heat shelters open](https://www.info.gov.hk/gia/general/202607/12/P2026071200472.htm) Report or briefing · Hong Kong Home Affairs Department · 2026
 - [Temporary heat shelters open (with 2026 service enhancements)](https://www.info.gov.hk/gia/general/202607/01/P2026070100531.htm) Report or briefing · Hong Kong Home Affairs Department · 2026
 - [Thailand amends requirements on heat, noise and lighting](https://enviliance.com/regions/southeast-asia/th/report_5312) Report or briefing · Enviliance ASIA · 2026
 - [Thailand: occupational safety and health, heat](https://enviliance.com/regions/southeast-asia/th/th-osh/th-osh-heat) Report or briefing · Enviliance ASIA · 2026
 - [Too Hot to Handle? Legal Realities of Workplace Heat Stress](https://www.rajahtannasia.com/viewpoints/too-hot-to-handle-legal-realities-of-workplace-heat-stress/) Report or briefing · Rajah & Tann Asia · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-my-heat-stress-employer-liability-2026)
 - [Urban Heat: Assessing Risks and Identifying Interventions (Technical Note)](https://documents.worldbank.org/curated/en/099031726234541428/pdf/P505939-032b4045-c67e-4040-888a-da710e1d9f76.pdf) Report or briefing · World Bank (City Climate Finance Gap Fund) · 2026
+- [African Heat Initiative launched at first African Urban Heat Summit in Freetown](https://heranow.org/african-heat-initiative-launched-at-first-african-urban-heat-summit-in-freetown/) News or commentary · HERA (Heat Resilience Action) · 2025
 - [Climate change and workplace heat stress (WHO and WMO, reported by UN News)](https://news.un.org/en/story/2025/08/1165704) News or commentary · UN News · 2025
 - [Community of Practice for Extreme Heat Management in Public Transport Systems: Policymakers' Summary](https://cdri.world/community-of-practice-for-extreme-heat-management-in-public-transport-systems-policymakers-summary/) Report or briefing · Coalition for Disaster Resilient Infrastructure (CDRI) (Community of Practice) · 2025
 - [DOST-PAGASA Launches iHeatMap: An Online Heat Index Monitoring Platform](https://pagasa.dost.gov.ph/press-release/174) News or commentary · PAGASA (Department of Science and Technology), Philippines · 2025
 - [Evaluating indoor thermal resilience of passive and low-power cooling shelters for outdoor workers in India](https://eta-publications.lbl.gov/publications/evaluating-indoor-thermal-resilience) Study · Building Simulation · 2025
 - [Fans not enough for elderly in heat waves](https://www.sciencedaily.com/releases/2025/01/250131110453.htm) Report or briefing · Griffith University (on a 2024 JAMA trial) · 2025
 - [First GHHIN Southeast Asia Heat Health Forum: Summary Report](https://heathealth.info/wp-content/uploads/First-GHHIN-Southeast-Asia-Heat-Health-Forum-Summary-Report.pdf) Report or briefing · GHHIN Southeast Asia Hub (National University of Singapore) · 2025
+- [Four African cities awarded HERA's African Urban Heat Resilience Grants](https://heranow.org/four-african-cities-awarded-heras-african-urban-heat-resilience-grants/) News or commentary · HERA (Heat Resilience Action) · 2025
 - [Good measures, poor implementation, no legal teeth: Can Delhi's heat action plan face the heat?](https://www.newslaundry.com/2025/04/25/good-measures-poor-implementation-no-legal-teeth-can-delhis-heat-action-plan-face-the-heat) Policy, plan or guidance · Newslaundry · 2025
 - [Government of India announces implementation of four Labour Codes](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2192463) Law, regulation or standard · Press Information Bureau, Ministry of Labour and Employment, India · 2025
 - [Heat Perception Study for Medan, Indonesia](https://preparecenter.org/wp-content/uploads/2026/04/IFRC-RCCC-Heat-perception-report-Indonesia-Medan_V2.pdf) Report or briefing · Indonesian Red Cross (PMI), American Red Cross, Red Cross Red Crescent Climate Centre and IFRC · 2025
@@ -178,7 +184,7 @@ Read on: [Workplace heat law in Asia: a practical guide](https://beattheheat.asi
 - [Urban Cooling: Green Spaces and Water Bodies' Effectiveness in Nepal](https://cdri.world/fellowship/urban-cooling-green-spaces-and-water-bodies-effectiveness-in-nepal/) Policy, plan or guidance · Coalition for Disaster Resilient Infrastructure (CDRI) (Fellowship Programme) · 2025
 - [Workplace heat stress (questions and answers)](https://www.who.int/news-room/questions-and-answers/item/workplace-heat-stress) Policy, plan or guidance · World Health Organization · 2025
 
-**Fund** 48 documents
+**Fund** 49 documents
 
 Read on: [Banks, microfinance and regulators: how financial supervision sees extreme heat](https://beattheheat.asia/fund/banks-regulators/) · [Private capital and extreme heat: what investors price, and what they cannot yet see](https://beattheheat.asia/fund/private-capital/) · [Public finance and extreme heat: what budgets show, and what they do not yet see](https://beattheheat.asia/fund/public-finance/) · [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/)
 
@@ -188,6 +194,7 @@ Read on: [Banks, microfinance and regulators: how financial supervision sees ext
 - [EESL Corporate Presentation (27 August 2026)](https://events.development.asia/system/files/materials/2026/09/05-eesl-corporate-presentation_27082026_0.pdf) Report or briefing · Energy Efficiency Services Limited (EESL) · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026)
 - [Explanatory Memorandum on the Recommendations of the Sixteenth Finance Commission (2026-31)](https://www.indiabudget.gov.in/doc/16fc.pdf) Report or briefing · Ministry of Finance, Government of India · 2026
 - [Guidelines on Environmental Risk Management — Transition Planning (Banks, Insurers & Asset Managers)](https://www.mas.gov.sg/news/media-releases/2026/guidelines-on-transition-planning) Policy, plan or guidance · Monetary Authority of Singapore (MAS) · 2026
+- [HERA and SEADRIF partner to accelerate solutions to extreme heat across Southeast Asia](https://heranow.org/hera-and-seadrif-partner-to-accelerate-solutions-to-extreme-heat-across-southeast-asia/) News or commentary · HERA (Heat Resilience Action) · 2026 · [Followed on Signals](https://beattheheat.asia/signals/#sig-hera-seadrif-heat-insurance-accelerator-2026)
 - [India’s banks are sitting on a heat risk they have barely begun to price](https://india.mongabay.com/2026/06/indias-banks-are-sitting-on-a-heat-risk-they-have-barely-begun-to-price-commentary/) News or commentary · Mongabay India (commentary) · 2026
 - [Investment Prospectus Guide for Heat and Cooling Action Plans](https://www.seforall.org/system/files/2026-11/SEforALL-Investment%20Prospectus%20Guide%20for%20Heat%20and%20Cooling%20Action%20Plans.pdf) Report or briefing · Sustainable Energy for All (SEforALL) · 2026
 - [Living with Heat in India: Heat-health Risks, Vulnerability, and Emerging Responses](https://www.ceew.in/sites/default/files/ceew-india-warming-world-heat-health-action.pdf) Report or briefing · Global Heat Health Information Network South Asia Hub, hosted by CEEW · 2026

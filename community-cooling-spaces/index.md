@@ -1,7 +1,7 @@
 ---
 title: "Community cooling spaces: a masterclass in cool hours"
 url: https://beattheheat.asia/community-cooling-spaces/
-updated: 2026-12-10
+updated: 2026-12-11
 licence: CC BY 4.0
 ---
 
@@ -93,6 +93,7 @@ A fixed centre asks workers for what they cannot give. Shade and rest brought to
 - For outdoor workers, SEforALL's data story names simple measures (hydration stations, shaded rest areas and cooled public rooms) and markets and stalls designed with passive cooling: reflective white roofs, natural ventilation and shade. [Sustainable Energy for All (SEforALL), 2026](https://www.seforall.org/data-stories/chilling-prospects-data-story-addressing-the-dangers-of-heat-for-outdoor-workers)
 - Over the longer term, it adds, social protection such as financial support or income guarantees during heatwaves can help workers manage lost earnings. [Sustainable Energy for All (SEforALL), 2026](https://www.seforall.org/data-stories/chilling-prospects-data-story-addressing-the-dangers-of-heat-for-outdoor-workers)
 - In Kishan Kunj, East Delhi, SEEDS built a cooling shelter from eco-friendly materials where rickshaw pullers and construction workers can rest, and women from the community made street shade from old sarees and plastic bottles, a 2024 feature on the work reports. [India Water Portal, 2024](https://www.indiawaterportal.org/climate-change/climate/climate-action-urban-spaces-seeds-cool-roof-solutions-delhi-slums)
+- Learning from elsewhere: in Freetown, Sierra Leone, HERA is co-creating shade and cooling with market women, engineers and the city in three markets, Bombay Street, Congo and Dove Cot: shade structures, solar-powered lights, and cold storage and fans to protect health and goods, as HERA's page describes them. Planned and under way; no results are reported yet. [HERA (Heat Resilience Action), 2026](https://heranow.org/case-studies/sierra-leone/)
 
 Lesson 5
 
@@ -644,7 +645,7 @@ Read beside this: [Cooling options by place](https://beattheheat.asia/cooling-op
 
 ## Sources, checked one by one
 
-A source is linked once it opened and the words its lines rest on were found there. 40 of 42 are checked so far.
+A source is linked once it opened and the words its lines rest on were found there. 41 of 43 are checked so far.
 
 - [Cooling Centers and Heat Waves: Can Current Data Inform Guidance?](https://pmc.ncbi.nlm.nih.gov/articles/PMC10234499/) Environmental Health Perspectives · 2023 · Peer-reviewed commentary on a laboratory trial · Opened and checked
 - No Reprieve: Extreme Heat at Night Contributes to Heat Wave Mortality Environmental Health Perspectives · 2023 · Research summary of a national study in Japan · Not yet confirmed
@@ -688,6 +689,7 @@ A source is linked once it opened and the words its lines rest on were found the
 - [Centering workers in heat resilience: from lived experience to systemic action](https://indiaclimatecollaborative.org/blog/centering-workers-in-heat-resilience-from-lived-experience-to-systemic-action) India Climate Collaborative · 2026 · Implementer's article (Jan Sahas and the Migrants Resilience Collaborative) · Opened and checked
 - [Community of Practice for Extreme Heat Management in Public Transport Systems: Policymakers' Summary](https://cdri.world/community-of-practice-for-extreme-heat-management-in-public-transport-systems-policymakers-summary/) Coalition for Disaster Resilient Infrastructure (CDRI) (Community of Practice) · 2025 · Policymakers' summary of a community of practice · Opened and checked
 - [Living with Heat in Nepal: Heat-health Risks, Vulnerability, and Emerging Responses](https://www.ceew.in/sites/default/files/ceew-nepal-warming-world-heat-health-action.pdf) Global Heat Health Information Network (GHHIN) South Asia Hub · 2026 · Report · Opened and checked
+- [Sierra Leone: cooling Freetown's markets](https://heranow.org/case-studies/sierra-leone/) HERA (Heat Resilience Action) · 2026 · Programme page · Opened and checked
 
 ---
 Human edition: https://beattheheat.asia/community-cooling-spaces/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

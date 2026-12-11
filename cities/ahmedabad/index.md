@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Ahmedabad: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/ahmedabad/
-updated: 2026-12-10
+updated: 2026-12-11
 licence: CC BY 4.0
 ---
 
@@ -169,7 +169,7 @@ City deep dive[Ahmedabad: who is doing what about heat?](https://beattheheat.asi
 - [All India Disaster Mitigation Institute (AIDMI)](https://aidmi.org/key-resources-on-extreme-heat-cooling/): An Ahmedabad-based institute that helps Indian states, districts and cities turn heat warnings into local action. It supports local heat action planning, surveyed 121 street vendors, auto drivers and construction and domestic workers in Lucknow on how heat hits their work, offers Afat Vimo disaster microinsurance to low-income families, and runs a regular southasiadisasters.net series on extreme heat.
 - [IBISA](https://www.icmif.org/news_story/ibisa-launches-a-new-parametric-heat-index-product-in-india-to-protect-women-workers-from-heat-induced-wage-losses/): Launched a parametric heat-index product in Ahmedabad in 2024 that pays women workers when heat cuts their working hours, and Ushma Kavach, which protects dairy farmers against heat-stress losses.
 - [C40 Cities](https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-joins-global-coalition-to-beat-extreme-heat-3786724): Its Cool Cities Accelerator brings together cities including Ahmedabad, Bengaluru, Mumbai and Singapore on early warnings, building standards and tree cover.
-- [Heat Resilience Action (HERA), formerly Climate Resilience for All](https://heranow.org/resources/as-extreme-heat-threats-grow-can-heat-insurance-offer-protection/): Works on extreme heat with a focus on women and low-income communities. With SEWA and Swiss Re, it combined insurance payouts and cash for lost income after India’s 2024 heatwaves.
+- [Heat Resilience Action (HERA), formerly Climate Resilience for All](https://heranow.org/case-studies/india/): Works on extreme heat with women in the informal economy. With SEWA and the All India Disaster Mitigation Institute, it built heat insurance that pays enrolled women when heat passes a set threshold, with smaller cash transfers at lower temperatures (now HERInsura); it also works with community organisations in Khyber Pakhtunkhwa, Pakistan, and with women informal workers and HomeNet in Thailand.
 - [Mahila Housing Trust](https://citizenmatters.in/new-cool-roof-solutions-heat-in-informal-settlements/): Cools homes in informal settlements with reflective and modular roofs, and runs heat income insurance for women workers.
 - [Natural Resources Defense Council (NRDC), India programme](https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf): Works with Indian cities and states on heat action plans. It developed Ahmedabad's 2013 heat action plan, the first in South Asia, with the Indian Institute of Public Health-Gandhinagar, and reviews heat policy in India.
 - [Indian Institute of Public Health Gandhinagar](https://iiphg.edu.in/scientific-publications-heat-health-activities/): Provides public-health support for city heat action planning.
@@ -314,7 +314,7 @@ Developments in India tracked on Signals, newest first, with the furthest step e
 - [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026) Delivered, original checked · latest development August 2026
 - [India adds heatwaves to its notified natural calamities](https://beattheheat.asia/signals/#sig-india-heatwave-calamity-2026) Adopted, not verified · latest development August 2026
 
-[All 24 for India on Signals](https://beattheheat.asia/signals/?place=india) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[All 25 for India on Signals](https://beattheheat.asia/signals/?place=india) · [23 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ---
 Human edition: https://beattheheat.asia/cities/ahmedabad/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

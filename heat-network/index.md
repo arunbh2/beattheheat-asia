@@ -1,7 +1,7 @@
 ---
 title: "Organisations working on extreme heat | Common Shade"
 url: https://beattheheat.asia/heat-network/
-updated: 2026-12-10
+updated: 2026-12-11
 licence: CC BY 4.0
 ---
 
@@ -52,8 +52,8 @@ Works on: [Keep children in school](https://beattheheat.asia/actions/#keepinscho
 - [Zurich Climate Resilience Alliance](https://zcralliance.org/resources/?q=heat) (Platform): An alliance of humanitarian, development and research partners with Zurich Insurance Group. In 2024 it expanded from floods to extreme heat, with work in countries including Bangladesh and Nepal. Its 2026 study of heat early warning systems covered eight countries, among them Bangladesh, Nepal, Pakistan, the Philippines and Vietnam.
 Network or allianceBangladesh, Pakistan, Nepal, Philippines, Viet NamClimate, weather and urban heatLink not confirmed: the site turned the check away
 Works on: [Heat action plans](https://beattheheat.asia/actions/#hap), [Anticipatory action](https://beattheheat.asia/actions/#anticipatory), [Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget)
-- [Heat Resilience Action (HERA), formerly Climate Resilience for All](https://heranow.org/resources/as-extreme-heat-threats-grow-can-heat-insurance-offer-protection/) (Platform): Works on extreme heat with a focus on women and low-income communities. With SEWA and Swiss Re, it combined insurance payouts and cash for lost income after India’s 2024 heatwaves.
-Non-profit organisationIndiaClimate, weather and urban heat
+- [Heat Resilience Action (HERA), formerly Climate Resilience for All](https://heranow.org/case-studies/india/) (Platform): Works on extreme heat with women in the informal economy. With SEWA and the All India Disaster Mitigation Institute, it built heat insurance that pays enrolled women when heat passes a set threshold, with smaller cash transfers at lower temperatures (now HERInsura); it also works with community organisations in Khyber Pakhtunkhwa, Pakistan, and with women informal workers and HomeNet in Thailand.
+Non-profit organisationIndia, Pakistan, ThailandClimate, weather and urban heatWork and the body
 Works on: [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash), [Heat action plans](https://beattheheat.asia/actions/#hap)
 - [UNEP Cool Coalition](https://coolcoalition.org) (Platform): A global network for clean, efficient cooling and cooler cities. With the COP30 Presidency, it runs Beat the Heat, an initiative supporting cities in the Global South with heat assessments and cooling action.
 Network or allianceGlobalBuildings, cities and coolingLink not confirmed: the site turned the check away

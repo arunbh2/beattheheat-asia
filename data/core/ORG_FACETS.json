@@ -3,7 +3,7 @@
  "ilo": {"countries":[],"type":"multilateral","scale":"global","link":"work","checked":"2026-11-26"},
  "unicef": {"countries":[],"type":"multilateral","scale":"global","link":"work","checked":"2026-11-26"},
  "zcra": {"countries":["BD","PK","NP","PH","VN"],"basis":"text","type":"network","scale":"multi-country","link":"work","year":2026,"linkStatus":"blocked"},
- "hera": {"countries":["IN"],"basis":"text","type":"ngo","scale":"country","link":"work","year":2024,"checked":"2026-11-26"},
+ "hera": {"countries":["IN","PK","TH"],"basis":"edit","type":"ngo","scale":"multi-country","link":"work"},
  "coolcoalition": {"countries":[],"type":"network","scale":"global","link":"home","linkStatus":"blocked"},
  "climatecentre": {"countries":[],"type":"redcross","scale":"global","link":"work","checked":"2026-11-26"},
  "seforall": {"countries":[],"type":"ngo","scale":"global","link":"work","checked":"2026-11-26"},

@@ -5,7 +5,7 @@ Rows where the record's own words did not settle the draft. Decisions go in `fac
 | id | organisation | countries | scale | type | why |
 |---|---|---|---|---|---|
 | zcra | Zurich Climate Resilience Alliance | BD PK NP PH VN | multi-country | network | more than three countries |
-| hera | Heat Resilience Action (HERA), formerly Climate Resilience for All | IN | country | ngo | type from its group |
+| hera | Heat Resilience Action (HERA), formerly Climate Resilience for All | IN PK TH | multi-country | ngo | type from its group |
 | seforall | Sustainable Energy for All | - | global | ngo | type from its group |
 | adb | Asian Development Bank | BD PK LK TH KH | multi-country | multilateral | more than three countries |
 | ceew | Council on Energy, Environment and Water (CEEW) | IN BD NP BT | multi-country | research | more than three countries; type from its group |
