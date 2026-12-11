@@ -200,3 +200,30 @@ None is presented as a partner, and none turns ENSO odds into a local heatwave f
 - Impacts the article lists outside Asia, and the global 2 °C days: not specific to this study or to the region.
 
 **How the pages show it:** "Climate change and this event" on the El Niño watch (/signals/, /el-nino/), the explainer's uncertainty section (with the limit that it is a finding about the Pacific event, not any city's heat, and a first estimate) and llms-full.txt, from one sentence in `facts().attribution`.
+
+
+## Update of 11 December 2026
+
+**Why:** NOAA's monthly ENSO Diagnostic Discussion was due on 10 December 2026 (a scheduled refresh of the outlook on /el-nino-and-cities/). Every El Niño page reads the one record, so all of them move together.
+
+**Sources checked (11 December 2026):**
+
+| Source | What it says | Status |
+|---|---|---|
+| NOAA CPC, ENSO Diagnostic Discussion, 10 December 2026 (live page and archived PDF) | El Niño Advisory; strong-to-very strong El Niño likely through January-March 2027 (remaining greater than an 81% chance), weakening through the Northern Hemisphere spring; likely to peak in the next month or two; Niño-3 +3.6 °C, Niño-1+2 +5.0 °C, Niño-3.4 +2.3 °C (a slight decrease); historic event (RONI ≥ +2.5 °C) chance down to 1 in 4 for November-January; next discussion 14 January 2027 | Confirmed (`n-noaa-status`, `n-noaa-change`, `n-noaa-peak`, `n-noaa-historic`, `u-noaa-archive-dec`) |
+| NOAA CPC, ENSO probabilities, issued December 2026 | January-March 2027 El Niño 100%; February-April 99%; March-May 85%; April-June 41% (neutral 58%) | Confirmed (`n-noaa-prob`) |
+| NOAA CPC, ENSO strength probabilities, issued December 2026 | March-May 2027: weak 53%, moderate 30%, strong 2%, very strong 0%, neutral 15% | Confirmed (`n-noaa-strength`) |
+| WMO, El Niño/La Niña Update (November 2026), published 3 December 2026 | Near-100% for December-February and January-March; 90% February-April; 80% March-May | Confirmed (`n-wmo-update`) |
+| WMO, Global Seasonal Climate Update for December 2026 - February 2027 (3 December 2026) | Niño 3.4 about +3.7 °C, peaking December-January; positive IOD declining toward climatology | Confirmed (`n-wmo-gscu`) |
+| WMO press release, 3 December 2026 | Intensity in the Pacific does not determine the severity of impacts in every country; warmer conditions and rainfall deficits likely in much of Southeast Asia and the Pacific | Confirmed (`n-wmo-limits`; `c-wmo-dec` in the cities batch) |
+
+**Moved to history:** NOAA's discussion of 12 November 2026 (with its archived copy), WMO's Global Seasonal Climate Update for November 2026 to January 2027 and WMO's El Niño/La Niña Update of 3 September 2026.
+
+**Left out:**
+- The press release's description of the event as the strongest since 1950 and its quotations: the pages give the bulletins' own probabilities and the strength table, not superlatives.
+- The 90% for February to April in the cities guide's sentence: it comes from the shared record's WMO entry, which states the near-100% through March and the 80% for March to May only.
+- WMO's regional rainfall lines outside Asia.
+
+**Not rechecked:** the Bureau of Meteorology, ASMC and IMD entries keep their November dates; no newer bulletin from them was read for this update.
+
+**How the pages show it:** the status panel, phase and strength sentences, the historic-event sentence and "What changed?" come from `facts()`; the cities guide's WMO line reads the record's WMO entry. No date of this check is shown on the pages; bulletin issue dates are.
