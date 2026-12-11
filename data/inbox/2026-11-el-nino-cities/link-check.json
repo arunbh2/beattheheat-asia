@@ -175,10 +175,10 @@
    "80th, 88th and 95th percentiles": true
   },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6236972/fullTextXML": {
-   "Ahmedabad": false,
-   "Pilot Evaluation of the Impact": false,
-   "1,190": false,
-   "average annualized deaths": false
+   "Ahmedabad": true,
+   "Pilot Evaluation of the Impact": true,
+   "1,190": true,
+   "average annualized deaths": true
   },
   "https://pubmed.ncbi.nlm.nih.gov/30515228/": {
    "Ahmedabad": true,
@@ -190,6 +190,13 @@
    "central India": false,
    "threefold increase in widespread extreme rain events over central India": false,
    "decline in the total rainfall": false
+  },
+  "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027": {
+   "El Niño": true,
+   "3 December 2026": true,
+   "near-100 % certainty of El Niño conditions persisting through March 2027": true,
+   "80% for March–May 2027": true,
+   "does not determine the severity of impacts in every country": true
   }
  },
  "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_nov2026/ensodisc.pdf": "OK",
@@ -219,7 +226,8 @@
  "https://www.business-standard.com/india-news/kerala-allocates-1-crore-each-to-districts-for-summer-mitigation-126031001041_1.html": "OK",
  "https://pure.manchester.ac.uk/ws/portalfiles/portal/352692064/Heat_Wave_Action_Plan-2024.pdf": "OK",
  "https://www.downtoearth.org.in/governance/step-towards-prompt-action-uttar-pradesh-sets-district-specific-thresholds-to-send-out-custom-heatwave-alerts": "OK",
- "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6236972/fullTextXML": "FAIL",
+ "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6236972/fullTextXML": "OK",
  "https://pubmed.ncbi.nlm.nih.gov/30515228/": "OK",
- "https://hal.sorbonne-universite.fr/hal-01618029/file/s41467-017-00744-9.pdf": "OK"
+ "https://hal.sorbonne-universite.fr/hal-01618029/file/s41467-017-00744-9.pdf": "OK",
+ "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027": "OK"
 }
