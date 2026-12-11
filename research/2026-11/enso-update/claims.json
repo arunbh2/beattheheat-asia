@@ -343,6 +343,18 @@
    "expect": [
     "El Niño"
    ]
+  },
+  {
+   "key": "noaa-dec-pdf",
+   "title": "El Niño/Southern Oscillation (ENSO) Diagnostic Discussion, 10 December 2026 (archived copy)",
+   "publisher": "NOAA Climate Prediction Center",
+   "year": 2026,
+   "issued": "2026-12-10",
+   "kind": "Official ENSO bulletin (monthly), archive",
+   "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.pdf",
+   "expect": [
+    "DIAGNOSTIC DISCUSSION"
+   ]
   }
  ],
  "claims": [
@@ -1453,6 +1465,25 @@
     [
      "wmo-pr-dec",
      "Warmer conditions and rainfall deficits in large parts of the region"
+    ]
+   ]
+  },
+  {
+   "id": "u-noaa-archive-dec",
+   "where": "Shared outlook: status archive",
+   "text": "NOAA's archived copy of its 10 December 2026 discussion keeps the El Niño Advisory and the outlook of a strong-to-very strong El Niño likely through January-March 2027.",
+   "rests_on": [
+    [
+     "noaa-dec-pdf",
+     "10 December 2026"
+    ],
+    [
+     "noaa-dec-pdf",
+     "Advisory"
+    ],
+    [
+     "noaa-dec-pdf",
+     "January-March 2027"
     ]
    ]
   }

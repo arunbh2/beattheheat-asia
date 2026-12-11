@@ -27,6 +27,13 @@
    "claims": [
     "n-noaa-historic"
    ]
+  },
+  "archive": {
+   "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.pdf",
+   "label": "NOAA's archived copy of this discussion",
+   "claims": [
+    "u-noaa-archive-dec"
+   ]
   }
  },
  "phase": {
