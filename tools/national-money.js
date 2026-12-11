@@ -46,8 +46,9 @@ function cofog(data) {
 }
 function pefa(data) {
   const D = (data || load()).pefa;
-  if (!G.found(D.source, D.questions.map(q => q[0]))) return null;
-  return { about: D.about, questions: D.questions.map(([indicator, q]) => ({ indicator, q })), source: src({ id: D.source }) };
+  const qs = D.questions.filter(q => G.found(D.source, [q.term]));    // each question shows once its indicator's words were found
+  if (!qs.length) return null;
+  return { about: D.about, questions: qs.map(q => ({ indicator: q.label, q: q.q })), held: D.questions.length - qs.length, source: src({ id: D.source }) };
 }
 function costs(slug) {
   const f = path.join(ROOT, "data", "static", `heat-unit-costs-${slug}.json`);

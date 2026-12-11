@@ -54,5 +54,5 @@ module.exports = [
     terms: ["Public health services", "Civil defence", "Social protection n.e.c.", "General economic, commercial and labour", "Fuel and energy", "Mining, manufacturing and construction", "Community development", "Pollution abatement", "financial and fiscal affairs", "R&D Health", "social protection n.e.c. (10.9), economic affairs (04), civil defence (02.2)"] },
   { id: "nw-pefa-climate", cc: null, kind: "Assessment framework", title: "Supplementary Framework for Assessing Climate Responsive Public Financial Management (PEFA Climate), First Edition", publisher: "PEFA Secretariat", year: 2024,
     url: "https://www.pefa.org/sites/default/files/resources/downloads/20240501-PEFA%20Climate%20supplementary%20Framework%20for%20publication%20-%20Clean.pdf",
-    terms: ["Budget alignment with climate change strategies", "Tracking climate-related expenditure", "Climate responsive budget circular", "Climate responsive public investment management", "Climate responsive public procurement", "Climate responsive fiscal decentralization framework"] }
+    terms: ["Budget alignment with climate change strategies", "Tracking climate-related expenditure", "Climate-responsive budget circular", "framework for public investment management", "Climate-responsive public procurement", "fiscal decentralization"] }
 ];
