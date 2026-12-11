@@ -1,0 +1,12 @@
+{
+ "about": "Open contracting (OCDS) publications in the OCP Data Registry for the seven covered countries, as read on 11 December 2026 (data.open-contracting.org). A publication is used for unit costs only where its publisher declares a licence that allows reuse. No registry publication was found for Bangladesh, the Philippines, Sri Lanka or Thailand.",
+ "read": "2026-12-11",
+ "publications": [
+  { "pub": 77, "country": "india", "publisher": "CivicDataLab (Himachal Pradesh e-procurement)", "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)", "used": true, "source": "nw-ocds-77" },
+  { "pub": 131, "country": "india", "publisher": "Assam State Government Finance Department", "licence": "Government Open Data License - India", "used": true, "source": "nw-ocds-131" },
+  { "pub": 101, "country": "indonesia", "publisher": "Indonesia Corruption Watch (opentender.net)", "licence": "Open Data Commons Open Database License (ODbL)", "used": true, "source": "nw-ocds-101", "files_read": ["2021", "2022", "2023"] },
+  { "pub": 36, "country": "nepal", "publisher": "Public Procurement Monitoring Office", "licence": null, "used": false, "why": "No publisher's licence declared in the registry." },
+  { "pub": 35, "country": "nepal", "publisher": "Dhangadhi Sub-Metropolitan City", "licence": null, "used": false, "why": "No publisher's licence declared in the registry." }
+ ],
+ "none_found": ["bangladesh", "philippines", "sri-lanka", "thailand"]
+}

@@ -16,3 +16,6 @@ research/sof-preview/
 # AIDMI PDFs downloaded by kg/harvest (copyright AIDMI; never committed)
 kg/raw_pdfs/
 __pycache__/
+
+# national workbook unit costs: registry downloads, reread by harvest.js --fetch
+research/2026-12/national-100x/costs/cache/raw/

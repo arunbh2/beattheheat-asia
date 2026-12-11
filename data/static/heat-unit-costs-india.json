@@ -1,0 +1,135 @@
+{
+ "about": "Unit costs read from awarded public contracts published as open contracting data: the award value divided by the count the tender title states. A reference for a team to accept, change or ignore, never a default, a price list or a quote. Nothing is converted between currencies or adjusted for inflation. A median shows only where three or more awards share an item, currency and three-year band. Buyers are shown as a level of government; suppliers are not named.",
+ "method": "research/2026-12/national-100x/costs/harvest.js (rerun by reproduce.js)",
+ "country": "india",
+ "feeds": [
+  {
+   "source": "nw-ocds-77",
+   "publisher": "CivicDataLab (Himachal Pradesh e-procurement)",
+   "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+   "url": "https://data.open-contracting.org/en/publication/77"
+  },
+  {
+   "source": "nw-ocds-131",
+   "publisher": "Assam State Government Finance Department",
+   "licence": "Government Open Data License - India",
+   "url": "https://data.open-contracting.org/en/publication/131"
+  }
+ ],
+ "items": [
+  {
+   "id": "hand-pump",
+   "name": "Hand pump installed (a drinking water point)",
+   "unit": "per hand pump",
+   "awards": 8,
+   "ranges": [
+    {
+     "currency": "INR",
+     "years": "2013-2015",
+     "awards": 3,
+     "median": 156856,
+     "low": 154600,
+     "high": 199965
+    },
+    {
+     "currency": "INR",
+     "years": "2016-2018",
+     "awards": 5,
+     "median": 171183,
+     "low": 135100,
+     "high": 224726
+    }
+   ],
+   "records": [
+    {
+     "ocid": "ocds-kjhdrl-2013_HPIPH_2204_1",
+     "pub": 77,
+     "year": 2013,
+     "level": "State government department",
+     "count": 19,
+     "amount": 2980270,
+     "currency": "INR",
+     "unit_price": 156856,
+     "title": "Providing and Installation of India Mark III 65mm dia India Mark II 32mm diadeep well hand pump in IPH Division Kullu at Bhuntar Total 19 Nos hand pumps 17 Nos with ODEX and 2 Nos with DTH method"
+    },
+    {
+     "ocid": "ocds-kjhdrl-2013_HPIPH_2207_1",
+     "pub": 77,
+     "year": 2013,
+     "level": "State government department",
+     "count": 20,
+     "amount": 3092000,
+     "currency": "INR",
+     "unit_price": 154600,
+     "title": "Providing and installation of India Mark III 65mm dia India Mark II 32mm dia deep well hand pump in IPH Division Kullu I Kullu Total 20 Nos. hand pumps 18 Nos. with ODEX and 2 Nos. with DTH method."
+    },
+    {
+     "ocid": "ocds-kjhdrl-2014_HPIPH_5609_1",
+     "pub": 77,
+     "year": 2014,
+     "level": "State government department",
+     "count": 15,
+     "amount": 2999475,
+     "currency": "INR",
+     "unit_price": 199965,
+     "title": "Providing and installation of 15 Nos. ODEX and DTH India Mark III 65 mm dia India Mark II 50mm dia and 32mm dia Mark II deep well hand pumps in IPH Division Anni H.P."
+    },
+    {
+     "ocid": "ocds-kjhdrl-2016_HPIPH_12938_1",
+     "pub": 77,
+     "year": 2016,
+     "level": "State government department",
+     "count": 11,
+     "amount": 2471990,
+     "currency": "INR",
+     "unit_price": 224726,
+     "title": "Providing and installation of 11Nos India Mark III 65mm India Mark III 50mm and 32mm mark II deep well hand pumps in various Non Tribal Districts of Himachal Pradesh SH Drilling by DTH ODEX percussion Calyx RC Portable Rings 11 Nos Portabl"
+    },
+    {
+     "ocid": "ocds-kjhdrl-2016_HPIPH_12994_1",
+     "pub": 77,
+     "year": 2016,
+     "level": "State government department",
+     "count": 11,
+     "amount": 2470730,
+     "currency": "INR",
+     "unit_price": 224612,
+     "title": "Providing and installation of 11Nos India Mark III 65mm India Mark III 50mm and 32mm mark-II deep well hand pumps in various Non Tribal Districts of Himachal Pradesh SH Drilling by DTH ODEX percussion Calyx RC Portable Rings 11 Nos Portabl"
+    },
+    {
+     "ocid": "ocds-kjhdrl-2016_HPIPH_13646_1",
+     "pub": 77,
+     "year": 2016,
+     "level": "State government department",
+     "count": 12,
+     "amount": 2054200,
+     "currency": "INR",
+     "unit_price": 171183,
+     "title": "Providing and Installation of 12 Nos India Mark III 65mm and 32mm MarkII Deepwell Hand Pumps in Distt Solan HP SH Drilling of 4 Nos Hand Pumps by DTH Rig and 8 Nos Hand Pumps by ODEX Rig for 80 mtrs Deep standard bore"
+    },
+    {
+     "ocid": "ocds-kjhdrl-2016_HPIPH_13650_1",
+     "pub": 77,
+     "year": 2016,
+     "level": "State government department",
+     "count": 13,
+     "amount": 2207960,
+     "currency": "INR",
+     "unit_price": 169843,
+     "title": "Providing and Installation of 13 Nos India Mark III 65mm and 32mm Mark II Deepwell Hand Pumps in Distt Solan HP SH Drilling of 4 Nos Hand Pumps by DTH Rig and 9 Nos Hand Pumps by ODEX Rig for 80 mtrs Deep standard bore"
+    },
+    {
+     "ocid": "ocds-kjhdrl-2017_HPIPH_14596_1",
+     "pub": 77,
+     "year": 2017,
+     "level": "State government department",
+     "count": 10,
+     "amount": 1351000,
+     "currency": "INR",
+     "unit_price": 135100,
+     "title": "Providing and installation of India MarkIII 65mm dia India MarkII50mm dia India MarkII 32mm dia deep well hand pump under IPH Division Dharamshala in Dharamshala Constituency 10 Nos hand pumps with ODEX method"
+    }
+   ]
+  }
+ ]
+}
