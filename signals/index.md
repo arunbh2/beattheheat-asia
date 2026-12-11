@@ -792,6 +792,35 @@ A hot, dry season can strain water, power, work, schools and care at once, in th
 
 An outlook is a finding, not a commitment, so it stays outside the commitments above. The finding is tracked as [El Niño set to bring more heat into 2027](#sig-el-nino-2026-2027); preparedness commitments made in response are tracked as their own records: [WHO responds to El Niño's health risks at Grade 3](#sig-who-el-nino-response-2026) · [The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders](#sig-philippines-heat-stress-advisories-2026).
 
+December 2026 to June 2027
+
+## 2027 hot season watch
+
+What we are watching for heat in South and Southeast Asia's 2027 hot season, with El Niño conditions forecast to continue into it (see the El Niño watch above). Each item is added only after its source passes the site's check, on the rung it has truly reached; a plan announced before the season is not a plan applied during it.
+
+**Scope**: Heat in the 2027 hot season in the places this page covers: warnings issued, heat action plans activated or revised, workplace rules applied, insurance and cash payouts, health and care services, and strain on power and water. Each item enters only after its source passes the site's check.
+
+**Review cut-off**: 30 June 2027. Developments after this date are not yet reflected.
+
+**Following**: Heat warnings Heat action plans Workplace rules Payouts and cash support Health and care services Power and water
+
+**Already followed.** Records kept before the season that reach into it: El Niño and WHO's response to its health risks, workplace heat rules in force in Singapore and issued in the Philippines, heat insurance for pregnancy due to launch in the 2027 heat season, and planting advisories in Cambodia ahead of El Niño. Each is followed in its own record.
+
+- [El Niño set to bring more heat into 2027](#sig-el-nino-2026-2027) Finding
+- [WHO responds to El Niño's health risks at Grade 3](#sig-who-el-nino-response-2026) Commitment
+- [Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026](#sig-singapore-mandatory-heat-measures-2026) Commitment
+- [The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders](#sig-philippines-heat-stress-advisories-2026) Commitment
+- [HERA announces heat insurance for pregnancy, to start in Gujarat and Delhi](#sig-hera-materna-heat-pregnancy-insurance-2026) Commitment
+- [Planting advisories for Cambodia's farmers ahead of El Niño](#sig-fao-cambodia-drought-advisories-2026) Commitment
+
+Dated check-ins (1), latest 11 December 2026
+
+- **11 December 2026 · Opening, before the season** The watch opens before the season. Nothing in it has happened yet; the records it starts from are listed under Already followed.
+
+**Closing synthesis.** Not written yet. It will follow a review of what the season's records show after the cut-off, not the end of the season alone.
+
+A plan, a warning system or a rule in force is not protection reached: each enters at the step its source shows, and later developments are added to the same record rather than as new cards.
+
 Antalya, 9 to 22 November 2026
 
 ## COP31 watch (closed)

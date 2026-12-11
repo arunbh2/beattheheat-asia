@@ -7892,6 +7892,36 @@
    "/signals/"
   ],
   "links": []
+ },
+ {
+  "id": "g-hot-season-watch-2027",
+  "kind": "tool",
+  "root": "institutions",
+  "added": "2026-12-11",
+  "pr": 486,
+  "title": "A watch on Signals for the 2027 hot season",
+  "why": "Signals opens a watch for South and Southeast Asia's 2027 hot season, with El Niño conditions forecast to continue into it: heat warnings, heat action plans, workplace rules, payouts, health and care services, and power and water, each added at the step its source shows, with dated check-ins to the end of June 2027.",
+  "places": [
+   "region"
+  ],
+  "people": [],
+  "topics": [],
+  "event": {
+   "what": "The 2027 hot season watch opened on Signals",
+   "date": "2026-12-11"
+  },
+  "review": "A plan, a warning system or a rule in force is not protection reached; each item enters at the step its source shows, and the closing synthesis follows a review after the cut-off.",
+  "pages": [
+   [
+    "/signals/",
+    "Signals"
+   ]
+  ],
+  "action": [
+   "Follow the hot season watch",
+   "/signals/#hot-season-2027"
+  ],
+  "links": []
  }
  ]
 }
