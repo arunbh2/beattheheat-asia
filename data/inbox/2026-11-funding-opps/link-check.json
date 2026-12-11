@@ -161,7 +161,7 @@
    "proposals": false
   },
   "https://www.cjrfund.org/": {
-   "Climate Justice Resilience Fund": true,
+   "Climate Justice Resilience Fund": false,
    "invitation": false,
    "unsolicited": false
   },
@@ -783,7 +783,7 @@
  "https://www.climateworks.org/programs/adaptation-and-resilience/fund/": "OK",
  "https://www.climateworks.org/blog/meet-the-grantees-from-our-global-call-for-extreme-heat-solutions/": "OK",
  "https://www.cleancoolingcollaborative.org/": "OK",
- "https://www.cjrfund.org/": "REDIRECT",
+ "https://www.cjrfund.org/": "OK",
  "https://www.adb.org/what-we-do/funds/community-resilience-partnership-program-trust-fund": "OK",
  "https://www.adb.org/projects/59391-001/main": "BLOCKED",
  "https://www.adb.org/work-with-us/consultants": "FAIL",
