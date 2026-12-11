@@ -25,7 +25,7 @@ module.exports = [
     terms: ["Ready fund means funds available and reserved by the Government for use during disaster emergency response", "Disaster contingency fund means a fund reserved for potential disasters", "Regional government may provide ready fund", "necessary water supply and sanitation"] },
   { id: "nw-id-law24", cc: "indonesia", kind: "Statute (English translation)", title: "Law of the Republic of Indonesia No. 24 of 2007 concerning Disaster Management", publisher: "Government of Indonesia (English text published by the IFRC Disaster Law database)", year: 2007,
     url: "https://disasterlaw.ifrc.org/sites/default/files/media/disaster_law/2020-08/956EN.pdf",
-    terms: ["earthquake, tsunami, volcanic eruption, flood, drought", "allocation of sufficient disaster management budget in APBD"] },
+    terms: ["earthquake, tsunami, volcanic eruption, flood, drought", "caused by nature such as earthquake", "allocation of sufficient disaster management budget in APBD"] },
   // Nepal
   { id: "nw-np-drrm", cc: "nepal", kind: "Statute and rules (English translation)", title: "Disaster Risk Reduction and Management Act, 2074 (2017) and Rules, 2076 (2019)", publisher: "Government of Nepal (English text published by the Disaster Preparedness Network-Nepal)", year: 2017,
     url: "https://dpnet.org.np/uploads/files/DRRM_Act_and_Regulation_english%202022-04-13%2007-11-33.pdf",
@@ -43,11 +43,11 @@ module.exports = [
   // Sri Lanka
   { id: "nw-lk-dma2005", cc: "sri-lanka", kind: "Statute", title: "Sri Lanka Disaster Management Act, No. 13 of 2005", publisher: "Parliament of Sri Lanka (text published by Laws of Sri Lanka)", year: 2005,
     url: "https://www.srilankalaw.lk/sri-lanka-disaster-management-act/",
-    terms: ["a drought", "The Council shall have its own Fund", "recommend the allocation of funds for disaster management"] },
+    terms: ["a drought", "endangers or threatens to endanger the safety or health of any person", "The Council shall have its own Fund", "recommend the allocation of funds for disaster management"] },
   // Thailand
   { id: "nw-th-dpma2007", cc: "thailand", kind: "Statute (English translation)", title: "Disaster Prevention and Mitigation Act B.E. 2550 (2007)", publisher: "Government of Thailand (English text published by the IFRC Disaster Law database)", year: 2007,
     url: "https://disasterlaw.ifrc.org/sites/default/files/media/disaster_law/2020-08/Thailand_DMAct_2007.pdf",
-    terms: ["fire, storm, strong wind, flood, drought, epidemic", "adequate budget to support disaster prevention and mitigation"] },
+    terms: ["fire, storm, strong wind, flood, drought, epidemic", "other public disaster", "adequate budget to support disaster prevention and mitigation"] },
   // Methods: COFOG and PEFA's climate-responsive framework
   { id: "nw-cofog", cc: null, kind: "Statistical manual", title: "Manual on sources and methods for the compilation of COFOG statistics (2019 edition)", publisher: "Eurostat", year: 2019,
     url: "https://ec.europa.eu/eurostat/documents/3859598/10142242/KS-GQ-19-010-EN-N.pdf",

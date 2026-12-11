@@ -89,6 +89,7 @@
   "url": "https://disasterlaw.ifrc.org/sites/default/files/media/disaster_law/2020-08/956EN.pdf",
   "expect": [
    "earthquake, tsunami, volcanic eruption, flood, drought",
+   "caused by nature such as earthquake",
    "allocation of sufficient disaster management budget in APBD"
   ],
   "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
@@ -164,6 +165,7 @@
   "url": "https://www.srilankalaw.lk/sri-lanka-disaster-management-act/",
   "expect": [
    "a drought",
+   "endangers or threatens to endanger the safety or health of any person",
    "The Council shall have its own Fund",
    "recommend the allocation of funds for disaster management"
   ],
@@ -179,6 +181,7 @@
   "url": "https://disasterlaw.ifrc.org/sites/default/files/media/disaster_law/2020-08/Thailand_DMAct_2007.pdf",
   "expect": [
    "fire, storm, strong wind, flood, drought, epidemic",
+   "other public disaster",
    "adequate budget to support disaster prevention and mitigation"
   ],
   "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
