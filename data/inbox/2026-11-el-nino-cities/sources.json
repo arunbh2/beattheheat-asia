@@ -733,7 +733,31 @@
   "claims": [
    "c-roxy"
   ],
-  "note": "Staged from the El Niño and cities batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
-  "archive": "https://web.archive.org/web/20231202183416/https://hal.sorbonne-universite.fr/hal-01618029/file/s41467-017-00744-9.pdf"
+  "archive": "https://web.archive.org/web/20231202183416/https://hal.sorbonne-universite.fr/hal-01618029/file/s41467-017-00744-9.pdf",
+  "note": "Staged from the El Niño and cities batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-enc-wmo-dec",
+  "type": "source",
+  "keys": [
+   "wmo-dec"
+  ],
+  "title": "Record-breaking El Niño set to continue until at least March 2027",
+  "publisher": "World Meteorological Organization",
+  "year": 2026,
+  "url": "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027",
+  "kind": "Press release on the WMO El Niño/La Niña Update (November 2026)",
+  "where": "El Niño and cities",
+  "expect": [
+   "El Niño",
+   "3 December 2026",
+   "near-100 % certainty of El Niño conditions persisting through March 2027",
+   "80% for March–May 2027",
+   "does not determine the severity of impacts in every country"
+  ],
+  "claims": [
+   "c-wmo-dec"
+  ],
+  "note": "Staged from the El Niño and cities batch to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
  }
 ]

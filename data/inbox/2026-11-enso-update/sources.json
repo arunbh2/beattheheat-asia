@@ -588,8 +588,8 @@
    "a-erl-roni",
    "a-erl-forecast"
   ],
-  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
-  "archive": "https://web.archive.org/web/20261202073255/https://iopscience.iop.org/article/10.1088/1748-9326/aec3c1"
+  "archive": "https://web.archive.org/web/20261202073255/https://iopscience.iop.org/article/10.1088/1748-9326/aec3c1",
+  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
  },
  {
   "id": "src-ensu-erl-attrib-cr",
@@ -621,8 +621,8 @@
    "a-erl-roni",
    "a-erl-forecast"
   ],
-  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
-  "archive": "https://web.archive.org/web/20261202173445/https://api.crossref.org/works/10.1088/1748-9326/aec3c1"
+  "archive": "https://web.archive.org/web/20261202173445/https://api.crossref.org/works/10.1088/1748-9326/aec3c1",
+  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
  },
  {
   "id": "src-ensu-cb-attrib",
@@ -646,7 +646,171 @@
    "a-erl-roni",
    "a-cb-caveats"
   ],
-  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
-  "archive": "https://web.archive.org/web/20261202073321/https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely"
+  "archive": "https://web.archive.org/web/20261202073321/https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely",
+  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ensu-noaa-disc-dec",
+  "type": "source",
+  "keys": [
+   "noaa-disc-dec"
+  ],
+  "title": "ENSO Diagnostic Discussion, 10 December 2026",
+  "publisher": "NOAA Climate Prediction Center",
+  "year": 2026,
+  "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml",
+  "kind": "Official ENSO bulletin (monthly)",
+  "where": "El Niño pages update",
+  "expect": [
+   "DIAGNOSTIC DISCUSSION",
+   "10 December 2026",
+   "ENSO Alert System Status",
+   "Advisory",
+   "likely through January-March 2027",
+   "remaining greater than an 81",
+   "before weakening through the Northern Hemisphere spring",
+   "scheduled for 14 January 2027",
+   "During November",
+   "continued to strengthen in the eastern equatorial Pacific",
+   "increased to +3.6",
+   "+5.0",
+   "index was at +2.3",
+   "a slight decrease from the month prior",
+   "suppressed conditions continued over Indonesia",
+   "will likely peak in the next month or two",
+   "before beginning to weaken",
+   "decreased to 1 in 4 in the November-January season",
+   "+2.5",
+   "in RONI",
+   "already rivals the strongest events"
+  ],
+  "claims": [
+   "n-noaa-status",
+   "n-noaa-change",
+   "n-noaa-peak",
+   "n-noaa-historic"
+  ],
+  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ensu-noaa-prob-dec",
+  "type": "source",
+  "keys": [
+   "noaa-prob-dec"
+  ],
+  "title": "Official NOAA CPC ENSO Probabilities, issued December 2026",
+  "publisher": "NOAA Climate Prediction Center",
+  "year": 2026,
+  "url": "https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/probabilities/",
+  "kind": "Official ENSO phase probabilities",
+  "where": "El Niño pages update",
+  "expect": [
+   "ENSO Probabilities",
+   "Issued December 2026",
+   "JFM Jan Feb Mar 0 0 100",
+   "FMA Feb Mar Apr 0 1 99",
+   "MAM Mar Apr May 0 15 85",
+   "AMJ Apr May Jun 1 58 41",
+   "-/+ 0.5 degree Celsius thresholds"
+  ],
+  "claims": [
+   "n-noaa-prob"
+  ],
+  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ensu-noaa-str-dec",
+  "type": "source",
+  "keys": [
+   "noaa-str-dec"
+  ],
+  "title": "Official NOAA CPC ENSO Strength Probabilities, issued December 2026",
+  "publisher": "NOAA Climate Prediction Center",
+  "year": 2026,
+  "url": "https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/strengths/",
+  "kind": "Official ENSO strength probabilities",
+  "where": "El Niño pages update",
+  "expect": [
+   "Strength Probabilities",
+   "Issued December 2026",
+   "MAM Mar Apr May 0 0 0 0 15 53 30 2 0",
+   "does not necessarily correspond with the strength of the influence or expected impact"
+  ],
+  "claims": [
+   "n-noaa-strength"
+  ],
+  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ensu-wmo-upd-nov",
+  "type": "source",
+  "keys": [
+   "wmo-upd-nov"
+  ],
+  "title": "El Niño/La Niña Update (November 2026)",
+  "publisher": "World Meteorological Organization",
+  "year": 2026,
+  "url": "https://wmo.int/resources/publication-series/el-ninola-nina-updates/november-2026",
+  "kind": "Official ENSO update (quarterly)",
+  "where": "El Niño pages update",
+  "expect": [
+   "El Niño/La Niña Update (November 2026)",
+   "3 December 2026",
+   "near-100 % probability of El Niño conditions during December–February 2026/27 and January–March 2027",
+   "probabilities of 90 % and 80 % respectively"
+  ],
+  "claims": [
+   "n-wmo-update"
+  ],
+  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ensu-wmo-gscu-djf",
+  "type": "source",
+  "keys": [
+   "wmo-gscu-djf"
+  ],
+  "title": "Global Seasonal Climate Update for December 2026 - February 2027",
+  "publisher": "World Meteorological Organization",
+  "year": 2026,
+  "url": "https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027",
+  "kind": "Seasonal climate update (monthly)",
+  "where": "El Niño pages update",
+  "expect": [
+   "Global Seasonal Climate Update",
+   "Global Seasonal Climate Update for December 2026 - February 2027",
+   "3 December 2026",
+   "approximately +3.7°C during DJF 2026–27",
+   "peaking between December 2026 and January 2027",
+   "positive IOD is predicted to decline toward climatology"
+  ],
+  "claims": [
+   "n-wmo-gscu"
+  ],
+  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ensu-wmo-pr-dec",
+  "type": "source",
+  "keys": [
+   "wmo-pr-dec"
+  ],
+  "title": "Record-breaking El Niño set to continue until at least March 2027",
+  "publisher": "World Meteorological Organization",
+  "year": 2026,
+  "url": "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027",
+  "kind": "Press release on the El Niño/La Niña Update",
+  "where": "El Niño pages update",
+  "expect": [
+   "El Niño",
+   "3 December 2026",
+   "does not determine the severity of impacts in every country",
+   "Southeast Asia and Pacific",
+   "Warmer conditions and rainfall deficits in large parts of the region"
+  ],
+  "claims": [
+   "n-wmo-limits"
+  ],
+  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
  }
 ]
