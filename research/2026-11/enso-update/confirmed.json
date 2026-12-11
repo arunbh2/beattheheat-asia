@@ -421,5 +421,115 @@
     "url": "https://www.carbonbrief.org/climate-change-has-made-powerful-el-nino-6-5-times-more-likely"
    }
   ]
+ },
+ {
+  "id": "n-noaa-status",
+  "where": "Shared outlook: status",
+  "text": "NOAA CPC's discussion of 10 December 2026 keeps an El Niño Advisory: a strong-to-very strong El Niño is likely through January-March 2027 (remaining a greater than 81% chance), before weakening through the Northern Hemisphere spring. The next discussion is scheduled for 14 January 2027.",
+  "sources": [
+   {
+    "label": "NOAA Climate Prediction Center: ENSO Diagnostic Discussion, 10 December 2026, 2026",
+    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
+   }
+  ]
+ },
+ {
+  "id": "n-noaa-change",
+  "where": "Shared outlook: observed",
+  "text": "During November El Niño continued to strengthen in the eastern equatorial Pacific: the Niño-3 and Niño-1+2 indices rose to +3.6 °C and +5.0 °C, while the Niño-3.4 index was at +2.3 °C, a slight decrease from the month before; suppressed conditions continued over Indonesia.",
+  "sources": [
+   {
+    "label": "NOAA Climate Prediction Center: ENSO Diagnostic Discussion, 10 December 2026, 2026",
+    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
+   }
+  ]
+ },
+ {
+  "id": "n-noaa-peak",
+  "where": "Shared outlook: forecast",
+  "text": "NOAA's outlook indicates a very strong El Niño will likely peak in the next month or two before beginning to weaken.",
+  "sources": [
+   {
+    "label": "NOAA Climate Prediction Center: ENSO Diagnostic Discussion, 10 December 2026, 2026",
+    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
+   }
+  ]
+ },
+ {
+  "id": "n-noaa-historic",
+  "where": "Shared outlook: historic",
+  "text": "NOAA puts the chance of a historic event, reaching or exceeding +2.5 °C in RONI, at 1 in 4 for November 2026 to January 2027, down from the month before; it says the current El Niño already rivals the strongest events.",
+  "sources": [
+   {
+    "label": "NOAA Climate Prediction Center: ENSO Diagnostic Discussion, 10 December 2026, 2026",
+    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml"
+   }
+  ]
+ },
+ {
+  "id": "n-noaa-prob",
+  "where": "Shared outlook: phase",
+  "text": "NOAA's probabilities issued in December 2026 give El Niño 100% for January-March 2027, 99% for February-April, 85% for March-May and 41% for April-June 2027, when ENSO-neutral becomes most likely (58%).",
+  "sources": [
+   {
+    "label": "NOAA Climate Prediction Center: Official NOAA CPC ENSO Probabilities, issued December 2026, 2026",
+    "url": "https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/probabilities/"
+   }
+  ]
+ },
+ {
+  "id": "n-noaa-strength",
+  "where": "Shared outlook: strength",
+  "text": "For March-May 2027, NOAA's strength probabilities issued in December 2026 give 53% weak, 30% moderate, 2% strong and 0% very strong, with 15% neutral; NOAA states that the strength of El Niño does not necessarily correspond with the strength of its influence or expected impact.",
+  "sources": [
+   {
+    "label": "NOAA Climate Prediction Center: Official NOAA CPC ENSO Strength Probabilities, issued December 2026, 2026",
+    "url": "https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/strengths/"
+   }
+  ]
+ },
+ {
+  "id": "n-wmo-update",
+  "where": "Shared outlook: others",
+  "text": "WMO's El Niño/La Niña Update (November 2026), published 3 December 2026, gives a near-100% probability of El Niño conditions during December-February 2026/27 and January-March 2027, and 90% and 80% for February-April and March-May 2027.",
+  "sources": [
+   {
+    "label": "World Meteorological Organization: El Niño/La Niña Update (November 2026), 2026",
+    "url": "https://wmo.int/resources/publication-series/el-ninola-nina-updates/november-2026"
+   }
+  ]
+ },
+ {
+  "id": "n-wmo-gscu",
+  "where": "Shared outlook: others",
+  "text": "WMO's Global Seasonal Climate Update for December 2026 to February 2027 (3 December 2026) forecasts a seasonal Niño 3.4 anomaly of about +3.7 °C, peaking between December 2026 and January 2027, and a positive Indian Ocean Dipole declining toward its normal.",
+  "sources": [
+   {
+    "label": "World Meteorological Organization: Global Seasonal Climate Update for December 2026 - February 2027, 2026",
+    "url": "https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027"
+   }
+  ]
+ },
+ {
+  "id": "n-wmo-limits",
+  "where": "Shared outlook: others",
+  "text": "WMO says the intensity of El Niño in the Pacific does not determine the severity of impacts in every country, and expects warmer conditions and rainfall deficits in large parts of Southeast Asia and the Pacific for December 2026 to February 2027.",
+  "sources": [
+   {
+    "label": "World Meteorological Organization: Record-breaking El Niño set to continue until at least March 2027, 2026",
+    "url": "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027"
+   }
+  ]
+ },
+ {
+  "id": "u-noaa-archive-dec",
+  "where": "Shared outlook: status archive",
+  "text": "NOAA's archived copy of its 10 December 2026 discussion keeps the El Niño Advisory and the outlook of a strong-to-very strong El Niño likely through January-March 2027.",
+  "sources": [
+   {
+    "label": "NOAA Climate Prediction Center: El Niño/Southern Oscillation (ENSO) Diagnostic Discussion, 10 December 2026 (archived copy), 2026",
+    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.pdf"
+   }
+  ]
  }
 ]

@@ -1,7 +1,7 @@
 ---
 title: "How heat harms health, read for action"
 url: https://beattheheat.asia/heat-health-risks/
-updated: 2026-12-10
+updated: 2026-12-11
 licence: CC BY 4.0
 ---
 
@@ -152,9 +152,9 @@ Developments Common Shade follows on Signals under Labour and cities, newest ste
 
 ## Every reference, checked one by one
 
-The paper cites studies from many countries and fields. A reference is linked once its source opened and its title was found there; the rest wait for a link or a further check. 100 of 138 are checked so far.
+The paper cites studies from many countries and fields. A reference is linked once its source opened and its title was found there; the rest wait for a link or a further check. 101 of 138 are checked so far.
 
-Opened and checked: 100 · Not yet confirmed: 17 · No link found: 21
+Opened and checked: 101 · Not yet confirmed: 16 · No link found: 21
 
 - [Mortality risk attributable to high and low ambient temperature: a multicountry observational study](https://doi.org/10.1016/s0140-6736(14)62114-0) 2015 · Opened and checked
 - CDC’s tracking network in action: extreme heat 2019 · Not yet confirmed
@@ -179,7 +179,7 @@ Opened and checked: 100 · Not yet confirmed: 17 · No link found: 21
 - [Quantifying excess deaths related to heatwaves under climate change scenarios: a multicountry time series modelling study](https://doi.org/10.1371/journal.pmed.1002629) 2018 · Opened and checked
 - Health risks of warming of 1·5°C, 2°C, and higher, above pre-industrial temperatures 2018 · Not yet confirmed
 - Adaptation to climate change: a comparative analysis of modeling methods for heatrelated mortality 2017 · No link found
-- Building resilience to climate change: pilot evaluation of the impact of India’s first heat action plan on all-cause mortality 2018 · Not yet confirmed
+- [Building resilience to climate change: pilot evaluation of the impact of India’s first heat action plan on all-cause mortality](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6236972/fullTextXML) 2018 · Opened and checked
 - [Reducing the health effects of hot weather and heat extremes: from personal cooling strategies to green cities](https://pubmed.ncbi.nlm.nih.gov/34419206/) 2021 · Opened and checked
 - [Thermometry, calorimetry, and mean body temperature during heat stress](https://doi.org/10.1002/cphy.c130011) 2013 · Opened and checked
 - [Interoception and autonomic nervous system reflexes thermoregulation](https://doi.org/10.1016/b978-0-444-53491-0.00007-9) 2013 · Opened and checked

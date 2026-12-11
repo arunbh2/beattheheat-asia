@@ -330,6 +330,17 @@
    "expect": [
     "central India"
    ]
+  },
+  {
+   "key": "wmo-dec",
+   "title": "Record-breaking El Niño set to continue until at least March 2027",
+   "publisher": "World Meteorological Organization",
+   "year": 2026,
+   "kind": "Press release on the WMO El Niño/La Niña Update (November 2026)",
+   "url": "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027",
+   "expect": [
+    "El Niño"
+   ]
   }
  ],
  "claims": [
@@ -978,6 +989,29 @@
       "hess-pm",
       "average annualized deaths"
      ]
+    ]
+   ]
+  },
+  {
+   "id": "c-wmo-dec",
+   "where": "Outlook",
+   "text": "WMO's Update of 3 December 2026 gives a near-100% likelihood of El Niño conditions through March 2027 and 80% for March to May, and says the intensity of El Niño in the Pacific does not determine the severity of impacts in every country.",
+   "rests_on": [
+    [
+     "wmo-dec",
+     "3 December 2026"
+    ],
+    [
+     "wmo-dec",
+     "near-100 % certainty of El Niño conditions persisting through March 2027"
+    ],
+    [
+     "wmo-dec",
+     "80% for March–May 2027"
+    ],
+    [
+     "wmo-dec",
+     "does not determine the severity of impacts in every country"
     ]
    ]
   }

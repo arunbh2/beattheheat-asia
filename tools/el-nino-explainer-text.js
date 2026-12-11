@@ -29,7 +29,7 @@ const SUMMARY = [
   "Effects differ by region and season. India, Bangladesh, Nepal, mainland Southeast Asia, Indonesia and the Philippines each have their own pattern and their own national service.",
   "The useful response is early, ordinary preparation, tied to the official local warning when it comes."
 ];
-const SUMMARY_CLAIMS = ["e-mech-cycle", "e-wmo-limits", "e-noaa-status", "e-noaa-strength"];
+const SUMMARY_CLAIMS = ["e-mech-cycle", "e-wmo-limits", "n-noaa-status", "n-noaa-strength"];
 
 const WHAT = [
   { h: "A pattern of ocean and air together", p: ["ENSO, short for El Niño-Southern Oscillation, is a natural pattern in the tropical Pacific that involves both the ocean and the atmosphere. It has three states: El Niño, La Niña and neutral, when conditions are near their long-term average. Its phases swing back and forth every three to seven years on average."], claims: ["e-mech-cycle"] },
@@ -117,10 +117,10 @@ const READ = [
   { h: "Seasonal climate", d: "The chance of above- or below-normal rainfall or temperature in a region over a season, from a regional or national service.", ex: "ASMC (5 November 2026): above-normal temperature over the ASEAN region, November 2026 to January 2027." },
   { h: "Local warning", d: "An official warning of heat, rain or storms for a district over the coming days. This is what sets local action moving.", ex: "Issued by the national weather service for your district, as the event approaches." }
 ];
-const READ_CLAIMS = ["e-noaa-prob", "e-noaa-strength", "e-asmc-outlook", "u-asmc-thresh", "u-imd-thresh"];
+const READ_CLAIMS = ["n-noaa-prob", "n-noaa-strength", "e-asmc-outlook", "u-asmc-thresh", "u-imd-thresh"];
 const UNCERTAINTY = { p: ["Forecasts made in the northern spring are less reliable than at other times of year. Forecasters call this the spring predictability barrier, though it is more a dip in accuracy than a wall. It matters here because the odds for April to June 2027 rest partly on that season: " + F.transition,
   "El Niño sits on top of long-term warming rather than replacing it. Scientists have low confidence in predicting exactly how a warmer world will change ENSO itself. Attributing any single heatwave or flood solely to El Niño needs a study of that event.",
-  ...(F.attribution ? [F.attribution + " This is a finding about the Pacific event, not about any city's heat; a single study is a first estimate, not a settled answer."] : [])], claims: ["e-spb", "e-noaa-prob", "e-mech-cycle", "e-noaa-impacts", ...(EO.load().O.attribution ? EO.load().O.attribution.claims : [])] };
+  ...(F.attribution ? [F.attribution + " This is a finding about the Pacific event, not about any city's heat; a single study is a first estimate, not a settled answer."] : [])], claims: ["e-spb", "n-noaa-prob", "e-mech-cycle", "e-noaa-impacts", ...(EO.load().O.attribution ? EO.load().O.attribution.claims : [])] };
 const DISAGREE = "Bulletins can seem to disagree because they measure different things. NOAA's strength odds use RONI over three-month seasons; WMO's seasonal update forecasts the plain Niño 3.4 anomaly from many models; a weekly value is not a three-month index. Thresholds differ too: NOAA and IMD use ±0.5 °C for El Niño and La Niña, ASMC classifies events at ±0.65 °C and calls those above 1.5 °C strong, and IMD reads the Indian Ocean Dipole on a ±0.4 °C threshold. Read each with its own date, index and period, and never average them.";
 
 // from outlook to preparation, by decision timescale; roles are illustrative unless a local mandate says otherwise
@@ -147,11 +147,11 @@ const ROLE_SERVICES = [["India Meteorological Department", "https://mausam.imd.g
 
 const FAQ = [
   { q: "Does El Niño mean every place will have a heatwave?", a: "No. El Niño raises or lowers the likelihood of hotter, drier, wetter or cooler conditions in different regions. It does not predict that a particular heatwave will happen anywhere.", claims: ["e-wmo-limits"] },
-  { q: "Does a strong El Niño mean severe local impact?", a: "Not necessarily. NOAA states that the strength of El Niño does not necessarily correspond with the strength of its influence or expected impact. Even a very strong event makes typical impacts more likely, not certain.", claims: ["e-noaa-strength", "e-noaa-impacts"] },
+  { q: "Does a strong El Niño mean severe local impact?", a: "Not necessarily. NOAA states that the strength of El Niño does not necessarily correspond with the strength of its influence or expected impact. Even a very strong event makes typical impacts more likely, not certain.", claims: ["n-noaa-strength", "e-noaa-impacts"] },
   { q: "Does El Niño guarantee drought or a failed monsoon?", a: "No. In India, El Niño has historically been associated with weaker monsoon rain over parts of the country, but other drivers also shape the monsoon. In Nepal, one of nine El Niño years in its national records brought above-average rain.", claims: ["e-india", "e-np"] },
   { q: "Can floods happen during an El Niño?", a: "Yes. An ENSO forecast shifts the odds; it does not rule out heavy rain. In the Philippines, PAGASA notes that above-normal rainfall may still occur over the western part of the country during the southwest monsoon in an El Niño year.", claims: ["e-wmo-limits", "e-ph"] },
-  { q: "Does an ENSO-neutral period remove heat risk?", a: "No. Heat depends on the local climate, the season, long-term warming and other drivers such as the Indian Ocean Dipole. NOAA's odds favour neutral conditions by " + EO.load().O.phase.rows.slice(-1)[0].season + ", which is much of India's heatwave season.", claims: ["e-india", "e-noaa-prob", "e-wmo-limits", "c-rohini"] },
-  { q: "What does \"super El Niño\" mean?", a: "It is not an official category. NOAA's strength table uses bands in 0.5 °C steps of the RONI index, the highest being 2.0 °C or more (very strong). " + F.historic + " A forecast chance of a historic event is not an observed record. Use the issuing agency's own terms, with their index and period.", claims: ["e-noaa-strength", "e-noaa-historic"] },
+  { q: "Does an ENSO-neutral period remove heat risk?", a: "No. Heat depends on the local climate, the season, long-term warming and other drivers such as the Indian Ocean Dipole. NOAA's odds favour neutral conditions by " + EO.load().O.phase.rows.slice(-1)[0].season + ", which is much of India's heatwave season.", claims: ["e-india", "n-noaa-prob", "e-wmo-limits", "c-rohini"] },
+  { q: "What does \"super El Niño\" mean?", a: "It is not an official category. NOAA's strength table uses bands in 0.5 °C steps of the RONI index, the highest being 2.0 °C or more (very strong). " + F.historic + " A forecast chance of a historic event is not an observed record. Use the issuing agency's own terms, with their index and period.", claims: ["n-noaa-strength", "n-noaa-historic"] },
   { q: "What local information is worth checking next?", a: "Your national weather service's seasonal outlook for your region, its heat and rainfall warnings for your district, and your own records of what failed in the last hot season. Regional centres such as ASMC add the regional picture.", claims: ["e-asmc-outlook", "e-wmo-use"] }
 ];
 

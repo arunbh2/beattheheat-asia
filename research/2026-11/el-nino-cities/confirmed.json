@@ -329,8 +329,19 @@
   "text": "A 2018 evaluation estimated about 1,190 average annualized deaths avoided after Ahmedabad's heat action plan was implemented.",
   "sources": [
    {
-    "label": "Journal of Environmental and Public Health (Hess et al.): Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality (PubMed record), 2018",
-    "url": "https://pubmed.ncbi.nlm.nih.gov/30515228/"
+    "label": "Journal of Environmental and Public Health (Hess et al.): Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality, 2018",
+    "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6236972/fullTextXML"
+   }
+  ]
+ },
+ {
+  "id": "c-wmo-dec",
+  "where": "Outlook",
+  "text": "WMO's Update of 3 December 2026 gives a near-100% likelihood of El Niño conditions through March 2027 and 80% for March to May, and says the intensity of El Niño in the Pacific does not determine the severity of impacts in every country.",
+  "sources": [
+   {
+    "label": "World Meteorological Organization: Record-breaking El Niño set to continue until at least March 2027, 2026",
+    "url": "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027"
    }
   ]
  }

@@ -1,7 +1,7 @@
 ---
 title: "Signals: which way heat policy is moving"
 url: https://beattheheat.asia/signals/
-updated: 2026-12-10
+updated: 2026-12-11
 licence: CC BY 4.0
 ---
 
@@ -26,7 +26,13 @@ Steps dated in the last 45 days, newest first: when each happened, not when Comm
 
 6 more dated in the same 45 days are in the records below.
 
-Follow without an account[Feed of records (Atom)](https://beattheheat.asia/signals/feed.xml)[Calendar of scheduled dates (0)](https://beattheheat.asia/signals/calendar.ics)[The monthly briefing](https://beattheheat.asia/whats-new/)
+### Coming up
+
+- 14 January 2027Next bulletin[NOAA Climate Prediction Center, ENSO Diagnostic Discussion](#el-nino-watch)
+
+A scheduled date is when a rule or plan is due to apply. Reaching it does not, by itself, show that it is applied.
+
+Follow without an account[Feed of records (Atom)](https://beattheheat.asia/signals/feed.xml)[Calendar of scheduled dates (1)](https://beattheheat.asia/signals/calendar.ics)[The monthly briefing](https://beattheheat.asia/whats-new/)
 
 Every record
 
@@ -650,27 +656,27 @@ El Niño watch
 
 **Official status**: **El Niño Advisory** NOAA's alert status when El Niño conditions are observed and expected to continue.
 
-**Issuing agency and bulletin**: NOAA Climate Prediction Center, ENSO Diagnostic Discussion, issued 12 November 2026
+**Issuing agency and bulletin**: NOAA Climate Prediction Center, ENSO Diagnostic Discussion, issued 10 December 2026
 
 **Forecast period**: Strength: January to March 2027. Phase odds: January to March 2027 to April to June 2027.
 
-**Next scheduled bulletin**: 10 December 2026 (due; not yet checked here)
+**Next scheduled bulletin**: 14 January 2027
 
-**What changed?** No substantive change in NOAA's outlook since its discussion of 12 November 2026; the next is due 10 December 2026. Since then: NOAA's weekly update of 30 November keeps the El Niño Advisory, with a weekly Niño 3.4 departure of +2.4 °C; IMD's winter outlook of 30 November says very strong El Niño conditions prevail and are likely to persist till May 2027; ASMC's status of 20 November predicts a peak during November to December 2026. Press reports of IMD's briefing on 30 November describe November's Niño 3.4 value as unprecedented but differ on the peak: one reports +2.46 °C and a peak in November, another quotes IMD as saying the event peaked between August and October. IMD's written outlook gives neither the figure nor the month; read them as reports until IMD's November bulletin is published. WMO's update of 20 November 2026 is a project update on preparedness, not a new forecast.
+**What changed?** Since NOAA's discussion of 12 November 2026, the outlook holds with small shifts: NOAA's discussion of 10 December 2026 keeps the El Niño Advisory and a strong-to-very strong El Niño through January to March 2027, now a greater than 81% chance (79% in November). Its chance of a historic event fell from about 60% to 1 in 4 for November 2026 to January 2027, and November's Niño-3.4 value (+2.3 °C) was slightly below October's while the easternmost Pacific kept warming. WMO's updates of 3 December 2026 give a near-100% likelihood of El Niño conditions through March 2027.
 
 **Climate change and this event.** A peer-reviewed study published on 1 December 2026 in Environmental Research Letters estimates that human-caused climate change made an El Niño as strong as the one forecast for 2026/27 about 6.5 times more likely (3.2 to 17.8 times across the models used), and 0.61 °C stronger than a comparably rare event in a pre-industrial climate. It measures the event on the relative Niño 3.4 index, which forecasting agencies use operationally and which takes out the background warming of the tropical oceans, so that events in different climates can be compared; the forecasts it uses put the peak at 3.23 °C on that index (2.55 to 3.73 °C), above the 1982/83 record in 80% of ensemble members. Independent scientists quoted by Carbon Brief caution that the headline conclusions are stated too confidently, partly because the result leans on forecasts from models known to be flawed in many ways.
 
 ### Observed What the measurements show
 
-El Niño strengthened compared with the previous month: sea surface temperature anomalies exceeded 4.0 °C and extended farther west across the eastern equatorial Pacific. The weekly Niño-3.4 index reached +2.5 °C, and rainfall stayed suppressed over Indonesia.
+During November El Niño continued to strengthen in the eastern equatorial Pacific: the easternmost Niño-3 and Niño-1+2 indices rose to +3.6 °C and +5.0 °C, while the Niño-3.4 index was at +2.3 °C, a slight decrease from the month before. Suppressed conditions continued over Indonesia.
 
-NOAA's monthly review of conditions in the tropical Pacific. The +2.5 °C Niño-3.4 figure is the latest weekly value it reports, not the three-month RONI used to classify events.
+NOAA's monthly review of conditions in the tropical Pacific. The +2.3 °C Niño-3.4 figure is November's value as NOAA reports it, not the three-month RONI used to classify events.
 
 ### Forecast What the bulletin expects
 
-A strong-to-very strong El Niño is likely through January to March 2027 (a greater than 79% chance), before it begins to weaken in early 2027.
+A strong-to-very strong El Niño is likely through January to March 2027 (remaining a greater than 81% chance). A very strong El Niño will likely peak in the next month or two, before weakening through the Northern Hemisphere spring.
 
-For March to May 2027, NOAA Climate Prediction Center puts the chance of El Niño at 80%, most likely weak (53%) or moderate (25%); for April to June 2027, ENSO-neutral becomes more likely (61%) than El Niño (38%).
+For March to May 2027, NOAA Climate Prediction Center puts the chance of El Niño at 85%, most likely weak (53%) or moderate (30%); for April to June 2027, ENSO-neutral becomes more likely (58%) than El Niño (41%).
 
 ### Our reading What it means for preparation
 
@@ -680,9 +686,9 @@ The odds favour El Niño persisting into the start of the hot season in much of 
 
 A Pacific probability is not any town's chance of a heatwave, a water shortage or a flood. NOAA's strength odds describe the Pacific index, not the strength of local impacts. Local outcomes depend on the season, geography, other drivers such as the Indian Ocean Dipole, long-term warming and local conditions; national seasonal outlooks and official local warnings carry that detail.
 
-This panel reflects NOAA Climate Prediction Center's discussion of 12 November 2026. The next discussion was scheduled for 10 December 2026 and has not yet been checked here; until it is, the bulletin above stays the latest one verified.
+This panel reflects NOAA Climate Prediction Center's discussion of 10 December 2026. The next discussion is scheduled for 14 January 2027.
 
-[NOAA's discussion](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml) · [NOAA's ENSO probabilities](https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/probabilities/) · [Bureau of Meteorology's update](https://www.bom.gov.au/climate/enso/) · [ASMC's El Niño status](https://asmc.asean.org/asmc-el-nino/) · [IMD's winter outlook](https://mausam.imd.gov.in/Forecast/marquee_data/Press_release_LRF_DJF_2026-27.pdf) · [IMD's ENSO and IOD bulletin](https://mausam.imd.gov.in/ClimateInformation/imdweb/CLIMATE_FCST/Bulletin/ENSO_IOD_Update_Bulletin.pdf) · [WMO's seasonal update](https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-ndj2026) · [ASMC's regional outlook](https://asmc.asean.org/asmc-seasonal-outlook/) · [El Niño and heat in Asia, explained](https://beattheheat.asia/el-nino/) · [Printable briefing (A4)](https://beattheheat.asia/print/el-nino-briefing/)
+[NOAA's discussion](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml) · [NOAA's ENSO probabilities](https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/probabilities/) · [Bureau of Meteorology's update](https://www.bom.gov.au/climate/enso/) · [ASMC's El Niño status](https://asmc.asean.org/asmc-el-nino/) · [IMD's winter outlook](https://mausam.imd.gov.in/Forecast/marquee_data/Press_release_LRF_DJF_2026-27.pdf) · [IMD's ENSO and IOD bulletin](https://mausam.imd.gov.in/ClimateInformation/imdweb/CLIMATE_FCST/Bulletin/ENSO_IOD_Update_Bulletin.pdf) · [WMO's seasonal update](https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027) · [ASMC's regional outlook](https://asmc.asean.org/asmc-seasonal-outlook/) · [El Niño and heat in Asia, explained](https://beattheheat.asia/el-nino/) · [Printable briefing (A4)](https://beattheheat.asia/print/el-nino-briefing/)
 
 A hot, dry season can strain water, power, work, schools and care at once, in the same households. [How these pathways connect](https://beattheheat.asia/el-nino/#daily), and why the outlook alone cannot say which matters where.
 

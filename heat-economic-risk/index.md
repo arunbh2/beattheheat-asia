@@ -1,7 +1,7 @@
 ---
 title: "Heat as an economic risk, read for action"
 url: https://beattheheat.asia/heat-economic-risk/
-updated: 2026-12-07
+updated: 2026-12-11
 licence: CC BY 4.0
 ---
 
@@ -162,9 +162,9 @@ How to read these figures
 
 ## Every endnote, checked one by one
 
-The insurance report's endnotes, each with its own check (an endnote repeating an earlier one is listed once). A reference is linked once its source opened and its title was found there; the rest wait for a link or a further check. 51 of 74 are checked so far.
+The insurance report's endnotes, each with its own check (an endnote repeating an earlier one is listed once). A reference is linked once its source opened and its title was found there; the rest wait for a link or a further check. 52 of 74 are checked so far.
 
-Opened and checked: 51 · Not yet confirmed: 23 · No link found: 0
+Opened and checked: 52 · Not yet confirmed: 22 · No link found: 0
 
 - [Examining the association between apparent temperature and mental health-related emergency room visits in California](https://pubmed.ncbi.nlm.nih.gov/29020264/) n.d. · Opened and checked
 - [The Preparedness Payoff: The Economic benefits of Investing in Climate Resilience](https://www.uschamber.com/security/the-preparedness-payoff-the-economic-benefits-of-investing-in-climate-resilience) 2024 · Opened and checked
@@ -220,7 +220,7 @@ Opened and checked: 51 · Not yet confirmed: 23 · No link found: 0
 - [Hot Policy Ideas to Tackle the Extreme Heat Crisis](https://fas.org/accelerator/extreme-heat-policy-challenge/) 2024 · Opened and checked
 - [Greater Sydney Heat Taskforce](https://wsroc.com.au/projects/project-turn-down-the-heat/greater-sydney-heat-taskforce) n.d. · Opened and checked
 - How India is Coping with Extreme Heat 2024 · Not yet confirmed
-- Building Resilience to Climate Change: Pilot Evaluation of the Impact of India’s First Heat Action Plan on All-Cause Mortality 2018 · Not yet confirmed
+- [Building Resilience to Climate Change: Pilot Evaluation of the Impact of India’s First Heat Action Plan on All-Cause Mortality](https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6236972/fullTextXML) 2018 · Opened and checked
 - [The Story of India’s First State-wide Cool Roof Policy](https://www.nrdc.org/sites/default/files/2023-12/cool-roofs-policy-factsheet-20231207.pdf) 2023 · Opened and checked
 - [AIIMS-Bhubaneswar opens heat stroke unit](https://www.newindianexpress.com/states/odisha/2024/Apr/26/aiims-bhubaneswar-opens-heat-stroke-unit) 2024 · Opened and checked
 - [Workshop Accelerates Heat Preparedness Action in India](https://www.nrdc.org/bio/vijay-limaye/workshop-accelerates-heat-preparedness-action-india) 2024 · Opened and checked
