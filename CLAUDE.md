@@ -369,6 +369,9 @@ The build record (steps 1 to 6, with how each was made) is in `research/2026-11/
 ## Heat shorts
 `.claude/skills/heat-shorts/` makes short explainer films with faceless figures, a humble voice, checked sources and no em dashes. It builds on the repo's own renderer by default; the Remotion route needs the user's agreement. It is adapted from an MIT-licensed skill, with the reference frames left out.
 
+## Map explainer films
+`.claude/skills/finn-vox-maps/` (shared by the owner on 11 December 2026, installed unchanged, recorded in `skills-lock.json`) advises on documentary-style map explainer films: tilted satellite and atlas maps, kinetic captions and a narration-timed cut list. It advises only: the site's rules win, so a film uses the repo's own renderer and Piper voice (no paid voice service or key), drawn faceless figures rather than photographs of people, checked sources for every figure and place, and no ranking. Its `puppeteer-core` dependency is not installed; ask before adding it.
+
 ## Monthly update
 `/monthly-heat-update [YYYY-MM]` (`.claude/commands/monthly-heat-update.md`) researches, verifies and publishes the month across the whole site.
 

@@ -99,6 +99,14 @@
       "skillPath": "skills/find-animation-opportunities/SKILL.md",
       "computedHash": "9ec1c8c622b2c3caf9bda1712440e25dd4f9bc6da1207db4fa80b784aa319186"
     },
+    "finn-vox-maps": {
+      "source": "finn-vox-maps.zip",
+      "version": "1.0.0",
+      "sourceType": "upload",
+      "note": "Shared by the owner on 11 December 2026; installed unchanged. The archive carries no licence file. It advises on map explainer films; the site's own rules win (no paid voice or API, faceless figures, checked sources, no ranking), and its puppeteer-core dependency is not installed.",
+      "skillPath": "SKILL.md",
+      "computedHash": "c320b250eca5efeca24ef1324deb17e51ceee0e328c1f501c1f06e80ccc1b9fc"
+    },
     "gestures": {
       "source": "emilkowalski/skills",
       "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
