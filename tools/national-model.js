@@ -76,7 +76,7 @@ const STATE = {
   unexamined: "Not yet examined"
 };
 
-const files = () => fs.existsSync(DIR) ? fs.readdirSync(DIR).filter(f => /^[a-z-]+\.json$/.test(f)) : [];
+const files = () => fs.existsSync(DIR) ? fs.readdirSync(DIR).filter(f => /^[a-z-]+\.json$/.test(f) && f !== "money.json") : [];
 const raw = slug => { const f = path.join(DIR, slug + ".json"); return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : null; };
 const shown = e => (e.sources || []).length > 0 && e.sources.every(s => G.found(s.id, s.terms || []));
 const examined = slug => !!(raw(slug) || {}).examined;

@@ -21,6 +21,7 @@ export const CAVEATS = {
   lenses: "An index of documents read on Common Shade's system lenses (the cooling trap; food, seeds and cold chains), with each document's check: 'checked' means it opened and its own words were found, not that Common Shade endorses it. Not advice on products, crops, prices or investment.",
   finance: "An index of documents read on Common Shade's Fund lenses, with each document's check: 'checked' means it opened and its own words were found, not that Common Shade endorses it. Not financial, regulatory or investment advice.",
   water: "Modelled figures for one grid point near each city centre, not measurements and not a reading of water supply in any ward or home. They are not a stress level, a forecast of shortage or a ranking of cities; cities are listed alphabetically. null means not available, never zero.",
+  costs: "Unit costs read from awarded public contracts published as open contracting data: the award value divided by the count the tender title states. A reference to accept, change or ignore, never a default, a price list or a quote. Scope differs between tenders. Nothing is converted between currencies or adjusted for inflation; a median shows only from three awards. Suppliers are not named. Never a comparison between countries.",
   scaffold: "Common Shade's checked records for one country, stage by stage: a record shows only what its sources were found to say. 'Not found in the sources read' describes the records, not the country. Projections are country averages of a model ensemble and city heat-stress figures are modelled estimates, not measurements. Countries are never compared, scored or ranked. Not legal, financial or investment advice.",
   csr: "Checked lines on company giving (CSR) rules, country by country: a line shows only once its source opened and its words were found. 'Not found in the sources read' describes the lines read, not the country's rules: it is not a no. Protections and implementers are Common Shade's reading of each line. No company is named, nothing is scored, no eligibility is judged and no spending figure is given. Countries are never compared or ranked. Not legal, tax or investment advice.",
   city_live: "Live heat stress (WBGT) is estimated in the reader's browser from Open-Meteo on the city page and is not stored; air quality (PM2.5) is not part of Common Shade's data."
@@ -274,6 +275,24 @@ export function countryScaffold(q: string) {
   const c = S.countries.find((x: any) => norm(x.slug) === k || norm(x.name) === k || norm(x.iso3) === k);
   if (!c) throw new ApiError(404, `No covered country '${q}'`, `Countries: ${S.countries.map((x: any) => x.slug).join(", ")}`);
   return { ...c, url: `${SITE}/countries/${c.slug}/#stage-by-stage`, workbook: `${SCAFFOLD_URL}?country=${c.slug}`, stages: S.stages, types: S.types, levers: Object.fromEntries(S.levers.map((l: any) => [l.id, { ...l, ...(c.levers[l.id] || {}) }])), finance_questions: S.finance_questions };
+}
+
+// ---- the national workbook's unit costs from awarded public contracts: data/static/heat-unit-costs-<country>.json ----
+export const COSTS_URL = `${SITE}/plan/national/#nhs-cost-h`;
+// countries with a unit-cost library, alphabetical; a country absent here has none (no open contracting data with a
+// reuse licence was found for it), which is not a zero
+export function listUnitCosts() {
+  const U = (data as any).unit_costs || [];
+  return { results: U.map((c: any) => ({ id: c.slug, items: c.items.map((i: any) => ({ id: i.id, name: i.name, unit: i.unit, awards: i.awards })), url: `${SITE}/data/static/heat-unit-costs-${c.slug}.json` })).sort((a: any, b: any) => a.id.localeCompare(b.id)), about: U[0]?.about ?? null };
+}
+// one country's unit costs, optionally one item; ranges by currency and three-year band, a median only from three awards
+export function unitCosts(q: string, item?: string) {
+  const U = (data as any).unit_costs || [], k = norm(q);
+  const c = U.find((x: any) => norm(x.slug) === k);
+  if (!c) throw new ApiError(404, `No unit-cost library for '${q}'`, `Countries with one: ${U.map((x: any) => x.slug).join(", ") || "none in this build"}. Others: no open contracting data with a reuse licence was found.`);
+  let items = c.items;
+  if (item) { items = items.filter((i: any) => norm(i.id) === norm(item)); if (!items.length) throw new ApiError(404, `No item '${item}'`, `Items: ${c.items.map((i: any) => i.id).join(", ")}`); }
+  return { country: c.slug, about: c.about, feeds: c.feeds, items, url: `${SITE}/data/static/heat-unit-costs-${c.slug}.json` };
 }
 
 // ---- company giving and heat: data/static/csr-rules.json, bundled at build ----

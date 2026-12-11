@@ -619,6 +619,8 @@ Intervention type, as SEforALL's guide groups them: Regulatory or institutional.
 
 Intervention type, as SEforALL's guide groups them: Public good or social protection. Go further: [Heat Opportunities](https://beattheheat.asia/opportunities/)
 
+How public money can reach a heat action in Nepal: [4 checked lines](https://beattheheat.asia/plan/national/?country=nepal#nhs-money-h) · [Print two pages](https://beattheheat.asia/print/heat-money-nepal/)
+
 ### 5. Learn: What is expected to change, and what was found?
 
 What each lever is expected to change comes from its own source; an evaluation, where one is found, is not proof of cause.

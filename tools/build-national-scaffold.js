@@ -58,6 +58,7 @@ function section(r) {
     ${h3("see", 2)}${see}
     ${h3("protect", 3)}<p>${esc(S.protect)}</p>${levers("protect")}
     ${h3("act", 4)}<p>${esc(S.act)}</p>${levers("act")}${money}
+    <p class="sol-note">${esc(T.WORKBOOK.moneyH)} in ${esc(r.name)}: <a href="/plan/national/?country=${esc(r.slug)}#nhs-money-h">${esc((n => n ? T.WORKBOOK.linesN(n) : MO.NONE)(MO.country(r.slug).lines.length))}</a>${fs.existsSync(path.join(ROOT, "print", `heat-money-${r.slug}`, "index.html")) ? ` · <a href="/print/heat-money-${esc(r.slug)}/">Print two pages</a>` : ""}</p>
     ${h3("learn", 5)}<p>${esc(S.learn.lede)}</p>
     <ul class="he-list"><li>${esc(S.learn.moving)}: ${sig ? `<a href="#sg-ctx-h">the records Signals follows for ${esc(r.name)}</a>` : `<a href="/signals/">Signals</a>`}.</li><li>${esc(S.learn.question)}: ${esc(q.q)} <a href="/evidence-map/#${esc(q.id)}">On the learning agenda</a>.</li></ul>
     ${r.examined ? `<p class="sol-note"><b>${esc(S.read)}</b> (${esc(r.date)}): ${esc(r.read)}</p>` : ""}
@@ -126,7 +127,9 @@ function page({ page: pg, write }) {
   </article>`;
   const HEAD = `<link rel="stylesheet" href="/a-livable-future/wb-heat.css?v=${V()}"><link rel="stylesheet" href="/plan/national/national.css?v=${V()}"><script>window.NHS=${JSON.stringify(data).replace(/</g, "\\u003c")}</script><script src="/plan/national/national-core.js?v=${V()}" defer></script><script src="/plan/national/national.js?v=${V()}" defer></script>`;
   write(P.slug, pg(P.slug, P.title, P.desc, html, HEAD));
-  fs.writeFileSync(path.join(ROOT, "plan", "national", "scaffold.json"), JSON.stringify({ about: "Common Shade's national heat resilience scaffold: each covered country's checked records, stage by stage. Countries are listed alphabetically and never compared, scored or ranked. CC BY 4.0.", site: T.SITE + "/plan/national/", stages: M.STAGES, types: M.TYPES, levers: M.LEVERS.map(({ go, ...l }) => l), finance_questions: M.FQ.map(({ terms, ...q }) => q), countries: R }, null, 1) + "\n");
+  fs.writeFileSync(path.join(ROOT, "plan", "national", "scaffold.json"), JSON.stringify({ about: "Common Shade's national heat resilience scaffold: each covered country's checked records, stage by stage. Countries are listed alphabetically and never compared, scored or ranked. CC BY 4.0.", site: T.SITE + "/plan/national/", stages: M.STAGES, types: M.TYPES, levers: M.LEVERS.map(({ go, ...l }) => l), finance_questions: M.FQ.map(({ terms, ...q }) => q),
+    money_kinds: MO.KINDS, money_note: W.moneyNote, cofog: cof, pefa: pef,
+    countries: R.map(r => Object.assign({}, r, { money: money.find(m => m.slug === r.slug).lines, unit_costs: costs[r.slug] ? `${T.SITE}/data/static/heat-unit-costs-${r.slug}.json` : null })) }, null, 1) + "\n");
   const held = R.flatMap(r => r.held);
   const mheld = money.flatMap(m => m.held.map(h => `${m.slug}: ${h}`)).concat(R.flatMap(r => MO.HELD_COSTS(r.slug).map(f => `${r.slug} unit costs (${f})`)));
   console.log(`  plan/national: ${R.length} countries, ${R.filter(r => r.examined).length} examined, ${money.reduce((n, m) => n + m.lines.length, 0)} money lines${held.length ? `; held back until their terms are found: ${held.join(" | ")}` : ""}${mheld.length ? `; money lines held: ${mheld.join(" | ")}` : ""}${pef && pef.held ? `; ${pef.held} PEFA question(s) held` : ""}`);
@@ -165,4 +168,23 @@ function sheets() {
   });
 }
 
-module.exports = { page, context, section, sheets };
+// two pages per covered country: how public money can reach a heat action (/print/heat-money-<slug>/)
+function moneySheets() {
+  const W = T.WORKBOOK, cof = MO.cofog(), pef = MO.pefa();
+  return T.records().map(r => {
+    const m = MO.country(r.slug), src = [], num = x => { let i = src.findIndex(y => y.url === x.url); if (i < 0) { src.push({ label: `${x.publisher || x.title}${x.year ? ", " + x.year : ""}: ${x.title}`, url: x.url }); i = src.length - 1; } return i + 1; };
+    const kinds = Object.entries(MO.KINDS).map(([k, name]) => m.by[k].length ? `<h2>${esc(name)}</h2><ul>${m.by[k].map(l => `<li>${l.heat ? `<b>${esc(MO.HEAT[l.heat])}.</b> ` : ""}${esc(l.text)} ${[...new Set(l.sources.filter(x => x.url).map(num))].map(n => `[${n}]`).join(" ")}</li>`).join("")}</ul>` : "").join("");
+    const c = MO.costs(r.slug), costs = c && !c.held ? `<h2>${esc(W.costH)}</h2><ul>${c.items.map(it => `<li><b>${esc(it.name)}</b>, ${esc(it.unit)}: ${it.ranges.map(g => `${esc(g.years)}, ${g.awards} award${g.awards === 1 ? "" : "s"}: ${g.median != null ? `median ${esc(N().fmt(g.median, g.currency))}, ` : ""}${esc(N().fmt(g.low, g.currency))}${g.high !== g.low ? ` to ${esc(N().fmt(g.high, g.currency))}` : ""} ${esc(g.currency)}`).join("; ")}.</li>`).join("")}</ul><p style="font-size:7.6pt;color:#5E6570">${esc(W.costLimit)}</p>` : "";
+    if (c && !c.held) for (const f of c.feeds) src.push({ label: `${f.publisher} (${f.licence})`, url: f.url });
+    const q = pef ? `<h2>${esc(W.pefaH)}</h2><table><tbody>${pef.questions.map(x => `<tr><td><b>${esc(x.indicator)}</b><br>${esc(x.q)}</td><td style="width:42%"></td></tr>`).join("")}</tbody></table>` : "";
+    if (pef) src.push({ label: `${pef.source.publisher}, ${pef.source.year}: ${pef.source.title}`, url: pef.source.url });
+    const cofog = cof ? `<h2>${esc(W.cofogH)}</h2><p style="font-size:8pt">${M.LEVERS.filter(l => cof.levers[l.id]).map(l => `${esc(l.name)}: ${esc(cof.levers[l.id].join(" "))}`).join(". ")}.</p>` : "";
+    if (cof) src.push({ label: "Eurostat, 2019: Manual on sources and methods for the compilation of COFOG statistics", url: cof.source.url });
+    const body = `${kinds || `<p>${esc(MO.NONE)}</p>`}${costs}${cofog}${q}
+  <div class="box" style="margin-top:8px;break-inside:avoid">${esc(W.moneyNote)} Nothing here is legal or financial advice. ${esc(T.SECTION.workbook)}: ${esc(T.SITE.replace(/^https?:\/\//, ""))}/plan/national/?country=${esc(r.slug)}</div>`;
+    return { slug: `heat-money-${r.slug}`, title: `${r.name}: how public money can reach a heat action`, lede: W.moneyLede, body, live: `/plan/national/?country=${r.slug}`, sources: src };
+  });
+}
+const N = () => require(path.join(ROOT, "plan", "national", "national-core.js"));
+
+module.exports = { page, context, section, sheets, moneySheets };

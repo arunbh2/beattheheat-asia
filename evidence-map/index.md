@@ -5,11 +5,11 @@ updated: 2026-12-11
 licence: CC BY 4.0
 ---
 
-> How sure we are, cycle by cycle: 200 studies graded by kind, where evidence looks stronger than the funding we traced, and 60 questions nobody has answered yet.
+> How sure we are, cycle by cycle: 200 studies graded by kind, where evidence looks stronger than the funding we traced, and 62 questions nobody has answered yet.
 
 What is still unknown?
 
-60 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
+62 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
 
 **Read first:** [Questions nobody has answered yet](#questions) · [Stronger evidence, little funding traced](#stronger)
 
@@ -19,7 +19,7 @@ What is still unknown?
 
 How sure are we, and what is still unknown?
 
-Every study graded by kind, cycle by cycle, and 60 questions nobody has answered yet.
+Every study graded by kind, cycle by cycle, and 62 questions nobody has answered yet.
 
 **Read first:** [Questions nobody has answered yet](#questions)
 
@@ -1645,6 +1645,30 @@ Opened 9 December 2026. [How the commons is growing](https://beattheheat.asia/gr
 **What could answer it (our suggestion)**: Follow one heat season's warnings to the actions each named holder took, in two countries.
 
 **Scale**: Two countries, one hot season
+
+- The reactive-spending loop · Uncertain
+
+### When a grant pays to build a heat protection, which budget line keeps it running once the grant ends?
+
+Opened 11 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+
+**What we have**: Rules on what national disaster funds can pay for; few accounts of which public budget paid the running costs in the years after. [The studies](#ev-reactive)
+
+**What could answer it (our suggestion)**: Follow a set of grant-funded heat actions for three years after the grant, budget line by budget line, in two countries.
+
+**Scale**: Two countries, three budget years
+
+- The reactive-spending loop · Uncertain
+
+### Do the unit costs in published public contracts help city teams set a realistic range for a heat action, or do local conditions outweigh them?
+
+Opened 11 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+
+**What we have**: Awarded contracts in a few open contracting feeds; no account of how teams used them when costing a plan. [The studies](#ev-reactive)
+
+**What could answer it (our suggestion)**: Ask city teams who cost a heat action with and without contract records how far their range moved once tendered.
+
+**Scale**: Several city teams, one budget round
 
 - The heat credit squeeze · Uncertain
 

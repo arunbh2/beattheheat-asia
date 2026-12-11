@@ -196,6 +196,18 @@ describe("REST /v1/country-scaffold", () => {
     const one = await body("/v1/country-scaffold/BGD"); envelope(one.r, one.j);
     const c = one.j; expect(c.slug).toBe("bangladesh"); expect(c.stages.length).toBe(5); expect(c.url).toMatch(/\/countries\/bangladesh\/#stage-by-stage$/);
     const miss = await body("/v1/country-scaffold/moon"); envelope(miss.r, miss.j, 404);
+    expect(Array.isArray(c.money)).toBe(true);
+  });
+});
+
+describe("REST /v1/unit-costs", () => {
+  it("lists countries with a library, answers one with ranges, and names no supplier", async () => {
+    const { r, j } = await body("/v1/unit-costs"); envelope(r, j);
+    expect(j.results.map((c: any) => c.id)).toEqual(B.unit_costs.map((c: any) => c.slug).sort());
+    const one = await body("/v1/unit-costs/india?item=hand-pump"); envelope(one.r, one.j);
+    for (const it of one.j.items) for (const g of it.ranges) { if (g.awards < 3) expect(g.median).toBeNull(); else expect(typeof g.median).toBe("number"); }
+    expect(JSON.stringify(one.j)).not.toMatch(/"supplier/i);
+    const miss = await body("/v1/unit-costs/moon"); envelope(miss.r, miss.j, 404);
   });
 });
 
@@ -242,8 +254,12 @@ describe("MCP /mcp", () => {
   it("tools/list: fifteen read-only tools with strict schemas", async () => {
     const m = await rpc("tools/list");
     const names = m.result.tools.map((t: any) => t.name).sort();
-    expect(names).toEqual(["get_city_heat_profile", "get_city_water_pulse", "get_country_scaffold", "get_csr_rules", "get_practical_actions", "get_signals", "get_solution", "get_underwriter_basis_risk", "get_vicious_cycles", "search_aidmi_corpus", "search_finance_sources", "search_indian_haps", "list_city_water_pulse", "search_solutions", "search_system_lens_sources"].sort());
+    expect(names).toEqual(["get_city_heat_profile", "get_city_water_pulse", "get_country_scaffold", "get_csr_rules", "get_unit_costs", "get_practical_actions", "get_signals", "get_solution", "get_underwriter_basis_risk", "get_vicious_cycles", "search_aidmi_corpus", "search_finance_sources", "search_indian_haps", "list_city_water_pulse", "search_solutions", "search_system_lens_sources"].sort());
     for (const t of m.result.tools) { expect(t.annotations.readOnlyHint).toBe(true); expect(t.inputSchema.additionalProperties).toBe(false); }
+  });
+  it("get_unit_costs: list and one country", async () => {
+    const list = parsed(await call("get_unit_costs", {})); expect(list.results.length).toBe(B.unit_costs.length);
+    const id = parsed(await call("get_unit_costs", { country: "indonesia" })); expect(id.items.length).toBeGreaterThan(0);
   });
   it("get_csr_rules: list, one country, a protection, and 'not found' kept apart from 'no'", async () => {
     const list = parsed(await call("get_csr_rules", {})); expect(list.results.length).toBe(B.csr_rules.countries.length);

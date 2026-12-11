@@ -72,6 +72,8 @@ Country by country, what the laws, finance commission reports, budget calendars 
 
 - Heat named in the rules read The Disaster Management Act, 2012 counts heat wave among the disasters it covers, beside cold wave and long-term water logging. [Government of Bangladesh (English text published by FAOLEX), 2012](https://faolex.fao.org/docs/pdf/bgd167044.pdf)
 
+[Print two pages for Bangladesh](https://beattheheat.asia/print/heat-money-bangladesh/)
+
 - **India** 5 checked lines
 
 #### Where money sits
@@ -88,7 +90,9 @@ Country by country, what the laws, finance commission reports, budget calendars 
 
 - In the chart of accounts, relief sits under Major Head 2245 (Relief on account of Natural Calamities), which carries a sub-major head 08 for the State Disaster Mitigation Fund; correction slips of October 2026 revamp 2245 and open a new Major Head 2246 (Disaster Risk Mitigation). [Controller General of Accounts, Ministry of Finance, Government of India, 2026](https://cga.gov.in/Book/CorrectionSlip/Published/List-of-Major-and-Minor-Heads-of-Account-of-Union-and-States-LMMH.aspx)
 
-- **Indonesia** 2 checked lines
+[Print two pages for India](https://beattheheat.asia/print/heat-money-india/)
+
+- **Indonesia** 3 checked lines
 
 #### Where money sits
 
@@ -96,7 +100,10 @@ Country by country, what the laws, finance commission reports, budget calendars 
 
 #### As the law reads
 
+- Heat is not named in the rules read Law No. 24 of 2007 defines natural disasters as events caused by nature such as earthquake, tsunami, volcanic eruption, flood and drought; heat is not among the examples, and the list is open. [Government of Indonesia (English text published by the IFRC Disaster Law database), 2007](https://disasterlaw.ifrc.org/sites/default/files/media/disaster_law/2020-08/956EN.pdf)
 - Regional governments' responsibilities include the allocation of sufficient disaster management budget in the regional budget (APBD). [Government of Indonesia (English text published by the IFRC Disaster Law database), 2007](https://disasterlaw.ifrc.org/sites/default/files/media/disaster_law/2020-08/956EN.pdf)
+
+[Print two pages for Indonesia](https://beattheheat.asia/print/heat-money-indonesia/)
 
 - **Nepal** 4 checked lines
 
@@ -113,6 +120,8 @@ Country by country, what the laws, finance commission reports, budget calendars 
 
 - The central fund's money is not to be used for regular administrative functions. [Government of Nepal (English text published by the Disaster Preparedness Network-Nepal), 2017](https://dpnet.org.np/uploads/files/DRRM_Act_and_Regulation_english%202022-04-13%2007-11-33.pdf)
 
+[Print two pages for Nepal](https://beattheheat.asia/print/heat-money-nepal/)
+
 - **Philippines** 4 checked lines
 
 #### Where money sits
@@ -128,17 +137,31 @@ Country by country, what the laws, finance commission reports, budget calendars 
 
 - Unexpended LDRRMF money accrues to a special trust fund rather than lapsing. [Congress of the Philippines (text published by the Lawphil Project), 2010](https://lawphil.net/statutes/repacts/ra2010/ra_10121_2010.html)
 
-- **Sri Lanka** 1 checked line
+[Print two pages for Philippines](https://beattheheat.asia/print/heat-money-philippines/)
+
+- **Sri Lanka** 2 checked lines
 
 #### Where money sits
 
 - Heat is not named in the rules read The National Council for Disaster Management has its own Fund, and recommends the allocation of funds for disaster management. [Parliament of Sri Lanka (text published by Laws of Sri Lanka), 2005](https://www.srilankalaw.lk/sri-lanka-disaster-management-act/)
 
-- **Thailand** 1 checked line
+#### As the law reads
+
+- Heat is not named in the rules read The Disaster Management Act, No. 13 of 2005 defines a disaster as an event that endangers the safety or health of any person and includes a list (drought among them); heat is not in the list read, and the definition is open. [Parliament of Sri Lanka (text published by Laws of Sri Lanka), 2005](https://www.srilankalaw.lk/sri-lanka-disaster-management-act/)
+
+[Print two pages for Sri Lanka](https://beattheheat.asia/print/heat-money-sri-lanka/)
+
+- **Thailand** 2 checked lines
 
 #### Where money sits
 
 - Heat is not named in the rules read The disaster prevention and mitigation plan the Act provides for includes an adequate budget to support disaster prevention and mitigation. [Government of Thailand (English text published by the IFRC Disaster Law database), 2007](https://disasterlaw.ifrc.org/sites/default/files/media/disaster_law/2020-08/Thailand_DMAct_2007.pdf)
+
+#### As the law reads
+
+- Heat is not named in the rules read The Disaster Prevention and Mitigation Act B.E. 2550 (2007) defines a disaster as fire, storm, strong wind, flood, drought, epidemic and other public disaster; heat is not named, and the definition is open. [Government of Thailand (English text published by the IFRC Disaster Law database), 2007](https://disasterlaw.ifrc.org/sites/default/files/media/disaster_law/2020-08/Thailand_DMAct_2007.pdf)
+
+[Print two pages for Thailand](https://beattheheat.asia/print/heat-money-thailand/)
 
 Countries are read one at a time and never set side by side. A country with few lines describes the documents read, not its public finances. "Heat is not named in the rules read" means the text read lists hazards without heat; it says nothing about how a fund is used in practice.
 
@@ -187,6 +210,10 @@ Questions from the PEFA supplementary framework for assessing climate responsive
 
 - **Budget alignment with climate change strategies**: Do the team's heat actions appear in the budget in line with the heat plan or climate strategy they come from?
 - **Tracking climate-related expenditure**: Could someone find the heat spending afterwards: is it tagged or coded so it can be traced?
+- **Climate-responsive budget circular**: Does the budget call circular ask departments to show heat or climate actions?
+- **Climate-responsive public investment management**: Are heat risks considered when capital projects are appraised and selected?
+- **Climate-responsive public procurement**: Does procurement for these actions name heat-related requirements, such as cool roofs or shade?
+- **Climate-responsive fiscal decentralisation**: Do transfers to cities and districts allow, or encourage, spending on heat?
 
 [PEFA Secretariat, 2024](https://www.pefa.org/sites/default/files/resources/downloads/20240501-PEFA%20Climate%20supplementary%20Framework%20for%20publication%20-%20Clean.pdf)
 

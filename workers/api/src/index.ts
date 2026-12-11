@@ -20,7 +20,7 @@ const fail = (status: number, message: string, hint?: string) =>
 
 const mcp = createMcpHandler(() => createServer(), { route: "/mcp", allowedOriginHostnames: "*" });
 
-const ENDPOINTS = ["/v1/meta", "/v1/cities", "/v1/cities/{id}", "/v1/solutions", "/v1/solutions/{id}", "/v1/cycles", "/v1/cycles/{id}", "/v1/haps", "/v1/signals", "/v1/basis-risk", "/v1/actions", "/v1/aidmi-corpus", "/v1/system-lens-sources", "/v1/finance-sources", "/v1/water/pulse.json", "/v1/country-scaffold", "/v1/country-scaffold/{id}", "/v1/csr-rules", "/v1/csr-rules/{id}", "/v1/openapi.json", "/mcp"];
+const ENDPOINTS = ["/v1/meta", "/v1/cities", "/v1/cities/{id}", "/v1/solutions", "/v1/solutions/{id}", "/v1/cycles", "/v1/cycles/{id}", "/v1/haps", "/v1/signals", "/v1/basis-risk", "/v1/actions", "/v1/aidmi-corpus", "/v1/system-lens-sources", "/v1/finance-sources", "/v1/water/pulse.json", "/v1/country-scaffold", "/v1/country-scaffold/{id}", "/v1/unit-costs", "/v1/unit-costs/{id}", "/v1/csr-rules", "/v1/csr-rules/{id}", "/v1/openapi.json", "/mcp"];
 
 function route(url: URL): Response {
   const g = (k: string) => url.searchParams.get(k) || undefined;
@@ -55,6 +55,9 @@ function route(url: URL): Response {
     case "country-scaffold":
       if (id) { const c = C.countryScaffold(id); return send(c, c.url, [C.CAVEATS.scaffold]); }
       return send({ results: C.listScaffold() }, C.SCAFFOLD_URL, [C.CAVEATS.scaffold]);
+    case "unit-costs":
+      if (id) { const c = C.unitCosts(id, g("item")); return send(c, c.url, [C.CAVEATS.costs]); }
+      return send(C.listUnitCosts(), C.COSTS_URL, [C.CAVEATS.costs]);
     case "csr-rules":
       if (id) { const c = C.csrRules(id, g("protection")); return send(c, c.url, [C.CAVEATS.csr]); }
       return send(C.listCsr(), C.CSR_URL, [C.CAVEATS.csr]);

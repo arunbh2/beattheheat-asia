@@ -142,6 +142,13 @@ function md(site = SITE) {
       L.push(`- ${l.name}: ${stateWord(v.state)}${v.entries.length ? ". " + v.entries.map(e => `${e.text}${e.holder ? ` (${SECTION.held.toLowerCase()} ${e.holder})` : ""}`).join(" ") : ""}`);
     }
     L.push("");
+    const MO = require("./national-money.js"), mo = MO.country(r.slug);
+    L.push(`${WORKBOOK.moneyH} (${site}/plan/national/?country=${r.slug}):`);
+    if (mo.lines.length) for (const [k, name] of Object.entries(MO.KINDS)) for (const l of mo.by[k]) L.push(`- ${name}: ${l.heat ? MO.HEAT[l.heat] + ". " : ""}${l.text} (${l.sources.map(x => `${x.publisher || x.title}${x.year ? ", " + x.year : ""}`).join("; ")})`);
+    else L.push(`- ${MO.NONE}`);
+    const uc = MO.costs(r.slug);
+    if (uc && !uc.held) for (const it of uc.items) L.push(`- ${WORKBOOK.costH}: ${it.name}, ${it.unit}: ${it.ranges.map(g => { const f = x => require("../plan/national/national-core.js").fmt(x, g.currency); return `${g.years}, ${g.awards} award${g.awards === 1 ? "" : "s"}: ${g.median != null ? `median ${f(g.median)}, ` : ""}${f(g.low)}${g.high !== g.low ? ` to ${f(g.high)}` : ""} ${g.currency}`; }).join("; ")} (${site}/data/static/heat-unit-costs-${r.slug}.json)`);
+    L.push("");
     if (r.examined) { L.push(`${SECTION.money.h}:`); for (const q of M.FQ) { const v = r.finance[q.id]; L.push(`- ${q.q} ${v.entries.length ? v.entries.map(e => e.text).join(" ") : M.STATE.none + "."}`); } L.push("", `${SECTION.read}: ${r.read}`, ""); }
   }
   return L.join("\n");

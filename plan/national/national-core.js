@@ -211,7 +211,7 @@
       L.push("");
     });
     var P = Object.keys(s.pefa);
-    if (P.length) { L.push("## Questions on how public finance treats heat (the team's notes)", ""); P.forEach(function (k) { L.push("- " + k + ": " + s.pefa[k]); }); L.push("", "No score is given."); }
+    if (P.length) { L.push("## Questions on how public finance treats heat (the team's notes)", ""); P.forEach(function (k) { L.push("- " + k + ": " + s.pefa[k]); }); L.push("", "Nothing here is scored."); }
     return L.join("\n");
   }
   return { TYPES: TYPES, TYPE_NAME: TYPE_NAME, READY: READY, READY_NAME: READY_NAME, LINE_KIND: LINE_KIND, CHECK: CHECK, RACI: RACI, AUDIENCES: AUDIENCES, LENDERS_ASK: LENDERS_ASK, NO_GUARANTEE: NO_GUARANTEE,

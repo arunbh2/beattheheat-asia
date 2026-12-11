@@ -31,3 +31,29 @@ Rules:
   `research/2026-12/national-scaffold/stage.js` (batch `2026-12-national-scaffold`).
 - No scores, ranks or comparisons between countries. Name institutions, never individuals.
 - Check: `node tools/check-national-scaffold.js`.
+
+## money.json (how public money can reach a heat action)
+
+`money.json` in this folder is not a country file (`tools/national-model.js` skips it). It is read by
+`tools/national-money.js`:
+
+```json
+{
+  "countries": {
+    "<slug>": [
+      { "kind": "fund | law | calendar | code | recurrent", "heat": "named | not-named (optional)",
+        "recurrent": "optional note on running costs", "text": "What the rules read say, in the site's voice.",
+        "sources": [ { "id": "<staged source id>", "terms": ["..."] } ] }
+    ]
+  },
+  "cofog": { "about": "...", "source": "nw-cofog", "levers": { "<lever id>": ["<code>", "<name>"] } },
+  "pefa": { "about": "...", "source": "nw-pefa-climate", "questions": [ { "label": "...", "term": "...", "q": "..." } ] }
+}
+```
+
+- A line shows only when every source it names passed with every term found; `heat` says whether heat is named in
+  the rules read, which describes the rules read, not the country.
+- The COFOG reading per lever is Common Shade's, labelled; a PEFA question shows only once its own term was found.
+- New sources go in `research/2026-12/national-100x/sources.js` (batch `2026-12-national-100x`).
+- Unit costs are not kept here: they are `data/static/heat-unit-costs-<country>.json`, written by
+  `research/2026-12/national-100x/costs/harvest.js` (never by hand).

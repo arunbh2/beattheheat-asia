@@ -36,6 +36,16 @@ Single A4 pages from the map, for meetings, briefings and noticeboards. Each one
 - [Bangladesh: heat resilience, stage by stage](https://beattheheat.asia/print/stage-by-stage-bangladesh/)Two pages, for national and city teams
 - [India: heat resilience, stage by stage](https://beattheheat.asia/print/stage-by-stage-india/)Two pages, for national and city teams
 
+## How public money can reach a heat action, by country (two pages each)
+
+- [Bangladesh: how public money can reach a heat action](https://beattheheat.asia/print/heat-money-bangladesh/)Two pages, for city, county and finance teams
+- [India: how public money can reach a heat action](https://beattheheat.asia/print/heat-money-india/)Two pages, for city, county and finance teams
+- [Indonesia: how public money can reach a heat action](https://beattheheat.asia/print/heat-money-indonesia/)Two pages, for city, county and finance teams
+- [Nepal: how public money can reach a heat action](https://beattheheat.asia/print/heat-money-nepal/)Two pages, for city, county and finance teams
+- [Philippines: how public money can reach a heat action](https://beattheheat.asia/print/heat-money-philippines/)Two pages, for city, county and finance teams
+- [Sri Lanka: how public money can reach a heat action](https://beattheheat.asia/print/heat-money-sri-lanka/)Two pages, for city, county and finance teams
+- [Thailand: how public money can reach a heat action](https://beattheheat.asia/print/heat-money-thailand/)Two pages, for city, county and finance teams
+
 ## Company giving (CSR) and heat, by country (two pages each)
 
 - [Bangladesh: company giving (CSR) and heat](https://beattheheat.asia/print/csr-bd/)Two pages, for NGOs, city teams and CSR teams

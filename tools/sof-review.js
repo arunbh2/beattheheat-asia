@@ -48,7 +48,14 @@ function season(id, last) {
       if (c.decision === "context" && /^\d{4}-\d{2}-\d{2}$/.test(c.published) && c.published >= `${id}-01` && c.published <= last && !seen.has(c.url)) { seen.add(c.url); out.push({ date: c.published, title: c.title, url: c.url, feed: c.feed, places: c.places }); }
   return out.sort((a, b) => a.date.localeCompare(b.date));
 }
-function withPairs(L) { L.pairs = pairs(L); return L; }
+// Common Shade's own changes in the period (data/site/growth.json), so the editor can choose what the short note on
+// Common Shade names (for example the national workbook's money map, December 2026). A draft aid only.
+function platform(id, last) {
+  const g = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "data", "site", "growth.json"), "utf8")).entries || [];
+  return g.filter(e => /^\d{4}-\d{2}-\d{2}$/.test(e.added || "") && e.added >= `${id}-01` && e.added <= last).sort((a, b) => a.added.localeCompare(b.added))
+    .map(e => ({ date: e.added, title: e.title, why: e.why, pages: e.pages || [] }));
+}
+function withPairs(L, id, last) { L.pairs = pairs(L); if (id) L.platform = platform(id, last); return L; }
 if (cmd === "new") {
   if (!/^\d{4}-\d{2}$/.test(id || "")) die("give the edition id, YYYY-MM");
   if (fileOf(id)) die(`${id} already exists`);
@@ -56,13 +63,13 @@ if (cmd === "new") {
   fs.mkdirSync(M.DRAFTS, { recursive: true });
   save(path.join(M.DRAFTS, id + ".json"), { schema: 2, id, status: "draft", period: { from: `${id}-01`, to: last }, cutoff: last,
     argument: { headline: "", claim: "", rests_on: "" }, opening: "", developments: [], opportunity: null, question: null, watch: [], audiences: [],
-    platform: { p: "", links: [] }, sources: {}, revisions: [], from_signals: withPairs(ladder(id, last)) });
+    platform: { p: "", links: [] }, sources: {}, revisions: [], from_signals: withPairs(ladder(id, last), id, last) });
   console.log(`wrote data/site/briefs/drafts/${id}.json. Write from checked records only (data/kb, data/site/signals.json); cite each source by origin ("kb:<id>", "signals:<sig-id>/<source-id>" or "site:/path/#anchor"), then: node tools/sof-review.js snapshot ${id}`);
 } else if (cmd === "ladder") {
   const f = fileOf(id) || die(`no edition ${id}`), e = JSON.parse(fs.readFileSync(f, "utf8"));
   if (e.status === "published") die("the month on the ladder is a draft aid; a published edition does not carry it");
-  e.from_signals = withPairs(ladder(id, e.period.to)); save(f, e);
-  console.log(`${id}: ${e.from_signals.moved.length} steps dated in the period, ${e.from_signals.scheduled.length} scheduled after it, ${e.from_signals.season.length} season context leads, ${e.from_signals.pairs.filter(p => p.promised.length && p.lived.length).length} places with both`);
+  e.from_signals = withPairs(ladder(id, e.period.to), id, e.period.to); save(f, e);
+  console.log(`${id}: ${e.from_signals.moved.length} steps dated in the period, ${e.from_signals.scheduled.length} scheduled after it, ${e.from_signals.season.length} season context leads, ${e.from_signals.platform.length} changes to Common Shade, ${e.from_signals.pairs.filter(p => p.promised.length && p.lived.length).length} places with both`);
 } else if (cmd === "snapshot") {
   const f = fileOf(id) || die(`no edition ${id}`), e = JSON.parse(fs.readFileSync(f, "utf8"));
   if (e.status === "published") console.log("note: a published edition changes only with a dated revision; run seal afterwards");

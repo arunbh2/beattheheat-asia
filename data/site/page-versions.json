@@ -13832,31 +13832,31 @@
   "changed": "2026-11-26"
  },
  "/countries/bangladesh/": {
-  "hash": "29c25e9d1c251e4f",
+  "hash": "501e1d5adc01fc7b",
   "changed": "2026-12-11"
  },
  "/countries/india/": {
-  "hash": "344e98707c6120bb",
+  "hash": "4a2d4dfe153b4454",
   "changed": "2026-12-11"
  },
  "/countries/indonesia/": {
-  "hash": "e7ae8b3d0759a7c7",
+  "hash": "e27dadf5f32ef658",
   "changed": "2026-12-11"
  },
  "/countries/nepal/": {
-  "hash": "df9898a4ef728f14",
+  "hash": "638cff681530c8cc",
   "changed": "2026-12-11"
  },
  "/countries/philippines/": {
-  "hash": "23a6202a36569cda",
+  "hash": "0bdea20dbd0a6b05",
   "changed": "2026-12-11"
  },
  "/countries/sri-lanka/": {
-  "hash": "1668e7819e61b2cf",
+  "hash": "a4570e306ea5f589",
   "changed": "2026-12-11"
  },
  "/countries/thailand/": {
-  "hash": "668fb96f8b36917b",
+  "hash": "275d6a3ef6465844",
   "changed": "2026-12-11"
  },
  "/el-nino-and-cities/": {
@@ -13868,7 +13868,7 @@
   "changed": "2026-12-11"
  },
  "/evidence-map/": {
-  "hash": "9199addd73126a0b",
+  "hash": "160c3f76580eb78a",
   "changed": "2026-12-11"
  },
  "/evidence/": {
@@ -13888,7 +13888,7 @@
   "changed": "2026-12-04"
  },
  "/for-ai/": {
-  "hash": "a9d0a9da746995f9",
+  "hash": "22ca8ce8299566b4",
   "changed": "2026-12-11"
  },
  "/fund/": {
@@ -13912,7 +13912,7 @@
   "changed": "2026-12-06"
  },
  "/growing/": {
-  "hash": "63b289bf80caf792",
+  "hash": "9b3110a18b873462",
   "changed": "2026-12-11"
  },
  "/guide/": {
@@ -15636,8 +15636,8 @@
   "changed": "2026-10-01"
  },
  "/paths/funder/": {
-  "hash": "a4676e90ddd1b7db",
-  "changed": "2026-12-10"
+  "hash": "354f94479fe8b084",
+  "changed": "2026-12-11"
  },
  "/paths/health/": {
   "hash": "7515e4902dde7982",
@@ -15648,8 +15648,8 @@
   "changed": "2026-10-31"
  },
  "/paths/research/": {
-  "hash": "4ef0fa9328431701",
-  "changed": "2026-12-09"
+  "hash": "3524d0b4a82b6241",
+  "changed": "2026-12-11"
  },
  "/paying-for-protection/": {
   "hash": "94d840d3a18b5427",
@@ -15692,7 +15692,7 @@
   "changed": "2026-12-09"
  },
  "/plan/national/": {
-  "hash": "349fca774c2352d8",
+  "hash": "2c026a95dd3f5bcd",
   "changed": "2026-12-11"
  },
  "/practical-actions/": {
@@ -15704,7 +15704,7 @@
   "changed": "2026-12-07"
  },
  "/print/": {
-  "hash": "153c1215caffb555",
+  "hash": "629a8f6fa0d423c0",
   "changed": "2026-12-11"
  },
  "/print/a-livable-future/": {
@@ -15955,6 +15955,34 @@
   "hash": "2bafa4a03b9b421d",
   "changed": "2026-12-11"
  },
+ "/print/heat-money-bangladesh/": {
+  "hash": "abe6e28dabcb815a",
+  "changed": "2026-10-01"
+ },
+ "/print/heat-money-india/": {
+  "hash": "c7a124649f5fdbb6",
+  "changed": "2026-10-01"
+ },
+ "/print/heat-money-indonesia/": {
+  "hash": "505f9c0d31261d29",
+  "changed": "2026-10-01"
+ },
+ "/print/heat-money-nepal/": {
+  "hash": "0b23a7d8fc9f4fb7",
+  "changed": "2026-10-01"
+ },
+ "/print/heat-money-philippines/": {
+  "hash": "37ab5cb6b919e299",
+  "changed": "2026-10-01"
+ },
+ "/print/heat-money-sri-lanka/": {
+  "hash": "0b40523f66202348",
+  "changed": "2026-10-01"
+ },
+ "/print/heat-money-thailand/": {
+  "hash": "1963f3934214ac30",
+  "changed": "2026-10-01"
+ },
  "/print/heat-risk-assessment/": {
   "hash": "8fa04e61fe768220",
   "changed": "2026-12-11"
@@ -16044,7 +16072,7 @@
   "changed": "2026-12-10"
  },
  "/sources/": {
-  "hash": "aeee912af41588fc",
+  "hash": "675f5d5ccb62165e",
   "changed": "2026-12-11"
  },
  "/sources/open-data/": {
