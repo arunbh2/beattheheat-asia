@@ -1,11 +1,11 @@
 ---
 title: "Signals: every record"
 url: https://beattheheat.asia/signals/all/
-updated: 2026-12-10
+updated: 2026-12-11
 licence: CC BY 4.0
 ---
 
-> All 74 records on Signals, newest first, on one page.
+> All 76 records on Signals, newest first, on one page.
 
 Signals
 
@@ -765,6 +765,65 @@ Explore on Common Shade[Philippines](https://beattheheat.asia/countries/philippi
 
 CommitmentLatest development 8 October 2026
 
+### [HERA and SEADRIF announce an Extreme Heat Insurance Accelerator for Southeast Asia](https://beattheheat.asia/signals/#sig-hera-seadrif-heat-insurance-accelerator-2026)
+
+HERA (Heat Resilience Action) and the SEADRIF Insurance Company Southeast Asia (SEADRIF member countries)
+
+HERA (Heat Resilience Action) and the SEADRIF Insurance Company, part of a regional platform owned by ASEAN+3 countries, announced a partnership to develop and deliver parametric insurance for extreme heat across Southeast Asia, combining HERA's work on heat insurance for women informal workers with SEADRIF's experience placing parametric disaster insurance for ASEAN governments.
+
+What is tracked (1 deliverable)
+
+#### An Extreme Heat Insurance Accelerator to build a pipeline of heat insurance solutions Platform or initiative
+
+- AnnouncedAnnounced, 8 October 2026: original checked
+
+Adopted, Funded and Delivered: not verified in the sources checked. No evaluation found.
+
+Next step, as the sources describe itA first product designed and placed. Commitment made by HERA (Heat Resilience Action) and the SEADRIF Insurance Company.
+
+Evidence, history and what is not known
+
+#### An Extreme Heat Insurance Accelerator to build a pipeline of heat insurance solutions
+
+- 8 October 2026 **Announced**. Announced in Bangkok
+
+- [HERA (Heat Resilience Action), HERA and SEADRIF partner to accelerate solutions to extreme heat across Southeast Asia](https://heranow.org/hera-and-seadrif-partner-to-accelerate-solutions-to-extreme-heat-across-southeast-asia/) Original
+The release announces the partnership and the accelerator, and what it is to develop. original checked: checked 11 December 2026 for “Extreme Heat Insurance Accelerator”, “develop and deliver parametric insurance for extreme heat”, “designing and placing parametric disaster insurance for ASEAN governments and partners”From the checked pageThe Accelerator combines HERA’s years of innovation and delivery of women-centered extreme heat insurance through “HERInsura,” with SEADRIF’s experience as a regional development insurer designing and placing parametric disaster insurance for ASEAN governments and partners.
+
+Not known yet
+
+- Funding, first member countries and a timetable: not found in the sources checked
+
+What would change this recordA first product designed and placed.
+
+ReviewRecord last reviewed 11 December 2026. Sources last checked 11 December 2026. Next review due 11 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Health and equity reach
+
+**Intended beneficiaries**: Named in the record: Informal, contract and piece-rate workers, People facing gender-related exclusion
+
+**Setting and geography**: Southeast Asia (SEADRIF member countries)
+
+**Type of protection**: Earnings or social protection
+
+**Equity provisions**: Not assessed
+
+**Who delivers**: HERA (Heat Resilience Action) and the SEADRIF Insurance Company
+
+**Participation or governance**: Not assessed
+
+**Funding stage**: No funding milestone recorded: a policy step is not funded action
+
+**Implementation stage**: Announced (proposed)
+
+**Evidence of actual reach**: Not assessed
+
+Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
+
+Explore on Common Shade[Read beside it](https://beattheheat.asia/paying-when-heat-strikes/insurance/)[Thailand](https://beattheheat.asia/countries/thailand/)[Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash)[Shared risk pools](https://beattheheat.asia/actions/#riskpools)
+
+CommitmentLatest development 8 October 2026
+
 ### [Support for the Southeast Asia Heat Health Hub's next stage](https://beattheheat.asia/signals/#sig-sea-heat-health-hub-2026)
 
 Philanthropy Asia Alliance Indonesia and Thailand
@@ -1364,6 +1423,65 @@ Sources and review
 ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026. Next review due 6 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
 Explore on Common Shade[Food, seeds and cold chains](https://beattheheat.asia/understand/food-and-agriculture/#insurance)[India](https://beattheheat.asia/countries/india/)[Crop insurance and fair credit](https://beattheheat.asia/actions/#farmcredit)
+
+CommitmentLatest development 23 June 2026
+
+### [HERA announces heat insurance for pregnancy, to start in Gujarat and Delhi](https://beattheheat.asia/signals/#sig-hera-materna-heat-pregnancy-insurance-2026)
+
+HERA (Heat Resilience Action), with Mahila Housing Trust Gujarat and Delhi, India
+
+HERA (Heat Resilience Action) announced HERA Materna, heat insurance for pregnant women with payouts set at lower temperatures than standard heat cover, alongside early warnings, cooling and maternal health education. HERA says it will launch in the 2027 heat season with Mahila Housing Trust and its members across Gujarat and Delhi, with enrolment through prenatal clinics.
+
+What is tracked (1 deliverable)
+
+#### Heat insurance for pregnancy with cash support and early action Service
+
+- AnnouncedAnnounced, 23 June 2026: original checked
+
+Adopted, Funded and Delivered: not verified in the sources checked. No evaluation found.
+
+Next step, as the sources describe itWomen enrolled and covered in the 2027 heat season. Commitment made by HERA (Heat Resilience Action), with Mahila Housing Trust.
+
+Evidence, history and what is not known
+
+#### Heat insurance for pregnancy with cash support and early action
+
+- 23 June 2026 **Announced**. Announced in London; launch planned for the 2027 heat season
+
+- [HERA (Heat Resilience Action), HERA launches the world's first heat-pregnancy insurance to protect expectant mothers from extreme heat](https://heranow.org/hera-launches-the-worlds-first-heat-pregnancy-insurance-to-protect-expectant-mothers-from-extreme-heat/) Original
+The release announces the programme, its lower trigger and its first partner and places. original checked: checked 11 December 2026 for “HERA Materna”, “Payouts trigger at lower temperatures than traditional heat coverage”, “HERA Materna will launch in heat season 2027 with HERA’s partner Mahila Housing Trust and its members across Gujarat and Delhi”From the checked pageHERA Materna will launch in heat season 2027 with HERA’s partner Mahila Housing Trust and its members across Gujarat and Delhi.
+
+Not known yet
+
+- The insurer and the funding: not found in the sources checked
+
+What would change this recordWomen enrolled and covered in the 2027 heat season.
+
+ReviewRecord last reviewed 11 December 2026. Sources last checked 11 December 2026. Next review due 11 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Health and equity reach
+
+**Intended beneficiaries**: Named in the record: Pregnant and postpartum people, People facing gender-related exclusion
+
+**Setting and geography**: Gujarat and Delhi, India
+
+**Type of protection**: Earnings or social protection
+
+**Equity provisions**: Named in the record: Earnings protection, Maternal and newborn provisions
+
+**Who delivers**: HERA (Heat Resilience Action), with Mahila Housing Trust
+
+**Participation or governance**: Not assessed
+
+**Funding stage**: No funding milestone recorded: a policy step is not funded action
+
+**Implementation stage**: Announced (proposed)
+
+**Evidence of actual reach**: Not assessed
+
+Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
+
+Explore on Common Shade[Read beside it](https://beattheheat.asia/care-through-heat/)[India](https://beattheheat.asia/countries/india/)[Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash)
 
 FindingLatest development June 2026
 

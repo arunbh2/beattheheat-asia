@@ -134,7 +134,7 @@ const LINES = [
 
   // ---- public finance: how money reaches heat
   { key: "f3Seadrif", page: "public-finance", at: "flows", src: "w3f-hera-seadrif",
-    text: "In October 2026 HERA and the SEADRIF Insurance Company, part of a regional platform established and owned by ASEAN+3 countries, announced an Extreme Heat Insurance Accelerator to develop parametric insurance for extreme heat, drawing on HERA's HERInsura work and SEADRIF's experience placing parametric disaster insurance for ASEAN governments. Announced; no product has been placed yet.",
+    text: "In October 2026 HERA and the SEADRIF Insurance Company, part of a regional platform established and owned by ASEAN+3 countries, announced an Extreme Heat Insurance Accelerator to develop parametric insurance for extreme heat, drawing on HERA's HERInsura work and SEADRIF's experience placing parametric disaster insurance for ASEAN governments. An announcement describes intent; it is not a record of insurance placed.",
     terms: ["Extreme Heat Insurance Accelerator", "develop and deliver parametric insurance for extreme heat", "designing and placing parametric disaster insurance for ASEAN governments and partners", "established and owned by ASEAN+3 countries"] },
 ];
 

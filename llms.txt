@@ -188,8 +188,8 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 
 ## Everything the site covers: the evidence
 
-- [2,797 sources](https://beattheheat.asia/sources/index.md): cited, every one listed
-- [198 studies graded](https://beattheheat.asia/evidence-map/index.md): cycle by cycle, on the evidence map
+- [2,804 sources](https://beattheheat.asia/sources/index.md): cited, every one listed
+- [200 studies graded](https://beattheheat.asia/evidence-map/index.md): cycle by cycle, on the evidence map
 - [60 learning questions](https://beattheheat.asia/evidence-map/index.md): nobody has answered yet
 - [397 report references](https://beattheheat.asia/lancet-countdown-2026/index.md): the Lancet Countdown 2026, in plain language
 - [206 news headlines](https://beattheheat.asia/news/index.md): and 71 articles studied for how heat is reported

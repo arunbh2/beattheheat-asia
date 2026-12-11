@@ -2,7 +2,7 @@
 "ilo":{"countries":[],"scale":"global","type":"multilateral","link":"work"},
 "unicef":{"countries":[],"scale":"global","type":"multilateral","link":"work"},
 "zcra":{"countries":["BD","PK","NP","PH","VN"],"basis":"text","scale":"multi-country","type":"network","link":"work","year":2026},
-"hera":{"countries":["IN"],"basis":"text","scale":"country","type":"ngo","link":"work","year":2024},
+"hera":{"countries":["IN","PK","TH"],"basis":"text","scale":"multi-country","type":"ngo","link":"work"},
 "coolcoalition":{"countries":[],"scale":"global","type":"multilateral","link":"home"},
 "climatecentre":{"countries":[],"scale":"global","type":"redcross","link":"work"},
 "seforall":{"countries":[],"scale":"global","type":"ngo","link":"work"},

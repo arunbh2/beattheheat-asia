@@ -37,8 +37,8 @@
     "city_profiles": 25,
     "country_snapshots": 7,
     "heatwaves": 10,
-    "sources": 2797,
-    "studies_graded": 198,
+    "sources": 2804,
+    "studies_graded": 200,
     "learning_questions": 60,
     "solutions": 131,
     "heat_action_plans_verified": 147,
@@ -47,8 +47,8 @@
     "businesses": 192,
     "funders": 78,
     "organisations": 387,
-    "signals": 74,
-    "commitments_tracked": 41
+    "signals": 76,
+    "commitments_tracked": 43
   },
   "evidence_labels": {
     "known": "Measured in a study, or set out in an official record.",
@@ -59,7 +59,7 @@
   "why_it_helps_you": [
     {
       "title": "You can check it instead of trusting it.",
-      "text": "2,797 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back."
+      "text": "2,804 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back."
     },
     {
       "title": "It says how sure it is.",

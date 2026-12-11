@@ -1,7 +1,7 @@
 ---
 title: "Actions that break the vicious cycles of extreme heat | Common Shade"
 url: https://beattheheat.asia/actions/
-updated: 2026-12-10
+updated: 2026-12-11
 licence: CC BY 4.0
 ---
 
@@ -376,7 +376,7 @@ Sources: [CGAP, 2026: Confronting the climate and health nexus: lessons from SEW
 
 [See it on the map](https://beattheheat.asia/#break-heatcash) · [Who works on this](https://beattheheat.asia/heat-network/?action=heatcash)
 
-Moving now [The Philippines issues guidelines on heat stress at work and on compensation for heat illness](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) (Adopted, reported, 27 October 2026); [India lists heatwaves among notified disasters](https://beattheheat.asia/signals/#sig-india-heatwave-notified-disaster-2026) (Adopted, original checked, 4 August 2026) · [All 9 on Signals](https://beattheheat.asia/signals/?lever=heatcash)
+Moving now [The Philippines issues guidelines on heat stress at work and on compensation for heat illness](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) (Adopted, reported, 27 October 2026); [HERA and SEADRIF announce an Extreme Heat Insurance Accelerator for Southeast Asia](https://beattheheat.asia/signals/#sig-hera-seadrif-heat-insurance-accelerator-2026) (Announced, original checked, 8 October 2026) · [All 11 on Signals](https://beattheheat.asia/signals/?lever=heatcash)
 
 ## Social protection floors
 
@@ -655,6 +655,8 @@ Sources: [World Bank: sovereign catastrophe risk pools, 15 years on](https://blo
 - [Global Shield against Climate Risks in Pakistan: pre-arranged finance for climate shocks](https://www.undp.org/pakistan/projects/global-shield-against-climate-risks) UNDP
 
 [See it on the map](https://beattheheat.asia/#break-riskpools) · [Who works on this](https://beattheheat.asia/heat-network/?action=riskpools)
+
+Moving now [HERA and SEADRIF announce an Extreme Heat Insurance Accelerator for Southeast Asia](https://beattheheat.asia/signals/#sig-hera-seadrif-heat-insurance-accelerator-2026) (Announced, original checked, 8 October 2026)
 
 ## Heat-safe pregnancy and newborn care
 

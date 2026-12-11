@@ -367,6 +367,60 @@
     "status": "OK"
    }
   ],
+  "https://heranow.org/hera-and-seadrif-partner-to-accelerate-solutions-to-extreme-heat-across-southeast-asia/": [
+   {
+    "kind": "content",
+    "batch": "2026-12-heat-orgs-3f",
+    "checked": "2026-12-11",
+    "status": "OK",
+    "terms": {
+     "HERA (Heat Resilience Action) and the Southeast Asia Disaster Risk Insurance Facility (SEADRIF) Insurance Company": true,
+     "Extreme Heat Insurance Accelerator": true,
+     "develop and deliver parametric insurance for extreme heat": true,
+     "designing and placing parametric disaster insurance for ASEAN governments and partners": true,
+     "established and owned by ASEAN+3 countries": true
+    },
+    "passages": {
+     "Extreme Heat Insurance Accelerator": "The HERA-SEADRIF partnership establishes an Extreme Heat Insurance Accelerator that will build a pipeline of heat risk solutions and create pathways to replicate and scale effective risk transfer across communities and productive sectors within SEADRIF member countries.",
+     "designing and placing parametric disaster insurance for ASEAN governments and partners": "The Accelerator combines HERA’s years of innovation and delivery of women-centered extreme heat insurance through “HERInsura,” with SEADRIF’s experience as a regional development insurer designing and placing parametric disaster insurance for ASEAN governments and partners.",
+     "established and owned by ASEAN+3 countries": "…g Media contact: Daniel Ruge, daniel@heranow.org About SEADRIF: Taking the Crisis Out of Disasters SEADRIF is a regional platform established and owned by ASEAN+3 countries to strengthen disaster and climate resilience through pre-arranged financial protection and advisory support."
+    }
+   },
+   {
+    "kind": "link",
+    "batch": "research/2026-10/riskfin",
+    "checked": "2026-10-31",
+    "status": "OK"
+   }
+  ],
+  "https://heranow.org/hera-launches-the-worlds-first-heat-pregnancy-insurance-to-protect-expectant-mothers-from-extreme-heat/": [
+   {
+    "kind": "content",
+    "batch": "2026-12-heat-orgs-3f",
+    "checked": "2026-12-11",
+    "status": "OK",
+    "terms": {
+     "HERA Materna": true,
+     "Payouts trigger at lower temperatures than traditional heat coverage": true,
+     "targeted early warning systems, solar-powered fans and other cooling solutions, and maternal health education": true,
+     "HERA Materna will launch in heat season 2027 with HERA’s partner Mahila Housing Trust and its members across Gujarat and Delhi": true,
+     "Women receiving prenatal care in local clinics may enroll and verify confidentially through those clinics": true
+    },
+    "passages": {
+     "HERA Materna": "HERA Materna expands HERA’s parametric heat insurance model, which pays out as heat crosses a preset threshold, with no requirement of time-consuming loss assessments and documents to delay help.",
+     "Payouts trigger at lower temperatures than traditional heat coverage": "Payouts trigger at lower temperatures than traditional heat coverage, by design, so support reaches women before severe harm occurs.",
+     "targeted early warning systems, solar-powered fans and other cooling solutions, and maternal health education": "The program also delivers targeted early warning systems, solar-powered fans and other cooling solutions, and maternal health education to help women and their communities prepare for and respond to extreme heat.",
+     "HERA Materna will launch in heat season 2027 with HERA’s partner Mahila Housing Trust and its members across Gujarat and Delhi": "HERA Materna will launch in heat season 2027 with HERA’s partner Mahila Housing Trust and its members across Gujarat and Delhi.",
+     "Women receiving prenatal care in local clinics may enroll and verify confidentially through those clinics": "Women receiving prenatal care in local clinics may enroll and verify confidentially through those clinics."
+    }
+   },
+   {
+    "kind": "link",
+    "batch": "research/2026-10/riskfin",
+    "checked": "2026-10-31",
+    "status": "OK"
+   }
+  ],
   "https://iecc.gspp.berkeley.edu/resources/reports/beating-the-heat-ac-efficiency-standards/": [
    {
     "kind": "content",

@@ -35,8 +35,8 @@
     "id": "hera",
     "role": "global",
     "name": "Heat Resilience Action (HERA), formerly Climate Resilience for All",
-    "url": "https://heranow.org/resources/as-extreme-heat-threats-grow-can-heat-insurance-offer-protection/",
-    "does": "Works on extreme heat with a focus on women and low-income communities. With SEWA and Swiss Re, it combined insurance payouts and cash for lost income after India’s 2024 heatwaves.",
+    "url": "https://heranow.org/case-studies/india/",
+    "does": "Works on extreme heat with women in the informal economy. With SEWA and the All India Disaster Mitigation Institute, it built heat insurance that pays enrolled women when heat passes a set threshold, with smaller cash transfers at lower temperatures (now HERInsura); it also works with community organisations in Khyber Pakhtunkhwa, Pakistan, and with women informal workers and HomeNet in Thailand.",
     "levers": ["heatcash","hap"]
   },
   {

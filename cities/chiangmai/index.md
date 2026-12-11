@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Chiang Mai: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/chiangmai/
-updated: 2026-12-10
+updated: 2026-12-11
 licence: CC BY 4.0
 ---
 
@@ -262,12 +262,12 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 Developments in Thailand tracked on Signals, newest first, with the furthest step each has evidence for. They concern the country, not only this city.
 
+- [HERA and SEADRIF announce an Extreme Heat Insurance Accelerator for Southeast Asia](https://beattheheat.asia/signals/#sig-hera-seadrif-heat-insurance-accelerator-2026) Announced, original checked · latest development 8 October 2026
 - [Support for the Southeast Asia Heat Health Hub's next stage](https://beattheheat.asia/signals/#sig-sea-heat-health-hub-2026) Funded, original checked · latest development 8 October 2026
 - [The first Global Heat Forum, in Bangkok](https://beattheheat.asia/signals/#sig-global-heat-forum-2026) Gathering · latest development 6 October 2026
 - [Thailand combines its two energy-saving labels into one](https://beattheheat.asia/signals/#sig-thailand-label-no5-merged-2026) Adopted, original checked · latest development 16 January 2026
-- [Bangkok's heat plan opens 304 cooling centres](https://beattheheat.asia/signals/#sig-bangkok-heat-plan-2026) Delivered, original checked · latest development 2026
 
-[All 5 for Thailand on Signals](https://beattheheat.asia/signals/?place=thailand) · [22 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+[All 6 for Thailand on Signals](https://beattheheat.asia/signals/?place=thailand) · [23 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
 
 ---
 Human edition: https://beattheheat.asia/cities/chiangmai/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

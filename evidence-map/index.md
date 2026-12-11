@@ -1,11 +1,11 @@
 ---
 title: "Evidence map"
 url: https://beattheheat.asia/evidence-map/
-updated: 2026-12-10
+updated: 2026-12-11
 licence: CC BY 4.0
 ---
 
-> How sure we are, cycle by cycle: 198 studies graded by kind, where evidence looks stronger than the funding we traced, and 60 questions nobody has answered yet.
+> How sure we are, cycle by cycle: 200 studies graded by kind, where evidence looks stronger than the funding we traced, and 60 questions nobody has answered yet.
 
 What is still unknown?
 
@@ -35,7 +35,7 @@ A map of what the evidence shows firmly, what it suggests, and what nobody has m
 
 ## Cycle by cycle
 
-22 vicious cycles, 198 studies. 13 cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.
+22 vicious cycles, 200 studies. 13 cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.
 
 - **Peer-reviewed
 - **Modelled or projected
@@ -792,8 +792,8 @@ Open question: [Does moving air conditioner condensers lower street heat and lat
 [See this cycle on the map](https://beattheheat.asia/#loop-cooling)
 
 The poverty–heat trapWell established
-*A****A******A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A****A*
-28 studies · 11 peer-reviewed · 24 from the region
+*A****A******A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A****A*
+30 studies · 11 peer-reviewed · 26 from the region
 
 People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable.
 
@@ -843,6 +843,12 @@ Its limit: A survey of 576 people, focus groups and interviews in two districts.
 - Other studies and reports **[Protecting Thailand's sugarcane workers from dangerous heat](https://www.bmh.manchester.ac.uk/stories/protecting-thailand-sugarcane-workers/)** Naresuan University and The University of Manchester, University research story (field measurements in 2023) · Nakhon Sawan Province, Thailand ·
 Measured over the 2023 harvest, sugarcane workers were exposed to unsafe heat against international occupational guidelines for 73 per cent of working time in the cooler months and 91 per cent in the hottest period, and cut fewer stalks per hour as heat rose. **What was measured:** heat exposure and output in farm work **Kind of result:** measured result **How far it travels:** Evidence from the place studied
 Its limit: A university story on field measurements; the full study is not reproduced here.
+- Other studies and reports **[HERInsura evaluation study](https://heranow.org/wp-content/uploads/2026/11/HERInsura-Evaluation-Study.pdf)** George Washington University Center of Excellence in Maternal and Child Health, for HERA, Evaluation report, 2026 · Gujarat and Rajasthan, India ·
+Compared 584 women in HERInsura (parametric heat insurance and direct cash support, built by HERA with SEWA) during the 2025 heat season with 438 women who received no heat-related financial help; fewer participants reported stopping mandatory household payments in extreme heat (8.7% against 14.9%), and most who received cash used it for heat-adaptation measures. **What was measured:** income protection in heat **Kind of result:** participant-reported experience **How far it travels:** Evidence from the place studied
+Its limit: A quasi-experimental case-control design at one point in time, mostly self-reported; published by HERA, whose programme it evaluates.
+- Other studies and reports **[Confronting the climate and health nexus: lessons from SEWA](https://www.cgap.org/sites/default/files/publications/Case%20Study_SEWA_Final.pdf)** CGAP, Case study, 2026 · Gujarat, Rajasthan and Maharashtra, India ·
+Traces SEWA's heat insurance through three phases: the 2024-25 season, co-designed and funded by SEWA and HERA, covered 50,000 women in 22 districts with payouts after two consecutive days of extreme heat, reaching around 92 percent of insured women; the programme then grew and led to SEWA's Climate Welfare Facility. **What was measured:** heat insurance for women informal workers **Kind of result:** author interpretation **How far it travels:** Evidence from a comparable setting
+Its limit: A case study by CGAP drawing on programme records; not an impact evaluation.
 - Peer-reviewed **[Effects of occupational heat exposure on female brick workers in West Bengal, India](https://doi.org/10.3402/gha.v7.21923)** Sett et al., Global Health Action, 2014 · brickfields in West Bengal, India · Sample: 120 women (questionnaire); 40 (cardiac strain and walking speed)
 Over eight months in brickfields, women moulding bricks showed higher cardiac strain on hotter days; women carrying bricks slowed their walking to cope, and so lost part of their piece-rate earnings. **Effect:** about 2% of productivity lost for every degree of temperature rise; weekly productivity fell linearly above a maximum air temperature of 34.9°C **What was measured:** physiological strain, income and financial security **Kind of result:** measured result **How far it travels:** Evidence from the place studied
 Its limit: A small sample in one district's brickfields; productivity from weekly records, not wages paid.
@@ -1680,7 +1686,7 @@ Know of a study that answers one of these, or a better question? [Tell us](https
 
 This map keeps growing. Each week, a harvest asks open research services for new studies on heat and health, passive cooling and heat finance in South and Southeast Asia: Europe PMC (which includes PubMed and preprints), Crossref (including SSRN, World Bank and ADB papers), arXiv, OpenAlex (including university repositories), the World Bank’s document library and WHO’s repository. Studies set in the region that report new data are queued, with their sample size, place, climate zone, effect size, unit cost and shortcomings copied from the abstract where the abstract states them.
 
-Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 120 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
+Nothing reaches this map until a reviewer has read the study, written its finding in their own words, graded it and chosen the cycle it speaks to. So far, 122 studies have been added this way; each is marked in its cycle above. Studies that were queued but not added are not judged here: many are simply outside what this map covers.
 
 - **[Threads of Transformation: Fashion, energy and women at the intersection of climate action](https://www.seforall.org/publications/threads-of-transformation-fashion-energy-women-at-the-intersection-of-climate-action)** Working paper or research report · Garment-producing countries, including Bangladesh · [The poverty–heat trap](#ev-poverty) · 2026-12-seforall-heat
 - **[Investment Prospectus Guide for Heat and Cooling Action Plans](https://www.seforall.org/publications/investment-prospectus-guide-for-heat-and-cooling-action-plans)** Working paper or research report · County and city governments; informed by work in Kenya · [The reactive-spending loop](#ev-reactive) · 2026-12-seforall-heat

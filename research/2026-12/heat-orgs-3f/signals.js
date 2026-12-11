@@ -21,7 +21,7 @@ add({ id: "sig-hera-seadrif-heat-insurance-accelerator-2026", kind: "commitment"
   relevance: { basis: "explicit" }, read: "/paying-when-heat-strikes/insurance/",
   sources: [src("w3f-hera-seadrif")],
   deliverables: [{ id: "d-accelerator", what: "An Extreme Heat Insurance Accelerator to build a pipeline of heat insurance solutions", type: "platform",
-    milestones: [{ id: "m-announced", step: "announced", date: "2026-10-08", note: "Announced in Bangkok", evidence: [ev("src", "The release announces the partnership and the accelerator, and what it is to develop.", ["announced a new partnership to develop insurance solutions for extreme heat across the region", "Extreme Heat Insurance Accelerator", "develop and deliver parametric insurance for extreme heat"])] }],
+    milestones: [{ id: "m-announced", step: "announced", date: "2026-10-08", note: "Announced in Bangkok", evidence: [ev("src", "The release announces the partnership and the accelerator, and what it is to develop.", ["Extreme Heat Insurance Accelerator", "develop and deliver parametric insurance for extreme heat", "designing and placing parametric disaster insurance for ASEAN governments and partners"])] }],
     unknown: ["Funding, first member countries and a timetable: not found in the sources checked"], next: "A first product designed and placed." }] });
 
 add({ id: "sig-hera-materna-heat-pregnancy-insurance-2026", kind: "commitment", date: "2026-06-23", title: "HERA announces heat insurance for pregnancy, to start in Gujarat and Delhi",
