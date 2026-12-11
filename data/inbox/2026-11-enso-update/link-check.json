@@ -236,6 +236,12 @@
    "does not determine the severity of impacts in every country": true,
    "Southeast Asia and Pacific": true,
    "Warmer conditions and rainfall deficits in large parts of the region": true
+  },
+  "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.pdf": {
+   "DIAGNOSTIC DISCUSSION": true,
+   "10 December 2026": true,
+   "Advisory": true,
+   "January-March 2027": true
   }
  },
  "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_nov2026/ensodisc.pdf": "OK",
@@ -267,5 +273,6 @@
  "https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso/roni/strengths/": "OK",
  "https://wmo.int/resources/publication-series/el-ninola-nina-updates/november-2026": "OK",
  "https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027": "OK",
- "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027": "OK"
+ "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027": "OK",
+ "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.pdf": "OK"
 }
