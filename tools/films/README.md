@@ -8,3 +8,6 @@ Each film is a web page drawn in the site's style (`<name>.html`), rendered fram
 4. **Captions:** update `media/films/<name>.en.vtt` to the new timings.
 
 Fonts (OFL) are in `fonts/`. The voice track is not kept in the repository; it is rebuilt by step 2.
+
+## Map film: heat across South and Southeast Asia
+`heat-asia-map` is a 45-second map explainer in a documentary map style: a tilted relief map, a night view, a drawn faceless figure and a closing card. `node tools/films/heat-asia-map.build.js` writes `heat-asia-map.html` and reads every figure from `data/site/heat-futures.json` (Delhi hot days, Manila hot nights: medians for 2040-2059, intermediate emissions, against the 1995-2014 model reference). It stops if the narration's rounded figures no longer match the data, or if the World Bank night-heat line ("More than 10°C") is no longer shown on /a-livable-future/. The map layers in `map-assets/` come from Natural Earth (public domain) through `map-assets/make.py`; the 3D camera is plain CSS, with no map service or library. Render with `FILM_W=1920 FILM_H=1080 node tools/films/render.js heat-asia-map 0 30 41`. Captions are in the picture, so there is no `.vtt`. The film is not placed on a page yet.
