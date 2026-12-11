@@ -1,0 +1,16 @@
+{
+  "voice": {
+    "model": "en-us-libritts-high",
+    "speaker": 599,
+    "length_scale": 0.88,
+    "licence": "LibriTTS (CC BY 4.0), via the Piper voice en-us-libritts-high"
+  },
+  "scenes": [
+    "Across South and Southeast Asia, heat is changing by day, and by night.",
+    "By day: around Delhi, climate models count about a hundred days a year above thirty-five degrees in their baseline. | Around twenty fifty, on a middle emissions path, about a hundred and twenty.",
+    "By night: around Manila, nights that stay above twenty-six degrees could roughly double, | to about two hundred and fifty-five a year.",
+    "And dense city districts can stay | more than ten degrees hotter at night than the countryside, leaving the body less time to recover.",
+    "These are projections, not forecasts.",
+    "How people are protected is still being decided, city by city. Explore the evidence at Common Shade."
+  ]
+}
