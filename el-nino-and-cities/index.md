@@ -1,7 +1,7 @@
 ---
 title: "El Niño and India's smaller cities: preparing for summer 2027"
 url: https://beattheheat.asia/el-nino-and-cities/
-updated: 2026-12-06
+updated: 2026-12-11
 licence: CC BY 4.0
 ---
 
@@ -46,17 +46,17 @@ The evidence
 
 ## Where the outlook stands
 
-**A planning horizon, not a forecast.** For March to May 2027, NOAA Climate Prediction Center puts the chance of El Niño at 80%, most likely weak (53%) or moderate (25%); for April to June 2027, ENSO-neutral becomes more likely (61%) than El Niño (38%). A hot season can be dangerous with or without El Niño, so what follows is preparation that pays off in either case.
+**A planning horizon, not a forecast.** For March to May 2027, NOAA Climate Prediction Center puts the chance of El Niño at 85%, most likely weak (53%) or moderate (30%); for April to June 2027, ENSO-neutral becomes more likely (58%) than El Niño (41%). A hot season can be dangerous with or without El Niño, so what follows is preparation that pays off in either case.
 
 - Forecast
 
 ### NOAA Climate Prediction Center
 
-Issued 12 November 2026 · covers through January to March 2027 · Tropical Pacific Ocean
+Issued 10 December 2026 · covers through January to March 2027 · Tropical Pacific Ocean
 
-El Niño Advisory in effect. A strong-to-very strong El Niño is likely through January to March 2027 (a greater than 79% chance), before it begins to weaken in early 2027.
+El Niño Advisory in effect. A strong-to-very strong El Niño is likely through January to March 2027 (remaining a greater than 81% chance). A very strong El Niño will likely peak in the next month or two, before weakening through the Northern Hemisphere spring.
 
-A forecast for the Pacific Ocean, not for an Indian city. Next issue: 10 December 2026.
+A forecast for the Pacific Ocean, not for an Indian city. Next issue: 14 January 2027.
 
 Newer issue? [NOAA's latest ENSO discussion](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.shtml)
 
@@ -64,9 +64,9 @@ Newer issue? [NOAA's latest ENSO discussion](https://www.cpc.ncep.noaa.gov/produ
 
 ### World Meteorological Organization
 
-Issued 21 October 2026 · covers November 2026 to January 2027 · Tropical Pacific Ocean
+Issued 3 December 2026 · covers December 2026 to February 2027 · Tropical Pacific Ocean
 
-The seasonal average anomaly is forecast at about +3.8 °C, peaking around December 2026; a positive Indian Ocean Dipole is forecast to decline to +0.3 °C. WMO's latest quarterly El Niño Update, of 3 September 2026, gave a nearly 100% likelihood that El Niño persists through February 2027.
+The seasonal average anomaly is forecast at about +3.7 °C, peaking between December 2026 and January 2027; a positive Indian Ocean Dipole is forecast to decline toward its normal. WMO's latest quarterly El Niño/La Niña Update, of 3 December 2026: A near-100% likelihood of El Niño conditions through March 2027, and 80% for March to May 2027. WMO says the intensity of El Niño in the Pacific does not determine the severity of impacts in every country.
 
 Strength in the Pacific does not decide how severe impacts are in any one country.
 
@@ -88,7 +88,7 @@ IMD releases its seasonal outlook for the hot season between March and May. Unti
 
 Sources for this section (3)
 
-- [World Meteorological Organization: El Niño set to become very strong, raising risks of extreme weather into 2027](https://wmo.int/news/media-centre/el-nino-set-become-very-strong-raising-risks-of-extreme-weather-2027)
+- [World Meteorological Organization: Record-breaking El Niño set to continue until at least March 2027](https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027)
 - [India Meteorological Department: Extended range forecast and observed features, 1 October 2026](https://mausam.imd.gov.in/Forecast/marquee_data/extended_1790851278.pdf)
 - [Natural Resources Defense Council (NRDC): Extreme Heat in India: A Review of the Evolving Policy and Practice Landscape](https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf)
 
@@ -482,7 +482,7 @@ Sources for this section (6)
 - [Business Standard (PTI): Kerala allocates ₹1 crore each to districts for summer mitigation](https://www.business-standard.com/india-news/kerala-allocates-1-crore-each-to-districts-for-summer-mitigation-126031001041_1.html)
 - [Down To Earth: Step towards prompt action: Uttar Pradesh sets district-specific thresholds to send out custom heatwave alerts](https://www.downtoearth.org.in/governance/step-towards-prompt-action-uttar-pradesh-sets-district-specific-thresholds-to-send-out-custom-heatwave-alerts)
 - [Uttar Pradesh State Disaster Management Authority: Uttar Pradesh Heat Wave Action Plan 2024](https://pure.manchester.ac.uk/ws/portalfiles/portal/352692064/Heat_Wave_Action_Plan-2024.pdf)
-- [Journal of Environmental and Public Health (Hess et al.): Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality (PubMed record)](https://pubmed.ncbi.nlm.nih.gov/30515228/)
+- [Journal of Environmental and Public Health (Hess et al.): Building Resilience to Climate Change: Pilot Evaluation of the Impact of India's First Heat Action Plan on All-Cause Mortality](https://pmc.ncbi.nlm.nih.gov/articles/PMC6236972/)
 
 The method travels; the warnings do not. Outside India, use your own country's weather service and disaster authority.
 

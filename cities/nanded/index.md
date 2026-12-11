@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Nanded: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/nanded/
-updated: 2026-12-10
+updated: 2026-12-11
 licence: CC BY 4.0
 ---
 
@@ -62,11 +62,11 @@ What the outlook says, what El Niño has meant for heat in India, what the recor
 
 ### What the outlook says
 
-- El Niño Advisory: A strong-to-very strong El Niño is likely through January to March 2027 (a greater than 79% chance), before it begins to weaken in early 2027.
+- El Niño Advisory: A strong-to-very strong El Niño is likely through January to March 2027 (remaining a greater than 81% chance). A very strong El Niño will likely peak in the next month or two, before weakening through the Northern Hemisphere spring.
 - A Pacific probability is not any town's chance of a heatwave, water shortage or flood.
 - The World Meteorological Organization says the strength of an El Niño does not by itself determine how severe its impacts are in any one country. Source: [World Meteorological Organization: El Niño set to become very strong, raising risks of extreme weather into 2027, 2026](https://wmo.int/news/media-centre/el-nino-set-become-very-strong-raising-risks-of-extreme-weather-2027)
 
-NOAA Climate Prediction Center, ENSO Diagnostic Discussion, issued 12 November 2026; next scheduled 10 December 2026. [El Niño, explained, with the latest outlook](https://beattheheat.asia/el-nino/).
+NOAA Climate Prediction Center, ENSO Diagnostic Discussion, issued 10 December 2026; next scheduled 14 January 2027. [El Niño, explained, with the latest outlook](https://beattheheat.asia/el-nino/).
 
 ### What El Niño has meant in India
 

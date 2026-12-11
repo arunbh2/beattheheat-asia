@@ -520,5 +520,16 @@
     "url": "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027"
    }
   ]
+ },
+ {
+  "id": "u-noaa-archive-dec",
+  "where": "Shared outlook: status archive",
+  "text": "NOAA's archived copy of its 10 December 2026 discussion keeps the El Niño Advisory and the outlook of a strong-to-very strong El Niño likely through January-March 2027.",
+  "sources": [
+   {
+    "label": "NOAA Climate Prediction Center: El Niño/Southern Oscillation (ENSO) Diagnostic Discussion, 10 December 2026 (archived copy), 2026",
+    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.pdf"
+   }
+  ]
  }
 ]

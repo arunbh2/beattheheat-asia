@@ -88,7 +88,7 @@ const OUTLOOK = (() => {
         says: `${S.label} in effect. ${S.forecast}`, means: `A forecast for the Pacific Ocean, not for an Indian city. Next issue: ${EO.date(S.next)}.`,
         claims: [], latest: ["noaa-latest", "NOAA's latest ENSO discussion"] },
       { who: G.issuer, kind: "Forecast", issued: EO.date(G.issued), period: G.period, where: "Tropical Pacific Ocean",
-        says: `${G.says} WMO's latest quarterly El Niño/La Niña Update, of ${EO.date(W.issued)}: ${W.says}`,
+        says: `${G.says} WMO's latest quarterly El Niño/La Niña Update, of ${EO.date(W.issued)}, gives ${W.says.replace(/^A /, "a ")}`,
         means: "Strength in the Pacific does not decide how severe impacts are in any one country.",
         claims: ["c-wmo-dec"], latest: ["wmo-oct", "WMO's latest seasonal update"] },
       { who: "India Meteorological Department", kind: "Observed", issued: "1 October 2026", period: "June to September 2026", where: "India as a whole",
