@@ -13604,7 +13604,7 @@
   "changed": "2026-12-11"
  },
  "/actions/": {
-  "hash": "63eb0e789598a42a",
+  "hash": "090a7eaf50260cc7",
   "changed": "2026-12-11"
  },
  "/approach/": {
@@ -13932,8 +13932,8 @@
   "changed": "2026-12-11"
  },
  "/heat-assembly/": {
-  "hash": "76d0cd15f0329863",
-  "changed": "2026-12-10"
+  "hash": "a087009514eb9a7c",
+  "changed": "2026-12-11"
  },
  "/heat-economic-risk/": {
   "hash": "2c194200c3a96413",
@@ -14764,7 +14764,7 @@
   "changed": "2026-12-11"
  },
  "/heat-network/": {
-  "hash": "d257874a3736a3c9",
+  "hash": "b98c4bb2fefa90e0",
   "changed": "2026-12-11"
  },
  "/heat-risk-assessment/": {
@@ -14972,8 +14972,8 @@
   "changed": "2026-11-26"
  },
  "/live-through-a-heatwave/": {
-  "hash": "96a4bde446a6dfce",
-  "changed": "2026-12-10"
+  "hash": "175fe76f512d0fc1",
+  "changed": "2026-12-11"
  },
  "/living-knowledge/": {
   "hash": "518992bb5de1e74b",
@@ -16056,7 +16056,7 @@
   "changed": "2026-11-19"
  },
  "/signals/": {
-  "hash": "7032c024fd12053d",
+  "hash": "c66cdae0f4b051d1",
   "changed": "2026-12-11"
  },
  "/signals/all/": {

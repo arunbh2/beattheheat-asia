@@ -50,3 +50,6 @@
 .nhs-more > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-weight: 700; font-size: var(--fs-14); }
 .nhs-page .cs-note--watch { margin: var(--s-2) 0; }
 @media print { .nhs-more > *:not(summary), .nhs-page .nhs-money > *:not(summary) { display: block; } }
+/* stacked links in the money map's notes: a 4px invisible layer brings each to a 24px tap area without moving anything */
+.nhs-lever .sol-note a, .nhs-money .sol-note a { position: relative; }
+.nhs-lever .sol-note a::after, .nhs-money .sol-note a::after { content: ""; position: absolute; inset: -4px -2px; }
