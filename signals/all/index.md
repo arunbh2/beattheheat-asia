@@ -5,7 +5,7 @@ updated: 2026-12-11
 licence: CC BY 4.0
 ---
 
-> All 76 records on Signals, newest first, on one page.
+> All 79 records on Signals, newest first, on one page.
 
 Signals
 
@@ -29,7 +29,7 @@ What is tracked (1 deliverable)
 
 Announced: no separate evidence recorded. Delivered: not verified in the sources checked. No evaluation found. Funded: not tracked for this kind of deliverable.
 
-Next step, as the sources describe itInspection or enforcement reports after 1 December 2026. Commitment made by Ministry of Manpower, Singapore.
+Next step, as the sources describe itInspection or enforcement reports since 1 December 2026. Commitment made by Ministry of Manpower, Singapore.
 
 Evidence, history and what is not known
 
@@ -44,19 +44,23 @@ The Ministry of Manpower announced the enhancements on 28 August 2026. original 
 - [Rajah & Tann Asia, 2026: Heat stress management framework to be enhanced from 1 December 2026](https://www.rajahtannasia.com/viewpoints/heat-stress-management-framework-to-be-enhanced-from-1-december-2026/) Secondary
 A legal update describing the measures, including drinking water, from 1 December 2026. reported: checked 15 November 2026 for “1 December 2026”, “drinking water”From the checked pageThe enhanced Framework will take effect on 1 December 2026, giving employers time to review their workplace practices and put the necessary measures into place.
 
-- 1 December 2026 **Takes effect**. The measures become mandatory; this date alone does not show compliance
+- 1 December 2026 **Takes effect**. In force from 1 December 2026; this date alone does not show compliance
 
 - [Ministry of Manpower, Singapore, 2026: Enhancements to heat stress framework (from 1 December 2026)](https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework) Original
 States that the measures take effect on 1 December 2026. original checked: checked 7 December 2026 for “1 December 2026”From the checked pageEmployers will have three months to put the necessary measures in place before the enhanced measures take effect on 1 December 2026.
+- [Ministry of Manpower, Singapore, 2026: Heat stress measures for outdoor work](https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work) Original
+The ministry's guidance page states that the enhanced measures are effective from 1 December 2026. original checked: checked 11 December 2026 for “enhancements made to the heat stress measures which are effective from 1 December 2026”, “Provide suitable clothing that can mitigate or protect workers from excessive heat stress”From the checked pageVentilation Requirement: Provide suitable clothing that can mitigate or protect workers from excessive heat stress.
+- [Workplace Safety and Health Council, Singapore, 2026: Enhanced Heat Stress Measures for Outdoor Work](https://www.tal.sg/wshc/media/announcements/2026/enhanced-heat-stress-measures-for-outdoor-work) Original
+The Workplace Safety and Health Council sets out the four measures employers are required to implement from 1 December 2026. original checked: checked 11 December 2026 for “Employers will be required to implement four enhanced measures for workers exposed to heat”
 
 Not known yet
 
-- How compliance will be inspected and reported: not assessed in this record
-- Implementation after 1 December 2026: not yet possible to verify
+- How compliance is inspected and reported: not found in the sources read
+- Inspection or enforcement reports since 1 December 2026: not found in the sources read (11 December 2026)
 
-What would change this recordInspection or enforcement reports after 1 December 2026.
+What would change this recordInspection or enforcement reports since 1 December 2026.
 
-ReviewRecord last reviewed 16 November 2026. Sources last checked 7 December 2026. Next review due 2 December 2026. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+ReviewRecord last reviewed 11 December 2026. Sources last checked 11 December 2026. Next review due 11 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
 Health and equity reach
 
@@ -236,7 +240,7 @@ Not known yet
 
 What would change this recordThe first carbon-market proceeds received by the Adaptation Fund.
 
-ReviewRecord last reviewed 26 November 2026. Sources last checked 25 November 2026. Next review due 26 February 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+ReviewRecord last reviewed 26 November 2026. Sources last checked 11 December 2026. Next review due 26 February 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
 Health and equity reach
 
@@ -261,6 +265,66 @@ Health and equity reach
 Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
 
 Explore on Common Shade[Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget)[Heat action plans](https://beattheheat.asia/actions/#hap)
+
+CommitmentLatest development 18 November 2026
+
+### [The International Accord pilots heat stress assessments at garment factories](https://beattheheat.asia/signals/#sig-accord-heat-stress-pilot-2026)
+
+International Accord for Health and Safety in the Textile and Garment Industry Bangladesh and Pakistan
+
+The International Accord for Health and Safety in the Textile and Garment Industry reports that it implemented a heat stress pilot between September and October 2026, assessing heat stress risks at garment factories in Bangladesh and Pakistan. Its findings, and whether heat enters the Accord's routine factory inspections, were not found in the sources read.
+
+What is tracked (1 deliverable)
+
+#### A pilot assessing heat stress risks at garment factories Framework or indicators
+
+- DeliveredDelivered, 18 November 2026: original checked
+
+Announced and Adopted: no separate evidence recorded. No evaluation found. Funded: not tracked for this kind of deliverable.
+
+Next step, as the sources describe itThe findings published, and heat checks in routine inspections. Commitment made by International Accord for Health and Safety in the Textile and Garment Industry.
+
+Evidence, history and what is not known
+
+#### A pilot assessing heat stress risks at garment factories
+
+- 18 November 2026 **Delivered**. Reported on 18 November 2026 as implemented between September and October 2026; the date is the report's
+
+- [International Accord for Health and Safety in the Textile and Garment Industry, 2026: Updates: Accord Pilot Assesses Heat Stress Risks at Garment Factories in Bangladesh and Pakistan](https://internationalaccord.org/author/newday) Original
+The Accord's own update on the heat stress pilot, where it ran and when. original checked: checked 11 December 2026 for “Accord Pilot Assesses Heat Stress Risks at Garment Factories in Bangladesh and Pakistan”, “implemented a Heat Stress Pilot between September and October 2026”
+
+Not known yet
+
+- The pilot's findings and method: not found in the sources read
+- How many factories, and whether heat checks enter routine inspections: not found in the sources read
+
+What would change this recordThe findings published, and heat checks in routine inspections.
+
+ReviewRecord last reviewed 11 December 2026. Sources last checked 11 December 2026. Next review due 11 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Health and equity reach
+
+**Intended beneficiaries**: Not assessed
+
+**Setting and geography**: Bangladesh and Pakistan
+
+**Type of protection**: Workplace heat protection
+
+**Equity provisions**: Not assessed
+
+**Who delivers**: International Accord for Health and Safety in the Textile and Garment Industry
+
+**Participation or governance**: Not assessed
+
+**Funding stage**: No funding milestone recorded: a policy step is not funded action
+
+**Implementation stage**: Reported delivered
+
+**Evidence of actual reach**: Not assessed
+
+Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
+
+Explore on Common Shade[Read beside it](https://beattheheat.asia/factory-heat/)[Bangladesh](https://beattheheat.asia/countries/bangladesh/)[Heat-safe work](https://beattheheat.asia/actions/#heatrules)[Who heat hits hardest](https://beattheheat.asia/who-is-at-risk/)
 
 Commitment[COP31 watch](https://beattheheat.asia/signals/#cop31)Latest development 16 November 2026
 
@@ -322,7 +386,7 @@ Not known yet
 
 What would change this recordGrants signed or paid out, and work funded in South and Southeast Asia.
 
-ReviewRecord last reviewed 18 November 2026. Sources last checked 18 November 2026. Next review due 27 November 2026. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+ReviewRecord last reviewed 11 December 2026. Sources last checked 18 November 2026. Next review due 11 February 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
 Health and equity reach
 
@@ -347,6 +411,119 @@ Health and equity reach
 Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
 
 Explore on Common Shade[Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool)[Cool by design](https://beattheheat.asia/actions/#coolbydesign)[Heat action plans](https://beattheheat.asia/actions/#hap)[Paying for protection](https://beattheheat.asia/paying-for-protection/)
+
+CommitmentLatest development 12 November 2026
+
+### [The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026)
+
+Department of Labor and Employment, Philippines Philippines
+
+In October 2026 the Department of Labor and Employment issued a labour advisory setting out steps for employers as the heat index rises during El Niño and other periods of extreme heat, and a second advisory on when heat-related illness at work may be compensated. In November 2026 a further advisory, reported as Labor Advisory No. 22, set out heat protections for delivery riders.
+
+What is tracked (3 deliverables)
+
+#### Labour advisory on preventing and managing heat stress at work Rule or guideline
+
+- AdoptedAdopted, 27 October 2026: reported
+
+Announced: no separate evidence recorded. Delivered: not verified in the sources checked. No evaluation found. Funded: not tracked for this kind of deliverable.
+
+Next step, as the sources describe itThe advisory text, and workplaces applying it. Commitment made by Department of Labor and Employment, Philippines.
+
+#### Rules on compensation for heat stress and heat-related illness at work Rule or guideline
+
+- AdoptedAdopted, 24 October 2026: reported
+
+Announced: no separate evidence recorded. Delivered: not verified in the sources checked. No evaluation found. Funded: not tracked for this kind of deliverable.
+
+Next step, as the sources describe itThe technical review's recommendation, and compensation claims for heat illness being filed and paid. Commitment made by Department of Labor and Employment, Philippines.
+
+#### Labour advisory on heat protection for delivery riders Rule or guideline
+
+- AdoptedAdopted, 12 November 2026: reported
+
+Announced: no separate evidence recorded. Delivered: not verified in the sources checked. No evaluation found. Funded: not tracked for this kind of deliverable.
+
+Next step, as the sources describe itThe advisory text, and platforms applying it. Commitment made by Department of Labor and Employment, Philippines.
+
+Evidence, history and what is not known
+
+#### Labour advisory on preventing and managing heat stress at work
+
+- 27 October 2026 **Adopted**. Workplace heat stress guidelines issued
+
+- [Daily Tribune, 2026: DOLE issues workplace heat stress guidelines](https://tribune.net.ph/2026/10/27/dole-issues-workplace-heat-stress-guidelines) Secondary
+Reports the Department of Labor and Employment issuing a labour advisory on heat stress. reported: checked 15 November 2026 for “heat”, “Labor Advisory”
+- [NewsWatch Plus, 2026: DOLE releases advisory on safety protocols during El Niño](https://www.newswatchplus.ph/2026/10/28/dole-releases-advisory-on-safety-protocols-during-el-nino/) Secondary
+Reports Labor Advisory No. 20, released on 27 October: employers document hazard and risk assessments, follow heat index forecasts, and take steps that rise with four heat index levels, with flexible work arrangements at the danger level and a re-evaluation of tasks at extreme danger. reported: checked 16 November 2026 for “heat index”, “flexible work”, “52”From the checked page…–41°C) entails routine rest and the supply of appropriate protective gear; danger level (42°C–51°C) prompts the implementation of flexible work arrangements to limit heat exposure; and extreme danger levels (52°C and higher) necessitate re-evaluation of tasks and possible…
+
+Not known yet
+
+- The advisory text: read from a copy supplied by the site owner, a scan; not checked automatically, as the Department's pages turn away automated readers
+- Its effective date: the copy read states none
+- Whether it replaces the 2023 labour advisory on heat stress: the copy read does not mention it
+- Coverage, as read: private-sector employers and workers; not verified against a checked source
+
+What would change this recordThe advisory text, and workplaces applying it.
+
+#### Rules on compensation for heat stress and heat-related illness at work
+
+- 24 October 2026 **Adopted**. Guidelines on compensation for heat-related illness issued; the copy read is stamped 23 October 2026
+
+- [Daily Tribune, 2026: DOLE sets compensation rules for heat-related illnesses](https://tribune.net.ph/2026/10/24/dole-sets-compensation-rules-for-heat-related-illnesses) Secondary
+Reports the Department setting compensation rules for heat-related illness. reported: checked 15 November 2026 for “heat”, “compensation”From the checked page19, Series of 2026, on October 23, outlining guidelines for the prevention, documentation and reporting of occupational heat-related illnesses, as well as the filing and evaluation of employees' compensation claims.
+- [SunStar Cebu, 2026: workers who fall ill from heat amid El Niño may qualify for benefits](https://www.sunstar.com.ph/cebu/dole-workers-who-fall-ill-from-heat-amid-el-ni%C3%B1o-may-qualify-for-benefits) Secondary
+Reports that heat stroke, heat cramps and heat exhaustion remain compensable under the Employees’ Compensation Program, and that other heat-related illnesses, including heat syncope and rhabdomyolysis, may also qualify where the link to work is shown. reported: checked 16 November 2026 for “rhabdomyolysis”, “syncope”, “Employees' Compensation”From the checked pageOther heat-related illnesses may also qualify, including heat syncope (fainting and dizziness), heat rash (bungang araw), rhabdomyolysis (muscle damage), neurological disorders that affect normal nervous system function and dehydration that leads to kidney injury.
+
+Not known yet
+
+- The advisory text: read from a copy supplied by the site owner; not checked automatically, as the Department's pages turn away automated readers
+- Five further conditions: as read, the advisory recognises them as associated with extreme heat, and the Employees' Compensation Commission resolution attached to it places them under technical review for possible inclusion; news reports differ
+- Other heat-related illnesses: as read, may be compensable where working conditions raised the risk, shown by substantial evidence
+- Claims filed or paid: not verified
+
+What would change this recordThe technical review's recommendation, and compensation claims for heat illness being filed and paid.
+
+#### Labour advisory on heat protection for delivery riders
+
+- 12 November 2026 **Adopted**. Reported on 12 November 2026; the date is the report's
+
+- [Daily Tribune, 2026: DOLE orders heat protection for delivery riders](https://tribune.net.ph/2026/11/12/dole-orders-heat-protection-for-delivery-riders) Secondary
+Reports Labor Advisory No. 22, Series of 2026: companies reduce, reschedule or suspend delivery assignments in extreme heat, and may not penalise riders who take safety breaks. reported: checked 11 December 2026 for “Labor Advisory No. 22, Series of 2026”, “reduce, reschedule or suspend delivery assignments”, “prohibits employers from imposing deductions”From the checked pageThe DOLE instructed companies to reduce, reschedule or suspend delivery assignments when extreme heat poses serious risks to riders, depending on the heat-index category.
+
+Not known yet
+
+- The advisory text: not read; known from a news report only
+- Its effective date: not found in the sources read
+- Riders' use of the protections: not verified
+
+What would change this recordThe advisory text, and platforms applying it.
+
+ReviewRecord last reviewed 11 December 2026. Sources last checked 11 December 2026. Next review due 16 February 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Health and equity reach
+
+**Intended beneficiaries**: Not assessed
+
+**Setting and geography**: Philippines
+
+**Type of protection**: Workplace heat protection; Earnings or social protection
+
+**Equity provisions**: Named in the record: Earnings protection
+
+**Who delivers**: Department of Labor and Employment, Philippines
+
+**Participation or governance**: Not assessed
+
+**Funding stage**: No funding milestone recorded: a policy step is not funded action
+
+**Implementation stage**: Approved or adopted
+
+**Evidence of actual reach**: Not assessed
+
+Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
+
+Explore on Common Shade[Philippines](https://beattheheat.asia/countries/philippines/)[Heat-safe work](https://beattheheat.asia/actions/#heatrules)[Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash)[Who heat hits hardest](https://beattheheat.asia/who-is-at-risk/)
 
 CommitmentLatest development 9 November 2026
 
@@ -418,21 +595,23 @@ Explore on Common Shade[Heat action plans](https://beattheheat.asia/actions/#hap
 
 Gathering[COP31 watch](https://beattheheat.asia/signals/#cop31)Latest development 9 November 2026
 
-### [COP31 opens in Antalya](https://beattheheat.asia/signals/#sig-cop31-2026)
+### [COP31 in Antalya](https://beattheheat.asia/signals/#sig-cop31-2026)
 
 UNFCCC Global (UN climate process)
 
-COP31, the UN climate conference, is held in Antalya from 9 to 20 November 2026.
+COP31, the UN climate conference, was held in Antalya from 9 November 2026 and ran past its scheduled end; Carbon Brief describes it as the longest in history. It closed without its cover decision, while texts were agreed on other items, including the global goal on adaptation. IIED writes that governments backed a roadmap on heat resilience and sustainable cooling and an Antalya-to-Addis declaration that carries the agenda towards COP32.
 
 Heat link: Common Shade's reading The conference covers climate change broadly; following it for heat is Common Shade's choice.
 
-What to watchWatch for heat in its outcomes on adaptation, health, finance, cooling and early warnings; each enters this page on the rung it has truly reached.
+What to watchWatch how the heat resilience and cooling roadmap and the agenda towards COP32 carry heat forward; each step enters this page on the rung it has truly reached.
 
 Sources and review
 
 - [UNFCCC: UN Climate Change Conference, Antalya, November 2026](https://unfccc.int/cop31) Originalchecked 9 November 2026
+- [International Institute for Environment and Development (IIED), 2026: COP31: What happened and what next?](https://www.iied.org/cop31-what-happened-what-next) Secondarychecked 11 December 2026
+- [Carbon Brief, 2026: COP31: Key outcomes agreed at the UN climate talks in Antalya](https://www.carbonbrief.org/cop31-key-outcomes-agreed-at-the-un-climate-talks-in-antalya) Secondarychecked 11 December 2026
 
-ReviewRecord last reviewed 16 November 2026. Sources last checked 9 November 2026. Next review due 27 November 2026. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+ReviewRecord last reviewed 11 December 2026. Sources last checked 11 December 2026. Next review due 11 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
 Explore on Common Shade[Heat action plans](https://beattheheat.asia/actions/#hap)[Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget)[Anticipatory action](https://beattheheat.asia/actions/#anticipatory)
 
@@ -474,7 +653,7 @@ Not known yet
 
 What would change this recordA country announcing that it will take part, or the platform's first published output.
 
-ReviewRecord last reviewed 16 November 2026. Sources last checked 12 November 2026. Next review due 27 November 2026. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+ReviewRecord last reviewed 11 December 2026. Sources last checked 12 November 2026. Next review due 11 February 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
 Health and equity reach
 
@@ -506,12 +685,14 @@ Finding[COP31 watch](https://beattheheat.asia/signals/#cop31)Latest development 
 
 World Meteorological Organization Global
 
-By mid-August 2026 El Niño had become firmly established. WMO's State of the Climate release says it has been intensifying since August and is expected to be the strongest on record by December. That is a forecast, not an observed record: NOAA's discussion of 12 November 2026 put the chance of a historic event (a three-month RONI of +2.5 °C or more) at about 60% for October to December 2026 and for November 2026 to January 2027. WMO calls El Niño a risk multiplier for health and writes that WHO has, for the first time, classified the anticipated health impacts as a health emergency. WHO's own plan describes a Grade 3 response, its internal grading of its operational response; no declaration of a public health emergency under the International Health Regulations was found.
+WMO's release of 3 December 2026 calls this El Niño the strongest event since the start of modern records in 1950 and puts the likelihood of El Niño conditions through March 2027 at near 100%. NOAA's discussion of 10 December 2026 expects a strong-to-very strong El Niño through January to March 2027, and says the chance of a historic event (a three-month RONI of +2.5 °C or more) has decreased to 1 in 4 for November 2026 to January 2027, down from about 60% in its November discussion. WMO calls El Niño a risk multiplier for health and writes that WHO has, for the first time, classified the anticipated health impacts as a health emergency. WHO's own plan describes a Grade 3 response, its internal grading of its operational response; no declaration of a public health emergency under the International Health Regulations was found.
 
 What to watchEarly warnings and heat plans ready for the 2027 hot season, above all in Southeast Asia, where El Niño and warming broke records in April 2016.
 
 Sources and review
 
+- [World Meteorological Organization, 2026: Record-breaking El Niño set to continue until at least March 2027](https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027) Originalchecked 11 December 2026
+- [NOAA Climate Prediction Center, 2026: ENSO Diagnostic Discussion, 10 December 2026](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.pdf) Originalchecked 11 December 2026
 - [WMO, 2026: State of the climate in 2026 gives new meaning to phrase 'off the charts'](https://wmo.int/news/media-centre/state-of-climate-2026-gives-new-meaning-phrase-charts) Originalchecked 2 December 2026
 - [WMO: El Niño/La Niña Update, August 2026](https://wmo.int/node/38928) Originalchecked 9 November 2026
 - [NOAA Climate Prediction Center, 12 November 2026: ENSO Diagnostic Discussion (archived copy)](https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_nov2026/ensodisc.pdf) Originalchecked 2 December 2026
@@ -521,7 +702,7 @@ Corrected by Common Shade
 
 - 26 November 2026 An earlier summary said, without qualification, that El Niño was expected to be the strongest on record by December and that WHO had classified its anticipated health impacts as a health emergency. Both are WMO's words. The first is a forecast, now shown beside NOAA's estimate of a historic event; the second is now set beside WHO's own description of a Grade 3 response, an internal operational grading rather than a declaration under the International Health Regulations. [Corrections](https://beattheheat.asia/corrections/)
 
-ReviewRecord last reviewed 26 November 2026. Sources last checked 2 December 2026. Next review due 11 December 2026. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+ReviewRecord last reviewed 11 December 2026. Sources last checked 11 December 2026. Next review due 15 January 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
 Read with the [El Niño watch](https://beattheheat.asia/signals/#el-nino-watch) above, which shows the latest official bulletin, and the explainer [El Niño and heat in Asia](https://beattheheat.asia/el-nino/).
 
@@ -543,7 +724,7 @@ Sources and review
 - [WMO: State of the Climate Update for COP31](https://wmo.int/resources/publication-series/state-of-climate-update-cop/state-of-climate-update-cop31) Originalchecked 9 November 2026
 - [AFP via The Korea Times, 2026: 2026 most likely to be second-hottest year on record](https://www.koreatimes.co.kr/world/20261106/2026-most-likely-to-be-second-hottest-year-on-record-eu-monitor) Secondarychecked 9 November 2026
 
-ReviewRecord last reviewed 17 November 2026. Sources last checked 2 December 2026. Next review due 27 November 2026. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+ReviewRecord last reviewed 11 December 2026. Sources last checked 2 December 2026. Next review due 11 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
 Explore on Common Shade[Heat action plans](https://beattheheat.asia/actions/#hap)[Anticipatory action](https://beattheheat.asia/actions/#anticipatory)
 
@@ -583,7 +764,7 @@ Not known yet
 
 What would change this recordSupport under the plan reaching countries in South and Southeast Asia.
 
-ReviewRecord last reviewed 18 November 2026. Sources last checked 2 December 2026. Next review due 27 November 2026. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+ReviewRecord last reviewed 11 December 2026. Sources last checked 2 December 2026. Next review due 15 January 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
 Health and equity reach
 
@@ -647,7 +828,7 @@ Not known yet
 
 What would change this recordEndorsements by countries in South and Southeast Asia, and building codes there that name cooling and indoor heat.
 
-ReviewRecord last reviewed 16 November 2026. Sources last checked 15 November 2026. Next review due 27 November 2026. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+ReviewRecord last reviewed 11 December 2026. Sources last checked 15 November 2026. Next review due 11 February 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
 Health and equity reach
 
@@ -673,95 +854,24 @@ Read by script from this record's own summary and its derived stage. Progress is
 
 Explore on Common Shade[Cool by design](https://beattheheat.asia/actions/#coolbydesign)[Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool)
 
-CommitmentLatest development 27 October 2026
+FindingLatest development 27 October 2026
 
-### [The Philippines issues guidelines on heat stress at work and on compensation for heat illness](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026)
+### [The 2026 Lancet Countdown links a record 710,000 deaths in 2023 to heat](https://beattheheat.asia/signals/#sig-lancet-countdown-2026)
 
-Department of Labor and Employment, Philippines Philippines
+Lancet Countdown on health and climate change Global, with figures for South-East Asia
 
-In October 2026 the Department of Labor and Employment issued a labour advisory setting out steps for employers as the heat index rises during El Niño and other periods of extreme heat, and a second advisory on when heat-related illness at work may be compensated.
+The 2026 report of the Lancet Countdown, by 146 experts from 71 collaborating institutions tracking 54 indicators, was published on 27 October 2026. Its release says that in 2023 heat was linked to a record 710,000 estimated deaths, and that potential income lost to heat in 2025 was equivalent to 3.9% of GDP in South-East Asia. These are the report's estimates, as its release gives them.
 
-What is tracked (2 deliverables)
+What to watchA finding, not a commitment: watch whether national heat and health plans in South and Southeast Asia draw on its indicators.
 
-#### Labour advisory on preventing and managing heat stress at work Rule or guideline
+Sources and review
 
-- AdoptedAdopted, 27 October 2026: reported
+- [Lancet Countdown, 2026: The 2026 Global Report of the Lancet Countdown](https://lancetcountdown.org/2026-report/) Originalchecked 11 December 2026
+- [The Lancet, via EurekAlert!, 2026: The Lancet: Experts call for climate change to be declared a global health emergency, as many health impacts outpace climate action](https://eurekalert.org/news-releases/1148895) Originalchecked 11 December 2026
 
-Announced: no separate evidence recorded. Delivered: not verified in the sources checked. No evaluation found. Funded: not tracked for this kind of deliverable.
+ReviewRecord last reviewed 11 December 2026. Sources last checked 11 December 2026. Next review due 11 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
-Next step, as the sources describe itThe advisory text, and workplaces applying it. Commitment made by Department of Labor and Employment, Philippines.
-
-#### Rules on compensation for heat stress and heat-related illness at work Rule or guideline
-
-- AdoptedAdopted, 24 October 2026: reported
-
-Announced: no separate evidence recorded. Delivered: not verified in the sources checked. No evaluation found. Funded: not tracked for this kind of deliverable.
-
-Next step, as the sources describe itThe technical review's recommendation, and compensation claims for heat illness being filed and paid. Commitment made by Department of Labor and Employment, Philippines.
-
-Evidence, history and what is not known
-
-#### Labour advisory on preventing and managing heat stress at work
-
-- 27 October 2026 **Adopted**. Workplace heat stress guidelines issued
-
-- [Daily Tribune, 2026: DOLE issues workplace heat stress guidelines](https://tribune.net.ph/2026/10/27/dole-issues-workplace-heat-stress-guidelines) Secondary
-Reports the Department of Labor and Employment issuing a labour advisory on heat stress. reported: checked 15 November 2026 for “heat”, “Labor Advisory”
-- [NewsWatch Plus, 2026: DOLE releases advisory on safety protocols during El Niño](https://www.newswatchplus.ph/2026/10/28/dole-releases-advisory-on-safety-protocols-during-el-nino/) Secondary
-Reports Labor Advisory No. 20, released on 27 October: employers document hazard and risk assessments, follow heat index forecasts, and take steps that rise with four heat index levels, with flexible work arrangements at the danger level and a re-evaluation of tasks at extreme danger. reported: checked 16 November 2026 for “heat index”, “flexible work”, “52”From the checked page…–41°C) entails routine rest and the supply of appropriate protective gear; danger level (42°C–51°C) prompts the implementation of flexible work arrangements to limit heat exposure; and extreme danger levels (52°C and higher) necessitate re-evaluation of tasks and possible…
-
-Not known yet
-
-- The advisory text: read from a copy supplied by the site owner, a scan; not checked automatically, as the Department's pages turn away automated readers
-- Its effective date: the copy read states none
-- Whether it replaces the 2023 labour advisory on heat stress: the copy read does not mention it
-- Coverage, as read: private-sector employers and workers; not verified against a checked source
-
-What would change this recordThe advisory text, and workplaces applying it.
-
-#### Rules on compensation for heat stress and heat-related illness at work
-
-- 24 October 2026 **Adopted**. Guidelines on compensation for heat-related illness issued; the copy read is stamped 23 October 2026
-
-- [Daily Tribune, 2026: DOLE sets compensation rules for heat-related illnesses](https://tribune.net.ph/2026/10/24/dole-sets-compensation-rules-for-heat-related-illnesses) Secondary
-Reports the Department setting compensation rules for heat-related illness. reported: checked 15 November 2026 for “heat”, “compensation”From the checked page19, Series of 2026, on October 23, outlining guidelines for the prevention, documentation and reporting of occupational heat-related illnesses, as well as the filing and evaluation of employees' compensation claims.
-- [SunStar Cebu, 2026: workers who fall ill from heat amid El Niño may qualify for benefits](https://www.sunstar.com.ph/cebu/dole-workers-who-fall-ill-from-heat-amid-el-ni%C3%B1o-may-qualify-for-benefits) Secondary
-Reports that heat stroke, heat cramps and heat exhaustion remain compensable under the Employees’ Compensation Program, and that other heat-related illnesses, including heat syncope and rhabdomyolysis, may also qualify where the link to work is shown. reported: checked 16 November 2026 for “rhabdomyolysis”, “syncope”, “Employees' Compensation”From the checked pageOther heat-related illnesses may also qualify, including heat syncope (fainting and dizziness), heat rash (bungang araw), rhabdomyolysis (muscle damage), neurological disorders that affect normal nervous system function and dehydration that leads to kidney injury.
-
-Not known yet
-
-- The advisory text: read from a copy supplied by the site owner; not checked automatically, as the Department's pages turn away automated readers
-- Five further conditions: as read, the advisory recognises them as associated with extreme heat, and the Employees' Compensation Commission resolution attached to it places them under technical review for possible inclusion; news reports differ
-- Other heat-related illnesses: as read, may be compensable where working conditions raised the risk, shown by substantial evidence
-- Claims filed or paid: not verified
-
-What would change this recordThe technical review's recommendation, and compensation claims for heat illness being filed and paid.
-
-ReviewRecord last reviewed 16 November 2026. Sources last checked 16 November 2026. Next review due 16 February 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
-
-Health and equity reach
-
-**Intended beneficiaries**: Not assessed
-
-**Setting and geography**: Philippines
-
-**Type of protection**: Workplace heat protection; Earnings or social protection
-
-**Equity provisions**: Named in the record: Earnings protection
-
-**Who delivers**: Department of Labor and Employment, Philippines
-
-**Participation or governance**: Not assessed
-
-**Funding stage**: No funding milestone recorded: a policy step is not funded action
-
-**Implementation stage**: Approved or adopted
-
-**Evidence of actual reach**: Not assessed
-
-Read by script from this record's own summary and its derived stage. Progress is never inferred from time passing.
-
-Explore on Common Shade[Philippines](https://beattheheat.asia/countries/philippines/)[Heat-safe work](https://beattheheat.asia/actions/#heatrules)[Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash)[Who heat hits hardest](https://beattheheat.asia/who-is-at-risk/)
+Explore on Common Shade[Heat action plans](https://beattheheat.asia/actions/#hap)[Heat-safe work](https://beattheheat.asia/actions/#heatrules)[Who heat hits hardest](https://beattheheat.asia/who-is-at-risk/)
 
 CommitmentLatest development 8 October 2026
 
@@ -929,7 +1039,7 @@ Sources and review
 
 - [International Federation of Red Cross and Red Crescent Societies: IFRC COP31 Call to Action, 2026](https://www.ifrc.org/sites/default/files/2026-10/IFRC%20COP31%20Call%20to%20Action.pdf) Originalopened 12 November 2026; not every expected term was found
 
-ReviewRecord last reviewed 16 November 2026. Sources last checked 12 November 2026. Next review due 27 November 2026. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+ReviewRecord last reviewed 11 December 2026. Sources last checked 12 November 2026. Next review due 11 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
 Explore on Common Shade[Anticipatory action](https://beattheheat.asia/actions/#anticipatory)[Heat action plans](https://beattheheat.asia/actions/#hap)[Social protection floors](https://beattheheat.asia/actions/#socialprotection)
 
@@ -968,7 +1078,7 @@ Sources and review
 - [Down To Earth, 16 November 2026: COP31: Extreme heat affecting pregnant women and newborns in India, 98% of surveyed clinicians report](https://www.downtoearth.org.in/climate-change/cop31-extreme-heat-affecting-pregnant-women-and-newborns-in-india-98-of-surveyed-clinicians-report) Secondarychecked 19 November 2026
 - [Ministry of Health and Family Welfare and UNFPA India, 2026: Heat and Pregnancy: Guidance for Healthcare Providers and Community Health Workers](https://india.unfpa.org/en/publications/heat-and-pregnancy-guidance-healthcare-providers-and-community-health-workers) Originalchecked 20 November 2026
 
-ReviewRecord last reviewed 19 November 2026. Sources last checked 20 November 2026. Next review due 27 November 2026. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+ReviewRecord last reviewed 11 December 2026. Sources last checked 20 November 2026. Next review due 11 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
 Explore on Common Shade[Heat-safe pregnancy and newborn care](https://beattheheat.asia/actions/#maternalheat)[Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)
 
@@ -1696,6 +1806,26 @@ ReviewRecord last reviewed 6 December 2026. Sources last checked 6 December 2026
 
 Explore on Common Shade[Read beside it](https://beattheheat.asia/act/workplace-heat-law/#south-asia)[India](https://beattheheat.asia/countries/india/)[Heat-safe work](https://beattheheat.asia/actions/#heatrules)
 
+GuidanceLatest development 24 April 2026
+
+### [ILO experts adopt the first conclusions on safety and health at work in extreme weather](https://beattheheat.asia/signals/#sig-ilo-osh-extreme-weather-2026)
+
+International Labour Organization (meeting of experts from governments, employers and workers) Global
+
+On 24 April 2026 a tripartite meeting of experts convened by the International Labour Organization adopted the first-ever conclusions on occupational safety and health in extreme weather and changing weather patterns, covering hazards that include heatwaves. The ILO's release says more than 2.4 billion workers are exposed to excessive heat alone. The ILO's record page says the conclusions will be submitted to its Governing Body for consideration; a decision by the Governing Body was not found in the sources read.
+
+What to watchThe Governing Body's decision on the conclusions, and national rules or guidance in South and Southeast Asia that draw on them.
+
+Sources and review
+
+- [International Labour Organization, 2026: Tripartite experts agree on measures to protect workers and enterprises from weather-related risks](https://www.ilo.org/resource/news/tripartite-experts-agree-measures-protect-workers-and-enterprises-weather) Originalchecked 11 December 2026
+- [International Labour Organization, 2026: Conclusions, Meeting of Experts on Occupational Safety and Health in Extreme Weather Events and Changing Weather Patterns](https://www.ilo.org/sites/default/files/2026-06/MEEWE_AdoptedConclusion-EN.pdf) Originalchecked 11 December 2026
+- [International Labour Organization, 2026: Conclusions - Meeting of experts on occupational safety and health in extreme weather events and changing weather patterns](https://www.ilo.org/resource/record-decisions/conclusions-meeting-experts-occupational-safety-and-health-extreme-weather) Originalchecked 11 December 2026
+
+ReviewRecord last reviewed 11 December 2026. Sources last checked 11 December 2026. Next review due 11 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+
+Explore on Common Shade[Read beside it](https://beattheheat.asia/act/workplace-heat-law/)[Heat-safe work](https://beattheheat.asia/actions/#heatrules)[Who heat hits hardest](https://beattheheat.asia/who-is-at-risk/)
+
 CommitmentLatest development April 2026
 
 ### [Haryana's first cold-chain development policy](https://beattheheat.asia/signals/#sig-haryana-cold-chain-policy-2026)
@@ -2303,7 +2433,7 @@ Sources and review
 
 - [UNEP, 2026: As world heads for overshoot of 1.5°C, adaptation is too slow](https://www.unep.org/en/news-and-stories/press-release/world-heads-overshoot-15degc-adaptation-too-slow) Originalopened 12 November 2026; not every expected term was found
 
-ReviewRecord last reviewed 16 November 2026. Sources last checked 12 November 2026. Next review due 27 November 2026. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+ReviewRecord last reviewed 11 December 2026. Sources last checked 12 November 2026. Next review due 11 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
 Explore on Common Shade[Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget)[Anticipatory action](https://beattheheat.asia/actions/#anticipatory)
 
@@ -2469,7 +2599,7 @@ Not known yet
 
 What would change this recordA target or a reporting route for the theme, with heat named in it.
 
-ReviewRecord last reviewed 16 November 2026. Sources last checked 12 November 2026. Next review due 27 November 2026. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+ReviewRecord last reviewed 11 December 2026. Sources last checked 12 November 2026. Next review due 11 February 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
 Health and equity reach
 
@@ -2511,7 +2641,7 @@ Sources and review
 
 - [PBL Netherlands Environmental Assessment Agency: UNEP Emissions Gap Report 2026](https://www.pbl.nl/en/publications/unep-emissions-gap-report-2026) Originalchecked 9 November 2026
 
-ReviewRecord last reviewed 16 November 2026. Sources last checked 9 November 2026. Next review due 27 November 2026. [What a review covers](https://beattheheat.asia/signals/#sg-method)
+ReviewRecord last reviewed 11 December 2026. Sources last checked 9 November 2026. Next review due 11 March 2027. [What a review covers](https://beattheheat.asia/signals/#sg-method)
 
 Explore on Common Shade[Heat action plans](https://beattheheat.asia/actions/#hap)[Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget)
 

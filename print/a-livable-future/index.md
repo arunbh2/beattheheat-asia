@@ -1,7 +1,7 @@
 ---
 title: "A Livable Future, read for action: the two-page sheet | Common Shade two-page sheet"
 url: https://beattheheat.asia/print/a-livable-future/
-updated: 2026-12-07
+updated: 2026-12-11
 licence: CC BY 4.0
 ---
 
@@ -50,8 +50,8 @@ The first lines of the page, each with its source number. The page holds the res
 ## Moving now, on Signals
 
 - Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026
-- The Philippines issues guidelines on heat stress at work and on compensation for heat illness
-- Employers in Malaysia advised on heat stress at work
+- The International Accord pilots heat stress assessments at garment factories
+- The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders
 
 **Read this first.** The findings are the report's, in its own frame and with its limits. The questions are Common Shade's suggestions for a meeting. Nothing here is policy, legal, medical or investment advice.
 

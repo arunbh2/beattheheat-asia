@@ -292,6 +292,24 @@
     }
    }
   ],
+  "https://eurekalert.org/news-releases/1148895": [
+   {
+    "kind": "content",
+    "batch": "2026-12-signals-update",
+    "checked": "2026-12-11",
+    "status": "REDIRECT",
+    "terms": {
+     "27-Oct-2026": true,
+     "heat was linked to a record 710,000 estimated deaths": true,
+     "South-East Asia and Africa were hit hardest, with losses equivalent to 3.9% and 3.2% of GDP": true
+    },
+    "passages": {
+     "27-Oct-2026": "…ct of Research People Article Title The 2026 Report of the Lancet Countdown on Health and Climate Change Article Publication Date 27-Oct-2026 COI Statement SA is affiliated with the international finance organisation, Asian Development Bank (ADB), Manila, Philippines.",
+     "heat was linked to a record 710,000 estimated deaths": "In 2023 alone, the hottest year in that period, heat was linked to a record 710,000 estimated deaths, exceeding those from malaria or HIV, with 71.5% of them driven by climate change.",
+     "South-East Asia and Africa were hit hardest, with losses equivalent to 3.9% and 3.2% of GDP": "South-East Asia and Africa were hit hardest, with losses equivalent to 3.9% and 3.2% of GDP, respectively, compared to 0.2% in Europe and 1.5% in the Americas."
+    }
+   }
+  ],
   "https://events.development.asia/system/files/materials/2026/09/05-eesl-corporate-presentation_27082026_0.pdf": [
    {
     "kind": "content",
@@ -470,6 +488,18 @@
     }
    }
   ],
+  "https://internationalaccord.org/author/newday": [
+   {
+    "kind": "content",
+    "batch": "2026-12-signals-update",
+    "checked": "2026-12-11",
+    "status": "OK",
+    "terms": {
+     "Accord Pilot Assesses Heat Stress Risks at Garment Factories in Bangladesh and Pakistan": true,
+     "implemented a Heat Stress Pilot between September and October 2026": true
+    }
+   }
+  ],
   "https://kathmandupost.com/money/2026/05/27/private-sector-opposes-government-plan-to-centralise-csr-funds": [
    {
     "kind": "content",
@@ -506,6 +536,22 @@
     },
     "passages": {
      "heat-related illnesses": "Rising temperatures may lead to more frequent and severe heat-related illnesses, particularly among elderly people, with heat-related mortality projected to increase to around 53 deaths per 100,000 population by 2080."
+    }
+   }
+  ],
+  "https://lancetcountdown.org/2026-report/": [
+   {
+    "kind": "content",
+    "batch": "2026-12-signals-update",
+    "checked": "2026-12-11",
+    "status": "OK",
+    "terms": {
+     "146 experts from 71 collaborating institutions": true,
+     "54 indicators": true
+    },
+    "passages": {
+     "146 experts from 71 collaborating institutions": "The report represents the work of 146 experts from 71 collaborating institutions, monitoring progress across 54 indicators, including four new indicators introduced this year, providing the most comprehensive assessment yet of the links between climate change and health.",
+     "54 indicators": "The report represents the work of 146 experts from 71 collaborating institutions, monitoring progress across 54 indicators, including four new indicators introduced this year, providing the most comprehensive assessment yet of the links between climate change and health."
     }
    }
   ],
@@ -952,6 +998,23 @@
     }
    }
   ],
+  "https://tribune.net.ph/2026/11/12/dole-orders-heat-protection-for-delivery-riders": [
+   {
+    "kind": "content",
+    "batch": "2026-12-signals-update",
+    "checked": "2026-12-11",
+    "status": "OK",
+    "terms": {
+     "Labor Advisory No. 22, Series of 2026": true,
+     "reduce, reschedule or suspend delivery assignments": true,
+     "prohibits employers from imposing deductions": true
+    },
+    "passages": {
+     "reduce, reschedule or suspend delivery assignments": "The DOLE instructed companies to reduce, reschedule or suspend delivery assignments when extreme heat poses serious risks to riders, depending on the heat-index category.",
+     "prohibits employers from imposing deductions": "The advisory prohibits employers from imposing deductions, reducing ratings or incentives, restricting access to assignments, suspending or deactivating accounts, or penalizing riders who take safety breaks, change routes or cancel deliveries because of unsafe heat conditions."
+    }
+   }
+  ],
   "https://unb.com.bd/category/Business/bangladesh-bank-mandates-annual-csr-budget-submission-for-banks-and-financial-institutions/167821": [
    {
     "kind": "content",
@@ -1140,6 +1203,60 @@
     "batch": "research/2026-11/go-live",
     "checked": "2026-11-07",
     "status": "OK"
+   }
+  ],
+  "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027": [
+   {
+    "kind": "content",
+    "batch": "2026-11-el-nino-cities",
+    "checked": "2026-12-11",
+    "status": "OK",
+    "terms": {
+     "El Niño": true,
+     "3 December 2026": true,
+     "near-100 % certainty of El Niño conditions persisting through March 2027": true,
+     "80% for March–May 2027": true,
+     "does not determine the severity of impacts in every country": true
+    },
+    "passages": {
+     "El Niño": "However, there is much that can be done to try to ensure that El Niño is remembered for how well we were prepared and not just for the devastation it caused.",
+     "near-100 % certainty of El Niño conditions persisting through March 2027": "The latest forecasts from the WMO Global Producing Centres for Seasonal Prediction indicate a near-100 % certainty of El Niño conditions persisting through March 2027.",
+     "80% for March–May 2027": "The probability remains 90% for the three-month February–April period and 80% for March–May 2027.",
+     "does not determine the severity of impacts in every country": "However, the intensity of El Niño in the Pacific does not determine the severity of impacts in every country."
+    }
+   },
+   {
+    "kind": "content",
+    "batch": "2026-11-enso-update",
+    "checked": "2026-12-11",
+    "status": "OK",
+    "terms": {
+     "El Niño": true,
+     "3 December 2026": true,
+     "does not determine the severity of impacts in every country": true,
+     "Southeast Asia and Pacific": true,
+     "Warmer conditions and rainfall deficits in large parts of the region": true
+    },
+    "passages": {
+     "El Niño": "WMO projects play a central role in El Niño preparedness and early action by helping countries deliver timely, authoritative forecasts, warnings and advisories that enable g…",
+     "does not determine the severity of impacts in every country": "However, the intensity of El Niño in the Pacific does not determine the severity of impacts in every country.",
+     "Southeast Asia and Pacific": "Southeast Asia and Pacific Warmer conditions and rainfall deficits in large parts of the region could increase heat exposure and pressure on agriculture and water resources and the risk of wildfires.",
+     "Warmer conditions and rainfall deficits in large parts of the region": "Southeast Asia and Pacific Warmer conditions and rainfall deficits in large parts of the region could increase heat exposure and pressure on agriculture and water resources and the risk of wildfires."
+    }
+   },
+   {
+    "kind": "content",
+    "batch": "2026-12-signals-update",
+    "checked": "2026-12-11",
+    "status": "OK",
+    "terms": {
+     "Press Release 3 December 2026": true,
+     "strongest event since start of modern records in 1950": true,
+     "Near-100% likelihood of El Niño conditions through March 2027": true
+    },
+    "passages": {
+     "strongest event since start of modern records in 1950": "This is the strongest event since start of modern records in 1950."
+    }
    }
   ],
   "https://wmo.int/news/media-centre/state-of-climate-2026-gives-new-meaning-phrase-charts": [
@@ -1370,6 +1487,20 @@
      "adaptation": "These issues were mitigation, adaptation, finance, just transition and oceans.",
      "carbon market": "(See: Cover decision.) While countries rejected the cover decision, they did find consensus on other texts, including for the just transition work programme, the global goal on adaptation, the climate finance work programme, carbon markets, long-term finance and “Article 2.1c”."
     }
+   },
+   {
+    "kind": "content",
+    "batch": "2026-12-signals-update",
+    "checked": "2026-12-11",
+    "status": "OK",
+    "terms": {
+     "This makes COP31 the longest in history": true,
+     "the global goal on adaptation": true
+    },
+    "passages": {
+     "This makes COP31 the longest in history": "This makes COP31 the longest in history.",
+     "the global goal on adaptation": "Beyond finance, parties worked to establish an expert taskforce that could refine the set of 59 “indicators” for the global goal on adaptation, which had been agreed at COP30, as part of the two-year “Belém-Addis vision”."
+    }
    }
   ],
   "https://www.clasp.ngo/about/insights/india-raises-ac-efficiency-amid-growing-demand/": [
@@ -1425,6 +1556,42 @@
     "passages": {
      "Global Heat Forum": "Quotes from the Global Heat Forum “Extreme heat is already a health emergency, and an intensifying El Niño will push more people into crisis, overwhelm the clinics that treat them, and erode the safety nets they rely on,” said Dr.",
      "Bangkok": "…s and civil society leaders for stronger climate adaptation, and we are proud to help drive solutions at the Global Heat Forum in Bangkok."
+    }
+   }
+  ],
+  "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.pdf": [
+   {
+    "kind": "content",
+    "batch": "2026-11-enso-update",
+    "checked": "2026-12-11",
+    "status": "OK",
+    "terms": {
+     "DIAGNOSTIC DISCUSSION": true,
+     "10 December 2026": true,
+     "Advisory": true,
+     "January-March 2027": true
+    },
+    "passages": {
+     "DIAGNOSTIC DISCUSSION": "To receive an e-mail notification when the monthly ENSO Diagnostic Discussions are released, please send an e-mail message to: ncep.list.enso-update@noaa.gov.",
+     "10 December 2026": "…oring/enso/roni/strengths/ EL NIÑO/SOUTHERN OSCILLATION (ENSO) DIAGNOSTIC DISCUSSION issued by CLIMATE PREDICTION CENTER/NCEP/NWS 10 December 2026 ENSO Alert System Status: El Niño Advisory Synopsis: A strong-to-very strong El Niño is likely through January-March 2027 (remain…",
+     "Advisory": "…TION (ENSO) DIAGNOSTIC DISCUSSION issued by CLIMATE PREDICTION CENTER/NCEP/NWS 10 December 2026 ENSO Alert System Status: El Niño Advisory Synopsis: A strong-to-very strong El Niño is likely through January-March 2027 (remaining greater than an 81% chance), before wea…",
+     "January-March 2027": "In summary, a strong-to-very strong El Niño is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring."
+    }
+   },
+   {
+    "kind": "content",
+    "batch": "2026-12-signals-update",
+    "checked": "2026-12-11",
+    "status": "OK",
+    "terms": {
+     "10 December 2026": true,
+     "have decreased to 1 in 4 in the November-January season": true,
+     "strong-to-very strong El Niño is likely through January-March 2027": true
+    },
+    "passages": {
+     "10 December 2026": "…oring/enso/roni/strengths/ EL NIÑO/SOUTHERN OSCILLATION (ENSO) DIAGNOSTIC DISCUSSION issued by CLIMATE PREDICTION CENTER/NCEP/NWS 10 December 2026 ENSO Alert System Status: El Niño Advisory Synopsis: A strong-to-very strong El Niño is likely through January-March 2027 (remain…",
+     "have decreased to 1 in 4 in the November-January season": "While the odds in the ENSO strength outlook are nearly unchanged compared to last month, chances of a historic event reaching or exceeding +2.5°C in RONI have decreased to 1 in 4 in the November-January season.",
+     "strong-to-very strong El Niño is likely through January-March 2027": "…C DISCUSSION issued by CLIMATE PREDICTION CENTER/NCEP/NWS 10 December 2026 ENSO Alert System Status: El Niño Advisory Synopsis: A strong-to-very strong El Niño is likely through January-March 2027 (remaining greater than an 81% chance), before weakening through the Northern Hemisphere spring."
     }
    }
   ],
@@ -1683,6 +1850,24 @@
     }
    }
   ],
+  "https://www.iied.org/cop31-what-happened-what-next": [
+   {
+    "kind": "content",
+    "batch": "2026-12-signals-update",
+    "checked": "2026-12-11",
+    "status": "OK",
+    "terms": {
+     "The cover decision collapsed": true,
+     "roadmap on heat resilience and sustainable cooling": true,
+     "Antalya-to-Addis": true
+    },
+    "passages": {
+     "The cover decision collapsed": "The cover decision collapsed, and it failed to respond to vulnerable countries’ demands on adaptation finance.",
+     "roadmap on heat resilience and sustainable cooling": "Extreme heat was a defining concern at COP31, with governments backing a roadmap on heat resilience and sustainable cooling and an \"Antalya-to-Addis\" declaration that carries the agenda towards COP32.",
+     "Antalya-to-Addis": "Extreme heat was a defining concern at COP31, with governments backing a roadmap on heat resilience and sustainable cooling and an \"Antalya-to-Addis\" declaration that carries the agenda towards COP32."
+    }
+   }
+  ],
   "https://www.iied.org/extreme-heat-costing-indian-workers-billions-lost-wages": [
    {
     "kind": "content",
@@ -1703,6 +1888,35 @@
     }
    }
   ],
+  "https://www.ilo.org/resource/news/tripartite-experts-agree-measures-protect-workers-and-enterprises-weather": [
+   {
+    "kind": "content",
+    "batch": "2026-12-signals-update",
+    "checked": "2026-12-11",
+    "status": "OK",
+    "terms": {
+     "first-ever conclusions on occupational safety and health (OSH) in extreme weather and changing weather patterns": true,
+     "Adopted on 24 April": true,
+     "more than 2.4 billion workers are exposed to excessive heat alone": true
+    },
+    "passages": {
+     "first-ever conclusions on occupational safety and health (OSH) in extreme weather and changing weather patterns": "…Patterns. © ILO Content also available in: italiano GENEVA (ILO News) – Government, employer, and worker experts have adopted the first-ever conclusions on occupational safety and health (OSH) in extreme weather and changing weather patterns, providing guidance for managing the growing risks that weather-related hazards pose to workers across all sectors.",
+     "Adopted on 24 April": "Adopted on 24 April, following five days of intense negotiations at the International Labour Organization (ILO), the conclusions set out measures to strengthen national OSH policies and workplace level measures for workers exposed to extreme weather events and changing weather patterns.",
+     "more than 2.4 billion workers are exposed to excessive heat alone": "Globally more than 2.4 billion workers are exposed to excessive heat alone, affecting more than 70 per cent of the working population."
+    }
+   }
+  ],
+  "https://www.ilo.org/resource/record-decisions/conclusions-meeting-experts-occupational-safety-and-health-extreme-weather": [
+   {
+    "kind": "content",
+    "batch": "2026-12-signals-update",
+    "checked": "2026-12-11",
+    "status": "OK",
+    "terms": {
+     "the Conclusions will be submitted to the ILO Governing Body for consideration": true
+    }
+   }
+  ],
   "https://www.ilo.org/sites/default/files/2026-06/ILC114-Instrument%20C.193-EN.pdf": [
    {
     "kind": "content",
@@ -1720,6 +1934,22 @@
      "Convention": "193  Texts adopted International Labour Conference – 114th Session, Geneva, 2026 Convention concerning decent work in the platform economy (12 June 2026) The General Conference of the International Labour Organization, Ha…",
      "occupational safety and health": "Occupational safety and health Article 4 1.",
      "platform workers": "Remuneration does not include any compensation for expenses or other costs incurred by digital platform workers in carrying out their work."
+    }
+   }
+  ],
+  "https://www.ilo.org/sites/default/files/2026-06/MEEWE_AdoptedConclusion-EN.pdf": [
+   {
+    "kind": "content",
+    "batch": "2026-12-signals-update",
+    "checked": "2026-12-11",
+    "status": "OK",
+    "terms": {
+     "Meeting of Experts on Occupational Safety and Health in Extreme Weather Events and Changing Weather Patterns": true,
+     "heatwaves, cold waves": true
+    },
+    "passages": {
+     "Meeting of Experts on Occupational Safety and Health in Extreme Weather Events and Changing Weather Patterns": "Having met in Geneva on 20-24 April 2026, the Meeting of Experts on occupational safety and health in extreme weather events and changing weather patterns recalled that such events are increasingly affecting the world of work, posing risks to the safety and health of workers, threate…",
+     "heatwaves, cold waves": "Examples of these events or their impact include, but are not limited to, heatwaves, cold waves, heavy precipitation and floods, droughts, wildfires, tropical cyclones and sand and dust storms."
     }
    }
   ],
@@ -1878,6 +2108,66 @@
      "platform workers": "Platform Workers Act: what it covers You are using a version of browser which will not be supported after 27 May 2018.",
      "Work Injury Compensation": "From 1 January 2025, there are new protections for platform workers covering work injury compensation, CPF contributions, and representation rights."
     }
+   }
+  ],
+  "https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work": [
+   {
+    "kind": "content",
+    "batch": "2026-11-singapore-brief",
+    "checked": "2026-11-07",
+    "status": "OK",
+    "terms": {
+     "minimum of 15 minutes": true,
+     "minimum of 10 minutes": true,
+     "7 days": true,
+     "$5 million": true,
+     "shipyards": true
+    },
+    "passages": {
+     "minimum of 15 minutes": "Rest & Shade Provide hourly rest breaks of a minimum of 15 minutes for heavy physical work activity, with longer rest periods as WBGT increases.",
+     "minimum of 10 minutes": "For WBGT ( C) 32 and above Requirement: Provide hourly rest breaks of a minimum of 10 minutes for heavy physical work activity when WBGT reaches 32 C and above.",
+     "7 days": "Measures for WBGT ( C) below 31 Acclimatise Requirement: Acclimatise workers new to Singapore or returning from prolonged leave of more than a week and gradually increase workers’ daily heat exposure over at least 7 days.",
+     "$5 million": "On-site WBGT meters are required for: Construction sites with a contract sum of $5 million or more Shipyards Process industry For other workplaces, refer to the National Environment Agency’s myENV app.",
+     "shipyards": "On-site WBGT meters are required for: Construction sites with a contract sum of $5 million or more Shipyards Process industry For other workplaces, refer to the National Environment Agency’s myENV app."
+    }
+   },
+   {
+    "kind": "content",
+    "batch": "2026-12-construction-heat",
+    "checked": "2026-12-07",
+    "status": "OK",
+    "terms": {
+     "heat stress": true,
+     "7 days": true,
+     "shipyards": true,
+     "ice packs or water spray on standby": false,
+     "shaded rest areas that are well ventilated": false
+    },
+    "passages": {
+     "heat stress": "Heat stress measures for outdoor work You are using a version of browser which will not be supported after 27 May 2018.",
+     "7 days": "Measures for WBGT ( C) below 31 Acclimatise Requirement: Acclimatise workers new to Singapore or returning from prolonged leave of more than a week and gradually increase workers’ daily heat exposure over at least 7 days.",
+     "shipyards": "On-site WBGT meters are required for: Construction sites with a contract sum of $5 million or more Shipyards Process industries For other workplaces, refer to the National Environment Agency’s myENV app."
+    }
+   },
+   {
+    "kind": "content",
+    "batch": "2026-12-signals-update",
+    "checked": "2026-12-11",
+    "status": "OK",
+    "terms": {
+     "enhancements made to the heat stress measures which are effective from 1 December 2026": true,
+     "Provide suitable clothing that can mitigate or protect workers from excessive heat stress": true
+    },
+    "passages": {
+     "enhancements made to the heat stress measures which are effective from 1 December 2026": "There are enhancements made to the heat stress measures which are effective from 1 December 2026.",
+     "Provide suitable clothing that can mitigate or protect workers from excessive heat stress": "Ventilation Requirement: Provide suitable clothing that can mitigate or protect workers from excessive heat stress."
+    }
+   },
+   {
+    "kind": "link",
+    "batch": "research/2026-11/go-live",
+    "checked": "2026-11-07",
+    "status": "OK"
    }
   ],
   "https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework": [
@@ -2126,6 +2416,18 @@
     "passages": {
      "rhabdomyolysis": "Other heat-related illnesses may also qualify, including heat syncope (fainting and dizziness), heat rash (bungang araw), rhabdomyolysis (muscle damage), neurological disorders that affect normal nervous system function and dehydration that leads to kidney injury.",
      "syncope": "Other heat-related illnesses may also qualify, including heat syncope (fainting and dizziness), heat rash (bungang araw), rhabdomyolysis (muscle damage), neurological disorders that affect normal nervous system function and dehydration that leads to kidney injury."
+    }
+   }
+  ],
+  "https://www.tal.sg/wshc/media/announcements/2026/enhanced-heat-stress-measures-for-outdoor-work": [
+   {
+    "kind": "content",
+    "batch": "2026-12-signals-update",
+    "checked": "2026-12-11",
+    "status": "OK",
+    "terms": {
+     "What Companies Must Do From 1 December 2026": true,
+     "Employers will be required to implement four enhanced measures for workers exposed to heat": true
     }
    }
   ],
