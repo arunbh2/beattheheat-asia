@@ -11,7 +11,8 @@
    "NEX-GDDP-CMIP6",
    "Creative Commons Zero"
   ],
-  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox."
+  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261020013025/https://registry.opendata.aws/nex-gddp-cmip6/"
  },
  {
   "type": "source",
@@ -24,7 +25,8 @@
   "expect": [
    "NEX-GDDP-CMIP6"
   ],
-  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox."
+  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261212012657/https://www.nature.com/articles/s41597-022-01393-4"
  },
  {
   "type": "source",
@@ -38,7 +40,8 @@
    "20-year moving window",
    "central year"
   ],
-  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox."
+  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261212012812/https://raw.githubusercontent.com/IPCC-WG1/Atlas/main/warming-levels/README.md"
  },
  {
   "type": "source",
@@ -51,7 +54,8 @@
   "expect": [
    "Attribution 4.0"
   ],
-  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox."
+  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261212012854/https://raw.githubusercontent.com/IPCC-WG1/Atlas/main/LICENSE.md"
  },
  {
   "type": "source",
@@ -79,7 +83,8 @@
    "1951-2024",
    "31x31 grid points"
   ],
-  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox."
+  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261122132548/https://imdpune.gov.in/cmpg/Griddata/Max_1_Bin.html"
  },
  {
   "type": "source",
@@ -92,7 +97,8 @@
   "expect": [
    "31x31 grid points"
   ],
-  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox."
+  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20260504000405/https://www.imdpune.gov.in/cmpg/Griddata/Min_1_Bin.html"
  },
  {
   "type": "source",
@@ -106,7 +112,8 @@
    "0.25 x 0.25",
    "135x129 grid points"
   ],
-  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox."
+  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261011201656/https://imdpune.gov.in/cmpg/Griddata/Rainfall_25_Bin.html"
  },
  {
   "type": "source",
@@ -119,7 +126,8 @@
   "expect": [
    "Global Surface Summary of the Day"
   ],
-  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox."
+  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261202191410/https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc%3AC00516"
  },
  {
   "type": "source",
@@ -133,7 +141,8 @@
    "Open Data Commons Open Database License 1.0",
    "lgdirectory.gov.in"
   ],
-  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox."
+  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261212013048/https://www.geoboundaries.org/api/current/gbOpen/IND/ADM2/"
  },
  {
   "type": "source",
@@ -146,7 +155,8 @@
   "expect": [
    "Open Database License"
   ],
-  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox."
+  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261111093108/https://www.geoboundaries.org/api/current/gbOpen/IND/ADM1/"
  },
  {
   "type": "source",
@@ -159,7 +169,8 @@
   "expect": [
    "CC BY 4.0"
   ],
-  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox."
+  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261212013056/https://raw.githubusercontent.com/datameet/maps/master/README.md"
  },
  {
   "type": "source",
@@ -172,7 +183,8 @@
   "expect": [
    "Number of villages, towns, households, population and area"
   ],
-  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox."
+  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261127034819/https://censusindia.gov.in/nada/index.php/catalog/42526"
  },
  {
   "type": "source",
@@ -185,7 +197,8 @@
   "expect": [
    "Creative Commons Attribution 4.0"
   ],
-  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox."
+  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261205142853/https://hub.worldpop.org/doi/10.5258/SOTON/WP00671"
  },
  {
   "type": "source",
@@ -200,7 +213,8 @@
    "Projections have a 27 km grid",
    "15 NEX-GDDP-CMIP6 models"
   ],
-  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox."
+  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261212013127/https://telanganaclimateatlas.in/climate"
  },
  {
   "type": "source",
@@ -216,7 +230,8 @@
    "Nights above 30",
    "0.2 a year"
   ],
-  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox."
+  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261212013144/https://telanganaclimateatlas.in/downloads/telangana-climate-atlas-key-messages.pdf"
  },
  {
   "type": "source",
@@ -230,7 +245,8 @@
    "India's districts",
    "1981-2023"
   ],
-  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox."
+  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261212013155/https://www.nature.com/articles/s41467-025-64840-x"
  },
  {
   "type": "source",
@@ -244,7 +260,8 @@
    "Heat Wave Magnitude Index daily",
    "large increase in the heat waves"
   ],
-  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox."
+  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261212013235/https://www.nature.com/articles/s41598-022-07373-3"
  },
  {
   "type": "source",
@@ -257,6 +274,7 @@
   "expect": [
    "rising trend of number of intense heatwaves"
   ],
-  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox."
+  "note": "Staged to check that the page opens and holds these terms before the atlas uses it. Not published from the inbox.",
+  "archive": "https://web.archive.org/web/20261212013350/https://www.nature.com/articles/srep24395"
  }
 ]

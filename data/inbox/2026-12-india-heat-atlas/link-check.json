@@ -1,0 +1,93 @@
+{
+ "_terms": {
+  "https://registry.opendata.aws/nex-gddp-cmip6/": {
+   "NEX-GDDP-CMIP6": true,
+   "Creative Commons Zero": true
+  },
+  "https://doi.org/10.1038/s41597-022-01393-4": {
+   "NEX-GDDP-CMIP6": true
+  },
+  "https://raw.githubusercontent.com/IPCC-WG1/Atlas/main/warming-levels/README.md": {
+   "20-year moving window": true,
+   "central year": true
+  },
+  "https://raw.githubusercontent.com/IPCC-WG1/Atlas/main/LICENSE.md": {
+   "Attribution 4.0": true
+  },
+  "https://psl.noaa.gov/thredds/dodsC/Datasets/cpc_global_temp/tmax.1979.nc.das": {
+   "CPC GLOBAL TEMP": false,
+   "Shepard Algorithm": false
+  },
+  "https://imdpune.gov.in/cmpg/Griddata/Max_1_Bin.html": {
+   "1951-2024": true,
+   "31x31 grid points": true
+  },
+  "https://imdpune.gov.in/cmpg/Griddata/Min_1_Bin.html": {
+   "31x31 grid points": true
+  },
+  "https://imdpune.gov.in/cmpg/Griddata/Rainfall_25_Bin.html": {
+   "0.25 x 0.25": true,
+   "135x129 grid points": true
+  },
+  "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00516": {
+   "Global Surface Summary of the Day": false
+  },
+  "https://www.geoboundaries.org/api/current/gbOpen/IND/ADM2/": {
+   "Open Data Commons Open Database License 1.0": true,
+   "lgdirectory.gov.in": true
+  },
+  "https://www.geoboundaries.org/api/current/gbOpen/IND/ADM1/": {
+   "Open Database License": false
+  },
+  "https://raw.githubusercontent.com/datameet/maps/master/README.md": {
+   "CC BY 4.0": true
+  },
+  "https://censusindia.gov.in/nada/index.php/catalog/42526": {
+   "Number of villages, towns, households, population and area": true
+  },
+  "https://hub.worldpop.org/doi/10.5258/SOTON/WP00671": {
+   "Creative Commons Attribution 4.0": true
+  },
+  "https://telanganaclimateatlas.in/climate": {
+   "nearest grid point": true,
+   "Projections have a 27 km grid": true,
+   "15 NEX-GDDP-CMIP6 models": true
+  },
+  "https://telanganaclimateatlas.in/downloads/telangana-climate-atlas-key-messages.pdf": {
+   "26.7 a year": true,
+   "39.2 in 2027": true,
+   "Nights above 30": true,
+   "0.2 a year": true
+  },
+  "https://doi.org/10.1038/s41467-025-64840-x": {
+   "India's districts": true,
+   "1981-2023": true
+  },
+  "https://doi.org/10.1038/s41598-022-07373-3": {
+   "Heat Wave Magnitude Index daily": true,
+   "large increase in the heat waves": true
+  },
+  "https://doi.org/10.1038/srep24395": {
+   "rising trend of number of intense heatwaves": true
+  }
+ },
+ "https://registry.opendata.aws/nex-gddp-cmip6/": "OK",
+ "https://doi.org/10.1038/s41597-022-01393-4": "REDIRECT",
+ "https://raw.githubusercontent.com/IPCC-WG1/Atlas/main/warming-levels/README.md": "OK",
+ "https://raw.githubusercontent.com/IPCC-WG1/Atlas/main/LICENSE.md": "OK",
+ "https://psl.noaa.gov/thredds/dodsC/Datasets/cpc_global_temp/tmax.1979.nc.das": "FAIL",
+ "https://imdpune.gov.in/cmpg/Griddata/Max_1_Bin.html": "OK",
+ "https://imdpune.gov.in/cmpg/Griddata/Min_1_Bin.html": "OK",
+ "https://imdpune.gov.in/cmpg/Griddata/Rainfall_25_Bin.html": "OK",
+ "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc:C00516": "FAIL",
+ "https://www.geoboundaries.org/api/current/gbOpen/IND/ADM2/": "OK",
+ "https://www.geoboundaries.org/api/current/gbOpen/IND/ADM1/": "OK",
+ "https://raw.githubusercontent.com/datameet/maps/master/README.md": "OK",
+ "https://censusindia.gov.in/nada/index.php/catalog/42526": "OK",
+ "https://hub.worldpop.org/doi/10.5258/SOTON/WP00671": "OK",
+ "https://telanganaclimateatlas.in/climate": "OK",
+ "https://telanganaclimateatlas.in/downloads/telangana-climate-atlas-key-messages.pdf": "OK",
+ "https://doi.org/10.1038/s41467-025-64840-x": "REDIRECT",
+ "https://doi.org/10.1038/s41598-022-07373-3": "REDIRECT",
+ "https://doi.org/10.1038/srep24395": "REDIRECT"
+}
