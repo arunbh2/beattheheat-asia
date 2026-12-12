@@ -7,18 +7,17 @@ licence: CC BY 4.0
 
 > A northern Thai city where the hottest weeks of the year arrive with the haze season. Heat plan: no published city heat plan found.
 
-# Extreme heat in Chiang Mai: plans, cycles and who is at work
+City dossier · Thailand
 
-A northern Thai city where the hottest weeks of the year arrive with the haze season. Heat plan: no published city heat plan found.
+# Chiang Mai
 
-[Open the interactive map](https://beattheheat.asia/story/#explore)
-[Where this happens: Chiang Mai on the Atlas](https://beattheheat.asia/atlas/#city-chiangmai)**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+No published city heat plan found
 
-## Heat action plan: No published city heat plan found
+A northern Thai city where the hottest weeks of the year arrive with the haze season. The evidence read here ties one vicious cycle to Chiang Mai: the wildfire loop.
 
-No published city heat action plan found. In May 2026 temperatures in Chiang Mai and other northern provinces were forecast to reach 40 °C, and health officials urged people to avoid long periods outdoors.
+**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
-Sources: [The Star, 2026: Chiangmai set for 40 deg C days](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/05/03/thailands-chiangmai-set-for-40-deg-c-days-while-heavy-rainfall-expected-in-phuket-krabi)
+[Open on interactive map](https://beattheheat.asia/story/#city-chiangmai)[Atlas view](https://beattheheat.asia/atlas/#city-chiangmai)
 
 ## Heat today and the next three days
 
@@ -37,6 +36,12 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
 The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-chiangmai). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+
+## The heat action plan
+
+No published city heat action plan found. In May 2026 temperatures in Chiang Mai and other northern provinces were forecast to reach 40 °C, and health officials urged people to avoid long periods outdoors.
+
+Sources: [The Star, 2026: Chiangmai set for 40 deg C days](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/05/03/thailands-chiangmai-set-for-40-deg-c-days-while-heavy-rainfall-expected-in-phuket-krabi)
 
 ## Heat over time, 1991 to 2025
 
@@ -111,10 +116,6 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 ## What heat costs here, and what could be done
 
-### What a checked study says heat costs here
-
-No checked estimate found yet for this city.
-
 ### What could be done
 
 Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
@@ -141,11 +142,11 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- **Rain in the last 30 days:** 17.3 mm Modelled for one point; showers vary from street to street.
-- **Reference evapotranspiration, last 7 days:** 24.7 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- **Highest vapour pressure deficit, last 7 days:** 2.37 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
-- **Soil moisture in the top metre:** 0.352 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- **River flow at the nearest model river cell:** 0.01 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
+- Rain in the last 30 days17.3 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days24.7 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days2.37 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.352 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell0.01 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
 Weather to 11 December 2026; soil moisture for 11 December 2026 (it is published a few days behind); river flow for 12 December 2026.
 
@@ -167,11 +168,21 @@ Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms]
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Chiang Mai. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-- Drinking water points: **74** (amenity=drinking_water or water_point)
-- Public toilets: **163** (amenity=toilets)
-- Shelters: **29** (amenity=shelter)
-- Parks: **94** (leisure=park)
-- Hospitals and clinics: **83** (amenity=hospital or clinic)
+- Drinking water points74
+- Public toilets163
+- Shelters29
+- Parks94
+- Hospitals and clinics83
+
+Data source & OpenStreetMap tags
+
+- Drinking water points: amenity=drinking_water or water_point
+- Public toilets: amenity=toilets
+- Shelters: amenity=shelter
+- Parks: leisure=park
+- Hospitals and clinics: amenity=hospital or clinic
+
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
 Map as of 6 December 2026, within 5 km of the centre.
 
@@ -193,13 +204,11 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 
 ### [The wildfire loop](https://beattheheat.asia/loops/#fire)
 
-In April 2026 Chiang Mai moved towards a disaster declaration after four days of soaring PM2.5; health advice in the hottest weeks covers both heat and haze. Source: [The Star, 2026](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/01/chiang-mai-set-for-disaster-declaration-after-four-days-of-soaring-pm25-levels)
+- Extreme heat [Deep emission cuts](https://beattheheat.asia/actions/#emissions) (between Extreme heat and Nature and ecosystems)
+
+In April 2026 Chiang Mai moved towards a disaster declaration after four days of soaring PM2.5; health advice in the hottest weeks covers both heat and haze. Source: [thestar.com.my](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/01/chiang-mai-set-for-disaster-declaration-after-four-days-of-soaring-pm25-levels)
 
 Heat dries forests into fuel. Fires release carbon and strip away the trees that cool the land. [Follow it on the map](https://beattheheat.asia/story/#loop-fire).
-
-Does this page feel right for Chiang Mai?
-
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
 
 ## Recently updated here
 
@@ -211,12 +220,6 @@ Every change is checked before it appears. [What changed this month](https://bea
 
 - [Older people](https://beattheheat.asia/who-is-at-risk/#older)
 - [Workers in heat-exposed jobs](https://beattheheat.asia/who-is-at-risk/#workers)
-
-## Already at work here
-
-Not found yet: the heat network lists no organisation whose work is in this city. This describes the list, not the city. [The heat network](https://beattheheat.asia/heat-network/)
-
-Listing does not imply partnership, affiliation or endorsement.
 
 ## The national picture
 
@@ -247,8 +250,8 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Kind of rule, as Common Shade reads it:** Reporting for listed companies; an industry certification
 
-- Listed companies report on sustainability in Form 56-1 One Report, which asks about environmental and social matters including community, human rights and climate. Source: [Securities and Exchange Commission, Thailand, 2022](https://www.sec.or.th/TH/Documents/OneReport/OneReport-ESG.pdf)
-- The SEC's One Report replaced separate annual filings for listed companies from 2022. Source: [Tilleke & Gibbins, 2021](https://www.tilleke.com/insights/thailands-sec-unifies-annual-report-listed-companies/35/)
+- Listed companies report on sustainability in Form 56-1 One Report, which asks about environmental and social matters including community, human rights and climate. Source: [sec.or.th](https://www.sec.or.th/TH/Documents/OneReport/OneReport-ESG.pdf)
+- The SEC's One Report replaced separate annual filings for listed companies from 2022. Source: [tilleke.com](https://www.tilleke.com/insights/thailands-sec-unifies-annual-report-listed-companies/35/)
 
 **Common Shade's reading, not the sources':** In Thailand, the rules read here shape what companies report, and a certification rewards social responsibility in industry; spending is voluntary.
 
@@ -268,6 +271,43 @@ Developments in Thailand tracked on Signals, newest first, with the furthest ste
 - [Thailand combines its two energy-saving labels into one](https://beattheheat.asia/signals/#sig-thailand-label-no5-merged-2026) Adopted, original checked · latest development 16 January 2026
 
 [All 6 for Thailand on Signals](https://beattheheat.asia/signals/?place=thailand) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+
+## What’s still missing here
+
+Gaps in the sources read so far for Chiang Mai. Each describes the record, not the city.
+
+- **What a checked study says heat costs here.** No checked estimate found yet for this city.
+- **Already at work here.** Not found yet: the heat network lists no organisation whose work is in this city. This describes the list, not the city.
+
+Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+
+[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+
+Does this page feel right for Chiang Mai?
+
+If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+
+## Sources & data credits
+
+Each source and data credit linked on this page, with its full title. Inline citations name the publisher only.
+
+Show every source and credit
+
+- [The Star, 2026: Chiangmai set for 40 deg C days](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/05/03/thailands-chiangmai-set-for-40-deg-c-days-while-heavy-rainfall-expected-in-phuket-krabi) thestar.com.my
+- [NOAA Global Surface Summary of the Day (GSOD), station gsod:48327099999](https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-summary-of-the-day&stations=48327099999&dataTypes=MAX,MIN&startDate=1991-01-01&endDate=2025-12-31&units=metric&format=json&includeStationName=true&includeStationLocation=1) ncei.noaa.gov
+- [Open-Meteo Historical Weather API, ERA5-Land reanalysis (Copernicus Climate Change Service)](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
+- [terms](https://open-meteo.com/en/license) open-meteo.com
+- [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
+- [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) openstreetmap.org
+- [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/18.79/98.98) openstreetmap.org
+- [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
+- [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
+- [The Star, 2026](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/01/chiang-mai-set-for-disaster-declaration-after-four-days-of-soaring-pm25-levels) thestar.com.my
+- [Securities and Exchange Commission, Thailand, 2022](https://www.sec.or.th/TH/Documents/OneReport/OneReport-ESG.pdf) sec.or.th
+- [Tilleke &amp; Gibbins, 2021](https://www.tilleke.com/insights/thailands-sec-unifies-annual-report-listed-companies/35/) tilleke.com
+
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
 
 ---
 Human edition: https://beattheheat.asia/cities/chiangmai/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

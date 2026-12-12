@@ -7,20 +7,19 @@ licence: CC BY 4.0
 
 > Where South Asia’s first heat action plan began, and where its results were measured. Heat plan: heat plan in force.
 
-# Extreme heat in Ahmedabad: plans, cycles and who is at work
+City dossier · India
+
+# Ahmedabad
+
+Heat plan in force
+
+Where South Asia’s first heat action plan began, and where its results were measured. The evidence read here ties 3 vicious cycles to Ahmedabad: the overwhelmed-clinic loop, the poverty–heat trap, the invisible-deaths loop.
+
+**Heat type:** Dry heat before the monsoon, then humid heat during it. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+
+[Open on interactive map](https://beattheheat.asia/story/#city-ahmedabad)[Atlas view](https://beattheheat.asia/atlas/#city-ahmedabad)[City deep dive](https://beattheheat.asia/cities/ahmedabad/who-is-doing-what/)
 
 **Watch: Heat in Ahmedabad, in 25 seconds** · 0:23 · narrated, with captions
-
-Where South Asia’s first heat action plan began, and where its results were measured. Heat plan: heat plan in force.
-
-[Open the interactive map](https://beattheheat.asia/story/#explore)
-[Where this happens: Ahmedabad on the Atlas](https://beattheheat.asia/atlas/#city-ahmedabad)**Heat type:** Dry heat before the monsoon, then humid heat during it. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
-
-## Heat action plan: Heat plan in force
-
-Ahmedabad launched South Asia’s first heat action plan in 2013, after a 2010 heatwave caused an estimated 1,344 excess deaths. An estimated 1,190 deaths a year were later avoided.
-
-Sources: [Hess et al., Journal of Environmental and Public Health, 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/)
 
 ## Heat today and the next three days
 
@@ -40,15 +39,13 @@ Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about 
 
 The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-ahmedabad). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
-## Heat over time, 1991 to 2025
+## The heat action plan
 
-No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
+Ahmedabad launched South Asia’s first heat action plan in 2013, after a 2010 heatwave caused an estimated 1,344 excess deaths. An estimated 1,190 deaths a year were later avoided.
+
+Sources: [Hess et al., Journal of Environmental and Public Health, 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/)
 
 ## What heat costs here, and what could be done
-
-### What a checked study says heat costs here
-
-No checked estimate found yet for this city.
 
 ### What could be done
 
@@ -76,11 +73,11 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- **Rain in the last 30 days:** 0 mm Modelled for one point; showers vary from street to street.
-- **Reference evapotranspiration, last 7 days:** 25.9 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- **Highest vapour pressure deficit, last 7 days:** 3.37 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
-- **Soil moisture in the top metre:** 0.218 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- **River flow at the nearest model river cell:** 1.12 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
+- Rain in the last 30 days0 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days25.9 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days3.37 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.218 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell1.12 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
 Weather to 11 December 2026; soil moisture for 11 December 2026 (it is published a few days behind); river flow for 12 December 2026.
 
@@ -102,11 +99,21 @@ Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms]
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Ahmedabad. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-- Drinking water points: **1** (amenity=drinking_water or water_point)
-- Public toilets: **29** (amenity=toilets)
-- Shelters: **1** (amenity=shelter)
-- Parks: **80** (leisure=park)
-- Hospitals and clinics: **451** (amenity=hospital or clinic)
+- Drinking water points1
+- Public toilets29
+- Shelters1
+- Parks80
+- Hospitals and clinics451
+
+Data source & OpenStreetMap tags
+
+- Drinking water points: amenity=drinking_water or water_point
+- Public toilets: amenity=toilets
+- Shelters: amenity=shelter
+- Parks: leisure=park
+- Hospitals and clinics: amenity=hospital or clinic
+
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
 Map as of 6 December 2026, within 5 km of the centre.
 
@@ -128,25 +135,27 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 
 ### [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic)
 
-The plan prepared hospitals and warned the public before heat peaked. Source: [Hess et al., Journal of Environmental and Public Health, 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/)
+- Heatstroke and heat exhaustion [Heat action plans](https://beattheheat.asia/actions/#hap) (between Heatstroke and heat exhaustion and Health systems overwhelmed)
+
+The plan prepared hospitals and warned the public before heat peaked. Source: [ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/)
 
 Heat illness floods clinics. Overwhelmed clinics treat people later, and more cases become severe. [Follow it on the map](https://beattheheat.asia/story/#loop-clinic).
 
 ### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
 
-Up to three-quarters of India’s workforce depends on heat-exposed work. Source: [World Bank, 2022, reported by Down To Earth](https://www.downtoearth.org.in/climate-change/heatwaves-in-india-could-soon-break-human-survivability-limit-says-world-bank-analysis-86431)
+- Informal workers can’t stop work [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (between Informal workers can’t stop work and Heatstroke and heat exhaustion)
+
+Up to three-quarters of India’s workforce depends on heat-exposed work. Source: [downtoearth.org.in](https://www.downtoearth.org.in/climate-change/heatwaves-in-india-could-soon-break-human-survivability-limit-says-world-bank-analysis-86431)
 
 People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable. [Follow it on the map](https://beattheheat.asia/story/#loop-poverty).
 
 ### [The invisible-deaths loop](https://beattheheat.asia/loops/#invisible)
 
+- Heat deaths [Count every heat death](https://beattheheat.asia/actions/#countdeaths) (between Heat deaths and Heat deaths under-recorded)
+
 As in most countries, heat deaths are hard to count, which makes the case for prevention harder to see.
 
 Heat deaths go uncounted, so heat protection goes unfunded, so more people die uncounted. [Follow it on the map](https://beattheheat.asia/story/#loop-invisible).
-
-Does this page feel right for Ahmedabad?
-
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
 
 ## Who heat hits hardest here
 
@@ -161,7 +170,7 @@ If something is missing or not quite right, [please tell us](https://beattheheat
 
 [Ahmedabad’s heat action plan](https://beattheheat.asia/worked-plans/#ahmedabad) (Ahmedabad, India, 2013 onwards)
 
-City deep dive[Ahmedabad: who is doing what about heat?](https://beattheheat.asia/cities/ahmedabad/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
+City deep dive [Ahmedabad: who is doing what about heat?](https://beattheheat.asia/cities/ahmedabad/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
 
 ## Already at work here
 
@@ -273,20 +282,20 @@ No record names this city; these are listed for India as a whole. Companies desc
 The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 5 of the 14 newest pages name Ahmedabad.
 
 - [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
-- Passive envelope, Roof trials in informal settlements: In a field study in Ahmedabad's informal settlements, a translucent Airlite ventilation roof made homes hotter than plain tin and asbestos roofs, while an insulated modular roof kept them cooler: what works depends on the roof it goes on. Source: [Vellingiri et al., 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7227734/)
+- Passive envelope, Roof trials in informal settlements: In a field study in Ahmedabad's informal settlements, a translucent Airlite ventilation roof made homes hotter than plain tin and asbestos roofs, while an insulated modular roof kept them cooler: what works depends on the roof it goes on. Source: [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC7227734/)
 
 - [A Livable Future, read for action](https://beattheheat.asia/a-livable-future/)
-- Ahmedabad has kept a heat action plan with authority across departments since 2013. The report says it is estimated to have cut peak-heat mortality by 47% and saved 2,380 lives in its first two years, citing a pilot evaluation (Hess and others, 2018). Source: [World Bank, 2026](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
-- Dhaka North appointed a Chief Heat Officer, a step the report sets beside Ahmedabad's. Source: [World Bank, 2026](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
+- Ahmedabad has kept a heat action plan with authority across departments since 2013. The report says it is estimated to have cut peak-heat mortality by 47% and saved 2,380 lives in its first two years, citing a pilot evaluation (Hess and others, 2018). Source: [documents.worldbank.org](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
+- Dhaka North appointed a Chief Heat Officer, a step the report sets beside Ahmedabad's. Source: [documents.worldbank.org](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
 
 - [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)
-- A process that repeats. Assessment is not done once: each hot season is a chance to take stock of harm and refine the response. Ahmedabad prepared a detailed plan, then revisited and improved it in later years. Source: [World Bank (City Climate Finance Gap Fund), 2026](https://documents.worldbank.org/curated/en/099031726234541428/pdf/P505939-032b4045-c67e-4040-888a-da710e1d9f76.pdf)
+- A process that repeats. Assessment is not done once: each hot season is a chance to take stock of harm and refine the response. Ahmedabad prepared a detailed plan, then revisited and improved it in later years. Source: [documents.worldbank.org](https://documents.worldbank.org/curated/en/099031726234541428/pdf/P505939-032b4045-c67e-4040-888a-da710e1d9f76.pdf)
 
 - [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/)
-- It recalls that India's first heat action plan followed a 2010 heatwave in Ahmedabad that brought a 43% increase in mortality. Source: [World Economic Forum, with Allianz, 2025](https://reports.weforum.org/docs/WEF_Insuring_Against_Extreme_Heat_Navigating_Risks_in_a_Warming_World_2025.pdf)
+- It recalls that India's first heat action plan followed a 2010 heatwave in Ahmedabad that brought a 43% increase in mortality. Source: [reports.weforum.org](https://reports.weforum.org/docs/WEF_Insuring_Against_Extreme_Heat_Navigating_Risks_in_a_Warming_World_2025.pdf)
 
 - [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
-- It names Ahmedabad's heat action plan, introduced in 2013, as averting an estimated 1,190 heat-related deaths a year in the city. Source: [United Nations Economic and Social Commission for Asia and the Pacific (ESCAP), 2025](https://repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download)
+- It names Ahmedabad's heat action plan, introduced in 2013, as averting an estimated 1,190 heat-related deaths a year in the city. Source: [repository.unescap.org](https://repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download)
 
 ## Company giving rules in India
 
@@ -294,8 +303,8 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Kind of rule, as Common Shade reads it:** A share of profit, by law, under the Companies Act
 
-- Schedule VII of the Companies Act lists the activities CSR money can fund. They include preventive health care, sanitation and safe drinking water; environmental sustainability, ecological balance and agroforestry; rural development and slum area development; and disaster management, including relief, rehabilitation and reconstruction. Source: [ca2013.com, 2024](https://ca2013.com/?p=1551)
-- The 2021 amendment rules say who can carry out CSR work for a company: the company itself, or an implementing agency such as a registered trust, society or section 8 company, which registers with Form CSR-1. Source: [Ministry of Corporate Affairs, India, 2021](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf)
+- Schedule VII of the Companies Act lists the activities CSR money can fund. They include preventive health care, sanitation and safe drinking water; environmental sustainability, ecological balance and agroforestry; rural development and slum area development; and disaster management, including relief, rehabilitation and reconstruction. Source: [ca2013.com](https://ca2013.com/?p=1551)
+- The 2021 amendment rules say who can carry out CSR work for a company: the company itself, or an implementing agency such as a registered trust, society or section 8 company, which registers with Form CSR-1. Source: [ca2013.com](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf)
 
 **Common Shade's reading, not the sources':** In India, heat protection is eligible through several Schedule VII items rather than one. A State Disaster Management Authority, which often leads the heat action plan, can be a CSR partner.
 
@@ -315,6 +324,55 @@ Developments in India tracked on Signals, newest first, with the furthest step e
 - [India adds heatwaves to its notified natural calamities](https://beattheheat.asia/signals/#sig-india-heatwave-calamity-2026) Adopted, not verified · latest development August 2026
 
 [All 25 for India on Signals](https://beattheheat.asia/signals/?place=india) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+
+## What’s still missing here
+
+Gaps in the sources read so far for Ahmedabad. Each describes the record, not the city.
+
+- **What a checked study says heat costs here.** No checked estimate found yet for this city.
+- **Heat over time.** No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
+
+Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+
+[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+
+Does this page feel right for Ahmedabad?
+
+If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+
+## Sources & data credits
+
+Each source and data credit linked on this page, with its full title. Inline citations name the publisher only.
+
+Show every source and credit
+
+- [Hess et al., Journal of Environmental and Public Health, 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/) ncbi.nlm.nih.gov
+- [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
+- [terms](https://open-meteo.com/en/license) open-meteo.com
+- [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
+- [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) openstreetmap.org
+- [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/23.02/72.57) openstreetmap.org
+- [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
+- [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
+- [World Bank, 2022, reported by Down To Earth](https://www.downtoearth.org.in/climate-change/heatwaves-in-india-could-soon-break-human-survivability-limit-says-world-bank-analysis-86431) downtoearth.org.in
+- [Ahmedabad Municipal Corporation, with IIPH Gandhinagar and NRDC](https://www.nrdc.org/press-releases/new-evidence-shows-pioneering-heat-action-plan-helps-millions-avoid-killer-heat) nrdc.org
+- [All India Disaster Mitigation Institute (AIDMI)](https://aidmi.org/key-resources-on-extreme-heat-cooling/) aidmi.org
+- [IBISA](https://www.icmif.org/news_story/ibisa-launches-a-new-parametric-heat-index-product-in-india-to-protect-women-workers-from-heat-induced-wage-losses/) icmif.org
+- [C40 Cities](https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-joins-global-coalition-to-beat-extreme-heat-3786724) deccanherald.com
+- [Heat Resilience Action (HERA), formerly Climate Resilience for All](https://heranow.org/case-studies/india/) heranow.org
+- [Mahila Housing Trust](https://citizenmatters.in/new-cool-roof-solutions-heat-in-informal-settlements/) citizenmatters.in
+- [Natural Resources Defense Council (NRDC), India programme](https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf) nrdcindia.org
+- [Indian Institute of Public Health Gandhinagar](https://iiphg.edu.in/scientific-publications-heat-health-activities/) iiphg.edu.in
+- [Vellingiri et al., 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7227734/) pmc.ncbi.nlm.nih.gov
+- [World Bank, 2026](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf) documents.worldbank.org
+- [World Bank (City Climate Finance Gap Fund), 2026](https://documents.worldbank.org/curated/en/099031726234541428/pdf/P505939-032b4045-c67e-4040-888a-da710e1d9f76.pdf) documents.worldbank.org
+- [World Economic Forum, with Allianz, 2025](https://reports.weforum.org/docs/WEF_Insuring_Against_Extreme_Heat_Navigating_Risks_in_a_Warming_World_2025.pdf) reports.weforum.org
+- [United Nations Economic and Social Commission for Asia and the Pacific (ESCAP), 2025](https://repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download) repository.unescap.org
+- [ca2013.com, 2024](https://ca2013.com/?p=1551) ca2013.com
+- [Ministry of Corporate Affairs, India, 2021](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf) ca2013.com
+
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
 
 ---
 Human edition: https://beattheheat.asia/cities/ahmedabad/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

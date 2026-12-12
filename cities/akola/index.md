@@ -7,18 +7,17 @@ licence: CC BY 4.0
 
 > A town in Vidarbha's dry interior, where summer heat above 45 °C brings orange alerts and heat stroke cases. Heat plan: no published city heat plan found.
 
-# Extreme heat in Akola: plans, cycles and who is at work
+City dossier · India
 
-A town in Vidarbha's dry interior, where summer heat above 45 °C brings orange alerts and heat stroke cases. Heat plan: no published city heat plan found.
+# Akola
 
-[Open the interactive map](https://beattheheat.asia/story/#explore)
-[Where this happens: Akola on the Atlas](https://beattheheat.asia/atlas/#city-akola)**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+No published city heat plan found
 
-## Heat action plan: No published city heat plan found
+A town in Vidarbha's dry interior, where summer heat above 45 °C brings orange alerts and heat stroke cases. The evidence read here ties one vicious cycle to Akola: the overwhelmed-clinic loop.
 
-No city heat action plan for Akola was found in the sources read. Akola is among the districts named in the Maharashtra State Heat Action Plan 2024, which covers 15 districts across Vidarbha, Marathwada and Khandesh. In April 2026 the state government issued standard operating procedures for its 15 high heat-risk districts. In May 2024, as temperatures rose, the district administration imposed orders under Section 144, citing the risk of heat stroke.
+**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
-Sources: [Maharashtra State Disaster Management Authority, 2024: Heat wave action plan](https://sdma.maharashtra.gov.in/en/heat-wave-action-plan/) · [Government of Maharashtra, 2024: Maharashtra State Heat Action Plan 2024 (Marathi)](https://cdnbbsr.s3waas.gov.in/s36143cc48107351648de16d8367dc5db4/uploads/2025/03/20250313742462885.pdf) · [Lokmat Times, 2026: Maharashtra heatwave alert: government issues advisory as Akola hits 44°C](https://www.lokmattimes.com/maharashtra/maharashtra-heatwave-alert-government-issues-advisory-as-akola-hits-44degc-amravati-438degc-solapur-432degc-a525/) · [Free Press Journal, 2024: Maharashtra heat wave: Section 144 imposed in Akola district amid heat stroke risk](https://www.freepressjournal.in/mumbai/maharashtra-heat-wave-section-144-imposed-in-akola-district-amid-heat-stroke-risk)
+[Open on interactive map](https://beattheheat.asia/story/#city-akola)[Atlas view](https://beattheheat.asia/atlas/#city-akola)
 
 ## Heat today and the next three days
 
@@ -38,15 +37,13 @@ Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about 
 
 The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-akola). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
-## Heat over time, 1991 to 2025
+## The heat action plan
 
-No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
+No city heat action plan for Akola was found in the sources read. Akola is among the districts named in the Maharashtra State Heat Action Plan 2024, which covers 15 districts across Vidarbha, Marathwada and Khandesh. In April 2026 the state government issued standard operating procedures for its 15 high heat-risk districts. In May 2024, as temperatures rose, the district administration imposed orders under Section 144, citing the risk of heat stroke.
+
+Sources: [Maharashtra State Disaster Management Authority, 2024: Heat wave action plan](https://sdma.maharashtra.gov.in/en/heat-wave-action-plan/) · [Government of Maharashtra, 2024: Maharashtra State Heat Action Plan 2024 (Marathi)](https://cdnbbsr.s3waas.gov.in/s36143cc48107351648de16d8367dc5db4/uploads/2025/03/20250313742462885.pdf) · [Lokmat Times, 2026: Maharashtra heatwave alert: government issues advisory as Akola hits 44°C](https://www.lokmattimes.com/maharashtra/maharashtra-heatwave-alert-government-issues-advisory-as-akola-hits-44degc-amravati-438degc-solapur-432degc-a525/) · [Free Press Journal, 2024: Maharashtra heat wave: Section 144 imposed in Akola district amid heat stroke risk](https://www.freepressjournal.in/mumbai/maharashtra-heat-wave-section-144-imposed-in-akola-district-amid-heat-stroke-risk)
 
 ## What heat costs here, and what could be done
-
-### What a checked study says heat costs here
-
-No checked estimate found yet for this city.
 
 ### What could be done
 
@@ -58,16 +55,20 @@ Actions that break the vicious cycles tied to this city, grouped by how soon the
 
 How the hot season has changed across Akola district, Maharashtra, from a gridded daily record checked against India Meteorological Department's own, and how it may change by 2041-2060. A district average, which describes the district, not a street or a household.
 
-Measure | Observed, 1991-2020, a year | Change across the record, 1981-2025 | By 2041-2060, SSP2-4.5 |
+Measure | Observed, 1991-2020, a year | Change across the record, 1981-2025 | By 2041-2060, SSP2-4.5 | 1991-2020 and 2041-2060 |
 Days over 40 °C, March to May | 51 days a year | +13 days | **+14 days**
-+3 to +18; 31 of 31 agree |
-Nights above 26 °C | Not shown: did not pass the check | | **+21 nights**
-+13 to +50; 31 of 31 agree |
++3 to +18; 31 of 31 agree | |
+Nights above 26 °C | – | – | **+21 nights**
++13 to +50; 31 of 31 agree | |
 Nights above 30 °C | 6 nights a year | -3 nights | **+14 nights**
-+6 to +24; 31 of 31 agree |
-Longest run of days over 40 °C, March to May | 26 days in a row | +12 days | |
++6 to +24; 31 of 31 agree | |
+Longest run of days over 40 °C, March to May | 26 days in a row | +12 days | – | |
 The hottest day of the year | 45.3 °C | +0.1 °C (not clear) | **+1.2 °C**
-+0.6 to +2.3; 31 of 31 agree |
++0.6 to +2.3; 31 of 31 agree | |
+
+the 1991-2020 level; the change by 2041-2060 (median), on the same scale. The change is from the models' own 1995-2014 average, so the two are not added.
+
+– Not shown: did not pass the check. Not computed for this measure. No projection is made for this measure.
 
 Boundaries are indicative. They are drawn to place the figures, not to settle any boundary. Not a forecast, a warning or advice.
 
@@ -83,23 +84,23 @@ What the outlook says, what El Niño has meant for heat in India, what the recor
 
 - El Niño Advisory: A strong-to-very strong El Niño is likely through January to March 2027 (remaining a greater than 81% chance). A very strong El Niño will likely peak in the next month or two, before weakening through the Northern Hemisphere spring.
 - A Pacific probability is not any town's chance of a heatwave, water shortage or flood.
-- The World Meteorological Organization says the strength of an El Niño does not by itself determine how severe its impacts are in any one country. Source: [World Meteorological Organization: El Niño set to become very strong, raising risks of extreme weather into 2027, 2026](https://wmo.int/news/media-centre/el-nino-set-become-very-strong-raising-risks-of-extreme-weather-2027)
+- The World Meteorological Organization says the strength of an El Niño does not by itself determine how severe its impacts are in any one country. Source: [World Meteorological Organization](https://wmo.int/news/media-centre/el-nino-set-become-very-strong-raising-risks-of-extreme-weather-2027)
 
 NOAA Climate Prediction Center, ENSO Diagnostic Discussion, issued 10 December 2026; next scheduled 14 January 2027. [El Niño, explained, with the latest outlook](https://beattheheat.asia/el-nino/).
 
 ### What El Niño has meant in India
 
-- In India's records for 1961 to 2013, most years with above-normal heatwave activity in April to June followed El Niño events; the same study also links heatwaves to the Indian Ocean and to dry soils. Source: [Rohini, Rajeevan and Srivastava (open access, PMC): On the Variability and Increasing Trends of Heat Waves over India (Scientific Reports, 2016), 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4872222/)
-- India's Ministry of Earth Sciences says El Niño has historically been associated with weaker summer monsoon rainfall over parts of the country, but is not the sole determinant. Source: [Press Information Bureau, Ministry of Earth Sciences, India: Earth Sciences Minister explains El Nino and its Monsoon impact in Lok Sabha reply, 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294888&lang=1&reg=3)
+- In India's records for 1961 to 2013, most years with above-normal heatwave activity in April to June followed El Niño events; the same study also links heatwaves to the Indian Ocean and to dry soils. Source: [pmc.ncbi.nlm.nih.gov](https://pmc.ncbi.nlm.nih.gov/articles/PMC4872222/)
+- India's Ministry of Earth Sciences says El Niño has historically been associated with weaker summer monsoon rainfall over parts of the country, but is not the sole determinant. Source: [pib.gov.in](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294888&lang=1&reg=3)
 
 ### What the record shows for Akola
 
-- Akola has seen temperatures of 46.9 °C under an orange alert for severe heatwave conditions (April 2026), and 47.2 °C in 2019. Sources: [News On AIR (All India Radio), 2026: Maharashtra: IMD issues orange alert for Akola, Amravati, Wardha amid rising temperatures](https://www.newsonair.gov.in/maharashtra-imd-issues-orange-alert-for-akola-amravati-wardha-amid-rising-temperatures/); [Free Press Journal, 2024: Maharashtra heat wave: Section 144 imposed in Akola district amid heat stroke risk](https://www.freepressjournal.in/mumbai/maharashtra-heat-wave-section-144-imposed-in-akola-district-amid-heat-stroke-risk)
-- In May 2026 more than 350 cases of heatstroke and heat-related illness were reported across Akola and Amravati, with outdoor workers among the worst affected. Source: [NewsX, 2026: Heatwave in Vidarbha: heatstroke cases in Akola and Amravati as temperatures cross 45C](https://www.newsx.com/regionals/heatwave-horror-in-vidarbha-over-350-heatstroke-cases-in-akola-amravati-labourer-dies-as-temperatures-cross-45c-217292/)
-- In April 2026 the state government issued standard operating procedures for its 15 high heat-risk districts. Source: [Lokmat Times, 2026: Maharashtra heatwave alert: government issues advisory as Akola hits 44°C](https://www.lokmattimes.com/maharashtra/maharashtra-heatwave-alert-government-issues-advisory-as-akola-hits-44degc-amravati-438degc-solapur-432degc-a525/)
-- Maharashtra's State Heat Action Plan 2024 names Vidarbha, Marathwada and Khandesh as the most vulnerable regions and 15 districts as high-risk, and includes cooling centres and reserved hospital beds. Source: [Maharashtra State Disaster Management Authority: Heat Wave Action Plan, 2025](https://sdma.maharashtra.gov.in/en/heat-wave-action-plan/)
-- The National Centre for Disease Control's advisory for summer 2026 asked state health departments to report heatstroke cases and deaths daily from 1 March, to consider public cooling and drinking water, and to use local death records for local warning thresholds. Source: [National Centre for Disease Control, Ministry of Health and Family Welfare: Advisory for State Health Departments for Summer 2026, 2026](https://ncdc.mohfw.gov.in/uploads/pdf/4.%20Heat%20wave%20advisory%20for%20State%20Health%20department_2026.pdf)
-- The National Disaster Management Authority's 2025 guidelines for cooling centres cover site selection in high-risk areas, retrofitting, and operations and maintenance. Sources: [National Disaster Management Authority, India (in the GHHIN library): Guidelines for Cooling Centers, 2025](https://heathealth.info/wp-content/uploads/NDMA-Cooling-centre-guidelines.pdf); [Natural Resources Defense Council (NRDC): Extreme Heat in India: A Review of the Evolving Policy and Practice Landscape, 2026](https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf)
+- Akola has seen temperatures of 46.9 °C under an orange alert for severe heatwave conditions (April 2026), and 47.2 °C in 2019. Sources: [News On AIR (All India Radio), 2026](https://www.newsonair.gov.in/maharashtra-imd-issues-orange-alert-for-akola-amravati-wardha-amid-rising-temperatures/); [Free Press Journal, 2024](https://www.freepressjournal.in/mumbai/maharashtra-heat-wave-section-144-imposed-in-akola-district-amid-heat-stroke-risk)
+- In May 2026 more than 350 cases of heatstroke and heat-related illness were reported across Akola and Amravati, with outdoor workers among the worst affected. Source: [NewsX, 2026](https://www.newsx.com/regionals/heatwave-horror-in-vidarbha-over-350-heatstroke-cases-in-akola-amravati-labourer-dies-as-temperatures-cross-45c-217292/)
+- In April 2026 the state government issued standard operating procedures for its 15 high heat-risk districts. Source: [Lokmat Times, 2026](https://www.lokmattimes.com/maharashtra/maharashtra-heatwave-alert-government-issues-advisory-as-akola-hits-44degc-amravati-438degc-solapur-432degc-a525/)
+- Maharashtra's State Heat Action Plan 2024 names Vidarbha, Marathwada and Khandesh as the most vulnerable regions and 15 districts as high-risk, and includes cooling centres and reserved hospital beds. Source: [Maharashtra State Disaster Management Authority](https://sdma.maharashtra.gov.in/en/heat-wave-action-plan/)
+- The National Centre for Disease Control's advisory for summer 2026 asked state health departments to report heatstroke cases and deaths daily from 1 March, to consider public cooling and drinking water, and to use local death records for local warning thresholds. Source: [ncdc.mohfw.gov.in](https://ncdc.mohfw.gov.in/uploads/pdf/4.%20Heat%20wave%20advisory%20for%20State%20Health%20department_2026.pdf)
+- The National Disaster Management Authority's 2025 guidelines for cooling centres cover site selection in high-risk areas, retrofitting, and operations and maintenance. Sources: [heathealth.info](https://heathealth.info/wp-content/uploads/NDMA-Cooling-centre-guidelines.pdf); [Natural Resources Defense Council (NRDC)](https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf)
 
 Common Shade's reading
 
@@ -114,8 +115,8 @@ Questions drawn from the lines above, for city and district teams, health worker
 
 ### Where warnings come from
 
-- The India Meteorological Department publishes district-wise warnings, and its regional centres in Nagpur and Mumbai publish forecasts for Maharashtra. Sources: [India Meteorological Department: District-wise warnings, 2026](https://mausam.imd.gov.in/responsive/districtWiseWarningGIS.php); [India Meteorological Department: Regional Meteorological Centre, Nagpur, 2026](https://mausam.imd.gov.in/nagpur/); [India Meteorological Department: Regional Meteorological Centre, Mumbai, 2026](https://mausam.imd.gov.in/mumbai/)
-- IMD releases its seasonal outlooks for the hot season between March and May. Source: [Natural Resources Defense Council (NRDC): Extreme Heat in India: A Review of the Evolving Policy and Practice Landscape, 2026](https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf)
+- The India Meteorological Department publishes district-wise warnings, and its regional centres in Nagpur and Mumbai publish forecasts for Maharashtra. Sources: [India Meteorological Department](https://mausam.imd.gov.in/responsive/districtWiseWarningGIS.php); [India Meteorological Department (2)](https://mausam.imd.gov.in/nagpur/); [India Meteorological Department (3)](https://mausam.imd.gov.in/mumbai/)
+- IMD releases its seasonal outlooks for the hot season between March and May. Source: [Natural Resources Defense Council (NRDC)](https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf)
 
 El Niño is context for preparing months ahead, never the trigger for local action: act on IMD's district warnings and the local plan. [The full guide for India's smaller cities](https://beattheheat.asia/el-nino-and-cities/).
 
@@ -137,11 +138,11 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- **Rain in the last 30 days:** 0 mm Modelled for one point; showers vary from street to street.
-- **Reference evapotranspiration, last 7 days:** 27.3 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- **Highest vapour pressure deficit, last 7 days:** 3.63 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
-- **Soil moisture in the top metre:** 0.4 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- **River flow at the nearest model river cell:** 0.07 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
+- Rain in the last 30 days0 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days27.3 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days3.63 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.4 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell0.07 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
 Weather to 11 December 2026; soil moisture for 11 December 2026 (it is published a few days behind); river flow for 12 December 2026.
 
@@ -163,11 +164,21 @@ Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms]
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Akola. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-- Drinking water points: **0** (amenity=drinking_water or water_point)
-- Public toilets: **1** (amenity=toilets)
-- Shelters: **0** (amenity=shelter)
-- Parks: **5** (leisure=park)
-- Hospitals and clinics: **150** (amenity=hospital or clinic)
+- Drinking water points0
+- Public toilets1
+- Shelters0
+- Parks5
+- Hospitals and clinics150
+
+Data source & OpenStreetMap tags
+
+- Drinking water points: amenity=drinking_water or water_point
+- Public toilets: amenity=toilets
+- Shelters: amenity=shelter
+- Parks: leisure=park
+- Hospitals and clinics: amenity=hospital or clinic
+
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
 Map as of 6 December 2026, within 5 km of the centre.
 
@@ -189,27 +200,15 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 
 ### [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic)
 
-In May 2026 more than 350 cases of heatstroke and heat-related illness were reported across Akola and Amravati, with outdoor workers among the worst affected. Source: [NewsX, 2026: Heatwave in Vidarbha: heatstroke cases in Akola and Amravati as temperatures cross 45C](https://www.newsx.com/regionals/heatwave-horror-in-vidarbha-over-350-heatstroke-cases-in-akola-amravati-labourer-dies-as-temperatures-cross-45c-217292/)
+- Heatstroke and heat exhaustion [Heat action plans](https://beattheheat.asia/actions/#hap) (between Heatstroke and heat exhaustion and Health systems overwhelmed)
+
+In May 2026 more than 350 cases of heatstroke and heat-related illness were reported across Akola and Amravati, with outdoor workers among the worst affected. Source: [NewsX, 2026](https://www.newsx.com/regionals/heatwave-horror-in-vidarbha-over-350-heatstroke-cases-in-akola-amravati-labourer-dies-as-temperatures-cross-45c-217292/)
 
 Heat illness floods clinics. Overwhelmed clinics treat people later, and more cases become severe. [Follow it on the map](https://beattheheat.asia/story/#loop-clinic).
-
-Does this page feel right for Akola?
-
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
 
 ## Who heat hits hardest here
 
 - [Workers in heat-exposed jobs](https://beattheheat.asia/who-is-at-risk/#workers)
-
-## Heat action plans on file
-
-The [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) has no verified document for Akola itself yet. It holds 2 state-level plans for Maharashtra, which cover the city: [see the Maharashtra plans](https://beattheheat.asia/resources/heat-action-plans/india/?state=Maharashtra&level=state).
-
-## Already at work here
-
-Not found yet: the heat network lists no organisation whose work is in this city. This describes the list, not the city. [The heat network](https://beattheheat.asia/heat-network/)
-
-Listing does not imply partnership, affiliation or endorsement.
 
 ## The national picture
 
@@ -220,8 +219,8 @@ Plans and law, warnings, rules for heat at work, cooling, money and other cities
 The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 1 of the 14 newest pages name Akola. Each new page is shown, with what it says, or does not yet say, about this city, its region and its state. A line that names the state or the country is about a wider area, not this city.
 
 - [From seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)
-- In a field study of weather-based crop insurance in Maharashtra, farmers ranked delay in getting the claim amount (46.66%) among their main constraints, and 73.33% said they lacked trust in the insurance companies. Source: [IJAEES (Peer-Reviewed Field Evaluation), 2024](https://www.extensionjournal.com/article/view/712/7-6-36)
-- Answering in Parliament in July 2026, the agriculture ministry listed Rs. 223.24 crore of PMFBY claims pending in Maharashtra, for crop damage caused by heavy rainfall, drought and hailstorms. Source: [Lok Sabha / Ministry of Agriculture & Farmers Welfare, India, 2026](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS25_tpFUNy.pdf?source=lsapps)
+- In a field study of weather-based crop insurance in Maharashtra, farmers ranked delay in getting the claim amount (46.66%) among their main constraints, and 73.33% said they lacked trust in the insurance companies. Source: [extensionjournal.com](https://www.extensionjournal.com/article/view/712/7-6-36)
+- Answering in Parliament in July 2026, the agriculture ministry listed Rs. 223.24 crore of PMFBY claims pending in Maharashtra, for crop damage caused by heavy rainfall, drought and hailstorms. Source: [sansad.in](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS25_tpFUNy.pdf?source=lsapps)
 
 Not found yet: the checked lines on these pages do not name Akola, Vidarbha or Maharashtra. This describes the pages, not the place. [The cooling trap](https://beattheheat.asia/understand/cooling-trap/) · [Heat and security](https://beattheheat.asia/heat-and-security/) · [Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/) · [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/) · [Public finance and procurement](https://beattheheat.asia/fund/public-finance/) · [Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/) · [Private capital and markets](https://beattheheat.asia/fund/private-capital/) · [A Livable Future, read for action](https://beattheheat.asia/a-livable-future/) · [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/) · [How heat harms health, read for action](https://beattheheat.asia/heat-health-risks/) · [Cooling India, read for action](https://beattheheat.asia/cooling-investment-india/) · [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/) · [Rising heat across Asia and the Pacific, read for action](https://beattheheat.asia/rising-heat-rising-risk/)
 
@@ -231,8 +230,8 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Kind of rule, as Common Shade reads it:** A share of profit, by law, under the Companies Act
 
-- Schedule VII of the Companies Act lists the activities CSR money can fund. They include preventive health care, sanitation and safe drinking water; environmental sustainability, ecological balance and agroforestry; rural development and slum area development; and disaster management, including relief, rehabilitation and reconstruction. Source: [ca2013.com, 2024](https://ca2013.com/?p=1551)
-- The 2021 amendment rules say who can carry out CSR work for a company: the company itself, or an implementing agency such as a registered trust, society or section 8 company, which registers with Form CSR-1. Source: [Ministry of Corporate Affairs, India, 2021](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf)
+- Schedule VII of the Companies Act lists the activities CSR money can fund. They include preventive health care, sanitation and safe drinking water; environmental sustainability, ecological balance and agroforestry; rural development and slum area development; and disaster management, including relief, rehabilitation and reconstruction. Source: [ca2013.com](https://ca2013.com/?p=1551)
+- The 2021 amendment rules say who can carry out CSR work for a company: the company itself, or an implementing agency such as a registered trust, society or section 8 company, which registers with Form CSR-1. Source: [ca2013.com](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf)
 
 **Common Shade's reading, not the sources':** In India, heat protection is eligible through several Schedule VII items rather than one. A State Disaster Management Authority, which often leads the heat action plan, can be a CSR partner.
 
@@ -252,6 +251,59 @@ Developments in India tracked on Signals, newest first, with the furthest step e
 - [India adds heatwaves to its notified natural calamities](https://beattheheat.asia/signals/#sig-india-heatwave-calamity-2026) Adopted, not verified · latest development August 2026
 
 [All 25 for India on Signals](https://beattheheat.asia/signals/?place=india) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+
+## What’s still missing here
+
+Gaps in the sources read so far for Akola. Each describes the record, not the city.
+
+- **What a checked study says heat costs here.** No checked estimate found yet for this city.
+- **Heat over time.** No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
+- **Already at work here.** Not found yet: the heat network lists no organisation whose work is in this city. This describes the list, not the city.
+- **Heat action plans on file.** The [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) has no verified document for Akola itself yet. It holds 2 state-level plans for Maharashtra, which cover the city: [see the Maharashtra plans](https://beattheheat.asia/resources/heat-action-plans/india/?state=Maharashtra&level=state).
+
+Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+
+[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+
+Does this page feel right for Akola?
+
+If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+
+## Sources & data credits
+
+Each source and data credit linked on this page, with its full title. Inline citations name the publisher only.
+
+Show every source and credit
+
+- [Maharashtra State Disaster Management Authority, 2024: Heat wave action plan](https://sdma.maharashtra.gov.in/en/heat-wave-action-plan/) sdma.maharashtra.gov.in
+- [Government of Maharashtra, 2024: Maharashtra State Heat Action Plan 2024 (Marathi)](https://cdnbbsr.s3waas.gov.in/s36143cc48107351648de16d8367dc5db4/uploads/2025/03/20250313742462885.pdf) cdnbbsr.s3waas.gov.in
+- [Lokmat Times, 2026: Maharashtra heatwave alert: government issues advisory as Akola hits 44°C](https://www.lokmattimes.com/maharashtra/maharashtra-heatwave-alert-government-issues-advisory-as-akola-hits-44degc-amravati-438degc-solapur-432degc-a525/) lokmattimes.com
+- [Free Press Journal, 2024: Maharashtra heat wave: Section 144 imposed in Akola district amid heat stroke risk](https://www.freepressjournal.in/mumbai/maharashtra-heat-wave-section-144-imposed-in-akola-district-amid-heat-stroke-risk) freepressjournal.in
+- [World Meteorological Organization: El Niño set to become very strong, raising risks of extreme weather into 2027, 2026](https://wmo.int/news/media-centre/el-nino-set-become-very-strong-raising-risks-of-extreme-weather-2027) wmo.int
+- [Rohini, Rajeevan and Srivastava (open access, PMC): On the Variability and Increasing Trends of Heat Waves over India (Scientific Reports, 2016), 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4872222/) pmc.ncbi.nlm.nih.gov
+- [Press Information Bureau, Ministry of Earth Sciences, India: Earth Sciences Minister explains El Nino and its Monsoon impact in Lok Sabha reply, 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294888&lang=1&reg=3) pib.gov.in
+- [News On AIR (All India Radio), 2026: Maharashtra: IMD issues orange alert for Akola, Amravati, Wardha amid rising temperatures](https://www.newsonair.gov.in/maharashtra-imd-issues-orange-alert-for-akola-amravati-wardha-amid-rising-temperatures/) newsonair.gov.in
+- [NewsX, 2026: Heatwave in Vidarbha: heatstroke cases in Akola and Amravati as temperatures cross 45C](https://www.newsx.com/regionals/heatwave-horror-in-vidarbha-over-350-heatstroke-cases-in-akola-amravati-labourer-dies-as-temperatures-cross-45c-217292/) newsx.com
+- [National Centre for Disease Control, Ministry of Health and Family Welfare: Advisory for State Health Departments for Summer 2026, 2026](https://ncdc.mohfw.gov.in/uploads/pdf/4.%20Heat%20wave%20advisory%20for%20State%20Health%20department_2026.pdf) ncdc.mohfw.gov.in
+- [National Disaster Management Authority, India (in the GHHIN library): Guidelines for Cooling Centers, 2025](https://heathealth.info/wp-content/uploads/NDMA-Cooling-centre-guidelines.pdf) heathealth.info
+- [Natural Resources Defense Council (NRDC): Extreme Heat in India: A Review of the Evolving Policy and Practice Landscape, 2026](https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf) nrdcindia.org
+- [India Meteorological Department: District-wise warnings, 2026](https://mausam.imd.gov.in/responsive/districtWiseWarningGIS.php) mausam.imd.gov.in
+- [India Meteorological Department: Regional Meteorological Centre, Nagpur, 2026](https://mausam.imd.gov.in/nagpur/) mausam.imd.gov.in
+- [India Meteorological Department: Regional Meteorological Centre, Mumbai, 2026](https://mausam.imd.gov.in/mumbai/) mausam.imd.gov.in
+- [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
+- [terms](https://open-meteo.com/en/license) open-meteo.com
+- [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
+- [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) openstreetmap.org
+- [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/20.7/77) openstreetmap.org
+- [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
+- [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
+- [IJAEES (Peer-Reviewed Field Evaluation), 2024](https://www.extensionjournal.com/article/view/712/7-6-36) extensionjournal.com
+- [Lok Sabha / Ministry of Agriculture &amp; Farmers Welfare, India, 2026](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS25_tpFUNy.pdf?source=lsapps) sansad.in
+- [ca2013.com, 2024](https://ca2013.com/?p=1551) ca2013.com
+- [Ministry of Corporate Affairs, India, 2021](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf) ca2013.com
+
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
 
 ---
 Human edition: https://beattheheat.asia/cities/akola/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

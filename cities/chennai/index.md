@@ -7,18 +7,17 @@ licence: CC BY 4.0
 
 > One of India’s hottest and most humid big cities, where homes stay hot long after sunset. Heat plan: parts in place, no full plan found.
 
-# Extreme heat in Chennai: plans, cycles and who is at work
+City dossier · India
 
-One of India’s hottest and most humid big cities, where homes stay hot long after sunset. Heat plan: parts in place, no full plan found.
+# Chennai
 
-[Open the interactive map](https://beattheheat.asia/story/#explore)
-[Where this happens: Chennai on the Atlas](https://beattheheat.asia/atlas/#city-chennai)**Heat type:** Mostly humid coastal heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+Parts in place, no full plan found
 
-## Heat action plan: Parts in place, no full plan found
+One of India’s hottest and most humid big cities, where homes stay hot long after sunset. The evidence read here ties 3 vicious cycles to Chennai: the sleepless-nights loop, the overwhelmed-clinic loop, the poverty–heat trap.
 
-In 2025 Tamil Nadu began preparing heatwave action plans for its major cities, including Chennai. In July 2026 the Greater Chennai Corporation and the Council on Energy, Environment and Water agreed to set up a unit to identify and prioritise heat measures across heat-vulnerable wards and zones. No published city heat action plan found.
+**Heat type:** Mostly humid coastal heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
-Sources: [DT Next, 2025: Tamil Nadu readies heatwave action plan](https://www.dtnext.in/news/tamilnadu/as-summer-approaches-tamil-nadu-readies-heatwave-action-plan-to-prevent-deaths-823240) · [DT Next, 2026: GCC partners with CEEW to boost city's extreme heat resilience](https://www.dtnext.in/amp/story/news/chennai/gcc-partners-with-ceew-to-boost-citys-extreme-heat-resilience)
+[Open on interactive map](https://beattheheat.asia/story/#city-chennai)[Atlas view](https://beattheheat.asia/atlas/#city-chennai)[City deep dive](https://beattheheat.asia/cities/chennai/who-is-doing-what/)
 
 ## Heat today and the next three days
 
@@ -37,6 +36,12 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
 The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-chennai). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+
+## The heat action plan
+
+In 2025 Tamil Nadu began preparing heatwave action plans for its major cities, including Chennai. In July 2026 the Greater Chennai Corporation and the Council on Energy, Environment and Water agreed to set up a unit to identify and prioritise heat measures across heat-vulnerable wards and zones. No published city heat action plan found.
+
+Sources: [DT Next, 2025: Tamil Nadu readies heatwave action plan](https://www.dtnext.in/news/tamilnadu/as-summer-approaches-tamil-nadu-readies-heatwave-action-plan-to-prevent-deaths-823240) · [DT Next, 2026: GCC partners with CEEW to boost city's extreme heat resilience](https://www.dtnext.in/amp/story/news/chennai/gcc-partners-with-ceew-to-boost-citys-extreme-heat-resilience)
 
 ## Heat over time, 1991 to 2025
 
@@ -111,10 +116,6 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 ## What heat costs here, and what could be done
 
-### What a checked study says heat costs here
-
-No checked estimate found yet for this city.
-
 ### What could be done
 
 Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
@@ -141,11 +142,11 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- **Rain in the last 30 days:** 64.2 mm Modelled for one point; showers vary from street to street.
-- **Reference evapotranspiration, last 7 days:** 30.4 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- **Highest vapour pressure deficit, last 7 days:** 2.08 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
-- **Soil moisture in the top metre:** 0.221 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- **River flow at the nearest model river cell:** Not available The nearest cell in a global river model, which may not be the river a city draws its water from.
+- Rain in the last 30 days64.2 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days30.4 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days2.08 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.221 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cellNot availableThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
 Weather to 11 December 2026; soil moisture for 11 December 2026 (it is published a few days behind); river flow for 12 December 2026.
 
@@ -167,11 +168,21 @@ Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms]
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Chennai. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-- Drinking water points: **15** (amenity=drinking_water or water_point)
-- Public toilets: **50** (amenity=toilets)
-- Shelters: **57** (amenity=shelter)
-- Parks: **111** (leisure=park)
-- Hospitals and clinics: **332** (amenity=hospital or clinic)
+- Drinking water points15
+- Public toilets50
+- Shelters57
+- Parks111
+- Hospitals and clinics332
+
+Data source & OpenStreetMap tags
+
+- Drinking water points: amenity=drinking_water or water_point
+- Public toilets: amenity=toilets
+- Shelters: amenity=shelter
+- Parks: leisure=park
+- Hospitals and clinics: amenity=hospital or clinic
+
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
 Map as of 6 December 2026, within 5 km of the centre.
 
@@ -193,40 +204,38 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 
 ### [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep)
 
-In 50 low- and middle-income homes tracked from October 2025 to April 2026, indoor temperatures rarely fell below 31 °C and often stayed above 34 °C for hours after sunset. Source: [Down To Earth, 2026](https://www.downtoearth.org.in/climate-change/new-study-sheds-light-on-indoor-nighttime-heat-retention-in-indian-homes)
+- Sleepless hot nights [Cool nights and support](https://beattheheat.asia/actions/#coolnights) (between Sleepless hot nights and Mental health suffers)
+
+In 50 low- and middle-income homes tracked from October 2025 to April 2026, indoor temperatures rarely fell below 31 °C and often stayed above 34 °C for hours after sunset. Source: [downtoearth.org.in](https://www.downtoearth.org.in/climate-change/new-study-sheds-light-on-indoor-nighttime-heat-retention-in-indian-homes)
 
 Hot nights wreck sleep. Poor sleep frays mental health, and stress makes sleep harder still. [Follow it on the map](https://beattheheat.asia/story/#loop-sleep).
 
 ### [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic)
 
-For the 2026 hot season, government hospitals set up dedicated heatstroke wards with ICU beds, hydration counters and rapid cooling. Source: [The South First, 2026](https://thesouthfirst.com/health/how-chennai-is-racing-to-build-heatstroke-wards-as-temperature-soars/)
+- Heatstroke and heat exhaustion [Heat action plans](https://beattheheat.asia/actions/#hap) (between Heatstroke and heat exhaustion and Health systems overwhelmed)
+
+For the 2026 hot season, government hospitals set up dedicated heatstroke wards with ICU beds, hydration counters and rapid cooling. Source: [thesouthfirst.com](https://thesouthfirst.com/health/how-chennai-is-racing-to-build-heatstroke-wards-as-temperature-soars/)
 
 Heat illness floods clinics. Overwhelmed clinics treat people later, and more cases become severe. [Follow it on the map](https://beattheheat.asia/story/#loop-clinic).
 
 ### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
 
-Across 11 districts of Tamil Nadu, 90.3% of the outdoor workers in a large study reported at least one symptom of heat illness. Source: [The South First, 2026](https://thesouthfirst.com/tamilnadu/work-slows-but-survival-cannot-extreme-heat-drives-tamil-nadus-outdoor-labourers-to-brink/)
+- Informal workers can’t stop work [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (between Informal workers can’t stop work and Heatstroke and heat exhaustion)
+
+Across 11 districts of Tamil Nadu, 90.3% of the outdoor workers in a large study reported at least one symptom of heat illness. Source: [thesouthfirst.com](https://thesouthfirst.com/tamilnadu/work-slows-but-survival-cannot-extreme-heat-drives-tamil-nadus-outdoor-labourers-to-brink/)
 
 People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable. [Follow it on the map](https://beattheheat.asia/story/#loop-poverty).
-
-Does this page feel right for Chennai?
-
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
 
 ## Who heat hits hardest here
 
 - [Workers in heat-exposed jobs](https://beattheheat.asia/who-is-at-risk/#workers)
 - [People in informal settlements](https://beattheheat.asia/who-is-at-risk/#settlements)
 
-## Heat action plans on file
-
-The [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) has no verified document for Chennai itself yet. It holds 2 state-level plans for Tamil Nadu, which cover the city: [see the Tamil Nadu plans](https://beattheheat.asia/resources/heat-action-plans/india/?state=Tamil%20Nadu&level=state).
-
 ## A worked plan to learn from
 
 [Tamil Nadu’s state-wide heat network](https://beattheheat.asia/worked-plans/#tamilnadu) (Tamil Nadu, India, 2024 onwards)
 
-City deep dive[Chennai: who is doing what about heat?](https://beattheheat.asia/cities/chennai/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
+City deep dive [Chennai: who is doing what about heat?](https://beattheheat.asia/cities/chennai/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
 
 ## Already at work here
 
@@ -335,8 +344,8 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Kind of rule, as Common Shade reads it:** A share of profit, by law, under the Companies Act
 
-- Schedule VII of the Companies Act lists the activities CSR money can fund. They include preventive health care, sanitation and safe drinking water; environmental sustainability, ecological balance and agroforestry; rural development and slum area development; and disaster management, including relief, rehabilitation and reconstruction. Source: [ca2013.com, 2024](https://ca2013.com/?p=1551)
-- The 2021 amendment rules say who can carry out CSR work for a company: the company itself, or an implementing agency such as a registered trust, society or section 8 company, which registers with Form CSR-1. Source: [Ministry of Corporate Affairs, India, 2021](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf)
+- Schedule VII of the Companies Act lists the activities CSR money can fund. They include preventive health care, sanitation and safe drinking water; environmental sustainability, ecological balance and agroforestry; rural development and slum area development; and disaster management, including relief, rehabilitation and reconstruction. Source: [ca2013.com](https://ca2013.com/?p=1551)
+- The 2021 amendment rules say who can carry out CSR work for a company: the company itself, or an implementing agency such as a registered trust, society or section 8 company, which registers with Form CSR-1. Source: [ca2013.com](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf)
 
 **Common Shade's reading, not the sources':** In India, heat protection is eligible through several Schedule VII items rather than one. A State Disaster Management Authority, which often leads the heat action plan, can be a CSR partner.
 
@@ -356,6 +365,51 @@ Developments in India tracked on Signals, newest first, with the furthest step e
 - [India adds heatwaves to its notified natural calamities](https://beattheheat.asia/signals/#sig-india-heatwave-calamity-2026) Adopted, not verified · latest development August 2026
 
 [All 25 for India on Signals](https://beattheheat.asia/signals/?place=india) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+
+## What’s still missing here
+
+Gaps in the sources read so far for Chennai. Each describes the record, not the city.
+
+- **What a checked study says heat costs here.** No checked estimate found yet for this city.
+- **Heat action plans on file.** The [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) has no verified document for Chennai itself yet. It holds 2 state-level plans for Tamil Nadu, which cover the city: [see the Tamil Nadu plans](https://beattheheat.asia/resources/heat-action-plans/india/?state=Tamil%20Nadu&level=state).
+
+Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+
+[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+
+Does this page feel right for Chennai?
+
+If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+
+## Sources & data credits
+
+Each source and data credit linked on this page, with its full title. Inline citations name the publisher only.
+
+Show every source and credit
+
+- [DT Next, 2025: Tamil Nadu readies heatwave action plan](https://www.dtnext.in/news/tamilnadu/as-summer-approaches-tamil-nadu-readies-heatwave-action-plan-to-prevent-deaths-823240) dtnext.in
+- [DT Next, 2026: GCC partners with CEEW to boost city's extreme heat resilience](https://www.dtnext.in/amp/story/news/chennai/gcc-partners-with-ceew-to-boost-citys-extreme-heat-resilience) dtnext.in
+- [NOAA Global Surface Summary of the Day (GSOD), station gsod:43279099999](https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-summary-of-the-day&stations=43279099999&dataTypes=MAX,MIN&startDate=1991-01-01&endDate=2025-12-31&units=metric&format=json&includeStationName=true&includeStationLocation=1) ncei.noaa.gov
+- [Open-Meteo Historical Weather API, ERA5-Land reanalysis (Copernicus Climate Change Service)](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
+- [terms](https://open-meteo.com/en/license) open-meteo.com
+- [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
+- [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) openstreetmap.org
+- [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/13.08/80.27) openstreetmap.org
+- [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
+- [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
+- [Down To Earth, 2026](https://www.downtoearth.org.in/climate-change/new-study-sheds-light-on-indoor-nighttime-heat-retention-in-indian-homes) downtoearth.org.in
+- [The South First, 2026](https://thesouthfirst.com/health/how-chennai-is-racing-to-build-heatstroke-wards-as-temperature-soars/) thesouthfirst.com
+- [The South First, 2026](https://thesouthfirst.com/tamilnadu/work-slows-but-survival-cannot-extreme-heat-drives-tamil-nadus-outdoor-labourers-to-brink/) thesouthfirst.com
+- [Greater Chennai Corporation](https://www.dtnext.in/news/chennai/gcc-partners-with-ceew-to-boost-citys-extreme-heat-resilience) dtnext.in
+- [TN Green Climate Company (Tamil Nadu)](https://www.dtnext.in/news/chennai/chennai-corporation-expands-cool-roof-initiative-to-55-schools-2) dtnext.in
+- [Council on Energy, Environment and Water (CEEW)](https://www.ceew.in/publications?field_focus_area_tid=All&field_pub_type_tid=All&field_authors_target_id_selective=All&title=heat) ceew.in
+- [UNEP Cool Coalition](https://coolcoalition.org) coolcoalition.org
+- [CEPT University](https://cept.ac.in/projects/heat-sink-building-under-the-indian-sun) cept.ac.in
+- [ca2013.com, 2024](https://ca2013.com/?p=1551) ca2013.com
+- [Ministry of Corporate Affairs, India, 2021](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf) ca2013.com
+
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
 
 ---
 Human edition: https://beattheheat.asia/cities/chennai/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

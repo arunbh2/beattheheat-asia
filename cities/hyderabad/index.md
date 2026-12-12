@@ -7,18 +7,17 @@ licence: CC BY 4.0
 
 > A fast-growing Deccan city in a state that classes heatwaves as a disaster. Heat plan: parts in place, no full plan found.
 
-# Extreme heat in Hyderabad: plans, cycles and who is at work
+City dossier · India
 
-A fast-growing Deccan city in a state that classes heatwaves as a disaster. Heat plan: parts in place, no full plan found.
+# Hyderabad
 
-[Open the interactive map](https://beattheheat.asia/story/#explore)
-[Where this happens: Hyderabad on the Atlas](https://beattheheat.asia/atlas/#city-hyderabad)**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+Parts in place, no full plan found
 
-## Heat action plan: Parts in place, no full plan found
+A fast-growing Deccan city in a state that classes heatwaves as a disaster. The evidence read here ties 2 vicious cycles to Hyderabad: the poverty–heat trap, the lost-schooling loop.
 
-Telangana classes heatwaves as a state-specific disaster. Its Heatwave Action Plan 2025 includes strategies for Hyderabad and a heat stress and vulnerability assessment for all 33 districts, and the state’s heatwave plan opens malls, public buildings and religious places as water points and cooling centres. No standalone city heat action plan found.
+**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
-Sources: [The Hans India, 2025: Telangana rolls out Heatwave Action Plan 2025](https://www.thehansindia.com/telangana/telangana-rolls-out-heatwave-action-plan-2025-967782) · [Telangana Today: Telangana rolls out heatwave action plan](https://telanganatoday.com/telangana-rolls-out-heatwave-action-plan-schools-to-implement-water-bells-cooling-centres-set-up)
+[Open on interactive map](https://beattheheat.asia/story/#city-hyderabad)[Atlas view](https://beattheheat.asia/atlas/#city-hyderabad)[City deep dive](https://beattheheat.asia/cities/hyderabad/who-is-doing-what/)
 
 ## Heat today and the next three days
 
@@ -37,6 +36,12 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
 The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-hyderabad). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+
+## The heat action plan
+
+Telangana classes heatwaves as a state-specific disaster. Its Heatwave Action Plan 2025 includes strategies for Hyderabad and a heat stress and vulnerability assessment for all 33 districts, and the state’s heatwave plan opens malls, public buildings and religious places as water points and cooling centres. No standalone city heat action plan found.
+
+Sources: [The Hans India, 2025: Telangana rolls out Heatwave Action Plan 2025](https://www.thehansindia.com/telangana/telangana-rolls-out-heatwave-action-plan-2025-967782) · [Telangana Today: Telangana rolls out heatwave action plan](https://telanganatoday.com/telangana-rolls-out-heatwave-action-plan-schools-to-implement-water-bells-cooling-centres-set-up)
 
 ## Heat over time, 1991 to 2025
 
@@ -111,10 +116,6 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 ## What heat costs here, and what could be done
 
-### What a checked study says heat costs here
-
-No checked estimate found yet for this city.
-
 ### What could be done
 
 Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
@@ -141,11 +142,11 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- **Rain in the last 30 days:** 6.2 mm Modelled for one point; showers vary from street to street.
-- **Reference evapotranspiration, last 7 days:** 29.2 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- **Highest vapour pressure deficit, last 7 days:** 3.17 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
-- **Soil moisture in the top metre:** 0.188 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- **River flow at the nearest model river cell:** 7.47 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
+- Rain in the last 30 days6.2 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days29.2 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days3.17 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.188 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell7.47 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
 Weather to 11 December 2026; soil moisture for 11 December 2026 (it is published a few days behind); river flow for 12 December 2026.
 
@@ -167,11 +168,21 @@ Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms]
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Hyderabad. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-- Drinking water points: **4** (amenity=drinking_water or water_point)
-- Public toilets: **17** (amenity=toilets)
-- Shelters: **0** (amenity=shelter)
-- Parks: **306** (leisure=park)
-- Hospitals and clinics: **356** (amenity=hospital or clinic)
+- Drinking water points4
+- Public toilets17
+- Shelters0
+- Parks306
+- Hospitals and clinics356
+
+Data source & OpenStreetMap tags
+
+- Drinking water points: amenity=drinking_water or water_point
+- Public toilets: amenity=toilets
+- Shelters: amenity=shelter
+- Parks: leisure=park
+- Hospitals and clinics: amenity=hospital or clinic
+
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
 Map as of 6 December 2026, within 5 km of the centre.
 
@@ -193,30 +204,26 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 
 ### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
 
-During heat alerts, Telangana’s plan moves outdoor work out of the hours from 12 noon to 3 pm. Source: [Telangana Today: Telangana rolls out heatwave action plan](https://telanganatoday.com/telangana-rolls-out-heatwave-action-plan-schools-to-implement-water-bells-cooling-centres-set-up)
+- Informal workers can’t stop work [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (between Informal workers can’t stop work and Heatstroke and heat exhaustion)
+
+During heat alerts, Telangana’s plan moves outdoor work out of the hours from 12 noon to 3 pm. Source: [Telangana Today](https://telanganatoday.com/telangana-rolls-out-heatwave-action-plan-schools-to-implement-water-bells-cooling-centres-set-up)
 
 People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable. [Follow it on the map](https://beattheheat.asia/story/#loop-poverty).
 
 ### [The lost-schooling loop](https://beattheheat.asia/loops/#school)
 
-Telangana’s plan sets water bells in schools, avoids open-air classes and closes anganwadi centres by 11 am. Source: [Telangana Today: Telangana rolls out heatwave action plan](https://telanganatoday.com/telangana-rolls-out-heatwave-action-plan-schools-to-implement-water-bells-cooling-centres-set-up)
+- Children pulled out of school [Keep children in school](https://beattheheat.asia/actions/#keepinschool) (between Deepening inequality and Children pulled out of school)
+
+Telangana’s plan sets water bells in schools, avoids open-air classes and closes anganwadi centres by 11 am. Source: [Telangana Today](https://telanganatoday.com/telangana-rolls-out-heatwave-action-plan-schools-to-implement-water-bells-cooling-centres-set-up)
 
 Children pulled out of school earn less as adults, and poorer families pull more children out of school. [Follow it on the map](https://beattheheat.asia/story/#loop-school).
-
-Does this page feel right for Hyderabad?
-
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
 
 ## Who heat hits hardest here
 
 - [Workers in heat-exposed jobs](https://beattheheat.asia/who-is-at-risk/#workers)
 - [Migrants, prisoners and other excluded groups](https://beattheheat.asia/who-is-at-risk/#excluded)
 
-## Heat action plans on file
-
-The [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) has no verified document for Hyderabad itself yet. It holds 2 state-level plans for Telangana, which cover the city: [see the Telangana plans](https://beattheheat.asia/resources/heat-action-plans/india/?state=Telangana&level=state).
-
-City deep dive[Hyderabad: who is doing what about heat?](https://beattheheat.asia/cities/hyderabad/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
+City deep dive [Hyderabad: who is doing what about heat?](https://beattheheat.asia/cities/hyderabad/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
 
 ## Already at work here
 
@@ -321,10 +328,10 @@ No record names this city; these are listed for India as a whole. Companies desc
 The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 2 of the 14 newest pages name Hyderabad.
 
 - [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
-- Telangana's Cool Roof Policy 2023-28 mandates cool roofs for all government, non-residential and commercial buildings, growing out of an earlier pilot in Hyderabad, Climate Group's Under2 Coalition case study records; it cites indoor air temperatures as much as 2.1 to 4.3 °C lower than under traditional roofs. Source: [Climate Group (Under2 Coalition), 2024](https://www.theclimategroup.org/our-work/publications/telanganas-cool-roof-policy-pilot-demonstration-policy-implementation)
+- Telangana's Cool Roof Policy 2023-28 mandates cool roofs for all government, non-residential and commercial buildings, growing out of an earlier pilot in Hyderabad, Climate Group's Under2 Coalition case study records; it cites indoor air temperatures as much as 2.1 to 4.3 °C lower than under traditional roofs. Source: [theclimategroup.org](https://www.theclimategroup.org/our-work/publications/telanganas-cool-roof-policy-pilot-demonstration-policy-implementation)
 
 - [Public finance and procurement](https://beattheheat.asia/fund/public-finance/)
-- The same document records a 32-year concession, secured in 2023, for 125,000 RT of district cooling at Hyderabad. Source: [IKI India & Andhra Pradesh Energy Transition Partners, 2024](https://iki-india.com/public/uploads/resources_attachments/1727691362_Amaravati%20DCS%20Report_web.pdf)
+- The same document records a 32-year concession, secured in 2023, for 125,000 RT of district cooling at Hyderabad. Source: [iki-india.com](https://iki-india.com/public/uploads/resources_attachments/1727691362_Amaravati%20DCS%20Report_web.pdf)
 
 ## Company giving rules in India
 
@@ -332,8 +339,8 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Kind of rule, as Common Shade reads it:** A share of profit, by law, under the Companies Act
 
-- Schedule VII of the Companies Act lists the activities CSR money can fund. They include preventive health care, sanitation and safe drinking water; environmental sustainability, ecological balance and agroforestry; rural development and slum area development; and disaster management, including relief, rehabilitation and reconstruction. Source: [ca2013.com, 2024](https://ca2013.com/?p=1551)
-- The 2021 amendment rules say who can carry out CSR work for a company: the company itself, or an implementing agency such as a registered trust, society or section 8 company, which registers with Form CSR-1. Source: [Ministry of Corporate Affairs, India, 2021](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf)
+- Schedule VII of the Companies Act lists the activities CSR money can fund. They include preventive health care, sanitation and safe drinking water; environmental sustainability, ecological balance and agroforestry; rural development and slum area development; and disaster management, including relief, rehabilitation and reconstruction. Source: [ca2013.com](https://ca2013.com/?p=1551)
+- The 2021 amendment rules say who can carry out CSR work for a company: the company itself, or an implementing agency such as a registered trust, society or section 8 company, which registers with Form CSR-1. Source: [ca2013.com](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf)
 
 **Common Shade's reading, not the sources':** In India, heat protection is eligible through several Schedule VII items rather than one. A State Disaster Management Authority, which often leads the heat action plan, can be a CSR partner.
 
@@ -353,6 +360,50 @@ Developments in India tracked on Signals, newest first, with the furthest step e
 - [India adds heatwaves to its notified natural calamities](https://beattheheat.asia/signals/#sig-india-heatwave-calamity-2026) Adopted, not verified · latest development August 2026
 
 [All 25 for India on Signals](https://beattheheat.asia/signals/?place=india) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+
+## What’s still missing here
+
+Gaps in the sources read so far for Hyderabad. Each describes the record, not the city.
+
+- **What a checked study says heat costs here.** No checked estimate found yet for this city.
+- **Heat action plans on file.** The [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) has no verified document for Hyderabad itself yet. It holds 2 state-level plans for Telangana, which cover the city: [see the Telangana plans](https://beattheheat.asia/resources/heat-action-plans/india/?state=Telangana&level=state).
+
+Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+
+[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+
+Does this page feel right for Hyderabad?
+
+If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+
+## Sources & data credits
+
+Each source and data credit linked on this page, with its full title. Inline citations name the publisher only.
+
+Show every source and credit
+
+- [The Hans India, 2025: Telangana rolls out Heatwave Action Plan 2025](https://www.thehansindia.com/telangana/telangana-rolls-out-heatwave-action-plan-2025-967782) thehansindia.com
+- [Telangana Today: Telangana rolls out heatwave action plan](https://telanganatoday.com/telangana-rolls-out-heatwave-action-plan-schools-to-implement-water-bells-cooling-centres-set-up) telanganatoday.com
+- [NOAA Global Surface Summary of the Day (GSOD), station gsod:43128099999](https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-summary-of-the-day&stations=43128099999&dataTypes=MAX,MIN&startDate=1991-01-01&endDate=2025-12-31&units=metric&format=json&includeStationName=true&includeStationLocation=1) ncei.noaa.gov
+- [Open-Meteo Historical Weather API, ERA5-Land reanalysis (Copernicus Climate Change Service)](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
+- [terms](https://open-meteo.com/en/license) open-meteo.com
+- [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
+- [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) openstreetmap.org
+- [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/17.39/78.49) openstreetmap.org
+- [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
+- [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
+- [Greater Hyderabad Municipal Corporation (GHMC)](https://www.deccanchronicle.com/southern-states/telangana/ghmc-rolls-out-summer-heatwave-plan-1952197) deccanchronicle.com
+- [Municipal Administration and Urban Development Department, Telangana](https://www.nrdc.org/bio/prima-madan/telangana-announces-groundbreaking-cool-roof-policy) nrdc.org
+- [IIIT Hyderabad](https://www.nrdc.org/bio/anjali-jaiswal/keeping-it-cool-models-city-cool-roof-programs) nrdc.org
+- [Natural Resources Defense Council (NRDC), India programme](https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf) nrdcindia.org
+- [UNICEF](https://www.unicef.org/reports/learning-interrupted-global-snapshot-2024) unicef.org
+- [Climate Group (Under2 Coalition), 2024](https://www.theclimategroup.org/our-work/publications/telanganas-cool-roof-policy-pilot-demonstration-policy-implementation) theclimategroup.org
+- [IKI India &amp; Andhra Pradesh Energy Transition Partners, 2024](https://iki-india.com/public/uploads/resources_attachments/1727691362_Amaravati%20DCS%20Report_web.pdf) iki-india.com
+- [ca2013.com, 2024](https://ca2013.com/?p=1551) ca2013.com
+- [Ministry of Corporate Affairs, India, 2021](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf) ca2013.com
+
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
 
 ---
 Human edition: https://beattheheat.asia/cities/hyderabad/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

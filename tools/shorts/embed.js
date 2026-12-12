@@ -19,6 +19,10 @@ for (const f of SHORTS) {
     `<source src="/media/shorts/${f.id}.mp4" type="video/mp4"><track kind="captions" srclang="en" label="English" src="/media/shorts/${f.id}.en.vtt" default></video>` +
     `<figcaption><b>Watch: ${esc(f.title)}</b> · ${len(T.total)} · narrated, with captions</figcaption></figure><!--/short-->`;
   let s = fs.readFileSync(page, "utf8").replace(/\n*<!--short-->[\s\S]*?<!--\/short-->/g, "");
+  // a city dossier (tools/city-dossier.js) keeps a slot in its hero: the film sits there as a compact card that loads
+  // nothing until pressed, so its poster shows instead of a loading spinner
+  const slot = s.indexOf("<!--dz-media-->");
+  if (slot >= 0) { s = s.slice(0, slot) + block.replace('class="cs-short"', 'class="cs-short dz-media"').replace('preload="metadata"', 'preload="none"') + s.slice(slot); fs.writeFileSync(page, s); n++; continue; }
   const h = s.indexOf("</h1>"); if (h < 0) continue;
   const rest = s.slice(h + 5), lead = rest.match(/^\s*<p\b[\s\S]*?<\/p>/);
   const at = h + 5 + (lead ? lead[0].length : 0);

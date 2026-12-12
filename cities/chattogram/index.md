@@ -7,18 +7,17 @@ licence: CC BY 4.0
 
 > Bangladesh’s port city, which had the country’s highest climate-driven heat exposure in a recent summer. Heat plan: no published city heat plan found.
 
-# Extreme heat in Chattogram: plans, cycles and who is at work
+City dossier · Bangladesh
 
-Bangladesh’s port city, which had the country’s highest climate-driven heat exposure in a recent summer. Heat plan: no published city heat plan found.
+# Chattogram
 
-[Open the interactive map](https://beattheheat.asia/story/#explore)
-[Where this happens: Chattogram on the Atlas](https://beattheheat.asia/atlas/#city-chattogram)**Heat type:** Mostly humid coastal heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+No published city heat plan found
 
-## Heat action plan: No published city heat plan found
+Bangladesh’s port city, which had the country’s highest climate-driven heat exposure in a recent summer. The evidence read here ties 2 vicious cycles to Chattogram: the overwhelmed-clinic loop, the energy-poverty trap.
 
-No published city heat action plan found. In a recent summer the city had 59 risky heat days, the country’s highest climate-driven heat exposure. During heatwaves, Bangladesh Red Crescent volunteers in the city have handed out cold drinks to outdoor workers, rickshaw drivers and traffic police.
+**Heat type:** Mostly humid coastal heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
-Sources: [The Daily Star, 2025](https://www.thedailystar.net/environment/news/nearly-6-crore-bangladeshis-endured-risky-heat-summer-3988886) · [Red Cross Red Crescent Climate Centre: Bangladesh Red Crescent heat response](https://www.climatecentre.org/?p=13733)
+[Open on interactive map](https://beattheheat.asia/story/#city-chattogram)[Atlas view](https://beattheheat.asia/atlas/#city-chattogram)
 
 ## Heat today and the next three days
 
@@ -38,15 +37,13 @@ Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about 
 
 The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-chattogram). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
-## Heat over time, 1991 to 2025
+## The heat action plan
 
-No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
+No published city heat action plan found. In a recent summer the city had 59 risky heat days, the country’s highest climate-driven heat exposure. During heatwaves, Bangladesh Red Crescent volunteers in the city have handed out cold drinks to outdoor workers, rickshaw drivers and traffic police.
+
+Sources: [The Daily Star, 2025](https://www.thedailystar.net/environment/news/nearly-6-crore-bangladeshis-endured-risky-heat-summer-3988886) · [Red Cross Red Crescent Climate Centre: Bangladesh Red Crescent heat response](https://www.climatecentre.org/?p=13733)
 
 ## What heat costs here, and what could be done
-
-### What a checked study says heat costs here
-
-No checked estimate found yet for this city.
 
 ### What could be done
 
@@ -74,11 +71,11 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- **Rain in the last 30 days:** 62.6 mm Modelled for one point; showers vary from street to street.
-- **Reference evapotranspiration, last 7 days:** 22.3 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- **Highest vapour pressure deficit, last 7 days:** 2.18 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
-- **Soil moisture in the top metre:** 0.274 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- **River flow at the nearest model river cell:** 0.15 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
+- Rain in the last 30 days62.6 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days22.3 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days2.18 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.274 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell0.15 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
 Weather to 11 December 2026; soil moisture for 11 December 2026 (it is published a few days behind); river flow for 12 December 2026.
 
@@ -100,11 +97,21 @@ Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms]
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Chattogram. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-- Drinking water points: **2** (amenity=drinking_water or water_point)
-- Public toilets: **11** (amenity=toilets)
-- Shelters: **9** (amenity=shelter)
-- Parks: **26** (leisure=park)
-- Hospitals and clinics: **66** (amenity=hospital or clinic)
+- Drinking water points2
+- Public toilets11
+- Shelters9
+- Parks26
+- Hospitals and clinics66
+
+Data source & OpenStreetMap tags
+
+- Drinking water points: amenity=drinking_water or water_point
+- Public toilets: amenity=toilets
+- Shelters: amenity=shelter
+- Parks: leisure=park
+- Hospitals and clinics: amenity=hospital or clinic
+
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
 Map as of 6 December 2026, within 5 km of the centre.
 
@@ -126,19 +133,19 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 
 ### [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic)
 
-A mild heatwave in April 2024 brought a rise in fever, cough and diarrhoea, seen in private clinics and the medicine ward of Chittagong Medical College Hospital. Source: [The Daily Star, 2024](https://www.thedailystar.net/node/3587946)
+- Heatstroke and heat exhaustion [Heat action plans](https://beattheheat.asia/actions/#hap) (between Heatstroke and heat exhaustion and Health systems overwhelmed)
+
+A mild heatwave in April 2024 brought a rise in fever, cough and diarrhoea, seen in private clinics and the medicine ward of Chittagong Medical College Hospital. Source: [thedailystar.net](https://www.thedailystar.net/node/3587946)
 
 Heat illness floods clinics. Overwhelmed clinics treat people later, and more cases become severe. [Follow it on the map](https://beattheheat.asia/story/#loop-clinic).
 
 ### [The energy-poverty trap](https://beattheheat.asia/loops/#energypoverty)
 
-Across Bangladesh, households facing heat spend large sums on fans, refrigerators and air conditioners, and more on cooler travel, straining their budgets. Source: [Climate Home News, 2025](https://www.climatechangenews.com/2025/08/29/bangladesh-heatwaves-hit-health-hard-making-life-a-costly-business/)
+- Can’t afford to keep cool [Free care for heat illness](https://beattheheat.asia/actions/#freecare) (between Heatstroke and heat exhaustion and Medical costs and debt)
+
+Across Bangladesh, households facing heat spend large sums on fans, refrigerators and air conditioners, and more on cooler travel, straining their budgets. Source: [climatechangenews.com](https://www.climatechangenews.com/2025/08/29/bangladesh-heatwaves-hit-health-hard-making-life-a-costly-business/)
 
 People who can’t afford to cool fall ill. Illness brings debt, and debt puts cooling even further out of reach. [Follow it on the map](https://beattheheat.asia/story/#loop-energypoverty).
-
-Does this page feel right for Chattogram?
-
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
 
 ## Recently updated here
 
@@ -150,12 +157,6 @@ Every change is checked before it appears. [What changed this month](https://bea
 
 - [Workers in heat-exposed jobs](https://beattheheat.asia/who-is-at-risk/#workers)
 - [People in informal settlements](https://beattheheat.asia/who-is-at-risk/#settlements)
-
-## Already at work here
-
-Not found yet: the heat network lists no organisation whose work is in this city. This describes the list, not the city. [The heat network](https://beattheheat.asia/heat-network/)
-
-Listing does not imply partnership, affiliation or endorsement.
 
 ## The national picture
 
@@ -188,8 +189,8 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Kind of rule, as Common Shade reads it:** A rule for banks and financial institutions; reporting for listed companies
 
-- Bangladesh Bank's 2022 guideline sets out how banks and financial institutions are to use their CSR funds, naming education, health, and climate and environment, with disaster among the uses. Source: [The Daily Star, 2022](https://www.thedailystar.net/node/2936676)
-- Bangladesh Bank now asks banks and financial institutions to submit an annual CSR budget to it, by February. Source: [United News of Bangladesh, 2025](https://unb.com.bd/category/Business/bangladesh-bank-mandates-annual-csr-budget-submission-for-banks-and-financial-institutions/167821)
+- Bangladesh Bank's 2022 guideline sets out how banks and financial institutions are to use their CSR funds, naming education, health, and climate and environment, with disaster among the uses. Source: [thedailystar.net](https://www.thedailystar.net/node/2936676)
+- Bangladesh Bank now asks banks and financial institutions to submit an annual CSR budget to it, by February. Source: [unb.com.bd](https://unb.com.bd/category/Business/bangladesh-bank-mandates-annual-csr-budget-submission-for-banks-and-financial-institutions/167821)
 
 **Common Shade's reading, not the sources':** Bangladesh's CSR rule is written for banks and financial institutions. For other companies, the rules read here ask for reporting rather than spending.
 
@@ -209,6 +210,45 @@ Developments in Bangladesh tracked on Signals, newest first, with the furthest s
 - [Bangladesh Bank asks lenders for an annual CSR budget](https://beattheheat.asia/signals/#sig-bd-bank-csr-budget-2025) Adopted, reported · latest development September 2025
 
 [All 6 for Bangladesh on Signals](https://beattheheat.asia/signals/?place=bangladesh) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+
+## What’s still missing here
+
+Gaps in the sources read so far for Chattogram. Each describes the record, not the city.
+
+- **What a checked study says heat costs here.** No checked estimate found yet for this city.
+- **Heat over time.** No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
+- **Already at work here.** Not found yet: the heat network lists no organisation whose work is in this city. This describes the list, not the city.
+
+Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+
+[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+
+Does this page feel right for Chattogram?
+
+If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+
+## Sources & data credits
+
+Each source and data credit linked on this page, with its full title. Inline citations name the publisher only.
+
+Show every source and credit
+
+- [The Daily Star, 2025](https://www.thedailystar.net/environment/news/nearly-6-crore-bangladeshis-endured-risky-heat-summer-3988886) thedailystar.net
+- [Red Cross Red Crescent Climate Centre: Bangladesh Red Crescent heat response](https://www.climatecentre.org/?p=13733) climatecentre.org
+- [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
+- [terms](https://open-meteo.com/en/license) open-meteo.com
+- [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
+- [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) openstreetmap.org
+- [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/22.36/91.78) openstreetmap.org
+- [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
+- [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
+- [The Daily Star, 2024](https://www.thedailystar.net/node/3587946) thedailystar.net
+- [Climate Home News, 2025](https://www.climatechangenews.com/2025/08/29/bangladesh-heatwaves-hit-health-hard-making-life-a-costly-business/) climatechangenews.com
+- [The Daily Star, 2022](https://www.thedailystar.net/node/2936676) thedailystar.net
+- [United News of Bangladesh, 2025](https://unb.com.bd/category/Business/bangladesh-bank-mandates-annual-csr-budget-submission-for-banks-and-financial-institutions/167821) unb.com.bd
+
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
 
 ---
 Human edition: https://beattheheat.asia/cities/chattogram/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

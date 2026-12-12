@@ -7,20 +7,19 @@ licence: CC BY 4.0
 
 > A valley city warming fast, below the Himalayan ice that feeds South Asia’s rivers. Heat plan: no published city heat plan found.
 
-# Extreme heat in Kathmandu: plans, cycles and who is at work
+City dossier · Nepal
+
+# Kathmandu
+
+No published city heat plan found
+
+A valley city warming fast, below the Himalayan ice that feeds South Asia’s rivers. The evidence read here ties 2 vicious cycles to Kathmandu: the melting-ice loop, the medical-debt trap.
+
+**Heat type:** Milder heat at altitude, hottest before the monsoon. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+
+[Open on interactive map](https://beattheheat.asia/story/#city-kathmandu)[Atlas view](https://beattheheat.asia/atlas/#city-kathmandu)[City deep dive](https://beattheheat.asia/cities/kathmandu/who-is-doing-what/)
 
 **Watch: Heat in Kathmandu, in 25 seconds** · 0:21 · narrated, with captions
-
-A valley city warming fast, below the Himalayan ice that feeds South Asia’s rivers. Heat plan: no published city heat plan found.
-
-[Open the interactive map](https://beattheheat.asia/story/#explore)
-[Where this happens: Kathmandu on the Atlas](https://beattheheat.asia/atlas/#city-kathmandu)**Heat type:** Milder heat at altitude, hottest before the monsoon. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
-
-## Heat action plan: No published city heat plan found
-
-No city heat action plan found. Nepal adopted a national plan of action on heat waves in 2024, and Nepalgunj, in the plains, wrote the country’s first local heat action plan in 2023.
-
-Sources: [Onlinekhabar, 2025](https://english.onlinekhabar.com/reassessing-nepals-heat-wave-response-lessons-from-2024-and-the-way-forward.html) · [Nepalgunj Heat Action Plan, 2023](https://preparecenter.org/wp-content/uploads/2023/07/Nepalgunj-Heat-Action-Plan-2023.pdf)
 
 ## Heat today and the next three days
 
@@ -40,15 +39,13 @@ Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about 
 
 The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-kathmandu). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
-## Heat over time, 1991 to 2025
+## The heat action plan
 
-No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
+No city heat action plan found. Nepal adopted a national plan of action on heat waves in 2024, and Nepalgunj, in the plains, wrote the country’s first local heat action plan in 2023.
+
+Sources: [Onlinekhabar, 2025](https://english.onlinekhabar.com/reassessing-nepals-heat-wave-response-lessons-from-2024-and-the-way-forward.html) · [Nepalgunj Heat Action Plan, 2023](https://preparecenter.org/wp-content/uploads/2023/07/Nepalgunj-Heat-Action-Plan-2023.pdf)
 
 ## What heat costs here, and what could be done
-
-### What a checked study says heat costs here
-
-No checked estimate found yet for this city.
 
 ### What could be done
 
@@ -78,11 +75,11 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- **Rain in the last 30 days:** 0.1 mm Modelled for one point; showers vary from street to street.
-- **Reference evapotranspiration, last 7 days:** 14.7 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- **Highest vapour pressure deficit, last 7 days:** 1.33 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
-- **Soil moisture in the top metre:** 0.28 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- **River flow at the nearest model river cell:** 0.03 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
+- Rain in the last 30 days0.1 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days14.7 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days1.33 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.28 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell0.03 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
 Weather to 11 December 2026; soil moisture for 11 December 2026 (it is published a few days behind); river flow for 12 December 2026.
 
@@ -104,11 +101,21 @@ Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms]
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Kathmandu. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-- Drinking water points: **91** (amenity=drinking_water or water_point)
-- Public toilets: **152** (amenity=toilets)
-- Shelters: **39** (amenity=shelter)
-- Parks: **175** (leisure=park)
-- Hospitals and clinics: **419** (amenity=hospital or clinic)
+- Drinking water points91
+- Public toilets152
+- Shelters39
+- Parks175
+- Hospitals and clinics419
+
+Data source & OpenStreetMap tags
+
+- Drinking water points: amenity=drinking_water or water_point
+- Public toilets: amenity=toilets
+- Shelters: amenity=shelter
+- Parks: leisure=park
+- Hospitals and clinics: amenity=hospital or clinic
+
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
 Map as of 6 December 2026, within 5 km of the centre.
 
@@ -130,26 +137,26 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 
 ### [The melting-ice loop](https://beattheheat.asia/loops/#ice)
 
-The Hindu Kush Himalaya’s glaciers lost ice 65% faster in the 2010s, and could lose 30–50% of their volume by 2100. Source: [ICIMOD, 2023](https://lib.icimod.org/record/36322)
+- Extreme heat [Deep emission cuts](https://beattheheat.asia/actions/#emissions) (between Extreme heat and Nature and ecosystems)
+
+The Hindu Kush Himalaya’s glaciers lost ice 65% faster in the 2010s, and could lose 30–50% of their volume by 2100. Source: [lib.icimod.org](https://lib.icimod.org/record/36322)
 
 Heat melts ice. Darker ground and water absorb more sunlight, and the melting speeds up. [Follow it on the map](https://beattheheat.asia/story/#loop-ice).
 
 ### [The medical-debt trap](https://beattheheat.asia/loops/#debt)
 
-In five cities in Nepal and Bangladesh, heat cut incomes and pushed some households towards high-interest loans. Source: [American Red Cross, Red Cross Red Crescent Climate Centre, Nepal Red Cross Society and Bangladesh Red Crescent Society, 2026](https://www.climatecentre.org/publications/17312/the-lived-experiences-of-vulnerable-populations-in-the-context-of-extreme-heat-a-comprehensive-narrative-report-based-on-survey-data-from-five-cities-in-nepal-and-bangladesh/)
+- Heatstroke and heat exhaustion [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (between Informal workers can’t stop work and Heatstroke and heat exhaustion)
+
+In five cities in Nepal and Bangladesh, heat cut incomes and pushed some households towards high-interest loans. Source: [climatecentre.org](https://www.climatecentre.org/publications/17312/the-lived-experiences-of-vulnerable-populations-in-the-context-of-extreme-heat-a-comprehensive-narrative-report-based-on-survey-data-from-five-cities-in-nepal-and-bangladesh/)
 
 Treatment costs push families into debt. Debt removes any option to rest, and working through the heat brings more illness. [Follow it on the map](https://beattheheat.asia/story/#loop-debt).
-
-Does this page feel right for Kathmandu?
-
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
 
 ## Who heat hits hardest here
 
 - [Women whose livelihoods are held back by unequal access](https://beattheheat.asia/who-is-at-risk/#women)
 - [Older people](https://beattheheat.asia/who-is-at-risk/#older)
 
-City deep dive[Kathmandu: who is doing what about heat?](https://beattheheat.asia/cities/kathmandu/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
+City deep dive [Kathmandu: who is doing what about heat?](https://beattheheat.asia/cities/kathmandu/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
 
 ## Already at work here
 
@@ -190,8 +197,8 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Kind of rule, as Common Shade reads it:** A share of profit, by law, under the Industrial Enterprises Act; a rule for banks
 
-- Section 54 of the Industrial Enterprises Act requires medium and large industries, and smaller ones with an annual turnover above one hundred fifty million rupees, to set aside at least one percent of annual net profit for corporate social responsibility, spent through an annual plan. Source: [Nepal Laws, 2020](https://nepallaws.com/Laws/industrial-enterprises-act-2076/chapter-9-miscellaneous/section-54-provisions-relating-to-corporate-social-responsibility/)
-- The Act lets the amount spent on corporate social responsibility be deducted as an expense. Source: [Government of Nepal (copy held by the Ministry of Foreign Affairs, Thailand), 2020](https://image.mfa.go.th/mfa/0/5bdN9SBnCZ/File_PDF/Industrial_Enterprises_Act__2020.pdf)
+- Section 54 of the Industrial Enterprises Act requires medium and large industries, and smaller ones with an annual turnover above one hundred fifty million rupees, to set aside at least one percent of annual net profit for corporate social responsibility, spent through an annual plan. Source: [nepallaws.com](https://nepallaws.com/Laws/industrial-enterprises-act-2076/chapter-9-miscellaneous/section-54-provisions-relating-to-corporate-social-responsibility/)
+- The Act lets the amount spent on corporate social responsibility be deducted as an expense. Source: [image.mfa.go.th](https://image.mfa.go.th/mfa/0/5bdN9SBnCZ/File_PDF/Industrial_Enterprises_Act__2020.pdf)
 
 **Common Shade's reading, not the sources':** Nepal's rules are a share of profit for industries and for banks. Whether CSR money is pooled by the government or spent by each company was an open question in 2026.
 
@@ -208,6 +215,51 @@ Developments in Nepal tracked on Signals, newest first, with the furthest step e
 - [Nepal's plan to pool CSR funds meets opposition](https://beattheheat.asia/signals/#sig-np-csr-centralise-2026) Announced, reported · latest development May 2026
 
 [On Signals, with the evidence](https://beattheheat.asia/signals/?place=nepal) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+
+## What’s still missing here
+
+Gaps in the sources read so far for Kathmandu. Each describes the record, not the city.
+
+- **What a checked study says heat costs here.** No checked estimate found yet for this city.
+- **Heat over time.** No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
+
+Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+
+[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+
+Does this page feel right for Kathmandu?
+
+If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+
+## Sources & data credits
+
+Each source and data credit linked on this page, with its full title. Inline citations name the publisher only.
+
+Show every source and credit
+
+- [Onlinekhabar, 2025](https://english.onlinekhabar.com/reassessing-nepals-heat-wave-response-lessons-from-2024-and-the-way-forward.html) english.onlinekhabar.com
+- [Nepalgunj Heat Action Plan, 2023](https://preparecenter.org/wp-content/uploads/2023/07/Nepalgunj-Heat-Action-Plan-2023.pdf) preparecenter.org
+- [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
+- [terms](https://open-meteo.com/en/license) open-meteo.com
+- [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
+- [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) openstreetmap.org
+- [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/27.72/85.32) openstreetmap.org
+- [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
+- [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
+- [ICIMOD, 2023](https://lib.icimod.org/record/36322) lib.icimod.org
+- [American Red Cross, Red Cross Red Crescent Climate Centre, Nepal Red Cross Society and Bangladesh Red Crescent Society, 2026](https://www.climatecentre.org/publications/17312/the-lived-experiences-of-vulnerable-populations-in-the-context-of-extreme-heat-a-comprehensive-narrative-report-based-on-survey-data-from-five-cities-in-nepal-and-bangladesh/) climatecentre.org
+- [Nepal Red Cross Society](https://www.climatecentre.org/publications/16234/dhangadhi-heat-action-plan-2025/) climatecentre.org
+- [Tewa, Nepal Women’s Fund](https://annualreport.bothends.org/nepalese-women-lead-local-advocacy-on-climate-change/) annualreport.bothends.org
+- [Nepal Rastra Bank](https://www.nrb.org.np/) nrb.org.np
+- [Practical Action](https://practicalaction.org/news-stories/zurich-climate-resilience-alliance-to-expand-focus-on-destructive-extreme-heat/) practicalaction.org
+- [People’s Courage International](https://www.weforum.org/organizations/peoples-courage-international/) weforum.org
+- [World Bank](https://www.worldbank.org/en/region/sar/publication/a-livable-future-protecting-jobs-and-growth-from-extreme-heat-in-south-asia-s-cities) worldbank.org
+- [UN-Habitat](https://unhabitat.org/handbook-on-urban-heat-management-in-the-global-south) unhabitat.org
+- [Nepal Laws, 2020](https://nepallaws.com/Laws/industrial-enterprises-act-2076/chapter-9-miscellaneous/section-54-provisions-relating-to-corporate-social-responsibility/) nepallaws.com
+- [Government of Nepal (copy held by the Ministry of Foreign Affairs, Thailand), 2020](https://image.mfa.go.th/mfa/0/5bdN9SBnCZ/File_PDF/Industrial_Enterprises_Act__2020.pdf) image.mfa.go.th
+
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
 
 ---
 Human edition: https://beattheheat.asia/cities/kathmandu/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

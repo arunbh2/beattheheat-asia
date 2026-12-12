@@ -65,7 +65,7 @@ function model(c, P = load()) {
 function html(c, esc, P) {
   const m = model(c, P), ext = (u, t) => `<a href="${esc(u)}" rel="noopener" target="_blank">${esc(t)}<span class="visually-hidden"> (opens in a new tab)</span></a>`;
   const lp = m.r && m.r.live_pulse, stale = lp && ["weather", "soil", "river"].filter(k => lp[k].stale && lp[k].as_of);
-  const figs = lp ? `<ul class="sol-ul wp-figs">${FIELDS.map(f => { const v = num(lp[f.id]); return `<li><b>${esc(f.label)}:</b> ${v == null ? `<span class="wp-na">${esc(W.na)}</span>` : `<span class="wp-num">${esc(v)}</span> ${esc(f.unit)}`} <span class="hx-src">${esc(f.note)}</span></li>`; }).join("")}</ul>
+  const figs = lp ? `<ul class="wp-figs dz-kpis">${FIELDS.map(f => { const v = num(lp[f.id]); return `<li class="dz-kpi"><span class="dz-kpi__l">${esc(f.label)}</span><span class="dz-kpi__v">${v == null ? `<span class="wp-na">${esc(W.na)}</span>` : `<span class="wp-num">${esc(v)}</span> <span class="dz-kpi__u">${esc(f.unit)}</span>`}</span><span class="dz-kpi__c">${esc(f.note)}</span></li>`; }).join("")}</ul>
 <p class="meta">${esc(W.asOf(day(lp.weather.as_of), day(lp.soil.as_of), day(lp.river.as_of)))}${stale.length ? " " + esc(W.stale(day(lp[stale[0]].as_of))) : ""}</p>` : `<p>${esc(W.na)}.</p>`;
   const sb = m.r && m.r.structural_baseline;
   const base = sb && Array.isArray(sb.figures) && sb.figures.length ? `<ul class="sol-ul">${sb.figures.map(f => `<li>${esc(f.label)}: ${f.value == null ? esc(W.na) : `<span class="wp-num">${esc(num(f.value))}</span> ${esc(f.unit || "")}`} <span class="hx-src">(${esc(f.area || "")}, ${esc(String(f.year || ""))}; ${esc(f.source || "")})</span></li>`).join("")}</ul>` : `<p>${esc(W.baseNone)}</p>`;

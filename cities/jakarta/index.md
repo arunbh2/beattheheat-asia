@@ -7,20 +7,19 @@ licence: CC BY 4.0
 
 > A sinking, sprawling capital in the country where half of Southeast Asia’s air conditioners could be. Heat plan: parts in place, no full plan found.
 
-# Extreme heat in Jakarta: plans, cycles and who is at work
+City dossier · Indonesia
+
+# Jakarta
+
+Parts in place, no full plan found
+
+A sinking, sprawling capital in the country where half of Southeast Asia’s air conditioners could be. The evidence read here ties 3 vicious cycles to Jakarta: the global cooling loop, the wildfire loop, the dying-green loop.
+
+**Heat type:** Humid heat, all year round. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+
+[Open on interactive map](https://beattheheat.asia/story/#city-jakarta)[Atlas view](https://beattheheat.asia/atlas/#city-jakarta)[City deep dive](https://beattheheat.asia/cities/jakarta/who-is-doing-what/)
 
 **Watch: Heat in Jakarta, in 25 seconds** · 0:22 · narrated, with captions
-
-A sinking, sprawling capital in the country where half of Southeast Asia’s air conditioners could be. Heat plan: parts in place, no full plan found.
-
-[Open the interactive map](https://beattheheat.asia/story/#explore)
-[Where this happens: Jakarta on the Atlas](https://beattheheat.asia/atlas/#city-jakarta)**Heat type:** Humid heat, all year round. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
-
-## Heat action plan: Parts in place, no full plan found
-
-No standalone heat action plan found. Jakarta’s Climate Action Plan 2021–2050 aims to reduce its vulnerability to extreme heat, and in October 2025 the governor told health facilities to prepare for heat illness.
-
-Sources: [C40 Cities, 2025](https://www.c40.org/wp-content/uploads/2025/09/RfP_RF_Jakarta.pdf) · [Antara, 2025](https://www.antaranews.com/berita/5178905/pramono-instruksikan-mitigasi-dampak-cuaca-panas-ekstrem-di-jakarta)
 
 ## Heat today and the next three days
 
@@ -39,6 +38,12 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
 The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-jakarta). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+
+## The heat action plan
+
+No standalone heat action plan found. Jakarta’s Climate Action Plan 2021–2050 aims to reduce its vulnerability to extreme heat, and in October 2025 the governor told health facilities to prepare for heat illness.
+
+Sources: [C40 Cities, 2025](https://www.c40.org/wp-content/uploads/2025/09/RfP_RF_Jakarta.pdf) · [Antara, 2025](https://www.antaranews.com/berita/5178905/pramono-instruksikan-mitigasi-dampak-cuaca-panas-ekstrem-di-jakarta)
 
 ## Heat over time, 1991 to 2025
 
@@ -110,10 +115,6 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 ## What heat costs here, and what could be done
 
-### What a checked study says heat costs here
-
-No checked estimate found yet for this city.
-
 ### What could be done
 
 Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
@@ -140,11 +141,11 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- **Rain in the last 30 days:** 246.3 mm Modelled for one point; showers vary from street to street.
-- **Reference evapotranspiration, last 7 days:** 29.3 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- **Highest vapour pressure deficit, last 7 days:** 3.1 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
-- **Soil moisture in the top metre:** 0.233 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- **River flow at the nearest model river cell:** 5.67 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
+- Rain in the last 30 days246.3 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days29.3 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days3.1 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.233 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell5.67 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
 Weather to 11 December 2026; soil moisture for 11 December 2026 (it is published a few days behind); river flow for 12 December 2026.
 
@@ -166,11 +167,21 @@ Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms]
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Jakarta. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-- Drinking water points: **9** (amenity=drinking_water or water_point)
-- Public toilets: **28** (amenity=toilets)
-- Shelters: **9** (amenity=shelter)
-- Parks: **200** (leisure=park)
-- Hospitals and clinics: **408** (amenity=hospital or clinic)
+- Drinking water points9
+- Public toilets28
+- Shelters9
+- Parks200
+- Hospitals and clinics408
+
+Data source & OpenStreetMap tags
+
+- Drinking water points: amenity=drinking_water or water_point
+- Public toilets: amenity=toilets
+- Shelters: amenity=shelter
+- Parks: leisure=park
+- Hospitals and clinics: amenity=hospital or clinic
+
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
 Map as of 6 December 2026, within 5 km of the centre.
 
@@ -210,25 +221,27 @@ Sources: [geoBoundaries district outlines (ADM2)](https://github.com/wmgeolab/ge
 
 ### [The global cooling loop](https://beattheheat.asia/loops/#global)
 
-Half of Southeast Asia’s projected 300 million air conditioners in 2040 could be in Indonesia. Source: [International Energy Agency, 2019](https://www.iea.org/reports/the-future-of-cooling-in-southeast-asia)
+- Extreme heat [Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool) (between Cooling demand peaks and Emissions from cooling rise)
+
+Half of Southeast Asia’s projected 300 million air conditioners in 2040 could be in Indonesia. Source: [iea.org](https://www.iea.org/reports/the-future-of-cooling-in-southeast-asia)
 
 Cooling powered by fossil fuels adds to the warming that makes us need more cooling. [Follow it on the map](https://beattheheat.asia/story/#loop-global).
 
 ### [The wildfire loop](https://beattheheat.asia/loops/#fire)
 
-Indonesia’s 2015 forest and peat fires cost an estimated US$16.1 billion. Source: [World Bank, 2016](https://documents1.worldbank.org/curated/en/776101467990969768/pdf/103668-BRI-Cost-of-Fires-Knowledge-Note-PUBLIC-ADD-NEW-SERIES-Indonesia-Sustainable-Landscapes-Knowledge-Note.pdf)
+- Extreme heat [Deep emission cuts](https://beattheheat.asia/actions/#emissions) (between Extreme heat and Nature and ecosystems)
+
+Indonesia’s 2015 forest and peat fires cost an estimated US$16.1 billion. Source: [documents1.worldbank.org](https://documents1.worldbank.org/curated/en/776101467990969768/pdf/103668-BRI-Cost-of-Fires-Knowledge-Note-PUBLIC-ADD-NEW-SERIES-Indonesia-Sustainable-Landscapes-Knowledge-Note.pdf)
 
 Heat dries forests into fuel. Fires release carbon and strip away the trees that cool the land. [Follow it on the map](https://beattheheat.asia/story/#loop-fire).
 
 ### [The dying-green loop](https://beattheheat.asia/loops/#deadgreen)
 
-Among the hot, fast-growing cities where urban trees are at risk. Source: [Esperon-Rodriguez et al., Nature Climate Change, 2022](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf)
+- City trees and parks die [Keep city trees alive](https://beattheheat.asia/actions/#keepgreen) (between Urban heat islands and City trees and parks die)
+
+Among the hot, fast-growing cities where urban trees are at risk. Source: [vibrantcitieslab.com](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf)
 
 Heat and drought kill city trees. Without their shade the streets get hotter, and hotter streets kill more trees. [Follow it on the map](https://beattheheat.asia/story/#loop-deadgreen).
-
-Does this page feel right for Jakarta?
-
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
 
 ## Recently updated here
 
@@ -241,7 +254,7 @@ Every change is checked before it appears. [What changed this month](https://bea
 - [People in informal settlements](https://beattheheat.asia/who-is-at-risk/#settlements)
 - [Workers in heat-exposed jobs](https://beattheheat.asia/who-is-at-risk/#workers)
 
-City deep dive[Jakarta: who is doing what about heat?](https://beattheheat.asia/cities/jakarta/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
+City deep dive [Jakarta: who is doing what about heat?](https://beattheheat.asia/cities/jakarta/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
 
 ## Already at work here
 
@@ -284,7 +297,7 @@ No record names this city; these are listed for Indonesia as a whole. Companies 
 The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 1 of the 14 newest pages name Jakarta.
 
 - [Heat as an economic risk, read for action](https://beattheheat.asia/heat-economic-risk/)
-- The Asian Development Bank's Urban Heat and Health (HEAT) Toolkit was used in Jakarta to map heat-risk hotspots, weighing heat exposure with vulnerability, informal settlements, critical infrastructure and access to cooling and health care. Source: [World Economic Forum (with the Asian Development Bank), 2026](https://www.weforum.org/stories/climate-action-and-waste-reduction/extreme-heat-economic-risk-asia-pacific)
+- The Asian Development Bank's Urban Heat and Health (HEAT) Toolkit was used in Jakarta to map heat-risk hotspots, weighing heat exposure with vulnerability, informal settlements, critical infrastructure and access to cooling and health care. Source: [weforum.org](https://www.weforum.org/stories/climate-action-and-waste-reduction/extreme-heat-economic-risk-asia-pacific)
 
 ## Company giving rules in Indonesia
 
@@ -292,8 +305,8 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Kind of rule, as Common Shade reads it:** A duty for companies working with natural resources
 
-- Article 74 of Law No. 40 of 2007 on limited liability companies requires companies doing business in, or related to, natural resources to carry out social and environmental responsibility. Source: [Indonesia Investments, 2020](https://www.indonesia-investments.com/business/foreign-investment/company-law-indonesia/item8311)
-- Government Regulation 47 of 2012 says this responsibility is planned in the company's annual work plan, budgeted as a company cost with regard to propriety and fairness, and reported in the annual report. Source: [Ministry of Finance, Indonesia (JDIH), 2012](https://jdih.kemenkeu.go.id/fulltext/2012/47tahun2012pp.htm)
+- Article 74 of Law No. 40 of 2007 on limited liability companies requires companies doing business in, or related to, natural resources to carry out social and environmental responsibility. Source: [indonesia-investments.com](https://www.indonesia-investments.com/business/foreign-investment/company-law-indonesia/item8311)
+- Government Regulation 47 of 2012 says this responsibility is planned in the company's annual work plan, budgeted as a company cost with regard to propriety and fairness, and reported in the annual report. Source: [jdih.kemenkeu.go.id](https://jdih.kemenkeu.go.id/fulltext/2012/47tahun2012pp.htm)
 
 **Common Shade's reading, not the sources':** Indonesia's rule is a duty rather than a fixed share of profit; how much is spent is left to the company's plan and its sense of what is proper and fair.
 
@@ -313,6 +326,52 @@ Developments in Indonesia tracked on Signals, newest first, with the furthest st
 - [Indonesia raises its minimum efficiency standard for air conditioners](https://beattheheat.asia/signals/#sig-indonesia-ac-meps-2023) Adopted, original checked · latest development 23 October 2023
 
 [On Signals, with the evidence](https://beattheheat.asia/signals/?place=indonesia) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+
+## What’s still missing here
+
+Gaps in the sources read so far for Jakarta. Each describes the record, not the city.
+
+- **What a checked study says heat costs here.** No checked estimate found yet for this city.
+
+Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+
+[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+
+Does this page feel right for Jakarta?
+
+If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+
+## Sources & data credits
+
+Each source and data credit linked on this page, with its full title. Inline citations name the publisher only.
+
+Show every source and credit
+
+- [C40 Cities, 2025](https://www.c40.org/wp-content/uploads/2025/09/RfP_RF_Jakarta.pdf) c40.org
+- [Antara, 2025](https://www.antaranews.com/berita/5178905/pramono-instruksikan-mitigasi-dampak-cuaca-panas-ekstrem-di-jakarta) antaranews.com
+- [NOAA Global Surface Summary of the Day (GSOD), station gsod:96749099999](https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-summary-of-the-day&stations=96749099999&dataTypes=MAX,MIN&startDate=1991-01-01&endDate=2025-12-31&units=metric&format=json&includeStationName=true&includeStationLocation=1) ncei.noaa.gov
+- [Open-Meteo Historical Weather API, ERA5-Land reanalysis (Copernicus Climate Change Service)](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
+- [terms](https://open-meteo.com/en/license) open-meteo.com
+- [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
+- [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) openstreetmap.org
+- [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/-6.21/106.85) openstreetmap.org
+- [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
+- [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
+- [geoBoundaries district outlines (ADM2)](https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/IDN/ADM2/geoBoundaries-IDN-ADM2.geojson) github.com
+- [WorldPop, Global2 constrained age and sex structures, release R2025A, 1 km, UN-adjusted: Indonesia - Age and Sex Structures](https://hub.worldpop.org/geodata/summary?id=97071) hub.worldpop.org
+- [ESA WorldCover 10 m 2021 v200 (built from Copernicus Sentinel-1 and Sentinel-2 data)](https://esa-worldcover.org/) esa-worldcover.org
+- [International Energy Agency, 2019](https://www.iea.org/reports/the-future-of-cooling-in-southeast-asia) iea.org
+- [World Bank, 2016](https://documents1.worldbank.org/curated/en/776101467990969768/pdf/103668-BRI-Cost-of-Fires-Knowledge-Note-PUBLIC-ADD-NEW-SERIES-Indonesia-Sustainable-Landscapes-Knowledge-Note.pdf) documents1.worldbank.org
+- [Esperon-Rodriguez et al., Nature Climate Change, 2022](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf) vibrantcitieslab.com
+- [Otoritas Jasa Keuangan (Financial Services Authority), Indonesia](https://ojk.go.id/en/Publikasi/Roadmap-dan-Pedoman/Perbankan/Pages/The-2026-Banking-Climate-Risk-Management-and-Scenario-Analysis-CRMS-Guideline.aspx) ojk.go.id
+- [KOMIDA, with Build Change (Indonesia)](https://www.globalinnovation.fund/investments/build-change-2) globalinnovation.fund
+- [Nusantara Fund (Dana Nusantara)](https://nusantarafund.org/en/program/mosintuwu-community/) nusantarafund.org
+- [World Economic Forum (with the Asian Development Bank), 2026](https://www.weforum.org/stories/climate-action-and-waste-reduction/extreme-heat-economic-risk-asia-pacific) weforum.org
+- [Indonesia Investments, 2020](https://www.indonesia-investments.com/business/foreign-investment/company-law-indonesia/item8311) indonesia-investments.com
+- [Ministry of Finance, Indonesia (JDIH), 2012](https://jdih.kemenkeu.go.id/fulltext/2012/47tahun2012pp.htm) jdih.kemenkeu.go.id
+
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
 
 ---
 Human edition: https://beattheheat.asia/cities/jakarta/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

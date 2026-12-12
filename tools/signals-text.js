@@ -46,7 +46,7 @@ const METHOD = [
   "Maintenance: node tools/signals-review.js lists records due for review and what each source's check found, and turns a proposed milestone into a record only with its evidence. Nothing is published without review."
 ];
 const kindOf = s => ({ commitment: { label: "Commitment" }, gathering: { label: "Gathering" }, finding: { label: "Finding" }, guidance: { label: "Guidance" } })[s.kind] || { label: s.kind };
-const V = (fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/\?v=(\d+)/) || [])[1] || "1";
+const V = (fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/styles\.css\?v=(\d+)/) || [])[1] || "1";
 function load() {
   const D = JSON.parse(fs.readFileSync(FILE, "utf8"));
   const rung = Object.fromEntries(D.ladder.map((l, i) => [l.id, i]));
