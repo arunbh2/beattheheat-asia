@@ -12,6 +12,7 @@ const W = {
   lede: (n, km) => `Places that volunteers and local mappers have tagged in OpenStreetMap within ${km} km of the centre of ${n}. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.`,
   limit: "A count describes the map, not the city: tagging depends on who has mapped a place, and a tag says nothing about whether a place is open, free, working or reachable. There is no agreed tag for cooling centres, so none are counted.",
   limitLabel: "What it misses",
+  tagsH: "Data source & OpenStreetMap tags",
   asOf: (d, km) => `Map as of ${d}, within ${km} km of the centre.`,
   notYet: n => `The open map counts for ${n} have not been read yet. They are read once a month.`,
   stale: d => `The last read failed; these are the counts read on ${d}.`,
@@ -37,7 +38,7 @@ function model(c, D = load()) {
 
 function html(c, esc, D) {
   const m = model(c, D), ext = (u, t) => `<a href="${esc(u)}" rel="noopener" target="_blank">${esc(t)}<span class="visually-hidden"> (opens in a new tab)</span></a>`;
-  const body = m.r ? `<ul class="sol-ul">${m.kinds.map(k => `<li>${esc(k.label)}: <b>${m.r.counts[k.id]}</b> <span class="hx-src">(${esc(k.tag)})</span></li>`).join("")}</ul><p class="meta">${esc(W.asOf(day(m.r.map_as_of), m.km))}${m.stale ? " " + esc(W.stale(day(m.fetched))) : ""}</p>`
+  const body = m.r ? `<ul class="dz-kpis dz-kpis--osm">${m.kinds.map(k => `<li class="dz-kpi"><span class="dz-kpi__l">${esc(k.label)}</span><span class="dz-kpi__v"><span class="wp-num">${m.r.counts[k.id]}</span></span></li>`).join("")}</ul><details class="dz-tags"><summary>${esc(W.tagsH)}</summary><ul class="sol-ul">${m.kinds.map(k => `<li>${esc(k.label)}: <code>${esc(k.tag)}</code></li>`).join("")}</ul><p>${ext(W.creditUrl, W.credit)}</p></details><p class="meta">${esc(W.asOf(day(m.r.map_as_of), m.km))}${m.stale ? " " + esc(W.stale(day(m.fetched))) : ""}</p>`
     : `<p>${esc(W.notYet(c.name))}</p>`;
   return `<section class="cs-card" id="open-map" aria-labelledby="open-map-h"><h2 id="open-map-h">${esc(W.h(c.name))}</h2><p>${esc(W.lede(c.name, m.km))}</p>
 ${body}<div class="cs-note cs-note--limit"><p class="cs-note__label">${esc(W.limitLabel)}</p><p>${esc(W.limit)}</p></div>

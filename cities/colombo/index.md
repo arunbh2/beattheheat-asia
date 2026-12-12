@@ -7,20 +7,19 @@ licence: CC BY 4.0
 
 > A coastal capital where humid heat meets crowded markets, harbours and fish landing sites. Heat plan: parts in place, no full plan found.
 
-# Extreme heat in Colombo: plans, cycles and who is at work
+City dossier · Sri Lanka
+
+# Colombo
+
+Parts in place, no full plan found
+
+A coastal capital where humid heat meets crowded markets, harbours and fish landing sites. The evidence read here ties 2 vicious cycles to Colombo: the cooling trap, the poverty–heat trap.
+
+**Heat type:** Humid heat, all year round. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+
+[Open on interactive map](https://beattheheat.asia/story/#city-colombo)[Atlas view](https://beattheheat.asia/atlas/#city-colombo)
 
 **Watch: Heat in Colombo, in 25 seconds** · 0:21 · narrated, with captions
-
-A coastal capital where humid heat meets crowded markets, harbours and fish landing sites. Heat plan: parts in place, no full plan found.
-
-[Open the interactive map](https://beattheheat.asia/story/#explore)
-[Where this happens: Colombo on the Atlas](https://beattheheat.asia/atlas/#city-colombo)**Heat type:** Humid heat, all year round. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
-
-## Heat action plan: Parts in place, no full plan found
-
-Colombo Municipal Council, with the Department of Meteorology and SLYCAN Trust, has worked on guidelines for a gender-sensitive heat action plan. The Department of Meteorology issues heat index advisories. No adopted city heat plan found yet.
-
-Sources: [APN and SLYCAN Trust, 2022](https://www.apn-gcr.org/publication/colombo-municipal-council-sri-lanka-integrating-heat-stress-management-into-climate-policies-and-guidelines-for-gender-sensitive-heat-action-plans-in-sri-lanka/) · [News 1st, 2024](https://english.newsfirst.lk/2024/03/04/heat-advisory-issued-by-sri-lanka-s-met-dept)
 
 ## Heat today and the next three days
 
@@ -40,15 +39,13 @@ Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about 
 
 The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-colombo). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
-## Heat over time, 1991 to 2025
+## The heat action plan
 
-No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
+Colombo Municipal Council, with the Department of Meteorology and SLYCAN Trust, has worked on guidelines for a gender-sensitive heat action plan. The Department of Meteorology issues heat index advisories. No adopted city heat plan found yet.
+
+Sources: [APN and SLYCAN Trust, 2022](https://www.apn-gcr.org/publication/colombo-municipal-council-sri-lanka-integrating-heat-stress-management-into-climate-policies-and-guidelines-for-gender-sensitive-heat-action-plans-in-sri-lanka/) · [News 1st, 2024](https://english.newsfirst.lk/2024/03/04/heat-advisory-issued-by-sri-lanka-s-met-dept)
 
 ## What heat costs here, and what could be done
-
-### What a checked study says heat costs here
-
-No checked estimate found yet for this city.
 
 ### What could be done
 
@@ -78,11 +75,11 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- **Rain in the last 30 days:** 200.8 mm Modelled for one point; showers vary from street to street.
-- **Reference evapotranspiration, last 7 days:** 20.9 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- **Highest vapour pressure deficit, last 7 days:** 1.76 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
-- **Soil moisture in the top metre:** 0.283 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- **River flow at the nearest model river cell:** 239.99 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
+- Rain in the last 30 days200.8 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days20.9 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days1.76 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.283 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell239.99 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
 Weather to 11 December 2026; soil moisture for 11 December 2026 (it is published a few days behind); river flow for 12 December 2026.
 
@@ -104,11 +101,21 @@ Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms]
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Colombo. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-- Drinking water points: **7** (amenity=drinking_water or water_point)
-- Public toilets: **27** (amenity=toilets)
-- Shelters: **15** (amenity=shelter)
-- Parks: **36** (leisure=park)
-- Hospitals and clinics: **61** (amenity=hospital or clinic)
+- Drinking water points7
+- Public toilets27
+- Shelters15
+- Parks36
+- Hospitals and clinics61
+
+Data source & OpenStreetMap tags
+
+- Drinking water points: amenity=drinking_water or water_point
+- Public toilets: amenity=toilets
+- Shelters: amenity=shelter
+- Parks: leisure=park
+- Hospitals and clinics: amenity=hospital or clinic
+
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
 Map as of 6 December 2026, within 5 km of the centre.
 
@@ -130,19 +137,19 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 
 ### [The cooling trap](https://beattheheat.asia/loops/#cooling)
 
-A University of Colombo study found a pronounced urban heat island, as green space gives way to concrete and asphalt. Source: [University of Colombo: urban heat island and green space in Colombo District](https://archive.cmb.ac.lk/handle/70130/8937)
+- Cooling demand peaks [Cool by design](https://beattheheat.asia/actions/#coolbydesign) (between Cheap, inefficient air conditioners and Urban heat islands)
+
+A University of Colombo study found a pronounced urban heat island, as green space gives way to concrete and asphalt. Source: [University of Colombo](https://archive.cmb.ac.lk/handle/70130/8937)
 
 Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners. [Follow it on the map](https://beattheheat.asia/story/#loop-cooling).
 
 ### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
 
-Heat advisories ask people to work in the shade; market and fish workers who sell in the open often cannot. Source: [News 1st, 2024](https://english.newsfirst.lk/2024/03/04/heat-advisory-issued-by-sri-lanka-s-met-dept)
+- Informal workers can’t stop work [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (between Informal workers can’t stop work and Heatstroke and heat exhaustion)
+
+Heat advisories ask people to work in the shade; market and fish workers who sell in the open often cannot. Source: [english.newsfirst.lk](https://english.newsfirst.lk/2024/03/04/heat-advisory-issued-by-sri-lanka-s-met-dept)
 
 People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable. [Follow it on the map](https://beattheheat.asia/story/#loop-poverty).
-
-Does this page feel right for Colombo?
-
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
 
 ## Who heat hits hardest here
 
@@ -181,7 +188,7 @@ No record names this city; these are listed for Sri Lanka as a whole. Companies 
 The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 1 of the 14 newest pages name Colombo.
 
 - [A Livable Future, read for action](https://beattheheat.asia/a-livable-future/)
-- Colombo: in one assessment, the city's restored wetlands measured some 10°C cooler than nearby built-up areas at the hottest time of day. Source: [World Bank, 2026](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
+- Colombo: in one assessment, the city's restored wetlands measured some 10°C cooler than nearby built-up areas at the hottest time of day. Source: [documents.worldbank.org](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
 
 ## Company giving rules in Sri Lanka
 
@@ -189,8 +196,8 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Kind of rule, as Common Shade reads it:** Reporting for listed companies; tax relief for donations
 
-- The IFRS Foundation's profile of Sri Lanka describes SLFRS S1 and SLFRS S2, the national sustainability disclosure standards issued by CA Sri Lanka, for listed companies. Source: [IFRS Foundation, 2025](https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/sri-lanka-ifrs-profile.pdf)
-- The Colombo Stock Exchange has offered listed companies voluntary guidance on sustainability reporting. Source: [Colombo Stock Exchange, 2015](https://umbraco-prod.globalreporting.org/media/ulhp2n2y/cse-sustainability-reporting-guidance.pdf)
+- The IFRS Foundation's profile of Sri Lanka describes SLFRS S1 and SLFRS S2, the national sustainability disclosure standards issued by CA Sri Lanka, for listed companies. Source: [ifrs.org](https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/sri-lanka-ifrs-profile.pdf)
+- The Colombo Stock Exchange has offered listed companies voluntary guidance on sustainability reporting. Source: [umbraco-prod.globalreporting.org](https://umbraco-prod.globalreporting.org/media/ulhp2n2y/cse-sustainability-reporting-guidance.pdf)
 
 **Common Shade's reading, not the sources':** Sri Lanka's rules read here ask for reporting and reward giving through tax; they do not set how much a company gives.
 
@@ -207,6 +214,47 @@ Developments in Sri Lanka tracked on Signals, newest first, with the furthest st
 - [Sri Lanka opens a test laboratory for air conditioner efficiency](https://beattheheat.asia/signals/#sig-sri-lanka-ac-test-lab-2024) Delivered, original checked · latest development November 2024
 
 [On Signals, with the evidence](https://beattheheat.asia/signals/?place=sri-lanka) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+
+## What’s still missing here
+
+Gaps in the sources read so far for Colombo. Each describes the record, not the city.
+
+- **What a checked study says heat costs here.** No checked estimate found yet for this city.
+- **Heat over time.** No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
+
+Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+
+[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+
+Does this page feel right for Colombo?
+
+If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+
+## Sources & data credits
+
+Each source and data credit linked on this page, with its full title. Inline citations name the publisher only.
+
+Show every source and credit
+
+- [APN and SLYCAN Trust, 2022](https://www.apn-gcr.org/publication/colombo-municipal-council-sri-lanka-integrating-heat-stress-management-into-climate-policies-and-guidelines-for-gender-sensitive-heat-action-plans-in-sri-lanka/) apn-gcr.org
+- [News 1st, 2024](https://english.newsfirst.lk/2024/03/04/heat-advisory-issued-by-sri-lanka-s-met-dept) english.newsfirst.lk
+- [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
+- [terms](https://open-meteo.com/en/license) open-meteo.com
+- [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
+- [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) openstreetmap.org
+- [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/6.93/79.86) openstreetmap.org
+- [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
+- [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
+- [University of Colombo: urban heat island and green space in Colombo District](https://archive.cmb.ac.lk/handle/70130/8937) archive.cmb.ac.lk
+- [Asia-Pacific Network for Global Change Research (APN)](https://www.apn-gcr.org/wp-content/uploads/2025/11/CBA2021-07SY-Magotra-Final-Report-_APN.docx-1.pdf) apn-gcr.org
+- [World Meteorological Organization](https://wmo.int/node/38332) wmo.int
+- [UN ESCAP](https://unescap.org/our-work/environment-development/cities-for-a-sustainable-future/addressing-urban-extreme-heat) unescap.org
+- [World Bank, 2026](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf) documents.worldbank.org
+- [IFRS Foundation, 2025](https://www.ifrs.org/content/dam/ifrs/publications/sustainability-jurisdictions/pdf-profiles/sri-lanka-ifrs-profile.pdf) ifrs.org
+- [Colombo Stock Exchange, 2015](https://umbraco-prod.globalreporting.org/media/ulhp2n2y/cse-sustainability-reporting-guidance.pdf) umbraco-prod.globalreporting.org
+
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
 
 ---
 Human edition: https://beattheheat.asia/cities/colombo/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

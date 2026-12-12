@@ -7,18 +7,17 @@ licence: CC BY 4.0
 
 > A humid delta megacity where the heat index runs far above the thermometer. Heat plan: parts in place, no full plan found.
 
-# Extreme heat in Kolkata: plans, cycles and who is at work
+City dossier · India
 
-A humid delta megacity where the heat index runs far above the thermometer. Heat plan: parts in place, no full plan found.
+# Kolkata
 
-[Open the interactive map](https://beattheheat.asia/story/#explore)
-[Where this happens: Kolkata on the Atlas](https://beattheheat.asia/atlas/#city-kolkata)**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+Parts in place, no full plan found
 
-## Heat action plan: Parts in place, no full plan found
+A humid delta megacity where the heat index runs far above the thermometer. The evidence read here ties 2 vicious cycles to Kolkata: the invisible-deaths loop, the poverty–heat trap.
 
-West Bengal’s heat wave action plan gives municipal corporations and local bodies the task of preparing and carrying out heat wave action plans. The Kolkata Climate Action Plan, released by the Kolkata Municipal Corporation for consultation in June 2025, lists a city-wide heat action plan among its priority actions. No standalone city heat action plan found.
+**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
-Sources: [Department of Disaster Management and Civil Defence, West Bengal: Action plan on heat wave](https://heathealth.info/wp-content/uploads/Action-plan-heat-Wave-West-Bengal-.pdf) · [Climate Action Network South Asia, 2025: Kolkata Climate Action Plan released for stakeholder consultation](https://cansouthasia.net/kolkata-climate-action-plan-kcap-released-for-stakeholder-consultation/)
+[Open on interactive map](https://beattheheat.asia/story/#city-kolkata)[Atlas view](https://beattheheat.asia/atlas/#city-kolkata)[City deep dive](https://beattheheat.asia/cities/kolkata/who-is-doing-what/)
 
 ## Heat today and the next three days
 
@@ -37,6 +36,12 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
 The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-kolkata). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+
+## The heat action plan
+
+West Bengal’s heat wave action plan gives municipal corporations and local bodies the task of preparing and carrying out heat wave action plans. The Kolkata Climate Action Plan, released by the Kolkata Municipal Corporation for consultation in June 2025, lists a city-wide heat action plan among its priority actions. No standalone city heat action plan found.
+
+Sources: [Department of Disaster Management and Civil Defence, West Bengal: Action plan on heat wave](https://heathealth.info/wp-content/uploads/Action-plan-heat-Wave-West-Bengal-.pdf) · [Climate Action Network South Asia, 2025: Kolkata Climate Action Plan released for stakeholder consultation](https://cansouthasia.net/kolkata-climate-action-plan-kcap-released-for-stakeholder-consultation/)
 
 ## Heat over time, 1991 to 2025
 
@@ -110,10 +115,6 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 ## What heat costs here, and what could be done
 
-### What a checked study says heat costs here
-
-No checked estimate found yet for this city.
-
 ### What could be done
 
 Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
@@ -140,11 +141,11 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- **Rain in the last 30 days:** 104.6 mm Modelled for one point; showers vary from street to street.
-- **Reference evapotranspiration, last 7 days:** 20.6 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- **Highest vapour pressure deficit, last 7 days:** 2.51 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
-- **Soil moisture in the top metre:** 0.301 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- **River flow at the nearest model river cell:** 4.64 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
+- Rain in the last 30 days104.6 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days20.6 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days2.51 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.301 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell4.64 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
 Weather to 11 December 2026; soil moisture for 11 December 2026 (it is published a few days behind); river flow for 12 December 2026.
 
@@ -166,11 +167,21 @@ Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms]
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Kolkata. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-- Drinking water points: **25** (amenity=drinking_water or water_point)
-- Public toilets: **39** (amenity=toilets)
-- Shelters: **4** (amenity=shelter)
-- Parks: **194** (leisure=park)
-- Hospitals and clinics: **190** (amenity=hospital or clinic)
+- Drinking water points25
+- Public toilets39
+- Shelters4
+- Parks194
+- Hospitals and clinics190
+
+Data source & OpenStreetMap tags
+
+- Drinking water points: amenity=drinking_water or water_point
+- Public toilets: amenity=toilets
+- Shelters: amenity=shelter
+- Parks: leisure=park
+- Hospitals and clinics: amenity=hospital or clinic
+
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
 Map as of 6 December 2026, within 5 km of the centre.
 
@@ -192,30 +203,26 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 
 ### [The invisible-deaths loop](https://beattheheat.asia/loops/#invisible)
 
-Kolkata’s daily average heat index usually runs 6 to 12 °C above the air temperature, but India’s heatwave criteria leave out humidity, so the danger of humid heat goes unreported. Source: [Centre for Science and Environment, 2022](https://www.cseindia.org/urban-heat-stress-Kolkata.pdf)
+- Heat deaths [Count every heat death](https://beattheheat.asia/actions/#countdeaths) (between Heat deaths and Heat deaths under-recorded)
+
+Kolkata’s daily average heat index usually runs 6 to 12 °C above the air temperature, but India’s heatwave criteria leave out humidity, so the danger of humid heat goes unreported. Source: [cseindia.org](https://www.cseindia.org/urban-heat-stress-Kolkata.pdf)
 
 Heat deaths go uncounted, so heat protection goes unfunded, so more people die uncounted. [Follow it on the map](https://beattheheat.asia/story/#loop-invisible).
 
 ### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
 
-Street vendors and other informal workers are caught between health risks and lost income as the city’s heat islands intensify. Source: [All India Disaster Mitigation Institute, 2026](https://aidmi.org/?p=5718)
+- Informal workers can’t stop work [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (between Informal workers can’t stop work and Heatstroke and heat exhaustion)
+
+Street vendors and other informal workers are caught between health risks and lost income as the city’s heat islands intensify. Source: [aidmi.org](https://aidmi.org/?p=5718)
 
 People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable. [Follow it on the map](https://beattheheat.asia/story/#loop-poverty).
-
-Does this page feel right for Kolkata?
-
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
 
 ## Who heat hits hardest here
 
 - [Workers in heat-exposed jobs](https://beattheheat.asia/who-is-at-risk/#workers)
 - [People in informal settlements](https://beattheheat.asia/who-is-at-risk/#settlements)
 
-## Heat action plans on file
-
-The [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) has no verified document for Kolkata itself yet. It holds 2 state-level plans for West Bengal, which cover the city: [see the West Bengal plans](https://beattheheat.asia/resources/heat-action-plans/india/?state=West%20Bengal&level=state).
-
-City deep dive[Kolkata: who is doing what about heat?](https://beattheheat.asia/cities/kolkata/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
+City deep dive [Kolkata: who is doing what about heat?](https://beattheheat.asia/cities/kolkata/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
 
 ## Already at work here
 
@@ -323,8 +330,8 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Kind of rule, as Common Shade reads it:** A share of profit, by law, under the Companies Act
 
-- Schedule VII of the Companies Act lists the activities CSR money can fund. They include preventive health care, sanitation and safe drinking water; environmental sustainability, ecological balance and agroforestry; rural development and slum area development; and disaster management, including relief, rehabilitation and reconstruction. Source: [ca2013.com, 2024](https://ca2013.com/?p=1551)
-- The 2021 amendment rules say who can carry out CSR work for a company: the company itself, or an implementing agency such as a registered trust, society or section 8 company, which registers with Form CSR-1. Source: [Ministry of Corporate Affairs, India, 2021](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf)
+- Schedule VII of the Companies Act lists the activities CSR money can fund. They include preventive health care, sanitation and safe drinking water; environmental sustainability, ecological balance and agroforestry; rural development and slum area development; and disaster management, including relief, rehabilitation and reconstruction. Source: [ca2013.com](https://ca2013.com/?p=1551)
+- The 2021 amendment rules say who can carry out CSR work for a company: the company itself, or an implementing agency such as a registered trust, society or section 8 company, which registers with Form CSR-1. Source: [ca2013.com](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf)
 
 **Common Shade's reading, not the sources':** In India, heat protection is eligible through several Schedule VII items rather than one. A State Disaster Management Authority, which often leads the heat action plan, can be a CSR partner.
 
@@ -344,6 +351,48 @@ Developments in India tracked on Signals, newest first, with the furthest step e
 - [India adds heatwaves to its notified natural calamities](https://beattheheat.asia/signals/#sig-india-heatwave-calamity-2026) Adopted, not verified · latest development August 2026
 
 [All 25 for India on Signals](https://beattheheat.asia/signals/?place=india) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+
+## What’s still missing here
+
+Gaps in the sources read so far for Kolkata. Each describes the record, not the city.
+
+- **What a checked study says heat costs here.** No checked estimate found yet for this city.
+- **Heat action plans on file.** The [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) has no verified document for Kolkata itself yet. It holds 2 state-level plans for West Bengal, which cover the city: [see the West Bengal plans](https://beattheheat.asia/resources/heat-action-plans/india/?state=West%20Bengal&level=state).
+
+Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+
+[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+
+Does this page feel right for Kolkata?
+
+If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+
+## Sources & data credits
+
+Each source and data credit linked on this page, with its full title. Inline citations name the publisher only.
+
+Show every source and credit
+
+- [Department of Disaster Management and Civil Defence, West Bengal: Action plan on heat wave](https://heathealth.info/wp-content/uploads/Action-plan-heat-Wave-West-Bengal-.pdf) heathealth.info
+- [Climate Action Network South Asia, 2025: Kolkata Climate Action Plan released for stakeholder consultation](https://cansouthasia.net/kolkata-climate-action-plan-kcap-released-for-stakeholder-consultation/) cansouthasia.net
+- [NOAA Global Surface Summary of the Day (GSOD), station gsod:42809099999](https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-summary-of-the-day&stations=42809099999&dataTypes=MAX,MIN&startDate=1991-01-01&endDate=2025-12-31&units=metric&format=json&includeStationName=true&includeStationLocation=1) ncei.noaa.gov
+- [Open-Meteo Historical Weather API, ERA5-Land reanalysis (Copernicus Climate Change Service)](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
+- [terms](https://open-meteo.com/en/license) open-meteo.com
+- [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
+- [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) openstreetmap.org
+- [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/22.57/88.36) openstreetmap.org
+- [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
+- [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
+- [Centre for Science and Environment, 2022](https://www.cseindia.org/urban-heat-stress-Kolkata.pdf) cseindia.org
+- [All India Disaster Mitigation Institute, 2026](https://aidmi.org/?p=5718) aidmi.org
+- [Research Council of Norway](https://www.cicero.oslo.no/en/articles/will-develop-advanced-early-warning-and-decision-support-systems-for-heat-and-air-pollution-delhi-and-kolkata) cicero.oslo.no
+- [Centre for Science and Environment (CSE)](https://www.downtoearth.org.in/climate-change/no-time-and-money-to-cool-delhis-vulnerable-seek-priority-relief-from-rising-heat) downtoearth.org.in
+- [Kolkata Municipal Corporation](https://cdn.cseindia.org/attachments/0.91719500_1772510583_kolkata-va.pdf) cdn.cseindia.org
+- [ca2013.com, 2024](https://ca2013.com/?p=1551) ca2013.com
+- [Ministry of Corporate Affairs, India, 2021](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf) ca2013.com
+
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
 
 ---
 Human edition: https://beattheheat.asia/cities/kolkata/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

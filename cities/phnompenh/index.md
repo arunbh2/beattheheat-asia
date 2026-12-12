@@ -7,20 +7,19 @@ licence: CC BY 4.0
 
 > A fast-growing capital of garment factories and metal roofs, where the hot season peaks before the rains. Heat plan: no published city heat plan found.
 
-# Extreme heat in Phnom Penh: plans, cycles and who is at work
+City dossier · Cambodia
+
+# Phnom Penh
+
+No published city heat plan found
+
+A fast-growing capital of garment factories and metal roofs, where the hot season peaks before the rains. The evidence read here ties 3 vicious cycles to Phnom Penh: the cooling trap, the poverty–heat trap, the lost-schooling loop.
+
+**Heat type:** Humid heat, hottest from March to May. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+
+[Open on interactive map](https://beattheheat.asia/story/#city-phnompenh)[Atlas view](https://beattheheat.asia/atlas/#city-phnompenh)
 
 **Watch: Heat in Phnom Penh, in 25 seconds** · 0:20 · narrated, with captions
-
-A fast-growing capital of garment factories and metal roofs, where the hot season peaks before the rains. Heat plan: no published city heat plan found.
-
-[Open the interactive map](https://beattheheat.asia/story/#explore)
-[Where this happens: Phnom Penh on the Atlas](https://beattheheat.asia/atlas/#city-phnompenh)**Heat type:** Humid heat, hottest from March to May. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
-
-## Heat action plan: No published city heat plan found
-
-A proposal with the Ministry of Water Resources and Meteorology and Phnom Penh Capital Hall would develop a heat action plan for the city, with thresholds and response protocols. No adopted city heat plan found yet.
-
-Sources: [National Committee for Sub-National Democratic Development](https://library.ncdd.gov.kh/detail/17224/download)
 
 ## Heat today and the next three days
 
@@ -40,15 +39,13 @@ Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about 
 
 The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-phnompenh). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
-## Heat over time, 1991 to 2025
+## The heat action plan
 
-No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
+A proposal with the Ministry of Water Resources and Meteorology and Phnom Penh Capital Hall would develop a heat action plan for the city, with thresholds and response protocols. No adopted city heat plan found yet.
+
+Sources: [National Committee for Sub-National Democratic Development](https://library.ncdd.gov.kh/detail/17224/download)
 
 ## What heat costs here, and what could be done
-
-### What a checked study says heat costs here
-
-No checked estimate found yet for this city.
 
 ### What could be done
 
@@ -78,11 +75,11 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- **Rain in the last 30 days:** 76 mm Modelled for one point; showers vary from street to street.
-- **Reference evapotranspiration, last 7 days:** 29.9 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- **Highest vapour pressure deficit, last 7 days:** 2.84 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
-- **Soil moisture in the top metre:** 0.288 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- **River flow at the nearest model river cell:** 0.15 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
+- Rain in the last 30 days76 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days29.9 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days2.84 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.288 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell0.15 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
 Weather to 11 December 2026; soil moisture for 11 December 2026 (it is published a few days behind); river flow for 12 December 2026.
 
@@ -104,11 +101,21 @@ Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms]
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Phnom Penh. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-- Drinking water points: **6** (amenity=drinking_water or water_point)
-- Public toilets: **39** (amenity=toilets)
-- Shelters: **0** (amenity=shelter)
-- Parks: **52** (leisure=park)
-- Hospitals and clinics: **162** (amenity=hospital or clinic)
+- Drinking water points6
+- Public toilets39
+- Shelters0
+- Parks52
+- Hospitals and clinics162
+
+Data source & OpenStreetMap tags
+
+- Drinking water points: amenity=drinking_water or water_point
+- Public toilets: amenity=toilets
+- Shelters: amenity=shelter
+- Parks: leisure=park
+- Hospitals and clinics: amenity=hospital or clinic
+
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
 Map as of 6 December 2026, within 5 km of the centre.
 
@@ -148,25 +155,27 @@ Sources: [geoBoundaries district outlines (ADM2)](https://github.com/wmgeolab/ge
 
 ### [The cooling trap](https://beattheheat.asia/loops/#cooling)
 
-UN ESCAP projects that the urban heat island could add 2 °C to 7 °C on top of global warming in Phnom Penh. Source: [UN ESCAP, Asia-Pacific Disaster Report 2025, reported by Asia News Network](https://asianews.network/?p=241501)
+- Cooling demand peaks [Cool by design](https://beattheheat.asia/actions/#coolbydesign) (between Cheap, inefficient air conditioners and Urban heat islands)
+
+UN ESCAP projects that the urban heat island could add 2 °C to 7 °C on top of global warming in Phnom Penh. Source: [asianews.network](https://asianews.network/?p=241501)
 
 Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners. [Follow it on the map](https://beattheheat.asia/story/#loop-cooling).
 
 ### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
 
-At three garment factories, workers reporting heat symptoms rose from 68% in the cooler months to 88% in the hot months. Source: [Chea et al., BMC Public Health, 2025](https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-025-22787-0)
+- Informal workers can’t stop work [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (between Informal workers can’t stop work and Heatstroke and heat exhaustion)
+
+At three garment factories, workers reporting heat symptoms rose from 68% in the cooler months to 88% in the hot months. Source: [bmcpublichealth.biomedcentral.com](https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-025-22787-0)
 
 People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable. [Follow it on the map](https://beattheheat.asia/story/#loop-poverty).
 
 ### [The lost-schooling loop](https://beattheheat.asia/loops/#school)
 
-In the April 2024 heatwave, Cambodia shortened public school days by two hours. Source: [NBC News, 2024](https://www.nbcnews.com/news/world/schools-close-extreme-heat-philippines-bangladesh-asia-rcna149485)
+- Children pulled out of school [Keep children in school](https://beattheheat.asia/actions/#keepinschool) (between Deepening inequality and Children pulled out of school)
+
+In the April 2024 heatwave, Cambodia shortened public school days by two hours. Source: [nbcnews.com](https://www.nbcnews.com/news/world/schools-close-extreme-heat-philippines-bangladesh-asia-rcna149485)
 
 Children pulled out of school earn less as adults, and poorer families pull more children out of school. [Follow it on the map](https://beattheheat.asia/story/#loop-school).
-
-Does this page feel right for Phnom Penh?
-
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
 
 ## Who heat hits hardest here
 
@@ -201,6 +210,48 @@ Developments in Cambodia tracked on Signals, newest first, with the furthest ste
 - [The Extreme Heat Risk Governance Framework is piloted in Cambodia, Barbados and Senegal](https://beattheheat.asia/signals/#sig-heat-governance-pilots-2026) Delivered, original checked · latest development 2026
 
 [On Signals, with the evidence](https://beattheheat.asia/signals/?place=cambodia) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+
+## What’s still missing here
+
+Gaps in the sources read so far for Phnom Penh. Each describes the record, not the city.
+
+- **What a checked study says heat costs here.** No checked estimate found yet for this city.
+- **Heat over time.** No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
+
+Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+
+[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+
+Does this page feel right for Phnom Penh?
+
+If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+
+## Sources & data credits
+
+Each source and data credit linked on this page, with its full title. Inline citations name the publisher only.
+
+Show every source and credit
+
+- [National Committee for Sub-National Democratic Development](https://library.ncdd.gov.kh/detail/17224/download) library.ncdd.gov.kh
+- [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
+- [terms](https://open-meteo.com/en/license) open-meteo.com
+- [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
+- [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) openstreetmap.org
+- [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/11.56/104.92) openstreetmap.org
+- [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
+- [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
+- [geoBoundaries district outlines (ADM2)](https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/KHM/ADM2/geoBoundaries-KHM-ADM2.geojson) github.com
+- [WorldPop, Global2 constrained age and sex structures, release R2025A, 100 m: Cambodia - Age and Sex Structures](https://hub.worldpop.org/geodata/summary?id=80543) hub.worldpop.org
+- [ESA WorldCover 10 m 2021 v200 (built from Copernicus Sentinel-1 and Sentinel-2 data)](https://esa-worldcover.org/) esa-worldcover.org
+- [UN ESCAP, Asia-Pacific Disaster Report 2025, reported by Asia News Network](https://asianews.network/?p=241501) asianews.network
+- [Chea et al., BMC Public Health, 2025](https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-025-22787-0) bmcpublichealth.biomedcentral.com
+- [NBC News, 2024](https://www.nbcnews.com/news/world/schools-close-extreme-heat-philippines-bangladesh-asia-rcna149485) nbcnews.com
+- [UN ESCAP](https://unescap.org/our-work/environment-development/cities-for-a-sustainable-future/addressing-urban-extreme-heat) unescap.org
+- [Asian Development Bank](https://www.preventionweb.net/publication/beating-heat-investing-pro-poor-solutions-urban-resilience) preventionweb.net
+- [World Bank](https://www.worldbank.org/en/region/sar/publication/a-livable-future-protecting-jobs-and-growth-from-extreme-heat-in-south-asia-s-cities) worldbank.org
+
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
 
 ---
 Human edition: https://beattheheat.asia/cities/phnompenh/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

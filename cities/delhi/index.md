@@ -7,20 +7,19 @@ licence: CC BY 4.0
 
 > A capital of extreme pre-monsoon heat, street trade and falling groundwater. Heat plan: heat plan in force.
 
-# Extreme heat in Delhi: plans, cycles and who is at work
+City dossier · India
+
+# Delhi
+
+Heat plan in force
+
+A capital of extreme pre-monsoon heat, street trade and falling groundwater. The evidence read here ties 4 vicious cycles to Delhi: the heat credit squeeze, the dying-green loop, the groundwater loop, the invisible-deaths loop.
+
+**Heat type:** Dry heat before the monsoon, then humid heat during it. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+
+[Open on interactive map](https://beattheheat.asia/story/#city-delhi)[Atlas view](https://beattheheat.asia/atlas/#city-delhi)[City deep dive](https://beattheheat.asia/cities/delhi/who-is-doing-what/)
 
 **Watch: Heat in Delhi, in 25 seconds** · 0:23 · narrated, with captions
-
-A capital of extreme pre-monsoon heat, street trade and falling groundwater. Heat plan: heat plan in force.
-
-[Open the interactive map](https://beattheheat.asia/story/#explore)
-[Where this happens: Delhi on the Atlas](https://beattheheat.asia/atlas/#city-delhi)**Heat type:** Dry heat before the monsoon, then humid heat during it. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
-
-## Heat action plan: Heat plan in force
-
-Delhi launched its 2025 Heat Action Plan in April 2025, with graded heat alerts, cooling shelters, 3,000 water points and heatstroke units in hospitals. Experts have recommended legal backing and dedicated funds to strengthen it.
-
-Sources: [Business Today, 2025](https://www.businesstoday.in/amp/india/story/imd-predicts-heatwave-conditions-in-april-delhi-govt-launches-action-plan-472890-2025-04-21) · [Citizen Matters](https://citizenmatters.in/city-buzz-five-things-you-must-know-about-the-delhi-heat-action-plan)
 
 ## Heat today and the next three days
 
@@ -39,6 +38,12 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
 The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-delhi). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+
+## The heat action plan
+
+Delhi launched its 2025 Heat Action Plan in April 2025, with graded heat alerts, cooling shelters, 3,000 water points and heatstroke units in hospitals. Experts have recommended legal backing and dedicated funds to strengthen it.
+
+Sources: [Business Today, 2025](https://www.businesstoday.in/amp/india/story/imd-predicts-heatwave-conditions-in-april-delhi-govt-launches-action-plan-472890-2025-04-21) · [Citizen Matters](https://citizenmatters.in/city-buzz-five-things-you-must-know-about-the-delhi-heat-action-plan)
 
 ## Heat over time, 1991 to 2025
 
@@ -109,10 +114,6 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 ## What heat costs here, and what could be done
 
-### What a checked study says heat costs here
-
-No checked estimate found yet for this city.
-
 ### What could be done
 
 Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
@@ -139,11 +140,11 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- **Rain in the last 30 days:** 2.1 mm Modelled for one point; showers vary from street to street.
-- **Reference evapotranspiration, last 7 days:** 15.8 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- **Highest vapour pressure deficit, last 7 days:** 1.64 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
-- **Soil moisture in the top metre:** 0.297 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- **River flow at the nearest model river cell:** 158.59 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
+- Rain in the last 30 days2.1 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days15.8 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days1.64 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.297 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell158.59 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
 Weather to 11 December 2026; soil moisture for 11 December 2026 (it is published a few days behind); river flow for 12 December 2026.
 
@@ -165,11 +166,21 @@ Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms]
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Delhi. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-- Drinking water points: **51** (amenity=drinking_water or water_point)
-- Public toilets: **351** (amenity=toilets)
-- Shelters: **72** (amenity=shelter)
-- Parks: **389** (leisure=park)
-- Hospitals and clinics: **111** (amenity=hospital or clinic)
+- Drinking water points51
+- Public toilets351
+- Shelters72
+- Parks389
+- Hospitals and clinics111
+
+Data source & OpenStreetMap tags
+
+- Drinking water points: amenity=drinking_water or water_point
+- Public toilets: amenity=toilets
+- Shelters: amenity=shelter
+- Parks: leisure=park
+- Hospitals and clinics: amenity=hospital or clinic
+
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
 Map as of 6 December 2026, within 5 km of the centre.
 
@@ -209,31 +220,35 @@ Sources: [geoBoundaries district outlines (ADM2)](https://github.com/wmgeolab/ge
 
 ### [The heat credit squeeze](https://beattheheat.asia/loops/#squeeze)
 
-Of 721 Delhi street vendors surveyed in 2024, 80% saw fewer customers in heatwaves and 49% lost income. Source: [Greenpeace India and National Hawkers Federation, 2024](https://www.greenpeace.org/india/en/press/16737/new-report-by-greenpeace-india-and-national-hawkers-federation-reveals-harsh-heatwave-toll-on-street-vendors/)
+- Small businesses close [Heat-smart lending](https://beattheheat.asia/actions/#heatlending) (between Loan repayments slip and Borrowing costs rise)
+
+Of 721 Delhi street vendors surveyed in 2024, 80% saw fewer customers in heatwaves and 49% lost income. Source: [greenpeace.org](https://www.greenpeace.org/india/en/press/16737/new-report-by-greenpeace-india-and-national-hawkers-federation-reveals-harsh-heatwave-toll-on-street-vendors/)
 
 Heat empties shops and small firms miss repayments. Banks tighten credit, so firms can’t afford to adapt, and the next heatwave hits harder. [Follow it on the map](https://beattheheat.asia/story/#loop-squeeze).
 
 ### [The dying-green loop](https://beattheheat.asia/loops/#deadgreen)
 
-New Delhi is among the cities where every urban tree species studied is at risk from rising heat. Source: [Esperon-Rodriguez et al., Nature Climate Change, 2022](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf)
+- City trees and parks die [Keep city trees alive](https://beattheheat.asia/actions/#keepgreen) (between Urban heat islands and City trees and parks die)
+
+New Delhi is among the cities where every urban tree species studied is at risk from rising heat. Source: [vibrantcitieslab.com](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf)
 
 Heat and drought kill city trees. Without their shade the streets get hotter, and hotter streets kill more trees. [Follow it on the map](https://beattheheat.asia/story/#loop-deadgreen).
 
 ### [The groundwater loop](https://beattheheat.asia/loops/#pumping)
 
-North-west India (Rajasthan, Punjab and Haryana) lost 109 km³ of groundwater in six years, mainly to irrigation. Source: [Rodell, Velicogna and Famiglietti, Nature, 2009](https://www.nature.com/articles/nature08238)
+- Water shortages [Smart irrigation and groundwater rules](https://beattheheat.asia/actions/#irrigate) (between Irrigation demand soars and Groundwater over-pumped)
+
+North-west India (Rajasthan, Punjab and Haryana) lost 109 km³ of groundwater in six years, mainly to irrigation. Source: [nature.com](https://www.nature.com/articles/nature08238)
 
 Dry fields need more water, so farmers pump harder, aquifers fall and the shortage deepens. [Follow it on the map](https://beattheheat.asia/story/#loop-pumping).
 
 ### [The invisible-deaths loop](https://beattheheat.asia/loops/#invisible)
 
-India confirmed 185 heatstroke deaths against 48,385 suspected cases in 2024, up to 28 July. Source: [Ministry of Health and Family Welfare, reply in India’s Rajya Sabha, 6 August 2024](https://rsdebate.nic.in/bitstream/123456789/750681/1/PQ_265_06082024_U1693_p358_p362.pdf)
+- Heat deaths [Count every heat death](https://beattheheat.asia/actions/#countdeaths) (between Heat deaths and Heat deaths under-recorded)
+
+India confirmed 185 heatstroke deaths against 48,385 suspected cases in 2024, up to 28 July. Source: [rsdebate.nic.in](https://rsdebate.nic.in/bitstream/123456789/750681/1/PQ_265_06082024_U1693_p358_p362.pdf)
 
 Heat deaths go uncounted, so heat protection goes unfunded, so more people die uncounted. [Follow it on the map](https://beattheheat.asia/story/#loop-invisible).
-
-Does this page feel right for Delhi?
-
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
 
 ## Who heat hits hardest here
 
@@ -248,7 +263,7 @@ If something is missing or not quite right, [please tell us](https://beattheheat
 
 [Ahmedabad’s heat action plan](https://beattheheat.asia/worked-plans/#ahmedabad) (Ahmedabad, India, 2013 onwards)
 
-City deep dive[Delhi: who is doing what about heat?](https://beattheheat.asia/cities/delhi/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
+City deep dive [Delhi: who is doing what about heat?](https://beattheheat.asia/cities/delhi/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
 
 ## Already at work here
 
@@ -366,13 +381,13 @@ No record names this city; these are listed for India as a whole. Companies desc
 The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 3 of the 14 newest pages name Delhi.
 
 - [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
-- Low-energy active, Efficient fans, coolers, higher thermostat settings: Delhi's electricity regulator approved a rebate scheme for 5-star air conditioners and BLDC fans, estimating savings of 815 kWh a year for each air conditioner and 141 kWh a year for each fan. Source: [Delhi Electricity Regulatory Commission (DERC), 2025](https://www.derc.gov.in/sites/default/files/Order%20in%20Petition%20No.%2064_2024%20-%2018.06.2025.pdf)
+- Low-energy active, Efficient fans, coolers, higher thermostat settings: Delhi's electricity regulator approved a rebate scheme for 5-star air conditioners and BLDC fans, estimating savings of 815 kWh a year for each air conditioner and 141 kWh a year for each fan. Source: [derc.gov.in](https://www.derc.gov.in/sites/default/files/Order%20in%20Petition%20No.%2064_2024%20-%2018.06.2025.pdf)
 
 - [From seed to plate](https://beattheheat.asia/understand/food-and-agriculture/)
-- IIED's survey of 538 informal worker households across three heat-exposed cities, Agra, Ajmer and Delhi, found that 18.7% of workers reported symptoms consistent with acute kidney injury; a symptom survey, not a diagnosis. Source: [International Institute for Environment and Development (IIED), 2026](https://www.iied.org/sites/default/files/pdfs/2026-07/22750iied.pdf)
+- IIED's survey of 538 informal worker households across three heat-exposed cities, Agra, Ajmer and Delhi, found that 18.7% of workers reported symptoms consistent with acute kidney injury; a symptom survey, not a diagnosis. Source: [iied.org](https://www.iied.org/sites/default/files/pdfs/2026-07/22750iied.pdf)
 
 - [Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/)
-- Mahila Housing Trust, a 2026 Earthshot Prize finalist, uses reflective roof coatings that can lower indoor temperatures by up to 5°C, and 49,000 women across Delhi and Gujarat have received its parametric heat insurance. Source: [Mahila Housing Trust (MHT) / The Earthshot Prize, 2026](https://earthshotprize.org/winners-finalists/mahila-housing-trust/)
+- Mahila Housing Trust, a 2026 Earthshot Prize finalist, uses reflective roof coatings that can lower indoor temperatures by up to 5°C, and 49,000 women across Delhi and Gujarat have received its parametric heat insurance. Source: [earthshotprize.org](https://earthshotprize.org/winners-finalists/mahila-housing-trust/)
 
 ## Company giving rules in India
 
@@ -380,8 +395,8 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Kind of rule, as Common Shade reads it:** A share of profit, by law, under the Companies Act
 
-- Schedule VII of the Companies Act lists the activities CSR money can fund. They include preventive health care, sanitation and safe drinking water; environmental sustainability, ecological balance and agroforestry; rural development and slum area development; and disaster management, including relief, rehabilitation and reconstruction. Source: [ca2013.com, 2024](https://ca2013.com/?p=1551)
-- The 2021 amendment rules say who can carry out CSR work for a company: the company itself, or an implementing agency such as a registered trust, society or section 8 company, which registers with Form CSR-1. Source: [Ministry of Corporate Affairs, India, 2021](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf)
+- Schedule VII of the Companies Act lists the activities CSR money can fund. They include preventive health care, sanitation and safe drinking water; environmental sustainability, ecological balance and agroforestry; rural development and slum area development; and disaster management, including relief, rehabilitation and reconstruction. Source: [ca2013.com](https://ca2013.com/?p=1551)
+- The 2021 amendment rules say who can carry out CSR work for a company: the company itself, or an implementing agency such as a registered trust, society or section 8 company, which registers with Form CSR-1. Source: [ca2013.com](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf)
 
 **Common Shade's reading, not the sources':** In India, heat protection is eligible through several Schedule VII items rather than one. A State Disaster Management Authority, which often leads the heat action plan, can be a CSR partner.
 
@@ -401,6 +416,63 @@ Developments in India tracked on Signals, newest first, with the furthest step e
 - [India adds heatwaves to its notified natural calamities](https://beattheheat.asia/signals/#sig-india-heatwave-calamity-2026) Adopted, not verified · latest development August 2026
 
 [All 25 for India on Signals](https://beattheheat.asia/signals/?place=india) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+
+## What’s still missing here
+
+Gaps in the sources read so far for Delhi. Each describes the record, not the city.
+
+- **What a checked study says heat costs here.** No checked estimate found yet for this city.
+
+Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+
+[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+
+Does this page feel right for Delhi?
+
+If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+
+## Sources & data credits
+
+Each source and data credit linked on this page, with its full title. Inline citations name the publisher only.
+
+Show every source and credit
+
+- [Business Today, 2025](https://www.businesstoday.in/amp/india/story/imd-predicts-heatwave-conditions-in-april-delhi-govt-launches-action-plan-472890-2025-04-21) businesstoday.in
+- [Citizen Matters](https://citizenmatters.in/city-buzz-five-things-you-must-know-about-the-delhi-heat-action-plan) citizenmatters.in
+- [NOAA Global Surface Summary of the Day (GSOD), station gsod:42182099999](https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-summary-of-the-day&stations=42182099999&dataTypes=MAX,MIN&startDate=1991-01-01&endDate=2025-12-31&units=metric&format=json&includeStationName=true&includeStationLocation=1) ncei.noaa.gov
+- [Open-Meteo Historical Weather API, ERA5-Land reanalysis (Copernicus Climate Change Service)](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
+- [terms](https://open-meteo.com/en/license) open-meteo.com
+- [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
+- [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) openstreetmap.org
+- [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/28.61/77.21) openstreetmap.org
+- [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
+- [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
+- [geoBoundaries district outlines (ADM2)](https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/IND/ADM2/geoBoundaries-IND-ADM2.geojson) github.com
+- [WorldPop, Global2 constrained age and sex structures, release R2025A, 1 km, UN-adjusted: India - Age and Sex Structures](https://hub.worldpop.org/geodata/summary?id=97055) hub.worldpop.org
+- [ESA WorldCover 10 m 2021 v200 (built from Copernicus Sentinel-1 and Sentinel-2 data)](https://esa-worldcover.org/) esa-worldcover.org
+- [Greenpeace India and National Hawkers Federation, 2024](https://www.greenpeace.org/india/en/press/16737/new-report-by-greenpeace-india-and-national-hawkers-federation-reveals-harsh-heatwave-toll-on-street-vendors/) greenpeace.org
+- [Esperon-Rodriguez et al., Nature Climate Change, 2022](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf) vibrantcitieslab.com
+- [Rodell, Velicogna and Famiglietti, Nature, 2009](https://www.nature.com/articles/nature08238) nature.com
+- [Ministry of Health and Family Welfare, reply in India’s Rajya Sabha, 6 August 2024](https://rsdebate.nic.in/bitstream/123456789/750681/1/PQ_265_06082024_U1693_p358_p362.pdf) rsdebate.nic.in
+- [National Disaster Management Authority, India](https://ndma.gov.in) ndma.gov.in
+- [India Meteorological Department and IITM Pune](https://wmo.int/node/38332) wmo.int
+- [National Centre for Disease Control, India](https://ncdc.mohfw.gov.in/includes/About/CentresAndDivision/CEOH.php) ncdc.mohfw.gov.in
+- [Council on Energy, Environment and Water (CEEW)](https://www.ceew.in/publications?field_focus_area_tid=All&field_pub_type_tid=All&field_authors_target_id_selective=All&title=heat) ceew.in
+- [SEEDS](https://www.seedsindia.org/portfolio/partnering-to-strengthen-climate-resilience/) seedsindia.org
+- [HeatWatch India](https://cooling-centres.heatwatch.in/about) cooling-centres.heatwatch.in
+- [Centre for Science and Environment (CSE)](https://www.downtoearth.org.in/climate-change/no-time-and-money-to-cool-delhis-vulnerable-seek-priority-relief-from-rising-heat) downtoearth.org.in
+- [Women in Informal Employment: Globalizing and Organizing (WIEGO)](https://www.wiego.org/research-library-publications/working-heat-street-vendors-delhi-india/) wiego.org
+- [Indo-Global Social Service Society (IGSSS)](https://india.mongabay.com/2025/01/when-heat-rises-incomes-fall-for-the-informal-workforce/) india.mongabay.com
+- [Mahila Housing Trust](https://citizenmatters.in/new-cool-roof-solutions-heat-in-informal-settlements/) citizenmatters.in
+- [Self Employed Women’s Association (SEWA)](https://www.swissre.com/our-business/public-sector-solutions/insights/parametric-structure-for-sewa-in-south-east-asia.html) swissre.com
+- [Delhi Electricity Regulatory Commission (DERC), 2025](https://www.derc.gov.in/sites/default/files/Order%20in%20Petition%20No.%2064_2024%20-%2018.06.2025.pdf) derc.gov.in
+- [International Institute for Environment and Development (IIED), 2026](https://www.iied.org/sites/default/files/pdfs/2026-07/22750iied.pdf) iied.org
+- [Mahila Housing Trust (MHT) / The Earthshot Prize, 2026](https://earthshotprize.org/winners-finalists/mahila-housing-trust/) earthshotprize.org
+- [ca2013.com, 2024](https://ca2013.com/?p=1551) ca2013.com
+- [Ministry of Corporate Affairs, India, 2021](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf) ca2013.com
+
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
 
 ---
 Human edition: https://beattheheat.asia/cities/delhi/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

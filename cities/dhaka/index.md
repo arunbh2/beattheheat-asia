@@ -7,20 +7,19 @@ licence: CC BY 4.0
 
 > One of the world’s densest cities, where heat costs workdays and fills tin-roofed homes. Heat plan: parts in place, no full plan found.
 
-# Extreme heat in Dhaka: plans, cycles and who is at work
+City dossier · Bangladesh
+
+# Dhaka
+
+Parts in place, no full plan found
+
+One of the world’s densest cities, where heat costs workdays and fills tin-roofed homes. The evidence read here ties 4 vicious cycles to Dhaka: the poverty–heat trap, the energy-poverty trap, the displacement loop, the lost-schooling loop.
+
+**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+
+[Open on interactive map](https://beattheheat.asia/story/#city-dhaka)[Atlas view](https://beattheheat.asia/atlas/#city-dhaka)[City deep dive](https://beattheheat.asia/cities/dhaka/who-is-doing-what/)
 
 **Watch: Heat in Dhaka, in 25 seconds** · 0:21 · narrated, with captions
-
-One of the world’s densest cities, where heat costs workdays and fills tin-roofed homes. Heat plan: parts in place, no full plan found.
-
-[Open the interactive map](https://beattheheat.asia/story/#explore)
-[Where this happens: Dhaka on the Atlas](https://beattheheat.asia/atlas/#city-dhaka)**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
-
-## Heat action plan: Parts in place, no full plan found
-
-Dhaka North City Corporation appointed Asia’s first Chief Heat Officer in 2023. No city heat action plan found yet.
-
-Sources: [Arsht-Rock Resilience Center, 2023](https://onebillionresilient.org/2023/05/03/bushra-afreen-dhaka-chief-heat-officer/)
 
 ## Heat today and the next three days
 
@@ -40,15 +39,13 @@ Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about 
 
 The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-dhaka). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
-## Heat over time, 1991 to 2025
+## The heat action plan
 
-No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
+Dhaka North City Corporation appointed Asia’s first Chief Heat Officer in 2023. No city heat action plan found yet.
+
+Sources: [Arsht-Rock Resilience Center, 2023](https://onebillionresilient.org/2023/05/03/bushra-afreen-dhaka-chief-heat-officer/)
 
 ## What heat costs here, and what could be done
-
-### What a checked study says heat costs here
-
-No checked estimate found yet for this city.
 
 ### What could be done
 
@@ -78,11 +75,11 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- **Rain in the last 30 days:** 53.9 mm Modelled for one point; showers vary from street to street.
-- **Reference evapotranspiration, last 7 days:** 21 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- **Highest vapour pressure deficit, last 7 days:** 2.22 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
-- **Soil moisture in the top metre:** 0.305 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- **River flow at the nearest model river cell:** 11.02 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
+- Rain in the last 30 days53.9 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days21 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days2.22 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.305 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell11.02 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
 Weather to 11 December 2026; soil moisture for 11 December 2026 (it is published a few days behind); river flow for 12 December 2026.
 
@@ -104,11 +101,21 @@ Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms]
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Dhaka. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-- Drinking water points: **454** (amenity=drinking_water or water_point)
-- Public toilets: **383** (amenity=toilets)
-- Shelters: **6** (amenity=shelter)
-- Parks: **84** (leisure=park)
-- Hospitals and clinics: **177** (amenity=hospital or clinic)
+- Drinking water points454
+- Public toilets383
+- Shelters6
+- Parks84
+- Hospitals and clinics177
+
+Data source & OpenStreetMap tags
+
+- Drinking water points: amenity=drinking_water or water_point
+- Public toilets: amenity=toilets
+- Shelters: amenity=shelter
+- Parks: leisure=park
+- Hospitals and clinics: amenity=hospital or clinic
+
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
 Map as of 6 December 2026, within 5 km of the centre.
 
@@ -130,11 +137,15 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 
 ### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
 
-Heat-related illness cost Bangladesh 250 million workdays in 2024, worth up to US$1.78 billion. Source: [World Bank, 2025](https://www.worldbank.org/en/news/press-release/2025/09/16/bangladesh-faces-health-and-economic-risks-from-rising-temperature-world-bank)
+- Informal workers can’t stop work [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (between Informal workers can’t stop work and Heatstroke and heat exhaustion)
+
+Heat-related illness cost Bangladesh 250 million workdays in 2024, worth up to US$1.78 billion. Source: [worldbank.org](https://www.worldbank.org/en/news/press-release/2025/09/16/bangladesh-faces-health-and-economic-risks-from-rising-temperature-world-bank)
 
 People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable. [Follow it on the map](https://beattheheat.asia/story/#loop-poverty).
 
 ### [The energy-poverty trap](https://beattheheat.asia/loops/#energypoverty)
+
+- Can’t afford to keep cool [Free care for heat illness](https://beattheheat.asia/actions/#freecare) (between Heatstroke and heat exhaustion and Medical costs and debt)
 
 Tin-roofed informal settlements trap heat for people who can’t afford to cool.
 
@@ -142,19 +153,19 @@ People who can’t afford to cool fall ill. Illness brings debt, and debt puts c
 
 ### [The displacement loop](https://beattheheat.asia/loops/#displacement)
 
+- Forced migration [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) (between Heatstroke and heat exhaustion and Lost work hours and wages)
+
 Migrants land in settlements on the edges of the city, often in heat-trapping housing.
 
 People forced to move often land in heat-trapping housing, fall ill, lose income, fall further behind, and are forced to move again. [Follow it on the map](https://beattheheat.asia/story/#loop-displacement).
 
 ### [The lost-schooling loop](https://beattheheat.asia/loops/#school)
 
-Bangladesh closed schools for about 33 million children in its April 2024 heatwave. Source: [NBC News, 2024](https://www.nbcnews.com/news/world/schools-close-extreme-heat-philippines-bangladesh-asia-rcna149485)
+- Children pulled out of school [Keep children in school](https://beattheheat.asia/actions/#keepinschool) (between Deepening inequality and Children pulled out of school)
+
+Bangladesh closed schools for about 33 million children in its April 2024 heatwave. Source: [nbcnews.com](https://www.nbcnews.com/news/world/schools-close-extreme-heat-philippines-bangladesh-asia-rcna149485)
 
 Children pulled out of school earn less as adults, and poorer families pull more children out of school. [Follow it on the map](https://beattheheat.asia/story/#loop-school).
-
-Does this page feel right for Dhaka?
-
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
 
 ## Recently updated here
 
@@ -171,7 +182,7 @@ Every change is checked before it appears. [What changed this month](https://bea
 
 [Dhaka acts before the heat peaks](https://beattheheat.asia/worked-plans/#dhaka) (Dhaka, Bangladesh, 2023 onwards)
 
-City deep dive[Dhaka: who is doing what about heat?](https://beattheheat.asia/cities/dhaka/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
+City deep dive [Dhaka: who is doing what about heat?](https://beattheheat.asia/cities/dhaka/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
 
 ## Already at work here
 
@@ -221,7 +232,7 @@ No record names this city; these are listed for Bangladesh as a whole. Companies
 The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 1 of the 14 newest pages name Dhaka.
 
 - [A Livable Future, read for action](https://beattheheat.asia/a-livable-future/)
-- Dhaka North appointed a Chief Heat Officer, a step the report sets beside Ahmedabad's. Source: [World Bank, 2026](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
+- Dhaka North appointed a Chief Heat Officer, a step the report sets beside Ahmedabad's. Source: [documents.worldbank.org](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf)
 
 ## Company giving rules in Bangladesh
 
@@ -229,8 +240,8 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Kind of rule, as Common Shade reads it:** A rule for banks and financial institutions; reporting for listed companies
 
-- Bangladesh Bank's 2022 guideline sets out how banks and financial institutions are to use their CSR funds, naming education, health, and climate and environment, with disaster among the uses. Source: [The Daily Star, 2022](https://www.thedailystar.net/node/2936676)
-- Bangladesh Bank now asks banks and financial institutions to submit an annual CSR budget to it, by February. Source: [United News of Bangladesh, 2025](https://unb.com.bd/category/Business/bangladesh-bank-mandates-annual-csr-budget-submission-for-banks-and-financial-institutions/167821)
+- Bangladesh Bank's 2022 guideline sets out how banks and financial institutions are to use their CSR funds, naming education, health, and climate and environment, with disaster among the uses. Source: [thedailystar.net](https://www.thedailystar.net/node/2936676)
+- Bangladesh Bank now asks banks and financial institutions to submit an annual CSR budget to it, by February. Source: [unb.com.bd](https://unb.com.bd/category/Business/bangladesh-bank-mandates-annual-csr-budget-submission-for-banks-and-financial-institutions/167821)
 
 **Common Shade's reading, not the sources':** Bangladesh's CSR rule is written for banks and financial institutions. For other companies, the rules read here ask for reporting rather than spending.
 
@@ -250,6 +261,54 @@ Developments in Bangladesh tracked on Signals, newest first, with the furthest s
 - [Bangladesh Bank asks lenders for an annual CSR budget](https://beattheheat.asia/signals/#sig-bd-bank-csr-budget-2025) Adopted, reported · latest development September 2025
 
 [All 6 for Bangladesh on Signals](https://beattheheat.asia/signals/?place=bangladesh) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+
+## What’s still missing here
+
+Gaps in the sources read so far for Dhaka. Each describes the record, not the city.
+
+- **What a checked study says heat costs here.** No checked estimate found yet for this city.
+- **Heat over time.** No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
+
+Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+
+[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+
+Does this page feel right for Dhaka?
+
+If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+
+## Sources & data credits
+
+Each source and data credit linked on this page, with its full title. Inline citations name the publisher only.
+
+Show every source and credit
+
+- [Arsht-Rock Resilience Center, 2023](https://onebillionresilient.org/2023/05/03/bushra-afreen-dhaka-chief-heat-officer/) onebillionresilient.org
+- [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
+- [terms](https://open-meteo.com/en/license) open-meteo.com
+- [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
+- [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) openstreetmap.org
+- [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/23.81/90.41) openstreetmap.org
+- [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
+- [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
+- [World Bank, 2025](https://www.worldbank.org/en/news/press-release/2025/09/16/bangladesh-faces-health-and-economic-risks-from-rising-temperature-world-bank) worldbank.org
+- [NBC News, 2024](https://www.nbcnews.com/news/world/schools-close-extreme-heat-philippines-bangladesh-asia-rcna149485) nbcnews.com
+- [Dhaka North City Corporation](https://www.dhakatribune.com/bangladesh/310693/arsht-rock-bangladesh%E2%80%99s-first-chief-heat-officer) dhakatribune.com
+- [Bangladesh Red Crescent Society](https://www.atachcommunity.com/our-impact/case-studies/bangladesh-early-action-protocol-for-heat-events/) atachcommunity.com
+- [icddr,b](https://www.rockefellerfoundation.org/perspective/who-owns-the-response-to-heat-in-bangladesh-everyone-does/) rockefellerfoundation.org
+- [BRAC](https://bracusa.org/bangladesh_heat_emergency/) bracusa.org
+- [Practical Action](https://practicalaction.org/news-stories/zurich-climate-resilience-alliance-to-expand-focus-on-destructive-extreme-heat/) practicalaction.org
+- [Bangladesh Bank](https://www.bssnews.net/news/391823) bssnews.net
+- [International Federation of Red Cross and Red Crescent Societies (IFRC)](https://www.ifrc.org/get-involved/campaign-us/heat-action-day) ifrc.org
+- [Atlantic Council Climate Resilience Center (formerly Arsht-Rock)](https://onebillionresilient.org/project/extreme-heat-protection-initiative/) onebillionresilient.org
+- [Institute of Water Modelling, Bangladesh](https://today.thefinancialexpress.com.bd/print/a-data-driven-push-to-beat-urban-boil-1753202222) today.thefinancialexpress.com.bd
+- [ICLEI South Asia](https://southasia.iclei.org/news/extreme-heat-new-knowledge-products-highlight-need-to-build-resilience-adaptation/) southasia.iclei.org
+- [World Bank, 2026](https://documents.worldbank.org/curated/en/099072226125517919/pdf/P500527-52dcf4df-7abb-43bc-9997-15db1fca9153.pdf) documents.worldbank.org
+- [The Daily Star, 2022](https://www.thedailystar.net/node/2936676) thedailystar.net
+- [United News of Bangladesh, 2025](https://unb.com.bd/category/Business/bangladesh-bank-mandates-annual-csr-budget-submission-for-banks-and-financial-institutions/167821) unb.com.bd
+
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
 
 ---
 Human edition: https://beattheheat.asia/cities/dhaka/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

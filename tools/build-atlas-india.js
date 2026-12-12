@@ -444,11 +444,19 @@ function context() {
     let h = fs.readFileSync(file, "utf8").replace(CTX, "");
     const S = L && L.states.find(x => x.st.id === at.state), d = S && S.st.districts.find(x => x.id === at.district);
     if (!S || !d) { fs.writeFileSync(file, h); continue; }
-    const C = T.CITY, row = ind => { const o = obsOf(S, d.id, ind), p = prjOf(S, d.id, ind), e = p && p.area["ssp245|2041-2060"];
-      return `<tr><th scope="row">${esc(T.IND[ind].label)}${o && o.state ? ` <span class="sol-note">(${esc(T.W.stateOnly.toLowerCase())})</span>` : ""}</th><td>${o ? fmt(o.normal, ind) : esc(why(S, d.id, ind))}</td><td>${o && o.change != null ? `${fmt(o.change, ind, true)}${o.significant ? "" : " <span class=\"sol-note\">(not clear)</span>"}` : ""}</td>${S.P ? `<td>${T.IND[ind].observedOnly ? "" : projCell(e, ind)}</td>` : ""}</tr>`; };
+    // an empty cell reads as a muted dash with its reason in the footnote; the bars set the 1991-2020 level beside the
+    // projected change on one scale per row, never adding the two (the models' change is from their own 1995-2014 average)
+    const notes = [], na = why => { why = why && !/[.!?]$/.test(why) ? why + "." : why; if (why && !notes.includes(why)) notes.push(why); return `<span class="iha-na" title="${esc(why || C.blank)}">–</span><span class="visually-hidden"> ${esc(why || C.blank)}</span>`; };
+    const bar = (o, e) => { const a = o ? Math.abs(o.normal) : null, b = e && e.median != null ? Math.abs(e.median) : null; if (a == null && b == null) return na(C.blank);
+      const mx = Math.max(a || 0, b || 0) || 1, w = v => (v / mx * 96).toFixed(1);
+      return `<svg class="iha-bars" viewBox="0 0 100 22" width="100" height="22" aria-hidden="true">${a != null ? `<rect x="0" y="2" width="${w(a)}" height="8" rx="2" fill="#5E6570"/>` : ""}${b != null ? `<rect x="0" y="12" width="${w(b)}" height="8" rx="2" fill="#F26430"/>` : ""}</svg>`; };
+    const C = T.CITY, row = ind => { const o = obsOf(S, d.id, ind), p = prjOf(S, d.id, ind), e = p && p.area["ssp245|2041-2060"], pe = T.IND[ind].observedOnly ? null : e;
+      return `<tr><th scope="row">${esc(T.IND[ind].label)}${o && o.state ? ` <span class="sol-note">(${esc(T.W.stateOnly.toLowerCase())})</span>` : ""}</th><td class="iha-num">${o ? fmt(o.normal, ind) : na(why(S, d.id, ind))}</td><td class="iha-num">${o && o.change != null ? `${fmt(o.change, ind, true)}${o.significant ? "" : " <span class=\"sol-note\">(not clear)</span>"}` : na(C.blank)}</td>${S.P ? `<td class="iha-num">${pe && pe.median != null ? projCell(pe, ind) : na(T.IND[ind].observedOnly ? C.obsOnly : C.blank)}</td><td class="iha-bar">${bar(o, pe)}</td>` : ""}</tr>`; };
+    const rowsHtml = OBS_IND.map(row).join("");
     const block = `<section class="cs-card" id="atlas-district" aria-labelledby="atlas-district-h"><h2 id="atlas-district-h">${esc(C.h(d.name))}</h2>
     <p>${esc(C.lede(d.name, S.st.name, !!S.P))}</p>
-    <div class="br-tablewrap" style="overflow-x:auto" role="region" aria-label="${esc(C.h(d.name))}" tabindex="0"><table class="br-table" style="border-collapse:collapse"><thead><tr><th scope="col">Measure</th><th scope="col">${esc(C.observed)}</th><th scope="col">${esc(C.change)}${S.O ? `, ${S.O.firstYear}-${S.O.lastYear}` : ""}</th>${S.P ? `<th scope="col">${esc(C.projected)}</th>` : ""}</tr></thead><tbody>${OBS_IND.map(row).join("")}</tbody></table></div>
+    <div class="br-tablewrap" style="overflow-x:auto" role="region" aria-label="${esc(C.h(d.name))}" tabindex="0"><table class="br-table" style="border-collapse:collapse"><thead><tr><th scope="col">Measure</th><th scope="col">${esc(C.observed)}</th><th scope="col">${esc(C.change)}${S.O ? `, ${S.O.firstYear}-${S.O.lastYear}` : ""}</th>${S.P ? `<th scope="col">${esc(C.projected)}</th><th scope="col">${esc(C.barsH)}</th>` : ""}</tr></thead><tbody>${rowsHtml}</tbody></table></div>
+    ${S.P ? `<p class="sol-note iha-key"><span class="iha-key__o" aria-hidden="true"></span> ${esc(C.barO)} <span class="iha-key__p" aria-hidden="true"></span> ${esc(C.barP)}</p>` : ""}${notes.length ? `<p class="sol-note">– ${esc(notes.join(" "))}</p>` : ""}
     <p class="sol-note">${esc(T.INDICATIVE)} ${esc(C.note)}</p>
     <p><a href="/${T.SLUG}/${S.st.id}/?district=${esc(d.id)}#map">${esc(C.open(d.name))}</a> · <a href="/${T.SLUG}/#method">How it is made</a></p></section>`;
     const i = h.search(/<section class="cs-panel" id="el-nino"/), j = i >= 0 ? i : h.lastIndexOf("</main>");

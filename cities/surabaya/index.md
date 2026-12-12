@@ -7,18 +7,17 @@ licence: CC BY 4.0
 
 > Indonesia’s second city, long known for its heat, which put in public parks where others put in buildings. Heat plan: no published city heat plan found.
 
-# Extreme heat in Surabaya: plans, cycles and who is at work
+City dossier · Indonesia
 
-Indonesia’s second city, long known for its heat, which put in public parks where others put in buildings. Heat plan: no published city heat plan found.
+# Surabaya
 
-[Open the interactive map](https://beattheheat.asia/story/#explore)
-[Where this happens: Surabaya on the Atlas](https://beattheheat.asia/atlas/#city-surabaya)**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+No published city heat plan found
 
-## Heat action plan: No published city heat plan found
+Indonesia’s second city, long known for its heat, which put in public parks where others put in buildings. The evidence read here ties 2 vicious cycles to Surabaya: the dying-green loop, the green-displacement loop.
 
-No published city heat action plan found. Indonesia’s meteorology agency counts Surabaya among the 20% of the country’s cities with the highest land surface temperatures.
+**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
-Sources: [BMKG (Indonesia's meteorology agency), 2024](https://www.bmkg.go.id/siaran-pers/cuaca-di-kota-semakin-panas-bmkg-ajak-generasi-muda-mitigasi-urban-heat-island)
+[Open on interactive map](https://beattheheat.asia/story/#city-surabaya)[Atlas view](https://beattheheat.asia/atlas/#city-surabaya)
 
 ## Heat today and the next three days
 
@@ -38,15 +37,13 @@ Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about 
 
 The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-surabaya). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
-## Heat over time, 1991 to 2025
+## The heat action plan
 
-No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
+No published city heat action plan found. Indonesia’s meteorology agency counts Surabaya among the 20% of the country’s cities with the highest land surface temperatures.
+
+Sources: [BMKG (Indonesia's meteorology agency), 2024](https://www.bmkg.go.id/siaran-pers/cuaca-di-kota-semakin-panas-bmkg-ajak-generasi-muda-mitigasi-urban-heat-island)
 
 ## What heat costs here, and what could be done
-
-### What a checked study says heat costs here
-
-No checked estimate found yet for this city.
 
 ### What could be done
 
@@ -72,11 +69,11 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- **Rain in the last 30 days:** 166.9 mm Modelled for one point; showers vary from street to street.
-- **Reference evapotranspiration, last 7 days:** 32.8 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- **Highest vapour pressure deficit, last 7 days:** 3.33 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
-- **Soil moisture in the top metre:** 0.108 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- **River flow at the nearest model river cell:** Not available The nearest cell in a global river model, which may not be the river a city draws its water from.
+- Rain in the last 30 days166.9 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days32.8 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days3.33 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.108 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cellNot availableThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
 Weather to 11 December 2026; soil moisture for 11 December 2026 (it is published a few days behind); river flow for 12 December 2026.
 
@@ -98,11 +95,21 @@ Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms]
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Surabaya. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-- Drinking water points: **0** (amenity=drinking_water or water_point)
-- Public toilets: **20** (amenity=toilets)
-- Shelters: **1** (amenity=shelter)
-- Parks: **129** (leisure=park)
-- Hospitals and clinics: **182** (amenity=hospital or clinic)
+- Drinking water points0
+- Public toilets20
+- Shelters1
+- Parks129
+- Hospitals and clinics182
+
+Data source & OpenStreetMap tags
+
+- Drinking water points: amenity=drinking_water or water_point
+- Public toilets: amenity=toilets
+- Shelters: amenity=shelter
+- Parks: leisure=park
+- Hospitals and clinics: amenity=hospital or clinic
+
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
 Map as of 6 December 2026, within 5 km of the centre.
 
@@ -124,19 +131,19 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 
 ### [The dying-green loop](https://beattheheat.asia/loops/#deadgreen)
 
-The city added public parks where others added buildings, and has seen cooling, economic and creative benefits. Source: [360info, 2022](https://360info.org/surabayas-antidote-to-the-rise-of-concrete-jungles/)
+- City trees and parks die [Keep city trees alive](https://beattheheat.asia/actions/#keepgreen) (between Urban heat islands and City trees and parks die)
+
+The city added public parks where others added buildings, and has seen cooling, economic and creative benefits. Source: [360info.org](https://360info.org/surabayas-antidote-to-the-rise-of-concrete-jungles/)
 
 Heat and drought kill city trees. Without their shade the streets get hotter, and hotter streets kill more trees. [Follow it on the map](https://beattheheat.asia/story/#loop-deadgreen).
 
 ### [The green-displacement loop](https://beattheheat.asia/loops/#greendisplace)
 
-A policy report on Surabaya’s kampungs notes that greening and other cooling measures tend to benefit wealthier groups first, and looks at small-scale cooling for dense kampungs. Source: [Center for Southeast Asian Studies, Kyoto University, 2025](https://kyoto.cseas.kyoto-u.ac.jp/wp-content/uploads/2025/03/FINAL20250214_G5GR.pdf)
+- Deepening inequality [Green without pushing people out](https://beattheheat.asia/actions/#fairgreen) (between Green space follows wealth and Greening pushes people out)
+
+A policy report on Surabaya’s kampungs notes that greening and other cooling measures tend to benefit wealthier groups first, and looks at small-scale cooling for dense kampungs. Source: [kyoto.cseas.kyoto-u.ac.jp](https://kyoto.cseas.kyoto-u.ac.jp/wp-content/uploads/2025/03/FINAL20250214_G5GR.pdf)
 
 Green space follows wealth. When greening reaches poorer districts without protection, rents rise, residents are pushed into hotter housing, and the gap grows. [Follow it on the map](https://beattheheat.asia/story/#loop-greendisplace).
-
-Does this page feel right for Surabaya?
-
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
 
 ## Recently updated here
 
@@ -148,12 +155,6 @@ Every change is checked before it appears. [What changed this month](https://bea
 
 - [People in informal settlements](https://beattheheat.asia/who-is-at-risk/#settlements)
 - [Workers in heat-exposed jobs](https://beattheheat.asia/who-is-at-risk/#workers)
-
-## Already at work here
-
-Not found yet: the heat network lists no organisation whose work is in this city. This describes the list, not the city. [The heat network](https://beattheheat.asia/heat-network/)
-
-Listing does not imply partnership, affiliation or endorsement.
 
 ## The national picture
 
@@ -193,8 +194,8 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Kind of rule, as Common Shade reads it:** A duty for companies working with natural resources
 
-- Article 74 of Law No. 40 of 2007 on limited liability companies requires companies doing business in, or related to, natural resources to carry out social and environmental responsibility. Source: [Indonesia Investments, 2020](https://www.indonesia-investments.com/business/foreign-investment/company-law-indonesia/item8311)
-- Government Regulation 47 of 2012 says this responsibility is planned in the company's annual work plan, budgeted as a company cost with regard to propriety and fairness, and reported in the annual report. Source: [Ministry of Finance, Indonesia (JDIH), 2012](https://jdih.kemenkeu.go.id/fulltext/2012/47tahun2012pp.htm)
+- Article 74 of Law No. 40 of 2007 on limited liability companies requires companies doing business in, or related to, natural resources to carry out social and environmental responsibility. Source: [indonesia-investments.com](https://www.indonesia-investments.com/business/foreign-investment/company-law-indonesia/item8311)
+- Government Regulation 47 of 2012 says this responsibility is planned in the company's annual work plan, budgeted as a company cost with regard to propriety and fairness, and reported in the annual report. Source: [jdih.kemenkeu.go.id](https://jdih.kemenkeu.go.id/fulltext/2012/47tahun2012pp.htm)
 
 **Common Shade's reading, not the sources':** Indonesia's rule is a duty rather than a fixed share of profit; how much is spent is left to the company's plan and its sense of what is proper and fair.
 
@@ -214,6 +215,44 @@ Developments in Indonesia tracked on Signals, newest first, with the furthest st
 - [Indonesia raises its minimum efficiency standard for air conditioners](https://beattheheat.asia/signals/#sig-indonesia-ac-meps-2023) Adopted, original checked · latest development 23 October 2023
 
 [On Signals, with the evidence](https://beattheheat.asia/signals/?place=indonesia) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+
+## What’s still missing here
+
+Gaps in the sources read so far for Surabaya. Each describes the record, not the city.
+
+- **What a checked study says heat costs here.** No checked estimate found yet for this city.
+- **Heat over time.** No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
+- **Already at work here.** Not found yet: the heat network lists no organisation whose work is in this city. This describes the list, not the city.
+
+Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+
+[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+
+Does this page feel right for Surabaya?
+
+If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+
+## Sources & data credits
+
+Each source and data credit linked on this page, with its full title. Inline citations name the publisher only.
+
+Show every source and credit
+
+- [BMKG (Indonesia's meteorology agency), 2024](https://www.bmkg.go.id/siaran-pers/cuaca-di-kota-semakin-panas-bmkg-ajak-generasi-muda-mitigasi-urban-heat-island) bmkg.go.id
+- [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
+- [terms](https://open-meteo.com/en/license) open-meteo.com
+- [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
+- [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) openstreetmap.org
+- [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/-7.25/112.75) openstreetmap.org
+- [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
+- [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
+- [360info, 2022](https://360info.org/surabayas-antidote-to-the-rise-of-concrete-jungles/) 360info.org
+- [Center for Southeast Asian Studies, Kyoto University, 2025](https://kyoto.cseas.kyoto-u.ac.jp/wp-content/uploads/2025/03/FINAL20250214_G5GR.pdf) kyoto.cseas.kyoto-u.ac.jp
+- [Indonesia Investments, 2020](https://www.indonesia-investments.com/business/foreign-investment/company-law-indonesia/item8311) indonesia-investments.com
+- [Ministry of Finance, Indonesia (JDIH), 2012](https://jdih.kemenkeu.go.id/fulltext/2012/47tahun2012pp.htm) jdih.kemenkeu.go.id
+
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
 
 ---
 Human edition: https://beattheheat.asia/cities/surabaya/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

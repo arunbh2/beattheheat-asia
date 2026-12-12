@@ -7,18 +7,17 @@ licence: CC BY 4.0
 
 > A plateau city that has lost most of its tree cover and lakes as it has grown and warmed. Heat plan: no published city heat plan found.
 
-# Extreme heat in Bengaluru: plans, cycles and who is at work
+City dossier · India
 
-A plateau city that has lost most of its tree cover and lakes as it has grown and warmed. Heat plan: no published city heat plan found.
+# Bengaluru
 
-[Open the interactive map](https://beattheheat.asia/story/#explore)
-[Where this happens: Bengaluru on the Atlas](https://beattheheat.asia/atlas/#city-bengaluru)**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+No published city heat plan found
 
-## Heat action plan: No published city heat plan found
+A plateau city that has lost most of its tree cover and lakes as it has grown and warmed. The evidence read here ties 2 vicious cycles to Bengaluru: the dying-green loop, the overwhelmed-clinic loop.
 
-No published city heat action plan found. Researchers have called for ward-level heat action plans; the state plans for Karnataka cover the city.
+**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
-Sources: [Citizen Matters, 2025: Bengaluru failed to beat the heat](https://citizenmatters.in/bengaluru-failed-to-beat-the-heat-how-localised-approach-could-help-in-the-future/)
+[Open on interactive map](https://beattheheat.asia/story/#city-bengaluru)[Atlas view](https://beattheheat.asia/atlas/#city-bengaluru)[City deep dive](https://beattheheat.asia/cities/bengaluru/who-is-doing-what/)
 
 ## Heat today and the next three days
 
@@ -37,6 +36,12 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
 The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-bengaluru). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+
+## The heat action plan
+
+No published city heat action plan found. Researchers have called for ward-level heat action plans; the state plans for Karnataka cover the city.
+
+Sources: [Citizen Matters, 2025: Bengaluru failed to beat the heat](https://citizenmatters.in/bengaluru-failed-to-beat-the-heat-how-localised-approach-could-help-in-the-future/)
 
 ## Heat over time, 1991 to 2025
 
@@ -107,10 +112,6 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 ## What heat costs here, and what could be done
 
-### What a checked study says heat costs here
-
-No checked estimate found yet for this city.
-
 ### What could be done
 
 Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
@@ -137,11 +138,11 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- **Rain in the last 30 days:** 22.9 mm Modelled for one point; showers vary from street to street.
-- **Reference evapotranspiration, last 7 days:** 33.2 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- **Highest vapour pressure deficit, last 7 days:** 3.6 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
-- **Soil moisture in the top metre:** 0.291 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- **River flow at the nearest model river cell:** 0.56 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
+- Rain in the last 30 days22.9 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days33.2 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days3.6 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.291 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell0.56 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
 Weather to 11 December 2026; soil moisture for 11 December 2026 (it is published a few days behind); river flow for 12 December 2026.
 
@@ -163,11 +164,21 @@ Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms]
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Bengaluru. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-- Drinking water points: **55** (amenity=drinking_water or water_point)
-- Public toilets: **214** (amenity=toilets)
-- Shelters: **65** (amenity=shelter)
-- Parks: **256** (leisure=park)
-- Hospitals and clinics: **529** (amenity=hospital or clinic)
+- Drinking water points55
+- Public toilets214
+- Shelters65
+- Parks256
+- Hospitals and clinics529
+
+Data source & OpenStreetMap tags
+
+- Drinking water points: amenity=drinking_water or water_point
+- Public toilets: amenity=toilets
+- Shelters: amenity=shelter
+- Parks: leisure=park
+- Hospitals and clinics: amenity=hospital or clinic
+
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
 Map as of 6 December 2026, within 5 km of the centre.
 
@@ -189,30 +200,26 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 
 ### [The dying-green loop](https://beattheheat.asia/loops/#deadgreen)
 
-Bengaluru’s green cover fell from 68% in 1973 to about 6%, and more than 79% of its waterbodies have vanished or been encroached upon. Source: [Down To Earth, 2025](https://www.downtoearth.org.in/climate-change/beyond-the-thermometer-bengalurus-race-to-modernise-ignored-climate-now-its-residents-are-paying-the-price)
+- City trees and parks die [Keep city trees alive](https://beattheheat.asia/actions/#keepgreen) (between Urban heat islands and City trees and parks die)
+
+Bengaluru’s green cover fell from 68% in 1973 to about 6%, and more than 79% of its waterbodies have vanished or been encroached upon. Source: [downtoearth.org.in](https://www.downtoearth.org.in/climate-change/beyond-the-thermometer-bengalurus-race-to-modernise-ignored-climate-now-its-residents-are-paying-the-price)
 
 Heat and drought kill city trees. Without their shade the streets get hotter, and hotter streets kill more trees. [Follow it on the map](https://beattheheat.asia/story/#loop-deadgreen).
 
 ### [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic)
 
-160 urban primary health centres serve 198 municipal wards: fewer than one per ward. Source: [Citizen Matters, 2025: Bengaluru failed to beat the heat](https://citizenmatters.in/bengaluru-failed-to-beat-the-heat-how-localised-approach-could-help-in-the-future/)
+- Heatstroke and heat exhaustion [Heat action plans](https://beattheheat.asia/actions/#hap) (between Heatstroke and heat exhaustion and Health systems overwhelmed)
+
+160 urban primary health centres serve 198 municipal wards: fewer than one per ward. Source: [Citizen Matters, 2025](https://citizenmatters.in/bengaluru-failed-to-beat-the-heat-how-localised-approach-could-help-in-the-future/)
 
 Heat illness floods clinics. Overwhelmed clinics treat people later, and more cases become severe. [Follow it on the map](https://beattheheat.asia/story/#loop-clinic).
-
-Does this page feel right for Bengaluru?
-
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
 
 ## Who heat hits hardest here
 
 - [Workers in heat-exposed jobs](https://beattheheat.asia/who-is-at-risk/#workers)
 - [People in informal settlements](https://beattheheat.asia/who-is-at-risk/#settlements)
 
-## Heat action plans on file
-
-The [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) has no verified document for Bengaluru itself yet. It holds 3 state-level plans for Karnataka, which cover the city: [see the Karnataka plans](https://beattheheat.asia/resources/heat-action-plans/india/?state=Karnataka&level=state).
-
-City deep dive[Bengaluru: who is doing what about heat?](https://beattheheat.asia/cities/bengaluru/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
+City deep dive [Bengaluru: who is doing what about heat?](https://beattheheat.asia/cities/bengaluru/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
 
 ## Already at work here
 
@@ -336,8 +343,8 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Kind of rule, as Common Shade reads it:** A share of profit, by law, under the Companies Act
 
-- Schedule VII of the Companies Act lists the activities CSR money can fund. They include preventive health care, sanitation and safe drinking water; environmental sustainability, ecological balance and agroforestry; rural development and slum area development; and disaster management, including relief, rehabilitation and reconstruction. Source: [ca2013.com, 2024](https://ca2013.com/?p=1551)
-- The 2021 amendment rules say who can carry out CSR work for a company: the company itself, or an implementing agency such as a registered trust, society or section 8 company, which registers with Form CSR-1. Source: [Ministry of Corporate Affairs, India, 2021](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf)
+- Schedule VII of the Companies Act lists the activities CSR money can fund. They include preventive health care, sanitation and safe drinking water; environmental sustainability, ecological balance and agroforestry; rural development and slum area development; and disaster management, including relief, rehabilitation and reconstruction. Source: [ca2013.com](https://ca2013.com/?p=1551)
+- The 2021 amendment rules say who can carry out CSR work for a company: the company itself, or an implementing agency such as a registered trust, society or section 8 company, which registers with Form CSR-1. Source: [ca2013.com](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf)
 
 **Common Shade's reading, not the sources':** In India, heat protection is eligible through several Schedule VII items rather than one. A State Disaster Management Authority, which often leads the heat action plan, can be a CSR partner.
 
@@ -357,6 +364,57 @@ Developments in India tracked on Signals, newest first, with the furthest step e
 - [India adds heatwaves to its notified natural calamities](https://beattheheat.asia/signals/#sig-india-heatwave-calamity-2026) Adopted, not verified · latest development August 2026
 
 [All 25 for India on Signals](https://beattheheat.asia/signals/?place=india) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+
+## What’s still missing here
+
+Gaps in the sources read so far for Bengaluru. Each describes the record, not the city.
+
+- **What a checked study says heat costs here.** No checked estimate found yet for this city.
+- **Heat action plans on file.** The [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) has no verified document for Bengaluru itself yet. It holds 3 state-level plans for Karnataka, which cover the city: [see the Karnataka plans](https://beattheheat.asia/resources/heat-action-plans/india/?state=Karnataka&level=state).
+
+Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+
+[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+
+Does this page feel right for Bengaluru?
+
+If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+
+## Sources & data credits
+
+Each source and data credit linked on this page, with its full title. Inline citations name the publisher only.
+
+Show every source and credit
+
+- [Citizen Matters, 2025: Bengaluru failed to beat the heat](https://citizenmatters.in/bengaluru-failed-to-beat-the-heat-how-localised-approach-could-help-in-the-future/) citizenmatters.in
+- [NOAA Global Surface Summary of the Day (GSOD), station gsod:43295099999](https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-summary-of-the-day&stations=43295099999&dataTypes=MAX,MIN&startDate=1991-01-01&endDate=2025-12-31&units=metric&format=json&includeStationName=true&includeStationLocation=1) ncei.noaa.gov
+- [Open-Meteo Historical Weather API, ERA5-Land reanalysis (Copernicus Climate Change Service)](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
+- [terms](https://open-meteo.com/en/license) open-meteo.com
+- [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
+- [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) openstreetmap.org
+- [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/12.97/77.59) openstreetmap.org
+- [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
+- [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
+- [Down To Earth, 2025](https://www.downtoearth.org.in/climate-change/beyond-the-thermometer-bengalurus-race-to-modernise-ignored-climate-now-its-residents-are-paying-the-price) downtoearth.org.in
+- [Bengaluru Heat Collective](https://wri-india.org/media/eleven-organisations-launch-bengaluru-heat-collective-city-records-its-highest-july) wri-india.org
+- [Hasiru Dala](https://hasirudala.in/wp-content/uploads/2025/08/HW-HD-report_final.pdf) hasirudala.in
+- [Bengaluru Sustainability Forum](https://www.bengalurusustainabilityforum.org/addressing-heat-stress-among-domestic-workers-in-bangalore/) bengalurusustainabilityforum.org
+- [Bruhat Bengaluru Mahanagara Palike / Bengaluru city government](https://bbmp.gov.in) bbmp.gov.in
+- [Greater Bengaluru Authority](https://india.mongabay.com/2026/03/ward-level-plans-bring-climate-action-closer-to-communities/) india.mongabay.com
+- [C40 Cities](https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-joins-global-coalition-to-beat-extreme-heat-3786724) deccanherald.com
+- [WRI India](https://wri-india.org/initiatives/heat) wri-india.org
+- [Center for Study of Science, Technology and Policy (CSTEP)](https://cstep.in/projects/building-heat-resilience-in-indias-growing-urbanscapes-bhrigu/) cstep.in
+- [HeatWatch India](https://cooling-centres.heatwatch.in/about) cooling-centres.heatwatch.in
+- [Jan Sahas](https://indiaclimatecollaborative.org/blog/centering-workers-in-heat-resilience-from-lived-experience-to-systemic-action) indiaclimatecollaborative.org
+- [ARTPARK (AI &amp; Robotics Technology Park, IISc)](https://www.artpark.in/about/programs/social-impact) artpark.in
+- [Socratus](https://www.globalresiliencepartnership.org/art-for-resilience-in-bengaluru/) globalresiliencepartnership.org
+- [Sensing Local](https://citizenmatters.in/cooling-kits-help-bengaluru-workers-combat-heat-stress/) citizenmatters.in
+- [Bangalore Apartment Federation](https://www.heatwatch.in/blogs/heat-safety-charter-for-workers-in-apartments) heatwatch.in
+- [ca2013.com, 2024](https://ca2013.com/?p=1551) ca2013.com
+- [Ministry of Corporate Affairs, India, 2021](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf) ca2013.com
+
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
 
 ---
 Human edition: https://beattheheat.asia/cities/bengaluru/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

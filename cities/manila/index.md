@@ -7,20 +7,19 @@ licence: CC BY 4.0
 
 > A dense, humid metropolis where heat closes schools and pushes the heat index into danger. Heat plan: parts in place, no full plan found.
 
-# Extreme heat in Manila: plans, cycles and who is at work
+City dossier · Philippines
+
+# Manila
+
+Parts in place, no full plan found
+
+A dense, humid metropolis where heat closes schools and pushes the heat index into danger. The evidence read here ties 3 vicious cycles to Manila: the lost-schooling loop, the cooling trap, the farm-debt loop.
+
+**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+
+[Open on interactive map](https://beattheheat.asia/story/#city-manila)[Atlas view](https://beattheheat.asia/atlas/#city-manila)
 
 **Watch: Heat in Manila, in 25 seconds** · 0:22 · narrated, with captions
-
-A dense, humid metropolis where heat closes schools and pushes the heat index into danger. Heat plan: parts in place, no full plan found.
-
-[Open the interactive map](https://beattheheat.asia/story/#explore)
-[Where this happens: Manila on the Atlas](https://beattheheat.asia/atlas/#city-manila)**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
-
-## Heat action plan: Parts in place, no full plan found
-
-In Metro Manila, Quezon City has set up a city Heat Action Team, named chief heat action officers and opened 32 libraries as cooling centres. Its full heat action plan is still being developed.
-
-Sources: [Quezon City Government](https://quezoncity.gov.ph/qc-beefs-up-action-vs-extreme-heat-designates-chief-heat-action-officers/)
 
 ## Heat today and the next three days
 
@@ -39,6 +38,12 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
 The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-manila). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+
+## The heat action plan
+
+In Metro Manila, Quezon City has set up a city Heat Action Team, named chief heat action officers and opened 32 libraries as cooling centres. Its full heat action plan is still being developed.
+
+Sources: [Quezon City Government](https://quezoncity.gov.ph/qc-beefs-up-action-vs-extreme-heat-designates-chief-heat-action-officers/)
 
 ## Heat over time, 1991 to 2025
 
@@ -113,10 +118,6 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 ## What heat costs here, and what could be done
 
-### What a checked study says heat costs here
-
-No checked estimate found yet for this city.
-
 ### What could be done
 
 Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
@@ -145,11 +146,11 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- **Rain in the last 30 days:** 120.4 mm Modelled for one point; showers vary from street to street.
-- **Reference evapotranspiration, last 7 days:** 32.4 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- **Highest vapour pressure deficit, last 7 days:** 3.49 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
-- **Soil moisture in the top metre:** 0.304 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- **River flow at the nearest model river cell:** 61.81 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
+- Rain in the last 30 days120.4 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days32.4 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days3.49 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.304 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell61.81 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
 Weather to 11 December 2026; soil moisture for 11 December 2026 (it is published a few days behind); river flow for 12 December 2026.
 
@@ -171,11 +172,21 @@ Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms]
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Manila. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-- Drinking water points: **16** (amenity=drinking_water or water_point)
-- Public toilets: **123** (amenity=toilets)
-- Shelters: **55** (amenity=shelter)
-- Parks: **116** (leisure=park)
-- Hospitals and clinics: **152** (amenity=hospital or clinic)
+- Drinking water points16
+- Public toilets123
+- Shelters55
+- Parks116
+- Hospitals and clinics152
+
+Data source & OpenStreetMap tags
+
+- Drinking water points: amenity=drinking_water or water_point
+- Public toilets: amenity=toilets
+- Shelters: amenity=shelter
+- Parks: leisure=park
+- Hospitals and clinics: amenity=hospital or clinic
+
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
 Map as of 6 December 2026, within 5 km of the centre.
 
@@ -197,25 +208,27 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 
 ### [The lost-schooling loop](https://beattheheat.asia/loops/#school)
 
-In April 2024, 5,288 schools in the Philippines moved to remote learning, affecting more than 3.6 million students. Source: [AFP via Malay Mail, April 2024](https://www.malaymail.com/news/world/2024/04/05/thousands-of-philippine-schools-suspend-in-person-classes-due-to-heat-says-education-dept/127511)
+- Children pulled out of school [Keep children in school](https://beattheheat.asia/actions/#keepinschool) (between Deepening inequality and Children pulled out of school)
+
+In April 2024, 5,288 schools in the Philippines moved to remote learning, affecting more than 3.6 million students. Source: [malaymail.com](https://www.malaymail.com/news/world/2024/04/05/thousands-of-philippine-schools-suspend-in-person-classes-due-to-heat-says-education-dept/127511)
 
 Children pulled out of school earn less as adults, and poorer families pull more children out of school. [Follow it on the map](https://beattheheat.asia/story/#loop-school).
 
 ### [The cooling trap](https://beattheheat.asia/loops/#cooling)
 
-One of the dense, high-rise city cores where air-conditioner waste heat adds to the night. Source: [Salamanca et al., Journal of Geophysical Research, 2014 (summary by Arizona State University)](https://news.asu.edu/content/excess-heat-air-conditioners-causes-higher-nighttime-temperatures)
+- Cooling demand peaks [Cool by design](https://beattheheat.asia/actions/#coolbydesign) (between Cheap, inefficient air conditioners and Urban heat islands)
+
+One of the dense, high-rise city cores where air-conditioner waste heat adds to the night. Source: [news.asu.edu](https://news.asu.edu/content/excess-heat-air-conditioners-causes-higher-nighttime-temperatures)
 
 Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners. [Follow it on the map](https://beattheheat.asia/story/#loop-cooling).
 
 ### [The farm-debt loop](https://beattheheat.asia/loops/#farmdebt)
 
-Rice yields in the Philippines fell about 10% for each 1 °C rise in growing-season night temperature. Source: [Peng et al., PNAS, 2004](https://doi.org/10.1073/pnas.0403720101)
+- Failing harvests [Crop insurance and fair credit](https://beattheheat.asia/actions/#farmcredit) (between Failing harvests and Farmers fall into debt)
+
+Rice yields in the Philippines fell about 10% for each 1 °C rise in growing-season night temperature. Source: [doi.org](https://doi.org/10.1073/pnas.0403720101)
 
 A failed harvest pushes farmers into debt. Debt leaves less for seed, water and fertiliser, so the next harvest fails more easily. [Follow it on the map](https://beattheheat.asia/story/#loop-farmdebt).
-
-Does this page feel right for Manila?
-
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
 
 ## Who heat hits hardest here
 
@@ -258,8 +271,8 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Kind of rule, as Common Shade reads it:** A duty for mining companies; reporting for listed companies
 
-- Under DENR Administrative Order 2010-21, mining companies set aside 1.5% of operating cost for community programmes, including a Social Development and Management Program (SDMP) for host and neighbouring communities. Source: [Philippine Daily Inquirer, 2025](https://newsinfo.inquirer.net/2035538/denr-to-miners-include-un-sustainability-goals-in-devt-plans)
-- SEC Memorandum Circular No. 16 of 2025 adopts PFRS S1 and PFRS S2, sustainability and climate-related disclosure standards, for publicly listed companies. Source: [Securities and Exchange Commission, Philippines (Grant Thornton copy), 2025](https://www.grantthornton.com.ph/contentassets/2960c737e3264797a043e6918bc117b2/2026mc_sec-mc-no-16-s-of-2025-adoption-of-philippine-financial-reporting-standards-pfrs-on-sustainability-disclosures.pdf)
+- Under DENR Administrative Order 2010-21, mining companies set aside 1.5% of operating cost for community programmes, including a Social Development and Management Program (SDMP) for host and neighbouring communities. Source: [newsinfo.inquirer.net](https://newsinfo.inquirer.net/2035538/denr-to-miners-include-un-sustainability-goals-in-devt-plans)
+- SEC Memorandum Circular No. 16 of 2025 adopts PFRS S1 and PFRS S2, sustainability and climate-related disclosure standards, for publicly listed companies. Source: [grantthornton.com.ph](https://www.grantthornton.com.ph/contentassets/2960c737e3264797a043e6918bc117b2/2026mc_sec-mc-no-16-s-of-2025-adoption-of-philippine-financial-reporting-standards-pfrs-on-sustainability-disclosures.pdf)
 
 **Common Shade's reading, not the sources':** In the Philippines, most companies are asked to report rather than to spend; the mining rule is the clearest spending duty read here.
 
@@ -278,6 +291,46 @@ Developments in the Philippines tracked on Signals, newest first, with the furth
 - [The Philippines' SEC adopts sustainability disclosure standards](https://beattheheat.asia/signals/#sig-ph-sec-sustainability-2025) Adopted, original checked · latest development December 2025
 
 [On Signals, with the evidence](https://beattheheat.asia/signals/?place=philippines) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+
+## What’s still missing here
+
+Gaps in the sources read so far for Manila. Each describes the record, not the city.
+
+- **What a checked study says heat costs here.** No checked estimate found yet for this city.
+
+Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+
+[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+
+Does this page feel right for Manila?
+
+If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+
+## Sources & data credits
+
+Each source and data credit linked on this page, with its full title. Inline citations name the publisher only.
+
+Show every source and credit
+
+- [Quezon City Government](https://quezoncity.gov.ph/qc-beefs-up-action-vs-extreme-heat-designates-chief-heat-action-officers/) quezoncity.gov.ph
+- [NOAA Global Surface Summary of the Day (GSOD), station gsod:98429099999](https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-summary-of-the-day&stations=98429099999&dataTypes=MAX,MIN&startDate=1991-01-01&endDate=2025-12-31&units=metric&format=json&includeStationName=true&includeStationLocation=1) ncei.noaa.gov
+- [Open-Meteo Historical Weather API, ERA5-Land reanalysis (Copernicus Climate Change Service)](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
+- [terms](https://open-meteo.com/en/license) open-meteo.com
+- [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
+- [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) openstreetmap.org
+- [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/14.6/120.98) openstreetmap.org
+- [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
+- [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
+- [AFP via Malay Mail, April 2024](https://www.malaymail.com/news/world/2024/04/05/thousands-of-philippine-schools-suspend-in-person-classes-due-to-heat-says-education-dept/127511) malaymail.com
+- [Salamanca et al., Journal of Geophysical Research, 2014 (summary by Arizona State University)](https://news.asu.edu/content/excess-heat-air-conditioners-causes-higher-nighttime-temperatures) news.asu.edu
+- [Peng et al., PNAS, 2004](https://doi.org/10.1073/pnas.0403720101) doi.org
+- [PAGASA, Philippines](https://www.gmanetwork.com/regionaltv/news/115185/pagasa-urges-public-to-brace-for-more-intense-heat/story/) gmanetwork.com
+- [Department of Education, Philippines](https://newsinfo.inquirer.net/1940232/deped-all-set-for-june-school-opening-in-25) newsinfo.inquirer.net
+- [Philippine Daily Inquirer, 2025](https://newsinfo.inquirer.net/2035538/denr-to-miners-include-un-sustainability-goals-in-devt-plans) newsinfo.inquirer.net
+- [Securities and Exchange Commission, Philippines (Grant Thornton copy), 2025](https://www.grantthornton.com.ph/contentassets/2960c737e3264797a043e6918bc117b2/2026mc_sec-mc-no-16-s-of-2025-adoption-of-philippine-financial-reporting-standards-pfrs-on-sustainability-disclosures.pdf) grantthornton.com.ph
+
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
 
 ---
 Human edition: https://beattheheat.asia/cities/manila/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

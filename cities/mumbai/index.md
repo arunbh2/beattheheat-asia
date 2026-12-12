@@ -7,20 +7,19 @@ licence: CC BY 4.0
 
 > A coastal megacity where the nights are heating faster than the days. Heat plan: parts in place, no full plan found.
 
-# Extreme heat in Mumbai: plans, cycles and who is at work
+City dossier · India
+
+# Mumbai
+
+Parts in place, no full plan found
+
+A coastal megacity where the nights are heating faster than the days. The evidence read here ties 3 vicious cycles to Mumbai: the sleepless-nights loop, the energy-poverty trap, the invisible-deaths loop.
+
+**Heat type:** Mostly humid coastal heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+
+[Open on interactive map](https://beattheheat.asia/story/#city-mumbai)[Atlas view](https://beattheheat.asia/atlas/#city-mumbai)[City deep dive](https://beattheheat.asia/cities/mumbai/who-is-doing-what/)
 
 **Watch: Heat in Mumbai, in 25 seconds** · 0:19 · narrated, with captions
-
-A coastal megacity where the nights are heating faster than the days. Heat plan: parts in place, no full plan found.
-
-[Open the interactive map](https://beattheheat.asia/story/#explore)
-[Where this happens: Mumbai on the Atlas](https://beattheheat.asia/atlas/#city-mumbai)**Heat type:** Mostly humid coastal heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
-
-## Heat action plan: Parts in place, no full plan found
-
-Mumbai’s 2022 Climate Action Plan names urban heat as a priority, and the city is working with C40 on heat-health protocols for its hospitals. No standalone city heat action plan found.
-
-Sources: [Citizen Matters](https://citizenmatters.in/mcap-climate-change-heat-mumbai/) · [C40 Cities, 2026](https://www.c40.org/wp-content/uploads/2026/07/RfP-Heat-Health-protocols-for-Mumbai.pdf)
 
 ## Heat today and the next three days
 
@@ -39,6 +38,12 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
 The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-mumbai). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+
+## The heat action plan
+
+Mumbai’s 2022 Climate Action Plan names urban heat as a priority, and the city is working with C40 on heat-health protocols for its hospitals. No standalone city heat action plan found.
+
+Sources: [Citizen Matters](https://citizenmatters.in/mcap-climate-change-heat-mumbai/) · [C40 Cities, 2026](https://www.c40.org/wp-content/uploads/2026/07/RfP-Heat-Health-protocols-for-Mumbai.pdf)
 
 ## Heat over time, 1991 to 2025
 
@@ -113,10 +118,6 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 ## What heat costs here, and what could be done
 
-### What a checked study says heat costs here
-
-No checked estimate found yet for this city.
-
 ### What could be done
 
 Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
@@ -143,11 +144,11 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- **Rain in the last 30 days:** 0 mm Modelled for one point; showers vary from street to street.
-- **Reference evapotranspiration, last 7 days:** 28.7 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- **Highest vapour pressure deficit, last 7 days:** 3.25 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
-- **Soil moisture in the top metre:** 0.235 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- **River flow at the nearest model river cell:** 0.87 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
+- Rain in the last 30 days0 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days28.7 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days3.25 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.235 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell0.87 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
 Weather to 11 December 2026; soil moisture for 11 December 2026 (it is published a few days behind); river flow for 12 December 2026.
 
@@ -169,11 +170,21 @@ Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms]
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Mumbai. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-- Drinking water points: **11** (amenity=drinking_water or water_point)
-- Public toilets: **56** (amenity=toilets)
-- Shelters: **7** (amenity=shelter)
-- Parks: **201** (leisure=park)
-- Hospitals and clinics: **371** (amenity=hospital or clinic)
+- Drinking water points11
+- Public toilets56
+- Shelters7
+- Parks201
+- Hospitals and clinics371
+
+Data source & OpenStreetMap tags
+
+- Drinking water points: amenity=drinking_water or water_point
+- Public toilets: amenity=toilets
+- Shelters: amenity=shelter
+- Parks: leisure=park
+- Hospitals and clinics: amenity=hospital or clinic
+
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
 Map as of 6 December 2026, within 5 km of the centre.
 
@@ -195,11 +206,15 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 
 ### [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep)
 
-Mumbai gained 15 very warm nights a summer over the last decade. Source: [Council on Energy, Environment and Water (CEEW), 2025](https://www.ceew.in/sites/default/files/ceew-how-extreme-heat-is-impacting-india-final-web-file.pdf)
+- Sleepless hot nights [Cool nights and support](https://beattheheat.asia/actions/#coolnights) (between Sleepless hot nights and Mental health suffers)
+
+Mumbai gained 15 very warm nights a summer over the last decade. Source: [ceew.in](https://www.ceew.in/sites/default/files/ceew-how-extreme-heat-is-impacting-india-final-web-file.pdf)
 
 Hot nights wreck sleep. Poor sleep frays mental health, and stress makes sleep harder still. [Follow it on the map](https://beattheheat.asia/story/#loop-sleep).
 
 ### [The energy-poverty trap](https://beattheheat.asia/loops/#energypoverty)
+
+- Can’t afford to keep cool [Free care for heat illness](https://beattheheat.asia/actions/#freecare) (between Heatstroke and heat exhaustion and Medical costs and debt)
 
 Tin-roofed informal settlements trap heat for people who can’t afford to cool.
 
@@ -207,28 +222,22 @@ People who can’t afford to cool fall ill. Illness brings debt, and debt puts c
 
 ### [The invisible-deaths loop](https://beattheheat.asia/loops/#invisible)
 
-Death certificates usually record the immediate cause, so heat as the trigger goes unrecorded. Source: [Down To Earth, 2024](https://www.downtoearth.org.in/climate-change/lost-in-the-heat-the-critical-miscalculation-in-indias-heatwave-mortality-data)
+- Heat deaths [Count every heat death](https://beattheheat.asia/actions/#countdeaths) (between Heat deaths and Heat deaths under-recorded)
+
+Death certificates usually record the immediate cause, so heat as the trigger goes unrecorded. Source: [downtoearth.org.in](https://www.downtoearth.org.in/climate-change/lost-in-the-heat-the-critical-miscalculation-in-indias-heatwave-mortality-data)
 
 Heat deaths go uncounted, so heat protection goes unfunded, so more people die uncounted. [Follow it on the map](https://beattheheat.asia/story/#loop-invisible).
-
-Does this page feel right for Mumbai?
-
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
 
 ## Who heat hits hardest here
 
 - [People in informal settlements](https://beattheheat.asia/who-is-at-risk/#settlements)
 - [Workers in heat-exposed jobs](https://beattheheat.asia/who-is-at-risk/#workers)
 
-## Heat action plans on file
-
-The [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) has no verified document for Mumbai itself yet. It holds 2 state-level plans for Maharashtra, which cover the city: [see the Maharashtra plans](https://beattheheat.asia/resources/heat-action-plans/india/?state=Maharashtra&level=state).
-
 ## A worked plan to learn from
 
 [Thane’s ward-by-ward heat action plan](https://beattheheat.asia/worked-plans/#thane) (Thane, India, 2024 onwards)
 
-City deep dive[Mumbai: who is doing what about heat?](https://beattheheat.asia/cities/mumbai/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
+City deep dive [Mumbai: who is doing what about heat?](https://beattheheat.asia/cities/mumbai/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
 
 ## Already at work here
 
@@ -333,7 +342,7 @@ No record names this city; these are listed for India as a whole. Companies desc
 The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 1 of the 14 newest pages name Mumbai.
 
 - [Public finance and procurement](https://beattheheat.asia/fund/public-finance/)
-- India (Mumbai), Municipal climate budget, 2026-27: An estimated ₹20,730.04 crore of the city's capital expenditure is identified as climate-aligned, and urban heat is named among the city's five key climate risks. Source: [Brihanmumbai Municipal Corporation (BMC), 2026](https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Environment/Docs/English_CB%20FY%202026-27.pdf)
+- India (Mumbai), Municipal climate budget, 2026-27: An estimated ₹20,730.04 crore of the city's capital expenditure is identified as climate-aligned, and urban heat is named among the city's five key climate risks. Source: [mcgm.gov.in](https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Environment/Docs/English_CB%20FY%202026-27.pdf)
 
 ## Company giving rules in India
 
@@ -341,8 +350,8 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Kind of rule, as Common Shade reads it:** A share of profit, by law, under the Companies Act
 
-- Schedule VII of the Companies Act lists the activities CSR money can fund. They include preventive health care, sanitation and safe drinking water; environmental sustainability, ecological balance and agroforestry; rural development and slum area development; and disaster management, including relief, rehabilitation and reconstruction. Source: [ca2013.com, 2024](https://ca2013.com/?p=1551)
-- The 2021 amendment rules say who can carry out CSR work for a company: the company itself, or an implementing agency such as a registered trust, society or section 8 company, which registers with Form CSR-1. Source: [Ministry of Corporate Affairs, India, 2021](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf)
+- Schedule VII of the Companies Act lists the activities CSR money can fund. They include preventive health care, sanitation and safe drinking water; environmental sustainability, ecological balance and agroforestry; rural development and slum area development; and disaster management, including relief, rehabilitation and reconstruction. Source: [ca2013.com](https://ca2013.com/?p=1551)
+- The 2021 amendment rules say who can carry out CSR work for a company: the company itself, or an implementing agency such as a registered trust, society or section 8 company, which registers with Form CSR-1. Source: [ca2013.com](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf)
 
 **Common Shade's reading, not the sources':** In India, heat protection is eligible through several Schedule VII items rather than one. A State Disaster Management Authority, which often leads the heat action plan, can be a CSR partner.
 
@@ -362,6 +371,52 @@ Developments in India tracked on Signals, newest first, with the furthest step e
 - [India adds heatwaves to its notified natural calamities](https://beattheheat.asia/signals/#sig-india-heatwave-calamity-2026) Adopted, not verified · latest development August 2026
 
 [All 25 for India on Signals](https://beattheheat.asia/signals/?place=india) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+
+## What’s still missing here
+
+Gaps in the sources read so far for Mumbai. Each describes the record, not the city.
+
+- **What a checked study says heat costs here.** No checked estimate found yet for this city.
+- **Heat action plans on file.** The [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) has no verified document for Mumbai itself yet. It holds 2 state-level plans for Maharashtra, which cover the city: [see the Maharashtra plans](https://beattheheat.asia/resources/heat-action-plans/india/?state=Maharashtra&level=state).
+
+Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+
+[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+
+Does this page feel right for Mumbai?
+
+If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+
+## Sources & data credits
+
+Each source and data credit linked on this page, with its full title. Inline citations name the publisher only.
+
+Show every source and credit
+
+- [Citizen Matters](https://citizenmatters.in/mcap-climate-change-heat-mumbai/) citizenmatters.in
+- [C40 Cities, 2026](https://www.c40.org/wp-content/uploads/2026/07/RfP-Heat-Health-protocols-for-Mumbai.pdf) c40.org
+- [NOAA Global Surface Summary of the Day (GSOD), station gsod:43003099999](https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-summary-of-the-day&stations=43003099999&dataTypes=MAX,MIN&startDate=1991-01-01&endDate=2025-12-31&units=metric&format=json&includeStationName=true&includeStationLocation=1) ncei.noaa.gov
+- [Open-Meteo Historical Weather API, ERA5-Land reanalysis (Copernicus Climate Change Service)](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
+- [terms](https://open-meteo.com/en/license) open-meteo.com
+- [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
+- [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) openstreetmap.org
+- [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/19.08/72.88) openstreetmap.org
+- [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
+- [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
+- [Council on Energy, Environment and Water (CEEW), 2025](https://www.ceew.in/sites/default/files/ceew-how-extreme-heat-is-impacting-india-final-web-file.pdf) ceew.in
+- [Down To Earth, 2024](https://www.downtoearth.org.in/climate-change/lost-in-the-heat-the-critical-miscalculation-in-indias-heatwave-mortality-data) downtoearth.org.in
+- [WRI India](https://wri-india.org/initiatives/heat) wri-india.org
+- [C40 Cities](https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-joins-global-coalition-to-beat-extreme-heat-3786724) deccanherald.com
+- [HDFC Life (Swabhimaan CSR)](https://www.hdfclife.com/hdfc-careers/csr.html) hdfclife.com
+- [ICLEI South Asia](https://southasia.iclei.org/news/extreme-heat-new-knowledge-products-highlight-need-to-build-resilience-adaptation/) southasia.iclei.org
+- [Tarutium Global Consulting (formerly TARU Leading Edge)](https://tarutium.com/hydro-meteorological-resilient-action-plans/) tarutium.com
+- [cBalance](https://cbalance.in) cbalance.in
+- [Brihanmumbai Municipal Corporation (BMC), 2026](https://www.mcgm.gov.in/irj/go/km/docs/documents/MCGM%20Department%20List/Environment/Docs/English_CB%20FY%202026-27.pdf) mcgm.gov.in
+- [ca2013.com, 2024](https://ca2013.com/?p=1551) ca2013.com
+- [Ministry of Corporate Affairs, India, 2021](https://ca2013.com/wp-content/uploads/2021/01/CSRAmendmentRules_22012021.pdf) ca2013.com
+
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
 
 ---
 Human edition: https://beattheheat.asia/cities/mumbai/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

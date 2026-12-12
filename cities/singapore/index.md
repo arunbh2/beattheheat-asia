@@ -7,20 +7,19 @@ licence: CC BY 4.0
 
 > A city-state with hot nights, dense towers and an early national heat stress advisory. Heat plan: heat plan in force.
 
-# Extreme heat in Singapore: plans, cycles and who is at work
+City dossier · Singapore
+
+# Singapore
+
+Heat plan in force
+
+A city-state with hot nights, dense towers and an early national heat stress advisory. The evidence read here ties 4 vicious cycles to Singapore: the sleepless-nights loop, the cooling trap, the dying-green loop, the invisible-deaths loop.
+
+**Heat type:** Humid heat, all year round. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+
+[Open on interactive map](https://beattheheat.asia/story/#city-singapore)[Atlas view](https://beattheheat.asia/atlas/#city-singapore)[City deep dive](https://beattheheat.asia/cities/singapore/who-is-doing-what/)
 
 **Watch: Heat in Singapore, in 25 seconds** · 0:21 · narrated, with captions
-
-A city-state with hot nights, dense towers and an early national heat stress advisory. Heat plan: heat plan in force.
-
-[Open the interactive map](https://beattheheat.asia/story/#explore)
-[Where this happens: Singapore on the Atlas](https://beattheheat.asia/atlas/#city-singapore)**Heat type:** Humid heat, all year round. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
-
-## Heat action plan: Heat plan in force
-
-Singapore launched a national Heat Stress Advisory in July 2023. It rates heat stress as low, moderate or high from the wet-bulb globe temperature, and tells people what to do at each level. Since March 2025 a heatwave is declared when the daily maximum reaches at least 35 °C and the daily mean at least 29 °C for three days in a row; a taskforce of 37 public agencies then opens air-conditioned cooling spaces in community centres. In March 2026 a Heat Resilience Policy Office was set up to coordinate action across agencies, oversee research and draft a heat resilience action plan.
-
-Sources: [Ministry of Sustainability and the Environment, 2023](https://mse.gov.sg/latest-news/press-release-heat-stress-advisory) · [Malay Mail: Singapore’s heatwave response plan, 2025](https://www.malaymail.com/news/singapore/2025/03/20/singapore-rolls-out-cooling-measures-as-heatwave-response-plan-unveiled/170163) · [Ministry of Sustainability and the Environment: Committee of Supply speech, 2026](https://www.mse.gov.sg/latest-news/speech-by-sms-janil-puthucheary-committee-of-supply-2026/)
 
 ## Heat today and the next three days
 
@@ -39,6 +38,12 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
 The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-singapore). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+
+## The heat action plan
+
+Singapore launched a national Heat Stress Advisory in July 2023. It rates heat stress as low, moderate or high from the wet-bulb globe temperature, and tells people what to do at each level. Since March 2025 a heatwave is declared when the daily maximum reaches at least 35 °C and the daily mean at least 29 °C for three days in a row; a taskforce of 37 public agencies then opens air-conditioned cooling spaces in community centres. In March 2026 a Heat Resilience Policy Office was set up to coordinate action across agencies, oversee research and draft a heat resilience action plan.
+
+Sources: [Ministry of Sustainability and the Environment, 2023](https://mse.gov.sg/latest-news/press-release-heat-stress-advisory) · [Malay Mail: Singapore’s heatwave response plan, 2025](https://www.malaymail.com/news/singapore/2025/03/20/singapore-rolls-out-cooling-measures-as-heatwave-response-plan-unveiled/170163) · [Ministry of Sustainability and the Environment: Committee of Supply speech, 2026](https://www.mse.gov.sg/latest-news/speech-by-sms-janil-puthucheary-committee-of-supply-2026/)
 
 ## Heat over time, 1991 to 2025
 
@@ -113,10 +118,6 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 ## What heat costs here, and what could be done
 
-### What a checked study says heat costs here
-
-No checked estimate found yet for this city.
-
 ### What could be done
 
 Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
@@ -145,11 +146,11 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- **Rain in the last 30 days:** 323.4 mm Modelled for one point; showers vary from street to street.
-- **Reference evapotranspiration, last 7 days:** 28.8 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- **Highest vapour pressure deficit, last 7 days:** 2.47 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
-- **Soil moisture in the top metre:** 0.481 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- **River flow at the nearest model river cell:** 6.64 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
+- Rain in the last 30 days323.4 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days28.8 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days2.47 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.481 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell6.64 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
 Weather to 11 December 2026; soil moisture for 11 December 2026 (it is published a few days behind); river flow for 12 December 2026.
 
@@ -171,11 +172,21 @@ Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms]
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Singapore. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-- Drinking water points: **33** (amenity=drinking_water or water_point)
-- Public toilets: **76** (amenity=toilets)
-- Shelters: **306** (amenity=shelter)
-- Parks: **123** (leisure=park)
-- Hospitals and clinics: **78** (amenity=hospital or clinic)
+- Drinking water points33
+- Public toilets76
+- Shelters306
+- Parks123
+- Hospitals and clinics78
+
+Data source & OpenStreetMap tags
+
+- Drinking water points: amenity=drinking_water or water_point
+- Public toilets: amenity=toilets
+- Shelters: amenity=shelter
+- Parks: leisure=park
+- Hospitals and clinics: amenity=hospital or clinic
+
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
 Map as of 6 December 2026, within 5 km of the centre.
 
@@ -197,31 +208,35 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 
 ### [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep)
 
-Singapore has averaged 76 warm nights a year over four decades; by 2100 they could come on most nights. Source: [National Environment Agency, Singapore, 2024](https://www.nea.gov.sg/media/news/news/index/latest-climate-projections-for-singapore-show-intensifying-urban-heat-and-more-wet-dry-extremes)
+- Sleepless hot nights [Cool nights and support](https://beattheheat.asia/actions/#coolnights) (between Sleepless hot nights and Mental health suffers)
+
+Singapore has averaged 76 warm nights a year over four decades; by 2100 they could come on most nights. Source: [nea.gov.sg](https://www.nea.gov.sg/media/news/news/index/latest-climate-projections-for-singapore-show-intensifying-urban-heat-and-more-wet-dry-extremes)
 
 Hot nights wreck sleep. Poor sleep frays mental health, and stress makes sleep harder still. [Follow it on the map](https://beattheheat.asia/story/#loop-sleep).
 
 ### [The cooling trap](https://beattheheat.asia/loops/#cooling)
 
-The commercial centre has measured up to about 7 °C warmer than the outskirts on calm, clear nights. Source: [Cooling Singapore, citing Chow and Roth, 2006](https://www.thegpsc.org/sites/gpsc/files/cooling_singapore_-_digital_urban_climate_twin.pdf)
+- Cooling demand peaks [Cool by design](https://beattheheat.asia/actions/#coolbydesign) (between Cheap, inefficient air conditioners and Urban heat islands)
+
+The commercial centre has measured up to about 7 °C warmer than the outskirts on calm, clear nights. Source: [thegpsc.org](https://www.thegpsc.org/sites/gpsc/files/cooling_singapore_-_digital_urban_climate_twin.pdf)
 
 Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners. [Follow it on the map](https://beattheheat.asia/story/#loop-cooling).
 
 ### [The dying-green loop](https://beattheheat.asia/loops/#deadgreen)
 
-Among the cities where the most urban tree species already face temperatures beyond their range. Source: [Esperon-Rodriguez et al., Nature Climate Change, 2022](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf)
+- City trees and parks die [Keep city trees alive](https://beattheheat.asia/actions/#keepgreen) (between Urban heat islands and City trees and parks die)
+
+Among the cities where the most urban tree species already face temperatures beyond their range. Source: [vibrantcitieslab.com](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf)
 
 Heat and drought kill city trees. Without their shade the streets get hotter, and hotter streets kill more trees. [Follow it on the map](https://beattheheat.asia/story/#loop-deadgreen).
 
 ### [The invisible-deaths loop](https://beattheheat.asia/loops/#invisible)
 
-Workplace monitors found more heat stress than nearby weather stations reported. Source: [NUS Project HeatSafe, 2024](https://medicine.nus.edu.sg/wp-content/uploads/2024/03/PRESS-RELEASE_Project-HeatSafe-18MAR2024-FOR-IMMEDIATE-RELEASE.pdf)
+- Heat deaths [Count every heat death](https://beattheheat.asia/actions/#countdeaths) (between Heat deaths and Heat deaths under-recorded)
+
+Workplace monitors found more heat stress than nearby weather stations reported. Source: [medicine.nus.edu.sg](https://medicine.nus.edu.sg/wp-content/uploads/2024/03/PRESS-RELEASE_Project-HeatSafe-18MAR2024-FOR-IMMEDIATE-RELEASE.pdf)
 
 Heat deaths go uncounted, so heat protection goes unfunded, so more people die uncounted. [Follow it on the map](https://beattheheat.asia/story/#loop-invisible).
-
-Does this page feel right for Singapore?
-
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
 
 ## Who heat hits hardest here
 
@@ -232,7 +247,7 @@ If something is missing or not quite right, [please tell us](https://beattheheat
 
 [Singapore’s heat rules for outdoor work](https://beattheheat.asia/worked-plans/#singapore) (Singapore, 2023 onwards)
 
-City deep dive[Singapore: who is doing what about heat?](https://beattheheat.asia/cities/singapore/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
+City deep dive [Singapore: who is doing what about heat?](https://beattheheat.asia/cities/singapore/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
 
 ## Already at work here
 
@@ -283,23 +298,23 @@ No record names this city; these are listed for Singapore as a whole. Companies 
 The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 5 of the 14 newest pages name Singapore.
 
 - [Heat and security](https://beattheheat.asia/heat-and-security/)
-- Singapore's Ministry of Defence set up a Heat Resilience and Performance Centre with the National University of Singapore and DSO National Laboratories to address what rising ambient temperature means for training and operational readiness, including research on predicting and managing exertional heat injury. Source: [Singapore Ministry of Defence (MINDEF / SAF), 2023](https://www.mindef.gov.sg/news-and-events/latest-releases/11jan23_fs/)
+- Singapore's Ministry of Defence set up a Heat Resilience and Performance Centre with the National University of Singapore and DSO National Laboratories to address what rising ambient temperature means for training and operational readiness, including research on predicting and managing exertional heat injury. Source: [mindef.gov.sg](https://www.mindef.gov.sg/news-and-events/latest-releases/11jan23_fs/)
 
 - [Corporate ESG and supply chains](https://beattheheat.asia/understand/corporate-esg/)
-- In August 2025, Singapore's company regulator and exchange regulator extended the timelines for most climate reporting requirements: all listed companies continue to report Scope 1 and 2 emissions, while Straits Times Index (STI) constituents continue with ISSB-based climate disclosures. Source: [Accounting and Corporate Regulatory Authority and SGX RegCo, Singapore, 2025](https://www.acra.gov.sg/news-events/news-announcements/887/)
+- In August 2025, Singapore's company regulator and exchange regulator extended the timelines for most climate reporting requirements: all listed companies continue to report Scope 1 and 2 emissions, while Straits Times Index (STI) constituents continue with ISSB-based climate disclosures. Source: [acra.gov.sg](https://www.acra.gov.sg/news-events/news-announcements/887/)
 
 - [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/)
-- Singapore's Ministry of Manpower announced on 28 August 2026 enhanced heat stress measures for outdoor work from 1 December 2026, including training. Source: [Ministry of Manpower, 2026](https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework)
-- The guidance also requires employers to acclimatise workers new to Singapore or back from long leave over at least 7 days, and to monitor WBGT every hour, with meters on site at shipyards and larger construction sites. Source: [Ministry of Manpower, Singapore, 2024](https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work)
+- Singapore's Ministry of Manpower announced on 28 August 2026 enhanced heat stress measures for outdoor work from 1 December 2026, including training. Source: [mom.gov.sg](https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework)
+- The guidance also requires employers to acclimatise workers new to Singapore or back from long leave over at least 7 days, and to monitor WBGT every hour, with meters on site at shipyards and larger construction sites. Source: [mom.gov.sg](https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work)
 
 On the page: [1 more line](https://beattheheat.asia/act/workplace-heat-law/)
 
 - [Public finance and procurement](https://beattheheat.asia/fund/public-finance/)
-- Singapore, Building energy efficiency: The buildings authority reports that its highest-performing buildings have reached a 72% improvement in energy efficiency from 2005 levels, against an 80% target for 2030, and that more than 40 buildings have adopted alternative cooling technologies. Source: [Building and Construction Authority (BCA), Singapore, 2026](https://www1.bca.gov.sg/resources/newsroom/new-bca-study-confirms-80--energy-efficiency-target-is-within-reach-for-singapore-s-built-environment-sector/)
-- Singapore's Climate Friendly Households Programme, a joint initiative of the National Environment Agency and PUB, lets eligible households claim a total of $400 (Singapore dollars) in Climate Vouchers towards 12 types of energy- and water-efficient appliances and fittings; the vouchers are valid until 31 December 2027. Source: [National Environment Agency and PUB, Singapore, 2026](https://www.climate-friendly-households.gov.sg/about/)
+- Singapore, Building energy efficiency: The buildings authority reports that its highest-performing buildings have reached a 72% improvement in energy efficiency from 2005 levels, against an 80% target for 2030, and that more than 40 buildings have adopted alternative cooling technologies. Source: [www1.bca.gov.sg](https://www1.bca.gov.sg/resources/newsroom/new-bca-study-confirms-80--energy-efficiency-target-is-within-reach-for-singapore-s-built-environment-sector/)
+- Singapore's Climate Friendly Households Programme, a joint initiative of the National Environment Agency and PUB, lets eligible households claim a total of $400 (Singapore dollars) in Climate Vouchers towards 12 types of energy- and water-efficient appliances and fittings; the vouchers are valid until 31 December 2027. Source: [climate-friendly-households.gov.sg](https://www.climate-friendly-households.gov.sg/about/)
 
 - [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/)
-- Research partnerships. Local universities played a key role in each city; Cooling Singapore has drawn on university researchers from many disciplines since 2017. Source: [World Bank (City Climate Finance Gap Fund), 2026](https://documents.worldbank.org/curated/en/099031726234541428/pdf/P505939-032b4045-c67e-4040-888a-da710e1d9f76.pdf)
+- Research partnerships. Local universities played a key role in each city; Cooling Singapore has drawn on university researchers from many disciplines since 2017. Source: [documents.worldbank.org](https://documents.worldbank.org/curated/en/099031726234541428/pdf/P505939-032b4045-c67e-4040-888a-da710e1d9f76.pdf)
 
 **Find tools for this decision.** Official warnings, heat risk and cooler places in Singapore: compare the tools that cover it, each with its limits. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?country=SG)
 
@@ -315,6 +330,59 @@ Developments in Singapore tracked on Signals, newest first, with the furthest st
 - [Singapore extends most climate reporting timelines](https://beattheheat.asia/signals/#sig-singapore-climate-reporting-timelines-2025) Adopted, original checked · latest development August 2025
 
 [All 5 for Singapore on Signals](https://beattheheat.asia/signals/?place=singapore) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+
+## What’s still missing here
+
+Gaps in the sources read so far for Singapore. Each describes the record, not the city.
+
+- **What a checked study says heat costs here.** No checked estimate found yet for this city.
+
+Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+
+[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+
+Does this page feel right for Singapore?
+
+If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+
+## Sources & data credits
+
+Each source and data credit linked on this page, with its full title. Inline citations name the publisher only.
+
+Show every source and credit
+
+- [Ministry of Sustainability and the Environment, 2023](https://mse.gov.sg/latest-news/press-release-heat-stress-advisory) mse.gov.sg
+- [Malay Mail: Singapore’s heatwave response plan, 2025](https://www.malaymail.com/news/singapore/2025/03/20/singapore-rolls-out-cooling-measures-as-heatwave-response-plan-unveiled/170163) malaymail.com
+- [Ministry of Sustainability and the Environment: Committee of Supply speech, 2026](https://www.mse.gov.sg/latest-news/speech-by-sms-janil-puthucheary-committee-of-supply-2026/) mse.gov.sg
+- [NOAA Global Surface Summary of the Day (GSOD), station gsod:48698099999](https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-summary-of-the-day&stations=48698099999&dataTypes=MAX,MIN&startDate=1991-01-01&endDate=2025-12-31&units=metric&format=json&includeStationName=true&includeStationLocation=1) ncei.noaa.gov
+- [Open-Meteo Historical Weather API, ERA5-Land reanalysis (Copernicus Climate Change Service)](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [Singapore year - end winter unlikely to be affected by El Nino : Experts – Asia News Network](https://asianews.network/singapores-year-end-winter-unlikely-to-be-affected-by-el-nino-experts/) asianews.network
+- [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
+- [terms](https://open-meteo.com/en/license) open-meteo.com
+- [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
+- [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) openstreetmap.org
+- [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/1.35/103.82) openstreetmap.org
+- [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
+- [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
+- [National Environment Agency, Singapore, 2024](https://www.nea.gov.sg/media/news/news/index/latest-climate-projections-for-singapore-show-intensifying-urban-heat-and-more-wet-dry-extremes) nea.gov.sg
+- [Cooling Singapore, citing Chow and Roth, 2006](https://www.thegpsc.org/sites/gpsc/files/cooling_singapore_-_digital_urban_climate_twin.pdf) thegpsc.org
+- [Esperon-Rodriguez et al., Nature Climate Change, 2022](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf) vibrantcitieslab.com
+- [NUS Project HeatSafe, 2024](https://medicine.nus.edu.sg/wp-content/uploads/2024/03/PRESS-RELEASE_Project-HeatSafe-18MAR2024-FOR-IMMEDIATE-RELEASE.pdf) medicine.nus.edu.sg
+- [National Environment Agency, Singapore](https://www.nea.gov.sg/media/news/news/index/new-heat-stress-advisory-launched-to-guide-public-on-minimising-risk-of-heat-related-illnesses) nea.gov.sg
+- [Ministry of Manpower, Singapore](https://www.mom.gov.sg/newsroom/press-releases/2023/1024-enhanced-measures-to-reduce-heat-stress-for-outdoor-workers) mom.gov.sg
+- [Global Heat Health Information Network, Southeast Asia Hub](https://heathealth.info/southeastasia/) heathealth.info
+- [Singapore Management University, Urban Institute](https://cityperspectives.smu.edu.sg/wcs-2026/pages/research/cooling-singapore-solutions-for-a-heat-resilient-city.html) cityperspectives.smu.edu.sg
+- [Monetary Authority of Singapore](https://www.mas.gov.sg/news/media-releases/2023/mas-launches-worlds-first-multi-sector-transition-taxonomy) mas.gov.sg
+- [C40 Cities](https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-joins-global-coalition-to-beat-extreme-heat-3786724) deccanherald.com
+- [Singapore Ministry of Defence (MINDEF / SAF), 2023](https://www.mindef.gov.sg/news-and-events/latest-releases/11jan23_fs/) mindef.gov.sg
+- [Accounting and Corporate Regulatory Authority and SGX RegCo, Singapore, 2025](https://www.acra.gov.sg/news-events/news-announcements/887/) acra.gov.sg
+- [Ministry of Manpower, 2026](https://www.mom.gov.sg/newsroom/press-releases/2026/0828-enhancements-to-heat-stress-framework) mom.gov.sg
+- [Ministry of Manpower, Singapore, 2024](https://www.mom.gov.sg/heat-stress-measures-for-outdoor-work) mom.gov.sg
+- [Building and Construction Authority (BCA), Singapore, 2026](https://www1.bca.gov.sg/resources/newsroom/new-bca-study-confirms-80--energy-efficiency-target-is-within-reach-for-singapore-s-built-environment-sector/) www1.bca.gov.sg
+- [National Environment Agency and PUB, Singapore, 2026](https://www.climate-friendly-households.gov.sg/about/) climate-friendly-households.gov.sg
+- [World Bank (City Climate Finance Gap Fund), 2026](https://documents.worldbank.org/curated/en/099031726234541428/pdf/P505939-032b4045-c67e-4040-888a-da710e1d9f76.pdf) documents.worldbank.org
+
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
 
 ---
 Human edition: https://beattheheat.asia/cities/singapore/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

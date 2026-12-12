@@ -7,18 +7,17 @@ licence: CC BY 4.0
 
 > A Metro Manila city that has set up its own heat action team and opened libraries as cooling centres. Heat plan: parts in place, no full plan found.
 
-# Extreme heat in Quezon City: plans, cycles and who is at work
+City dossier · Philippines
 
-A Metro Manila city that has set up its own heat action team and opened libraries as cooling centres. Heat plan: parts in place, no full plan found.
+# Quezon City
 
-[Open the interactive map](https://beattheheat.asia/story/#explore)
-[Where this happens: Quezon City on the Atlas](https://beattheheat.asia/atlas/#city-quezoncity)**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+Parts in place, no full plan found
 
-## Heat action plan: Parts in place, no full plan found
+A Metro Manila city that has set up its own heat action team and opened libraries as cooling centres. The evidence read here ties 2 vicious cycles to Quezon City: the energy-poverty trap, the energy–water loop.
 
-In June 2026 the city government set up a City Heat Action Team and designated chief heat action officers. Through the C40 Cool Cities Accelerator it has committed to clear heat action leadership, a stronger early warning system and wider access to cooling during heat emergencies within two years. 32 air-conditioned community libraries serve as cooling centres.
+**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
-Sources: [Quezon City Government, 2026: QC beefs up action vs extreme heat](https://quezoncity.gov.ph/qc-beefs-up-action-vs-extreme-heat-designates-chief-heat-action-officers/) · [Zurich Climate Resilience Alliance, 2026: heat early warning in the Philippines](https://preparecenter.org/wp-content/uploads/2026/08/ZCRA_Philippines-HEWS-case-study.pdf) · [Quezon City Government, 2026: QCPL libraries as cooling centers](https://quezoncity.gov.ph/qcpl-libraries-as-cooling-centers/)
+[Open on interactive map](https://beattheheat.asia/story/#city-quezoncity)[Atlas view](https://beattheheat.asia/atlas/#city-quezoncity)
 
 ## Heat today and the next three days
 
@@ -38,15 +37,13 @@ Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about 
 
 The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-quezoncity). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
-## Heat over time, 1991 to 2025
+## The heat action plan
 
-No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
+In June 2026 the city government set up a City Heat Action Team and designated chief heat action officers. Through the C40 Cool Cities Accelerator it has committed to clear heat action leadership, a stronger early warning system and wider access to cooling during heat emergencies within two years. 32 air-conditioned community libraries serve as cooling centres.
+
+Sources: [Quezon City Government, 2026: QC beefs up action vs extreme heat](https://quezoncity.gov.ph/qc-beefs-up-action-vs-extreme-heat-designates-chief-heat-action-officers/) · [Zurich Climate Resilience Alliance, 2026: heat early warning in the Philippines](https://preparecenter.org/wp-content/uploads/2026/08/ZCRA_Philippines-HEWS-case-study.pdf) · [Quezon City Government, 2026: QCPL libraries as cooling centers](https://quezoncity.gov.ph/qcpl-libraries-as-cooling-centers/)
 
 ## What heat costs here, and what could be done
-
-### What a checked study says heat costs here
-
-No checked estimate found yet for this city.
 
 ### What could be done
 
@@ -76,11 +73,11 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- **Rain in the last 30 days:** 135.1 mm Modelled for one point; showers vary from street to street.
-- **Reference evapotranspiration, last 7 days:** 30.2 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- **Highest vapour pressure deficit, last 7 days:** 3.39 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
-- **Soil moisture in the top metre:** 0.301 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- **River flow at the nearest model river cell:** 0.77 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
+- Rain in the last 30 days135.1 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days30.2 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days3.39 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.301 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell0.77 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
 Weather to 11 December 2026; soil moisture for 11 December 2026 (it is published a few days behind); river flow for 12 December 2026.
 
@@ -102,11 +99,21 @@ Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms]
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Quezon City. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-- Drinking water points: **6** (amenity=drinking_water or water_point)
-- Public toilets: **79** (amenity=toilets)
-- Shelters: **61** (amenity=shelter)
-- Parks: **90** (leisure=park)
-- Hospitals and clinics: **94** (amenity=hospital or clinic)
+- Drinking water points6
+- Public toilets79
+- Shelters61
+- Parks90
+- Hospitals and clinics94
+
+Data source & OpenStreetMap tags
+
+- Drinking water points: amenity=drinking_water or water_point
+- Public toilets: amenity=toilets
+- Shelters: amenity=shelter
+- Parks: leisure=park
+- Hospitals and clinics: amenity=hospital or clinic
+
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
 Map as of 6 December 2026, within 5 km of the centre.
 
@@ -128,19 +135,19 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 
 ### [The energy-poverty trap](https://beattheheat.asia/loops/#energypoverty)
 
-Heat indices averaged 42 to 44 °C in 2024 and 2025, and extreme heat drives up electricity use that strains family budgets. Source: [Quezon City Government, 2026: QC beefs up action vs extreme heat](https://quezoncity.gov.ph/qc-beefs-up-action-vs-extreme-heat-designates-chief-heat-action-officers/)
+- Can’t afford to keep cool [Free care for heat illness](https://beattheheat.asia/actions/#freecare) (between Heatstroke and heat exhaustion and Medical costs and debt)
+
+Heat indices averaged 42 to 44 °C in 2024 and 2025, and extreme heat drives up electricity use that strains family budgets. Source: [Quezon City Government, 2026](https://quezoncity.gov.ph/qc-beefs-up-action-vs-extreme-heat-designates-chief-heat-action-officers/)
 
 People who can’t afford to cool fall ill. Illness brings debt, and debt puts cooling even further out of reach. [Follow it on the map](https://beattheheat.asia/story/#loop-energypoverty).
 
 ### [The energy–water loop](https://beattheheat.asia/loops/#energywater)
 
-Prolonged dry periods strain water access and raise the cost of essential goods and services. Source: [Quezon City Government, 2026: QC beefs up action vs extreme heat](https://quezoncity.gov.ph/qc-beefs-up-action-vs-extreme-heat-designates-chief-heat-action-officers/)
+- Power cuts and grid stress [Power that doesn’t need water](https://beattheheat.asia/actions/#drypower) (between Water shortages and Power plants cut output)
+
+Prolonged dry periods strain water access and raise the cost of essential goods and services. Source: [Quezon City Government, 2026](https://quezoncity.gov.ph/qc-beefs-up-action-vs-extreme-heat-designates-chief-heat-action-officers/)
 
 Water systems need power and power plants need water. In a heatwave, each failure deepens the other. [Follow it on the map](https://beattheheat.asia/story/#loop-energywater).
-
-Does this page feel right for Quezon City?
-
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
 
 ## Who heat hits hardest here
 
@@ -178,8 +185,8 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Kind of rule, as Common Shade reads it:** A duty for mining companies; reporting for listed companies
 
-- Under DENR Administrative Order 2010-21, mining companies set aside 1.5% of operating cost for community programmes, including a Social Development and Management Program (SDMP) for host and neighbouring communities. Source: [Philippine Daily Inquirer, 2025](https://newsinfo.inquirer.net/2035538/denr-to-miners-include-un-sustainability-goals-in-devt-plans)
-- SEC Memorandum Circular No. 16 of 2025 adopts PFRS S1 and PFRS S2, sustainability and climate-related disclosure standards, for publicly listed companies. Source: [Securities and Exchange Commission, Philippines (Grant Thornton copy), 2025](https://www.grantthornton.com.ph/contentassets/2960c737e3264797a043e6918bc117b2/2026mc_sec-mc-no-16-s-of-2025-adoption-of-philippine-financial-reporting-standards-pfrs-on-sustainability-disclosures.pdf)
+- Under DENR Administrative Order 2010-21, mining companies set aside 1.5% of operating cost for community programmes, including a Social Development and Management Program (SDMP) for host and neighbouring communities. Source: [newsinfo.inquirer.net](https://newsinfo.inquirer.net/2035538/denr-to-miners-include-un-sustainability-goals-in-devt-plans)
+- SEC Memorandum Circular No. 16 of 2025 adopts PFRS S1 and PFRS S2, sustainability and climate-related disclosure standards, for publicly listed companies. Source: [grantthornton.com.ph](https://www.grantthornton.com.ph/contentassets/2960c737e3264797a043e6918bc117b2/2026mc_sec-mc-no-16-s-of-2025-adoption-of-philippine-financial-reporting-standards-pfrs-on-sustainability-disclosures.pdf)
 
 **Common Shade's reading, not the sources':** In the Philippines, most companies are asked to report rather than to spend; the mining rule is the clearest spending duty read here.
 
@@ -198,6 +205,44 @@ Developments in the Philippines tracked on Signals, newest first, with the furth
 - [The Philippines' SEC adopts sustainability disclosure standards](https://beattheheat.asia/signals/#sig-ph-sec-sustainability-2025) Adopted, original checked · latest development December 2025
 
 [On Signals, with the evidence](https://beattheheat.asia/signals/?place=philippines) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+
+## What’s still missing here
+
+Gaps in the sources read so far for Quezon City. Each describes the record, not the city.
+
+- **What a checked study says heat costs here.** No checked estimate found yet for this city.
+- **Heat over time.** No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
+
+Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+
+[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+
+Does this page feel right for Quezon City?
+
+If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+
+## Sources & data credits
+
+Each source and data credit linked on this page, with its full title. Inline citations name the publisher only.
+
+Show every source and credit
+
+- [Quezon City Government, 2026: QC beefs up action vs extreme heat](https://quezoncity.gov.ph/qc-beefs-up-action-vs-extreme-heat-designates-chief-heat-action-officers/) quezoncity.gov.ph
+- [Zurich Climate Resilience Alliance, 2026: heat early warning in the Philippines](https://preparecenter.org/wp-content/uploads/2026/08/ZCRA_Philippines-HEWS-case-study.pdf) preparecenter.org
+- [Quezon City Government, 2026: QCPL libraries as cooling centers](https://quezoncity.gov.ph/qcpl-libraries-as-cooling-centers/) quezoncity.gov.ph
+- [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
+- [terms](https://open-meteo.com/en/license) open-meteo.com
+- [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
+- [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) openstreetmap.org
+- [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/14.68/121.04) openstreetmap.org
+- [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
+- [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
+- [Quezon City Government](https://quezoncity.gov.ph/quezon-city-joins-global-effort-vs-deadly-extreme-heat/) quezoncity.gov.ph
+- [Philippine Daily Inquirer, 2025](https://newsinfo.inquirer.net/2035538/denr-to-miners-include-un-sustainability-goals-in-devt-plans) newsinfo.inquirer.net
+- [Securities and Exchange Commission, Philippines (Grant Thornton copy), 2025](https://www.grantthornton.com.ph/contentassets/2960c737e3264797a043e6918bc117b2/2026mc_sec-mc-no-16-s-of-2025-adoption-of-philippine-financial-reporting-standards-pfrs-on-sustainability-disclosures.pdf) grantthornton.com.ph
+
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
 
 ---
 Human edition: https://beattheheat.asia/cities/quezoncity/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

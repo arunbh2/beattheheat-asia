@@ -134,6 +134,11 @@ const QUESTION = "q-atlas-india-districts";
 const CITY = {
   cities: { akola: { state: "maharashtra", district: "akola" }, nanded: { state: "maharashtra", district: "nanded" }, jalgaon: { state: "maharashtra", district: "jalgaon" } },
   h: (district) => `${district} district in the India heat atlas`,
+  blank: "Not computed for this measure.",
+  obsOnly: "No projection is made for this measure.",
+  barsH: "1991-2020 and 2041-2060",
+  barO: "the 1991-2020 level;",
+  barP: "the change by 2041-2060 (median), on the same scale. The change is from the models' own 1995-2014 average, so the two are not added.",
   lede: (district, state, proj) => `How the hot season has changed across ${district} district, ${state}, from a gridded daily record checked against India Meteorological Department's own${proj ? ", and how it may change by 2041-2060" : ""}. A district average, which describes the district, not a street or a household.`,
   observed: "Observed, 1991-2020, a year",
   change: "Change across the record",

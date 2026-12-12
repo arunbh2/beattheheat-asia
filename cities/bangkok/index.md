@@ -7,20 +7,19 @@ licence: CC BY 4.0
 
 > A tropical megacity where heat costs lives, livelihoods and a share of the city’s economy. Heat plan: heat plan in force.
 
-# Extreme heat in Bangkok: plans, cycles and who is at work
+City dossier · Thailand
+
+# Bangkok
+
+Heat plan in force
+
+A tropical megacity where heat costs lives, livelihoods and a share of the city’s economy. The evidence read here ties 4 vicious cycles to Bangkok: the poverty–heat trap, the reactive-spending loop, the sleepless-nights loop, the green-displacement loop.
+
+**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+
+[Open on interactive map](https://beattheheat.asia/story/#city-bangkok)[Atlas view](https://beattheheat.asia/atlas/#city-bangkok)[City deep dive](https://beattheheat.asia/cities/bangkok/who-is-doing-what/)
 
 **Watch: Heat in Bangkok, in 25 seconds** · 0:21 · narrated, with captions
-
-A tropical megacity where heat costs lives, livelihoods and a share of the city’s economy. Heat plan: heat plan in force.
-
-[Open the interactive map](https://beattheheat.asia/story/#explore)
-[Where this happens: Bangkok on the Atlas](https://beattheheat.asia/atlas/#city-bangkok)**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
-
-## Heat action plan: Heat plan in force
-
-For the 2026 hot season Bangkok opened 304 cooling centres in schools, health centres and district offices. The city’s own Urban Heat Management Action Plan for 2026 has 22 indicators and a committee chaired by a deputy governor; its targets include cooling rooms in 80% of schools and public health service centres, at least two cooling points in every district, and home visits to at least 5,000 vulnerable households a year during heat alerts. A 2026 financing strategy with UNDP costs the plan at about THB 146 million to set up and THB 10.8 million a year to run, mostly from existing city budgets, and notes that running costs are not always covered.
-
-Sources: [Government of Thailand, 2026](https://thailand.go.th/issue-focus-detail/bangkok-launches-304-cooling-centers-to-combat-extreme-heat) · [World Bank, Shaping a Cooler Bangkok, 2025](https://www.worldbank.org/en/country/thailand/publication/shaping-a-cooler-bangkok-tackling-urban-heat-for-a-more-livable-city) · [UNDP and Bangkok Metropolitan Administration: Bangkok's financing strategy for tackling urban heat, 2026](https://www.undp.org/sites/g/files/zskgke326/files/2026-10/en-undp-bma_financial_strategy_on_urban_heat.pdf)
 
 ## Heat today and the next three days
 
@@ -39,6 +38,12 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
 The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-bangkok). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+
+## The heat action plan
+
+For the 2026 hot season Bangkok opened 304 cooling centres in schools, health centres and district offices. The city’s own Urban Heat Management Action Plan for 2026 has 22 indicators and a committee chaired by a deputy governor; its targets include cooling rooms in 80% of schools and public health service centres, at least two cooling points in every district, and home visits to at least 5,000 vulnerable households a year during heat alerts. A 2026 financing strategy with UNDP costs the plan at about THB 146 million to set up and THB 10.8 million a year to run, mostly from existing city budgets, and notes that running costs are not always covered.
+
+Sources: [Government of Thailand, 2026](https://thailand.go.th/issue-focus-detail/bangkok-launches-304-cooling-centers-to-combat-extreme-heat) · [World Bank, Shaping a Cooler Bangkok, 2025](https://www.worldbank.org/en/country/thailand/publication/shaping-a-cooler-bangkok-tackling-urban-heat-for-a-more-livable-city) · [UNDP and Bangkok Metropolitan Administration: Bangkok's financing strategy for tackling urban heat, 2026](https://www.undp.org/sites/g/files/zskgke326/files/2026-10/en-undp-bma_financial_strategy_on_urban_heat.pdf)
 
 ## Heat over time, 1991 to 2025
 
@@ -111,7 +116,7 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 ### What a checked study says heat costs here
 
-Heat deaths, about 593 a year, cost up to 0.7% of the city’s economy: more than its 2020 public health budget. Source: [Park and Rubinyi, World Bank working paper, 2026](https://openknowledge.worldbank.org/entities/publication/d8ba6f53-d778-47d2-b4a6-37dff7db2466/full)
+Heat deaths, about 593 a year, cost up to 0.7% of the city’s economy: more than its 2020 public health budget. Source: [openknowledge.worldbank.org](https://openknowledge.worldbank.org/entities/publication/d8ba6f53-d778-47d2-b4a6-37dff7db2466/full)
 
 ### What could be done
 
@@ -139,11 +144,11 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- **Rain in the last 30 days:** 51.2 mm Modelled for one point; showers vary from street to street.
-- **Reference evapotranspiration, last 7 days:** 27.4 mm How much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- **Highest vapour pressure deficit, last 7 days:** 3.36 kPa How dry the air was at its driest hour; higher means faster drying of soil and plants.
-- **Soil moisture in the top metre:** 0.317 m³/m³ Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- **River flow at the nearest model river cell:** 0.78 m³/s The nearest cell in a global river model, which may not be the river a city draws its water from.
+- Rain in the last 30 days51.2 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days27.4 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days3.36 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.317 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell0.78 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
 Weather to 11 December 2026; soil moisture for 11 December 2026 (it is published a few days behind); river flow for 12 December 2026.
 
@@ -165,11 +170,21 @@ Data credits: [Weather data by Open-Meteo.com](https://open-meteo.com/) ([terms]
 
 Places that volunteers and local mappers have tagged in OpenStreetMap within 5 km of the centre of Bangkok. Open maps can help a team see where drinking water, toilets, shade and care are marked, and where the map is still blank.
 
-- Drinking water points: **141** (amenity=drinking_water or water_point)
-- Public toilets: **210** (amenity=toilets)
-- Shelters: **140** (amenity=shelter)
-- Parks: **88** (leisure=park)
-- Hospitals and clinics: **97** (amenity=hospital or clinic)
+- Drinking water points141
+- Public toilets210
+- Shelters140
+- Parks88
+- Hospitals and clinics97
+
+Data source & OpenStreetMap tags
+
+- Drinking water points: amenity=drinking_water or water_point
+- Public toilets: amenity=toilets
+- Shelters: amenity=shelter
+- Parks: leisure=park
+- Hospitals and clinics: amenity=hospital or clinic
+
+[© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright)
 
 Map as of 6 December 2026, within 5 km of the centre.
 
@@ -209,17 +224,23 @@ Sources: [geoBoundaries district outlines (ADM2)](https://github.com/wmgeolab/ge
 
 ### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
 
-Nearly 80% of informal workers surveyed cut their hours in the heat; 75% of home-based workers lost a day’s work a month to heat illness. Source: [WIEGO and HomeNet Thailand, 2025](https://www.wiego.org/wp-content/uploads/2025/10/WIEGO-Policy-Brief-33-Climate-Change-and-Heat-Stress.pdf)
+- Informal workers can’t stop work [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (between Informal workers can’t stop work and Heatstroke and heat exhaustion)
+
+Nearly 80% of informal workers surveyed cut their hours in the heat; 75% of home-based workers lost a day’s work a month to heat illness. Source: [wiego.org](https://www.wiego.org/wp-content/uploads/2025/10/WIEGO-Policy-Brief-33-Climate-Change-and-Heat-Stress.pdf)
 
 People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable. [Follow it on the map](https://beattheheat.asia/story/#loop-poverty).
 
 ### [The reactive-spending loop](https://beattheheat.asia/loops/#reactive)
 
-Heat deaths, about 593 a year, cost up to 0.7% of the city’s economy: more than its 2020 public health budget. Source: [Park and Rubinyi, World Bank working paper, 2026](https://openknowledge.worldbank.org/entities/publication/d8ba6f53-d778-47d2-b4a6-37dff7db2466/full)
+- Public budgets strained [Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget) (between Public budgets strained and Heat protection underfunded)
+
+Heat deaths, about 593 a year, cost up to 0.7% of the city’s economy: more than its 2020 public health budget. Source: [openknowledge.worldbank.org](https://openknowledge.worldbank.org/entities/publication/d8ba6f53-d778-47d2-b4a6-37dff7db2466/full)
 
 Stretched budgets skimp on prevention. Emergencies multiply, and costly emergency response stretches budgets further. [Follow it on the map](https://beattheheat.asia/story/#loop-reactive).
 
 ### [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep)
+
+- Sleepless hot nights [Cool nights and support](https://beattheheat.asia/actions/#coolnights) (between Sleepless hot nights and Mental health suffers)
 
 One of the tropical cities whose nights stay hot.
 
@@ -227,13 +248,11 @@ Hot nights wreck sleep. Poor sleep frays mental health, and stress makes sleep h
 
 ### [The green-displacement loop](https://beattheheat.asia/loops/#greendisplace)
 
-Fieldwork is tracing how green urban renewal affects the city’s lower-income residents. Source: [Endo, The Developing Economies, 2026](https://onlinelibrary.wiley.com/doi/10.1111/deve.70013)
+- Deepening inequality [Green without pushing people out](https://beattheheat.asia/actions/#fairgreen) (between Green space follows wealth and Greening pushes people out)
+
+Fieldwork is tracing how green urban renewal affects the city’s lower-income residents. Source: [onlinelibrary.wiley.com](https://onlinelibrary.wiley.com/doi/10.1111/deve.70013)
 
 Green space follows wealth. When greening reaches poorer districts without protection, rents rise, residents are pushed into hotter housing, and the gap grows. [Follow it on the map](https://beattheheat.asia/story/#loop-greendisplace).
-
-Does this page feel right for Bangkok?
-
-If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
 
 ## Recently updated here
 
@@ -246,7 +265,7 @@ Every change is checked before it appears. [What changed this month](https://bea
 - [Workers in heat-exposed jobs](https://beattheheat.asia/who-is-at-risk/#workers)
 - [People in informal settlements](https://beattheheat.asia/who-is-at-risk/#settlements)
 
-City deep dive[Bangkok: who is doing what about heat?](https://beattheheat.asia/cities/bangkok/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
+City deep dive [Bangkok: who is doing what about heat?](https://beattheheat.asia/cities/bangkok/who-is-doing-what/): the organisations, activities, tools, announced money and open questions, each checked against its source.
 
 ## Already at work here
 
@@ -296,7 +315,7 @@ No record names this city; these are listed for Thailand as a whole. Companies d
 The lines on Common Shade's newest pages that name this place, each in its document's own checked words. 1 of the 14 newest pages name Bangkok.
 
 - [The cooling trap](https://beattheheat.asia/understand/cooling-trap/)
-- Nighttime temperatures in some dense Bangkok neighbourhoods reach up to 6°C higher than in outlying green rural areas, the World Bank finds. Source: [World Bank, 2025](https://documents1.worldbank.org/curated/en/099032525024532810/pdf/P181082-9cc5dd2a-bc60-49ed-a145-c3a8621dc1f4.pdf)
+- Nighttime temperatures in some dense Bangkok neighbourhoods reach up to 6°C higher than in outlying green rural areas, the World Bank finds. Source: [documents1.worldbank.org](https://documents1.worldbank.org/curated/en/099032525024532810/pdf/P181082-9cc5dd2a-bc60-49ed-a145-c3a8621dc1f4.pdf)
 
 ## Company giving rules in Thailand
 
@@ -304,8 +323,8 @@ What the corporate social responsibility (CSR) rules read on Common Shade ask of
 
 **Kind of rule, as Common Shade reads it:** Reporting for listed companies; an industry certification
 
-- Listed companies report on sustainability in Form 56-1 One Report, which asks about environmental and social matters including community, human rights and climate. Source: [Securities and Exchange Commission, Thailand, 2022](https://www.sec.or.th/TH/Documents/OneReport/OneReport-ESG.pdf)
-- The SEC's One Report replaced separate annual filings for listed companies from 2022. Source: [Tilleke & Gibbins, 2021](https://www.tilleke.com/insights/thailands-sec-unifies-annual-report-listed-companies/35/)
+- Listed companies report on sustainability in Form 56-1 One Report, which asks about environmental and social matters including community, human rights and climate. Source: [sec.or.th](https://www.sec.or.th/TH/Documents/OneReport/OneReport-ESG.pdf)
+- The SEC's One Report replaced separate annual filings for listed companies from 2022. Source: [tilleke.com](https://www.tilleke.com/insights/thailands-sec-unifies-annual-report-listed-companies/35/)
 
 **Common Shade's reading, not the sources':** In Thailand, the rules read here shape what companies report, and a certification rewards social responsibility in industry; spending is voluntary.
 
@@ -325,6 +344,53 @@ Developments in Thailand tracked on Signals, newest first, with the furthest ste
 - [Thailand combines its two energy-saving labels into one](https://beattheheat.asia/signals/#sig-thailand-label-no5-merged-2026) Adopted, original checked · latest development 16 January 2026
 
 [All 6 for Thailand on Signals](https://beattheheat.asia/signals/?place=thailand) · [24 region-wide developments](https://beattheheat.asia/signals/?place=region) · [What moved recently](https://beattheheat.asia/signals/#moved)
+
+## What’s still missing here
+
+No gaps are listed for Bangkok in the sections above.
+
+Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
+
+[Know a verified local study, plan, or dataset? Share it](https://beattheheat.asia/join/)
+
+Does this page feel right for Bangkok?
+
+If something is missing or not quite right, [please tell us](https://beattheheat.asia/corrections/). People who know a place help keep it accurate.
+
+## Sources & data credits
+
+Each source and data credit linked on this page, with its full title. Inline citations name the publisher only.
+
+Show every source and credit
+
+- [Government of Thailand, 2026](https://thailand.go.th/issue-focus-detail/bangkok-launches-304-cooling-centers-to-combat-extreme-heat) thailand.go.th
+- [World Bank, Shaping a Cooler Bangkok, 2025](https://www.worldbank.org/en/country/thailand/publication/shaping-a-cooler-bangkok-tackling-urban-heat-for-a-more-livable-city) worldbank.org
+- [UNDP and Bangkok Metropolitan Administration: Bangkok's financing strategy for tackling urban heat, 2026](https://www.undp.org/sites/g/files/zskgke326/files/2026-10/en-undp-bma_financial_strategy_on_urban_heat.pdf) undp.org
+- [NOAA Global Surface Summary of the Day (GSOD), station gsod:48455099999](https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-summary-of-the-day&stations=48455099999&dataTypes=MAX,MIN&startDate=1991-01-01&endDate=2025-12-31&units=metric&format=json&includeStationName=true&includeStationLocation=1) ncei.noaa.gov
+- [Open-Meteo Historical Weather API, ERA5-Land reanalysis (Copernicus Climate Change Service)](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [Park and Rubinyi, World Bank working paper, 2026](https://openknowledge.worldbank.org/entities/publication/d8ba6f53-d778-47d2-b4a6-37dff7db2466/full) openknowledge.worldbank.org
+- [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
+- [terms](https://open-meteo.com/en/license) open-meteo.com
+- [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
+- [© OpenStreetMap contributors, under the Open Database Licence.](https://www.openstreetmap.org/copyright) openstreetmap.org
+- [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/13.75/100.5) openstreetmap.org
+- [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
+- [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
+- [geoBoundaries district outlines (ADM2)](https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/THA/ADM2/geoBoundaries-THA-ADM2.geojson) github.com
+- [WorldPop, Global2 constrained age and sex structures, release R2025A, 100 m: Thailand - Age and Sex Structures](https://hub.worldpop.org/geodata/summary?id=83423) hub.worldpop.org
+- [ESA WorldCover 10 m 2021 v200 (built from Copernicus Sentinel-1 and Sentinel-2 data)](https://esa-worldcover.org/) esa-worldcover.org
+- [WIEGO and HomeNet Thailand, 2025](https://www.wiego.org/wp-content/uploads/2025/10/WIEGO-Policy-Brief-33-Climate-Change-and-Heat-Stress.pdf) wiego.org
+- [Endo, The Developing Economies, 2026](https://onlinelibrary.wiley.com/doi/10.1111/deve.70013) onlinelibrary.wiley.com
+- [Bangkok Metropolitan Administration](https://www.bangkok.go.th) bangkok.go.th
+- [HomeNet Thailand](https://www.wiego.org/research-library-publications/climate-change-and-heat-stress-impacts-bangkok-thailand/) wiego.org
+- [Bank of Thailand](https://www.bot.or.th/en/financial-innovation/sustainable-finance/green/FIPCS-internalizing_environmental_and_climate_change.html) bot.or.th
+- [United Nations Development Programme (UNDP)](https://www.undp.org/thailand/publications/bangkok-financing-strategy-tackling-urban-heat) undp.org
+- [Asian Development Bank](https://www.preventionweb.net/publication/beating-heat-investing-pro-poor-solutions-urban-resilience) preventionweb.net
+- [World Bank, 2025](https://documents1.worldbank.org/curated/en/099032525024532810/pdf/P181082-9cc5dd2a-bc60-49ed-a145-c3a8621dc1f4.pdf) documents1.worldbank.org
+- [Securities and Exchange Commission, Thailand, 2022](https://www.sec.or.th/TH/Documents/OneReport/OneReport-ESG.pdf) sec.or.th
+- [Tilleke &amp; Gibbins, 2021](https://www.tilleke.com/insights/thailands-sec-unifies-annual-report-listed-companies/35/) tilleke.com
+
+Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)
 
 ---
 Human edition: https://beattheheat.asia/cities/bangkok/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
