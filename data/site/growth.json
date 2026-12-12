@@ -8012,6 +8012,7 @@
   "kind": "experience",
   "root": "experience",
   "added": "2026-12-12",
+  "pr": 500,
   "title": "A new front door: the homepage",
   "why": "The homepage now opens on the map itself, with search beside it, then shows how much sits behind Common Shade, heat by sector, three routes into action, how far the evidence goes and a day in the heat. The five-act story moved whole to its own page, and every old link still arrives.",
   "places": [],
