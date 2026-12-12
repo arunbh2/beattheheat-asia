@@ -1,0 +1,83 @@
+# India, district by district (briefs/india-heat-atlas-prompt.md, Phase 3): yearly heat counts for every 0.25-degree
+# cell over India from each NEX-GDDP-CMIP6 model, read anonymously from the AWS Open Data bucket (CC0, no account or
+# key). One job per model, because each model's daily files come to about 90 GB; research/2026-12/india-heat-atlas/
+# project.py keeps only India's cells and writes one compressed file of yearly counts per model. Results go to the
+# branch atlas-india-data, never to main, so this job cannot collide with the site's write-back workflows; the
+# ensemble step (ensemble.py) reads them from there. numpy, h5py and cftime are installed for this job only. Run by hand.
+name: Atlas India projections
+on:
+  workflow_dispatch:
+    inputs:
+      models:
+        description: Model names separated by commas, or "all"
+        required: true
+        default: all
+permissions:
+  contents: write
+concurrency:
+  group: atlas-india-projections
+  cancel-in-progress: false
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      models: ${{ steps.pick.outputs.models }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Check the input
+        env:
+          MODELS: ${{ inputs.models }}
+        run: '[[ "$MODELS" == "all" || "$MODELS" =~ ^[A-Za-z0-9-]+(,[A-Za-z0-9-]+)*$ ]] || { echo "::error::models must be all, or model names separated by commas"; exit 1; }'
+      - run: python3 -m venv /tmp/py && /tmp/py/bin/pip install -q numpy==2.2.6 h5py==3.14.0 cftime==1.6.4.post1
+      - id: pick
+        env:
+          MODELS: ${{ inputs.models }}
+        run: |
+          /tmp/py/bin/python research/2026-12/india-heat-atlas/project.py --list > models.json
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, os
+          ms = json.load(open("models.json")); want = os.environ["MODELS"]
+          names = [m["model"] for m in ms if want == "all" or m["model"] in want.split(",")]
+          print("models=" + json.dumps(names))
+          PY
+          cat models.json
+  model:
+    needs: list
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        model: ${{ fromJSON(needs.list.outputs.models) }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - run: python3 -m venv /tmp/py && /tmp/py/bin/pip install -q numpy==2.2.6 h5py==3.14.0 cftime==1.6.4.post1
+      - name: Count heat in every cell over India, year by year
+        env:
+          MODEL: ${{ matrix.model }}
+        run: /tmp/py/bin/python research/2026-12/india-heat-atlas/project.py --model "$MODEL" --out out --workers 4
+      - name: Push the counts to the data branch
+        env:
+          MODEL: ${{ matrix.model }}
+          TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4 5 6; do
+            rm -rf data-branch
+            if git ls-remote --exit-code --heads origin atlas-india-data >/dev/null; then
+              git clone --depth 1 --branch atlas-india-data "https://x-access-token:$TOKEN@github.com/$REPO.git" data-branch
+            else
+              mkdir data-branch && git -C data-branch init -b atlas-india-data && git -C data-branch remote add origin "https://x-access-token:$TOKEN@github.com/$REPO.git"
+            fi
+            mkdir -p data-branch/nex && cp out/"$MODEL".npz out/"$MODEL".json data-branch/nex/
+            git -C data-branch add nex && git -C data-branch commit -q -m "NEX-GDDP-CMIP6 yearly counts over India: $MODEL" || exit 0
+            git -C data-branch push origin atlas-india-data && exit 0
+            sleep $((RANDOM % 30 + 10))
+          done
+          exit 1

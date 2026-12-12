@@ -1,0 +1,8 @@
+{
+  "name": "india-heat-atlas-pipeline",
+  "private": true,
+  "description": "Development dependency for the atlas's one-off geometry step (briefs/india-heat-atlas-prompt.md, the owner's approval of 12 December 2026). Not used by any page or builder.",
+  "devDependencies": {
+    "mapshaper": "0.8.13"
+  }
+}

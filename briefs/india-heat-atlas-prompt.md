@@ -232,6 +232,23 @@ Publication follows only if the owner approves after reading the note.
 6. **Pilot order.** Maharashtra first, since its three city pages are waiting on district records (recommended); Telangana first as the benchmark; or all states at once after Phase 2's validation passes.
 7. **The Telangana atlas.** Credit it on the method page as the inspiration and benchmark (recommended). Prepare, and do not send, a note asking its publisher about a data licence and a comparison, for the owner to decide on.
 
+### The owner's decisions (12 December 2026)
+
+The owner accepted every recommendation above: "Agree with your recommendations, design it like a top professional in this field would do here."
+
+1. **Dependencies.**
+   - Python with xarray, zarr, netCDF4, geopandas and exactextract is allowed, for the one-off scripts in `research/2026-12/india-heat-atlas/` only.
+   - mapshaper may be a development dependency.
+   - Nothing is added to pages.
+2. **Accounts.** Keyless sources only. No Earth Engine and no Climate Data Store. What is lost is in `research/2026-12/india-heat-atlas/feasibility.md`.
+3. **Comparison: option (b).**
+   - A national district map on a continuous colour scale, with no ordered lists and no classes named "worst".
+   - The overlap view is fixed lines only, each with its source and no terciles: the observed days over 40 °C rose by at least 5 a year, and fewer than 50% of households have drinking water on premises. Both values are fixed in `atlas-core.js`.
+4. **Sub-districts** are shown only where the unit rule passes.
+5. **The economy is left out.** Phase 7 is not done.
+6. **Pilot order:** Maharashtra first.
+7. **The Telangana atlas** is credited on the method page as the inspiration and benchmark. `research/2026-12/india-heat-atlas/telangana-note.md` is prepared and not sent.
+
 ## 9. Quality bar
 
 - UX, DX and AX at once.
