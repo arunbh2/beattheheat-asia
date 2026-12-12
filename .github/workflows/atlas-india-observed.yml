@@ -47,7 +47,11 @@ jobs:
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for i in 1 2 3 4 5 6; do
             rm -rf data-branch
-            git clone --depth 1 --branch atlas-india-data "https://x-access-token:$TOKEN@github.com/$REPO.git" data-branch
+            if git ls-remote --exit-code --heads origin atlas-india-data >/dev/null; then
+              git clone --depth 1 --branch atlas-india-data "https://x-access-token:$TOKEN@github.com/$REPO.git" data-branch
+            else
+              mkdir data-branch && git -C data-branch init -b atlas-india-data && git -C data-branch remote add origin "https://x-access-token:$TOKEN@github.com/$REPO.git"
+            fi
             mkdir -p data-branch/obs && cp out/* data-branch/obs/
             git -C data-branch add obs && git -C data-branch commit -q -m "Observed yearly counts over India: $PART" || exit 0
             git -C data-branch push origin atlas-india-data && exit 0
