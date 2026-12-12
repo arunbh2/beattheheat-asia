@@ -1,8 +1,18 @@
 {
- "updated": "2026-12-11T15:26:57.097Z",
+ "updated": "2026-12-12T09:47:35.771Z",
  "days": 120,
  "source": "Europe PMC",
  "items": [
+  {
+   "title": "Heat stress drives contrasting redox shifts in temperate and tropical Drosophila melanogaster embryos.",
+   "journal": "The Journal of experimental biology",
+   "date": "2026-12-11",
+   "doi": "10.1242/jeb.252622",
+   "pmid": "43055103",
+   "preprint": false,
+   "url": "https://doi.org/10.1242/jeb.252622",
+   "firstAuthor": "O'Leary TS"
+  },
   {
    "title": "Beetroot ameliorates heat-stress-induced brain dysfunction through an eNOS/NO-dependent mechanism.",
    "journal": "International journal of biometeorology",
@@ -122,16 +132,6 @@
    "preprint": false,
    "url": "https://doi.org/10.1371/journal.pone.0362951",
    "firstAuthor": "Hossain A"
-  },
-  {
-   "title": "Heat stress drives contrasting redox shifts in temperate and tropical Drosophila melanogaster embryos.",
-   "journal": "The Journal of experimental biology",
-   "date": "2026-11-19",
-   "doi": "10.1242/jeb.252622",
-   "pmid": "43055103",
-   "preprint": false,
-   "url": "https://doi.org/10.1242/jeb.252622",
-   "firstAuthor": "O'Leary TS"
   },
   {
    "title": "White-backed chalky grains of japonica rice caused by heat stress during maturation is associated with morphological and epigenetic regulation.",
