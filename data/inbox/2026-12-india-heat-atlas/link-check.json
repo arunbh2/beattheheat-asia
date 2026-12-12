@@ -15,8 +15,7 @@
    "Attribution 4.0": true
   },
   "https://psl.noaa.gov/thredds/dodsC/Datasets/cpc_global_temp/tmax.1979.nc.das": {
-   "CPC GLOBAL TEMP": false,
-   "Shepard Algorithm": false
+   "CPC GLOBAL TEMP V1.0": true
   },
   "https://imdpune.gov.in/cmpg/Griddata/Max_1_Bin.html": {
    "1951-2024": true,
@@ -37,7 +36,8 @@
    "lgdirectory.gov.in": true
   },
   "https://www.geoboundaries.org/api/current/gbOpen/IND/ADM1/": {
-   "Open Database License": false
+   "Creative Commons Attribution 2.5 India": true,
+   "DataMeet India community": true
   },
   "https://raw.githubusercontent.com/datameet/maps/master/README.md": {
    "CC BY 4.0": true
@@ -69,13 +69,27 @@
   },
   "https://doi.org/10.1038/srep24395": {
    "rising trend of number of intense heatwaves": true
+  },
+  "https://psl.noaa.gov/thredds/dodsC/Datasets/cpc_global_temp/tmax.1979.nc.html": {
+   "CPC GLOBAL TEMP V1.0": true
+  },
+  "https://www.ncei.noaa.gov/data/global-summary-of-the-day/doc/readme.txt": {
+   "GLOBAL SURFACE SUMMARY OF DAY DATA": true
+  },
+  "https://raw.githubusercontent.com/worldbank/climateknowledgeportal/main/docs/collections/cmip6-x0.25.md": {
+   "Number of Hot Days (Tmax > 40°C)": true,
+   "Number of Tropical Nights (T-min > 26°C)": true
+  },
+  "https://internal.imd.gov.in/section/nhac/dynamic/FAQ_heat_wave.pdf": {
+   "or more for Plains": true,
+   "What is a warm night?": true
   }
  },
  "https://registry.opendata.aws/nex-gddp-cmip6/": "OK",
  "https://doi.org/10.1038/s41597-022-01393-4": "REDIRECT",
  "https://raw.githubusercontent.com/IPCC-WG1/Atlas/main/warming-levels/README.md": "OK",
  "https://raw.githubusercontent.com/IPCC-WG1/Atlas/main/LICENSE.md": "OK",
- "https://psl.noaa.gov/thredds/dodsC/Datasets/cpc_global_temp/tmax.1979.nc.das": "FAIL",
+ "https://psl.noaa.gov/thredds/dodsC/Datasets/cpc_global_temp/tmax.1979.nc.das": "OK",
  "https://imdpune.gov.in/cmpg/Griddata/Max_1_Bin.html": "OK",
  "https://imdpune.gov.in/cmpg/Griddata/Min_1_Bin.html": "OK",
  "https://imdpune.gov.in/cmpg/Griddata/Rainfall_25_Bin.html": "OK",
@@ -89,5 +103,9 @@
  "https://telanganaclimateatlas.in/downloads/telangana-climate-atlas-key-messages.pdf": "OK",
  "https://doi.org/10.1038/s41467-025-64840-x": "REDIRECT",
  "https://doi.org/10.1038/s41598-022-07373-3": "REDIRECT",
- "https://doi.org/10.1038/srep24395": "REDIRECT"
+ "https://doi.org/10.1038/srep24395": "REDIRECT",
+ "https://psl.noaa.gov/thredds/dodsC/Datasets/cpc_global_temp/tmax.1979.nc.html": "OK",
+ "https://www.ncei.noaa.gov/data/global-summary-of-the-day/doc/readme.txt": "OK",
+ "https://raw.githubusercontent.com/worldbank/climateknowledgeportal/main/docs/collections/cmip6-x0.25.md": "OK",
+ "https://internal.imd.gov.in/section/nhac/dynamic/FAQ_heat_wave.pdf": "OK"
 }
