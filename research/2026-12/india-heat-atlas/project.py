@@ -99,6 +99,9 @@ def one(key, var):
             lat = h["lat"][I0:I1]; lon = h["lon"][J0:J1]
             a = h[var][:, I0:I1, J0:J1].astype(np.float32)
             fill = h[var].attrs.get("_FillValue", 1e20)
+        # ensemble_prep.py places cells from lat0 and lon0 in steps of +0.25, so the grid has to run south to north and
+        # west to east; a file in another order stops the run rather than landing upside down
+        assert np.allclose(np.diff(lat), 0.25) and np.allclose(np.diff(lon), 0.25), "NEX grid not ascending in 0.25 degree steps"
         a[(a > 1e19) | (a == fill)] = np.nan
         n = a.shape[1] * a.shape[2]; a = a.reshape(a.shape[0], n)
         land = np.isfinite(a).all(axis=0)
