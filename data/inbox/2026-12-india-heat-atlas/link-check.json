@@ -83,6 +83,18 @@
   "https://internal.imd.gov.in/section/nhac/dynamic/FAQ_heat_wave.pdf": {
    "or more for Plains": true,
    "What is a warm night?": true
+  },
+  "https://censusindia.gov.in/nada/index.php/catalog/9799": {
+   "Percentage of households to total households by amenities and assets": true,
+   "Houselisting and Housing Census data": true
+  },
+  "https://censusindia.gov.in/nada/index.php/catalog/1562": {
+   "Population in five year age group by residence and sex": true,
+   "District and City levels": true
+  },
+  "https://censusindia.gov.in/nada/index.php/catalog/44811": {
+   "Educational level by age and sex for population age 7 and above": true,
+   "District and City level": true
   }
  },
  "https://registry.opendata.aws/nex-gddp-cmip6/": "OK",
@@ -107,5 +119,8 @@
  "https://psl.noaa.gov/thredds/dodsC/Datasets/cpc_global_temp/tmax.1979.nc.html": "OK",
  "https://www.ncei.noaa.gov/data/global-summary-of-the-day/doc/readme.txt": "OK",
  "https://raw.githubusercontent.com/worldbank/climateknowledgeportal/main/docs/collections/cmip6-x0.25.md": "OK",
- "https://internal.imd.gov.in/section/nhac/dynamic/FAQ_heat_wave.pdf": "OK"
+ "https://internal.imd.gov.in/section/nhac/dynamic/FAQ_heat_wave.pdf": "OK",
+ "https://censusindia.gov.in/nada/index.php/catalog/9799": "OK",
+ "https://censusindia.gov.in/nada/index.php/catalog/1562": "OK",
+ "https://censusindia.gov.in/nada/index.php/catalog/44811": "OK"
 }
