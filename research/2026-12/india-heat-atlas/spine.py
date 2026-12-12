@@ -52,10 +52,10 @@ def census():
     x.columns = ["st", "dt", "sd", "level", "name", "tru", "vin", "vun", "towns", "hh", "pop", "m", "f", "area", "dens"]
     t = x[x.tru == "Total"].copy(); t["pop"] = t["pop"].astype(int); t["area"] = t["area"].astype(float)
     t["name"] = t["name"].str.replace(r"\s*[@&$#*]+\s*$", "", regex=True).str.replace(r"\s*\(\d+\)\s*$", "", regex=True).str.strip()
-    st = {int(r.st): {"name": r["name"].title(), "pop": int(r["pop"]), "area": float(r.area)} for _, r in t[t.level == "STATE"].iterrows()}
-    dt = {int(r.dt): {"st": int(r.st), "name": r["name"], "pop": int(r["pop"]), "area": float(r.area)} for _, r in t[t.level == "DISTRICT"].iterrows()}
+    st = {int(r["st"]): {"name": r["name"].title(), "pop": int(r["pop"]), "area": float(r["area"])} for _, r in t[t.level == "STATE"].iterrows()}
+    dt = {int(r["dt"]): {"st": int(r["st"]), "name": r["name"], "pop": int(r["pop"]), "area": float(r["area"])} for _, r in t[t.level == "DISTRICT"].iterrows()}
     sd = defaultdict(list)
-    for _, r in t[t.level == "SUB-DISTRICT"].iterrows(): sd[int(r.st)].append(float(r.area))
+    for _, r in t[t.level == "SUB-DISTRICT"].iterrows(): sd[int(r["st"])].append(float(r["area"]))
     return st, dt, sd
 
 
@@ -90,7 +90,10 @@ def main():
     DM = dm.to_crs(AEA)
     dm["polyKm2"] = DM.area / 1e6
     within = [abs(r.polyKm2 - CDT[r.code]["area"]) / CDT[r.code]["area"] <= 0.10 for _, r in dm.iterrows()]
-    area_check = {"districts": int(len(dm)), "within": int(sum(within)), "shareWithin": round(sum(within) / len(dm), 4), "tolerance": 0.10, "notMatched": [CDT[c]["name"] for c in missing]}
+    off = [{"census": int(r.code), "name": CDT[r.code]["name"], "state2011": CDT[r.code]["st"], "polygonKm2": round(r.polyKm2, 1), "censusKm2": CDT[r.code]["area"]}
+           for (_, r), w in zip(dm.iterrows(), within) if not w]
+    area_check = {"districts": int(len(dm)), "within": int(sum(within)), "shareWithin": round(sum(within) / len(dm), 4), "tolerance": 0.10, "required": 0.9,
+                  "pass": sum(within) / len(dm) >= 0.9, "outside": sorted(off, key=lambda o: o["census"]), "notMatched": [CDT[c]["name"] for c in missing]}
 
     # crosswalk: 2011 districts x current districts, area in an equal-area projection, people by WorldPop 2011
     fr = gpd.overlay(DM[["code", "geometry"]], A2[["shapeID", "geometry"]], how="intersection", keep_geom_type=True)
@@ -118,21 +121,22 @@ def main():
             f = fr[fr.shapeID == r.shapeID]; km = f.km2.sum()
             frm = [{"census": int(x.code), "name": CDT[int(x.code)]["name"], "share": round(x.km2 / km, 4), "w": round(x.km2 / km, 6)} for _, x in f.sort_values("km2", ascending=False).iterrows()] if km else []
             ds.append({"id": r.dslug, "name": r.shapeName, "shapeID": r.shapeID, "areaKm2": round(r.areaKm2, 1), "pop2011": int(f["pop"].sum()), "from": frm})
-        cst = sorted({int(CDT[int(c)]["st"]) for c in fr[fr.shapeID.isin(g.shapeID)].code})
-        states.append({"id": slug(sname), "name": sname, "iso": a1[a1.shapeName == sname].shapeISO.iloc[0] if "shapeISO" in a1 else None, "districts": ds,
+        # 2011 states and districts this state is made from (parts over 1% of a 2011 district; smaller ones are boundary slivers)
+        main = fr[fr.shapeID.isin(g.shapeID)]
+        big = {int(c) for c, gg in main.groupby("code") if gg.km2.sum() / fr[fr.code == c].km2.sum() > 0.01}
+        cst = sorted({CDT[c]["st"] for c in big})
+        whole = len(cst) == 1 and big == {k for k in CDT if CDT[k]["st"] == cst[0]} and all(fr[(fr.code == c) & fr.shapeID.isin(g.shapeID)].km2.sum() / fr[fr.code == c].km2.sum() > 0.99 for c in big)
+        states.append({"id": slug(sname), "name": sname, "iso": str(a1[a1.shapeName == sname].shapeISO.iloc[0]), "districts": ds,
                        "census": {"states2011": [{"code": c, "name": CST[c]["name"], "pop2011": CST[c]["pop"], "areaKm2": CST[c]["area"]} for c in cst],
-                                  "pop2011": sum(d["pop2011"] for d in ds), "unchanged": len(cst) == 1 and set(CDT[k]["st"] for k in CDT if CDT[k]["st"] == cst[0]) and
-                                  set(int(c) for c in fr[fr.shapeID.isin(g.shapeID)].code) == {k for k in CDT if CDT[k]["st"] == cst[0]},
-                                  "areaKm2": CST[cst[0]]["area"] if len(cst) == 1 else None,
-                                  "subDistrictAreasKm2": CSD[cst[0]] if len(cst) == 1 else None}})
+                                  "pop2011": sum(d["pop2011"] for d in ds), "unchanged": bool(whole),
+                                  "areaKm2": CST[cst[0]]["area"] if whole else None,
+                                  "subDistrictAreasKm2": CSD[cst[0]] if whole else None,
+                                  "areaOutside": sorted(CDT[c]["name"] for c in big if c in {o["census"] for o in off})}})
     # conservation per Census 2011 state: the parts of its districts add up exactly to its total
     by11 = defaultdict(int)
     for c in cross:
         for t in c["to"]: by11[c["state"]] += t["pop"]
     cons = [{"code": k, "name": CST[k]["name"], "census": CST[k]["pop"], "parts": by11[k], "exact": by11[k] == CST[k]["pop"]} for k in sorted(CST) if k in by11]
-    for s in states:
-        s["census"]["unchanged"] = bool(s["census"]["unchanged"])
-        if not s["census"]["unchanged"]: s["census"]["areaKm2"] = None; s["census"]["subDistrictAreasKm2"] = None
     spine = {"about": "India, district by district: the spine (research/2026-12/india-heat-atlas/spine.py). Do not edit by hand.",
              "sources": {"districts": "iha-gb-adm2", "states": "iha-gb-adm1", "districts2011": "iha-datameet", "population": "iha-census-a01", "distribution": "iha-worldpop"},
              "boundaries": "Indicative. geoBoundaries gbOpen IND ADM2 (2021), from Pathways Data Pvt. Ltd. and the Local Government Directory, ODbL 1.0.",

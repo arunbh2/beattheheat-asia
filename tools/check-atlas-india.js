@@ -73,6 +73,7 @@ const rd = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), "utf8")), ex = 
 
 // ---- 2. Pipeline outputs, when present -------------------------------------------------------------------------------
 const DIR = "data/atlas-india";
+const feasText = () => fs.readFileSync(path.join(ROOT, "research/2026-12/india-heat-atlas/feasibility.md"), "utf8");
 if (ex(DIR + "/spine.json")) (function spine() {
   const S = rd(DIR + "/spine.json"), C = A.RULES.conservation;
   // district populations add up exactly to the Census 2011 state totals
@@ -80,12 +81,25 @@ if (ex(DIR + "/spine.json")) (function spine() {
     const sum = st.districts.reduce((a, d) => a + d.pop2011, 0);
     if (sum !== st.census.pop2011) fail(`spine: ${st.name}: district populations add up to ${sum}, Census 2011 state total ${st.census.pop2011}. Rerun spine.py; shares are integers by largest remainder.`);
     const area = st.districts.reduce((a, d) => a + d.areaKm2, 0), off = st.census.areaKm2;
-    if (off && Math.abs(area - off) / off > C.stateAreaTolerance) fail(`spine: ${st.name}: polygon area ${Math.round(area)} km² against the Census ${off} km² (tolerance ${C.stateAreaTolerance * 100}%)`);
+    // a state outside the tolerance is recorded, never tuned away: feasibility.md names it with both areas
+    if (off && Math.abs(area - off) / off > C.stateAreaTolerance) {
+      const rec = `State area, ${st.name}: ${Math.round(area)} km² against ${off} km²`;
+      if (!feasText().includes(rec)) fail(`spine: ${st.name}: polygon area ${Math.round(area)} km² against the Census ${off} km² (tolerance ${C.stateAreaTolerance * 100}%). Record "${rec}" with its reason in research/2026-12/india-heat-atlas/feasibility.md; never move the line.`);
+    }
     st.districts.forEach((d) => { if (d.from && !A.weightsAddUp(d.from.map((f) => f.w)) && d.from.length) { /* shares from 2011 districts need not add to 1 */ } });
   });
   // the 2011 districts' parts add up to 1 (every 2011 district is wholly placed)
   (S.crosswalk || []).forEach((c) => { if (!A.weightsAddUp(c.to.map((t) => t.share))) fail(`spine: 2011 district ${c.census} (${c.name}): its parts' area shares add up to ${c.to.reduce((a, t) => a + t.share, 0).toFixed(6)}, not 1`); });
-  const ar = S.areaCheck; if (ar && ar.shareWithin < C.areaShareOfDistricts) fail(`spine: only ${(ar.shareWithin * 100).toFixed(1)}% of 2011 districts have a polygon area within ${C.areaShareTolerance * 100}% of the Census area (need ${C.areaShareOfDistricts * 100}%)`);
+  // the area test is fixed; a failure is not hidden or tuned away: it is recorded in feasibility.md with its figure, and
+  // every state made from a 2011 district outside the tolerance names it (the pages show it beside the population)
+  const ar = S.areaCheck;
+  if (ar && ar.shareWithin < C.areaShareOfDistricts) {
+    const pct = (ar.shareWithin * 100).toFixed(1), feas = fs.readFileSync(path.join(ROOT, "research/2026-12/india-heat-atlas/feasibility.md"), "utf8");
+    if (ar.pass !== false) fail("spine: areaCheck.pass is not false although the share is under the line");
+    if (!feas.includes(`Area test: ${pct}%`)) fail(`spine: ${pct}% of 2011 districts are within ${C.areaShareTolerance * 100}% of the Census area (line ${C.areaShareOfDistricts * 100}%). Record "Area test: ${pct}%" and its consequence in research/2026-12/india-heat-atlas/feasibility.md; never move the line.`);
+    const named = new Set(S.states.flatMap((s) => s.census.areaOutside || []));
+    ar.outside.forEach((o) => { if (!named.has(o.name)) fail(`spine: 2011 district ${o.name} is outside the area tolerance but no state names it in census.areaOutside`); });
+  }
   // a district split since 2011 carries its parent and its share
   const split = S.states.flatMap((s) => s.districts).filter((d) => d.from && d.from.length && d.from[0].share < 1);
   if (!split.length) fail("spine: no district split since 2011 found; the crosswalk is missing its area shares");

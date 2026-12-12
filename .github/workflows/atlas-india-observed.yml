@@ -1,0 +1,60 @@
+# India, district by district (briefs/india-heat-atlas-prompt.md, Phase 2): yearly heat counts for every cell over
+# India from NOAA CPC (0.5 degree, the atlas's observed record), India Meteorological Department gridded data (1 degree,
+# validation only) and every NOAA GSOD station in India (validation only). research/2026-12/india-heat-atlas/
+# observed_fetch.py reads them anonymously with a named user agent and keeps compact yearly counts. Results go to the
+# branch atlas-india-data, never to main, so this job cannot collide with the site's write-back workflows; observed.py
+# reads them from there. numpy and netCDF4 are installed for this job only. Run by hand.
+name: Atlas India observed
+on:
+  workflow_dispatch:
+    inputs:
+      last:
+        description: Last full year to read
+        required: true
+        default: "2025"
+permissions:
+  contents: write
+concurrency:
+  group: atlas-india-observed
+  cancel-in-progress: false
+jobs:
+  part:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [grid, gsod]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Check the input
+        env:
+          LAST: ${{ inputs.last }}
+        run: '[[ "$LAST" =~ ^20[0-9][0-9]$ ]] || { echo "::error::last must be a year"; exit 1; }'
+      - run: python3 -m venv /tmp/py && /tmp/py/bin/pip install -q numpy==2.3.4 netCDF4==1.7.4 --only-binary=:all:
+      - name: Count heat year by year
+        env:
+          PART: ${{ matrix.part }}
+          LAST: ${{ inputs.last }}
+        run: /tmp/py/bin/python research/2026-12/india-heat-atlas/observed_fetch.py --out out --first 1981 --last "$LAST" --part "$PART"
+      - name: Push the counts to the data branch
+        env:
+          TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PART: ${{ matrix.part }}
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for i in 1 2 3 4 5 6; do
+            rm -rf data-branch
+            if git ls-remote --exit-code --heads origin atlas-india-data >/dev/null; then
+              git clone --depth 1 --branch atlas-india-data "https://x-access-token:$TOKEN@github.com/$REPO.git" data-branch
+            else
+              mkdir data-branch && git -C data-branch init -b atlas-india-data && git -C data-branch remote add origin "https://x-access-token:$TOKEN@github.com/$REPO.git"
+            fi
+            mkdir -p data-branch/obs && cp out/* data-branch/obs/
+            git -C data-branch add obs && git -C data-branch commit -q -m "Observed yearly counts over India: $PART" || exit 0
+            git -C data-branch push origin atlas-india-data && exit 0
+            sleep $((RANDOM % 30 + 10))
+          done
+          exit 1

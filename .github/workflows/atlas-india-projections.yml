@@ -29,7 +29,7 @@ jobs:
         env:
           MODELS: ${{ inputs.models }}
         run: '[[ "$MODELS" == "all" || "$MODELS" =~ ^[A-Za-z0-9-]+(,[A-Za-z0-9-]+)*$ ]] || { echo "::error::models must be all, or model names separated by commas"; exit 1; }'
-      - run: python3 -m venv /tmp/py && /tmp/py/bin/pip install -q numpy==2.2.6 h5py==3.14.0 cftime==1.6.4.post1
+      - run: python3 -m venv /tmp/py && /tmp/py/bin/pip install -q numpy==2.3.4 h5py==3.15.1 cftime==1.6.5 --only-binary=:all:
       - id: pick
         env:
           MODELS: ${{ inputs.models }}
@@ -55,7 +55,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
-      - run: python3 -m venv /tmp/py && /tmp/py/bin/pip install -q numpy==2.2.6 h5py==3.14.0 cftime==1.6.4.post1
+      - run: python3 -m venv /tmp/py && /tmp/py/bin/pip install -q numpy==2.3.4 h5py==3.15.1 cftime==1.6.5 --only-binary=:all:
       - name: Count heat in every cell over India, year by year
         env:
           MODEL: ${{ matrix.model }}
