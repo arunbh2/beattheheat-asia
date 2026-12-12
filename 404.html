@@ -10,7 +10,7 @@
   
   <link rel="license" href="https://creativecommons.org/licenses/by/4.0/">
   <link rel="stylesheet" href="/fonts/fonts.css?v=1">
-  <link rel="stylesheet" href="/styles.css?v=280">
+  <link rel="stylesheet" href="/styles.css?v=281">
 <!--csn--><style id="csn-css">html:has(.csn){scroll-padding-top:calc(var(--csn-h,64px) + var(--tk-h,0px) + 16px)}
 .csn,.csf,.csn-d,.csp{--ink:#16202B;--ink2:#39424D;--grey:#5E6570;--canvas:#FAF7F2;--sand:#F2E7D9;--line:#E6DFD4;--orange:#F26430;--ember:#B8401A;--green:#17703A;font-family:"Hanken Grotesk","Hanken fallback","Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);line-height:1.4}
 .csn[tabindex="-1"]:focus{outline:none}
@@ -270,7 +270,8 @@ nav.tools .cs-sh{background:#fff;color:#16202B;border:2px solid #16202B}
 html:has(> body > .ticker:not([hidden])) { --tk-h: 34px; }
 .ticker__k { flex: none; display: inline-flex; align-items: center; gap: 6px; color: var(--canvas); font-weight: 700; letter-spacing: var(--label-track); text-transform: uppercase; font-size: var(--fs-12); text-decoration: none; }
 .ticker__dot { width: 8px; height: 8px; border-radius: 50%; background: #E0442B; box-shadow: 0 0 0 3px rgba(224,68,43,.25); }
-.ticker__view { flex: 1; min-width: 0; overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 24px, #000 calc(100% - 24px), transparent); mask-image: linear-gradient(90deg, transparent, #000 24px, #000 calc(100% - 24px), transparent); }
+.ticker__view { flex: 1; min-width: 0; overflow: hidden; margin: 0 4px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 36px, #000 calc(100% - 36px), transparent); mask-image: linear-gradient(90deg, transparent, #000 36px, #000 calc(100% - 36px), transparent); }
+.ticker__view:has(.ticker__wait) { -webkit-mask-image: none; mask-image: none; }
 .ticker__track { display: flex; width: max-content; animation: ticker var(--ticker-dur, 60s) linear infinite; }
 .ticker__pause[hidden] { display: none; }
 .ticker__wait { margin: 0; padding-left: 4px; color: #C9CED6; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -305,7 +306,7 @@ html:has(> body > .ticker:not([hidden])) { --tk-h: 34px; }
   <a class="skip-link" href="#main">Skip to the content</a>
   <!--csn--><div class="ticker" id="cs-ticker" role="region" aria-label="Live temperatures in Asian cities" hidden>
   <a class="ticker__k" href="/story/#heat-now"><span class="ticker__dot" aria-hidden="true"></span>Live</a>
-  <div class="ticker__view"><p class="ticker__wait" data-ticker-wait>Reading live temperatures…</p><div class="ticker__track" id="cs-ticker-track"></div></div>
+  <div class="ticker__view"><p class="ticker__wait" data-ticker-wait>Loading live readings…</p><div class="ticker__track" id="cs-ticker-track"></div></div>
   <button type="button" class="ticker__pause" id="cs-ticker-pause" aria-pressed="false" hidden>Pause</button>
 </div>
 <script>/* the ticker holds its line from the first paint when the page can fetch readings, so nothing below it moves when they arrive */if(window.fetch&&window.Promise)document.getElementById("cs-ticker").hidden=false</script>
@@ -554,7 +555,7 @@ $$("[data-check]").forEach(function(box){var key=box.getAttribute("data-check"),
     if(form)window.open(form,"_blank","noopener");remember({a:"no",d:today});done(thanksNo)})})}});
 /* copy the citation */
 $$("[data-csn-copy]").forEach(function(b){b.addEventListener("click",function(){var t=$("[data-csn-cite]").textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent="Copied"},function(){b.textContent="Select and copy"})})});
-})();</script><script src="/ticker.js?v=280" defer></script><script>addEventListener("load",function(){setTimeout(function(){["/join.js?v=280","/everything.js?v=280"].forEach(function(s){var e=document.createElement("script");e.src=s;document.body.appendChild(e)})},2500)})</script><!--/csn-->
+})();</script><script src="/ticker.js?v=281" defer></script><script>addEventListener("load",function(){setTimeout(function(){["/join.js?v=281","/everything.js?v=281"].forEach(function(s){var e=document.createElement("script");e.src=s;document.body.appendChild(e)})},2500)})</script><!--/csn-->
 <footer class="wkp-foot"><div class="container"><p>Common Shade · Text: <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0<span class="visually-hidden"> (opens in a new tab)</span></a> · <a href="/sources/">All sources</a></p></div></footer>
 </body>
 </html>

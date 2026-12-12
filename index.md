@@ -151,9 +151,9 @@ Studies on the evidence map, by kind, from each study's own description. It grad
 
 Source: Common Shade evidence map. [Download the studies (CSV)](https://beattheheat.asia/evidence-map/studies.csv) · [Open the evidence map](https://beattheheat.asia/evidence-map/)
 
-### 1,819 of 2,534 sources passed a word-for-word check
+### 1,819 of the 2,534 sources put through an automated word-for-word check passed it
 
-Each source is read for the exact words a claim rests on. A page that only opened is not evidence.
+The automated check covers the sources staged for it, a part of all 2,789 sources cited. Each is read for the exact words a claim rests on; a page that only opened is not evidence.
 
 **1,819**
 - **Not every word found, or the page could not be opened automatically**715**
