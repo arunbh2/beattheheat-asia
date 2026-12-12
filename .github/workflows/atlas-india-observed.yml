@@ -31,7 +31,7 @@ jobs:
         env:
           LAST: ${{ inputs.last }}
         run: '[[ "$LAST" =~ ^20[0-9][0-9]$ ]] || { echo "::error::last must be a year"; exit 1; }'
-      - run: python3 -m venv /tmp/py && /tmp/py/bin/pip install -q numpy==2.3.4 netCDF4==1.7.4 --only-binary=:all:
+      - run: 'python3 -m venv /tmp/py && /tmp/py/bin/pip install -q numpy==2.3.4 netCDF4==1.7.4 --only-binary=:all:'
       - name: Count heat year by year
         env:
           PART: ${{ matrix.part }}
