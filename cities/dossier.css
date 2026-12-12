@@ -78,6 +78,7 @@ figure.dz-media { margin: 0 0 var(--sp-4); max-width: 360px; padding: var(--pad-
 /* key figures: label, value and unit, caveat, each in its own line */
 .dz-kpis { list-style: none; margin: var(--sp-3) 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-3); }
 .dz-kpi { display: flex; flex-direction: column; gap: 4px; margin: 0; padding: var(--pad-compact); background: var(--sand-50); border: 1px solid var(--line); border-radius: var(--r-md); }
+.dz-kpi__i { display: block; color: var(--ev-teal); margin-bottom: var(--sp-2); }
 .dz-kpi__l { font-size: var(--fs-14); font-weight: 700; line-height: 1.4; color: var(--grey-700); }
 .dz-kpi__v { font-size: var(--fs-28); font-weight: 700; line-height: 1.15; color: var(--ink); font-variant-numeric: tabular-nums; }
 .dz-kpi__v .wp-na { font-size: var(--fs-16); font-weight: 700; }
