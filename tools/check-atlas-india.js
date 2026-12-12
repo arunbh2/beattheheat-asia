@@ -106,6 +106,16 @@ if (ex(DIR + "/spine.json")) (function spine() {
   if (!fails.length) pass(`spine: ${S.states.length} states, ${S.states.reduce((a, s) => a + s.districts.length, 0)} districts, conservation holds`);
 })();
 
+// sub-districts exist exactly where the unit rule allows them on some grid (decision 4 of 12 December 2026)
+if (ex(DIR + "/subdistricts.json")) (function subs() {
+  const U = require(path.join(ROOT, "research/2026-12/india-heat-atlas/units.js")), want = new Set();
+  ["cpc050", "nex025"].forEach((g) => Object.entries(U(g)).forEach(([s, u]) => { if (u.unit === "sub-district") want.add(s); }));
+  const have = new Set(Object.keys(rd(DIR + "/subdistricts.json").states));
+  [...want].filter((s) => !have.has(s)).forEach((s) => fail(`sub-districts: the unit rule allows them in ${s} but none were built. Run spine.py --sub.`));
+  [...have].filter((s) => !want.has(s)).forEach((s) => fail(`sub-districts: built for ${s}, where the unit rule does not allow them`));
+  if (!fails.length) pass(`sub-districts in ${have.size} states, as the rule allows`);
+})();
+
 if (ex(DIR + "/geometry")) (function geometry() {
   fs.readdirSync(path.join(ROOT, DIR, "geometry")).filter((f) => f.endsWith(".json")).forEach((f) => {
     const raw = fs.readFileSync(path.join(ROOT, DIR, "geometry", f)), gz = zlib.gzipSync(raw, { level: 9 }).length;

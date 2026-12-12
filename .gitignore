@@ -19,3 +19,5 @@ __pycache__/
 
 # national workbook unit costs: registry downloads, reread by harvest.js --fetch
 research/2026-12/national-100x/costs/cache/raw/
+data/atlas-india/series/
+data/atlas-india/proj-prep/
