@@ -74,8 +74,8 @@ const EVIDENCE = {
     go: ["/evidence-map/", "Open the evidence map"],
   },
   checks: {
-    title: (ok, total) => `${ok} of ${total} sources passed a word-for-word check`,
-    sub: "Each source is read for the exact words a claim rests on. A page that only opened is not evidence.",
+    title: (ok, total) => `${ok} of the ${total} sources put through an automated word-for-word check passed it`,
+    sub: (all) => `The automated check covers the sources staged for it, a part of all ${all} sources cited. Each is read for the exact words a claim rests on; a page that only opened is not evidence.`,
     parts: ["Every word a claim rests on was found", "Not every word found, or the page could not be opened automatically"],
     note: "Lines resting on words not found stay off the pages until their source passes.",
     go: ["/approach/", "How Common Shade checks a claim"],

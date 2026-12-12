@@ -143,8 +143,12 @@
     }
     // Escape closes the card only when it is the top layer: not when the menu, a panel or a dialog handled the key
     function onKey(e) { if (e.key === "Escape" && !e.defaultPrevented && !busy()) close(false); }
+    // a page can hold the card until the reader reaches a later part ([data-invite-after]: on the homepage, the day in the heat),
+    // so it never sits over the cards a reader is still choosing between
+    var after = document.querySelector("[data-invite-after]");
     function ready() {
       var h = document.documentElement, short = h.scrollHeight < innerHeight * 1.6, depth = (h.scrollTop + innerHeight) / h.scrollHeight;
+      if (after && after.getBoundingClientRect().top > innerHeight) return;
       if (Date.now() - start > 20000 && (short || depth > 0.25)) show();
     }
     function cleanup() { removeEventListener("scroll", ready); }

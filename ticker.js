@@ -51,8 +51,9 @@
   // says so in place rather than vanishing, so the page never jumps; readings already showing stay
   var wait = bar.querySelector("[data-ticker-wait]");
   function down() { if (rail.childElementCount) return; if (wait) wait.textContent = "Live readings unavailable just now."; }
-  function paint(data) {
-    var ok = LIVE.filter(function (c) { return data.cities[c.id] && age(data.cities[c.id]) < STALE; }); if (!ok.length) { down(); return; }
+  // an old saved reading with nothing fresh enough is not a failure: the line keeps "Loading" until the fresh fetch answers
+  function paint(data, saved) {
+    var ok = LIVE.filter(function (c) { return data.cities[c.id] && age(data.cities[c.id]) < STALE; }); if (!ok.length) { if (!saved) down(); return; }
     var hot = ok.reduce(function (a, b) { return data.cities[b.id].feels > data.cities[a.id].feels ? b : a; }).id;
     var set = function (copy) { return '<ul class="ticker__set"' + (copy ? ' aria-hidden="true"' : "") + ">" + ok.map(function (c) { var d = data.cities[c.id], lv = level(c, d, data.wbgt);
       return "<li" + (c.id === hot ? ' class="is-hot"' : "") + '><a href="/story/#city-' + c.id + '"' + (copy ? ' tabindex="-1"' : "") + '><span class="ticker__pin" style="background:' + color(d.feels) + '" aria-hidden="true"></span><b>' + esc(c.name) + "</b><span>" + deg(d.t) + '<span class="ticker__f">, feels like ' + deg(d.feels) + "</span></span>" +
@@ -62,8 +63,10 @@
     rail.style.setProperty("--ticker-dur", Math.max(30, Math.round(rail.scrollWidth / 2 / (reduce ? 22 : 45))) + "s");
   }
   // show the saved reading at once, then a fresh one; if the weather service does not answer, try again in a minute
-  function draw(tries) { get().then(paint, function () { down(); if ((tries || 0) < 3) setTimeout(function () { draw((tries || 0) + 1); }, 60000); }); }
-  var last = saved(); if (last) paint(last);
+  // "unavailable" only after a fetch has failed, or after 15 seconds with no answer
+  function draw(tries) { var slow = setTimeout(down, 15000);
+    get().then(function (d) { clearTimeout(slow); paint(d); }, function () { clearTimeout(slow); down(); if ((tries || 0) < 3) setTimeout(function () { draw((tries || 0) + 1); }, 60000); }); }
+  var last = saved(); if (last) paint(last, true);
   draw();
   setInterval(function () { if (!document.hidden) draw(); }, TTL + 60000);
   if (pause) pause.addEventListener("click", function () { var on = pause.getAttribute("aria-pressed") !== "true";

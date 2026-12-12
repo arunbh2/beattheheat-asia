@@ -14,7 +14,7 @@ const TICKER_CSS = ".ticker{--canvas:#FAF7F2;--orange:#F26430;--gutter:clamp(16p
 const V = (fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/styles\.css\?v=(\d+)/) || [, "1"])[1];
 const TICKER = `<div class="ticker" id="cs-ticker" role="region" aria-label="Live temperatures in Asian cities" hidden>
   <a class="ticker__k" href="/story/#heat-now"><span class="ticker__dot" aria-hidden="true"></span>Live</a>
-  <div class="ticker__view"><p class="ticker__wait" data-ticker-wait>Reading live temperatures…</p><div class="ticker__track" id="cs-ticker-track"></div></div>
+  <div class="ticker__view"><p class="ticker__wait" data-ticker-wait>Loading live readings…</p><div class="ticker__track" id="cs-ticker-track"></div></div>
   <button type="button" class="ticker__pause" id="cs-ticker-pause" aria-pressed="false" hidden>Pause</button>
 </div>
 <script>/* the ticker holds its line from the first paint when the page can fetch readings, so nothing below it moves when they arrive */if(window.fetch&&window.Promise)document.getElementById("cs-ticker").hidden=false</script>

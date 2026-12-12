@@ -78,7 +78,7 @@
 .hp-route { display: flex; flex-direction: column; padding: var(--pad-roomy); border: 1px solid var(--line); border-radius: var(--r-md); background: var(--white); }
 .hp-route .hp-k { margin-bottom: var(--s-2); color: var(--ember); }
 .hp-route h3 { margin: 0; font-size: var(--fs-22); font-weight: 700; line-height: 1.15; }
-.hp-route > p { margin: var(--s-2) 0 var(--s-4); font-size: var(--fs-16); line-height: 1.55; color: var(--grey-700); }
+.hp-route > p { flex: 1 0 auto; margin: var(--s-2) 0 var(--s-4); font-size: var(--fs-16); line-height: 1.55; color: var(--grey-700); }
 .hp-route .btn { align-self: flex-start; }
 .hp-route ul { margin: var(--s-4) 0 0; padding: var(--s-3) 0 0; border-top: 1px solid var(--line); list-style: none; font-size: var(--fs-14); }
 .hp-route li a { display: flex; align-items: center; min-height: 36px; text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 4px; }
@@ -127,8 +127,15 @@
   .hp-hours li:nth-child(-n+2) { border-top: 1px solid color-mix(in srgb, var(--canvas) 22%, var(--ink)); }
 }
 @media (min-width: 960px) {
-  .hp-open { padding: var(--s-5) 0 var(--s-7); }
-  .hp-open .hp-in { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); grid-template-rows: auto auto 1fr; grid-template-areas: "head fig" "search fig" "ways fig"; column-gap: var(--s-7); align-items: start; }
+  .hp-open { padding: var(--s-4) 0 var(--s-7); }
+  /* the whole figure (map, button, caption, systems) fits the first screen: the map takes what the height leaves */
+  .hp-fig__map { width: min(100%, max(360px, calc(100vh - 392px))); width: min(100%, max(360px, calc(100svh - 392px))); }
+  .hp-fig__go { margin-top: var(--s-3); }
+  .hp-fig__cap { margin-top: var(--s-2); }
+  .hp-sys { gap: 0 var(--s-3); margin-top: var(--s-2); }
+  .hp-sys li:first-child { width: auto; display: flex; align-items: center; min-height: 28px; margin: 0 var(--s-2) 0 0; }
+  .hp-sys a { min-height: 28px; }
+  .hp-open .hp-in { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); grid-template-rows: 1fr auto auto; grid-template-areas: "head fig" "search fig" "ways fig"; column-gap: var(--s-7); align-items: start; }
   .hp-open__head { align-self: end; padding-top: var(--s-7); }
   .hm .hm-lb { display: inline; }
   .hp-groups { grid-template-columns: repeat(4, minmax(0, 1fr)); }

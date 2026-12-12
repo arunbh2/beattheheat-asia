@@ -29,6 +29,12 @@ if (!html.includes('<svg class="hm"')) bad.push("index.html has no map: rebuild 
 const nums = [...html.matchAll(/class="hp-num">([\d,]+)</g)].map(m => m[1]);
 [C.sources, C.studies, C.solutions, C.hapVerified, C.schemes, C.businesses, C.learningQuestions].forEach(v => { if (!nums.includes(n(v))) bad.push(`the scale band does not show ${n(v)}, a figure in data/site/counts.json: rebuild`); });
 if (!html.includes(`${ctx.CONSEQUENCES.length} consequences`)) bad.push(`the map caption does not say ${ctx.CONSEQUENCES.length} consequences: rebuild`);
+// one source count everywhere: the scale band, the /sources/ page and /for-ai/ all read counts.json
+const fs2 = require("fs"), P2 = require("path");
+[["sources/index.html", `${n(C.sources)} sources`], ["for-ai/index.html", `${n(C.sources)} sources`]].forEach(([f, want]) => {
+  const t = fs2.readFileSync(P2.join(__dirname, "..", f), "utf8"); if (!t.includes(want)) bad.push(`${f} does not show "${want}", the homepage's figure from counts.json: rebuild`); });
+if (!html.includes(`a part of all ${n(C.sources)} sources cited`)) bad.push(`the word-for-word chart does not say it covers part of all ${n(C.sources)} sources: rebuild`);
+if (!/id="day"[^>]*data-invite-after/.test(html)) bad.push("the day band lost data-invite-after, so the invitation could cover the sector cards: rebuild");
 if (!html.includes(`of the ${n(C.studies)} studies`)) bad.push(`the evidence chart does not count ${n(C.studies)} studies: rebuild`);
 
 // 3. every link on the page's own content reaches a page

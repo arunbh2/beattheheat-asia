@@ -103,7 +103,7 @@ ${a(r.lead[0], esc(r.lead[1]), "btn", "do-" + r.id)}<ul>${r.more.map(([u, t]) =>
 <figure class="hp-chart"><h3>${esc(E.kinds.title(n(peer), n(S.length)))}</h3><p class="hp-chart__sub">${esc(E.kinds.sub)}</p>
 ${bar(kinds.map((k, i) => ({ label: k.label, count: k.count, c: TINT[i] })))}
 <p class="hp-chart__src">Source: Common Shade evidence map. ${a(E.kinds.src[0], esc(E.kinds.src[1]), "", "ev-csv")} · ${a(E.kinds.go[0], esc(E.kinds.go[1]), "", "ev-map")}</p></figure>
-<figure class="hp-chart"><h3>${esc(E.checks.title(n(ok), n(staged)))}</h3><p class="hp-chart__sub">${esc(E.checks.sub)}</p>
+<figure class="hp-chart"><h3>${esc(E.checks.title(n(ok), n(staged)))}</h3><p class="hp-chart__sub">${esc(E.checks.sub(n(C.sources)))}</p>
 ${bar([{ label: E.checks.parts[0], count: ok, c: TINT[0] }, { label: E.checks.parts[1], count: staged - ok, c: TINT[3] }])}
 <p class="hp-chart__note">${esc(E.checks.note)}</p>
 <p class="hp-chart__src">${a(E.checks.go[0], esc(E.checks.go[1]), "", "ev-approach")}</p></figure>
@@ -113,7 +113,7 @@ ${bar([{ label: E.checks.parts[0], count: ok, c: TINT[0] }, { label: E.checks.pa
 
   // 6. spend a day in the heat
   const Y = T.DAY;
-  const day = `<section class="hp-band hp-day" id="day" aria-labelledby="day-h"><div class="hp-in">${head("day", Y)}
+  const day = `<section class="hp-band hp-day" id="day" aria-labelledby="day-h" data-invite-after><div class="hp-in">${head("day", Y)}
 <ol class="hp-hours">${D.HEATWAVE_DAY.map(h => `<li>${a(`/story/#watch-day-${h.time.replace(":", "")}`, `<time>${esc(h.time)}</time><b>${esc(h.title)}</b><span>${esc(h.who)}</span>`, "", "day")}</li>`).join("")}</ol>
 <p class="hp-day__go">${a(Y.go[0], esc(Y.go[1]), "btn btn--cta", "day-go")} ${a(Y.story[0], esc(Y.story[1]), "btn btn--ghost", "story")} <small>${esc(Y.storyNote)}</small></p>
 </div></section>`;
