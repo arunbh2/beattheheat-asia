@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Jalgaon: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/jalgaon/
-updated: 2026-12-11
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -55,6 +55,21 @@ Actions that break the vicious cycles tied to this city, grouped by how soon the
 **This hot season:** [Heat action plans](https://beattheheat.asia/actions/#hap) (watch for side effects) · [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)
 
 **Over the next few years:** [Crop insurance and fair credit](https://beattheheat.asia/actions/#farmcredit) · [Heat-tolerant seed that farmers can get and want](https://beattheheat.asia/actions/#heatseed) (watch for side effects)
+
+## Jalgaon district in the India heat atlas
+
+How the hot season has changed across Jalgaon district, Maharashtra, from a gridded daily record checked against India Meteorological Department's own. A district average, which describes the district, not a street or a household.
+
+Measure | Observed, 1991-2020, a year | Change across the record, 1981-2025 |
+Days over 40 °C, March to May | 46 days a year | +10 days |
+Nights above 26 °C | Not shown: did not pass the check | |
+Nights above 30 °C | 1 night a year | -1 night |
+Longest run of days over 40 °C, March to May | 21 days in a row | +5 days (not clear) |
+The hottest day of the year | 44.3 °C | +0.1 °C (not clear) |
+
+Boundaries are indicative. They are drawn to place the figures, not to settle any boundary. Not a forecast, a warning or advice.
+
+[Open Jalgaon on the state map, with every measure and its check](https://beattheheat.asia/atlas/india/maharashtra/?district=jalgaon#map) · [How it is made](https://beattheheat.asia/atlas/india/#method)
 
 El Niño, 2026 to 2027
 

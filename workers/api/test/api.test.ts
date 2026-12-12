@@ -188,6 +188,22 @@ describe("REST /v1/csr-rules", () => {
   });
 });
 
+describe.skipIf(!B.atlas_india)("REST /v1/district-heat", () => {
+  it("lists states and a state's districts alphabetically, answers one district, and asks for the state when a name repeats", async () => {
+    const { r, j } = await body("/v1/district-heat"); envelope(r, j);
+    const names = j.results.map((s: any) => s.name); expect(names).toEqual([...names].sort((a: string, b: string) => a.localeCompare(b)));
+    const mh = await body("/v1/district-heat?state=maharashtra"); envelope(mh.r, mh.j);
+    const dn = mh.j.results.map((d: any) => d.name); expect(dn).toEqual([...dn].sort((a: string, b: string) => a.localeCompare(b)));
+    const one = await body("/v1/district-heat/akola?state=maharashtra"); envelope(one.r, one.j);
+    expect(one.j.url).toMatch(/\/atlas\/india\/maharashtra\/\?district=akola#map$/); expect(one.j.columns.projected.length).toBe(5);
+    expect(one.j._meta.caveats.join(" ")).toMatch(/never ranked/);
+    const dup: Record<string, string[]> = {}; for (const S of B.atlas_india.states) for (const d of S.districts) (dup[d.name.toLowerCase()] = dup[d.name.toLowerCase()] || []).push(S.id);
+    const twice = Object.entries(dup).find(([, v]) => v.length > 1);
+    if (twice) { const t = await body(`/v1/district-heat/${encodeURIComponent(twice[0])}`); envelope(t.r, t.j, 400); expect(t.j.error.hint).toMatch(/Give the state/); }
+    const miss = await body("/v1/district-heat/atlantis"); envelope(miss.r, miss.j, 404);
+  });
+});
+
 describe("REST /v1/country-scaffold", () => {
   it("lists every covered country alphabetically and answers one by slug, name or ISO3", async () => {
     const { r, j } = await body("/v1/country-scaffold"); envelope(r, j);
@@ -254,7 +270,7 @@ describe("MCP /mcp", () => {
   it("tools/list: fifteen read-only tools with strict schemas", async () => {
     const m = await rpc("tools/list");
     const names = m.result.tools.map((t: any) => t.name).sort();
-    expect(names).toEqual(["get_city_heat_profile", "get_city_water_pulse", "get_country_scaffold", "get_csr_rules", "get_unit_costs", "get_practical_actions", "get_signals", "get_solution", "get_underwriter_basis_risk", "get_vicious_cycles", "search_aidmi_corpus", "search_finance_sources", "search_indian_haps", "list_city_water_pulse", "search_solutions", "search_system_lens_sources"].sort());
+    expect(names).toEqual(["get_city_heat_profile", "get_city_water_pulse", "get_country_scaffold", "get_csr_rules", "get_district_heat", "list_atlas_districts", "get_unit_costs", "get_practical_actions", "get_signals", "get_solution", "get_underwriter_basis_risk", "get_vicious_cycles", "search_aidmi_corpus", "search_finance_sources", "search_indian_haps", "list_city_water_pulse", "search_solutions", "search_system_lens_sources"].sort());
     for (const t of m.result.tools) { expect(t.annotations.readOnlyHint).toBe(true); expect(t.inputSchema.additionalProperties).toBe(false); }
   });
   it("get_unit_costs: list and one country", async () => {
@@ -267,6 +283,12 @@ describe("MCP /mcp", () => {
     expect(lk.code).toBe("lk"); expect(lk.url).toMatch(/\/understand\/csr\/#c-lk$/);
     for (const q of lk.common) expect(["found", "not found in the sources read"]).toContain(q.answer);
     expect(JSON.stringify(lk)).not.toMatch(/eligib(le|ility) verdict|score:/i);
+  });
+  it.skipIf(!B.atlas_india)("get_district_heat and list_atlas_districts: one district with its spread, and alphabetical lists", async () => {
+    const list = parsed(await call("list_atlas_districts", {})); expect(list.results.length).toBe(B.atlas_india.states.length);
+    const ak = parsed(await call("get_district_heat", { district: "Akola", state: "Maharashtra" }));
+    expect(ak.state).toBe("maharashtra"); expect(ak.overlap_lines.hot_days_rise_at_least).toBe(5);
+    expect(JSON.stringify({ ...ak, _meta: null })).not.toMatch(/\brank(ed|ing)?\b|worst|score:/i);
   });
   it("tools/call: every tool answers with _meta and citation URLs", async () => {
     const city = parsed(await call("get_city_heat_profile", { city: "Bangkok" }));

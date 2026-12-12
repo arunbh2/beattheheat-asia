@@ -10,7 +10,7 @@
 //   yearCounts(...)     whether a year's record is complete enough to count (the city history rules)
 //   largestRemainder    integer shares that add up exactly to a total (population conservation)
 //   overlap(...)        the fixed-line overlap view: two lines, each with its source, no classes, no order
-//   colour(...)         a continuous colour for a value on the page's own scale (no classes)
+//   colour(...)         a continuous colour for a value on the page's own scale (no classes); diverge(...) for a change
 // Nothing here ranks a place. Fixed lines (40 °C, 26 °C, 30 °C) are counting lines with their sources, not medical limits.
 (function (root, make) { if (typeof module === "object" && module.exports) module.exports = make(); else root.CSAtlasIndia = make(); })(this, function () {
   "use strict";
@@ -128,7 +128,8 @@
   // stations: [{ id, r, years }] for stations that passed completeness, each against its own cell.
   function validate(cand, ref, hits, stations) {
     var V = RULES.validation, out = { tests: [] }, pairs = [], i;
-    for (i = 0; i < cand.length; i++) if (isFinite(cand[i]) && isFinite(ref[i])) pairs.push([cand[i], ref[i]]);
+    // a year counts only when both records hold a number (a null is a missing year, never zero)
+    for (i = 0; i < cand.length; i++) if (typeof cand[i] === "number" && isFinite(cand[i]) && typeof ref[i] === "number" && isFinite(ref[i])) pairs.push([cand[i], ref[i]]);
     var c = pairs.map(function (p) { return p[0]; }), r = pairs.map(function (p) { return p[1]; });
     var mc = mean(c), mr = mean(r), bias = mc - mr, tol = Math.max(V.imd.biasDaysFloor, V.imd.biasShare * mr);
     out.years = pairs.length; out.bias = bias; out.biasTolerance = tol; out.meanRef = mr; out.meanCand = mc;
@@ -187,6 +188,14 @@
     var a = hexRgb(SCALE[i]), b = hexRgb(SCALE[i + 1]);
     return "#" + [0, 1, 2].map(function (k) { return ("0" + Math.round(a[k] + (b[k] - a[k]) * f).toString(16)).slice(-2); }).join("");
   }
+  // a change: fewer (the site's --blue) through a pale neutral at zero to more (--ember-deep); the same both ways
+  var DIVERGE = ["#2e6f95", "#9cbdd0", "#f4f1ec", "#ef9a5a", "#8f3212"];
+  function diverge(v, maxAbs) {
+    if (!isFinite(v)) return null;
+    var t = maxAbs > 0 ? Math.min(1, Math.max(-1, v / maxAbs)) : 0, x = (t + 1) / 2 * (DIVERGE.length - 1), i = Math.min(DIVERGE.length - 2, Math.floor(x)), f = x - i;
+    var a = hexRgb(DIVERGE[i]), b = hexRgb(DIVERGE[i + 1]);
+    return "#" + [0, 1, 2].map(function (k) { return ("0" + Math.round(a[k] + (b[k] - a[k]) * f).toString(16)).slice(-2); }).join("");
+  }
   // ink that stays AA on the fill
   function inkOn(hex) { var c = hexRgb(hex).map(function (x) { x /= 255; return x <= 0.03928 ? x / 12.92 : Math.pow((x + 0.055) / 1.055, 2.4); }); var L = 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; return L > 0.18 ? "#1a1a1a" : "#ffffff"; }
 
@@ -200,5 +209,5 @@
 
   return { RULES: RULES, cellAreaKm2: cellAreaKm2, unitFor: unitFor, yearCounts: yearCounts, median: median, mean: mean, pearson: pearson, percentile: percentile,
     ensemble: ensemble, theilSen: theilSen, mannKendall: mannKendall, trend: trend, validate: validate, projectedCheck: projectedCheck, cckpCheck: cckpCheck,
-    largestRemainder: largestRemainder, weightsAddUp: weightsAddUp, overlap: overlap, colour: colour, inkOn: inkOn, SCALE: SCALE, IND: IND, SCN: SCN, parseAddress: parseAddress };
+    largestRemainder: largestRemainder, weightsAddUp: weightsAddUp, overlap: overlap, colour: colour, diverge: diverge, DIVERGE: DIVERGE, inkOn: inkOn, SCALE: SCALE, IND: IND, SCN: SCN, parseAddress: parseAddress };
 });

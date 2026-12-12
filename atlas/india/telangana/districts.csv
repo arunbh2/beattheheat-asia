@@ -1,0 +1,595 @@
+state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+Telangana,Adilabad,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,44.29,,,,,NOAA CPC Global Unified Temperature
+Telangana,Adilabad,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,45.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Adilabad,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,45.84,,,,,NOAA CPC Global Unified Temperature
+Telangana,Adilabad,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,46.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Adilabad,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,3.01,,,,,NOAA CPC Global Unified Temperature
+Telangana,Adilabad,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,4.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Bhadradri,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,16.54,,,,,NOAA CPC Global Unified Temperature
+Telangana,Bhadradri,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,16.96,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Bhadradri,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,23.51,,,,,NOAA CPC Global Unified Temperature
+Telangana,Bhadradri,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,25.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Bhadradri,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,2.75,,,,,NOAA CPC Global Unified Temperature
+Telangana,Bhadradri,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,4.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Hydrabad,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,20.13,,,,,NOAA CPC Global Unified Temperature
+Telangana,Hydrabad,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,20.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Hydrabad,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,18.34,,,,,NOAA CPC Global Unified Temperature
+Telangana,Hydrabad,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,18.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Hydrabad,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-4.95,,,,,NOAA CPC Global Unified Temperature
+Telangana,Hydrabad,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-5.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jagtial,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,38.76,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jagtial,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,38.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jagtial,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,39.88,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jagtial,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,39.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jagtial,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.47,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jagtial,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jangaon,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,25.02,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jangaon,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,25.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jangaon,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,27.69,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jangaon,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,27.87,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jangaon,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-5.93,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jangaon,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-5.89,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jayashankar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,32.85,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jayashankar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,31.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jayashankar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,35.19,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jayashankar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,33.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jayashankar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-7.39,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jayashankar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-7.75,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jogulamba,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,31.92,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jogulamba,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,31.66,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jogulamba,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,37.16,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jogulamba,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,36.88,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jogulamba,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-5.7,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jogulamba,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-5.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Kamareddy,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,31.48,,,,,NOAA CPC Global Unified Temperature
+Telangana,Kamareddy,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,31.5,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Kamareddy,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,32.26,,,,,NOAA CPC Global Unified Temperature
+Telangana,Kamareddy,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,32.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Kamareddy,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,1.47,,,,,NOAA CPC Global Unified Temperature
+Telangana,Kamareddy,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,1.49,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Karimnagar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,32.08,,,,,NOAA CPC Global Unified Temperature
+Telangana,Karimnagar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,31.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Karimnagar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,34.09,,,,,NOAA CPC Global Unified Temperature
+Telangana,Karimnagar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,33.73,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Karimnagar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-6.89,,,,,NOAA CPC Global Unified Temperature
+Telangana,Karimnagar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-6.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Khammam,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,16.27,,,,,NOAA CPC Global Unified Temperature
+Telangana,Khammam,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,16.81,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Khammam,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,23.48,,,,,NOAA CPC Global Unified Temperature
+Telangana,Khammam,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,24.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Khammam,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,5.95,,,,,NOAA CPC Global Unified Temperature
+Telangana,Khammam,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,6.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Komaram Bheem,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,41.79,,,,,NOAA CPC Global Unified Temperature
+Telangana,Komaram Bheem,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,41.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Komaram Bheem,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,42.61,,,,,NOAA CPC Global Unified Temperature
+Telangana,Komaram Bheem,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,42.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Komaram Bheem,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-2.66,,,,,NOAA CPC Global Unified Temperature
+Telangana,Komaram Bheem,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-2.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mahabubabad,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,21.66,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mahabubabad,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,22.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mahabubabad,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,26.45,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mahabubabad,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,26.58,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mahabubabad,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.41,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mahabubabad,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.88,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mahabubnagar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,21.13,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mahabubnagar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,21,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mahabubnagar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,23.28,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mahabubnagar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,23.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mahabubnagar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-6.16,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mahabubnagar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-5.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mancherial,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,40.53,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mancherial,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,40.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mancherial,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,41.42,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mancherial,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,40.71,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mancherial,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-3.79,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mancherial,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-3.26,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Medak,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,27.01,,,,,NOAA CPC Global Unified Temperature
+Telangana,Medak,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,27.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Medak,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,27.15,,,,,NOAA CPC Global Unified Temperature
+Telangana,Medak,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,27.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Medak,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.18,,,,,NOAA CPC Global Unified Temperature
+Telangana,Medak,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Medchal,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,22.97,,,,,NOAA CPC Global Unified Temperature
+Telangana,Medchal,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,23.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Medchal,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,22.23,,,,,NOAA CPC Global Unified Temperature
+Telangana,Medchal,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,22.22,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Medchal,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-5.4,,,,,NOAA CPC Global Unified Temperature
+Telangana,Medchal,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-4.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mulugu,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,28.15,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mulugu,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,28.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mulugu,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,31.84,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mulugu,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,31.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mulugu,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-4.94,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mulugu,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-4.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nagarkurnool,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,18.63,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nagarkurnool,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,20.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nagarkurnool,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,20.46,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nagarkurnool,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,22.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nagarkurnool,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-6.05,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nagarkurnool,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-6.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nalgonda,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,24.46,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nalgonda,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,24.63,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nalgonda,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,27.82,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nalgonda,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,28.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nalgonda,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-2.31,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nalgonda,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.61,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Narayanpet,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,25.03,,,,,NOAA CPC Global Unified Temperature
+Telangana,Narayanpet,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,24.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Narayanpet,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,28.31,,,,,NOAA CPC Global Unified Temperature
+Telangana,Narayanpet,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,27.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Narayanpet,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-7.3,,,,,NOAA CPC Global Unified Temperature
+Telangana,Narayanpet,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-7.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nirmal,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,41.31,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nirmal,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,41.31,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nirmal,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,43.22,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nirmal,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,43.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nirmal,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,2.98,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nirmal,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,4.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nizamabad,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,41.22,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nizamabad,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,41.96,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nizamabad,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,43.4,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nizamabad,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,44.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nizamabad,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,5.18,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nizamabad,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,5.63,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Peddapalli,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,38.29,,,,,NOAA CPC Global Unified Temperature
+Telangana,Peddapalli,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,38.66,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Peddapalli,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,38.94,,,,,NOAA CPC Global Unified Temperature
+Telangana,Peddapalli,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,39.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Peddapalli,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-4.54,,,,,NOAA CPC Global Unified Temperature
+Telangana,Peddapalli,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-4.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Rajanna Sircilla,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,31.97,,,,,NOAA CPC Global Unified Temperature
+Telangana,Rajanna Sircilla,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,31.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Rajanna Sircilla,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,34.12,,,,,NOAA CPC Global Unified Temperature
+Telangana,Rajanna Sircilla,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,33.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Rajanna Sircilla,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-2.4,,,,,NOAA CPC Global Unified Temperature
+Telangana,Rajanna Sircilla,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-3.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Rangareddy,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,20.05,,,,,NOAA CPC Global Unified Temperature
+Telangana,Rangareddy,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,20.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Rangareddy,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,19.17,,,,,NOAA CPC Global Unified Temperature
+Telangana,Rangareddy,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,18.85,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Rangareddy,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-5.98,,,,,NOAA CPC Global Unified Temperature
+Telangana,Rangareddy,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-5.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Sangareddy,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,23.4,,,,,NOAA CPC Global Unified Temperature
+Telangana,Sangareddy,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,23.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Sangareddy,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,22.52,,,,,NOAA CPC Global Unified Temperature
+Telangana,Sangareddy,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,22.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Sangareddy,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-3.95,,,,,NOAA CPC Global Unified Temperature
+Telangana,Sangareddy,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-3.63,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Siddipet,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,26.35,,,,,NOAA CPC Global Unified Temperature
+Telangana,Siddipet,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,26.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Siddipet,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,27.63,,,,,NOAA CPC Global Unified Temperature
+Telangana,Siddipet,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,28.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Siddipet,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-6.71,,,,,NOAA CPC Global Unified Temperature
+Telangana,Siddipet,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-6.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Suryapet,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,22.18,,,,,NOAA CPC Global Unified Temperature
+Telangana,Suryapet,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,22.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Suryapet,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,26.42,,,,,NOAA CPC Global Unified Temperature
+Telangana,Suryapet,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,26.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Suryapet,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0.62,,,,,NOAA CPC Global Unified Temperature
+Telangana,Suryapet,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0.66,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Vikarabad,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,19.58,,,,,NOAA CPC Global Unified Temperature
+Telangana,Vikarabad,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,19.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Vikarabad,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,20.12,,,,,NOAA CPC Global Unified Temperature
+Telangana,Vikarabad,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,20.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Vikarabad,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-6.4,,,,,NOAA CPC Global Unified Temperature
+Telangana,Vikarabad,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-6.36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Wanaparthy,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,27.64,,,,,NOAA CPC Global Unified Temperature
+Telangana,Wanaparthy,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,27.45,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Wanaparthy,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,30.65,,,,,NOAA CPC Global Unified Temperature
+Telangana,Wanaparthy,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,30.5,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Wanaparthy,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-6.8,,,,,NOAA CPC Global Unified Temperature
+Telangana,Wanaparthy,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-7.45,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Warangal (R),district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,25.96,,,,,NOAA CPC Global Unified Temperature
+Telangana,Warangal (R),district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,25.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Warangal (R),district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,28.74,,,,,NOAA CPC Global Unified Temperature
+Telangana,Warangal (R),district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,28.69,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Warangal (R),district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-5.85,,,,,NOAA CPC Global Unified Temperature
+Telangana,Warangal (R),district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-5.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Warangal (U),district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,26.94,,,,,NOAA CPC Global Unified Temperature
+Telangana,Warangal (U),district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,26.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Warangal (U),district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,29.57,,,,,NOAA CPC Global Unified Temperature
+Telangana,Warangal (U),district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,28.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Warangal (U),district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-5.65,,,,,NOAA CPC Global Unified Temperature
+Telangana,Warangal (U),district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-5.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Yadadri Bhongiri,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,23.63,,,,,NOAA CPC Global Unified Temperature
+Telangana,Yadadri Bhongiri,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,23.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Yadadri Bhongiri,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,24.86,,,,,NOAA CPC Global Unified Temperature
+Telangana,Yadadri Bhongiri,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,24.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Yadadri Bhongiri,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-5.68,,,,,NOAA CPC Global Unified Temperature
+Telangana,Yadadri Bhongiri,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-5.96,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Adilabad,district,Nights above 30 °C,observed average a year,1991-2020,area,6.05,,,,,NOAA CPC Global Unified Temperature
+Telangana,Adilabad,district,Nights above 30 °C,observed average a year,1991-2020,people,6.45,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Adilabad,district,Nights above 30 °C,observed average a year,2016-2025,area,5.01,,,,,NOAA CPC Global Unified Temperature
+Telangana,Adilabad,district,Nights above 30 °C,observed average a year,2016-2025,people,5.4,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Adilabad,district,Nights above 30 °C,observed change across the record,1981-2025,area,-4.16,,,,,NOAA CPC Global Unified Temperature
+Telangana,Adilabad,district,Nights above 30 °C,observed change across the record,1981-2025,people,-4.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Bhadradri,district,Nights above 30 °C,observed average a year,1991-2020,area,2.75,,,,,NOAA CPC Global Unified Temperature
+Telangana,Bhadradri,district,Nights above 30 °C,observed average a year,1991-2020,people,3.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Bhadradri,district,Nights above 30 °C,observed average a year,2016-2025,area,2.4,,,,,NOAA CPC Global Unified Temperature
+Telangana,Bhadradri,district,Nights above 30 °C,observed average a year,2016-2025,people,2.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Bhadradri,district,Nights above 30 °C,observed change across the record,1981-2025,area,-1.39,,,,,NOAA CPC Global Unified Temperature
+Telangana,Bhadradri,district,Nights above 30 °C,observed change across the record,1981-2025,people,-1.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Hydrabad,district,Nights above 30 °C,observed average a year,1991-2020,area,0.55,,,,,NOAA CPC Global Unified Temperature
+Telangana,Hydrabad,district,Nights above 30 °C,observed average a year,1991-2020,people,0.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Hydrabad,district,Nights above 30 °C,observed average a year,2016-2025,area,0.23,,,,,NOAA CPC Global Unified Temperature
+Telangana,Hydrabad,district,Nights above 30 °C,observed average a year,2016-2025,people,0.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Hydrabad,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Telangana,Hydrabad,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jagtial,district,Nights above 30 °C,observed average a year,1991-2020,area,5.85,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jagtial,district,Nights above 30 °C,observed average a year,1991-2020,people,5.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jagtial,district,Nights above 30 °C,observed average a year,2016-2025,area,3.45,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jagtial,district,Nights above 30 °C,observed average a year,2016-2025,people,3.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jagtial,district,Nights above 30 °C,observed change across the record,1981-2025,area,-6.8,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jagtial,district,Nights above 30 °C,observed change across the record,1981-2025,people,-6.77,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jangaon,district,Nights above 30 °C,observed average a year,1991-2020,area,2.51,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jangaon,district,Nights above 30 °C,observed average a year,1991-2020,people,2.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jangaon,district,Nights above 30 °C,observed average a year,2016-2025,area,0.55,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jangaon,district,Nights above 30 °C,observed average a year,2016-2025,people,0.58,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jangaon,district,Nights above 30 °C,observed change across the record,1981-2025,area,-3.63,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jangaon,district,Nights above 30 °C,observed change across the record,1981-2025,people,-3.89,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jayashankar,district,Nights above 30 °C,observed average a year,1991-2020,area,7.69,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jayashankar,district,Nights above 30 °C,observed average a year,1991-2020,people,7.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jayashankar,district,Nights above 30 °C,observed average a year,2016-2025,area,4.09,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jayashankar,district,Nights above 30 °C,observed average a year,2016-2025,people,3.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jayashankar,district,Nights above 30 °C,observed change across the record,1981-2025,area,-10.31,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jayashankar,district,Nights above 30 °C,observed change across the record,1981-2025,people,-10.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jogulamba,district,Nights above 30 °C,observed average a year,1991-2020,area,2.22,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jogulamba,district,Nights above 30 °C,observed average a year,1991-2020,people,2.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jogulamba,district,Nights above 30 °C,observed average a year,2016-2025,area,3.69,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jogulamba,district,Nights above 30 °C,observed average a year,2016-2025,people,3.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jogulamba,district,Nights above 30 °C,observed change across the record,1981-2025,area,-1.31,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jogulamba,district,Nights above 30 °C,observed change across the record,1981-2025,people,-1.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Kamareddy,district,Nights above 30 °C,observed average a year,1991-2020,area,1.34,,,,,NOAA CPC Global Unified Temperature
+Telangana,Kamareddy,district,Nights above 30 °C,observed average a year,1991-2020,people,1.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Kamareddy,district,Nights above 30 °C,observed average a year,2016-2025,area,0.25,,,,,NOAA CPC Global Unified Temperature
+Telangana,Kamareddy,district,Nights above 30 °C,observed average a year,2016-2025,people,0.26,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Kamareddy,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.14,,,,,NOAA CPC Global Unified Temperature
+Telangana,Kamareddy,district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Karimnagar,district,Nights above 30 °C,observed average a year,1991-2020,area,5.49,,,,,NOAA CPC Global Unified Temperature
+Telangana,Karimnagar,district,Nights above 30 °C,observed average a year,1991-2020,people,5.22,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Karimnagar,district,Nights above 30 °C,observed average a year,2016-2025,area,2.35,,,,,NOAA CPC Global Unified Temperature
+Telangana,Karimnagar,district,Nights above 30 °C,observed average a year,2016-2025,people,2.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Karimnagar,district,Nights above 30 °C,observed change across the record,1981-2025,area,-8.91,,,,,NOAA CPC Global Unified Temperature
+Telangana,Karimnagar,district,Nights above 30 °C,observed change across the record,1981-2025,people,-9.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Khammam,district,Nights above 30 °C,observed average a year,1991-2020,area,3.7,,,,,NOAA CPC Global Unified Temperature
+Telangana,Khammam,district,Nights above 30 °C,observed average a year,1991-2020,people,3.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Khammam,district,Nights above 30 °C,observed average a year,2016-2025,area,3.64,,,,,NOAA CPC Global Unified Temperature
+Telangana,Khammam,district,Nights above 30 °C,observed average a year,2016-2025,people,4.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Khammam,district,Nights above 30 °C,observed change across the record,1981-2025,area,-1.75,,,,,NOAA CPC Global Unified Temperature
+Telangana,Khammam,district,Nights above 30 °C,observed change across the record,1981-2025,people,-1.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Komaram Bheem,district,Nights above 30 °C,observed average a year,1991-2020,area,8.39,,,,,NOAA CPC Global Unified Temperature
+Telangana,Komaram Bheem,district,Nights above 30 °C,observed average a year,1991-2020,people,8.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Komaram Bheem,district,Nights above 30 °C,observed average a year,2016-2025,area,5.85,,,,,NOAA CPC Global Unified Temperature
+Telangana,Komaram Bheem,district,Nights above 30 °C,observed average a year,2016-2025,people,5.71,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Komaram Bheem,district,Nights above 30 °C,observed change across the record,1981-2025,area,-9.13,,,,,NOAA CPC Global Unified Temperature
+Telangana,Komaram Bheem,district,Nights above 30 °C,observed change across the record,1981-2025,people,-9.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mahabubabad,district,Nights above 30 °C,observed average a year,1991-2020,area,3.06,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mahabubabad,district,Nights above 30 °C,observed average a year,1991-2020,people,3.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mahabubabad,district,Nights above 30 °C,observed average a year,2016-2025,area,1.48,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mahabubabad,district,Nights above 30 °C,observed average a year,2016-2025,people,1.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mahabubabad,district,Nights above 30 °C,observed change across the record,1981-2025,area,-3.53,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mahabubabad,district,Nights above 30 °C,observed change across the record,1981-2025,people,-3.96,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mahabubnagar,district,Nights above 30 °C,observed average a year,1991-2020,area,0.5,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mahabubnagar,district,Nights above 30 °C,observed average a year,1991-2020,people,0.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mahabubnagar,district,Nights above 30 °C,observed average a year,2016-2025,area,1,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mahabubnagar,district,Nights above 30 °C,observed average a year,2016-2025,people,0.97,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mahabubnagar,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mahabubnagar,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mancherial,district,Nights above 30 °C,observed average a year,1991-2020,area,9.6,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mancherial,district,Nights above 30 °C,observed average a year,1991-2020,people,9.21,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mancherial,district,Nights above 30 °C,observed average a year,2016-2025,area,6.32,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mancherial,district,Nights above 30 °C,observed average a year,2016-2025,people,6.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mancherial,district,Nights above 30 °C,observed change across the record,1981-2025,area,-10.91,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mancherial,district,Nights above 30 °C,observed change across the record,1981-2025,people,-10.45,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Medak,district,Nights above 30 °C,observed average a year,1991-2020,area,0.93,,,,,NOAA CPC Global Unified Temperature
+Telangana,Medak,district,Nights above 30 °C,observed average a year,1991-2020,people,0.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Medak,district,Nights above 30 °C,observed average a year,2016-2025,area,0.08,,,,,NOAA CPC Global Unified Temperature
+Telangana,Medak,district,Nights above 30 °C,observed average a year,2016-2025,people,0.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Medak,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.12,,,,,NOAA CPC Global Unified Temperature
+Telangana,Medak,district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Medchal,district,Nights above 30 °C,observed average a year,1991-2020,area,0.8,,,,,NOAA CPC Global Unified Temperature
+Telangana,Medchal,district,Nights above 30 °C,observed average a year,1991-2020,people,0.79,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Medchal,district,Nights above 30 °C,observed average a year,2016-2025,area,0.21,,,,,NOAA CPC Global Unified Temperature
+Telangana,Medchal,district,Nights above 30 °C,observed average a year,2016-2025,people,0.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Medchal,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Telangana,Medchal,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mulugu,district,Nights above 30 °C,observed average a year,1991-2020,area,5.65,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mulugu,district,Nights above 30 °C,observed average a year,1991-2020,people,5.61,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mulugu,district,Nights above 30 °C,observed average a year,2016-2025,area,2.41,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mulugu,district,Nights above 30 °C,observed average a year,2016-2025,people,2.41,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mulugu,district,Nights above 30 °C,observed change across the record,1981-2025,area,-7.01,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mulugu,district,Nights above 30 °C,observed change across the record,1981-2025,people,-7.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nagarkurnool,district,Nights above 30 °C,observed average a year,1991-2020,area,0.75,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nagarkurnool,district,Nights above 30 °C,observed average a year,1991-2020,people,0.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nagarkurnool,district,Nights above 30 °C,observed average a year,2016-2025,area,0.79,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nagarkurnool,district,Nights above 30 °C,observed average a year,2016-2025,people,1.22,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nagarkurnool,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.35,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nagarkurnool,district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nalgonda,district,Nights above 30 °C,observed average a year,1991-2020,area,3.03,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nalgonda,district,Nights above 30 °C,observed average a year,1991-2020,people,3.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nalgonda,district,Nights above 30 °C,observed average a year,2016-2025,area,1.27,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nalgonda,district,Nights above 30 °C,observed average a year,2016-2025,people,1.36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nalgonda,district,Nights above 30 °C,observed change across the record,1981-2025,area,-3.52,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nalgonda,district,Nights above 30 °C,observed change across the record,1981-2025,people,-3.75,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Narayanpet,district,Nights above 30 °C,observed average a year,1991-2020,area,0.67,,,,,NOAA CPC Global Unified Temperature
+Telangana,Narayanpet,district,Nights above 30 °C,observed average a year,1991-2020,people,0.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Narayanpet,district,Nights above 30 °C,observed average a year,2016-2025,area,1.48,,,,,NOAA CPC Global Unified Temperature
+Telangana,Narayanpet,district,Nights above 30 °C,observed average a year,2016-2025,people,1.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Narayanpet,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Telangana,Narayanpet,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nirmal,district,Nights above 30 °C,observed average a year,1991-2020,area,4.4,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nirmal,district,Nights above 30 °C,observed average a year,1991-2020,people,3.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nirmal,district,Nights above 30 °C,observed average a year,2016-2025,area,3.59,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nirmal,district,Nights above 30 °C,observed average a year,2016-2025,people,3.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nirmal,district,Nights above 30 °C,observed change across the record,1981-2025,area,-1.6,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nirmal,district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nizamabad,district,Nights above 30 °C,observed average a year,1991-2020,area,4.91,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nizamabad,district,Nights above 30 °C,observed average a year,1991-2020,people,5.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nizamabad,district,Nights above 30 °C,observed average a year,2016-2025,area,5.59,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nizamabad,district,Nights above 30 °C,observed average a year,2016-2025,people,6.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nizamabad,district,Nights above 30 °C,observed change across the record,1981-2025,area,0.79,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nizamabad,district,Nights above 30 °C,observed change across the record,1981-2025,people,1.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Peddapalli,district,Nights above 30 °C,observed average a year,1991-2020,area,9.36,,,,,NOAA CPC Global Unified Temperature
+Telangana,Peddapalli,district,Nights above 30 °C,observed average a year,1991-2020,people,9.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Peddapalli,district,Nights above 30 °C,observed average a year,2016-2025,area,5.86,,,,,NOAA CPC Global Unified Temperature
+Telangana,Peddapalli,district,Nights above 30 °C,observed average a year,2016-2025,people,5.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Peddapalli,district,Nights above 30 °C,observed change across the record,1981-2025,area,-11.4,,,,,NOAA CPC Global Unified Temperature
+Telangana,Peddapalli,district,Nights above 30 °C,observed change across the record,1981-2025,people,-11.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Rajanna Sircilla,district,Nights above 30 °C,observed average a year,1991-2020,area,2.53,,,,,NOAA CPC Global Unified Temperature
+Telangana,Rajanna Sircilla,district,Nights above 30 °C,observed average a year,1991-2020,people,2.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Rajanna Sircilla,district,Nights above 30 °C,observed average a year,2016-2025,area,0.83,,,,,NOAA CPC Global Unified Temperature
+Telangana,Rajanna Sircilla,district,Nights above 30 °C,observed average a year,2016-2025,people,0.65,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Rajanna Sircilla,district,Nights above 30 °C,observed change across the record,1981-2025,area,-3.31,,,,,NOAA CPC Global Unified Temperature
+Telangana,Rajanna Sircilla,district,Nights above 30 °C,observed change across the record,1981-2025,people,-2.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Rangareddy,district,Nights above 30 °C,observed average a year,1991-2020,area,0.57,,,,,NOAA CPC Global Unified Temperature
+Telangana,Rangareddy,district,Nights above 30 °C,observed average a year,1991-2020,people,0.58,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Rangareddy,district,Nights above 30 °C,observed average a year,2016-2025,area,0.27,,,,,NOAA CPC Global Unified Temperature
+Telangana,Rangareddy,district,Nights above 30 °C,observed average a year,2016-2025,people,0.26,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Rangareddy,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Telangana,Rangareddy,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Sangareddy,district,Nights above 30 °C,observed average a year,1991-2020,area,0.63,,,,,NOAA CPC Global Unified Temperature
+Telangana,Sangareddy,district,Nights above 30 °C,observed average a year,1991-2020,people,0.63,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Sangareddy,district,Nights above 30 °C,observed average a year,2016-2025,area,0.09,,,,,NOAA CPC Global Unified Temperature
+Telangana,Sangareddy,district,Nights above 30 °C,observed average a year,2016-2025,people,0.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Sangareddy,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Telangana,Sangareddy,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Siddipet,district,Nights above 30 °C,observed average a year,1991-2020,area,2,,,,,NOAA CPC Global Unified Temperature
+Telangana,Siddipet,district,Nights above 30 °C,observed average a year,1991-2020,people,1.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Siddipet,district,Nights above 30 °C,observed average a year,2016-2025,area,0.48,,,,,NOAA CPC Global Unified Temperature
+Telangana,Siddipet,district,Nights above 30 °C,observed average a year,2016-2025,people,0.46,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Siddipet,district,Nights above 30 °C,observed change across the record,1981-2025,area,-3.08,,,,,NOAA CPC Global Unified Temperature
+Telangana,Siddipet,district,Nights above 30 °C,observed change across the record,1981-2025,people,-2.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Suryapet,district,Nights above 30 °C,observed average a year,1991-2020,area,3.57,,,,,NOAA CPC Global Unified Temperature
+Telangana,Suryapet,district,Nights above 30 °C,observed average a year,1991-2020,people,3.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Suryapet,district,Nights above 30 °C,observed average a year,2016-2025,area,1.34,,,,,NOAA CPC Global Unified Temperature
+Telangana,Suryapet,district,Nights above 30 °C,observed average a year,2016-2025,people,1.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Suryapet,district,Nights above 30 °C,observed change across the record,1981-2025,area,-3.55,,,,,NOAA CPC Global Unified Temperature
+Telangana,Suryapet,district,Nights above 30 °C,observed change across the record,1981-2025,people,-3.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Vikarabad,district,Nights above 30 °C,observed average a year,1991-2020,area,0.26,,,,,NOAA CPC Global Unified Temperature
+Telangana,Vikarabad,district,Nights above 30 °C,observed average a year,1991-2020,people,0.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Vikarabad,district,Nights above 30 °C,observed average a year,2016-2025,area,0.31,,,,,NOAA CPC Global Unified Temperature
+Telangana,Vikarabad,district,Nights above 30 °C,observed average a year,2016-2025,people,0.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Vikarabad,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Telangana,Vikarabad,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Wanaparthy,district,Nights above 30 °C,observed average a year,1991-2020,area,1.71,,,,,NOAA CPC Global Unified Temperature
+Telangana,Wanaparthy,district,Nights above 30 °C,observed average a year,1991-2020,people,1.61,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Wanaparthy,district,Nights above 30 °C,observed average a year,2016-2025,area,2.93,,,,,NOAA CPC Global Unified Temperature
+Telangana,Wanaparthy,district,Nights above 30 °C,observed average a year,2016-2025,people,2.83,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Wanaparthy,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.47,,,,,NOAA CPC Global Unified Temperature
+Telangana,Wanaparthy,district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.22,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Warangal (R),district,Nights above 30 °C,observed average a year,1991-2020,area,4.2,,,,,NOAA CPC Global Unified Temperature
+Telangana,Warangal (R),district,Nights above 30 °C,observed average a year,1991-2020,people,4.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Warangal (R),district,Nights above 30 °C,observed average a year,2016-2025,area,1.43,,,,,NOAA CPC Global Unified Temperature
+Telangana,Warangal (R),district,Nights above 30 °C,observed average a year,2016-2025,people,1.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Warangal (R),district,Nights above 30 °C,observed change across the record,1981-2025,area,-6.86,,,,,NOAA CPC Global Unified Temperature
+Telangana,Warangal (R),district,Nights above 30 °C,observed change across the record,1981-2025,people,-6.89,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Warangal (U),district,Nights above 30 °C,observed average a year,1991-2020,area,4.22,,,,,NOAA CPC Global Unified Temperature
+Telangana,Warangal (U),district,Nights above 30 °C,observed average a year,1991-2020,people,4.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Warangal (U),district,Nights above 30 °C,observed average a year,2016-2025,area,1.44,,,,,NOAA CPC Global Unified Temperature
+Telangana,Warangal (U),district,Nights above 30 °C,observed average a year,2016-2025,people,1.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Warangal (U),district,Nights above 30 °C,observed change across the record,1981-2025,area,-7.11,,,,,NOAA CPC Global Unified Temperature
+Telangana,Warangal (U),district,Nights above 30 °C,observed change across the record,1981-2025,people,-6.94,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Yadadri Bhongiri,district,Nights above 30 °C,observed average a year,1991-2020,area,1.7,,,,,NOAA CPC Global Unified Temperature
+Telangana,Yadadri Bhongiri,district,Nights above 30 °C,observed average a year,1991-2020,people,1.63,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Yadadri Bhongiri,district,Nights above 30 °C,observed average a year,2016-2025,area,0.64,,,,,NOAA CPC Global Unified Temperature
+Telangana,Yadadri Bhongiri,district,Nights above 30 °C,observed average a year,2016-2025,people,0.61,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Yadadri Bhongiri,district,Nights above 30 °C,observed change across the record,1981-2025,area,-2.41,,,,,NOAA CPC Global Unified Temperature
+Telangana,Yadadri Bhongiri,district,Nights above 30 °C,observed change across the record,1981-2025,people,-2.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Adilabad,district,The hottest day of the year,observed average a year,1991-2020,area,45.16,,,,,NOAA CPC Global Unified Temperature
+Telangana,Adilabad,district,The hottest day of the year,observed average a year,1991-2020,people,45.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Adilabad,district,The hottest day of the year,observed average a year,2016-2025,area,44.6,,,,,NOAA CPC Global Unified Temperature
+Telangana,Adilabad,district,The hottest day of the year,observed average a year,2016-2025,people,44.69,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Adilabad,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.49,,,,,NOAA CPC Global Unified Temperature
+Telangana,Adilabad,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.47,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Bhadradri,district,The hottest day of the year,observed average a year,1991-2020,area,43.38,,,,,NOAA CPC Global Unified Temperature
+Telangana,Bhadradri,district,The hottest day of the year,observed average a year,1991-2020,people,43.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Bhadradri,district,The hottest day of the year,observed average a year,2016-2025,area,43.2,,,,,NOAA CPC Global Unified Temperature
+Telangana,Bhadradri,district,The hottest day of the year,observed average a year,2016-2025,people,43.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Bhadradri,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.38,,,,,NOAA CPC Global Unified Temperature
+Telangana,Bhadradri,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Hydrabad,district,The hottest day of the year,observed average a year,1991-2020,area,42.52,,,,,NOAA CPC Global Unified Temperature
+Telangana,Hydrabad,district,The hottest day of the year,observed average a year,1991-2020,people,42.5,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Hydrabad,district,The hottest day of the year,observed average a year,2016-2025,area,42.17,,,,,NOAA CPC Global Unified Temperature
+Telangana,Hydrabad,district,The hottest day of the year,observed average a year,2016-2025,people,42.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Hydrabad,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.41,,,,,NOAA CPC Global Unified Temperature
+Telangana,Hydrabad,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.4,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jagtial,district,The hottest day of the year,observed average a year,1991-2020,area,44.96,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jagtial,district,The hottest day of the year,observed average a year,1991-2020,people,44.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jagtial,district,The hottest day of the year,observed average a year,2016-2025,area,44.2,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jagtial,district,The hottest day of the year,observed average a year,2016-2025,people,44.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jagtial,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.22,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jagtial,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jangaon,district,The hottest day of the year,observed average a year,1991-2020,area,43.43,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jangaon,district,The hottest day of the year,observed average a year,1991-2020,people,43.45,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jangaon,district,The hottest day of the year,observed average a year,2016-2025,area,43.15,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jangaon,district,The hottest day of the year,observed average a year,2016-2025,people,43.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jangaon,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.78,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jangaon,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.79,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jayashankar,district,The hottest day of the year,observed average a year,1991-2020,area,44.8,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jayashankar,district,The hottest day of the year,observed average a year,1991-2020,people,44.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jayashankar,district,The hottest day of the year,observed average a year,2016-2025,area,44.19,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jayashankar,district,The hottest day of the year,observed average a year,2016-2025,people,44.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jayashankar,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.32,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jayashankar,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jogulamba,district,The hottest day of the year,observed average a year,1991-2020,area,43.35,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jogulamba,district,The hottest day of the year,observed average a year,1991-2020,people,43.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jogulamba,district,The hottest day of the year,observed average a year,2016-2025,area,43.5,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jogulamba,district,The hottest day of the year,observed average a year,2016-2025,people,43.5,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Jogulamba,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.82,,,,,NOAA CPC Global Unified Temperature
+Telangana,Jogulamba,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.81,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Kamareddy,district,The hottest day of the year,observed average a year,1991-2020,area,43.57,,,,,NOAA CPC Global Unified Temperature
+Telangana,Kamareddy,district,The hottest day of the year,observed average a year,1991-2020,people,43.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Kamareddy,district,The hottest day of the year,observed average a year,2016-2025,area,43.19,,,,,NOAA CPC Global Unified Temperature
+Telangana,Kamareddy,district,The hottest day of the year,observed average a year,2016-2025,people,43.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Kamareddy,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.38,,,,,NOAA CPC Global Unified Temperature
+Telangana,Kamareddy,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Karimnagar,district,The hottest day of the year,observed average a year,1991-2020,area,44.54,,,,,NOAA CPC Global Unified Temperature
+Telangana,Karimnagar,district,The hottest day of the year,observed average a year,1991-2020,people,44.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Karimnagar,district,The hottest day of the year,observed average a year,2016-2025,area,43.85,,,,,NOAA CPC Global Unified Temperature
+Telangana,Karimnagar,district,The hottest day of the year,observed average a year,2016-2025,people,43.79,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Karimnagar,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.3,,,,,NOAA CPC Global Unified Temperature
+Telangana,Karimnagar,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Khammam,district,The hottest day of the year,observed average a year,1991-2020,area,43.59,,,,,NOAA CPC Global Unified Temperature
+Telangana,Khammam,district,The hottest day of the year,observed average a year,1991-2020,people,43.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Khammam,district,The hottest day of the year,observed average a year,2016-2025,area,43.64,,,,,NOAA CPC Global Unified Temperature
+Telangana,Khammam,district,The hottest day of the year,observed average a year,2016-2025,people,43.72,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Khammam,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.85,,,,,NOAA CPC Global Unified Temperature
+Telangana,Khammam,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.81,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Komaram Bheem,district,The hottest day of the year,observed average a year,1991-2020,area,45.47,,,,,NOAA CPC Global Unified Temperature
+Telangana,Komaram Bheem,district,The hottest day of the year,observed average a year,1991-2020,people,45.45,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Komaram Bheem,district,The hottest day of the year,observed average a year,2016-2025,area,44.69,,,,,NOAA CPC Global Unified Temperature
+Telangana,Komaram Bheem,district,The hottest day of the year,observed average a year,2016-2025,people,44.66,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Komaram Bheem,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.21,,,,,NOAA CPC Global Unified Temperature
+Telangana,Komaram Bheem,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mahabubabad,district,The hottest day of the year,observed average a year,1991-2020,area,43.21,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mahabubabad,district,The hottest day of the year,observed average a year,1991-2020,people,43.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mahabubabad,district,The hottest day of the year,observed average a year,2016-2025,area,43.42,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mahabubabad,district,The hottest day of the year,observed average a year,2016-2025,people,43.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mahabubabad,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.59,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mahabubabad,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mahabubnagar,district,The hottest day of the year,observed average a year,1991-2020,area,42.51,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mahabubnagar,district,The hottest day of the year,observed average a year,1991-2020,people,42.49,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mahabubnagar,district,The hottest day of the year,observed average a year,2016-2025,area,42.66,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mahabubnagar,district,The hottest day of the year,observed average a year,2016-2025,people,42.65,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mahabubnagar,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.41,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mahabubnagar,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.41,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mancherial,district,The hottest day of the year,observed average a year,1991-2020,area,45.48,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mancherial,district,The hottest day of the year,observed average a year,1991-2020,people,45.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mancherial,district,The hottest day of the year,observed average a year,2016-2025,area,44.68,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mancherial,district,The hottest day of the year,observed average a year,2016-2025,people,44.62,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mancherial,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.36,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mancherial,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Medak,district,The hottest day of the year,observed average a year,1991-2020,area,43.15,,,,,NOAA CPC Global Unified Temperature
+Telangana,Medak,district,The hottest day of the year,observed average a year,1991-2020,people,43.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Medak,district,The hottest day of the year,observed average a year,2016-2025,area,42.68,,,,,NOAA CPC Global Unified Temperature
+Telangana,Medak,district,The hottest day of the year,observed average a year,2016-2025,people,42.68,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Medak,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.55,,,,,NOAA CPC Global Unified Temperature
+Telangana,Medak,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Medchal,district,The hottest day of the year,observed average a year,1991-2020,area,42.87,,,,,NOAA CPC Global Unified Temperature
+Telangana,Medchal,district,The hottest day of the year,observed average a year,1991-2020,people,42.83,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Medchal,district,The hottest day of the year,observed average a year,2016-2025,area,42.44,,,,,NOAA CPC Global Unified Temperature
+Telangana,Medchal,district,The hottest day of the year,observed average a year,2016-2025,people,42.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Medchal,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.52,,,,,NOAA CPC Global Unified Temperature
+Telangana,Medchal,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.46,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mulugu,district,The hottest day of the year,observed average a year,1991-2020,area,44.18,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mulugu,district,The hottest day of the year,observed average a year,1991-2020,people,44.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mulugu,district,The hottest day of the year,observed average a year,2016-2025,area,43.88,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mulugu,district,The hottest day of the year,observed average a year,2016-2025,people,43.85,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Mulugu,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.83,,,,,NOAA CPC Global Unified Temperature
+Telangana,Mulugu,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.87,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nagarkurnool,district,The hottest day of the year,observed average a year,1991-2020,area,42.23,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nagarkurnool,district,The hottest day of the year,observed average a year,1991-2020,people,42.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nagarkurnool,district,The hottest day of the year,observed average a year,2016-2025,area,42.45,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nagarkurnool,district,The hottest day of the year,observed average a year,2016-2025,people,42.61,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nagarkurnool,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.59,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nagarkurnool,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nalgonda,district,The hottest day of the year,observed average a year,1991-2020,area,43.03,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nalgonda,district,The hottest day of the year,observed average a year,1991-2020,people,43.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nalgonda,district,The hottest day of the year,observed average a year,2016-2025,area,43.51,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nalgonda,district,The hottest day of the year,observed average a year,2016-2025,people,43.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nalgonda,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.2,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nalgonda,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Narayanpet,district,The hottest day of the year,observed average a year,1991-2020,area,42.77,,,,,NOAA CPC Global Unified Temperature
+Telangana,Narayanpet,district,The hottest day of the year,observed average a year,1991-2020,people,42.73,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Narayanpet,district,The hottest day of the year,observed average a year,2016-2025,area,42.96,,,,,NOAA CPC Global Unified Temperature
+Telangana,Narayanpet,district,The hottest day of the year,observed average a year,2016-2025,people,42.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Narayanpet,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.41,,,,,NOAA CPC Global Unified Temperature
+Telangana,Narayanpet,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nirmal,district,The hottest day of the year,observed average a year,1991-2020,area,44.74,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nirmal,district,The hottest day of the year,observed average a year,1991-2020,people,44.63,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nirmal,district,The hottest day of the year,observed average a year,2016-2025,area,44.25,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nirmal,district,The hottest day of the year,observed average a year,2016-2025,people,44.21,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nirmal,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.62,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nirmal,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nizamabad,district,The hottest day of the year,observed average a year,1991-2020,area,44.62,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nizamabad,district,The hottest day of the year,observed average a year,1991-2020,people,44.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nizamabad,district,The hottest day of the year,observed average a year,2016-2025,area,44.2,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nizamabad,district,The hottest day of the year,observed average a year,2016-2025,people,44.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Nizamabad,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.48,,,,,NOAA CPC Global Unified Temperature
+Telangana,Nizamabad,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Peddapalli,district,The hottest day of the year,observed average a year,1991-2020,area,45.3,,,,,NOAA CPC Global Unified Temperature
+Telangana,Peddapalli,district,The hottest day of the year,observed average a year,1991-2020,people,45.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Peddapalli,district,The hottest day of the year,observed average a year,2016-2025,area,44.51,,,,,NOAA CPC Global Unified Temperature
+Telangana,Peddapalli,district,The hottest day of the year,observed average a year,2016-2025,people,44.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Peddapalli,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.38,,,,,NOAA CPC Global Unified Temperature
+Telangana,Peddapalli,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.4,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Rajanna Sircilla,district,The hottest day of the year,observed average a year,1991-2020,area,44.06,,,,,NOAA CPC Global Unified Temperature
+Telangana,Rajanna Sircilla,district,The hottest day of the year,observed average a year,1991-2020,people,43.97,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Rajanna Sircilla,district,The hottest day of the year,observed average a year,2016-2025,area,43.39,,,,,NOAA CPC Global Unified Temperature
+Telangana,Rajanna Sircilla,district,The hottest day of the year,observed average a year,2016-2025,people,43.31,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Rajanna Sircilla,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.94,,,,,NOAA CPC Global Unified Temperature
+Telangana,Rajanna Sircilla,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.89,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Rangareddy,district,The hottest day of the year,observed average a year,1991-2020,area,42.49,,,,,NOAA CPC Global Unified Temperature
+Telangana,Rangareddy,district,The hottest day of the year,observed average a year,1991-2020,people,42.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Rangareddy,district,The hottest day of the year,observed average a year,2016-2025,area,42.29,,,,,NOAA CPC Global Unified Temperature
+Telangana,Rangareddy,district,The hottest day of the year,observed average a year,2016-2025,people,42.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Rangareddy,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.38,,,,,NOAA CPC Global Unified Temperature
+Telangana,Rangareddy,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Sangareddy,district,The hottest day of the year,observed average a year,1991-2020,area,42.74,,,,,NOAA CPC Global Unified Temperature
+Telangana,Sangareddy,district,The hottest day of the year,observed average a year,1991-2020,people,42.74,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Sangareddy,district,The hottest day of the year,observed average a year,2016-2025,area,42.38,,,,,NOAA CPC Global Unified Temperature
+Telangana,Sangareddy,district,The hottest day of the year,observed average a year,2016-2025,people,42.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Sangareddy,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.51,,,,,NOAA CPC Global Unified Temperature
+Telangana,Sangareddy,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Siddipet,district,The hottest day of the year,observed average a year,1991-2020,area,43.52,,,,,NOAA CPC Global Unified Temperature
+Telangana,Siddipet,district,The hottest day of the year,observed average a year,1991-2020,people,43.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Siddipet,district,The hottest day of the year,observed average a year,2016-2025,area,42.95,,,,,NOAA CPC Global Unified Temperature
+Telangana,Siddipet,district,The hottest day of the year,observed average a year,2016-2025,people,42.97,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Siddipet,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.82,,,,,NOAA CPC Global Unified Temperature
+Telangana,Siddipet,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.82,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Suryapet,district,The hottest day of the year,observed average a year,1991-2020,area,43.07,,,,,NOAA CPC Global Unified Temperature
+Telangana,Suryapet,district,The hottest day of the year,observed average a year,1991-2020,people,43.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Suryapet,district,The hottest day of the year,observed average a year,2016-2025,area,43.69,,,,,NOAA CPC Global Unified Temperature
+Telangana,Suryapet,district,The hottest day of the year,observed average a year,2016-2025,people,43.69,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Suryapet,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.5,,,,,NOAA CPC Global Unified Temperature
+Telangana,Suryapet,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Vikarabad,district,The hottest day of the year,observed average a year,1991-2020,area,42.31,,,,,NOAA CPC Global Unified Temperature
+Telangana,Vikarabad,district,The hottest day of the year,observed average a year,1991-2020,people,42.31,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Vikarabad,district,The hottest day of the year,observed average a year,2016-2025,area,42.27,,,,,NOAA CPC Global Unified Temperature
+Telangana,Vikarabad,district,The hottest day of the year,observed average a year,2016-2025,people,42.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Vikarabad,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.44,,,,,NOAA CPC Global Unified Temperature
+Telangana,Vikarabad,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Wanaparthy,district,The hottest day of the year,observed average a year,1991-2020,area,43.05,,,,,NOAA CPC Global Unified Temperature
+Telangana,Wanaparthy,district,The hottest day of the year,observed average a year,1991-2020,people,43.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Wanaparthy,district,The hottest day of the year,observed average a year,2016-2025,area,43.19,,,,,NOAA CPC Global Unified Temperature
+Telangana,Wanaparthy,district,The hottest day of the year,observed average a year,2016-2025,people,43.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Wanaparthy,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.72,,,,,NOAA CPC Global Unified Temperature
+Telangana,Wanaparthy,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.69,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Warangal (R),district,The hottest day of the year,observed average a year,1991-2020,area,43.67,,,,,NOAA CPC Global Unified Temperature
+Telangana,Warangal (R),district,The hottest day of the year,observed average a year,1991-2020,people,43.66,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Warangal (R),district,The hottest day of the year,observed average a year,2016-2025,area,43.52,,,,,NOAA CPC Global Unified Temperature
+Telangana,Warangal (R),district,The hottest day of the year,observed average a year,2016-2025,people,43.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Warangal (R),district,The hottest day of the year,observed change across the record,1981-2025,area,-1.2,,,,,NOAA CPC Global Unified Temperature
+Telangana,Warangal (R),district,The hottest day of the year,observed change across the record,1981-2025,people,-1.22,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Warangal (U),district,The hottest day of the year,observed average a year,1991-2020,area,43.83,,,,,NOAA CPC Global Unified Temperature
+Telangana,Warangal (U),district,The hottest day of the year,observed average a year,1991-2020,people,43.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Warangal (U),district,The hottest day of the year,observed average a year,2016-2025,area,43.51,,,,,NOAA CPC Global Unified Temperature
+Telangana,Warangal (U),district,The hottest day of the year,observed average a year,2016-2025,people,43.5,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Warangal (U),district,The hottest day of the year,observed change across the record,1981-2025,area,-1.17,,,,,NOAA CPC Global Unified Temperature
+Telangana,Warangal (U),district,The hottest day of the year,observed change across the record,1981-2025,people,-1.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Yadadri Bhongiri,district,The hottest day of the year,observed average a year,1991-2020,area,43.01,,,,,NOAA CPC Global Unified Temperature
+Telangana,Yadadri Bhongiri,district,The hottest day of the year,observed average a year,1991-2020,people,42.99,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Yadadri Bhongiri,district,The hottest day of the year,observed average a year,2016-2025,area,42.94,,,,,NOAA CPC Global Unified Temperature
+Telangana,Yadadri Bhongiri,district,The hottest day of the year,observed average a year,2016-2025,people,42.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Yadadri Bhongiri,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.6,,,,,NOAA CPC Global Unified Temperature
+Telangana,Yadadri Bhongiri,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.58,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020

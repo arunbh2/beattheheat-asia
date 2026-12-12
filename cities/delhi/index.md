@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Delhi: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/delhi/
-updated: 2026-12-11
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -271,8 +271,6 @@ Listing does not imply partnership, affiliation or endorsement.
 ## The national picture
 
 Plans and law, warnings, rules for heat at work, cooling, money and other cities in India: [the India country snapshot](https://beattheheat.asia/countries/india/).
-
-**Open heat opportunities connected to Delhi:** [CEEW request for proposals: insurance broker for a heat insurance pilot in Delhi and Amravati](https://beattheheat.asia/opportunities/opp-ceew-incris-heat-insurance-broker-2026/) (Council on Energy, Environment and Water (CEEW); 11 December 2026, 23:59 IST · 6 hours left). [Heat Opportunities](https://beattheheat.asia/opportunities/?city=delhi)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 

@@ -178,6 +178,42 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 - [Philippines: company giving (CSR) and heat](https://beattheheat.asia/print/csr-ph/index.md)
 - [Sri Lanka: company giving (CSR) and heat](https://beattheheat.asia/print/csr-lk/index.md)
 - [Thailand: company giving (CSR) and heat](https://beattheheat.asia/print/csr-th/index.md)
+- [Andaman & Nicobar: the hot season on two pages](https://beattheheat.asia/print/atlas-india-andaman-nicobar/index.md)
+- [Andhra Pradesh: the hot season on two pages](https://beattheheat.asia/print/atlas-india-andhra-pradesh/index.md)
+- [Arunachal Pradesh: the hot season on two pages](https://beattheheat.asia/print/atlas-india-arunachal-pradesh/index.md)
+- [Assam: the hot season on two pages](https://beattheheat.asia/print/atlas-india-assam/index.md)
+- [Bihar: the hot season on two pages](https://beattheheat.asia/print/atlas-india-bihar/index.md)
+- [Chandigarh: the hot season on two pages](https://beattheheat.asia/print/atlas-india-chandigarh/index.md)
+- [Chhattisgarh: the hot season on two pages](https://beattheheat.asia/print/atlas-india-chhattisgarh/index.md)
+- [Dadra and Nagar Haveli and Daman and Diu: the hot season on two pages](https://beattheheat.asia/print/atlas-india-dadra-and-nagar-haveli-and-daman-and-diu/index.md)
+- [Delhi: the hot season on two pages](https://beattheheat.asia/print/atlas-india-delhi/index.md)
+- [Goa: the hot season on two pages](https://beattheheat.asia/print/atlas-india-goa/index.md)
+- [Gujarat: the hot season on two pages](https://beattheheat.asia/print/atlas-india-gujarat/index.md)
+- [Haryana: the hot season on two pages](https://beattheheat.asia/print/atlas-india-haryana/index.md)
+- [Himachal Pradesh: the hot season on two pages](https://beattheheat.asia/print/atlas-india-himachal-pradesh/index.md)
+- [Jammu & Kashmir: the hot season on two pages](https://beattheheat.asia/print/atlas-india-jammu-kashmir/index.md)
+- [Jharkhand: the hot season on two pages](https://beattheheat.asia/print/atlas-india-jharkhand/index.md)
+- [Karnataka: the hot season on two pages](https://beattheheat.asia/print/atlas-india-karnataka/index.md)
+- [Kerala: the hot season on two pages](https://beattheheat.asia/print/atlas-india-kerala/index.md)
+- [Ladakh: the hot season on two pages](https://beattheheat.asia/print/atlas-india-ladakh/index.md)
+- [Lakshadweep: the hot season on two pages](https://beattheheat.asia/print/atlas-india-lakshadweep/index.md)
+- [Madhya Pradesh: the hot season on two pages](https://beattheheat.asia/print/atlas-india-madhya-pradesh/index.md)
+- [Maharashtra: the hot season on two pages](https://beattheheat.asia/print/atlas-india-maharashtra/index.md)
+- [Manipur: the hot season on two pages](https://beattheheat.asia/print/atlas-india-manipur/index.md)
+- [Meghalaya: the hot season on two pages](https://beattheheat.asia/print/atlas-india-meghalaya/index.md)
+- [Mizoram: the hot season on two pages](https://beattheheat.asia/print/atlas-india-mizoram/index.md)
+- [Nagaland: the hot season on two pages](https://beattheheat.asia/print/atlas-india-nagaland/index.md)
+- [Odisha: the hot season on two pages](https://beattheheat.asia/print/atlas-india-odisha/index.md)
+- [Puducherry: the hot season on two pages](https://beattheheat.asia/print/atlas-india-puducherry/index.md)
+- [Punjab: the hot season on two pages](https://beattheheat.asia/print/atlas-india-punjab/index.md)
+- [Rajasthan: the hot season on two pages](https://beattheheat.asia/print/atlas-india-rajasthan/index.md)
+- [Sikkim: the hot season on two pages](https://beattheheat.asia/print/atlas-india-sikkim/index.md)
+- [Tamil Nadu: the hot season on two pages](https://beattheheat.asia/print/atlas-india-tamil-nadu/index.md)
+- [Telangana: the hot season on two pages](https://beattheheat.asia/print/atlas-india-telangana/index.md)
+- [Tripura: the hot season on two pages](https://beattheheat.asia/print/atlas-india-tripura/index.md)
+- [Uttar Pradesh: the hot season on two pages](https://beattheheat.asia/print/atlas-india-uttar-pradesh/index.md)
+- [Uttarakhand: the hot season on two pages](https://beattheheat.asia/print/atlas-india-uttarakhand/index.md)
+- [West Bengal: the hot season on two pages](https://beattheheat.asia/print/atlas-india-west-bengal/index.md)
 
 ## Heat Tool Finder
 
@@ -195,9 +231,9 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 
 ## Everything the site covers: the evidence
 
-- [2,810 sources](https://beattheheat.asia/sources/index.md): cited, every one listed
+- [2,794 sources](https://beattheheat.asia/sources/index.md): cited, every one listed
 - [200 studies graded](https://beattheheat.asia/evidence-map/index.md): cycle by cycle, on the evidence map
-- [62 learning questions](https://beattheheat.asia/evidence-map/index.md): nobody has answered yet
+- [63 learning questions](https://beattheheat.asia/evidence-map/index.md): nobody has answered yet
 - [397 report references](https://beattheheat.asia/lancet-countdown-2026/index.md): the Lancet Countdown 2026, in plain language
 - [206 news headlines](https://beattheheat.asia/news/index.md): and 71 articles studied for how heat is reported
 
@@ -227,6 +263,7 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 - [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/index.md): What makes advice to stop working possible to follow; first published 2026-11-27
 - [The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/index.md): How heat and humidity together limit the body’s ability to cool, with  cities’ latest weather; first published 2026-11-27
 - [Heat futures: 2035–2050](https://beattheheat.asia/heat-futures/index.md): Projected hot days and nights near  cities, beside who could be protected; first published 2026-11-27
+- [India's heat, district by district](https://beattheheat.asia/atlas/india/index.md): Hot days and nights since 1979, with who lives there; first published 2026-12-12
 - [El Niño and heat in Asia](https://beattheheat.asia/el-nino/index.md): How a Pacific pattern can shift heat and rain across Asia, and how to read the outlook; first published 2026-11-19
 - [Who shares the heat](https://beattheheat.asia/shared-heat/index.md): How a hot day ties lives together, and what makes protection last: one market through a season; first published 2026-11-19
 - [Living Knowledge](https://beattheheat.asia/living-knowledge/index.md): Local and traditional practices for living with heat, with evidence and limits; first published 2026-11-28

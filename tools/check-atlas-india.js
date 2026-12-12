@@ -128,7 +128,9 @@ if (ex(DIR + "/observed")) (function observed() {
   fs.readdirSync(path.join(ROOT, DIR, "observed")).filter((f) => f.endsWith(".json")).forEach((f) => {
     const O = rd(`${DIR}/observed/${f}`);
     Object.entries(O.validation || {}).forEach(([ind, v]) => {
-      const again = A.validate(v.series.cand, v.series.ref, v.hits, v.stationScores);
+      // stored nulls are missing years: back to NaN, as observed.js passes them (isFinite(null) is true in JavaScript)
+      const nan = (a) => a.map((x) => (x == null ? NaN : x));
+      const again = A.validate(nan(v.series.cand), nan(v.series.ref), v.hits, v.stationScores);
       if (again.pass !== v.pass) fail(`observed ${f}: ${ind}: the stored verdict (${v.pass}) differs from the rules (${again.pass}). Rerun observed.py; never edit a verdict.`);
       if (!v.pass && O.districts && O.districts.some((d) => d[ind] && d[ind].value != null)) fail(`observed ${f}: ${ind} failed validation but district values are published`);
     });
@@ -137,8 +139,91 @@ if (ex(DIR + "/observed")) (function observed() {
 
 for (const p of ["data/static/atlas-india"]) if (ex(p)) fs.readdirSync(path.join(ROOT, p)).forEach((f) => { const n = fs.statSync(path.join(ROOT, p, f)).size; if (n > A.RULES.budgets.openDataFile) fail(`open data: ${p}/${f} is ${(n / 1024).toFixed(1)} KB (each file under 100 KB)`); });
 
-// pages: delegated to a second block that grows with Phase 4 (see below)
-try { require(path.join(ROOT, "tools", "check-atlas-india-pages.js"))(fail, pass); } catch (e) { if (e.code !== "MODULE_NOT_FOUND" || !/check-atlas-india-pages/.test(e.message)) throw e; }
+// ---- 3. Pages, once built (Phase 4) ---------------------------------------------------------------------------------
+if (ex("atlas/india/index.html")) (function pages() {
+  const B = require(path.join(ROOT, "tools", "build-atlas-india.js")), T = require(path.join(ROOT, "tools", "atlas-india-text.js"));
+  const L = B.load(); if (!L) return fail("pages: atlas/india/ exists but data/atlas-india/observed/ does not; rebuild with node tools/build-static.js");
+  if (L.fixture) fail("pages: built from a development fixture (data/atlas-india/*/... \"fixture\": true); rerun observed.js and ensemble.js");
+  const html = (p) => fs.readFileSync(path.join(ROOT, p), "utf8"), text = (h) => h.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, "").replace(/<[^>]+>/g, " ").replace(/&[a-z]+;/g, " ");
+  const hap = new Set(rd("research/india-hap-archive/India_HAP_Combined_Verified.json").map((r) => r.id)), eq = new Set((rd("data/site/hap-equity-review.json").plans || []).map((x) => x.id));
+  const NO = /\b(worst|best|ranks?|ranked|ranking|top \d+|tercile|hotspots?|most vulnerable|index score)\b|\b(should|must)\b|\u2014/i;
+  const one = (p, needs) => {
+    if (!ex(p)) return fail(`pages: ${p} is missing; rebuild with node tools/build-static.js`);
+    const h = html(p), t = text(h);
+    for (const id of needs) if (!h.includes(`id="${id}"`)) fail(`pages: ${p} has no #${id} section (method and limits stay on every page)`);
+    if (!t.includes(T.INDICATIVE)) fail(`pages: ${p} lacks the indicative boundaries note`);
+    const m = T.LIMITS.reduce((a, l) => a.split(l).join(" "), t).match(NO); if (m) fail(`pages: ${p} says "${m[0]}" (no ranking, no ordered lists, no should, must or em dash in the site's voice)`);
+    if (!/<table/.test(h)) fail(`pages: ${p} has no table; the figures work without JavaScript`);
+    if (h.includes("data-iha-controls") && !h.includes("data-iha-controls hidden")) fail(`pages: ${p}: the map controls show before the script runs`);
+    (h.match(/heat-action-plans\/india\/#review-([a-z0-9_-]+)/gi) || []).forEach((a) => { const id = a.split("#review-")[1]; if (!eq.has(id)) fail(`pages: ${p} links the equity review of ${id}, which has none`); });
+    (h.match(/heat-action-plans\/india\/#(?!review-)([A-Za-z0-9_-]+)/g) || []).forEach((a) => { const id = a.split("#")[1]; if (!hap.has(id)) fail(`pages: ${p} links plan ${id}, not in the archive`); });
+    return h;
+  };
+  one("atlas/india/index.html", ["map", "states", "check", "method", "limits", "sources", "open-question"]);
+  const mj = "atlas/india/map.json"; if (!ex(mj)) fail("pages: atlas/india/map.json is missing"); else if (zlib.gzipSync(fs.readFileSync(path.join(ROOT, mj))).length > 61440) fail("pages: map.json is over 60 KB gzipped");
+  let shown = 0, held = 0;
+  L.states.forEach((S) => {
+    const p = `atlas/india/${S.st.id}/index.html`, h = one(p, ["map", "tables", "check", "plans", "method", "limits"]); if (!h) return;
+    if (!ex(`atlas/india/${S.st.id}/districts.csv`)) fail(`pages: atlas/india/${S.st.id}/districts.csv is missing`);
+    if (!ex(`print/atlas-india-${S.st.id}/index.html`)) fail(`pages: the two-page sheet print/atlas-india-${S.st.id}/ is missing`);
+    // a figure is on the page exactly when its check passed, and it is the stored figure
+    const obsD = S.O && S.O.unit.unit === "district";
+    (obsD || (S.P && S.P.unit.unit !== "state") ? S.st.districts : [{ id: null }]).forEach((d) => A.IND.forEach((ind) => {
+      const o = B.obsOf(S, d.id, ind), row = (h.match(new RegExp(`<tr id="${d.id ? "d-" + d.id : "d-state"}">[\\s\\S]*?</tr>`, "g")) || []);
+      if (!row.length) return fail(`pages: ${p} has no row for ${d.id || "the state"}`);
+      if (o && o.normal != null) { shown++; if (!row.some((r) => r.includes(T.fig(o.normal, ind)))) fail(`pages: ${p}: ${d.id || S.st.id} ${ind}: the stored figure ${T.fig(o.normal, ind)} is not on the page`); }
+      else held++;
+    }));
+    Object.entries((S.O && S.O.validation) || {}).forEach(([ind, v]) => { if (!v.pass && obsD && S.O.districts.some((d) => d[ind] && d[ind].value != null)) fail(`pages: ${S.st.id} ${ind} failed the check but carries figures`); });
+  });
+  pass(`pages: ${L.states.length + 1} pages, ${shown} figures shown, ${held} held back`);
+  // the city panels
+  Object.entries(T.CITY.cities).forEach(([c, at]) => { const f = `cities/${c}/index.html`; if (!ex(f)) return; const h = html(f);
+    if (!h.includes("<!--iha-->")) fail(`pages: ${f} has no district panel (tools/build-atlas-india.js context())`);
+    else if (!h.includes(`/atlas/india/${at.state}/?district=${at.district}#map`)) fail(`pages: ${f}: the panel does not open ${at.district} on the ${at.state} map`); });
+  // llms-full.txt carries the atlas words
+  if (ex("llms-full.txt") && !html("llms-full.txt").includes(`## ${T.TITLE}`)) fail("pages: llms-full.txt has no atlas section (tools/atlas-india-text.js llms())");
+})();
+
+// ---- 4. Who lives there and the two fixed lines (Phase 5) -----------------------------------------------------------
+(function conditions() {
+  // the overlap rule on fixed cases: both lines met, each line just missed, and a district missing from one record
+  const O = A.RULES.overlap;
+  if (O.hotDaysRiseAtLeast !== 5 || O.waterOnPremisesBelowPct !== 50) fail("overlap: the owner fixed the lines at a rise of at least 5 days a year and fewer than 50% of households with water on premises (12 December 2026)");
+  if (A.overlap({ hotRise: 5, waterPct: 49.9 }).meets !== true) fail("overlap: a rise of 5 days and 49.9% with water on premises did not meet both lines");
+  if (A.overlap({ hotRise: 4.9, waterPct: 10 }).meets !== false) fail("overlap: a rise of 4.9 days met the heat line (at least 5)");
+  if (A.overlap({ hotRise: 20, waterPct: 50 }).meets !== false) fail("overlap: exactly 50% with water on premises met the water line (fewer than 50%)");
+  if (A.overlap({ hotRise: NaN, waterPct: 10 }).meets !== null) fail("overlap: a district missing from the heat record was placed on one side of the line");
+  const f = "data/atlas-india/conditions.json"; if (!ex(f)) return pass("conditions: rules ok; conditions.json not written yet (research/2026-12/india-heat-atlas/conditions.py)");
+  const C = rd(f), B = require(path.join(ROOT, "tools", "build-atlas-india.js")), T = require(path.join(ROOT, "tools", "atlas-india-text.js")), G = require(path.join(ROOT, "tools", "source-gate.js"));
+  if (C.year !== 2011) fail(`conditions: year ${C.year}; the figures are Census 2011 and say so`);
+  Object.entries(C.sources || {}).forEach(([k, id]) => { if (!G.get(id)) fail(`conditions: ${k} names source ${id}, which is not staged in data/inbox/2026-12-india-heat-atlas/`); });
+  let n = 0;
+  Object.entries(C.states).forEach(([st, ds]) => Object.entries(ds).forEach(([d, v]) => Object.keys(B.CKEY).forEach((k) => { const x = v[B.CKEY[k]]; if (x == null) return; n++;
+    if (!(x >= 0 && x <= 100)) fail(`conditions: ${st}/${d} ${k} is ${x}, not a percentage`); })));
+  const shownKeys = B.condShown();
+  Object.keys(T.COND).forEach((k) => { if (!shownKeys.includes(k) && G.passed(T.COND[k].src)) fail(`conditions: ${k} passed its source check but is not shown`); });
+  const L = B.load(); if (!L || !ex("atlas/india/index.html")) return pass(`conditions: ${n} figures; pages not built yet`);
+  let rows = 0, meets = 0;
+  L.states.forEach((S) => {
+    const p = `atlas/india/${S.st.id}/index.html`; if (!ex(p)) return; const h = fs.readFileSync(path.join(ROOT, p), "utf8");
+    if (!S.C || !shownKeys.length) { if (h.includes('id="conditions"')) fail(`conditions: ${p} shows conditions whose sources have not passed the check`); return; }
+    for (const id of ["conditions", "overlap"]) if (!h.includes(`id="${id}"`)) fail(`conditions: ${p} has no #${id} section`);
+    shownKeys.forEach((k) => { if (!h.includes(T.COND[k].not)) fail(`conditions: ${p} shows ${k} without what it is not a sign of`); });
+    if (!h.includes(T.OVERLAP.not)) fail(`conditions: ${p}: the overlap view lacks "${T.W.overlapLimit}"`);
+    const list = [];
+    S.st.districts.forEach((d) => {
+      const m = h.match(new RegExp(`<tr id="c-${d.id}">([\\s\\S]*?)</tr>`)); if (!m) return fail(`conditions: ${p} has no row for ${d.name}`); rows++;
+      shownKeys.forEach((k) => { const x = B.condOf(S, d.id, k); if (x != null && !m[1].includes(`${(+x).toFixed(1)}%`)) fail(`conditions: ${p} ${d.name} ${k}: ${x} is not in its row`); });
+      const r = B.overlapOf(S, d.id); if (r && r.meets) { meets++; list.push(d.name); if (!m[1].includes(T.OVERLAP.meets)) fail(`conditions: ${p} ${d.name} meets both lines but its row does not say so`); }
+      else if (r && m[1].includes(T.OVERLAP.meets)) fail(`conditions: ${p} ${d.name} is marked as meeting both lines but does not`);
+    });
+    const said = (h.match(/Meets both lines<\/b>, in alphabetical order: (.*?)\.<\/p>/) || [, ""])[1].replace(/<[^>]+>/g, "").split(", ").filter(Boolean);
+    const want = list.slice().sort((a, b) => a.localeCompare(b));
+    if (said.join("|") !== want.join("|")) fail(`conditions: ${p}: the list meeting both lines reads "${said.join(", ")}", expected "${want.join(", ")}" in alphabetical order`);
+  });
+  pass(`conditions: ${n} figures, ${rows} district rows, ${meets} districts meeting both fixed lines`);
+})();
 
 if (fails.length) { console.error("check-atlas-india: " + fails.length + " problem(s)\n  - " + fails.join("\n  - ")); process.exit(1); }
 console.log("check-atlas-india: ok (" + ok.join("; ") + ")");

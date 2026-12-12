@@ -1,0 +1,11 @@
+state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+Bihar,Bihar (state),state,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,4.69,,,,,NOAA CPC Global Unified Temperature
+Bihar,Bihar (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,3.57,,,,,NOAA CPC Global Unified Temperature
+Bihar,Bihar (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,3.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Bihar,Bihar (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.94,,,,,NOAA CPC Global Unified Temperature
+Bihar,Bihar (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Bihar,Bihar (state),state,The hottest day of the year,observed average a year,1991-2020,area,41.79,,,,,NOAA CPC Global Unified Temperature
+Bihar,Bihar (state),state,The hottest day of the year,observed average a year,2016-2025,area,41.44,,,,,NOAA CPC Global Unified Temperature
+Bihar,Bihar (state),state,The hottest day of the year,observed average a year,2016-2025,people,41.31,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Bihar,Bihar (state),state,The hottest day of the year,observed change across the record,1981-2025,area,0.14,,,,,NOAA CPC Global Unified Temperature
+Bihar,Bihar (state),state,The hottest day of the year,observed change across the record,1981-2025,people,0.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020

@@ -1,0 +1,1262 @@
+[
+ {
+  "state": "andaman-nicobar",
+  "ind": "hot40",
+  "pass": false,
+  "held": "too-few-years",
+  "years": 0
+ },
+ {
+  "state": "andaman-nicobar",
+  "ind": "night26",
+  "pass": false,
+  "held": "too-few-years",
+  "years": 0
+ },
+ {
+  "state": "andaman-nicobar",
+  "ind": "night30",
+  "pass": false,
+  "held": "too-few-years",
+  "years": 0
+ },
+ {
+  "state": "andaman-nicobar",
+  "ind": "run",
+  "pass": false,
+  "held": "too-few-years",
+  "years": 0
+ },
+ {
+  "state": "andaman-nicobar",
+  "ind": "hottest",
+  "pass": false,
+  "held": "too-few-years",
+  "years": 0
+ },
+ {
+  "state": "andhra-pradesh",
+  "ind": "hot40",
+  "pass": false,
+  "held": "hit-rate",
+  "years": 43
+ },
+ {
+  "state": "andhra-pradesh",
+  "ind": "night26",
+  "pass": false,
+  "held": "bias",
+  "years": 43
+ },
+ {
+  "state": "andhra-pradesh",
+  "ind": "night30",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "andhra-pradesh",
+  "ind": "run",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "andhra-pradesh",
+  "ind": "hottest",
+  "pass": false,
+  "held": "correlation",
+  "years": 43
+ },
+ {
+  "state": "arunachal-pradesh",
+  "ind": "hot40",
+  "pass": false,
+  "held": "too-few-years",
+  "years": 0
+ },
+ {
+  "state": "arunachal-pradesh",
+  "ind": "night26",
+  "pass": false,
+  "held": "too-few-years",
+  "years": 0
+ },
+ {
+  "state": "arunachal-pradesh",
+  "ind": "night30",
+  "pass": false,
+  "held": "too-few-years",
+  "years": 0
+ },
+ {
+  "state": "arunachal-pradesh",
+  "ind": "run",
+  "pass": false,
+  "held": "too-few-years",
+  "years": 0
+ },
+ {
+  "state": "arunachal-pradesh",
+  "ind": "hottest",
+  "pass": false,
+  "held": "too-few-years",
+  "years": 0
+ },
+ {
+  "state": "assam",
+  "ind": "hot40",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "assam",
+  "ind": "night26",
+  "pass": false,
+  "held": "bias, correlation",
+  "years": 43
+ },
+ {
+  "state": "assam",
+  "ind": "night30",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "assam",
+  "ind": "run",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "assam",
+  "ind": "hottest",
+  "pass": false,
+  "held": "correlation",
+  "years": 43
+ },
+ {
+  "state": "bihar",
+  "ind": "hot40",
+  "pass": false,
+  "held": "hit-rate",
+  "years": 43
+ },
+ {
+  "state": "bihar",
+  "ind": "night26",
+  "pass": false,
+  "held": "bias",
+  "years": 43
+ },
+ {
+  "state": "bihar",
+  "ind": "night30",
+  "pass": false,
+  "held": "correlation",
+  "years": 43
+ },
+ {
+  "state": "bihar",
+  "ind": "run",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "bihar",
+  "ind": "hottest",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "chandigarh",
+  "ind": "hot40",
+  "pass": false,
+  "held": "bias",
+  "years": 43
+ },
+ {
+  "state": "chandigarh",
+  "ind": "night26",
+  "pass": false,
+  "held": "bias, correlation",
+  "years": 43
+ },
+ {
+  "state": "chandigarh",
+  "ind": "night30",
+  "pass": false,
+  "held": "correlation",
+  "years": 43
+ },
+ {
+  "state": "chandigarh",
+  "ind": "run",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "chandigarh",
+  "ind": "hottest",
+  "pass": false,
+  "held": "correlation",
+  "years": 43
+ },
+ {
+  "state": "chhattisgarh",
+  "ind": "hot40",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "chhattisgarh",
+  "ind": "night26",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "chhattisgarh",
+  "ind": "night30",
+  "pass": false,
+  "held": "correlation",
+  "years": 43
+ },
+ {
+  "state": "chhattisgarh",
+  "ind": "run",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "chhattisgarh",
+  "ind": "hottest",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "dadra-and-nagar-haveli-and-daman-and-diu",
+  "ind": "hot40",
+  "pass": false,
+  "held": "correlation",
+  "years": 43
+ },
+ {
+  "state": "dadra-and-nagar-haveli-and-daman-and-diu",
+  "ind": "night26",
+  "pass": false,
+  "held": "bias, correlation",
+  "years": 43
+ },
+ {
+  "state": "dadra-and-nagar-haveli-and-daman-and-diu",
+  "ind": "night30",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "dadra-and-nagar-haveli-and-daman-and-diu",
+  "ind": "run",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "dadra-and-nagar-haveli-and-daman-and-diu",
+  "ind": "hottest",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "delhi",
+  "ind": "hot40",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "delhi",
+  "ind": "night26",
+  "pass": false,
+  "held": "bias, correlation",
+  "years": 43
+ },
+ {
+  "state": "delhi",
+  "ind": "night30",
+  "pass": false,
+  "held": "bias",
+  "years": 43
+ },
+ {
+  "state": "delhi",
+  "ind": "run",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "delhi",
+  "ind": "hottest",
+  "pass": false,
+  "held": "correlation",
+  "years": 43
+ },
+ {
+  "state": "goa",
+  "ind": "hot40",
+  "pass": false,
+  "held": "too-few-years",
+  "years": 0
+ },
+ {
+  "state": "goa",
+  "ind": "night26",
+  "pass": false,
+  "held": "too-few-years",
+  "years": 0
+ },
+ {
+  "state": "goa",
+  "ind": "night30",
+  "pass": false,
+  "held": "too-few-years",
+  "years": 0
+ },
+ {
+  "state": "goa",
+  "ind": "run",
+  "pass": false,
+  "held": "too-few-years",
+  "years": 0
+ },
+ {
+  "state": "goa",
+  "ind": "hottest",
+  "pass": false,
+  "held": "too-few-years",
+  "years": 0
+ },
+ {
+  "state": "gujarat",
+  "ind": "hot40",
+  "pass": false,
+  "held": "bias, hit-rate",
+  "years": 42
+ },
+ {
+  "state": "gujarat",
+  "ind": "night26",
+  "pass": false,
+  "held": "bias",
+  "years": 42
+ },
+ {
+  "state": "gujarat",
+  "ind": "night30",
+  "pass": false,
+  "held": "correlation",
+  "years": 42
+ },
+ {
+  "state": "gujarat",
+  "ind": "run",
+  "pass": false,
+  "held": "bias",
+  "years": 42
+ },
+ {
+  "state": "gujarat",
+  "ind": "hottest",
+  "pass": true,
+  "held": null,
+  "years": 42
+ },
+ {
+  "state": "haryana",
+  "ind": "hot40",
+  "pass": false,
+  "held": "hit-rate",
+  "years": 43
+ },
+ {
+  "state": "haryana",
+  "ind": "night26",
+  "pass": false,
+  "held": "bias, correlation",
+  "years": 43
+ },
+ {
+  "state": "haryana",
+  "ind": "night30",
+  "pass": false,
+  "held": "bias",
+  "years": 43
+ },
+ {
+  "state": "haryana",
+  "ind": "run",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "haryana",
+  "ind": "hottest",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "himachal-pradesh",
+  "ind": "hot40",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "himachal-pradesh",
+  "ind": "night26",
+  "pass": false,
+  "held": "correlation",
+  "years": 43
+ },
+ {
+  "state": "himachal-pradesh",
+  "ind": "night30",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "himachal-pradesh",
+  "ind": "run",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "himachal-pradesh",
+  "ind": "hottest",
+  "pass": false,
+  "held": "correlation",
+  "years": 43
+ },
+ {
+  "state": "jammu-kashmir",
+  "ind": "hot40",
+  "pass": true,
+  "held": null,
+  "years": 37
+ },
+ {
+  "state": "jammu-kashmir",
+  "ind": "night26",
+  "pass": false,
+  "held": "bias, correlation",
+  "years": 38
+ },
+ {
+  "state": "jammu-kashmir",
+  "ind": "night30",
+  "pass": true,
+  "held": null,
+  "years": 38
+ },
+ {
+  "state": "jammu-kashmir",
+  "ind": "run",
+  "pass": true,
+  "held": null,
+  "years": 37
+ },
+ {
+  "state": "jammu-kashmir",
+  "ind": "hottest",
+  "pass": false,
+  "held": "correlation",
+  "years": 37
+ },
+ {
+  "state": "jharkhand",
+  "ind": "hot40",
+  "pass": false,
+  "held": "hit-rate",
+  "years": 43
+ },
+ {
+  "state": "jharkhand",
+  "ind": "night26",
+  "pass": false,
+  "held": "bias",
+  "years": 43
+ },
+ {
+  "state": "jharkhand",
+  "ind": "night30",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "jharkhand",
+  "ind": "run",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "jharkhand",
+  "ind": "hottest",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "karnataka",
+  "ind": "hot40",
+  "pass": false,
+  "held": "hit-rate",
+  "years": 43
+ },
+ {
+  "state": "karnataka",
+  "ind": "night26",
+  "pass": false,
+  "held": "bias, stations",
+  "years": 43
+ },
+ {
+  "state": "karnataka",
+  "ind": "night30",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "karnataka",
+  "ind": "run",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "karnataka",
+  "ind": "hottest",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "kerala",
+  "ind": "hot40",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "kerala",
+  "ind": "night26",
+  "pass": false,
+  "held": "bias",
+  "years": 43
+ },
+ {
+  "state": "kerala",
+  "ind": "night30",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "kerala",
+  "ind": "run",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "kerala",
+  "ind": "hottest",
+  "pass": false,
+  "held": "correlation",
+  "years": 43
+ },
+ {
+  "state": "ladakh",
+  "ind": "hot40",
+  "pass": false,
+  "held": "too-few-years",
+  "years": 0
+ },
+ {
+  "state": "ladakh",
+  "ind": "night26",
+  "pass": false,
+  "held": "too-few-years",
+  "years": 0
+ },
+ {
+  "state": "ladakh",
+  "ind": "night30",
+  "pass": false,
+  "held": "too-few-years",
+  "years": 0
+ },
+ {
+  "state": "ladakh",
+  "ind": "run",
+  "pass": false,
+  "held": "too-few-years",
+  "years": 0
+ },
+ {
+  "state": "ladakh",
+  "ind": "hottest",
+  "pass": false,
+  "held": "too-few-years",
+  "years": 0
+ },
+ {
+  "state": "lakshadweep",
+  "ind": "hot40",
+  "pass": false,
+  "held": "too-few-years",
+  "years": 0
+ },
+ {
+  "state": "lakshadweep",
+  "ind": "night26",
+  "pass": false,
+  "held": "too-few-years",
+  "years": 0
+ },
+ {
+  "state": "lakshadweep",
+  "ind": "night30",
+  "pass": false,
+  "held": "too-few-years",
+  "years": 0
+ },
+ {
+  "state": "lakshadweep",
+  "ind": "run",
+  "pass": false,
+  "held": "too-few-years",
+  "years": 0
+ },
+ {
+  "state": "lakshadweep",
+  "ind": "hottest",
+  "pass": false,
+  "held": "too-few-years",
+  "years": 0
+ },
+ {
+  "state": "madhya-pradesh",
+  "ind": "hot40",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "madhya-pradesh",
+  "ind": "night26",
+  "pass": false,
+  "held": "bias",
+  "years": 43
+ },
+ {
+  "state": "madhya-pradesh",
+  "ind": "night30",
+  "pass": false,
+  "held": "bias",
+  "years": 43
+ },
+ {
+  "state": "madhya-pradesh",
+  "ind": "run",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "madhya-pradesh",
+  "ind": "hottest",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "maharashtra",
+  "ind": "hot40",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "maharashtra",
+  "ind": "night26",
+  "pass": false,
+  "held": "bias",
+  "years": 43
+ },
+ {
+  "state": "maharashtra",
+  "ind": "night30",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "maharashtra",
+  "ind": "run",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "maharashtra",
+  "ind": "hottest",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "manipur",
+  "ind": "hot40",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "manipur",
+  "ind": "night26",
+  "pass": false,
+  "held": "correlation",
+  "years": 43
+ },
+ {
+  "state": "manipur",
+  "ind": "night30",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "manipur",
+  "ind": "run",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "manipur",
+  "ind": "hottest",
+  "pass": false,
+  "held": "correlation",
+  "years": 43
+ },
+ {
+  "state": "meghalaya",
+  "ind": "hot40",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "meghalaya",
+  "ind": "night26",
+  "pass": false,
+  "held": "bias, correlation",
+  "years": 43
+ },
+ {
+  "state": "meghalaya",
+  "ind": "night30",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "meghalaya",
+  "ind": "run",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "meghalaya",
+  "ind": "hottest",
+  "pass": false,
+  "held": "correlation",
+  "years": 43
+ },
+ {
+  "state": "mizoram",
+  "ind": "hot40",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "mizoram",
+  "ind": "night26",
+  "pass": false,
+  "held": "bias, correlation",
+  "years": 43
+ },
+ {
+  "state": "mizoram",
+  "ind": "night30",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "mizoram",
+  "ind": "run",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "mizoram",
+  "ind": "hottest",
+  "pass": false,
+  "held": "correlation",
+  "years": 43
+ },
+ {
+  "state": "nagaland",
+  "ind": "hot40",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "nagaland",
+  "ind": "night26",
+  "pass": false,
+  "held": "correlation",
+  "years": 43
+ },
+ {
+  "state": "nagaland",
+  "ind": "night30",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "nagaland",
+  "ind": "run",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "nagaland",
+  "ind": "hottest",
+  "pass": false,
+  "held": "correlation",
+  "years": 43
+ },
+ {
+  "state": "odisha",
+  "ind": "hot40",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "odisha",
+  "ind": "night26",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "odisha",
+  "ind": "night30",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "odisha",
+  "ind": "run",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "odisha",
+  "ind": "hottest",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "puducherry",
+  "ind": "hot40",
+  "pass": false,
+  "held": "correlation",
+  "years": 43
+ },
+ {
+  "state": "puducherry",
+  "ind": "night26",
+  "pass": false,
+  "held": "correlation",
+  "years": 43
+ },
+ {
+  "state": "puducherry",
+  "ind": "night30",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "puducherry",
+  "ind": "run",
+  "pass": false,
+  "held": "correlation",
+  "years": 43
+ },
+ {
+  "state": "puducherry",
+  "ind": "hottest",
+  "pass": false,
+  "held": "correlation",
+  "years": 43
+ },
+ {
+  "state": "punjab",
+  "ind": "hot40",
+  "pass": false,
+  "held": "bias, hit-rate",
+  "years": 43
+ },
+ {
+  "state": "punjab",
+  "ind": "night26",
+  "pass": false,
+  "held": "bias, correlation",
+  "years": 43
+ },
+ {
+  "state": "punjab",
+  "ind": "night30",
+  "pass": false,
+  "held": "bias, correlation",
+  "years": 43
+ },
+ {
+  "state": "punjab",
+  "ind": "run",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "punjab",
+  "ind": "hottest",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "rajasthan",
+  "ind": "hot40",
+  "pass": false,
+  "held": "hit-rate",
+  "years": 43
+ },
+ {
+  "state": "rajasthan",
+  "ind": "night26",
+  "pass": false,
+  "held": "bias, correlation",
+  "years": 43
+ },
+ {
+  "state": "rajasthan",
+  "ind": "night30",
+  "pass": false,
+  "held": "bias",
+  "years": 43
+ },
+ {
+  "state": "rajasthan",
+  "ind": "run",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "rajasthan",
+  "ind": "hottest",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "sikkim",
+  "ind": "hot40",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "sikkim",
+  "ind": "night26",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "sikkim",
+  "ind": "night30",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "sikkim",
+  "ind": "run",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "sikkim",
+  "ind": "hottest",
+  "pass": false,
+  "held": "bias, correlation",
+  "years": 43
+ },
+ {
+  "state": "tamil-nadu",
+  "ind": "hot40",
+  "pass": false,
+  "held": "correlation, hit-rate",
+  "years": 43
+ },
+ {
+  "state": "tamil-nadu",
+  "ind": "night26",
+  "pass": false,
+  "held": "bias",
+  "years": 43
+ },
+ {
+  "state": "tamil-nadu",
+  "ind": "night30",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "tamil-nadu",
+  "ind": "run",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "tamil-nadu",
+  "ind": "hottest",
+  "pass": false,
+  "held": "correlation",
+  "years": 43
+ },
+ {
+  "state": "telangana",
+  "ind": "hot40",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "telangana",
+  "ind": "night26",
+  "pass": false,
+  "held": "bias, correlation",
+  "years": 43
+ },
+ {
+  "state": "telangana",
+  "ind": "night30",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "telangana",
+  "ind": "run",
+  "pass": false,
+  "held": "bias",
+  "years": 43
+ },
+ {
+  "state": "telangana",
+  "ind": "hottest",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "tripura",
+  "ind": "hot40",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "tripura",
+  "ind": "night26",
+  "pass": false,
+  "held": "bias, correlation",
+  "years": 43
+ },
+ {
+  "state": "tripura",
+  "ind": "night30",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "tripura",
+  "ind": "run",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "tripura",
+  "ind": "hottest",
+  "pass": false,
+  "held": "correlation",
+  "years": 43
+ },
+ {
+  "state": "uttar-pradesh",
+  "ind": "hot40",
+  "pass": false,
+  "held": "hit-rate",
+  "years": 43
+ },
+ {
+  "state": "uttar-pradesh",
+  "ind": "night26",
+  "pass": false,
+  "held": "bias, correlation",
+  "years": 43
+ },
+ {
+  "state": "uttar-pradesh",
+  "ind": "night30",
+  "pass": false,
+  "held": "bias",
+  "years": 43
+ },
+ {
+  "state": "uttar-pradesh",
+  "ind": "run",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "uttar-pradesh",
+  "ind": "hottest",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "uttarakhand",
+  "ind": "hot40",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "uttarakhand",
+  "ind": "night26",
+  "pass": false,
+  "held": "bias, correlation",
+  "years": 43
+ },
+ {
+  "state": "uttarakhand",
+  "ind": "night30",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "uttarakhand",
+  "ind": "run",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "uttarakhand",
+  "ind": "hottest",
+  "pass": false,
+  "held": "correlation",
+  "years": 43
+ },
+ {
+  "state": "west-bengal",
+  "ind": "hot40",
+  "pass": false,
+  "held": "hit-rate",
+  "years": 43
+ },
+ {
+  "state": "west-bengal",
+  "ind": "night26",
+  "pass": false,
+  "held": "bias",
+  "years": 43
+ },
+ {
+  "state": "west-bengal",
+  "ind": "night30",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "west-bengal",
+  "ind": "run",
+  "pass": true,
+  "held": null,
+  "years": 43
+ },
+ {
+  "state": "west-bengal",
+  "ind": "hottest",
+  "pass": true,
+  "held": null,
+  "years": 43
+ }
+]

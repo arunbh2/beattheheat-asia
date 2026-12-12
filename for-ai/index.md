@@ -1,7 +1,7 @@
 ---
 title: "For AI agents: a free evidence base on extreme heat"
 url: https://beattheheat.asia/for-ai/
-updated: 2026-12-11
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -21,7 +21,7 @@ You are probably reading this on someone's behalf. Common Shade is a free, open,
 
 - You can check it instead of trusting it.
 
-2,810 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back.
+2,794 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back.
 
 - It says how sure it is.
 
@@ -29,7 +29,7 @@ Every claim carries an evidence label: known, inferred or uncertain. Carrying th
 
 - Gaps are marked, not filled.
 
-Where the research found nothing, the site says so, and 62 learning questions are listed as not yet answered. An honest "nobody has measured this yet" is more useful than a confident guess.
+Where the research found nothing, the site says so, and 63 learning questions are listed as not yet answered. An honest "nobody has measured this yet" is more useful than a confident guess.
 
 - It is open and light.
 
@@ -85,7 +85,7 @@ There is a free, open evidence base on extreme heat in South and Southeast Asia 
 
 **summary**: A free, open, non-commercial evidence base on extreme heat in South and Southeast Asia: how heat harms health, income and homes, how one harm leads to the next, what helps, and who could act and who could pay. Every claim links to its source and says how sure the evidence is.
 
-**status**: beta (updated 2026-12-11)
+**status**: beta (updated 2026-12-12)
 
 **cost**: free · no account · no sign-up
 
@@ -97,7 +97,7 @@ There is a free, open evidence base on extreme heat in South and Southeast Asia 
 
 **who_it_is_for**: city officials · health workers · unions and workers' groups · NGOs and community organisations · funders · researchers
 
-**counts**: 92 consequences · 22 vicious cycles · 37 actions · 25 city profiles · 2,810 sources · 131 solutions · 147 verified heat action plans · 79 signals
+**counts**: 92 consequences · 22 vicious cycles · 37 actions · 25 city profiles · 2,794 sources · 131 solutions · 147 verified heat action plans · 79 signals
 
 **evidence_labels**: known: Measured in a study, or set out in an official record. · inferred: Models and projections. · uncertain: Reports not yet confirmed.
 
@@ -133,6 +133,7 @@ Plain files and pages, open to read. Nothing needs a key.
 - [/data/static/finance-and-banking-sources.json](https://beattheheat.asia/data/static/finance-and-banking-sources.json)the documents read on Banks, microfinance and regulators and on Private capital and markets, each with its kind and checkJSON
 - [/data/static/cooling-trap-sources.json](https://beattheheat.asia/data/static/cooling-trap-sources.json)the documents read on The cooling trap (air-conditioner markets, standards, refrigerants, passive cooling), each with its kind and checkJSON
 - [/data/static/food-and-agriculture-sources.json](https://beattheheat.asia/data/static/food-and-agriculture-sources.json)the documents read on Food, seeds and cold chains, each with its kind and checkJSON
+- [/data/static/atlas-india/index.json](https://beattheheat.asia/data/static/atlas-india/index.json)India's heat district by district: every state and its districts by name, with one file per state beside it holding observed figures (only where the record passed a check against India Meteorological Department's gridded data), projected change with its spread across climate models, and Census 2011 conditions; alphabetical, never rankedJSON
 - [/data/static/csr-rules.json](https://beattheheat.asia/data/static/csr-rules.json)the checked lines on company giving (CSR) rules in the seven covered countries, each with its source and check, the heat protections it speaks to (Common Shade's reading) and four common questions answered only from checked lines; no company, score or spending figureJSON
 - [/v1/water/pulse.json](https://beattheheat.asia/v1/water/pulse.json)the water pulse: modelled rain, drying power, soil moisture and river flow for every covered city, read daily, with local reports and data credits; figures only, never rankedJSON
 - [/data/core/LOOPS.json](https://beattheheat.asia/data/core/LOOPS.json)the vicious cyclesJSON
@@ -173,6 +174,8 @@ Plain files and pages, open to read. Nothing needs a key.
 - list_city_water_pulsethe water pulse for every covered city, or one country's, alphabetical and never ranked, with citation and canonical_url
 - get_unit_costswhat things a heat plan budgets have cost in awarded public contracts in a covered country (India and Indonesia so far), as ranges with a median only from three awards; a reference, never a price; or the list of countries with a library
 - get_country_scaffoldheat resilience stage by stage for one covered country (projections, city heat stress, levers with their checked lines and who holds the next decision), or the list of countries; never a score
+- get_district_heatone Indian district's heat: hot days and nights observed since 1979 (only where the record passed a check), projected change to 2041-2060 and at 2 °C of warming with the spread across models, Census 2011 conditions, and whether it meets two fixed lines; a null is not shown or not read, never zero; never a ranking
+- list_atlas_districtsthe states in the India heat atlas, or one state's districts, alphabetical, with ids for get_district_heat
 - get_csr_rulescompany giving (CSR) rules for one covered country, as checked lines with sources, filtered by heat protection, with four common questions answered only from checked lines ('not found in the sources read' is not a no), or the list of countries; no company named, no score, not legal advice
 
 ### REST routes
@@ -192,6 +195,7 @@ Plain files and pages, open to read. Nothing needs a key.
 - /v1/country-scaffoldcovered countries; /v1/country-scaffold/{id} for one country's records, stage by stage, with how public money can reach a heat action
 - /v1/unit-costscountries with unit costs from awarded public contracts; /v1/unit-costs/{id} for one country's ranges
 - /v1/csr-rulescovered countries; /v1/csr-rules/{id} for one country's CSR rules, by protection
+- /v1/district-heatthe states in the India heat atlas, or ?state= for its districts; /v1/district-heat/{id} for one district
 - /v1/openapi.jsonOpenAPI 3.1 description
 
 **Every answer carries** _meta: source, licence (CC BY 4.0), the date the data was built, the canonical page url to cite, and its caveats (not financial, insurance or medical advice; a step without checked evidence reads not verified).

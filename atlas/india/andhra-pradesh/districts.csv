@@ -1,0 +1,145 @@
+state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+Andhra Pradesh,Anantapur,district,Nights above 30 °C,observed average a year,1991-2020,area,0.22,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Anantapur,district,Nights above 30 °C,observed average a year,1991-2020,people,0.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Anantapur,district,Nights above 30 °C,observed average a year,2016-2025,area,0.18,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Anantapur,district,Nights above 30 °C,observed average a year,2016-2025,people,0.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Anantapur,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.04,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Anantapur,district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Chittoor,district,Nights above 30 °C,observed average a year,1991-2020,area,0.47,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Chittoor,district,Nights above 30 °C,observed average a year,1991-2020,people,0.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Chittoor,district,Nights above 30 °C,observed average a year,2016-2025,area,0.76,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Chittoor,district,Nights above 30 °C,observed average a year,2016-2025,people,0.68,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Chittoor,district,Nights above 30 °C,observed change across the record,1981-2025,area,0.04,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Chittoor,district,Nights above 30 °C,observed change across the record,1981-2025,people,0.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,East Godavari,district,Nights above 30 °C,observed average a year,1991-2020,area,1.21,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,East Godavari,district,Nights above 30 °C,observed average a year,1991-2020,people,1.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,East Godavari,district,Nights above 30 °C,observed average a year,2016-2025,area,0.82,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,East Godavari,district,Nights above 30 °C,observed average a year,2016-2025,people,1.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,East Godavari,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.14,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,East Godavari,district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Guntur,district,Nights above 30 °C,observed average a year,1991-2020,area,4.28,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Guntur,district,Nights above 30 °C,observed average a year,1991-2020,people,4.68,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Guntur,district,Nights above 30 °C,observed average a year,2016-2025,area,1.78,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Guntur,district,Nights above 30 °C,observed average a year,2016-2025,people,2.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Guntur,district,Nights above 30 °C,observed change across the record,1981-2025,area,-3.64,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Guntur,district,Nights above 30 °C,observed change across the record,1981-2025,people,-3.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Kadapa(YSR),district,Nights above 30 °C,observed average a year,1991-2020,area,1.3,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Kadapa(YSR),district,Nights above 30 °C,observed average a year,1991-2020,people,1.31,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Kadapa(YSR),district,Nights above 30 °C,observed average a year,2016-2025,area,1.6,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Kadapa(YSR),district,Nights above 30 °C,observed average a year,2016-2025,people,1.58,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Kadapa(YSR),district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.03,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Kadapa(YSR),district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Krishna,district,Nights above 30 °C,observed average a year,1991-2020,area,4,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Krishna,district,Nights above 30 °C,observed average a year,1991-2020,people,3.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Krishna,district,Nights above 30 °C,observed average a year,2016-2025,area,3.04,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Krishna,district,Nights above 30 °C,observed average a year,2016-2025,people,3.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Krishna,district,Nights above 30 °C,observed change across the record,1981-2025,area,-1.86,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Krishna,district,Nights above 30 °C,observed change across the record,1981-2025,people,-1.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Kurnool,district,Nights above 30 °C,observed average a year,1991-2020,area,1.98,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Kurnool,district,Nights above 30 °C,observed average a year,1991-2020,people,2.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Kurnool,district,Nights above 30 °C,observed average a year,2016-2025,area,2.74,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Kurnool,district,Nights above 30 °C,observed average a year,2016-2025,people,3.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Kurnool,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.76,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Kurnool,district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.88,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Prakasam,district,Nights above 30 °C,observed average a year,1991-2020,area,4.17,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Prakasam,district,Nights above 30 °C,observed average a year,1991-2020,people,5.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Prakasam,district,Nights above 30 °C,observed average a year,2016-2025,area,3.17,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Prakasam,district,Nights above 30 °C,observed average a year,2016-2025,people,3.88,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Prakasam,district,Nights above 30 °C,observed change across the record,1981-2025,area,0.02,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Prakasam,district,Nights above 30 °C,observed change across the record,1981-2025,people,-1.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Visakhapatnam,district,Nights above 30 °C,observed average a year,1991-2020,area,0.38,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Visakhapatnam,district,Nights above 30 °C,observed average a year,1991-2020,people,1.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Visakhapatnam,district,Nights above 30 °C,observed average a year,2016-2025,area,0.26,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Visakhapatnam,district,Nights above 30 °C,observed average a year,2016-2025,people,1.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Visakhapatnam,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.02,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Visakhapatnam,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Vizianagaram,district,Nights above 30 °C,observed average a year,1991-2020,area,0.29,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Vizianagaram,district,Nights above 30 °C,observed average a year,1991-2020,people,0.31,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Vizianagaram,district,Nights above 30 °C,observed average a year,2016-2025,area,0.13,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Vizianagaram,district,Nights above 30 °C,observed average a year,2016-2025,people,0.14,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Vizianagaram,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.16,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Vizianagaram,district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,West Godavari,district,Nights above 30 °C,observed average a year,1991-2020,area,2.06,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,West Godavari,district,Nights above 30 °C,observed average a year,1991-2020,people,2.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,West Godavari,district,Nights above 30 °C,observed average a year,2016-2025,area,1.67,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,West Godavari,district,Nights above 30 °C,observed average a year,2016-2025,people,2.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,West Godavari,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.7,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,West Godavari,district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.66,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Yanam,district,Nights above 30 °C,observed average a year,1991-2020,area,2.93,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Yanam,district,Nights above 30 °C,observed average a year,1991-2020,people,2.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Yanam,district,Nights above 30 °C,observed average a year,2016-2025,area,2,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Yanam,district,Nights above 30 °C,observed average a year,2016-2025,people,2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Yanam,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Yanam,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Anantapur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,6.03,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Anantapur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,6.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Anantapur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,9.47,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Anantapur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,9.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Anantapur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.77,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Anantapur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.54,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Chittoor,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,3.49,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Chittoor,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,3.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Chittoor,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,4.97,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Chittoor,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Chittoor,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.09,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Chittoor,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,East Godavari,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,2.71,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,East Godavari,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,3.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,East Godavari,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,1.9,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,East Godavari,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,2.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,East Godavari,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.28,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,East Godavari,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Guntur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,7.2,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Guntur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,6.47,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Guntur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,6.29,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Guntur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Guntur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.42,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Guntur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Kadapa(YSR),district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,9.66,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Kadapa(YSR),district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,9.75,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Kadapa(YSR),district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,12.13,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Kadapa(YSR),district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,12.31,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Kadapa(YSR),district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.97,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Kadapa(YSR),district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Krishna,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,5.54,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Krishna,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,5.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Krishna,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.13,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Krishna,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,4.97,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Krishna,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.18,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Krishna,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.22,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Kurnool,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,13.06,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Kurnool,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,13.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Kurnool,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,14.38,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Kurnool,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,15.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Kurnool,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.5,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Kurnool,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.49,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Prakasam,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,8.98,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Prakasam,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,8.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Prakasam,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,6.12,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Prakasam,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Prakasam,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-3.7,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Prakasam,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-2.74,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Visakhapatnam,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.15,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Visakhapatnam,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Visakhapatnam,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.22,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Visakhapatnam,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Visakhapatnam,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Visakhapatnam,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Vizianagaram,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.01,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Vizianagaram,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Vizianagaram,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.11,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Vizianagaram,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Vizianagaram,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Vizianagaram,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,West Godavari,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,4.16,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,West Godavari,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,4.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,West Godavari,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,3.09,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,West Godavari,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,2.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,West Godavari,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.45,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,West Godavari,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.58,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Yanam,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,3.17,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Yanam,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,3.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Yanam,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,2.3,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Yanam,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,2.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Yanam,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Yanam,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020

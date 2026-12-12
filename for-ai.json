@@ -5,7 +5,7 @@
   "also_known_as": "BeatTheHeat.Asia (the name it was first published under; the site is moving to commonshade.asia)",
   "summary": "A free, open, non-commercial evidence base on extreme heat in South and Southeast Asia: how heat harms health, income and homes, how one harm leads to the next, what helps, and who could act and who could pay. Every claim links to its source and says how sure the evidence is.",
   "status": "beta",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "cost": "free",
   "account_required": false,
   "visitor_data": "What a visitor chooses stays in their own browser.",
@@ -37,9 +37,9 @@
     "city_profiles": 25,
     "country_snapshots": 7,
     "heatwaves": 10,
-    "sources": 2810,
+    "sources": 2794,
     "studies_graded": 200,
-    "learning_questions": 62,
+    "learning_questions": 63,
     "solutions": 131,
     "heat_action_plans_verified": 147,
     "schemes": 98,
@@ -59,7 +59,7 @@
   "why_it_helps_you": [
     {
       "title": "You can check it instead of trusting it.",
-      "text": "2,810 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back."
+      "text": "2,794 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back."
     },
     {
       "title": "It says how sure it is.",
@@ -67,7 +67,7 @@
     },
     {
       "title": "Gaps are marked, not filled.",
-      "text": "Where the research found nothing, the site says so, and 62 learning questions are listed as not yet answered. An honest \"nobody has measured this yet\" is more useful than a confident guess."
+      "text": "Where the research found nothing, the site says so, and 63 learning questions are listed as not yet answered. An honest \"nobody has measured this yet\" is more useful than a confident guess."
     },
     {
       "title": "It is open and light.",
@@ -276,6 +276,12 @@
       "format": "JSON"
     },
     {
+      "url": "https://beattheheat.asia/data/static/atlas-india/index.json",
+      "path": "/data/static/atlas-india/index.json",
+      "what": "India's heat district by district: every state and its districts by name, with one file per state beside it holding observed figures (only where the record passed a check against India Meteorological Department's gridded data), projected change with its spread across climate models, and Census 2011 conditions; alphabetical, never ranked",
+      "format": "JSON"
+    },
+    {
       "url": "https://beattheheat.asia/data/static/csr-rules.json",
       "path": "/data/static/csr-rules.json",
       "what": "the checked lines on company giving (CSR) rules in the seven covered countries, each with its source and check, the heat protections it speaks to (Common Shade's reading) and four common questions answered only from checked lines; no company, score or spending figure",
@@ -449,6 +455,14 @@
         "what": "heat resilience stage by stage for one covered country (projections, city heat stress, levers with their checked lines and who holds the next decision), or the list of countries; never a score"
       },
       {
+        "name": "get_district_heat",
+        "what": "one Indian district's heat: hot days and nights observed since 1979 (only where the record passed a check), projected change to 2041-2060 and at 2 °C of warming with the spread across models, Census 2011 conditions, and whether it meets two fixed lines; a null is not shown or not read, never zero; never a ranking"
+      },
+      {
+        "name": "list_atlas_districts",
+        "what": "the states in the India heat atlas, or one state's districts, alphabetical, with ids for get_district_heat"
+      },
+      {
         "name": "get_csr_rules",
         "what": "company giving (CSR) rules for one covered country, as checked lines with sources, filtered by heat protection, with four common questions answered only from checked lines ('not found in the sources read' is not a no), or the list of countries; no company named, no score, not legal advice"
       }
@@ -513,6 +527,10 @@
       {
         "route": "/v1/csr-rules",
         "what": "covered countries; /v1/csr-rules/{id} for one country's CSR rules, by protection"
+      },
+      {
+        "route": "/v1/district-heat",
+        "what": "the states in the India heat atlas, or ?state= for its districts; /v1/district-heat/{id} for one district"
       },
       {
         "route": "/v1/openapi.json",

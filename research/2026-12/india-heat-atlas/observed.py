@@ -49,10 +49,36 @@ def value(g, key):
     return np.where(v < 0, np.nan, v)
 
 
+# A cell left empty for a whole year sits outside that grid's own land mask for part of the record (CPC's mask drops
+# 108 coastal cells from 2006, and IMD's leaves some border and island cells empty). Such a cell is left out of every
+# year, so the series keeps one set of cells and no trend comes from a mask changing. A unit keeps its figures only when
+# the cells left hold at least KEEP of its weight (the 0.9 of RULES.conservation.areaShareOfDistricts).
+KEEP = 0.9
+
+
+def in_grid(g):
+    if "_in" not in g: g["_in"] = ~((g["mx"] >= 365) | (g["mx"] < 0) | (g["mn"] >= 365) | (g["mn"] < 0)).any(0)
+    return g["_in"]
+
+
+def kept(g, cells):
+    """the cells inside the grid's land mask in every year, and the share of the weight they hold"""
+    lat, lon, m = g["lat"], g["lon"], in_grid(g)
+    out = []
+    for c in cells:
+        i = int(round((c[0] - lat[0]) / (lat[1] - lat[0]))); j = int(round((c[1] - lon[0]) / (lon[1] - lon[0])))
+        if 0 <= i < len(lat) and 0 <= j < len(lon) and m[i, j]: out.append(c)
+    tot = sum(c[2] for c in cells)
+    return out, (sum(c[2] for c in out) / tot if tot > 0 else 0.0)
+
+
 def series(g, cells, ind):
-    """weighted mean over cells for every year; NaN for a year in which any cell is incomplete"""
+    """weighted mean over the cells inside the grid for every year; NaN for a year in which any of them is incomplete,
+    and NaN throughout when the cells inside the grid hold less than KEEP of the weight"""
     key, var = IND[ind]
     lat, lon = g["lat"], g["lon"]
+    cells, share = kept(g, cells)
+    if not cells or share < KEEP: return [None] * len(g["years"])
     ii = [int(round((c[0] - lat[0]) / (lat[1] - lat[0]))) for c in cells]
     jj = [int(round((c[1] - lon[0]) / (lon[1] - lon[0]))) for c in cells]
     w = np.array([c[2] for c in cells], float)
@@ -98,7 +124,7 @@ def main():
             cells = wc.get(key, [])
             if not cells: rec["districts"].append({"id": d["id"], "noCells": True}); continue
             A = [[c[0], c[1], c[2]] for c in cells]; P = [[c[0], c[1], c[3]] for c in cells]
-            rec["districts"].append({"id": d["id"], "area": {i: series(cpc, A, i) for i in IND},
+            rec["districts"].append({"id": d["id"], "inGrid": round(kept(cpc, A)[1], 4), "area": {i: series(cpc, A, i) for i in IND},
                                      "people": {i: series(cpc, P, i) for i in IND} if sum(c[3] for c in cells) > 0 else None})
             ca.append((A, d["areaKm2"])); cp.append((P, d["pop2011"]))
             if wi.get(key): ia.append(([[c[0], c[1], c[2]] for c in wi[key]], d["areaKm2"]))

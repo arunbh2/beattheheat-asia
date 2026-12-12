@@ -1,11 +1,11 @@
 ---
 title: "Watch Common Shade grow"
 url: https://beattheheat.asia/growing/
-updated: 2026-12-11
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 174 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 175 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,11 +13,27 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-174 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+175 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
 ## Updates, newest first
+
+Tool improved · Evidence
+
+### India’s heat, district by district
+
+Added 12 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingCity, district and state teams can read hot days and nights since 1979 for each district, where the record passed a check against India Meteorological Department’s own, beside who lived there in 2011, and print a state’s sheet.
+
+- India
+
+ReviewObserved figures show only where the check passed in that state, and the rest are held with their reason; a district map is not a ranking, and the two overlap lines describe the records, not protection..
+
+[Open the atlas](https://beattheheat.asia/atlas/india/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=India%E2%80%99s%20heat%2C%20district%20by%20district&ref=g-india-heat-atlas#way-share)
 
 Evidence added · Evidence
 
@@ -4813,7 +4829,7 @@ Know something that would improve this? [Share evidence, experience or a correct
 
 Question opened · Evidence
 
-### A learning agenda: the questions the evidence has not yet answered (61 questions)
+### A learning agenda: the questions the evidence has not yet answered (62 questions)
 
 Added 31 October 2026 · Questions drawn from the limits studies state: dates vary; each source shows its own
 

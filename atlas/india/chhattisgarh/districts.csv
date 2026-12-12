@@ -1,0 +1,673 @@
+state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+Chhattisgarh,Balod,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,38.75,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Balod,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,39.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Balod,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,33.77,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Balod,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,34.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Balod,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-3.02,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Balod,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-2.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Baloda Bazar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,36.83,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Baloda Bazar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,37.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Baloda Bazar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,33.04,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Baloda Bazar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,33.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Baloda Bazar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.11,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Baloda Bazar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.21,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Balrampur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,17.82,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Balrampur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,17.74,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Balrampur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,15.78,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Balrampur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,15.65,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Balrampur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,8.52,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Balrampur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,8.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bastar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,9.52,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bastar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,8.68,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bastar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,7.82,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bastar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,7.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bastar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-2.42,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bastar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-2.49,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bemetra,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,37.16,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bemetra,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,37.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bemetra,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,29.79,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bemetra,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,30.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bemetra,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-7.64,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bemetra,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-7.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bijapur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,24.66,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bijapur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,23.62,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bijapur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,26.01,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bijapur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,24.8,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bijapur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-6.63,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bijapur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-7.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bilaspur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,33.22,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bilaspur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,34.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bilaspur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,30.31,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bilaspur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,32.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bilaspur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,1.53,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bilaspur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,2.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Dakshin Bastar Dantewada,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,12.71,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Dakshin Bastar Dantewada,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,12.83,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Dakshin Bastar Dantewada,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,11.75,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Dakshin Bastar Dantewada,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,11.83,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Dakshin Bastar Dantewada,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-5.91,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Dakshin Bastar Dantewada,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-5.94,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Dhamtari,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,31.05,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Dhamtari,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,34.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Dhamtari,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,26.44,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Dhamtari,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,29.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Dhamtari,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-6.11,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Dhamtari,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-6.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Durg,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,40.69,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Durg,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,41.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Durg,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,35.87,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Durg,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,36.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Durg,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-3.65,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Durg,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-3.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Gariaband,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,23.16,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Gariaband,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,25.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Gariaband,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,21.24,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Gariaband,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,23.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Gariaband,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-5.2,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Gariaband,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-4.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Gaurella Pendra Marwahi,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,18.62,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Gaurella Pendra Marwahi,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,18.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Gaurella Pendra Marwahi,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,17.53,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Gaurella Pendra Marwahi,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,16.88,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Gaurella Pendra Marwahi,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,2.17,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Gaurella Pendra Marwahi,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,2.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Janjgir-Champa,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,36.38,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Janjgir-Champa,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,36.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Janjgir-Champa,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,33.81,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Janjgir-Champa,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,33.82,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Janjgir-Champa,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,2.73,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Janjgir-Champa,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,2.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Jashpur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,16.97,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Jashpur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,18.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Jashpur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,13.02,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Jashpur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,14.26,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Jashpur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,2.06,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Jashpur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,2.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Kabeerdham,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,26.06,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Kabeerdham,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,27.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Kabeerdham,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,16.74,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Kabeerdham,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,18.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Kabeerdham,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-7.76,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Kabeerdham,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-7.83,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Kondagaon,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,15.69,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Kondagaon,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,15.47,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Kondagaon,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,12.58,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Kondagaon,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,12.46,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Kondagaon,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-5.59,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Kondagaon,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-5.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Korba,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,28.78,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Korba,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,32.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Korba,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,26.77,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Korba,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,30.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Korba,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,2.97,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Korba,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,3.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Koriya,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,19.69,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Koriya,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,20.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Koriya,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,18.94,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Koriya,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,18.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Koriya,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,6.75,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Koriya,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,5.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Mahasamund,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,33.77,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Mahasamund,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,33.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Mahasamund,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,29.89,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Mahasamund,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,30.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Mahasamund,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.65,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Mahasamund,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.47,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Mungeli,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,33.16,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Mungeli,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,34.81,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Mungeli,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,28.51,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Mungeli,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,29.96,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Mungeli,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.84,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Mungeli,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Narayanpur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,21.87,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Narayanpur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,18.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Narayanpur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,19.33,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Narayanpur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,14.4,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Narayanpur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-7.5,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Narayanpur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-6.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Raigarh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,31.18,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Raigarh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,33.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Raigarh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,27.96,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Raigarh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,30.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Raigarh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,4.19,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Raigarh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,3.99,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Raipur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,39.72,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Raipur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,39.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Raipur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,35.01,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Raipur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,35.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Raipur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-2.49,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Raipur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-3.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Rajnandgaon,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,37.85,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Rajnandgaon,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,38.75,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Rajnandgaon,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,31.46,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Rajnandgaon,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,32.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Rajnandgaon,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-5.5,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Rajnandgaon,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-5.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Sukma,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,13,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Sukma,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,11.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Sukma,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,17.55,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Sukma,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,14.85,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Sukma,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.03,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Sukma,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.62,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Surajpur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,19.77,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Surajpur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,19.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Surajpur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,16.95,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Surajpur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,16.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Surajpur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,4.27,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Surajpur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,2.75,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Surguja,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,18.79,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Surguja,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,18.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Surguja,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,15.09,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Surguja,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,14.72,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Surguja,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,1.79,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Surguja,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,1.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Uttar Bastar Kanker,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,29.52,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Uttar Bastar Kanker,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,30.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Uttar Bastar Kanker,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,25.47,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Uttar Bastar Kanker,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,25.66,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Uttar Bastar Kanker,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-5.34,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Uttar Bastar Kanker,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-6.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Balod,district,Nights above 26 °C,observed average a year,1991-2020,area,44.71,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Balod,district,Nights above 26 °C,observed average a year,1991-2020,people,45.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Balod,district,Nights above 26 °C,observed average a year,2016-2025,area,41.4,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Balod,district,Nights above 26 °C,observed average a year,2016-2025,people,42.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Balod,district,Nights above 26 °C,observed change across the record,1981-2025,area,4.69,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Balod,district,Nights above 26 °C,observed change across the record,1981-2025,people,5.49,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Baloda Bazar,district,Nights above 26 °C,observed average a year,1991-2020,area,50.97,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Baloda Bazar,district,Nights above 26 °C,observed average a year,1991-2020,people,52.21,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Baloda Bazar,district,Nights above 26 °C,observed average a year,2016-2025,area,47.69,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Baloda Bazar,district,Nights above 26 °C,observed average a year,2016-2025,people,49.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Baloda Bazar,district,Nights above 26 °C,observed change across the record,1981-2025,area,2.11,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Baloda Bazar,district,Nights above 26 °C,observed change across the record,1981-2025,people,3.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Balrampur,district,Nights above 26 °C,observed average a year,1991-2020,area,20.02,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Balrampur,district,Nights above 26 °C,observed average a year,1991-2020,people,19.81,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Balrampur,district,Nights above 26 °C,observed average a year,2016-2025,area,17.27,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Balrampur,district,Nights above 26 °C,observed average a year,2016-2025,people,17.5,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Balrampur,district,Nights above 26 °C,observed change across the record,1981-2025,area,6.36,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Balrampur,district,Nights above 26 °C,observed change across the record,1981-2025,people,7.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bastar,district,Nights above 26 °C,observed average a year,1991-2020,area,11.92,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bastar,district,Nights above 26 °C,observed average a year,1991-2020,people,11.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bastar,district,Nights above 26 °C,observed average a year,2016-2025,area,10.15,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bastar,district,Nights above 26 °C,observed average a year,2016-2025,people,9.41,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bastar,district,Nights above 26 °C,observed change across the record,1981-2025,area,-3.27,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bastar,district,Nights above 26 °C,observed change across the record,1981-2025,people,-3.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bemetra,district,Nights above 26 °C,observed average a year,1991-2020,area,52.29,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bemetra,district,Nights above 26 °C,observed average a year,1991-2020,people,52.54,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bemetra,district,Nights above 26 °C,observed average a year,2016-2025,area,49.48,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bemetra,district,Nights above 26 °C,observed average a year,2016-2025,people,49.87,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bemetra,district,Nights above 26 °C,observed change across the record,1981-2025,area,4.95,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bemetra,district,Nights above 26 °C,observed change across the record,1981-2025,people,5.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bijapur,district,Nights above 26 °C,observed average a year,1991-2020,area,44.32,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bijapur,district,Nights above 26 °C,observed average a year,1991-2020,people,42.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bijapur,district,Nights above 26 °C,observed average a year,2016-2025,area,43.01,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bijapur,district,Nights above 26 °C,observed average a year,2016-2025,people,40.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bijapur,district,Nights above 26 °C,observed change across the record,1981-2025,area,-7.36,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bijapur,district,Nights above 26 °C,observed change across the record,1981-2025,people,-7.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bilaspur,district,Nights above 26 °C,observed average a year,1991-2020,area,42.38,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bilaspur,district,Nights above 26 °C,observed average a year,1991-2020,people,44.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bilaspur,district,Nights above 26 °C,observed average a year,2016-2025,area,35.52,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bilaspur,district,Nights above 26 °C,observed average a year,2016-2025,people,37.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bilaspur,district,Nights above 26 °C,observed change across the record,1981-2025,area,-7.11,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bilaspur,district,Nights above 26 °C,observed change across the record,1981-2025,people,-7.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Dakshin Bastar Dantewada,district,Nights above 26 °C,observed average a year,1991-2020,area,18.85,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Dakshin Bastar Dantewada,district,Nights above 26 °C,observed average a year,1991-2020,people,18.65,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Dakshin Bastar Dantewada,district,Nights above 26 °C,observed average a year,2016-2025,area,16.93,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Dakshin Bastar Dantewada,district,Nights above 26 °C,observed average a year,2016-2025,people,16.58,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Dakshin Bastar Dantewada,district,Nights above 26 °C,observed change across the record,1981-2025,area,-5.03,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Dakshin Bastar Dantewada,district,Nights above 26 °C,observed change across the record,1981-2025,people,-5.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Dhamtari,district,Nights above 26 °C,observed average a year,1991-2020,area,37.69,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Dhamtari,district,Nights above 26 °C,observed average a year,1991-2020,people,42.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Dhamtari,district,Nights above 26 °C,observed average a year,2016-2025,area,37.67,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Dhamtari,district,Nights above 26 °C,observed average a year,2016-2025,people,43.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Dhamtari,district,Nights above 26 °C,observed change across the record,1981-2025,area,7.86,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Dhamtari,district,Nights above 26 °C,observed change across the record,1981-2025,people,10.41,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Durg,district,Nights above 26 °C,observed average a year,1991-2020,area,53.88,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Durg,district,Nights above 26 °C,observed average a year,1991-2020,people,54.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Durg,district,Nights above 26 °C,observed average a year,2016-2025,area,52,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Durg,district,Nights above 26 °C,observed average a year,2016-2025,people,51.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Durg,district,Nights above 26 °C,observed change across the record,1981-2025,area,11.69,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Durg,district,Nights above 26 °C,observed change across the record,1981-2025,people,11.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Gariaband,district,Nights above 26 °C,observed average a year,1991-2020,area,28.74,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Gariaband,district,Nights above 26 °C,observed average a year,1991-2020,people,33.8,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Gariaband,district,Nights above 26 °C,observed average a year,2016-2025,area,27.84,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Gariaband,district,Nights above 26 °C,observed average a year,2016-2025,people,33.88,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Gariaband,district,Nights above 26 °C,observed change across the record,1981-2025,area,3.66,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Gariaband,district,Nights above 26 °C,observed change across the record,1981-2025,people,5.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Gaurella Pendra Marwahi,district,Nights above 26 °C,observed average a year,1991-2020,area,20.53,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Gaurella Pendra Marwahi,district,Nights above 26 °C,observed average a year,1991-2020,people,20,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Gaurella Pendra Marwahi,district,Nights above 26 °C,observed average a year,2016-2025,area,11.95,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Gaurella Pendra Marwahi,district,Nights above 26 °C,observed average a year,2016-2025,people,11.46,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Gaurella Pendra Marwahi,district,Nights above 26 °C,observed change across the record,1981-2025,area,-16.72,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Gaurella Pendra Marwahi,district,Nights above 26 °C,observed change across the record,1981-2025,people,-16.41,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Janjgir-Champa,district,Nights above 26 °C,observed average a year,1991-2020,area,47.67,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Janjgir-Champa,district,Nights above 26 °C,observed average a year,1991-2020,people,47.62,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Janjgir-Champa,district,Nights above 26 °C,observed average a year,2016-2025,area,37.43,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Janjgir-Champa,district,Nights above 26 °C,observed average a year,2016-2025,people,37.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Janjgir-Champa,district,Nights above 26 °C,observed change across the record,1981-2025,area,-10.06,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Janjgir-Champa,district,Nights above 26 °C,observed change across the record,1981-2025,people,-10.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Jashpur,district,Nights above 26 °C,observed average a year,1991-2020,area,15.95,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Jashpur,district,Nights above 26 °C,observed average a year,1991-2020,people,17.47,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Jashpur,district,Nights above 26 °C,observed average a year,2016-2025,area,6.88,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Jashpur,district,Nights above 26 °C,observed average a year,2016-2025,people,7.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Jashpur,district,Nights above 26 °C,observed change across the record,1981-2025,area,-7.74,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Jashpur,district,Nights above 26 °C,observed change across the record,1981-2025,people,-8.49,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Kabeerdham,district,Nights above 26 °C,observed average a year,1991-2020,area,32.7,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Kabeerdham,district,Nights above 26 °C,observed average a year,1991-2020,people,34.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Kabeerdham,district,Nights above 26 °C,observed average a year,2016-2025,area,22.83,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Kabeerdham,district,Nights above 26 °C,observed average a year,2016-2025,people,25.47,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Kabeerdham,district,Nights above 26 °C,observed change across the record,1981-2025,area,-10.05,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Kabeerdham,district,Nights above 26 °C,observed change across the record,1981-2025,people,-9.21,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Kondagaon,district,Nights above 26 °C,observed average a year,1991-2020,area,14.24,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Kondagaon,district,Nights above 26 °C,observed average a year,1991-2020,people,13.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Kondagaon,district,Nights above 26 °C,observed average a year,2016-2025,area,12.12,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Kondagaon,district,Nights above 26 °C,observed average a year,2016-2025,people,11.87,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Kondagaon,district,Nights above 26 °C,observed change across the record,1981-2025,area,-2.19,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Kondagaon,district,Nights above 26 °C,observed change across the record,1981-2025,people,-2.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Korba,district,Nights above 26 °C,observed average a year,1991-2020,area,32.05,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Korba,district,Nights above 26 °C,observed average a year,1991-2020,people,37.62,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Korba,district,Nights above 26 °C,observed average a year,2016-2025,area,22.26,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Korba,district,Nights above 26 °C,observed average a year,2016-2025,people,26.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Korba,district,Nights above 26 °C,observed change across the record,1981-2025,area,-13.92,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Korba,district,Nights above 26 °C,observed change across the record,1981-2025,people,-13.86,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Koriya,district,Nights above 26 °C,observed average a year,1991-2020,area,23.44,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Koriya,district,Nights above 26 °C,observed average a year,1991-2020,people,22.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Koriya,district,Nights above 26 °C,observed average a year,2016-2025,area,15.33,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Koriya,district,Nights above 26 °C,observed average a year,2016-2025,people,14.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Koriya,district,Nights above 26 °C,observed change across the record,1981-2025,area,-12.99,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Koriya,district,Nights above 26 °C,observed change across the record,1981-2025,people,-13.54,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Mahasamund,district,Nights above 26 °C,observed average a year,1991-2020,area,45.52,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Mahasamund,district,Nights above 26 °C,observed average a year,1991-2020,people,45.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Mahasamund,district,Nights above 26 °C,observed average a year,2016-2025,area,40.1,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Mahasamund,district,Nights above 26 °C,observed average a year,2016-2025,people,40.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Mahasamund,district,Nights above 26 °C,observed change across the record,1981-2025,area,2.09,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Mahasamund,district,Nights above 26 °C,observed change across the record,1981-2025,people,2.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Mungeli,district,Nights above 26 °C,observed average a year,1991-2020,area,43.27,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Mungeli,district,Nights above 26 °C,observed average a year,1991-2020,people,45.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Mungeli,district,Nights above 26 °C,observed average a year,2016-2025,area,36.32,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Mungeli,district,Nights above 26 °C,observed average a year,2016-2025,people,39.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Mungeli,district,Nights above 26 °C,observed change across the record,1981-2025,area,-6.5,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Mungeli,district,Nights above 26 °C,observed change across the record,1981-2025,people,-5.73,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Narayanpur,district,Nights above 26 °C,observed average a year,1991-2020,area,22.39,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Narayanpur,district,Nights above 26 °C,observed average a year,1991-2020,people,16.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Narayanpur,district,Nights above 26 °C,observed average a year,2016-2025,area,19.76,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Narayanpur,district,Nights above 26 °C,observed average a year,2016-2025,people,14.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Narayanpur,district,Nights above 26 °C,observed change across the record,1981-2025,area,-4.47,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Narayanpur,district,Nights above 26 °C,observed change across the record,1981-2025,people,-4.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Raigarh,district,Nights above 26 °C,observed average a year,1991-2020,area,38.95,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Raigarh,district,Nights above 26 °C,observed average a year,1991-2020,people,43.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Raigarh,district,Nights above 26 °C,observed average a year,2016-2025,area,22.77,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Raigarh,district,Nights above 26 °C,observed average a year,2016-2025,people,26.22,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Raigarh,district,Nights above 26 °C,observed change across the record,1981-2025,area,-15.48,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Raigarh,district,Nights above 26 °C,observed change across the record,1981-2025,people,-15.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Raipur,district,Nights above 26 °C,observed average a year,1991-2020,area,58.6,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Raipur,district,Nights above 26 °C,observed average a year,1991-2020,people,58.99,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Raipur,district,Nights above 26 °C,observed average a year,2016-2025,area,64.27,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Raipur,district,Nights above 26 °C,observed average a year,2016-2025,people,65.21,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Raipur,district,Nights above 26 °C,observed change across the record,1981-2025,area,23.06,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Raipur,district,Nights above 26 °C,observed change across the record,1981-2025,people,24.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Rajnandgaon,district,Nights above 26 °C,observed average a year,1991-2020,area,42.51,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Rajnandgaon,district,Nights above 26 °C,observed average a year,1991-2020,people,45.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Rajnandgaon,district,Nights above 26 °C,observed average a year,2016-2025,area,36.41,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Rajnandgaon,district,Nights above 26 °C,observed average a year,2016-2025,people,39.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Rajnandgaon,district,Nights above 26 °C,observed change across the record,1981-2025,area,-1.8,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Rajnandgaon,district,Nights above 26 °C,observed change across the record,1981-2025,people,1.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Sukma,district,Nights above 26 °C,observed average a year,1991-2020,area,46.36,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Sukma,district,Nights above 26 °C,observed average a year,1991-2020,people,39.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Sukma,district,Nights above 26 °C,observed average a year,2016-2025,area,47.92,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Sukma,district,Nights above 26 °C,observed average a year,2016-2025,people,40.85,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Sukma,district,Nights above 26 °C,observed change across the record,1981-2025,area,2.18,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Sukma,district,Nights above 26 °C,observed change across the record,1981-2025,people,1.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Surajpur,district,Nights above 26 °C,observed average a year,1991-2020,area,19.94,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Surajpur,district,Nights above 26 °C,observed average a year,1991-2020,people,18.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Surajpur,district,Nights above 26 °C,observed average a year,2016-2025,area,15.75,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Surajpur,district,Nights above 26 °C,observed average a year,2016-2025,people,14.68,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Surajpur,district,Nights above 26 °C,observed change across the record,1981-2025,area,-0.38,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Surajpur,district,Nights above 26 °C,observed change across the record,1981-2025,people,-2.77,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Surguja,district,Nights above 26 °C,observed average a year,1991-2020,area,17.74,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Surguja,district,Nights above 26 °C,observed average a year,1991-2020,people,17.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Surguja,district,Nights above 26 °C,observed average a year,2016-2025,area,11.43,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Surguja,district,Nights above 26 °C,observed average a year,2016-2025,people,11.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Surguja,district,Nights above 26 °C,observed change across the record,1981-2025,area,-7.04,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Surguja,district,Nights above 26 °C,observed change across the record,1981-2025,people,-5.66,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Uttar Bastar Kanker,district,Nights above 26 °C,observed average a year,1991-2020,area,30.15,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Uttar Bastar Kanker,district,Nights above 26 °C,observed average a year,1991-2020,people,30.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Uttar Bastar Kanker,district,Nights above 26 °C,observed average a year,2016-2025,area,26.8,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Uttar Bastar Kanker,district,Nights above 26 °C,observed average a year,2016-2025,people,27.77,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Uttar Bastar Kanker,district,Nights above 26 °C,observed change across the record,1981-2025,area,-0.66,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Uttar Bastar Kanker,district,Nights above 26 °C,observed change across the record,1981-2025,people,0.66,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Balod,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,19.84,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Balod,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,19.96,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Balod,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,12.3,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Balod,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,12.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Balod,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-5.77,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Balod,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-6.31,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Baloda Bazar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,19.88,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Baloda Bazar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,20.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Baloda Bazar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,13.19,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Baloda Bazar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,13.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Baloda Bazar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-4.25,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Baloda Bazar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-4.62,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Balrampur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,8.89,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Balrampur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,8.96,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Balrampur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,7.32,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Balrampur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,7.36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Balrampur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.6,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Balrampur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bastar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,4.98,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bastar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,4.61,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bastar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,2.99,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bastar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,2.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bastar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.96,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bastar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.73,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bemetra,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,20,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bemetra,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,20.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bemetra,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,12.06,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bemetra,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,12.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bemetra,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-6.13,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bemetra,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-5.96,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bijapur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,11.91,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bijapur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,11.45,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bijapur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,12.12,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bijapur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,11.65,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bijapur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.39,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bijapur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-2.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bilaspur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,18.19,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bilaspur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,19.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bilaspur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,12.65,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bilaspur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,13.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bilaspur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.41,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bilaspur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.41,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Dakshin Bastar Dantewada,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,6.59,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Dakshin Bastar Dantewada,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,6.65,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Dakshin Bastar Dantewada,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.62,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Dakshin Bastar Dantewada,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.73,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Dakshin Bastar Dantewada,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-2.82,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Dakshin Bastar Dantewada,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-3.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Dhamtari,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,15.72,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Dhamtari,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,17.4,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Dhamtari,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,10.75,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Dhamtari,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,11.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Dhamtari,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-3.94,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Dhamtari,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-5.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Durg,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,21.41,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Durg,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,21.65,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Durg,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,13.57,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Durg,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,13.74,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Durg,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-6.78,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Durg,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-6.63,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Gariaband,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,11.6,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Gariaband,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,12.66,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Gariaband,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,9.57,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Gariaband,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,10.14,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Gariaband,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.09,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Gariaband,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Gaurella Pendra Marwahi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,9.02,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Gaurella Pendra Marwahi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,8.79,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Gaurella Pendra Marwahi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,7.3,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Gaurella Pendra Marwahi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,7.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Gaurella Pendra Marwahi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.71,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Gaurella Pendra Marwahi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Janjgir-Champa,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,19.85,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Janjgir-Champa,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,19.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Janjgir-Champa,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,13.71,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Janjgir-Champa,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,13.72,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Janjgir-Champa,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.9,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Janjgir-Champa,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.97,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Jashpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,8.36,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Jashpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,9.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Jashpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.77,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Jashpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,6.22,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Jashpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.49,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Jashpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Kabeerdham,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,14.18,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Kabeerdham,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,14.83,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Kabeerdham,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,7.5,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Kabeerdham,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,8.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Kabeerdham,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-4.92,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Kabeerdham,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-4.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Kondagaon,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,7.92,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Kondagaon,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,7.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Kondagaon,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.89,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Kondagaon,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.86,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Kondagaon,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.1,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Kondagaon,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Korba,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,14.89,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Korba,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,17.47,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Korba,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,10.87,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Korba,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,12.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Korba,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.08,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Korba,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.96,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Koriya,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,9.25,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Koriya,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,9.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Koriya,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,7.49,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Koriya,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,7.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Koriya,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.05,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Koriya,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Mahasamund,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,17.72,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Mahasamund,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,17.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Mahasamund,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,12.3,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Mahasamund,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,12.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Mahasamund,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.85,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Mahasamund,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Mungeli,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,18.22,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Mungeli,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,19.14,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Mungeli,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,12.05,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Mungeli,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,12.58,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Mungeli,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-2.32,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Mungeli,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-2.79,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Narayanpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,11.11,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Narayanpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,9.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Narayanpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,9.24,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Narayanpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Narayanpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.9,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Narayanpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-2.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Raigarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,16.44,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Raigarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,17.36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Raigarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,11.09,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Raigarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,11.99,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Raigarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.04,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Raigarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Raipur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,20.92,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Raipur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,20.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Raipur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,13.56,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Raipur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,13.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Raipur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-5.5,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Raipur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-5.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Rajnandgaon,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,20.57,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Rajnandgaon,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,20.89,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Rajnandgaon,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,13.51,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Rajnandgaon,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,13.63,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Rajnandgaon,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-6.02,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Rajnandgaon,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-5.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Sukma,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,6.67,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Sukma,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,6.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Sukma,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,7.93,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Sukma,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,6.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Sukma,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.82,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Sukma,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Surajpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,9.71,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Surajpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,9.5,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Surajpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,7.41,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Surajpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Surajpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.86,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Surajpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.46,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Surguja,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,9.28,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Surguja,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,9.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Surguja,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,6.57,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Surguja,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,6.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Surguja,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.04,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Surguja,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Uttar Bastar Kanker,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,14.65,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Uttar Bastar Kanker,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,14.81,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Uttar Bastar Kanker,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,11.7,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Uttar Bastar Kanker,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,11.69,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Uttar Bastar Kanker,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-2.69,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Uttar Bastar Kanker,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-2.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Balod,district,The hottest day of the year,observed average a year,1991-2020,area,44.8,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Balod,district,The hottest day of the year,observed average a year,1991-2020,people,44.85,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Balod,district,The hottest day of the year,observed average a year,2016-2025,area,43.91,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Balod,district,The hottest day of the year,observed average a year,2016-2025,people,43.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Balod,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.42,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Balod,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.45,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Baloda Bazar,district,The hottest day of the year,observed average a year,1991-2020,area,44.91,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Baloda Bazar,district,The hottest day of the year,observed average a year,1991-2020,people,44.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Baloda Bazar,district,The hottest day of the year,observed average a year,2016-2025,area,44.17,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Baloda Bazar,district,The hottest day of the year,observed average a year,2016-2025,people,44.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Baloda Bazar,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.21,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Baloda Bazar,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Balrampur,district,The hottest day of the year,observed average a year,1991-2020,area,42.97,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Balrampur,district,The hottest day of the year,observed average a year,1991-2020,people,42.97,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Balrampur,district,The hottest day of the year,observed average a year,2016-2025,area,42.29,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Balrampur,district,The hottest day of the year,observed average a year,2016-2025,people,42.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Balrampur,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.18,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Balrampur,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bastar,district,The hottest day of the year,observed average a year,1991-2020,area,41.79,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bastar,district,The hottest day of the year,observed average a year,1991-2020,people,41.66,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bastar,district,The hottest day of the year,observed average a year,2016-2025,area,41.11,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bastar,district,The hottest day of the year,observed average a year,2016-2025,people,40.99,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bastar,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.61,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bastar,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.63,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bemetra,district,The hottest day of the year,observed average a year,1991-2020,area,45.04,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bemetra,district,The hottest day of the year,observed average a year,1991-2020,people,45.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bemetra,district,The hottest day of the year,observed average a year,2016-2025,area,44,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bemetra,district,The hottest day of the year,observed average a year,2016-2025,people,44.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bemetra,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.35,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bemetra,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bijapur,district,The hottest day of the year,observed average a year,1991-2020,area,43.62,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bijapur,district,The hottest day of the year,observed average a year,1991-2020,people,43.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bijapur,district,The hottest day of the year,observed average a year,2016-2025,area,43.12,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bijapur,district,The hottest day of the year,observed average a year,2016-2025,people,43.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bijapur,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.73,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bijapur,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.66,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bilaspur,district,The hottest day of the year,observed average a year,1991-2020,area,44.64,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bilaspur,district,The hottest day of the year,observed average a year,1991-2020,people,44.81,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bilaspur,district,The hottest day of the year,observed average a year,2016-2025,area,43.91,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bilaspur,district,The hottest day of the year,observed average a year,2016-2025,people,44.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Bilaspur,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.81,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Bilaspur,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.77,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Dakshin Bastar Dantewada,district,The hottest day of the year,observed average a year,1991-2020,area,42.26,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Dakshin Bastar Dantewada,district,The hottest day of the year,observed average a year,1991-2020,people,42.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Dakshin Bastar Dantewada,district,The hottest day of the year,observed average a year,2016-2025,area,41.73,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Dakshin Bastar Dantewada,district,The hottest day of the year,observed average a year,2016-2025,people,41.74,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Dakshin Bastar Dantewada,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.51,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Dakshin Bastar Dantewada,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Dhamtari,district,The hottest day of the year,observed average a year,1991-2020,area,44.07,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Dhamtari,district,The hottest day of the year,observed average a year,1991-2020,people,44.41,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Dhamtari,district,The hottest day of the year,observed average a year,2016-2025,area,43.34,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Dhamtari,district,The hottest day of the year,observed average a year,2016-2025,people,43.62,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Dhamtari,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.2,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Dhamtari,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Durg,district,The hottest day of the year,observed average a year,1991-2020,area,45.31,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Durg,district,The hottest day of the year,observed average a year,1991-2020,people,45.36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Durg,district,The hottest day of the year,observed average a year,2016-2025,area,44.4,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Durg,district,The hottest day of the year,observed average a year,2016-2025,people,44.45,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Durg,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.73,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Durg,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Gariaband,district,The hottest day of the year,observed average a year,1991-2020,area,43.26,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Gariaband,district,The hottest day of the year,observed average a year,1991-2020,people,43.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Gariaband,district,The hottest day of the year,observed average a year,2016-2025,area,42.9,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Gariaband,district,The hottest day of the year,observed average a year,2016-2025,people,43.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Gariaband,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.49,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Gariaband,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Gaurella Pendra Marwahi,district,The hottest day of the year,observed average a year,1991-2020,area,43.25,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Gaurella Pendra Marwahi,district,The hottest day of the year,observed average a year,1991-2020,people,43.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Gaurella Pendra Marwahi,district,The hottest day of the year,observed average a year,2016-2025,area,42.63,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Gaurella Pendra Marwahi,district,The hottest day of the year,observed average a year,2016-2025,people,42.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Gaurella Pendra Marwahi,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.42,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Gaurella Pendra Marwahi,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Janjgir-Champa,district,The hottest day of the year,observed average a year,1991-2020,area,44.94,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Janjgir-Champa,district,The hottest day of the year,observed average a year,1991-2020,people,44.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Janjgir-Champa,district,The hottest day of the year,observed average a year,2016-2025,area,44.22,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Janjgir-Champa,district,The hottest day of the year,observed average a year,2016-2025,people,44.21,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Janjgir-Champa,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.91,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Janjgir-Champa,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Jashpur,district,The hottest day of the year,observed average a year,1991-2020,area,42.77,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Jashpur,district,The hottest day of the year,observed average a year,1991-2020,people,42.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Jashpur,district,The hottest day of the year,observed average a year,2016-2025,area,42.02,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Jashpur,district,The hottest day of the year,observed average a year,2016-2025,people,42.22,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Jashpur,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.42,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Jashpur,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Kabeerdham,district,The hottest day of the year,observed average a year,1991-2020,area,43.79,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Kabeerdham,district,The hottest day of the year,observed average a year,1991-2020,people,43.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Kabeerdham,district,The hottest day of the year,observed average a year,2016-2025,area,42.65,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Kabeerdham,district,The hottest day of the year,observed average a year,2016-2025,people,42.82,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Kabeerdham,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.13,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Kabeerdham,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Kondagaon,district,The hottest day of the year,observed average a year,1991-2020,area,42.48,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Kondagaon,district,The hottest day of the year,observed average a year,1991-2020,people,42.46,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Kondagaon,district,The hottest day of the year,observed average a year,2016-2025,area,41.75,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Kondagaon,district,The hottest day of the year,observed average a year,2016-2025,people,41.73,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Kondagaon,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.67,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Kondagaon,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Korba,district,The hottest day of the year,observed average a year,1991-2020,area,44.18,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Korba,district,The hottest day of the year,observed average a year,1991-2020,people,44.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Korba,district,The hottest day of the year,observed average a year,2016-2025,area,43.43,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Korba,district,The hottest day of the year,observed average a year,2016-2025,people,43.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Korba,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.67,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Korba,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.81,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Koriya,district,The hottest day of the year,observed average a year,1991-2020,area,43.35,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Koriya,district,The hottest day of the year,observed average a year,1991-2020,people,43.36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Koriya,district,The hottest day of the year,observed average a year,2016-2025,area,42.77,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Koriya,district,The hottest day of the year,observed average a year,2016-2025,people,42.71,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Koriya,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.09,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Koriya,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Mahasamund,district,The hottest day of the year,observed average a year,1991-2020,area,44.52,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Mahasamund,district,The hottest day of the year,observed average a year,1991-2020,people,44.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Mahasamund,district,The hottest day of the year,observed average a year,2016-2025,area,43.99,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Mahasamund,district,The hottest day of the year,observed average a year,2016-2025,people,44.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Mahasamund,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.88,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Mahasamund,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.88,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Mungeli,district,The hottest day of the year,observed average a year,1991-2020,area,44.67,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Mungeli,district,The hottest day of the year,observed average a year,1991-2020,people,44.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Mungeli,district,The hottest day of the year,observed average a year,2016-2025,area,43.83,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Mungeli,district,The hottest day of the year,observed average a year,2016-2025,people,43.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Mungeli,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.91,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Mungeli,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.97,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Narayanpur,district,The hottest day of the year,observed average a year,1991-2020,area,43.08,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Narayanpur,district,The hottest day of the year,observed average a year,1991-2020,people,42.74,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Narayanpur,district,The hottest day of the year,observed average a year,2016-2025,area,42.37,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Narayanpur,district,The hottest day of the year,observed average a year,2016-2025,people,41.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Narayanpur,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.78,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Narayanpur,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.79,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Raigarh,district,The hottest day of the year,observed average a year,1991-2020,area,44.54,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Raigarh,district,The hottest day of the year,observed average a year,1991-2020,people,44.79,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Raigarh,district,The hottest day of the year,observed average a year,2016-2025,area,43.84,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Raigarh,district,The hottest day of the year,observed average a year,2016-2025,people,44.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Raigarh,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.48,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Raigarh,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Raipur,district,The hottest day of the year,observed average a year,1991-2020,area,45.26,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Raipur,district,The hottest day of the year,observed average a year,1991-2020,people,45.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Raipur,district,The hottest day of the year,observed average a year,2016-2025,area,44.41,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Raipur,district,The hottest day of the year,observed average a year,2016-2025,people,44.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Raipur,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.76,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Raipur,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Rajnandgaon,district,The hottest day of the year,observed average a year,1991-2020,area,44.69,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Rajnandgaon,district,The hottest day of the year,observed average a year,1991-2020,people,44.87,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Rajnandgaon,district,The hottest day of the year,observed average a year,2016-2025,area,43.77,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Rajnandgaon,district,The hottest day of the year,observed average a year,2016-2025,people,43.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Rajnandgaon,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.17,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Rajnandgaon,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.22,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Sukma,district,The hottest day of the year,observed average a year,1991-2020,area,42.62,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Sukma,district,The hottest day of the year,observed average a year,1991-2020,people,42.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Sukma,district,The hottest day of the year,observed average a year,2016-2025,area,42.27,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Sukma,district,The hottest day of the year,observed average a year,2016-2025,people,41.96,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Sukma,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.46,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Sukma,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.47,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Surajpur,district,The hottest day of the year,observed average a year,1991-2020,area,43.22,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Surajpur,district,The hottest day of the year,observed average a year,1991-2020,people,43.14,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Surajpur,district,The hottest day of the year,observed average a year,2016-2025,area,42.44,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Surajpur,district,The hottest day of the year,observed average a year,2016-2025,people,42.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Surajpur,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.41,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Surajpur,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.46,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Surguja,district,The hottest day of the year,observed average a year,1991-2020,area,43.03,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Surguja,district,The hottest day of the year,observed average a year,1991-2020,people,43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Surguja,district,The hottest day of the year,observed average a year,2016-2025,area,42.19,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Surguja,district,The hottest day of the year,observed average a year,2016-2025,people,42.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Surguja,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.67,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Surguja,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Uttar Bastar Kanker,district,The hottest day of the year,observed average a year,1991-2020,area,43.74,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Uttar Bastar Kanker,district,The hottest day of the year,observed average a year,1991-2020,people,43.8,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Uttar Bastar Kanker,district,The hottest day of the year,observed average a year,2016-2025,area,42.97,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Uttar Bastar Kanker,district,The hottest day of the year,observed average a year,2016-2025,people,43.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chhattisgarh,Uttar Bastar Kanker,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.99,,,,,NOAA CPC Global Unified Temperature
+Chhattisgarh,Uttar Bastar Kanker,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020

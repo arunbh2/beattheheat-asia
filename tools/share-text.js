@@ -30,6 +30,7 @@ function parentOf(p) {
   if (/^\/print\/cooling-/.test(p)) return "/cooling-options/";
   if (/^\/print\/csr-[a-z]{2}\/$/.test(p)) return "/understand/csr/";
   if (/^\/print\/heat-money-[a-z-]+\/$/.test(p)) return "/plan/national/";
+  if ((m = p.match(/^\/print\/atlas-india-([a-z-]+)\/$/))) return `/atlas/india/${m[1]}/`;
   const nw = NEWEST.find(x => p === `/print/${x.slug.split("/").pop()}/`); if (nw) return `/${nw.slug}/`;
   return { "/print/el-nino-briefing/": "/el-nino/", "/print/paying-for-protection/": "/paying-for-protection/", "/print/heatwaves/": "/heatwaves/", "/print/el-nino-worksheet/": "/el-nino-and-cities/" }[p] || "";
 }
@@ -49,6 +50,14 @@ function family(p, title) {
     const c = (title.match(/^(.+?): company giving \(CSR\) and heat$/) || [])[1]; if (!c) return null;
     const the = c === "Philippines" ? "the Philippines" : c;
     return `Two printable pages on company giving (CSR) and heat in ${the}: what the rules ask of companies in checked words, four common questions answered only from those lines, and the questions and checklist to settle before a proposal.`;
+  }
+  if ((m = p.match(/^\/atlas\/india\/([a-z-]+)\/$/))) {
+    const st = (title.match(/^(.+?): how the hot season has changed$/) || [])[1]; if (!st) return null;
+    return `How the hot season has changed in ${st}, district by district: hot days and nights since 1979 where the record passed a check, and who lived there in 2011, with each figure's period and source.`;
+  }
+  if ((m = p.match(/^\/print\/atlas-india-([a-z-]+)\/$/))) {
+    const st = (title.match(/^(.+?): the hot season on two pages$/) || [])[1]; if (!st) return null;
+    return `Two printable pages on ${st}'s heat, district by district: days over 40 °C and nights above 26 °C as the observed record shows them where it passed a check, with each figure's period and source.`;
   }
   const nw = NEWEST.find(x => p === `/print/${x.slug.split("/").pop()}/`);
   if (nw) return `A printable two-page sheet from Common Shade's page "${nw.short}": its first checked lines with their sources, questions to bring to a meeting, what is moving on Signals, and the note to read first.`;

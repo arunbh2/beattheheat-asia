@@ -1,0 +1,937 @@
+state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+Madhya Pradesh,Agar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,35.38,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Agar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,35.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Agar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,36.01,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Agar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Agar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,7.95,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Agar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,8,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Alirajpur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,28.14,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Alirajpur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,28.61,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Alirajpur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,25.76,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Alirajpur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,25.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Alirajpur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-5.62,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Alirajpur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-5.82,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Anuppur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,17.4,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Anuppur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,19.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Anuppur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,16.12,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Anuppur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,18.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Anuppur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,4.11,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Anuppur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,4.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Ashoknagar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,33.96,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Ashoknagar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,34.21,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Ashoknagar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,33.98,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Ashoknagar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,34.61,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Ashoknagar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,10.45,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Ashoknagar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,11.5,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Balaghat,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,31.04,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Balaghat,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,33.26,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Balaghat,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,21.76,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Balaghat,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,24.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Balaghat,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-6.93,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Balaghat,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-6.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Barwani,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,36.82,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Barwani,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,36.87,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Barwani,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,34.52,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Barwani,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,34.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Barwani,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-2.95,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Barwani,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-3.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Betul,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,28.06,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Betul,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,26.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Betul,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,28.92,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Betul,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,26.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Betul,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,11.45,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Betul,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,10.83,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Bhind,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,35.07,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Bhind,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,34.99,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Bhind,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,34,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Bhind,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,34.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Bhind,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-2.42,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Bhind,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.81,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Bhopal,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,33.9,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Bhopal,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,33.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Bhopal,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,36.44,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Bhopal,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,35.85,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Bhopal,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,12.71,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Bhopal,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,13.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Burhanpur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,47.73,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Burhanpur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,48.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Burhanpur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,49.54,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Burhanpur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,50.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Burhanpur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,8.33,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Burhanpur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,7.68,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Chhatarpur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,36.15,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Chhatarpur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,36.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Chhatarpur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,40.09,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Chhatarpur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,40.36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Chhatarpur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,12.6,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Chhatarpur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,12.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Chhindwara,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,22.25,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Chhindwara,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,20.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Chhindwara,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,17.64,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Chhindwara,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,16.5,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Chhindwara,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,2.88,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Chhindwara,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,2.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Damoh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,32.97,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Damoh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,33.49,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Damoh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,36.29,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Damoh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,37.46,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Damoh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,14.32,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Damoh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,16.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Datia,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,35.39,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Datia,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,35.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Datia,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,30.51,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Datia,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,30.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Datia,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.2,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Datia,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Dewas,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,38.29,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Dewas,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,36.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Dewas,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,36.74,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Dewas,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,34.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Dewas,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,1.69,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Dewas,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,1.54,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Dhar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,32.85,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Dhar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,32.61,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Dhar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,23.18,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Dhar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,23.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Dhar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-10.82,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Dhar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-10.82,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Dindori,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,15.77,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Dindori,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,18.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Dindori,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,13.26,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Dindori,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,17.36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Dindori,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,2.83,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Dindori,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,6.75,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Guna,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,36.59,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Guna,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,36.46,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Guna,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,38.99,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Guna,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,38.96,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Guna,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,15.28,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Guna,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,15.68,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Gwalior,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,33.9,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Gwalior,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,35.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Gwalior,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,31.19,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Gwalior,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,33.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Gwalior,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-2.64,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Gwalior,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-2.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Harda,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,45.51,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Harda,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,45.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Harda,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,47.31,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Harda,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,47.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Harda,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,11.36,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Harda,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,10.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Hoshangabad,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,34.93,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Hoshangabad,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,37.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Hoshangabad,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,33.98,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Hoshangabad,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,36.77,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Hoshangabad,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,6.71,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Hoshangabad,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,8.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Indore,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,30.71,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Indore,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,27.82,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Indore,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,23.75,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Indore,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,20.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Indore,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-11.53,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Indore,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-12.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Jabalpur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,28.8,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Jabalpur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,29.69,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Jabalpur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,27.89,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Jabalpur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,28.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Jabalpur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,8.21,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Jabalpur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,8.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Jhabua,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,27.19,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Jhabua,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,27.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Jhabua,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,18.47,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Jhabua,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,18.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Jhabua,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-13.12,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Jhabua,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-13.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Katni,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,31.06,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Katni,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,30.96,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Katni,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,33.13,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Katni,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,32.99,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Katni,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,12.61,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Katni,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,12.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Khandwa (East Nimar),district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,47.86,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Khandwa (East Nimar),district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,47.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Khandwa (East Nimar),district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,47.21,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Khandwa (East Nimar),district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,47.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Khandwa (East Nimar),district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,5.43,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Khandwa (East Nimar),district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,4.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Khargone (West Nimar),district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,45.66,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Khargone (West Nimar),district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,46.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Khargone (West Nimar),district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,43.56,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Khargone (West Nimar),district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,44.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Khargone (West Nimar),district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.88,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Khargone (West Nimar),district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.68,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Mandla,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,23.45,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Mandla,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,23.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Mandla,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,18.6,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Mandla,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,19.41,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Mandla,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-2.13,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Mandla,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-2.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Mandsaur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,32.34,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Mandsaur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,32.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Mandsaur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,31.17,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Mandsaur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,30.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Mandsaur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,5.24,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Mandsaur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,5.66,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Morena,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,32.82,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Morena,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,33.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Morena,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,31.18,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Morena,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,31.82,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Morena,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-2.2,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Morena,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.81,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Narsimhapur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,26.32,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Narsimhapur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,26.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Narsimhapur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,21.72,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Narsimhapur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,21.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Narsimhapur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,1.13,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Narsimhapur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Neemuch,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,29.59,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Neemuch,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,29.26,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Neemuch,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,28.95,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Neemuch,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,28.82,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Neemuch,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,5.72,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Neemuch,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,6.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Niwari,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,38.09,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Niwari,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,38.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Niwari,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,38.76,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Niwari,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,38.85,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Niwari,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,6.6,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Niwari,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,6.63,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Panna,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,33.48,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Panna,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,33.62,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Panna,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,37.24,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Panna,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,37.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Panna,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,13.36,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Panna,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,13.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Raisen,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,33.06,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Raisen,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,32.82,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Raisen,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,33.32,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Raisen,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,33.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Raisen,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,8.17,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Raisen,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,8.21,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Rajgarh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,37.3,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Rajgarh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,37.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Rajgarh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,40,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Rajgarh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,39.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Rajgarh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,13.32,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Rajgarh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,13.49,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Ratlam,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,29.28,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Ratlam,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,28.83,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Ratlam,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,24.03,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Ratlam,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,23.4,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Ratlam,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-2.56,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Ratlam,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-4.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Rewa,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,32.52,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Rewa,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,32.89,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Rewa,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,33.2,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Rewa,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,33.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Rewa,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,13.64,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Rewa,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,13.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sagar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,32.24,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sagar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,31.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sagar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,35.2,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sagar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,35.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sagar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,14.08,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sagar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,14.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Satna,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,32.75,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Satna,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,32.69,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Satna,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,33.46,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Satna,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,33.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Satna,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,10.68,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Satna,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,10.79,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sehore,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,39.14,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sehore,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,37.69,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sehore,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,41.1,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sehore,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,39.79,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sehore,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,11.35,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sehore,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,12.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Seoni,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,28.04,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Seoni,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,27.87,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Seoni,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,22.42,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Seoni,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,22.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Seoni,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,1.08,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Seoni,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,1.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Shahdol,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,26.01,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Shahdol,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,25.4,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Shahdol,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,26.2,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Shahdol,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,25.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Shahdol,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,8.66,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Shahdol,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,8.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Shajapur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,35.68,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Shajapur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,35.65,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Shajapur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,37.49,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Shajapur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,37.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Shajapur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,11.08,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Shajapur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,10.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sheopur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,32.43,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sheopur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,32.97,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sheopur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,28.4,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sheopur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,28.8,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sheopur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,1.74,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sheopur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,1.41,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Shivpuri,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,31.73,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Shivpuri,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,32.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Shivpuri,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,28.19,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Shivpuri,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,28.47,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Shivpuri,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,2.79,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Shivpuri,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,2.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sidhi,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,28.03,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sidhi,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,29.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sidhi,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,28.41,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sidhi,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,30.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sidhi,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,11.69,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sidhi,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,13.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Singrauli,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,26.26,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Singrauli,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,27.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Singrauli,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,25.85,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Singrauli,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,26.99,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Singrauli,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,11.45,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Singrauli,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,11.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Tikamgarh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,37.27,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Tikamgarh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,37.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Tikamgarh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,38.96,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Tikamgarh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,39.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Tikamgarh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,10.05,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Tikamgarh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,9.79,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Ujjain,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,29.79,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Ujjain,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,29.62,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Ujjain,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,25.54,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Ujjain,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,25.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Ujjain,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-4.07,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Ujjain,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-4.73,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Umaria,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,26.08,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Umaria,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,26.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Umaria,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,27.15,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Umaria,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,27.36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Umaria,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,9.48,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Umaria,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,9.96,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Vidisha,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,35.25,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Vidisha,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,35.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Vidisha,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,37.2,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Vidisha,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,37.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Vidisha,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,14.15,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Vidisha,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,13.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Agar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,17.67,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Agar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,17.65,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Agar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,17.83,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Agar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,17.83,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Agar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,8.21,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Agar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,8.36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Alirajpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,12.25,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Alirajpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,12.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Alirajpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,11.24,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Alirajpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,11.36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Alirajpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.53,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Alirajpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Anuppur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,8.59,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Anuppur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,9.26,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Anuppur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,6.86,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Anuppur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,7.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Anuppur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.47,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Anuppur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.5,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Ashoknagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,17.26,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Ashoknagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,17.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Ashoknagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,16.31,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Ashoknagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,16.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Ashoknagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,6.24,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Ashoknagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,6.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Balaghat,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,17.57,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Balaghat,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,19.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Balaghat,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,9.71,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Balaghat,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,11.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Balaghat,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-5.86,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Balaghat,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-5.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Barwani,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,16.51,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Barwani,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,16.5,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Barwani,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,16.01,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Barwani,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,15.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Barwani,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.54,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Barwani,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Betul,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,14.73,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Betul,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,13.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Betul,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,15.22,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Betul,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,14.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Betul,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,6.63,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Betul,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,6.49,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Bhind,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,16.17,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Bhind,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,16.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Bhind,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,15.03,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Bhind,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,15.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Bhind,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.53,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Bhind,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Bhopal,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,17.42,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Bhopal,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,17.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Bhopal,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,17.6,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Bhopal,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Bhopal,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,8.47,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Bhopal,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,6.99,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Burhanpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,23.14,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Burhanpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,23.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Burhanpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,27.08,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Burhanpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,27.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Burhanpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,8.26,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Burhanpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,8.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Chhatarpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,17.79,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Chhatarpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,18.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Chhatarpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,19.64,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Chhatarpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,19.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Chhatarpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,6.42,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Chhatarpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,5.83,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Chhindwara,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,12.21,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Chhindwara,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,11.66,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Chhindwara,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,8.46,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Chhindwara,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,8.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Chhindwara,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.78,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Chhindwara,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.86,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Damoh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,16.87,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Damoh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,17.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Damoh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,17.52,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Damoh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,18.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Damoh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,6.77,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Damoh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,7.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Datia,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,17.29,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Datia,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,17.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Datia,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,15.39,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Datia,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,15.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Datia,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-3.02,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Datia,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-2.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Dewas,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,18.67,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Dewas,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,17.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Dewas,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,19.92,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Dewas,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,18.73,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Dewas,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,8.72,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Dewas,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,7.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Dhar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,15.01,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Dhar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,14.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Dhar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,10.16,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Dhar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,10.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Dhar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-3.43,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Dhar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-3.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Dindori,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,8.38,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Dindori,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,9.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Dindori,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,6.78,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Dindori,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,8.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Dindori,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.02,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Dindori,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Guna,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,18.61,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Guna,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,18.46,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Guna,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,18.64,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Guna,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,18.61,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Guna,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,9.36,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Guna,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,9.65,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Gwalior,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,16.04,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Gwalior,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,16.46,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Gwalior,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,14.74,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Gwalior,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,15.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Gwalior,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.83,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Gwalior,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Harda,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,24.59,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Harda,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,24.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Harda,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,26.26,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Harda,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,26.41,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Harda,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,13.53,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Harda,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,13.5,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Hoshangabad,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,18.93,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Hoshangabad,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,20.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Hoshangabad,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,17.16,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Hoshangabad,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,18.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Hoshangabad,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,5.63,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Hoshangabad,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,6.82,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Indore,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,14.6,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Indore,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,13.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Indore,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,11.76,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Indore,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,9.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Indore,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.9,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Indore,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-2.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Jabalpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,14.51,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Jabalpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,15.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Jabalpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,13.23,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Jabalpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,13.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Jabalpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,5.01,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Jabalpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,5.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Jhabua,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,12.41,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Jhabua,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,12.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Jhabua,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,7.62,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Jhabua,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,7.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Jhabua,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-3.44,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Jhabua,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-3.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Katni,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,15.18,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Katni,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,15.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Katni,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,14.52,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Katni,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,14.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Katni,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,5.14,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Katni,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,5.31,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Khandwa (East Nimar),district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,23.79,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Khandwa (East Nimar),district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,23.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Khandwa (East Nimar),district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,25.34,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Khandwa (East Nimar),district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,25.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Khandwa (East Nimar),district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,11.24,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Khandwa (East Nimar),district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,9.36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Khargone (West Nimar),district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,21.76,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Khargone (West Nimar),district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,21.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Khargone (West Nimar),district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,21.88,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Khargone (West Nimar),district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,22.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Khargone (West Nimar),district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,6.51,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Khargone (West Nimar),district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,6.47,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Mandla,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,11.68,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Mandla,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,11.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Mandla,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,8.05,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Mandla,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,8.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Mandla,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.47,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Mandla,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Mandsaur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,15.85,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Mandsaur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,15.62,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Mandsaur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,14.43,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Mandsaur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,14.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Mandsaur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,4.53,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Mandsaur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,4.36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Morena,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,15.25,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Morena,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,15.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Morena,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,14.39,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Morena,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,14.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Morena,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.94,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Morena,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Narsimhapur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,13.26,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Narsimhapur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,13.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Narsimhapur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,9.41,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Narsimhapur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,9.41,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Narsimhapur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.08,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Narsimhapur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Neemuch,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,14.92,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Neemuch,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,14.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Neemuch,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,13.79,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Neemuch,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,13.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Neemuch,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,3.96,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Neemuch,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,3.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Niwari,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,20.04,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Niwari,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,20.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Niwari,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,20.69,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Niwari,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,20.74,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Niwari,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.45,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Niwari,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Panna,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,15.99,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Panna,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,16.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Panna,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,17.28,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Panna,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,17.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Panna,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,6.65,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Panna,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,6.66,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Raisen,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,17.66,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Raisen,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,17.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Raisen,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,16.46,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Raisen,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,16.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Raisen,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,5.8,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Raisen,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,5.73,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Rajgarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,19.27,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Rajgarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,19.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Rajgarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,19.83,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Rajgarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,19.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Rajgarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,10.1,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Rajgarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,10.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Ratlam,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,13.34,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Ratlam,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,13.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Ratlam,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,9.95,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Ratlam,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,9.58,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Ratlam,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.59,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Ratlam,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Rewa,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,13.23,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Rewa,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,13.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Rewa,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,12.84,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Rewa,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,12.87,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Rewa,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,5.04,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Rewa,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,5.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,16.89,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,16.72,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,16.32,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,16.41,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,5.95,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,6.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Satna,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,14.18,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Satna,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,14.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Satna,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,13.25,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Satna,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,13.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Satna,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,4.71,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Satna,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,4.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sehore,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,20.03,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sehore,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,19.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sehore,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,20.3,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sehore,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,19.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sehore,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,9.21,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sehore,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,8.72,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Seoni,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,14.29,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Seoni,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,14.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Seoni,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,9.17,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Seoni,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,9.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Seoni,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.9,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Seoni,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.83,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Shahdol,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,11.89,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Shahdol,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,11.65,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Shahdol,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,10.06,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Shahdol,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,9.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Shahdol,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.72,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Shahdol,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Shajapur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,17.85,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Shajapur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,17.85,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Shajapur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,18.83,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Shajapur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,18.77,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Shajapur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,9.75,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Shajapur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,9.63,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sheopur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,17.12,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sheopur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,17.54,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sheopur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,13.36,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sheopur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,13.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sheopur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.58,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sheopur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.26,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Shivpuri,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,15.6,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Shivpuri,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,15.82,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Shivpuri,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,13.08,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Shivpuri,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,13.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Shivpuri,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.72,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Shivpuri,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.73,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sidhi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,12.02,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sidhi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,12.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sidhi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,11.3,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sidhi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,12.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sidhi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,4.57,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sidhi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,4.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Singrauli,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,11.48,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Singrauli,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,12.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Singrauli,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,10.19,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Singrauli,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,10.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Singrauli,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,3.8,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Singrauli,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,3.46,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Tikamgarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,19.56,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Tikamgarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,19.58,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Tikamgarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,19.76,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Tikamgarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,19.81,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Tikamgarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,4.13,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Tikamgarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,4.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Ujjain,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,14.19,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Ujjain,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,14.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Ujjain,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,12.11,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Ujjain,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,11.96,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Ujjain,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.25,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Ujjain,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Umaria,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,12.75,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Umaria,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,12.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Umaria,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,11.87,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Umaria,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,12.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Umaria,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,4.77,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Umaria,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,4.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Vidisha,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,18.75,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Vidisha,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,18.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Vidisha,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,18.53,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Vidisha,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,18.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Vidisha,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,9.18,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Vidisha,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,9.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Agar,district,The hottest day of the year,observed average a year,1991-2020,area,44.65,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Agar,district,The hottest day of the year,observed average a year,1991-2020,people,44.65,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Agar,district,The hottest day of the year,observed average a year,2016-2025,area,44.74,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Agar,district,The hottest day of the year,observed average a year,2016-2025,people,44.73,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Agar,district,The hottest day of the year,observed change across the record,1981-2025,area,0.4,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Agar,district,The hottest day of the year,observed change across the record,1981-2025,people,0.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Alirajpur,district,The hottest day of the year,observed average a year,1991-2020,area,43.31,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Alirajpur,district,The hottest day of the year,observed average a year,1991-2020,people,43.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Alirajpur,district,The hottest day of the year,observed average a year,2016-2025,area,43.37,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Alirajpur,district,The hottest day of the year,observed average a year,2016-2025,people,43.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Alirajpur,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.73,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Alirajpur,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.73,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Anuppur,district,The hottest day of the year,observed average a year,1991-2020,area,43.05,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Anuppur,district,The hottest day of the year,observed average a year,1991-2020,people,43.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Anuppur,district,The hottest day of the year,observed average a year,2016-2025,area,42.47,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Anuppur,district,The hottest day of the year,observed average a year,2016-2025,people,42.73,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Anuppur,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.29,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Anuppur,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Ashoknagar,district,The hottest day of the year,observed average a year,1991-2020,area,45.18,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Ashoknagar,district,The hottest day of the year,observed average a year,1991-2020,people,45.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Ashoknagar,district,The hottest day of the year,observed average a year,2016-2025,area,45.21,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Ashoknagar,district,The hottest day of the year,observed average a year,2016-2025,people,45.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Ashoknagar,district,The hottest day of the year,observed change across the record,1981-2025,area,0.79,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Ashoknagar,district,The hottest day of the year,observed change across the record,1981-2025,people,0.87,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Balaghat,district,The hottest day of the year,observed average a year,1991-2020,area,44.08,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Balaghat,district,The hottest day of the year,observed average a year,1991-2020,people,44.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Balaghat,district,The hottest day of the year,observed average a year,2016-2025,area,43.01,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Balaghat,district,The hottest day of the year,observed average a year,2016-2025,people,43.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Balaghat,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.66,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Balaghat,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Barwani,district,The hottest day of the year,observed average a year,1991-2020,area,43.87,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Barwani,district,The hottest day of the year,observed average a year,1991-2020,people,43.89,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Barwani,district,The hottest day of the year,observed average a year,2016-2025,area,43.69,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Barwani,district,The hottest day of the year,observed average a year,2016-2025,people,43.69,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Barwani,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.28,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Barwani,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Betul,district,The hottest day of the year,observed average a year,1991-2020,area,43.46,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Betul,district,The hottest day of the year,observed average a year,1991-2020,people,43.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Betul,district,The hottest day of the year,observed average a year,2016-2025,area,43.12,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Betul,district,The hottest day of the year,observed average a year,2016-2025,people,42.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Betul,district,The hottest day of the year,observed change across the record,1981-2025,area,0.51,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Betul,district,The hottest day of the year,observed change across the record,1981-2025,people,0.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Bhind,district,The hottest day of the year,observed average a year,1991-2020,area,45.93,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Bhind,district,The hottest day of the year,observed average a year,1991-2020,people,45.94,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Bhind,district,The hottest day of the year,observed average a year,2016-2025,area,45.78,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Bhind,district,The hottest day of the year,observed average a year,2016-2025,people,45.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Bhind,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.18,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Bhind,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Bhopal,district,The hottest day of the year,observed average a year,1991-2020,area,44.63,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Bhopal,district,The hottest day of the year,observed average a year,1991-2020,people,44.5,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Bhopal,district,The hottest day of the year,observed average a year,2016-2025,area,44.74,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Bhopal,district,The hottest day of the year,observed average a year,2016-2025,people,44.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Bhopal,district,The hottest day of the year,observed change across the record,1981-2025,area,0.9,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Bhopal,district,The hottest day of the year,observed change across the record,1981-2025,people,0.88,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Burhanpur,district,The hottest day of the year,observed average a year,1991-2020,area,44.83,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Burhanpur,district,The hottest day of the year,observed average a year,1991-2020,people,44.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Burhanpur,district,The hottest day of the year,observed average a year,2016-2025,area,44.54,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Burhanpur,district,The hottest day of the year,observed average a year,2016-2025,people,44.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Burhanpur,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.48,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Burhanpur,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.4,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Chhatarpur,district,The hottest day of the year,observed average a year,1991-2020,area,45.37,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Chhatarpur,district,The hottest day of the year,observed average a year,1991-2020,people,45.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Chhatarpur,district,The hottest day of the year,observed average a year,2016-2025,area,45.6,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Chhatarpur,district,The hottest day of the year,observed average a year,2016-2025,people,45.66,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Chhatarpur,district,The hottest day of the year,observed change across the record,1981-2025,area,0.9,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Chhatarpur,district,The hottest day of the year,observed change across the record,1981-2025,people,0.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Chhindwara,district,The hottest day of the year,observed average a year,1991-2020,area,43.16,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Chhindwara,district,The hottest day of the year,observed average a year,1991-2020,people,42.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Chhindwara,district,The hottest day of the year,observed average a year,2016-2025,area,42.58,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Chhindwara,district,The hottest day of the year,observed average a year,2016-2025,people,42.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Chhindwara,district,The hottest day of the year,observed change across the record,1981-2025,area,0.24,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Chhindwara,district,The hottest day of the year,observed change across the record,1981-2025,people,0.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Damoh,district,The hottest day of the year,observed average a year,1991-2020,area,44.86,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Damoh,district,The hottest day of the year,observed average a year,1991-2020,people,44.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Damoh,district,The hottest day of the year,observed average a year,2016-2025,area,44.88,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Damoh,district,The hottest day of the year,observed average a year,2016-2025,people,45,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Damoh,district,The hottest day of the year,observed change across the record,1981-2025,area,0.37,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Damoh,district,The hottest day of the year,observed change across the record,1981-2025,people,0.45,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Datia,district,The hottest day of the year,observed average a year,1991-2020,area,45.97,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Datia,district,The hottest day of the year,observed average a year,1991-2020,people,45.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Datia,district,The hottest day of the year,observed average a year,2016-2025,area,45.86,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Datia,district,The hottest day of the year,observed average a year,2016-2025,people,45.83,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Datia,district,The hottest day of the year,observed change across the record,1981-2025,area,0.13,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Datia,district,The hottest day of the year,observed change across the record,1981-2025,people,0.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Dewas,district,The hottest day of the year,observed average a year,1991-2020,area,44.54,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Dewas,district,The hottest day of the year,observed average a year,1991-2020,people,44.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Dewas,district,The hottest day of the year,observed average a year,2016-2025,area,44.18,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Dewas,district,The hottest day of the year,observed average a year,2016-2025,people,43.99,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Dewas,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.05,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Dewas,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Dhar,district,The hottest day of the year,observed average a year,1991-2020,area,44.06,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Dhar,district,The hottest day of the year,observed average a year,1991-2020,people,44.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Dhar,district,The hottest day of the year,observed average a year,2016-2025,area,43.39,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Dhar,district,The hottest day of the year,observed average a year,2016-2025,people,43.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Dhar,district,The hottest day of the year,observed change across the record,1981-2025,area,-2.03,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Dhar,district,The hottest day of the year,observed change across the record,1981-2025,people,-2.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Dindori,district,The hottest day of the year,observed average a year,1991-2020,area,42.7,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Dindori,district,The hottest day of the year,observed average a year,1991-2020,people,42.97,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Dindori,district,The hottest day of the year,observed average a year,2016-2025,area,42.06,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Dindori,district,The hottest day of the year,observed average a year,2016-2025,people,42.45,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Dindori,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.69,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Dindori,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Guna,district,The hottest day of the year,observed average a year,1991-2020,area,45.4,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Guna,district,The hottest day of the year,observed average a year,1991-2020,people,45.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Guna,district,The hottest day of the year,observed average a year,2016-2025,area,45.54,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Guna,district,The hottest day of the year,observed average a year,2016-2025,people,45.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Guna,district,The hottest day of the year,observed change across the record,1981-2025,area,0.79,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Guna,district,The hottest day of the year,observed change across the record,1981-2025,people,0.81,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Gwalior,district,The hottest day of the year,observed average a year,1991-2020,area,45.74,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Gwalior,district,The hottest day of the year,observed average a year,1991-2020,people,45.89,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Gwalior,district,The hottest day of the year,observed average a year,2016-2025,area,45.52,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Gwalior,district,The hottest day of the year,observed average a year,2016-2025,people,45.71,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Gwalior,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.16,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Gwalior,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Harda,district,The hottest day of the year,observed average a year,1991-2020,area,45.03,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Harda,district,The hottest day of the year,observed average a year,1991-2020,people,45.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Harda,district,The hottest day of the year,observed average a year,2016-2025,area,44.81,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Harda,district,The hottest day of the year,observed average a year,2016-2025,people,44.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Harda,district,The hottest day of the year,observed change across the record,1981-2025,area,0.02,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Harda,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Hoshangabad,district,The hottest day of the year,observed average a year,1991-2020,area,44.36,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Hoshangabad,district,The hottest day of the year,observed average a year,1991-2020,people,44.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Hoshangabad,district,The hottest day of the year,observed average a year,2016-2025,area,44.01,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Hoshangabad,district,The hottest day of the year,observed average a year,2016-2025,people,44.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Hoshangabad,district,The hottest day of the year,observed change across the record,1981-2025,area,0.17,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Hoshangabad,district,The hottest day of the year,observed change across the record,1981-2025,people,0.22,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Indore,district,The hottest day of the year,observed average a year,1991-2020,area,43.98,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Indore,district,The hottest day of the year,observed average a year,1991-2020,people,43.75,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Indore,district,The hottest day of the year,observed average a year,2016-2025,area,43.08,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Indore,district,The hottest day of the year,observed average a year,2016-2025,people,42.79,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Indore,district,The hottest day of the year,observed change across the record,1981-2025,area,-2.44,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Indore,district,The hottest day of the year,observed change across the record,1981-2025,people,-2.58,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Jabalpur,district,The hottest day of the year,observed average a year,1991-2020,area,44.32,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Jabalpur,district,The hottest day of the year,observed average a year,1991-2020,people,44.45,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Jabalpur,district,The hottest day of the year,observed average a year,2016-2025,area,43.73,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Jabalpur,district,The hottest day of the year,observed average a year,2016-2025,people,43.83,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Jabalpur,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.35,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Jabalpur,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Jhabua,district,The hottest day of the year,observed average a year,1991-2020,area,43.6,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Jhabua,district,The hottest day of the year,observed average a year,1991-2020,people,43.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Jhabua,district,The hottest day of the year,observed average a year,2016-2025,area,43.24,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Jhabua,district,The hottest day of the year,observed average a year,2016-2025,people,43.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Jhabua,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.08,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Jhabua,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Katni,district,The hottest day of the year,observed average a year,1991-2020,area,44.55,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Katni,district,The hottest day of the year,observed average a year,1991-2020,people,44.54,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Katni,district,The hottest day of the year,observed average a year,2016-2025,area,44.23,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Katni,district,The hottest day of the year,observed average a year,2016-2025,people,44.22,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Katni,district,The hottest day of the year,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Katni,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Khandwa (East Nimar),district,The hottest day of the year,observed average a year,1991-2020,area,45.11,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Khandwa (East Nimar),district,The hottest day of the year,observed average a year,1991-2020,people,45.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Khandwa (East Nimar),district,The hottest day of the year,observed average a year,2016-2025,area,44.73,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Khandwa (East Nimar),district,The hottest day of the year,observed average a year,2016-2025,people,44.69,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Khandwa (East Nimar),district,The hottest day of the year,observed change across the record,1981-2025,area,-0.74,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Khandwa (East Nimar),district,The hottest day of the year,observed change across the record,1981-2025,people,-0.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Khargone (West Nimar),district,The hottest day of the year,observed average a year,1991-2020,area,44.88,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Khargone (West Nimar),district,The hottest day of the year,observed average a year,1991-2020,people,44.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Khargone (West Nimar),district,The hottest day of the year,observed average a year,2016-2025,area,44.49,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Khargone (West Nimar),district,The hottest day of the year,observed average a year,2016-2025,people,44.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Khargone (West Nimar),district,The hottest day of the year,observed change across the record,1981-2025,area,-1.39,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Khargone (West Nimar),district,The hottest day of the year,observed change across the record,1981-2025,people,-1.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Mandla,district,The hottest day of the year,observed average a year,1991-2020,area,43.42,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Mandla,district,The hottest day of the year,observed average a year,1991-2020,people,43.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Mandla,district,The hottest day of the year,observed average a year,2016-2025,area,42.56,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Mandla,district,The hottest day of the year,observed average a year,2016-2025,people,42.63,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Mandla,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.76,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Mandla,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.8,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Mandsaur,district,The hottest day of the year,observed average a year,1991-2020,area,44.6,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Mandsaur,district,The hottest day of the year,observed average a year,1991-2020,people,44.54,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Mandsaur,district,The hottest day of the year,observed average a year,2016-2025,area,44.62,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Mandsaur,district,The hottest day of the year,observed average a year,2016-2025,people,44.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Mandsaur,district,The hottest day of the year,observed change across the record,1981-2025,area,0.76,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Mandsaur,district,The hottest day of the year,observed change across the record,1981-2025,people,0.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Morena,district,The hottest day of the year,observed average a year,1991-2020,area,45.69,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Morena,district,The hottest day of the year,observed average a year,1991-2020,people,45.75,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Morena,district,The hottest day of the year,observed average a year,2016-2025,area,45.34,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Morena,district,The hottest day of the year,observed average a year,2016-2025,people,45.41,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Morena,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.03,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Morena,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Narsimhapur,district,The hottest day of the year,observed average a year,1991-2020,area,43.98,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Narsimhapur,district,The hottest day of the year,observed average a year,1991-2020,people,43.94,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Narsimhapur,district,The hottest day of the year,observed average a year,2016-2025,area,43.54,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Narsimhapur,district,The hottest day of the year,observed average a year,2016-2025,people,43.47,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Narsimhapur,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.05,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Narsimhapur,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Neemuch,district,The hottest day of the year,observed average a year,1991-2020,area,44.49,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Neemuch,district,The hottest day of the year,observed average a year,1991-2020,people,44.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Neemuch,district,The hottest day of the year,observed average a year,2016-2025,area,44.58,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Neemuch,district,The hottest day of the year,observed average a year,2016-2025,people,44.58,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Neemuch,district,The hottest day of the year,observed change across the record,1981-2025,area,0.91,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Neemuch,district,The hottest day of the year,observed change across the record,1981-2025,people,1.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Niwari,district,The hottest day of the year,observed average a year,1991-2020,area,45.73,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Niwari,district,The hottest day of the year,observed average a year,1991-2020,people,45.73,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Niwari,district,The hottest day of the year,observed average a year,2016-2025,area,45.93,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Niwari,district,The hottest day of the year,observed average a year,2016-2025,people,45.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Niwari,district,The hottest day of the year,observed change across the record,1981-2025,area,0.96,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Niwari,district,The hottest day of the year,observed change across the record,1981-2025,people,0.97,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Panna,district,The hottest day of the year,observed average a year,1991-2020,area,45.02,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Panna,district,The hottest day of the year,observed average a year,1991-2020,people,45.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Panna,district,The hottest day of the year,observed average a year,2016-2025,area,44.96,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Panna,district,The hottest day of the year,observed average a year,2016-2025,people,44.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Panna,district,The hottest day of the year,observed change across the record,1981-2025,area,0.4,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Panna,district,The hottest day of the year,observed change across the record,1981-2025,people,0.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Raisen,district,The hottest day of the year,observed average a year,1991-2020,area,44.54,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Raisen,district,The hottest day of the year,observed average a year,1991-2020,people,44.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Raisen,district,The hottest day of the year,observed average a year,2016-2025,area,44.53,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Raisen,district,The hottest day of the year,observed average a year,2016-2025,people,44.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Raisen,district,The hottest day of the year,observed change across the record,1981-2025,area,0.65,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Raisen,district,The hottest day of the year,observed change across the record,1981-2025,people,0.65,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Rajgarh,district,The hottest day of the year,observed average a year,1991-2020,area,44.98,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Rajgarh,district,The hottest day of the year,observed average a year,1991-2020,people,44.94,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Rajgarh,district,The hottest day of the year,observed average a year,2016-2025,area,45.17,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Rajgarh,district,The hottest day of the year,observed average a year,2016-2025,people,45.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Rajgarh,district,The hottest day of the year,observed change across the record,1981-2025,area,0.99,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Rajgarh,district,The hottest day of the year,observed change across the record,1981-2025,people,0.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Ratlam,district,The hottest day of the year,observed average a year,1991-2020,area,44.02,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Ratlam,district,The hottest day of the year,observed average a year,1991-2020,people,43.99,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Ratlam,district,The hottest day of the year,observed average a year,2016-2025,area,43.87,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Ratlam,district,The hottest day of the year,observed average a year,2016-2025,people,43.8,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Ratlam,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.46,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Ratlam,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Rewa,district,The hottest day of the year,observed average a year,1991-2020,area,45.14,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Rewa,district,The hottest day of the year,observed average a year,1991-2020,people,45.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Rewa,district,The hottest day of the year,observed average a year,2016-2025,area,45.07,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Rewa,district,The hottest day of the year,observed average a year,2016-2025,people,45.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Rewa,district,The hottest day of the year,observed change across the record,1981-2025,area,0.15,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Rewa,district,The hottest day of the year,observed change across the record,1981-2025,people,0.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sagar,district,The hottest day of the year,observed average a year,1991-2020,area,44.77,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sagar,district,The hottest day of the year,observed average a year,1991-2020,people,44.73,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sagar,district,The hottest day of the year,observed average a year,2016-2025,area,45.06,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sagar,district,The hottest day of the year,observed average a year,2016-2025,people,45.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sagar,district,The hottest day of the year,observed change across the record,1981-2025,area,1.17,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sagar,district,The hottest day of the year,observed change across the record,1981-2025,people,1.26,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Satna,district,The hottest day of the year,observed average a year,1991-2020,area,45.11,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Satna,district,The hottest day of the year,observed average a year,1991-2020,people,45.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Satna,district,The hottest day of the year,observed average a year,2016-2025,area,44.95,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Satna,district,The hottest day of the year,observed average a year,2016-2025,people,44.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Satna,district,The hottest day of the year,observed change across the record,1981-2025,area,0.18,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Satna,district,The hottest day of the year,observed change across the record,1981-2025,people,0.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sehore,district,The hottest day of the year,observed average a year,1991-2020,area,44.79,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sehore,district,The hottest day of the year,observed average a year,1991-2020,people,44.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sehore,district,The hottest day of the year,observed average a year,2016-2025,area,44.78,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sehore,district,The hottest day of the year,observed average a year,2016-2025,people,44.72,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sehore,district,The hottest day of the year,observed change across the record,1981-2025,area,0.57,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sehore,district,The hottest day of the year,observed change across the record,1981-2025,people,0.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Seoni,district,The hottest day of the year,observed average a year,1991-2020,area,43.91,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Seoni,district,The hottest day of the year,observed average a year,1991-2020,people,43.88,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Seoni,district,The hottest day of the year,observed average a year,2016-2025,area,43.2,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Seoni,district,The hottest day of the year,observed average a year,2016-2025,people,43.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Seoni,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.17,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Seoni,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Shahdol,district,The hottest day of the year,observed average a year,1991-2020,area,44.07,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Shahdol,district,The hottest day of the year,observed average a year,1991-2020,people,44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Shahdol,district,The hottest day of the year,observed average a year,2016-2025,area,43.73,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Shahdol,district,The hottest day of the year,observed average a year,2016-2025,people,43.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Shahdol,district,The hottest day of the year,observed change across the record,1981-2025,area,0.06,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Shahdol,district,The hottest day of the year,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Shajapur,district,The hottest day of the year,observed average a year,1991-2020,area,44.52,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Shajapur,district,The hottest day of the year,observed average a year,1991-2020,people,44.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Shajapur,district,The hottest day of the year,observed average a year,2016-2025,area,44.6,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Shajapur,district,The hottest day of the year,observed average a year,2016-2025,people,44.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Shajapur,district,The hottest day of the year,observed change across the record,1981-2025,area,0.16,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Shajapur,district,The hottest day of the year,observed change across the record,1981-2025,people,0.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sheopur,district,The hottest day of the year,observed average a year,1991-2020,area,45.38,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sheopur,district,The hottest day of the year,observed average a year,1991-2020,people,45.47,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sheopur,district,The hottest day of the year,observed average a year,2016-2025,area,44.81,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sheopur,district,The hottest day of the year,observed average a year,2016-2025,people,44.87,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sheopur,district,The hottest day of the year,observed change across the record,1981-2025,area,0.21,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sheopur,district,The hottest day of the year,observed change across the record,1981-2025,people,0.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Shivpuri,district,The hottest day of the year,observed average a year,1991-2020,area,45.22,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Shivpuri,district,The hottest day of the year,observed average a year,1991-2020,people,45.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Shivpuri,district,The hottest day of the year,observed average a year,2016-2025,area,45.06,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Shivpuri,district,The hottest day of the year,observed average a year,2016-2025,people,45.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Shivpuri,district,The hottest day of the year,observed change across the record,1981-2025,area,0.48,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Shivpuri,district,The hottest day of the year,observed change across the record,1981-2025,people,0.5,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sidhi,district,The hottest day of the year,observed average a year,1991-2020,area,44.37,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sidhi,district,The hottest day of the year,observed average a year,1991-2020,people,44.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sidhi,district,The hottest day of the year,observed average a year,2016-2025,area,44.16,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sidhi,district,The hottest day of the year,observed average a year,2016-2025,people,44.46,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Sidhi,district,The hottest day of the year,observed change across the record,1981-2025,area,0.18,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Sidhi,district,The hottest day of the year,observed change across the record,1981-2025,people,0.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Singrauli,district,The hottest day of the year,observed average a year,1991-2020,area,44.19,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Singrauli,district,The hottest day of the year,observed average a year,1991-2020,people,44.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Singrauli,district,The hottest day of the year,observed average a year,2016-2025,area,43.87,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Singrauli,district,The hottest day of the year,observed average a year,2016-2025,people,44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Singrauli,district,The hottest day of the year,observed change across the record,1981-2025,area,0.28,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Singrauli,district,The hottest day of the year,observed change across the record,1981-2025,people,0.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Tikamgarh,district,The hottest day of the year,observed average a year,1991-2020,area,45.46,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Tikamgarh,district,The hottest day of the year,observed average a year,1991-2020,people,45.46,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Tikamgarh,district,The hottest day of the year,observed average a year,2016-2025,area,45.62,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Tikamgarh,district,The hottest day of the year,observed average a year,2016-2025,people,45.63,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Tikamgarh,district,The hottest day of the year,observed change across the record,1981-2025,area,0.85,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Tikamgarh,district,The hottest day of the year,observed change across the record,1981-2025,people,0.85,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Ujjain,district,The hottest day of the year,observed average a year,1991-2020,area,44.04,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Ujjain,district,The hottest day of the year,observed average a year,1991-2020,people,44.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Ujjain,district,The hottest day of the year,observed average a year,2016-2025,area,43.69,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Ujjain,district,The hottest day of the year,observed average a year,2016-2025,people,43.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Ujjain,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.11,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Ujjain,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.26,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Umaria,district,The hottest day of the year,observed average a year,1991-2020,area,43.95,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Umaria,district,The hottest day of the year,observed average a year,1991-2020,people,43.97,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Umaria,district,The hottest day of the year,observed average a year,2016-2025,area,43.63,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Umaria,district,The hottest day of the year,observed average a year,2016-2025,people,43.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Umaria,district,The hottest day of the year,observed change across the record,1981-2025,area,0.1,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Umaria,district,The hottest day of the year,observed change across the record,1981-2025,people,0.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Vidisha,district,The hottest day of the year,observed average a year,1991-2020,area,44.97,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Vidisha,district,The hottest day of the year,observed average a year,1991-2020,people,44.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Vidisha,district,The hottest day of the year,observed average a year,2016-2025,area,45.14,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Vidisha,district,The hottest day of the year,observed average a year,2016-2025,people,45.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Madhya Pradesh,Vidisha,district,The hottest day of the year,observed change across the record,1981-2025,area,1.03,,,,,NOAA CPC Global Unified Temperature
+Madhya Pradesh,Vidisha,district,The hottest day of the year,observed change across the record,1981-2025,people,1.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020

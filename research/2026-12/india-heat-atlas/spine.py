@@ -13,7 +13,8 @@ Writes:
                                              exactly), and the conservation figures
   data/atlas-india/geometry/<state>.json     district paths, simplified with shared borders kept (mapshaper), quantized to
                                              integers on the state's own viewBox
-  data/atlas-india/geometry/india.json       every district, coarser, for the national map (the owner's option (b))
+  data/atlas-india/geometry/india.json       every district, coarser, for the national map (the owner's option (b)), with
+                                             the state outlines dissolved from the same districts ("outlines")
   data/atlas-india/weights/<grid>.json       for each district, the grid cells it touches with area and population weights
 
   python3 spine.py
@@ -186,6 +187,12 @@ def geometry(a2):
         q["state"] = slug(sname)
         with open(os.path.join(OUT, "geometry", f"{slug(sname)}.json"), "w") as f: json.dump(q, f, separators=(",", ":"))
     q = quantize([(f"{r.sslug}/{r.dslug}", coarse[r.shapeID]) for _, r in a2.sort_values(["sslug", "dslug"]).iterrows()], width=1000)
+    # state outlines dissolved from the same simplified districts, so they sit exactly on the district borders
+    from shapely.ops import unary_union
+    st = [(ss, unary_union([coarse[r.shapeID].buffer(0) for _, r in g.iterrows()])) for ss, g in a2.sort_values("sslug").groupby("sslug")]
+    o = quantize(st, width=1000)
+    assert o["viewBox"] == q["viewBox"], "outline projection differs from the districts'"
+    q["outlines"] = o["paths"]
     with open(os.path.join(OUT, "geometry", "india.json"), "w") as f: json.dump(q, f, separators=(",", ":"))
 
 

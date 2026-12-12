@@ -692,6 +692,8 @@ require("./build-heat-security.js")({ page, write, esc, ROOT });
 require("./build-cooling-spaces.js")({ page, write, esc, ROOT });
 // ---- National heat plan workbook and the country scaffold data (tools/build-national-scaffold.js) ----
 require("./build-national-scaffold.js").page({ page, write });
+// ---- India's heat, district by district: the atlas pages for the country and each state (tools/build-atlas-india.js) ----
+require("./build-atlas-india.js").page({ page, write });
 // ---- The Institutional Lenses on money: public finance, banks and regulators, private capital (tools/build-fund-lenses.js) ----
 require("./build-fund-lenses.js")({ page, write, esc, ROOT });
 // ---- The system lenses in Understand: the cooling trap, and the food system (tools/build-system-lenses.js) ----

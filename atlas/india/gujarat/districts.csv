@@ -1,0 +1,163 @@
+state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+Gujarat,Ahmadabad,district,The hottest day of the year,observed average a year,1991-2020,area,44.28,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Ahmadabad,district,The hottest day of the year,observed average a year,1991-2020,people,44.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Ahmadabad,district,The hottest day of the year,observed average a year,2016-2025,area,44.68,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Ahmadabad,district,The hottest day of the year,observed average a year,2016-2025,people,44.74,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Ahmadabad,district,The hottest day of the year,observed change across the record,1981-2025,area,0.4,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Ahmadabad,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Amreli,district,The hottest day of the year,observed average a year,1991-2020,area,40.96,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Amreli,district,The hottest day of the year,observed average a year,2016-2025,area,42.02,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Amreli,district,The hottest day of the year,observed change across the record,1981-2025,area,1.48,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Anand,district,The hottest day of the year,observed average a year,1991-2020,area,43.61,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Anand,district,The hottest day of the year,observed average a year,1991-2020,people,43.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Anand,district,The hottest day of the year,observed average a year,2016-2025,area,44.08,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Anand,district,The hottest day of the year,observed average a year,2016-2025,people,44.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Anand,district,The hottest day of the year,observed change across the record,1981-2025,area,0.22,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Anand,district,The hottest day of the year,observed change across the record,1981-2025,people,0.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Aravali,district,The hottest day of the year,observed average a year,1991-2020,area,43.97,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Aravali,district,The hottest day of the year,observed average a year,1991-2020,people,43.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Aravali,district,The hottest day of the year,observed average a year,2016-2025,area,44.08,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Aravali,district,The hottest day of the year,observed average a year,2016-2025,people,44.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Aravali,district,The hottest day of the year,observed change across the record,1981-2025,area,0.09,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Aravali,district,The hottest day of the year,observed change across the record,1981-2025,people,0.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Banas Kantha,district,The hottest day of the year,observed average a year,1991-2020,area,44.49,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Banas Kantha,district,The hottest day of the year,observed average a year,1991-2020,people,44.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Banas Kantha,district,The hottest day of the year,observed average a year,2016-2025,area,44.15,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Banas Kantha,district,The hottest day of the year,observed average a year,2016-2025,people,44.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Banas Kantha,district,The hottest day of the year,observed change across the record,1981-2025,area,0.02,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Banas Kantha,district,The hottest day of the year,observed change across the record,1981-2025,people,0.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Batod,district,The hottest day of the year,observed average a year,1991-2020,area,43.22,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Batod,district,The hottest day of the year,observed average a year,1991-2020,people,43.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Batod,district,The hottest day of the year,observed average a year,2016-2025,area,44.05,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Batod,district,The hottest day of the year,observed average a year,2016-2025,people,44.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Batod,district,The hottest day of the year,observed change across the record,1981-2025,area,1.11,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Batod,district,The hottest day of the year,observed change across the record,1981-2025,people,1.14,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Bharuch,district,The hottest day of the year,observed average a year,1991-2020,area,43.01,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Bharuch,district,The hottest day of the year,observed average a year,1991-2020,people,43.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Bharuch,district,The hottest day of the year,observed average a year,2016-2025,area,43.17,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Bharuch,district,The hottest day of the year,observed average a year,2016-2025,people,43.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Bharuch,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.2,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Bharuch,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Bhavnagar,district,The hottest day of the year,observed average a year,1991-2020,area,41.91,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Bhavnagar,district,The hottest day of the year,observed average a year,2016-2025,area,42.67,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Bhavnagar,district,The hottest day of the year,observed change across the record,1981-2025,area,1.2,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Chhota Udaipur,district,The hottest day of the year,observed average a year,1991-2020,area,43.14,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Chhota Udaipur,district,The hottest day of the year,observed average a year,1991-2020,people,43.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Chhota Udaipur,district,The hottest day of the year,observed average a year,2016-2025,area,43.67,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Chhota Udaipur,district,The hottest day of the year,observed average a year,2016-2025,people,43.69,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Chhota Udaipur,district,The hottest day of the year,observed change across the record,1981-2025,area,0.29,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Chhota Udaipur,district,The hottest day of the year,observed change across the record,1981-2025,people,0.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Dohad,district,The hottest day of the year,observed average a year,1991-2020,area,43.5,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Dohad,district,The hottest day of the year,observed average a year,1991-2020,people,43.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Dohad,district,The hottest day of the year,observed average a year,2016-2025,area,43.63,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Dohad,district,The hottest day of the year,observed average a year,2016-2025,people,43.62,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Dohad,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.09,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Dohad,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Gandhinagar,district,The hottest day of the year,observed average a year,1991-2020,area,44.54,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Gandhinagar,district,The hottest day of the year,observed average a year,1991-2020,people,44.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Gandhinagar,district,The hottest day of the year,observed average a year,2016-2025,area,44.83,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Gandhinagar,district,The hottest day of the year,observed average a year,2016-2025,people,44.85,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Gandhinagar,district,The hottest day of the year,observed change across the record,1981-2025,area,0.03,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Gandhinagar,district,The hottest day of the year,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Jamnagar,district,The hottest day of the year,observed average a year,1991-2020,area,41.74,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Jamnagar,district,The hottest day of the year,observed average a year,1991-2020,people,41.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Jamnagar,district,The hottest day of the year,observed average a year,2016-2025,area,42.2,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Jamnagar,district,The hottest day of the year,observed average a year,2016-2025,people,41.8,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Jamnagar,district,The hottest day of the year,observed change across the record,1981-2025,area,0.94,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Jamnagar,district,The hottest day of the year,observed change across the record,1981-2025,people,0.75,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Junagadh,district,The hottest day of the year,observed average a year,1991-2020,area,40.18,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Junagadh,district,The hottest day of the year,observed average a year,1991-2020,people,40.14,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Junagadh,district,The hottest day of the year,observed average a year,2016-2025,area,40.68,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Junagadh,district,The hottest day of the year,observed average a year,2016-2025,people,40.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Junagadh,district,The hottest day of the year,observed change across the record,1981-2025,area,0.77,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Junagadh,district,The hottest day of the year,observed change across the record,1981-2025,people,0.73,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Kachchh,district,The hottest day of the year,observed average a year,1991-2020,area,44.06,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Kachchh,district,The hottest day of the year,observed average a year,1991-2020,people,43.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Kachchh,district,The hottest day of the year,observed average a year,2016-2025,area,43.9,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Kachchh,district,The hottest day of the year,observed average a year,2016-2025,people,43.72,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Kachchh,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.72,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Kachchh,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Kheda,district,The hottest day of the year,observed average a year,1991-2020,area,44.09,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Kheda,district,The hottest day of the year,observed average a year,1991-2020,people,44.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Kheda,district,The hottest day of the year,observed average a year,2016-2025,area,44.46,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Kheda,district,The hottest day of the year,observed average a year,2016-2025,people,44.47,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Kheda,district,The hottest day of the year,observed change across the record,1981-2025,area,0.03,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Kheda,district,The hottest day of the year,observed change across the record,1981-2025,people,0.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Mahesana,district,The hottest day of the year,observed average a year,1991-2020,area,44.43,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Mahesana,district,The hottest day of the year,observed average a year,1991-2020,people,44.49,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Mahesana,district,The hottest day of the year,observed average a year,2016-2025,area,44.47,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Mahesana,district,The hottest day of the year,observed average a year,2016-2025,people,44.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Mahesana,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.17,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Mahesana,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Mahisagar,district,The hottest day of the year,observed average a year,1991-2020,area,44.29,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Mahisagar,district,The hottest day of the year,observed average a year,1991-2020,people,44.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Mahisagar,district,The hottest day of the year,observed average a year,2016-2025,area,44.48,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Mahisagar,district,The hottest day of the year,observed average a year,2016-2025,people,44.47,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Mahisagar,district,The hottest day of the year,observed change across the record,1981-2025,area,0.3,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Mahisagar,district,The hottest day of the year,observed change across the record,1981-2025,people,0.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Morbi,district,The hottest day of the year,observed average a year,1991-2020,area,44.91,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Morbi,district,The hottest day of the year,observed average a year,1991-2020,people,44.88,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Morbi,district,The hottest day of the year,observed average a year,2016-2025,area,45.27,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Morbi,district,The hottest day of the year,observed average a year,2016-2025,people,45.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Morbi,district,The hottest day of the year,observed change across the record,1981-2025,area,0.88,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Morbi,district,The hottest day of the year,observed change across the record,1981-2025,people,0.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Narmada,district,The hottest day of the year,observed average a year,1991-2020,area,42.84,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Narmada,district,The hottest day of the year,observed average a year,1991-2020,people,42.85,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Narmada,district,The hottest day of the year,observed average a year,2016-2025,area,43.11,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Narmada,district,The hottest day of the year,observed average a year,2016-2025,people,43.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Narmada,district,The hottest day of the year,observed change across the record,1981-2025,area,0.09,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Narmada,district,The hottest day of the year,observed change across the record,1981-2025,people,0.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Panch Mahals,district,The hottest day of the year,observed average a year,1991-2020,area,43.56,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Panch Mahals,district,The hottest day of the year,observed average a year,1991-2020,people,43.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Panch Mahals,district,The hottest day of the year,observed average a year,2016-2025,area,44.09,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Panch Mahals,district,The hottest day of the year,observed average a year,2016-2025,people,44.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Panch Mahals,district,The hottest day of the year,observed change across the record,1981-2025,area,0.37,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Panch Mahals,district,The hottest day of the year,observed change across the record,1981-2025,people,0.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Patan,district,The hottest day of the year,observed average a year,1991-2020,area,45.12,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Patan,district,The hottest day of the year,observed average a year,1991-2020,people,44.94,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Patan,district,The hottest day of the year,observed average a year,2016-2025,area,45.24,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Patan,district,The hottest day of the year,observed average a year,2016-2025,people,45.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Patan,district,The hottest day of the year,observed change across the record,1981-2025,area,0.29,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Patan,district,The hottest day of the year,observed change across the record,1981-2025,people,0.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Rajkot,district,The hottest day of the year,observed average a year,1991-2020,area,42.23,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Rajkot,district,The hottest day of the year,observed average a year,1991-2020,people,42.73,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Rajkot,district,The hottest day of the year,observed average a year,2016-2025,area,43.25,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Rajkot,district,The hottest day of the year,observed average a year,2016-2025,people,43.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Rajkot,district,The hottest day of the year,observed change across the record,1981-2025,area,1.58,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Rajkot,district,The hottest day of the year,observed change across the record,1981-2025,people,1.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Sabar Kantha,district,The hottest day of the year,observed average a year,1991-2020,area,43.53,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Sabar Kantha,district,The hottest day of the year,observed average a year,1991-2020,people,43.69,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Sabar Kantha,district,The hottest day of the year,observed average a year,2016-2025,area,43.35,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Sabar Kantha,district,The hottest day of the year,observed average a year,2016-2025,people,43.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Sabar Kantha,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.06,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Sabar Kantha,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Surat,district,The hottest day of the year,observed average a year,1991-2020,area,42.33,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Surat,district,The hottest day of the year,observed average a year,1991-2020,people,42.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Surat,district,The hottest day of the year,observed average a year,2016-2025,area,42.27,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Surat,district,The hottest day of the year,observed average a year,2016-2025,people,42.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Surat,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.48,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Surat,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Surendranagar,district,The hottest day of the year,observed average a year,1991-2020,area,44.57,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Surendranagar,district,The hottest day of the year,observed average a year,1991-2020,people,44.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Surendranagar,district,The hottest day of the year,observed average a year,2016-2025,area,45.18,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Surendranagar,district,The hottest day of the year,observed average a year,2016-2025,people,45.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Surendranagar,district,The hottest day of the year,observed change across the record,1981-2025,area,1,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Surendranagar,district,The hottest day of the year,observed change across the record,1981-2025,people,1.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Tapi,district,The hottest day of the year,observed average a year,1991-2020,area,42.6,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Tapi,district,The hottest day of the year,observed average a year,1991-2020,people,42.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Tapi,district,The hottest day of the year,observed average a year,2016-2025,area,42.65,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Tapi,district,The hottest day of the year,observed average a year,2016-2025,people,42.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Tapi,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.21,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Tapi,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,The Dangs,district,The hottest day of the year,observed average a year,1991-2020,area,40.97,,,,,NOAA CPC Global Unified Temperature
+Gujarat,The Dangs,district,The hottest day of the year,observed average a year,1991-2020,people,40.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,The Dangs,district,The hottest day of the year,observed average a year,2016-2025,area,41.12,,,,,NOAA CPC Global Unified Temperature
+Gujarat,The Dangs,district,The hottest day of the year,observed average a year,2016-2025,people,41.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,The Dangs,district,The hottest day of the year,observed change across the record,1981-2025,area,0.05,,,,,NOAA CPC Global Unified Temperature
+Gujarat,The Dangs,district,The hottest day of the year,observed change across the record,1981-2025,people,0.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Vadodara,district,The hottest day of the year,observed average a year,1991-2020,area,43.13,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Vadodara,district,The hottest day of the year,observed average a year,1991-2020,people,43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Vadodara,district,The hottest day of the year,observed average a year,2016-2025,area,43.76,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Vadodara,district,The hottest day of the year,observed average a year,2016-2025,people,43.72,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Gujarat,Vadodara,district,The hottest day of the year,observed change across the record,1981-2025,area,0.29,,,,,NOAA CPC Global Unified Temperature
+Gujarat,Vadodara,district,The hottest day of the year,observed change across the record,1981-2025,people,0.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020

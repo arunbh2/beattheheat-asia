@@ -23,6 +23,7 @@ export const CAVEATS = {
   water: "Modelled figures for one grid point near each city centre, not measurements and not a reading of water supply in any ward or home. They are not a stress level, a forecast of shortage or a ranking of cities; cities are listed alphabetically. null means not available, never zero.",
   costs: "Unit costs read from awarded public contracts published as open contracting data: the award value divided by the count the tender title states. A reference to accept, change or ignore, never a default, a price list or a quote. Scope differs between tenders. Nothing is converted between currencies or adjusted for inflation; a median shows only from three awards. Suppliers are not named. Never a comparison between countries.",
   scaffold: "Common Shade's checked records for one country, stage by stage: a record shows only what its sources were found to say. 'Not found in the sources read' describes the records, not the country. Projections are country averages of a model ensemble and city heat-stress figures are modelled estimates, not measurements. Countries are never compared, scored or ranked. Not legal, financial or investment advice.",
+  atlas: "District figures from a gridded record (about 55 km) and climate models (about 27 km): they describe a district's area as the grid sees it, not a street, a household or a city's own heat. An observed figure appears only where it passed a check against India Meteorological Department's gridded record; projections are changes from each model's own 1995-2014 average, with the spread across models, never a forecast. Conditions are Census 2011 and describe 2011. 'meets_both_lines' reads two fixed lines and is not a measure of risk, need or any government's work. Districts are alphabetical and never ranked. Boundaries are indicative. Not a warning, a safety threshold or advice.",
   csr: "Checked lines on company giving (CSR) rules, country by country: a line shows only once its source opened and its words were found. 'Not found in the sources read' describes the lines read, not the country's rules: it is not a no. Protections and implementers are Common Shade's reading of each line. No company is named, nothing is scored, no eligibility is judged and no spending figure is given. Countries are never compared or ranked. Not legal, tax or investment advice.",
   city_live: "Live heat stress (WBGT) is estimated in the reader's browser from Open-Meteo on the city page and is not stored; air quality (PM2.5) is not part of Common Shade's data."
 };
@@ -319,4 +320,52 @@ export function csrRules(q: string, protection?: string) {
     lines = lines.filter((l: any) => l.protections.includes("all") || l.protections.includes(p));
   }
   return { ...c, lines, protection: protection ? norm(protection) : null, not_advice: R.not_advice, not_found: R.not_found, reading: R.reading, evidence: R.evidence };
+}
+
+// ---- India's heat, district by district: data/static/atlas-india/ on the site ----
+// The bundle holds the index (every state and its districts by name) and the pilot state in full; any other state's
+// file is read from the site when first asked for and kept in memory for an hour.
+export const ATLAS_URL = `${SITE}/atlas/india/`;
+const STATE_CACHE = new Map<string, { at: number; rec: any }>();
+function needAtlas() {
+  const R = data.atlas_india;
+  if (!R || !Array.isArray(R.states) || !R.states.length) throw new ApiError(503, "The India district heat atlas is not in this build", `See ${ATLAS_URL}`);
+  return R;
+}
+// every state, or one state's districts, alphabetical: names and ids only (never ordered by a value)
+export function listAtlas(state?: string) {
+  const R = needAtlas();
+  if (!state) return { results: R.states.map((s: any) => ({ id: s.id, name: s.name, districts: s.districts.length, url: s.url })), indicators: R._meta.indicators };
+  const S = atlasState(state);
+  return { state: S.id, name: S.name, url: S.url, results: S.districts.map((d: any) => ({ id: d.id, name: d.name, url: `${S.url}?district=${d.id}#map` })) };
+}
+function atlasState(q: string) {
+  const R = needAtlas(), k = norm(q);
+  const S = R.states.find((s: any) => norm(s.id) === k || norm(s.name) === k);
+  if (!S) throw new ApiError(404, `No Indian state or union territory '${q}'`, "List them with no state; ids look like 'maharashtra' or 'tamil-nadu'");
+  return S;
+}
+async function stateRecord(S: any): Promise<any> {
+  const R = needAtlas();
+  if (R.full && R.full[S.id]) return R.full[S.id];
+  const hit = STATE_CACHE.get(S.id);
+  if (hit && Date.now() - hit.at < 3600e3) return hit.rec;
+  try {
+    const r = await fetch(R.base + S.file, { signal: AbortSignal.timeout(5000), cf: { cacheTtl: 3600 } } as RequestInit);
+    if (r.ok) { const rec: any = await r.json(); if (rec && Array.isArray(rec.districts)) { STATE_CACHE.set(S.id, { at: Date.now(), rec }); return rec; } }
+  } catch { /* falls through to the answer below */ }
+  if (hit) return hit.rec;
+  throw new ApiError(503, `${S.name}'s figures could not be read just now`, `Try again shortly, or read ${R.base}${S.file}`);
+}
+// one district: observed (where checked), projected (with its spread), 2011 conditions and the two fixed lines
+export async function districtHeat(district: string, state?: string) {
+  const R = needAtlas(), k = norm(district);
+  const pool = state ? [atlasState(state)] : R.states;
+  const hits = pool.flatMap((S: any) => S.districts.filter((d: any) => norm(d.id) === k || norm(d.name) === k).map((d: any) => ({ S, d })));
+  if (!hits.length) throw new ApiError(404, `No district '${district}'${state ? " in " + state : ""}`, state ? `List ${state}'s districts with the state alone` : "Give the state too, or list a state's districts");
+  if (hits.length > 1) throw new ApiError(400, `'${district}' is a district in more than one state`, `Give the state: ${hits.map((h: any) => h.S.id).join(", ")}`);
+  const rec = await stateRecord(hits[0].S), d = rec.districts.find((x: any) => x.id === hits[0].d.id);
+  if (!d) throw new ApiError(503, `${rec.name}'s file does not hold '${district}' yet`, `See ${rec.url}`);
+  const S = rec;
+  return { state: S.state, state_name: S.name, ...d, url: `${S.url}?district=${d.id}#map`, columns: S.columns, observed_source: S.observed, projected_source: S.projected, conditions_source: S.conditions, overlap_lines: S.overlap_lines, state_figures: S.state_figures, indicators: R._meta.indicators };
 }

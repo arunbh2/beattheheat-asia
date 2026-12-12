@@ -1,0 +1,901 @@
+state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+Uttar Pradesh,Agra,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,13.57,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Agra,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,13.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Agra,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,13.6,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Agra,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,13.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Agra,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.26,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Agra,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Aligarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,10.99,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Aligarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,10.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Aligarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,10.63,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Aligarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,10.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Aligarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.59,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Aligarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Allahabad,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,12.88,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Allahabad,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,12.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Allahabad,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,13.96,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Allahabad,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,14.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Allahabad,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,5.2,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Allahabad,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,5.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Ambedkar Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,8.57,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Ambedkar Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,8.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Ambedkar Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,7.4,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Ambedkar Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,7.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Ambedkar Nagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.82,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Ambedkar Nagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.88,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Amethi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,9.9,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Amethi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,9.89,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Amethi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,7.49,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Amethi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,7.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Amethi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.35,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Amethi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Auraiya,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,14.08,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Auraiya,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,14.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Auraiya,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,12.71,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Auraiya,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,12.71,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Auraiya,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.09,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Auraiya,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Azamgarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,9.12,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Azamgarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,9.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Azamgarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,6.96,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Azamgarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,6.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Azamgarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.88,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Azamgarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Baghpat,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,9.7,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Baghpat,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,9.62,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Baghpat,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,9.33,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Baghpat,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,9.22,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Baghpat,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.84,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Baghpat,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.66,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bahraich,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,7.07,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bahraich,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bahraich,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.25,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bahraich,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bahraich,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.92,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bahraich,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Ballia,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,7.86,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Ballia,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,7.86,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Ballia,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,4.78,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Ballia,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,4.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Ballia,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.5,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Ballia,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Balrampur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,4.37,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Balrampur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,4.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Balrampur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,3.86,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Balrampur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,4.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Balrampur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.23,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Balrampur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Banda,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,15.75,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Banda,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,15.87,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Banda,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,16.44,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Banda,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,16.72,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Banda,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.91,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Banda,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.86,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bara Banki,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,8.72,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bara Banki,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,8.82,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bara Banki,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,6.08,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bara Banki,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,6.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bara Banki,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-2.21,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bara Banki,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-2.26,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bareilly,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,7.3,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bareilly,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,7.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bareilly,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,4.31,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bareilly,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,4.49,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bareilly,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-3.98,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bareilly,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-4.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Basti,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,6.91,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Basti,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,6.83,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Basti,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,6.94,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Basti,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,6.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Basti,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.24,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Basti,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bijnor,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,5.65,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bijnor,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,5.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bijnor,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,4.2,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bijnor,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,4.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bijnor,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.92,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bijnor,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Budaun,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,9.03,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Budaun,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,8.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Budaun,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.96,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Budaun,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.83,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Budaun,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-3.23,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Budaun,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-3.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bulandshahr,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,10.49,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bulandshahr,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,10.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bulandshahr,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,9.43,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bulandshahr,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,9.58,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bulandshahr,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.92,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bulandshahr,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Chandauli,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,11.39,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Chandauli,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,11.82,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Chandauli,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,8.54,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Chandauli,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,9.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Chandauli,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.76,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Chandauli,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Chitrakoot,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,15.44,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Chitrakoot,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,15.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Chitrakoot,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,15.89,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Chitrakoot,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,16.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Chitrakoot,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,4.45,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Chitrakoot,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,4.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Deoria,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,5.85,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Deoria,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,5.79,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Deoria,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.38,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Deoria,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Deoria,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Deoria,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Etah,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,11.62,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Etah,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,11.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Etah,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,10.76,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Etah,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,10.58,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Etah,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.1,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Etah,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Etawah,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,14.86,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Etawah,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,14.8,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Etawah,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,13.79,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Etawah,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,13.79,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Etawah,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.06,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Etawah,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Faizabad,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,8.65,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Faizabad,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,8.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Faizabad,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,6.93,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Faizabad,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,6.96,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Faizabad,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.84,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Faizabad,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.49,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Farrukhabad,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,10.53,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Farrukhabad,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,10.58,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Farrukhabad,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,8,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Farrukhabad,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,8.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Farrukhabad,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.81,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Farrukhabad,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Fatehpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,12.78,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Fatehpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,12.69,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Fatehpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,12.15,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Fatehpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,12.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Fatehpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.61,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Fatehpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Firozabad,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,13.17,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Firozabad,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,12.99,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Firozabad,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,13.07,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Firozabad,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,13.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Firozabad,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.2,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Firozabad,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Gautam Buddha Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,11.22,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Gautam Buddha Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,11.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Gautam Buddha Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,10.72,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Gautam Buddha Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,10.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Gautam Buddha Nagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.74,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Gautam Buddha Nagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Ghaziabad,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,10.46,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Ghaziabad,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,10.73,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Ghaziabad,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,10.14,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Ghaziabad,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,10.71,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Ghaziabad,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.62,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Ghaziabad,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Ghazipur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,10.04,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Ghazipur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,10,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Ghazipur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.8,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Ghazipur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.75,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Ghazipur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.33,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Ghazipur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Gonda,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,7.1,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Gonda,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,7.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Gonda,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.73,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Gonda,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.62,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Gonda,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.89,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Gonda,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Gorakhpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,5.87,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Gorakhpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,5.75,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Gorakhpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.6,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Gorakhpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.54,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Gorakhpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.59,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Gorakhpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Hamirpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,16.91,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Hamirpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,16.75,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Hamirpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,16.95,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Hamirpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,16.75,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Hamirpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.77,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Hamirpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Hapur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,9.49,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Hapur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,9.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Hapur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,8.16,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Hapur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,8.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Hapur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.79,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Hapur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Hardoi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,9.14,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Hardoi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,9.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Hardoi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,6.13,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Hardoi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,6.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Hardoi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.32,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Hardoi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Jalaun,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,17,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Jalaun,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,17.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Jalaun,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,15.6,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Jalaun,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,15.65,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Jalaun,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.94,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Jalaun,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-2.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Jaunpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,10.96,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Jaunpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,10.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Jaunpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,9.14,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Jaunpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,9.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Jaunpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.58,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Jaunpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Jhansi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,18.87,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Jhansi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,19.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Jhansi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,18.78,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Jhansi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,19.26,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Jhansi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.01,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Jhansi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Jyotiba Phule Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,8.32,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Jyotiba Phule Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,8.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Jyotiba Phule Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,6.06,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Jyotiba Phule Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.97,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Jyotiba Phule Nagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.93,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Jyotiba Phule Nagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kannauj,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,11.61,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kannauj,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,11.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kannauj,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,9.54,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kannauj,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,9.22,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kannauj,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.99,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kannauj,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.26,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kanpur Dehat,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,13.88,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kanpur Dehat,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,13.86,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kanpur Dehat,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,12.12,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kanpur Dehat,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,12.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kanpur Dehat,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.28,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kanpur Dehat,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kanpur Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,11.75,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kanpur Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,11.79,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kanpur Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,8.54,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kanpur Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,8.45,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kanpur Nagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.87,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kanpur Nagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kanshiram Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,10.54,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kanshiram Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,10.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kanshiram Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,9.01,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kanshiram Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,9.14,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kanshiram Nagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.32,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kanshiram Nagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kaushambi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,13.51,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kaushambi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,13.45,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kaushambi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,14.43,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kaushambi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,14.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kaushambi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,3.77,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kaushambi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,3.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kheri,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,6.87,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kheri,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,7.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kheri,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,4.77,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kheri,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,4.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kheri,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.85,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kheri,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kushinagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,4.01,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kushinagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,4.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kushinagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,4.48,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kushinagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,4.46,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kushinagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.56,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kushinagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Lalitpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,18.89,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Lalitpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,18.88,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Lalitpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,17.61,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Lalitpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,17.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Lalitpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,5.19,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Lalitpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,5.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Lucknow,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,9.56,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Lucknow,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,9.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Lucknow,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,6.39,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Lucknow,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,6.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Lucknow,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-2.46,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Lucknow,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.87,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mahamaya Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,11.43,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mahamaya Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,11.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mahamaya Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,11.43,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mahamaya Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,11.4,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mahamaya Nagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.65,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mahamaya Nagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.62,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mahoba,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,18.73,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mahoba,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,18.73,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mahoba,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,20.93,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mahoba,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,21.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mahoba,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.45,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mahoba,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.69,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mahrajganj,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,3.62,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mahrajganj,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,3.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mahrajganj,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.11,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mahrajganj,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mahrajganj,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.1,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mahrajganj,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mainpuri,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,12.48,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mainpuri,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,12.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mainpuri,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,11.07,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mainpuri,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,10.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mainpuri,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.11,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mainpuri,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mathura,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,12.09,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mathura,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,12.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mathura,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,11.65,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mathura,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,11.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mathura,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.73,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mathura,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.86,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mau,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,8.13,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mau,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,8.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mau,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.82,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mau,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.73,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mau,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.17,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mau,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Meerut,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,8.71,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Meerut,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,9.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Meerut,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,7.89,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Meerut,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,8.31,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Meerut,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.98,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Meerut,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mirzapur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,11.98,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mirzapur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,12.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mirzapur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,11.04,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mirzapur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,11.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mirzapur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.42,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mirzapur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,3.46,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Moradabad,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,6.75,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Moradabad,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,6.97,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Moradabad,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,4.07,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Moradabad,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,4.14,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Moradabad,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-2.39,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Moradabad,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-2.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Muzaffarnagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,7.96,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Muzaffarnagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,8.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Muzaffarnagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,7.38,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Muzaffarnagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,7.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Muzaffarnagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.8,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Muzaffarnagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Pilibhit,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,6.01,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Pilibhit,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,6.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Pilibhit,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,3.62,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Pilibhit,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,3.66,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Pilibhit,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-3.08,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Pilibhit,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-3.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Pratapgarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,11.44,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Pratapgarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,11.47,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Pratapgarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,11.43,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Pratapgarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,11.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Pratapgarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,3.87,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Pratapgarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,3.89,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Rae Bareli,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,10.57,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Rae Bareli,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,10.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Rae Bareli,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,8.3,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Rae Bareli,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,8.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Rae Bareli,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.44,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Rae Bareli,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.41,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Rampur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,6.3,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Rampur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,6.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Rampur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,3.34,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Rampur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,3.36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Rampur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-4.27,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Rampur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-4.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Saharanpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,5.88,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Saharanpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,6.31,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Saharanpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.52,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Saharanpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.83,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Saharanpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.19,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Saharanpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.97,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sambhal,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,8.71,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sambhal,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,8.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sambhal,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.97,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sambhal,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sambhal,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-2.88,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sambhal,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-3.14,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Samli,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,8.52,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Samli,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,8.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Samli,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,7.65,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Samli,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,7.71,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Samli,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.04,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Samli,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sant Kabir Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,5.88,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sant Kabir Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,5.85,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sant Kabir Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,6.08,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sant Kabir Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,6.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sant Kabir Nagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.32,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sant Kabir Nagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sant Ravidas Nagar (Bhadohi),district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,13.08,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sant Ravidas Nagar (Bhadohi),district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,13.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sant Ravidas Nagar (Bhadohi),district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,13.04,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sant Ravidas Nagar (Bhadohi),district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,13.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sant Ravidas Nagar (Bhadohi),district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,4.19,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sant Ravidas Nagar (Bhadohi),district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,4.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Shahjahanpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,8.19,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Shahjahanpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,8.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Shahjahanpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.42,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Shahjahanpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Shahjahanpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.46,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Shahjahanpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.49,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Shrawasti,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,5.87,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Shrawasti,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,6.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Shrawasti,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,4.36,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Shrawasti,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,4.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Shrawasti,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Shrawasti,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Siddharthnagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,4.73,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Siddharthnagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,4.73,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Siddharthnagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.6,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Siddharthnagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Siddharthnagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.15,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Siddharthnagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sitapur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,7.77,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sitapur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,7.74,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sitapur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.26,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sitapur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sitapur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.85,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sitapur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.81,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sonbhadra,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,12.01,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sonbhadra,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,12.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sonbhadra,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,9.89,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sonbhadra,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,9.86,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sonbhadra,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.54,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sonbhadra,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sultanpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,9.53,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sultanpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,9.54,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sultanpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,8.05,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sultanpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,8.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sultanpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.22,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sultanpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Unnao,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,10.61,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Unnao,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,10.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Unnao,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,7.33,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Unnao,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,7.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Unnao,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.5,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Unnao,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Varanasi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,12.02,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Varanasi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,12.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Varanasi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,10.45,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Varanasi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,10.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Varanasi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.39,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Varanasi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Agra,district,The hottest day of the year,observed average a year,1991-2020,area,45.83,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Agra,district,The hottest day of the year,observed average a year,1991-2020,people,45.81,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Agra,district,The hottest day of the year,observed average a year,2016-2025,area,45.65,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Agra,district,The hottest day of the year,observed average a year,2016-2025,people,45.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Agra,district,The hottest day of the year,observed change across the record,1981-2025,area,0.17,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Agra,district,The hottest day of the year,observed change across the record,1981-2025,people,0.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Aligarh,district,The hottest day of the year,observed average a year,1991-2020,area,45.16,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Aligarh,district,The hottest day of the year,observed average a year,1991-2020,people,45.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Aligarh,district,The hottest day of the year,observed average a year,2016-2025,area,44.93,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Aligarh,district,The hottest day of the year,observed average a year,2016-2025,people,44.88,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Aligarh,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.47,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Aligarh,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Allahabad,district,The hottest day of the year,observed average a year,1991-2020,area,45.48,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Allahabad,district,The hottest day of the year,observed average a year,1991-2020,people,45.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Allahabad,district,The hottest day of the year,observed average a year,2016-2025,area,45.29,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Allahabad,district,The hottest day of the year,observed average a year,2016-2025,people,45.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Allahabad,district,The hottest day of the year,observed change across the record,1981-2025,area,0.03,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Allahabad,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Ambedkar Nagar,district,The hottest day of the year,observed average a year,1991-2020,area,43.84,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Ambedkar Nagar,district,The hottest day of the year,observed average a year,1991-2020,people,43.83,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Ambedkar Nagar,district,The hottest day of the year,observed average a year,2016-2025,area,43.56,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Ambedkar Nagar,district,The hottest day of the year,observed average a year,2016-2025,people,43.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Ambedkar Nagar,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.81,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Ambedkar Nagar,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Amethi,district,The hottest day of the year,observed average a year,1991-2020,area,44.43,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Amethi,district,The hottest day of the year,observed average a year,1991-2020,people,44.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Amethi,district,The hottest day of the year,observed average a year,2016-2025,area,43.71,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Amethi,district,The hottest day of the year,observed average a year,2016-2025,people,43.71,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Amethi,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.68,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Amethi,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Auraiya,district,The hottest day of the year,observed average a year,1991-2020,area,45.45,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Auraiya,district,The hottest day of the year,observed average a year,1991-2020,people,45.45,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Auraiya,district,The hottest day of the year,observed average a year,2016-2025,area,45.05,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Auraiya,district,The hottest day of the year,observed average a year,2016-2025,people,45.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Auraiya,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.62,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Auraiya,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.62,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Azamgarh,district,The hottest day of the year,observed average a year,1991-2020,area,44.07,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Azamgarh,district,The hottest day of the year,observed average a year,1991-2020,people,44.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Azamgarh,district,The hottest day of the year,observed average a year,2016-2025,area,43.76,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Azamgarh,district,The hottest day of the year,observed average a year,2016-2025,people,43.73,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Azamgarh,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.5,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Azamgarh,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Baghpat,district,The hottest day of the year,observed average a year,1991-2020,area,44.56,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Baghpat,district,The hottest day of the year,observed average a year,1991-2020,people,44.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Baghpat,district,The hottest day of the year,observed average a year,2016-2025,area,44.55,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Baghpat,district,The hottest day of the year,observed average a year,2016-2025,people,44.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Baghpat,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.04,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Baghpat,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bahraich,district,The hottest day of the year,observed average a year,1991-2020,area,43.51,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bahraich,district,The hottest day of the year,observed average a year,1991-2020,people,43.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bahraich,district,The hottest day of the year,observed average a year,2016-2025,area,42.69,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bahraich,district,The hottest day of the year,observed average a year,2016-2025,people,42.68,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bahraich,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.12,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bahraich,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Ballia,district,The hottest day of the year,observed average a year,1991-2020,area,43.4,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Ballia,district,The hottest day of the year,observed average a year,1991-2020,people,43.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Ballia,district,The hottest day of the year,observed average a year,2016-2025,area,42.55,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Ballia,district,The hottest day of the year,observed average a year,2016-2025,people,42.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Ballia,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.19,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Ballia,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Balrampur,district,The hottest day of the year,observed average a year,1991-2020,area,42.28,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Balrampur,district,The hottest day of the year,observed average a year,1991-2020,people,42.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Balrampur,district,The hottest day of the year,observed average a year,2016-2025,area,41.79,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Balrampur,district,The hottest day of the year,observed average a year,2016-2025,people,42.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Balrampur,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.78,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Balrampur,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.83,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Banda,district,The hottest day of the year,observed average a year,1991-2020,area,45.65,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Banda,district,The hottest day of the year,observed average a year,1991-2020,people,45.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Banda,district,The hottest day of the year,observed average a year,2016-2025,area,45.38,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Banda,district,The hottest day of the year,observed average a year,2016-2025,people,45.41,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Banda,district,The hottest day of the year,observed change across the record,1981-2025,area,0.05,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Banda,district,The hottest day of the year,observed change across the record,1981-2025,people,0.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bara Banki,district,The hottest day of the year,observed average a year,1991-2020,area,44.17,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bara Banki,district,The hottest day of the year,observed average a year,1991-2020,people,44.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bara Banki,district,The hottest day of the year,observed average a year,2016-2025,area,43.36,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bara Banki,district,The hottest day of the year,observed average a year,2016-2025,people,43.4,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bara Banki,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.13,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bara Banki,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bareilly,district,The hottest day of the year,observed average a year,1991-2020,area,43.87,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bareilly,district,The hottest day of the year,observed average a year,1991-2020,people,43.97,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bareilly,district,The hottest day of the year,observed average a year,2016-2025,area,42.64,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bareilly,district,The hottest day of the year,observed average a year,2016-2025,people,42.75,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bareilly,district,The hottest day of the year,observed change across the record,1981-2025,area,-2.77,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bareilly,district,The hottest day of the year,observed change across the record,1981-2025,people,-2.69,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Basti,district,The hottest day of the year,observed average a year,1991-2020,area,43.41,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Basti,district,The hottest day of the year,observed average a year,1991-2020,people,43.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Basti,district,The hottest day of the year,observed average a year,2016-2025,area,43.09,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Basti,district,The hottest day of the year,observed average a year,2016-2025,people,43.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Basti,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.88,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Basti,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.85,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bijnor,district,The hottest day of the year,observed average a year,1991-2020,area,42.71,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bijnor,district,The hottest day of the year,observed average a year,1991-2020,people,42.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bijnor,district,The hottest day of the year,observed average a year,2016-2025,area,42.07,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bijnor,district,The hottest day of the year,observed average a year,2016-2025,people,42.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bijnor,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.32,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bijnor,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Budaun,district,The hottest day of the year,observed average a year,1991-2020,area,44.49,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Budaun,district,The hottest day of the year,observed average a year,1991-2020,people,44.46,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Budaun,district,The hottest day of the year,observed average a year,2016-2025,area,43.56,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Budaun,district,The hottest day of the year,observed average a year,2016-2025,people,43.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Budaun,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.96,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Budaun,district,The hottest day of the year,observed change across the record,1981-2025,people,-2.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bulandshahr,district,The hottest day of the year,observed average a year,1991-2020,area,44.72,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bulandshahr,district,The hottest day of the year,observed average a year,1991-2020,people,44.75,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bulandshahr,district,The hottest day of the year,observed average a year,2016-2025,area,44.51,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bulandshahr,district,The hottest day of the year,observed average a year,2016-2025,people,44.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Bulandshahr,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.41,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Bulandshahr,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Chandauli,district,The hottest day of the year,observed average a year,1991-2020,area,44.71,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Chandauli,district,The hottest day of the year,observed average a year,1991-2020,people,44.94,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Chandauli,district,The hottest day of the year,observed average a year,2016-2025,area,44.32,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Chandauli,district,The hottest day of the year,observed average a year,2016-2025,people,44.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Chandauli,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.16,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Chandauli,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Chitrakoot,district,The hottest day of the year,observed average a year,1991-2020,area,45.7,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Chitrakoot,district,The hottest day of the year,observed average a year,1991-2020,people,45.72,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Chitrakoot,district,The hottest day of the year,observed average a year,2016-2025,area,45.37,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Chitrakoot,district,The hottest day of the year,observed average a year,2016-2025,people,45.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Chitrakoot,district,The hottest day of the year,observed change across the record,1981-2025,area,0.04,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Chitrakoot,district,The hottest day of the year,observed change across the record,1981-2025,people,0.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Deoria,district,The hottest day of the year,observed average a year,1991-2020,area,42.91,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Deoria,district,The hottest day of the year,observed average a year,1991-2020,people,42.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Deoria,district,The hottest day of the year,observed average a year,2016-2025,area,42.35,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Deoria,district,The hottest day of the year,observed average a year,2016-2025,people,42.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Deoria,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.19,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Deoria,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Etah,district,The hottest day of the year,observed average a year,1991-2020,area,45.29,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Etah,district,The hottest day of the year,observed average a year,1991-2020,people,45.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Etah,district,The hottest day of the year,observed average a year,2016-2025,area,44.69,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Etah,district,The hottest day of the year,observed average a year,2016-2025,people,44.63,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Etah,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.87,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Etah,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Etawah,district,The hottest day of the year,observed average a year,1991-2020,area,45.66,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Etawah,district,The hottest day of the year,observed average a year,1991-2020,people,45.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Etawah,district,The hottest day of the year,observed average a year,2016-2025,area,45.39,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Etawah,district,The hottest day of the year,observed average a year,2016-2025,people,45.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Etawah,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.56,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Etawah,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Faizabad,district,The hottest day of the year,observed average a year,1991-2020,area,43.81,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Faizabad,district,The hottest day of the year,observed average a year,1991-2020,people,43.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Faizabad,district,The hottest day of the year,observed average a year,2016-2025,area,43.23,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Faizabad,district,The hottest day of the year,observed average a year,2016-2025,people,43.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Faizabad,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.92,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Faizabad,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Farrukhabad,district,The hottest day of the year,observed average a year,1991-2020,area,44.96,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Farrukhabad,district,The hottest day of the year,observed average a year,1991-2020,people,44.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Farrukhabad,district,The hottest day of the year,observed average a year,2016-2025,area,44.08,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Farrukhabad,district,The hottest day of the year,observed average a year,2016-2025,people,44.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Farrukhabad,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.7,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Farrukhabad,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.65,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Fatehpur,district,The hottest day of the year,observed average a year,1991-2020,area,45.26,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Fatehpur,district,The hottest day of the year,observed average a year,1991-2020,people,45.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Fatehpur,district,The hottest day of the year,observed average a year,2016-2025,area,44.63,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Fatehpur,district,The hottest day of the year,observed average a year,2016-2025,people,44.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Fatehpur,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.35,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Fatehpur,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Firozabad,district,The hottest day of the year,observed average a year,1991-2020,area,45.68,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Firozabad,district,The hottest day of the year,observed average a year,1991-2020,people,45.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Firozabad,district,The hottest day of the year,observed average a year,2016-2025,area,45.29,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Firozabad,district,The hottest day of the year,observed average a year,2016-2025,people,45.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Firozabad,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.35,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Firozabad,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Gautam Buddha Nagar,district,The hottest day of the year,observed average a year,1991-2020,area,44.95,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Gautam Buddha Nagar,district,The hottest day of the year,observed average a year,1991-2020,people,44.97,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Gautam Buddha Nagar,district,The hottest day of the year,observed average a year,2016-2025,area,44.99,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Gautam Buddha Nagar,district,The hottest day of the year,observed average a year,2016-2025,people,45.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Gautam Buddha Nagar,district,The hottest day of the year,observed change across the record,1981-2025,area,0.2,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Gautam Buddha Nagar,district,The hottest day of the year,observed change across the record,1981-2025,people,0.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Ghaziabad,district,The hottest day of the year,observed average a year,1991-2020,area,44.79,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Ghaziabad,district,The hottest day of the year,observed average a year,1991-2020,people,44.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Ghaziabad,district,The hottest day of the year,observed average a year,2016-2025,area,44.81,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Ghaziabad,district,The hottest day of the year,observed average a year,2016-2025,people,44.96,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Ghaziabad,district,The hottest day of the year,observed change across the record,1981-2025,area,0.16,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Ghaziabad,district,The hottest day of the year,observed change across the record,1981-2025,people,0.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Ghazipur,district,The hottest day of the year,observed average a year,1991-2020,area,44.14,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Ghazipur,district,The hottest day of the year,observed average a year,1991-2020,people,44.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Ghazipur,district,The hottest day of the year,observed average a year,2016-2025,area,43.61,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Ghazipur,district,The hottest day of the year,observed average a year,2016-2025,people,43.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Ghazipur,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.82,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Ghazipur,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.83,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Gonda,district,The hottest day of the year,observed average a year,1991-2020,area,43.41,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Gonda,district,The hottest day of the year,observed average a year,1991-2020,people,43.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Gonda,district,The hottest day of the year,observed average a year,2016-2025,area,42.81,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Gonda,district,The hottest day of the year,observed average a year,2016-2025,people,42.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Gonda,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.94,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Gonda,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Gorakhpur,district,The hottest day of the year,observed average a year,1991-2020,area,43.27,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Gorakhpur,district,The hottest day of the year,observed average a year,1991-2020,people,43.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Gorakhpur,district,The hottest day of the year,observed average a year,2016-2025,area,42.95,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Gorakhpur,district,The hottest day of the year,observed average a year,2016-2025,people,42.96,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Gorakhpur,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.97,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Gorakhpur,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.94,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Hamirpur,district,The hottest day of the year,observed average a year,1991-2020,area,45.65,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Hamirpur,district,The hottest day of the year,observed average a year,1991-2020,people,45.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Hamirpur,district,The hottest day of the year,observed average a year,2016-2025,area,45.62,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Hamirpur,district,The hottest day of the year,observed average a year,2016-2025,people,45.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Hamirpur,district,The hottest day of the year,observed change across the record,1981-2025,area,0.37,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Hamirpur,district,The hottest day of the year,observed change across the record,1981-2025,people,0.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Hapur,district,The hottest day of the year,observed average a year,1991-2020,area,44.39,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Hapur,district,The hottest day of the year,observed average a year,1991-2020,people,44.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Hapur,district,The hottest day of the year,observed average a year,2016-2025,area,44.25,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Hapur,district,The hottest day of the year,observed average a year,2016-2025,people,44.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Hapur,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.28,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Hapur,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Hardoi,district,The hottest day of the year,observed average a year,1991-2020,area,44.52,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Hardoi,district,The hottest day of the year,observed average a year,1991-2020,people,44.5,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Hardoi,district,The hottest day of the year,observed average a year,2016-2025,area,43.53,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Hardoi,district,The hottest day of the year,observed average a year,2016-2025,people,43.49,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Hardoi,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.82,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Hardoi,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Jalaun,district,The hottest day of the year,observed average a year,1991-2020,area,45.65,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Jalaun,district,The hottest day of the year,observed average a year,1991-2020,people,45.66,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Jalaun,district,The hottest day of the year,observed average a year,2016-2025,area,45.64,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Jalaun,district,The hottest day of the year,observed average a year,2016-2025,people,45.65,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Jalaun,district,The hottest day of the year,observed change across the record,1981-2025,area,0.17,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Jalaun,district,The hottest day of the year,observed change across the record,1981-2025,people,0.21,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Jaunpur,district,The hottest day of the year,observed average a year,1991-2020,area,44.77,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Jaunpur,district,The hottest day of the year,observed average a year,1991-2020,people,44.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Jaunpur,district,The hottest day of the year,observed average a year,2016-2025,area,44.68,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Jaunpur,district,The hottest day of the year,observed average a year,2016-2025,people,44.68,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Jaunpur,district,The hottest day of the year,observed change across the record,1981-2025,area,0.24,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Jaunpur,district,The hottest day of the year,observed change across the record,1981-2025,people,0.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Jhansi,district,The hottest day of the year,observed average a year,1991-2020,area,45.8,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Jhansi,district,The hottest day of the year,observed average a year,1991-2020,people,45.79,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Jhansi,district,The hottest day of the year,observed average a year,2016-2025,area,45.92,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Jhansi,district,The hottest day of the year,observed average a year,2016-2025,people,45.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Jhansi,district,The hottest day of the year,observed change across the record,1981-2025,area,0.64,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Jhansi,district,The hottest day of the year,observed change across the record,1981-2025,people,0.79,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Jyotiba Phule Nagar,district,The hottest day of the year,observed average a year,1991-2020,area,43.94,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Jyotiba Phule Nagar,district,The hottest day of the year,observed average a year,1991-2020,people,43.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Jyotiba Phule Nagar,district,The hottest day of the year,observed average a year,2016-2025,area,43.49,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Jyotiba Phule Nagar,district,The hottest day of the year,observed average a year,2016-2025,people,43.47,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Jyotiba Phule Nagar,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.13,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Jyotiba Phule Nagar,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kannauj,district,The hottest day of the year,observed average a year,1991-2020,area,45.12,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kannauj,district,The hottest day of the year,observed average a year,1991-2020,people,45.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kannauj,district,The hottest day of the year,observed average a year,2016-2025,area,44.4,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kannauj,district,The hottest day of the year,observed average a year,2016-2025,people,44.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kannauj,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.28,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kannauj,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kanpur Dehat,district,The hottest day of the year,observed average a year,1991-2020,area,45.33,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kanpur Dehat,district,The hottest day of the year,observed average a year,1991-2020,people,45.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kanpur Dehat,district,The hottest day of the year,observed average a year,2016-2025,area,44.97,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kanpur Dehat,district,The hottest day of the year,observed average a year,2016-2025,people,44.97,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kanpur Dehat,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.62,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kanpur Dehat,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kanpur Nagar,district,The hottest day of the year,observed average a year,1991-2020,area,45.18,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kanpur Nagar,district,The hottest day of the year,observed average a year,1991-2020,people,45.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kanpur Nagar,district,The hottest day of the year,observed average a year,2016-2025,area,44.65,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kanpur Nagar,district,The hottest day of the year,observed average a year,2016-2025,people,44.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kanpur Nagar,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.81,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kanpur Nagar,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.77,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kanshiram Nagar,district,The hottest day of the year,observed average a year,1991-2020,area,44.95,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kanshiram Nagar,district,The hottest day of the year,observed average a year,1991-2020,people,44.96,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kanshiram Nagar,district,The hottest day of the year,observed average a year,2016-2025,area,44.18,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kanshiram Nagar,district,The hottest day of the year,observed average a year,2016-2025,people,44.21,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kanshiram Nagar,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.35,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kanshiram Nagar,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kaushambi,district,The hottest day of the year,observed average a year,1991-2020,area,45.52,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kaushambi,district,The hottest day of the year,observed average a year,1991-2020,people,45.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kaushambi,district,The hottest day of the year,observed average a year,2016-2025,area,45.03,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kaushambi,district,The hottest day of the year,observed average a year,2016-2025,people,45.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kaushambi,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.14,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kaushambi,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kheri,district,The hottest day of the year,observed average a year,1991-2020,area,43.51,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kheri,district,The hottest day of the year,observed average a year,1991-2020,people,43.63,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kheri,district,The hottest day of the year,observed average a year,2016-2025,area,42.39,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kheri,district,The hottest day of the year,observed average a year,2016-2025,people,42.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kheri,district,The hottest day of the year,observed change across the record,1981-2025,area,-2.48,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kheri,district,The hottest day of the year,observed change across the record,1981-2025,people,-2.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kushinagar,district,The hottest day of the year,observed average a year,1991-2020,area,42.25,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kushinagar,district,The hottest day of the year,observed average a year,1991-2020,people,42.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kushinagar,district,The hottest day of the year,observed average a year,2016-2025,area,41.91,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kushinagar,district,The hottest day of the year,observed average a year,2016-2025,people,41.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Kushinagar,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.92,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Kushinagar,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Lalitpur,district,The hottest day of the year,observed average a year,1991-2020,area,45.28,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Lalitpur,district,The hottest day of the year,observed average a year,1991-2020,people,45.31,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Lalitpur,district,The hottest day of the year,observed average a year,2016-2025,area,45.32,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Lalitpur,district,The hottest day of the year,observed average a year,2016-2025,people,45.31,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Lalitpur,district,The hottest day of the year,observed change across the record,1981-2025,area,0.79,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Lalitpur,district,The hottest day of the year,observed change across the record,1981-2025,people,0.74,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Lucknow,district,The hottest day of the year,observed average a year,1991-2020,area,44.61,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Lucknow,district,The hottest day of the year,observed average a year,1991-2020,people,44.72,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Lucknow,district,The hottest day of the year,observed average a year,2016-2025,area,43.88,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Lucknow,district,The hottest day of the year,observed average a year,2016-2025,people,44.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Lucknow,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.94,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Lucknow,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.88,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mahamaya Nagar,district,The hottest day of the year,observed average a year,1991-2020,area,45.4,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mahamaya Nagar,district,The hottest day of the year,observed average a year,1991-2020,people,45.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mahamaya Nagar,district,The hottest day of the year,observed average a year,2016-2025,area,45.07,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mahamaya Nagar,district,The hottest day of the year,observed average a year,2016-2025,people,45.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mahamaya Nagar,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.48,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mahamaya Nagar,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mahoba,district,The hottest day of the year,observed average a year,1991-2020,area,45.71,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mahoba,district,The hottest day of the year,observed average a year,1991-2020,people,45.72,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mahoba,district,The hottest day of the year,observed average a year,2016-2025,area,45.97,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mahoba,district,The hottest day of the year,observed average a year,2016-2025,people,45.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mahoba,district,The hottest day of the year,observed change across the record,1981-2025,area,0.91,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mahoba,district,The hottest day of the year,observed change across the record,1981-2025,people,0.96,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mahrajganj,district,The hottest day of the year,observed average a year,1991-2020,area,42.12,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mahrajganj,district,The hottest day of the year,observed average a year,1991-2020,people,42.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mahrajganj,district,The hottest day of the year,observed average a year,2016-2025,area,42.14,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mahrajganj,district,The hottest day of the year,observed average a year,2016-2025,people,42.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mahrajganj,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.52,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mahrajganj,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mainpuri,district,The hottest day of the year,observed average a year,1991-2020,area,45.42,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mainpuri,district,The hottest day of the year,observed average a year,1991-2020,people,45.41,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mainpuri,district,The hottest day of the year,observed average a year,2016-2025,area,44.77,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mainpuri,district,The hottest day of the year,observed average a year,2016-2025,people,44.74,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mainpuri,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.92,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mainpuri,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mathura,district,The hottest day of the year,observed average a year,1991-2020,area,45.51,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mathura,district,The hottest day of the year,observed average a year,1991-2020,people,45.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mathura,district,The hottest day of the year,observed average a year,2016-2025,area,45.57,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mathura,district,The hottest day of the year,observed average a year,2016-2025,people,45.58,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mathura,district,The hottest day of the year,observed change across the record,1981-2025,area,0.44,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mathura,district,The hottest day of the year,observed change across the record,1981-2025,people,0.45,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mau,district,The hottest day of the year,observed average a year,1991-2020,area,43.59,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mau,district,The hottest day of the year,observed average a year,1991-2020,people,43.61,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mau,district,The hottest day of the year,observed average a year,2016-2025,area,43.03,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mau,district,The hottest day of the year,observed average a year,2016-2025,people,43.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mau,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.06,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mau,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Meerut,district,The hottest day of the year,observed average a year,1991-2020,area,44.06,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Meerut,district,The hottest day of the year,observed average a year,1991-2020,people,44.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Meerut,district,The hottest day of the year,observed average a year,2016-2025,area,43.88,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Meerut,district,The hottest day of the year,observed average a year,2016-2025,people,44.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Meerut,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.35,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Meerut,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.26,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mirzapur,district,The hottest day of the year,observed average a year,1991-2020,area,45.01,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mirzapur,district,The hottest day of the year,observed average a year,1991-2020,people,45.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mirzapur,district,The hottest day of the year,observed average a year,2016-2025,area,44.86,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mirzapur,district,The hottest day of the year,observed average a year,2016-2025,people,45.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Mirzapur,district,The hottest day of the year,observed change across the record,1981-2025,area,0.48,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Mirzapur,district,The hottest day of the year,observed change across the record,1981-2025,people,0.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Moradabad,district,The hottest day of the year,observed average a year,1991-2020,area,43.37,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Moradabad,district,The hottest day of the year,observed average a year,1991-2020,people,43.47,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Moradabad,district,The hottest day of the year,observed average a year,2016-2025,area,42.52,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Moradabad,district,The hottest day of the year,observed average a year,2016-2025,people,42.63,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Moradabad,district,The hottest day of the year,observed change across the record,1981-2025,area,-2.23,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Moradabad,district,The hottest day of the year,observed change across the record,1981-2025,people,-2.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Muzaffarnagar,district,The hottest day of the year,observed average a year,1991-2020,area,43.73,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Muzaffarnagar,district,The hottest day of the year,observed average a year,1991-2020,people,43.77,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Muzaffarnagar,district,The hottest day of the year,observed average a year,2016-2025,area,43.52,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Muzaffarnagar,district,The hottest day of the year,observed average a year,2016-2025,people,43.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Muzaffarnagar,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.26,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Muzaffarnagar,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Pilibhit,district,The hottest day of the year,observed average a year,1991-2020,area,43.29,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Pilibhit,district,The hottest day of the year,observed average a year,1991-2020,people,43.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Pilibhit,district,The hottest day of the year,observed average a year,2016-2025,area,41.92,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Pilibhit,district,The hottest day of the year,observed average a year,2016-2025,people,41.99,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Pilibhit,district,The hottest day of the year,observed change across the record,1981-2025,area,-3.54,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Pilibhit,district,The hottest day of the year,observed change across the record,1981-2025,people,-3.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Pratapgarh,district,The hottest day of the year,observed average a year,1991-2020,area,45.03,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Pratapgarh,district,The hottest day of the year,observed average a year,1991-2020,people,45.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Pratapgarh,district,The hottest day of the year,observed average a year,2016-2025,area,44.61,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Pratapgarh,district,The hottest day of the year,observed average a year,2016-2025,people,44.63,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Pratapgarh,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.23,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Pratapgarh,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Rae Bareli,district,The hottest day of the year,observed average a year,1991-2020,area,44.79,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Rae Bareli,district,The hottest day of the year,observed average a year,1991-2020,people,44.79,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Rae Bareli,district,The hottest day of the year,observed average a year,2016-2025,area,44.01,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Rae Bareli,district,The hottest day of the year,observed average a year,2016-2025,people,44.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Rae Bareli,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.52,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Rae Bareli,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Rampur,district,The hottest day of the year,observed average a year,1991-2020,area,43.23,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Rampur,district,The hottest day of the year,observed average a year,1991-2020,people,43.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Rampur,district,The hottest day of the year,observed average a year,2016-2025,area,42.01,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Rampur,district,The hottest day of the year,observed average a year,2016-2025,people,42.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Rampur,district,The hottest day of the year,observed change across the record,1981-2025,area,-2.77,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Rampur,district,The hottest day of the year,observed change across the record,1981-2025,people,-2.75,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Saharanpur,district,The hottest day of the year,observed average a year,1991-2020,area,42.93,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Saharanpur,district,The hottest day of the year,observed average a year,1991-2020,people,43.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Saharanpur,district,The hottest day of the year,observed average a year,2016-2025,area,42.91,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Saharanpur,district,The hottest day of the year,observed average a year,2016-2025,people,42.97,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Saharanpur,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.12,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Saharanpur,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.22,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sambhal,district,The hottest day of the year,observed average a year,1991-2020,area,44.2,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sambhal,district,The hottest day of the year,observed average a year,1991-2020,people,44.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sambhal,district,The hottest day of the year,observed average a year,2016-2025,area,43.54,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sambhal,district,The hottest day of the year,observed average a year,2016-2025,people,43.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sambhal,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.6,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sambhal,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.74,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Samli,district,The hottest day of the year,observed average a year,1991-2020,area,44.05,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Samli,district,The hottest day of the year,observed average a year,1991-2020,people,44.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Samli,district,The hottest day of the year,observed average a year,2016-2025,area,44.06,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Samli,district,The hottest day of the year,observed average a year,2016-2025,people,44.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Samli,district,The hottest day of the year,observed change across the record,1981-2025,area,0.04,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Samli,district,The hottest day of the year,observed change across the record,1981-2025,people,0.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sant Kabir Nagar,district,The hottest day of the year,observed average a year,1991-2020,area,43.3,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sant Kabir Nagar,district,The hottest day of the year,observed average a year,1991-2020,people,43.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sant Kabir Nagar,district,The hottest day of the year,observed average a year,2016-2025,area,43.05,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sant Kabir Nagar,district,The hottest day of the year,observed average a year,2016-2025,people,43.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sant Kabir Nagar,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.88,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sant Kabir Nagar,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sant Ravidas Nagar (Bhadohi),district,The hottest day of the year,observed average a year,1991-2020,area,45.43,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sant Ravidas Nagar (Bhadohi),district,The hottest day of the year,observed average a year,1991-2020,people,45.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sant Ravidas Nagar (Bhadohi),district,The hottest day of the year,observed average a year,2016-2025,area,45.37,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sant Ravidas Nagar (Bhadohi),district,The hottest day of the year,observed average a year,2016-2025,people,45.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sant Ravidas Nagar (Bhadohi),district,The hottest day of the year,observed change across the record,1981-2025,area,0.44,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sant Ravidas Nagar (Bhadohi),district,The hottest day of the year,observed change across the record,1981-2025,people,0.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Shahjahanpur,district,The hottest day of the year,observed average a year,1991-2020,area,44.12,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Shahjahanpur,district,The hottest day of the year,observed average a year,1991-2020,people,44.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Shahjahanpur,district,The hottest day of the year,observed average a year,2016-2025,area,43.02,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Shahjahanpur,district,The hottest day of the year,observed average a year,2016-2025,people,43.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Shahjahanpur,district,The hottest day of the year,observed change across the record,1981-2025,area,-2.48,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Shahjahanpur,district,The hottest day of the year,observed change across the record,1981-2025,people,-2.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Shrawasti,district,The hottest day of the year,observed average a year,1991-2020,area,42.97,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Shrawasti,district,The hottest day of the year,observed average a year,1991-2020,people,43.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Shrawasti,district,The hottest day of the year,observed average a year,2016-2025,area,42.26,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Shrawasti,district,The hottest day of the year,observed average a year,2016-2025,people,42.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Shrawasti,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.82,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Shrawasti,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Siddharthnagar,district,The hottest day of the year,observed average a year,1991-2020,area,42.67,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Siddharthnagar,district,The hottest day of the year,observed average a year,1991-2020,people,42.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Siddharthnagar,district,The hottest day of the year,observed average a year,2016-2025,area,42.55,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Siddharthnagar,district,The hottest day of the year,observed average a year,2016-2025,people,42.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Siddharthnagar,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.76,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Siddharthnagar,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sitapur,district,The hottest day of the year,observed average a year,1991-2020,area,43.97,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sitapur,district,The hottest day of the year,observed average a year,1991-2020,people,43.96,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sitapur,district,The hottest day of the year,observed average a year,2016-2025,area,42.96,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sitapur,district,The hottest day of the year,observed average a year,2016-2025,people,42.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sitapur,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.71,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sitapur,district,The hottest day of the year,observed change across the record,1981-2025,people,-1.72,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sonbhadra,district,The hottest day of the year,observed average a year,1991-2020,area,44.39,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sonbhadra,district,The hottest day of the year,observed average a year,1991-2020,people,44.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sonbhadra,district,The hottest day of the year,observed average a year,2016-2025,area,43.96,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sonbhadra,district,The hottest day of the year,observed average a year,2016-2025,people,44.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sonbhadra,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.04,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sonbhadra,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sultanpur,district,The hottest day of the year,observed average a year,1991-2020,area,44.23,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sultanpur,district,The hottest day of the year,observed average a year,1991-2020,people,44.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sultanpur,district,The hottest day of the year,observed average a year,2016-2025,area,43.9,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sultanpur,district,The hottest day of the year,observed average a year,2016-2025,people,43.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Sultanpur,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.62,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Sultanpur,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Unnao,district,The hottest day of the year,observed average a year,1991-2020,area,44.94,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Unnao,district,The hottest day of the year,observed average a year,1991-2020,people,44.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Unnao,district,The hottest day of the year,observed average a year,2016-2025,area,44.22,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Unnao,district,The hottest day of the year,observed average a year,2016-2025,people,44.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Unnao,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.78,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Unnao,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.82,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Varanasi,district,The hottest day of the year,observed average a year,1991-2020,area,45.19,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Varanasi,district,The hottest day of the year,observed average a year,1991-2020,people,45.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Varanasi,district,The hottest day of the year,observed average a year,2016-2025,area,45,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Varanasi,district,The hottest day of the year,observed average a year,2016-2025,people,45.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttar Pradesh,Varanasi,district,The hottest day of the year,observed change across the record,1981-2025,area,0.69,,,,,NOAA CPC Global Unified Temperature
+Uttar Pradesh,Varanasi,district,The hottest day of the year,observed change across the record,1981-2025,people,0.62,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020

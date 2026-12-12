@@ -1,0 +1,11 @@
+state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+Punjab,Punjab (state),state,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,8.37,,,,,NOAA CPC Global Unified Temperature
+Punjab,Punjab (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,9.03,,,,,NOAA CPC Global Unified Temperature
+Punjab,Punjab (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,8.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Punjab,Punjab (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.93,,,,,NOAA CPC Global Unified Temperature
+Punjab,Punjab (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,3.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Punjab,Punjab (state),state,The hottest day of the year,observed average a year,1991-2020,area,45.13,,,,,NOAA CPC Global Unified Temperature
+Punjab,Punjab (state),state,The hottest day of the year,observed average a year,2016-2025,area,45.19,,,,,NOAA CPC Global Unified Temperature
+Punjab,Punjab (state),state,The hottest day of the year,observed average a year,2016-2025,people,45.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Punjab,Punjab (state),state,The hottest day of the year,observed change across the record,1981-2025,area,0.22,,,,,NOAA CPC Global Unified Temperature
+Punjab,Punjab (state),state,The hottest day of the year,observed change across the record,1981-2025,people,0.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020

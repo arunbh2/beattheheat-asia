@@ -1,0 +1,16 @@
+state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+Manipur,Manipur (state),state,"Days over 40 °C, March to May",observed average a year,1991-2020,area,0.02,,,,,NOAA CPC Global Unified Temperature
+Manipur,Manipur (state),state,"Days over 40 °C, March to May",observed average a year,2016-2025,area,0.03,,,,,NOAA CPC Global Unified Temperature
+Manipur,Manipur (state),state,"Days over 40 °C, March to May",observed average a year,2016-2025,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Manipur,Manipur (state),state,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Manipur,Manipur (state),state,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Manipur,Manipur (state),state,Nights above 30 °C,observed average a year,1991-2020,area,0.27,,,,,NOAA CPC Global Unified Temperature
+Manipur,Manipur (state),state,Nights above 30 °C,observed average a year,2016-2025,area,0.06,,,,,NOAA CPC Global Unified Temperature
+Manipur,Manipur (state),state,Nights above 30 °C,observed average a year,2016-2025,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Manipur,Manipur (state),state,Nights above 30 °C,observed change across the record,1981-2025,area,0.02,,,,,NOAA CPC Global Unified Temperature
+Manipur,Manipur (state),state,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Manipur,Manipur (state),state,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.01,,,,,NOAA CPC Global Unified Temperature
+Manipur,Manipur (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.02,,,,,NOAA CPC Global Unified Temperature
+Manipur,Manipur (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Manipur,Manipur (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Manipur,Manipur (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
