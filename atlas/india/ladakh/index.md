@@ -5,13 +5,13 @@ updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
-> Ladakh, district by district: days over 40 °C, warm nights and the hottest day, observed since 1981, each with its source and the check it passed.
+> Ladakh, district by district: days over 40 °C, warm nights and the hottest day, observed since 1981 and projected to 2060, each with its source and the check it passed.
 
 Understand · [India, district by district](https://beattheheat.asia/atlas/india/)
 
 # Ladakh: how the hot season has changed
 
-Days over 40 °C observed: not shown here: the record and the observations disagree by more than the test allows.
+Days over 40 °C observed: not shown here: the record and the observations disagree by more than the test allows; projected change by 2041-2060 under SSP2-4.5: 0 days (0 days to 0 days; 30 of 31 models agree on the direction).
 
 ## The map
 
@@ -39,24 +39,42 @@ In alphabetical order, one table per measure. Observed and projected figures com
 
 **Days over 40 °C, March to May**
 
-Days over 40 °C, March to May, days a year. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
-DATA NOT AVAILABLE | Not shown: did not pass the check | | |
-Kargil | Not shown: did not pass the check | | |
-Leh(Ladakh) | Not shown: did not pass the check | | |
+Days over 40 °C, March to May, days a year. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+DATA NOT AVAILABLE | Not shown: did not pass the check | | | **0 days**
+0 to +0; 30 of 31 agree | **0 days**
+0 to +0; 28 of 28 agree |
+Kargil | Not shown: did not pass the check | | | **0 days**
+0 to 0; 0 of 31 agree | **0 days**
+0 to 0; 0 of 28 agree |
+Leh(Ladakh) | Not shown: did not pass the check | | | **0 days**
+0 to 0; 0 of 31 agree | **0 days**
+0 to 0; 0 of 28 agree |
 
 **Nights above 26 °C**
 
-Nights above 26 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
-DATA NOT AVAILABLE | Not shown: did not pass the check | | |
-Kargil | Not shown: did not pass the check | | |
-Leh(Ladakh) | Not shown: did not pass the check | | |
+Nights above 26 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+DATA NOT AVAILABLE | Not shown: did not pass the check | | | **+1 night**
++1 to +2; 31 of 31 agree | **+1 night**
++1 to +1; 28 of 28 agree |
+Kargil | Not shown: did not pass the check | | | **0 nights**
+0 to 0; 1 of 31 agree | **0 nights**
+0 to 0; 1 of 28 agree |
+Leh(Ladakh) | Not shown: did not pass the check | | | **0 nights**
+0 to 0; 0 of 31 agree | **0 nights**
+0 to 0; 0 of 28 agree |
 
 **Nights above 30 °C**
 
-Nights above 30 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
-DATA NOT AVAILABLE | Not shown: did not pass the check | | |
-Kargil | Not shown: did not pass the check | | |
-Leh(Ladakh) | Not shown: did not pass the check | | |
+Nights above 30 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+DATA NOT AVAILABLE | Not shown: did not pass the check | | | **0 nights**
+0 to +0; 31 of 31 agree | **0 nights**
+0 to +0; 28 of 28 agree |
+Kargil | Not shown: did not pass the check | | | **0 nights**
+0 to 0; 1 of 31 agree | **0 nights**
+0 to 0; 1 of 28 agree |
+Leh(Ladakh) | Not shown: did not pass the check | | | **0 nights**
+0 to 0; 0 of 31 agree | **0 nights**
+0 to 0; 0 of 28 agree |
 
 **Longest run of days over 40 °C, March to May**
 
@@ -67,10 +85,16 @@ Leh(Ladakh) | Not shown: did not pass the check | | |
 
 **The hottest day of the year**
 
-The hottest day of the year, °C. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
-DATA NOT AVAILABLE | Not shown: did not pass the check | | |
-Kargil | Not shown: did not pass the check | | |
-Leh(Ladakh) | Not shown: did not pass the check | | |
+The hottest day of the year, °C. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+DATA NOT AVAILABLE | Not shown: did not pass the check | | | **+1.4 °C**
++0.5 to +4.2; 31 of 31 agree | **+1.3 °C**
++0.7 to +3.4; 27 of 28 agree |
+Kargil | Not shown: did not pass the check | | | **+1.3 °C**
++0.7 to +3.3; 31 of 31 agree | **+1.4 °C**
++0.5 to +2.8; 27 of 28 agree |
+Leh(Ladakh) | Not shown: did not pass the check | | | **+1.9 °C**
++1.0 to +3.6; 31 of 31 agree | **+1.8 °C**
++1.2 to +3.9; 27 of 28 agree |
 
 ## The check against India's own record
 
@@ -179,11 +203,22 @@ From the [India heat action plan archive](https://beattheheat.asia/resources/hea
 - **The check.** Before any figure was seen, the test was fixed: for each state and measure, the yearly counts are set against India Meteorological Department's gridded record (1 degree) and every NOAA GSOD weather station in the state that passes the same completeness rules. A measure shows in a state only when its bias, its year-to-year correlation and, for days over 40 °C, the share of hot days caught, all pass. The scores are listed state by state below.
 - **The finest unit the data supports.** A figure is published for districts only where the median district holds at least one whole grid cell; otherwise the state's figure alone is shown, with the reason. The projections, on a finer grid, reach sub-districts in a few states for the same reason.
 - **Trends.** Theil-Sen slopes, tested with a modified Mann-Kendall test that allows for one year resembling the next (Hamed and Rao, 1998). A change is the slope across the whole record; it is called clear only at the 5% level.
+- **The projections.** NASA's NEX-GDDP-CMIP6, daily, downscaled and bias-corrected to 0.25 degree, every model with the scenarios used. Each model's change is measured from its own 1995-2014 average; the page shows the median model, the 10th to 90th percentile across models and how many agree on the direction (the IPCC AR6 Atlas's simple approach: at least 80% of at least five models). Warming levels use each model's own 20-year window from the IPCC Atlas's table.
+- **Levels from the models.** A projected level (not only a change) appears only where the indicator passed the observed check and the models' own 1995-2014 median sits close enough to the record for the same years.
 - **A rerun.** The pipeline is a set of scripts with fixed inputs; rerunning it from the cached raw files gives the same files, byte for byte.
 
 Inspiration and benchmark
 
 The Telangana Climate Atlas, by the Bharti Institute of Public Policy at the Indian School of Business, showed what a state's climate atlas can be, and is this atlas's benchmark: its own figures for Telangana are set beside the ones computed here, with every difference named. [Telangana Climate Atlas](https://telanganaclimateatlas.in/climate)
+
+### This atlas beside the Telangana Climate Atlas
+
+Measure and period | Telangana Climate Atlas | This atlas: median of the models (10th to 90th percentile) |
+Days above 40 °C, March to May, 1985-2014 | 26.7 a year | 27.6 a year (26.3 to 29.6) |
+Days above 40 °C, March to May, 2027-2047, SSP2-4.5 | 39.2 a year | 37.3 a year (31.6 to 46.1) |
+Nights above 30 °C, 1985-2014 | 0.2 a year | 4.3 a year (1.9 to 6.0) |
+
+Days above 40 °C agree within the tolerance this atlas uses. Warm nights differ in level for three reasons of method, not of climate. The Telangana atlas takes the median of its models at each grid point and year before averaging, which pulls a rare count towards none; this atlas counts each model's nights first and takes the median last. The Telangana atlas shows a state's median grid point; this atlas averages the whole state. This atlas counts warm nights over the whole year. The two answer slightly different questions: the typical place, and the state as a whole.
 
 ### Published studies the trends are read beside
 
@@ -193,9 +228,10 @@ The Telangana Climate Atlas, by the Bharti Institute of Public Policy at the Ind
 
 ## Limits
 
-- A grid cell covers about 55 km on a side for the observed record. It does not see a city's own heat, a street or a building; a district figure describes the district's area as the grid sees it.
+- A grid cell covers about 55 km on a side for the observed record and about 27 km for the projections. Neither sees a city's own heat, a street or a building; a district figure describes the district's area as the grid sees it.
 - The observed record is an analysis built from weather stations. Where stations are few, such as in the mountains and the northeast, it fills in between them, which is one reason the check exists.
 - Heat stress measures that include humidity, wind and sun (WBGT, UTCI) are not shown by district: the hourly data they need could not be read for every district without an account. They stay out until they can be computed and checked the same way.
+- Projections describe what climate models give for a scenario, not a forecast for any year. The spread between models is shown, never hidden behind a single number.
 - Nothing here is a warning, a safety threshold or advice. For today's heat, follow India Meteorological Department and the local authority.
 - Nothing is ranked. Tables are in alphabetical order, and the colours show a value, not a grade.
 - Colours use one scale for the whole country, so a colour means the same figure on every page of the atlas.

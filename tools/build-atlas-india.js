@@ -263,8 +263,7 @@ function stateData(S) {
   const pj = p => p ? Object.fromEntries(Object.entries(p.area).map(([w, e]) => [w, e && e.median != null ? [r1(e.median), r1(e.p10), r1(e.p90), e.agree, e.n] : null])) : null;
   const dist = (id, name) => ({ id, name, w: Object.fromEntries(OBS_IND.map(ind => [ind, obsOf(S, id, ind) ? null : why(S, id, ind)])), o: Object.fromEntries(OBS_IND.map(ind => { const o = obsOf(S, id, ind); return [ind, o ? [r1(o.normal), r1(o.recent), r1(o.change), o.significant ? 1 : 0, o.people ? r1(o.people.value != null ? o.people.value : o.people.normal) : null, o.state ? 1 : 0] : null]; })),
     p: Object.fromEntries(PRJ_IND.map(ind => { const p = prjOf(S, id, ind); return [ind, pj(p)]; })), c: id && S.C ? Object.fromEntries(condShown().map(k => [k, condOf(S, id, k)])) : null, ov: id ? (r => r ? r.meets : undefined)(overlapOf(S, id)) : undefined, plans: id ? plans(S.st.name).filter(p => norm(p.place) === norm(name)).map(p => [p.id, p.title, p.year]) : [] });
-  const subs = S.P && S.P.unit.unit === "sub-district" ? S.P.units.map(u => ({ id: u.id, name: u.name, district: u.district, p: Object.fromEntries(PRJ_IND.map(ind => [ind, pj(u[ind])])) })) : [];
-  return { state: S.st.id, name: S.st.name, districts: S.st.districts.map(d => dist(d.id, d.name)), subs, years: S.O ? [S.O.firstYear, S.O.lastYear] : null };
+  return { state: S.st.id, name: S.st.name, districts: S.st.districts.map(d => dist(d.id, d.name)), years: S.O ? [S.O.firstYear, S.O.lastYear] : null };
 }
 function words(S) { return { IND: Object.fromEntries(Object.entries(T.IND).map(([k, v]) => [k, { label: v.label, short: v.short, unit: v.unit, observedOnly: !!v.observedOnly }])), VIEWS: viewsFor(S), COND: Object.fromEntries(condShown().map(k => [k, T.COND[k].label])), OV: [T.OVERLAP.h, T.OVERLAP.meets, T.OVERLAP.nope, T.OVERLAP.missing], W: Object.fromEntries(Object.entries(T.W).filter(([, v]) => typeof v === "string")) }; }
 const json = o => JSON.stringify(o).replace(/</g, "\\u003c");
@@ -277,11 +276,19 @@ function controls(ind, view, national, S) {
       <label>Which figure<select name="view">${opt(viewsFor(S).map(v => [v.id, v.label]), view)}</select></label>
     </form><p class="sol-note" data-iha-nojs>${esc(T.W.nojs)}</p><p class="sol-note" data-iha-status role="status" aria-live="polite"></p>`;
 }
+function benchHTML() {
+  const f = path.join(ROOT, "research/2026-12/india-heat-atlas/telangana-benchmark.json");
+  if (!fs.existsSync(path.join(D, "projections", "telangana.json")) || !fs.existsSync(f)) return "";
+  const B = JSON.parse(fs.readFileSync(f, "utf8")).figures, rows = T.gate(T.BENCH.rows).shown.filter(r => B[r.ind] && B[r.ind][r.win]);
+  if (!rows.length) return "";
+  const n = v => (+(+v).toFixed(1) || 0).toFixed(1), ours = s => `${n(s.median)} a year (${n(s.p10)} to ${n(s.p90)})`;
+  return `<h3>${esc(T.BENCH.h)}</h3><div class="br-tablewrap" role="region" aria-label="${esc(T.BENCH.h)}" tabindex="0"><table class="br-table"><thead><tr>${T.BENCH.cols.map(c => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${rows.map(r => `<tr><th scope="row">${esc(r.label)}</th><td>${esc(r.theirs)}</td><td>${esc(ours(B[r.ind][r.win]))}</td></tr>`).join("")}</tbody></table></div><p>${esc(T.BENCH.why)} ${esc(T.BENCH.note)}</p>`;
+}
 function limitsHTML() {
   const cr = T.gate([T.CREDIT]).shown, studies = T.gate(T.STUDIES).shown;
   return `<section class="br-s" id="method"><h2>How the figures were made</h2>
       <ol class="iha-method">${T.METHOD.map(([h, t]) => `<li><b>${esc(h)}.</b> ${esc(t)}</li>`).join("")}</ol>
-      ${cr.length ? `<div class="cs-note cs-note--example"><p class="cs-note__label">Inspiration and benchmark</p><p>${esc(cr[0].text)} ${ext(T.src(cr[0].id).url, "Telangana Climate Atlas")}</p></div>` : ""}
+      ${cr.length ? `<div class="cs-note cs-note--example"><p class="cs-note__label">Inspiration and benchmark</p><p>${esc(cr[0].text)} ${ext(T.src(cr[0].id).url, "Telangana Climate Atlas")}</p>${benchHTML()}</div>` : ""}
       ${studies.length ? `<h3>Published studies the trends are read beside</h3><ul class="he-list">${studies.map(s => `<li>${esc(s.text)} ${ext(T.src(s.id).url, "Read the study")}</li>`).join("")}</ul>` : ""}</section>
     <section class="br-s" id="limits"><h2>Limits</h2><ul>${T.LIMITS.map(t => `<li>${esc(t)}</li>`).join("")}</ul>
       <p class="sol-note">${esc(T.INDICATIVE)} ${esc(T.LINE_NOTE)}</p></section>`;
@@ -357,7 +364,7 @@ function page({ page, write }) {
       <p class="pg-lede">${esc(summary(S).replace(/^./, c => c.toUpperCase()))}</p>
       ${L.fixture ? `<div class="cs-note cs-note--limit" role="note"><p class="cs-note__label">Development preview</p><p>These figures are a fixture for checking the layout, not results.</p></div>` : ""}
     </header>
-    <nav class="br-s" aria-label="On this page"><ul class="sol-bar"><li><a href="#map">The map</a></li><li><a href="#tables">District by district</a></li>${sub ? `<li><a href="#sub">Sub-districts</a></li>` : ""}<li><a href="#check">The check</a></li>${S.C && condShown().length ? `<li><a href="#conditions">${esc(T.W.condNav)}</a></li><li><a href="#overlap">${esc(T.W.overlapNav)}</a></li>` : ""}<li><a href="#plans">Heat action plans</a></li><li><a href="#method">Method</a></li><li><a href="#limits">Limits</a></li></ul></nav>
+    <nav class="br-s" aria-label="On this page"><ul class="sol-bar"><li><a href="#map">The map</a></li><li><a href="#tables">District by district</a></li>${sub ? `<li><a href="/${slug}/sub-districts/">Sub-districts</a></li>` : ""}<li><a href="#check">The check</a></li>${S.C && condShown().length ? `<li><a href="#conditions">${esc(T.W.condNav)}</a></li><li><a href="#overlap">${esc(T.W.overlapNav)}</a></li>` : ""}<li><a href="#plans">Heat action plans</a></li><li><a href="#method">Method</a></li><li><a href="#limits">Limits</a></li></ul></nav>
     <section class="br-s iha-mapsec" id="map"><h2>The map</h2>
       ${controls(ind, view, false, S)}
       <div class="iha-grid"><figure class="iha-fig">${stateSVG(S, ind, view, dom, false)}
@@ -371,11 +378,7 @@ function page({ page, write }) {
     <section class="br-s" id="tables"><h2>District by district</h2>
       <p class="br-lede">In alphabetical order, one table per measure. Observed and projected figures come from different sources and sit in separate columns; they are never joined into one line.</p>
       ${OBS_IND.map((i, k) => `<details class="iha-det"${k === 0 ? " open" : ""}><summary><b>${esc(T.IND[i].label)}</b></summary>${districtTable(S, i)}</details>`).join("")}</section>
-    ${sub ? `<section class="br-s" id="sub"><h2>Sub-districts: projected change</h2>
-      <p class="br-lede">The projections' finer grid can tell ${esc(S.st.name)}'s sub-districts apart, so their projected changes are shown here. Observed figures stay at district level.</p>
-      <figure class="iha-fig">${stateSVG(S, "hot40", "ssp245|2041-2060", L.domains["hot40|ssp245|2041-2060"], true)}<figcaption id="iha-subcap">${esc(T.IND.hot40.label)}: projected change by 2041-2060 under SSP2-4.5, by sub-district. ${esc(T.INDICATIVE)}</figcaption></figure>
-      ${legend("hot40", "ssp245|2041-2060", L.domains["hot40|ssp245|2041-2060"]).replace("data-iha-legend", "")}
-      ${PRJ_IND.map((i, k) => `<details class="iha-det"${k === 0 ? " open" : ""}><summary><b>${esc(T.IND[i].label)}</b></summary>${subTable(S, i)}</details>`).join("")}</section>` : ""}
+    ${sub ? `<section class="br-s" id="sub"><h2>Sub-districts: projected change</h2><p class="br-lede">${esc(T.W.subLede(S.st.name))} <a href="/${slug}/sub-districts/">${esc(T.W.subOpen)}</a></p></section>` : ""}
     <section class="br-s" id="check"><h2>The check against India's own record</h2>
       <p class="br-lede">Each measure is set against India Meteorological Department's gridded record and the weather stations that pass the completeness rules. The test was fixed before any figure was seen.</p>
       ${S.O ? checkTable(S, `${S.st.name}: the check`) + checkChart(S, "hot40") : `<p>${esc(T.W.notComputed)}.</p>`}
@@ -387,6 +390,21 @@ function page({ page, write }) {
   </article>`;
     write(slug, page(slug, `${S.st.name}: how the hot season has changed`, `${S.st.name}, ${S.O && S.O.unit.unit === "district" ? "district by district" : "as a whole"}: days over 40 °C, warm nights and the hottest day, observed since ${S.O ? S.O.firstYear : 1979}${S.P ? " and projected to 2060" : ""}, each with its source and the check it passed.`, body, HEAD));
     fs.writeFileSync(path.join(ROOT, slug, "districts.csv"), csv(S));
+    if (sub) {
+      const subBody = `
+  <article class="container br wbh iha">
+    <header class="br-head"><p class="eyebrow">Understand · <a href="/${T.SLUG}/">India, district by district</a> · <a href="/${slug}/">${esc(S.st.name)}</a></p>
+      <h1 class="pg-h1">${esc(T.W.subTitle(S.st.name))}</h1>
+      <p class="pg-lede">${esc(T.W.subLede(S.st.name))}</p>
+    </header>
+    ${`<section class="br-s" id="sub"><h2>The map</h2>
+      <figure class="iha-fig">${stateSVG(S, "hot40", "ssp245|2041-2060", L.domains["hot40|ssp245|2041-2060"], true)}<figcaption id="iha-subcap">${esc(T.IND.hot40.label)}: projected change by 2041-2060 under SSP2-4.5, by sub-district. ${esc(T.INDICATIVE)}</figcaption></figure>
+      ${legend("hot40", "ssp245|2041-2060", L.domains["hot40|ssp245|2041-2060"]).replace("data-iha-legend", "")}
+      ${PRJ_IND.map((i, k) => `<details class="iha-det"${k === 0 ? " open" : ""}><summary><b>${esc(T.IND[i].label)}</b></summary>${subTable(S, i)}</details>`).join("")}</section>`}
+    <p class="sol-note"><a href="/${slug}/">${esc(T.W.subBack(S.st.name))}</a> · <a href="/${slug}/#method">Method</a> · <a href="/${slug}/#limits">Limits</a></p>
+  </article>`;
+      write(slug + "/sub-districts", page(slug + "/sub-districts", T.W.subTitle(S.st.name), T.W.subDesc(S.st.name), subBody, HEAD));
+    }
   });
   console.log(`  ${T.SLUG}: ${L.states.length} states${L.fixture ? " (DEVELOPMENT FIXTURE)" : ""}; observed measures passing the check: ${OBS_IND.map(i => `${i} ${passCount(i)}`).join(", ")}`);
 }

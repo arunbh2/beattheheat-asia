@@ -5,13 +5,13 @@ updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
-> Tamil Nadu, district by district: days over 40 °C, warm nights and the hottest day, observed since 1981, each with its source and the check it passed.
+> Tamil Nadu, district by district: days over 40 °C, warm nights and the hottest day, observed since 1981 and projected to 2060, each with its source and the check it passed.
 
 Understand · [India, district by district](https://beattheheat.asia/atlas/india/)
 
 # Tamil Nadu: how the hot season has changed
 
-Days over 40 °C observed: not shown here: the record and the observations disagree by more than the test allows.
+Days over 40 °C observed: not shown here: the record and the observations disagree by more than the test allows; projected change by 2041-2060 under SSP2-4.5: +3 days (+1 day to +6 days; 31 of 31 models agree on the direction).
 
 ## The map
 
@@ -39,129 +39,357 @@ In alphabetical order, one table per measure. Observed and projected figures com
 
 **Days over 40 °C, March to May**
 
-Days over 40 °C, March to May, days a year. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
-Ariyalur | Not shown: did not pass the check | | |
-Chengalputtu | Not shown: did not pass the check | | |
-Chennai | Not shown: did not pass the check | | |
-Coimbatore | Not shown: did not pass the check | | |
-Cuddalore | Not shown: did not pass the check | | |
-Dharmapuri | Not shown: did not pass the check | | |
-Dindigul | Not shown: did not pass the check | | |
-Erode | Not shown: did not pass the check | | |
-Kallakurichi | Not shown: did not pass the check | | |
-Kancheepuram | Not shown: did not pass the check | | |
-Kanniyakumari | Not shown: did not pass the check | | |
-Karur | Not shown: did not pass the check | | |
-Krishnagiri | Not shown: did not pass the check | | |
-Madurai | Not shown: did not pass the check | | |
-Mayiladuthurai | Not shown: did not pass the check | | |
-Nagapattinam | Not shown: did not pass the check | | |
-Namakkal | Not shown: did not pass the check | | |
-Perambalur | Not shown: did not pass the check | | |
-Pudukkottai | Not shown: did not pass the check | | |
-Ramanathapuram | Not shown: did not pass the check | | |
-Ranipet | Not shown: did not pass the check | | |
-Salem | Not shown: did not pass the check | | |
-Sivaganga | Not shown: did not pass the check | | |
-Tenkasi | Not shown: did not pass the check | | |
-Thanjavur | Not shown: did not pass the check | | |
-The Nilgiris | Not shown: did not pass the check | | |
-Theni | Not shown: did not pass the check | | |
-Thiruvallur | Not shown: did not pass the check | | |
-Thiruvarur | Not shown: did not pass the check | | |
-Thoothukkudi | Not shown: did not pass the check | | |
-Tiruchirappalli | Not shown: did not pass the check | | |
-Tirunelveli | Not shown: did not pass the check | | |
-Tirupathur | Not shown: did not pass the check | | |
-Tiruppur | Not shown: did not pass the check | | |
-Tiruvannamalai | Not shown: did not pass the check | | |
-Vellore | Not shown: did not pass the check | | |
-Viluppuram | Not shown: did not pass the check | | |
-Virudhunagar | Not shown: did not pass the check | | |
+Days over 40 °C, March to May, days a year. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Ariyalur | Not shown: did not pass the check | | | **+4 days**
++1 to +8; 31 of 31 agree | **+2 days**
++1 to +6; 28 of 28 agree |
+Chengalputtu | Not shown: did not pass the check | | | **+9 days**
++4 to +15; 31 of 31 agree | **+7 days**
++4 to +13; 28 of 28 agree |
+Chennai | Not shown: did not pass the check | | | **+7 days**
++3 to +13; 31 of 31 agree | **+6 days**
++3 to +12; 28 of 28 agree |
+Coimbatore | Not shown: did not pass the check | | | **+1 day**
++0 to +3; 31 of 31 agree | **+1 day**
++1 to +3; 27 of 28 agree |
+Cuddalore | Not shown: did not pass the check | | | **+4 days**
++1 to +8; 31 of 31 agree | **+3 days**
++1 to +6; 28 of 28 agree |
+Dharmapuri | Not shown: did not pass the check | | | **+4 days**
++2 to +8; 30 of 31 agree | **+3 days**
++1 to +7; 28 of 28 agree |
+Dindigul | Not shown: did not pass the check | | | **+1 day**
++0 to +2; 30 of 31 agree | **+1 day**
++0 to +2; 28 of 28 agree |
+Erode | Not shown: did not pass the check | | | **+5 days**
++2 to +8; 31 of 31 agree | **+4 days**
++2 to +7; 28 of 28 agree |
+Kallakurichi | Not shown: did not pass the check | | | **+6 days**
++2 to +11; 31 of 31 agree | **+4 days**
++2 to +9; 28 of 28 agree |
+Kancheepuram | Not shown: did not pass the check | | | **+6 days**
++2 to +13; 31 of 31 agree | **+5 days**
++2 to +10; 28 of 28 agree |
+Kanniyakumari | Not shown: did not pass the check | | | **0 days**
+0 to 0; 0 of 31 agree | **0 days**
+0 to 0; 0 of 28 agree |
+Karur | Not shown: did not pass the check | | | **+6 days**
++2 to +10; 30 of 31 agree | **+5 days**
++1 to +8; 28 of 28 agree |
+Krishnagiri | Not shown: did not pass the check | | | **+3 days**
++1 to +5; 30 of 31 agree | **+2 days**
++1 to +5; 28 of 28 agree |
+Madurai | Not shown: did not pass the check | | | **0 days**
+0 to +1; 28 of 31 agree | **0 days**
+0 to +0; 27 of 28 agree |
+Mayiladuthurai | Not shown: did not pass the check | | | **+2 days**
++0 to +4; 29 of 31 agree | **+1 day**
++0 to +3; 27 of 28 agree |
+Nagapattinam | Not shown: did not pass the check | | | **+1 day**
+0 to +2; 29 of 31 agree | **0 days**
++0 to +1; 27 of 28 agree |
+Namakkal | Not shown: did not pass the check | | | **+8 days**
++3 to +13; 31 of 31 agree | **+7 days**
++2 to +11; 28 of 28 agree |
+Perambalur | Not shown: did not pass the check | | | **+5 days**
++1 to +9; 31 of 31 agree | **+3 days**
++2 to +8; 28 of 28 agree |
+Pudukkottai | Not shown: did not pass the check | | | **+1 day**
++0 to +3; 29 of 31 agree | **+1 day**
++0 to +2; 27 of 28 agree |
+Ramanathapuram | Not shown: did not pass the check | | | **0 days**
+0 to +0; 25 of 31 agree | **0 days**
+0 to +0; 26 of 28 agree |
+Ranipet | Not shown: did not pass the check | | | **+12 days**
++5 to +19; 31 of 31 agree | **+9 days**
++5 to +15; 28 of 28 agree |
+Salem | Not shown: did not pass the check | | | **+6 days**
++2 to +10; 31 of 31 agree | **+5 days**
++2 to +9; 28 of 28 agree |
+Sivaganga | Not shown: did not pass the check | | | **0 days**
+0 to +1; 27 of 31 agree | **0 days**
+0 to +1; 28 of 28 agree |
+Tenkasi | Not shown: did not pass the check | | | **0 days**
+0 to 0; 16 of 31 agree | **0 days**
+0 to 0; 16 of 28 agree |
+Thanjavur | Not shown: did not pass the check | | | **+2 days**
++0 to +4; 30 of 31 agree | **+1 day**
++0 to +3; 28 of 28 agree |
+The Nilgiris | Not shown: did not pass the check | | | **0 days**
+0 to +0; 28 of 31 agree | **0 days**
+0 to +0; 27 of 28 agree |
+Theni | Not shown: did not pass the check | | | **0 days**
+0 to +0; 22 of 31 agree | **0 days**
+0 to +0; 22 of 28 agree |
+Thiruvallur | Not shown: did not pass the check | | | **+10 days**
++4 to +16; 31 of 31 agree | **+8 days**
++4 to +14; 28 of 28 agree |
+Thiruvarur | Not shown: did not pass the check | | | **+1 day**
++0 to +3; 29 of 31 agree | **+1 day**
++0 to +2; 27 of 28 agree |
+Thoothukkudi | Not shown: did not pass the check | | | **0 days**
+0 to 0; 12 of 31 agree | **0 days**
+0 to 0; 8 of 28 agree |
+Tiruchirappalli | Not shown: did not pass the check | | | **+4 days**
++1 to +7; 30 of 31 agree | **+3 days**
++1 to +6; 28 of 28 agree |
+Tirunelveli | Not shown: did not pass the check | | | **0 days**
+0 to 0; 0 of 31 agree | **0 days**
+0 to 0; 1 of 28 agree |
+Tirupathur | Not shown: did not pass the check | | | **+4 days**
++1 to +8; 31 of 31 agree | **+3 days**
++1 to +7; 28 of 28 agree |
+Tiruppur | Not shown: did not pass the check | | | **+3 days**
++1 to +7; 31 of 31 agree | **+3 days**
++1 to +6; 28 of 28 agree |
+Tiruvannamalai | Not shown: did not pass the check | | | **+6 days**
++2 to +12; 31 of 31 agree | **+5 days**
++2 to +10; 28 of 28 agree |
+Vellore | Not shown: did not pass the check | | | **+7 days**
++3 to +15; 31 of 31 agree | **+6 days**
++3 to +12; 28 of 28 agree |
+Viluppuram | Not shown: did not pass the check | | | **+6 days**
++2 to +12; 31 of 31 agree | **+5 days**
++2 to +9; 28 of 28 agree |
+Virudhunagar | Not shown: did not pass the check | | | **0 days**
+0 to +0; 23 of 31 agree | **0 days**
+0 to +0; 24 of 28 agree |
 
 **Nights above 26 °C**
 
-Nights above 26 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
-Ariyalur | Not shown: did not pass the check | | |
-Chengalputtu | Not shown: did not pass the check | | |
-Chennai | Not shown: did not pass the check | | |
-Coimbatore | Not shown: did not pass the check | | |
-Cuddalore | Not shown: did not pass the check | | |
-Dharmapuri | Not shown: did not pass the check | | |
-Dindigul | Not shown: did not pass the check | | |
-Erode | Not shown: did not pass the check | | |
-Kallakurichi | Not shown: did not pass the check | | |
-Kancheepuram | Not shown: did not pass the check | | |
-Kanniyakumari | Not shown: did not pass the check | | |
-Karur | Not shown: did not pass the check | | |
-Krishnagiri | Not shown: did not pass the check | | |
-Madurai | Not shown: did not pass the check | | |
-Mayiladuthurai | Not shown: did not pass the check | | |
-Nagapattinam | Not shown: did not pass the check | | |
-Namakkal | Not shown: did not pass the check | | |
-Perambalur | Not shown: did not pass the check | | |
-Pudukkottai | Not shown: did not pass the check | | |
-Ramanathapuram | Not shown: did not pass the check | | |
-Ranipet | Not shown: did not pass the check | | |
-Salem | Not shown: did not pass the check | | |
-Sivaganga | Not shown: did not pass the check | | |
-Tenkasi | Not shown: did not pass the check | | |
-Thanjavur | Not shown: did not pass the check | | |
-The Nilgiris | Not shown: did not pass the check | | |
-Theni | Not shown: did not pass the check | | |
-Thiruvallur | Not shown: did not pass the check | | |
-Thiruvarur | Not shown: did not pass the check | | |
-Thoothukkudi | Not shown: did not pass the check | | |
-Tiruchirappalli | Not shown: did not pass the check | | |
-Tirunelveli | Not shown: did not pass the check | | |
-Tirupathur | Not shown: did not pass the check | | |
-Tiruppur | Not shown: did not pass the check | | |
-Tiruvannamalai | Not shown: did not pass the check | | |
-Vellore | Not shown: did not pass the check | | |
-Viluppuram | Not shown: did not pass the check | | |
-Virudhunagar | Not shown: did not pass the check | | |
+Nights above 26 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Ariyalur | Not shown: did not pass the check | | | **+72 nights**
++49 to +105; 31 of 31 agree | **+73 nights**
++57 to +96; 28 of 28 agree |
+Chengalputtu | Not shown: did not pass the check | | | **+56 nights**
++34 to +85; 31 of 31 agree | **+55 nights**
++38 to +71; 28 of 28 agree |
+Chennai | Not shown: did not pass the check | | | **+52 nights**
++33 to +75; 31 of 31 agree | **+50 nights**
++35 to +65; 28 of 28 agree |
+Coimbatore | Not shown: did not pass the check | | | **+25 nights**
++12 to +39; 31 of 31 agree | **+22 nights**
++11 to +34; 28 of 28 agree |
+Cuddalore | Not shown: did not pass the check | | | **+67 nights**
++43 to +97; 31 of 31 agree | **+65 nights**
++49 to +85; 28 of 28 agree |
+Dharmapuri | Not shown: did not pass the check | | | **+19 nights**
++8 to +46; 31 of 31 agree | **+18 nights**
++10 to +32; 28 of 28 agree |
+Dindigul | Not shown: did not pass the check | | | **+27 nights**
++16 to +55; 31 of 31 agree | **+26 nights**
++17 to +44; 28 of 28 agree |
+Erode | Not shown: did not pass the check | | | **+25 nights**
++14 to +44; 31 of 31 agree | **+24 nights**
++17 to +37; 28 of 28 agree |
+Kallakurichi | Not shown: did not pass the check | | | **+54 nights**
++38 to +96; 31 of 31 agree | **+54 nights**
++39 to +78; 28 of 28 agree |
+Kancheepuram | Not shown: did not pass the check | | | **+55 nights**
++33 to +83; 31 of 31 agree | **+53 nights**
++37 to +69; 28 of 28 agree |
+Kanniyakumari | Not shown: did not pass the check | | | **+18 nights**
++10 to +34; 31 of 31 agree | **+17 nights**
++12 to +27; 28 of 28 agree |
+Karur | Not shown: did not pass the check | | | **+65 nights**
++43 to +125; 31 of 31 agree | **+68 nights**
++45 to +103; 28 of 28 agree |
+Krishnagiri | Not shown: did not pass the check | | | **+11 nights**
++3 to +31; 31 of 31 agree | **+11 nights**
++5 to +20; 28 of 28 agree |
+Madurai | Not shown: did not pass the check | | | **+60 nights**
++38 to +115; 31 of 31 agree | **+58 nights**
++43 to +94; 28 of 28 agree |
+Mayiladuthurai | Not shown: did not pass the check | | | **+64 nights**
++42 to +92; 31 of 31 agree | **+65 nights**
++47 to +83; 28 of 28 agree |
+Nagapattinam | Not shown: did not pass the check | | | **+72 nights**
++44 to +94; 31 of 31 agree | **+71 nights**
++52 to +90; 28 of 28 agree |
+Namakkal | Not shown: did not pass the check | | | **+49 nights**
++32 to +97; 31 of 31 agree | **+49 nights**
++33 to +73; 28 of 28 agree |
+Perambalur | Not shown: did not pass the check | | | **+67 nights**
++47 to +114; 31 of 31 agree | **+68 nights**
++50 to +93; 28 of 28 agree |
+Pudukkottai | Not shown: did not pass the check | | | **+85 nights**
++60 to +128; 31 of 31 agree | **+84 nights**
++68 to +115; 28 of 28 agree |
+Ramanathapuram | Not shown: did not pass the check | | | **+104 nights**
++68 to +143; 31 of 31 agree | **+98 nights**
++77 to +126; 28 of 28 agree |
+Ranipet | Not shown: did not pass the check | | | **+58 nights**
++38 to +94; 31 of 31 agree | **+59 nights**
++41 to +76; 28 of 28 agree |
+Salem | Not shown: did not pass the check | | | **+32 nights**
++18 to +61; 31 of 31 agree | **+28 nights**
++22 to +48; 28 of 28 agree |
+Sivaganga | Not shown: did not pass the check | | | **+97 nights**
++67 to +145; 31 of 31 agree | **+94 nights**
++74 to +127; 28 of 28 agree |
+Tenkasi | Not shown: did not pass the check | | | **+37 nights**
++20 to +70; 31 of 31 agree | **+31 nights**
++20 to +55; 28 of 28 agree |
+Thanjavur | Not shown: did not pass the check | | | **+77 nights**
++50 to +110; 31 of 31 agree | **+76 nights**
++61 to +101; 28 of 28 agree |
+The Nilgiris | Not shown: did not pass the check | | | **0 nights**
+0 to +2; 30 of 31 agree | **+1 night**
++0 to +2; 28 of 28 agree |
+Theni | Not shown: did not pass the check | | | **+12 nights**
++4 to +27; 31 of 31 agree | **+12 nights**
++4 to +23; 28 of 28 agree |
+Thiruvallur | Not shown: did not pass the check | | | **+53 nights**
++35 to +78; 31 of 31 agree | **+52 nights**
++35 to +68; 28 of 28 agree |
+Thiruvarur | Not shown: did not pass the check | | | **+72 nights**
++45 to +96; 31 of 31 agree | **+71 nights**
++55 to +93; 28 of 28 agree |
+Thoothukkudi | Not shown: did not pass the check | | | **+85 nights**
++51 to +145; 31 of 31 agree | **+79 nights**
++48 to +110; 28 of 28 agree |
+Tiruchirappalli | Not shown: did not pass the check | | | **+65 nights**
++47 to +118; 31 of 31 agree | **+68 nights**
++49 to +99; 28 of 28 agree |
+Tirunelveli | Not shown: did not pass the check | | | **+43 nights**
++24 to +78; 31 of 31 agree | **+35 nights**
++28 to +55; 28 of 28 agree |
+Tirupathur | Not shown: did not pass the check | | | **+16 nights**
++6 to +42; 31 of 31 agree | **+15 nights**
++8 to +30; 28 of 28 agree |
+Tiruppur | Not shown: did not pass the check | | | **+33 nights**
++20 to +64; 31 of 31 agree | **+32 nights**
++20 to +53; 28 of 28 agree |
+Tiruvannamalai | Not shown: did not pass the check | | | **+41 nights**
++29 to +81; 31 of 31 agree | **+42 nights**
++29 to +62; 28 of 28 agree |
+Vellore | Not shown: did not pass the check | | | **+30 nights**
++18 to +66; 31 of 31 agree | **+31 nights**
++19 to +47; 28 of 28 agree |
+Viluppuram | Not shown: did not pass the check | | | **+59 nights**
++39 to +98; 31 of 31 agree | **+60 nights**
++41 to +78; 28 of 28 agree |
+Virudhunagar | Not shown: did not pass the check | | | **+75 nights**
++48 to +132; 31 of 31 agree | **+75 nights**
++49 to +109; 28 of 28 agree |
 
 **Nights above 30 °C**
 
-Nights above 30 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
-Ariyalur | 0 nights a year | 0 nights a year | 0 nights |
-Chengalputtu | 1 night a year | 1 night a year | 0 nights (not clear) |
-Chennai | 2 nights a year | 4 nights a year | 0 nights (not clear) |
-Coimbatore | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Cuddalore | 0 nights a year | 0 nights a year | 0 nights |
-Dharmapuri | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Dindigul | 0 nights a year | 0 nights a year | 0 nights |
-Erode | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Kallakurichi | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Kancheepuram | 1 night a year | 1 night a year | 0 nights (not clear) |
-Kanniyakumari | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Karur | 0 nights a year | 0 nights a year | 0 nights |
-Krishnagiri | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Madurai | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Mayiladuthurai | 0 nights a year | 0 nights a year | 0 nights |
-Nagapattinam | Not shown: too little of the district lies on the record's land cells | | |
-Namakkal | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Perambalur | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Pudukkottai | 0 nights a year | 0 nights a year | 0 nights |
-Ramanathapuram | 1 night a year | 0 nights a year | 0 nights (not clear) |
-Ranipet | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Salem | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Sivaganga | 0 nights a year | 0 nights a year | 0 nights |
-Tenkasi | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Thanjavur | 1 night a year | 1 night a year | 0 nights |
-The Nilgiris | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Theni | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Thiruvallur | 2 nights a year | 3 nights a year | 0 nights (not clear) |
-Thiruvarur | Not shown: too little of the district lies on the record's land cells | | |
-Thoothukkudi | Not shown: too little of the district lies on the record's land cells | | |
-Tiruchirappalli | 0 nights a year | 0 nights a year | 0 nights |
-Tirunelveli | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Tirupathur | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Tiruppur | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Tiruvannamalai | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Vellore | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Viluppuram | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Virudhunagar | 0 nights a year | 0 nights a year | 0 nights (not clear) |
+Nights above 30 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Ariyalur | 0 nights a year | 0 nights a year | 0 nights | **+4 nights**
++0 to +19; 31 of 31 agree | **+4 nights**
++1 to +11; 28 of 28 agree |
+Chengalputtu | 1 night a year | 1 night a year | 0 nights (not clear) | **+4 nights**
++0 to +15; 31 of 31 agree | **+4 nights**
++1 to +11; 28 of 28 agree |
+Chennai | 2 nights a year | 4 nights a year | 0 nights (not clear) | **+5 nights**
++1 to +18; 31 of 31 agree | **+4 nights**
++2 to +14; 28 of 28 agree |
+Coimbatore | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +2; 18 of 31 agree | **0 nights**
+0 to +2; 21 of 28 agree |
+Cuddalore | 0 nights a year | 0 nights a year | 0 nights | **+3 nights**
++0 to +15; 31 of 31 agree | **+3 nights**
++0 to +9; 28 of 28 agree |
+Dharmapuri | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +1; 22 of 31 agree | **0 nights**
+0 to +1; 23 of 28 agree |
+Dindigul | 0 nights a year | 0 nights a year | 0 nights | **0 nights**
+0 to +2; 25 of 31 agree | **0 nights**
+0 to +2; 25 of 28 agree |
+Erode | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +3; 22 of 31 agree | **0 nights**
+0 to +3; 25 of 28 agree |
+Kallakurichi | 0 nights a year | 0 nights a year | 0 nights (not clear) | **+1 night**
+0 to +10; 29 of 31 agree | **+2 nights**
++0 to +6; 28 of 28 agree |
+Kancheepuram | 1 night a year | 1 night a year | 0 nights (not clear) | **+4 nights**
++0 to +13; 31 of 31 agree | **+3 nights**
++1 to +10; 28 of 28 agree |
+Kanniyakumari | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to 0; 7 of 31 agree | **0 nights**
+0 to 0; 7 of 28 agree |
+Karur | 0 nights a year | 0 nights a year | 0 nights | **+1 night**
+0 to +8; 30 of 31 agree | **+2 nights**
++0 to +7; 27 of 28 agree |
+Krishnagiri | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +1; 18 of 31 agree | **0 nights**
+0 to +0; 17 of 28 agree |
+Madurai | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +3; 25 of 31 agree | **+1 night**
+0 to +4; 26 of 28 agree |
+Mayiladuthurai | 0 nights a year | 0 nights a year | 0 nights | **+4 nights**
++0 to +18; 31 of 31 agree | **+5 nights**
++1 to +10; 28 of 28 agree |
+Nagapattinam | Not shown: too little of the district lies on the record's land cells | | | **+3 nights**
++0 to +15; 31 of 31 agree | **+4 nights**
++1 to +9; 28 of 28 agree |
+Namakkal | 0 nights a year | 0 nights a year | 0 nights (not clear) | **+1 night**
+0 to +5; 25 of 31 agree | **+1 night**
++0 to +5; 26 of 28 agree |
+Perambalur | 0 nights a year | 0 nights a year | 0 nights (not clear) | **+2 nights**
+0 to +11; 28 of 31 agree | **+3 nights**
++0 to +8; 28 of 28 agree |
+Pudukkottai | 0 nights a year | 0 nights a year | 0 nights | **+3 nights**
++0 to +13; 31 of 31 agree | **+4 nights**
++0 to +9; 28 of 28 agree |
+Ramanathapuram | 1 night a year | 0 nights a year | 0 nights (not clear) | **+2 nights**
+0 to +9; 30 of 31 agree | **+2 nights**
++0 to +6; 28 of 28 agree |
+Ranipet | 0 nights a year | 0 nights a year | 0 nights (not clear) | **+4 nights**
++0 to +16; 31 of 31 agree | **+3 nights**
++1 to +10; 28 of 28 agree |
+Salem | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +2; 26 of 31 agree | **0 nights**
+0 to +2; 27 of 28 agree |
+Sivaganga | 0 nights a year | 0 nights a year | 0 nights | **+2 nights**
+0 to +9; 31 of 31 agree | **+3 nights**
++0 to +7; 28 of 28 agree |
+Tenkasi | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +0; 18 of 31 agree | **0 nights**
+0 to +1; 18 of 28 agree |
+Thanjavur | 1 night a year | 1 night a year | 0 nights | **+5 nights**
++1 to +18; 31 of 31 agree | **+6 nights**
++1 to +12; 28 of 28 agree |
+The Nilgiris | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to 0; 8 of 31 agree | **0 nights**
+0 to 0; 9 of 28 agree |
+Theni | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +1; 11 of 31 agree | **0 nights**
+0 to +1; 12 of 28 agree |
+Thiruvallur | 2 nights a year | 3 nights a year | 0 nights (not clear) | **+6 nights**
++1 to +19; 31 of 31 agree | **+5 nights**
++2 to +14; 28 of 28 agree |
+Thiruvarur | Not shown: too little of the district lies on the record's land cells | | | **+6 nights**
++1 to +19; 31 of 31 agree | **+6 nights**
++1 to +12; 28 of 28 agree |
+Thoothukkudi | Not shown: too little of the district lies on the record's land cells | | | **0 nights**
+0 to +2; 24 of 31 agree | **0 nights**
+0 to +1; 20 of 28 agree |
+Tiruchirappalli | 0 nights a year | 0 nights a year | 0 nights | **+2 nights**
+0 to +10; 30 of 31 agree | **+3 nights**
++0 to +7; 27 of 28 agree |
+Tirunelveli | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +0; 15 of 31 agree | **0 nights**
+0 to +0; 14 of 28 agree |
+Tirupathur | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +1; 20 of 31 agree | **0 nights**
+0 to +1; 20 of 28 agree |
+Tiruppur | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +4; 23 of 31 agree | **0 nights**
+0 to +4; 25 of 28 agree |
+Tiruvannamalai | 0 nights a year | 0 nights a year | 0 nights (not clear) | **+1 night**
+0 to +7; 30 of 31 agree | **+1 night**
++0 to +4; 28 of 28 agree |
+Vellore | 0 nights a year | 0 nights a year | 0 nights (not clear) | **+1 night**
+0 to +3; 27 of 31 agree | **0 nights**
+0 to +3; 26 of 28 agree |
+Viluppuram | 0 nights a year | 0 nights a year | 0 nights (not clear) | **+2 nights**
+0 to +11; 30 of 31 agree | **+2 nights**
++0 to +7; 28 of 28 agree |
+Virudhunagar | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +3; 25 of 31 agree | **0 nights**
+0 to +3; 26 of 28 agree |
 
 **Longest run of days over 40 °C, March to May**
 
@@ -207,52 +435,128 @@ Virudhunagar | 0 days in a row | 1 day in a row | 0 days (not clear) |
 
 **The hottest day of the year**
 
-The hottest day of the year, °C. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
-Ariyalur | Not shown: did not pass the check | | |
-Chengalputtu | Not shown: did not pass the check | | |
-Chennai | Not shown: did not pass the check | | |
-Coimbatore | Not shown: did not pass the check | | |
-Cuddalore | Not shown: did not pass the check | | |
-Dharmapuri | Not shown: did not pass the check | | |
-Dindigul | Not shown: did not pass the check | | |
-Erode | Not shown: did not pass the check | | |
-Kallakurichi | Not shown: did not pass the check | | |
-Kancheepuram | Not shown: did not pass the check | | |
-Kanniyakumari | Not shown: did not pass the check | | |
-Karur | Not shown: did not pass the check | | |
-Krishnagiri | Not shown: did not pass the check | | |
-Madurai | Not shown: did not pass the check | | |
-Mayiladuthurai | Not shown: did not pass the check | | |
-Nagapattinam | Not shown: did not pass the check | | |
-Namakkal | Not shown: did not pass the check | | |
-Perambalur | Not shown: did not pass the check | | |
-Pudukkottai | Not shown: did not pass the check | | |
-Ramanathapuram | Not shown: did not pass the check | | |
-Ranipet | Not shown: did not pass the check | | |
-Salem | Not shown: did not pass the check | | |
-Sivaganga | Not shown: did not pass the check | | |
-Tenkasi | Not shown: did not pass the check | | |
-Thanjavur | Not shown: did not pass the check | | |
-The Nilgiris | Not shown: did not pass the check | | |
-Theni | Not shown: did not pass the check | | |
-Thiruvallur | Not shown: did not pass the check | | |
-Thiruvarur | Not shown: did not pass the check | | |
-Thoothukkudi | Not shown: did not pass the check | | |
-Tiruchirappalli | Not shown: did not pass the check | | |
-Tirunelveli | Not shown: did not pass the check | | |
-Tirupathur | Not shown: did not pass the check | | |
-Tiruppur | Not shown: did not pass the check | | |
-Tiruvannamalai | Not shown: did not pass the check | | |
-Vellore | Not shown: did not pass the check | | |
-Viluppuram | Not shown: did not pass the check | | |
-Virudhunagar | Not shown: did not pass the check | | |
+The hottest day of the year, °C. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Ariyalur | Not shown: did not pass the check | | | **+1.1 °C**
++0.6 to +1.7; 31 of 31 agree | **+1.0 °C**
++0.6 to +1.4; 28 of 28 agree |
+Chengalputtu | Not shown: did not pass the check | | | **+1.0 °C**
++0.6 to +1.9; 31 of 31 agree | **+1.0 °C**
++0.5 to +1.4; 28 of 28 agree |
+Chennai | Not shown: did not pass the check | | | **+1.0 °C**
++0.6 to +1.8; 31 of 31 agree | **+0.9 °C**
++0.5 to +1.4; 28 of 28 agree |
+Coimbatore | Not shown: did not pass the check | | | **+1.1 °C**
++0.3 to +1.7; 29 of 31 agree | **+1.0 °C**
+0.0 to +1.6; 26 of 28 agree |
+Cuddalore | Not shown: did not pass the check | | | **+1.0 °C**
++0.6 to +1.8; 31 of 31 agree | **+1.0 °C**
++0.6 to +1.4; 28 of 28 agree |
+Dharmapuri | Not shown: did not pass the check | | | **+1.1 °C**
++0.6 to +1.9; 30 of 31 agree | **+1.0 °C**
++0.6 to +1.6; 28 of 28 agree |
+Dindigul | Not shown: did not pass the check | | | **+0.9 °C**
++0.6 to +1.8; 30 of 31 agree | **+0.9 °C**
++0.4 to +1.5; 28 of 28 agree |
+Erode | Not shown: did not pass the check | | | **+1.0 °C**
++0.5 to +1.7; 30 of 31 agree | **+1.0 °C**
++0.3 to +1.7; 28 of 28 agree |
+Kallakurichi | Not shown: did not pass the check | | | **+1.1 °C**
++0.5 to +1.8; 31 of 31 agree | **+1.0 °C**
++0.5 to +1.5; 28 of 28 agree |
+Kancheepuram | Not shown: did not pass the check | | | **+1.0 °C**
++0.6 to +1.8; 31 of 31 agree | **+1.0 °C**
++0.5 to +1.4; 28 of 28 agree |
+Kanniyakumari | Not shown: did not pass the check | | | **+1.0 °C**
++0.7 to +1.6; 31 of 31 agree | **+0.9 °C**
++0.6 to +1.3; 28 of 28 agree |
+Karur | Not shown: did not pass the check | | | **+0.9 °C**
++0.6 to +1.8; 30 of 31 agree | **+0.9 °C**
++0.6 to +1.6; 28 of 28 agree |
+Krishnagiri | Not shown: did not pass the check | | | **+1.1 °C**
++0.7 to +1.9; 30 of 31 agree | **+0.9 °C**
++0.6 to +1.5; 28 of 28 agree |
+Madurai | Not shown: did not pass the check | | | **+0.9 °C**
++0.6 to +1.8; 30 of 31 agree | **+0.9 °C**
++0.4 to +1.4; 28 of 28 agree |
+Mayiladuthurai | Not shown: did not pass the check | | | **+1.1 °C**
++0.7 to +1.5; 31 of 31 agree | **+1.0 °C**
++0.6 to +1.4; 28 of 28 agree |
+Nagapattinam | Not shown: did not pass the check | | | **+1.0 °C**
++0.7 to +1.5; 31 of 31 agree | **+0.9 °C**
++0.6 to +1.3; 28 of 28 agree |
+Namakkal | Not shown: did not pass the check | | | **+1.0 °C**
++0.6 to +1.8; 30 of 31 agree | **+1.0 °C**
++0.6 to +1.6; 28 of 28 agree |
+Perambalur | Not shown: did not pass the check | | | **+1.1 °C**
++0.6 to +1.8; 31 of 31 agree | **+1.0 °C**
++0.6 to +1.5; 28 of 28 agree |
+Pudukkottai | Not shown: did not pass the check | | | **+1.0 °C**
++0.6 to +1.6; 31 of 31 agree | **+0.9 °C**
++0.6 to +1.4; 28 of 28 agree |
+Ramanathapuram | Not shown: did not pass the check | | | **+0.9 °C**
++0.5 to +1.6; 31 of 31 agree | **+0.8 °C**
++0.5 to +1.3; 27 of 28 agree |
+Ranipet | Not shown: did not pass the check | | | **+1.0 °C**
++0.5 to +1.9; 31 of 31 agree | **+1.0 °C**
++0.6 to +1.5; 28 of 28 agree |
+Salem | Not shown: did not pass the check | | | **+1.1 °C**
++0.7 to +1.9; 30 of 31 agree | **+1.0 °C**
++0.6 to +1.6; 28 of 28 agree |
+Sivaganga | Not shown: did not pass the check | | | **+0.9 °C**
++0.6 to +1.7; 31 of 31 agree | **+0.9 °C**
++0.5 to +1.3; 28 of 28 agree |
+Tenkasi | Not shown: did not pass the check | | | **+0.9 °C**
++0.6 to +1.6; 31 of 31 agree | **+0.9 °C**
++0.4 to +1.4; 28 of 28 agree |
+Thanjavur | Not shown: did not pass the check | | | **+1.0 °C**
++0.7 to +1.6; 31 of 31 agree | **+1.0 °C**
++0.6 to +1.4; 28 of 28 agree |
+The Nilgiris | Not shown: did not pass the check | | | **+1.1 °C**
++0.2 to +1.6; 30 of 31 agree | **+0.8 °C**
++0.1 to +1.7; 26 of 28 agree |
+Theni | Not shown: did not pass the check | | | **+0.9 °C**
++0.5 to +1.8; 30 of 31 agree | **+0.9 °C**
++0.3 to +1.6; 27 of 28 agree |
+Thiruvallur | Not shown: did not pass the check | | | **+1.0 °C**
++0.6 to +1.9; 31 of 31 agree | **+0.9 °C**
++0.5 to +1.4; 28 of 28 agree |
+Thiruvarur | Not shown: did not pass the check | | | **+1.0 °C**
++0.7 to +1.6; 31 of 31 agree | **+0.9 °C**
++0.6 to +1.3; 28 of 28 agree |
+Thoothukkudi | Not shown: did not pass the check | | | **+1.0 °C**
++0.7 to +1.7; 31 of 31 agree | **+0.9 °C**
++0.6 to +1.3; 28 of 28 agree |
+Tiruchirappalli | Not shown: did not pass the check | | | **+1.0 °C**
++0.6 to +1.8; 31 of 31 agree | **+0.9 °C**
++0.6 to +1.5; 28 of 28 agree |
+Tirunelveli | Not shown: did not pass the check | | | **+1.0 °C**
++0.7 to +1.6; 31 of 31 agree | **+0.9 °C**
++0.6 to +1.3; 28 of 28 agree |
+Tirupathur | Not shown: did not pass the check | | | **+1.1 °C**
++0.5 to +1.8; 31 of 31 agree | **+1.0 °C**
++0.5 to +1.4; 28 of 28 agree |
+Tiruppur | Not shown: did not pass the check | | | **+1.0 °C**
++0.3 to +1.8; 31 of 31 agree | **+0.9 °C**
++0.2 to +1.7; 28 of 28 agree |
+Tiruvannamalai | Not shown: did not pass the check | | | **+1.0 °C**
++0.5 to +1.8; 31 of 31 agree | **+1.0 °C**
++0.5 to +1.4; 28 of 28 agree |
+Vellore | Not shown: did not pass the check | | | **+1.1 °C**
++0.5 to +1.8; 31 of 31 agree | **+1.0 °C**
++0.5 to +1.4; 28 of 28 agree |
+Viluppuram | Not shown: did not pass the check | | | **+1.0 °C**
++0.5 to +1.9; 31 of 31 agree | **+1.0 °C**
++0.5 to +1.4; 28 of 28 agree |
+Virudhunagar | Not shown: did not pass the check | | | **+0.9 °C**
++0.6 to +1.8; 31 of 31 agree | **+0.9 °C**
++0.5 to +1.3; 28 of 28 agree |
 
 ## The check against India's own record
 
 Each measure is set against India Meteorological Department's gridded record and the weather stations that pass the completeness rules. The test was fixed before any figure was seen.
 
 Measure | Result | Years compared | Bias | Correlation | Hot days caught | Stations used |
-Days over 40 °C, March to May | Held: year-to-year correlation, hot days caught | 43 | 0.7 (needs within ±3.0) | 0.68 (needs at least 0.70) | 0.00 (needs at least 0.60) | 4 |
+Days over 40 °C, March to May | Held: year-to-year correlation, hot days caught | 43 | 0.7 (needs within ±3.0) | 0.68 (needs at least 0.70) | 0.46 (needs at least 0.60) | 4 |
 Nights above 26 °C | Held: bias | 43 | 12.9 (needs within ±10.2) | 0.81 (needs at least 0.70) | not tested not tested for this indicator: the day-by-day comparison was kept for days over 40 °C only | 4 |
 Nights above 30 °C | Passed | 43 | 0.2 (needs within ±3.0) | not tested | not tested | 4 |
 Longest run of days over 40 °C, March to May | Passed | 43 | 0.3 (needs within ±3.0) | 0.72 (needs at least 0.70) | not tested not tested for this indicator: the day-by-day comparison was kept for days over 40 °C only | 4 |
@@ -355,11 +659,22 @@ From the [India heat action plan archive](https://beattheheat.asia/resources/hea
 - **The check.** Before any figure was seen, the test was fixed: for each state and measure, the yearly counts are set against India Meteorological Department's gridded record (1 degree) and every NOAA GSOD weather station in the state that passes the same completeness rules. A measure shows in a state only when its bias, its year-to-year correlation and, for days over 40 °C, the share of hot days caught, all pass. The scores are listed state by state below.
 - **The finest unit the data supports.** A figure is published for districts only where the median district holds at least one whole grid cell; otherwise the state's figure alone is shown, with the reason. The projections, on a finer grid, reach sub-districts in a few states for the same reason.
 - **Trends.** Theil-Sen slopes, tested with a modified Mann-Kendall test that allows for one year resembling the next (Hamed and Rao, 1998). A change is the slope across the whole record; it is called clear only at the 5% level.
+- **The projections.** NASA's NEX-GDDP-CMIP6, daily, downscaled and bias-corrected to 0.25 degree, every model with the scenarios used. Each model's change is measured from its own 1995-2014 average; the page shows the median model, the 10th to 90th percentile across models and how many agree on the direction (the IPCC AR6 Atlas's simple approach: at least 80% of at least five models). Warming levels use each model's own 20-year window from the IPCC Atlas's table.
+- **Levels from the models.** A projected level (not only a change) appears only where the indicator passed the observed check and the models' own 1995-2014 median sits close enough to the record for the same years.
 - **A rerun.** The pipeline is a set of scripts with fixed inputs; rerunning it from the cached raw files gives the same files, byte for byte.
 
 Inspiration and benchmark
 
 The Telangana Climate Atlas, by the Bharti Institute of Public Policy at the Indian School of Business, showed what a state's climate atlas can be, and is this atlas's benchmark: its own figures for Telangana are set beside the ones computed here, with every difference named. [Telangana Climate Atlas](https://telanganaclimateatlas.in/climate)
+
+### This atlas beside the Telangana Climate Atlas
+
+Measure and period | Telangana Climate Atlas | This atlas: median of the models (10th to 90th percentile) |
+Days above 40 °C, March to May, 1985-2014 | 26.7 a year | 27.6 a year (26.3 to 29.6) |
+Days above 40 °C, March to May, 2027-2047, SSP2-4.5 | 39.2 a year | 37.3 a year (31.6 to 46.1) |
+Nights above 30 °C, 1985-2014 | 0.2 a year | 4.3 a year (1.9 to 6.0) |
+
+Days above 40 °C agree within the tolerance this atlas uses. Warm nights differ in level for three reasons of method, not of climate. The Telangana atlas takes the median of its models at each grid point and year before averaging, which pulls a rare count towards none; this atlas counts each model's nights first and takes the median last. The Telangana atlas shows a state's median grid point; this atlas averages the whole state. This atlas counts warm nights over the whole year. The two answer slightly different questions: the typical place, and the state as a whole.
 
 ### Published studies the trends are read beside
 
@@ -369,9 +684,10 @@ The Telangana Climate Atlas, by the Bharti Institute of Public Policy at the Ind
 
 ## Limits
 
-- A grid cell covers about 55 km on a side for the observed record. It does not see a city's own heat, a street or a building; a district figure describes the district's area as the grid sees it.
+- A grid cell covers about 55 km on a side for the observed record and about 27 km for the projections. Neither sees a city's own heat, a street or a building; a district figure describes the district's area as the grid sees it.
 - The observed record is an analysis built from weather stations. Where stations are few, such as in the mountains and the northeast, it fills in between them, which is one reason the check exists.
 - Heat stress measures that include humidity, wind and sun (WBGT, UTCI) are not shown by district: the hourly data they need could not be read for every district without an account. They stay out until they can be computed and checked the same way.
+- Projections describe what climate models give for a scenario, not a forecast for any year. The spread between models is shown, never hidden behind a single number.
 - Nothing here is a warning, a safety threshold or advice. For today's heat, follow India Meteorological Department and the local authority.
 - Nothing is ranked. Tables are in alphabetical order, and the colours show a value, not a grade.
 - Colours use one scale for the whole country, so a colour means the same figure on every page of the atlas.

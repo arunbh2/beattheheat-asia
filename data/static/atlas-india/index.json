@@ -13,9 +13,10 @@
   "caveats": [
    "Boundaries are indicative. They are drawn to place the figures, not to settle any boundary.",
    "Each line is a counting line with its source, not a medical limit or a safety threshold.",
-   "A grid cell covers about 55 km on a side for the observed record. It does not see a city's own heat, a street or a building; a district figure describes the district's area as the grid sees it.",
+   "A grid cell covers about 55 km on a side for the observed record and about 27 km for the projections. Neither sees a city's own heat, a street or a building; a district figure describes the district's area as the grid sees it.",
    "The observed record is an analysis built from weather stations. Where stations are few, such as in the mountains and the northeast, it fills in between them, which is one reason the check exists.",
    "Heat stress measures that include humidity, wind and sun (WBGT, UTCI) are not shown by district: the hourly data they need could not be read for every district without an account. They stay out until they can be computed and checked the same way.",
+   "Projections describe what climate models give for a scenario, not a forecast for any year. The spread between models is shown, never hidden behind a single number.",
    "Nothing here is a warning, a safety threshold or advice. For today's heat, follow India Meteorological Department and the local authority.",
    "Nothing is ranked. Tables are in alphabetical order, and the colours show a value, not a grade.",
    "Colours use one scale for the whole country, so a colour means the same figure on every page of the atlas."

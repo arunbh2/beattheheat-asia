@@ -52,6 +52,11 @@ const W = {
   stateOnly: "Shown for the state as a whole",
   noCells: "Not shown: too small for the grid",
   partGrid: "Not shown: too little of the district lies on the record's land cells",
+  subTitle: n => `${n}: sub-districts, projected change`,
+  subLede: n => `The projections' finer grid can tell ${n}'s sub-districts apart, so their projected changes have a page of their own. Observed figures stay at district level.`,
+  subOpen: "Open the sub-district map and tables",
+  subBack: n => `Back to ${n}, district by district`,
+  subDesc: n => `${n}, sub-district by sub-district: projected change in hot days, warm nights and the hottest day by 2041-2060, the median of the models with their spread.`,
   notComputed: "Not computed yet",
   areaWeighted: "Averaged over the area",
   peopleWeighted: "Weighted by where people live",
@@ -104,6 +109,20 @@ const LIMITS = [
   "Colours use one scale for the whole country, so a colour means the same figure on every page of the atlas."
 ].filter(Boolean);
 const CREDIT = { id: "iha-tca-climate", terms: ["15 NEX-GDDP-CMIP6 models"], text: "The Telangana Climate Atlas, by the Bharti Institute of Public Policy at the Indian School of Business, showed what a state's climate atlas can be, and is this atlas's benchmark: its own figures for Telangana are set beside the ones computed here, with every difference named." };
+// The benchmark beside the credit. Each figure from the Telangana atlas is gated by the words it rests on; this
+// atlas's figures come from research/2026-12/india-heat-atlas/telangana-benchmark.json (ensemble.js), never typed.
+// The reasons for the gap in warm nights are set out in research/2026-12/india-heat-atlas/telangana-comparison.md.
+const BENCH = {
+  h: "This atlas beside the Telangana Climate Atlas",
+  rows: [
+    { id: "iha-tca-km", terms: ["26.7 a year"], ind: "hot40", win: "tcaBase", label: "Days above 40 °C, March to May, 1985-2014", theirs: "26.7 a year" },
+    { id: "iha-tca-km", terms: ["39.2 in 2027"], ind: "hot40", win: "ssp245", label: "Days above 40 °C, March to May, 2027-2047, SSP2-4.5", theirs: "39.2 a year" },
+    { id: "iha-tca-km", terms: ["Nights above 30", "0.2 a year"], ind: "night30", win: "tcaBase", label: "Nights above 30 °C, 1985-2014", theirs: "0.2 a year" }
+  ],
+  cols: ["Measure and period", "Telangana Climate Atlas", "This atlas: median of the models (10th to 90th percentile)"],
+  why: "Days above 40 °C agree within the tolerance this atlas uses. Warm nights differ in level for three reasons of method, not of climate. The Telangana atlas takes the median of its models at each grid point and year before averaging, which pulls a rare count towards none; this atlas counts each model's nights first and takes the median last. The Telangana atlas shows a state's median grid point; this atlas averages the whole state. This atlas counts warm nights over the whole year.",
+  note: "The two answer slightly different questions: the typical place, and the state as a whole."
+};
 const STUDIES = [
   { id: "iha-shah-2025", terms: ["India's districts", "1981-2023"], text: "A study of heat stress exposure across India's districts from 1981 to 2023 (Nature Communications, 2025)." },
   { id: "iha-kishore-2022", terms: ["large increase in the heat waves"], text: "A study of human influence on the risk of heat waves over India (Scientific Reports, 2022), which reports a large increase in heat waves." },
@@ -181,4 +200,4 @@ function llms(data) {
   return out.join("\n") + "\n";
 }
 
-module.exports = { COND, COND_YEAR, COND_NOTE, OVERLAP, SLUG, TITLE, NAV, H1, DESC, LEDE, INDICATIVE, IND, LINE_NOTE, VIEWS, WINDOWS, W, METHOD, LIMITS, CREDIT, STUDIES, QUESTION, CITY, gate, src, fig, llms };
+module.exports = { COND, COND_YEAR, COND_NOTE, OVERLAP, SLUG, TITLE, NAV, H1, DESC, LEDE, INDICATIVE, IND, LINE_NOTE, VIEWS, WINDOWS, W, METHOD, LIMITS, CREDIT, BENCH, STUDIES, QUESTION, CITY, gate, src, fig, llms };

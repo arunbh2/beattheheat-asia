@@ -1,4 +1,436 @@
 state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+Jharkhand,Bokaro,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,14.69,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Bokaro,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,15.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Bokaro,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,13.32,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Bokaro,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,13.62,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Bokaro,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,6.88,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Bokaro,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,8.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Chatra,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,17.3,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Chatra,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,17.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Chatra,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,15.2,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Chatra,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,15.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Chatra,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,6.16,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Chatra,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,6.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Deoghar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,9.38,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Deoghar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,9.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Deoghar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,8.31,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Deoghar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,8.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Deoghar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,6.68,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Deoghar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,6.89,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Dhanbad,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,15.68,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Dhanbad,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,15.87,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Dhanbad,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,13.4,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Dhanbad,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,13.77,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Dhanbad,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,6.87,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Dhanbad,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,7.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Dumka,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,8.99,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Dumka,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,8.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Dumka,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,7.64,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Dumka,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,7.62,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Dumka,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,5.35,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Dumka,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,5.58,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Garhwa,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,26.71,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Garhwa,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,28.26,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Garhwa,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,25.36,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Garhwa,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,26.85,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Garhwa,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,11.69,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Garhwa,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,12.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Giridih,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,10.13,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Giridih,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,9.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Giridih,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,8.91,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Giridih,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,8.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Giridih,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,5.68,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Giridih,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,5.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Godda,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,6.13,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Godda,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,5.77,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Godda,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,5.16,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Godda,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,4.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Godda,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,5.26,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Godda,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,4.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Gumla,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,11.5,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Gumla,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,11.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Gumla,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,9.9,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Gumla,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,10.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Gumla,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,4.52,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Gumla,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,4.61,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Hazaribagh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,11.29,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Hazaribagh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,11.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Hazaribagh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,10.6,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Hazaribagh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,10.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Hazaribagh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,5.16,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Hazaribagh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,4.99,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Jamtara,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,12.34,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Jamtara,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,11.8,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Jamtara,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,10.26,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Jamtara,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,9.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Jamtara,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,5,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Jamtara,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,5.4,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Khunti,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,14.49,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Khunti,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,13.86,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Khunti,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,13.81,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Khunti,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,13.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Khunti,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,7.48,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Khunti,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,6.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Kodarma,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,11.85,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Kodarma,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,11.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Kodarma,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,10.9,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Kodarma,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,10.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Kodarma,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,4.69,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Kodarma,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,4.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Latehar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,16.49,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Latehar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,16.14,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Latehar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,16.18,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Latehar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,15.85,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Latehar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,9.56,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Latehar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,9.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Lohardaga,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,12.12,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Lohardaga,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,11.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Lohardaga,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,11.62,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Lohardaga,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,10.82,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Lohardaga,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,5.51,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Lohardaga,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,5.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Pakur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,6.12,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Pakur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,6.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Pakur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,5.6,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Pakur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,5.54,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Pakur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,2.38,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Pakur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,2.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Palamu,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,26.02,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Palamu,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,26.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Palamu,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,24.76,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Palamu,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,24.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Palamu,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,10.94,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Palamu,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,10.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Pashchimi Singhbhum,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,16.72,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Pashchimi Singhbhum,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,16.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Pashchimi Singhbhum,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,15.6,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Pashchimi Singhbhum,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,15.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Pashchimi Singhbhum,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,9.13,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Pashchimi Singhbhum,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,9.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Purbi Singhbhum,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,15.86,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Purbi Singhbhum,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,18.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Purbi Singhbhum,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,14.14,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Purbi Singhbhum,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,16.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Purbi Singhbhum,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,8.62,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Purbi Singhbhum,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,10.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Ramgarh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,13.35,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Ramgarh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,13.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Ramgarh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,12.58,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Ramgarh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,12.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Ramgarh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,6.7,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Ramgarh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,6.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Ranchi,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,13.57,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Ranchi,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,11.75,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Ranchi,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,12.89,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Ranchi,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,11.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Ranchi,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,7.32,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Ranchi,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,5.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Sahibganj,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,3.74,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Sahibganj,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,3.97,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Sahibganj,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,3.53,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Sahibganj,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,3.71,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Sahibganj,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,1.43,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Sahibganj,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,1.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Saraikela-Kharsawan,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,19.72,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Saraikela-Kharsawan,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,19.86,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Saraikela-Kharsawan,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,17.21,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Saraikela-Kharsawan,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,17.41,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Saraikela-Kharsawan,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,9.44,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Saraikela-Kharsawan,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,9.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Simdega,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,20.74,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Simdega,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,19.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Simdega,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,18.52,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Simdega,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,17.75,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Simdega,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,7.46,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Simdega,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,7.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Bokaro,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.8,-3.5,11.7,24,31,NEX-GDDP-CMIP6
+Jharkhand,Bokaro,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13.3,0.4,20.5,29,31,NEX-GDDP-CMIP6
+Jharkhand,Bokaro,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6.5,-2.7,11.4,27,32,NEX-GDDP-CMIP6
+Jharkhand,Bokaro,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,16.6,5.7,24.2,31,32,NEX-GDDP-CMIP6
+Jharkhand,Bokaro,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6,-3.4,11.1,23,28,NEX-GDDP-CMIP6
+Jharkhand,Bokaro,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,9.7,0.3,19.3,26,28,NEX-GDDP-CMIP6
+Jharkhand,Chatra,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.6,-2.9,12.3,25,31,NEX-GDDP-CMIP6
+Jharkhand,Chatra,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13.3,1.9,19.7,31,31,NEX-GDDP-CMIP6
+Jharkhand,Chatra,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.5,-3.7,11,26,32,NEX-GDDP-CMIP6
+Jharkhand,Chatra,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,15.5,5.5,22.5,31,32,NEX-GDDP-CMIP6
+Jharkhand,Chatra,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.3,-3.1,11.5,23,28,NEX-GDDP-CMIP6
+Jharkhand,Chatra,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,10.8,1.6,18.2,27,28,NEX-GDDP-CMIP6
+Jharkhand,Deoghar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.1,-2.9,10,24,31,NEX-GDDP-CMIP6
+Jharkhand,Deoghar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,11.4,2.4,19,29,31,NEX-GDDP-CMIP6
+Jharkhand,Deoghar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.9,-2.6,9.5,27,32,NEX-GDDP-CMIP6
+Jharkhand,Deoghar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,15,5.8,25.4,31,32,NEX-GDDP-CMIP6
+Jharkhand,Deoghar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.8,-2.7,9.5,23,28,NEX-GDDP-CMIP6
+Jharkhand,Deoghar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,9.1,0.4,16.4,25,28,NEX-GDDP-CMIP6
+Jharkhand,Dhanbad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.3,-5.1,12.5,24,31,NEX-GDDP-CMIP6
+Jharkhand,Dhanbad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13.2,0.1,21.3,28,31,NEX-GDDP-CMIP6
+Jharkhand,Dhanbad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6.7,-3.8,10.9,26,32,NEX-GDDP-CMIP6
+Jharkhand,Dhanbad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,17.7,5.5,25.8,31,32,NEX-GDDP-CMIP6
+Jharkhand,Dhanbad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.3,-5,11.2,23,28,NEX-GDDP-CMIP6
+Jharkhand,Dhanbad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,9.6,-0.1,20,25,28,NEX-GDDP-CMIP6
+Jharkhand,Dumka,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.1,-3.1,9.5,25,31,NEX-GDDP-CMIP6
+Jharkhand,Dumka,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,11.3,1.9,18.4,29,31,NEX-GDDP-CMIP6
+Jharkhand,Dumka,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.4,-3.2,9.5,26,32,NEX-GDDP-CMIP6
+Jharkhand,Dumka,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,14.8,4.8,25.1,31,32,NEX-GDDP-CMIP6
+Jharkhand,Dumka,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.8,-2.6,9,22,28,NEX-GDDP-CMIP6
+Jharkhand,Dumka,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,9,-0.1,15.7,25,28,NEX-GDDP-CMIP6
+Jharkhand,Garhwa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.9,-4.1,12.8,26,31,NEX-GDDP-CMIP6
+Jharkhand,Garhwa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,12.9,3,19.6,31,31,NEX-GDDP-CMIP6
+Jharkhand,Garhwa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6.3,-3.3,12.8,27,32,NEX-GDDP-CMIP6
+Jharkhand,Garhwa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,15.9,8.2,21.5,31,32,NEX-GDDP-CMIP6
+Jharkhand,Garhwa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.3,-3.3,12.2,24,28,NEX-GDDP-CMIP6
+Jharkhand,Garhwa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,10.8,2.8,19.2,27,28,NEX-GDDP-CMIP6
+Jharkhand,Giridih,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.7,-2.4,10.5,24,31,NEX-GDDP-CMIP6
+Jharkhand,Giridih,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,11.9,2,19.5,29,31,NEX-GDDP-CMIP6
+Jharkhand,Giridih,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.1,-1.2,9.9,26,32,NEX-GDDP-CMIP6
+Jharkhand,Giridih,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,14.4,5.4,25.1,31,32,NEX-GDDP-CMIP6
+Jharkhand,Giridih,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.9,-2,9,23,28,NEX-GDDP-CMIP6
+Jharkhand,Giridih,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,9,1.1,15.7,25,28,NEX-GDDP-CMIP6
+Jharkhand,Godda,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.2,-1.9,7.1,22,31,NEX-GDDP-CMIP6
+Jharkhand,Godda,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,7.4,2,12.9,29,31,NEX-GDDP-CMIP6
+Jharkhand,Godda,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3.2,-1.2,7.1,27,32,NEX-GDDP-CMIP6
+Jharkhand,Godda,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,9.7,3.7,20,30,32,NEX-GDDP-CMIP6
+Jharkhand,Godda,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.3,-0.9,5.8,23,28,NEX-GDDP-CMIP6
+Jharkhand,Godda,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,5.8,0.1,11.1,25,28,NEX-GDDP-CMIP6
+Jharkhand,Gumla,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4,-2,10,26,31,NEX-GDDP-CMIP6
+Jharkhand,Gumla,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,11.4,3.9,17.3,30,31,NEX-GDDP-CMIP6
+Jharkhand,Gumla,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.5,-0.7,10.1,28,32,NEX-GDDP-CMIP6
+Jharkhand,Gumla,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,14.5,8.6,19.6,32,32,NEX-GDDP-CMIP6
+Jharkhand,Gumla,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.2,-0.5,8.3,25,28,NEX-GDDP-CMIP6
+Jharkhand,Gumla,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,8.9,2,15.4,27,28,NEX-GDDP-CMIP6
+Jharkhand,Hazaribagh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.9,-0.9,9.8,27,31,NEX-GDDP-CMIP6
+Jharkhand,Hazaribagh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,12.5,1.8,18.5,31,31,NEX-GDDP-CMIP6
+Jharkhand,Hazaribagh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.6,-1.1,10,28,32,NEX-GDDP-CMIP6
+Jharkhand,Hazaribagh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,14.2,5.2,22.1,31,32,NEX-GDDP-CMIP6
+Jharkhand,Hazaribagh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.2,-1,9.1,24,28,NEX-GDDP-CMIP6
+Jharkhand,Hazaribagh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,9.2,2.1,15.5,27,28,NEX-GDDP-CMIP6
+Jharkhand,Jamtara,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4,-4.5,11.1,24,31,NEX-GDDP-CMIP6
+Jharkhand,Jamtara,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13,1,20.8,28,31,NEX-GDDP-CMIP6
+Jharkhand,Jamtara,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6.1,-4.7,10.9,26,32,NEX-GDDP-CMIP6
+Jharkhand,Jamtara,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,17.6,6.3,27.1,31,32,NEX-GDDP-CMIP6
+Jharkhand,Jamtara,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.6,-4.6,11,23,28,NEX-GDDP-CMIP6
+Jharkhand,Jamtara,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,9.8,0.2,19.9,25,28,NEX-GDDP-CMIP6
+Jharkhand,Khunti,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.4,-2.7,10.6,26,31,NEX-GDDP-CMIP6
+Jharkhand,Khunti,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,12.8,3.5,18.8,30,31,NEX-GDDP-CMIP6
+Jharkhand,Khunti,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.5,-1.1,11,28,32,NEX-GDDP-CMIP6
+Jharkhand,Khunti,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,15.4,7.8,21.6,32,32,NEX-GDDP-CMIP6
+Jharkhand,Khunti,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.6,-1.3,10.1,24,28,NEX-GDDP-CMIP6
+Jharkhand,Khunti,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,9.6,2,16.9,27,28,NEX-GDDP-CMIP6
+Jharkhand,Kodarma,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.8,-0.6,11.6,23,31,NEX-GDDP-CMIP6
+Jharkhand,Kodarma,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,12.3,1.8,20.2,30,31,NEX-GDDP-CMIP6
+Jharkhand,Kodarma,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.1,-1.2,10,26,32,NEX-GDDP-CMIP6
+Jharkhand,Kodarma,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,15.1,5.2,23.3,31,32,NEX-GDDP-CMIP6
+Jharkhand,Kodarma,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.2,-1.4,9.1,23,28,NEX-GDDP-CMIP6
+Jharkhand,Kodarma,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,9.7,1.2,16.5,26,28,NEX-GDDP-CMIP6
+Jharkhand,Latehar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.4,-3,11.9,27,31,NEX-GDDP-CMIP6
+Jharkhand,Latehar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13,2.7,18.6,31,31,NEX-GDDP-CMIP6
+Jharkhand,Latehar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.5,-2.1,10.3,27,32,NEX-GDDP-CMIP6
+Jharkhand,Latehar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,14.7,7,21.1,31,32,NEX-GDDP-CMIP6
+Jharkhand,Latehar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.7,-1.7,9.6,24,28,NEX-GDDP-CMIP6
+Jharkhand,Latehar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,9.5,2.1,16.4,27,28,NEX-GDDP-CMIP6
+Jharkhand,Lohardaga,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.9,-1.6,8.9,27,31,NEX-GDDP-CMIP6
+Jharkhand,Lohardaga,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,10.8,2.7,16.3,31,31,NEX-GDDP-CMIP6
+Jharkhand,Lohardaga,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3.9,-0.1,9.4,28,32,NEX-GDDP-CMIP6
+Jharkhand,Lohardaga,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,13.4,6.8,19.7,32,32,NEX-GDDP-CMIP6
+Jharkhand,Lohardaga,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.9,-0.3,7.8,25,28,NEX-GDDP-CMIP6
+Jharkhand,Lohardaga,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,8.2,2.1,14.4,27,28,NEX-GDDP-CMIP6
+Jharkhand,Pakur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.3,-2.4,7.4,22,31,NEX-GDDP-CMIP6
+Jharkhand,Pakur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,9.4,2.6,15.8,29,31,NEX-GDDP-CMIP6
+Jharkhand,Pakur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3.9,-2,8.4,26,32,NEX-GDDP-CMIP6
+Jharkhand,Pakur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,12.5,4.3,24,30,32,NEX-GDDP-CMIP6
+Jharkhand,Pakur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.7,-2.1,7.1,23,28,NEX-GDDP-CMIP6
+Jharkhand,Pakur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,7.2,-0.5,13,25,28,NEX-GDDP-CMIP6
+Jharkhand,Palamu,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.5,-4.5,12.5,26,31,NEX-GDDP-CMIP6
+Jharkhand,Palamu,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13.7,3,19.6,30,31,NEX-GDDP-CMIP6
+Jharkhand,Palamu,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6.5,-4.7,12.6,27,32,NEX-GDDP-CMIP6
+Jharkhand,Palamu,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,16.2,7,21.9,31,32,NEX-GDDP-CMIP6
+Jharkhand,Palamu,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.1,-4.4,12.6,23,28,NEX-GDDP-CMIP6
+Jharkhand,Palamu,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,11.1,2.2,19,27,28,NEX-GDDP-CMIP6
+Jharkhand,Pashchimi Singhbhum,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5,-1.9,10.7,25,31,NEX-GDDP-CMIP6
+Jharkhand,Pashchimi Singhbhum,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13,3.6,20.5,29,31,NEX-GDDP-CMIP6
+Jharkhand,Pashchimi Singhbhum,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.6,-2.3,11.5,28,32,NEX-GDDP-CMIP6
+Jharkhand,Pashchimi Singhbhum,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,17.1,9.5,23.8,32,32,NEX-GDDP-CMIP6
+Jharkhand,Pashchimi Singhbhum,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.1,-2.2,11.1,24,28,NEX-GDDP-CMIP6
+Jharkhand,Pashchimi Singhbhum,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,10.1,2.9,19.3,27,28,NEX-GDDP-CMIP6
+Jharkhand,Purbi Singhbhum,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.2,-2.4,10.1,25,31,NEX-GDDP-CMIP6
+Jharkhand,Purbi Singhbhum,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13.2,4.1,20.8,30,31,NEX-GDDP-CMIP6
+Jharkhand,Purbi Singhbhum,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.4,-2.6,11.3,25,32,NEX-GDDP-CMIP6
+Jharkhand,Purbi Singhbhum,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,16.6,7.5,24.5,32,32,NEX-GDDP-CMIP6
+Jharkhand,Purbi Singhbhum,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.6,-2.1,11.5,23,28,NEX-GDDP-CMIP6
+Jharkhand,Purbi Singhbhum,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,9.7,1.8,20.9,27,28,NEX-GDDP-CMIP6
+Jharkhand,Ramgarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.6,-2.6,11,26,31,NEX-GDDP-CMIP6
+Jharkhand,Ramgarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13.3,1.5,20,30,31,NEX-GDDP-CMIP6
+Jharkhand,Ramgarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.8,-1.7,10.9,28,32,NEX-GDDP-CMIP6
+Jharkhand,Ramgarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,15.4,6.5,23,31,32,NEX-GDDP-CMIP6
+Jharkhand,Ramgarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.2,-2,10.5,23,28,NEX-GDDP-CMIP6
+Jharkhand,Ramgarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,9.9,1.3,18.1,27,28,NEX-GDDP-CMIP6
+Jharkhand,Ranchi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.1,-2.5,10,26,31,NEX-GDDP-CMIP6
+Jharkhand,Ranchi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,12.5,2.3,18.1,30,31,NEX-GDDP-CMIP6
+Jharkhand,Ranchi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5,-1.3,10.5,28,32,NEX-GDDP-CMIP6
+Jharkhand,Ranchi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,15.1,6.7,20.8,31,32,NEX-GDDP-CMIP6
+Jharkhand,Ranchi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.5,-1.5,9.5,24,28,NEX-GDDP-CMIP6
+Jharkhand,Ranchi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,9,1.7,16.5,27,28,NEX-GDDP-CMIP6
+Jharkhand,Sahibganj,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.6,-1.5,4.7,23,31,NEX-GDDP-CMIP6
+Jharkhand,Sahibganj,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,6,1.4,11.6,29,31,NEX-GDDP-CMIP6
+Jharkhand,Sahibganj,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.4,-0.7,6,26,32,NEX-GDDP-CMIP6
+Jharkhand,Sahibganj,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,7.9,3.3,18.9,30,32,NEX-GDDP-CMIP6
+Jharkhand,Sahibganj,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.8,-0.7,5.1,23,28,NEX-GDDP-CMIP6
+Jharkhand,Sahibganj,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,4.7,0,9,25,28,NEX-GDDP-CMIP6
+Jharkhand,Saraikela-Kharsawan,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5.1,-2.8,11.1,25,31,NEX-GDDP-CMIP6
+Jharkhand,Saraikela-Kharsawan,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,14.1,4.3,20.1,29,31,NEX-GDDP-CMIP6
+Jharkhand,Saraikela-Kharsawan,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.9,-4,11.6,27,32,NEX-GDDP-CMIP6
+Jharkhand,Saraikela-Kharsawan,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,17.1,8.9,23.8,32,32,NEX-GDDP-CMIP6
+Jharkhand,Saraikela-Kharsawan,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.8,-3.7,11.9,23,28,NEX-GDDP-CMIP6
+Jharkhand,Saraikela-Kharsawan,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,9.6,1.7,20.6,26,28,NEX-GDDP-CMIP6
+Jharkhand,Simdega,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5.8,-2.5,12.5,26,31,NEX-GDDP-CMIP6
+Jharkhand,Simdega,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13.4,3.9,20.7,29,31,NEX-GDDP-CMIP6
+Jharkhand,Simdega,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6.1,-1.5,12.7,28,32,NEX-GDDP-CMIP6
+Jharkhand,Simdega,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,16.5,11.1,23.6,30,32,NEX-GDDP-CMIP6
+Jharkhand,Simdega,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.7,-1.1,10.9,24,28,NEX-GDDP-CMIP6
+Jharkhand,Simdega,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,10.6,2.4,19.1,26,28,NEX-GDDP-CMIP6
+Jharkhand,Bokaro,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,18,9.6,29.3,30,31,NEX-GDDP-CMIP6
+Jharkhand,Bokaro,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,50.3,34.8,72.9,31,31,NEX-GDDP-CMIP6
+Jharkhand,Bokaro,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,23.4,11.3,37.5,30,32,NEX-GDDP-CMIP6
+Jharkhand,Bokaro,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,71.5,41.8,110.2,32,32,NEX-GDDP-CMIP6
+Jharkhand,Bokaro,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,18.9,6.2,34.5,27,28,NEX-GDDP-CMIP6
+Jharkhand,Bokaro,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,45.8,20.8,66.3,28,28,NEX-GDDP-CMIP6
+Jharkhand,Chatra,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,17.9,7.3,25.4,30,31,NEX-GDDP-CMIP6
+Jharkhand,Chatra,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,43.1,26.3,58.1,31,31,NEX-GDDP-CMIP6
+Jharkhand,Chatra,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,21.2,7.4,32.8,30,32,NEX-GDDP-CMIP6
+Jharkhand,Chatra,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,60.5,36.6,86.2,32,32,NEX-GDDP-CMIP6
+Jharkhand,Chatra,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,16.6,3.5,30.8,27,28,NEX-GDDP-CMIP6
+Jharkhand,Chatra,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,36.9,18.9,55.1,28,28,NEX-GDDP-CMIP6
+Jharkhand,Deoghar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,12.7,3.6,24.7,29,31,NEX-GDDP-CMIP6
+Jharkhand,Deoghar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,48,27.5,80.1,31,31,NEX-GDDP-CMIP6
+Jharkhand,Deoghar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,20.5,5.1,35.1,30,32,NEX-GDDP-CMIP6
+Jharkhand,Deoghar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,77,38.9,123,32,32,NEX-GDDP-CMIP6
+Jharkhand,Deoghar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,15.4,1.9,27.1,27,28,NEX-GDDP-CMIP6
+Jharkhand,Deoghar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,43,17.7,65.2,28,28,NEX-GDDP-CMIP6
+Jharkhand,Dhanbad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,24.3,11.8,37.4,30,31,NEX-GDDP-CMIP6
+Jharkhand,Dhanbad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,64,41.1,95,31,31,NEX-GDDP-CMIP6
+Jharkhand,Dhanbad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,30.5,13.3,47.9,31,32,NEX-GDDP-CMIP6
+Jharkhand,Dhanbad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,90.8,54.9,122,32,32,NEX-GDDP-CMIP6
+Jharkhand,Dhanbad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,25.8,7.1,45.7,27,28,NEX-GDDP-CMIP6
+Jharkhand,Dhanbad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,60.4,22.2,83.2,28,28,NEX-GDDP-CMIP6
+Jharkhand,Dumka,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,20,8.9,33.9,30,31,NEX-GDDP-CMIP6
+Jharkhand,Dumka,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,58.3,37.3,88.7,31,31,NEX-GDDP-CMIP6
+Jharkhand,Dumka,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,26,11.2,43.5,31,32,NEX-GDDP-CMIP6
+Jharkhand,Dumka,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,87.7,50.4,128.8,32,32,NEX-GDDP-CMIP6
+Jharkhand,Dumka,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,21.3,5.5,38.2,27,28,NEX-GDDP-CMIP6
+Jharkhand,Dumka,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,54.6,19.3,78.8,28,28,NEX-GDDP-CMIP6
+Jharkhand,Garhwa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,19.1,8.7,30.5,31,31,NEX-GDDP-CMIP6
+Jharkhand,Garhwa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,46,28.5,60.5,31,31,NEX-GDDP-CMIP6
+Jharkhand,Garhwa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,23.5,9.2,33.9,31,32,NEX-GDDP-CMIP6
+Jharkhand,Garhwa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,64.5,40.1,83.2,32,32,NEX-GDDP-CMIP6
+Jharkhand,Garhwa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,16.3,5.6,32.4,28,28,NEX-GDDP-CMIP6
+Jharkhand,Garhwa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,41.4,22,59.1,28,28,NEX-GDDP-CMIP6
+Jharkhand,Giridih,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,11.1,2.6,22,29,31,NEX-GDDP-CMIP6
+Jharkhand,Giridih,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,39,22.7,66.6,31,31,NEX-GDDP-CMIP6
+Jharkhand,Giridih,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,16.6,3.2,27.6,30,32,NEX-GDDP-CMIP6
+Jharkhand,Giridih,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,64,28,109,32,32,NEX-GDDP-CMIP6
+Jharkhand,Giridih,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,13.4,1.3,22.7,26,28,NEX-GDDP-CMIP6
+Jharkhand,Giridih,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,34.1,16.1,53.7,28,28,NEX-GDDP-CMIP6
+Jharkhand,Godda,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,17.6,7.2,38.9,30,31,NEX-GDDP-CMIP6
+Jharkhand,Godda,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,56.9,30.7,85,30,31,NEX-GDDP-CMIP6
+Jharkhand,Godda,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,24.8,11.2,43.5,31,32,NEX-GDDP-CMIP6
+Jharkhand,Godda,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,81.8,44.6,126.8,32,32,NEX-GDDP-CMIP6
+Jharkhand,Godda,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,21.2,7.1,34.4,27,28,NEX-GDDP-CMIP6
+Jharkhand,Godda,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,51.7,20.3,76,28,28,NEX-GDDP-CMIP6
+Jharkhand,Gumla,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,6.4,2.2,13.8,30,31,NEX-GDDP-CMIP6
+Jharkhand,Gumla,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,18.1,7.7,28.2,31,31,NEX-GDDP-CMIP6
+Jharkhand,Gumla,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,9,3.1,17.5,30,32,NEX-GDDP-CMIP6
+Jharkhand,Gumla,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,25.6,14.4,44.7,32,32,NEX-GDDP-CMIP6
+Jharkhand,Gumla,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.5,2,17.3,27,28,NEX-GDDP-CMIP6
+Jharkhand,Gumla,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,16.5,8.1,25.4,28,28,NEX-GDDP-CMIP6
+Jharkhand,Hazaribagh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,9.3,2.6,19.9,29,31,NEX-GDDP-CMIP6
+Jharkhand,Hazaribagh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,26.1,16.3,41,31,31,NEX-GDDP-CMIP6
+Jharkhand,Hazaribagh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,11.9,2.9,20.1,30,32,NEX-GDDP-CMIP6
+Jharkhand,Hazaribagh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,40.9,21.6,70.6,32,32,NEX-GDDP-CMIP6
+Jharkhand,Hazaribagh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,9.4,1.7,17.9,26,28,NEX-GDDP-CMIP6
+Jharkhand,Hazaribagh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,23.2,12.4,35,28,28,NEX-GDDP-CMIP6
+Jharkhand,Jamtara,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,27.2,11.2,39.1,30,31,NEX-GDDP-CMIP6
+Jharkhand,Jamtara,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,66.9,43.2,100.1,31,31,NEX-GDDP-CMIP6
+Jharkhand,Jamtara,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,32.2,12.5,51.6,31,32,NEX-GDDP-CMIP6
+Jharkhand,Jamtara,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,98.5,56.2,126.1,32,32,NEX-GDDP-CMIP6
+Jharkhand,Jamtara,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,27.5,7,48.2,27,28,NEX-GDDP-CMIP6
+Jharkhand,Jamtara,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,63.1,21.6,87.1,28,28,NEX-GDDP-CMIP6
+Jharkhand,Khunti,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,8.8,5,20,30,31,NEX-GDDP-CMIP6
+Jharkhand,Khunti,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,22.5,13.1,35.3,31,31,NEX-GDDP-CMIP6
+Jharkhand,Khunti,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,11.6,4.8,22.1,30,32,NEX-GDDP-CMIP6
+Jharkhand,Khunti,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,36.4,21.3,57.6,32,32,NEX-GDDP-CMIP6
+Jharkhand,Khunti,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,8.9,4.2,18.1,27,28,NEX-GDDP-CMIP6
+Jharkhand,Khunti,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,21.2,13.1,31.1,28,28,NEX-GDDP-CMIP6
+Jharkhand,Kodarma,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,14.8,3.8,24.2,29,31,NEX-GDDP-CMIP6
+Jharkhand,Kodarma,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,44,26.8,71.2,31,31,NEX-GDDP-CMIP6
+Jharkhand,Kodarma,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,20.1,4.6,33.5,30,32,NEX-GDDP-CMIP6
+Jharkhand,Kodarma,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,66.3,32,105.5,32,32,NEX-GDDP-CMIP6
+Jharkhand,Kodarma,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,15.3,1.5,29,27,28,NEX-GDDP-CMIP6
+Jharkhand,Kodarma,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,37.9,19.1,61.9,28,28,NEX-GDDP-CMIP6
+Jharkhand,Latehar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,8.9,2.8,17.4,29,31,NEX-GDDP-CMIP6
+Jharkhand,Latehar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,23.1,12.7,34.2,31,31,NEX-GDDP-CMIP6
+Jharkhand,Latehar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,10.6,4.1,19.2,30,32,NEX-GDDP-CMIP6
+Jharkhand,Latehar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,38,20.8,55.8,32,32,NEX-GDDP-CMIP6
+Jharkhand,Latehar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,8.1,2.2,16.7,26,28,NEX-GDDP-CMIP6
+Jharkhand,Latehar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,20.4,9.9,31.3,28,28,NEX-GDDP-CMIP6
+Jharkhand,Lohardaga,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,6,1,13.1,30,31,NEX-GDDP-CMIP6
+Jharkhand,Lohardaga,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,16.5,6,27.7,31,31,NEX-GDDP-CMIP6
+Jharkhand,Lohardaga,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,7.5,2.8,16.4,30,32,NEX-GDDP-CMIP6
+Jharkhand,Lohardaga,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,24.9,12.6,41.3,32,32,NEX-GDDP-CMIP6
+Jharkhand,Lohardaga,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.5,1,16.2,26,28,NEX-GDDP-CMIP6
+Jharkhand,Lohardaga,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,15.1,7.1,25.2,28,28,NEX-GDDP-CMIP6
+Jharkhand,Pakur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,31.2,12.7,56,30,31,NEX-GDDP-CMIP6
+Jharkhand,Pakur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,75.1,48.4,104.8,30,31,NEX-GDDP-CMIP6
+Jharkhand,Pakur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,38.6,17.6,62,31,32,NEX-GDDP-CMIP6
+Jharkhand,Pakur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,95.1,58.4,129.3,32,32,NEX-GDDP-CMIP6
+Jharkhand,Pakur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,30.3,8.6,55,27,28,NEX-GDDP-CMIP6
+Jharkhand,Pakur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,64.5,23.5,94.4,28,28,NEX-GDDP-CMIP6
+Jharkhand,Palamu,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,22.6,9.6,35.8,30,31,NEX-GDDP-CMIP6
+Jharkhand,Palamu,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,52.8,34.3,72.1,31,31,NEX-GDDP-CMIP6
+Jharkhand,Palamu,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,25.2,8.2,38.1,31,32,NEX-GDDP-CMIP6
+Jharkhand,Palamu,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,76.5,45.5,100,32,32,NEX-GDDP-CMIP6
+Jharkhand,Palamu,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,20.1,5.5,38,27,28,NEX-GDDP-CMIP6
+Jharkhand,Palamu,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,50.2,20.7,71,28,28,NEX-GDDP-CMIP6
+Jharkhand,Pashchimi Singhbhum,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,14.6,5.9,28.7,30,31,NEX-GDDP-CMIP6
+Jharkhand,Pashchimi Singhbhum,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,34,17.3,53.2,31,31,NEX-GDDP-CMIP6
+Jharkhand,Pashchimi Singhbhum,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,15.7,6.8,32.2,31,32,NEX-GDDP-CMIP6
+Jharkhand,Pashchimi Singhbhum,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,51.4,31.4,81.6,32,32,NEX-GDDP-CMIP6
+Jharkhand,Pashchimi Singhbhum,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,14.6,7,25.5,27,28,NEX-GDDP-CMIP6
+Jharkhand,Pashchimi Singhbhum,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,32.2,19.1,42.4,28,28,NEX-GDDP-CMIP6
+Jharkhand,Purbi Singhbhum,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,36,16.7,60.4,31,31,NEX-GDDP-CMIP6
+Jharkhand,Purbi Singhbhum,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,77,52.9,102.8,31,31,NEX-GDDP-CMIP6
+Jharkhand,Purbi Singhbhum,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,37.6,15.5,63.1,31,32,NEX-GDDP-CMIP6
+Jharkhand,Purbi Singhbhum,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,93.1,69.6,122,32,32,NEX-GDDP-CMIP6
+Jharkhand,Purbi Singhbhum,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,38.5,10.4,63,28,28,NEX-GDDP-CMIP6
+Jharkhand,Purbi Singhbhum,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,74.1,37.6,91.8,28,28,NEX-GDDP-CMIP6
+Jharkhand,Ramgarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,11.5,5.5,19.8,29,31,NEX-GDDP-CMIP6
+Jharkhand,Ramgarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,28.8,16.9,44.7,31,31,NEX-GDDP-CMIP6
+Jharkhand,Ramgarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,14.3,7,26.5,30,32,NEX-GDDP-CMIP6
+Jharkhand,Ramgarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,48.2,25.3,87.6,32,32,NEX-GDDP-CMIP6
+Jharkhand,Ramgarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,10.7,3.7,20.7,26,28,NEX-GDDP-CMIP6
+Jharkhand,Ramgarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,27.8,15,40.5,28,28,NEX-GDDP-CMIP6
+Jharkhand,Ranchi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,10.1,5.3,19.5,30,31,NEX-GDDP-CMIP6
+Jharkhand,Ranchi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,26.3,14.5,42.3,31,31,NEX-GDDP-CMIP6
+Jharkhand,Ranchi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,12.6,6.5,23.1,30,32,NEX-GDDP-CMIP6
+Jharkhand,Ranchi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,42.3,23.9,66.1,32,32,NEX-GDDP-CMIP6
+Jharkhand,Ranchi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,9.5,4.3,18.9,27,28,NEX-GDDP-CMIP6
+Jharkhand,Ranchi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,23.7,13.1,35.8,28,28,NEX-GDDP-CMIP6
+Jharkhand,Sahibganj,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,28.2,10.5,50.5,30,31,NEX-GDDP-CMIP6
+Jharkhand,Sahibganj,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,68.4,40.3,97.2,30,31,NEX-GDDP-CMIP6
+Jharkhand,Sahibganj,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,34.8,15.8,56.2,31,32,NEX-GDDP-CMIP6
+Jharkhand,Sahibganj,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,88,52.1,124.2,32,32,NEX-GDDP-CMIP6
+Jharkhand,Sahibganj,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,28,8.9,49.3,27,28,NEX-GDDP-CMIP6
+Jharkhand,Sahibganj,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,62.2,22.7,88.4,28,28,NEX-GDDP-CMIP6
+Jharkhand,Saraikela-Kharsawan,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,24,11.8,37.9,31,31,NEX-GDDP-CMIP6
+Jharkhand,Saraikela-Kharsawan,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,60,37.1,85.8,31,31,NEX-GDDP-CMIP6
+Jharkhand,Saraikela-Kharsawan,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,26,9.6,46.6,31,32,NEX-GDDP-CMIP6
+Jharkhand,Saraikela-Kharsawan,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,78.6,53.7,114.4,32,32,NEX-GDDP-CMIP6
+Jharkhand,Saraikela-Kharsawan,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,24.5,8.4,46.6,28,28,NEX-GDDP-CMIP6
+Jharkhand,Saraikela-Kharsawan,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,57,27.8,73.7,28,28,NEX-GDDP-CMIP6
+Jharkhand,Simdega,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,13.2,3.8,25.8,30,31,NEX-GDDP-CMIP6
+Jharkhand,Simdega,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,28.3,14.6,46.4,31,31,NEX-GDDP-CMIP6
+Jharkhand,Simdega,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,14,5.6,26.4,30,32,NEX-GDDP-CMIP6
+Jharkhand,Simdega,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,46.7,26.6,76.2,32,32,NEX-GDDP-CMIP6
+Jharkhand,Simdega,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,12.7,4.6,21.2,27,28,NEX-GDDP-CMIP6
+Jharkhand,Simdega,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,27.2,15.9,36.5,28,28,NEX-GDDP-CMIP6
 Jharkhand,Bokaro,district,Nights above 30 °C,observed average a year,1991-2020,area,0.27,,,,,NOAA CPC Global Unified Temperature
 Jharkhand,Bokaro,district,Nights above 30 °C,observed average a year,1991-2020,people,0.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Jharkhand,Bokaro,district,Nights above 30 °C,observed average a year,2016-2025,area,0.06,,,,,NOAA CPC Global Unified Temperature
@@ -143,6 +575,150 @@ Jharkhand,Simdega,district,Nights above 30 °C,observed average a year,2016-2025
 Jharkhand,Simdega,district,Nights above 30 °C,observed average a year,2016-2025,people,0.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Jharkhand,Simdega,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.96,,,,,NOAA CPC Global Unified Temperature
 Jharkhand,Simdega,district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Bokaro,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.4,0,3.6,27,31,NEX-GDDP-CMIP6
+Jharkhand,Bokaro,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,5.1,0.3,12.7,31,31,NEX-GDDP-CMIP6
+Jharkhand,Bokaro,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.7,-0.1,5.6,28,32,NEX-GDDP-CMIP6
+Jharkhand,Bokaro,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,8.8,1.3,17.7,32,32,NEX-GDDP-CMIP6
+Jharkhand,Bokaro,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.2,0,4.4,25,28,NEX-GDDP-CMIP6
+Jharkhand,Bokaro,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,3.7,0.6,9.6,28,28,NEX-GDDP-CMIP6
+Jharkhand,Chatra,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.9,-0.2,4.4,26,31,NEX-GDDP-CMIP6
+Jharkhand,Chatra,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,6.1,0.9,11,31,31,NEX-GDDP-CMIP6
+Jharkhand,Chatra,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3,-0.4,6.8,28,32,NEX-GDDP-CMIP6
+Jharkhand,Chatra,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,9.2,2.2,16.8,32,32,NEX-GDDP-CMIP6
+Jharkhand,Chatra,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.8,-0.3,6.1,24,28,NEX-GDDP-CMIP6
+Jharkhand,Chatra,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,4.6,1.5,10.6,28,28,NEX-GDDP-CMIP6
+Jharkhand,Deoghar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.1,2.7,21,31,NEX-GDDP-CMIP6
+Jharkhand,Deoghar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,2.6,0,7.3,28,31,NEX-GDDP-CMIP6
+Jharkhand,Deoghar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0,3.4,26,32,NEX-GDDP-CMIP6
+Jharkhand,Deoghar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,4,0.1,12.9,32,32,NEX-GDDP-CMIP6
+Jharkhand,Deoghar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,3.1,22,28,NEX-GDDP-CMIP6
+Jharkhand,Deoghar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.7,0,6.3,28,28,NEX-GDDP-CMIP6
+Jharkhand,Dhanbad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.1,0,4.1,27,31,NEX-GDDP-CMIP6
+Jharkhand,Dhanbad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,4.4,0.1,12.9,31,31,NEX-GDDP-CMIP6
+Jharkhand,Dhanbad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.4,0,5.4,28,32,NEX-GDDP-CMIP6
+Jharkhand,Dhanbad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,7.7,1.1,16.5,32,32,NEX-GDDP-CMIP6
+Jharkhand,Dhanbad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1,0,4.4,25,28,NEX-GDDP-CMIP6
+Jharkhand,Dhanbad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,3.6,0.3,9.4,28,28,NEX-GDDP-CMIP6
+Jharkhand,Dumka,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.1,2,24,31,NEX-GDDP-CMIP6
+Jharkhand,Dumka,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,2.3,0,6.5,27,31,NEX-GDDP-CMIP6
+Jharkhand,Dumka,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.4,0,2.3,27,32,NEX-GDDP-CMIP6
+Jharkhand,Dumka,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,3.1,0.2,12.2,32,32,NEX-GDDP-CMIP6
+Jharkhand,Dumka,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.3,0,3,21,28,NEX-GDDP-CMIP6
+Jharkhand,Dumka,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0,6,28,28,NEX-GDDP-CMIP6
+Jharkhand,Garhwa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.4,0,7.3,28,31,NEX-GDDP-CMIP6
+Jharkhand,Garhwa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,7.3,1.4,12.6,31,31,NEX-GDDP-CMIP6
+Jharkhand,Garhwa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.1,-0.3,8.3,27,32,NEX-GDDP-CMIP6
+Jharkhand,Garhwa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,12.3,3.8,19.2,32,32,NEX-GDDP-CMIP6
+Jharkhand,Garhwa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.4,-0.1,7.7,24,28,NEX-GDDP-CMIP6
+Jharkhand,Garhwa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,6.3,3,12.8,28,28,NEX-GDDP-CMIP6
+Jharkhand,Giridih,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.8,0,3,26,31,NEX-GDDP-CMIP6
+Jharkhand,Giridih,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.3,0.1,8.8,31,31,NEX-GDDP-CMIP6
+Jharkhand,Giridih,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.2,0,4.5,28,32,NEX-GDDP-CMIP6
+Jharkhand,Giridih,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,5.9,0.4,12.7,32,32,NEX-GDDP-CMIP6
+Jharkhand,Giridih,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.7,0,3.7,24,28,NEX-GDDP-CMIP6
+Jharkhand,Giridih,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.5,0.2,6.7,28,28,NEX-GDDP-CMIP6
+Jharkhand,Godda,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.3,0,1.3,20,31,NEX-GDDP-CMIP6
+Jharkhand,Godda,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0,3.2,28,31,NEX-GDDP-CMIP6
+Jharkhand,Godda,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.2,0,1.5,24,32,NEX-GDDP-CMIP6
+Jharkhand,Godda,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.6,0,8.3,31,32,NEX-GDDP-CMIP6
+Jharkhand,Godda,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.2,0,1.6,20,28,NEX-GDDP-CMIP6
+Jharkhand,Godda,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.7,0,3.5,27,28,NEX-GDDP-CMIP6
+Jharkhand,Gumla,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,-0.1,2.9,24,31,NEX-GDDP-CMIP6
+Jharkhand,Gumla,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.1,0.1,6.1,31,31,NEX-GDDP-CMIP6
+Jharkhand,Gumla,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.1,0,2.9,27,32,NEX-GDDP-CMIP6
+Jharkhand,Gumla,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,4.6,0.5,11.9,32,32,NEX-GDDP-CMIP6
+Jharkhand,Gumla,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0,3.6,24,28,NEX-GDDP-CMIP6
+Jharkhand,Gumla,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.8,0.1,6.4,26,28,NEX-GDDP-CMIP6
+Jharkhand,Hazaribagh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.8,-0.1,2.5,26,31,NEX-GDDP-CMIP6
+Jharkhand,Hazaribagh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.7,0.1,8.2,31,31,NEX-GDDP-CMIP6
+Jharkhand,Hazaribagh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.3,-0.1,4.1,28,32,NEX-GDDP-CMIP6
+Jharkhand,Hazaribagh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,5.6,0.5,12.6,32,32,NEX-GDDP-CMIP6
+Jharkhand,Hazaribagh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.1,0,3.7,25,28,NEX-GDDP-CMIP6
+Jharkhand,Hazaribagh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.5,0.3,7.2,28,28,NEX-GDDP-CMIP6
+Jharkhand,Jamtara,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.8,-0.2,3.6,24,31,NEX-GDDP-CMIP6
+Jharkhand,Jamtara,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.4,0.1,10.8,30,31,NEX-GDDP-CMIP6
+Jharkhand,Jamtara,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.9,0,4.4,26,32,NEX-GDDP-CMIP6
+Jharkhand,Jamtara,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,5.3,0.7,15.2,32,32,NEX-GDDP-CMIP6
+Jharkhand,Jamtara,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0,4,23,28,NEX-GDDP-CMIP6
+Jharkhand,Jamtara,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.5,0.2,8.1,28,28,NEX-GDDP-CMIP6
+Jharkhand,Khunti,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0,2.9,27,31,NEX-GDDP-CMIP6
+Jharkhand,Khunti,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.7,0.1,8.3,30,31,NEX-GDDP-CMIP6
+Jharkhand,Khunti,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.3,0,2.9,29,32,NEX-GDDP-CMIP6
+Jharkhand,Khunti,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,5.3,0.4,14.1,32,32,NEX-GDDP-CMIP6
+Jharkhand,Khunti,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.9,0,3.7,25,28,NEX-GDDP-CMIP6
+Jharkhand,Khunti,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.2,0.2,7.6,28,28,NEX-GDDP-CMIP6
+Jharkhand,Kodarma,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.3,0,2.8,27,31,NEX-GDDP-CMIP6
+Jharkhand,Kodarma,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,4.6,0.3,8.3,31,31,NEX-GDDP-CMIP6
+Jharkhand,Kodarma,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.8,-0.1,5.2,28,32,NEX-GDDP-CMIP6
+Jharkhand,Kodarma,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,7.5,0.7,14.1,32,32,NEX-GDDP-CMIP6
+Jharkhand,Kodarma,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.3,-0.2,3.9,24,28,NEX-GDDP-CMIP6
+Jharkhand,Kodarma,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,3.7,0.5,7.6,28,28,NEX-GDDP-CMIP6
+Jharkhand,Latehar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.2,-0.2,3.7,25,31,NEX-GDDP-CMIP6
+Jharkhand,Latehar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.8,0.3,7.7,31,31,NEX-GDDP-CMIP6
+Jharkhand,Latehar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.9,-0.1,4.3,28,32,NEX-GDDP-CMIP6
+Jharkhand,Latehar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,5.9,1.2,13.5,32,32,NEX-GDDP-CMIP6
+Jharkhand,Latehar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.1,0,4.6,25,28,NEX-GDDP-CMIP6
+Jharkhand,Latehar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.8,0.5,8,28,28,NEX-GDDP-CMIP6
+Jharkhand,Lohardaga,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0,2.3,25,31,NEX-GDDP-CMIP6
+Jharkhand,Lohardaga,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,2.3,0.1,5.5,29,31,NEX-GDDP-CMIP6
+Jharkhand,Lohardaga,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0,2.6,26,32,NEX-GDDP-CMIP6
+Jharkhand,Lohardaga,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,3.4,0.4,10.6,32,32,NEX-GDDP-CMIP6
+Jharkhand,Lohardaga,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0,3.4,25,28,NEX-GDDP-CMIP6
+Jharkhand,Lohardaga,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.6,0.2,5.9,27,28,NEX-GDDP-CMIP6
+Jharkhand,Pakur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.2,0,1.5,24,31,NEX-GDDP-CMIP6
+Jharkhand,Pakur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.1,6.3,29,31,NEX-GDDP-CMIP6
+Jharkhand,Pakur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.4,0,1.8,23,32,NEX-GDDP-CMIP6
+Jharkhand,Pakur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.4,0.2,10.6,30,32,NEX-GDDP-CMIP6
+Jharkhand,Pakur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,2.2,20,28,NEX-GDDP-CMIP6
+Jharkhand,Pakur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.1,4.8,28,28,NEX-GDDP-CMIP6
+Jharkhand,Palamu,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.3,-0.2,7.7,25,31,NEX-GDDP-CMIP6
+Jharkhand,Palamu,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,7.1,1.4,13.3,31,31,NEX-GDDP-CMIP6
+Jharkhand,Palamu,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.4,-0.6,8.7,27,32,NEX-GDDP-CMIP6
+Jharkhand,Palamu,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,12.8,3.8,19.9,32,32,NEX-GDDP-CMIP6
+Jharkhand,Palamu,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.7,-0.5,8.3,24,28,NEX-GDDP-CMIP6
+Jharkhand,Palamu,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,6.4,2.8,13.9,28,28,NEX-GDDP-CMIP6
+Jharkhand,Pashchimi Singhbhum,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.9,0,3.8,28,31,NEX-GDDP-CMIP6
+Jharkhand,Pashchimi Singhbhum,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,5.4,0.2,10.7,31,31,NEX-GDDP-CMIP6
+Jharkhand,Pashchimi Singhbhum,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.6,0,4.1,28,32,NEX-GDDP-CMIP6
+Jharkhand,Pashchimi Singhbhum,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,7.5,1,17.4,32,32,NEX-GDDP-CMIP6
+Jharkhand,Pashchimi Singhbhum,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1,0,4.4,26,28,NEX-GDDP-CMIP6
+Jharkhand,Pashchimi Singhbhum,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,3.8,0.4,11.2,28,28,NEX-GDDP-CMIP6
+Jharkhand,Purbi Singhbhum,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.3,0.1,3.8,29,31,NEX-GDDP-CMIP6
+Jharkhand,Purbi Singhbhum,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,6.4,0.3,11.8,31,31,NEX-GDDP-CMIP6
+Jharkhand,Purbi Singhbhum,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.8,0,5.8,27,32,NEX-GDDP-CMIP6
+Jharkhand,Purbi Singhbhum,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,9.7,1.2,21.2,32,32,NEX-GDDP-CMIP6
+Jharkhand,Purbi Singhbhum,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.4,0,5.4,26,28,NEX-GDDP-CMIP6
+Jharkhand,Purbi Singhbhum,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,4.7,0.7,13.4,28,28,NEX-GDDP-CMIP6
+Jharkhand,Ramgarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1,0,3,27,31,NEX-GDDP-CMIP6
+Jharkhand,Ramgarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,4.5,0.3,10.4,31,31,NEX-GDDP-CMIP6
+Jharkhand,Ramgarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.6,0,3.7,29,32,NEX-GDDP-CMIP6
+Jharkhand,Ramgarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,6.8,1,15.6,32,32,NEX-GDDP-CMIP6
+Jharkhand,Ramgarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.1,0,4,25,28,NEX-GDDP-CMIP6
+Jharkhand,Ramgarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.8,0.4,8.6,28,28,NEX-GDDP-CMIP6
+Jharkhand,Ranchi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.8,0,2.6,29,31,NEX-GDDP-CMIP6
+Jharkhand,Ranchi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.9,0.2,8,31,31,NEX-GDDP-CMIP6
+Jharkhand,Ranchi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.5,0,3.3,29,32,NEX-GDDP-CMIP6
+Jharkhand,Ranchi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,6,0.6,14.5,32,32,NEX-GDDP-CMIP6
+Jharkhand,Ranchi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1,0,3.7,26,28,NEX-GDDP-CMIP6
+Jharkhand,Ranchi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.6,0.3,7.8,28,28,NEX-GDDP-CMIP6
+Jharkhand,Sahibganj,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.2,0,1.1,23,31,NEX-GDDP-CMIP6
+Jharkhand,Sahibganj,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0,2.9,29,31,NEX-GDDP-CMIP6
+Jharkhand,Sahibganj,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.2,0,1.2,23,32,NEX-GDDP-CMIP6
+Jharkhand,Sahibganj,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.1,6.4,30,32,NEX-GDDP-CMIP6
+Jharkhand,Sahibganj,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.2,-0.1,1.4,22,28,NEX-GDDP-CMIP6
+Jharkhand,Sahibganj,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.5,0,3.1,25,28,NEX-GDDP-CMIP6
+Jharkhand,Saraikela-Kharsawan,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.5,0.1,4.3,28,31,NEX-GDDP-CMIP6
+Jharkhand,Saraikela-Kharsawan,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,7.2,0.4,13.5,31,31,NEX-GDDP-CMIP6
+Jharkhand,Saraikela-Kharsawan,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.6,-0.1,5.6,28,32,NEX-GDDP-CMIP6
+Jharkhand,Saraikela-Kharsawan,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,9.9,1.8,22.3,32,32,NEX-GDDP-CMIP6
+Jharkhand,Saraikela-Kharsawan,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.7,0,5.7,26,28,NEX-GDDP-CMIP6
+Jharkhand,Saraikela-Kharsawan,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,4.5,0.9,13.9,28,28,NEX-GDDP-CMIP6
+Jharkhand,Simdega,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.3,-0.2,5.3,26,31,NEX-GDDP-CMIP6
+Jharkhand,Simdega,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,6.5,0.4,13.1,30,31,NEX-GDDP-CMIP6
+Jharkhand,Simdega,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.8,0.1,5.7,29,32,NEX-GDDP-CMIP6
+Jharkhand,Simdega,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,11.1,1.9,22.1,32,32,NEX-GDDP-CMIP6
+Jharkhand,Simdega,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.5,0,6.2,25,28,NEX-GDDP-CMIP6
+Jharkhand,Simdega,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,4,1,12.9,28,28,NEX-GDDP-CMIP6
 Jharkhand,Bokaro,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,6.7,,,,,NOAA CPC Global Unified Temperature
 Jharkhand,Bokaro,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,6.87,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Jharkhand,Bokaro,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.68,,,,,NOAA CPC Global Unified Temperature
@@ -431,3 +1007,147 @@ Jharkhand,Simdega,district,The hottest day of the year,observed average a year,2
 Jharkhand,Simdega,district,The hottest day of the year,observed average a year,2016-2025,people,42.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Jharkhand,Simdega,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.18,,,,,NOAA CPC Global Unified Temperature
 Jharkhand,Simdega,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Bokaro,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.3,1.4,24,31,NEX-GDDP-CMIP6
+Jharkhand,Bokaro,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.7,2.3,29,31,NEX-GDDP-CMIP6
+Jharkhand,Bokaro,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.9,-0.2,1.7,28,32,NEX-GDDP-CMIP6
+Jharkhand,Bokaro,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2,0.4,2.7,31,32,NEX-GDDP-CMIP6
+Jharkhand,Bokaro,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.3,1.5,24,28,NEX-GDDP-CMIP6
+Jharkhand,Bokaro,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0,2.1,25,28,NEX-GDDP-CMIP6
+Jharkhand,Chatra,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,-0.4,1.5,24,31,NEX-GDDP-CMIP6
+Jharkhand,Chatra,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.7,0.7,2.3,29,31,NEX-GDDP-CMIP6
+Jharkhand,Chatra,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.6,1.8,27,32,NEX-GDDP-CMIP6
+Jharkhand,Chatra,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,0.6,2.9,31,32,NEX-GDDP-CMIP6
+Jharkhand,Chatra,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,-0.7,1.5,23,28,NEX-GDDP-CMIP6
+Jharkhand,Chatra,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0,2.2,25,28,NEX-GDDP-CMIP6
+Jharkhand,Deoghar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,-0.4,1.4,22,31,NEX-GDDP-CMIP6
+Jharkhand,Deoghar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.6,2.4,28,31,NEX-GDDP-CMIP6
+Jharkhand,Deoghar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.2,1.4,26,32,NEX-GDDP-CMIP6
+Jharkhand,Deoghar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2,0.2,2.7,30,32,NEX-GDDP-CMIP6
+Jharkhand,Deoghar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.5,1.5,20,28,NEX-GDDP-CMIP6
+Jharkhand,Deoghar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0.1,2.1,25,28,NEX-GDDP-CMIP6
+Jharkhand,Dhanbad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,-0.4,1.4,22,31,NEX-GDDP-CMIP6
+Jharkhand,Dhanbad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.6,2.2,29,31,NEX-GDDP-CMIP6
+Jharkhand,Dhanbad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,-0.1,1.3,27,32,NEX-GDDP-CMIP6
+Jharkhand,Dhanbad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2,0.3,2.7,31,32,NEX-GDDP-CMIP6
+Jharkhand,Dhanbad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.4,1.4,23,28,NEX-GDDP-CMIP6
+Jharkhand,Dhanbad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0,2.1,25,28,NEX-GDDP-CMIP6
+Jharkhand,Dumka,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,-0.6,1.4,21,31,NEX-GDDP-CMIP6
+Jharkhand,Dumka,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.5,2.4,28,31,NEX-GDDP-CMIP6
+Jharkhand,Dumka,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,-0.4,1.7,24,32,NEX-GDDP-CMIP6
+Jharkhand,Dumka,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,0.5,2.8,30,32,NEX-GDDP-CMIP6
+Jharkhand,Dumka,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.6,1.5,19,28,NEX-GDDP-CMIP6
+Jharkhand,Dumka,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0,2.2,25,28,NEX-GDDP-CMIP6
+Jharkhand,Garhwa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,-0.2,1.4,24,31,NEX-GDDP-CMIP6
+Jharkhand,Garhwa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.5,2.4,31,31,NEX-GDDP-CMIP6
+Jharkhand,Garhwa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.6,1.7,27,32,NEX-GDDP-CMIP6
+Jharkhand,Garhwa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,0.7,2.9,32,32,NEX-GDDP-CMIP6
+Jharkhand,Garhwa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.5,1.6,22,28,NEX-GDDP-CMIP6
+Jharkhand,Garhwa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0.4,2.3,26,28,NEX-GDDP-CMIP6
+Jharkhand,Giridih,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.3,1.3,23,31,NEX-GDDP-CMIP6
+Jharkhand,Giridih,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.6,2.2,29,31,NEX-GDDP-CMIP6
+Jharkhand,Giridih,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,-0.3,1.5,27,32,NEX-GDDP-CMIP6
+Jharkhand,Giridih,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.1,0.2,2.6,31,32,NEX-GDDP-CMIP6
+Jharkhand,Giridih,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.3,1.4,23,28,NEX-GDDP-CMIP6
+Jharkhand,Giridih,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0,2.1,25,28,NEX-GDDP-CMIP6
+Jharkhand,Godda,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.6,1.4,22,31,NEX-GDDP-CMIP6
+Jharkhand,Godda,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.4,2.4,28,31,NEX-GDDP-CMIP6
+Jharkhand,Godda,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,-0.4,1.6,24,32,NEX-GDDP-CMIP6
+Jharkhand,Godda,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.7,2.9,30,32,NEX-GDDP-CMIP6
+Jharkhand,Godda,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.9,1.4,19,28,NEX-GDDP-CMIP6
+Jharkhand,Godda,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,-0.2,2.3,25,28,NEX-GDDP-CMIP6
+Jharkhand,Gumla,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.2,1.3,24,31,NEX-GDDP-CMIP6
+Jharkhand,Gumla,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.3,0.5,2.4,30,31,NEX-GDDP-CMIP6
+Jharkhand,Gumla,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,-0.5,1.8,27,32,NEX-GDDP-CMIP6
+Jharkhand,Gumla,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,0.9,3,32,32,NEX-GDDP-CMIP6
+Jharkhand,Gumla,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.3,1.6,23,28,NEX-GDDP-CMIP6
+Jharkhand,Gumla,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0.4,2.1,25,28,NEX-GDDP-CMIP6
+Jharkhand,Hazaribagh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.4,1.4,23,31,NEX-GDDP-CMIP6
+Jharkhand,Hazaribagh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.7,2.3,29,31,NEX-GDDP-CMIP6
+Jharkhand,Hazaribagh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,-0.5,1.8,27,32,NEX-GDDP-CMIP6
+Jharkhand,Hazaribagh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2,0.6,2.7,31,32,NEX-GDDP-CMIP6
+Jharkhand,Hazaribagh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.6,1.5,23,28,NEX-GDDP-CMIP6
+Jharkhand,Hazaribagh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,-0.1,2.1,24,28,NEX-GDDP-CMIP6
+Jharkhand,Jamtara,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.8,-0.5,1.4,22,31,NEX-GDDP-CMIP6
+Jharkhand,Jamtara,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.5,2.2,28,31,NEX-GDDP-CMIP6
+Jharkhand,Jamtara,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,-0.2,1.4,26,32,NEX-GDDP-CMIP6
+Jharkhand,Jamtara,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2,0.3,2.6,30,32,NEX-GDDP-CMIP6
+Jharkhand,Jamtara,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.3,-0.6,1.4,20,28,NEX-GDDP-CMIP6
+Jharkhand,Jamtara,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0,2.2,25,28,NEX-GDDP-CMIP6
+Jharkhand,Khunti,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,-0.2,1.4,22,31,NEX-GDDP-CMIP6
+Jharkhand,Khunti,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.3,0.7,2.2,30,31,NEX-GDDP-CMIP6
+Jharkhand,Khunti,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,-0.4,1.8,27,32,NEX-GDDP-CMIP6
+Jharkhand,Khunti,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.7,3,32,32,NEX-GDDP-CMIP6
+Jharkhand,Khunti,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.3,1.4,23,28,NEX-GDDP-CMIP6
+Jharkhand,Khunti,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0.3,2.1,25,28,NEX-GDDP-CMIP6
+Jharkhand,Kodarma,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.3,1.2,24,31,NEX-GDDP-CMIP6
+Jharkhand,Kodarma,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.5,2.2,29,31,NEX-GDDP-CMIP6
+Jharkhand,Kodarma,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.9,-0.3,1.6,27,32,NEX-GDDP-CMIP6
+Jharkhand,Kodarma,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.2,0.4,2.7,31,32,NEX-GDDP-CMIP6
+Jharkhand,Kodarma,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.3,1.4,23,28,NEX-GDDP-CMIP6
+Jharkhand,Kodarma,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0,2.3,25,28,NEX-GDDP-CMIP6
+Jharkhand,Latehar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,-0.3,1.5,24,31,NEX-GDDP-CMIP6
+Jharkhand,Latehar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.6,2.4,30,31,NEX-GDDP-CMIP6
+Jharkhand,Latehar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.7,1.8,27,32,NEX-GDDP-CMIP6
+Jharkhand,Latehar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2,0.8,2.9,32,32,NEX-GDDP-CMIP6
+Jharkhand,Latehar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,-0.7,1.7,22,28,NEX-GDDP-CMIP6
+Jharkhand,Latehar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0.2,2.2,25,28,NEX-GDDP-CMIP6
+Jharkhand,Lohardaga,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.3,1.5,24,31,NEX-GDDP-CMIP6
+Jharkhand,Lohardaga,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.5,2.4,30,31,NEX-GDDP-CMIP6
+Jharkhand,Lohardaga,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,-0.7,1.9,27,32,NEX-GDDP-CMIP6
+Jharkhand,Lohardaga,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.8,2.9,32,32,NEX-GDDP-CMIP6
+Jharkhand,Lohardaga,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,-0.6,1.7,23,28,NEX-GDDP-CMIP6
+Jharkhand,Lohardaga,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0.3,2.1,25,28,NEX-GDDP-CMIP6
+Jharkhand,Pakur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,-0.8,1.5,21,31,NEX-GDDP-CMIP6
+Jharkhand,Pakur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.3,2.3,28,31,NEX-GDDP-CMIP6
+Jharkhand,Pakur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.4,1.6,24,32,NEX-GDDP-CMIP6
+Jharkhand,Pakur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,0.8,2.9,30,32,NEX-GDDP-CMIP6
+Jharkhand,Pakur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.9,1.3,19,28,NEX-GDDP-CMIP6
+Jharkhand,Pakur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,-0.1,2.2,23,28,NEX-GDDP-CMIP6
+Jharkhand,Palamu,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.2,1.6,24,31,NEX-GDDP-CMIP6
+Jharkhand,Palamu,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.6,2.3,30,31,NEX-GDDP-CMIP6
+Jharkhand,Palamu,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.9,-0.6,1.8,27,32,NEX-GDDP-CMIP6
+Jharkhand,Palamu,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2,0.7,3.1,32,32,NEX-GDDP-CMIP6
+Jharkhand,Palamu,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,-0.6,1.7,21,28,NEX-GDDP-CMIP6
+Jharkhand,Palamu,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.2,2.4,26,28,NEX-GDDP-CMIP6
+Jharkhand,Pashchimi Singhbhum,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.4,1.4,24,31,NEX-GDDP-CMIP6
+Jharkhand,Pashchimi Singhbhum,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.3,0.7,2.3,30,31,NEX-GDDP-CMIP6
+Jharkhand,Pashchimi Singhbhum,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.5,1.7,26,32,NEX-GDDP-CMIP6
+Jharkhand,Pashchimi Singhbhum,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.7,2.9,32,32,NEX-GDDP-CMIP6
+Jharkhand,Pashchimi Singhbhum,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.3,1.4,22,28,NEX-GDDP-CMIP6
+Jharkhand,Pashchimi Singhbhum,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.3,2.1,26,28,NEX-GDDP-CMIP6
+Jharkhand,Purbi Singhbhum,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.3,-0.5,1.6,23,31,NEX-GDDP-CMIP6
+Jharkhand,Purbi Singhbhum,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.6,2.3,30,31,NEX-GDDP-CMIP6
+Jharkhand,Purbi Singhbhum,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,-0.4,1.5,25,32,NEX-GDDP-CMIP6
+Jharkhand,Purbi Singhbhum,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,0.7,3,32,32,NEX-GDDP-CMIP6
+Jharkhand,Purbi Singhbhum,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.5,1.4,20,28,NEX-GDDP-CMIP6
+Jharkhand,Purbi Singhbhum,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.3,2.1,26,28,NEX-GDDP-CMIP6
+Jharkhand,Ramgarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,-0.3,1.5,23,31,NEX-GDDP-CMIP6
+Jharkhand,Ramgarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.7,0.6,2.4,29,31,NEX-GDDP-CMIP6
+Jharkhand,Ramgarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,-0.5,1.9,28,32,NEX-GDDP-CMIP6
+Jharkhand,Ramgarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,0.6,2.7,31,32,NEX-GDDP-CMIP6
+Jharkhand,Ramgarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,-0.5,1.5,24,28,NEX-GDDP-CMIP6
+Jharkhand,Ramgarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.1,2,25,28,NEX-GDDP-CMIP6
+Jharkhand,Ranchi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.1,1.4,22,31,NEX-GDDP-CMIP6
+Jharkhand,Ranchi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.6,2.3,30,31,NEX-GDDP-CMIP6
+Jharkhand,Ranchi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.5,1.9,28,32,NEX-GDDP-CMIP6
+Jharkhand,Ranchi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.7,2.8,32,32,NEX-GDDP-CMIP6
+Jharkhand,Ranchi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.4,1.5,23,28,NEX-GDDP-CMIP6
+Jharkhand,Ranchi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0.3,2,25,28,NEX-GDDP-CMIP6
+Jharkhand,Sahibganj,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,-0.7,1.1,21,31,NEX-GDDP-CMIP6
+Jharkhand,Sahibganj,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.2,0.4,2.3,28,31,NEX-GDDP-CMIP6
+Jharkhand,Sahibganj,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.6,1.6,24,32,NEX-GDDP-CMIP6
+Jharkhand,Sahibganj,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,0.8,2.9,30,32,NEX-GDDP-CMIP6
+Jharkhand,Sahibganj,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-1,1.4,19,28,NEX-GDDP-CMIP6
+Jharkhand,Sahibganj,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,-0.5,2.3,24,28,NEX-GDDP-CMIP6
+Jharkhand,Saraikela-Kharsawan,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,-0.4,1.3,23,31,NEX-GDDP-CMIP6
+Jharkhand,Saraikela-Kharsawan,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.7,2.3,30,31,NEX-GDDP-CMIP6
+Jharkhand,Saraikela-Kharsawan,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,-0.3,1.6,26,32,NEX-GDDP-CMIP6
+Jharkhand,Saraikela-Kharsawan,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.6,2.8,32,32,NEX-GDDP-CMIP6
+Jharkhand,Saraikela-Kharsawan,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,-0.3,1.5,22,28,NEX-GDDP-CMIP6
+Jharkhand,Saraikela-Kharsawan,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.4,2.1,26,28,NEX-GDDP-CMIP6
+Jharkhand,Simdega,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.4,1.3,23,31,NEX-GDDP-CMIP6
+Jharkhand,Simdega,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.2,0.5,2.5,30,31,NEX-GDDP-CMIP6
+Jharkhand,Simdega,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,-0.6,1.6,26,32,NEX-GDDP-CMIP6
+Jharkhand,Simdega,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.8,3,32,32,NEX-GDDP-CMIP6
+Jharkhand,Simdega,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,-0.3,1.3,22,28,NEX-GDDP-CMIP6
+Jharkhand,Simdega,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.4,2,26,28,NEX-GDDP-CMIP6

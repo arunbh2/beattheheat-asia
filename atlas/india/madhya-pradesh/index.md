@@ -5,13 +5,13 @@ updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
-> Madhya Pradesh, district by district: days over 40 °C, warm nights and the hottest day, observed since 1981, each with its source and the check it passed.
+> Madhya Pradesh, district by district: days over 40 °C, warm nights and the hottest day, observed since 1981 and projected to 2060, each with its source and the check it passed.
 
 Understand · [India, district by district](https://beattheheat.asia/atlas/india/)
 
 # Madhya Pradesh: how the hot season has changed
 
-Days over 40 °C from March to May, averaged over the state: 32 days a year, 1991-2020; change across 1981-2025: +4 days, not a clear trend at the 5% level.
+Days over 40 °C from March to May, averaged over the state: 32 days a year, 1991-2020; change across 1981-2025: +4 days, not a clear trend at the 5% level; projected change by 2041-2060 under SSP2-4.5: +14 days (+9 days to +22 days; 31 of 31 models agree on the direction).
 
 ## The map
 
@@ -39,171 +39,483 @@ In alphabetical order, one table per measure. Observed and projected figures com
 
 **Days over 40 °C, March to May**
 
-Days over 40 °C, March to May, days a year. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
-Agar | 35 days a year | 36 days a year | +8 days (not clear) |
-Alirajpur | 28 days a year | 26 days a year | -6 days (not clear) |
-Anuppur | 17 days a year | 16 days a year | +4 days (not clear) |
-Ashoknagar | 34 days a year | 34 days a year | +10 days (not clear) |
-Balaghat | 31 days a year | 22 days a year | -7 days (not clear) |
-Barwani | 37 days a year | 35 days a year | -3 days (not clear) |
-Betul | 28 days a year | 29 days a year | +11 days (not clear) |
-Bhind | 35 days a year | 34 days a year | -2 days (not clear) |
-Bhopal | 34 days a year | 36 days a year | +13 days |
-Burhanpur | 48 days a year | 50 days a year | +8 days (not clear) |
-Chhatarpur | 36 days a year | 40 days a year | +13 days |
-Chhindwara | 22 days a year | 18 days a year | +3 days (not clear) |
-Damoh | 33 days a year | 36 days a year | +14 days |
-Datia | 35 days a year | 31 days a year | -1 day (not clear) |
-Dewas | 38 days a year | 37 days a year | +2 days (not clear) |
-Dhar | 33 days a year | 23 days a year | -11 days (not clear) |
-Dindori | 16 days a year | 13 days a year | +3 days (not clear) |
-Guna | 37 days a year | 39 days a year | +15 days |
-Gwalior | 34 days a year | 31 days a year | -3 days (not clear) |
-Harda | 46 days a year | 47 days a year | +11 days (not clear) |
-Hoshangabad | 35 days a year | 34 days a year | +7 days (not clear) |
-Indore | 31 days a year | 24 days a year | -12 days |
-Jabalpur | 29 days a year | 28 days a year | +8 days (not clear) |
-Jhabua | 27 days a year | 18 days a year | -13 days |
-Katni | 31 days a year | 33 days a year | +13 days (not clear) |
-Khandwa (East Nimar) | 48 days a year | 47 days a year | +5 days (not clear) |
-Khargone (West Nimar) | 46 days a year | 44 days a year | -1 day (not clear) |
-Mandla | 23 days a year | 19 days a year | -2 days (not clear) |
-Mandsaur | 32 days a year | 31 days a year | +5 days (not clear) |
-Morena | 33 days a year | 31 days a year | -2 days (not clear) |
-Narsimhapur | 26 days a year | 22 days a year | +1 day (not clear) |
-Neemuch | 30 days a year | 29 days a year | +6 days (not clear) |
-Niwari | 38 days a year | 39 days a year | +7 days (not clear) |
-Panna | 33 days a year | 37 days a year | +13 days |
-Raisen | 33 days a year | 33 days a year | +8 days (not clear) |
-Rajgarh | 37 days a year | 40 days a year | +13 days |
-Ratlam | 29 days a year | 24 days a year | -3 days (not clear) |
-Rewa | 33 days a year | 33 days a year | +14 days |
-Sagar | 32 days a year | 35 days a year | +14 days |
-Satna | 33 days a year | 33 days a year | +11 days |
-Sehore | 39 days a year | 41 days a year | +11 days (not clear) |
-Seoni | 28 days a year | 22 days a year | +1 day (not clear) |
-Shahdol | 26 days a year | 26 days a year | +9 days (not clear) |
-Shajapur | 36 days a year | 37 days a year | +11 days (not clear) |
-Sheopur | 32 days a year | 28 days a year | +2 days (not clear) |
-Shivpuri | 32 days a year | 28 days a year | +3 days (not clear) |
-Sidhi | 28 days a year | 28 days a year | +12 days (not clear) |
-Singrauli | 26 days a year | 26 days a year | +11 days |
-Tikamgarh | 37 days a year | 39 days a year | +10 days (not clear) |
-Ujjain | 30 days a year | 26 days a year | -4 days (not clear) |
-Umaria | 26 days a year | 27 days a year | +9 days (not clear) |
-Vidisha | 35 days a year | 37 days a year | +14 days |
+Days over 40 °C, March to May, days a year. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Agar | 35 days a year | 36 days a year | +8 days (not clear) | **+16 days**
++10 to +24; 31 of 31 agree | **+15 days**
++9 to +20; 28 of 28 agree |
+Alirajpur | 28 days a year | 26 days a year | -6 days (not clear) | **+19 days**
++11 to +27; 31 of 31 agree | **+18 days**
++11 to +25; 28 of 28 agree |
+Anuppur | 17 days a year | 16 days a year | +4 days (not clear) | **+15 days**
++8 to +22; 31 of 31 agree | **+13 days**
++5 to +19; 28 of 28 agree |
+Ashoknagar | 34 days a year | 34 days a year | +10 days (not clear) | **+13 days**
++9 to +22; 31 of 31 agree | **+12 days**
++6 to +18; 28 of 28 agree |
+Balaghat | 31 days a year | 22 days a year | -7 days (not clear) | **+13 days**
++9 to +21; 31 of 31 agree | **+13 days**
++5 to +19; 28 of 28 agree |
+Barwani | 37 days a year | 35 days a year | -3 days (not clear) | **+17 days**
++10 to +23; 31 of 31 agree | **+16 days**
++7 to +22; 28 of 28 agree |
+Betul | 28 days a year | 29 days a year | +11 days (not clear) | **+15 days**
++10 to +23; 31 of 31 agree | **+14 days**
++7 to +20; 28 of 28 agree |
+Bhind | 35 days a year | 34 days a year | -2 days (not clear) | **+11 days**
++5 to +18; 31 of 31 agree | **+10 days**
++4 to +16; 27 of 28 agree |
+Bhopal | 34 days a year | 36 days a year | +13 days | **+14 days**
++9 to +22; 31 of 31 agree | **+13 days**
++7 to +19; 27 of 28 agree |
+Burhanpur | 48 days a year | 50 days a year | +8 days (not clear) | **+14 days**
++7 to +19; 31 of 31 agree | **+13 days**
++4 to +18; 28 of 28 agree |
+Chhatarpur | 36 days a year | 40 days a year | +13 days | **+13 days**
++8 to +18; 31 of 31 agree | **+11 days**
++6 to +17; 27 of 28 agree |
+Chhindwara | 22 days a year | 18 days a year | +3 days (not clear) | **+14 days**
++9 to +23; 31 of 31 agree | **+13 days**
++5 to +19; 28 of 28 agree |
+Damoh | 33 days a year | 36 days a year | +14 days | **+13 days**
++9 to +20; 31 of 31 agree | **+12 days**
++5 to +18; 28 of 28 agree |
+Datia | 35 days a year | 31 days a year | -1 day (not clear) | **+11 days**
++6 to +18; 31 of 31 agree | **+10 days**
++5 to +16; 27 of 28 agree |
+Dewas | 38 days a year | 37 days a year | +2 days (not clear) | **+14 days**
++9 to +22; 31 of 31 agree | **+14 days**
++7 to +19; 28 of 28 agree |
+Dhar | 33 days a year | 23 days a year | -11 days (not clear) | **+16 days**
++9 to +24; 31 of 31 agree | **+16 days**
++9 to +21; 28 of 28 agree |
+Dindori | 16 days a year | 13 days a year | +3 days (not clear) | **+14 days**
++7 to +23; 31 of 31 agree | **+13 days**
++5 to +19; 28 of 28 agree |
+Guna | 37 days a year | 39 days a year | +15 days | **+13 days**
++9 to +22; 31 of 31 agree | **+13 days**
++7 to +18; 28 of 28 agree |
+Gwalior | 34 days a year | 31 days a year | -3 days (not clear) | **+12 days**
++6 to +18; 31 of 31 agree | **+11 days**
++5 to +16; 28 of 28 agree |
+Harda | 46 days a year | 47 days a year | +11 days (not clear) | **+14 days**
++9 to +20; 31 of 31 agree | **+13 days**
++6 to +17; 28 of 28 agree |
+Hoshangabad | 35 days a year | 34 days a year | +7 days (not clear) | **+14 days**
++9 to +21; 31 of 31 agree | **+13 days**
++6 to +19; 28 of 28 agree |
+Indore | 31 days a year | 24 days a year | -12 days | **+16 days**
++9 to +25; 31 of 31 agree | **+16 days**
++9 to +22; 28 of 28 agree |
+Jabalpur | 29 days a year | 28 days a year | +8 days (not clear) | **+14 days**
++10 to +21; 31 of 31 agree | **+13 days**
++5 to +19; 28 of 28 agree |
+Jhabua | 27 days a year | 18 days a year | -13 days | **+18 days**
++12 to +26; 31 of 31 agree | **+17 days**
++12 to +23; 28 of 28 agree |
+Katni | 31 days a year | 33 days a year | +13 days (not clear) | **+13 days**
++10 to +20; 31 of 31 agree | **+12 days**
++5 to +19; 28 of 28 agree |
+Khandwa (East Nimar) | 48 days a year | 47 days a year | +5 days (not clear) | **+13 days**
++8 to +19; 31 of 31 agree | **+13 days**
++4 to +17; 28 of 28 agree |
+Khargone (West Nimar) | 46 days a year | 44 days a year | -1 day (not clear) | **+15 days**
++9 to +20; 31 of 31 agree | **+14 days**
++4 to +19; 28 of 28 agree |
+Mandla | 23 days a year | 19 days a year | -2 days (not clear) | **+14 days**
++10 to +23; 31 of 31 agree | **+13 days**
++5 to +20; 28 of 28 agree |
+Mandsaur | 32 days a year | 31 days a year | +5 days (not clear) | **+16 days**
++10 to +25; 31 of 31 agree | **+15 days**
++11 to +21; 28 of 28 agree |
+Morena | 33 days a year | 31 days a year | -2 days (not clear) | **+11 days**
++6 to +18; 31 of 31 agree | **+10 days**
++5 to +16; 28 of 28 agree |
+Narsimhapur | 26 days a year | 22 days a year | +1 day (not clear) | **+14 days**
++10 to +22; 31 of 31 agree | **+12 days**
++6 to +19; 28 of 28 agree |
+Neemuch | 30 days a year | 29 days a year | +6 days (not clear) | **+16 days**
++10 to +26; 31 of 31 agree | **+16 days**
++11 to +21; 28 of 28 agree |
+Niwari | 38 days a year | 39 days a year | +7 days (not clear) | **+12 days**
++6 to +18; 31 of 31 agree | **+10 days**
++5 to +16; 27 of 28 agree |
+Panna | 33 days a year | 37 days a year | +13 days | **+13 days**
++9 to +19; 31 of 31 agree | **+12 days**
++6 to +18; 27 of 28 agree |
+Raisen | 33 days a year | 33 days a year | +8 days (not clear) | **+14 days**
++9 to +22; 31 of 31 agree | **+13 days**
++6 to +20; 28 of 28 agree |
+Rajgarh | 37 days a year | 40 days a year | +13 days | **+14 days**
++10 to +22; 31 of 31 agree | **+13 days**
++8 to +19; 28 of 28 agree |
+Ratlam | 29 days a year | 24 days a year | -3 days (not clear) | **+18 days**
++11 to +26; 31 of 31 agree | **+16 days**
++12 to +22; 28 of 28 agree |
+Rewa | 33 days a year | 33 days a year | +14 days | **+13 days**
++6 to +20; 31 of 31 agree | **+11 days**
++4 to +19; 27 of 28 agree |
+Sagar | 32 days a year | 35 days a year | +14 days | **+14 days**
++9 to +21; 31 of 31 agree | **+12 days**
++6 to +18; 28 of 28 agree |
+Satna | 33 days a year | 33 days a year | +11 days | **+12 days**
++7 to +18; 31 of 31 agree | **+11 days**
++5 to +18; 27 of 28 agree |
+Sehore | 39 days a year | 41 days a year | +11 days (not clear) | **+14 days**
++9 to +22; 31 of 31 agree | **+13 days**
++7 to +20; 27 of 28 agree |
+Seoni | 28 days a year | 22 days a year | +1 day (not clear) | **+14 days**
++10 to +22; 31 of 31 agree | **+13 days**
++6 to +20; 28 of 28 agree |
+Shahdol | 26 days a year | 26 days a year | +9 days (not clear) | **+13 days**
++9 to +20; 31 of 31 agree | **+12 days**
++4 to +19; 27 of 28 agree |
+Shajapur | 36 days a year | 37 days a year | +11 days (not clear) | **+15 days**
++9 to +22; 31 of 31 agree | **+14 days**
++8 to +20; 27 of 28 agree |
+Sheopur | 32 days a year | 28 days a year | +2 days (not clear) | **+13 days**
++8 to +20; 31 of 31 agree | **+12 days**
++7 to +17; 28 of 28 agree |
+Shivpuri | 32 days a year | 28 days a year | +3 days (not clear) | **+13 days**
++8 to +20; 31 of 31 agree | **+12 days**
++6 to +17; 28 of 28 agree |
+Sidhi | 28 days a year | 28 days a year | +12 days (not clear) | **+13 days**
++6 to +21; 31 of 31 agree | **+11 days**
++4 to +19; 27 of 28 agree |
+Singrauli | 26 days a year | 26 days a year | +11 days | **+13 days**
++5 to +21; 31 of 31 agree | **+11 days**
++4 to +20; 27 of 28 agree |
+Tikamgarh | 37 days a year | 39 days a year | +10 days (not clear) | **+12 days**
++8 to +18; 31 of 31 agree | **+11 days**
++5 to +17; 28 of 28 agree |
+Ujjain | 30 days a year | 26 days a year | -4 days (not clear) | **+17 days**
++10 to +26; 31 of 31 agree | **+16 days**
++10 to +21; 28 of 28 agree |
+Umaria | 26 days a year | 27 days a year | +9 days (not clear) | **+13 days**
++10 to +21; 31 of 31 agree | **+12 days**
++4 to +19; 28 of 28 agree |
+Vidisha | 35 days a year | 37 days a year | +14 days | **+13 days**
++10 to +22; 31 of 31 agree | **+12 days**
++6 to +18; 28 of 28 agree |
 
 **Nights above 26 °C**
 
-Nights above 26 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
-Agar | Not shown: did not pass the check | | |
-Alirajpur | Not shown: did not pass the check | | |
-Anuppur | Not shown: did not pass the check | | |
-Ashoknagar | Not shown: did not pass the check | | |
-Balaghat | Not shown: did not pass the check | | |
-Barwani | Not shown: did not pass the check | | |
-Betul | Not shown: did not pass the check | | |
-Bhind | Not shown: did not pass the check | | |
-Bhopal | Not shown: did not pass the check | | |
-Burhanpur | Not shown: did not pass the check | | |
-Chhatarpur | Not shown: did not pass the check | | |
-Chhindwara | Not shown: did not pass the check | | |
-Damoh | Not shown: did not pass the check | | |
-Datia | Not shown: did not pass the check | | |
-Dewas | Not shown: did not pass the check | | |
-Dhar | Not shown: did not pass the check | | |
-Dindori | Not shown: did not pass the check | | |
-Guna | Not shown: did not pass the check | | |
-Gwalior | Not shown: did not pass the check | | |
-Harda | Not shown: did not pass the check | | |
-Hoshangabad | Not shown: did not pass the check | | |
-Indore | Not shown: did not pass the check | | |
-Jabalpur | Not shown: did not pass the check | | |
-Jhabua | Not shown: did not pass the check | | |
-Katni | Not shown: did not pass the check | | |
-Khandwa (East Nimar) | Not shown: did not pass the check | | |
-Khargone (West Nimar) | Not shown: did not pass the check | | |
-Mandla | Not shown: did not pass the check | | |
-Mandsaur | Not shown: did not pass the check | | |
-Morena | Not shown: did not pass the check | | |
-Narsimhapur | Not shown: did not pass the check | | |
-Neemuch | Not shown: did not pass the check | | |
-Niwari | Not shown: did not pass the check | | |
-Panna | Not shown: did not pass the check | | |
-Raisen | Not shown: did not pass the check | | |
-Rajgarh | Not shown: did not pass the check | | |
-Ratlam | Not shown: did not pass the check | | |
-Rewa | Not shown: did not pass the check | | |
-Sagar | Not shown: did not pass the check | | |
-Satna | Not shown: did not pass the check | | |
-Sehore | Not shown: did not pass the check | | |
-Seoni | Not shown: did not pass the check | | |
-Shahdol | Not shown: did not pass the check | | |
-Shajapur | Not shown: did not pass the check | | |
-Sheopur | Not shown: did not pass the check | | |
-Shivpuri | Not shown: did not pass the check | | |
-Sidhi | Not shown: did not pass the check | | |
-Singrauli | Not shown: did not pass the check | | |
-Tikamgarh | Not shown: did not pass the check | | |
-Ujjain | Not shown: did not pass the check | | |
-Umaria | Not shown: did not pass the check | | |
-Vidisha | Not shown: did not pass the check | | |
+Nights above 26 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Agar | Not shown: did not pass the check | | | **+21 nights**
++14 to +44; 31 of 31 agree | **+24 nights**
++13 to +34; 28 of 28 agree |
+Alirajpur | Not shown: did not pass the check | | | **+23 nights**
++17 to +54; 31 of 31 agree | **+26 nights**
++19 to +38; 28 of 28 agree |
+Anuppur | Not shown: did not pass the check | | | **+22 nights**
++13 to +35; 31 of 31 agree | **+21 nights**
++14 to +29; 28 of 28 agree |
+Ashoknagar | Not shown: did not pass the check | | | **+21 nights**
++16 to +42; 31 of 31 agree | **+21 nights**
++15 to +38; 28 of 28 agree |
+Balaghat | Not shown: did not pass the check | | | **+24 nights**
++16 to +46; 31 of 31 agree | **+26 nights**
++15 to +35; 28 of 28 agree |
+Barwani | Not shown: did not pass the check | | | **+21 nights**
++15 to +48; 31 of 31 agree | **+23 nights**
++18 to +35; 28 of 28 agree |
+Betul | Not shown: did not pass the check | | | **+20 nights**
++12 to +40; 31 of 31 agree | **+21 nights**
++12 to +28; 28 of 28 agree |
+Bhind | Not shown: did not pass the check | | | **+43 nights**
++21 to +57; 31 of 31 agree | **+41 nights**
++20 to +54; 27 of 28 agree |
+Bhopal | Not shown: did not pass the check | | | **+20 nights**
++10 to +37; 31 of 31 agree | **+21 nights**
++11 to +32; 28 of 28 agree |
+Burhanpur | Not shown: did not pass the check | | | **+19 nights**
++11 to +41; 31 of 31 agree | **+20 nights**
++13 to +33; 28 of 28 agree |
+Chhatarpur | Not shown: did not pass the check | | | **+32 nights**
++25 to +51; 31 of 31 agree | **+33 nights**
++19 to +43; 28 of 28 agree |
+Chhindwara | Not shown: did not pass the check | | | **+20 nights**
++13 to +36; 31 of 31 agree | **+22 nights**
++12 to +28; 28 of 28 agree |
+Damoh | Not shown: did not pass the check | | | **+24 nights**
++17 to +51; 31 of 31 agree | **+24 nights**
++16 to +40; 28 of 28 agree |
+Datia | Not shown: did not pass the check | | | **+39 nights**
++25 to +57; 31 of 31 agree | **+39 nights**
++19 to +49; 28 of 28 agree |
+Dewas | Not shown: did not pass the check | | | **+20 nights**
++13 to +40; 31 of 31 agree | **+22 nights**
++13 to +34; 28 of 28 agree |
+Dhar | Not shown: did not pass the check | | | **+22 nights**
++16 to +50; 31 of 31 agree | **+24 nights**
++17 to +36; 28 of 28 agree |
+Dindori | Not shown: did not pass the check | | | **+21 nights**
++11 to +32; 31 of 31 agree | **+21 nights**
++13 to +27; 28 of 28 agree |
+Guna | Not shown: did not pass the check | | | **+22 nights**
++16 to +45; 31 of 31 agree | **+22 nights**
++15 to +39; 28 of 28 agree |
+Gwalior | Not shown: did not pass the check | | | **+39 nights**
++24 to +59; 31 of 31 agree | **+40 nights**
++19 to +49; 28 of 28 agree |
+Harda | Not shown: did not pass the check | | | **+19 nights**
++12 to +42; 31 of 31 agree | **+20 nights**
++13 to +36; 28 of 28 agree |
+Hoshangabad | Not shown: did not pass the check | | | **+20 nights**
++13 to +39; 31 of 31 agree | **+20 nights**
++13 to +33; 28 of 28 agree |
+Indore | Not shown: did not pass the check | | | **+20 nights**
++14 to +38; 31 of 31 agree | **+22 nights**
++14 to +32; 28 of 28 agree |
+Jabalpur | Not shown: did not pass the check | | | **+24 nights**
++16 to +50; 31 of 31 agree | **+24 nights**
++16 to +38; 28 of 28 agree |
+Jhabua | Not shown: did not pass the check | | | **+23 nights**
++17 to +50; 31 of 31 agree | **+26 nights**
++17 to +37; 28 of 28 agree |
+Katni | Not shown: did not pass the check | | | **+24 nights**
++17 to +48; 31 of 31 agree | **+24 nights**
++16 to +39; 28 of 28 agree |
+Khandwa (East Nimar) | Not shown: did not pass the check | | | **+20 nights**
++11 to +44; 31 of 31 agree | **+20 nights**
++13 to +35; 28 of 28 agree |
+Khargone (West Nimar) | Not shown: did not pass the check | | | **+23 nights**
++13 to +52; 31 of 31 agree | **+23 nights**
++16 to +39; 28 of 28 agree |
+Mandla | Not shown: did not pass the check | | | **+22 nights**
++15 to +41; 31 of 31 agree | **+23 nights**
++14 to +33; 28 of 28 agree |
+Mandsaur | Not shown: did not pass the check | | | **+23 nights**
++17 to +49; 31 of 31 agree | **+25 nights**
++14 to +38; 28 of 28 agree |
+Morena | Not shown: did not pass the check | | | **+40 nights**
++23 to +58; 31 of 31 agree | **+39 nights**
++22 to +51; 28 of 28 agree |
+Narsimhapur | Not shown: did not pass the check | | | **+24 nights**
++14 to +46; 31 of 31 agree | **+23 nights**
++16 to +38; 28 of 28 agree |
+Neemuch | Not shown: did not pass the check | | | **+26 nights**
++17 to +51; 31 of 31 agree | **+27 nights**
++16 to +41; 28 of 28 agree |
+Niwari | Not shown: did not pass the check | | | **+30 nights**
++22 to +56; 31 of 31 agree | **+30 nights**
++19 to +45; 28 of 28 agree |
+Panna | Not shown: did not pass the check | | | **+28 nights**
++21 to +49; 31 of 31 agree | **+27 nights**
++18 to +41; 28 of 28 agree |
+Raisen | Not shown: did not pass the check | | | **+22 nights**
++12 to +40; 31 of 31 agree | **+22 nights**
++13 to +34; 28 of 28 agree |
+Rajgarh | Not shown: did not pass the check | | | **+21 nights**
++12 to +44; 31 of 31 agree | **+21 nights**
++12 to +35; 28 of 28 agree |
+Ratlam | Not shown: did not pass the check | | | **+21 nights**
++16 to +46; 31 of 31 agree | **+25 nights**
++14 to +37; 28 of 28 agree |
+Rewa | Not shown: did not pass the check | | | **+47 nights**
++24 to +62; 31 of 31 agree | **+44 nights**
++18 to +62; 28 of 28 agree |
+Sagar | Not shown: did not pass the check | | | **+22 nights**
++14 to +42; 31 of 31 agree | **+23 nights**
++15 to +36; 28 of 28 agree |
+Satna | Not shown: did not pass the check | | | **+37 nights**
++24 to +56; 31 of 31 agree | **+35 nights**
++19 to +49; 28 of 28 agree |
+Sehore | Not shown: did not pass the check | | | **+19 nights**
++11 to +37; 31 of 31 agree | **+21 nights**
++12 to +32; 28 of 28 agree |
+Seoni | Not shown: did not pass the check | | | **+22 nights**
++15 to +42; 31 of 31 agree | **+23 nights**
++14 to +33; 28 of 28 agree |
+Shahdol | Not shown: did not pass the check | | | **+27 nights**
++18 to +47; 31 of 31 agree | **+25 nights**
++16 to +35; 28 of 28 agree |
+Shajapur | Not shown: did not pass the check | | | **+19 nights**
++12 to +37; 31 of 31 agree | **+21 nights**
++12 to +34; 28 of 28 agree |
+Sheopur | Not shown: did not pass the check | | | **+34 nights**
++20 to +60; 31 of 31 agree | **+36 nights**
++22 to +48; 28 of 28 agree |
+Shivpuri | Not shown: did not pass the check | | | **+24 nights**
++18 to +52; 31 of 31 agree | **+25 nights**
++17 to +42; 28 of 28 agree |
+Sidhi | Not shown: did not pass the check | | | **+33 nights**
++22 to +55; 31 of 31 agree | **+34 nights**
++18 to +47; 28 of 28 agree |
+Singrauli | Not shown: did not pass the check | | | **+34 nights**
++22 to +56; 31 of 31 agree | **+35 nights**
++17 to +47; 28 of 28 agree |
+Tikamgarh | Not shown: did not pass the check | | | **+26 nights**
++20 to +49; 31 of 31 agree | **+28 nights**
++17 to +42; 28 of 28 agree |
+Ujjain | Not shown: did not pass the check | | | **+19 nights**
++15 to +41; 31 of 31 agree | **+23 nights**
++13 to +34; 28 of 28 agree |
+Umaria | Not shown: did not pass the check | | | **+24 nights**
++16 to +47; 31 of 31 agree | **+24 nights**
++15 to +35; 28 of 28 agree |
+Vidisha | Not shown: did not pass the check | | | **+21 nights**
++12 to +40; 31 of 31 agree | **+22 nights**
++13 to +36; 28 of 28 agree |
 
 **Nights above 30 °C**
 
-Nights above 30 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
-Agar | Not shown: did not pass the check | | |
-Alirajpur | Not shown: did not pass the check | | |
-Anuppur | Not shown: did not pass the check | | |
-Ashoknagar | Not shown: did not pass the check | | |
-Balaghat | Not shown: did not pass the check | | |
-Barwani | Not shown: did not pass the check | | |
-Betul | Not shown: did not pass the check | | |
-Bhind | Not shown: did not pass the check | | |
-Bhopal | Not shown: did not pass the check | | |
-Burhanpur | Not shown: did not pass the check | | |
-Chhatarpur | Not shown: did not pass the check | | |
-Chhindwara | Not shown: did not pass the check | | |
-Damoh | Not shown: did not pass the check | | |
-Datia | Not shown: did not pass the check | | |
-Dewas | Not shown: did not pass the check | | |
-Dhar | Not shown: did not pass the check | | |
-Dindori | Not shown: did not pass the check | | |
-Guna | Not shown: did not pass the check | | |
-Gwalior | Not shown: did not pass the check | | |
-Harda | Not shown: did not pass the check | | |
-Hoshangabad | Not shown: did not pass the check | | |
-Indore | Not shown: did not pass the check | | |
-Jabalpur | Not shown: did not pass the check | | |
-Jhabua | Not shown: did not pass the check | | |
-Katni | Not shown: did not pass the check | | |
-Khandwa (East Nimar) | Not shown: did not pass the check | | |
-Khargone (West Nimar) | Not shown: did not pass the check | | |
-Mandla | Not shown: did not pass the check | | |
-Mandsaur | Not shown: did not pass the check | | |
-Morena | Not shown: did not pass the check | | |
-Narsimhapur | Not shown: did not pass the check | | |
-Neemuch | Not shown: did not pass the check | | |
-Niwari | Not shown: did not pass the check | | |
-Panna | Not shown: did not pass the check | | |
-Raisen | Not shown: did not pass the check | | |
-Rajgarh | Not shown: did not pass the check | | |
-Ratlam | Not shown: did not pass the check | | |
-Rewa | Not shown: did not pass the check | | |
-Sagar | Not shown: did not pass the check | | |
-Satna | Not shown: did not pass the check | | |
-Sehore | Not shown: did not pass the check | | |
-Seoni | Not shown: did not pass the check | | |
-Shahdol | Not shown: did not pass the check | | |
-Shajapur | Not shown: did not pass the check | | |
-Sheopur | Not shown: did not pass the check | | |
-Shivpuri | Not shown: did not pass the check | | |
-Sidhi | Not shown: did not pass the check | | |
-Singrauli | Not shown: did not pass the check | | |
-Tikamgarh | Not shown: did not pass the check | | |
-Ujjain | Not shown: did not pass the check | | |
-Umaria | Not shown: did not pass the check | | |
-Vidisha | Not shown: did not pass the check | | |
+Nights above 30 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Agar | Not shown: did not pass the check | | | **+9 nights**
++4 to +23; 31 of 31 agree | **+9 nights**
++5 to +16; 28 of 28 agree |
+Alirajpur | Not shown: did not pass the check | | | **+4 nights**
++1 to +9; 31 of 31 agree | **+3 nights**
++1 to +7; 28 of 28 agree |
+Anuppur | Not shown: did not pass the check | | | **+7 nights**
++1 to +14; 31 of 31 agree | **+5 nights**
++2 to +12; 28 of 28 agree |
+Ashoknagar | Not shown: did not pass the check | | | **+13 nights**
++6 to +26; 31 of 31 agree | **+13 nights**
++8 to +21; 28 of 28 agree |
+Balaghat | Not shown: did not pass the check | | | **+12 nights**
++5 to +20; 31 of 31 agree | **+10 nights**
++6 to +19; 28 of 28 agree |
+Barwani | Not shown: did not pass the check | | | **+4 nights**
++2 to +10; 31 of 31 agree | **+5 nights**
++1 to +9; 28 of 28 agree |
+Betul | Not shown: did not pass the check | | | **+8 nights**
++3 to +18; 31 of 31 agree | **+8 nights**
++4 to +14; 28 of 28 agree |
+Bhind | Not shown: did not pass the check | | | **+16 nights**
++8 to +26; 31 of 31 agree | **+16 nights**
++10 to +22; 28 of 28 agree |
+Bhopal | Not shown: did not pass the check | | | **+10 nights**
++3 to +21; 31 of 31 agree | **+10 nights**
++6 to +16; 28 of 28 agree |
+Burhanpur | Not shown: did not pass the check | | | **+10 nights**
++4 to +22; 31 of 31 agree | **+11 nights**
++6 to +20; 28 of 28 agree |
+Chhatarpur | Not shown: did not pass the check | | | **+13 nights**
++7 to +26; 31 of 31 agree | **+12 nights**
++7 to +19; 28 of 28 agree |
+Chhindwara | Not shown: did not pass the check | | | **+7 nights**
++3 to +15; 31 of 31 agree | **+7 nights**
++4 to +13; 28 of 28 agree |
+Damoh | Not shown: did not pass the check | | | **+13 nights**
++5 to +26; 31 of 31 agree | **+11 nights**
++8 to +20; 28 of 28 agree |
+Datia | Not shown: did not pass the check | | | **+16 nights**
++10 to +30; 31 of 31 agree | **+16 nights**
++10 to +22; 28 of 28 agree |
+Dewas | Not shown: did not pass the check | | | **+8 nights**
++3 to +21; 31 of 31 agree | **+10 nights**
++4 to +14; 28 of 28 agree |
+Dhar | Not shown: did not pass the check | | | **+5 nights**
++2 to +11; 31 of 31 agree | **+5 nights**
++2 to +9; 28 of 28 agree |
+Dindori | Not shown: did not pass the check | | | **+4 nights**
++1 to +11; 31 of 31 agree | **+3 nights**
++1 to +9; 28 of 28 agree |
+Guna | Not shown: did not pass the check | | | **+14 nights**
++7 to +24; 31 of 31 agree | **+14 nights**
++9 to +22; 28 of 28 agree |
+Gwalior | Not shown: did not pass the check | | | **+17 nights**
++10 to +32; 31 of 31 agree | **+16 nights**
++11 to +24; 28 of 28 agree |
+Harda | Not shown: did not pass the check | | | **+14 nights**
++6 to +24; 31 of 31 agree | **+14 nights**
++8 to +21; 28 of 28 agree |
+Hoshangabad | Not shown: did not pass the check | | | **+13 nights**
++6 to +24; 31 of 31 agree | **+14 nights**
++8 to +18; 28 of 28 agree |
+Indore | Not shown: did not pass the check | | | **+4 nights**
++1 to +10; 31 of 31 agree | **+4 nights**
++1 to +7; 28 of 28 agree |
+Jabalpur | Not shown: did not pass the check | | | **+12 nights**
++5 to +23; 31 of 31 agree | **+11 nights**
++6 to +19; 28 of 28 agree |
+Jhabua | Not shown: did not pass the check | | | **+4 nights**
++1 to +10; 31 of 31 agree | **+4 nights**
++1 to +8; 28 of 28 agree |
+Katni | Not shown: did not pass the check | | | **+11 nights**
++5 to +21; 31 of 31 agree | **+10 nights**
++7 to +19; 28 of 28 agree |
+Khandwa (East Nimar) | Not shown: did not pass the check | | | **+13 nights**
++5 to +23; 31 of 31 agree | **+13 nights**
++7 to +21; 28 of 28 agree |
+Khargone (West Nimar) | Not shown: did not pass the check | | | **+9 nights**
++3 to +20; 31 of 31 agree | **+9 nights**
++4 to +17; 28 of 28 agree |
+Mandla | Not shown: did not pass the check | | | **+9 nights**
++3 to +17; 31 of 31 agree | **+8 nights**
++4 to +16; 28 of 28 agree |
+Mandsaur | Not shown: did not pass the check | | | **+9 nights**
++5 to +21; 31 of 31 agree | **+10 nights**
++5 to +16; 28 of 28 agree |
+Morena | Not shown: did not pass the check | | | **+18 nights**
++11 to +32; 31 of 31 agree | **+18 nights**
++12 to +24; 28 of 28 agree |
+Narsimhapur | Not shown: did not pass the check | | | **+13 nights**
++6 to +25; 31 of 31 agree | **+13 nights**
++9 to +20; 28 of 28 agree |
+Neemuch | Not shown: did not pass the check | | | **+9 nights**
++4 to +23; 31 of 31 agree | **+10 nights**
++5 to +16; 28 of 28 agree |
+Niwari | Not shown: did not pass the check | | | **+16 nights**
++10 to +29; 31 of 31 agree | **+15 nights**
++10 to +23; 28 of 28 agree |
+Panna | Not shown: did not pass the check | | | **+12 nights**
++5 to +23; 31 of 31 agree | **+11 nights**
++6 to +18; 28 of 28 agree |
+Raisen | Not shown: did not pass the check | | | **+12 nights**
++5 to +24; 31 of 31 agree | **+12 nights**
++7 to +17; 28 of 28 agree |
+Rajgarh | Not shown: did not pass the check | | | **+13 nights**
++5 to +23; 31 of 31 agree | **+12 nights**
++8 to +19; 28 of 28 agree |
+Ratlam | Not shown: did not pass the check | | | **+5 nights**
++2 to +14; 31 of 31 agree | **+5 nights**
++2 to +9; 28 of 28 agree |
+Rewa | Not shown: did not pass the check | | | **+13 nights**
++5 to +20; 31 of 31 agree | **+11 nights**
++6 to +18; 28 of 28 agree |
+Sagar | Not shown: did not pass the check | | | **+12 nights**
++5 to +24; 31 of 31 agree | **+12 nights**
++8 to +18; 28 of 28 agree |
+Satna | Not shown: did not pass the check | | | **+13 nights**
++5 to +19; 31 of 31 agree | **+11 nights**
++6 to +19; 28 of 28 agree |
+Sehore | Not shown: did not pass the check | | | **+10 nights**
++4 to +23; 31 of 31 agree | **+10 nights**
++6 to +15; 28 of 28 agree |
+Seoni | Not shown: did not pass the check | | | **+10 nights**
++4 to +20; 31 of 31 agree | **+9 nights**
++5 to +17; 28 of 28 agree |
+Shahdol | Not shown: did not pass the check | | | **+11 nights**
++4 to +17; 31 of 31 agree | **+9 nights**
++5 to +16; 28 of 28 agree |
+Shajapur | Not shown: did not pass the check | | | **+9 nights**
++3 to +23; 31 of 31 agree | **+9 nights**
++5 to +15; 28 of 28 agree |
+Sheopur | Not shown: did not pass the check | | | **+20 nights**
++13 to +36; 31 of 31 agree | **+20 nights**
++14 to +29; 28 of 28 agree |
+Shivpuri | Not shown: did not pass the check | | | **+17 nights**
++9 to +31; 31 of 31 agree | **+15 nights**
++11 to +24; 28 of 28 agree |
+Sidhi | Not shown: did not pass the check | | | **+12 nights**
++4 to +15; 31 of 31 agree | **+9 nights**
++5 to +16; 28 of 28 agree |
+Singrauli | Not shown: did not pass the check | | | **+10 nights**
++3 to +13; 31 of 31 agree | **+8 nights**
++5 to +14; 28 of 28 agree |
+Tikamgarh | Not shown: did not pass the check | | | **+14 nights**
++8 to +29; 31 of 31 agree | **+13 nights**
++9 to +20; 28 of 28 agree |
+Ujjain | Not shown: did not pass the check | | | **+5 nights**
++1 to +14; 31 of 31 agree | **+5 nights**
++2 to +9; 28 of 28 agree |
+Umaria | Not shown: did not pass the check | | | **+11 nights**
++4 to +18; 31 of 31 agree | **+9 nights**
++5 to +17; 28 of 28 agree |
+Vidisha | Not shown: did not pass the check | | | **+13 nights**
++6 to +25; 31 of 31 agree | **+13 nights**
++8 to +19; 28 of 28 agree |
 
 **Longest run of days over 40 °C, March to May**
 
@@ -263,66 +575,170 @@ Vidisha | 19 days in a row | 19 days in a row | +9 days |
 
 **The hottest day of the year**
 
-The hottest day of the year, °C. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
-Agar | 44.6 °C | 44.7 °C | +0.4 °C (not clear) |
-Alirajpur | 43.3 °C | 43.4 °C | -0.7 °C (not clear) |
-Anuppur | 43.0 °C | 42.5 °C | -0.3 °C (not clear) |
-Ashoknagar | 45.2 °C | 45.2 °C | +0.8 °C (not clear) |
-Balaghat | 44.1 °C | 43.0 °C | -0.7 °C (not clear) |
-Barwani | 43.9 °C | 43.7 °C | -1.3 °C (not clear) |
-Betul | 43.5 °C | 43.1 °C | +0.5 °C (not clear) |
-Bhind | 45.9 °C | 45.8 °C | -0.2 °C (not clear) |
-Bhopal | 44.6 °C | 44.7 °C | +0.9 °C (not clear) |
-Burhanpur | 44.8 °C | 44.5 °C | -0.5 °C (not clear) |
-Chhatarpur | 45.4 °C | 45.6 °C | +0.9 °C (not clear) |
-Chhindwara | 43.2 °C | 42.6 °C | +0.2 °C (not clear) |
-Damoh | 44.9 °C | 44.9 °C | +0.4 °C (not clear) |
-Datia | 46.0 °C | 45.9 °C | +0.1 °C (not clear) |
-Dewas | 44.5 °C | 44.2 °C | -1.1 °C (not clear) |
-Dhar | 44.1 °C | 43.4 °C | -2.0 °C |
-Dindori | 42.7 °C | 42.1 °C | -0.7 °C (not clear) |
-Guna | 45.4 °C | 45.5 °C | +0.8 °C (not clear) |
-Gwalior | 45.7 °C | 45.5 °C | -0.2 °C (not clear) |
-Harda | 45.0 °C | 44.8 °C | 0.0 °C (not clear) |
-Hoshangabad | 44.4 °C | 44.0 °C | +0.2 °C (not clear) |
-Indore | 44.0 °C | 43.1 °C | -2.4 °C |
-Jabalpur | 44.3 °C | 43.7 °C | -0.3 °C (not clear) |
-Jhabua | 43.6 °C | 43.2 °C | -1.1 °C (not clear) |
-Katni | 44.5 °C | 44.2 °C | 0.0 °C (not clear) |
-Khandwa (East Nimar) | 45.1 °C | 44.7 °C | -0.7 °C (not clear) |
-Khargone (West Nimar) | 44.9 °C | 44.5 °C | -1.4 °C |
-Mandla | 43.4 °C | 42.6 °C | -0.8 °C (not clear) |
-Mandsaur | 44.6 °C | 44.6 °C | +0.8 °C (not clear) |
-Morena | 45.7 °C | 45.3 °C | 0.0 °C (not clear) |
-Narsimhapur | 44.0 °C | 43.5 °C | -0.1 °C (not clear) |
-Neemuch | 44.5 °C | 44.6 °C | +0.9 °C (not clear) |
-Niwari | 45.7 °C | 45.9 °C | +1.0 °C (not clear) |
-Panna | 45.0 °C | 45.0 °C | +0.4 °C (not clear) |
-Raisen | 44.5 °C | 44.5 °C | +0.7 °C (not clear) |
-Rajgarh | 45.0 °C | 45.2 °C | +1.0 °C (not clear) |
-Ratlam | 44.0 °C | 43.9 °C | -0.5 °C (not clear) |
-Rewa | 45.1 °C | 45.1 °C | +0.1 °C (not clear) |
-Sagar | 44.8 °C | 45.1 °C | +1.2 °C |
-Satna | 45.1 °C | 45.0 °C | +0.2 °C (not clear) |
-Sehore | 44.8 °C | 44.8 °C | +0.6 °C (not clear) |
-Seoni | 43.9 °C | 43.2 °C | -0.2 °C (not clear) |
-Shahdol | 44.1 °C | 43.7 °C | +0.1 °C (not clear) |
-Shajapur | 44.5 °C | 44.6 °C | +0.2 °C (not clear) |
-Sheopur | 45.4 °C | 44.8 °C | +0.2 °C (not clear) |
-Shivpuri | 45.2 °C | 45.1 °C | +0.5 °C (not clear) |
-Sidhi | 44.4 °C | 44.2 °C | +0.2 °C (not clear) |
-Singrauli | 44.2 °C | 43.9 °C | +0.3 °C (not clear) |
-Tikamgarh | 45.5 °C | 45.6 °C | +0.8 °C (not clear) |
-Ujjain | 44.0 °C | 43.7 °C | -1.1 °C (not clear) |
-Umaria | 44.0 °C | 43.6 °C | +0.1 °C (not clear) |
-Vidisha | 45.0 °C | 45.1 °C | +1.0 °C (not clear) |
+The hottest day of the year, °C. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Agar | 44.6 °C | 44.7 °C | +0.4 °C (not clear) | **+1.2 °C**
++0.8 to +2.0; 31 of 31 agree | **+1.3 °C**
++0.5 to +1.8; 28 of 28 agree |
+Alirajpur | 43.3 °C | 43.4 °C | -0.7 °C (not clear) | **+1.4 °C**
++0.6 to +2.1; 31 of 31 agree | **+1.2 °C**
++0.5 to +2.1; 26 of 28 agree |
+Anuppur | 43.0 °C | 42.5 °C | -0.3 °C (not clear) | **+1.4 °C**
++0.8 to +2.4; 31 of 31 agree | **+1.2 °C**
++0.5 to +2.1; 27 of 28 agree |
+Ashoknagar | 45.2 °C | 45.2 °C | +0.8 °C (not clear) | **+1.5 °C**
++0.9 to +2.1; 31 of 31 agree | **+1.4 °C**
++0.8 to +1.9; 27 of 28 agree |
+Balaghat | 44.1 °C | 43.0 °C | -0.7 °C (not clear) | **+1.3 °C**
++0.8 to +2.1; 31 of 31 agree | **+1.2 °C**
++0.7 to +1.8; 27 of 28 agree |
+Barwani | 43.9 °C | 43.7 °C | -1.3 °C (not clear) | **+1.2 °C**
++0.6 to +2.0; 31 of 31 agree | **+1.2 °C**
++0.4 to +2.0; 27 of 28 agree |
+Betul | 43.5 °C | 43.1 °C | +0.5 °C (not clear) | **+1.4 °C**
++0.8 to +2.0; 31 of 31 agree | **+1.2 °C**
++0.7 to +1.9; 28 of 28 agree |
+Bhind | 45.9 °C | 45.8 °C | -0.2 °C (not clear) | **+1.6 °C**
++1.0 to +2.3; 31 of 31 agree | **+1.4 °C**
++0.9 to +2.2; 27 of 28 agree |
+Bhopal | 44.6 °C | 44.7 °C | +0.9 °C (not clear) | **+1.3 °C**
++0.7 to +2.1; 31 of 31 agree | **+1.3 °C**
++0.6 to +1.8; 28 of 28 agree |
+Burhanpur | 44.8 °C | 44.5 °C | -0.5 °C (not clear) | **+1.3 °C**
++0.5 to +2.1; 31 of 31 agree | **+1.2 °C**
++0.6 to +1.9; 27 of 28 agree |
+Chhatarpur | 45.4 °C | 45.6 °C | +0.9 °C (not clear) | **+1.5 °C**
++0.9 to +2.3; 31 of 31 agree | **+1.4 °C**
++0.9 to +1.9; 27 of 28 agree |
+Chhindwara | 43.2 °C | 42.6 °C | +0.2 °C (not clear) | **+1.4 °C**
++0.8 to +2.1; 31 of 31 agree | **+1.2 °C**
++0.7 to +1.9; 27 of 28 agree |
+Damoh | 44.9 °C | 44.9 °C | +0.4 °C (not clear) | **+1.4 °C**
++0.8 to +2.2; 30 of 31 agree | **+1.2 °C**
++0.7 to +1.9; 27 of 28 agree |
+Datia | 46.0 °C | 45.9 °C | +0.1 °C (not clear) | **+1.5 °C**
++1.0 to +2.4; 31 of 31 agree | **+1.5 °C**
++0.8 to +2.0; 27 of 28 agree |
+Dewas | 44.5 °C | 44.2 °C | -1.1 °C (not clear) | **+1.3 °C**
++0.7 to +2.0; 31 of 31 agree | **+1.2 °C**
++0.6 to +1.8; 28 of 28 agree |
+Dhar | 44.1 °C | 43.4 °C | -2.0 °C | **+1.3 °C**
++0.6 to +2.1; 31 of 31 agree | **+1.3 °C**
++0.4 to +1.9; 28 of 28 agree |
+Dindori | 42.7 °C | 42.1 °C | -0.7 °C (not clear) | **+1.3 °C**
++0.9 to +2.2; 31 of 31 agree | **+1.2 °C**
++0.6 to +1.9; 27 of 28 agree |
+Guna | 45.4 °C | 45.5 °C | +0.8 °C (not clear) | **+1.4 °C**
++0.9 to +2.2; 31 of 31 agree | **+1.3 °C**
++0.8 to +1.9; 28 of 28 agree |
+Gwalior | 45.7 °C | 45.5 °C | -0.2 °C (not clear) | **+1.6 °C**
++0.9 to +2.4; 31 of 31 agree | **+1.5 °C**
++0.8 to +2.0; 27 of 28 agree |
+Harda | 45.0 °C | 44.8 °C | 0.0 °C (not clear) | **+1.3 °C**
++0.7 to +2.0; 31 of 31 agree | **+1.2 °C**
++0.6 to +1.8; 28 of 28 agree |
+Hoshangabad | 44.4 °C | 44.0 °C | +0.2 °C (not clear) | **+1.2 °C**
++0.6 to +2.1; 31 of 31 agree | **+1.2 °C**
++0.7 to +1.9; 28 of 28 agree |
+Indore | 44.0 °C | 43.1 °C | -2.4 °C | **+1.3 °C**
++0.6 to +2.0; 31 of 31 agree | **+1.2 °C**
++0.5 to +1.9; 28 of 28 agree |
+Jabalpur | 44.3 °C | 43.7 °C | -0.3 °C (not clear) | **+1.4 °C**
++0.8 to +2.2; 31 of 31 agree | **+1.3 °C**
++0.6 to +1.9; 27 of 28 agree |
+Jhabua | 43.6 °C | 43.2 °C | -1.1 °C (not clear) | **+1.3 °C**
++0.7 to +2.1; 31 of 31 agree | **+1.3 °C**
++0.5 to +1.9; 27 of 28 agree |
+Katni | 44.5 °C | 44.2 °C | 0.0 °C (not clear) | **+1.5 °C**
++0.6 to +2.3; 31 of 31 agree | **+1.3 °C**
++0.7 to +1.9; 27 of 28 agree |
+Khandwa (East Nimar) | 45.1 °C | 44.7 °C | -0.7 °C (not clear) | **+1.2 °C**
++0.6 to +2.1; 31 of 31 agree | **+1.3 °C**
++0.6 to +1.9; 28 of 28 agree |
+Khargone (West Nimar) | 44.9 °C | 44.5 °C | -1.4 °C | **+1.2 °C**
++0.6 to +2.1; 31 of 31 agree | **+1.3 °C**
++0.4 to +2.0; 27 of 28 agree |
+Mandla | 43.4 °C | 42.6 °C | -0.8 °C (not clear) | **+1.4 °C**
++0.8 to +2.1; 31 of 31 agree | **+1.2 °C**
++0.6 to +1.8; 27 of 28 agree |
+Mandsaur | 44.6 °C | 44.6 °C | +0.8 °C (not clear) | **+1.3 °C**
++0.8 to +2.1; 31 of 31 agree | **+1.3 °C**
++0.6 to +1.8; 28 of 28 agree |
+Morena | 45.7 °C | 45.3 °C | 0.0 °C (not clear) | **+1.5 °C**
++0.8 to +2.4; 31 of 31 agree | **+1.5 °C**
++0.8 to +2.1; 27 of 28 agree |
+Narsimhapur | 44.0 °C | 43.5 °C | -0.1 °C (not clear) | **+1.4 °C**
++0.7 to +2.1; 31 of 31 agree | **+1.2 °C**
++0.6 to +1.9; 27 of 28 agree |
+Neemuch | 44.5 °C | 44.6 °C | +0.9 °C (not clear) | **+1.4 °C**
++0.9 to +2.2; 31 of 31 agree | **+1.3 °C**
++0.7 to +1.9; 28 of 28 agree |
+Niwari | 45.7 °C | 45.9 °C | +1.0 °C (not clear) | **+1.5 °C**
++1.0 to +2.4; 31 of 31 agree | **+1.5 °C**
++0.8 to +2.2; 27 of 28 agree |
+Panna | 45.0 °C | 45.0 °C | +0.4 °C (not clear) | **+1.6 °C**
++0.8 to +2.3; 31 of 31 agree | **+1.3 °C**
++0.8 to +1.9; 27 of 28 agree |
+Raisen | 44.5 °C | 44.5 °C | +0.7 °C (not clear) | **+1.3 °C**
++0.6 to +2.0; 31 of 31 agree | **+1.3 °C**
++0.7 to +1.8; 27 of 28 agree |
+Rajgarh | 45.0 °C | 45.2 °C | +1.0 °C (not clear) | **+1.3 °C**
++0.8 to +2.0; 31 of 31 agree | **+1.3 °C**
++0.5 to +1.8; 28 of 28 agree |
+Ratlam | 44.0 °C | 43.9 °C | -0.5 °C (not clear) | **+1.3 °C**
++0.7 to +2.0; 31 of 31 agree | **+1.3 °C**
++0.5 to +1.8; 27 of 28 agree |
+Rewa | 45.1 °C | 45.1 °C | +0.1 °C (not clear) | **+1.6 °C**
++0.9 to +2.2; 31 of 31 agree | **+1.3 °C**
++0.6 to +2.2; 26 of 28 agree |
+Sagar | 44.8 °C | 45.1 °C | +1.2 °C | **+1.3 °C**
++0.8 to +2.1; 30 of 31 agree | **+1.2 °C**
++0.7 to +1.8; 27 of 28 agree |
+Satna | 45.1 °C | 45.0 °C | +0.2 °C (not clear) | **+1.6 °C**
++0.8 to +2.3; 31 of 31 agree | **+1.3 °C**
++0.7 to +2.0; 27 of 28 agree |
+Sehore | 44.8 °C | 44.8 °C | +0.6 °C (not clear) | **+1.3 °C**
++0.7 to +1.9; 31 of 31 agree | **+1.2 °C**
++0.6 to +1.8; 28 of 28 agree |
+Seoni | 43.9 °C | 43.2 °C | -0.2 °C (not clear) | **+1.3 °C**
++0.8 to +2.1; 31 of 31 agree | **+1.2 °C**
++0.7 to +1.8; 27 of 28 agree |
+Shahdol | 44.1 °C | 43.7 °C | +0.1 °C (not clear) | **+1.4 °C**
++0.6 to +2.3; 31 of 31 agree | **+1.2 °C**
++0.6 to +1.9; 27 of 28 agree |
+Shajapur | 44.5 °C | 44.6 °C | +0.2 °C (not clear) | **+1.3 °C**
++0.7 to +2.0; 31 of 31 agree | **+1.2 °C**
++0.5 to +1.8; 28 of 28 agree |
+Sheopur | 45.4 °C | 44.8 °C | +0.2 °C (not clear) | **+1.6 °C**
++1.0 to +2.2; 31 of 31 agree | **+1.4 °C**
++0.7 to +2.1; 28 of 28 agree |
+Shivpuri | 45.2 °C | 45.1 °C | +0.5 °C (not clear) | **+1.7 °C**
++0.8 to +2.2; 31 of 31 agree | **+1.4 °C**
++0.8 to +2.0; 27 of 28 agree |
+Sidhi | 44.4 °C | 44.2 °C | +0.2 °C (not clear) | **+1.5 °C**
++0.7 to +2.2; 31 of 31 agree | **+1.2 °C**
++0.6 to +2.1; 26 of 28 agree |
+Singrauli | 44.2 °C | 43.9 °C | +0.3 °C (not clear) | **+1.6 °C**
++0.7 to +2.4; 30 of 31 agree | **+1.2 °C**
++0.7 to +2.2; 26 of 28 agree |
+Tikamgarh | 45.5 °C | 45.6 °C | +0.8 °C (not clear) | **+1.5 °C**
++0.9 to +2.3; 30 of 31 agree | **+1.4 °C**
++0.8 to +2.2; 27 of 28 agree |
+Ujjain | 44.0 °C | 43.7 °C | -1.1 °C (not clear) | **+1.3 °C**
++0.7 to +2.0; 31 of 31 agree | **+1.3 °C**
++0.5 to +1.8; 28 of 28 agree |
+Umaria | 44.0 °C | 43.6 °C | +0.1 °C (not clear) | **+1.5 °C**
++0.7 to +2.4; 31 of 31 agree | **+1.2 °C**
++0.6 to +1.9; 27 of 28 agree |
+Vidisha | 45.0 °C | 45.1 °C | +1.0 °C (not clear) | **+1.3 °C**
++0.6 to +2.0; 31 of 31 agree | **+1.3 °C**
++0.7 to +1.8; 28 of 28 agree |
 
 ## The check against India's own record
 
 Each measure is set against India Meteorological Department's gridded record and the weather stations that pass the completeness rules. The test was fixed before any figure was seen.
 
 Measure | Result | Years compared | Bias | Correlation | Hot days caught | Stations used |
-Days over 40 °C, March to May | Passed | 43 | -2.9 (needs within ±8.4) | 0.94 (needs at least 0.70) | 0.79 (needs at least 0.60) | 2 |
+Days over 40 °C, March to May | Passed | 43 | -2.9 (needs within ±8.4) | 0.94 (needs at least 0.70) | 0.82 (needs at least 0.60) | 2 |
 Nights above 26 °C | Held: bias | 43 | 10.3 (needs within ±8.2) | 0.82 (needs at least 0.70) | not tested not tested for this indicator: the day-by-day comparison was kept for days over 40 °C only | 2 |
 Nights above 30 °C | Held: bias | 43 | 3.2 (needs within ±3.0) | 0.78 (needs at least 0.70) | not tested not tested for this indicator: the day-by-day comparison was kept for days over 40 °C only | 2 |
 Longest run of days over 40 °C, March to May | Passed | 43 | -3.9 (needs within ±4.8) | 0.86 (needs at least 0.70) | not tested not tested for this indicator: the day-by-day comparison was kept for days over 40 °C only | 2 |
@@ -428,11 +844,22 @@ From the [India heat action plan archive](https://beattheheat.asia/resources/hea
 - **The check.** Before any figure was seen, the test was fixed: for each state and measure, the yearly counts are set against India Meteorological Department's gridded record (1 degree) and every NOAA GSOD weather station in the state that passes the same completeness rules. A measure shows in a state only when its bias, its year-to-year correlation and, for days over 40 °C, the share of hot days caught, all pass. The scores are listed state by state below.
 - **The finest unit the data supports.** A figure is published for districts only where the median district holds at least one whole grid cell; otherwise the state's figure alone is shown, with the reason. The projections, on a finer grid, reach sub-districts in a few states for the same reason.
 - **Trends.** Theil-Sen slopes, tested with a modified Mann-Kendall test that allows for one year resembling the next (Hamed and Rao, 1998). A change is the slope across the whole record; it is called clear only at the 5% level.
+- **The projections.** NASA's NEX-GDDP-CMIP6, daily, downscaled and bias-corrected to 0.25 degree, every model with the scenarios used. Each model's change is measured from its own 1995-2014 average; the page shows the median model, the 10th to 90th percentile across models and how many agree on the direction (the IPCC AR6 Atlas's simple approach: at least 80% of at least five models). Warming levels use each model's own 20-year window from the IPCC Atlas's table.
+- **Levels from the models.** A projected level (not only a change) appears only where the indicator passed the observed check and the models' own 1995-2014 median sits close enough to the record for the same years.
 - **A rerun.** The pipeline is a set of scripts with fixed inputs; rerunning it from the cached raw files gives the same files, byte for byte.
 
 Inspiration and benchmark
 
 The Telangana Climate Atlas, by the Bharti Institute of Public Policy at the Indian School of Business, showed what a state's climate atlas can be, and is this atlas's benchmark: its own figures for Telangana are set beside the ones computed here, with every difference named. [Telangana Climate Atlas](https://telanganaclimateatlas.in/climate)
+
+### This atlas beside the Telangana Climate Atlas
+
+Measure and period | Telangana Climate Atlas | This atlas: median of the models (10th to 90th percentile) |
+Days above 40 °C, March to May, 1985-2014 | 26.7 a year | 27.6 a year (26.3 to 29.6) |
+Days above 40 °C, March to May, 2027-2047, SSP2-4.5 | 39.2 a year | 37.3 a year (31.6 to 46.1) |
+Nights above 30 °C, 1985-2014 | 0.2 a year | 4.3 a year (1.9 to 6.0) |
+
+Days above 40 °C agree within the tolerance this atlas uses. Warm nights differ in level for three reasons of method, not of climate. The Telangana atlas takes the median of its models at each grid point and year before averaging, which pulls a rare count towards none; this atlas counts each model's nights first and takes the median last. The Telangana atlas shows a state's median grid point; this atlas averages the whole state. This atlas counts warm nights over the whole year. The two answer slightly different questions: the typical place, and the state as a whole.
 
 ### Published studies the trends are read beside
 
@@ -442,9 +869,10 @@ The Telangana Climate Atlas, by the Bharti Institute of Public Policy at the Ind
 
 ## Limits
 
-- A grid cell covers about 55 km on a side for the observed record. It does not see a city's own heat, a street or a building; a district figure describes the district's area as the grid sees it.
+- A grid cell covers about 55 km on a side for the observed record and about 27 km for the projections. Neither sees a city's own heat, a street or a building; a district figure describes the district's area as the grid sees it.
 - The observed record is an analysis built from weather stations. Where stations are few, such as in the mountains and the northeast, it fills in between them, which is one reason the check exists.
 - Heat stress measures that include humidity, wind and sun (WBGT, UTCI) are not shown by district: the hourly data they need could not be read for every district without an account. They stay out until they can be computed and checked the same way.
+- Projections describe what climate models give for a scenario, not a forecast for any year. The spread between models is shown, never hidden behind a single number.
 - Nothing here is a warning, a safety threshold or advice. For today's heat, follow India Meteorological Department and the local authority.
 - Nothing is ranked. Tables are in alphabetical order, and the colours show a value, not a grade.
 - Colours use one scale for the whole country, so a colour means the same figure on every page of the atlas.

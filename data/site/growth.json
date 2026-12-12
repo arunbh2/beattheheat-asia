@@ -7980,6 +7980,32 @@
    "/atlas/india/"
   ],
   "links": []
+ },
+ {
+  "id": "g-india-heat-atlas-projections",
+  "kind": "tool",
+  "root": "evidence",
+  "added": "2026-12-12",
+  "pr": 499,
+  "title": "Projections to 2060 in India’s heat atlas",
+  "why": "Each district’s panel now adds how hot days, warm nights and the hottest day may change by 2041-2060 under two scenarios, the middle of the climate models with their spread and how many agree, and sub-districts where the finer grid can tell them apart.",
+  "places": [
+   "india"
+  ],
+  "people": [],
+  "topics": [],
+  "review": "Projections describe what climate models give for a scenario, not a forecast for any year; India’s projected change agrees with the World Bank figures the site already shows, and Telangana’s with the Telangana atlas where the methods match.",
+  "pages": [
+   [
+    "/atlas/india/",
+    "India’s heat, district by district"
+   ]
+  ],
+  "action": [
+   "Open the atlas",
+   "/atlas/india/"
+  ],
+  "links": []
  }
  ]
 }

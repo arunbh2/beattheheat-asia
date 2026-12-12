@@ -58,14 +58,18 @@ Actions that break the vicious cycles tied to this city, grouped by how soon the
 
 ## Jalgaon district in the India heat atlas
 
-How the hot season has changed across Jalgaon district, Maharashtra, from a gridded daily record checked against India Meteorological Department's own. A district average, which describes the district, not a street or a household.
+How the hot season has changed across Jalgaon district, Maharashtra, from a gridded daily record checked against India Meteorological Department's own, and how it may change by 2041-2060. A district average, which describes the district, not a street or a household.
 
-Measure | Observed, 1991-2020, a year | Change across the record, 1981-2025 |
-Days over 40 °C, March to May | 46 days a year | +10 days |
-Nights above 26 °C | Not shown: did not pass the check | |
-Nights above 30 °C | 1 night a year | -1 night |
-Longest run of days over 40 °C, March to May | 21 days in a row | +5 days (not clear) |
-The hottest day of the year | 44.3 °C | +0.1 °C (not clear) |
+Measure | Observed, 1991-2020, a year | Change across the record, 1981-2025 | By 2041-2060, SSP2-4.5 |
+Days over 40 °C, March to May | 46 days a year | +10 days | **+15 days**
++7 to +20; 30 of 31 agree |
+Nights above 26 °C | Not shown: did not pass the check | | **+23 nights**
++16 to +52; 31 of 31 agree |
+Nights above 30 °C | 1 night a year | -1 night | **+6 nights**
++3 to +14; 31 of 31 agree |
+Longest run of days over 40 °C, March to May | 21 days in a row | +5 days (not clear) | |
+The hottest day of the year | 44.3 °C | +0.1 °C (not clear) | **+1.2 °C**
++0.5 to +2.0; 31 of 31 agree |
 
 Boundaries are indicative. They are drawn to place the figures, not to settle any boundary. Not a forecast, a warning or advice.
 

@@ -197,6 +197,402 @@ Telangana,Yadadri Bhongiri,district,"Days over 40 °C, March to May",observed av
 Telangana,Yadadri Bhongiri,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,24.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Telangana,Yadadri Bhongiri,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-5.68,,,,,NOAA CPC Global Unified Temperature
 Telangana,Yadadri Bhongiri,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-5.96,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Adilabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5.6,1.2,13.1,29,31,NEX-GDDP-CMIP6
+Telangana,Adilabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,14.1,3.9,18.9,31,31,NEX-GDDP-CMIP6
+Telangana,Adilabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,8.1,1.4,13.2,29,32,NEX-GDDP-CMIP6
+Telangana,Adilabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,18.5,10.9,24.3,32,32,NEX-GDDP-CMIP6
+Telangana,Adilabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.8,-0.3,12.7,25,28,NEX-GDDP-CMIP6
+Telangana,Adilabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,13.2,5.1,18.6,27,28,NEX-GDDP-CMIP6
+Telangana,Bhadradri,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.9,1.8,10.3,28,31,NEX-GDDP-CMIP6
+Telangana,Bhadradri,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,12.2,5.4,20.3,31,31,NEX-GDDP-CMIP6
+Telangana,Bhadradri,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.5,-0.2,12.5,28,32,NEX-GDDP-CMIP6
+Telangana,Bhadradri,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,18,9.9,22.8,32,32,NEX-GDDP-CMIP6
+Telangana,Bhadradri,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.3,-0.6,9.4,23,28,NEX-GDDP-CMIP6
+Telangana,Bhadradri,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,11.6,3.9,16.7,28,28,NEX-GDDP-CMIP6
+Telangana,Hydrabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,8.4,3.4,12.6,31,31,NEX-GDDP-CMIP6
+Telangana,Hydrabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,16.9,10.5,25.8,30,31,NEX-GDDP-CMIP6
+Telangana,Hydrabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,10.3,2.7,16.2,30,32,NEX-GDDP-CMIP6
+Telangana,Hydrabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,22.9,15.5,31.9,32,32,NEX-GDDP-CMIP6
+Telangana,Hydrabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.7,1.8,15.2,27,28,NEX-GDDP-CMIP6
+Telangana,Hydrabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,15.7,7.7,24.3,28,28,NEX-GDDP-CMIP6
+Telangana,Jagtial,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,6.6,0.7,12.1,30,31,NEX-GDDP-CMIP6
+Telangana,Jagtial,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,15.2,5.6,20.1,31,31,NEX-GDDP-CMIP6
+Telangana,Jagtial,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,7.8,1.5,14.1,29,32,NEX-GDDP-CMIP6
+Telangana,Jagtial,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,19,11.3,24.6,32,32,NEX-GDDP-CMIP6
+Telangana,Jagtial,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.9,-0.6,13.8,24,28,NEX-GDDP-CMIP6
+Telangana,Jagtial,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,13.4,5.1,19.4,27,28,NEX-GDDP-CMIP6
+Telangana,Jangaon,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,6.2,2.5,12.3,31,31,NEX-GDDP-CMIP6
+Telangana,Jangaon,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,15.6,8.4,24.1,31,31,NEX-GDDP-CMIP6
+Telangana,Jangaon,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,9,2.5,14.2,29,32,NEX-GDDP-CMIP6
+Telangana,Jangaon,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,20.5,13.7,28.5,32,32,NEX-GDDP-CMIP6
+Telangana,Jangaon,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6,0.2,12.5,25,28,NEX-GDDP-CMIP6
+Telangana,Jangaon,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,15.7,7.4,21.3,28,28,NEX-GDDP-CMIP6
+Telangana,Jayashankar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5.8,1.1,12.5,30,31,NEX-GDDP-CMIP6
+Telangana,Jayashankar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,15.5,6.4,20.2,31,31,NEX-GDDP-CMIP6
+Telangana,Jayashankar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,7.7,2.2,12.8,29,32,NEX-GDDP-CMIP6
+Telangana,Jayashankar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,19.3,11.7,25.4,32,32,NEX-GDDP-CMIP6
+Telangana,Jayashankar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.5,-1.4,11.1,24,28,NEX-GDDP-CMIP6
+Telangana,Jayashankar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,13.9,6,18.4,27,28,NEX-GDDP-CMIP6
+Telangana,Jogulamba,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,9.1,4.6,16,31,31,NEX-GDDP-CMIP6
+Telangana,Jogulamba,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,18.8,10.9,27.9,31,31,NEX-GDDP-CMIP6
+Telangana,Jogulamba,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,11.5,4.9,17.6,29,32,NEX-GDDP-CMIP6
+Telangana,Jogulamba,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,26.2,16.9,32.9,32,32,NEX-GDDP-CMIP6
+Telangana,Jogulamba,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,8.3,3.1,16.5,27,28,NEX-GDDP-CMIP6
+Telangana,Jogulamba,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,17.4,9.6,25,28,28,NEX-GDDP-CMIP6
+Telangana,Kamareddy,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,8,3.9,12.9,31,31,NEX-GDDP-CMIP6
+Telangana,Kamareddy,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,17.3,5.7,24,30,31,NEX-GDDP-CMIP6
+Telangana,Kamareddy,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,10.5,3.1,15.7,29,32,NEX-GDDP-CMIP6
+Telangana,Kamareddy,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,22.8,12.5,30.7,32,32,NEX-GDDP-CMIP6
+Telangana,Kamareddy,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.9,1.8,14.9,27,28,NEX-GDDP-CMIP6
+Telangana,Kamareddy,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,15.9,6.9,23.2,28,28,NEX-GDDP-CMIP6
+Telangana,Karimnagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,6.6,1.7,12.2,30,31,NEX-GDDP-CMIP6
+Telangana,Karimnagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,15.9,7.7,21.1,31,31,NEX-GDDP-CMIP6
+Telangana,Karimnagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,8.2,3,15,29,32,NEX-GDDP-CMIP6
+Telangana,Karimnagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,19.7,11.9,26.3,32,32,NEX-GDDP-CMIP6
+Telangana,Karimnagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.6,-1,13,24,28,NEX-GDDP-CMIP6
+Telangana,Karimnagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,15.4,5.9,19.9,27,28,NEX-GDDP-CMIP6
+Telangana,Khammam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.3,0.7,10.6,28,31,NEX-GDDP-CMIP6
+Telangana,Khammam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,10.6,6.7,20.2,31,31,NEX-GDDP-CMIP6
+Telangana,Khammam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.4,-0.8,13,28,32,NEX-GDDP-CMIP6
+Telangana,Khammam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,17.7,10.3,23.7,32,32,NEX-GDDP-CMIP6
+Telangana,Khammam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.3,-0.6,9.5,24,28,NEX-GDDP-CMIP6
+Telangana,Khammam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,11.3,4.9,16.6,28,28,NEX-GDDP-CMIP6
+Telangana,Komaram Bheem,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,6.1,0.4,13,28,31,NEX-GDDP-CMIP6
+Telangana,Komaram Bheem,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,14.1,5.4,18.2,31,31,NEX-GDDP-CMIP6
+Telangana,Komaram Bheem,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,7.5,1.8,12.2,29,32,NEX-GDDP-CMIP6
+Telangana,Komaram Bheem,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,18.3,10.8,24.1,32,32,NEX-GDDP-CMIP6
+Telangana,Komaram Bheem,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.7,-1.9,12.6,24,28,NEX-GDDP-CMIP6
+Telangana,Komaram Bheem,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,12.7,5.1,18.3,27,28,NEX-GDDP-CMIP6
+Telangana,Mahabubabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5.7,2.4,11.7,29,31,NEX-GDDP-CMIP6
+Telangana,Mahabubabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,14.5,8.1,22.9,31,31,NEX-GDDP-CMIP6
+Telangana,Mahabubabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,7.1,0.4,13.5,29,32,NEX-GDDP-CMIP6
+Telangana,Mahabubabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,19.7,12.6,27.2,32,32,NEX-GDDP-CMIP6
+Telangana,Mahabubabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.5,-0.3,11.3,24,28,NEX-GDDP-CMIP6
+Telangana,Mahabubabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,14,5.8,19.2,28,28,NEX-GDDP-CMIP6
+Telangana,Mahabubnagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,8.7,4.6,13.3,31,31,NEX-GDDP-CMIP6
+Telangana,Mahabubnagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,18.5,10.3,27.8,31,31,NEX-GDDP-CMIP6
+Telangana,Mahabubnagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,11.6,3.7,16.7,30,32,NEX-GDDP-CMIP6
+Telangana,Mahabubnagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,25.3,17.8,34.1,32,32,NEX-GDDP-CMIP6
+Telangana,Mahabubnagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,7.8,2.9,16.4,27,28,NEX-GDDP-CMIP6
+Telangana,Mahabubnagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,17.4,9.6,24.2,28,28,NEX-GDDP-CMIP6
+Telangana,Mancherial,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,6.1,0,13,28,31,NEX-GDDP-CMIP6
+Telangana,Mancherial,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,14.9,6.2,18.8,31,31,NEX-GDDP-CMIP6
+Telangana,Mancherial,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,7.2,1.5,12.8,29,32,NEX-GDDP-CMIP6
+Telangana,Mancherial,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,18.4,10.8,24,32,32,NEX-GDDP-CMIP6
+Telangana,Mancherial,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.3,-1.7,11.8,24,28,NEX-GDDP-CMIP6
+Telangana,Mancherial,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,12.6,5,18.4,27,28,NEX-GDDP-CMIP6
+Telangana,Medak,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,7.5,4,13,31,31,NEX-GDDP-CMIP6
+Telangana,Medak,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,17.1,8.3,25.3,30,31,NEX-GDDP-CMIP6
+Telangana,Medak,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,11,3.4,15.6,29,32,NEX-GDDP-CMIP6
+Telangana,Medak,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,23,13.7,30.2,32,32,NEX-GDDP-CMIP6
+Telangana,Medak,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,7.7,1.8,14.9,27,28,NEX-GDDP-CMIP6
+Telangana,Medak,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,16.5,7.9,24.6,28,28,NEX-GDDP-CMIP6
+Telangana,Medchal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,7.8,3.6,12,31,31,NEX-GDDP-CMIP6
+Telangana,Medchal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,15.7,9.2,26.1,30,31,NEX-GDDP-CMIP6
+Telangana,Medchal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,9.1,2.6,16.5,30,32,NEX-GDDP-CMIP6
+Telangana,Medchal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,22,13.9,31.1,32,32,NEX-GDDP-CMIP6
+Telangana,Medchal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.1,1.9,14.6,26,28,NEX-GDDP-CMIP6
+Telangana,Medchal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,14.7,7.8,23.1,28,28,NEX-GDDP-CMIP6
+Telangana,Mulugu,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5.8,2,12.6,30,31,NEX-GDDP-CMIP6
+Telangana,Mulugu,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,15.3,6.4,22.1,31,31,NEX-GDDP-CMIP6
+Telangana,Mulugu,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,7.8,1.4,13.9,29,32,NEX-GDDP-CMIP6
+Telangana,Mulugu,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,19.9,13.6,27.5,32,32,NEX-GDDP-CMIP6
+Telangana,Mulugu,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.4,-0.5,11.1,24,28,NEX-GDDP-CMIP6
+Telangana,Mulugu,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,14.8,5.9,18.7,28,28,NEX-GDDP-CMIP6
+Telangana,Nagarkurnool,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,6.7,3.2,11.3,31,31,NEX-GDDP-CMIP6
+Telangana,Nagarkurnool,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,16.3,9,26.4,31,31,NEX-GDDP-CMIP6
+Telangana,Nagarkurnool,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,9.2,2.2,15.3,30,32,NEX-GDDP-CMIP6
+Telangana,Nagarkurnool,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,21.8,14.6,31.4,32,32,NEX-GDDP-CMIP6
+Telangana,Nagarkurnool,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.9,1.8,14.2,27,28,NEX-GDDP-CMIP6
+Telangana,Nagarkurnool,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,14.2,7.7,21.7,28,28,NEX-GDDP-CMIP6
+Telangana,Nalgonda,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,6.7,2.1,12,30,31,NEX-GDDP-CMIP6
+Telangana,Nalgonda,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,15.5,8.4,24.2,31,31,NEX-GDDP-CMIP6
+Telangana,Nalgonda,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,8.6,1.9,14.5,30,32,NEX-GDDP-CMIP6
+Telangana,Nalgonda,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,20.7,13,29.4,32,32,NEX-GDDP-CMIP6
+Telangana,Nalgonda,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.2,0.3,12.6,26,28,NEX-GDDP-CMIP6
+Telangana,Nalgonda,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,14.6,7.5,21,28,28,NEX-GDDP-CMIP6
+Telangana,Narayanpet,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,9.7,5.2,14.9,31,31,NEX-GDDP-CMIP6
+Telangana,Narayanpet,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,19.5,9.6,29.3,30,31,NEX-GDDP-CMIP6
+Telangana,Narayanpet,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,12.3,4.2,17.7,30,32,NEX-GDDP-CMIP6
+Telangana,Narayanpet,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,26.8,16.9,33.9,32,32,NEX-GDDP-CMIP6
+Telangana,Narayanpet,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,8.8,3.4,16.7,27,28,NEX-GDDP-CMIP6
+Telangana,Narayanpet,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,17.8,10.9,25,28,28,NEX-GDDP-CMIP6
+Telangana,Nirmal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,6.9,1.8,12.3,29,31,NEX-GDDP-CMIP6
+Telangana,Nirmal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,14.1,4.1,19.8,31,31,NEX-GDDP-CMIP6
+Telangana,Nirmal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,8.5,1.2,13.9,29,32,NEX-GDDP-CMIP6
+Telangana,Nirmal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,19.1,10.9,25.2,32,32,NEX-GDDP-CMIP6
+Telangana,Nirmal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.6,0.4,14.1,25,28,NEX-GDDP-CMIP6
+Telangana,Nirmal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,13.7,5.3,19.3,27,28,NEX-GDDP-CMIP6
+Telangana,Nizamabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,7.3,2.7,12.5,30,31,NEX-GDDP-CMIP6
+Telangana,Nizamabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,15.4,5.1,21.4,30,31,NEX-GDDP-CMIP6
+Telangana,Nizamabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,9.4,1.7,15.8,29,32,NEX-GDDP-CMIP6
+Telangana,Nizamabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,20.9,11.3,27.4,32,32,NEX-GDDP-CMIP6
+Telangana,Nizamabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.3,0.6,14.5,25,28,NEX-GDDP-CMIP6
+Telangana,Nizamabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,14.8,5.5,20.5,27,28,NEX-GDDP-CMIP6
+Telangana,Peddapalli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,6.2,0.5,12.3,30,31,NEX-GDDP-CMIP6
+Telangana,Peddapalli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,16,7,19.7,31,31,NEX-GDDP-CMIP6
+Telangana,Peddapalli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,7.8,2.4,13.4,29,32,NEX-GDDP-CMIP6
+Telangana,Peddapalli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,19,10.9,25.3,32,32,NEX-GDDP-CMIP6
+Telangana,Peddapalli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.5,-1.5,12,24,28,NEX-GDDP-CMIP6
+Telangana,Peddapalli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,13.9,5.3,19.1,27,28,NEX-GDDP-CMIP6
+Telangana,Rajanna Sircilla,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,6.6,2.6,12.5,31,31,NEX-GDDP-CMIP6
+Telangana,Rajanna Sircilla,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,15.8,6.7,22.4,31,31,NEX-GDDP-CMIP6
+Telangana,Rajanna Sircilla,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,9.3,2.7,15.6,29,32,NEX-GDDP-CMIP6
+Telangana,Rajanna Sircilla,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,20.9,12.8,27.7,32,32,NEX-GDDP-CMIP6
+Telangana,Rajanna Sircilla,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.3,-0.2,13.9,24,28,NEX-GDDP-CMIP6
+Telangana,Rajanna Sircilla,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,15.6,6,21.8,27,28,NEX-GDDP-CMIP6
+Telangana,Rangareddy,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,7.8,3.5,11.7,31,31,NEX-GDDP-CMIP6
+Telangana,Rangareddy,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,15.4,9.2,26.3,31,31,NEX-GDDP-CMIP6
+Telangana,Rangareddy,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,9.4,2.5,16.1,30,32,NEX-GDDP-CMIP6
+Telangana,Rangareddy,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,22.4,14.7,32.3,32,32,NEX-GDDP-CMIP6
+Telangana,Rangareddy,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.1,2.4,14.9,27,28,NEX-GDDP-CMIP6
+Telangana,Rangareddy,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,14.5,7.8,22.6,28,28,NEX-GDDP-CMIP6
+Telangana,Sangareddy,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,8.9,5,13.1,31,31,NEX-GDDP-CMIP6
+Telangana,Sangareddy,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,18.5,9.1,25.7,30,31,NEX-GDDP-CMIP6
+Telangana,Sangareddy,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,11.2,3.4,16.8,29,32,NEX-GDDP-CMIP6
+Telangana,Sangareddy,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,24.5,14.7,32.4,32,32,NEX-GDDP-CMIP6
+Telangana,Sangareddy,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,7.6,3.1,15.6,27,28,NEX-GDDP-CMIP6
+Telangana,Sangareddy,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,16.7,8.7,24.9,28,28,NEX-GDDP-CMIP6
+Telangana,Siddipet,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,6.9,3.2,12.4,31,31,NEX-GDDP-CMIP6
+Telangana,Siddipet,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,16.1,8.5,23.8,30,31,NEX-GDDP-CMIP6
+Telangana,Siddipet,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,10,3.2,14.7,29,32,NEX-GDDP-CMIP6
+Telangana,Siddipet,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,21.4,13.3,28.7,32,32,NEX-GDDP-CMIP6
+Telangana,Siddipet,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.8,0.6,13.5,26,28,NEX-GDDP-CMIP6
+Telangana,Siddipet,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,15.9,7.3,22.5,28,28,NEX-GDDP-CMIP6
+Telangana,Suryapet,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,6.1,1.9,11.6,29,31,NEX-GDDP-CMIP6
+Telangana,Suryapet,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,14,8.3,23,31,31,NEX-GDDP-CMIP6
+Telangana,Suryapet,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6.4,0.7,13.4,29,32,NEX-GDDP-CMIP6
+Telangana,Suryapet,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,19.4,11.4,27.7,32,32,NEX-GDDP-CMIP6
+Telangana,Suryapet,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.2,0.1,10.9,25,28,NEX-GDDP-CMIP6
+Telangana,Suryapet,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,13.1,6.6,18.7,28,28,NEX-GDDP-CMIP6
+Telangana,Vikarabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,9.4,4.5,12.9,31,31,NEX-GDDP-CMIP6
+Telangana,Vikarabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,18.9,10.3,27.2,30,31,NEX-GDDP-CMIP6
+Telangana,Vikarabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,12,3.8,17.2,30,32,NEX-GDDP-CMIP6
+Telangana,Vikarabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,25.5,16.5,34.5,32,32,NEX-GDDP-CMIP6
+Telangana,Vikarabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,7.7,3.3,16.2,27,28,NEX-GDDP-CMIP6
+Telangana,Vikarabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,17.2,10,25.1,28,28,NEX-GDDP-CMIP6
+Telangana,Wanaparthy,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,9,4,14.9,31,31,NEX-GDDP-CMIP6
+Telangana,Wanaparthy,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,18.1,9.5,28.3,31,31,NEX-GDDP-CMIP6
+Telangana,Wanaparthy,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,11.3,4.3,17.1,30,32,NEX-GDDP-CMIP6
+Telangana,Wanaparthy,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,25.2,17.2,32.7,32,32,NEX-GDDP-CMIP6
+Telangana,Wanaparthy,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,7.7,2.6,16.1,27,28,NEX-GDDP-CMIP6
+Telangana,Wanaparthy,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,17.4,9.4,24.2,28,28,NEX-GDDP-CMIP6
+Telangana,Warangal (R),district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5.6,1.8,11.7,31,31,NEX-GDDP-CMIP6
+Telangana,Warangal (R),district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,15.4,7.6,22.6,31,31,NEX-GDDP-CMIP6
+Telangana,Warangal (R),district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,8.3,1.6,13.8,29,32,NEX-GDDP-CMIP6
+Telangana,Warangal (R),district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,20.1,13.4,27.6,32,32,NEX-GDDP-CMIP6
+Telangana,Warangal (R),district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.6,-0.2,11.1,24,28,NEX-GDDP-CMIP6
+Telangana,Warangal (R),district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,15.4,5.8,19.2,28,28,NEX-GDDP-CMIP6
+Telangana,Warangal (U),district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5.8,2.4,11.9,31,31,NEX-GDDP-CMIP6
+Telangana,Warangal (U),district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,15.7,7.6,22.8,31,31,NEX-GDDP-CMIP6
+Telangana,Warangal (U),district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,8.5,2.3,14.3,29,32,NEX-GDDP-CMIP6
+Telangana,Warangal (U),district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,20.3,13.2,27.8,32,32,NEX-GDDP-CMIP6
+Telangana,Warangal (U),district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.8,0.1,11.8,25,28,NEX-GDDP-CMIP6
+Telangana,Warangal (U),district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,15.7,6.3,20,28,28,NEX-GDDP-CMIP6
+Telangana,Yadadri Bhongiri,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,6.7,3.3,12.7,31,31,NEX-GDDP-CMIP6
+Telangana,Yadadri Bhongiri,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,16.2,9.4,24.6,30,31,NEX-GDDP-CMIP6
+Telangana,Yadadri Bhongiri,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,9.1,2.8,14.9,30,32,NEX-GDDP-CMIP6
+Telangana,Yadadri Bhongiri,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,21,14,29.2,32,32,NEX-GDDP-CMIP6
+Telangana,Yadadri Bhongiri,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.2,0.4,13.1,26,28,NEX-GDDP-CMIP6
+Telangana,Yadadri Bhongiri,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,15.4,7.6,22.2,28,28,NEX-GDDP-CMIP6
+Telangana,Adilabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,10.9,5,21.4,30,31,NEX-GDDP-CMIP6
+Telangana,Adilabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,22.5,13.6,51.5,31,31,NEX-GDDP-CMIP6
+Telangana,Adilabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,13.7,5.5,27.4,31,32,NEX-GDDP-CMIP6
+Telangana,Adilabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,34.9,23.8,79.9,32,32,NEX-GDDP-CMIP6
+Telangana,Adilabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,11,5.7,19.3,28,28,NEX-GDDP-CMIP6
+Telangana,Adilabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,24.3,14.9,32.5,28,28,NEX-GDDP-CMIP6
+Telangana,Bhadradri,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,20.7,8.6,41.6,31,31,NEX-GDDP-CMIP6
+Telangana,Bhadradri,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,52.1,31.3,84.3,31,31,NEX-GDDP-CMIP6
+Telangana,Bhadradri,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,25.1,16.3,46.6,32,32,NEX-GDDP-CMIP6
+Telangana,Bhadradri,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,73.7,56.9,120.5,32,32,NEX-GDDP-CMIP6
+Telangana,Bhadradri,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,24.5,8.4,34.8,28,28,NEX-GDDP-CMIP6
+Telangana,Bhadradri,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,54,27,69.1,28,28,NEX-GDDP-CMIP6
+Telangana,Hydrabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,13.7,6.6,20.1,31,31,NEX-GDDP-CMIP6
+Telangana,Hydrabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,25.4,16.2,42.7,31,31,NEX-GDDP-CMIP6
+Telangana,Hydrabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,14.7,5.1,25.5,31,32,NEX-GDDP-CMIP6
+Telangana,Hydrabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,36.9,25.9,63.2,32,32,NEX-GDDP-CMIP6
+Telangana,Hydrabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,13,5.1,21.1,28,28,NEX-GDDP-CMIP6
+Telangana,Hydrabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,25,17.2,33.7,28,28,NEX-GDDP-CMIP6
+Telangana,Jagtial,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,13.3,6,32.1,31,31,NEX-GDDP-CMIP6
+Telangana,Jagtial,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,30.2,18.7,60.3,31,31,NEX-GDDP-CMIP6
+Telangana,Jagtial,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,16.8,8.4,34.5,32,32,NEX-GDDP-CMIP6
+Telangana,Jagtial,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,46.4,31.1,105.6,32,32,NEX-GDDP-CMIP6
+Telangana,Jagtial,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,14.4,6.4,22.3,28,28,NEX-GDDP-CMIP6
+Telangana,Jagtial,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,29.8,21.3,40.4,28,28,NEX-GDDP-CMIP6
+Telangana,Jangaon,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,15.8,7.2,33.4,31,31,NEX-GDDP-CMIP6
+Telangana,Jangaon,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,32.7,21.8,63,31,31,NEX-GDDP-CMIP6
+Telangana,Jangaon,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,18.1,10.2,30.7,32,32,NEX-GDDP-CMIP6
+Telangana,Jangaon,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,48.7,33.4,103.1,32,32,NEX-GDDP-CMIP6
+Telangana,Jangaon,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,15,8.2,22.6,28,28,NEX-GDDP-CMIP6
+Telangana,Jangaon,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,34.3,22.1,43.2,28,28,NEX-GDDP-CMIP6
+Telangana,Jayashankar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,20.6,7.8,44.1,31,31,NEX-GDDP-CMIP6
+Telangana,Jayashankar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,51.8,28.5,77.7,31,31,NEX-GDDP-CMIP6
+Telangana,Jayashankar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,22.4,12.8,51.9,32,32,NEX-GDDP-CMIP6
+Telangana,Jayashankar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,75.3,50.2,120.2,32,32,NEX-GDDP-CMIP6
+Telangana,Jayashankar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,25.2,7.8,34.5,28,28,NEX-GDDP-CMIP6
+Telangana,Jayashankar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,54,27,67.8,28,28,NEX-GDDP-CMIP6
+Telangana,Jogulamba,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,15.8,5.9,22.4,30,31,NEX-GDDP-CMIP6
+Telangana,Jogulamba,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,31.6,22.8,52.3,31,31,NEX-GDDP-CMIP6
+Telangana,Jogulamba,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,19.2,9.1,27,32,32,NEX-GDDP-CMIP6
+Telangana,Jogulamba,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,45.9,29.5,93.1,32,32,NEX-GDDP-CMIP6
+Telangana,Jogulamba,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,15.4,7.4,24.1,28,28,NEX-GDDP-CMIP6
+Telangana,Jogulamba,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,30,19.5,40.1,28,28,NEX-GDDP-CMIP6
+Telangana,Kamareddy,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,12.2,6.6,22.6,31,31,NEX-GDDP-CMIP6
+Telangana,Kamareddy,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,25.9,16.3,46,31,31,NEX-GDDP-CMIP6
+Telangana,Kamareddy,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,15.5,6.1,27.7,32,32,NEX-GDDP-CMIP6
+Telangana,Kamareddy,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,36.3,24.1,70.4,32,32,NEX-GDDP-CMIP6
+Telangana,Kamareddy,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,13.5,5.5,19.9,28,28,NEX-GDDP-CMIP6
+Telangana,Kamareddy,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,26.5,16.3,33.7,28,28,NEX-GDDP-CMIP6
+Telangana,Karimnagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,15.1,7.8,39.7,31,31,NEX-GDDP-CMIP6
+Telangana,Karimnagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,35.5,19.6,67.1,31,31,NEX-GDDP-CMIP6
+Telangana,Karimnagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,17.6,9.6,37.4,32,32,NEX-GDDP-CMIP6
+Telangana,Karimnagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,52.2,33.3,110.8,32,32,NEX-GDDP-CMIP6
+Telangana,Karimnagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,16.2,6.9,25,28,28,NEX-GDDP-CMIP6
+Telangana,Karimnagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,36.9,23.4,46.1,28,28,NEX-GDDP-CMIP6
+Telangana,Khammam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,28.1,11.7,51.4,31,31,NEX-GDDP-CMIP6
+Telangana,Khammam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,58.7,38.2,96,31,31,NEX-GDDP-CMIP6
+Telangana,Khammam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,30.9,18.4,59.6,32,32,NEX-GDDP-CMIP6
+Telangana,Khammam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,88.8,63.9,125.8,32,32,NEX-GDDP-CMIP6
+Telangana,Khammam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,29.7,9.8,43,28,28,NEX-GDDP-CMIP6
+Telangana,Khammam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,65.2,30.9,78,28,28,NEX-GDDP-CMIP6
+Telangana,Komaram Bheem,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,14.1,6,36.4,31,31,NEX-GDDP-CMIP6
+Telangana,Komaram Bheem,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,33.6,19.5,61,31,31,NEX-GDDP-CMIP6
+Telangana,Komaram Bheem,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,17.4,8.6,34.3,32,32,NEX-GDDP-CMIP6
+Telangana,Komaram Bheem,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,48.8,34.3,101.4,32,32,NEX-GDDP-CMIP6
+Telangana,Komaram Bheem,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,15.2,6.9,24.4,28,28,NEX-GDDP-CMIP6
+Telangana,Komaram Bheem,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,32.7,20.7,44.1,28,28,NEX-GDDP-CMIP6
+Telangana,Mahabubabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,21.3,6.6,39.6,31,31,NEX-GDDP-CMIP6
+Telangana,Mahabubabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,47.4,27.5,82.5,31,31,NEX-GDDP-CMIP6
+Telangana,Mahabubabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,21.5,13.6,46.2,32,32,NEX-GDDP-CMIP6
+Telangana,Mahabubabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,67.8,44.6,116,32,32,NEX-GDDP-CMIP6
+Telangana,Mahabubabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,21.3,9.6,29.2,28,28,NEX-GDDP-CMIP6
+Telangana,Mahabubabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,50.5,25.6,62.7,28,28,NEX-GDDP-CMIP6
+Telangana,Mahabubnagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,15.2,6.7,23.2,30,31,NEX-GDDP-CMIP6
+Telangana,Mahabubnagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,26.8,18.1,41.2,31,31,NEX-GDDP-CMIP6
+Telangana,Mahabubnagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,17.2,7.7,28.1,32,32,NEX-GDDP-CMIP6
+Telangana,Mahabubnagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,39.4,28.3,64,32,32,NEX-GDDP-CMIP6
+Telangana,Mahabubnagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,14.5,6,23.3,28,28,NEX-GDDP-CMIP6
+Telangana,Mahabubnagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,28.9,18.1,36.3,28,28,NEX-GDDP-CMIP6
+Telangana,Mancherial,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,15.6,7,43.4,31,31,NEX-GDDP-CMIP6
+Telangana,Mancherial,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,39.4,22.5,69.2,31,31,NEX-GDDP-CMIP6
+Telangana,Mancherial,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,18.5,9.5,42.5,32,32,NEX-GDDP-CMIP6
+Telangana,Mancherial,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,60.3,42.2,112.1,32,32,NEX-GDDP-CMIP6
+Telangana,Mancherial,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,18,6.5,26.6,28,28,NEX-GDDP-CMIP6
+Telangana,Mancherial,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,41.1,22.8,53.1,28,28,NEX-GDDP-CMIP6
+Telangana,Medak,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,13.3,6.3,22.2,31,31,NEX-GDDP-CMIP6
+Telangana,Medak,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,24.9,16,42.7,31,31,NEX-GDDP-CMIP6
+Telangana,Medak,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,15.6,6.2,27.5,31,32,NEX-GDDP-CMIP6
+Telangana,Medak,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,36.4,25.9,63.2,32,32,NEX-GDDP-CMIP6
+Telangana,Medak,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,12.7,5.3,20.8,28,28,NEX-GDDP-CMIP6
+Telangana,Medak,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,26.4,17.6,34.3,28,28,NEX-GDDP-CMIP6
+Telangana,Medchal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,13.8,5.8,21.9,31,31,NEX-GDDP-CMIP6
+Telangana,Medchal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,24.4,16.5,42,31,31,NEX-GDDP-CMIP6
+Telangana,Medchal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,14.1,6,25.8,31,32,NEX-GDDP-CMIP6
+Telangana,Medchal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,35.4,25,58.5,32,32,NEX-GDDP-CMIP6
+Telangana,Medchal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,12.2,5.2,20.6,28,28,NEX-GDDP-CMIP6
+Telangana,Medchal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,24.2,16.8,33.4,28,28,NEX-GDDP-CMIP6
+Telangana,Mulugu,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,21.9,8.7,42.5,31,31,NEX-GDDP-CMIP6
+Telangana,Mulugu,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,52.3,29.7,79,31,31,NEX-GDDP-CMIP6
+Telangana,Mulugu,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,22.6,14.1,49.6,32,32,NEX-GDDP-CMIP6
+Telangana,Mulugu,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,74.3,50.4,121,32,32,NEX-GDDP-CMIP6
+Telangana,Mulugu,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,25.3,7.3,34.4,28,28,NEX-GDDP-CMIP6
+Telangana,Mulugu,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,53.7,28.7,66,28,28,NEX-GDDP-CMIP6
+Telangana,Nagarkurnool,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,13.6,6.8,24.9,30,31,NEX-GDDP-CMIP6
+Telangana,Nagarkurnool,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,27.1,19.4,47.9,31,31,NEX-GDDP-CMIP6
+Telangana,Nagarkurnool,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,16.7,7.3,25.8,32,32,NEX-GDDP-CMIP6
+Telangana,Nagarkurnool,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,40.8,27.9,74,32,32,NEX-GDDP-CMIP6
+Telangana,Nagarkurnool,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,13.2,6.1,21,28,28,NEX-GDDP-CMIP6
+Telangana,Nagarkurnool,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,28,18.3,33.7,28,28,NEX-GDDP-CMIP6
+Telangana,Nalgonda,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,20.3,8.3,37.9,31,31,NEX-GDDP-CMIP6
+Telangana,Nalgonda,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,45,26.7,74.1,31,31,NEX-GDDP-CMIP6
+Telangana,Nalgonda,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,22.1,12.6,42.7,32,32,NEX-GDDP-CMIP6
+Telangana,Nalgonda,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,66.5,42.4,114.1,32,32,NEX-GDDP-CMIP6
+Telangana,Nalgonda,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,23.6,7.4,29.3,28,28,NEX-GDDP-CMIP6
+Telangana,Nalgonda,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,47.2,21.7,58.8,28,28,NEX-GDDP-CMIP6
+Telangana,Narayanpet,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,15,6.3,24.5,30,31,NEX-GDDP-CMIP6
+Telangana,Narayanpet,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,29,20.9,43.2,31,31,NEX-GDDP-CMIP6
+Telangana,Narayanpet,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,18.4,8.1,30.1,32,32,NEX-GDDP-CMIP6
+Telangana,Narayanpet,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,41.8,28.7,67.4,32,32,NEX-GDDP-CMIP6
+Telangana,Narayanpet,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,15.2,6.1,24.3,28,28,NEX-GDDP-CMIP6
+Telangana,Narayanpet,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,30.3,18.7,38.7,28,28,NEX-GDDP-CMIP6
+Telangana,Nirmal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,12.1,6.7,23.5,30,31,NEX-GDDP-CMIP6
+Telangana,Nirmal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,25.7,15.9,52.4,31,31,NEX-GDDP-CMIP6
+Telangana,Nirmal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,14.6,6,30.3,32,32,NEX-GDDP-CMIP6
+Telangana,Nirmal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,39.2,26.1,91.8,32,32,NEX-GDDP-CMIP6
+Telangana,Nirmal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,13.5,6.7,20.5,28,28,NEX-GDDP-CMIP6
+Telangana,Nirmal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,26.4,17,36.1,28,28,NEX-GDDP-CMIP6
+Telangana,Nizamabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,12.6,6.8,20.8,31,31,NEX-GDDP-CMIP6
+Telangana,Nizamabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,25.7,16,50,31,31,NEX-GDDP-CMIP6
+Telangana,Nizamabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,15.6,6,26.6,32,32,NEX-GDDP-CMIP6
+Telangana,Nizamabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,37.5,23.5,80.2,32,32,NEX-GDDP-CMIP6
+Telangana,Nizamabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,13.5,5.9,19.5,28,28,NEX-GDDP-CMIP6
+Telangana,Nizamabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,25.8,15.3,33.2,28,28,NEX-GDDP-CMIP6
+Telangana,Peddapalli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,16.2,7.8,43.2,31,31,NEX-GDDP-CMIP6
+Telangana,Peddapalli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,39.2,20.7,71.2,31,31,NEX-GDDP-CMIP6
+Telangana,Peddapalli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,18.5,9.3,43.5,32,32,NEX-GDDP-CMIP6
+Telangana,Peddapalli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,60.4,37.8,114.8,32,32,NEX-GDDP-CMIP6
+Telangana,Peddapalli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,18.7,6.9,26.6,28,28,NEX-GDDP-CMIP6
+Telangana,Peddapalli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,41.4,22.8,53.1,28,28,NEX-GDDP-CMIP6
+Telangana,Rajanna Sircilla,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,13.1,5.8,21.3,31,31,NEX-GDDP-CMIP6
+Telangana,Rajanna Sircilla,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,26.6,15.6,52.2,31,31,NEX-GDDP-CMIP6
+Telangana,Rajanna Sircilla,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,16.4,6.8,30.2,32,32,NEX-GDDP-CMIP6
+Telangana,Rajanna Sircilla,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,38.8,26,87.9,32,32,NEX-GDDP-CMIP6
+Telangana,Rajanna Sircilla,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,13.5,5.6,20.6,28,28,NEX-GDDP-CMIP6
+Telangana,Rajanna Sircilla,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,27.5,18.1,33.1,28,28,NEX-GDDP-CMIP6
+Telangana,Rangareddy,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,14,7,21.7,31,31,NEX-GDDP-CMIP6
+Telangana,Rangareddy,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,25.5,17.1,41.5,31,31,NEX-GDDP-CMIP6
+Telangana,Rangareddy,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,15,6.5,26.4,32,32,NEX-GDDP-CMIP6
+Telangana,Rangareddy,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,36.3,26,58.8,32,32,NEX-GDDP-CMIP6
+Telangana,Rangareddy,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,12.9,5.3,21.6,28,28,NEX-GDDP-CMIP6
+Telangana,Rangareddy,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,25.2,17.8,33.8,28,28,NEX-GDDP-CMIP6
+Telangana,Sangareddy,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,13.6,6.9,23.3,31,31,NEX-GDDP-CMIP6
+Telangana,Sangareddy,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,26.1,16.7,45.5,31,31,NEX-GDDP-CMIP6
+Telangana,Sangareddy,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,15.3,7.3,27.3,32,32,NEX-GDDP-CMIP6
+Telangana,Sangareddy,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,37.5,24.7,57.8,32,32,NEX-GDDP-CMIP6
+Telangana,Sangareddy,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,13.5,5.4,21.8,28,28,NEX-GDDP-CMIP6
+Telangana,Sangareddy,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,26.9,16.3,35.7,28,28,NEX-GDDP-CMIP6
+Telangana,Siddipet,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,12.6,6.2,20.6,31,31,NEX-GDDP-CMIP6
+Telangana,Siddipet,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,25.5,16.5,48.6,31,31,NEX-GDDP-CMIP6
+Telangana,Siddipet,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,16.6,6.5,25.7,32,32,NEX-GDDP-CMIP6
+Telangana,Siddipet,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,39.2,26.6,74,32,32,NEX-GDDP-CMIP6
+Telangana,Siddipet,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,13.1,5.9,20.3,28,28,NEX-GDDP-CMIP6
+Telangana,Siddipet,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,26.1,17.7,33.4,28,28,NEX-GDDP-CMIP6
+Telangana,Suryapet,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,26.5,9.9,46.3,31,31,NEX-GDDP-CMIP6
+Telangana,Suryapet,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,58.6,32,88.2,31,31,NEX-GDDP-CMIP6
+Telangana,Suryapet,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,26.8,16.3,55.3,32,32,NEX-GDDP-CMIP6
+Telangana,Suryapet,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,81.1,50.6,121,32,32,NEX-GDDP-CMIP6
+Telangana,Suryapet,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,29.2,9.6,39.1,28,28,NEX-GDDP-CMIP6
+Telangana,Suryapet,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,59.9,26.6,70.4,28,28,NEX-GDDP-CMIP6
+Telangana,Vikarabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,14.3,6.5,24.9,30,31,NEX-GDDP-CMIP6
+Telangana,Vikarabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,26.5,17.1,46.3,31,31,NEX-GDDP-CMIP6
+Telangana,Vikarabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,16,7.9,29.1,32,32,NEX-GDDP-CMIP6
+Telangana,Vikarabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,38.3,27,59.4,32,32,NEX-GDDP-CMIP6
+Telangana,Vikarabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,14.4,5.4,22.5,28,28,NEX-GDDP-CMIP6
+Telangana,Vikarabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,28.2,17.8,37.8,28,28,NEX-GDDP-CMIP6
+Telangana,Wanaparthy,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,15.3,6.6,22.2,30,31,NEX-GDDP-CMIP6
+Telangana,Wanaparthy,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,29.9,22.2,51.3,31,31,NEX-GDDP-CMIP6
+Telangana,Wanaparthy,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,18.7,8.4,25.3,32,32,NEX-GDDP-CMIP6
+Telangana,Wanaparthy,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,43.4,29.7,89.9,32,32,NEX-GDDP-CMIP6
+Telangana,Wanaparthy,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,14.7,7.1,22.8,28,28,NEX-GDDP-CMIP6
+Telangana,Wanaparthy,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,29.6,18.6,37.4,28,28,NEX-GDDP-CMIP6
+Telangana,Warangal (R),district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,18.5,7.2,37.4,31,31,NEX-GDDP-CMIP6
+Telangana,Warangal (R),district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,44.6,24.6,72.7,31,31,NEX-GDDP-CMIP6
+Telangana,Warangal (R),district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,19.1,12.6,41.8,32,32,NEX-GDDP-CMIP6
+Telangana,Warangal (R),district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,62.4,39.5,114.4,32,32,NEX-GDDP-CMIP6
+Telangana,Warangal (R),district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,19.6,8.5,28.9,28,28,NEX-GDDP-CMIP6
+Telangana,Warangal (R),district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,44.4,25.4,58.5,28,28,NEX-GDDP-CMIP6
+Telangana,Warangal (U),district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,16.9,7.5,37.4,31,31,NEX-GDDP-CMIP6
+Telangana,Warangal (U),district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,38.2,22.5,69.4,31,31,NEX-GDDP-CMIP6
+Telangana,Warangal (U),district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,18.4,11.5,37,32,32,NEX-GDDP-CMIP6
+Telangana,Warangal (U),district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,56.2,36.2,110.3,32,32,NEX-GDDP-CMIP6
+Telangana,Warangal (U),district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,17.4,8,25.8,28,28,NEX-GDDP-CMIP6
+Telangana,Warangal (U),district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,39.2,24.4,51.5,28,28,NEX-GDDP-CMIP6
+Telangana,Yadadri Bhongiri,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,15,8,26.6,31,31,NEX-GDDP-CMIP6
+Telangana,Yadadri Bhongiri,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,29.9,20.3,59.3,31,31,NEX-GDDP-CMIP6
+Telangana,Yadadri Bhongiri,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,17.2,8.9,29.5,32,32,NEX-GDDP-CMIP6
+Telangana,Yadadri Bhongiri,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,45.5,33.4,92.6,32,32,NEX-GDDP-CMIP6
+Telangana,Yadadri Bhongiri,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,14.4,7,22,28,28,NEX-GDDP-CMIP6
+Telangana,Yadadri Bhongiri,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,30.7,20.7,38.3,28,28,NEX-GDDP-CMIP6
 Telangana,Adilabad,district,Nights above 30 °C,observed average a year,1991-2020,area,6.05,,,,,NOAA CPC Global Unified Temperature
 Telangana,Adilabad,district,Nights above 30 °C,observed average a year,1991-2020,people,6.45,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Telangana,Adilabad,district,Nights above 30 °C,observed average a year,2016-2025,area,5.01,,,,,NOAA CPC Global Unified Temperature
@@ -395,6 +791,204 @@ Telangana,Yadadri Bhongiri,district,Nights above 30 °C,observed average a year,
 Telangana,Yadadri Bhongiri,district,Nights above 30 °C,observed average a year,2016-2025,people,0.61,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Telangana,Yadadri Bhongiri,district,Nights above 30 °C,observed change across the record,1981-2025,area,-2.41,,,,,NOAA CPC Global Unified Temperature
 Telangana,Yadadri Bhongiri,district,Nights above 30 °C,observed change across the record,1981-2025,people,-2.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Adilabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5.6,1.1,9.6,31,31,NEX-GDDP-CMIP6
+Telangana,Adilabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,12.7,7.2,24,31,31,NEX-GDDP-CMIP6
+Telangana,Adilabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6.3,3,10.7,32,32,NEX-GDDP-CMIP6
+Telangana,Adilabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,20.4,12.1,33.1,32,32,NEX-GDDP-CMIP6
+Telangana,Adilabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.4,2.2,10.6,28,28,NEX-GDDP-CMIP6
+Telangana,Adilabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,12.1,7.5,22.4,28,28,NEX-GDDP-CMIP6
+Telangana,Bhadradri,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.5,0.9,7.1,30,31,NEX-GDDP-CMIP6
+Telangana,Bhadradri,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,10.1,3.6,19.3,31,31,NEX-GDDP-CMIP6
+Telangana,Bhadradri,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3.7,1.5,8.6,30,32,NEX-GDDP-CMIP6
+Telangana,Bhadradri,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,16.4,6.3,28.8,32,32,NEX-GDDP-CMIP6
+Telangana,Bhadradri,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3,1.2,7.4,28,28,NEX-GDDP-CMIP6
+Telangana,Bhadradri,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,7,5,15.3,28,28,NEX-GDDP-CMIP6
+Telangana,Hydrabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.3,0,4.5,27,31,NEX-GDDP-CMIP6
+Telangana,Hydrabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,4.9,0.8,12.5,31,31,NEX-GDDP-CMIP6
+Telangana,Hydrabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.1,0.1,5.4,31,32,NEX-GDDP-CMIP6
+Telangana,Hydrabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,11.5,2.8,16.6,32,32,NEX-GDDP-CMIP6
+Telangana,Hydrabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.4,0.1,5.2,27,28,NEX-GDDP-CMIP6
+Telangana,Hydrabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,4.4,1.8,11.5,28,28,NEX-GDDP-CMIP6
+Telangana,Jagtial,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,6.6,1.9,12.4,31,31,NEX-GDDP-CMIP6
+Telangana,Jagtial,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,14.4,8.4,25.3,31,31,NEX-GDDP-CMIP6
+Telangana,Jagtial,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,8.1,3.8,13.6,31,32,NEX-GDDP-CMIP6
+Telangana,Jagtial,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,23.6,13.8,36.8,32,32,NEX-GDDP-CMIP6
+Telangana,Jagtial,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5,2.7,12.6,28,28,NEX-GDDP-CMIP6
+Telangana,Jagtial,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,14.3,9,23.4,28,28,NEX-GDDP-CMIP6
+Telangana,Jangaon,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5.3,1.1,9.6,30,31,NEX-GDDP-CMIP6
+Telangana,Jangaon,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,11,5,20.5,31,31,NEX-GDDP-CMIP6
+Telangana,Jangaon,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.6,1.6,10.3,31,32,NEX-GDDP-CMIP6
+Telangana,Jangaon,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,18.8,9.4,30.1,32,32,NEX-GDDP-CMIP6
+Telangana,Jangaon,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.8,1.7,10.4,28,28,NEX-GDDP-CMIP6
+Telangana,Jangaon,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,10.1,6.3,17.5,28,28,NEX-GDDP-CMIP6
+Telangana,Jayashankar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,7.6,2.2,15,30,31,NEX-GDDP-CMIP6
+Telangana,Jayashankar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,17.4,10.1,26.9,31,31,NEX-GDDP-CMIP6
+Telangana,Jayashankar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,9,3.8,15.8,30,32,NEX-GDDP-CMIP6
+Telangana,Jayashankar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,24,15.1,40.2,32,32,NEX-GDDP-CMIP6
+Telangana,Jayashankar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.7,1.9,13.3,27,28,NEX-GDDP-CMIP6
+Telangana,Jayashankar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,15.6,9.6,25.3,28,28,NEX-GDDP-CMIP6
+Telangana,Jogulamba,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.3,-0.1,4.4,26,31,NEX-GDDP-CMIP6
+Telangana,Jogulamba,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,6.5,0.8,13.7,31,31,NEX-GDDP-CMIP6
+Telangana,Jogulamba,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.3,0.2,5.7,31,32,NEX-GDDP-CMIP6
+Telangana,Jogulamba,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,14.4,2.9,23.4,32,32,NEX-GDDP-CMIP6
+Telangana,Jogulamba,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.5,0.2,7.1,28,28,NEX-GDDP-CMIP6
+Telangana,Jogulamba,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,4.8,1.2,14.2,28,28,NEX-GDDP-CMIP6
+Telangana,Kamareddy,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.9,0.4,6.3,30,31,NEX-GDDP-CMIP6
+Telangana,Kamareddy,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,8.2,3.9,18.2,31,31,NEX-GDDP-CMIP6
+Telangana,Kamareddy,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4,0.9,6.9,32,32,NEX-GDDP-CMIP6
+Telangana,Kamareddy,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,15.3,6.7,25.9,32,32,NEX-GDDP-CMIP6
+Telangana,Kamareddy,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.6,0.7,6.8,28,28,NEX-GDDP-CMIP6
+Telangana,Kamareddy,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,7.9,4.9,16.6,28,28,NEX-GDDP-CMIP6
+Telangana,Karimnagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,7.1,1.9,12.7,31,31,NEX-GDDP-CMIP6
+Telangana,Karimnagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13.9,7.2,24.9,31,31,NEX-GDDP-CMIP6
+Telangana,Karimnagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,7.4,3.7,13.4,30,32,NEX-GDDP-CMIP6
+Telangana,Karimnagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,22.3,13,37.3,32,32,NEX-GDDP-CMIP6
+Telangana,Karimnagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.1,2.1,12.5,28,28,NEX-GDDP-CMIP6
+Telangana,Karimnagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,14,8.7,22.4,28,28,NEX-GDDP-CMIP6
+Telangana,Khammam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.4,2.2,10.3,30,31,NEX-GDDP-CMIP6
+Telangana,Khammam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,12.7,5.1,22.4,31,31,NEX-GDDP-CMIP6
+Telangana,Khammam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.6,2.1,11.2,31,32,NEX-GDDP-CMIP6
+Telangana,Khammam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,18.9,10.5,31.9,32,32,NEX-GDDP-CMIP6
+Telangana,Khammam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.4,1.9,10.1,27,28,NEX-GDDP-CMIP6
+Telangana,Khammam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,10.1,7.1,18.2,28,28,NEX-GDDP-CMIP6
+Telangana,Komaram Bheem,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,7,1.8,12.8,31,31,NEX-GDDP-CMIP6
+Telangana,Komaram Bheem,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,15.1,9.2,25.9,31,31,NEX-GDDP-CMIP6
+Telangana,Komaram Bheem,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6.9,3.3,14,30,32,NEX-GDDP-CMIP6
+Telangana,Komaram Bheem,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,22.6,14.3,36.8,32,32,NEX-GDDP-CMIP6
+Telangana,Komaram Bheem,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5,2.5,11.4,28,28,NEX-GDDP-CMIP6
+Telangana,Komaram Bheem,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,14.2,9.3,23.5,28,28,NEX-GDDP-CMIP6
+Telangana,Mahabubabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.1,1.8,11.2,30,31,NEX-GDDP-CMIP6
+Telangana,Mahabubabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13,4.8,22.1,31,31,NEX-GDDP-CMIP6
+Telangana,Mahabubabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.9,3.1,11.7,30,32,NEX-GDDP-CMIP6
+Telangana,Mahabubabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,20,10.2,31.2,32,32,NEX-GDDP-CMIP6
+Telangana,Mahabubabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.5,1.9,10.9,27,28,NEX-GDDP-CMIP6
+Telangana,Mahabubabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,10.7,6.9,17.8,28,28,NEX-GDDP-CMIP6
+Telangana,Mahabubnagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,-0.3,3.2,25,31,NEX-GDDP-CMIP6
+Telangana,Mahabubnagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,4.7,0.4,9.7,29,31,NEX-GDDP-CMIP6
+Telangana,Mahabubnagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.3,0,4.4,31,32,NEX-GDDP-CMIP6
+Telangana,Mahabubnagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,9.8,1.8,15.4,32,32,NEX-GDDP-CMIP6
+Telangana,Mahabubnagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1,0,5,27,28,NEX-GDDP-CMIP6
+Telangana,Mahabubnagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,3.1,0.7,12.3,28,28,NEX-GDDP-CMIP6
+Telangana,Mancherial,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,7.9,2.4,14.8,31,31,NEX-GDDP-CMIP6
+Telangana,Mancherial,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,16.4,10.4,26.7,31,31,NEX-GDDP-CMIP6
+Telangana,Mancherial,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,8.3,4,15.4,30,32,NEX-GDDP-CMIP6
+Telangana,Mancherial,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,25.1,16.1,40,32,32,NEX-GDDP-CMIP6
+Telangana,Mancherial,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.4,2.2,13.2,28,28,NEX-GDDP-CMIP6
+Telangana,Mancherial,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,15.6,9.6,25.1,28,28,NEX-GDDP-CMIP6
+Telangana,Medak,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.8,0.1,4.8,28,31,NEX-GDDP-CMIP6
+Telangana,Medak,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,6.1,2,15.4,31,31,NEX-GDDP-CMIP6
+Telangana,Medak,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.3,0.5,5.8,32,32,NEX-GDDP-CMIP6
+Telangana,Medak,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,12.7,4.7,20.7,32,32,NEX-GDDP-CMIP6
+Telangana,Medak,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.7,0.4,5.5,28,28,NEX-GDDP-CMIP6
+Telangana,Medak,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,5.8,3.2,13.8,28,28,NEX-GDDP-CMIP6
+Telangana,Medchal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.1,0,3.6,27,31,NEX-GDDP-CMIP6
+Telangana,Medchal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,4.2,0.8,11.3,31,31,NEX-GDDP-CMIP6
+Telangana,Medchal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.8,0.1,4.8,31,32,NEX-GDDP-CMIP6
+Telangana,Medchal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,9.9,2.2,15,32,32,NEX-GDDP-CMIP6
+Telangana,Medchal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.1,0.1,4.5,27,28,NEX-GDDP-CMIP6
+Telangana,Medchal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,3.7,1.3,9.8,28,28,NEX-GDDP-CMIP6
+Telangana,Mulugu,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5.9,1.7,13.3,30,31,NEX-GDDP-CMIP6
+Telangana,Mulugu,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,15,7.6,24.7,31,31,NEX-GDDP-CMIP6
+Telangana,Mulugu,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,7.4,3.1,12.8,30,32,NEX-GDDP-CMIP6
+Telangana,Mulugu,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,22.5,12.3,34.1,32,32,NEX-GDDP-CMIP6
+Telangana,Mulugu,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.5,2.1,11.8,27,28,NEX-GDDP-CMIP6
+Telangana,Mulugu,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,12.7,7.5,21.3,28,28,NEX-GDDP-CMIP6
+Telangana,Nagarkurnool,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.9,-0.3,3.4,27,31,NEX-GDDP-CMIP6
+Telangana,Nagarkurnool,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,4.8,0.1,11.1,31,31,NEX-GDDP-CMIP6
+Telangana,Nagarkurnool,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.7,0.1,3.8,31,32,NEX-GDDP-CMIP6
+Telangana,Nagarkurnool,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,10.6,2,15.6,32,32,NEX-GDDP-CMIP6
+Telangana,Nagarkurnool,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.2,0.1,5.7,27,28,NEX-GDDP-CMIP6
+Telangana,Nagarkurnool,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,3.3,0.7,9.8,28,28,NEX-GDDP-CMIP6
+Telangana,Nalgonda,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5.2,1.5,9.8,31,31,NEX-GDDP-CMIP6
+Telangana,Nalgonda,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,11.8,4.9,21.3,31,31,NEX-GDDP-CMIP6
+Telangana,Nalgonda,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.8,1.8,11.8,31,32,NEX-GDDP-CMIP6
+Telangana,Nalgonda,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,19.2,10.1,29.5,32,32,NEX-GDDP-CMIP6
+Telangana,Nalgonda,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.9,1.9,11,28,28,NEX-GDDP-CMIP6
+Telangana,Nalgonda,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,9.7,6.6,18.8,28,28,NEX-GDDP-CMIP6
+Telangana,Narayanpet,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0,4.1,27,31,NEX-GDDP-CMIP6
+Telangana,Narayanpet,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,6,0.4,11.9,29,31,NEX-GDDP-CMIP6
+Telangana,Narayanpet,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.7,0.1,4.8,29,32,NEX-GDDP-CMIP6
+Telangana,Narayanpet,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,10.7,1.9,18.8,32,32,NEX-GDDP-CMIP6
+Telangana,Narayanpet,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.1,0.1,6.1,26,28,NEX-GDDP-CMIP6
+Telangana,Narayanpet,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,3.8,0.7,13.8,28,28,NEX-GDDP-CMIP6
+Telangana,Nirmal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5.5,1.6,9.2,31,31,NEX-GDDP-CMIP6
+Telangana,Nirmal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13.4,7.7,23.8,31,31,NEX-GDDP-CMIP6
+Telangana,Nirmal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,7.2,2.9,11.5,31,32,NEX-GDDP-CMIP6
+Telangana,Nirmal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,21,12.4,34.2,32,32,NEX-GDDP-CMIP6
+Telangana,Nirmal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.7,1.9,11.2,28,28,NEX-GDDP-CMIP6
+Telangana,Nirmal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,12.3,8.1,22.5,28,28,NEX-GDDP-CMIP6
+Telangana,Nizamabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.1,1.2,8.2,31,31,NEX-GDDP-CMIP6
+Telangana,Nizamabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,10.1,6,21.2,31,31,NEX-GDDP-CMIP6
+Telangana,Nizamabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.7,2,9.6,32,32,NEX-GDDP-CMIP6
+Telangana,Nizamabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,19,9.9,31.3,32,32,NEX-GDDP-CMIP6
+Telangana,Nizamabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.7,1.6,9.4,28,28,NEX-GDDP-CMIP6
+Telangana,Nizamabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,10.1,6.9,20,28,28,NEX-GDDP-CMIP6
+Telangana,Peddapalli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,7.4,2.3,14.3,31,31,NEX-GDDP-CMIP6
+Telangana,Peddapalli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,15.6,9.3,26.2,31,31,NEX-GDDP-CMIP6
+Telangana,Peddapalli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,8.4,4.1,15.3,30,32,NEX-GDDP-CMIP6
+Telangana,Peddapalli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,23.1,15.5,39.8,32,32,NEX-GDDP-CMIP6
+Telangana,Peddapalli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.3,1.9,12.6,28,28,NEX-GDDP-CMIP6
+Telangana,Peddapalli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,15.6,9.7,25.1,28,28,NEX-GDDP-CMIP6
+Telangana,Rajanna Sircilla,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.3,1,8.4,30,31,NEX-GDDP-CMIP6
+Telangana,Rajanna Sircilla,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,10.8,5.4,20.7,31,31,NEX-GDDP-CMIP6
+Telangana,Rajanna Sircilla,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.3,2.3,10.1,32,32,NEX-GDDP-CMIP6
+Telangana,Rajanna Sircilla,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,19.2,9.7,30.6,32,32,NEX-GDDP-CMIP6
+Telangana,Rajanna Sircilla,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.9,1.8,9.4,28,28,NEX-GDDP-CMIP6
+Telangana,Rajanna Sircilla,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,10,6.8,19.3,28,28,NEX-GDDP-CMIP6
+Telangana,Rangareddy,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1,-0.2,3.2,26,31,NEX-GDDP-CMIP6
+Telangana,Rangareddy,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.7,0.5,9,31,31,NEX-GDDP-CMIP6
+Telangana,Rangareddy,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.4,0.1,3.4,31,32,NEX-GDDP-CMIP6
+Telangana,Rangareddy,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,8.7,1.6,13.3,32,32,NEX-GDDP-CMIP6
+Telangana,Rangareddy,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1,0.1,4.1,27,28,NEX-GDDP-CMIP6
+Telangana,Rangareddy,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.9,1,9.1,28,28,NEX-GDDP-CMIP6
+Telangana,Sangareddy,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.3,0.1,4,29,31,NEX-GDDP-CMIP6
+Telangana,Sangareddy,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,5.2,1.4,12.6,31,31,NEX-GDDP-CMIP6
+Telangana,Sangareddy,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.2,0.4,4.4,32,32,NEX-GDDP-CMIP6
+Telangana,Sangareddy,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,10.9,3.3,19.7,32,32,NEX-GDDP-CMIP6
+Telangana,Sangareddy,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.5,0.2,4.5,28,28,NEX-GDDP-CMIP6
+Telangana,Sangareddy,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,4.6,2,13.2,28,28,NEX-GDDP-CMIP6
+Telangana,Siddipet,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.9,0.4,5.8,30,31,NEX-GDDP-CMIP6
+Telangana,Siddipet,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,7.7,2.7,17.3,31,31,NEX-GDDP-CMIP6
+Telangana,Siddipet,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3.5,1.3,7.5,31,32,NEX-GDDP-CMIP6
+Telangana,Siddipet,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,14.6,6.4,23.5,32,32,NEX-GDDP-CMIP6
+Telangana,Siddipet,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.6,0.9,6.8,28,28,NEX-GDDP-CMIP6
+Telangana,Siddipet,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,7.1,4.4,14.2,28,28,NEX-GDDP-CMIP6
+Telangana,Suryapet,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5.2,2.4,12.2,31,31,NEX-GDDP-CMIP6
+Telangana,Suryapet,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13.2,5.7,24.1,31,31,NEX-GDDP-CMIP6
+Telangana,Suryapet,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6.6,3.4,12.9,31,32,NEX-GDDP-CMIP6
+Telangana,Suryapet,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,21.3,12.1,32.9,32,32,NEX-GDDP-CMIP6
+Telangana,Suryapet,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.2,2.7,11.9,28,28,NEX-GDDP-CMIP6
+Telangana,Suryapet,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,11.3,8.3,19.4,28,28,NEX-GDDP-CMIP6
+Telangana,Vikarabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.8,-0.1,3.3,25,31,NEX-GDDP-CMIP6
+Telangana,Vikarabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,4.8,0.7,9,29,31,NEX-GDDP-CMIP6
+Telangana,Vikarabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.3,0.2,3.5,30,32,NEX-GDDP-CMIP6
+Telangana,Vikarabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,8.9,2,16.2,32,32,NEX-GDDP-CMIP6
+Telangana,Vikarabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.1,0.1,4.4,27,28,NEX-GDDP-CMIP6
+Telangana,Vikarabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,3,0.9,12.3,28,28,NEX-GDDP-CMIP6
+Telangana,Wanaparthy,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.6,-0.4,4.4,25,31,NEX-GDDP-CMIP6
+Telangana,Wanaparthy,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,6.7,0.6,13.9,31,31,NEX-GDDP-CMIP6
+Telangana,Wanaparthy,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.5,0.2,6,31,32,NEX-GDDP-CMIP6
+Telangana,Wanaparthy,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,13.8,3,22.2,32,32,NEX-GDDP-CMIP6
+Telangana,Wanaparthy,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.5,0.1,7.3,27,28,NEX-GDDP-CMIP6
+Telangana,Wanaparthy,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,4.7,1.2,15.3,28,28,NEX-GDDP-CMIP6
+Telangana,Warangal (R),district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5.2,1.6,11.6,30,31,NEX-GDDP-CMIP6
+Telangana,Warangal (R),district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13.5,5.5,23.1,31,31,NEX-GDDP-CMIP6
+Telangana,Warangal (R),district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6.6,3.2,12.5,30,32,NEX-GDDP-CMIP6
+Telangana,Warangal (R),district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,21.1,11,34.3,32,32,NEX-GDDP-CMIP6
+Telangana,Warangal (R),district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5,1.8,12,27,28,NEX-GDDP-CMIP6
+Telangana,Warangal (R),district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,12.4,7.7,19.8,28,28,NEX-GDDP-CMIP6
+Telangana,Warangal (U),district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5.8,1.4,11.5,30,31,NEX-GDDP-CMIP6
+Telangana,Warangal (U),district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13.1,5.5,22.4,31,31,NEX-GDDP-CMIP6
+Telangana,Warangal (U),district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6.4,3.1,11.9,30,32,NEX-GDDP-CMIP6
+Telangana,Warangal (U),district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,20.7,10.6,34.3,32,32,NEX-GDDP-CMIP6
+Telangana,Warangal (U),district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.6,1.8,11.9,28,28,NEX-GDDP-CMIP6
+Telangana,Warangal (U),district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,12.3,7.5,19.8,28,28,NEX-GDDP-CMIP6
+Telangana,Yadadri Bhongiri,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.1,1.1,7.3,31,31,NEX-GDDP-CMIP6
+Telangana,Yadadri Bhongiri,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,8.9,3.2,20.2,31,31,NEX-GDDP-CMIP6
+Telangana,Yadadri Bhongiri,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3.9,1.5,9.2,31,32,NEX-GDDP-CMIP6
+Telangana,Yadadri Bhongiri,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,16.4,8,25.5,32,32,NEX-GDDP-CMIP6
+Telangana,Yadadri Bhongiri,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.3,1.2,8.8,28,28,NEX-GDDP-CMIP6
+Telangana,Yadadri Bhongiri,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,8.1,5.2,15.9,28,28,NEX-GDDP-CMIP6
 Telangana,Adilabad,district,The hottest day of the year,observed average a year,1991-2020,area,45.16,,,,,NOAA CPC Global Unified Temperature
 Telangana,Adilabad,district,The hottest day of the year,observed average a year,1991-2020,people,45.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Telangana,Adilabad,district,The hottest day of the year,observed average a year,2016-2025,area,44.6,,,,,NOAA CPC Global Unified Temperature
@@ -593,3 +1187,201 @@ Telangana,Yadadri Bhongiri,district,The hottest day of the year,observed average
 Telangana,Yadadri Bhongiri,district,The hottest day of the year,observed average a year,2016-2025,people,42.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Telangana,Yadadri Bhongiri,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.6,,,,,NOAA CPC Global Unified Temperature
 Telangana,Yadadri Bhongiri,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.58,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Telangana,Adilabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.8,0.1,1.3,29,31,NEX-GDDP-CMIP6
+Telangana,Adilabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.7,2.3,31,31,NEX-GDDP-CMIP6
+Telangana,Adilabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0,1.4,29,32,NEX-GDDP-CMIP6
+Telangana,Adilabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2,0.9,2.6,32,32,NEX-GDDP-CMIP6
+Telangana,Adilabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.7,0.1,1.2,26,28,NEX-GDDP-CMIP6
+Telangana,Adilabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0.8,1.9,27,28,NEX-GDDP-CMIP6
+Telangana,Bhadradri,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,-0.1,1.4,26,31,NEX-GDDP-CMIP6
+Telangana,Bhadradri,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.2,0.5,2.1,30,31,NEX-GDDP-CMIP6
+Telangana,Bhadradri,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,-0.3,1.4,27,32,NEX-GDDP-CMIP6
+Telangana,Bhadradri,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.6,0.8,2.8,32,32,NEX-GDDP-CMIP6
+Telangana,Bhadradri,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,-0.1,1.2,24,28,NEX-GDDP-CMIP6
+Telangana,Bhadradri,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.6,1.6,27,28,NEX-GDDP-CMIP6
+Telangana,Hydrabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0.1,1.4,30,31,NEX-GDDP-CMIP6
+Telangana,Hydrabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.8,2.1,31,31,NEX-GDDP-CMIP6
+Telangana,Hydrabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.2,1.3,29,32,NEX-GDDP-CMIP6
+Telangana,Hydrabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,0.8,2.7,32,32,NEX-GDDP-CMIP6
+Telangana,Hydrabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.1,1.1,26,28,NEX-GDDP-CMIP6
+Telangana,Hydrabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.6,1.8,27,28,NEX-GDDP-CMIP6
+Telangana,Jagtial,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.8,0.1,1.3,30,31,NEX-GDDP-CMIP6
+Telangana,Jagtial,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.3,0.9,2.2,31,31,NEX-GDDP-CMIP6
+Telangana,Jagtial,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0,1.2,28,32,NEX-GDDP-CMIP6
+Telangana,Jagtial,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.9,2.6,32,32,NEX-GDDP-CMIP6
+Telangana,Jagtial,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0,1.2,25,28,NEX-GDDP-CMIP6
+Telangana,Jagtial,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0.7,1.9,27,28,NEX-GDDP-CMIP6
+Telangana,Jangaon,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0.1,1.5,28,31,NEX-GDDP-CMIP6
+Telangana,Jangaon,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.3,0.7,2.2,31,31,NEX-GDDP-CMIP6
+Telangana,Jangaon,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0,1.3,29,32,NEX-GDDP-CMIP6
+Telangana,Jangaon,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,0.9,2.7,32,32,NEX-GDDP-CMIP6
+Telangana,Jangaon,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0.1,1.1,26,28,NEX-GDDP-CMIP6
+Telangana,Jangaon,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.7,1.8,27,28,NEX-GDDP-CMIP6
+Telangana,Jayashankar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,-0.1,1.4,27,31,NEX-GDDP-CMIP6
+Telangana,Jayashankar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.2,0.7,2.1,31,31,NEX-GDDP-CMIP6
+Telangana,Jayashankar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.1,1.3,27,32,NEX-GDDP-CMIP6
+Telangana,Jayashankar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.9,2.8,32,32,NEX-GDDP-CMIP6
+Telangana,Jayashankar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0,1.2,26,28,NEX-GDDP-CMIP6
+Telangana,Jayashankar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.6,1.8,27,28,NEX-GDDP-CMIP6
+Telangana,Jogulamba,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.1,1.1,29,31,NEX-GDDP-CMIP6
+Telangana,Jogulamba,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.7,1.9,31,31,NEX-GDDP-CMIP6
+Telangana,Jogulamba,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0,1.4,28,32,NEX-GDDP-CMIP6
+Telangana,Jogulamba,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,0.8,2.5,32,32,NEX-GDDP-CMIP6
+Telangana,Jogulamba,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0.1,1.2,26,28,NEX-GDDP-CMIP6
+Telangana,Jogulamba,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.6,1.7,28,28,NEX-GDDP-CMIP6
+Telangana,Kamareddy,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0.2,1.3,30,31,NEX-GDDP-CMIP6
+Telangana,Kamareddy,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.8,2.2,31,31,NEX-GDDP-CMIP6
+Telangana,Kamareddy,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.1,1.3,29,32,NEX-GDDP-CMIP6
+Telangana,Kamareddy,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.9,2.7,32,32,NEX-GDDP-CMIP6
+Telangana,Kamareddy,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.1,1.1,27,28,NEX-GDDP-CMIP6
+Telangana,Kamareddy,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0.8,1.8,27,28,NEX-GDDP-CMIP6
+Telangana,Karimnagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0.1,1.4,30,31,NEX-GDDP-CMIP6
+Telangana,Karimnagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.3,0.8,2.2,31,31,NEX-GDDP-CMIP6
+Telangana,Karimnagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.1,1.3,29,32,NEX-GDDP-CMIP6
+Telangana,Karimnagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.9,2.8,32,32,NEX-GDDP-CMIP6
+Telangana,Karimnagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0.1,1.1,26,28,NEX-GDDP-CMIP6
+Telangana,Karimnagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.7,1.8,27,28,NEX-GDDP-CMIP6
+Telangana,Khammam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0,1.4,26,31,NEX-GDDP-CMIP6
+Telangana,Khammam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.2,0.6,2,31,31,NEX-GDDP-CMIP6
+Telangana,Khammam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.1,1.4,27,32,NEX-GDDP-CMIP6
+Telangana,Khammam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.6,0.9,2.7,32,32,NEX-GDDP-CMIP6
+Telangana,Khammam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.1,1,25,28,NEX-GDDP-CMIP6
+Telangana,Khammam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.6,1.6,27,28,NEX-GDDP-CMIP6
+Telangana,Komaram Bheem,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.8,0,1.3,29,31,NEX-GDDP-CMIP6
+Telangana,Komaram Bheem,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.3,0.8,2.2,31,31,NEX-GDDP-CMIP6
+Telangana,Komaram Bheem,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0,1.3,28,32,NEX-GDDP-CMIP6
+Telangana,Komaram Bheem,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,1,2.7,32,32,NEX-GDDP-CMIP6
+Telangana,Komaram Bheem,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0,1.1,24,28,NEX-GDDP-CMIP6
+Telangana,Komaram Bheem,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0.7,1.9,27,28,NEX-GDDP-CMIP6
+Telangana,Mahabubabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0,1.4,26,31,NEX-GDDP-CMIP6
+Telangana,Mahabubabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.2,0.6,2.1,30,31,NEX-GDDP-CMIP6
+Telangana,Mahabubabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.1,1.3,27,32,NEX-GDDP-CMIP6
+Telangana,Mahabubabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,0.9,2.8,32,32,NEX-GDDP-CMIP6
+Telangana,Mahabubabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0,1.1,25,28,NEX-GDDP-CMIP6
+Telangana,Mahabubabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.5,1.6,27,28,NEX-GDDP-CMIP6
+Telangana,Mahabubnagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0,1.3,29,31,NEX-GDDP-CMIP6
+Telangana,Mahabubnagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.2,0.7,2,31,31,NEX-GDDP-CMIP6
+Telangana,Mahabubnagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0.1,1.3,29,32,NEX-GDDP-CMIP6
+Telangana,Mahabubnagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.8,2.6,32,32,NEX-GDDP-CMIP6
+Telangana,Mahabubnagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0,1.2,25,28,NEX-GDDP-CMIP6
+Telangana,Mahabubnagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.5,1.7,28,28,NEX-GDDP-CMIP6
+Telangana,Mancherial,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0.1,1.3,29,31,NEX-GDDP-CMIP6
+Telangana,Mancherial,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.3,0.8,2.2,31,31,NEX-GDDP-CMIP6
+Telangana,Mancherial,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.1,1.3,27,32,NEX-GDDP-CMIP6
+Telangana,Mancherial,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,1,2.7,32,32,NEX-GDDP-CMIP6
+Telangana,Mancherial,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0,1.1,25,28,NEX-GDDP-CMIP6
+Telangana,Mancherial,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.7,1.9,27,28,NEX-GDDP-CMIP6
+Telangana,Medak,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.8,0.2,1.3,29,31,NEX-GDDP-CMIP6
+Telangana,Medak,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.9,2.2,31,31,NEX-GDDP-CMIP6
+Telangana,Medak,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.1,1.3,29,32,NEX-GDDP-CMIP6
+Telangana,Medak,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.8,2.8,32,32,NEX-GDDP-CMIP6
+Telangana,Medak,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.1,1.1,27,28,NEX-GDDP-CMIP6
+Telangana,Medak,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.6,1.8,27,28,NEX-GDDP-CMIP6
+Telangana,Medchal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0.1,1.4,30,31,NEX-GDDP-CMIP6
+Telangana,Medchal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.8,2.2,31,31,NEX-GDDP-CMIP6
+Telangana,Medchal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.2,1.3,29,32,NEX-GDDP-CMIP6
+Telangana,Medchal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.9,2.7,32,32,NEX-GDDP-CMIP6
+Telangana,Medchal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.1,1.1,26,28,NEX-GDDP-CMIP6
+Telangana,Medchal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.6,1.9,27,28,NEX-GDDP-CMIP6
+Telangana,Mulugu,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,-0.1,1.4,26,31,NEX-GDDP-CMIP6
+Telangana,Mulugu,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.3,0.7,2.1,30,31,NEX-GDDP-CMIP6
+Telangana,Mulugu,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.1,1.4,27,32,NEX-GDDP-CMIP6
+Telangana,Mulugu,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,0.9,2.9,32,32,NEX-GDDP-CMIP6
+Telangana,Mulugu,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0,1.1,25,28,NEX-GDDP-CMIP6
+Telangana,Mulugu,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.6,1.8,27,28,NEX-GDDP-CMIP6
+Telangana,Nagarkurnool,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0,1.2,28,31,NEX-GDDP-CMIP6
+Telangana,Nagarkurnool,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.2,0.7,2,31,31,NEX-GDDP-CMIP6
+Telangana,Nagarkurnool,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0,1.3,29,32,NEX-GDDP-CMIP6
+Telangana,Nagarkurnool,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.8,2.7,32,32,NEX-GDDP-CMIP6
+Telangana,Nagarkurnool,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0,1.2,26,28,NEX-GDDP-CMIP6
+Telangana,Nagarkurnool,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.6,1.7,27,28,NEX-GDDP-CMIP6
+Telangana,Nalgonda,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0,1.4,29,31,NEX-GDDP-CMIP6
+Telangana,Nalgonda,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.2,0.6,2.1,31,31,NEX-GDDP-CMIP6
+Telangana,Nalgonda,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0,1.3,28,32,NEX-GDDP-CMIP6
+Telangana,Nalgonda,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,0.9,2.5,32,32,NEX-GDDP-CMIP6
+Telangana,Nalgonda,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0.1,1.1,26,28,NEX-GDDP-CMIP6
+Telangana,Nalgonda,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.6,1.8,27,28,NEX-GDDP-CMIP6
+Telangana,Narayanpet,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.1,1.3,29,31,NEX-GDDP-CMIP6
+Telangana,Narayanpet,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.2,0.7,2,31,31,NEX-GDDP-CMIP6
+Telangana,Narayanpet,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0,1.4,28,32,NEX-GDDP-CMIP6
+Telangana,Narayanpet,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,0.8,2.6,32,32,NEX-GDDP-CMIP6
+Telangana,Narayanpet,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0,1.2,26,28,NEX-GDDP-CMIP6
+Telangana,Narayanpet,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.5,1.7,28,28,NEX-GDDP-CMIP6
+Telangana,Nirmal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.8,0.1,1.3,29,31,NEX-GDDP-CMIP6
+Telangana,Nirmal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.7,2.2,31,31,NEX-GDDP-CMIP6
+Telangana,Nirmal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0,1.3,28,32,NEX-GDDP-CMIP6
+Telangana,Nirmal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,0.9,2.6,32,32,NEX-GDDP-CMIP6
+Telangana,Nirmal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.1,1.2,26,28,NEX-GDDP-CMIP6
+Telangana,Nirmal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0.8,1.9,27,28,NEX-GDDP-CMIP6
+Telangana,Nizamabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.9,0.2,1.3,29,31,NEX-GDDP-CMIP6
+Telangana,Nizamabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.8,2.2,31,31,NEX-GDDP-CMIP6
+Telangana,Nizamabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.1,1.3,29,32,NEX-GDDP-CMIP6
+Telangana,Nizamabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,0.9,2.7,32,32,NEX-GDDP-CMIP6
+Telangana,Nizamabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.7,0.1,1.2,26,28,NEX-GDDP-CMIP6
+Telangana,Nizamabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0.8,1.9,27,28,NEX-GDDP-CMIP6
+Telangana,Peddapalli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.1,1.4,29,31,NEX-GDDP-CMIP6
+Telangana,Peddapalli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.2,0.8,2.1,31,31,NEX-GDDP-CMIP6
+Telangana,Peddapalli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.1,1.3,28,32,NEX-GDDP-CMIP6
+Telangana,Peddapalli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.9,2.7,32,32,NEX-GDDP-CMIP6
+Telangana,Peddapalli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0.1,1.1,26,28,NEX-GDDP-CMIP6
+Telangana,Peddapalli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.7,1.8,27,28,NEX-GDDP-CMIP6
+Telangana,Rajanna Sircilla,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.8,0.2,1.3,30,31,NEX-GDDP-CMIP6
+Telangana,Rajanna Sircilla,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.8,2.2,31,31,NEX-GDDP-CMIP6
+Telangana,Rajanna Sircilla,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0,1.3,30,32,NEX-GDDP-CMIP6
+Telangana,Rajanna Sircilla,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.8,2.7,32,32,NEX-GDDP-CMIP6
+Telangana,Rajanna Sircilla,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0,1.1,25,28,NEX-GDDP-CMIP6
+Telangana,Rajanna Sircilla,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0.7,1.9,27,28,NEX-GDDP-CMIP6
+Telangana,Rangareddy,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0.1,1.3,30,31,NEX-GDDP-CMIP6
+Telangana,Rangareddy,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.3,0.7,2.1,31,31,NEX-GDDP-CMIP6
+Telangana,Rangareddy,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.2,1.3,29,32,NEX-GDDP-CMIP6
+Telangana,Rangareddy,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.9,2.7,32,32,NEX-GDDP-CMIP6
+Telangana,Rangareddy,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0.1,1.1,26,28,NEX-GDDP-CMIP6
+Telangana,Rangareddy,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.6,1.7,27,28,NEX-GDDP-CMIP6
+Telangana,Sangareddy,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0.2,1.3,29,31,NEX-GDDP-CMIP6
+Telangana,Sangareddy,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.8,2.1,31,31,NEX-GDDP-CMIP6
+Telangana,Sangareddy,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.1,1.3,29,32,NEX-GDDP-CMIP6
+Telangana,Sangareddy,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.8,2.7,32,32,NEX-GDDP-CMIP6
+Telangana,Sangareddy,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.1,1.1,27,28,NEX-GDDP-CMIP6
+Telangana,Sangareddy,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0.6,1.7,27,28,NEX-GDDP-CMIP6
+Telangana,Siddipet,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0.1,1.4,30,31,NEX-GDDP-CMIP6
+Telangana,Siddipet,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.8,2.2,31,31,NEX-GDDP-CMIP6
+Telangana,Siddipet,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0.1,1.3,30,32,NEX-GDDP-CMIP6
+Telangana,Siddipet,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.9,2.7,32,32,NEX-GDDP-CMIP6
+Telangana,Siddipet,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0,1.1,26,28,NEX-GDDP-CMIP6
+Telangana,Siddipet,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.7,1.8,27,28,NEX-GDDP-CMIP6
+Telangana,Suryapet,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0,1.4,28,31,NEX-GDDP-CMIP6
+Telangana,Suryapet,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.2,0.6,2.1,31,31,NEX-GDDP-CMIP6
+Telangana,Suryapet,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.1,1.2,26,32,NEX-GDDP-CMIP6
+Telangana,Suryapet,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.6,0.9,2.6,32,32,NEX-GDDP-CMIP6
+Telangana,Suryapet,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,1,25,28,NEX-GDDP-CMIP6
+Telangana,Suryapet,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.5,1.6,27,28,NEX-GDDP-CMIP6
+Telangana,Vikarabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0.1,1.3,29,31,NEX-GDDP-CMIP6
+Telangana,Vikarabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.7,2,31,31,NEX-GDDP-CMIP6
+Telangana,Vikarabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0.1,1.3,29,32,NEX-GDDP-CMIP6
+Telangana,Vikarabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.8,2.6,32,32,NEX-GDDP-CMIP6
+Telangana,Vikarabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0.1,1.1,26,28,NEX-GDDP-CMIP6
+Telangana,Vikarabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.5,1.7,28,28,NEX-GDDP-CMIP6
+Telangana,Wanaparthy,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.1,1.2,29,31,NEX-GDDP-CMIP6
+Telangana,Wanaparthy,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.6,2,31,31,NEX-GDDP-CMIP6
+Telangana,Wanaparthy,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0,1.3,28,32,NEX-GDDP-CMIP6
+Telangana,Wanaparthy,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,0.8,2.6,32,32,NEX-GDDP-CMIP6
+Telangana,Wanaparthy,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0,1.2,24,28,NEX-GDDP-CMIP6
+Telangana,Wanaparthy,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.6,1.7,28,28,NEX-GDDP-CMIP6
+Telangana,Warangal (R),district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0,1.5,27,31,NEX-GDDP-CMIP6
+Telangana,Warangal (R),district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.2,0.6,2.1,31,31,NEX-GDDP-CMIP6
+Telangana,Warangal (R),district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.1,1.2,28,32,NEX-GDDP-CMIP6
+Telangana,Warangal (R),district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,0.9,3,32,32,NEX-GDDP-CMIP6
+Telangana,Warangal (R),district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0.1,1.1,26,28,NEX-GDDP-CMIP6
+Telangana,Warangal (R),district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.6,1.7,27,28,NEX-GDDP-CMIP6
+Telangana,Warangal (U),district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0,1.5,28,31,NEX-GDDP-CMIP6
+Telangana,Warangal (U),district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.3,0.7,2.1,31,31,NEX-GDDP-CMIP6
+Telangana,Warangal (U),district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0,1.2,28,32,NEX-GDDP-CMIP6
+Telangana,Warangal (U),district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,0.9,3.1,32,32,NEX-GDDP-CMIP6
+Telangana,Warangal (U),district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0.1,1.1,26,28,NEX-GDDP-CMIP6
+Telangana,Warangal (U),district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.7,1.8,27,28,NEX-GDDP-CMIP6
+Telangana,Yadadri Bhongiri,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.1,1.5,29,31,NEX-GDDP-CMIP6
+Telangana,Yadadri Bhongiri,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.7,2.2,31,31,NEX-GDDP-CMIP6
+Telangana,Yadadri Bhongiri,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0.1,1.3,30,32,NEX-GDDP-CMIP6
+Telangana,Yadadri Bhongiri,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,0.9,2.6,32,32,NEX-GDDP-CMIP6
+Telangana,Yadadri Bhongiri,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0.1,1.1,26,28,NEX-GDDP-CMIP6
+Telangana,Yadadri Bhongiri,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.6,1.8,27,28,NEX-GDDP-CMIP6

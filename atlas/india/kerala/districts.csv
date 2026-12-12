@@ -4,13 +4,349 @@ Kerala,Kerala (state),state,"Days over 40 °C, March to May",observed average a 
 Kerala,Kerala (state),state,"Days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Kerala,Kerala (state),state,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Kerala,Kerala (state),state,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Kerala,Alappuzha,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.1,13,31,NEX-GDDP-CMIP6
+Kerala,Alappuzha,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.3,21,31,NEX-GDDP-CMIP6
+Kerala,Alappuzha,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,-0.1,0.1,14,32,NEX-GDDP-CMIP6
+Kerala,Alappuzha,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.1,0,0.7,24,32,NEX-GDDP-CMIP6
+Kerala,Alappuzha,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.1,16,28,NEX-GDDP-CMIP6
+Kerala,Alappuzha,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.3,21,28,NEX-GDDP-CMIP6
+Kerala,Ernakulam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,-0.1,0.2,17,31,NEX-GDDP-CMIP6
+Kerala,Ernakulam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.2,0,1.1,25,31,NEX-GDDP-CMIP6
+Kerala,Ernakulam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,-0.1,0.4,22,32,NEX-GDDP-CMIP6
+Kerala,Ernakulam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.3,0,2.5,28,32,NEX-GDDP-CMIP6
+Kerala,Ernakulam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,-0.1,0.3,17,28,NEX-GDDP-CMIP6
+Kerala,Ernakulam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.2,0,0.8,22,28,NEX-GDDP-CMIP6
+Kerala,Idukki,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,14,31,NEX-GDDP-CMIP6
+Kerala,Idukki,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.1,21,31,NEX-GDDP-CMIP6
+Kerala,Idukki,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,17,32,NEX-GDDP-CMIP6
+Kerala,Idukki,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.2,25,32,NEX-GDDP-CMIP6
+Kerala,Idukki,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,14,28,NEX-GDDP-CMIP6
+Kerala,Idukki,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.1,21,28,NEX-GDDP-CMIP6
+Kerala,Kannur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.1,15,31,NEX-GDDP-CMIP6
+Kerala,Kannur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.1,0,0.3,26,31,NEX-GDDP-CMIP6
+Kerala,Kannur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.1,17,32,NEX-GDDP-CMIP6
+Kerala,Kannur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.2,0,0.7,29,32,NEX-GDDP-CMIP6
+Kerala,Kannur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.1,17,28,NEX-GDDP-CMIP6
+Kerala,Kannur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.2,21,28,NEX-GDDP-CMIP6
+Kerala,Kasaragod,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,6,31,NEX-GDDP-CMIP6
+Kerala,Kasaragod,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,15,31,NEX-GDDP-CMIP6
+Kerala,Kasaragod,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,10,32,NEX-GDDP-CMIP6
+Kerala,Kasaragod,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,26,32,NEX-GDDP-CMIP6
+Kerala,Kasaragod,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,6,28,NEX-GDDP-CMIP6
+Kerala,Kasaragod,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,18,28,NEX-GDDP-CMIP6
+Kerala,Kollam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,3,31,NEX-GDDP-CMIP6
+Kerala,Kollam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,4,31,NEX-GDDP-CMIP6
+Kerala,Kollam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,2,32,NEX-GDDP-CMIP6
+Kerala,Kollam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,7,32,NEX-GDDP-CMIP6
+Kerala,Kollam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,3,28,NEX-GDDP-CMIP6
+Kerala,Kollam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,4,28,NEX-GDDP-CMIP6
+Kerala,Kottayam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,-0.1,0.1,13,31,NEX-GDDP-CMIP6
+Kerala,Kottayam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.5,22,31,NEX-GDDP-CMIP6
+Kerala,Kottayam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.2,18,32,NEX-GDDP-CMIP6
+Kerala,Kottayam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.1,0,1,26,32,NEX-GDDP-CMIP6
+Kerala,Kottayam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.1,15,28,NEX-GDDP-CMIP6
+Kerala,Kottayam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.4,23,28,NEX-GDDP-CMIP6
+Kerala,Kozhikode,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.1,20,31,NEX-GDDP-CMIP6
+Kerala,Kozhikode,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.1,0,0.4,27,31,NEX-GDDP-CMIP6
+Kerala,Kozhikode,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.2,20,32,NEX-GDDP-CMIP6
+Kerala,Kozhikode,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.3,0,0.7,29,32,NEX-GDDP-CMIP6
+Kerala,Kozhikode,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.2,18,28,NEX-GDDP-CMIP6
+Kerala,Kozhikode,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.4,22,28,NEX-GDDP-CMIP6
+Kerala,Malappuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,0,0.4,25,31,NEX-GDDP-CMIP6
+Kerala,Malappuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.4,0,0.9,29,31,NEX-GDDP-CMIP6
+Kerala,Malappuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,0,0.5,24,32,NEX-GDDP-CMIP6
+Kerala,Malappuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.7,0.1,1.7,32,32,NEX-GDDP-CMIP6
+Kerala,Malappuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,0,0.5,23,28,NEX-GDDP-CMIP6
+Kerala,Malappuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.2,0,1,27,28,NEX-GDDP-CMIP6
+Kerala,Palakkad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,-0.2,0.5,25,31,NEX-GDDP-CMIP6
+Kerala,Palakkad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.6,0.1,1.7,30,31,NEX-GDDP-CMIP6
+Kerala,Palakkad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.2,-0.1,0.8,23,32,NEX-GDDP-CMIP6
+Kerala,Palakkad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.1,0.3,3.3,32,32,NEX-GDDP-CMIP6
+Kerala,Palakkad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,-0.1,0.5,23,28,NEX-GDDP-CMIP6
+Kerala,Palakkad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.4,0.1,1.4,26,28,NEX-GDDP-CMIP6
+Kerala,Pathanamthitta,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,6,31,NEX-GDDP-CMIP6
+Kerala,Pathanamthitta,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,10,31,NEX-GDDP-CMIP6
+Kerala,Pathanamthitta,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,8,32,NEX-GDDP-CMIP6
+Kerala,Pathanamthitta,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.1,13,32,NEX-GDDP-CMIP6
+Kerala,Pathanamthitta,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,8,28,NEX-GDDP-CMIP6
+Kerala,Pathanamthitta,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,10,28,NEX-GDDP-CMIP6
+Kerala,Thiruvananthapuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Kerala,Thiruvananthapuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,2,31,NEX-GDDP-CMIP6
+Kerala,Thiruvananthapuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Kerala,Thiruvananthapuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Kerala,Thiruvananthapuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Kerala,Thiruvananthapuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Kerala,Thrissur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,-0.1,0.2,20,31,NEX-GDDP-CMIP6
+Kerala,Thrissur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.3,0,1.1,28,31,NEX-GDDP-CMIP6
+Kerala,Thrissur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,0,0.4,23,32,NEX-GDDP-CMIP6
+Kerala,Thrissur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.4,0,1.5,30,32,NEX-GDDP-CMIP6
+Kerala,Thrissur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,-0.1,0.3,17,28,NEX-GDDP-CMIP6
+Kerala,Thrissur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.1,0,0.9,26,28,NEX-GDDP-CMIP6
+Kerala,Wayanad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,9,31,NEX-GDDP-CMIP6
+Kerala,Wayanad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,18,31,NEX-GDDP-CMIP6
+Kerala,Wayanad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,9,32,NEX-GDDP-CMIP6
+Kerala,Wayanad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.2,22,32,NEX-GDDP-CMIP6
+Kerala,Wayanad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,9,28,NEX-GDDP-CMIP6
+Kerala,Wayanad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,14,28,NEX-GDDP-CMIP6
+Kerala,Alappuzha,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,30,12.5,47,31,31,NEX-GDDP-CMIP6
+Kerala,Alappuzha,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,72.8,37.3,120.7,31,31,NEX-GDDP-CMIP6
+Kerala,Alappuzha,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,38.9,18.5,63.6,32,32,NEX-GDDP-CMIP6
+Kerala,Alappuzha,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,114.8,65.2,185.7,32,32,NEX-GDDP-CMIP6
+Kerala,Alappuzha,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,29.1,12.6,54.1,28,28,NEX-GDDP-CMIP6
+Kerala,Alappuzha,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,65.8,42.9,98.8,28,28,NEX-GDDP-CMIP6
+Kerala,Ernakulam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,21,10.4,31.3,31,31,NEX-GDDP-CMIP6
+Kerala,Ernakulam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,52,27.9,93.8,31,31,NEX-GDDP-CMIP6
+Kerala,Ernakulam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,27.4,13.6,42.8,32,32,NEX-GDDP-CMIP6
+Kerala,Ernakulam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,85.7,44.8,148.1,32,32,NEX-GDDP-CMIP6
+Kerala,Ernakulam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,21.1,9,44.9,28,28,NEX-GDDP-CMIP6
+Kerala,Ernakulam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,47.2,28.2,83,28,28,NEX-GDDP-CMIP6
+Kerala,Idukki,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.2,0.5,3.6,30,31,NEX-GDDP-CMIP6
+Kerala,Idukki,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.3,1.6,9.7,31,31,NEX-GDDP-CMIP6
+Kerala,Idukki,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.7,0.6,4.7,32,32,NEX-GDDP-CMIP6
+Kerala,Idukki,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,9.9,2.8,19.3,32,32,NEX-GDDP-CMIP6
+Kerala,Idukki,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.4,0.5,4.6,28,28,NEX-GDDP-CMIP6
+Kerala,Idukki,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.9,1.6,9.3,28,28,NEX-GDDP-CMIP6
+Kerala,Kannur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,18,8.3,29.5,31,31,NEX-GDDP-CMIP6
+Kerala,Kannur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,35.9,21.6,63.6,31,31,NEX-GDDP-CMIP6
+Kerala,Kannur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,20.2,10.1,32.8,32,32,NEX-GDDP-CMIP6
+Kerala,Kannur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,57.7,37.9,109.1,32,32,NEX-GDDP-CMIP6
+Kerala,Kannur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,15.3,7.3,26.6,28,28,NEX-GDDP-CMIP6
+Kerala,Kannur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,33.3,23.6,47.4,28,28,NEX-GDDP-CMIP6
+Kerala,Kasaragod,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,11.9,4.5,21.2,31,31,NEX-GDDP-CMIP6
+Kerala,Kasaragod,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,29,13.6,53.4,31,31,NEX-GDDP-CMIP6
+Kerala,Kasaragod,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,14,6.3,23.3,32,32,NEX-GDDP-CMIP6
+Kerala,Kasaragod,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,47,28.8,85.3,32,32,NEX-GDDP-CMIP6
+Kerala,Kasaragod,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,11.5,4.4,20.9,28,28,NEX-GDDP-CMIP6
+Kerala,Kasaragod,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,27.6,18.5,43,28,28,NEX-GDDP-CMIP6
+Kerala,Kollam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,14.1,5.3,24.7,31,31,NEX-GDDP-CMIP6
+Kerala,Kollam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,37.1,18.1,65.8,31,31,NEX-GDDP-CMIP6
+Kerala,Kollam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,18.9,7.9,27.5,32,32,NEX-GDDP-CMIP6
+Kerala,Kollam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,65.5,33.5,118.5,32,32,NEX-GDDP-CMIP6
+Kerala,Kollam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,13.7,5,26.3,28,28,NEX-GDDP-CMIP6
+Kerala,Kollam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,31.1,20.6,51.3,28,28,NEX-GDDP-CMIP6
+Kerala,Kottayam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,20.4,8.4,35.9,31,31,NEX-GDDP-CMIP6
+Kerala,Kottayam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,48.7,26.7,87.9,31,31,NEX-GDDP-CMIP6
+Kerala,Kottayam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,27.2,11.8,39.8,32,32,NEX-GDDP-CMIP6
+Kerala,Kottayam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,80.1,44.8,146.3,32,32,NEX-GDDP-CMIP6
+Kerala,Kottayam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,20.1,9.7,39.5,28,28,NEX-GDDP-CMIP6
+Kerala,Kottayam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,45.4,28.6,73.7,28,28,NEX-GDDP-CMIP6
+Kerala,Kozhikode,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,17,7.1,24.7,31,31,NEX-GDDP-CMIP6
+Kerala,Kozhikode,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,35.8,20.5,57.1,31,31,NEX-GDDP-CMIP6
+Kerala,Kozhikode,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,20.1,10.7,28.1,32,32,NEX-GDDP-CMIP6
+Kerala,Kozhikode,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,59.7,34.2,97.8,32,32,NEX-GDDP-CMIP6
+Kerala,Kozhikode,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,14.3,7.4,26.1,27,28,NEX-GDDP-CMIP6
+Kerala,Kozhikode,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,32.5,23.5,46,28,28,NEX-GDDP-CMIP6
+Kerala,Malappuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,15.6,5.8,24.3,31,31,NEX-GDDP-CMIP6
+Kerala,Malappuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,34.7,20.6,61.3,31,31,NEX-GDDP-CMIP6
+Kerala,Malappuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,19.1,6.7,27,32,32,NEX-GDDP-CMIP6
+Kerala,Malappuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,56.3,33.2,104.6,32,32,NEX-GDDP-CMIP6
+Kerala,Malappuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,14.5,6.5,27.2,27,28,NEX-GDDP-CMIP6
+Kerala,Malappuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,32.1,22.6,51.2,27,28,NEX-GDDP-CMIP6
+Kerala,Palakkad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,12.3,4.2,18.4,31,31,NEX-GDDP-CMIP6
+Kerala,Palakkad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,26.9,15.2,45.6,31,31,NEX-GDDP-CMIP6
+Kerala,Palakkad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,14.2,6,22.1,32,32,NEX-GDDP-CMIP6
+Kerala,Palakkad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,45.9,26.5,80.7,32,32,NEX-GDDP-CMIP6
+Kerala,Palakkad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,11.4,5,23.4,27,28,NEX-GDDP-CMIP6
+Kerala,Palakkad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,23.4,15.8,43.6,27,28,NEX-GDDP-CMIP6
+Kerala,Pathanamthitta,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,11.5,4.3,21.7,31,31,NEX-GDDP-CMIP6
+Kerala,Pathanamthitta,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,31.9,14.7,52.4,31,31,NEX-GDDP-CMIP6
+Kerala,Pathanamthitta,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,16.5,7.7,26.7,32,32,NEX-GDDP-CMIP6
+Kerala,Pathanamthitta,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,52.8,28.5,93.9,32,32,NEX-GDDP-CMIP6
+Kerala,Pathanamthitta,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,11.6,4.6,22.1,28,28,NEX-GDDP-CMIP6
+Kerala,Pathanamthitta,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,28.2,16.8,41.3,28,28,NEX-GDDP-CMIP6
+Kerala,Thiruvananthapuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,24.9,13.2,40.5,31,31,NEX-GDDP-CMIP6
+Kerala,Thiruvananthapuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,57.4,32,93.6,31,31,NEX-GDDP-CMIP6
+Kerala,Thiruvananthapuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,30.3,16.3,48.1,32,32,NEX-GDDP-CMIP6
+Kerala,Thiruvananthapuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,86,56.8,131.9,32,32,NEX-GDDP-CMIP6
+Kerala,Thiruvananthapuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,24.1,12.7,39.6,28,28,NEX-GDDP-CMIP6
+Kerala,Thiruvananthapuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,49.8,40.8,69.5,28,28,NEX-GDDP-CMIP6
+Kerala,Thrissur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,17.4,6.4,25.1,30,31,NEX-GDDP-CMIP6
+Kerala,Thrissur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,38.9,18.9,66.1,31,31,NEX-GDDP-CMIP6
+Kerala,Thrissur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,21.3,7.7,30.7,31,32,NEX-GDDP-CMIP6
+Kerala,Thrissur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,61.7,36,114.4,32,32,NEX-GDDP-CMIP6
+Kerala,Thrissur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,15.4,5.7,35,27,28,NEX-GDDP-CMIP6
+Kerala,Thrissur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,32.4,22.4,61.9,27,28,NEX-GDDP-CMIP6
+Kerala,Wayanad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.2,24,31,NEX-GDDP-CMIP6
+Kerala,Wayanad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.2,0,2,29,31,NEX-GDDP-CMIP6
+Kerala,Wayanad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,0,0.6,26,32,NEX-GDDP-CMIP6
+Kerala,Wayanad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.9,0.1,6.9,32,32,NEX-GDDP-CMIP6
+Kerala,Wayanad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.4,21,28,NEX-GDDP-CMIP6
+Kerala,Wayanad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.3,0,1.1,27,28,NEX-GDDP-CMIP6
 Kerala,Kerala (state),state,Nights above 30 °C,observed average a year,1991-2020,area,0.04,,,,,NOAA CPC Global Unified Temperature
 Kerala,Kerala (state),state,Nights above 30 °C,observed average a year,2016-2025,area,0.03,,,,,NOAA CPC Global Unified Temperature
 Kerala,Kerala (state),state,Nights above 30 °C,observed average a year,2016-2025,people,0.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Kerala,Kerala (state),state,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Kerala,Kerala (state),state,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Kerala,Alappuzha,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.2,14,31,NEX-GDDP-CMIP6
+Kerala,Alappuzha,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,1.1,15,31,NEX-GDDP-CMIP6
+Kerala,Alappuzha,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.2,13,32,NEX-GDDP-CMIP6
+Kerala,Alappuzha,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.1,0,3.6,26,32,NEX-GDDP-CMIP6
+Kerala,Alappuzha,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.1,15,28,NEX-GDDP-CMIP6
+Kerala,Alappuzha,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.6,18,28,NEX-GDDP-CMIP6
+Kerala,Ernakulam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.3,15,31,NEX-GDDP-CMIP6
+Kerala,Ernakulam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,2,18,31,NEX-GDDP-CMIP6
+Kerala,Ernakulam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.4,19,32,NEX-GDDP-CMIP6
+Kerala,Ernakulam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.4,0,4.7,25,32,NEX-GDDP-CMIP6
+Kerala,Ernakulam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.6,18,28,NEX-GDDP-CMIP6
+Kerala,Ernakulam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.1,0,1.9,20,28,NEX-GDDP-CMIP6
+Kerala,Idukki,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,11,31,NEX-GDDP-CMIP6
+Kerala,Idukki,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.1,14,31,NEX-GDDP-CMIP6
+Kerala,Idukki,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,9,32,NEX-GDDP-CMIP6
+Kerala,Idukki,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.2,22,32,NEX-GDDP-CMIP6
+Kerala,Idukki,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,12,28,NEX-GDDP-CMIP6
+Kerala,Idukki,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.1,17,28,NEX-GDDP-CMIP6
+Kerala,Kannur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,3,31,NEX-GDDP-CMIP6
+Kerala,Kannur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.1,15,31,NEX-GDDP-CMIP6
+Kerala,Kannur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,6,32,NEX-GDDP-CMIP6
+Kerala,Kannur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,1.4,16,32,NEX-GDDP-CMIP6
+Kerala,Kannur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,4,28,NEX-GDDP-CMIP6
+Kerala,Kannur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.1,11,28,NEX-GDDP-CMIP6
+Kerala,Kasaragod,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,2,31,NEX-GDDP-CMIP6
+Kerala,Kasaragod,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,9,31,NEX-GDDP-CMIP6
+Kerala,Kasaragod,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,2,32,NEX-GDDP-CMIP6
+Kerala,Kasaragod,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.2,16,32,NEX-GDDP-CMIP6
+Kerala,Kasaragod,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,2,28,NEX-GDDP-CMIP6
+Kerala,Kasaragod,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,6,28,NEX-GDDP-CMIP6
+Kerala,Kollam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,5,31,NEX-GDDP-CMIP6
+Kerala,Kollam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.1,9,31,NEX-GDDP-CMIP6
+Kerala,Kollam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,7,32,NEX-GDDP-CMIP6
+Kerala,Kollam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,1.1,15,32,NEX-GDDP-CMIP6
+Kerala,Kollam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,7,28,NEX-GDDP-CMIP6
+Kerala,Kollam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.1,9,28,NEX-GDDP-CMIP6
+Kerala,Kottayam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.1,15,31,NEX-GDDP-CMIP6
+Kerala,Kottayam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,1.1,16,31,NEX-GDDP-CMIP6
+Kerala,Kottayam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.2,13,32,NEX-GDDP-CMIP6
+Kerala,Kottayam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.1,0,2.9,26,32,NEX-GDDP-CMIP6
+Kerala,Kottayam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.2,15,28,NEX-GDDP-CMIP6
+Kerala,Kottayam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.9,19,28,NEX-GDDP-CMIP6
+Kerala,Kozhikode,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,8,31,NEX-GDDP-CMIP6
+Kerala,Kozhikode,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.7,18,31,NEX-GDDP-CMIP6
+Kerala,Kozhikode,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,13,32,NEX-GDDP-CMIP6
+Kerala,Kozhikode,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.1,0,1.6,25,32,NEX-GDDP-CMIP6
+Kerala,Kozhikode,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,11,28,NEX-GDDP-CMIP6
+Kerala,Kozhikode,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.2,18,28,NEX-GDDP-CMIP6
+Kerala,Malappuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.1,18,31,NEX-GDDP-CMIP6
+Kerala,Malappuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.9,22,31,NEX-GDDP-CMIP6
+Kerala,Malappuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.3,18,32,NEX-GDDP-CMIP6
+Kerala,Malappuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.2,0,2.2,27,32,NEX-GDDP-CMIP6
+Kerala,Malappuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.3,17,28,NEX-GDDP-CMIP6
+Kerala,Malappuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.1,0,0.8,21,28,NEX-GDDP-CMIP6
+Kerala,Palakkad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.2,18,31,NEX-GDDP-CMIP6
+Kerala,Palakkad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.1,0,1.4,21,31,NEX-GDDP-CMIP6
+Kerala,Palakkad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.3,17,32,NEX-GDDP-CMIP6
+Kerala,Palakkad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.2,0,2.5,26,32,NEX-GDDP-CMIP6
+Kerala,Palakkad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.5,19,28,NEX-GDDP-CMIP6
+Kerala,Palakkad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.1,0,1.3,21,28,NEX-GDDP-CMIP6
+Kerala,Pathanamthitta,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,7,31,NEX-GDDP-CMIP6
+Kerala,Pathanamthitta,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.4,11,31,NEX-GDDP-CMIP6
+Kerala,Pathanamthitta,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,9,32,NEX-GDDP-CMIP6
+Kerala,Pathanamthitta,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.9,17,32,NEX-GDDP-CMIP6
+Kerala,Pathanamthitta,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,9,28,NEX-GDDP-CMIP6
+Kerala,Pathanamthitta,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.3,13,28,NEX-GDDP-CMIP6
+Kerala,Thiruvananthapuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,3,31,NEX-GDDP-CMIP6
+Kerala,Thiruvananthapuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.2,12,31,NEX-GDDP-CMIP6
+Kerala,Thiruvananthapuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,8,32,NEX-GDDP-CMIP6
+Kerala,Thiruvananthapuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,1.4,21,32,NEX-GDDP-CMIP6
+Kerala,Thiruvananthapuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,8,28,NEX-GDDP-CMIP6
+Kerala,Thiruvananthapuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.1,13,28,NEX-GDDP-CMIP6
+Kerala,Thrissur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.1,15,31,NEX-GDDP-CMIP6
+Kerala,Thrissur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,1.3,21,31,NEX-GDDP-CMIP6
+Kerala,Thrissur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.4,17,32,NEX-GDDP-CMIP6
+Kerala,Thrissur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.2,0,3.5,27,32,NEX-GDDP-CMIP6
+Kerala,Thrissur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.5,14,28,NEX-GDDP-CMIP6
+Kerala,Thrissur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.1,0,1.3,21,28,NEX-GDDP-CMIP6
+Kerala,Wayanad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Kerala,Wayanad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Kerala,Wayanad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Kerala,Wayanad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,4,32,NEX-GDDP-CMIP6
+Kerala,Wayanad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Kerala,Wayanad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
 Kerala,Kerala (state),state,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
 Kerala,Kerala (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Kerala,Kerala (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Kerala,Kerala (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Kerala,Kerala (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Kerala,Alappuzha,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,-0.2,0.8,26,31,NEX-GDDP-CMIP6
+Kerala,Alappuzha,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.4,1.4,30,31,NEX-GDDP-CMIP6
+Kerala,Alappuzha,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,-0.3,1,27,32,NEX-GDDP-CMIP6
+Kerala,Alappuzha,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.7,2.1,31,32,NEX-GDDP-CMIP6
+Kerala,Alappuzha,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,1.1,24,28,NEX-GDDP-CMIP6
+Kerala,Alappuzha,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.8,0.1,1.4,26,28,NEX-GDDP-CMIP6
+Kerala,Ernakulam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,-0.4,1,24,31,NEX-GDDP-CMIP6
+Kerala,Ernakulam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.9,0.1,1.4,28,31,NEX-GDDP-CMIP6
+Kerala,Ernakulam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.4,-0.4,1,27,32,NEX-GDDP-CMIP6
+Kerala,Ernakulam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.3,0.6,2.1,29,32,NEX-GDDP-CMIP6
+Kerala,Ernakulam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.2,-0.2,1.2,22,28,NEX-GDDP-CMIP6
+Kerala,Ernakulam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.8,-0.1,1.5,25,28,NEX-GDDP-CMIP6
+Kerala,Idukki,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.1,0.9,26,31,NEX-GDDP-CMIP6
+Kerala,Idukki,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.8,0.3,1.6,30,31,NEX-GDDP-CMIP6
+Kerala,Idukki,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,-0.1,1.2,26,32,NEX-GDDP-CMIP6
+Kerala,Idukki,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.8,2.4,29,32,NEX-GDDP-CMIP6
+Kerala,Idukki,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.3,-0.2,1.2,23,28,NEX-GDDP-CMIP6
+Kerala,Idukki,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.2,1.5,26,28,NEX-GDDP-CMIP6
+Kerala,Kannur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.2,0.9,30,31,NEX-GDDP-CMIP6
+Kerala,Kannur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.6,1.5,31,31,NEX-GDDP-CMIP6
+Kerala,Kannur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0.3,0.9,30,32,NEX-GDDP-CMIP6
+Kerala,Kannur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,1,2.2,32,32,NEX-GDDP-CMIP6
+Kerala,Kannur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0.1,1.3,27,28,NEX-GDDP-CMIP6
+Kerala,Kannur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.4,1.6,28,28,NEX-GDDP-CMIP6
+Kerala,Kasaragod,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.2,0.9,30,31,NEX-GDDP-CMIP6
+Kerala,Kasaragod,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.6,1.5,31,31,NEX-GDDP-CMIP6
+Kerala,Kasaragod,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0.2,0.9,32,32,NEX-GDDP-CMIP6
+Kerala,Kasaragod,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,1.1,2.2,32,32,NEX-GDDP-CMIP6
+Kerala,Kasaragod,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,1.1,26,28,NEX-GDDP-CMIP6
+Kerala,Kasaragod,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.5,1.7,28,28,NEX-GDDP-CMIP6
+Kerala,Kollam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.1,0.8,29,31,NEX-GDDP-CMIP6
+Kerala,Kollam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.9,0.6,1.5,31,31,NEX-GDDP-CMIP6
+Kerala,Kollam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,0.1,1,30,32,NEX-GDDP-CMIP6
+Kerala,Kollam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.8,2.3,32,32,NEX-GDDP-CMIP6
+Kerala,Kollam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0.1,1,27,28,NEX-GDDP-CMIP6
+Kerala,Kollam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.3,1.4,28,28,NEX-GDDP-CMIP6
+Kerala,Kottayam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.3,0.9,25,31,NEX-GDDP-CMIP6
+Kerala,Kottayam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.9,0.3,1.4,30,31,NEX-GDDP-CMIP6
+Kerala,Kottayam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,-0.3,1,27,32,NEX-GDDP-CMIP6
+Kerala,Kottayam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.8,2.2,30,32,NEX-GDDP-CMIP6
+Kerala,Kottayam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.2,1.2,23,28,NEX-GDDP-CMIP6
+Kerala,Kottayam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.8,0.1,1.5,25,28,NEX-GDDP-CMIP6
+Kerala,Kozhikode,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.1,0.9,28,31,NEX-GDDP-CMIP6
+Kerala,Kozhikode,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.4,1.5,31,31,NEX-GDDP-CMIP6
+Kerala,Kozhikode,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,0.1,1,30,32,NEX-GDDP-CMIP6
+Kerala,Kozhikode,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,0.9,2.2,32,32,NEX-GDDP-CMIP6
+Kerala,Kozhikode,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,1.2,25,28,NEX-GDDP-CMIP6
+Kerala,Kozhikode,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.3,1.6,28,28,NEX-GDDP-CMIP6
+Kerala,Malappuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,-0.1,0.9,25,31,NEX-GDDP-CMIP6
+Kerala,Malappuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.9,0.3,1.5,30,31,NEX-GDDP-CMIP6
+Kerala,Malappuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,0.1,1.1,29,32,NEX-GDDP-CMIP6
+Kerala,Malappuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.7,2.2,32,32,NEX-GDDP-CMIP6
+Kerala,Malappuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.3,-0.1,1,23,28,NEX-GDDP-CMIP6
+Kerala,Malappuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.2,1.6,28,28,NEX-GDDP-CMIP6
+Kerala,Palakkad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,-0.4,1,25,31,NEX-GDDP-CMIP6
+Kerala,Palakkad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.1,1.6,29,31,NEX-GDDP-CMIP6
+Kerala,Palakkad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,0,1.1,28,32,NEX-GDDP-CMIP6
+Kerala,Palakkad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.3,0.6,2.1,31,32,NEX-GDDP-CMIP6
+Kerala,Palakkad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.3,-0.2,1.2,21,28,NEX-GDDP-CMIP6
+Kerala,Palakkad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,-0.1,1.5,24,28,NEX-GDDP-CMIP6
+Kerala,Pathanamthitta,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.1,0.8,29,31,NEX-GDDP-CMIP6
+Kerala,Pathanamthitta,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.9,0.6,1.5,31,31,NEX-GDDP-CMIP6
+Kerala,Pathanamthitta,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,0.1,1.2,30,32,NEX-GDDP-CMIP6
+Kerala,Pathanamthitta,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.8,2.3,31,32,NEX-GDDP-CMIP6
+Kerala,Pathanamthitta,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0,1.1,25,28,NEX-GDDP-CMIP6
+Kerala,Pathanamthitta,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.3,1.4,27,28,NEX-GDDP-CMIP6
+Kerala,Thiruvananthapuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.3,0.8,30,31,NEX-GDDP-CMIP6
+Kerala,Thiruvananthapuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.9,0.7,1.5,31,31,NEX-GDDP-CMIP6
+Kerala,Thiruvananthapuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0.2,1,30,32,NEX-GDDP-CMIP6
+Kerala,Thiruvananthapuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.3,0.9,2.3,32,32,NEX-GDDP-CMIP6
+Kerala,Thiruvananthapuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0.1,1,27,28,NEX-GDDP-CMIP6
+Kerala,Thiruvananthapuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.5,1.3,28,28,NEX-GDDP-CMIP6
+Kerala,Thrissur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,-0.3,0.9,24,31,NEX-GDDP-CMIP6
+Kerala,Thrissur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.8,0.1,1.3,30,31,NEX-GDDP-CMIP6
+Kerala,Thrissur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.4,-0.1,1,27,32,NEX-GDDP-CMIP6
+Kerala,Thrissur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.2,0.6,2.2,31,32,NEX-GDDP-CMIP6
+Kerala,Thrissur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.3,-0.2,1.2,20,28,NEX-GDDP-CMIP6
+Kerala,Thrissur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.7,0,1.6,25,28,NEX-GDDP-CMIP6
+Kerala,Wayanad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,0,0.9,27,31,NEX-GDDP-CMIP6
+Kerala,Wayanad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.5,1.5,31,31,NEX-GDDP-CMIP6
+Kerala,Wayanad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,0.2,1,31,32,NEX-GDDP-CMIP6
+Kerala,Wayanad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,0.9,2.2,32,32,NEX-GDDP-CMIP6
+Kerala,Wayanad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,1.4,24,28,NEX-GDDP-CMIP6
+Kerala,Wayanad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.8,0.2,1.6,28,28,NEX-GDDP-CMIP6

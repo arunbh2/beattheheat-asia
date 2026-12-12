@@ -37,8 +37,8 @@
  {
   "state": "andhra-pradesh",
   "ind": "hot40",
-  "pass": false,
-  "held": "hit-rate",
+  "pass": true,
+  "held": null,
   "years": 43
  },
  {
@@ -142,8 +142,8 @@
  {
   "state": "bihar",
   "ind": "hot40",
-  "pass": false,
-  "held": "hit-rate",
+  "pass": true,
+  "held": null,
   "years": 43
  },
  {
@@ -353,7 +353,7 @@
   "state": "gujarat",
   "ind": "hot40",
   "pass": false,
-  "held": "bias, hit-rate",
+  "held": "bias",
   "years": 42
  },
  {
@@ -387,8 +387,8 @@
  {
   "state": "haryana",
   "ind": "hot40",
-  "pass": false,
-  "held": "hit-rate",
+  "pass": true,
+  "held": null,
   "years": 43
  },
  {
@@ -492,8 +492,8 @@
  {
   "state": "jharkhand",
   "ind": "hot40",
-  "pass": false,
-  "held": "hit-rate",
+  "pass": true,
+  "held": null,
   "years": 43
  },
  {
@@ -527,8 +527,8 @@
  {
   "state": "karnataka",
   "ind": "hot40",
-  "pass": false,
-  "held": "hit-rate",
+  "pass": true,
+  "held": null,
   "years": 43
  },
  {
@@ -948,7 +948,7 @@
   "state": "punjab",
   "ind": "hot40",
   "pass": false,
-  "held": "bias, hit-rate",
+  "held": "bias",
   "years": 43
  },
  {
@@ -982,8 +982,8 @@
  {
   "state": "rajasthan",
   "ind": "hot40",
-  "pass": false,
-  "held": "hit-rate",
+  "pass": true,
+  "held": null,
   "years": 43
  },
  {
@@ -1157,8 +1157,8 @@
  {
   "state": "uttar-pradesh",
   "ind": "hot40",
-  "pass": false,
-  "held": "hit-rate",
+  "pass": true,
+  "held": null,
   "years": 43
  },
  {
@@ -1227,8 +1227,8 @@
  {
   "state": "west-bengal",
   "ind": "hot40",
-  "pass": false,
-  "held": "hit-rate",
+  "pass": true,
+  "held": null,
   "years": 43
  },
  {

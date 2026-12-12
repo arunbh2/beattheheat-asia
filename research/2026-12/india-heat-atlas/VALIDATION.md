@@ -7,7 +7,7 @@ Each measure is shown for a state only where every test passed. States are in al
 
 | Measure | States judged | Passed | Held: too few years | Held: a test failed |
 |---|---|---|---|---|
-| hot40 | 36 | 17 | 5 | 14 |
+| hot40 | 36 | 25 | 5 | 6 |
 | night26 | 36 | 3 | 5 | 28 |
 | night30 | 36 | 21 | 5 | 10 |
 | run | 36 | 28 | 5 | 3 |
@@ -43,7 +43,7 @@ Record 1981-2025; figures by district; 15 GSOD stations; IMD years missing: 0.
 
 | Measure | Passed | Years | Bias (limit) | Correlation (limit) | Hit rate (limit) | Stations (limit) |
 |---|---|---|---|---|---|---|
-| hot40 | no: hit-rate | 43 | 1.813 (3.000) | 0.714 (0.700) | 0.348 (0.600) fail | 0.802 (0.500) |
+| hot40 | yes | 43 | 1.813 (3.000) | 0.714 (0.700) | 0.708 (0.600) | 0.802 (0.500) |
 | night26 | no: bias | 43 | 24.463 (12.080) fail | 0.808 (0.700) | - (0.600)* | 0.905 (0.500) |
 | night30 | yes | 43 | 1.696 (3.000) | 0.740 (0.700) | - (0.600)* | 0.872 (0.500) |
 | run | yes | 43 | -0.275 (3.000) | 0.726 (0.700) | - (0.600)* | 0.831 (0.500) |
@@ -79,7 +79,7 @@ Record 1981-2025; figures by state (The median district holds 0.89 of one grid c
 
 | Measure | Passed | Years | Bias (limit) | Correlation (limit) | Hit rate (limit) | Stations (limit) |
 |---|---|---|---|---|---|---|
-| hot40 | no: hit-rate | 43 | 1.502 (3.000) | 0.822 (0.700) | 0.000 (0.600) fail | - |
+| hot40 | yes | 43 | 1.502 (3.000) | 0.822 (0.700) | 0.738 (0.600) | - |
 | night26 | no: bias | 43 | 38.477 (10.543) fail | 0.704 (0.700) | - (0.600)* | - |
 | night30 | no: correlation | 43 | 2.086 (3.000) | 0.645 (0.700) fail | - (0.600)* | - |
 | run | yes | 43 | 0.189 (3.000) | 0.770 (0.700) | - (0.600)* | - |
@@ -103,7 +103,7 @@ Record 1981-2025; figures by district (The median sub-district holds 0.25 of one
 
 | Measure | Passed | Years | Bias (limit) | Correlation (limit) | Hit rate (limit) | Stations (limit) |
 |---|---|---|---|---|---|---|
-| hot40 | yes | 43 | -1.532 (6.498) | 0.973 (0.700) | 0.748 (0.600) | - |
+| hot40 | yes | 43 | -1.532 (6.498) | 0.973 (0.700) | 0.741 (0.600) | - |
 | night26 | yes | 43 | 6.064 (6.663) | 0.770 (0.700) | - (0.600)* | - |
 | night30 | no: correlation | 43 | 1.949 (3.000) | 0.694 (0.700) fail | - (0.600)* | - |
 | run | yes | 43 | -3.048 (3.795) | 0.938 (0.700) | - (0.600)* | - |
@@ -151,7 +151,7 @@ Record 1981-2025; figures by district; 15 GSOD stations; IMD years missing: 0.
 
 | Measure | Passed | Years | Bias (limit) | Correlation (limit) | Hit rate (limit) | Stations (limit) |
 |---|---|---|---|---|---|---|
-| hot40 | no: bias, hit-rate | 42 | 15.008 (3.000) fail | 0.850 (0.700) | 0.327 (0.600) fail | 0.895 (0.500) |
+| hot40 | no: bias | 42 | 15.008 (3.000) fail | 0.850 (0.700) | 0.832 (0.600) | 0.895 (0.500) |
 | night26 | no: bias | 42 | 30.279 (13.275) fail | 0.830 (0.700) | - (0.600)* | 0.811 (0.500) |
 | night30 | no: correlation | 42 | 0.993 (3.000) | 0.340 (0.700) fail | - (0.600)* | 0.608 (0.500) |
 | run | no: bias | 42 | 7.079 (3.000) fail | 0.777 (0.700) | - (0.600)* | 0.801 (0.500) |
@@ -163,7 +163,7 @@ Record 1981-2025; figures by state (The median district holds 0.65 of one grid c
 
 | Measure | Passed | Years | Bias (limit) | Correlation (limit) | Hit rate (limit) | Stations (limit) |
 |---|---|---|---|---|---|---|
-| hot40 | no: hit-rate | 43 | 3.781 (4.949) | 0.950 (0.700) | 0.113 (0.600) fail | - |
+| hot40 | yes | 43 | 3.781 (4.949) | 0.950 (0.700) | 0.914 (0.600) | - |
 | night26 | no: bias, correlation | 43 | 29.500 (13.925) fail | 0.484 (0.700) fail | - (0.600)* | - |
 | night30 | no: bias | 43 | 7.217 (3.000) fail | 0.766 (0.700) | - (0.600)* | - |
 | run | yes | 43 | 0.888 (3.000) | 0.929 (0.700) | - (0.600)* | - |
@@ -199,7 +199,7 @@ Record 1981-2025; figures by district; 3 GSOD stations; IMD years missing: 0.
 
 | Measure | Passed | Years | Bias (limit) | Correlation (limit) | Hit rate (limit) | Stations (limit) |
 |---|---|---|---|---|---|---|
-| hot40 | no: hit-rate | 43 | 0.192 (3.338) | 0.846 (0.700) | 0.264 (0.600) fail | - |
+| hot40 | yes | 43 | 0.192 (3.338) | 0.846 (0.700) | 0.657 (0.600) | - |
 | night26 | no: bias | 43 | 7.876 (6.263) fail | 0.768 (0.700) | - (0.600)* | - |
 | night30 | yes | 43 | 0.788 (3.000) | - | - | - |
 | run | yes | 43 | -0.754 (3.000) | 0.715 (0.700) | - (0.600)* | - |
@@ -211,7 +211,7 @@ Record 1981-2025; figures by district; 18 GSOD stations; IMD years missing: 0.
 
 | Measure | Passed | Years | Bias (limit) | Correlation (limit) | Hit rate (limit) | Stations (limit) |
 |---|---|---|---|---|---|---|
-| hot40 | no: hit-rate | 43 | 1.062 (3.000) | 0.725 (0.700) | 0.547 (0.600) fail | 0.706 (0.500) |
+| hot40 | yes | 43 | 1.062 (3.000) | 0.725 (0.700) | 0.722 (0.600) | 0.706 (0.500) |
 | night26 | no: bias, stations | 43 | 3.649 (3.000) fail | 0.796 (0.700) | - (0.600)* | 0.430 (0.500) fail |
 | night30 | yes | 43 | 0.104 (3.000) | - | - | - |
 | run | yes | 43 | 0.023 (3.000) | 0.743 (0.700) | - (0.600)* | 0.798 (0.500) |
@@ -259,7 +259,7 @@ Record 1981-2025; figures by district; 31 GSOD stations; IMD years missing: 0.
 
 | Measure | Passed | Years | Bias (limit) | Correlation (limit) | Hit rate (limit) | Stations (limit) |
 |---|---|---|---|---|---|---|
-| hot40 | yes | 43 | -2.932 (8.409) | 0.936 (0.700) | 0.786 (0.600) | 0.904 (0.500) |
+| hot40 | yes | 43 | -2.932 (8.409) | 0.936 (0.700) | 0.816 (0.600) | 0.904 (0.500) |
 | night26 | no: bias | 43 | 10.309 (8.248) fail | 0.822 (0.700) | - (0.600)* | 0.726 (0.500) |
 | night30 | no: bias | 43 | 3.224 (3.000) fail | 0.778 (0.700) | - (0.600)* | 0.741 (0.500) |
 | run | yes | 43 | -3.899 (4.760) | 0.856 (0.700) | - (0.600)* | 0.850 (0.500) |
@@ -271,7 +271,7 @@ Record 1981-2025; figures by district (The median sub-district holds 0.27 of one
 
 | Measure | Passed | Years | Bias (limit) | Correlation (limit) | Hit rate (limit) | Stations (limit) |
 |---|---|---|---|---|---|---|
-| hot40 | yes | 43 | 2.440 (6.394) | 0.942 (0.700) | 0.674 (0.600) | 0.675 (0.500) |
+| hot40 | yes | 43 | 2.440 (6.394) | 0.942 (0.700) | 0.867 (0.600) | 0.675 (0.500) |
 | night26 | no: bias | 43 | 10.058 (4.400) fail | 0.826 (0.700) | - (0.600)* | 0.797 (0.500) |
 | night30 | yes | 43 | 1.737 (3.000) | 0.750 (0.700) | - (0.600)* | 0.532 (0.500) |
 | run | yes | 43 | -0.764 (3.665) | 0.876 (0.700) | - (0.600)* | 0.627 (0.500) |
@@ -331,7 +331,7 @@ Record 1981-2025; figures by district; 12 GSOD stations; IMD years missing: 0.
 
 | Measure | Passed | Years | Bias (limit) | Correlation (limit) | Hit rate (limit) | Stations (limit) |
 |---|---|---|---|---|---|---|
-| hot40 | yes | 43 | 1.292 (3.000) | 0.923 (0.700) | 0.638 (0.600) | 0.883 (0.500) |
+| hot40 | yes | 43 | 1.292 (3.000) | 0.923 (0.700) | 0.706 (0.600) | 0.883 (0.500) |
 | night26 | yes | 43 | 5.918 (7.762) | 0.755 (0.700) | - (0.600)* | 0.726 (0.500) |
 | night30 | yes | 43 | 0.906 (3.000) | - | - | - |
 | run | yes | 43 | -0.628 (3.000) | 0.870 (0.700) | - (0.600)* | 0.875 (0.500) |
@@ -355,7 +355,7 @@ Record 1981-2025; figures by state (The median district holds 0.88 of one grid c
 
 | Measure | Passed | Years | Bias (limit) | Correlation (limit) | Hit rate (limit) | Stations (limit) |
 |---|---|---|---|---|---|---|
-| hot40 | no: bias, hit-rate | 43 | 5.425 (3.094) fail | 0.892 (0.700) | 0.000 (0.600) fail | - |
+| hot40 | no: bias | 43 | 5.425 (3.094) fail | 0.892 (0.700) | 0.894 (0.600) | - |
 | night26 | no: bias, correlation | 43 | 42.141 (7.734) fail | 0.483 (0.700) fail | - (0.600)* | - |
 | night30 | no: bias, correlation | 43 | 5.794 (3.000) fail | 0.486 (0.700) fail | - (0.600)* | - |
 | run | yes | 43 | 1.416 (3.000) | 0.819 (0.700) | - (0.600)* | - |
@@ -367,7 +367,7 @@ Record 1981-2025; figures by district; 13 GSOD stations; IMD years missing: 0.
 
 | Measure | Passed | Years | Bias (limit) | Correlation (limit) | Hit rate (limit) | Stations (limit) |
 |---|---|---|---|---|---|---|
-| hot40 | no: hit-rate | 43 | 2.014 (7.168) | 0.915 (0.700) | 0.185 (0.600) fail | - |
+| hot40 | yes | 43 | 2.014 (7.168) | 0.915 (0.700) | 0.849 (0.600) | - |
 | night26 | no: bias, correlation | 43 | 39.175 (14.073) fail | 0.699 (0.700) fail | - (0.600)* | - |
 | night30 | no: bias | 43 | 12.060 (3.000) fail | 0.735 (0.700) | - (0.600)* | - |
 | run | yes | 43 | -0.608 (3.914) | 0.865 (0.700) | - (0.600)* | - |
@@ -391,7 +391,7 @@ Record 1981-2025; figures by district; 21 GSOD stations; IMD years missing: 0.
 
 | Measure | Passed | Years | Bias (limit) | Correlation (limit) | Hit rate (limit) | Stations (limit) |
 |---|---|---|---|---|---|---|
-| hot40 | no: correlation, hit-rate | 43 | 0.722 (3.000) | 0.678 (0.700) fail | 0.000 (0.600) fail | 0.867 (0.500) |
+| hot40 | no: correlation, hit-rate | 43 | 0.722 (3.000) | 0.678 (0.700) fail | 0.457 (0.600) fail | 0.867 (0.500) |
 | night26 | no: bias | 43 | 12.872 (10.169) fail | 0.810 (0.700) | - (0.600)* | 0.810 (0.500) |
 | night30 | yes | 43 | 0.194 (3.000) | - | - | - |
 | run | yes | 43 | 0.266 (3.000) | 0.720 (0.700) | - (0.600)* | 0.711 (0.500) |
@@ -403,7 +403,7 @@ Record 1981-2025; figures by district; 5 GSOD stations; IMD years missing: 0.
 
 | Measure | Passed | Years | Bias (limit) | Correlation (limit) | Hit rate (limit) | Stations (limit) |
 |---|---|---|---|---|---|---|
-| hot40 | yes | 43 | -3.695 (7.391) | 0.720 (0.700) | 0.649 (0.600) | - |
+| hot40 | yes | 43 | -3.695 (7.391) | 0.720 (0.700) | 0.751 (0.600) | - |
 | night26 | no: bias, correlation | 43 | 16.747 (9.424) fail | 0.615 (0.700) fail | - (0.600)* | - |
 | night30 | yes | 43 | 2.834 (3.000) | 0.758 (0.700) | - (0.600)* | - |
 | run | no: bias | 43 | -4.531 (4.216) fail | 0.772 (0.700) | - (0.600)* | - |
@@ -427,7 +427,7 @@ Record 1981-2025; figures by district; 15 GSOD stations; IMD years missing: 0.
 
 | Measure | Passed | Years | Bias (limit) | Correlation (limit) | Hit rate (limit) | Stations (limit) |
 |---|---|---|---|---|---|---|
-| hot40 | no: hit-rate | 43 | 0.880 (5.320) | 0.930 (0.700) | 0.350 (0.600) fail | 0.941 (0.500) |
+| hot40 | yes | 43 | 0.880 (5.320) | 0.930 (0.700) | 0.833 (0.600) | 0.941 (0.500) |
 | night26 | no: bias, correlation | 43 | 29.742 (12.954) fail | 0.637 (0.700) fail | - (0.600)* | 0.831 (0.500) |
 | night30 | no: bias | 43 | 3.993 (3.000) fail | 0.733 (0.700) | - (0.600)* | 0.785 (0.500) |
 | run | yes | 43 | -1.057 (3.000) | 0.845 (0.700) | - (0.600)* | 0.704 (0.500) |
@@ -451,7 +451,7 @@ Record 1981-2025; figures by district (The median sub-district holds 0.08 of one
 
 | Measure | Passed | Years | Bias (limit) | Correlation (limit) | Hit rate (limit) | Stations (limit) |
 |---|---|---|---|---|---|---|
-| hot40 | no: hit-rate | 43 | 2.259 (3.000) | 0.843 (0.700) | 0.092 (0.600) fail | - |
+| hot40 | yes | 43 | 2.259 (3.000) | 0.843 (0.700) | 0.799 (0.600) | - |
 | night26 | no: bias | 43 | 19.612 (15.964) fail | 0.855 (0.700) | - (0.600)* | - |
 | night30 | yes | 43 | 0.529 (3.000) | - | - | - |
 | run | yes | 43 | 0.806 (3.000) | 0.858 (0.700) | - (0.600)* | - |

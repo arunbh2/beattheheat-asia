@@ -5,13 +5,13 @@ updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
-> Karnataka, district by district: days over 40 °C, warm nights and the hottest day, observed since 1981, each with its source and the check it passed.
+> Karnataka, district by district: days over 40 °C, warm nights and the hottest day, observed since 1981 and projected to 2060, each with its source and the check it passed.
 
 Understand · [India, district by district](https://beattheheat.asia/atlas/india/)
 
 # Karnataka: how the hot season has changed
 
-Days over 40 °C observed: not shown here: the record and the observations disagree by more than the test allows.
+Days over 40 °C from March to May, averaged over the state: 7 days a year, 1991-2020; change across 1981-2025: -1 day, not a clear trend at the 5% level; projected change by 2041-2060 under SSP2-4.5: +7 days (+4 days to +12 days; 30 of 31 models agree on the direction).
 
 ## The map
 
@@ -29,7 +29,7 @@ Not shown: did not pass the check, or too small for the grid.
 
 Held back here
 
-Days over 40 °C, March to May; Nights above 26 °C. Not shown here: the record and the observations disagree by more than the test allows.
+Nights above 26 °C. Not shown here: the record and the observations disagree by more than the test allows.
 
 [Download the districts as CSV](https://beattheheat.asia/atlas/india/karnataka/districts.csv) · [Print this state on two pages](https://beattheheat.asia/print/atlas-india-karnataka/)
 
@@ -39,105 +39,285 @@ In alphabetical order, one table per measure. Observed and projected figures com
 
 **Days over 40 °C, March to May**
 
-Days over 40 °C, March to May, days a year. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
-Bagalkot | Not shown: did not pass the check | | |
-Bangalore | Not shown: did not pass the check | | |
-Bangalore Rural | Not shown: did not pass the check | | |
-Belgaum | Not shown: did not pass the check | | |
-Bellary | Not shown: did not pass the check | | |
-Bidar | Not shown: did not pass the check | | |
-Bijapur | Not shown: did not pass the check | | |
-Chamarajanagar | Not shown: did not pass the check | | |
-Chikkaballapura | Not shown: did not pass the check | | |
-Chikmagalur | Not shown: did not pass the check | | |
-Chitradurga | Not shown: did not pass the check | | |
-Dakshina Kannada | Not shown: did not pass the check | | |
-Davanagere | Not shown: did not pass the check | | |
-Dharwad | Not shown: did not pass the check | | |
-Gadag | Not shown: did not pass the check | | |
-Gulbarga | Not shown: did not pass the check | | |
-Hassan | Not shown: did not pass the check | | |
-Haveri | Not shown: did not pass the check | | |
-Kodagu | Not shown: did not pass the check | | |
-Kolar | Not shown: did not pass the check | | |
-Koppal | Not shown: did not pass the check | | |
-Mandya | Not shown: did not pass the check | | |
-Mysore | Not shown: did not pass the check | | |
-Raichur | Not shown: did not pass the check | | |
-Ramanagara | Not shown: did not pass the check | | |
-Shimoga | Not shown: did not pass the check | | |
-Tumkur | Not shown: did not pass the check | | |
-Udupi | Not shown: did not pass the check | | |
-Uttara Kannada | Not shown: did not pass the check | | |
-Yadgir | Not shown: did not pass the check | | |
+Days over 40 °C, March to May, days a year. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Bagalkot | 9 days a year | 13 days a year | +1 day (not clear) | **+17 days**
++9 to +32; 30 of 31 agree | **+16 days**
++7 to +28; 28 of 28 agree |
+Bangalore | 0 days a year | 0 days a year | 0 days (not clear) | **+1 day**
++0 to +2; 29 of 31 agree | **+1 day**
++0 to +2; 28 of 28 agree |
+Bangalore Rural | 0 days a year | 0 days a year | 0 days (not clear) | **+1 day**
++0 to +2; 29 of 31 agree | **+1 day**
++0 to +3; 28 of 28 agree |
+Belgaum | 2 days a year | 3 days a year | +1 day (not clear) | **+4 days**
++1 to +10; 30 of 31 agree | **+4 days**
++2 to +9; 28 of 28 agree |
+Bellary | 12 days a year | 17 days a year | -2 days (not clear) | **+15 days**
++7 to +26; 31 of 31 agree | **+13 days**
++7 to +23; 28 of 28 agree |
+Bidar | 23 days a year | 25 days a year | 0 days (not clear) | **+20 days**
++7 to +26; 30 of 31 agree | **+18 days**
++9 to +26; 28 of 28 agree |
+Bijapur | 22 days a year | 30 days a year | +3 days (not clear) | **+22 days**
++11 to +32; 30 of 31 agree | **+19 days**
++10 to +30; 28 of 28 agree |
+Chamarajanagar | 0 days a year | 0 days a year | 0 days | **+1 day**
++0 to +2; 30 of 31 agree | **+1 day**
++0 to +2; 28 of 28 agree |
+Chikkaballapura | 0 days a year | 1 day a year | 0 days (not clear) | **+2 days**
++1 to +6; 30 of 31 agree | **+2 days**
++1 to +6; 28 of 28 agree |
+Chikmagalur | 0 days a year | 0 days a year | 0 days (not clear) | **0 days**
+0 to +0; 29 of 31 agree | **0 days**
+0 to +0; 28 of 28 agree |
+Chitradurga | 1 day a year | 3 days a year | 0 days (not clear) | **+6 days**
++3 to +12; 31 of 31 agree | **+5 days**
++2 to +11; 28 of 28 agree |
+Dakshina Kannada | 0 days a year | 0 days a year | 0 days (not clear) | **0 days**
+0 to +0; 28 of 31 agree | **0 days**
+0 to +0; 24 of 28 agree |
+Davanagere | 0 days a year | 1 day a year | 0 days (not clear) | **+3 days**
++1 to +7; 30 of 31 agree | **+2 days**
++1 to +7; 28 of 28 agree |
+Dharwad | 0 days a year | 0 days a year | 0 days (not clear) | **+2 days**
++0 to +4; 30 of 31 agree | **+2 days**
++0 to +4; 28 of 28 agree |
+Gadag | 2 days a year | 4 days a year | 0 days (not clear) | **+7 days**
++2 to +16; 30 of 31 agree | **+6 days**
++2 to +14; 28 of 28 agree |
+Gulbarga | 29 days a year | 38 days a year | +1 day (not clear) | **+20 days**
++7 to +29; 30 of 31 agree | **+18 days**
++11 to +26; 28 of 28 agree |
+Hassan | 0 days a year | 0 days a year | 0 days (not clear) | **0 days**
+0 to +0; 28 of 31 agree | **0 days**
+0 to +0; 25 of 28 agree |
+Haveri | 0 days a year | 0 days a year | 0 days (not clear) | **+1 day**
++0 to +2; 29 of 31 agree | **+1 day**
++0 to +2; 28 of 28 agree |
+Kodagu | 0 days a year | 0 days a year | 0 days (not clear) | **0 days**
+0 to +0; 17 of 31 agree | **0 days**
+0 to 0; 17 of 28 agree |
+Kolar | 0 days a year | 0 days a year | 0 days (not clear) | **+1 day**
++0 to +3; 30 of 31 agree | **+1 day**
++0 to +3; 28 of 28 agree |
+Koppal | 10 days a year | 15 days a year | -1 day (not clear) | **+17 days**
++8 to +29; 30 of 31 agree | **+15 days**
++7 to +27; 28 of 28 agree |
+Mandya | 0 days a year | 0 days a year | 0 days (not clear) | **+1 day**
++0 to +2; 30 of 31 agree | **+1 day**
++0 to +2; 28 of 28 agree |
+Mysore | 0 days a year | 0 days a year | 0 days (not clear) | **0 days**
++0 to +1; 30 of 31 agree | **0 days**
+0 to +1; 27 of 28 agree |
+Raichur | 26 days a year | 32 days a year | -5 days (not clear) | **+21 days**
++11 to +31; 31 of 31 agree | **+18 days**
++10 to +28; 28 of 28 agree |
+Ramanagara | 0 days a year | 0 days a year | 0 days (not clear) | **+1 day**
++0 to +2; 30 of 31 agree | **+1 day**
++0 to +3; 28 of 28 agree |
+Shimoga | 0 days a year | 0 days a year | 0 days (not clear) | **0 days**
+0 to +0; 27 of 31 agree | **0 days**
+0 to +0; 26 of 28 agree |
+Tumkur | 0 days a year | 1 day a year | 0 days (not clear) | **+3 days**
++1 to +6; 31 of 31 agree | **+3 days**
++1 to +6; 28 of 28 agree |
+Udupi | 0 days a year | 0 days a year | 0 days (not clear) | **0 days**
+0 to +0; 17 of 31 agree | **0 days**
+0 to +0; 22 of 28 agree |
+Uttara Kannada | 0 days a year | 0 days a year | 0 days (not clear) | **0 days**
+0 to +0; 24 of 31 agree | **0 days**
+0 to +0; 25 of 28 agree |
+Yadgir | 26 days a year | 33 days a year | -3 days (not clear) | **+21 days**
++9 to +31; 30 of 31 agree | **+18 days**
++11 to +27; 28 of 28 agree |
 
 **Nights above 26 °C**
 
-Nights above 26 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
-Bagalkot | Not shown: did not pass the check | | |
-Bangalore | Not shown: did not pass the check | | |
-Bangalore Rural | Not shown: did not pass the check | | |
-Belgaum | Not shown: did not pass the check | | |
-Bellary | Not shown: did not pass the check | | |
-Bidar | Not shown: did not pass the check | | |
-Bijapur | Not shown: did not pass the check | | |
-Chamarajanagar | Not shown: did not pass the check | | |
-Chikkaballapura | Not shown: did not pass the check | | |
-Chikmagalur | Not shown: did not pass the check | | |
-Chitradurga | Not shown: did not pass the check | | |
-Dakshina Kannada | Not shown: did not pass the check | | |
-Davanagere | Not shown: did not pass the check | | |
-Dharwad | Not shown: did not pass the check | | |
-Gadag | Not shown: did not pass the check | | |
-Gulbarga | Not shown: did not pass the check | | |
-Hassan | Not shown: did not pass the check | | |
-Haveri | Not shown: did not pass the check | | |
-Kodagu | Not shown: did not pass the check | | |
-Kolar | Not shown: did not pass the check | | |
-Koppal | Not shown: did not pass the check | | |
-Mandya | Not shown: did not pass the check | | |
-Mysore | Not shown: did not pass the check | | |
-Raichur | Not shown: did not pass the check | | |
-Ramanagara | Not shown: did not pass the check | | |
-Shimoga | Not shown: did not pass the check | | |
-Tumkur | Not shown: did not pass the check | | |
-Udupi | Not shown: did not pass the check | | |
-Uttara Kannada | Not shown: did not pass the check | | |
-Yadgir | Not shown: did not pass the check | | |
+Nights above 26 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Bagalkot | Not shown: did not pass the check | | | **+25 nights**
++16 to +43; 31 of 31 agree | **+24 nights**
++14 to +36; 28 of 28 agree |
+Bangalore | Not shown: did not pass the check | | | **+3 nights**
+0 to +13; 30 of 31 agree | **+3 nights**
++0 to +10; 27 of 28 agree |
+Bangalore Rural | Not shown: did not pass the check | | | **+3 nights**
++0 to +14; 29 of 31 agree | **+3 nights**
++0 to +10; 27 of 28 agree |
+Belgaum | Not shown: did not pass the check | | | **+12 nights**
++4 to +20; 31 of 31 agree | **+12 nights**
++5 to +19; 28 of 28 agree |
+Bellary | Not shown: did not pass the check | | | **+23 nights**
++16 to +48; 31 of 31 agree | **+25 nights**
++15 to +34; 28 of 28 agree |
+Bidar | Not shown: did not pass the check | | | **+28 nights**
++18 to +45; 31 of 31 agree | **+28 nights**
++16 to +37; 28 of 28 agree |
+Bijapur | Not shown: did not pass the check | | | **+29 nights**
++18 to +48; 31 of 31 agree | **+31 nights**
++17 to +38; 28 of 28 agree |
+Chamarajanagar | Not shown: did not pass the check | | | **+2 nights**
++0 to +9; 31 of 31 agree | **+3 nights**
++0 to +7; 28 of 28 agree |
+Chikkaballapura | Not shown: did not pass the check | | | **+7 nights**
++1 to +22; 31 of 31 agree | **+8 nights**
++1 to +14; 28 of 28 agree |
+Chikmagalur | Not shown: did not pass the check | | | **+1 night**
++0 to +4; 31 of 31 agree | **+1 night**
++0 to +3; 28 of 28 agree |
+Chitradurga | Not shown: did not pass the check | | | **+13 nights**
++4 to +27; 31 of 31 agree | **+12 nights**
++6 to +19; 28 of 28 agree |
+Dakshina Kannada | Not shown: did not pass the check | | | **+30 nights**
++19 to +53; 31 of 31 agree | **+30 nights**
++18 to +42; 28 of 28 agree |
+Davanagere | Not shown: did not pass the check | | | **+10 nights**
++3 to +26; 31 of 31 agree | **+11 nights**
++3 to +18; 28 of 28 agree |
+Dharwad | Not shown: did not pass the check | | | **+10 nights**
++1 to +19; 31 of 31 agree | **+8 nights**
++2 to +17; 28 of 28 agree |
+Gadag | Not shown: did not pass the check | | | **+16 nights**
++5 to +30; 31 of 31 agree | **+15 nights**
++7 to +24; 28 of 28 agree |
+Gulbarga | Not shown: did not pass the check | | | **+28 nights**
++20 to +49; 31 of 31 agree | **+30 nights**
++19 to +40; 28 of 28 agree |
+Hassan | Not shown: did not pass the check | | | **0 nights**
+0 to +2; 29 of 31 agree | **0 nights**
+0 to +1; 28 of 28 agree |
+Haveri | Not shown: did not pass the check | | | **+10 nights**
++1 to +18; 31 of 31 agree | **+7 nights**
++2 to +14; 28 of 28 agree |
+Kodagu | Not shown: did not pass the check | | | **+1 night**
++0 to +4; 31 of 31 agree | **+1 night**
++0 to +2; 28 of 28 agree |
+Kolar | Not shown: did not pass the check | | | **+6 nights**
++0 to +21; 31 of 31 agree | **+6 nights**
++1 to +13; 28 of 28 agree |
+Koppal | Not shown: did not pass the check | | | **+25 nights**
++15 to +46; 31 of 31 agree | **+24 nights**
++15 to +34; 28 of 28 agree |
+Mandya | Not shown: did not pass the check | | | **+1 night**
+0 to +7; 28 of 31 agree | **+2 nights**
++0 to +6; 27 of 28 agree |
+Mysore | Not shown: did not pass the check | | | **+1 night**
+0 to +3; 29 of 31 agree | **0 nights**
+0 to +3; 27 of 28 agree |
+Raichur | Not shown: did not pass the check | | | **+32 nights**
++21 to +50; 31 of 31 agree | **+32 nights**
++20 to +42; 28 of 28 agree |
+Ramanagara | Not shown: did not pass the check | | | **+3 nights**
++0 to +12; 28 of 31 agree | **+3 nights**
++1 to +10; 27 of 28 agree |
+Shimoga | Not shown: did not pass the check | | | **+5 nights**
++1 to +11; 31 of 31 agree | **+4 nights**
++1 to +8; 28 of 28 agree |
+Tumkur | Not shown: did not pass the check | | | **+6 nights**
++1 to +15; 31 of 31 agree | **+6 nights**
++2 to +11; 28 of 28 agree |
+Udupi | Not shown: did not pass the check | | | **+31 nights**
++22 to +53; 31 of 31 agree | **+33 nights**
++18 to +43; 28 of 28 agree |
+Uttara Kannada | Not shown: did not pass the check | | | **+15 nights**
++7 to +25; 31 of 31 agree | **+13 nights**
++8 to +21; 28 of 28 agree |
+Yadgir | Not shown: did not pass the check | | | **+31 nights**
++20 to +49; 31 of 31 agree | **+31 nights**
++20 to +42; 28 of 28 agree |
 
 **Nights above 30 °C**
 
-Nights above 30 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
-Bagalkot | 0 nights a year | 0 nights a year | 0 nights |
-Bangalore | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Bangalore Rural | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Belgaum | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Bellary | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Bidar | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Bijapur | 0 nights a year | 0 nights a year | 0 nights |
-Chamarajanagar | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Chikkaballapura | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Chikmagalur | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Chitradurga | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Dakshina Kannada | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Davanagere | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Dharwad | 0 nights a year | 0 nights a year | 0 nights |
-Gadag | 0 nights a year | 0 nights a year | 0 nights |
-Gulbarga | 0 nights a year | 1 night a year | 0 nights (not clear) |
-Hassan | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Haveri | 0 nights a year | 0 nights a year | 0 nights |
-Kodagu | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Kolar | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Koppal | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Mandya | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Mysore | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Raichur | 0 nights a year | 1 night a year | 0 nights (not clear) |
-Ramanagara | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Shimoga | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Tumkur | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Udupi | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Uttara Kannada | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Yadgir | 0 nights a year | 1 night a year | 0 nights (not clear) |
+Nights above 30 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Bagalkot | 0 nights a year | 0 nights a year | 0 nights | **+1 night**
+0 to +2; 28 of 31 agree | **+1 night**
+0 to +3; 24 of 28 agree |
+Bangalore | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +0; 8 of 31 agree | **0 nights**
+0 to +0; 9 of 28 agree |
+Bangalore Rural | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +0; 9 of 31 agree | **0 nights**
+0 to +0; 10 of 28 agree |
+Belgaum | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +1; 25 of 31 agree | **0 nights**
+0 to +1; 22 of 28 agree |
+Bellary | 0 nights a year | 0 nights a year | 0 nights (not clear) | **+1 night**
+0 to +2; 28 of 31 agree | **+1 night**
+0 to +4; 27 of 28 agree |
+Bidar | 0 nights a year | 0 nights a year | 0 nights (not clear) | **+5 nights**
++1 to +10; 31 of 31 agree | **+4 nights**
++1 to +13; 28 of 28 agree |
+Bijapur | 0 nights a year | 0 nights a year | 0 nights | **+2 nights**
++0 to +4; 29 of 31 agree | **+1 night**
++0 to +7; 27 of 28 agree |
+Chamarajanagar | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +0; 11 of 31 agree | **0 nights**
+0 to +0; 14 of 28 agree |
+Chikkaballapura | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +0; 16 of 31 agree | **0 nights**
+0 to +0; 15 of 28 agree |
+Chikmagalur | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to 0; 6 of 31 agree | **0 nights**
+0 to 0; 6 of 28 agree |
+Chitradurga | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +1; 20 of 31 agree | **0 nights**
+0 to +1; 19 of 28 agree |
+Dakshina Kannada | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +0; 13 of 31 agree | **0 nights**
+0 to +0; 10 of 28 agree |
+Davanagere | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +0; 18 of 31 agree | **0 nights**
+0 to +0; 19 of 28 agree |
+Dharwad | 0 nights a year | 0 nights a year | 0 nights | **0 nights**
+0 to +0; 17 of 31 agree | **0 nights**
+0 to +0; 18 of 28 agree |
+Gadag | 0 nights a year | 0 nights a year | 0 nights | **0 nights**
+0 to +1; 20 of 31 agree | **0 nights**
+0 to +1; 21 of 28 agree |
+Gulbarga | 0 nights a year | 1 night a year | 0 nights (not clear) | **+6 nights**
++1 to +10; 29 of 31 agree | **+4 nights**
++1 to +14; 28 of 28 agree |
+Hassan | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to 0; 6 of 31 agree | **0 nights**
+0 to 0; 5 of 28 agree |
+Haveri | 0 nights a year | 0 nights a year | 0 nights | **0 nights**
+0 to +0; 13 of 31 agree | **0 nights**
+0 to +0; 17 of 28 agree |
+Kodagu | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to 0; 2 of 31 agree | **0 nights**
+0 to 0; 2 of 28 agree |
+Kolar | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +0; 11 of 31 agree | **0 nights**
+0 to +0; 14 of 28 agree |
+Koppal | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +2; 27 of 31 agree | **0 nights**
+0 to +2; 24 of 28 agree |
+Mandya | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +0; 9 of 31 agree | **0 nights**
+0 to +0; 12 of 28 agree |
+Mysore | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to 0; 6 of 31 agree | **0 nights**
+0 to 0; 7 of 28 agree |
+Raichur | 0 nights a year | 1 night a year | 0 nights (not clear) | **+3 nights**
++0 to +6; 29 of 31 agree | **+2 nights**
++0 to +9; 28 of 28 agree |
+Ramanagara | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +0; 9 of 31 agree | **0 nights**
+0 to +0; 10 of 28 agree |
+Shimoga | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to 0; 10 of 31 agree | **0 nights**
+0 to 0; 15 of 28 agree |
+Tumkur | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +0; 21 of 31 agree | **0 nights**
+0 to +0; 18 of 28 agree |
+Udupi | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +1; 17 of 31 agree | **0 nights**
+0 to +0; 17 of 28 agree |
+Uttara Kannada | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +0; 21 of 31 agree | **0 nights**
+0 to +0; 23 of 28 agree |
+Yadgir | 0 nights a year | 1 night a year | 0 nights (not clear) | **+5 nights**
++0 to +9; 29 of 31 agree | **+3 nights**
++1 to +12; 27 of 28 agree |
 
 **Longest run of days over 40 °C, March to May**
 
@@ -175,44 +355,104 @@ Yadgir | 12 days in a row | 11 days in a row | -4 days (not clear) |
 
 **The hottest day of the year**
 
-The hottest day of the year, °C. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
-Bagalkot | 40.9 °C | 41.2 °C | -0.4 °C (not clear) |
-Bangalore | 37.1 °C | 37.2 °C | -0.9 °C (not clear) |
-Bangalore Rural | 37.2 °C | 37.2 °C | -0.7 °C (not clear) |
-Belgaum | 39.4 °C | 39.4 °C | -0.1 °C (not clear) |
-Bellary | 40.8 °C | 41.2 °C | -0.6 °C (not clear) |
-Bidar | 42.6 °C | 42.5 °C | -0.1 °C (not clear) |
-Bijapur | 42.1 °C | 42.5 °C | -0.1 °C (not clear) |
-Chamarajanagar | 35.9 °C | 37.2 °C | -0.1 °C (not clear) |
-Chikkaballapura | 38.2 °C | 38.6 °C | -0.5 °C (not clear) |
-Chikmagalur | 35.6 °C | 35.8 °C | -0.3 °C (not clear) |
-Chitradurga | 38.9 °C | 39.2 °C | -0.3 °C (not clear) |
-Dakshina Kannada | 36.0 °C | 35.9 °C | -1.3 °C |
-Davanagere | 38.2 °C | 38.5 °C | -0.4 °C (not clear) |
-Dharwad | 38.5 °C | 38.5 °C | -0.7 °C (not clear) |
-Gadag | 39.8 °C | 40.0 °C | -0.8 °C (not clear) |
-Gulbarga | 42.9 °C | 43.3 °C | -0.1 °C (not clear) |
-Hassan | 35.3 °C | 35.8 °C | +0.2 °C (not clear) |
-Haveri | 37.6 °C | 37.8 °C | -0.8 °C (not clear) |
-Kodagu | 33.9 °C | 34.8 °C | +0.4 °C (not clear) |
-Kolar | 37.6 °C | 38.2 °C | -0.9 °C |
-Koppal | 40.8 °C | 41.2 °C | -0.7 °C (not clear) |
-Mandya | 36.4 °C | 37.2 °C | +0.3 °C (not clear) |
-Mysore | 34.9 °C | 36.1 °C | +0.5 °C (not clear) |
-Raichur | 42.3 °C | 42.7 °C | -0.6 °C (not clear) |
-Ramanagara | 37.2 °C | 37.7 °C | -0.4 °C (not clear) |
-Shimoga | 35.8 °C | 36.1 °C | -0.1 °C (not clear) |
-Tumkur | 37.9 °C | 38.2 °C | -0.1 °C (not clear) |
-Udupi | 36.3 °C | 36.2 °C | -0.8 °C |
-Uttara Kannada | 36.3 °C | 36.1 °C | -0.5 °C (not clear) |
-Yadgir | 42.5 °C | 43.0 °C | -0.3 °C (not clear) |
+The hottest day of the year, °C. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Bagalkot | 40.9 °C | 41.2 °C | -0.4 °C (not clear) | **+1.0 °C**
++0.2 to +1.8; 29 of 31 agree | **+0.9 °C**
++0.2 to +1.6; 26 of 28 agree |
+Bangalore | 37.1 °C | 37.2 °C | -0.9 °C (not clear) | **+1.2 °C**
++0.7 to +1.8; 30 of 31 agree | **+1.0 °C**
++0.6 to +1.7; 28 of 28 agree |
+Bangalore Rural | 37.2 °C | 37.2 °C | -0.7 °C (not clear) | **+1.2 °C**
++0.7 to +1.7; 30 of 31 agree | **+0.9 °C**
++0.6 to +1.7; 28 of 28 agree |
+Belgaum | 39.4 °C | 39.4 °C | -0.1 °C (not clear) | **+0.9 °C**
++0.2 to +1.7; 28 of 31 agree | **+0.8 °C**
++0.2 to +1.6; 26 of 28 agree |
+Bellary | 40.8 °C | 41.2 °C | -0.6 °C (not clear) | **+1.2 °C**
++0.6 to +1.8; 31 of 31 agree | **+1.0 °C**
++0.5 to +1.8; 28 of 28 agree |
+Bidar | 42.6 °C | 42.5 °C | -0.1 °C (not clear) | **+1.4 °C**
++0.7 to +2.0; 31 of 31 agree | **+1.2 °C**
++0.7 to +1.7; 27 of 28 agree |
+Bijapur | 42.1 °C | 42.5 °C | -0.1 °C (not clear) | **+1.1 °C**
++0.4 to +1.9; 31 of 31 agree | **+1.0 °C**
++0.4 to +1.7; 27 of 28 agree |
+Chamarajanagar | 35.9 °C | 37.2 °C | -0.1 °C (not clear) | **+1.1 °C**
++0.4 to +1.6; 30 of 31 agree | **+1.0 °C**
++0.1 to +1.6; 28 of 28 agree |
+Chikkaballapura | 38.2 °C | 38.6 °C | -0.5 °C (not clear) | **+1.2 °C**
++0.7 to +1.8; 31 of 31 agree | **+1.0 °C**
++0.5 to +1.6; 28 of 28 agree |
+Chikmagalur | 35.6 °C | 35.8 °C | -0.3 °C (not clear) | **+1.2 °C**
++0.4 to +1.5; 31 of 31 agree | **+0.9 °C**
++0.2 to +1.6; 28 of 28 agree |
+Chitradurga | 38.9 °C | 39.2 °C | -0.3 °C (not clear) | **+1.2 °C**
++0.7 to +1.6; 31 of 31 agree | **+1.1 °C**
++0.5 to +1.7; 28 of 28 agree |
+Dakshina Kannada | 36.0 °C | 35.9 °C | -1.3 °C | **+1.1 °C**
++0.6 to +1.5; 31 of 31 agree | **+0.9 °C**
++0.3 to +1.6; 28 of 28 agree |
+Davanagere | 38.2 °C | 38.5 °C | -0.4 °C (not clear) | **+1.1 °C**
++0.6 to +1.6; 31 of 31 agree | **+1.0 °C**
++0.4 to +1.6; 28 of 28 agree |
+Dharwad | 38.5 °C | 38.5 °C | -0.7 °C (not clear) | **+1.0 °C**
++0.1 to +1.5; 29 of 31 agree | **+0.7 °C**
++0.2 to +1.5; 27 of 28 agree |
+Gadag | 39.8 °C | 40.0 °C | -0.8 °C (not clear) | **+1.1 °C**
++0.3 to +1.7; 29 of 31 agree | **+0.8 °C**
++0.4 to +1.6; 27 of 28 agree |
+Gulbarga | 42.9 °C | 43.3 °C | -0.1 °C (not clear) | **+1.4 °C**
++0.6 to +2.0; 31 of 31 agree | **+1.2 °C**
++0.5 to +1.6; 28 of 28 agree |
+Hassan | 35.3 °C | 35.8 °C | +0.2 °C (not clear) | **+1.2 °C**
++0.6 to +1.7; 31 of 31 agree | **+1.0 °C**
++0.4 to +1.7; 27 of 28 agree |
+Haveri | 37.6 °C | 37.8 °C | -0.8 °C (not clear) | **+1.1 °C**
++0.4 to +1.5; 30 of 31 agree | **+0.8 °C**
++0.3 to +1.4; 27 of 28 agree |
+Kodagu | 33.9 °C | 34.8 °C | +0.4 °C (not clear) | **+1.1 °C**
++0.6 to +1.6; 31 of 31 agree | **+0.9 °C**
++0.4 to +1.7; 28 of 28 agree |
+Kolar | 37.6 °C | 38.2 °C | -0.9 °C | **+1.1 °C**
++0.6 to +1.9; 31 of 31 agree | **+1.0 °C**
++0.6 to +1.6; 28 of 28 agree |
+Koppal | 40.8 °C | 41.2 °C | -0.7 °C (not clear) | **+1.2 °C**
++0.3 to +1.9; 30 of 31 agree | **+1.0 °C**
++0.4 to +1.7; 28 of 28 agree |
+Mandya | 36.4 °C | 37.2 °C | +0.3 °C (not clear) | **+1.2 °C**
++0.4 to +1.6; 30 of 31 agree | **+1.0 °C**
++0.1 to +1.6; 28 of 28 agree |
+Mysore | 34.9 °C | 36.1 °C | +0.5 °C (not clear) | **+1.1 °C**
++0.5 to +1.6; 31 of 31 agree | **+1.0 °C**
++0.2 to +1.6; 27 of 28 agree |
+Raichur | 42.3 °C | 42.7 °C | -0.6 °C (not clear) | **+1.1 °C**
++0.5 to +1.8; 31 of 31 agree | **+1.0 °C**
++0.5 to +1.7; 28 of 28 agree |
+Ramanagara | 37.2 °C | 37.7 °C | -0.4 °C (not clear) | **+1.2 °C**
++0.5 to +1.7; 30 of 31 agree | **+1.1 °C**
++0.4 to +1.7; 28 of 28 agree |
+Shimoga | 35.8 °C | 36.1 °C | -0.1 °C (not clear) | **+1.0 °C**
++0.2 to +1.5; 29 of 31 agree | **+0.9 °C**
++0.1 to +1.4; 26 of 28 agree |
+Tumkur | 37.9 °C | 38.2 °C | -0.1 °C (not clear) | **+1.2 °C**
++0.7 to +1.7; 30 of 31 agree | **+0.9 °C**
++0.6 to +1.7; 28 of 28 agree |
+Udupi | 36.3 °C | 36.2 °C | -0.8 °C | **+0.9 °C**
++0.4 to +1.3; 30 of 31 agree | **+0.8 °C**
++0.2 to +1.4; 26 of 28 agree |
+Uttara Kannada | 36.3 °C | 36.1 °C | -0.5 °C (not clear) | **+0.9 °C**
++0.3 to +1.2; 30 of 31 agree | **+0.6 °C**
++0.2 to +1.2; 26 of 28 agree |
+Yadgir | 42.5 °C | 43.0 °C | -0.3 °C (not clear) | **+1.2 °C**
++0.5 to +2.0; 31 of 31 agree | **+1.0 °C**
++0.5 to +1.6; 28 of 28 agree |
 
 ## The check against India's own record
 
 Each measure is set against India Meteorological Department's gridded record and the weather stations that pass the completeness rules. The test was fixed before any figure was seen.
 
 Measure | Result | Years compared | Bias | Correlation | Hot days caught | Stations used |
-Days over 40 °C, March to May | Held: hot days caught | 43 | 1.1 (needs within ±3.0) | 0.72 (needs at least 0.70) | 0.55 (needs at least 0.60) | 3 |
+Days over 40 °C, March to May | Passed | 43 | 1.1 (needs within ±3.0) | 0.72 (needs at least 0.70) | 0.72 (needs at least 0.60) | 3 |
 Nights above 26 °C | Held: bias, weather stations | 43 | 3.6 (needs within ±3.0) | 0.80 (needs at least 0.70) | not tested not tested for this indicator: the day-by-day comparison was kept for days over 40 °C only | 2 |
 Nights above 30 °C | Passed | 43 | 0.1 (needs within ±3.0) | not tested | not tested | 0 |
 Longest run of days over 40 °C, March to May | Passed | 43 | 0.0 (needs within ±3.0) | 0.74 (needs at least 0.70) | not tested not tested for this indicator: the day-by-day comparison was kept for days over 40 °C only | 3 |
@@ -291,7 +531,11 @@ These describe conditions as the census recorded them in 2011, not a government'
 
 Two lines, fixed before any figure was seen: the yearly count of days over 40 °C from March to May rose by at least 5 days across the observed record, and fewer than 50% of households had drinking water within the premises in 2011. A district meets both or it does not. Districts are listed in alphabetical order.
 
-Not shown here: days over 40 °C did not pass the check in this state, or the conditions have not been read yet.
+Where the two fixed lines meet: Karnataka. Boundaries are indicative. They are drawn to place the figures, not to settle any boundary.
+
+Meets both lines · Does not meet both · Not in both records
+
+No district here meets both lines in the records read.
 
 - The first line reads the observed record of this atlas (NOAA CPC, checked against India Meteorological Department's record); it is used only where days over 40 °C passed that check.
 - The second line reads Census 2011 table HL-14.
@@ -316,11 +560,22 @@ From the [India heat action plan archive](https://beattheheat.asia/resources/hea
 - **The check.** Before any figure was seen, the test was fixed: for each state and measure, the yearly counts are set against India Meteorological Department's gridded record (1 degree) and every NOAA GSOD weather station in the state that passes the same completeness rules. A measure shows in a state only when its bias, its year-to-year correlation and, for days over 40 °C, the share of hot days caught, all pass. The scores are listed state by state below.
 - **The finest unit the data supports.** A figure is published for districts only where the median district holds at least one whole grid cell; otherwise the state's figure alone is shown, with the reason. The projections, on a finer grid, reach sub-districts in a few states for the same reason.
 - **Trends.** Theil-Sen slopes, tested with a modified Mann-Kendall test that allows for one year resembling the next (Hamed and Rao, 1998). A change is the slope across the whole record; it is called clear only at the 5% level.
+- **The projections.** NASA's NEX-GDDP-CMIP6, daily, downscaled and bias-corrected to 0.25 degree, every model with the scenarios used. Each model's change is measured from its own 1995-2014 average; the page shows the median model, the 10th to 90th percentile across models and how many agree on the direction (the IPCC AR6 Atlas's simple approach: at least 80% of at least five models). Warming levels use each model's own 20-year window from the IPCC Atlas's table.
+- **Levels from the models.** A projected level (not only a change) appears only where the indicator passed the observed check and the models' own 1995-2014 median sits close enough to the record for the same years.
 - **A rerun.** The pipeline is a set of scripts with fixed inputs; rerunning it from the cached raw files gives the same files, byte for byte.
 
 Inspiration and benchmark
 
 The Telangana Climate Atlas, by the Bharti Institute of Public Policy at the Indian School of Business, showed what a state's climate atlas can be, and is this atlas's benchmark: its own figures for Telangana are set beside the ones computed here, with every difference named. [Telangana Climate Atlas](https://telanganaclimateatlas.in/climate)
+
+### This atlas beside the Telangana Climate Atlas
+
+Measure and period | Telangana Climate Atlas | This atlas: median of the models (10th to 90th percentile) |
+Days above 40 °C, March to May, 1985-2014 | 26.7 a year | 27.6 a year (26.3 to 29.6) |
+Days above 40 °C, March to May, 2027-2047, SSP2-4.5 | 39.2 a year | 37.3 a year (31.6 to 46.1) |
+Nights above 30 °C, 1985-2014 | 0.2 a year | 4.3 a year (1.9 to 6.0) |
+
+Days above 40 °C agree within the tolerance this atlas uses. Warm nights differ in level for three reasons of method, not of climate. The Telangana atlas takes the median of its models at each grid point and year before averaging, which pulls a rare count towards none; this atlas counts each model's nights first and takes the median last. The Telangana atlas shows a state's median grid point; this atlas averages the whole state. This atlas counts warm nights over the whole year. The two answer slightly different questions: the typical place, and the state as a whole.
 
 ### Published studies the trends are read beside
 
@@ -330,9 +585,10 @@ The Telangana Climate Atlas, by the Bharti Institute of Public Policy at the Ind
 
 ## Limits
 
-- A grid cell covers about 55 km on a side for the observed record. It does not see a city's own heat, a street or a building; a district figure describes the district's area as the grid sees it.
+- A grid cell covers about 55 km on a side for the observed record and about 27 km for the projections. Neither sees a city's own heat, a street or a building; a district figure describes the district's area as the grid sees it.
 - The observed record is an analysis built from weather stations. Where stations are few, such as in the mountains and the northeast, it fills in between them, which is one reason the check exists.
 - Heat stress measures that include humidity, wind and sun (WBGT, UTCI) are not shown by district: the hourly data they need could not be read for every district without an account. They stay out until they can be computed and checked the same way.
+- Projections describe what climate models give for a scenario, not a forecast for any year. The spread between models is shown, never hidden behind a single number.
 - Nothing here is a warning, a safety threshold or advice. For today's heat, follow India Meteorological Department and the local authority.
 - Nothing is ranked. Tables are in alphabetical order, and the colours show a value, not a grade.
 - Colours use one scale for the whole country, so a colour means the same figure on every page of the atlas.

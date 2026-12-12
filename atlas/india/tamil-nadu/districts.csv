@@ -1,4 +1,460 @@
 state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+Tamil Nadu,Ariyalur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1,-0.1,2,27,31,NEX-GDDP-CMIP6
+Tamil Nadu,Ariyalur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.6,0.7,7.6,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Ariyalur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.2,-0.1,3.3,28,32,NEX-GDDP-CMIP6
+Tamil Nadu,Ariyalur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,6,2.1,12.1,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Ariyalur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.7,0,2.4,25,28,NEX-GDDP-CMIP6
+Tamil Nadu,Ariyalur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.3,1.1,5.5,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Chengalputtu,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.3,0.4,7.2,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Chengalputtu,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,8.5,3.6,14.9,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Chengalputtu,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.5,1.4,9.4,30,32,NEX-GDDP-CMIP6
+Tamil Nadu,Chengalputtu,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,13.1,4.7,18.6,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Chengalputtu,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.5,0.7,7.9,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Chengalputtu,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,7.1,3.7,13,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Chennai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.6,0.5,6.2,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Chennai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,7.4,3,13.2,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Chennai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3.7,1,8.1,31,32,NEX-GDDP-CMIP6
+Tamil Nadu,Chennai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,12.1,4.6,17,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Chennai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2,0.5,7.3,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Chennai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,6.1,3.3,11.9,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Coimbatore,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.2,0.9,27,31,NEX-GDDP-CMIP6
+Tamil Nadu,Coimbatore,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.3,0.4,3,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Coimbatore,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,-0.1,1.6,28,32,NEX-GDDP-CMIP6
+Tamil Nadu,Coimbatore,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,3,1.2,6.7,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Coimbatore,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,1.3,25,28,NEX-GDDP-CMIP6
+Tamil Nadu,Coimbatore,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.6,3.3,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Cuddalore,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.2,0,2.3,28,31,NEX-GDDP-CMIP6
+Tamil Nadu,Cuddalore,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.9,1,8.1,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Cuddalore,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.4,0,3.6,28,32,NEX-GDDP-CMIP6
+Tamil Nadu,Cuddalore,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,6.7,2.6,13.1,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Cuddalore,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1,0.1,2.8,26,28,NEX-GDDP-CMIP6
+Tamil Nadu,Cuddalore,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,3,1.1,5.9,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Dharmapuri,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.3,0.3,2.6,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Dharmapuri,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,4.2,1.6,8.2,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Dharmapuri,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.5,0.2,3.7,30,32,NEX-GDDP-CMIP6
+Tamil Nadu,Dharmapuri,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,6.7,2.8,15.1,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Dharmapuri,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.1,0.2,2.7,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Dharmapuri,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,3.4,1.3,6.8,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Dindigul,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.2,0,0.5,27,31,NEX-GDDP-CMIP6
+Tamil Nadu,Dindigul,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.6,0.1,1.9,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Dindigul,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.2,0,0.9,27,32,NEX-GDDP-CMIP6
+Tamil Nadu,Dindigul,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.6,0.3,3.9,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Dindigul,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.2,0,0.6,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Dindigul,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.6,0.1,1.7,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Erode,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.6,0.4,3.4,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Erode,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,4.5,2.1,8.4,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Erode,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.7,0.3,4,31,32,NEX-GDDP-CMIP6
+Tamil Nadu,Erode,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,7.1,3.7,14.8,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Erode,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.4,0.4,3.6,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Erode,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,4.4,1.7,7.4,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Kallakurichi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.1,0.2,3.5,28,31,NEX-GDDP-CMIP6
+Tamil Nadu,Kallakurichi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,5.5,1.7,10.6,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Kallakurichi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.5,0.1,5.4,29,32,NEX-GDDP-CMIP6
+Tamil Nadu,Kallakurichi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,8.3,3.3,15.9,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Kallakurichi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.4,0.1,4.4,25,28,NEX-GDDP-CMIP6
+Tamil Nadu,Kallakurichi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,4.2,1.9,8.5,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Kancheepuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.9,0.5,4.8,29,31,NEX-GDDP-CMIP6
+Tamil Nadu,Kancheepuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,6.2,2.3,13.1,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Kancheepuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.6,0.7,6.4,31,32,NEX-GDDP-CMIP6
+Tamil Nadu,Kancheepuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,10.6,3.9,17.2,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Kancheepuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.7,0.3,5.5,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Kancheepuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,5.4,2.4,10.4,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Kanniyakumari,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Tamil Nadu,Kanniyakumari,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Tamil Nadu,Kanniyakumari,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Tamil Nadu,Kanniyakumari,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Tamil Nadu,Kanniyakumari,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Tamil Nadu,Kanniyakumari,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Tamil Nadu,Karur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.4,0.2,2.9,29,31,NEX-GDDP-CMIP6
+Tamil Nadu,Karur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,5.6,1.6,10,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Karur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.1,0.3,4.6,30,32,NEX-GDDP-CMIP6
+Tamil Nadu,Karur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,7.7,3.9,18,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Karur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.8,0.3,3.4,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Karur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,4.7,1.3,8,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Krishnagiri,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0.2,1.7,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Krishnagiri,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,2.6,0.8,5,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Krishnagiri,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,-0.1,2.3,28,32,NEX-GDDP-CMIP6
+Tamil Nadu,Krishnagiri,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,4.2,1.7,10.4,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Krishnagiri,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0,1.5,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Krishnagiri,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.1,0.9,4.8,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Madurai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.1,18,31,NEX-GDDP-CMIP6
+Tamil Nadu,Madurai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.2,0,0.6,28,31,NEX-GDDP-CMIP6
+Tamil Nadu,Madurai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.2,22,32,NEX-GDDP-CMIP6
+Tamil Nadu,Madurai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.4,0,2.3,31,32,NEX-GDDP-CMIP6
+Tamil Nadu,Madurai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.2,22,28,NEX-GDDP-CMIP6
+Tamil Nadu,Madurai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.1,0,0.4,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Mayiladuthurai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.3,-0.1,1.1,25,31,NEX-GDDP-CMIP6
+Tamil Nadu,Mayiladuthurai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.3,4,29,31,NEX-GDDP-CMIP6
+Tamil Nadu,Mayiladuthurai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,-0.1,1.5,26,32,NEX-GDDP-CMIP6
+Tamil Nadu,Mayiladuthurai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,3.1,1.1,8,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Mayiladuthurai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.2,0,1.2,21,28,NEX-GDDP-CMIP6
+Tamil Nadu,Mayiladuthurai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.4,2.5,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Nagapattinam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,0,0.2,24,31,NEX-GDDP-CMIP6
+Tamil Nadu,Nagapattinam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.5,0,1.6,29,31,NEX-GDDP-CMIP6
+Tamil Nadu,Nagapattinam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,0,0.4,25,32,NEX-GDDP-CMIP6
+Tamil Nadu,Nagapattinam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1,0.4,4,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Nagapattinam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,0,0.4,21,28,NEX-GDDP-CMIP6
+Tamil Nadu,Nagapattinam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.3,0.1,0.9,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Namakkal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.5,0.7,5.1,29,31,NEX-GDDP-CMIP6
+Tamil Nadu,Namakkal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,7.5,3.4,12.9,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Namakkal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3.6,0.5,6,30,32,NEX-GDDP-CMIP6
+Tamil Nadu,Namakkal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,11,5.9,22.2,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Namakkal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.8,0.4,5.4,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Namakkal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,6.9,2,10.8,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Perambalur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.4,-0.1,2.4,27,31,NEX-GDDP-CMIP6
+Tamil Nadu,Perambalur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,4.6,0.9,8.9,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Perambalur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.8,-0.1,4.4,27,32,NEX-GDDP-CMIP6
+Tamil Nadu,Perambalur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,7.5,2.7,14.2,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Perambalur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1,0,3.6,25,28,NEX-GDDP-CMIP6
+Tamil Nadu,Perambalur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,3.1,1.5,7.6,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Pudukkottai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.2,-0.1,0.5,25,31,NEX-GDDP-CMIP6
+Tamil Nadu,Pudukkottai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.1,2.6,29,31,NEX-GDDP-CMIP6
+Tamil Nadu,Pudukkottai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.3,-0.1,1,27,32,NEX-GDDP-CMIP6
+Tamil Nadu,Pudukkottai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.3,0.7,5.8,31,32,NEX-GDDP-CMIP6
+Tamil Nadu,Pudukkottai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.2,-0.1,0.9,22,28,NEX-GDDP-CMIP6
+Tamil Nadu,Pudukkottai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.7,0.2,2.3,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Ramanathapuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,14,31,NEX-GDDP-CMIP6
+Tamil Nadu,Ramanathapuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.2,25,31,NEX-GDDP-CMIP6
+Tamil Nadu,Ramanathapuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.1,19,32,NEX-GDDP-CMIP6
+Tamil Nadu,Ramanathapuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.1,0,0.5,30,32,NEX-GDDP-CMIP6
+Tamil Nadu,Ramanathapuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,18,28,NEX-GDDP-CMIP6
+Tamil Nadu,Ramanathapuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.1,26,28,NEX-GDDP-CMIP6
+Tamil Nadu,Ranipet,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5.9,1.2,8.6,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Ranipet,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,11.5,4.7,18.5,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Ranipet,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.8,1.4,11.2,30,32,NEX-GDDP-CMIP6
+Tamil Nadu,Ranipet,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,15,6.7,21.9,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Ranipet,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.4,0.2,9.5,26,28,NEX-GDDP-CMIP6
+Tamil Nadu,Ranipet,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,9,4.5,14.7,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Salem,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.8,0.5,3.9,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Salem,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,5.5,2.4,10.3,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Salem,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.6,0.3,4.7,30,32,NEX-GDDP-CMIP6
+Tamil Nadu,Salem,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,8.7,4.3,18,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Salem,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.7,0.3,4.1,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Salem,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,5,1.7,8.8,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Sivaganga,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.1,21,31,NEX-GDDP-CMIP6
+Tamil Nadu,Sivaganga,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.2,0,0.7,27,31,NEX-GDDP-CMIP6
+Tamil Nadu,Sivaganga,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,0,0.2,25,32,NEX-GDDP-CMIP6
+Tamil Nadu,Sivaganga,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.7,0.1,2.5,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Sivaganga,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.2,22,28,NEX-GDDP-CMIP6
+Tamil Nadu,Sivaganga,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.2,0,0.6,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tenkasi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,6,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tenkasi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,16,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tenkasi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,11,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tenkasi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.1,20,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tenkasi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,12,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tenkasi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,16,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thanjavur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.1,1,25,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thanjavur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.8,0.2,4,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thanjavur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,-0.1,1.8,27,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thanjavur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,3.6,1.2,7.9,31,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thanjavur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.1,1.4,22,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thanjavur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.4,3.2,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,The Nilgiris,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,23,31,NEX-GDDP-CMIP6
+Tamil Nadu,The Nilgiris,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.2,28,31,NEX-GDDP-CMIP6
+Tamil Nadu,The Nilgiris,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.2,27,32,NEX-GDDP-CMIP6
+Tamil Nadu,The Nilgiris,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.1,0,0.6,31,32,NEX-GDDP-CMIP6
+Tamil Nadu,The Nilgiris,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.1,23,28,NEX-GDDP-CMIP6
+Tamil Nadu,The Nilgiris,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.1,0,0.2,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Theni,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,13,31,NEX-GDDP-CMIP6
+Tamil Nadu,Theni,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.2,22,31,NEX-GDDP-CMIP6
+Tamil Nadu,Theni,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.2,13,32,NEX-GDDP-CMIP6
+Tamil Nadu,Theni,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.1,0,1,26,32,NEX-GDDP-CMIP6
+Tamil Nadu,Theni,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.1,16,28,NEX-GDDP-CMIP6
+Tamil Nadu,Theni,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.3,22,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvallur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5,1.1,7.9,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvallur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,10,4.4,15.7,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvallur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.3,1.6,10.1,30,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvallur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,14.6,5.7,18.7,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvallur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.9,0.9,9,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvallur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,7.8,4.4,13.8,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvarur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.2,-0.1,0.7,24,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvarur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.2,3,29,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvarur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.3,-0.1,1.1,26,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvarur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.5,0.8,6.7,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvarur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.2,-0.1,0.8,20,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvarur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.3,2,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thoothukkudi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,3,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thoothukkudi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,12,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thoothukkudi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,5,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thoothukkudi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.1,17,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thoothukkudi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,8,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thoothukkudi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,8,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruchirappalli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1,-0.1,1.7,27,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruchirappalli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.5,0.6,6.8,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruchirappalli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.3,0,3,27,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruchirappalli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,5.5,2.4,12.5,31,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruchirappalli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.7,0,2.5,25,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruchirappalli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.5,0.8,5.9,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tirunelveli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tirunelveli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tirunelveli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tirunelveli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,4,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tirunelveli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tirunelveli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tirupathur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.1,0.2,2.3,29,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tirupathur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.6,1.1,8.4,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tirupathur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.4,0.1,3.7,29,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tirupathur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,5.4,1.8,11.9,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tirupathur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.7,0,2.6,26,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tirupathur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.7,1.1,6.9,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruppur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1,0.1,2.1,28,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruppur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,2.7,0.9,6.9,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruppur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.1,3.9,29,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruppur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,6.5,2.1,12.1,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruppur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.9,0.2,2.5,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruppur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.7,1.1,6.3,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruvannamalai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.7,0.5,4.5,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruvannamalai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,6.4,2.3,12.1,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruvannamalai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3.1,0.6,7,30,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruvannamalai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,9.9,3.1,17.1,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruvannamalai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.7,0.4,5.3,26,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruvannamalai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,5.3,2.3,10.3,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Vellore,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.2,0.9,5.3,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Vellore,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,7.4,2.9,14.9,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Vellore,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3.3,0.7,7.9,30,32,NEX-GDDP-CMIP6
+Tamil Nadu,Vellore,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,11.2,3.9,18.9,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Vellore,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.2,0.3,6.2,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Vellore,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,5.7,3,12,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Viluppuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.4,0.3,4.1,29,31,NEX-GDDP-CMIP6
+Tamil Nadu,Viluppuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,6.2,1.8,12,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Viluppuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.5,0.4,5.3,30,32,NEX-GDDP-CMIP6
+Tamil Nadu,Viluppuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,9.4,3.7,16.2,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Viluppuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.5,0.3,4.3,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Viluppuram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,4.8,2,8.8,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Virudhunagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,13,31,NEX-GDDP-CMIP6
+Tamil Nadu,Virudhunagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.2,23,31,NEX-GDDP-CMIP6
+Tamil Nadu,Virudhunagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.1,17,32,NEX-GDDP-CMIP6
+Tamil Nadu,Virudhunagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.1,0,0.7,27,32,NEX-GDDP-CMIP6
+Tamil Nadu,Virudhunagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.1,17,28,NEX-GDDP-CMIP6
+Tamil Nadu,Virudhunagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.1,24,28,NEX-GDDP-CMIP6
+Tamil Nadu,Ariyalur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,41.9,22.9,65.4,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Ariyalur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,72.4,49,105.2,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Ariyalur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,44.7,28.1,72.2,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Ariyalur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,107.2,77.6,135.3,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Ariyalur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,38.4,17,64.4,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Ariyalur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,73.1,57.1,95.6,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Chengalputtu,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,30.2,14.7,47.9,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Chengalputtu,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,55.6,33.5,84.5,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Chengalputtu,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,33.7,18,53.8,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Chengalputtu,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,78.6,58.5,108,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Chengalputtu,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,29,10.8,44.3,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Chengalputtu,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,55.2,38.3,70.6,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Chennai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,28,12.8,45,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Chennai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,52.2,32.7,74.8,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Chennai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,31.4,17.8,48.6,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Chennai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,72.7,52.1,96,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Chennai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,26.6,9.3,40.6,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Chennai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,50.1,34.9,64.5,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Coimbatore,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,9.1,3.2,16.7,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Coimbatore,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,24.7,11.5,39,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Coimbatore,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,10.6,4.6,19.3,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Coimbatore,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,41,22.8,68.3,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Coimbatore,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,9.1,3.3,17.5,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Coimbatore,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,21.5,11,33.7,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Cuddalore,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,37.9,17.9,61.1,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Cuddalore,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,66.7,43,97.1,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Cuddalore,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,40.2,23.5,63,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Cuddalore,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,94.6,69.4,123.2,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Cuddalore,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,33.9,15.1,54.7,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Cuddalore,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,65.4,48.9,84.6,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Dharmapuri,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,7.8,3,16.1,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Dharmapuri,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,19.1,7.5,45.5,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Dharmapuri,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,9,3.7,19.3,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Dharmapuri,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,32.6,14.7,55.9,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Dharmapuri,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,8.5,2.9,14.7,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Dharmapuri,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,18.1,9.8,31.8,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Dindigul,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,12.3,5.7,22.1,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Dindigul,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,26.7,15.5,55.2,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Dindigul,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,15.4,7.2,27.7,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Dindigul,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,43.9,27,85.6,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Dindigul,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,12.2,5.5,22.9,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Dindigul,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,25.5,17.1,43.9,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Erode,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,11.7,5.5,20.6,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Erode,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,25.3,14.1,43.5,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Erode,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,14,7.1,23.4,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Erode,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,40.5,25.1,71.4,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Erode,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,10.3,4.1,19.7,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Erode,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,24.1,17.2,37.4,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Kallakurichi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,28.5,16.3,51,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Kallakurichi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,53.6,37.6,95.9,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Kallakurichi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,31.1,22.3,51.1,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Kallakurichi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,82.9,55.6,118.3,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Kallakurichi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,27.5,12.1,47.5,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Kallakurichi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,53.6,38.5,77.9,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Kancheepuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,30.8,14.4,47.9,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Kancheepuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,54.8,33.4,82.8,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Kancheepuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,33.5,19.1,53.4,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Kancheepuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,75.9,56.1,105.1,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Kancheepuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,28.7,10.6,43.5,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Kancheepuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,53.3,37.1,69.2,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Kanniyakumari,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,7.5,3.6,12.7,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Kanniyakumari,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,18.3,9.7,34,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Kanniyakumari,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,8.3,4.3,15.3,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Kanniyakumari,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,33.2,17.5,57.4,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Kanniyakumari,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.7,3.4,14.3,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Kanniyakumari,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,16.6,12.3,26.5,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Karur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,34.8,20.7,57.1,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Karur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,64.5,43,124.6,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Karur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,37.9,26.3,64.5,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Karur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,104.4,77,159.3,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Karur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,33.8,10.7,57.4,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Karur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,67.9,44.7,102.8,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Krishnagiri,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.2,1.2,10.4,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Krishnagiri,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,11.2,3,31.2,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Krishnagiri,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5,1.7,10.6,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Krishnagiri,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,21.3,7.8,37.6,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Krishnagiri,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.4,1.3,9.1,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Krishnagiri,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,11.2,4.6,20,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Madurai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,30.2,17,52,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Madurai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,59.6,38.4,115.2,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Madurai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,34.1,20.6,57.5,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Madurai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,101.9,67.2,153.4,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Madurai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,27.7,9.4,51.6,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Madurai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,58.3,42.5,93.5,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Mayiladuthurai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,35.2,16.4,52.1,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Mayiladuthurai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,64.2,41.7,91.7,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Mayiladuthurai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,39.7,21.6,60.8,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Mayiladuthurai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,94.4,67.7,119.9,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Mayiladuthurai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,34,14.4,55.6,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Mayiladuthurai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,64.6,46.7,83,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Nagapattinam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,37.9,23.8,53.5,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Nagapattinam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,72.3,44.1,94.2,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Nagapattinam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,46.8,25.7,66.6,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Nagapattinam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,97.2,70.7,120.4,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Nagapattinam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,38.8,15.6,61.4,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Nagapattinam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,70.7,51.5,89.9,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Namakkal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,23.4,13.7,40.4,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Namakkal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,48.6,31.8,96.8,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Namakkal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,27.6,16.5,46.9,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Namakkal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,75.2,54,132.9,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Namakkal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,22.9,8.1,40.8,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Namakkal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,49.3,32.8,73.2,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Perambalur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,36.4,22.2,64,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Perambalur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,66.5,46.7,113.5,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Perambalur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,38.7,30,66.9,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Perambalur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,101.6,67.3,139.1,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Perambalur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,34.2,13.5,58.9,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Perambalur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,68.3,50.1,92.8,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Pudukkottai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,49.1,29.2,74.3,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Pudukkottai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,84.8,60,128.2,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Pudukkottai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,54.9,32.1,84.2,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Pudukkottai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,126.8,88.1,157.9,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Pudukkottai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,46.6,20.6,74.8,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Pudukkottai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,83.6,68.2,115.2,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Ramanathapuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,57.3,32.2,87,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Ramanathapuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,103.9,67.7,143.1,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Ramanathapuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,66.8,35.2,92.8,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Ramanathapuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,136.3,100.8,167.1,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Ramanathapuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,60.6,27.8,86.2,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Ramanathapuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,98.4,76.7,126.3,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Ranipet,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,31.4,16.8,51.7,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Ranipet,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,57.7,37.6,93.7,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Ranipet,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,33,21.3,57.7,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Ranipet,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,79.8,64.3,118.7,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Ranipet,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,30.6,12.6,47.2,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Ranipet,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,59.1,40.9,75.9,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Salem,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,14.2,6.5,24.9,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Salem,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,31.9,17.8,60.6,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Salem,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,18.5,10.4,28.3,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Salem,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,48.3,30.2,86.2,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Salem,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,14.4,6,24.9,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Salem,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,27.7,21.9,47.6,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Sivaganga,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,53.5,30,86.3,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Sivaganga,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,97,67,145.3,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Sivaganga,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,60.9,36.3,95,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Sivaganga,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,139.4,94.4,173,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Sivaganga,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,55.1,23.8,82.8,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Sivaganga,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,93.9,73.9,126.6,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tenkasi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,15.3,7.1,22.7,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tenkasi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,36.8,20.1,69.5,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tenkasi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,17.9,11.4,27.4,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tenkasi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,63.3,36,112.2,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tenkasi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,14.8,5.8,28,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tenkasi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,31.4,20.3,54.7,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thanjavur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,42.2,25.1,62.2,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thanjavur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,76.5,49.8,109.6,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thanjavur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,50.3,29.5,72.6,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thanjavur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,110.9,79.7,136.2,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thanjavur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,41.5,18.7,65.1,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thanjavur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,76.1,60.5,101.4,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,The Nilgiris,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,0,0.7,29,31,NEX-GDDP-CMIP6
+Tamil Nadu,The Nilgiris,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.4,0,2.3,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,The Nilgiris,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,0,0.7,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,The Nilgiris,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.2,0.2,4.1,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,The Nilgiris,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.2,0,0.7,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,The Nilgiris,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.5,0.1,1.8,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Theni,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.3,0.8,10.1,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Theni,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,11.8,4.4,26.9,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Theni,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6,1.9,10.7,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Theni,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,24.6,8.9,42,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Theni,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.6,0.7,13,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Theni,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,12.3,4,22.7,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvallur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,29.9,14,46.8,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvallur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,53.3,34.7,78.2,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvallur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,30.5,18.1,51.3,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvallur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,75,53.5,99.2,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvallur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,28.9,10.4,41,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvallur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,51.9,35.2,68.4,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvarur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,38.1,19.9,53.7,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvarur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,72.3,44.9,96.2,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvarur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,47.3,25.7,67.6,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvarur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,100.2,71.2,124.4,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvarur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,38,15.9,60.6,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvarur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,71.4,54.6,92.9,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thoothukkudi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,38.8,18.3,69.9,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thoothukkudi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,85.1,51.1,145.4,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thoothukkudi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,45.3,26.2,74.7,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thoothukkudi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,127.3,80.9,190.5,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thoothukkudi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,34.3,12.5,57.1,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thoothukkudi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,78.7,47.9,109.9,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruchirappalli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,35.1,22.5,60.3,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruchirappalli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,64.8,47.4,117.9,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruchirappalli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,39.3,27.8,66.5,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruchirappalli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,104,74.7,147.5,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruchirappalli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,33.9,12.4,58.3,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruchirappalli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,67.8,48.8,98.8,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tirunelveli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,16.7,8,26.1,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tirunelveli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,43.2,23.8,78.1,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tirunelveli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,20.7,11.4,32,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tirunelveli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,68.4,40.4,122.9,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tirunelveli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,15,7.6,26.1,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tirunelveli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,34.7,28,54.6,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tirupathur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,7.4,2.3,15.1,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tirupathur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,15.8,6.4,42.2,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tirupathur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,7.9,3.1,18,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tirupathur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,30.8,12,54,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tirupathur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,7.1,2.6,13.2,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tirupathur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,15.4,7.6,29.5,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruppur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,15.7,7,28.1,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruppur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,32.6,19.9,63.8,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruppur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,19.8,9.1,30.1,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruppur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,55.3,34.8,101.9,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruppur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,14.2,7.2,28.3,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruppur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,31.7,20.2,53.2,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruvannamalai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,20.4,13.4,38.8,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruvannamalai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,40.9,28.8,81.3,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruvannamalai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,25.6,17.5,40.8,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruvannamalai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,65.1,45.5,102.5,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruvannamalai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,20.7,9.6,36.8,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruvannamalai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,42.2,29.3,61.7,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Vellore,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,15.1,8.7,28.1,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Vellore,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,29.9,17.9,66,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Vellore,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,18.9,10,29.7,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Vellore,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,50.9,34.6,93,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Vellore,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,14.9,6.7,26.3,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Vellore,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,31.1,19.2,47.2,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Viluppuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,31.4,16,52.8,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Viluppuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,59.1,38.7,97.5,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Viluppuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,36,21.4,57.9,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Viluppuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,82.6,60.5,120.2,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Viluppuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,29.6,13,48.1,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Viluppuram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,60.3,40.7,78,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Virudhunagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,37.4,21.3,64.1,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Virudhunagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,74.5,48.1,132.2,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Virudhunagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,41.2,25.1,69,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Virudhunagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,122.1,77,168.1,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Virudhunagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,37,10.9,62.7,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Virudhunagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,75,49.4,108.7,28,28,NEX-GDDP-CMIP6
 Tamil Nadu,Ariyalur,district,Nights above 30 °C,observed average a year,1991-2020,area,0.26,,,,,NOAA CPC Global Unified Temperature
 Tamil Nadu,Ariyalur,district,Nights above 30 °C,observed average a year,1991-2020,people,0.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Tamil Nadu,Ariyalur,district,Nights above 30 °C,observed average a year,2016-2025,area,0.32,,,,,NOAA CPC Global Unified Temperature
@@ -206,6 +662,234 @@ Tamil Nadu,Virudhunagar,district,Nights above 30 °C,observed average a year,201
 Tamil Nadu,Virudhunagar,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Tamil Nadu,Virudhunagar,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Tamil Nadu,Virudhunagar,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Ariyalur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.1,0,4,29,31,NEX-GDDP-CMIP6
+Tamil Nadu,Ariyalur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.9,0.2,18.9,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Ariyalur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.4,0,5.6,31,32,NEX-GDDP-CMIP6
+Tamil Nadu,Ariyalur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,12.1,2.1,30.7,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Ariyalur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.6,0,4.8,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Ariyalur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,4.2,0.5,11,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Chengalputtu,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.4,0,4.7,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Chengalputtu,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,4.4,0.4,14.8,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Chengalputtu,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.6,0.2,4.7,31,32,NEX-GDDP-CMIP6
+Tamil Nadu,Chengalputtu,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,10.4,4.1,26.2,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Chengalputtu,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.1,0.1,4.3,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Chengalputtu,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,3.8,0.9,10.9,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Chennai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.4,0.2,5.6,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Chennai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,5.3,1.2,18.2,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Chennai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.7,0.5,5.6,31,32,NEX-GDDP-CMIP6
+Tamil Nadu,Chennai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,13,4.9,29.2,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Chennai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.3,0.4,6.7,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Chennai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,4.4,1.7,13.8,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Coimbatore,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.2,14,31,NEX-GDDP-CMIP6
+Tamil Nadu,Coimbatore,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,1.7,18,31,NEX-GDDP-CMIP6
+Tamil Nadu,Coimbatore,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.4,17,32,NEX-GDDP-CMIP6
+Tamil Nadu,Coimbatore,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.2,0,3.3,23,32,NEX-GDDP-CMIP6
+Tamil Nadu,Coimbatore,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.5,18,28,NEX-GDDP-CMIP6
+Tamil Nadu,Coimbatore,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.1,0,1.7,21,28,NEX-GDDP-CMIP6
+Tamil Nadu,Cuddalore,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0,4.9,29,31,NEX-GDDP-CMIP6
+Tamil Nadu,Cuddalore,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,2.7,0.2,14.8,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Cuddalore,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.9,0,4.6,31,32,NEX-GDDP-CMIP6
+Tamil Nadu,Cuddalore,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,10,1.7,25.3,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Cuddalore,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1,0,3.3,26,28,NEX-GDDP-CMIP6
+Tamil Nadu,Cuddalore,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,3.2,0.4,9.4,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Dharmapuri,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.2,17,31,NEX-GDDP-CMIP6
+Tamil Nadu,Dharmapuri,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.1,0,0.7,22,31,NEX-GDDP-CMIP6
+Tamil Nadu,Dharmapuri,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.2,18,32,NEX-GDDP-CMIP6
+Tamil Nadu,Dharmapuri,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.2,0,2.3,29,32,NEX-GDDP-CMIP6
+Tamil Nadu,Dharmapuri,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.3,18,28,NEX-GDDP-CMIP6
+Tamil Nadu,Dharmapuri,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.1,0,0.8,23,28,NEX-GDDP-CMIP6
+Tamil Nadu,Dindigul,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.5,21,31,NEX-GDDP-CMIP6
+Tamil Nadu,Dindigul,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.1,0,2.2,25,31,NEX-GDDP-CMIP6
+Tamil Nadu,Dindigul,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.5,23,32,NEX-GDDP-CMIP6
+Tamil Nadu,Dindigul,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.5,0,5.3,31,32,NEX-GDDP-CMIP6
+Tamil Nadu,Dindigul,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.5,18,28,NEX-GDDP-CMIP6
+Tamil Nadu,Dindigul,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.1,0,2,25,28,NEX-GDDP-CMIP6
+Tamil Nadu,Erode,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.6,22,31,NEX-GDDP-CMIP6
+Tamil Nadu,Erode,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.3,0,3.1,22,31,NEX-GDDP-CMIP6
+Tamil Nadu,Erode,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,0,0.7,23,32,NEX-GDDP-CMIP6
+Tamil Nadu,Erode,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.9,0,5.9,30,32,NEX-GDDP-CMIP6
+Tamil Nadu,Erode,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,0,0.8,21,28,NEX-GDDP-CMIP6
+Tamil Nadu,Erode,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.3,0,2.5,25,28,NEX-GDDP-CMIP6
+Tamil Nadu,Kallakurichi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.3,0,2.1,26,31,NEX-GDDP-CMIP6
+Tamil Nadu,Kallakurichi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.3,0,9.6,29,31,NEX-GDDP-CMIP6
+Tamil Nadu,Kallakurichi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.4,0,2.6,28,32,NEX-GDDP-CMIP6
+Tamil Nadu,Kallakurichi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,6,0.7,14,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Kallakurichi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,2.4,24,28,NEX-GDDP-CMIP6
+Tamil Nadu,Kallakurichi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.1,0.1,6.2,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Kancheepuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0,4.3,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Kancheepuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.7,0.3,12.6,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Kancheepuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.2,0.2,4.2,31,32,NEX-GDDP-CMIP6
+Tamil Nadu,Kancheepuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,8.8,3.8,24,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Kancheepuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.9,0.1,4.1,26,28,NEX-GDDP-CMIP6
+Tamil Nadu,Kancheepuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.7,0.6,9.8,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Kanniyakumari,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Tamil Nadu,Kanniyakumari,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,7,31,NEX-GDDP-CMIP6
+Tamil Nadu,Kanniyakumari,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,2,32,NEX-GDDP-CMIP6
+Tamil Nadu,Kanniyakumari,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.2,12,32,NEX-GDDP-CMIP6
+Tamil Nadu,Kanniyakumari,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,3,28,NEX-GDDP-CMIP6
+Tamil Nadu,Kanniyakumari,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,7,28,NEX-GDDP-CMIP6
+Tamil Nadu,Karur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.3,0,2.3,25,31,NEX-GDDP-CMIP6
+Tamil Nadu,Karur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.3,0,8.1,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Karur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.4,0,2.8,25,32,NEX-GDDP-CMIP6
+Tamil Nadu,Karur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,5.1,0.4,16.3,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Karur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0,2.7,25,28,NEX-GDDP-CMIP6
+Tamil Nadu,Karur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.9,0.1,6.9,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Krishnagiri,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.1,12,31,NEX-GDDP-CMIP6
+Tamil Nadu,Krishnagiri,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.5,18,31,NEX-GDDP-CMIP6
+Tamil Nadu,Krishnagiri,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.1,14,32,NEX-GDDP-CMIP6
+Tamil Nadu,Krishnagiri,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.1,0,1.3,23,32,NEX-GDDP-CMIP6
+Tamil Nadu,Krishnagiri,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.1,16,28,NEX-GDDP-CMIP6
+Tamil Nadu,Krishnagiri,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.3,17,28,NEX-GDDP-CMIP6
+Tamil Nadu,Madurai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.9,21,31,NEX-GDDP-CMIP6
+Tamil Nadu,Madurai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.4,0,3.2,25,31,NEX-GDDP-CMIP6
+Tamil Nadu,Madurai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,0,0.9,24,32,NEX-GDDP-CMIP6
+Tamil Nadu,Madurai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.2,0,9.3,30,32,NEX-GDDP-CMIP6
+Tamil Nadu,Madurai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,0,1,21,28,NEX-GDDP-CMIP6
+Tamil Nadu,Madurai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.5,0,3.8,26,28,NEX-GDDP-CMIP6
+Tamil Nadu,Mayiladuthurai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.8,0,5.3,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Mayiladuthurai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.7,0.3,17.5,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Mayiladuthurai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.1,0.1,5.6,31,32,NEX-GDDP-CMIP6
+Tamil Nadu,Mayiladuthurai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,11.3,2.7,32.6,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Mayiladuthurai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.2,0,3.7,25,28,NEX-GDDP-CMIP6
+Tamil Nadu,Mayiladuthurai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,4.8,0.9,10.2,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Nagapattinam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.1,4.4,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Nagapattinam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.2,0.3,15.1,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Nagapattinam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.1,0.1,4.9,31,32,NEX-GDDP-CMIP6
+Tamil Nadu,Nagapattinam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,10.2,1.9,27.8,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Nagapattinam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.9,0,3.1,25,28,NEX-GDDP-CMIP6
+Tamil Nadu,Nagapattinam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,3.9,0.7,8.5,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Namakkal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,0,1.6,21,31,NEX-GDDP-CMIP6
+Tamil Nadu,Namakkal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.8,0,5.1,25,31,NEX-GDDP-CMIP6
+Tamil Nadu,Namakkal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.3,0,1.8,23,32,NEX-GDDP-CMIP6
+Tamil Nadu,Namakkal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,3.4,0.2,12.9,31,32,NEX-GDDP-CMIP6
+Tamil Nadu,Namakkal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.3,0,1.9,21,28,NEX-GDDP-CMIP6
+Tamil Nadu,Namakkal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.1,5.4,26,28,NEX-GDDP-CMIP6
+Tamil Nadu,Perambalur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.3,0,2.1,28,31,NEX-GDDP-CMIP6
+Tamil Nadu,Perambalur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.7,0,11.1,28,31,NEX-GDDP-CMIP6
+Tamil Nadu,Perambalur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0,4.3,29,32,NEX-GDDP-CMIP6
+Tamil Nadu,Perambalur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,7.1,1,16.8,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Perambalur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.7,0,3.2,24,28,NEX-GDDP-CMIP6
+Tamil Nadu,Perambalur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.7,0.1,7.6,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Pudukkottai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.8,0,3.3,28,31,NEX-GDDP-CMIP6
+Tamil Nadu,Pudukkottai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.3,0.1,12.8,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Pudukkottai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.4,0,4.4,31,32,NEX-GDDP-CMIP6
+Tamil Nadu,Pudukkottai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,9.6,1.4,24.4,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Pudukkottai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.8,0,3.5,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Pudukkottai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,4.2,0.3,9.2,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Ramanathapuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.2,0,3.4,25,31,NEX-GDDP-CMIP6
+Tamil Nadu,Ramanathapuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0,8.9,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Ramanathapuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0,3,28,32,NEX-GDDP-CMIP6
+Tamil Nadu,Ramanathapuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,6,0.5,18.6,31,32,NEX-GDDP-CMIP6
+Tamil Nadu,Ramanathapuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.7,0,2.5,25,28,NEX-GDDP-CMIP6
+Tamil Nadu,Ramanathapuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.1,0.1,5.6,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Ranipet,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.3,0,4.6,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Ranipet,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.5,0.4,15.6,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Ranipet,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.7,0.1,5.2,31,32,NEX-GDDP-CMIP6
+Tamil Nadu,Ranipet,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,8.7,2.4,23.7,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Ranipet,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.2,0.1,4.2,26,28,NEX-GDDP-CMIP6
+Tamil Nadu,Ranipet,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,3,0.6,9.8,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Salem,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.4,22,31,NEX-GDDP-CMIP6
+Tamil Nadu,Salem,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.2,0,2.1,26,31,NEX-GDDP-CMIP6
+Tamil Nadu,Salem,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,0,0.7,25,32,NEX-GDDP-CMIP6
+Tamil Nadu,Salem,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.3,0,5.1,31,32,NEX-GDDP-CMIP6
+Tamil Nadu,Salem,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,0,0.8,19,28,NEX-GDDP-CMIP6
+Tamil Nadu,Salem,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.3,0,2.3,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Sivaganga,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0,3.1,25,31,NEX-GDDP-CMIP6
+Tamil Nadu,Sivaganga,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,2,0,9.2,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Sivaganga,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.9,0,2.8,28,32,NEX-GDDP-CMIP6
+Tamil Nadu,Sivaganga,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,8.2,0.7,19.5,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Sivaganga,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1,0,2.6,26,28,NEX-GDDP-CMIP6
+Tamil Nadu,Sivaganga,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,3.2,0.1,7.4,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tenkasi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.1,13,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tenkasi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.4,18,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tenkasi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.1,13,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tenkasi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.1,0,2,24,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tenkasi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.2,14,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tenkasi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.5,18,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thanjavur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.2,0.1,6.8,29,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thanjavur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,5.3,0.5,17.8,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thanjavur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.2,0.2,6.4,30,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thanjavur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,14.7,3.1,35.2,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thanjavur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.6,0,5.3,26,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thanjavur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,6.1,0.7,12.4,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,The Nilgiris,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,5,31,NEX-GDDP-CMIP6
+Tamil Nadu,The Nilgiris,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,8,31,NEX-GDDP-CMIP6
+Tamil Nadu,The Nilgiris,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,5,32,NEX-GDDP-CMIP6
+Tamil Nadu,The Nilgiris,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,17,32,NEX-GDDP-CMIP6
+Tamil Nadu,The Nilgiris,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,6,28,NEX-GDDP-CMIP6
+Tamil Nadu,The Nilgiris,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,9,28,NEX-GDDP-CMIP6
+Tamil Nadu,Theni,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.1,6,31,NEX-GDDP-CMIP6
+Tamil Nadu,Theni,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.6,11,31,NEX-GDDP-CMIP6
+Tamil Nadu,Theni,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.2,9,32,NEX-GDDP-CMIP6
+Tamil Nadu,Theni,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,1.4,16,32,NEX-GDDP-CMIP6
+Tamil Nadu,Theni,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.2,8,28,NEX-GDDP-CMIP6
+Tamil Nadu,Theni,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.7,12,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvallur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2,0.2,6.3,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvallur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,6.2,1.3,19.3,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvallur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.4,0.5,6.3,31,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvallur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,14.4,4.9,30.2,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvallur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.6,0.5,6.7,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvallur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,4.9,2.1,14,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvarur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.1,0.1,7.2,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvarur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,5.5,0.6,19.3,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvarur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.9,0.2,6.5,31,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvarur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,13.7,3.2,38.5,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvarur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.1,0,4.7,25,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvarur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,6,0.9,12.2,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thoothukkudi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.3,15,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thoothukkudi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,1.6,24,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thoothukkudi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.4,18,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thoothukkudi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.5,0,5.1,29,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thoothukkudi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.4,16,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thoothukkudi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,1.2,20,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruchirappalli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,0,2.2,26,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruchirappalli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,2,0,9.7,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruchirappalli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0,2.8,29,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruchirappalli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,6.3,0.7,17.1,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruchirappalli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.9,0,3,26,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruchirappalli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.6,0.1,6.9,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tirunelveli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,7,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tirunelveli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.1,15,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tirunelveli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,10,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tirunelveli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.7,19,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tirunelveli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,8,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tirunelveli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.2,14,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tirupathur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.3,17,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tirupathur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.1,0,0.9,20,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tirupathur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.2,17,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tirupathur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.3,0,2.2,28,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tirupathur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.4,15,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tirupathur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.1,0,1.1,20,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruppur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.9,21,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruppur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.1,0,3.6,23,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruppur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,1.4,19,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruppur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.8,0,8.1,30,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruppur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,0,1.4,18,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruppur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.2,0,3.9,25,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruvannamalai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.3,0,1.9,26,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruvannamalai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0,6.8,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruvannamalai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.4,0,2.3,29,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruvannamalai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,4.1,0.6,10.4,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruvannamalai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.3,0,2,25,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruvannamalai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.1,4.3,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Vellore,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,0,0.8,25,31,NEX-GDDP-CMIP6
+Tamil Nadu,Vellore,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.5,0,3.1,27,31,NEX-GDDP-CMIP6
+Tamil Nadu,Vellore,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,0,1,27,32,NEX-GDDP-CMIP6
+Tamil Nadu,Vellore,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.3,0.1,5,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Vellore,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,0,1.5,23,28,NEX-GDDP-CMIP6
+Tamil Nadu,Vellore,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.3,0,3.1,26,28,NEX-GDDP-CMIP6
+Tamil Nadu,Viluppuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.3,0,3.1,28,31,NEX-GDDP-CMIP6
+Tamil Nadu,Viluppuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0,10.7,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Viluppuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0,3.5,30,32,NEX-GDDP-CMIP6
+Tamil Nadu,Viluppuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,7,1.2,18.5,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Viluppuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0,2.5,25,28,NEX-GDDP-CMIP6
+Tamil Nadu,Viluppuram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.1,0.2,6.9,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Virudhunagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.7,21,31,NEX-GDDP-CMIP6
+Tamil Nadu,Virudhunagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.4,0,3.1,25,31,NEX-GDDP-CMIP6
+Tamil Nadu,Virudhunagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,0,0.9,22,32,NEX-GDDP-CMIP6
+Tamil Nadu,Virudhunagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0,9.3,30,32,NEX-GDDP-CMIP6
+Tamil Nadu,Virudhunagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,0,1.3,21,28,NEX-GDDP-CMIP6
+Tamil Nadu,Virudhunagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.4,0,3.4,26,28,NEX-GDDP-CMIP6
 Tamil Nadu,Ariyalur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,1.54,,,,,NOAA CPC Global Unified Temperature
 Tamil Nadu,Ariyalur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,1.54,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Tamil Nadu,Ariyalur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.79,,,,,NOAA CPC Global Unified Temperature
@@ -413,3 +1097,231 @@ Tamil Nadu,Virudhunagar,district,"Longest run of days over 40 °C, March to May"
 Tamil Nadu,Virudhunagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Tamil Nadu,Virudhunagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Tamil Nadu,Virudhunagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Ariyalur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.1,1,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Ariyalur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.6,1.7,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Ariyalur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,-0.1,1.1,28,32,NEX-GDDP-CMIP6
+Tamil Nadu,Ariyalur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,0.8,2.5,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Ariyalur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,1,25,28,NEX-GDDP-CMIP6
+Tamil Nadu,Ariyalur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.6,1.4,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Chengalputtu,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.2,1.1,29,31,NEX-GDDP-CMIP6
+Tamil Nadu,Chengalputtu,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.6,1.9,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Chengalputtu,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0.1,1,29,32,NEX-GDDP-CMIP6
+Tamil Nadu,Chengalputtu,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.9,2.3,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Chengalputtu,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0.1,0.9,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Chengalputtu,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.5,1.4,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Chennai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.3,1,29,31,NEX-GDDP-CMIP6
+Tamil Nadu,Chennai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.6,1.8,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Chennai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,0.1,1,30,32,NEX-GDDP-CMIP6
+Tamil Nadu,Chennai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,0.8,2.2,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Chennai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0.2,0.9,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Chennai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.5,1.4,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Coimbatore,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,-0.3,0.9,25,31,NEX-GDDP-CMIP6
+Tamil Nadu,Coimbatore,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.3,1.7,29,31,NEX-GDDP-CMIP6
+Tamil Nadu,Coimbatore,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0,1,28,32,NEX-GDDP-CMIP6
+Tamil Nadu,Coimbatore,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,0.5,2.3,31,32,NEX-GDDP-CMIP6
+Tamil Nadu,Coimbatore,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.3,-0.2,1.2,21,28,NEX-GDDP-CMIP6
+Tamil Nadu,Coimbatore,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0,1.6,26,28,NEX-GDDP-CMIP6
+Tamil Nadu,Cuddalore,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.1,1,29,31,NEX-GDDP-CMIP6
+Tamil Nadu,Cuddalore,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.6,1.8,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Cuddalore,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0,1.1,28,32,NEX-GDDP-CMIP6
+Tamil Nadu,Cuddalore,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,0.9,2.5,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Cuddalore,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,1,26,28,NEX-GDDP-CMIP6
+Tamil Nadu,Cuddalore,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.6,1.4,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Dharmapuri,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.1,0.9,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Dharmapuri,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.6,1.9,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Dharmapuri,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0.1,1.3,29,32,NEX-GDDP-CMIP6
+Tamil Nadu,Dharmapuri,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.6,0.9,2.5,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Dharmapuri,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0,0.9,25,28,NEX-GDDP-CMIP6
+Tamil Nadu,Dharmapuri,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.6,1.6,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Dindigul,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,0,1,28,31,NEX-GDDP-CMIP6
+Tamil Nadu,Dindigul,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.9,0.6,1.8,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Dindigul,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,-0.1,1.2,28,32,NEX-GDDP-CMIP6
+Tamil Nadu,Dindigul,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.9,2.5,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Dindigul,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,1.1,24,28,NEX-GDDP-CMIP6
+Tamil Nadu,Dindigul,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.4,1.5,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Erode,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.1,1,27,31,NEX-GDDP-CMIP6
+Tamil Nadu,Erode,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.5,1.7,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Erode,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0,1,29,32,NEX-GDDP-CMIP6
+Tamil Nadu,Erode,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.6,0.9,2.4,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Erode,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,1.3,25,28,NEX-GDDP-CMIP6
+Tamil Nadu,Erode,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.3,1.7,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Kallakurichi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0,0.9,29,31,NEX-GDDP-CMIP6
+Tamil Nadu,Kallakurichi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.5,1.8,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Kallakurichi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0,1.2,28,32,NEX-GDDP-CMIP6
+Tamil Nadu,Kallakurichi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,0.8,2.6,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Kallakurichi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.1,1,23,28,NEX-GDDP-CMIP6
+Tamil Nadu,Kallakurichi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.5,1.5,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Kancheepuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.2,1,29,31,NEX-GDDP-CMIP6
+Tamil Nadu,Kancheepuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.6,1.8,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Kancheepuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0.1,1.1,30,32,NEX-GDDP-CMIP6
+Tamil Nadu,Kancheepuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.8,2.3,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Kancheepuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0.1,0.9,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Kancheepuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.5,1.4,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Kanniyakumari,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.4,0.8,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Kanniyakumari,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.7,1.6,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Kanniyakumari,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0.3,1,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Kanniyakumari,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,1,2.2,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Kanniyakumari,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0.2,0.9,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Kanniyakumari,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.6,1.3,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Karur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,-0.1,0.8,27,31,NEX-GDDP-CMIP6
+Tamil Nadu,Karur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.9,0.6,1.8,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Karur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,-0.2,1.2,27,32,NEX-GDDP-CMIP6
+Tamil Nadu,Karur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,1,2.4,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Karur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,1,25,28,NEX-GDDP-CMIP6
+Tamil Nadu,Karur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.6,1.6,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Krishnagiri,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.1,0.8,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Krishnagiri,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.7,1.9,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Krishnagiri,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0.1,1.2,29,32,NEX-GDDP-CMIP6
+Tamil Nadu,Krishnagiri,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.6,0.9,2.4,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Krishnagiri,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,0.9,25,28,NEX-GDDP-CMIP6
+Tamil Nadu,Krishnagiri,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.6,1.5,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Madurai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,0.1,1,29,31,NEX-GDDP-CMIP6
+Tamil Nadu,Madurai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.9,0.6,1.8,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Madurai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,-0.1,1.3,28,32,NEX-GDDP-CMIP6
+Tamil Nadu,Madurai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.8,2.4,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Madurai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,0.9,25,28,NEX-GDDP-CMIP6
+Tamil Nadu,Madurai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.4,1.4,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Mayiladuthurai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,0.1,1,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Mayiladuthurai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.7,1.5,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Mayiladuthurai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0.1,1,29,32,NEX-GDDP-CMIP6
+Tamil Nadu,Mayiladuthurai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,0.9,2.5,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Mayiladuthurai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0.1,1,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Mayiladuthurai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.6,1.4,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Nagapattinam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,0.1,0.9,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Nagapattinam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.7,1.5,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Nagapattinam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,0.1,1,30,32,NEX-GDDP-CMIP6
+Tamil Nadu,Nagapattinam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.9,2.2,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Nagapattinam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0.1,0.9,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Nagapattinam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.6,1.3,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Namakkal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,0,0.9,28,31,NEX-GDDP-CMIP6
+Tamil Nadu,Namakkal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.6,1.8,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Namakkal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,-0.1,1.1,27,32,NEX-GDDP-CMIP6
+Tamil Nadu,Namakkal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.6,0.9,2.4,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Namakkal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0,1,23,28,NEX-GDDP-CMIP6
+Tamil Nadu,Namakkal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.6,1.6,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Perambalur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.1,0.9,28,31,NEX-GDDP-CMIP6
+Tamil Nadu,Perambalur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.6,1.8,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Perambalur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,0,1.1,28,32,NEX-GDDP-CMIP6
+Tamil Nadu,Perambalur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,0.8,2.5,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Perambalur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,-0.1,0.9,23,28,NEX-GDDP-CMIP6
+Tamil Nadu,Perambalur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.6,1.5,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Pudukkottai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,0.1,0.8,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Pudukkottai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.6,1.6,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Pudukkottai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,0.1,1,30,32,NEX-GDDP-CMIP6
+Tamil Nadu,Pudukkottai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.9,2.2,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Pudukkottai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,0.9,26,28,NEX-GDDP-CMIP6
+Tamil Nadu,Pudukkottai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.6,1.4,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Ramanathapuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,0.2,0.7,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Ramanathapuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.9,0.5,1.6,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Ramanathapuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,0.1,0.8,31,32,NEX-GDDP-CMIP6
+Tamil Nadu,Ramanathapuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.3,1,1.9,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Ramanathapuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0.1,0.9,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Ramanathapuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.8,0.5,1.3,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Ranipet,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.1,1.1,28,31,NEX-GDDP-CMIP6
+Tamil Nadu,Ranipet,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.5,1.9,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Ranipet,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0,1.1,29,32,NEX-GDDP-CMIP6
+Tamil Nadu,Ranipet,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.7,2.3,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Ranipet,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,0.9,26,28,NEX-GDDP-CMIP6
+Tamil Nadu,Ranipet,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.6,1.5,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Salem,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,0,0.9,29,31,NEX-GDDP-CMIP6
+Tamil Nadu,Salem,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.7,1.9,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Salem,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0,1.3,28,32,NEX-GDDP-CMIP6
+Tamil Nadu,Salem,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.6,0.9,2.6,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Salem,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0,0.9,25,28,NEX-GDDP-CMIP6
+Tamil Nadu,Salem,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.6,1.6,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Sivaganga,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,0.1,0.7,29,31,NEX-GDDP-CMIP6
+Tamil Nadu,Sivaganga,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.9,0.6,1.7,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Sivaganga,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,0.1,1,30,32,NEX-GDDP-CMIP6
+Tamil Nadu,Sivaganga,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,1,2.2,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Sivaganga,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0.1,0.9,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Sivaganga,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.5,1.3,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tenkasi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.2,0.8,29,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tenkasi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.9,0.6,1.6,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tenkasi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,0.1,1,29,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tenkasi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.9,2.3,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tenkasi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0.1,1,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tenkasi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.4,1.4,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thanjavur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.3,0.1,0.9,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thanjavur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.7,1.6,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thanjavur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,0,1,29,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thanjavur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,0.9,2.4,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thanjavur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0.1,0.9,26,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thanjavur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.6,1.4,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,The Nilgiris,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.3,0.8,24,31,NEX-GDDP-CMIP6
+Tamil Nadu,The Nilgiris,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.2,1.6,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,The Nilgiris,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0.1,1,29,32,NEX-GDDP-CMIP6
+Tamil Nadu,The Nilgiris,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,0.6,2.3,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,The Nilgiris,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.3,1.1,22,28,NEX-GDDP-CMIP6
+Tamil Nadu,The Nilgiris,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.8,0.1,1.7,26,28,NEX-GDDP-CMIP6
+Tamil Nadu,Theni,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,-0.2,1,26,31,NEX-GDDP-CMIP6
+Tamil Nadu,Theni,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.9,0.5,1.8,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Theni,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,-0.1,1.3,28,32,NEX-GDDP-CMIP6
+Tamil Nadu,Theni,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.6,2.6,31,32,NEX-GDDP-CMIP6
+Tamil Nadu,Theni,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.3,-0.2,1.2,24,28,NEX-GDDP-CMIP6
+Tamil Nadu,Theni,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.3,1.6,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvallur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.2,1.1,29,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvallur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.6,1.9,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvallur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,0.1,1,29,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvallur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,0.8,2.3,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvallur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0.1,0.9,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvallur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.5,1.4,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvarur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,0.1,0.9,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvarur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.7,1.6,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvarur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0,1,28,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvarur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.9,2.3,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvarur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0.1,0.9,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thiruvarur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.6,1.3,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thoothukkudi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.2,0.7,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thoothukkudi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.7,1.7,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Thoothukkudi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0.2,1,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thoothukkudi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,1,2.3,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Thoothukkudi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0.1,0.9,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Thoothukkudi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.6,1.3,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruchirappalli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,0,0.8,28,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruchirappalli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.6,1.8,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruchirappalli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,0,1.2,28,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruchirappalli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,0.9,2.5,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruchirappalli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,0.9,24,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruchirappalli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.6,1.5,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tirunelveli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.3,0.8,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tirunelveli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.7,1.6,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tirunelveli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0.3,1,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tirunelveli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,1,2.2,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tirunelveli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0.1,0.9,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tirunelveli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.6,1.3,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tirupathur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.1,0.9,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tirupathur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.5,1.8,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tirupathur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0,1.1,29,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tirupathur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.6,0.8,2.3,31,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tirupathur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0,0.8,25,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tirupathur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.5,1.4,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruppur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,-0.2,0.9,24,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruppur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.3,1.8,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruppur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,-0.1,1.1,28,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruppur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,0.8,2.5,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruppur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.3,-0.1,1.2,22,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruppur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.2,1.7,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruvannamalai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.1,1,29,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruvannamalai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.5,1.8,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruvannamalai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0,1.1,29,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruvannamalai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,0.8,2.4,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruvannamalai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0,0.9,25,28,NEX-GDDP-CMIP6
+Tamil Nadu,Tiruvannamalai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.5,1.4,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Vellore,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.1,0.9,29,31,NEX-GDDP-CMIP6
+Tamil Nadu,Vellore,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.5,1.8,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Vellore,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0,1.1,29,32,NEX-GDDP-CMIP6
+Tamil Nadu,Vellore,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,0.8,2.3,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Vellore,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,0.8,25,28,NEX-GDDP-CMIP6
+Tamil Nadu,Vellore,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.5,1.4,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Viluppuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.1,1,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Viluppuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.5,1.9,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Viluppuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0.1,1.2,29,32,NEX-GDDP-CMIP6
+Tamil Nadu,Viluppuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,0.8,2.4,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Viluppuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,0.9,25,28,NEX-GDDP-CMIP6
+Tamil Nadu,Viluppuram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.5,1.4,28,28,NEX-GDDP-CMIP6
+Tamil Nadu,Virudhunagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,0.1,0.9,30,31,NEX-GDDP-CMIP6
+Tamil Nadu,Virudhunagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.9,0.6,1.8,31,31,NEX-GDDP-CMIP6
+Tamil Nadu,Virudhunagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0,1.1,28,32,NEX-GDDP-CMIP6
+Tamil Nadu,Virudhunagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.9,2.3,32,32,NEX-GDDP-CMIP6
+Tamil Nadu,Virudhunagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0.1,0.9,27,28,NEX-GDDP-CMIP6
+Tamil Nadu,Virudhunagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.5,1.3,28,28,NEX-GDDP-CMIP6

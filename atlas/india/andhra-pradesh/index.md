@@ -5,13 +5,13 @@ updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
-> Andhra Pradesh, district by district: days over 40 °C, warm nights and the hottest day, observed since 1981, each with its source and the check it passed.
+> Andhra Pradesh, district by district: days over 40 °C, warm nights and the hottest day, observed since 1981 and projected to 2060, each with its source and the check it passed.
 
 Understand · [India, district by district](https://beattheheat.asia/atlas/india/)
 
 # Andhra Pradesh: how the hot season has changed
 
-Days over 40 °C observed: not shown here: the record and the observations disagree by more than the test allows.
+Days over 40 °C from March to May, averaged over the state: 13 days a year, 1991-2020; change across 1981-2025: 0 days, not a clear trend at the 5% level; projected change by 2041-2060 under SSP2-4.5: +11 days (+6 days to +19 days; 31 of 31 models agree on the direction).
 
 ## The map
 
@@ -29,7 +29,7 @@ Not shown: did not pass the check, or too small for the grid.
 
 Held back here
 
-Days over 40 °C, March to May; Nights above 26 °C; The hottest day of the year. Not shown here: the record and the observations disagree by more than the test allows.
+Nights above 26 °C; The hottest day of the year. Not shown here: the record and the observations disagree by more than the test allows.
 
 [Download the districts as CSV](https://beattheheat.asia/atlas/india/andhra-pradesh/districts.csv) · [Print this state on two pages](https://beattheheat.asia/print/atlas-india-andhra-pradesh/)
 
@@ -39,57 +39,141 @@ In alphabetical order, one table per measure. Observed and projected figures com
 
 **Days over 40 °C, March to May**
 
-Days over 40 °C, March to May, days a year. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
-Anantapur | Not shown: did not pass the check | | |
-Chittoor | Not shown: did not pass the check | | |
-East Godavari | Not shown: did not pass the check | | |
-Guntur | Not shown: did not pass the check | | |
-Kadapa(YSR) | Not shown: did not pass the check | | |
-Krishna | Not shown: did not pass the check | | |
-Kurnool | Not shown: did not pass the check | | |
-Prakasam | Not shown: did not pass the check | | |
-Sri Potti Sriramulu Nellore | Not shown: did not pass the check | | |
-Srikakulam | Not shown: did not pass the check | | |
-Visakhapatnam | Not shown: did not pass the check | | |
-Vizianagaram | Not shown: did not pass the check | | |
-West Godavari | Not shown: did not pass the check | | |
-Yanam | Not shown: did not pass the check | | |
+Days over 40 °C, March to May, days a year. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Anantapur | 14 days a year | 22 days a year | +1 day (not clear) | **+16 days**
++8 to +29; 31 of 31 agree | **+14 days**
++8 to +23; 28 of 28 agree |
+Chittoor | 6 days a year | 10 days a year | 0 days (not clear) | **+7 days**
++3 to +14; 31 of 31 agree | **+6 days**
++3 to +12; 28 of 28 agree |
+East Godavari | 4 days a year | 3 days a year | -1 day (not clear) | **+3 days**
++2 to +8; 31 of 31 agree | **+3 days**
++1 to +6; 28 of 28 agree |
+Guntur | 14 days a year | 14 days a year | -2 days (not clear) | **+10 days**
++5 to +18; 31 of 31 agree | **+9 days**
++4 to +14; 28 of 28 agree |
+Kadapa(YSR) | 22 days a year | 28 days a year | -2 days (not clear) | **+16 days**
++7 to +27; 31 of 31 agree | **+13 days**
++8 to +21; 28 of 28 agree |
+Krishna | 10 days a year | 11 days a year | +2 days (not clear) | **+7 days**
++4 to +13; 31 of 31 agree | **+6 days**
++2 to +11; 28 of 28 agree |
+Kurnool | 30 days a year | 36 days a year | -3 days (not clear) | **+19 days**
++10 to +29; 31 of 31 agree | **+17 days**
++10 to +25; 28 of 28 agree |
+Prakasam | 17 days a year | 14 days a year | -7 days (not clear) | **+12 days**
++7 to +22; 31 of 31 agree | **+11 days**
++6 to +17; 28 of 28 agree |
+Sri Potti Sriramulu Nellore | Not shown: too little of the district lies on the record's land cells | | | **+12 days**
++6 to +20; 31 of 31 agree | **+10 days**
++6 to +15; 28 of 28 agree |
+Srikakulam | Not shown: too little of the district lies on the record's land cells | | | **0 days**
++0 to +1; 31 of 31 agree | **0 days**
+0 to +0; 27 of 28 agree |
+Visakhapatnam | 0 days a year | 0 days a year | 0 days (not clear) | **+1 day**
++1 to +2; 31 of 31 agree | **+1 day**
++0 to +2; 28 of 28 agree |
+Vizianagaram | 0 days a year | 0 days a year | 0 days (not clear) | **+1 day**
++1 to +3; 31 of 31 agree | **+1 day**
++0 to +2; 28 of 28 agree |
+West Godavari | 7 days a year | 5 days a year | -1 day (not clear) | **+5 days**
++3 to +11; 31 of 31 agree | **+5 days**
++2 to +10; 28 of 28 agree |
+Yanam | 5 days a year | 3 days a year | 0 days (not clear) | **+3 days**
++1 to +5; 31 of 31 agree | **+2 days**
++1 to +4; 28 of 28 agree |
 
 **Nights above 26 °C**
 
-Nights above 26 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
-Anantapur | Not shown: did not pass the check | | |
-Chittoor | Not shown: did not pass the check | | |
-East Godavari | Not shown: did not pass the check | | |
-Guntur | Not shown: did not pass the check | | |
-Kadapa(YSR) | Not shown: did not pass the check | | |
-Krishna | Not shown: did not pass the check | | |
-Kurnool | Not shown: did not pass the check | | |
-Prakasam | Not shown: did not pass the check | | |
-Sri Potti Sriramulu Nellore | Not shown: did not pass the check | | |
-Srikakulam | Not shown: did not pass the check | | |
-Visakhapatnam | Not shown: did not pass the check | | |
-Vizianagaram | Not shown: did not pass the check | | |
-West Godavari | Not shown: did not pass the check | | |
-Yanam | Not shown: did not pass the check | | |
+Nights above 26 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Anantapur | Not shown: did not pass the check | | | **+28 nights**
++17 to +53; 31 of 31 agree | **+28 nights**
++18 to +37; 28 of 28 agree |
+Chittoor | Not shown: did not pass the check | | | **+30 nights**
++21 to +58; 31 of 31 agree | **+29 nights**
++21 to +41; 28 of 28 agree |
+East Godavari | Not shown: did not pass the check | | | **+62 nights**
++45 to +81; 31 of 31 agree | **+59 nights**
++38 to +75; 28 of 28 agree |
+Guntur | Not shown: did not pass the check | | | **+63 nights**
++42 to +88; 31 of 31 agree | **+68 nights**
++36 to +83; 28 of 28 agree |
+Kadapa(YSR) | Not shown: did not pass the check | | | **+45 nights**
++31 to +89; 31 of 31 agree | **+51 nights**
++28 to +65; 28 of 28 agree |
+Krishna | Not shown: did not pass the check | | | **+67 nights**
++47 to +92; 31 of 31 agree | **+73 nights**
++41 to +87; 28 of 28 agree |
+Kurnool | Not shown: did not pass the check | | | **+35 nights**
++24 to +59; 31 of 31 agree | **+36 nights**
++23 to +48; 28 of 28 agree |
+Prakasam | Not shown: did not pass the check | | | **+54 nights**
++36 to +76; 31 of 31 agree | **+57 nights**
++30 to +67; 28 of 28 agree |
+Sri Potti Sriramulu Nellore | Not shown: did not pass the check | | | **+57 nights**
++39 to +75; 31 of 31 agree | **+53 nights**
++33 to +66; 28 of 28 agree |
+Srikakulam | Not shown: did not pass the check | | | **+69 nights**
++48 to +96; 31 of 31 agree | **+67 nights**
++42 to +84; 28 of 28 agree |
+Visakhapatnam | Not shown: did not pass the check | | | **+40 nights**
++30 to +57; 31 of 31 agree | **+40 nights**
++24 to +50; 28 of 28 agree |
+Vizianagaram | Not shown: did not pass the check | | | **+63 nights**
++46 to +83; 31 of 31 agree | **+61 nights**
++40 to +74; 28 of 28 agree |
+West Godavari | Not shown: did not pass the check | | | **+67 nights**
++52 to +89; 31 of 31 agree | **+70 nights**
++43 to +83; 28 of 28 agree |
+Yanam | Not shown: did not pass the check | | | **+73 nights**
++50 to +92; 31 of 31 agree | **+72 nights**
++50 to +94; 28 of 28 agree |
 
 **Nights above 30 °C**
 
-Nights above 30 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
-Anantapur | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Chittoor | 0 nights a year | 1 night a year | 0 nights |
-East Godavari | 1 night a year | 1 night a year | 0 nights (not clear) |
-Guntur | 4 nights a year | 2 nights a year | -4 nights |
-Kadapa(YSR) | 1 night a year | 2 nights a year | 0 nights (not clear) |
-Krishna | 4 nights a year | 3 nights a year | -2 nights (not clear) |
-Kurnool | 2 nights a year | 3 nights a year | -1 night (not clear) |
-Prakasam | 4 nights a year | 3 nights a year | 0 nights (not clear) |
-Sri Potti Sriramulu Nellore | Not shown: too little of the district lies on the record's land cells | | |
-Srikakulam | Not shown: too little of the district lies on the record's land cells | | |
-Visakhapatnam | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Vizianagaram | 0 nights a year | 0 nights a year | 0 nights |
-West Godavari | 2 nights a year | 2 nights a year | -1 night (not clear) |
-Yanam | 3 nights a year | 2 nights a year | 0 nights (not clear) |
+Nights above 30 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Anantapur | 0 nights a year | 0 nights a year | 0 nights (not clear) | **+2 nights**
++0 to +6; 30 of 31 agree | **+1 night**
++0 to +6; 28 of 28 agree |
+Chittoor | 0 nights a year | 1 night a year | 0 nights | **+1 night**
++0 to +6; 31 of 31 agree | **+1 night**
++0 to +4; 28 of 28 agree |
+East Godavari | 1 night a year | 1 night a year | 0 nights (not clear) | **+6 nights**
++2 to +11; 31 of 31 agree | **+4 nights**
++2 to +8; 28 of 28 agree |
+Guntur | 4 nights a year | 2 nights a year | -4 nights | **+12 nights**
++4 to +23; 31 of 31 agree | **+9 nights**
++7 to +17; 28 of 28 agree |
+Kadapa(YSR) | 1 night a year | 2 nights a year | 0 nights (not clear) | **+7 nights**
++1 to +19; 31 of 31 agree | **+7 nights**
++2 to +13; 28 of 28 agree |
+Krishna | 4 nights a year | 3 nights a year | -2 nights (not clear) | **+11 nights**
++4 to +19; 31 of 31 agree | **+8 nights**
++6 to +14; 28 of 28 agree |
+Kurnool | 2 nights a year | 3 nights a year | -1 night (not clear) | **+6 nights**
++1 to +15; 31 of 31 agree | **+6 nights**
++1 to +12; 28 of 28 agree |
+Prakasam | 4 nights a year | 3 nights a year | 0 nights (not clear) | **+10 nights**
++4 to +22; 31 of 31 agree | **+9 nights**
++6 to +17; 28 of 28 agree |
+Sri Potti Sriramulu Nellore | Not shown: too little of the district lies on the record's land cells | | | **+13 nights**
++5 to +29; 31 of 31 agree | **+11 nights**
++7 to +20; 28 of 28 agree |
+Srikakulam | Not shown: too little of the district lies on the record's land cells | | | **+2 nights**
+0 to +5; 28 of 31 agree | **+1 night**
++0 to +3; 28 of 28 agree |
+Visakhapatnam | 0 nights a year | 0 nights a year | 0 nights (not clear) | **+2 nights**
++0 to +4; 31 of 31 agree | **+1 night**
++0 to +3; 28 of 28 agree |
+Vizianagaram | 0 nights a year | 0 nights a year | 0 nights | **+3 nights**
++1 to +7; 31 of 31 agree | **+2 nights**
++1 to +5; 28 of 28 agree |
+West Godavari | 2 nights a year | 2 nights a year | -1 night (not clear) | **+9 nights**
++3 to +16; 31 of 31 agree | **+7 nights**
++4 to +12; 28 of 28 agree |
+Yanam | 3 nights a year | 2 nights a year | 0 nights (not clear) | **+4 nights**
++2 to +9; 31 of 31 agree | **+3 nights**
++2 to +6; 28 of 28 agree |
 
 **Longest run of days over 40 °C, March to May**
 
@@ -111,28 +195,56 @@ Yanam | 3 days in a row | 2 days in a row | 0 days (not clear) |
 
 **The hottest day of the year**
 
-The hottest day of the year, °C. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
-Anantapur | Not shown: did not pass the check | | |
-Chittoor | Not shown: did not pass the check | | |
-East Godavari | Not shown: did not pass the check | | |
-Guntur | Not shown: did not pass the check | | |
-Kadapa(YSR) | Not shown: did not pass the check | | |
-Krishna | Not shown: did not pass the check | | |
-Kurnool | Not shown: did not pass the check | | |
-Prakasam | Not shown: did not pass the check | | |
-Sri Potti Sriramulu Nellore | Not shown: did not pass the check | | |
-Srikakulam | Not shown: did not pass the check | | |
-Visakhapatnam | Not shown: did not pass the check | | |
-Vizianagaram | Not shown: did not pass the check | | |
-West Godavari | Not shown: did not pass the check | | |
-Yanam | Not shown: did not pass the check | | |
+The hottest day of the year, °C. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Anantapur | Not shown: did not pass the check | | | **+1.2 °C**
++0.8 to +1.8; 31 of 31 agree | **+1.1 °C**
++0.6 to +1.7; 28 of 28 agree |
+Chittoor | Not shown: did not pass the check | | | **+1.1 °C**
++0.5 to +2.0; 31 of 31 agree | **+0.9 °C**
++0.6 to +1.5; 28 of 28 agree |
+East Godavari | Not shown: did not pass the check | | | **+1.2 °C**
++0.6 to +1.8; 31 of 31 agree | **+0.8 °C**
++0.5 to +1.4; 27 of 28 agree |
+Guntur | Not shown: did not pass the check | | | **+1.2 °C**
++0.6 to +2.0; 31 of 31 agree | **+1.0 °C**
++0.6 to +1.5; 27 of 28 agree |
+Kadapa(YSR) | Not shown: did not pass the check | | | **+1.3 °C**
++0.6 to +1.9; 31 of 31 agree | **+1.0 °C**
++0.6 to +1.5; 28 of 28 agree |
+Krishna | Not shown: did not pass the check | | | **+1.2 °C**
++0.6 to +1.9; 30 of 31 agree | **+0.8 °C**
++0.6 to +1.5; 26 of 28 agree |
+Kurnool | Not shown: did not pass the check | | | **+1.2 °C**
++0.7 to +1.8; 31 of 31 agree | **+1.0 °C**
++0.6 to +1.6; 28 of 28 agree |
+Prakasam | Not shown: did not pass the check | | | **+1.1 °C**
++0.7 to +2.0; 31 of 31 agree | **+1.0 °C**
++0.6 to +1.4; 27 of 28 agree |
+Sri Potti Sriramulu Nellore | Not shown: did not pass the check | | | **+1.1 °C**
++0.6 to +2.0; 31 of 31 agree | **+0.9 °C**
++0.6 to +1.5; 28 of 28 agree |
+Srikakulam | Not shown: did not pass the check | | | **+1.2 °C**
++0.6 to +1.9; 30 of 31 agree | **+1.0 °C**
++0.4 to +1.6; 27 of 28 agree |
+Visakhapatnam | Not shown: did not pass the check | | | **+1.2 °C**
++0.6 to +1.9; 31 of 31 agree | **+1.0 °C**
++0.5 to +1.5; 27 of 28 agree |
+Vizianagaram | Not shown: did not pass the check | | | **+1.2 °C**
++0.6 to +2.0; 31 of 31 agree | **+1.0 °C**
++0.5 to +1.5; 27 of 28 agree |
+West Godavari | Not shown: did not pass the check | | | **+1.2 °C**
++0.5 to +2.0; 30 of 31 agree | **+0.8 °C**
++0.5 to +1.5; 26 of 28 agree |
+Yanam | Not shown: did not pass the check | | | **+1.1 °C**
++0.6 to +1.6; 31 of 31 agree | **+0.8 °C**
++0.5 to +1.3; 27 of 28 agree |
 
 ## The check against India's own record
 
 Each measure is set against India Meteorological Department's gridded record and the weather stations that pass the completeness rules. The test was fixed before any figure was seen.
 
 Measure | Result | Years compared | Bias | Correlation | Hot days caught | Stations used |
-Days over 40 °C, March to May | Held: hot days caught | 43 | 1.8 (needs within ±3.0) | 0.71 (needs at least 0.70) | 0.35 (needs at least 0.60) | 6 |
+Days over 40 °C, March to May | Passed | 43 | 1.8 (needs within ±3.0) | 0.71 (needs at least 0.70) | 0.71 (needs at least 0.60) | 6 |
 Nights above 26 °C | Held: bias | 43 | 24.5 (needs within ±12.1) | 0.81 (needs at least 0.70) | not tested not tested for this indicator: the day-by-day comparison was kept for days over 40 °C only | 6 |
 Nights above 30 °C | Passed | 43 | 1.7 (needs within ±3.0) | 0.74 (needs at least 0.70) | not tested not tested for this indicator: the day-by-day comparison was kept for days over 40 °C only | 6 |
 Longest run of days over 40 °C, March to May | Passed | 43 | -0.3 (needs within ±3.0) | 0.73 (needs at least 0.70) | not tested not tested for this indicator: the day-by-day comparison was kept for days over 40 °C only | 6 |
@@ -205,13 +317,24 @@ Five conditions that decide whether protection from heat can be used, as the cen
 
 Census of India 2011, the latest census whose district tables are published. A district drawn since 2011 carries the figures of the districts it came from, weighted by where people lived, and only where those districts cover at least 95% of it. Each figure is a percentage: of households, of women 15 and above, or of everyone, as defined above.
 
+|
+Srikakulam | 89.2% | 15.6% | 22.4% | 19.4% | 11.2% | Not in both records |
+Visakhapatnam | 89.6% | 34.1% | 44.8% | 28.6% | 8.7% | Does not meet both |
+Vizianagaram | 87.0% | 15.9% | 23.6% | 17.9% | 10.4% | Does not meet both |
+West Godavari | 94.5% | 54.9% | 40.8% | 25.0% | 11.0% | Does not meet both |
+Yanam | 93.9% | 57.7% | 51.7% | 27.3% | 9.4% | Does not meet both |
+
 These describe conditions as the census recorded them in 2011, not a government's work, and not how any household copes. They are not added together into a score.
 
 ## Where the two fixed lines meet
 
 Two lines, fixed before any figure was seen: the yearly count of days over 40 °C from March to May rose by at least 5 days across the observed record, and fewer than 50% of households had drinking water within the premises in 2011. A district meets both or it does not. Districts are listed in alphabetical order.
 
-Not shown here: days over 40 °C did not pass the check in this state, or the conditions have not been read yet.
+Where the two fixed lines meet: Andhra Pradesh. Boundaries are indicative. They are drawn to place the figures, not to settle any boundary.
+
+Meets both lines · Does not meet both · Not in both records
+
+No district here meets both lines in the records read.
 
 - The first line reads the observed record of this atlas (NOAA CPC, checked against India Meteorological Department's record); it is used only where days over 40 °C passed that check.
 - The second line reads Census 2011 table HL-14.
@@ -237,11 +360,22 @@ From the [India heat action plan archive](https://beattheheat.asia/resources/hea
 - **The check.** Before any figure was seen, the test was fixed: for each state and measure, the yearly counts are set against India Meteorological Department's gridded record (1 degree) and every NOAA GSOD weather station in the state that passes the same completeness rules. A measure shows in a state only when its bias, its year-to-year correlation and, for days over 40 °C, the share of hot days caught, all pass. The scores are listed state by state below.
 - **The finest unit the data supports.** A figure is published for districts only where the median district holds at least one whole grid cell; otherwise the state's figure alone is shown, with the reason. The projections, on a finer grid, reach sub-districts in a few states for the same reason.
 - **Trends.** Theil-Sen slopes, tested with a modified Mann-Kendall test that allows for one year resembling the next (Hamed and Rao, 1998). A change is the slope across the whole record; it is called clear only at the 5% level.
+- **The projections.** NASA's NEX-GDDP-CMIP6, daily, downscaled and bias-corrected to 0.25 degree, every model with the scenarios used. Each model's change is measured from its own 1995-2014 average; the page shows the median model, the 10th to 90th percentile across models and how many agree on the direction (the IPCC AR6 Atlas's simple approach: at least 80% of at least five models). Warming levels use each model's own 20-year window from the IPCC Atlas's table.
+- **Levels from the models.** A projected level (not only a change) appears only where the indicator passed the observed check and the models' own 1995-2014 median sits close enough to the record for the same years.
 - **A rerun.** The pipeline is a set of scripts with fixed inputs; rerunning it from the cached raw files gives the same files, byte for byte.
 
 Inspiration and benchmark
 
 The Telangana Climate Atlas, by the Bharti Institute of Public Policy at the Indian School of Business, showed what a state's climate atlas can be, and is this atlas's benchmark: its own figures for Telangana are set beside the ones computed here, with every difference named. [Telangana Climate Atlas](https://telanganaclimateatlas.in/climate)
+
+### This atlas beside the Telangana Climate Atlas
+
+Measure and period | Telangana Climate Atlas | This atlas: median of the models (10th to 90th percentile) |
+Days above 40 °C, March to May, 1985-2014 | 26.7 a year | 27.6 a year (26.3 to 29.6) |
+Days above 40 °C, March to May, 2027-2047, SSP2-4.5 | 39.2 a year | 37.3 a year (31.6 to 46.1) |
+Nights above 30 °C, 1985-2014 | 0.2 a year | 4.3 a year (1.9 to 6.0) |
+
+Days above 40 °C agree within the tolerance this atlas uses. Warm nights differ in level for three reasons of method, not of climate. The Telangana atlas takes the median of its models at each grid point and year before averaging, which pulls a rare count towards none; this atlas counts each model's nights first and takes the median last. The Telangana atlas shows a state's median grid point; this atlas averages the whole state. This atlas counts warm nights over the whole year. The two answer slightly different questions: the typical place, and the state as a whole.
 
 ### Published studies the trends are read beside
 
@@ -251,9 +385,10 @@ The Telangana Climate Atlas, by the Bharti Institute of Public Policy at the Ind
 
 ## Limits
 
-- A grid cell covers about 55 km on a side for the observed record. It does not see a city's own heat, a street or a building; a district figure describes the district's area as the grid sees it.
+- A grid cell covers about 55 km on a side for the observed record and about 27 km for the projections. Neither sees a city's own heat, a street or a building; a district figure describes the district's area as the grid sees it.
 - The observed record is an analysis built from weather stations. Where stations are few, such as in the mountains and the northeast, it fills in between them, which is one reason the check exists.
 - Heat stress measures that include humidity, wind and sun (WBGT, UTCI) are not shown by district: the hourly data they need could not be read for every district without an account. They stay out until they can be computed and checked the same way.
+- Projections describe what climate models give for a scenario, not a forecast for any year. The spread between models is shown, never hidden behind a single number.
 - Nothing here is a warning, a safety threshold or advice. For today's heat, follow India Meteorological Department and the local authority.
 - Nothing is ranked. Tables are in alphabetical order, and the colours show a value, not a grade.
 - Colours use one scale for the whole country, so a colour means the same figure on every page of the atlas.

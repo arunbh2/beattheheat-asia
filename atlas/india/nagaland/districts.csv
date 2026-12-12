@@ -4,13 +4,277 @@ Nagaland,Nagaland (state),state,"Days over 40 °C, March to May",observed averag
 Nagaland,Nagaland (state),state,"Days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Nagaland,Nagaland (state),state,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Nagaland,Nagaland (state),state,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Nagaland,Dimapur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,5,31,NEX-GDDP-CMIP6
+Nagaland,Dimapur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,7,31,NEX-GDDP-CMIP6
+Nagaland,Dimapur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.1,7,32,NEX-GDDP-CMIP6
+Nagaland,Dimapur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.2,13,32,NEX-GDDP-CMIP6
+Nagaland,Dimapur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,8,28,NEX-GDDP-CMIP6
+Nagaland,Dimapur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.1,7,28,NEX-GDDP-CMIP6
+Nagaland,Kiphire,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Nagaland,Kiphire,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Nagaland,Kiphire,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Nagaland,Kiphire,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Nagaland,Kiphire,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Nagaland,Kiphire,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Nagaland,Kohima,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,5,31,NEX-GDDP-CMIP6
+Nagaland,Kohima,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,4,31,NEX-GDDP-CMIP6
+Nagaland,Kohima,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,5,32,NEX-GDDP-CMIP6
+Nagaland,Kohima,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,9,32,NEX-GDDP-CMIP6
+Nagaland,Kohima,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,2,28,NEX-GDDP-CMIP6
+Nagaland,Kohima,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,5,28,NEX-GDDP-CMIP6
+Nagaland,Longleng,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Nagaland,Longleng,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Nagaland,Longleng,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Nagaland,Longleng,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,2,32,NEX-GDDP-CMIP6
+Nagaland,Longleng,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Nagaland,Longleng,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Nagaland,Mokokchung,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Nagaland,Mokokchung,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,2,31,NEX-GDDP-CMIP6
+Nagaland,Mokokchung,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Nagaland,Mokokchung,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,3,32,NEX-GDDP-CMIP6
+Nagaland,Mokokchung,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Nagaland,Mokokchung,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,2,28,NEX-GDDP-CMIP6
+Nagaland,Mon,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Nagaland,Mon,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Nagaland,Mon,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Nagaland,Mon,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,2,32,NEX-GDDP-CMIP6
+Nagaland,Mon,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Nagaland,Mon,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Nagaland,Peren,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,2,31,NEX-GDDP-CMIP6
+Nagaland,Peren,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,3,31,NEX-GDDP-CMIP6
+Nagaland,Peren,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,2,32,NEX-GDDP-CMIP6
+Nagaland,Peren,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,4,32,NEX-GDDP-CMIP6
+Nagaland,Peren,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Nagaland,Peren,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,3,28,NEX-GDDP-CMIP6
+Nagaland,Phek,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Nagaland,Phek,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Nagaland,Phek,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Nagaland,Phek,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Nagaland,Phek,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Nagaland,Phek,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Nagaland,Tuensang,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Nagaland,Tuensang,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Nagaland,Tuensang,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Nagaland,Tuensang,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Nagaland,Tuensang,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Nagaland,Tuensang,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Nagaland,Wokha,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,5,31,NEX-GDDP-CMIP6
+Nagaland,Wokha,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,9,31,NEX-GDDP-CMIP6
+Nagaland,Wokha,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,6,32,NEX-GDDP-CMIP6
+Nagaland,Wokha,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,17,32,NEX-GDDP-CMIP6
+Nagaland,Wokha,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,8,28,NEX-GDDP-CMIP6
+Nagaland,Wokha,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,9,28,NEX-GDDP-CMIP6
+Nagaland,Zunheboto,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Nagaland,Zunheboto,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Nagaland,Zunheboto,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Nagaland,Zunheboto,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Nagaland,Zunheboto,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Nagaland,Zunheboto,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Nagaland,Dimapur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.6,0.5,14.6,29,31,NEX-GDDP-CMIP6
+Nagaland,Dimapur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13.9,2.6,55,29,31,NEX-GDDP-CMIP6
+Nagaland,Dimapur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3.7,0.5,23.5,30,32,NEX-GDDP-CMIP6
+Nagaland,Dimapur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,33.1,11.8,81.5,32,32,NEX-GDDP-CMIP6
+Nagaland,Dimapur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.5,0.4,10.3,27,28,NEX-GDDP-CMIP6
+Nagaland,Dimapur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,14.3,5.5,28.8,27,28,NEX-GDDP-CMIP6
+Nagaland,Kiphire,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Nagaland,Kiphire,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Nagaland,Kiphire,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Nagaland,Kiphire,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Nagaland,Kiphire,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Nagaland,Kiphire,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Nagaland,Kohima,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.2,28,31,NEX-GDDP-CMIP6
+Nagaland,Kohima,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.2,0,1.5,29,31,NEX-GDDP-CMIP6
+Nagaland,Kohima,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,0,0.4,29,32,NEX-GDDP-CMIP6
+Nagaland,Kohima,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.8,0.2,3,32,32,NEX-GDDP-CMIP6
+Nagaland,Kohima,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.2,26,28,NEX-GDDP-CMIP6
+Nagaland,Kohima,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.2,0.1,0.6,28,28,NEX-GDDP-CMIP6
+Nagaland,Longleng,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,0,1.1,31,31,NEX-GDDP-CMIP6
+Nagaland,Longleng,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.2,7.2,31,31,NEX-GDDP-CMIP6
+Nagaland,Longleng,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.3,0.1,1.8,32,32,NEX-GDDP-CMIP6
+Nagaland,Longleng,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,3.7,0.8,14.5,32,32,NEX-GDDP-CMIP6
+Nagaland,Longleng,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.2,0,1,28,28,NEX-GDDP-CMIP6
+Nagaland,Longleng,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.3,3.7,28,28,NEX-GDDP-CMIP6
+Nagaland,Mokokchung,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.4,0.3,5.1,31,31,NEX-GDDP-CMIP6
+Nagaland,Mokokchung,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,5.7,1.6,21.9,31,31,NEX-GDDP-CMIP6
+Nagaland,Mokokchung,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.9,0.3,7.6,32,32,NEX-GDDP-CMIP6
+Nagaland,Mokokchung,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,12.1,4.9,41.6,32,32,NEX-GDDP-CMIP6
+Nagaland,Mokokchung,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.5,0.2,4.5,28,28,NEX-GDDP-CMIP6
+Nagaland,Mokokchung,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,5.9,2.5,12.4,28,28,NEX-GDDP-CMIP6
+Nagaland,Mon,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.2,0,1.5,31,31,NEX-GDDP-CMIP6
+Nagaland,Mon,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.2,8.1,31,31,NEX-GDDP-CMIP6
+Nagaland,Mon,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.4,0,2.4,32,32,NEX-GDDP-CMIP6
+Nagaland,Mon,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,4.4,1.3,14.2,32,32,NEX-GDDP-CMIP6
+Nagaland,Mon,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.2,0,1.3,28,28,NEX-GDDP-CMIP6
+Nagaland,Mon,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.6,0.4,5,28,28,NEX-GDDP-CMIP6
+Nagaland,Peren,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.2,20,31,NEX-GDDP-CMIP6
+Nagaland,Peren,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.2,0,5.2,27,31,NEX-GDDP-CMIP6
+Nagaland,Peren,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,0,0.4,22,32,NEX-GDDP-CMIP6
+Nagaland,Peren,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.2,0,14.9,31,32,NEX-GDDP-CMIP6
+Nagaland,Peren,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.1,19,28,NEX-GDDP-CMIP6
+Nagaland,Peren,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.3,0,1.3,26,28,NEX-GDDP-CMIP6
+Nagaland,Phek,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Nagaland,Phek,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Nagaland,Phek,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,2,32,NEX-GDDP-CMIP6
+Nagaland,Phek,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Nagaland,Phek,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Nagaland,Phek,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Nagaland,Tuensang,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,2,31,NEX-GDDP-CMIP6
+Nagaland,Tuensang,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,5,31,NEX-GDDP-CMIP6
+Nagaland,Tuensang,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,4,32,NEX-GDDP-CMIP6
+Nagaland,Tuensang,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.1,13,32,NEX-GDDP-CMIP6
+Nagaland,Tuensang,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,4,28,NEX-GDDP-CMIP6
+Nagaland,Tuensang,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,6,28,NEX-GDDP-CMIP6
+Nagaland,Wokha,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.6,0.6,5.8,30,31,NEX-GDDP-CMIP6
+Nagaland,Wokha,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,6.6,2,22.6,31,31,NEX-GDDP-CMIP6
+Nagaland,Wokha,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.7,0.7,8.8,31,32,NEX-GDDP-CMIP6
+Nagaland,Wokha,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,13.9,5.7,47.5,32,32,NEX-GDDP-CMIP6
+Nagaland,Wokha,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.6,0.5,4.6,28,28,NEX-GDDP-CMIP6
+Nagaland,Wokha,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,6.8,3.2,13.7,28,28,NEX-GDDP-CMIP6
+Nagaland,Zunheboto,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,3,31,NEX-GDDP-CMIP6
+Nagaland,Zunheboto,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,15,31,NEX-GDDP-CMIP6
+Nagaland,Zunheboto,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,11,32,NEX-GDDP-CMIP6
+Nagaland,Zunheboto,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.2,24,32,NEX-GDDP-CMIP6
+Nagaland,Zunheboto,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,5,28,NEX-GDDP-CMIP6
+Nagaland,Zunheboto,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,14,28,NEX-GDDP-CMIP6
 Nagaland,Nagaland (state),state,Nights above 30 °C,observed average a year,1991-2020,area,0.02,,,,,NOAA CPC Global Unified Temperature
 Nagaland,Nagaland (state),state,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Nagaland,Nagaland (state),state,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Nagaland,Nagaland (state),state,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Nagaland,Nagaland (state),state,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Nagaland,Dimapur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Nagaland,Dimapur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Nagaland,Dimapur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,2,32,NEX-GDDP-CMIP6
+Nagaland,Dimapur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,4,32,NEX-GDDP-CMIP6
+Nagaland,Dimapur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,2,28,NEX-GDDP-CMIP6
+Nagaland,Dimapur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,2,28,NEX-GDDP-CMIP6
+Nagaland,Kiphire,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Nagaland,Kiphire,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Nagaland,Kiphire,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Nagaland,Kiphire,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Nagaland,Kiphire,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Nagaland,Kiphire,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Nagaland,Kohima,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Nagaland,Kohima,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Nagaland,Kohima,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,2,32,NEX-GDDP-CMIP6
+Nagaland,Kohima,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,3,32,NEX-GDDP-CMIP6
+Nagaland,Kohima,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Nagaland,Kohima,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Nagaland,Longleng,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Nagaland,Longleng,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Nagaland,Longleng,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,2,32,NEX-GDDP-CMIP6
+Nagaland,Longleng,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Nagaland,Longleng,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,2,28,NEX-GDDP-CMIP6
+Nagaland,Longleng,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Nagaland,Mokokchung,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Nagaland,Mokokchung,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Nagaland,Mokokchung,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,2,32,NEX-GDDP-CMIP6
+Nagaland,Mokokchung,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,2,32,NEX-GDDP-CMIP6
+Nagaland,Mokokchung,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,2,28,NEX-GDDP-CMIP6
+Nagaland,Mokokchung,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Nagaland,Mon,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Nagaland,Mon,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Nagaland,Mon,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,2,32,NEX-GDDP-CMIP6
+Nagaland,Mon,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Nagaland,Mon,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,2,28,NEX-GDDP-CMIP6
+Nagaland,Mon,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Nagaland,Peren,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Nagaland,Peren,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Nagaland,Peren,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Nagaland,Peren,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Nagaland,Peren,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Nagaland,Peren,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,2,28,NEX-GDDP-CMIP6
+Nagaland,Phek,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Nagaland,Phek,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Nagaland,Phek,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Nagaland,Phek,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Nagaland,Phek,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Nagaland,Phek,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Nagaland,Tuensang,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Nagaland,Tuensang,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Nagaland,Tuensang,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Nagaland,Tuensang,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Nagaland,Tuensang,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Nagaland,Tuensang,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Nagaland,Wokha,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Nagaland,Wokha,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,2,31,NEX-GDDP-CMIP6
+Nagaland,Wokha,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,4,32,NEX-GDDP-CMIP6
+Nagaland,Wokha,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,7,32,NEX-GDDP-CMIP6
+Nagaland,Wokha,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,3,28,NEX-GDDP-CMIP6
+Nagaland,Wokha,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,3,28,NEX-GDDP-CMIP6
+Nagaland,Zunheboto,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Nagaland,Zunheboto,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Nagaland,Zunheboto,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,2,32,NEX-GDDP-CMIP6
+Nagaland,Zunheboto,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Nagaland,Zunheboto,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,2,28,NEX-GDDP-CMIP6
+Nagaland,Zunheboto,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
 Nagaland,Nagaland (state),state,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
 Nagaland,Nagaland (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Nagaland,Nagaland (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Nagaland,Nagaland (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Nagaland,Nagaland (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Nagaland,Dimapur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.1,0.9,25,31,NEX-GDDP-CMIP6
+Nagaland,Dimapur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.4,1.9,30,31,NEX-GDDP-CMIP6
+Nagaland,Dimapur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,-0.3,1.3,24,32,NEX-GDDP-CMIP6
+Nagaland,Dimapur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,0.6,3.2,31,32,NEX-GDDP-CMIP6
+Nagaland,Dimapur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.2,1.1,22,28,NEX-GDDP-CMIP6
+Nagaland,Dimapur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.3,1.9,26,28,NEX-GDDP-CMIP6
+Nagaland,Kiphire,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0,1,26,31,NEX-GDDP-CMIP6
+Nagaland,Kiphire,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.2,0.5,1.8,30,31,NEX-GDDP-CMIP6
+Nagaland,Kiphire,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,-0.2,1.4,28,32,NEX-GDDP-CMIP6
+Nagaland,Kiphire,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.7,3.1,32,32,NEX-GDDP-CMIP6
+Nagaland,Kiphire,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.2,1.1,23,28,NEX-GDDP-CMIP6
+Nagaland,Kiphire,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.3,1.8,25,28,NEX-GDDP-CMIP6
+Nagaland,Kohima,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.1,0.9,26,31,NEX-GDDP-CMIP6
+Nagaland,Kohima,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.3,1.9,30,31,NEX-GDDP-CMIP6
+Nagaland,Kohima,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,-0.3,1.3,26,32,NEX-GDDP-CMIP6
+Nagaland,Kohima,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.5,3.2,31,32,NEX-GDDP-CMIP6
+Nagaland,Kohima,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.2,1.1,23,28,NEX-GDDP-CMIP6
+Nagaland,Kohima,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.2,1.9,26,28,NEX-GDDP-CMIP6
+Nagaland,Longleng,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.1,1.3,30,31,NEX-GDDP-CMIP6
+Nagaland,Longleng,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.2,0.8,2.3,31,31,NEX-GDDP-CMIP6
+Nagaland,Longleng,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0,1.5,28,32,NEX-GDDP-CMIP6
+Nagaland,Longleng,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,1,3.1,32,32,NEX-GDDP-CMIP6
+Nagaland,Longleng,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0,1.1,26,28,NEX-GDDP-CMIP6
+Nagaland,Longleng,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0.6,1.7,28,28,NEX-GDDP-CMIP6
+Nagaland,Mokokchung,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.1,1.3,28,31,NEX-GDDP-CMIP6
+Nagaland,Mokokchung,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.7,2.2,31,31,NEX-GDDP-CMIP6
+Nagaland,Mokokchung,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.2,1.5,28,32,NEX-GDDP-CMIP6
+Nagaland,Mokokchung,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,1,3.1,32,32,NEX-GDDP-CMIP6
+Nagaland,Mokokchung,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0,1.1,26,28,NEX-GDDP-CMIP6
+Nagaland,Mokokchung,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.5,1.8,28,28,NEX-GDDP-CMIP6
+Nagaland,Mon,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0.2,1.3,30,31,NEX-GDDP-CMIP6
+Nagaland,Mon,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.2,0.8,2.3,31,31,NEX-GDDP-CMIP6
+Nagaland,Mon,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0.1,1.5,29,32,NEX-GDDP-CMIP6
+Nagaland,Mon,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,1.1,3.1,32,32,NEX-GDDP-CMIP6
+Nagaland,Mon,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.1,1.1,27,28,NEX-GDDP-CMIP6
+Nagaland,Mon,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0.6,1.7,28,28,NEX-GDDP-CMIP6
+Nagaland,Peren,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,-0.1,0.8,27,31,NEX-GDDP-CMIP6
+Nagaland,Peren,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.2,1.8,29,31,NEX-GDDP-CMIP6
+Nagaland,Peren,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,-0.5,1.3,26,32,NEX-GDDP-CMIP6
+Nagaland,Peren,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.4,3.1,31,32,NEX-GDDP-CMIP6
+Nagaland,Peren,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.3,-0.2,1.1,21,28,NEX-GDDP-CMIP6
+Nagaland,Peren,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.2,1.9,26,28,NEX-GDDP-CMIP6
+Nagaland,Phek,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0,0.9,27,31,NEX-GDDP-CMIP6
+Nagaland,Phek,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.3,1.8,30,31,NEX-GDDP-CMIP6
+Nagaland,Phek,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,-0.3,1.3,27,32,NEX-GDDP-CMIP6
+Nagaland,Phek,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.5,3.3,32,32,NEX-GDDP-CMIP6
+Nagaland,Phek,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,-0.2,1.1,23,28,NEX-GDDP-CMIP6
+Nagaland,Phek,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.2,1.8,25,28,NEX-GDDP-CMIP6
+Nagaland,Tuensang,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0,1,28,31,NEX-GDDP-CMIP6
+Nagaland,Tuensang,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.7,2,31,31,NEX-GDDP-CMIP6
+Nagaland,Tuensang,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0,1.5,29,32,NEX-GDDP-CMIP6
+Nagaland,Tuensang,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,0.9,3.1,32,32,NEX-GDDP-CMIP6
+Nagaland,Tuensang,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0,1.1,25,28,NEX-GDDP-CMIP6
+Nagaland,Tuensang,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.4,1.7,28,28,NEX-GDDP-CMIP6
+Nagaland,Wokha,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0,1.2,27,31,NEX-GDDP-CMIP6
+Nagaland,Wokha,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.6,2,30,31,NEX-GDDP-CMIP6
+Nagaland,Wokha,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.3,1.4,28,32,NEX-GDDP-CMIP6
+Nagaland,Wokha,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,0.8,3,32,32,NEX-GDDP-CMIP6
+Nagaland,Wokha,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,-0.1,1.1,23,28,NEX-GDDP-CMIP6
+Nagaland,Wokha,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.4,1.8,28,28,NEX-GDDP-CMIP6
+Nagaland,Zunheboto,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,-0.1,1.1,26,31,NEX-GDDP-CMIP6
+Nagaland,Zunheboto,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.5,1.9,30,31,NEX-GDDP-CMIP6
+Nagaland,Zunheboto,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.1,1.4,27,32,NEX-GDDP-CMIP6
+Nagaland,Zunheboto,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,0.7,3,32,32,NEX-GDDP-CMIP6
+Nagaland,Zunheboto,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,-0.1,1,24,28,NEX-GDDP-CMIP6
+Nagaland,Zunheboto,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.3,1.8,27,28,NEX-GDDP-CMIP6

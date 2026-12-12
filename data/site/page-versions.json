@@ -13616,151 +13616,163 @@
   "changed": "2026-12-06"
  },
  "/atlas/india/": {
-  "hash": "b5ed5184e38ee5f8",
+  "hash": "256e75fd79be4fa7",
   "changed": "2026-12-12"
  },
  "/atlas/india/andaman-nicobar/": {
-  "hash": "e238284ffd5b77fd",
+  "hash": "a2a4ac69ae1046da",
   "changed": "2026-12-12"
  },
+ "/atlas/india/andaman-nicobar/sub-districts/": {
+  "hash": "ac8b8726eca4aaff",
+  "changed": "2026-10-01"
+ },
  "/atlas/india/andhra-pradesh/": {
-  "hash": "e0034f8a961774e2",
+  "hash": "1de098577118baeb",
   "changed": "2026-12-12"
  },
  "/atlas/india/arunachal-pradesh/": {
-  "hash": "d5ceb01dae7f1cc7",
+  "hash": "acd68a8094699cbf",
   "changed": "2026-12-12"
  },
  "/atlas/india/assam/": {
-  "hash": "e6e2c47cb6ad85a3",
+  "hash": "d91bbb0b3e9c6cf5",
   "changed": "2026-12-12"
  },
  "/atlas/india/bihar/": {
-  "hash": "f1006e64090f748f",
+  "hash": "4937dd6135b4a3ed",
   "changed": "2026-12-12"
  },
  "/atlas/india/chandigarh/": {
-  "hash": "130772bc0752cbdf",
+  "hash": "4fa427ca064acdc1",
   "changed": "2026-12-12"
  },
  "/atlas/india/chhattisgarh/": {
-  "hash": "a8faa6a2d067dc55",
+  "hash": "6470ed8b56dde315",
   "changed": "2026-12-12"
  },
+ "/atlas/india/chhattisgarh/sub-districts/": {
+  "hash": "4231c938ea49e92f",
+  "changed": "2026-10-01"
+ },
  "/atlas/india/dadra-and-nagar-haveli-and-daman-and-diu/": {
-  "hash": "c4b78ef460046746",
+  "hash": "7a01ae61a1c4455a",
   "changed": "2026-12-12"
  },
  "/atlas/india/delhi/": {
-  "hash": "7e657d91fc59bf21",
+  "hash": "83ac8e12069e87ae",
   "changed": "2026-12-12"
  },
  "/atlas/india/goa/": {
-  "hash": "b0852daa66d928c6",
+  "hash": "09e84329c9c143a9",
   "changed": "2026-12-12"
  },
  "/atlas/india/gujarat/": {
-  "hash": "aac777a28b91a89a",
+  "hash": "bb3ca7a1d713e41b",
   "changed": "2026-12-12"
  },
  "/atlas/india/haryana/": {
-  "hash": "08e44b1dae86e47f",
+  "hash": "3d2881c43e8ff2ae",
   "changed": "2026-12-12"
  },
  "/atlas/india/himachal-pradesh/": {
-  "hash": "70ef1dc31db997fc",
+  "hash": "78055e198e21f271",
   "changed": "2026-12-12"
  },
  "/atlas/india/jammu-kashmir/": {
-  "hash": "d666930fdae0f99b",
+  "hash": "be896c3231c5283c",
   "changed": "2026-12-12"
  },
  "/atlas/india/jharkhand/": {
-  "hash": "e00ca36e7c5faae8",
+  "hash": "9ff30b22f4a4622e",
   "changed": "2026-12-12"
  },
  "/atlas/india/karnataka/": {
-  "hash": "0a17273b349e0805",
+  "hash": "f79cd4286fd19775",
   "changed": "2026-12-12"
  },
  "/atlas/india/kerala/": {
-  "hash": "0b648b4a0c9ee1ce",
+  "hash": "0e48202ab7aa00df",
   "changed": "2026-12-12"
  },
  "/atlas/india/ladakh/": {
-  "hash": "aa91284df20dd99b",
+  "hash": "ee282d600dc06e06",
   "changed": "2026-12-12"
  },
  "/atlas/india/lakshadweep/": {
-  "hash": "08bc2efcab1f6d29",
+  "hash": "8a95ac1ff54176cc",
   "changed": "2026-12-12"
  },
  "/atlas/india/madhya-pradesh/": {
-  "hash": "206293c0815dd46c",
+  "hash": "11512569b6006146",
   "changed": "2026-12-12"
  },
  "/atlas/india/maharashtra/": {
-  "hash": "197695bbbe390d45",
+  "hash": "80a0991a5b335bdf",
   "changed": "2026-12-12"
  },
+ "/atlas/india/maharashtra/sub-districts/": {
+  "hash": "e4b14d92064915d9",
+  "changed": "2026-10-01"
+ },
  "/atlas/india/manipur/": {
-  "hash": "7f87b18cd9faf708",
+  "hash": "dc27eb250d2527f8",
   "changed": "2026-12-12"
  },
  "/atlas/india/meghalaya/": {
-  "hash": "fe4b81982af716d9",
+  "hash": "0b9e68685ac7ae7b",
   "changed": "2026-12-12"
  },
  "/atlas/india/mizoram/": {
-  "hash": "cb95445bf21d1b1b",
+  "hash": "5813d5380b4a0907",
   "changed": "2026-12-12"
  },
  "/atlas/india/nagaland/": {
-  "hash": "ff040e318849be90",
+  "hash": "a27bbb1cd7e0f217",
   "changed": "2026-12-12"
  },
  "/atlas/india/odisha/": {
-  "hash": "d4e3993102368720",
+  "hash": "fd199e9d5c37ed67",
   "changed": "2026-12-12"
  },
  "/atlas/india/puducherry/": {
-  "hash": "48f710ed9478c710",
+  "hash": "abae380319881da2",
   "changed": "2026-12-12"
  },
  "/atlas/india/punjab/": {
-  "hash": "5e60622a6881289e",
+  "hash": "1c95b19ab922bbd4",
   "changed": "2026-12-12"
  },
  "/atlas/india/rajasthan/": {
-  "hash": "4790b7787a6cea6e",
+  "hash": "b49b0ad6fed1ae44",
   "changed": "2026-12-12"
  },
  "/atlas/india/sikkim/": {
-  "hash": "aed8e31a499ac367",
+  "hash": "ab061c0b54250a07",
   "changed": "2026-12-12"
  },
  "/atlas/india/tamil-nadu/": {
-  "hash": "0f8a4aba4e208842",
+  "hash": "936ff87adab60c2d",
   "changed": "2026-12-12"
  },
  "/atlas/india/telangana/": {
-  "hash": "04e1dd366e2b4702",
+  "hash": "b9cbbfa4be1fe2a2",
   "changed": "2026-12-12"
  },
  "/atlas/india/tripura/": {
-  "hash": "107d29d1b5f57005",
+  "hash": "6617dc92e955d9ee",
   "changed": "2026-12-12"
  },
  "/atlas/india/uttar-pradesh/": {
-  "hash": "7d6d795f8cb1e022",
+  "hash": "67bbca70f72652b1",
   "changed": "2026-12-12"
  },
  "/atlas/india/uttarakhand/": {
-  "hash": "da9960514e33c024",
+  "hash": "898b3215a0f2e588",
   "changed": "2026-12-12"
  },
  "/atlas/india/west-bengal/": {
-  "hash": "4343f67e0b21a0eb",
+  "hash": "05007398a036d835",
   "changed": "2026-12-12"
  },
  "/brand/": {
@@ -13804,7 +13816,7 @@
   "changed": "2026-12-09"
  },
  "/cities/akola/": {
-  "hash": "9a21f8edee1f15b5",
+  "hash": "1062a497572caf7c",
   "changed": "2026-12-12"
  },
  "/cities/bangkok/": {
@@ -13892,7 +13904,7 @@
   "changed": "2026-12-09"
  },
  "/cities/jalgaon/": {
-  "hash": "3fe0bdfed342b4ca",
+  "hash": "8f1e47ecda002368",
   "changed": "2026-12-12"
  },
  "/cities/kathmandu/": {
@@ -13924,7 +13936,7 @@
   "changed": "2026-12-09"
  },
  "/cities/nanded/": {
-  "hash": "f0cec1bc79f1d72a",
+  "hash": "7113dbae214bf8e9",
   "changed": "2026-12-12"
  },
  "/cities/phnompenh/": {
@@ -14060,7 +14072,7 @@
   "changed": "2026-12-06"
  },
  "/growing/": {
-  "hash": "aa62832bf26fbe5f",
+  "hash": "921776702a81823d",
   "changed": "2026-12-12"
  },
  "/guide/": {
@@ -15888,147 +15900,147 @@
   "changed": "2026-12-12"
  },
  "/print/atlas-india-andaman-nicobar/": {
-  "hash": "898a845aa419df46",
+  "hash": "a74abd118e4ad41c",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-andhra-pradesh/": {
-  "hash": "42f3d0de68b0e856",
+  "hash": "2f6b9758a2e569c5",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-arunachal-pradesh/": {
-  "hash": "94ee2819a2bce9c1",
+  "hash": "0dd0fa3e9a62dc79",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-assam/": {
-  "hash": "1464641909e89ee9",
+  "hash": "509bcf4abb5be29b",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-bihar/": {
-  "hash": "5bf448d03e4c2a53",
+  "hash": "9b934760150fa551",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-chandigarh/": {
-  "hash": "9064f913f84c0781",
+  "hash": "08b22d0fd7bf70e6",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-chhattisgarh/": {
-  "hash": "0d322a632cb28b93",
+  "hash": "effe54d7dde65f06",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-dadra-and-nagar-haveli-and-daman-and-diu/": {
-  "hash": "2727552be5a978de",
+  "hash": "245b9880d6007213",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-delhi/": {
-  "hash": "659020d6dc55a6fe",
+  "hash": "8ea283f0e3781efc",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-goa/": {
-  "hash": "eacadb245e94afa7",
+  "hash": "4be15293b25d04d2",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-gujarat/": {
-  "hash": "ee1057be22a2d1de",
+  "hash": "582297ead302549e",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-haryana/": {
-  "hash": "e19a84577feb0552",
+  "hash": "43f46ca8240f799f",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-himachal-pradesh/": {
-  "hash": "1981bf22d1d48774",
+  "hash": "259b18f46468a4b6",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-jammu-kashmir/": {
-  "hash": "7d9c41d3ae595fa4",
+  "hash": "048ef2eaf5a9478e",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-jharkhand/": {
-  "hash": "818d1d2d2fb3809c",
+  "hash": "822286a345cb92ce",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-karnataka/": {
-  "hash": "99fdfa15a742bdaf",
+  "hash": "0d3a5425a21af829",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-kerala/": {
-  "hash": "627c194b2b433f4c",
+  "hash": "2031dc74ec2eba9f",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-ladakh/": {
-  "hash": "17346c2fd89c652f",
+  "hash": "3589e54d5fc0bb3b",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-lakshadweep/": {
-  "hash": "b6081d29f0d29103",
+  "hash": "8423c5a144e651b4",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-madhya-pradesh/": {
-  "hash": "aeec9e406956d005",
+  "hash": "9a69208f3050fbc2",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-maharashtra/": {
-  "hash": "30b300dde3a076dc",
+  "hash": "6b7d49ac75ca8755",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-manipur/": {
-  "hash": "f58208def51fe289",
+  "hash": "355f90788f93975a",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-meghalaya/": {
-  "hash": "f6673c7cd0439090",
+  "hash": "365a863e1fe79f2a",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-mizoram/": {
-  "hash": "dc24eeb9be076ed6",
+  "hash": "de013053ae46b46c",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-nagaland/": {
-  "hash": "af32495ee176280a",
+  "hash": "78dc9f57ca6a4869",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-odisha/": {
-  "hash": "b1ba87b66c31726e",
+  "hash": "c77d5aa9b297c4b5",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-puducherry/": {
-  "hash": "fbfa4b5bf47b716d",
+  "hash": "195f6807ed3f238b",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-punjab/": {
-  "hash": "6c810345f24e8c82",
+  "hash": "a75ac276515b1149",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-rajasthan/": {
-  "hash": "adf8d843f6ce8d06",
+  "hash": "01f2b6792867c25b",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-sikkim/": {
-  "hash": "12c9beb16f7f1d92",
+  "hash": "897e2ad5ddebe9bd",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-tamil-nadu/": {
-  "hash": "fbac5a968114f9af",
+  "hash": "68d157b771bdf54a",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-telangana/": {
-  "hash": "5617af01f2f20d28",
+  "hash": "1400620c9a77b7af",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-tripura/": {
-  "hash": "58c8098de90d7373",
+  "hash": "21e4e12278cbfc0a",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-uttar-pradesh/": {
-  "hash": "c34ea236336c734b",
+  "hash": "c97f38e977adf502",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-uttarakhand/": {
-  "hash": "58ed059088c01ff6",
+  "hash": "12bd3aca36898a87",
   "changed": "2026-12-12"
  },
  "/print/atlas-india-west-bengal/": {
-  "hash": "cd6d5d7911b019b2",
+  "hash": "f59c44a21ae2a423",
   "changed": "2026-12-12"
  },
  "/print/banks-regulators/": {

@@ -5,7 +5,7 @@ updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
-> Days over 40 °C from March to May, averaged over the state: 23 days a year, 1991-2020; change across 1981-2025: +6 days, not a clear trend at the 5% level.
+> Days over 40 °C from March to May, averaged over the state: 23 days a year, 1991-2020; change across 1981-2025: +6 days, not a clear trend at the 5% level; projected change by 2041-2060 under SSP2-4.5: +11 days (+6 days to +20 days; 31 of 31 models agree on the direction).
 
 **COMMON SHADE
 
@@ -13,19 +13,19 @@ India's heat, district by district
 
 # Delhi: the hot season on two pages
 
-Days over 40 °C from March to May, averaged over the state: 23 days a year, 1991-2020; change across 1981-2025: +6 days, not a clear trend at the 5% level.
+Days over 40 °C from March to May, averaged over the state: 23 days a year, 1991-2020; change across 1981-2025: +6 days, not a clear trend at the 5% level; projected change by 2041-2060 under SSP2-4.5: +11 days (+6 days to +20 days; 31 of 31 models agree on the direction).
 
 ## Days over 40 °C, March to May, 1991-2020
 
-State | 1991-2020, a year | Change across the record |
-Delhi | 23 days a year | +6 days |
+State | 1991-2020, a year | Change across the record | By 2041-2060, SSP2-4.5 (10th to 90th percentile) |
+Delhi | 23 days a year | +6 days | +11 days (+6 days to +20 days) |
 
 ## Nights above 26 °C
 
-State | 1991-2020, a year | Change across the record |
-Delhi | Not shown: did not pass the check | |
+State | 1991-2020, a year | Change across the record | By 2041-2060, SSP2-4.5 |
+Delhi | Not shown: did not pass the check | | +36 nights (+19 nights to +53 nights) |
 
-Observed: NOAA CPC Global Unified Temperature, 1981-2025, checked against India Meteorological Department's gridded record. Boundaries are indicative. They are drawn to place the figures, not to settle any boundary. Each line is a counting line with its source, not a medical limit or a safety threshold. Not a forecast, a warning or advice. Every measure, district and source: beattheheat.asia/atlas/india/delhi/
+Observed: NOAA CPC Global Unified Temperature, 1981-2025, checked against India Meteorological Department's gridded record. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average. Boundaries are indicative. They are drawn to place the figures, not to settle any boundary. Each line is a counting line with its source, not a medical limit or a safety threshold. Not a forecast, a warning or advice. Every measure, district and source: beattheheat.asia/atlas/india/delhi/
 
 ## Sources
 

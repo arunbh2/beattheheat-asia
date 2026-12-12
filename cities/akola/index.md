@@ -56,14 +56,18 @@ Actions that break the vicious cycles tied to this city, grouped by how soon the
 
 ## Akola district in the India heat atlas
 
-How the hot season has changed across Akola district, Maharashtra, from a gridded daily record checked against India Meteorological Department's own. A district average, which describes the district, not a street or a household.
+How the hot season has changed across Akola district, Maharashtra, from a gridded daily record checked against India Meteorological Department's own, and how it may change by 2041-2060. A district average, which describes the district, not a street or a household.
 
-Measure | Observed, 1991-2020, a year | Change across the record, 1981-2025 |
-Days over 40 °C, March to May | 51 days a year | +13 days |
-Nights above 26 °C | Not shown: did not pass the check | |
-Nights above 30 °C | 6 nights a year | -3 nights |
-Longest run of days over 40 °C, March to May | 26 days in a row | +12 days |
-The hottest day of the year | 45.3 °C | +0.1 °C (not clear) |
+Measure | Observed, 1991-2020, a year | Change across the record, 1981-2025 | By 2041-2060, SSP2-4.5 |
+Days over 40 °C, March to May | 51 days a year | +13 days | **+14 days**
++3 to +18; 31 of 31 agree |
+Nights above 26 °C | Not shown: did not pass the check | | **+21 nights**
++13 to +50; 31 of 31 agree |
+Nights above 30 °C | 6 nights a year | -3 nights | **+14 nights**
++6 to +24; 31 of 31 agree |
+Longest run of days over 40 °C, March to May | 26 days in a row | +12 days | |
+The hottest day of the year | 45.3 °C | +0.1 °C (not clear) | **+1.2 °C**
++0.6 to +2.3; 31 of 31 agree |
 
 Boundaries are indicative. They are drawn to place the figures, not to settle any boundary. Not a forecast, a warning or advice.
 
