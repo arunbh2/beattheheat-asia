@@ -139,7 +139,7 @@ def main():
     cons = [{"code": k, "name": CST[k]["name"], "census": CST[k]["pop"], "parts": by11[k], "exact": by11[k] == CST[k]["pop"]} for k in sorted(CST) if k in by11]
     spine = {"about": "India, district by district: the spine (research/2026-12/india-heat-atlas/spine.py). Do not edit by hand.",
              "sources": {"districts": "iha-gb-adm2", "states": "iha-gb-adm1", "districts2011": "iha-datameet", "population": "iha-census-a01", "distribution": "iha-worldpop"},
-             "boundaries": "Indicative. geoBoundaries gbOpen IND ADM2 (2021), from Pathways Data Pvt. Ltd. and the Local Government Directory, ODbL 1.0.",
+             "boundaries": "Indicative. Districts: geoBoundaries gbOpen IND ADM2 (2021), from Pathways Data Pvt. Ltd. and the Local Government Directory, ODbL 1.0. States and union territories: geoBoundaries gbOpen IND ADM1, from the DataMeet India community, CC BY 2.5 IN.",
              "states": sorted(states, key=lambda s: s["id"]), "crosswalk": sorted(cross, key=lambda c: c["census"]), "areaCheck": area_check, "conservation": cons}
     with open(os.path.join(OUT, "spine.json"), "w") as f: json.dump(spine, f, indent=0, sort_keys=True, ensure_ascii=False)
     geometry(a2)
@@ -208,5 +208,61 @@ def weights(a2, A2):
             json.dump({"grid": name, "res": res, "columns": ["lat", "lon", "areaWeight", "popWeight"], "districts": dict(sorted(out.items()))}, f, separators=(",", ":"))
 
 
+def subdistricts():
+    """Sub-districts, only for states where the fixed unit rule (units.js) allows them on a grid. For each: the
+    sub-district list with its district, geometry/<state>.sub.json and weights/<grid>-sub.json. A sub-district belongs
+    to the district holding the largest share of its area."""
+    rule = json.loads(subprocess.run(["node", os.path.join(HERE, "units.js")], check=True, capture_output=True, text=True).stdout)
+    spine = json.load(open(os.path.join(OUT, "spine.json")))
+    key = {d["shapeID"]: (st["id"], d["id"]) for st in spine["states"] for d in st["districts"]}
+    a2 = gpd.read_file(os.path.join(RAW, "gb", "IND-ADM2.geojson")).to_crs(4326)
+    a2["geometry"] = a2.geometry.make_valid(); a2 = a2[a2.shapeID.isin(key)]
+    a3 = gpd.read_file(os.path.join(RAW, "gb", "IND-ADM3.geojson")).to_crs(4326)
+    a3["geometry"] = a3.geometry.make_valid()
+    A2, A3 = a2.to_crs(AEA), a3.to_crs(AEA)
+    ov = gpd.overlay(A3[["shapeID", "geometry"]].rename(columns={"shapeID": "sub"}), A2[["shapeID", "geometry"]], how="intersection", keep_geom_type=True)
+    ov["a"] = ov.area
+    of = ov.sort_values("a").groupby("sub").last()["shapeID"]
+    a3["district"] = a3.shapeID.map(of); a3 = a3[a3.district.notna()]
+    a3["state"] = a3.district.map(lambda s: key[s][0]); a3["dslug"] = a3.district.map(lambda s: key[s][1])
+    a3["areaKm2"] = a3.to_crs(AEA).area / 1e6
+    out = {}
+    want = sorted({s for g, m in rule.items() for s, u in m.items() if u == "sub-district"})
+    for st in want:
+        g = a3[a3.state == st].copy(); ids = {}
+        for i, r in g.sort_values(["dslug", "shapeName", "shapeID"]).iterrows():
+            base = slug(r.shapeName) or "sub-district"; k = base; n = 2
+            while f"{r.dslug}/{k}" in ids.values(): k = f"{base}-{n}"; n += 1
+            ids[i] = f"{r.dslug}/{k}"
+        g["sid"] = [ids[i] for i in g.index]
+        out[st] = [{"id": r.sid, "district": r.dslug, "name": r.shapeName, "shapeID": r.shapeID, "areaKm2": round(r.areaKm2, 1)} for _, r in g.sort_values("sid").iterrows()]
+        fine = simplified(g.rename(columns={}), 8)
+        q = quantize([(r.sid, fine[r.shapeID]) for _, r in g.sort_values("sid").iterrows()]); q["state"] = st
+        with open(os.path.join(OUT, "geometry", f"{st}.sub.json"), "w") as f: json.dump(q, f, separators=(",", ":"))
+    for name, (res, la, lo) in GRIDS.items():
+        states = [s for s in want if rule.get(name, {}).get(s) == "sub-district"]
+        if not states: continue
+        g = a3[a3.state.isin(states)].copy(); g["sid"] = None
+        for st in states:
+            m = {r["shapeID"]: r["id"] for r in out[st]}; g.loc[g.state == st, "sid"] = g.loc[g.state == st, "shapeID"].map(m)
+        x0, y0, x1, y1 = g.total_bounds
+        lats = np.arange(la + np.floor((y0 - la) / res) * res, y1 + res, res); lons = np.arange(lo + np.floor((x0 - lo) / res) * res, x1 + res, res)
+        cells = gpd.GeoDataFrame({"lat": np.repeat(lats, len(lons)), "lon": np.tile(lons, len(lats))},
+                                 geometry=[box(x - res / 2, y - res / 2, x + res / 2, y + res / 2) for y in lats for x in lons], crs=4326)
+        fr = gpd.overlay(cells.to_crs(AEA), g.to_crs(AEA)[["shapeID", "geometry"]], how="intersection", keep_geom_type=True)
+        fr["km2"] = fr.area / 1e6; fr = fr[fr.km2 > 0.01].reset_index(drop=True)
+        fr["wp"] = exact_extract(os.path.join(RAW, "wp", "ind_ppp_2011_1km_Aggregated_UNadj.tif"), fr.to_crs(4326), "sum", output="pandas")["sum"].fillna(0).values
+        sk = {r.shapeID: f"{r.state}/{r.sid}" for _, r in g.iterrows()}; res_ = {}
+        for sid, h in fr.groupby("shapeID"):
+            aw = h.km2 / h.km2.sum(); pw = h.wp / h.wp.sum() if h.wp.sum() > 0 else aw
+            res_[sk[sid]] = [[round(float(r.lat), 3), round(float(r.lon), 3), round(float(a), 6), round(float(p), 6)] for (_, r), a, p in zip(h.iterrows(), aw, pw)]
+        with open(os.path.join(OUT, "weights", f"{name}-sub.json"), "w") as f:
+            json.dump({"grid": name, "res": res, "columns": ["lat", "lon", "areaWeight", "popWeight"], "subDistricts": dict(sorted(res_.items()))}, f, separators=(",", ":"))
+    with open(os.path.join(OUT, "subdistricts.json"), "w") as f:
+        json.dump({"about": "Sub-districts where the unit rule allows them (spine.py --sub). Boundaries: geoBoundaries gbOpen IND ADM3, ODbL 1.0. Do not edit by hand.", "states": out}, f, indent=0, sort_keys=True, ensure_ascii=False)
+    print(json.dumps({s: len(v) for s, v in out.items()}))
+
+
 if __name__ == "__main__":
-    main()
+    subdistricts() if "--sub" in sys.argv else main()
+

@@ -508,7 +508,7 @@
 "tolerance": 0.1,
 "within": 569
 },
-"boundaries": "Indicative. geoBoundaries gbOpen IND ADM2 (2021), from Pathways Data Pvt. Ltd. and the Local Government Directory, ODbL 1.0.",
+"boundaries": "Indicative. Districts: geoBoundaries gbOpen IND ADM2 (2021), from Pathways Data Pvt. Ltd. and the Local Government Directory, ODbL 1.0. States and union territories: geoBoundaries gbOpen IND ADM1, from the DataMeet India community, CC BY 2.5 IN.",
 "conservation": [
 {
 "census": 12541302,

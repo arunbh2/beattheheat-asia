@@ -1,0 +1,3623 @@
+{
+"about": "Sub-districts where the unit rule allows them (spine.py --sub). Boundaries: geoBoundaries gbOpen IND ADM3, ODbL 1.0. Do not edit by hand.",
+"states": {
+"andaman-nicobar": [
+{
+"areaKm2": 127.2,
+"district": "nicobars",
+"id": "nicobars/car-nicobar",
+"name": "Car Nicobar",
+"shapeID": "7132399B62610993913268"
+},
+{
+"areaKm2": 1116.4,
+"district": "nicobars",
+"id": "nicobars/great-nicobar",
+"name": "Great Nicobar",
+"shapeID": "7132399B5619937079095"
+},
+{
+"areaKm2": 475.8,
+"district": "nicobars",
+"id": "nicobars/nancowry",
+"name": "Nancowry",
+"shapeID": "7132399B63491426849024"
+},
+{
+"areaKm2": 1421.7,
+"district": "north-middle-andaman",
+"id": "north-middle-andaman/diglipur",
+"name": "Diglipur",
+"shapeID": "7132399B69120942135341"
+},
+{
+"areaKm2": 757.2,
+"district": "north-middle-andaman",
+"id": "north-middle-andaman/mayabunder",
+"name": "Mayabunder",
+"shapeID": "7132399B35613004094612"
+},
+{
+"areaKm2": 1069.3,
+"district": "north-middle-andaman",
+"id": "north-middle-andaman/rangat",
+"name": "Rangat",
+"shapeID": "7132399B98245081216214"
+},
+{
+"areaKm2": 1445.5,
+"district": "south-andaman",
+"id": "south-andaman/ferrargunj",
+"name": "Ferrargunj",
+"shapeID": "7132399B72717476371733"
+},
+{
+"areaKm2": 703.1,
+"district": "south-andaman",
+"id": "south-andaman/little-andaman",
+"name": "Little Andaman",
+"shapeID": "7132399B66258016960131"
+},
+{
+"areaKm2": 235.0,
+"district": "south-andaman",
+"id": "south-andaman/port-blair",
+"name": "Port Blair",
+"shapeID": "7132399B25111954143387"
+}
+],
+"chhattisgarh": [
+{
+"areaKm2": 318.0,
+"district": "balod",
+"id": "balod/balod",
+"name": "Balod",
+"shapeID": "7132399B99050959674319"
+},
+{
+"areaKm2": 874.0,
+"district": "balod",
+"id": "balod/dondi",
+"name": "Dondi",
+"shapeID": "7132399B97567718927210"
+},
+{
+"areaKm2": 978.6,
+"district": "balod",
+"id": "balod/dondi-luhara",
+"name": "Dondi Luhara",
+"shapeID": "7132399B88025659488951"
+},
+{
+"areaKm2": 727.1,
+"district": "balod",
+"id": "balod/gunderdehi",
+"name": "Gunderdehi",
+"shapeID": "7132399B56525727039565"
+},
+{
+"areaKm2": 537.3,
+"district": "balod",
+"id": "balod/gurur",
+"name": "Gurur",
+"shapeID": "7132399B42690352659456"
+},
+{
+"areaKm2": 612.1,
+"district": "baloda-bazar",
+"id": "baloda-bazar/baloda-bazar",
+"name": "Baloda Bazar",
+"shapeID": "7132399B94723988190398"
+},
+{
+"areaKm2": 474.2,
+"district": "baloda-bazar",
+"id": "baloda-bazar/bhatapara",
+"name": "Bhatapara",
+"shapeID": "7132399B21635429263397"
+},
+{
+"areaKm2": 681.2,
+"district": "baloda-bazar",
+"id": "baloda-bazar/bilaigarh",
+"name": "Bilaigarh",
+"shapeID": "7132399B48148572188913"
+},
+{
+"areaKm2": 1688.0,
+"district": "baloda-bazar",
+"id": "baloda-bazar/kasdol",
+"name": "Kasdol",
+"shapeID": "7132399B46346235664280"
+},
+{
+"areaKm2": 606.3,
+"district": "baloda-bazar",
+"id": "baloda-bazar/palari",
+"name": "Palari",
+"shapeID": "7132399B90835336603815"
+},
+{
+"areaKm2": 626.9,
+"district": "baloda-bazar",
+"id": "baloda-bazar/simga",
+"name": "Simga",
+"shapeID": "7132399B65561116229248"
+},
+{
+"areaKm2": 1035.2,
+"district": "balrampur",
+"id": "balrampur/balrampur",
+"name": "Balrampur",
+"shapeID": "7132399B79589929892818"
+},
+{
+"areaKm2": 1746.0,
+"district": "balrampur",
+"id": "balrampur/oudgi",
+"name": "Oudgi",
+"shapeID": "7132399B72302961806998"
+},
+{
+"areaKm2": 775.6,
+"district": "balrampur",
+"id": "balrampur/rajpur",
+"name": "Rajpur",
+"shapeID": "7132399B60029820557008"
+},
+{
+"areaKm2": 1406.1,
+"district": "balrampur",
+"id": "balrampur/ramanujganj",
+"name": "Ramanujganj",
+"shapeID": "7132399B4457923223252"
+},
+{
+"areaKm2": 1154.5,
+"district": "balrampur",
+"id": "balrampur/samri-kusmi",
+"name": "Samri(kusmi)",
+"shapeID": "7132399B73980038703807"
+},
+{
+"areaKm2": 677.7,
+"district": "balrampur",
+"id": "balrampur/shankargarh",
+"name": "Shankargarh",
+"shapeID": "7132399B35159439651664"
+},
+{
+"areaKm2": 1340.2,
+"district": "balrampur",
+"id": "balrampur/wadrafnagar",
+"name": "Wadrafnagar",
+"shapeID": "7132399B48083103739073"
+},
+{
+"areaKm2": 846.2,
+"district": "bastar",
+"id": "bastar/bakavand",
+"name": "Bakavand",
+"shapeID": "7132399B76019344419089"
+},
+{
+"areaKm2": 507.4,
+"district": "bastar",
+"id": "bastar/bastanar",
+"name": "Bastanar",
+"shapeID": "7132399B77214464824580"
+},
+{
+"areaKm2": 1064.8,
+"district": "bastar",
+"id": "bastar/bastar",
+"name": "Bastar",
+"shapeID": "7132399B58794838780750"
+},
+{
+"areaKm2": 1084.2,
+"district": "bastar",
+"id": "bastar/darbha",
+"name": "Darbha",
+"shapeID": "7132399B47631190972279"
+},
+{
+"areaKm2": 859.3,
+"district": "bastar",
+"id": "bastar/jagdalpur",
+"name": "Jagdalpur",
+"shapeID": "7132399B15628011459305"
+},
+{
+"areaKm2": 643.7,
+"district": "bastar",
+"id": "bastar/lohandiguda",
+"name": "Lohandiguda",
+"shapeID": "7132399B3670559243443"
+},
+{
+"areaKm2": 341.6,
+"district": "bastar",
+"id": "bastar/tokapal",
+"name": "Tokapal",
+"shapeID": "7132399B64258922578336"
+},
+{
+"areaKm2": 722.7,
+"district": "bemetra",
+"id": "bemetra/bemetara",
+"name": "Bemetara",
+"shapeID": "7132399B1041439061255"
+},
+{
+"areaKm2": 776.6,
+"district": "bemetra",
+"id": "bemetra/berla",
+"name": "Berla",
+"shapeID": "7132399B72395734918465"
+},
+{
+"areaKm2": 627.0,
+"district": "bemetra",
+"id": "bemetra/nawagarh",
+"name": "Nawagarh",
+"shapeID": "7132399B16405682059984"
+},
+{
+"areaKm2": 456.9,
+"district": "bemetra",
+"id": "bemetra/saja",
+"name": "Saja",
+"shapeID": "7132399B18770884600468"
+},
+{
+"areaKm2": 288.7,
+"district": "bemetra",
+"id": "bemetra/thanakhamria",
+"name": "Thanakhamria",
+"shapeID": "7132399B75317701409372"
+},
+{
+"areaKm2": 2329.3,
+"district": "bijapur",
+"id": "bijapur/bhairamgarh",
+"name": "Bhairamgarh",
+"shapeID": "7132399B14282597540467"
+},
+{
+"areaKm2": 2265.7,
+"district": "bijapur",
+"id": "bijapur/bhopalpattnam",
+"name": "Bhopalpattnam",
+"shapeID": "7132399B48310655670907"
+},
+{
+"areaKm2": 1525.1,
+"district": "bijapur",
+"id": "bijapur/bijapur",
+"name": "Bijapur",
+"shapeID": "7132399B54703402289027"
+},
+{
+"areaKm2": 2355.2,
+"district": "bijapur",
+"id": "bijapur/usur",
+"name": "Usur",
+"shapeID": "7132399B92711391346128"
+},
+{
+"areaKm2": 489.8,
+"district": "bilaspur",
+"id": "bilaspur/bilaspur",
+"name": "Bilaspur",
+"shapeID": "7132399B43751798025529"
+},
+{
+"areaKm2": 373.2,
+"district": "bilaspur",
+"id": "bilaspur/bilha",
+"name": "Bilha",
+"shapeID": "7132399B88514358905628"
+},
+{
+"areaKm2": 1124.3,
+"district": "bilaspur",
+"id": "bilaspur/kota",
+"name": "Kota",
+"shapeID": "7132399B18259885720131"
+},
+{
+"areaKm2": 813.0,
+"district": "bilaspur",
+"id": "bilaspur/masturi",
+"name": "Masturi",
+"shapeID": "7132399B56340118397507"
+},
+{
+"areaKm2": 732.0,
+"district": "bilaspur",
+"id": "bilaspur/takhatpur",
+"name": "Takhatpur",
+"shapeID": "7132399B93903142705443"
+},
+{
+"areaKm2": 633.4,
+"district": "dakshin-bastar-dantewada",
+"id": "dakshin-bastar-dantewada/bade-bacheli",
+"name": "BADE BACHELI",
+"shapeID": "7132399B36105150499791"
+},
+{
+"areaKm2": 583.5,
+"district": "dakshin-bastar-dantewada",
+"id": "dakshin-bastar-dantewada/dantewada",
+"name": "Dantewada",
+"shapeID": "7132399B35959693874397"
+},
+{
+"areaKm2": 730.0,
+"district": "dakshin-bastar-dantewada",
+"id": "dakshin-bastar-dantewada/gidam",
+"name": "Gidam",
+"shapeID": "7132399B86425966410162"
+},
+{
+"areaKm2": 530.4,
+"district": "dakshin-bastar-dantewada",
+"id": "dakshin-bastar-dantewada/katekalyan",
+"name": "Katekalyan",
+"shapeID": "7132399B54276781109039"
+},
+{
+"areaKm2": 280.9,
+"district": "dakshin-bastar-dantewada",
+"id": "dakshin-bastar-dantewada/kuakonda",
+"name": "Kuakonda",
+"shapeID": "7132399B8732832897623"
+},
+{
+"areaKm2": 722.1,
+"district": "dhamtari",
+"id": "dhamtari/dhamtari",
+"name": "Dhamtari",
+"shapeID": "7132399B34529276801279"
+},
+{
+"areaKm2": 589.8,
+"district": "dhamtari",
+"id": "dhamtari/kurud",
+"name": "Kurud",
+"shapeID": "7132399B28483170735928"
+},
+{
+"areaKm2": 746.6,
+"district": "dhamtari",
+"id": "dhamtari/magarlod",
+"name": "Magarlod",
+"shapeID": "7132399B13611355015715"
+},
+{
+"areaKm2": 2015.0,
+"district": "dhamtari",
+"id": "dhamtari/nagri",
+"name": "Nagri",
+"shapeID": "7132399B80449121900811"
+},
+{
+"areaKm2": 860.5,
+"district": "durg",
+"id": "durg/dhamdha",
+"name": "Dhamdha",
+"shapeID": "7132399B63031839678036"
+},
+{
+"areaKm2": 662.6,
+"district": "durg",
+"id": "durg/durg",
+"name": "Durg",
+"shapeID": "7132399B94637603446559"
+},
+{
+"areaKm2": 752.4,
+"district": "durg",
+"id": "durg/patan",
+"name": "Patan",
+"shapeID": "7132399B33941123808720"
+},
+{
+"areaKm2": 1335.0,
+"district": "gariaband",
+"id": "gariaband/bindranavagarh-gariyaband",
+"name": "Bindranavagarh(Gariyaband)",
+"shapeID": "7132399B94907053420488"
+},
+{
+"areaKm2": 1005.3,
+"district": "gariaband",
+"id": "gariaband/chhura",
+"name": "Chhura",
+"shapeID": "7132399B31809730083604"
+},
+{
+"areaKm2": 337.7,
+"district": "gariaband",
+"id": "gariaband/deobhog",
+"name": "Deobhog",
+"shapeID": "7132399B45431594037265"
+},
+{
+"areaKm2": 1555.2,
+"district": "gariaband",
+"id": "gariaband/mainpur",
+"name": "Mainpur",
+"shapeID": "7132399B87482681545562"
+},
+{
+"areaKm2": 603.6,
+"district": "gariaband",
+"id": "gariaband/rajim",
+"name": "Rajim",
+"shapeID": "7132399B99854853632575"
+},
+{
+"areaKm2": 697.2,
+"district": "gaurella-pendra-marwahi",
+"id": "gaurella-pendra-marwahi/marwahi",
+"name": "Marwahi",
+"shapeID": "7132399B69366453055220"
+},
+{
+"areaKm2": 390.0,
+"district": "gaurella-pendra-marwahi",
+"id": "gaurella-pendra-marwahi/pendra",
+"name": "Pendra",
+"shapeID": "7132399B76030841354436"
+},
+{
+"areaKm2": 894.4,
+"district": "gaurella-pendra-marwahi",
+"id": "gaurella-pendra-marwahi/pendra-road-gorella",
+"name": "Pendra Road Gorella",
+"shapeID": "7132399B55771759266266"
+},
+{
+"areaKm2": 391.0,
+"district": "janjgir-champa",
+"id": "janjgir-champa/akaltara",
+"name": "Akaltara",
+"shapeID": "7132399B50257967760690"
+},
+{
+"areaKm2": 336.9,
+"district": "janjgir-champa",
+"id": "janjgir-champa/baloda",
+"name": "Baloda",
+"shapeID": "7132399B86273058452718"
+},
+{
+"areaKm2": 405.8,
+"district": "janjgir-champa",
+"id": "janjgir-champa/champa",
+"name": "Champa",
+"shapeID": "7132399B18669961361690"
+},
+{
+"areaKm2": 446.8,
+"district": "janjgir-champa",
+"id": "janjgir-champa/dabhra",
+"name": "Dabhra",
+"shapeID": "7132399B34530791545957"
+},
+{
+"areaKm2": 457.3,
+"district": "janjgir-champa",
+"id": "janjgir-champa/jaijaipur",
+"name": "Jaijaipur",
+"shapeID": "7132399B36778177568156"
+},
+{
+"areaKm2": 261.9,
+"district": "janjgir-champa",
+"id": "janjgir-champa/janjgir",
+"name": "Janjgir",
+"shapeID": "7132399B48065945156602"
+},
+{
+"areaKm2": 327.7,
+"district": "janjgir-champa",
+"id": "janjgir-champa/malkharoda",
+"name": "Malkharoda",
+"shapeID": "7132399B77284488444282"
+},
+{
+"areaKm2": 377.6,
+"district": "janjgir-champa",
+"id": "janjgir-champa/nawagarh",
+"name": "Nawagarh",
+"shapeID": "7132399B24103240607108"
+},
+{
+"areaKm2": 460.0,
+"district": "janjgir-champa",
+"id": "janjgir-champa/pamgarh",
+"name": "Pamgarh",
+"shapeID": "7132399B53631094702812"
+},
+{
+"areaKm2": 402.8,
+"district": "janjgir-champa",
+"id": "janjgir-champa/sakti",
+"name": "Sakti",
+"shapeID": "7132399B75764597157290"
+},
+{
+"areaKm2": 1589.8,
+"district": "jashpur",
+"id": "jashpur/bagicha",
+"name": "Bagicha",
+"shapeID": "7132399B52834648890872"
+},
+{
+"areaKm2": 473.2,
+"district": "jashpur",
+"id": "jashpur/duldula",
+"name": "Duldula",
+"shapeID": "7132399B10223964064805"
+},
+{
+"areaKm2": 680.8,
+"district": "jashpur",
+"id": "jashpur/farsabahar",
+"name": "Farsabahar",
+"shapeID": "7132399B16083064944667"
+},
+{
+"areaKm2": 520.5,
+"district": "jashpur",
+"id": "jashpur/jashpur",
+"name": "Jashpur",
+"shapeID": "7132399B21869112357651"
+},
+{
+"areaKm2": 456.3,
+"district": "jashpur",
+"id": "jashpur/kansabel",
+"name": "Kansabel",
+"shapeID": "7132399B98417335191313"
+},
+{
+"areaKm2": 496.7,
+"district": "jashpur",
+"id": "jashpur/kunkuri",
+"name": "Kunkuri",
+"shapeID": "7132399B39835135575024"
+},
+{
+"areaKm2": 786.9,
+"district": "jashpur",
+"id": "jashpur/manora",
+"name": "Manora",
+"shapeID": "7132399B42860271418034"
+},
+{
+"areaKm2": 803.0,
+"district": "jashpur",
+"id": "jashpur/pathalgaon",
+"name": "Pathalgaon",
+"shapeID": "7132399B99704825904185"
+},
+{
+"areaKm2": 1861.8,
+"district": "kabeerdham",
+"id": "kabeerdham/bodla",
+"name": "Bodla",
+"shapeID": "7132399B12632148560195"
+},
+{
+"areaKm2": 552.8,
+"district": "kabeerdham",
+"id": "kabeerdham/kawardha",
+"name": "Kawardha",
+"shapeID": "7132399B56586894562991"
+},
+{
+"areaKm2": 1129.1,
+"district": "kabeerdham",
+"id": "kabeerdham/pandariya",
+"name": "Pandariya",
+"shapeID": "7132399B47070179065875"
+},
+{
+"areaKm2": 673.6,
+"district": "kabeerdham",
+"id": "kabeerdham/sahaspur-lohara",
+"name": "Sahaspur Lohara",
+"shapeID": "7132399B5279495462625"
+},
+{
+"areaKm2": 621.2,
+"district": "kondagaon",
+"id": "kondagaon/bade-rajpur",
+"name": "Bade Rajpur",
+"shapeID": "7132399B85373996317265"
+},
+{
+"areaKm2": 919.9,
+"district": "kondagaon",
+"id": "kondagaon/farasgaon",
+"name": "Farasgaon",
+"shapeID": "7132399B77242352446277"
+},
+{
+"areaKm2": 903.4,
+"district": "kondagaon",
+"id": "kondagaon/keskal",
+"name": "Keskal",
+"shapeID": "7132399B27295833507724"
+},
+{
+"areaKm2": 1807.2,
+"district": "kondagaon",
+"id": "kondagaon/kondagaon",
+"name": "Kondagaon",
+"shapeID": "7132399B94982273312953"
+},
+{
+"areaKm2": 947.4,
+"district": "kondagaon",
+"id": "kondagaon/makdi",
+"name": "Makdi",
+"shapeID": "7132399B56384052656360"
+},
+{
+"areaKm2": 728.0,
+"district": "korba",
+"id": "korba/kartala",
+"name": "Kartala",
+"shapeID": "7132399B33288166806196"
+},
+{
+"areaKm2": 491.8,
+"district": "korba",
+"id": "korba/katghora",
+"name": "Katghora",
+"shapeID": "7132399B89720282214939"
+},
+{
+"areaKm2": 1967.2,
+"district": "korba",
+"id": "korba/korba",
+"name": "Korba",
+"shapeID": "7132399B83775170601916"
+},
+{
+"areaKm2": 1151.9,
+"district": "korba",
+"id": "korba/pali",
+"name": "Pali",
+"shapeID": "7132399B90027957774101"
+},
+{
+"areaKm2": 2264.8,
+"district": "korba",
+"id": "korba/poundi-uproda",
+"name": "Poundi-Uproda",
+"shapeID": "7132399B72062960543586"
+},
+{
+"areaKm2": 709.2,
+"district": "koriya",
+"id": "koriya/baikunthpur",
+"name": "Baikunthpur",
+"shapeID": "7132399B3364211783130"
+},
+{
+"areaKm2": 2350.8,
+"district": "koriya",
+"id": "koriya/bharatpur",
+"name": "Bharatpur",
+"shapeID": "7132399B43979961945208"
+},
+{
+"areaKm2": 968.0,
+"district": "koriya",
+"id": "koriya/khadganva",
+"name": "Khadganva",
+"shapeID": "7132399B3465597795701"
+},
+{
+"areaKm2": 1240.9,
+"district": "koriya",
+"id": "koriya/manendragarh",
+"name": "Manendragarh",
+"shapeID": "7132399B71290029936230"
+},
+{
+"areaKm2": 1360.3,
+"district": "koriya",
+"id": "koriya/sonhat",
+"name": "Sonhat",
+"shapeID": "7132399B42794548080243"
+},
+{
+"areaKm2": 993.3,
+"district": "mahasamund",
+"id": "mahasamund/bagbahra",
+"name": "Bagbahra",
+"shapeID": "7132399B24791100280588"
+},
+{
+"areaKm2": 639.8,
+"district": "mahasamund",
+"id": "mahasamund/basna",
+"name": "Basna",
+"shapeID": "7132399B23299530626708"
+},
+{
+"areaKm2": 1074.2,
+"district": "mahasamund",
+"id": "mahasamund/mahasamund",
+"name": "Mahasamund",
+"shapeID": "7132399B39587509044196"
+},
+{
+"areaKm2": 1061.3,
+"district": "mahasamund",
+"id": "mahasamund/pithora",
+"name": "Pithora",
+"shapeID": "7132399B97339465866999"
+},
+{
+"areaKm2": 976.6,
+"district": "mahasamund",
+"id": "mahasamund/saraipali",
+"name": "Saraipali",
+"shapeID": "7132399B97733234739698"
+},
+{
+"areaKm2": 1641.1,
+"district": "mungeli",
+"id": "mungeli/lormi",
+"name": "Lormi",
+"shapeID": "7132399B98214098170558"
+},
+{
+"areaKm2": 639.9,
+"district": "mungeli",
+"id": "mungeli/mungeli",
+"name": "Mungeli",
+"shapeID": "7132399B89776485586473"
+},
+{
+"areaKm2": 519.0,
+"district": "mungeli",
+"id": "mungeli/pathariya",
+"name": "Pathariya",
+"shapeID": "7132399B64402145019317"
+},
+{
+"areaKm2": 1258.3,
+"district": "narayanpur",
+"id": "narayanpur/narayanpur",
+"name": "Narayanpur",
+"shapeID": "7132399B58672169850376"
+},
+{
+"areaKm2": 3487.5,
+"district": "narayanpur",
+"id": "narayanpur/orchha",
+"name": "Orchha",
+"shapeID": "7132399B76642834038433"
+},
+{
+"areaKm2": 646.1,
+"district": "raigarh",
+"id": "raigarh/baramkela",
+"name": "Baramkela",
+"shapeID": "7132399B4091520367597"
+},
+{
+"areaKm2": 629.9,
+"district": "raigarh",
+"id": "raigarh/gharghoda",
+"name": "Gharghoda",
+"shapeID": "7132399B28486817851214"
+},
+{
+"areaKm2": 519.2,
+"district": "raigarh",
+"id": "raigarh/kharsia",
+"name": "Kharsia",
+"shapeID": "7132399B31712107730830"
+},
+{
+"areaKm2": 746.4,
+"district": "raigarh",
+"id": "raigarh/lailunga",
+"name": "Lailunga",
+"shapeID": "7132399B13725341645604"
+},
+{
+"areaKm2": 435.1,
+"district": "raigarh",
+"id": "raigarh/pusour",
+"name": "Pusour",
+"shapeID": "7132399B46989398744194"
+},
+{
+"areaKm2": 706.1,
+"district": "raigarh",
+"id": "raigarh/raigarh",
+"name": "Raigarh",
+"shapeID": "7132399B12691748538599"
+},
+{
+"areaKm2": 854.3,
+"district": "raigarh",
+"id": "raigarh/sarangarh",
+"name": "Sarangarh",
+"shapeID": "7132399B87761119416010"
+},
+{
+"areaKm2": 585.0,
+"district": "raigarh",
+"id": "raigarh/tamnar",
+"name": "Tamnar",
+"shapeID": "7132399B76120811611746"
+},
+{
+"areaKm2": 1951.7,
+"district": "raigarh",
+"id": "raigarh/udaipur-dharamjaigarh",
+"name": "Udaipur (Dharamjaigarh)",
+"shapeID": "7132399B31220235253860"
+},
+{
+"areaKm2": 591.8,
+"district": "raipur",
+"id": "raipur/abhanpur",
+"name": "Abhanpur",
+"shapeID": "7132399B96500306150688"
+},
+{
+"areaKm2": 923.8,
+"district": "raipur",
+"id": "raipur/arang",
+"name": "Arang",
+"shapeID": "7132399B74587149967996"
+},
+{
+"areaKm2": 654.8,
+"district": "raipur",
+"id": "raipur/raipur",
+"name": "Raipur",
+"shapeID": "7132399B86523581650852"
+},
+{
+"areaKm2": 732.7,
+"district": "raipur",
+"id": "raipur/tilda",
+"name": "Tilda",
+"shapeID": "7132399B14190288109359"
+},
+{
+"areaKm2": 520.4,
+"district": "rajnandgaon",
+"id": "rajnandgaon/ambagarh",
+"name": "Ambagarh",
+"shapeID": "7132399B66662997817575"
+},
+{
+"areaKm2": 1358.3,
+"district": "rajnandgaon",
+"id": "rajnandgaon/chhuikhadan",
+"name": "Chhuikhadan",
+"shapeID": "7132399B54445111827496"
+},
+{
+"areaKm2": 1036.6,
+"district": "rajnandgaon",
+"id": "rajnandgaon/chhuriya",
+"name": "Chhuriya",
+"shapeID": "7132399B2078141521996"
+},
+{
+"areaKm2": 415.3,
+"district": "rajnandgaon",
+"id": "rajnandgaon/dongargaon",
+"name": "Dongargaon",
+"shapeID": "7132399B50720177875944"
+},
+{
+"areaKm2": 1043.6,
+"district": "rajnandgaon",
+"id": "rajnandgaon/dongargarh",
+"name": "Dongargarh",
+"shapeID": "7132399B89470230355580"
+},
+{
+"areaKm2": 993.6,
+"district": "rajnandgaon",
+"id": "rajnandgaon/khairagarh",
+"name": "Khairagarh",
+"shapeID": "7132399B39400597138084"
+},
+{
+"areaKm2": 1171.1,
+"district": "rajnandgaon",
+"id": "rajnandgaon/manpur",
+"name": "Manpur",
+"shapeID": "7132399B54306254859292"
+},
+{
+"areaKm2": 762.7,
+"district": "rajnandgaon",
+"id": "rajnandgaon/mohla",
+"name": "Mohla",
+"shapeID": "7132399B68739368482004"
+},
+{
+"areaKm2": 757.9,
+"district": "rajnandgaon",
+"id": "rajnandgaon/rajnandgaon",
+"name": "Rajnandgaon",
+"shapeID": "7132399B43423275673592"
+},
+{
+"areaKm2": 804.5,
+"district": "sukma",
+"id": "sukma/chhindgarh",
+"name": "Chhindgarh",
+"shapeID": "7132399B48223877218278"
+},
+{
+"areaKm2": 3624.3,
+"district": "sukma",
+"id": "sukma/konta",
+"name": "Konta",
+"shapeID": "7132399B57246502362737"
+},
+{
+"areaKm2": 934.2,
+"district": "sukma",
+"id": "sukma/sukma",
+"name": "Sukma",
+"shapeID": "7132399B41436214884756"
+},
+{
+"areaKm2": 488.4,
+"district": "surajpur",
+"id": "surajpur/bhaiyathan",
+"name": "Bhaiyathan",
+"shapeID": "7132399B52362824715715"
+},
+{
+"areaKm2": 1297.1,
+"district": "surajpur",
+"id": "surajpur/pratappur",
+"name": "Pratappur",
+"shapeID": "7132399B32874855675766"
+},
+{
+"areaKm2": 663.9,
+"district": "surajpur",
+"id": "surajpur/surajpur",
+"name": "Surajpur",
+"shapeID": "7132399B70113624377609"
+},
+{
+"areaKm2": 592.3,
+"district": "surguja",
+"id": "surguja/ambikapur",
+"name": "Ambikapur",
+"shapeID": "7132399B85380063175770"
+},
+{
+"areaKm2": 336.5,
+"district": "surguja",
+"id": "surguja/batouli",
+"name": "Batouli",
+"shapeID": "7132399B2537913576011"
+},
+{
+"areaKm2": 572.6,
+"district": "surguja",
+"id": "surguja/lakhanpur",
+"name": "Lakhanpur",
+"shapeID": "7132399B73683460818914"
+},
+{
+"areaKm2": 574.4,
+"district": "surguja",
+"id": "surguja/lundra",
+"name": "Lundra",
+"shapeID": "7132399B2364434805843"
+},
+{
+"areaKm2": 557.3,
+"district": "surguja",
+"id": "surguja/mainpat",
+"name": "Mainpat",
+"shapeID": "7132399B87207608292862"
+},
+{
+"areaKm2": 675.6,
+"district": "surguja",
+"id": "surguja/premnagar",
+"name": "Premnagar",
+"shapeID": "7132399B79808281624313"
+},
+{
+"areaKm2": 500.1,
+"district": "surguja",
+"id": "surguja/ramanujnagar",
+"name": "Ramanujnagar",
+"shapeID": "7132399B58599707521936"
+},
+{
+"areaKm2": 417.4,
+"district": "surguja",
+"id": "surguja/sitapur",
+"name": "Sitapur",
+"shapeID": "7132399B73252963953035"
+},
+{
+"areaKm2": 939.7,
+"district": "surguja",
+"id": "surguja/udaypur",
+"name": "Udaypur",
+"shapeID": "7132399B30768846837"
+},
+{
+"areaKm2": 1442.7,
+"district": "uttar-bastar-kanker",
+"id": "uttar-bastar-kanker/antagarh",
+"name": "Antagarh",
+"shapeID": "7132399B54697497510031"
+},
+{
+"areaKm2": 811.4,
+"district": "uttar-bastar-kanker",
+"id": "uttar-bastar-kanker/bhanupratappur",
+"name": "Bhanupratappur",
+"shapeID": "7132399B90287734516067"
+},
+{
+"areaKm2": 511.1,
+"district": "uttar-bastar-kanker",
+"id": "uttar-bastar-kanker/charama",
+"name": "Charama",
+"shapeID": "7132399B79432096431382"
+},
+{
+"areaKm2": 821.5,
+"district": "uttar-bastar-kanker",
+"id": "uttar-bastar-kanker/durgkondal",
+"name": "Durgkondal",
+"shapeID": "7132399B77586627675985"
+},
+{
+"areaKm2": 631.6,
+"district": "uttar-bastar-kanker",
+"id": "uttar-bastar-kanker/kanker",
+"name": "Kanker",
+"shapeID": "7132399B84355357359694"
+},
+{
+"areaKm2": 928.5,
+"district": "uttar-bastar-kanker",
+"id": "uttar-bastar-kanker/narharpur",
+"name": "Narharpur",
+"shapeID": "7132399B17051387228997"
+},
+{
+"areaKm2": 1983.7,
+"district": "uttar-bastar-kanker",
+"id": "uttar-bastar-kanker/pakhanjur",
+"name": "Pakhanjur",
+"shapeID": "7132399B39891152694460"
+}
+],
+"maharashtra": [
+{
+"areaKm2": 1489.6,
+"district": "ahmadnagar",
+"id": "ahmadnagar/akola",
+"name": "Akola",
+"shapeID": "7132399B24788565393030"
+},
+{
+"areaKm2": 876.3,
+"district": "ahmadnagar",
+"id": "ahmadnagar/jamkhed",
+"name": "Jamkhed",
+"shapeID": "7132399B54515275013182"
+},
+{
+"areaKm2": 1498.1,
+"district": "ahmadnagar",
+"id": "ahmadnagar/karjat",
+"name": "Karjat",
+"shapeID": "7132399B25069560457252"
+},
+{
+"areaKm2": 722.4,
+"district": "ahmadnagar",
+"id": "ahmadnagar/kopargaon",
+"name": "Kopargaon",
+"shapeID": "7132399B77709437910441"
+},
+{
+"areaKm2": 1518.9,
+"district": "ahmadnagar",
+"id": "ahmadnagar/nagar",
+"name": "Nagar",
+"shapeID": "7132399B29838929081727"
+},
+{
+"areaKm2": 1271.6,
+"district": "ahmadnagar",
+"id": "ahmadnagar/nevasa",
+"name": "Nevasa",
+"shapeID": "7132399B54236296802737"
+},
+{
+"areaKm2": 1868.9,
+"district": "ahmadnagar",
+"id": "ahmadnagar/parner",
+"name": "Parner",
+"shapeID": "7132399B49863048942759"
+},
+{
+"areaKm2": 1207.9,
+"district": "ahmadnagar",
+"id": "ahmadnagar/pathardi",
+"name": "Pathardi",
+"shapeID": "7132399B64819212633826"
+},
+{
+"areaKm2": 660.2,
+"district": "ahmadnagar",
+"id": "ahmadnagar/rahta",
+"name": "Rahta",
+"shapeID": "7132399B88464620083464"
+},
+{
+"areaKm2": 1052.4,
+"district": "ahmadnagar",
+"id": "ahmadnagar/rahuri",
+"name": "Rahuri",
+"shapeID": "7132399B21243969726899"
+},
+{
+"areaKm2": 1702.4,
+"district": "ahmadnagar",
+"id": "ahmadnagar/sangamner",
+"name": "Sangamner",
+"shapeID": "7132399B57342498307939"
+},
+{
+"areaKm2": 1088.3,
+"district": "ahmadnagar",
+"id": "ahmadnagar/shevgaon",
+"name": "Shevgaon",
+"shapeID": "7132399B50505754600194"
+},
+{
+"areaKm2": 1606.9,
+"district": "ahmadnagar",
+"id": "ahmadnagar/shrigonda",
+"name": "Shrigonda",
+"shapeID": "7132399B82232653220248"
+},
+{
+"areaKm2": 489.6,
+"district": "ahmadnagar",
+"id": "ahmadnagar/shrirampur",
+"name": "Shrirampur",
+"shapeID": "7132399B79450319791665"
+},
+{
+"areaKm2": 1091.3,
+"district": "akola",
+"id": "akola/akola",
+"name": "Akola",
+"shapeID": "7132399B12066361763132"
+},
+{
+"areaKm2": 812.4,
+"district": "akola",
+"id": "akola/akot",
+"name": "Akot",
+"shapeID": "7132399B42387906586399"
+},
+{
+"areaKm2": 668.4,
+"district": "akola",
+"id": "akola/balapur",
+"name": "Balapur",
+"shapeID": "7132399B95380437029662"
+},
+{
+"areaKm2": 770.3,
+"district": "akola",
+"id": "akola/barshitakli",
+"name": "Barshitakli",
+"shapeID": "7132399B56832287556982"
+},
+{
+"areaKm2": 794.8,
+"district": "akola",
+"id": "akola/murtijapur",
+"name": "Murtijapur",
+"shapeID": "7132399B93165913052722"
+},
+{
+"areaKm2": 709.2,
+"district": "akola",
+"id": "akola/patur",
+"name": "Patur",
+"shapeID": "7132399B60502997310344"
+},
+{
+"areaKm2": 594.5,
+"district": "akola",
+"id": "akola/telhara",
+"name": "Telhara",
+"shapeID": "7132399B70848438364285"
+},
+{
+"areaKm2": 658.4,
+"district": "amravati",
+"id": "amravati/achalpur",
+"name": "Achalpur",
+"shapeID": "7132399B84596513041614"
+},
+{
+"areaKm2": 900.3,
+"district": "amravati",
+"id": "amravati/amravati",
+"name": "Amravati",
+"shapeID": "7132399B33995547002534"
+},
+{
+"areaKm2": 511.1,
+"district": "amravati",
+"id": "amravati/anjangaon-surji",
+"name": "Anjangaon Surji",
+"shapeID": "7132399B98133246714601"
+},
+{
+"areaKm2": 563.2,
+"district": "amravati",
+"id": "amravati/bhatkuli",
+"name": "Bhatkuli",
+"shapeID": "7132399B6429599714582"
+},
+{
+"areaKm2": 546.5,
+"district": "amravati",
+"id": "amravati/chandur-railway",
+"name": "Chandur Railway",
+"shapeID": "7132399B71777657797248"
+},
+{
+"areaKm2": 691.6,
+"district": "amravati",
+"id": "amravati/chandurbazar",
+"name": "Chandurbazar",
+"shapeID": "7132399B69247719453731"
+},
+{
+"areaKm2": 2439.3,
+"district": "amravati",
+"id": "amravati/chikhaldara",
+"name": "Chikhaldara",
+"shapeID": "7132399B50998777613955"
+},
+{
+"areaKm2": 808.8,
+"district": "amravati",
+"id": "amravati/daryapur",
+"name": "Daryapur",
+"shapeID": "7132399B89603938505126"
+},
+{
+"areaKm2": 640.2,
+"district": "amravati",
+"id": "amravati/dhamangaon-railway",
+"name": "Dhamangaon Railway",
+"shapeID": "7132399B9820619212760"
+},
+{
+"areaKm2": 1540.0,
+"district": "amravati",
+"id": "amravati/dharni",
+"name": "Dharni",
+"shapeID": "7132399B12267389643730"
+},
+{
+"areaKm2": 805.0,
+"district": "amravati",
+"id": "amravati/morshi",
+"name": "Morshi",
+"shapeID": "7132399B64301643154900"
+},
+{
+"areaKm2": 786.9,
+"district": "amravati",
+"id": "amravati/nandgaon-khandeshwar",
+"name": "Nandgaon-Khandeshwar",
+"shapeID": "7132399B64509987166327"
+},
+{
+"areaKm2": 568.0,
+"district": "amravati",
+"id": "amravati/teosa",
+"name": "Teosa",
+"shapeID": "7132399B27376618797724"
+},
+{
+"areaKm2": 748.2,
+"district": "amravati",
+"id": "amravati/warud",
+"name": "Warud",
+"shapeID": "7132399B53903437077671"
+},
+{
+"areaKm2": 1296.8,
+"district": "aurangabad",
+"id": "aurangabad/aurangabad",
+"name": "Aurangabad",
+"shapeID": "7132399B36895012929458"
+},
+{
+"areaKm2": 1306.0,
+"district": "aurangabad",
+"id": "aurangabad/gangapur",
+"name": "Gangapur",
+"shapeID": "7132399B83918359502128"
+},
+{
+"areaKm2": 1500.7,
+"district": "aurangabad",
+"id": "aurangabad/kannad",
+"name": "Kannad",
+"shapeID": "7132399B68261227769638"
+},
+{
+"areaKm2": 498.3,
+"district": "aurangabad",
+"id": "aurangabad/khuldabad",
+"name": "Khuldabad",
+"shapeID": "7132399B89238757403976"
+},
+{
+"areaKm2": 1441.5,
+"district": "aurangabad",
+"id": "aurangabad/paithan",
+"name": "Paithan",
+"shapeID": "7132399B42357948489585"
+},
+{
+"areaKm2": 705.4,
+"district": "aurangabad",
+"id": "aurangabad/phulambri",
+"name": "Phulambri",
+"shapeID": "7132399B29414881980068"
+},
+{
+"areaKm2": 1232.8,
+"district": "aurangabad",
+"id": "aurangabad/sillod",
+"name": "Sillod",
+"shapeID": "7132399B97838107182936"
+},
+{
+"areaKm2": 653.9,
+"district": "aurangabad",
+"id": "aurangabad/soegaon",
+"name": "Soegaon",
+"shapeID": "7132399B33413904252888"
+},
+{
+"areaKm2": 1603.5,
+"district": "aurangabad",
+"id": "aurangabad/vaijapur",
+"name": "Vaijapur",
+"shapeID": "7132399B79357040681825"
+},
+{
+"areaKm2": 635.6,
+"district": "bhandara",
+"id": "bhandara/bhandara",
+"name": "Bhandara",
+"shapeID": "7132399B55407641450448"
+},
+{
+"areaKm2": 429.0,
+"district": "bhandara",
+"id": "bhandara/lakhandur",
+"name": "Lakhandur",
+"shapeID": "7132399B58863190583329"
+},
+{
+"areaKm2": 430.2,
+"district": "bhandara",
+"id": "bhandara/lakhani",
+"name": "Lakhani",
+"shapeID": "7132399B42213577982484"
+},
+{
+"areaKm2": 457.6,
+"district": "bhandara",
+"id": "bhandara/mohadi",
+"name": "Mohadi",
+"shapeID": "7132399B19888478288854"
+},
+{
+"areaKm2": 668.9,
+"district": "bhandara",
+"id": "bhandara/pauni",
+"name": "Pauni",
+"shapeID": "7132399B97986873081197"
+},
+{
+"areaKm2": 591.2,
+"district": "bhandara",
+"id": "bhandara/sakoli",
+"name": "Sakoli",
+"shapeID": "7132399B63062141621887"
+},
+{
+"areaKm2": 858.1,
+"district": "bhandara",
+"id": "bhandara/tumsar",
+"name": "Tumsar",
+"shapeID": "7132399B62462180047094"
+},
+{
+"areaKm2": 960.7,
+"district": "bid",
+"id": "bid/ambejogai",
+"name": "Ambejogai",
+"shapeID": "7132399B27245582277151"
+},
+{
+"areaKm2": 1464.2,
+"district": "bid",
+"id": "bid/ashti",
+"name": "Ashti",
+"shapeID": "7132399B18041193860257"
+},
+{
+"areaKm2": 1540.3,
+"district": "bid",
+"id": "bid/bid",
+"name": "Bid",
+"shapeID": "7132399B61379302679659"
+},
+{
+"areaKm2": 588.5,
+"district": "bid",
+"id": "bid/dharur",
+"name": "Dharur",
+"shapeID": "7132399B48042101688257"
+},
+{
+"areaKm2": 1433.0,
+"district": "bid",
+"id": "bid/georai",
+"name": "Georai",
+"shapeID": "7132399B15702066926100"
+},
+{
+"areaKm2": 1098.5,
+"district": "bid",
+"id": "bid/kaij",
+"name": "Kaij",
+"shapeID": "7132399B35655554266412"
+},
+{
+"areaKm2": 875.3,
+"district": "bid",
+"id": "bid/manjlegaon",
+"name": "Manjlegaon",
+"shapeID": "7132399B3145121098328"
+},
+{
+"areaKm2": 768.1,
+"district": "bid",
+"id": "bid/parli",
+"name": "Parli",
+"shapeID": "7132399B28225624118525"
+},
+{
+"areaKm2": 778.9,
+"district": "bid",
+"id": "bid/patoda",
+"name": "Patoda",
+"shapeID": "7132399B52278960559166"
+},
+{
+"areaKm2": 662.9,
+"district": "bid",
+"id": "bid/shirur-kasar",
+"name": "Shirur (Kasar)",
+"shapeID": "7132399B72606142142641"
+},
+{
+"areaKm2": 427.1,
+"district": "bid",
+"id": "bid/wadwani",
+"name": "Wadwani",
+"shapeID": "7132399B43722845353005"
+},
+{
+"areaKm2": 803.5,
+"district": "buldana",
+"id": "buldana/buldana",
+"name": "Buldana",
+"shapeID": "7132399B74172137423170"
+},
+{
+"areaKm2": 1115.5,
+"district": "buldana",
+"id": "buldana/chikhli",
+"name": "Chikhli",
+"shapeID": "7132399B41542715058273"
+},
+{
+"areaKm2": 485.5,
+"district": "buldana",
+"id": "buldana/deolgaon-raja",
+"name": "Deolgaon Raja",
+"shapeID": "7132399B16313530708738"
+},
+{
+"areaKm2": 608.6,
+"district": "buldana",
+"id": "buldana/jalgaon-jamod",
+"name": "Jalgaon (Jamod)",
+"shapeID": "7132399B91054524155538"
+},
+{
+"areaKm2": 1223.3,
+"district": "buldana",
+"id": "buldana/khamgaon",
+"name": "Khamgaon",
+"shapeID": "7132399B40080111290222"
+},
+{
+"areaKm2": 685.3,
+"district": "buldana",
+"id": "buldana/lonar",
+"name": "Lonar",
+"shapeID": "7132399B50772625824869"
+},
+{
+"areaKm2": 465.3,
+"district": "buldana",
+"id": "buldana/malkapur",
+"name": "Malkapur",
+"shapeID": "7132399B98621022744312"
+},
+{
+"areaKm2": 1094.3,
+"district": "buldana",
+"id": "buldana/mehkar",
+"name": "Mehkar",
+"shapeID": "7132399B14083616447272"
+},
+{
+"areaKm2": 790.9,
+"district": "buldana",
+"id": "buldana/motala",
+"name": "Motala",
+"shapeID": "7132399B600415291860"
+},
+{
+"areaKm2": 537.9,
+"district": "buldana",
+"id": "buldana/nandura",
+"name": "Nandura",
+"shapeID": "7132399B59863048293207"
+},
+{
+"areaKm2": 639.3,
+"district": "buldana",
+"id": "buldana/sangrampur",
+"name": "Sangrampur",
+"shapeID": "7132399B23205262275567"
+},
+{
+"areaKm2": 511.3,
+"district": "buldana",
+"id": "buldana/shegaon",
+"name": "Shegaon",
+"shapeID": "7132399B19743806409321"
+},
+{
+"areaKm2": 790.3,
+"district": "buldana",
+"id": "buldana/sindkhed-raja",
+"name": "Sindkhed Raja",
+"shapeID": "7132399B79667207925507"
+},
+{
+"areaKm2": 256.7,
+"district": "chandrapur",
+"id": "chandrapur/ballarpur",
+"name": "Ballarpur",
+"shapeID": "7132399B26550275080082"
+},
+{
+"areaKm2": 1150.5,
+"district": "chandrapur",
+"id": "chandrapur/bhadravati",
+"name": "Bhadravati",
+"shapeID": "7132399B30118329544943"
+},
+{
+"areaKm2": 783.1,
+"district": "chandrapur",
+"id": "chandrapur/brahmapuri",
+"name": "Brahmapuri",
+"shapeID": "7132399B55033670624075"
+},
+{
+"areaKm2": 1176.8,
+"district": "chandrapur",
+"id": "chandrapur/chandrapur",
+"name": "Chandrapur",
+"shapeID": "7132399B2337405847778"
+},
+{
+"areaKm2": 1163.9,
+"district": "chandrapur",
+"id": "chandrapur/chimur",
+"name": "Chimur",
+"shapeID": "7132399B95637729123159"
+},
+{
+"areaKm2": 727.5,
+"district": "chandrapur",
+"id": "chandrapur/gondpipri",
+"name": "Gondpipri",
+"shapeID": "7132399B15109096232501"
+},
+{
+"areaKm2": 541.0,
+"district": "chandrapur",
+"id": "chandrapur/jiwati",
+"name": "Jiwati",
+"shapeID": "7132399B16758919512951"
+},
+{
+"areaKm2": 526.3,
+"district": "chandrapur",
+"id": "chandrapur/korpana",
+"name": "Korpana",
+"shapeID": "7132399B21688596952743"
+},
+{
+"areaKm2": 554.2,
+"district": "chandrapur",
+"id": "chandrapur/mul",
+"name": "Mul",
+"shapeID": "7132399B60966432644664"
+},
+{
+"areaKm2": 751.9,
+"district": "chandrapur",
+"id": "chandrapur/nagbhir",
+"name": "Nagbhir",
+"shapeID": "7132399B78585294630229"
+},
+{
+"areaKm2": 385.2,
+"district": "chandrapur",
+"id": "chandrapur/pombhurna",
+"name": "Pombhurna",
+"shapeID": "7132399B7958227080180"
+},
+{
+"areaKm2": 885.3,
+"district": "chandrapur",
+"id": "chandrapur/rajura",
+"name": "Rajura",
+"shapeID": "7132399B61621579524423"
+},
+{
+"areaKm2": 621.7,
+"district": "chandrapur",
+"id": "chandrapur/sawali",
+"name": "Sawali",
+"shapeID": "7132399B18600075602680"
+},
+{
+"areaKm2": 775.5,
+"district": "chandrapur",
+"id": "chandrapur/sindewahi",
+"name": "Sindewahi",
+"shapeID": "7132399B84185225696616"
+},
+{
+"areaKm2": 1004.4,
+"district": "chandrapur",
+"id": "chandrapur/warora",
+"name": "Warora",
+"shapeID": "7132399B34440733648934"
+},
+{
+"areaKm2": 1970.6,
+"district": "dhule",
+"id": "dhule/dhule",
+"name": "Dhule",
+"shapeID": "7132399B97446932114214"
+},
+{
+"areaKm2": 2407.1,
+"district": "dhule",
+"id": "dhule/sakri",
+"name": "Sakri",
+"shapeID": "7132399B16599518812676"
+},
+{
+"areaKm2": 1359.2,
+"district": "dhule",
+"id": "dhule/shirpur",
+"name": "Shirpur",
+"shapeID": "7132399B8658188216525"
+},
+{
+"areaKm2": 1300.4,
+"district": "dhule",
+"id": "dhule/sindkhede",
+"name": "Sindkhede",
+"shapeID": "7132399B32249887977014"
+},
+{
+"areaKm2": 2342.8,
+"district": "gadchiroli",
+"id": "gadchiroli/aheri",
+"name": "Aheri",
+"shapeID": "7132399B63362844156058"
+},
+{
+"areaKm2": 689.6,
+"district": "gadchiroli",
+"id": "gadchiroli/armori",
+"name": "Armori",
+"shapeID": "7132399B2068035559412"
+},
+{
+"areaKm2": 1399.0,
+"district": "gadchiroli",
+"id": "gadchiroli/bhamragad",
+"name": "Bhamragad",
+"shapeID": "7132399B16359267910017"
+},
+{
+"areaKm2": 1165.0,
+"district": "gadchiroli",
+"id": "gadchiroli/chamorshi",
+"name": "Chamorshi",
+"shapeID": "7132399B15784068390467"
+},
+{
+"areaKm2": 268.7,
+"district": "gadchiroli",
+"id": "gadchiroli/desaiganj-vadasa",
+"name": "Desaiganj (Vadasa)",
+"shapeID": "7132399B48200607751640"
+},
+{
+"areaKm2": 1766.7,
+"district": "gadchiroli",
+"id": "gadchiroli/dhanora",
+"name": "Dhanora",
+"shapeID": "7132399B71828337153568"
+},
+{
+"areaKm2": 2254.7,
+"district": "gadchiroli",
+"id": "gadchiroli/etapalli",
+"name": "Etapalli",
+"shapeID": "7132399B88551927507969"
+},
+{
+"areaKm2": 907.5,
+"district": "gadchiroli",
+"id": "gadchiroli/gadchiroli",
+"name": "Gadchiroli",
+"shapeID": "7132399B62797658972517"
+},
+{
+"areaKm2": 705.5,
+"district": "gadchiroli",
+"id": "gadchiroli/korchi",
+"name": "Korchi",
+"shapeID": "7132399B37817397759987"
+},
+{
+"areaKm2": 832.4,
+"district": "gadchiroli",
+"id": "gadchiroli/kurkheda",
+"name": "Kurkheda",
+"shapeID": "7132399B90637533745374"
+},
+{
+"areaKm2": 826.3,
+"district": "gadchiroli",
+"id": "gadchiroli/mulchera",
+"name": "Mulchera",
+"shapeID": "7132399B7839356607971"
+},
+{
+"areaKm2": 1288.9,
+"district": "gadchiroli",
+"id": "gadchiroli/sironcha",
+"name": "Sironcha",
+"shapeID": "7132399B51546031542048"
+},
+{
+"areaKm2": 326.3,
+"district": "gondiya",
+"id": "gondiya/amgaon",
+"name": "Amgaon",
+"shapeID": "7132399B8122216776412"
+},
+{
+"areaKm2": 1032.0,
+"district": "gondiya",
+"id": "gondiya/arjuni-morgaon",
+"name": "Arjuni Morgaon",
+"shapeID": "7132399B78108889272037"
+},
+{
+"areaKm2": 1019.6,
+"district": "gondiya",
+"id": "gondiya/deori",
+"name": "Deori",
+"shapeID": "7132399B71422374850020"
+},
+{
+"areaKm2": 668.3,
+"district": "gondiya",
+"id": "gondiya/gondiya",
+"name": "Gondiya",
+"shapeID": "7132399B69175221962645"
+},
+{
+"areaKm2": 485.7,
+"district": "gondiya",
+"id": "gondiya/goregaon",
+"name": "Goregaon",
+"shapeID": "7132399B3625893254019"
+},
+{
+"areaKm2": 667.9,
+"district": "gondiya",
+"id": "gondiya/sadak-arjuni",
+"name": "Sadak-Arjuni",
+"shapeID": "7132399B30301557435325"
+},
+{
+"areaKm2": 439.8,
+"district": "gondiya",
+"id": "gondiya/salekasa",
+"name": "Salekasa",
+"shapeID": "7132399B18246874226700"
+},
+{
+"areaKm2": 621.8,
+"district": "gondiya",
+"id": "gondiya/tirora",
+"name": "Tirora",
+"shapeID": "7132399B1003095418272"
+},
+{
+"areaKm2": 833.5,
+"district": "hingoli",
+"id": "hingoli/aundha-nagnath",
+"name": "Aundha (Nagnath)",
+"shapeID": "7132399B52230985853863"
+},
+{
+"areaKm2": 883.9,
+"district": "hingoli",
+"id": "hingoli/basmath",
+"name": "Basmath",
+"shapeID": "7132399B58088164479309"
+},
+{
+"areaKm2": 922.5,
+"district": "hingoli",
+"id": "hingoli/hingoli",
+"name": "Hingoli",
+"shapeID": "7132399B46625026444789"
+},
+{
+"areaKm2": 977.2,
+"district": "hingoli",
+"id": "hingoli/kalamnuri",
+"name": "Kalamnuri",
+"shapeID": "7132399B32680969295840"
+},
+{
+"areaKm2": 1110.0,
+"district": "hingoli",
+"id": "hingoli/sengaon",
+"name": "Sengaon",
+"shapeID": "7132399B60780977315905"
+},
+{
+"areaKm2": 805.6,
+"district": "jalgaon",
+"id": "jalgaon/amalner",
+"name": "Amalner",
+"shapeID": "7132399B23534576075242"
+},
+{
+"areaKm2": 475.9,
+"district": "jalgaon",
+"id": "jalgaon/bhadgaon",
+"name": "Bhadgaon",
+"shapeID": "7132399B66589455714458"
+},
+{
+"areaKm2": 441.0,
+"district": "jalgaon",
+"id": "jalgaon/bhusawal",
+"name": "Bhusawal",
+"shapeID": "7132399B58947297371392"
+},
+{
+"areaKm2": 383.1,
+"district": "jalgaon",
+"id": "jalgaon/bodvad",
+"name": "Bodvad",
+"shapeID": "7132399B13853829580624"
+},
+{
+"areaKm2": 1211.5,
+"district": "jalgaon",
+"id": "jalgaon/chalisgaon",
+"name": "Chalisgaon",
+"shapeID": "7132399B37608572298780"
+},
+{
+"areaKm2": 1157.7,
+"district": "jalgaon",
+"id": "jalgaon/chopda",
+"name": "Chopda",
+"shapeID": "7132399B21462436425601"
+},
+{
+"areaKm2": 501.6,
+"district": "jalgaon",
+"id": "jalgaon/dharangaon",
+"name": "Dharangaon",
+"shapeID": "7132399B64830519782121"
+},
+{
+"areaKm2": 498.9,
+"district": "jalgaon",
+"id": "jalgaon/erandol",
+"name": "Erandol",
+"shapeID": "7132399B58611133462573"
+},
+{
+"areaKm2": 814.4,
+"district": "jalgaon",
+"id": "jalgaon/jalgaon",
+"name": "Jalgaon",
+"shapeID": "7132399B65456721002562"
+},
+{
+"areaKm2": 1343.7,
+"district": "jalgaon",
+"id": "jalgaon/jamner",
+"name": "Jamner",
+"shapeID": "7132399B28346963082909"
+},
+{
+"areaKm2": 655.7,
+"district": "jalgaon",
+"id": "jalgaon/muktainagar-edlabad",
+"name": "Muktainagar (Edlabad)",
+"shapeID": "7132399B24538544438167"
+},
+{
+"areaKm2": 824.2,
+"district": "jalgaon",
+"id": "jalgaon/pachora",
+"name": "Pachora",
+"shapeID": "7132399B55574159595285"
+},
+{
+"areaKm2": 794.6,
+"district": "jalgaon",
+"id": "jalgaon/parola",
+"name": "Parola",
+"shapeID": "7132399B64249432876502"
+},
+{
+"areaKm2": 933.1,
+"district": "jalgaon",
+"id": "jalgaon/raver",
+"name": "Raver",
+"shapeID": "7132399B18908018576428"
+},
+{
+"areaKm2": 930.5,
+"district": "jalgaon",
+"id": "jalgaon/yawal",
+"name": "Yawal",
+"shapeID": "7132399B87913449894404"
+},
+{
+"areaKm2": 1136.9,
+"district": "jalna",
+"id": "jalna/ambad",
+"name": "Ambad",
+"shapeID": "7132399B9754757869174"
+},
+{
+"areaKm2": 783.6,
+"district": "jalna",
+"id": "jalna/badnapur",
+"name": "Badnapur",
+"shapeID": "7132399B82874712938127"
+},
+{
+"areaKm2": 1180.9,
+"district": "jalna",
+"id": "jalna/bhokardan",
+"name": "Bhokardan",
+"shapeID": "7132399B20919345136846"
+},
+{
+"areaKm2": 1107.7,
+"district": "jalna",
+"id": "jalna/ghansawangi",
+"name": "Ghansawangi",
+"shapeID": "7132399B92230399062869"
+},
+{
+"areaKm2": 721.3,
+"district": "jalna",
+"id": "jalna/jafferabad",
+"name": "Jafferabad",
+"shapeID": "7132399B46553127879025"
+},
+{
+"areaKm2": 1176.3,
+"district": "jalna",
+"id": "jalna/jalna",
+"name": "Jalna",
+"shapeID": "7132399B5290641136864"
+},
+{
+"areaKm2": 784.0,
+"district": "jalna",
+"id": "jalna/mantha",
+"name": "Mantha",
+"shapeID": "7132399B3191102061881"
+},
+{
+"areaKm2": 757.9,
+"district": "jalna",
+"id": "jalna/partur",
+"name": "Partur",
+"shapeID": "7132399B72240733170479"
+},
+{
+"areaKm2": 538.3,
+"district": "kolhapur",
+"id": "kolhapur/ajra",
+"name": "Ajra",
+"shapeID": "7132399B70413131144766"
+},
+{
+"areaKm2": 273.3,
+"district": "kolhapur",
+"id": "kolhapur/bavda",
+"name": "Bavda",
+"shapeID": "7132399B20785913560618"
+},
+{
+"areaKm2": 636.3,
+"district": "kolhapur",
+"id": "kolhapur/bhudargad",
+"name": "Bhudargad",
+"shapeID": "7132399B84604121067854"
+},
+{
+"areaKm2": 948.2,
+"district": "kolhapur",
+"id": "kolhapur/chandgad",
+"name": "Chandgad",
+"shapeID": "7132399B68070739738802"
+},
+{
+"areaKm2": 479.6,
+"district": "kolhapur",
+"id": "kolhapur/gadhinglaj",
+"name": "Gadhinglaj",
+"shapeID": "7132399B24333307980630"
+},
+{
+"areaKm2": 607.5,
+"district": "kolhapur",
+"id": "kolhapur/hatkanangle",
+"name": "Hatkanangle",
+"shapeID": "7132399B24097417662331"
+},
+{
+"areaKm2": 544.4,
+"district": "kolhapur",
+"id": "kolhapur/kagal",
+"name": "Kagal",
+"shapeID": "7132399B89078396968520"
+},
+{
+"areaKm2": 667.8,
+"district": "kolhapur",
+"id": "kolhapur/karvir",
+"name": "Karvir",
+"shapeID": "7132399B75872780302271"
+},
+{
+"areaKm2": 556.7,
+"district": "kolhapur",
+"id": "kolhapur/panhala",
+"name": "Panhala",
+"shapeID": "7132399B74483487870096"
+},
+{
+"areaKm2": 868.4,
+"district": "kolhapur",
+"id": "kolhapur/radhanagari",
+"name": "Radhanagari",
+"shapeID": "7132399B98591521444313"
+},
+{
+"areaKm2": 1025.4,
+"district": "kolhapur",
+"id": "kolhapur/shahuwadi",
+"name": "Shahuwadi",
+"shapeID": "7132399B35321819302760"
+},
+{
+"areaKm2": 511.2,
+"district": "kolhapur",
+"id": "kolhapur/shirol",
+"name": "Shirol",
+"shapeID": "7132399B14986269580202"
+},
+{
+"areaKm2": 763.1,
+"district": "latur",
+"id": "latur/ahmadpur",
+"name": "Ahmadpur",
+"shapeID": "7132399B12559489995839"
+},
+{
+"areaKm2": 1246.9,
+"district": "latur",
+"id": "latur/ausa",
+"name": "Ausa",
+"shapeID": "7132399B79798665543863"
+},
+{
+"areaKm2": 665.8,
+"district": "latur",
+"id": "latur/chakur",
+"name": "Chakur",
+"shapeID": "7132399B28487770798072"
+},
+{
+"areaKm2": 402.4,
+"district": "latur",
+"id": "latur/deoni",
+"name": "Deoni",
+"shapeID": "7132399B18607787314723"
+},
+{
+"areaKm2": 349.1,
+"district": "latur",
+"id": "latur/jalkot",
+"name": "Jalkot",
+"shapeID": "7132399B95860230376572"
+},
+{
+"areaKm2": 1021.3,
+"district": "latur",
+"id": "latur/latur",
+"name": "Latur",
+"shapeID": "7132399B7631425235440"
+},
+{
+"areaKm2": 1100.0,
+"district": "latur",
+"id": "latur/nilanga",
+"name": "Nilanga",
+"shapeID": "7132399B64249622160694"
+},
+{
+"areaKm2": 579.8,
+"district": "latur",
+"id": "latur/renapur",
+"name": "Renapur",
+"shapeID": "7132399B65219499692054"
+},
+{
+"areaKm2": 319.6,
+"district": "latur",
+"id": "latur/shirur-anantpal",
+"name": "Shirur-Anantpal",
+"shapeID": "7132399B99870569570830"
+},
+{
+"areaKm2": 759.2,
+"district": "latur",
+"id": "latur/udgir",
+"name": "Udgir",
+"shapeID": "7132399B62959662938421"
+},
+{
+"areaKm2": 405.3,
+"district": "mumbai-suburban",
+"id": "mumbai-suburban/mumbai-suburban",
+"name": "Mumbai Suburban",
+"shapeID": "7132399B61909415886633"
+},
+{
+"areaKm2": 69.0,
+"district": "mumbai",
+"id": "mumbai/mumbai",
+"name": "Mumbai",
+"shapeID": "7132399B37347557660936"
+},
+{
+"areaKm2": 698.6,
+"district": "nagpur",
+"id": "nagpur/bhiwapur",
+"name": "Bhiwapur",
+"shapeID": "7132399B43978206835548"
+},
+{
+"areaKm2": 802.0,
+"district": "nagpur",
+"id": "nagpur/hingna",
+"name": "Hingna",
+"shapeID": "7132399B33823946834115"
+},
+{
+"areaKm2": 513.1,
+"district": "nagpur",
+"id": "nagpur/kalameshwar",
+"name": "Kalameshwar",
+"shapeID": "7132399B2846539444009"
+},
+{
+"areaKm2": 396.8,
+"district": "nagpur",
+"id": "nagpur/kamptee",
+"name": "Kamptee",
+"shapeID": "7132399B77886735744372"
+},
+{
+"areaKm2": 911.6,
+"district": "nagpur",
+"id": "nagpur/katol",
+"name": "Katol",
+"shapeID": "7132399B93566371235249"
+},
+{
+"areaKm2": 846.9,
+"district": "nagpur",
+"id": "nagpur/kuhi",
+"name": "Kuhi",
+"shapeID": "7132399B66070656082112"
+},
+{
+"areaKm2": 611.4,
+"district": "nagpur",
+"id": "nagpur/mauda",
+"name": "Mauda",
+"shapeID": "7132399B55613735503048"
+},
+{
+"areaKm2": 676.7,
+"district": "nagpur",
+"id": "nagpur/nagpur-rural",
+"name": "Nagpur (Rural)",
+"shapeID": "7132399B38581192362326"
+},
+{
+"areaKm2": 191.8,
+"district": "nagpur",
+"id": "nagpur/nagpur-urban",
+"name": "Nagpur (Urban)",
+"shapeID": "7132399B17012965585395"
+},
+{
+"areaKm2": 685.3,
+"district": "nagpur",
+"id": "nagpur/narkhed",
+"name": "Narkhed",
+"shapeID": "7132399B58395467033526"
+},
+{
+"areaKm2": 811.9,
+"district": "nagpur",
+"id": "nagpur/parseoni",
+"name": "Parseoni",
+"shapeID": "7132399B39199079843254"
+},
+{
+"areaKm2": 1169.1,
+"district": "nagpur",
+"id": "nagpur/ramtek",
+"name": "Ramtek",
+"shapeID": "7132399B99250287414357"
+},
+{
+"areaKm2": 640.0,
+"district": "nagpur",
+"id": "nagpur/savner",
+"name": "Savner",
+"shapeID": "7132399B96480427011596"
+},
+{
+"areaKm2": 965.6,
+"district": "nagpur",
+"id": "nagpur/umred",
+"name": "Umred",
+"shapeID": "7132399B62143560609756"
+},
+{
+"areaKm2": 303.2,
+"district": "nanded",
+"id": "nanded/ardhapur",
+"name": "Ardhapur",
+"shapeID": "7132399B47015428736769"
+},
+{
+"areaKm2": 651.9,
+"district": "nanded",
+"id": "nanded/bhokar",
+"name": "Bhokar",
+"shapeID": "7132399B35258350315070"
+},
+{
+"areaKm2": 337.9,
+"district": "nanded",
+"id": "nanded/biloli",
+"name": "Biloli",
+"shapeID": "7132399B68398158547544"
+},
+{
+"areaKm2": 691.3,
+"district": "nanded",
+"id": "nanded/deglur",
+"name": "Deglur",
+"shapeID": "7132399B80205224359636"
+},
+{
+"areaKm2": 575.7,
+"district": "nanded",
+"id": "nanded/dharmabad",
+"name": "Dharmabad",
+"shapeID": "7132399B66308156618948"
+},
+{
+"areaKm2": 1056.9,
+"district": "nanded",
+"id": "nanded/hadgaon",
+"name": "Hadgaon",
+"shapeID": "7132399B81592854099409"
+},
+{
+"areaKm2": 478.7,
+"district": "nanded",
+"id": "nanded/himayatnagar",
+"name": "Himayatnagar",
+"shapeID": "7132399B68637570628167"
+},
+{
+"areaKm2": 802.3,
+"district": "nanded",
+"id": "nanded/kandhar",
+"name": "Kandhar",
+"shapeID": "7132399B44282090669679"
+},
+{
+"areaKm2": 1633.6,
+"district": "nanded",
+"id": "nanded/kinwat",
+"name": "Kinwat",
+"shapeID": "7132399B44404284162095"
+},
+{
+"areaKm2": 871.8,
+"district": "nanded",
+"id": "nanded/loha",
+"name": "Loha",
+"shapeID": "7132399B58878043603815"
+},
+{
+"areaKm2": 505.2,
+"district": "nanded",
+"id": "nanded/mahoor",
+"name": "Mahoor",
+"shapeID": "7132399B98462844234462"
+},
+{
+"areaKm2": 338.6,
+"district": "nanded",
+"id": "nanded/mudkhed",
+"name": "Mudkhed",
+"shapeID": "7132399B24099331829924"
+},
+{
+"areaKm2": 955.0,
+"district": "nanded",
+"id": "nanded/mukhed",
+"name": "Mukhed",
+"shapeID": "7132399B20868277424396"
+},
+{
+"areaKm2": 576.1,
+"district": "nanded",
+"id": "nanded/naigaon-khairgaon",
+"name": "Naigaon (Khairgaon)",
+"shapeID": "7132399B63824669142088"
+},
+{
+"areaKm2": 396.3,
+"district": "nanded",
+"id": "nanded/nanded",
+"name": "Nanded",
+"shapeID": "7132399B17044565886552"
+},
+{
+"areaKm2": 424.1,
+"district": "nanded",
+"id": "nanded/umri",
+"name": "Umri",
+"shapeID": "7132399B37192742194571"
+},
+{
+"areaKm2": 923.0,
+"district": "nandurbar",
+"id": "nandurbar/akkalkuwa",
+"name": "Akkalkuwa",
+"shapeID": "7132399B84106245919838"
+},
+{
+"areaKm2": 1291.9,
+"district": "nandurbar",
+"id": "nandurbar/akrani",
+"name": "Akrani",
+"shapeID": "7132399B35189418636511"
+},
+{
+"areaKm2": 1126.8,
+"district": "nandurbar",
+"id": "nandurbar/nandurbar",
+"name": "Nandurbar",
+"shapeID": "7132399B54480772767994"
+},
+{
+"areaKm2": 928.0,
+"district": "nandurbar",
+"id": "nandurbar/nawapur",
+"name": "Nawapur",
+"shapeID": "7132399B62681166125089"
+},
+{
+"areaKm2": 1191.7,
+"district": "nandurbar",
+"id": "nandurbar/shahade",
+"name": "Shahade",
+"shapeID": "7132399B39545247816285"
+},
+{
+"areaKm2": 439.9,
+"district": "nandurbar",
+"id": "nandurbar/talode",
+"name": "Talode",
+"shapeID": "7132399B28135296573734"
+},
+{
+"areaKm2": 1444.5,
+"district": "nashik",
+"id": "nashik/baglan",
+"name": "Baglan",
+"shapeID": "7132399B46749149476859"
+},
+{
+"areaKm2": 955.4,
+"district": "nashik",
+"id": "nashik/chandvad",
+"name": "Chandvad",
+"shapeID": "7132399B22661903468395"
+},
+{
+"areaKm2": 549.8,
+"district": "nashik",
+"id": "nashik/deola",
+"name": "Deola",
+"shapeID": "7132399B80437567832052"
+},
+{
+"areaKm2": 1325.3,
+"district": "nashik",
+"id": "nashik/dindori",
+"name": "Dindori",
+"shapeID": "7132399B58335563203483"
+},
+{
+"areaKm2": 869.5,
+"district": "nashik",
+"id": "nashik/igatpuri",
+"name": "Igatpuri",
+"shapeID": "7132399B92048061319179"
+},
+{
+"areaKm2": 900.8,
+"district": "nashik",
+"id": "nashik/kalwan",
+"name": "Kalwan",
+"shapeID": "7132399B50110606016416"
+},
+{
+"areaKm2": 1808.9,
+"district": "nashik",
+"id": "nashik/malegaon",
+"name": "Malegaon",
+"shapeID": "7132399B69671514275004"
+},
+{
+"areaKm2": 1097.8,
+"district": "nashik",
+"id": "nashik/nandgaon",
+"name": "Nandgaon",
+"shapeID": "7132399B73577023261265"
+},
+{
+"areaKm2": 895.2,
+"district": "nashik",
+"id": "nashik/nashik",
+"name": "Nashik",
+"shapeID": "7132399B75173022411073"
+},
+{
+"areaKm2": 1040.7,
+"district": "nashik",
+"id": "nashik/niphad",
+"name": "Niphad",
+"shapeID": "7132399B10605222622597"
+},
+{
+"areaKm2": 557.5,
+"district": "nashik",
+"id": "nashik/peth",
+"name": "Peth",
+"shapeID": "7132399B36016115114582"
+},
+{
+"areaKm2": 1343.7,
+"district": "nashik",
+"id": "nashik/sinnar",
+"name": "Sinnar",
+"shapeID": "7132399B19687683311623"
+},
+{
+"areaKm2": 825.2,
+"district": "nashik",
+"id": "nashik/surgana",
+"name": "Surgana",
+"shapeID": "7132399B27567765730198"
+},
+{
+"areaKm2": 890.5,
+"district": "nashik",
+"id": "nashik/trimbakeshwar",
+"name": "Trimbakeshwar",
+"shapeID": "7132399B12028165244274"
+},
+{
+"areaKm2": 1053.6,
+"district": "nashik",
+"id": "nashik/yevla",
+"name": "Yevla",
+"shapeID": "7132399B25841162397915"
+},
+{
+"areaKm2": 814.7,
+"district": "osmanabad",
+"id": "osmanabad/bhum",
+"name": "Bhum",
+"shapeID": "7132399B47405099545670"
+},
+{
+"areaKm2": 974.4,
+"district": "osmanabad",
+"id": "osmanabad/kalamb",
+"name": "Kalamb",
+"shapeID": "7132399B7860562248894"
+},
+{
+"areaKm2": 555.7,
+"district": "osmanabad",
+"id": "osmanabad/lohara",
+"name": "Lohara",
+"shapeID": "7132399B27669388044235"
+},
+{
+"areaKm2": 1351.9,
+"district": "osmanabad",
+"id": "osmanabad/osmanabad",
+"name": "Osmanabad",
+"shapeID": "7132399B28395806434197"
+},
+{
+"areaKm2": 837.1,
+"district": "osmanabad",
+"id": "osmanabad/paranda",
+"name": "Paranda",
+"shapeID": "7132399B25231583800384"
+},
+{
+"areaKm2": 1498.2,
+"district": "osmanabad",
+"id": "osmanabad/tuljapur",
+"name": "Tuljapur",
+"shapeID": "7132399B9953894861865"
+},
+{
+"areaKm2": 979.0,
+"district": "osmanabad",
+"id": "osmanabad/umarga",
+"name": "Umarga",
+"shapeID": "7132399B51838526508439"
+},
+{
+"areaKm2": 554.2,
+"district": "osmanabad",
+"id": "osmanabad/washi",
+"name": "Washi",
+"shapeID": "7132399B94298753522046"
+},
+{
+"areaKm2": 980.1,
+"district": "palghar",
+"id": "palghar/dahanu",
+"name": "Dahanu",
+"shapeID": "7132399B11776029525606"
+},
+{
+"areaKm2": 622.5,
+"district": "palghar",
+"id": "palghar/jawhar",
+"name": "Jawhar",
+"shapeID": "7132399B73645380943219"
+},
+{
+"areaKm2": 518.9,
+"district": "palghar",
+"id": "palghar/mokhada",
+"name": "Mokhada",
+"shapeID": "7132399B7074553799644"
+},
+{
+"areaKm2": 1016.5,
+"district": "palghar",
+"id": "palghar/palghar",
+"name": "Palghar",
+"shapeID": "7132399B42429044529539"
+},
+{
+"areaKm2": 281.7,
+"district": "palghar",
+"id": "palghar/talasari",
+"name": "Talasari",
+"shapeID": "7132399B13410044451885"
+},
+{
+"areaKm2": 758.1,
+"district": "palghar",
+"id": "palghar/vada",
+"name": "Vada",
+"shapeID": "7132399B60324976192573"
+},
+{
+"areaKm2": 527.1,
+"district": "palghar",
+"id": "palghar/vasai",
+"name": "Vasai",
+"shapeID": "7132399B53198183589392"
+},
+{
+"areaKm2": 511.8,
+"district": "palghar",
+"id": "palghar/vikramgad",
+"name": "Vikramgad",
+"shapeID": "7132399B9750886299211"
+},
+{
+"areaKm2": 641.9,
+"district": "parbhani",
+"id": "parbhani/gangakhed",
+"name": "Gangakhed",
+"shapeID": "7132399B8847772584287"
+},
+{
+"areaKm2": 1248.7,
+"district": "parbhani",
+"id": "parbhani/jintur",
+"name": "Jintur",
+"shapeID": "7132399B19273980298427"
+},
+{
+"areaKm2": 506.8,
+"district": "parbhani",
+"id": "parbhani/manwath",
+"name": "Manwath",
+"shapeID": "7132399B33099928317655"
+},
+{
+"areaKm2": 517.9,
+"district": "parbhani",
+"id": "parbhani/palam",
+"name": "Palam",
+"shapeID": "7132399B73889135955163"
+},
+{
+"areaKm2": 1124.7,
+"district": "parbhani",
+"id": "parbhani/parbhani",
+"name": "Parbhani",
+"shapeID": "7132399B76700132024349"
+},
+{
+"areaKm2": 537.0,
+"district": "parbhani",
+"id": "parbhani/pathri",
+"name": "Pathri",
+"shapeID": "7132399B71573437331460"
+},
+{
+"areaKm2": 646.8,
+"district": "parbhani",
+"id": "parbhani/purna",
+"name": "Purna",
+"shapeID": "7132399B6588646950254"
+},
+{
+"areaKm2": 708.5,
+"district": "parbhani",
+"id": "parbhani/sailu",
+"name": "Sailu",
+"shapeID": "7132399B10863998074518"
+},
+{
+"areaKm2": 367.3,
+"district": "parbhani",
+"id": "parbhani/sonpeth",
+"name": "Sonpeth",
+"shapeID": "7132399B74498268349205"
+},
+{
+"areaKm2": 1031.2,
+"district": "pune",
+"id": "pune/ambegaon",
+"name": "Ambegaon",
+"shapeID": "7132399B24259256811370"
+},
+{
+"areaKm2": 1374.7,
+"district": "pune",
+"id": "pune/baramati",
+"name": "Baramati",
+"shapeID": "7132399B32353905633533"
+},
+{
+"areaKm2": 881.6,
+"district": "pune",
+"id": "pune/bhor",
+"name": "Bhor",
+"shapeID": "7132399B39715918360481"
+},
+{
+"areaKm2": 1313.8,
+"district": "pune",
+"id": "pune/daund",
+"name": "Daund",
+"shapeID": "7132399B78168931962977"
+},
+{
+"areaKm2": 1047.8,
+"district": "pune",
+"id": "pune/haveli",
+"name": "Haveli",
+"shapeID": "7132399B34931365706076"
+},
+{
+"areaKm2": 1469.1,
+"district": "pune",
+"id": "pune/indapur",
+"name": "Indapur",
+"shapeID": "7132399B73764963900473"
+},
+{
+"areaKm2": 1386.2,
+"district": "pune",
+"id": "pune/junnar",
+"name": "Junnar",
+"shapeID": "7132399B61610503417432"
+},
+{
+"areaKm2": 1367.7,
+"district": "pune",
+"id": "pune/khed",
+"name": "Khed",
+"shapeID": "7132399B18119388536357"
+},
+{
+"areaKm2": 1137.1,
+"district": "pune",
+"id": "pune/mawal",
+"name": "Mawal",
+"shapeID": "7132399B69142533926560"
+},
+{
+"areaKm2": 1010.9,
+"district": "pune",
+"id": "pune/mulshi",
+"name": "Mulshi",
+"shapeID": "7132399B98895144540362"
+},
+{
+"areaKm2": 412.6,
+"district": "pune",
+"id": "pune/pune-city",
+"name": "Pune City",
+"shapeID": "7132399B24219803735154"
+},
+{
+"areaKm2": 1095.3,
+"district": "pune",
+"id": "pune/purandhar",
+"name": "Purandhar",
+"shapeID": "7132399B26276521201998"
+},
+{
+"areaKm2": 1563.3,
+"district": "pune",
+"id": "pune/shirur",
+"name": "Shirur",
+"shapeID": "7132399B70040997945959"
+},
+{
+"areaKm2": 563.8,
+"district": "pune",
+"id": "pune/velhe",
+"name": "Velhe",
+"shapeID": "7132399B95162917383936"
+},
+{
+"areaKm2": 519.3,
+"district": "raigarh",
+"id": "raigarh/alibag",
+"name": "Alibag",
+"shapeID": "7132399B14153392567102"
+},
+{
+"areaKm2": 655.8,
+"district": "raigarh",
+"id": "raigarh/karjat",
+"name": "Karjat",
+"shapeID": "7132399B73741347533622"
+},
+{
+"areaKm2": 404.5,
+"district": "raigarh",
+"id": "raigarh/khalapur",
+"name": "Khalapur",
+"shapeID": "7132399B4492744404998"
+},
+{
+"areaKm2": 819.8,
+"district": "raigarh",
+"id": "raigarh/mahad",
+"name": "Mahad",
+"shapeID": "7132399B47662015467667"
+},
+{
+"areaKm2": 676.1,
+"district": "raigarh",
+"id": "raigarh/mangaon",
+"name": "Mangaon",
+"shapeID": "7132399B92100856008897"
+},
+{
+"areaKm2": 298.5,
+"district": "raigarh",
+"id": "raigarh/mhasla",
+"name": "Mhasla",
+"shapeID": "7132399B52092099073900"
+},
+{
+"areaKm2": 244.6,
+"district": "raigarh",
+"id": "raigarh/murud",
+"name": "Murud",
+"shapeID": "7132399B47761967045681"
+},
+{
+"areaKm2": 593.0,
+"district": "raigarh",
+"id": "raigarh/panvel",
+"name": "Panvel",
+"shapeID": "7132399B49925310931215"
+},
+{
+"areaKm2": 515.7,
+"district": "raigarh",
+"id": "raigarh/pen",
+"name": "Pen",
+"shapeID": "7132399B36485577806493"
+},
+{
+"areaKm2": 367.1,
+"district": "raigarh",
+"id": "raigarh/poladpur",
+"name": "Poladpur",
+"shapeID": "7132399B96476748771378"
+},
+{
+"areaKm2": 655.2,
+"district": "raigarh",
+"id": "raigarh/roha",
+"name": "Roha",
+"shapeID": "7132399B26108189956225"
+},
+{
+"areaKm2": 266.0,
+"district": "raigarh",
+"id": "raigarh/shrivardhan",
+"name": "Shrivardhan",
+"shapeID": "7132399B13621720679413"
+},
+{
+"areaKm2": 449.4,
+"district": "raigarh",
+"id": "raigarh/sudhagad",
+"name": "Sudhagad",
+"shapeID": "7132399B73696825613414"
+},
+{
+"areaKm2": 238.6,
+"district": "raigarh",
+"id": "raigarh/tala",
+"name": "Tala",
+"shapeID": "7132399B32943463449166"
+},
+{
+"areaKm2": 191.4,
+"district": "raigarh",
+"id": "raigarh/uran",
+"name": "Uran",
+"shapeID": "7132399B5956679349491"
+},
+{
+"areaKm2": 1125.0,
+"district": "ratnagiri",
+"id": "ratnagiri/chiplun",
+"name": "Chiplun",
+"shapeID": "7132399B26098737429271"
+},
+{
+"areaKm2": 881.9,
+"district": "ratnagiri",
+"id": "ratnagiri/dapoli",
+"name": "Dapoli",
+"shapeID": "7132399B88250100867673"
+},
+{
+"areaKm2": 639.4,
+"district": "ratnagiri",
+"id": "ratnagiri/guhagar",
+"name": "Guhagar",
+"shapeID": "7132399B26898513761573"
+},
+{
+"areaKm2": 1030.4,
+"district": "ratnagiri",
+"id": "ratnagiri/khed",
+"name": "Khed",
+"shapeID": "7132399B45416349986195"
+},
+{
+"areaKm2": 767.3,
+"district": "ratnagiri",
+"id": "ratnagiri/lanja",
+"name": "Lanja",
+"shapeID": "7132399B76585436906633"
+},
+{
+"areaKm2": 428.7,
+"district": "ratnagiri",
+"id": "ratnagiri/mandangad",
+"name": "Mandangad",
+"shapeID": "7132399B57554254809867"
+},
+{
+"areaKm2": 1224.2,
+"district": "ratnagiri",
+"id": "ratnagiri/rajapur",
+"name": "Rajapur",
+"shapeID": "7132399B17766575750109"
+},
+{
+"areaKm2": 938.0,
+"district": "ratnagiri",
+"id": "ratnagiri/ratnagiri",
+"name": "Ratnagiri",
+"shapeID": "7132399B8295667073272"
+},
+{
+"areaKm2": 1268.2,
+"district": "ratnagiri",
+"id": "ratnagiri/sangameshwar",
+"name": "Sangameshwar",
+"shapeID": "7132399B48709629228092"
+},
+{
+"areaKm2": 854.3,
+"district": "sangli",
+"id": "sangli/atpadi",
+"name": "Atpadi",
+"shapeID": "7132399B87388060225650"
+},
+{
+"areaKm2": 2246.5,
+"district": "sangli",
+"id": "sangli/jat",
+"name": "Jat",
+"shapeID": "7132399B18668013570481"
+},
+{
+"areaKm2": 568.2,
+"district": "sangli",
+"id": "sangli/kadegaon",
+"name": "Kadegaon",
+"shapeID": "7132399B28548106558443"
+},
+{
+"areaKm2": 734.6,
+"district": "sangli",
+"id": "sangli/kavathemahankal",
+"name": "Kavathemahankal",
+"shapeID": "7132399B99493778201008"
+},
+{
+"areaKm2": 750.3,
+"district": "sangli",
+"id": "sangli/khanapur",
+"name": "Khanapur",
+"shapeID": "7132399B65830377132040"
+},
+{
+"areaKm2": 916.7,
+"district": "sangli",
+"id": "sangli/miraj",
+"name": "Miraj",
+"shapeID": "7132399B92711854528849"
+},
+{
+"areaKm2": 274.9,
+"district": "sangli",
+"id": "sangli/palus",
+"name": "Palus",
+"shapeID": "7132399B50744342498961"
+},
+{
+"areaKm2": 617.4,
+"district": "sangli",
+"id": "sangli/shirala",
+"name": "Shirala",
+"shapeID": "7132399B7746734277156"
+},
+{
+"areaKm2": 840.6,
+"district": "sangli",
+"id": "sangli/tasgaon",
+"name": "Tasgaon",
+"shapeID": "7132399B31401898045022"
+},
+{
+"areaKm2": 784.1,
+"district": "sangli",
+"id": "sangli/walwa",
+"name": "Walwa",
+"shapeID": "7132399B40118865553932"
+},
+{
+"areaKm2": 582.3,
+"district": "satara",
+"id": "satara/jaoli",
+"name": "Jaoli",
+"shapeID": "7132399B59657909042821"
+},
+{
+"areaKm2": 1046.7,
+"district": "satara",
+"id": "satara/karad",
+"name": "Karad",
+"shapeID": "7132399B70922793238715"
+},
+{
+"areaKm2": 518.1,
+"district": "satara",
+"id": "satara/khandala",
+"name": "Khandala",
+"shapeID": "7132399B50588542226056"
+},
+{
+"areaKm2": 1367.7,
+"district": "satara",
+"id": "satara/khatav",
+"name": "Khatav",
+"shapeID": "7132399B35822527077366"
+},
+{
+"areaKm2": 912.7,
+"district": "satara",
+"id": "satara/koregaon",
+"name": "Koregaon",
+"shapeID": "7132399B98422691994992"
+},
+{
+"areaKm2": 499.1,
+"district": "satara",
+"id": "satara/mahabaleshwar",
+"name": "Mahabaleshwar",
+"shapeID": "7132399B42126843319269"
+},
+{
+"areaKm2": 1498.4,
+"district": "satara",
+"id": "satara/man",
+"name": "Man",
+"shapeID": "7132399B25499624338915"
+},
+{
+"areaKm2": 1375.2,
+"district": "satara",
+"id": "satara/patan",
+"name": "Patan",
+"shapeID": "7132399B36824824416210"
+},
+{
+"areaKm2": 1180.5,
+"district": "satara",
+"id": "satara/phaltan",
+"name": "Phaltan",
+"shapeID": "7132399B79261109526481"
+},
+{
+"areaKm2": 898.6,
+"district": "satara",
+"id": "satara/satara",
+"name": "Satara",
+"shapeID": "7132399B39046560222956"
+},
+{
+"areaKm2": 624.4,
+"district": "satara",
+"id": "satara/wai",
+"name": "Wai",
+"shapeID": "7132399B30383431184600"
+},
+{
+"areaKm2": 791.3,
+"district": "sindhudurg",
+"id": "sindhudurg/devgad",
+"name": "Devgad",
+"shapeID": "7132399B10713613158862"
+},
+{
+"areaKm2": 494.8,
+"district": "sindhudurg",
+"id": "sindhudurg/dodamarg",
+"name": "Dodamarg",
+"shapeID": "7132399B34398603994104"
+},
+{
+"areaKm2": 783.0,
+"district": "sindhudurg",
+"id": "sindhudurg/kankavli",
+"name": "Kankavli",
+"shapeID": "7132399B85297441352066"
+},
+{
+"areaKm2": 829.7,
+"district": "sindhudurg",
+"id": "sindhudurg/kudal",
+"name": "Kudal",
+"shapeID": "7132399B99338675280291"
+},
+{
+"areaKm2": 627.8,
+"district": "sindhudurg",
+"id": "sindhudurg/malwan",
+"name": "Malwan",
+"shapeID": "7132399B51708793576126"
+},
+{
+"areaKm2": 869.2,
+"district": "sindhudurg",
+"id": "sindhudurg/sawantwadi",
+"name": "Sawantwadi",
+"shapeID": "7132399B45443377265439"
+},
+{
+"areaKm2": 423.8,
+"district": "sindhudurg",
+"id": "sindhudurg/vaibhavvadi",
+"name": "Vaibhavvadi",
+"shapeID": "7132399B3201163495422"
+},
+{
+"areaKm2": 295.2,
+"district": "sindhudurg",
+"id": "sindhudurg/vengurla",
+"name": "Vengurla",
+"shapeID": "7132399B11543348965459"
+},
+{
+"areaKm2": 1409.7,
+"district": "solapur",
+"id": "solapur/akkalkot",
+"name": "Akkalkot",
+"shapeID": "7132399B1139367007529"
+},
+{
+"areaKm2": 1530.5,
+"district": "solapur",
+"id": "solapur/barshi",
+"name": "Barshi",
+"shapeID": "7132399B10659549861912"
+},
+{
+"areaKm2": 1601.8,
+"district": "solapur",
+"id": "solapur/karmala",
+"name": "Karmala",
+"shapeID": "7132399B98640838056075"
+},
+{
+"areaKm2": 1558.3,
+"district": "solapur",
+"id": "solapur/madha",
+"name": "Madha",
+"shapeID": "7132399B9157153202213"
+},
+{
+"areaKm2": 1602.8,
+"district": "solapur",
+"id": "solapur/malshiras",
+"name": "Malshiras",
+"shapeID": "7132399B49923955691210"
+},
+{
+"areaKm2": 1138.7,
+"district": "solapur",
+"id": "solapur/mangalvedhe",
+"name": "Mangalvedhe",
+"shapeID": "7132399B91048296625794"
+},
+{
+"areaKm2": 1325.0,
+"district": "solapur",
+"id": "solapur/mohol",
+"name": "Mohol",
+"shapeID": "7132399B71776859349535"
+},
+{
+"areaKm2": 1276.6,
+"district": "solapur",
+"id": "solapur/pandharpur",
+"name": "Pandharpur",
+"shapeID": "7132399B1288249097374"
+},
+{
+"areaKm2": 1579.9,
+"district": "solapur",
+"id": "solapur/sangole",
+"name": "Sangole",
+"shapeID": "7132399B18098727430215"
+},
+{
+"areaKm2": 683.1,
+"district": "solapur",
+"id": "solapur/solapur-north",
+"name": "Solapur North",
+"shapeID": "7132399B73704314736672"
+},
+{
+"areaKm2": 1176.4,
+"district": "solapur",
+"id": "solapur/solapur-south",
+"name": "Solapur South",
+"shapeID": "7132399B59498875317826"
+},
+{
+"areaKm2": 327.1,
+"district": "thane",
+"id": "thane/ambarnath",
+"name": "Ambarnath",
+"shapeID": "7132399B26941698033562"
+},
+{
+"areaKm2": 705.4,
+"district": "thane",
+"id": "thane/bhiwandi",
+"name": "Bhiwandi",
+"shapeID": "7132399B66013067707349"
+},
+{
+"areaKm2": 312.8,
+"district": "thane",
+"id": "thane/kalyan",
+"name": "Kalyan",
+"shapeID": "7132399B25942341369406"
+},
+{
+"areaKm2": 910.1,
+"district": "thane",
+"id": "thane/murbad",
+"name": "Murbad",
+"shapeID": "7132399B52931015492127"
+},
+{
+"areaKm2": 1599.1,
+"district": "thane",
+"id": "thane/shahapur",
+"name": "Shahapur",
+"shapeID": "7132399B70171445693547"
+},
+{
+"areaKm2": 376.1,
+"district": "thane",
+"id": "thane/thane",
+"name": "Thane",
+"shapeID": "7132399B66324241879292"
+},
+{
+"areaKm2": 11.1,
+"district": "thane",
+"id": "thane/ulhasnagar",
+"name": "Ulhasnagar",
+"shapeID": "7132399B64729411803254"
+},
+{
+"areaKm2": 973.3,
+"district": "wardha",
+"id": "wardha/arvi",
+"name": "Arvi",
+"shapeID": "7132399B32591802344538"
+},
+{
+"areaKm2": 516.7,
+"district": "wardha",
+"id": "wardha/ashti",
+"name": "Ashti",
+"shapeID": "7132399B52936339834874"
+},
+{
+"areaKm2": 679.1,
+"district": "wardha",
+"id": "wardha/deoli",
+"name": "Deoli",
+"shapeID": "7132399B1746919825020"
+},
+{
+"areaKm2": 896.1,
+"district": "wardha",
+"id": "wardha/hinganghat",
+"name": "Hinganghat",
+"shapeID": "7132399B63072649636600"
+},
+{
+"areaKm2": 728.0,
+"district": "wardha",
+"id": "wardha/karanja",
+"name": "Karanja",
+"shapeID": "7132399B82387703359934"
+},
+{
+"areaKm2": 979.0,
+"district": "wardha",
+"id": "wardha/samudrapur",
+"name": "Samudrapur",
+"shapeID": "7132399B87003316617133"
+},
+{
+"areaKm2": 775.9,
+"district": "wardha",
+"id": "wardha/seloo",
+"name": "Seloo",
+"shapeID": "7132399B54914725327767"
+},
+{
+"areaKm2": 761.4,
+"district": "wardha",
+"id": "wardha/wardha",
+"name": "Wardha",
+"shapeID": "7132399B36437703780865"
+},
+{
+"areaKm2": 863.5,
+"district": "washim",
+"id": "washim/karanja",
+"name": "Karanja",
+"shapeID": "7132399B54302792397229"
+},
+{
+"areaKm2": 923.3,
+"district": "washim",
+"id": "washim/malegaon",
+"name": "Malegaon",
+"shapeID": "7132399B6625065375331"
+},
+{
+"areaKm2": 803.0,
+"district": "washim",
+"id": "washim/mangrulpir",
+"name": "Mangrulpir",
+"shapeID": "7132399B78515528110809"
+},
+{
+"areaKm2": 777.3,
+"district": "washim",
+"id": "washim/manora",
+"name": "Manora",
+"shapeID": "7132399B392230802506"
+},
+{
+"areaKm2": 901.4,
+"district": "washim",
+"id": "washim/risod",
+"name": "Risod",
+"shapeID": "7132399B4243509829660"
+},
+{
+"areaKm2": 893.6,
+"district": "washim",
+"id": "washim/washim",
+"name": "Washim",
+"shapeID": "7132399B70421066603131"
+},
+{
+"areaKm2": 841.4,
+"district": "yavatmal",
+"id": "yavatmal/arni",
+"name": "Arni",
+"shapeID": "7132399B45255784193678"
+},
+{
+"areaKm2": 579.7,
+"district": "yavatmal",
+"id": "yavatmal/babulgaon",
+"name": "Babulgaon",
+"shapeID": "7132399B85834065128697"
+},
+{
+"areaKm2": 858.0,
+"district": "yavatmal",
+"id": "yavatmal/darwha",
+"name": "Darwha",
+"shapeID": "7132399B88494235373895"
+},
+{
+"areaKm2": 545.2,
+"district": "yavatmal",
+"id": "yavatmal/digras",
+"name": "Digras",
+"shapeID": "7132399B69305546433367"
+},
+{
+"areaKm2": 966.3,
+"district": "yavatmal",
+"id": "yavatmal/ghatanji",
+"name": "Ghatanji",
+"shapeID": "7132399B40794489858629"
+},
+{
+"areaKm2": 735.4,
+"district": "yavatmal",
+"id": "yavatmal/kalamb",
+"name": "Kalamb",
+"shapeID": "7132399B91684164469468"
+},
+{
+"areaKm2": 814.1,
+"district": "yavatmal",
+"id": "yavatmal/kelapur",
+"name": "Kelapur",
+"shapeID": "7132399B6246583516493"
+},
+{
+"areaKm2": 904.4,
+"district": "yavatmal",
+"id": "yavatmal/mahagaon",
+"name": "Mahagaon",
+"shapeID": "7132399B38671519758520"
+},
+{
+"areaKm2": 606.4,
+"district": "yavatmal",
+"id": "yavatmal/maregaon",
+"name": "Maregaon",
+"shapeID": "7132399B23989204902560"
+},
+{
+"areaKm2": 666.4,
+"district": "yavatmal",
+"id": "yavatmal/ner",
+"name": "Ner",
+"shapeID": "7132399B7528153832951"
+},
+{
+"areaKm2": 1163.2,
+"district": "yavatmal",
+"id": "yavatmal/pusad",
+"name": "Pusad",
+"shapeID": "7132399B96537698772859"
+},
+{
+"areaKm2": 772.2,
+"district": "yavatmal",
+"id": "yavatmal/ralegaon",
+"name": "Ralegaon",
+"shapeID": "7132399B45042285737252"
+},
+{
+"areaKm2": 1279.9,
+"district": "yavatmal",
+"id": "yavatmal/umarkhed",
+"name": "Umarkhed",
+"shapeID": "7132399B18967989797606"
+},
+{
+"areaKm2": 945.6,
+"district": "yavatmal",
+"id": "yavatmal/wani",
+"name": "Wani",
+"shapeID": "7132399B26097796792831"
+},
+{
+"areaKm2": 1142.6,
+"district": "yavatmal",
+"id": "yavatmal/yavatmal",
+"name": "Yavatmal",
+"shapeID": "7132399B54675008609765"
+},
+{
+"areaKm2": 699.0,
+"district": "yavatmal",
+"id": "yavatmal/zari-jamani",
+"name": "Zari-Jamani",
+"shapeID": "7132399B21883165453749"
+}
+]
+}
+}
