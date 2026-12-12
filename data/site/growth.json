@@ -7954,6 +7954,32 @@
    "/plan/national/"
   ],
   "links": []
+ },
+ {
+  "id": "g-india-heat-atlas",
+  "kind": "tool",
+  "root": "evidence",
+  "added": "2026-12-12",
+  "pr": 498,
+  "title": "India’s heat, district by district",
+  "why": "City, district and state teams can read hot days and nights since 1979 for each district, where the record passed a check against India Meteorological Department’s own, beside who lived there in 2011, and print a state’s sheet.",
+  "places": [
+   "india"
+  ],
+  "people": [],
+  "topics": [],
+  "review": "Observed figures show only where the check passed in that state, and the rest are held with their reason; a district map is not a ranking, and the two overlap lines describe the records, not protection.",
+  "pages": [
+   [
+    "/atlas/india/",
+    "India’s heat, district by district"
+   ]
+  ],
+  "action": [
+   "Open the atlas",
+   "/atlas/india/"
+  ],
+  "links": []
  }
  ]
 }
