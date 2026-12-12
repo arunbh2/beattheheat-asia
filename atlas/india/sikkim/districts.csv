@@ -4,18 +4,114 @@ Sikkim,Sikkim (state),state,"Days over 40 °C, March to May",observed average a 
 Sikkim,Sikkim (state),state,"Days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Sikkim,Sikkim (state),state,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Sikkim,Sikkim (state),state,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Sikkim,East District,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Sikkim,East District,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Sikkim,East District,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Sikkim,East District,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Sikkim,East District,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Sikkim,East District,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Sikkim,North District,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Sikkim,North District,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Sikkim,North District,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Sikkim,North District,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Sikkim,North District,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Sikkim,North District,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Sikkim,South District,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Sikkim,South District,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Sikkim,South District,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Sikkim,South District,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Sikkim,South District,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Sikkim,South District,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Sikkim,West District,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Sikkim,West District,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Sikkim,West District,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Sikkim,West District,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Sikkim,West District,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Sikkim,West District,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
 Sikkim,Sikkim (state),state,Nights above 26 °C,observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
 Sikkim,Sikkim (state),state,Nights above 26 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Sikkim,Sikkim (state),state,Nights above 26 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Sikkim,Sikkim (state),state,Nights above 26 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Sikkim,Sikkim (state),state,Nights above 26 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Sikkim,East District,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Sikkim,East District,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,2,31,NEX-GDDP-CMIP6
+Sikkim,East District,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Sikkim,East District,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,3,32,NEX-GDDP-CMIP6
+Sikkim,East District,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Sikkim,East District,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,2,28,NEX-GDDP-CMIP6
+Sikkim,North District,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Sikkim,North District,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Sikkim,North District,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Sikkim,North District,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Sikkim,North District,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Sikkim,North District,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Sikkim,South District,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Sikkim,South District,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,2,31,NEX-GDDP-CMIP6
+Sikkim,South District,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Sikkim,South District,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,4,32,NEX-GDDP-CMIP6
+Sikkim,South District,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Sikkim,South District,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,3,28,NEX-GDDP-CMIP6
+Sikkim,West District,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Sikkim,West District,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,2,31,NEX-GDDP-CMIP6
+Sikkim,West District,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Sikkim,West District,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,4,32,NEX-GDDP-CMIP6
+Sikkim,West District,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Sikkim,West District,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,3,28,NEX-GDDP-CMIP6
 Sikkim,Sikkim (state),state,Nights above 30 °C,observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
 Sikkim,Sikkim (state),state,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Sikkim,Sikkim (state),state,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Sikkim,Sikkim (state),state,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Sikkim,Sikkim (state),state,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Sikkim,East District,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Sikkim,East District,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Sikkim,East District,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Sikkim,East District,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Sikkim,East District,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Sikkim,East District,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Sikkim,North District,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Sikkim,North District,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Sikkim,North District,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Sikkim,North District,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Sikkim,North District,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Sikkim,North District,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Sikkim,South District,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Sikkim,South District,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Sikkim,South District,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Sikkim,South District,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Sikkim,South District,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Sikkim,South District,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Sikkim,West District,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Sikkim,West District,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Sikkim,West District,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Sikkim,West District,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Sikkim,West District,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Sikkim,West District,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
 Sikkim,Sikkim (state),state,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
 Sikkim,Sikkim (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Sikkim,Sikkim (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Sikkim,Sikkim (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Sikkim,Sikkim (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Sikkim,East District,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.1,1.1,24,31,NEX-GDDP-CMIP6
+Sikkim,East District,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.2,0.1,2.1,28,31,NEX-GDDP-CMIP6
+Sikkim,East District,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,-0.2,1.2,24,32,NEX-GDDP-CMIP6
+Sikkim,East District,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2,0.3,3,31,32,NEX-GDDP-CMIP6
+Sikkim,East District,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.2,1.1,23,28,NEX-GDDP-CMIP6
+Sikkim,East District,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.3,2,27,28,NEX-GDDP-CMIP6
+Sikkim,North District,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.4,1.2,24,31,NEX-GDDP-CMIP6
+Sikkim,North District,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.3,0.1,2.3,28,31,NEX-GDDP-CMIP6
+Sikkim,North District,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,-0.5,1.3,22,32,NEX-GDDP-CMIP6
+Sikkim,North District,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,0.1,3.4,30,32,NEX-GDDP-CMIP6
+Sikkim,North District,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,-0.2,1.2,21,28,NEX-GDDP-CMIP6
+Sikkim,North District,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.3,2.1,27,28,NEX-GDDP-CMIP6
+Sikkim,South District,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,-0.2,1,24,31,NEX-GDDP-CMIP6
+Sikkim,South District,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.2,0.2,1.9,29,31,NEX-GDDP-CMIP6
+Sikkim,South District,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,-0.2,1.2,23,32,NEX-GDDP-CMIP6
+Sikkim,South District,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,0.3,2.9,32,32,NEX-GDDP-CMIP6
+Sikkim,South District,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,-0.2,1.1,24,28,NEX-GDDP-CMIP6
+Sikkim,South District,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.3,1.9,27,28,NEX-GDDP-CMIP6
+Sikkim,West District,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,-0.2,1.1,24,31,NEX-GDDP-CMIP6
+Sikkim,West District,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.2,0.2,1.9,28,31,NEX-GDDP-CMIP6
+Sikkim,West District,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,-0.2,1.2,23,32,NEX-GDDP-CMIP6
+Sikkim,West District,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,0.2,3,31,32,NEX-GDDP-CMIP6
+Sikkim,West District,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.3,1,22,28,NEX-GDDP-CMIP6
+Sikkim,West District,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.2,1.9,27,28,NEX-GDDP-CMIP6

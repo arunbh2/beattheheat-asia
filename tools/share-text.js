@@ -55,6 +55,10 @@ function family(p, title) {
     const st = (title.match(/^(.+?): how the hot season has changed$/) || [])[1]; if (!st) return null;
     return `How the hot season has changed in ${st}, district by district: hot days and nights since 1979 where the record passed a check, and who lived there in 2011, with each figure's period and source.`;
   }
+  if ((m = p.match(/^\/atlas\/india\/([a-z-]+)\/sub-districts\/$/))) {
+    const st = (title.match(/^(.+?): sub-districts, projected change$/) || [])[1]; if (!st) return null;
+    return `${st}, sub-district by sub-district: how hot days, warm nights and the hottest day may change by 2041-2060, the middle of the climate models with their spread, never a forecast for any year.`;
+  }
   if ((m = p.match(/^\/print\/atlas-india-([a-z-]+)\/$/))) {
     const st = (title.match(/^(.+?): the hot season on two pages$/) || [])[1]; if (!st) return null;
     return `Two printable pages on ${st}'s heat, district by district: days over 40 °C and nights above 26 °C as the observed record shows them where it passed a check, with each figure's period and source.`;

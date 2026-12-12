@@ -1,0 +1,772 @@
+{
+ "about": "India's average from this atlas's models against the World Bank CCKP figures in data/site/national-futures.json (ensemble_prep.py, ensemble.js). The two use different model sets, grids and bias-correction references; the brief's test is the change (rows with test 'change'), judged by the rule in atlas-core RULES.cckp; rows with test 'level' record the absolute offset, a named method difference.",
+ "models": [
+  {
+   "model": "ACCESS-CM2",
+   "member": "r1i1p1f1",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": "ACCESS-CM2_r1i1p1f1",
+   "gwlCentres": {
+    "2": {
+     "ssp245": 2040,
+     "ssp585": 2038
+    },
+    "1.5": {
+     "ssp245": 2028,
+     "ssp585": 2025
+    }
+   }
+  },
+  {
+   "model": "ACCESS-ESM1-5",
+   "member": "r1i1p1f1",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": "ACCESS-ESM1-5_r1i1p1f1",
+   "gwlCentres": {
+    "2": {
+     "ssp245": 2045,
+     "ssp585": 2039
+    },
+    "1.5": {
+     "ssp245": 2029,
+     "ssp585": 2027
+    }
+   }
+  },
+  {
+   "model": "BCC-CSM2-MR",
+   "member": "r1i1p1f1",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": "BCC-CSM2-MR_r1i1p1f1",
+   "gwlCentres": {
+    "2": {
+     "ssp245": 2057,
+     "ssp585": 2043
+    },
+    "1.5": {
+     "ssp245": 2035,
+     "ssp585": 2031
+    }
+   }
+  },
+  {
+   "model": "CMCC-CM2-SR5",
+   "member": "r1i1p1f1",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": "CMCC-CM2-SR5_r1i1p1f1",
+   "gwlCentres": {
+    "2": {
+     "ssp245": 2038,
+     "ssp585": 2033
+    },
+    "1.5": {
+     "ssp245": 2024,
+     "ssp585": 2021
+    }
+   }
+  },
+  {
+   "model": "CMCC-ESM2",
+   "member": "r1i1p1f1",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": null,
+   "gwlCentres": {}
+  },
+  {
+   "model": "CNRM-CM6-1",
+   "member": "r1i1p1f2",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": "CNRM-CM6-1_r1i1p1f2",
+   "gwlCentres": {
+    "2": {
+     "ssp245": 2048,
+     "ssp585": 2040
+    },
+    "1.5": {
+     "ssp245": 2030,
+     "ssp585": 2028
+    }
+   }
+  },
+  {
+   "model": "CNRM-ESM2-1",
+   "member": "r1i1p1f2",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": "CNRM-ESM2-1_r1i1p1f2",
+   "gwlCentres": {
+    "2": {
+     "ssp245": 2055,
+     "ssp585": 2045
+    },
+    "1.5": {
+     "ssp245": 2037,
+     "ssp585": 2032
+    }
+   }
+  },
+  {
+   "model": "CanESM5",
+   "member": "r1i1p1f1",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": "CanESM5_r1i1p1f1",
+   "gwlCentres": {
+    "2": {
+     "ssp245": 2023,
+     "ssp585": 2022
+    },
+    "1.5": {
+     "ssp245": 2012,
+     "ssp585": 2011
+    }
+   }
+  },
+  {
+   "model": "EC-Earth3-Veg-LR",
+   "member": "r1i1p1f1",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": "EC-Earth3-Veg-LR_r1i1p1f1",
+   "gwlCentres": {
+    "2": {
+     "ssp245": 2049
+    },
+    "1.5": {
+     "ssp245": 2026
+    }
+   }
+  },
+  {
+   "model": "EC-Earth3",
+   "member": "r1i1p1f1",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": "EC-Earth3_r1i1p1f1",
+   "gwlCentres": {
+    "2": {
+     "ssp245": 2044,
+     "ssp585": 2035
+    },
+    "1.5": {
+     "ssp245": 2022,
+     "ssp585": 2024
+    }
+   }
+  },
+  {
+   "model": "FGOALS-g3",
+   "member": "r3i1p1f1",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": "FGOALS-g3_r1i1p1f1",
+   "gwlCentres": {
+    "2": {
+     "ssp245": 2063,
+     "ssp585": 2046
+    },
+    "1.5": {
+     "ssp245": 2030,
+     "ssp585": 2027
+    }
+   }
+  },
+  {
+   "model": "GFDL-CM4",
+   "member": "r1i1p1f1",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": "GFDL-CM4_r1i1p1f1",
+   "gwlCentres": {
+    "2": {
+     "ssp245": 2050,
+     "ssp585": 2041
+    },
+    "1.5": {
+     "ssp245": 2031,
+     "ssp585": 2029
+    }
+   }
+  },
+  {
+   "model": "GFDL-CM4_gr2",
+   "member": "r1i1p1f1",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": null,
+   "gwlCentres": {}
+  },
+  {
+   "model": "GFDL-ESM4",
+   "member": "r1i1p1f1",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": "GFDL-ESM4_r1i1p1f1",
+   "gwlCentres": {
+    "2": {
+     "ssp245": 2072,
+     "ssp585": 2052
+    },
+    "1.5": {
+     "ssp245": 2046,
+     "ssp585": 2039
+    }
+   }
+  },
+  {
+   "model": "GISS-E2-1-G",
+   "member": "r1i1p1f2",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": null,
+   "gwlCentres": {}
+  },
+  {
+   "model": "HadGEM3-GC31-LL",
+   "member": "r1i1p1f3",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": "HadGEM3-GC31-LL_r1i1p1f3",
+   "gwlCentres": {
+    "2": {
+     "ssp245": 2033,
+     "ssp585": 2030
+    },
+    "1.5": {
+     "ssp245": 2019,
+     "ssp585": 2020
+    }
+   }
+  },
+  {
+   "model": "HadGEM3-GC31-MM",
+   "member": "r1i1p1f3",
+   "scenarios": {
+    "historical": true,
+    "ssp245": false,
+    "ssp585": true
+   },
+   "gwlRow": null,
+   "gwlCentres": {}
+  },
+  {
+   "model": "INM-CM4-8",
+   "member": "r1i1p1f1",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": "INM-CM4-8_r1i1p1f1",
+   "gwlCentres": {
+    "2": {
+     "ssp245": 2063,
+     "ssp585": 2046
+    },
+    "1.5": {
+     "ssp245": 2035,
+     "ssp585": 2030
+    }
+   }
+  },
+  {
+   "model": "INM-CM5-0",
+   "member": "r1i1p1f1",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": "INM-CM5-0_r1i1p1f1",
+   "gwlCentres": {
+    "2": {
+     "ssp245": 2072,
+     "ssp585": 2045
+    },
+    "1.5": {
+     "ssp245": 2036,
+     "ssp585": 2030
+    }
+   }
+  },
+  {
+   "model": "IPSL-CM6A-LR",
+   "member": "r1i1p1f1",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": "IPSL-CM6A-LR_r1i1p1f1",
+   "gwlCentres": {
+    "2": {
+     "ssp245": 2033,
+     "ssp585": 2034
+    },
+    "1.5": {
+     "ssp245": 2018,
+     "ssp585": 2018
+    }
+   }
+  },
+  {
+   "model": "KACE-1-0-G",
+   "member": "r1i1p1f1",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": "KACE-1-0-G_r2i1p1f1",
+   "gwlCentres": {
+    "2": {
+     "ssp245": 2021,
+     "ssp585": 2021
+    },
+    "1.5": {
+     "ssp245": 2010,
+     "ssp585": 2009
+    }
+   }
+  },
+  {
+   "model": "KIOST-ESM",
+   "member": "r1i1p1f1",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": "KIOST-ESM_r1i1p1f1",
+   "gwlCentres": {
+    "2": {
+     "ssp245": 2039,
+     "ssp585": 2037
+    },
+    "1.5": {
+     "ssp245": 2020,
+     "ssp585": 2016
+    }
+   }
+  },
+  {
+   "model": "MIROC-ES2L",
+   "member": "r1i1p1f2",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": "MIROC-ES2L_r1i1p1f2",
+   "gwlCentres": {
+    "2": {
+     "ssp245": 2063,
+     "ssp585": 2047
+    },
+    "1.5": {
+     "ssp245": 2041,
+     "ssp585": 2034
+    }
+   }
+  },
+  {
+   "model": "MIROC6",
+   "member": "r1i1p1f1",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": "MIROC6_r1i1p1f1",
+   "gwlCentres": {
+    "2": {
+     "ssp245": 2073,
+     "ssp585": 2053
+    },
+    "1.5": {
+     "ssp245": 2046,
+     "ssp585": 2040
+    }
+   }
+  },
+  {
+   "model": "MPI-ESM1-2-HR",
+   "member": "r1i1p1f1",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": "MPI-ESM1-2-HR_r1i1p1f1",
+   "gwlCentres": {
+    "2": {
+     "ssp245": 2063,
+     "ssp585": 2049
+    },
+    "1.5": {
+     "ssp245": 2037,
+     "ssp585": 2033
+    }
+   }
+  },
+  {
+   "model": "MPI-ESM1-2-LR",
+   "member": "r1i1p1f1",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": "MPI-ESM1-2-LR_r1i1p1f1",
+   "gwlCentres": {
+    "2": {
+     "ssp245": 2057,
+     "ssp585": 2048
+    },
+    "1.5": {
+     "ssp245": 2036,
+     "ssp585": 2034
+    }
+   }
+  },
+  {
+   "model": "MRI-ESM2-0",
+   "member": "r1i1p1f1",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": "MRI-ESM2-0_r1i1p1f1",
+   "gwlCentres": {
+    "2": {
+     "ssp245": 2049,
+     "ssp585": 2038
+    },
+    "1.5": {
+     "ssp245": 2030,
+     "ssp585": 2026
+    }
+   }
+  },
+  {
+   "model": "NESM3",
+   "member": "r1i1p1f1",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": "NESM3_r1i1p1f1",
+   "gwlCentres": {
+    "2": {
+     "ssp245": 2042,
+     "ssp585": 2033
+    },
+    "1.5": {
+     "ssp245": 2024,
+     "ssp585": 2020
+    }
+   }
+  },
+  {
+   "model": "NorESM2-LM",
+   "member": "r1i1p1f1",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": "NorESM2-LM_r1i1p1f1",
+   "gwlCentres": {
+    "2": {
+     "ssp245": 2085,
+     "ssp585": 2056
+    },
+    "1.5": {
+     "ssp245": 2055,
+     "ssp585": 2042
+    }
+   }
+  },
+  {
+   "model": "NorESM2-MM",
+   "member": "r1i1p1f1",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": "NorESM2-MM_r1i1p1f1",
+   "gwlCentres": {
+    "2": {
+     "ssp245": 2078,
+     "ssp585": 2054
+    },
+    "1.5": {
+     "ssp245": 2046,
+     "ssp585": 2039
+    }
+   }
+  },
+  {
+   "model": "TaiESM1",
+   "member": "r1i1p1f1",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": "TaiESM1_r1i1p1f1",
+   "gwlCentres": {
+    "2": {
+     "ssp585": 2036
+    },
+    "1.5": {
+     "ssp585": 2028
+    }
+   }
+  },
+  {
+   "model": "UKESM1-0-LL",
+   "member": "r1i1p1f2",
+   "scenarios": {
+    "historical": true,
+    "ssp245": true,
+    "ssp585": true
+   },
+   "gwlRow": "UKESM1-0-LL_r1i1p1f2",
+   "gwlCentres": {
+    "2": {
+     "ssp245": 2034,
+     "ssp585": 2031
+    },
+    "1.5": {
+     "ssp245": 2023,
+     "ssp585": 2023
+    }
+   }
+  }
+ ],
+ "rows": [
+  {
+   "test": "level",
+   "indicator": "hd35",
+   "cckp": "hd35",
+   "period": "historical|1995-2014",
+   "ours": 79.4,
+   "cckpMedian": 77.88,
+   "diff": 1.5,
+   "tolerance": 19.5,
+   "pass": true
+  },
+  {
+   "test": "level",
+   "indicator": "hd35",
+   "cckp": "hd35",
+   "period": "ssp245|2020-2039",
+   "ours": 87.6,
+   "cckpMedian": 85.02,
+   "diff": 2.5,
+   "tolerance": 21.3,
+   "pass": true
+  },
+  {
+   "test": "change",
+   "indicator": "hd35",
+   "cckp": "hd35",
+   "period": "ssp245|2020-2039 against 1995-2014",
+   "ours": 8.3,
+   "cckpMedian": 7.1,
+   "diff": 1.2,
+   "tolerance": 5,
+   "pass": true
+  },
+  {
+   "test": "level",
+   "indicator": "hd35",
+   "cckp": "hd35",
+   "period": "ssp245|2040-2059",
+   "ours": 96.6,
+   "cckpMedian": 94.78,
+   "diff": 1.8,
+   "tolerance": 23.7,
+   "pass": true
+  },
+  {
+   "test": "change",
+   "indicator": "hd35",
+   "cckp": "hd35",
+   "period": "ssp245|2040-2059 against 1995-2014",
+   "ours": 19.7,
+   "cckpMedian": 16.9,
+   "diff": 2.8,
+   "tolerance": 5,
+   "pass": true
+  },
+  {
+   "test": "level",
+   "indicator": "night26",
+   "cckp": "tr26",
+   "period": "historical|1995-2014",
+   "ours": 42.4,
+   "cckpMedian": 60.01,
+   "diff": -17.6,
+   "tolerance": 15,
+   "pass": false
+  },
+  {
+   "test": "level",
+   "indicator": "night26",
+   "cckp": "tr26",
+   "period": "ssp245|2020-2039",
+   "ours": 55.9,
+   "cckpMedian": 75.35,
+   "diff": -19.5,
+   "tolerance": 18.8,
+   "pass": false
+  },
+  {
+   "test": "change",
+   "indicator": "night26",
+   "cckp": "tr26",
+   "period": "ssp245|2020-2039 against 1995-2014",
+   "ours": 13.7,
+   "cckpMedian": 15.3,
+   "diff": -1.6,
+   "tolerance": 5,
+   "pass": true
+  },
+  {
+   "test": "level",
+   "indicator": "night26",
+   "cckp": "tr26",
+   "period": "ssp245|2040-2059",
+   "ours": 71.2,
+   "cckpMedian": 92.78,
+   "diff": -21.6,
+   "tolerance": 23.2,
+   "pass": true
+  },
+  {
+   "test": "change",
+   "indicator": "night26",
+   "cckp": "tr26",
+   "period": "ssp245|2040-2059 against 1995-2014",
+   "ours": 30,
+   "cckpMedian": 32.8,
+   "diff": -2.7,
+   "tolerance": 8.2,
+   "pass": true
+  },
+  {
+   "test": "level",
+   "indicator": "hottest",
+   "cckp": "txx",
+   "period": "historical|1995-2014",
+   "ours": 40.2,
+   "cckpMedian": 41.6,
+   "diff": -1.4,
+   "tolerance": 0.5,
+   "pass": false
+  },
+  {
+   "test": "level",
+   "indicator": "hottest",
+   "cckp": "txx",
+   "period": "ssp245|2020-2039",
+   "ours": 40.8,
+   "cckpMedian": 42.14,
+   "diff": -1.3,
+   "tolerance": 0.5,
+   "pass": false
+  },
+  {
+   "test": "change",
+   "indicator": "hottest",
+   "cckp": "txx",
+   "period": "ssp245|2020-2039 against 1995-2014",
+   "ours": 0.6,
+   "cckpMedian": 0.5,
+   "diff": 0,
+   "tolerance": 0.5,
+   "pass": true
+  },
+  {
+   "test": "level",
+   "indicator": "hottest",
+   "cckp": "txx",
+   "period": "ssp245|2040-2059",
+   "ours": 41.4,
+   "cckpMedian": 42.9,
+   "diff": -1.5,
+   "tolerance": 0.5,
+   "pass": false
+  },
+  {
+   "test": "change",
+   "indicator": "hottest",
+   "cckp": "txx",
+   "period": "ssp245|2040-2059 against 1995-2014",
+   "ours": 1.3,
+   "cckpMedian": 1.3,
+   "diff": 0,
+   "tolerance": 0.5,
+   "pass": true
+  }
+ ]
+}

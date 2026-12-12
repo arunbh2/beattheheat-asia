@@ -5,13 +5,13 @@ updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
-> Tripura, as a whole: days over 40 °C, warm nights and the hottest day, observed since 1981, each with its source and the check it passed.
+> Tripura, as a whole: days over 40 °C, warm nights and the hottest day, observed since 1981 and projected to 2060, each with its source and the check it passed.
 
 Understand · [India, district by district](https://beattheheat.asia/atlas/india/)
 
 # Tripura: how the hot season has changed
 
-Days over 40 °C from March to May, averaged over the state: 0 days a year, 1991-2020; change across 1981-2025: 0 days, not a clear trend at the 5% level.
+Days over 40 °C from March to May, averaged over the state: 0 days a year, 1991-2020; change across 1981-2025: 0 days, not a clear trend at the 5% level; projected change by 2041-2060 under SSP2-4.5: 0 days (0 days to +1 day; 26 of 31 models agree on the direction).
 
 ## The map
 
@@ -43,28 +43,127 @@ In alphabetical order, one table per measure. Observed and projected figures com
 
 **Days over 40 °C, March to May**
 
-Days over 40 °C, March to May, days a year. Observed: NOAA CPC, 1981-2025, averaged over the area.State | 1991-2020, a year | Last ten years, a year | Change across the record |
-Tripura | 0 days a year | 0 days a year | 0 days (not clear) |
+Days over 40 °C, March to May, days a year. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Dhalai (shown for the state as a whole) | 0 days a year | 0 days a year | 0 days (not clear) | **0 days**
+0 to +1; 26 of 31 agree | **0 days**
+0 to +1; 21 of 28 agree |
+Gomati (shown for the state as a whole) | 0 days a year | 0 days a year | 0 days (not clear) | **0 days**
+0 to +1; 27 of 31 agree | **0 days**
+0 to +1; 22 of 28 agree |
+Khowai (shown for the state as a whole) | 0 days a year | 0 days a year | 0 days (not clear) | **0 days**
+0 to +1; 26 of 31 agree | **0 days**
+-0 to +1; 22 of 28 agree |
+North Tripura (shown for the state as a whole) | 0 days a year | 0 days a year | 0 days (not clear) | **0 days**
+0 to +1; 24 of 31 agree | **0 days**
+0 to +1; 21 of 28 agree |
+Sipahijula (shown for the state as a whole) | 0 days a year | 0 days a year | 0 days (not clear) | **0 days**
+0 to +1; 26 of 31 agree | **0 days**
+0 to +1; 23 of 28 agree |
+South Tripura (shown for the state as a whole) | 0 days a year | 0 days a year | 0 days (not clear) | **0 days**
+0 to +1; 26 of 31 agree | **0 days**
+-0 to +1; 21 of 28 agree |
+Unokoti (shown for the state as a whole) | 0 days a year | 0 days a year | 0 days (not clear) | **0 days**
+0 to +1; 25 of 31 agree | **0 days**
+-0 to +1; 22 of 28 agree |
+West Tripura (shown for the state as a whole) | 0 days a year | 0 days a year | 0 days (not clear) | **0 days**
+0 to +1; 27 of 31 agree | **0 days**
+0 to +1; 23 of 28 agree |
 
 **Nights above 26 °C**
 
-Nights above 26 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area.State | 1991-2020, a year | Last ten years, a year | Change across the record |
-Tripura | Not shown: did not pass the check | | |
+Nights above 26 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Dhalai | Not shown: did not pass the check | | | **+42 nights**
++18 to +107; 31 of 31 agree | **+47 nights**
++20 to +71; 28 of 28 agree |
+Gomati | Not shown: did not pass the check | | | **+74 nights**
++20 to +126; 31 of 31 agree | **+76 nights**
++27 to +98; 28 of 28 agree |
+Khowai | Not shown: did not pass the check | | | **+73 nights**
++23 to +116; 31 of 31 agree | **+75 nights**
++31 to +93; 28 of 28 agree |
+North Tripura | Not shown: did not pass the check | | | **+33 nights**
++9 to +90; 31 of 31 agree | **+33 nights**
++14 to +52; 28 of 28 agree |
+Sipahijula | Not shown: did not pass the check | | | **+103 nights**
++34 to +128; 31 of 31 agree | **+95 nights**
++39 to +119; 28 of 28 agree |
+South Tripura | Not shown: did not pass the check | | | **+96 nights**
++30 to +137; 31 of 31 agree | **+94 nights**
++38 to +120; 28 of 28 agree |
+Unokoti | Not shown: did not pass the check | | | **+55 nights**
++24 to +111; 31 of 31 agree | **+60 nights**
++24 to +79; 28 of 28 agree |
+West Tripura | Not shown: did not pass the check | | | **+93 nights**
++33 to +121; 31 of 31 agree | **+91 nights**
++40 to +111; 28 of 28 agree |
 
 **Nights above 30 °C**
 
-Nights above 30 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area.State | 1991-2020, a year | Last ten years, a year | Change across the record |
-Tripura | 0 nights a year | 0 nights a year | 0 nights (not clear) |
+Nights above 30 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Dhalai (shown for the state as a whole) | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +0; 11 of 31 agree | **0 nights**
+0 to +0; 11 of 28 agree |
+Gomati (shown for the state as a whole) | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +0; 13 of 31 agree | **0 nights**
+0 to +0; 13 of 28 agree |
+Khowai (shown for the state as a whole) | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +0; 10 of 31 agree | **0 nights**
+0 to +0; 14 of 28 agree |
+North Tripura (shown for the state as a whole) | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to 0; 8 of 31 agree | **0 nights**
+0 to 0; 9 of 28 agree |
+Sipahijula (shown for the state as a whole) | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +0; 15 of 31 agree | **0 nights**
+0 to +0; 15 of 28 agree |
+South Tripura (shown for the state as a whole) | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +0; 17 of 31 agree | **0 nights**
+0 to +0; 19 of 28 agree |
+Unokoti (shown for the state as a whole) | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +0; 10 of 31 agree | **0 nights**
+0 to 0; 8 of 28 agree |
+West Tripura (shown for the state as a whole) | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +0; 14 of 31 agree | **0 nights**
+0 to +0; 14 of 28 agree |
 
 **Longest run of days over 40 °C, March to May**
 
-Longest run of days over 40 °C, March to May, days in a row. Observed: NOAA CPC, 1981-2025, averaged over the area.State | 1991-2020, a year | Last ten years, a year | Change across the record |
-Tripura | 0 days in a row | 0 days in a row | 0 days (not clear) |
+Longest run of days over 40 °C, March to May, days in a row. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
+Dhalai (shown for the state as a whole) | 0 days in a row | 0 days in a row | 0 days (not clear) |
+Gomati (shown for the state as a whole) | 0 days in a row | 0 days in a row | 0 days (not clear) |
+Khowai (shown for the state as a whole) | 0 days in a row | 0 days in a row | 0 days (not clear) |
+North Tripura (shown for the state as a whole) | 0 days in a row | 0 days in a row | 0 days (not clear) |
+Sipahijula (shown for the state as a whole) | 0 days in a row | 0 days in a row | 0 days (not clear) |
+South Tripura (shown for the state as a whole) | 0 days in a row | 0 days in a row | 0 days (not clear) |
+Unokoti (shown for the state as a whole) | 0 days in a row | 0 days in a row | 0 days (not clear) |
+West Tripura (shown for the state as a whole) | 0 days in a row | 0 days in a row | 0 days (not clear) |
 
 **The hottest day of the year**
 
-The hottest day of the year, °C. Observed: NOAA CPC, 1981-2025, averaged over the area.State | 1991-2020, a year | Last ten years, a year | Change across the record |
-Tripura | Not shown: did not pass the check | | |
+The hottest day of the year, °C. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Dhalai | Not shown: did not pass the check | | | **+0.9 °C**
++0.1 to +1.8; 30 of 31 agree | **+0.7 °C**
+-0.2 to +1.9; 22 of 28 agree |
+Gomati | Not shown: did not pass the check | | | **+0.9 °C**
++0.1 to +1.3; 29 of 31 agree | **+0.7 °C**
+-0.2 to +1.9; 22 of 28 agree |
+Khowai | Not shown: did not pass the check | | | **+0.8 °C**
++0.1 to +1.8; 29 of 31 agree | **+0.7 °C**
+-0.1 to +1.9; 24 of 28 agree |
+North Tripura | Not shown: did not pass the check | | | **+1.0 °C**
++0.1 to +1.7; 30 of 31 agree | **+0.8 °C**
+-0.2 to +1.8; 23 of 28 agree |
+Sipahijula | Not shown: did not pass the check | | | **+0.8 °C**
++0.2 to +1.4; 29 of 31 agree | **+0.6 °C**
+-0.2 to +1.9; 21 of 28 agree |
+South Tripura | Not shown: did not pass the check | | | **+0.9 °C**
++0.1 to +1.3; 29 of 31 agree | **+0.8 °C**
+-0.2 to +1.8; 21 of 28 agree |
+Unokoti | Not shown: did not pass the check | | | **+1.1 °C**
++0.1 to +1.8; 30 of 31 agree | **+0.8 °C**
+-0.2 to +1.8; 24 of 28 agree |
+West Tripura | Not shown: did not pass the check | | | **+0.9 °C**
++0.2 to +1.6; 29 of 31 agree | **+0.7 °C**
+-0.2 to +1.9; 24 of 28 agree |
 
 ## The check against India's own record
 
@@ -173,11 +272,22 @@ From the [India heat action plan archive](https://beattheheat.asia/resources/hea
 - **The check.** Before any figure was seen, the test was fixed: for each state and measure, the yearly counts are set against India Meteorological Department's gridded record (1 degree) and every NOAA GSOD weather station in the state that passes the same completeness rules. A measure shows in a state only when its bias, its year-to-year correlation and, for days over 40 °C, the share of hot days caught, all pass. The scores are listed state by state below.
 - **The finest unit the data supports.** A figure is published for districts only where the median district holds at least one whole grid cell; otherwise the state's figure alone is shown, with the reason. The projections, on a finer grid, reach sub-districts in a few states for the same reason.
 - **Trends.** Theil-Sen slopes, tested with a modified Mann-Kendall test that allows for one year resembling the next (Hamed and Rao, 1998). A change is the slope across the whole record; it is called clear only at the 5% level.
+- **The projections.** NASA's NEX-GDDP-CMIP6, daily, downscaled and bias-corrected to 0.25 degree, every model with the scenarios used. Each model's change is measured from its own 1995-2014 average; the page shows the median model, the 10th to 90th percentile across models and how many agree on the direction (the IPCC AR6 Atlas's simple approach: at least 80% of at least five models). Warming levels use each model's own 20-year window from the IPCC Atlas's table.
+- **Levels from the models.** A projected level (not only a change) appears only where the indicator passed the observed check and the models' own 1995-2014 median sits close enough to the record for the same years.
 - **A rerun.** The pipeline is a set of scripts with fixed inputs; rerunning it from the cached raw files gives the same files, byte for byte.
 
 Inspiration and benchmark
 
 The Telangana Climate Atlas, by the Bharti Institute of Public Policy at the Indian School of Business, showed what a state's climate atlas can be, and is this atlas's benchmark: its own figures for Telangana are set beside the ones computed here, with every difference named. [Telangana Climate Atlas](https://telanganaclimateatlas.in/climate)
+
+### This atlas beside the Telangana Climate Atlas
+
+Measure and period | Telangana Climate Atlas | This atlas: median of the models (10th to 90th percentile) |
+Days above 40 °C, March to May, 1985-2014 | 26.7 a year | 27.6 a year (26.3 to 29.6) |
+Days above 40 °C, March to May, 2027-2047, SSP2-4.5 | 39.2 a year | 37.3 a year (31.6 to 46.1) |
+Nights above 30 °C, 1985-2014 | 0.2 a year | 4.3 a year (1.9 to 6.0) |
+
+Days above 40 °C agree within the tolerance this atlas uses. Warm nights differ in level for three reasons of method, not of climate. The Telangana atlas takes the median of its models at each grid point and year before averaging, which pulls a rare count towards none; this atlas counts each model's nights first and takes the median last. The Telangana atlas shows a state's median grid point; this atlas averages the whole state. This atlas counts warm nights over the whole year. The two answer slightly different questions: the typical place, and the state as a whole.
 
 ### Published studies the trends are read beside
 
@@ -187,9 +297,10 @@ The Telangana Climate Atlas, by the Bharti Institute of Public Policy at the Ind
 
 ## Limits
 
-- A grid cell covers about 55 km on a side for the observed record. It does not see a city's own heat, a street or a building; a district figure describes the district's area as the grid sees it.
+- A grid cell covers about 55 km on a side for the observed record and about 27 km for the projections. Neither sees a city's own heat, a street or a building; a district figure describes the district's area as the grid sees it.
 - The observed record is an analysis built from weather stations. Where stations are few, such as in the mountains and the northeast, it fills in between them, which is one reason the check exists.
 - Heat stress measures that include humidity, wind and sun (WBGT, UTCI) are not shown by district: the hourly data they need could not be read for every district without an account. They stay out until they can be computed and checked the same way.
+- Projections describe what climate models give for a scenario, not a forecast for any year. The spread between models is shown, never hidden behind a single number.
 - Nothing here is a warning, a safety threshold or advice. For today's heat, follow India Meteorological Department and the local authority.
 - Nothing is ranked. Tables are in alphabetical order, and the colours show a value, not a grade.
 - Colours use one scale for the whole country, so a colour means the same figure on every page of the atlas.

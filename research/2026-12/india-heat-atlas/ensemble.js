@@ -79,7 +79,9 @@ function main() {
     fs.writeFileSync(path.join(OUT, st.id + ".json"), JSON.stringify(rec) + "\n");
   });
 
-  // CCKP consistency: India's area-weighted ensemble median, as absolute values, for the periods CCKP holds
+  // CCKP consistency. The brief's test is the projected change (each model's future minus its own 1995-2014), averaged
+  // up to India, against CCKP's change; absolute levels are recorded beside it, since the two model sets are bias-corrected
+  // to different observed references and a level offset is a named method difference, not disagreement about the future.
   const nf = JSON.parse(fs.readFileSync(path.join(ROOT, "data/site/national-futures.json"), "utf8")).countries.IND.values;
   const cck = [];
   [["hd35", "hd35"], ["night26", "tr26"], ["hottest", "txx"]].forEach(([ind, ck]) => {
@@ -89,10 +91,16 @@ function main() {
       const theirs = nf[ck][ckey + "|median"];
       if (!isFinite(ours) || theirs == null) return;
       const c = A.cckpCheck(ours, theirs, ind === "hottest" ? "hottest" : "days");
-      cck.push({ indicator: ind, cckp: ck, period: ckey, ours: r1(ours), cckpMedian: theirs, diff: r1(c.diff), tolerance: r1(c.tolerance), pass: c.pass });
+      cck.push({ test: "level", indicator: ind, cckp: ck, period: ckey, ours: r1(ours), cckpMedian: theirs, diff: r1(c.diff), tolerance: r1(c.tolerance), pass: c.pass });
+      if (win === "base") return;
+      const theirsBase = nf[ck]["historical|1995-2014|median"];
+      const oursCh = A.median(models.map((m) => { const v = (m.units.india || {})[`${ind}|area`]; return v && isFinite(v[win]) && isFinite(v.base) ? v[win] - v.base : NaN; }));
+      if (!isFinite(oursCh) || theirsBase == null) return;
+      const ch = A.cckpCheck(oursCh, theirs - theirsBase, ind === "hottest" ? "hottest" : "days");
+      cck.push({ test: "change", indicator: ind, cckp: ck, period: ckey + " against 1995-2014", ours: r1(oursCh), cckpMedian: r1(theirs - theirsBase), diff: r1(ch.diff), tolerance: r1(ch.tolerance), pass: ch.pass });
     });
   });
-  fs.writeFileSync(path.join(SIDE, "cckp-check.json"), JSON.stringify({ about: "India's average from this atlas's models against the World Bank CCKP figures in data/site/national-futures.json (ensemble_prep.py, ensemble.js). The two use different model sets and grids; the rule (atlas-core RULES.cckp) says how close is close enough.", models: modelList, rows: cck }, null, 1) + "\n");
+  fs.writeFileSync(path.join(SIDE, "cckp-check.json"), JSON.stringify({ about: "India's average from this atlas's models against the World Bank CCKP figures in data/site/national-futures.json (ensemble_prep.py, ensemble.js). The two use different model sets, grids and bias-correction references; the brief's test is the change (rows with test 'change'), judged by the rule in atlas-core RULES.cckp; rows with test 'level' record the absolute offset, a named method difference.", models: modelList, rows: cck }, null, 1) + "\n");
 
   // the Telangana benchmark, by this atlas's method on the benchmark's periods
   const tg = "state:telangana", bench = {};
@@ -101,6 +109,6 @@ function main() {
     bench[ind] = { tcaBase: summary(A.ensemble(vals("tcaBase"))), ssp245: summary(A.ensemble(vals("ssp245|tca:2027-2047"))), ssp585: summary(A.ensemble(vals("ssp585|tca:2027-2047"))) };
   });
   fs.writeFileSync(path.join(SIDE, "telangana-benchmark.json"), JSON.stringify({ about: "Telangana, every model, area-weighted, on the Telangana atlas's periods (1985-2014 and 2027-2047). Compare with telangana-comparison.md.", models: models.length, figures: bench }, null, 1) + "\n");
-  console.log(`ensemble.js: ${models.length} models, ${spine.states.length} states; CCKP rows ${cck.filter((r) => r.pass).length}/${cck.length} within the rule`);
+  console.log(`ensemble.js: ${models.length} models, ${spine.states.length} states; CCKP change rows ${cck.filter((r) => r.test === "change" && r.pass).length}/${cck.filter((r) => r.test === "change").length} within the rule (levels ${cck.filter((r) => r.test === "level" && r.pass).length}/${cck.filter((r) => r.test === "level").length}, recorded)`);
 }
 main();

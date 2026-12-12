@@ -4,8 +4,32 @@ Delhi,Delhi (state),state,"Days over 40 °C, March to May",observed average a ye
 Delhi,Delhi (state),state,"Days over 40 °C, March to May",observed average a year,2016-2025,people,23.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Delhi,Delhi (state),state,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,6.08,,,,,NOAA CPC Global Unified Temperature
 Delhi,Delhi (state),state,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,6.21,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Delhi,Delhi (state),state,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.3,1.5,11.8,30,31,NEX-GDDP-CMIP6
+Delhi,Delhi (state),state,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,10.6,5.8,19.8,31,31,NEX-GDDP-CMIP6
+Delhi,Delhi (state),state,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.9,0.2,10.9,29,32,NEX-GDDP-CMIP6
+Delhi,Delhi (state),state,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,15,8.6,22.4,32,32,NEX-GDDP-CMIP6
+Delhi,Delhi (state),state,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.2,2.2,9.3,28,28,NEX-GDDP-CMIP6
+Delhi,Delhi (state),state,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,9.9,7,16,28,28,NEX-GDDP-CMIP6
+Delhi,Delhi (state),state,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,14.4,-1,29,27,31,NEX-GDDP-CMIP6
+Delhi,Delhi (state),state,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,35.9,19.3,52.9,30,31,NEX-GDDP-CMIP6
+Delhi,Delhi (state),state,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,21.3,7.4,31.7,29,32,NEX-GDDP-CMIP6
+Delhi,Delhi (state),state,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,49.7,32.4,64.5,31,32,NEX-GDDP-CMIP6
+Delhi,Delhi (state),state,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,12.7,0.7,29.7,25,28,NEX-GDDP-CMIP6
+Delhi,Delhi (state),state,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,32,15.3,50.3,27,28,NEX-GDDP-CMIP6
+Delhi,Delhi (state),state,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,6.6,1.8,15.6,31,31,NEX-GDDP-CMIP6
+Delhi,Delhi (state),state,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,16.7,7.2,33.8,31,31,NEX-GDDP-CMIP6
+Delhi,Delhi (state),state,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,8.8,2.6,20.4,32,32,NEX-GDDP-CMIP6
+Delhi,Delhi (state),state,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,21.6,12.3,45.4,32,32,NEX-GDDP-CMIP6
+Delhi,Delhi (state),state,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.1,2.8,13.8,28,28,NEX-GDDP-CMIP6
+Delhi,Delhi (state),state,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,14.3,7.7,24.8,28,28,NEX-GDDP-CMIP6
 Delhi,Delhi (state),state,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,11.36,,,,,NOAA CPC Global Unified Temperature
 Delhi,Delhi (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,11.4,,,,,NOAA CPC Global Unified Temperature
 Delhi,Delhi (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,11.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Delhi,Delhi (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.62,,,,,NOAA CPC Global Unified Temperature
 Delhi,Delhi (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Delhi,Delhi (state),state,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.1,1.2,30,31,NEX-GDDP-CMIP6
+Delhi,Delhi (state),state,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.7,2.3,31,31,NEX-GDDP-CMIP6
+Delhi,Delhi (state),state,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.1,1.5,29,32,NEX-GDDP-CMIP6
+Delhi,Delhi (state),state,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2,1,2.9,32,32,NEX-GDDP-CMIP6
+Delhi,Delhi (state),state,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.2,1.2,27,28,NEX-GDDP-CMIP6
+Delhi,Delhi (state),state,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.6,2.1,28,28,NEX-GDDP-CMIP6

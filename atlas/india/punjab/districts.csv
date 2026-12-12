@@ -1,4 +1,400 @@
 state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+Punjab,Amritsar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.2,0.5,8.3,29,31,NEX-GDDP-CMIP6
+Punjab,Amritsar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,7.8,2.3,14.1,31,31,NEX-GDDP-CMIP6
+Punjab,Amritsar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3.9,0.5,7.8,30,32,NEX-GDDP-CMIP6
+Punjab,Amritsar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,11.6,4.9,17.9,32,32,NEX-GDDP-CMIP6
+Punjab,Amritsar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.2,0.8,6.7,26,28,NEX-GDDP-CMIP6
+Punjab,Amritsar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,7,3.4,13.5,28,28,NEX-GDDP-CMIP6
+Punjab,Barnala,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4,0.3,9.8,29,31,NEX-GDDP-CMIP6
+Punjab,Barnala,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,9.8,4.8,17.5,31,31,NEX-GDDP-CMIP6
+Punjab,Barnala,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.4,-0.8,9,27,32,NEX-GDDP-CMIP6
+Punjab,Barnala,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,13.7,6.3,18.5,32,32,NEX-GDDP-CMIP6
+Punjab,Barnala,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.5,1.3,8.4,27,28,NEX-GDDP-CMIP6
+Punjab,Barnala,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,8.4,4.5,14.4,28,28,NEX-GDDP-CMIP6
+Punjab,Bathinda,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4,0.6,9.6,29,31,NEX-GDDP-CMIP6
+Punjab,Bathinda,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,9.7,4.4,16.8,31,31,NEX-GDDP-CMIP6
+Punjab,Bathinda,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.5,-0.3,9,28,32,NEX-GDDP-CMIP6
+Punjab,Bathinda,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,14,5.8,18.3,32,32,NEX-GDDP-CMIP6
+Punjab,Bathinda,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.7,1.5,8.6,27,28,NEX-GDDP-CMIP6
+Punjab,Bathinda,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,8.4,4.9,14.5,28,28,NEX-GDDP-CMIP6
+Punjab,Faridkot,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.4,0.7,9.4,29,31,NEX-GDDP-CMIP6
+Punjab,Faridkot,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,9.6,4,16,30,31,NEX-GDDP-CMIP6
+Punjab,Faridkot,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.3,-1.1,8.7,27,32,NEX-GDDP-CMIP6
+Punjab,Faridkot,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,13.5,5.4,18.1,32,32,NEX-GDDP-CMIP6
+Punjab,Faridkot,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.5,0.7,8.6,26,28,NEX-GDDP-CMIP6
+Punjab,Faridkot,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,8.1,4.3,13.9,28,28,NEX-GDDP-CMIP6
+Punjab,Fatehgarh Sahib,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4,0.8,11.1,28,31,NEX-GDDP-CMIP6
+Punjab,Fatehgarh Sahib,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,10.1,4.2,17.9,31,31,NEX-GDDP-CMIP6
+Punjab,Fatehgarh Sahib,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.9,0,10,28,32,NEX-GDDP-CMIP6
+Punjab,Fatehgarh Sahib,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,13.6,6.9,19.9,32,32,NEX-GDDP-CMIP6
+Punjab,Fatehgarh Sahib,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.2,0.6,8.9,26,28,NEX-GDDP-CMIP6
+Punjab,Fatehgarh Sahib,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,8.8,4.6,15.1,28,28,NEX-GDDP-CMIP6
+Punjab,Fazilka,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.9,0.7,8.9,29,31,NEX-GDDP-CMIP6
+Punjab,Fazilka,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,9.8,3.9,15.8,31,31,NEX-GDDP-CMIP6
+Punjab,Fazilka,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.4,-0.4,8.5,28,32,NEX-GDDP-CMIP6
+Punjab,Fazilka,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,13.6,5,17.6,32,32,NEX-GDDP-CMIP6
+Punjab,Fazilka,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.6,1.4,9.3,27,28,NEX-GDDP-CMIP6
+Punjab,Fazilka,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,8.4,4.8,13.7,28,28,NEX-GDDP-CMIP6
+Punjab,Firozpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.8,0.7,9.4,28,31,NEX-GDDP-CMIP6
+Punjab,Firozpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,9.2,3.4,15.3,31,31,NEX-GDDP-CMIP6
+Punjab,Firozpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5,-0.4,9.3,28,32,NEX-GDDP-CMIP6
+Punjab,Firozpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,13.5,5.3,18.6,32,32,NEX-GDDP-CMIP6
+Punjab,Firozpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.4,0.5,8.1,27,28,NEX-GDDP-CMIP6
+Punjab,Firozpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,7.8,4.3,13.8,28,28,NEX-GDDP-CMIP6
+Punjab,Gurdaspur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3,0.3,7.5,28,31,NEX-GDDP-CMIP6
+Punjab,Gurdaspur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,7.3,2,13.8,31,31,NEX-GDDP-CMIP6
+Punjab,Gurdaspur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3.2,0.3,7,30,32,NEX-GDDP-CMIP6
+Punjab,Gurdaspur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,11.1,4.2,16.3,32,32,NEX-GDDP-CMIP6
+Punjab,Gurdaspur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3,0.5,6.4,26,28,NEX-GDDP-CMIP6
+Punjab,Gurdaspur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,6.8,3,12.5,28,28,NEX-GDDP-CMIP6
+Punjab,Hoshiarpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.9,0.5,6.9,28,31,NEX-GDDP-CMIP6
+Punjab,Hoshiarpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,7.4,2,14.3,30,31,NEX-GDDP-CMIP6
+Punjab,Hoshiarpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.9,0.5,6.2,29,32,NEX-GDDP-CMIP6
+Punjab,Hoshiarpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,10.5,4.6,17.3,32,32,NEX-GDDP-CMIP6
+Punjab,Hoshiarpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.8,0.2,6.1,26,28,NEX-GDDP-CMIP6
+Punjab,Hoshiarpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,6.4,3.2,11.5,28,28,NEX-GDDP-CMIP6
+Punjab,Jalandhar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.7,0.5,10.1,29,31,NEX-GDDP-CMIP6
+Punjab,Jalandhar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,9.3,3,16,31,31,NEX-GDDP-CMIP6
+Punjab,Jalandhar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.8,0.6,9.2,30,32,NEX-GDDP-CMIP6
+Punjab,Jalandhar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,12.9,5.8,19.5,32,32,NEX-GDDP-CMIP6
+Punjab,Jalandhar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.9,0.9,7.7,26,28,NEX-GDDP-CMIP6
+Punjab,Jalandhar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,8,4.4,14.3,28,28,NEX-GDDP-CMIP6
+Punjab,Kapurthala,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.6,0.4,9.5,29,31,NEX-GDDP-CMIP6
+Punjab,Kapurthala,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,8.3,2.8,15.3,31,31,NEX-GDDP-CMIP6
+Punjab,Kapurthala,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.5,0.3,8.8,30,32,NEX-GDDP-CMIP6
+Punjab,Kapurthala,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,12.2,5.3,19,32,32,NEX-GDDP-CMIP6
+Punjab,Kapurthala,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.7,0.9,7.6,26,28,NEX-GDDP-CMIP6
+Punjab,Kapurthala,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,7.6,4.3,14.3,28,28,NEX-GDDP-CMIP6
+Punjab,Ludhiana,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.5,0.6,10.4,29,31,NEX-GDDP-CMIP6
+Punjab,Ludhiana,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,9.7,4.7,16.9,31,31,NEX-GDDP-CMIP6
+Punjab,Ludhiana,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.1,-0.4,9.3,28,32,NEX-GDDP-CMIP6
+Punjab,Ludhiana,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,13.1,6.1,18.4,32,32,NEX-GDDP-CMIP6
+Punjab,Ludhiana,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.4,0.5,8.6,27,28,NEX-GDDP-CMIP6
+Punjab,Ludhiana,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,8.5,4.4,14.2,28,28,NEX-GDDP-CMIP6
+Punjab,Mansa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.5,0.8,9.9,30,31,NEX-GDDP-CMIP6
+Punjab,Mansa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,9.8,4.9,17.5,31,31,NEX-GDDP-CMIP6
+Punjab,Mansa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.6,0.2,9.2,29,32,NEX-GDDP-CMIP6
+Punjab,Mansa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,14.2,6.8,18.8,32,32,NEX-GDDP-CMIP6
+Punjab,Mansa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.8,1.9,8.9,28,28,NEX-GDDP-CMIP6
+Punjab,Mansa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,8.6,5.4,15.2,28,28,NEX-GDDP-CMIP6
+Punjab,Moga,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.7,0.7,9.8,29,31,NEX-GDDP-CMIP6
+Punjab,Moga,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,9.6,3.7,16,31,31,NEX-GDDP-CMIP6
+Punjab,Moga,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.3,-1,9,27,32,NEX-GDDP-CMIP6
+Punjab,Moga,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,13.5,5.6,18.4,32,32,NEX-GDDP-CMIP6
+Punjab,Moga,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.5,0.6,8.2,27,28,NEX-GDDP-CMIP6
+Punjab,Moga,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,8.1,4.2,13.7,28,28,NEX-GDDP-CMIP6
+Punjab,Muktsar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.8,0.5,9.1,29,31,NEX-GDDP-CMIP6
+Punjab,Muktsar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,9.5,4.3,16.2,31,31,NEX-GDDP-CMIP6
+Punjab,Muktsar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.5,-0.6,8.6,28,32,NEX-GDDP-CMIP6
+Punjab,Muktsar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,13.7,5.1,17.8,32,32,NEX-GDDP-CMIP6
+Punjab,Muktsar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.7,1.5,9,27,28,NEX-GDDP-CMIP6
+Punjab,Muktsar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,8.4,4.8,13.9,28,28,NEX-GDDP-CMIP6
+Punjab,Pathankot,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.7,-0.1,4.6,27,31,NEX-GDDP-CMIP6
+Punjab,Pathankot,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,4.7,1.1,8.8,30,31,NEX-GDDP-CMIP6
+Punjab,Pathankot,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.9,0.1,3.8,29,32,NEX-GDDP-CMIP6
+Punjab,Pathankot,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,7,2.9,11,32,32,NEX-GDDP-CMIP6
+Punjab,Pathankot,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.4,0,4,25,28,NEX-GDDP-CMIP6
+Punjab,Pathankot,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,4.1,1.5,8,28,28,NEX-GDDP-CMIP6
+Punjab,Patiala,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.8,1,11,29,31,NEX-GDDP-CMIP6
+Punjab,Patiala,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,10.1,4.9,18.4,31,31,NEX-GDDP-CMIP6
+Punjab,Patiala,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.3,-0.3,10.1,28,32,NEX-GDDP-CMIP6
+Punjab,Patiala,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,14.2,7.1,19.7,32,32,NEX-GDDP-CMIP6
+Punjab,Patiala,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.4,1,9.4,28,28,NEX-GDDP-CMIP6
+Punjab,Patiala,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,8.5,4.9,15.5,28,28,NEX-GDDP-CMIP6
+Punjab,Rupnagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3,0.5,7.3,29,31,NEX-GDDP-CMIP6
+Punjab,Rupnagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,7.6,2.9,14,30,31,NEX-GDDP-CMIP6
+Punjab,Rupnagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3.2,0.7,6.3,30,32,NEX-GDDP-CMIP6
+Punjab,Rupnagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,11.7,5.2,17.3,32,32,NEX-GDDP-CMIP6
+Punjab,Rupnagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.8,0.3,6.2,26,28,NEX-GDDP-CMIP6
+Punjab,Rupnagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,6.7,2.9,12,28,28,NEX-GDDP-CMIP6
+Punjab,Sahibzada Ajit Singh Nagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.1,0.9,9.8,30,31,NEX-GDDP-CMIP6
+Punjab,Sahibzada Ajit Singh Nagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,9.1,3.4,16.1,31,31,NEX-GDDP-CMIP6
+Punjab,Sahibzada Ajit Singh Nagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.1,1.1,8.5,29,32,NEX-GDDP-CMIP6
+Punjab,Sahibzada Ajit Singh Nagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,12.8,6.8,19.3,32,32,NEX-GDDP-CMIP6
+Punjab,Sahibzada Ajit Singh Nagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.3,0.8,8,27,28,NEX-GDDP-CMIP6
+Punjab,Sahibzada Ajit Singh Nagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,8.3,4.2,14.3,28,28,NEX-GDDP-CMIP6
+Punjab,Sangrur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.1,0.4,10.3,29,31,NEX-GDDP-CMIP6
+Punjab,Sangrur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,10,5.1,18,31,31,NEX-GDDP-CMIP6
+Punjab,Sangrur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.4,-0.5,9.6,27,32,NEX-GDDP-CMIP6
+Punjab,Sangrur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,13.8,6.8,19.4,32,32,NEX-GDDP-CMIP6
+Punjab,Sangrur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.6,1.5,9,28,28,NEX-GDDP-CMIP6
+Punjab,Sangrur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,8.5,4.8,15,28,28,NEX-GDDP-CMIP6
+Punjab,Shahid Bhagat Singh Nagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.2,0.8,9.9,29,31,NEX-GDDP-CMIP6
+Punjab,Shahid Bhagat Singh Nagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,8.9,3.7,17,31,31,NEX-GDDP-CMIP6
+Punjab,Shahid Bhagat Singh Nagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3.9,0.7,8.7,31,32,NEX-GDDP-CMIP6
+Punjab,Shahid Bhagat Singh Nagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,12.9,6.1,19.7,32,32,NEX-GDDP-CMIP6
+Punjab,Shahid Bhagat Singh Nagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.8,1,8.1,26,28,NEX-GDDP-CMIP6
+Punjab,Shahid Bhagat Singh Nagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,7.9,4.2,14.5,28,28,NEX-GDDP-CMIP6
+Punjab,Tarn Taran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.5,0.7,9.4,28,31,NEX-GDDP-CMIP6
+Punjab,Tarn Taran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,8.2,2.8,15.2,31,31,NEX-GDDP-CMIP6
+Punjab,Tarn Taran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.6,0.1,9,29,32,NEX-GDDP-CMIP6
+Punjab,Tarn Taran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,12.6,5,18.8,32,32,NEX-GDDP-CMIP6
+Punjab,Tarn Taran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.6,0.8,7.2,26,28,NEX-GDDP-CMIP6
+Punjab,Tarn Taran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,7.6,4.1,14.1,28,28,NEX-GDDP-CMIP6
+Punjab,Amritsar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,16.7,1.9,37.7,28,31,NEX-GDDP-CMIP6
+Punjab,Amritsar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,38.6,12.3,57.3,31,31,NEX-GDDP-CMIP6
+Punjab,Amritsar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,23.1,6.4,43.6,31,32,NEX-GDDP-CMIP6
+Punjab,Amritsar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,54.8,31.6,67.9,32,32,NEX-GDDP-CMIP6
+Punjab,Amritsar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,17.7,5,34.7,27,28,NEX-GDDP-CMIP6
+Punjab,Amritsar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,39.8,20.2,51,28,28,NEX-GDDP-CMIP6
+Punjab,Barnala,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,13.9,-3.4,22.1,25,31,NEX-GDDP-CMIP6
+Punjab,Barnala,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,30.4,13.6,39.7,30,31,NEX-GDDP-CMIP6
+Punjab,Barnala,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,16.6,1.9,25.4,30,32,NEX-GDDP-CMIP6
+Punjab,Barnala,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,38.4,22.2,48.9,31,32,NEX-GDDP-CMIP6
+Punjab,Barnala,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,14.3,2.7,20.8,26,28,NEX-GDDP-CMIP6
+Punjab,Barnala,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,26.8,12.3,36,27,28,NEX-GDDP-CMIP6
+Punjab,Bathinda,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,14.3,1.2,23.2,28,31,NEX-GDDP-CMIP6
+Punjab,Bathinda,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,30.2,14.9,38.4,30,31,NEX-GDDP-CMIP6
+Punjab,Bathinda,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,16.2,2.3,27,30,32,NEX-GDDP-CMIP6
+Punjab,Bathinda,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,36.3,22.3,47.6,31,32,NEX-GDDP-CMIP6
+Punjab,Bathinda,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,14.1,3.3,22.1,26,28,NEX-GDDP-CMIP6
+Punjab,Bathinda,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,26.5,11,35.7,27,28,NEX-GDDP-CMIP6
+Punjab,Faridkot,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,13.9,0.7,24,28,31,NEX-GDDP-CMIP6
+Punjab,Faridkot,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,27.8,12,38.1,30,31,NEX-GDDP-CMIP6
+Punjab,Faridkot,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,16.3,2.9,25.8,29,32,NEX-GDDP-CMIP6
+Punjab,Faridkot,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,35.3,21.9,46.8,31,32,NEX-GDDP-CMIP6
+Punjab,Faridkot,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,13.5,3.5,22.1,26,28,NEX-GDDP-CMIP6
+Punjab,Faridkot,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,25.7,11.8,35.1,27,28,NEX-GDDP-CMIP6
+Punjab,Fatehgarh Sahib,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,16.7,-1.9,34.1,26,31,NEX-GDDP-CMIP6
+Punjab,Fatehgarh Sahib,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,40.1,18.5,53.1,29,31,NEX-GDDP-CMIP6
+Punjab,Fatehgarh Sahib,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,22.4,2.8,34.5,29,32,NEX-GDDP-CMIP6
+Punjab,Fatehgarh Sahib,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,50.3,32.2,63.7,31,32,NEX-GDDP-CMIP6
+Punjab,Fatehgarh Sahib,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,17.6,1.4,32,25,28,NEX-GDDP-CMIP6
+Punjab,Fatehgarh Sahib,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,36.1,15.5,47.8,27,28,NEX-GDDP-CMIP6
+Punjab,Fazilka,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,15.1,4.2,24.4,30,31,NEX-GDDP-CMIP6
+Punjab,Fazilka,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,26.5,12.6,36.7,30,31,NEX-GDDP-CMIP6
+Punjab,Fazilka,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,15.3,3.1,26.1,31,32,NEX-GDDP-CMIP6
+Punjab,Fazilka,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,33.8,22.6,44.4,31,32,NEX-GDDP-CMIP6
+Punjab,Fazilka,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,14.5,4.7,20.9,27,28,NEX-GDDP-CMIP6
+Punjab,Fazilka,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,24.3,13.1,34.3,27,28,NEX-GDDP-CMIP6
+Punjab,Firozpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,14.2,-2.1,24.9,26,31,NEX-GDDP-CMIP6
+Punjab,Firozpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,29.5,10.8,40.7,30,31,NEX-GDDP-CMIP6
+Punjab,Firozpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,18.2,3.9,29.6,30,32,NEX-GDDP-CMIP6
+Punjab,Firozpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,38.8,23.1,51.3,31,32,NEX-GDDP-CMIP6
+Punjab,Firozpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,15.1,2.9,23.9,26,28,NEX-GDDP-CMIP6
+Punjab,Firozpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,28.6,12.9,37.7,27,28,NEX-GDDP-CMIP6
+Punjab,Gurdaspur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,18.2,3,37.5,28,31,NEX-GDDP-CMIP6
+Punjab,Gurdaspur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,42.5,17.8,59.7,30,31,NEX-GDDP-CMIP6
+Punjab,Gurdaspur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,23.6,8.2,43.4,31,32,NEX-GDDP-CMIP6
+Punjab,Gurdaspur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,57.7,33.9,73.8,32,32,NEX-GDDP-CMIP6
+Punjab,Gurdaspur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,17.9,6.5,36.2,27,28,NEX-GDDP-CMIP6
+Punjab,Gurdaspur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,39.6,21.7,55.2,28,28,NEX-GDDP-CMIP6
+Punjab,Hoshiarpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,16.6,4.4,36.4,28,31,NEX-GDDP-CMIP6
+Punjab,Hoshiarpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,39,16.4,59.7,30,31,NEX-GDDP-CMIP6
+Punjab,Hoshiarpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,20.4,8,34,31,32,NEX-GDDP-CMIP6
+Punjab,Hoshiarpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,52.4,33.6,76.3,32,32,NEX-GDDP-CMIP6
+Punjab,Hoshiarpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,15.8,5.6,32.9,27,28,NEX-GDDP-CMIP6
+Punjab,Hoshiarpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,34.8,19,53.5,28,28,NEX-GDDP-CMIP6
+Punjab,Jalandhar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,17.7,-0.8,31.2,27,31,NEX-GDDP-CMIP6
+Punjab,Jalandhar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,38.2,14,52.6,30,31,NEX-GDDP-CMIP6
+Punjab,Jalandhar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,23.2,4.4,35.8,30,32,NEX-GDDP-CMIP6
+Punjab,Jalandhar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,49.7,32.8,61.9,31,32,NEX-GDDP-CMIP6
+Punjab,Jalandhar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,17.2,2.4,30.2,25,28,NEX-GDDP-CMIP6
+Punjab,Jalandhar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,36.7,16,46.5,26,28,NEX-GDDP-CMIP6
+Punjab,Kapurthala,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,17.7,0.8,32.1,28,31,NEX-GDDP-CMIP6
+Punjab,Kapurthala,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,38.3,13.1,54.4,30,31,NEX-GDDP-CMIP6
+Punjab,Kapurthala,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,23.1,6.4,38.4,30,32,NEX-GDDP-CMIP6
+Punjab,Kapurthala,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,52.2,34.5,65.2,32,32,NEX-GDDP-CMIP6
+Punjab,Kapurthala,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,17.5,2.8,32.2,27,28,NEX-GDDP-CMIP6
+Punjab,Kapurthala,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,38.3,17.6,48.9,28,28,NEX-GDDP-CMIP6
+Punjab,Ludhiana,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,15.1,-6.7,26.7,25,31,NEX-GDDP-CMIP6
+Punjab,Ludhiana,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,34.6,15.6,43.6,29,31,NEX-GDDP-CMIP6
+Punjab,Ludhiana,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,19.6,0.4,28.4,28,32,NEX-GDDP-CMIP6
+Punjab,Ludhiana,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,43.3,25.7,55.1,31,32,NEX-GDDP-CMIP6
+Punjab,Ludhiana,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,14.3,1,26.2,25,28,NEX-GDDP-CMIP6
+Punjab,Ludhiana,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,30.3,13.4,40.7,26,28,NEX-GDDP-CMIP6
+Punjab,Mansa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,15.3,0,26.3,28,31,NEX-GDDP-CMIP6
+Punjab,Mansa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,33.3,15.1,43,30,31,NEX-GDDP-CMIP6
+Punjab,Mansa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,18.4,3.3,28.7,30,32,NEX-GDDP-CMIP6
+Punjab,Mansa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,41.3,25.3,52.8,31,32,NEX-GDDP-CMIP6
+Punjab,Mansa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,16.2,3.4,23.2,26,28,NEX-GDDP-CMIP6
+Punjab,Mansa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,28.8,12.6,39.1,27,28,NEX-GDDP-CMIP6
+Punjab,Moga,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,15.1,-2.9,24,25,31,NEX-GDDP-CMIP6
+Punjab,Moga,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,30.2,11.5,40.3,30,31,NEX-GDDP-CMIP6
+Punjab,Moga,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,18.7,3.3,27.5,29,32,NEX-GDDP-CMIP6
+Punjab,Moga,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,38.1,23.2,50.2,31,32,NEX-GDDP-CMIP6
+Punjab,Moga,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,14.2,2.4,22.8,26,28,NEX-GDDP-CMIP6
+Punjab,Moga,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,27.8,12,36.6,26,28,NEX-GDDP-CMIP6
+Punjab,Muktsar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,14.5,3.5,23.8,29,31,NEX-GDDP-CMIP6
+Punjab,Muktsar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,27.9,13.1,36.9,30,31,NEX-GDDP-CMIP6
+Punjab,Muktsar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,15.6,3.3,25.9,31,32,NEX-GDDP-CMIP6
+Punjab,Muktsar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,34.4,22.6,45.1,31,32,NEX-GDDP-CMIP6
+Punjab,Muktsar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,14.4,3.5,21.3,27,28,NEX-GDDP-CMIP6
+Punjab,Muktsar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,24.9,11.7,34.2,27,28,NEX-GDDP-CMIP6
+Punjab,Pathankot,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,15.4,5.5,29.8,30,31,NEX-GDDP-CMIP6
+Punjab,Pathankot,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,33.6,17.2,54.3,30,31,NEX-GDDP-CMIP6
+Punjab,Pathankot,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,19.5,6.7,34,32,32,NEX-GDDP-CMIP6
+Punjab,Pathankot,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,50.7,32.6,70.5,32,32,NEX-GDDP-CMIP6
+Punjab,Pathankot,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,14.3,5.3,28.5,28,28,NEX-GDDP-CMIP6
+Punjab,Pathankot,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,32.5,20.8,47.6,28,28,NEX-GDDP-CMIP6
+Punjab,Patiala,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,16.1,-2.5,31.3,25,31,NEX-GDDP-CMIP6
+Punjab,Patiala,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,41.6,17.9,52.2,29,31,NEX-GDDP-CMIP6
+Punjab,Patiala,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,22.8,2.9,35.3,29,32,NEX-GDDP-CMIP6
+Punjab,Patiala,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,49.7,30.4,63.6,31,32,NEX-GDDP-CMIP6
+Punjab,Patiala,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,17,1,30.3,25,28,NEX-GDDP-CMIP6
+Punjab,Patiala,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,35.3,14.6,48.4,27,28,NEX-GDDP-CMIP6
+Punjab,Rupnagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,15.5,5.2,35.3,30,31,NEX-GDDP-CMIP6
+Punjab,Rupnagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,37.3,17.5,60.8,30,31,NEX-GDDP-CMIP6
+Punjab,Rupnagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,19.7,7.6,33.3,31,32,NEX-GDDP-CMIP6
+Punjab,Rupnagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,49.7,34.5,77.9,32,32,NEX-GDDP-CMIP6
+Punjab,Rupnagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,16,6.2,30.9,27,28,NEX-GDDP-CMIP6
+Punjab,Rupnagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,34.9,17.5,52.2,28,28,NEX-GDDP-CMIP6
+Punjab,Sahibzada Ajit Singh Nagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,18.2,5.3,40.6,30,31,NEX-GDDP-CMIP6
+Punjab,Sahibzada Ajit Singh Nagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,42.7,20.3,63.7,30,31,NEX-GDDP-CMIP6
+Punjab,Sahibzada Ajit Singh Nagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,24,5.8,39.9,31,32,NEX-GDDP-CMIP6
+Punjab,Sahibzada Ajit Singh Nagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,57.3,39.1,77.1,32,32,NEX-GDDP-CMIP6
+Punjab,Sahibzada Ajit Singh Nagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,16.9,4.6,35.6,27,28,NEX-GDDP-CMIP6
+Punjab,Sahibzada Ajit Singh Nagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,42.3,18.3,57.8,28,28,NEX-GDDP-CMIP6
+Punjab,Sangrur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,14.9,-4.6,25.6,25,31,NEX-GDDP-CMIP6
+Punjab,Sangrur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,34.1,15.7,44.7,29,31,NEX-GDDP-CMIP6
+Punjab,Sangrur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,19.2,0.9,28.2,29,32,NEX-GDDP-CMIP6
+Punjab,Sangrur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,42.4,25.2,54,31,32,NEX-GDDP-CMIP6
+Punjab,Sangrur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,15.2,1.1,23.4,25,28,NEX-GDDP-CMIP6
+Punjab,Sangrur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,29.6,13.3,39.7,27,28,NEX-GDDP-CMIP6
+Punjab,Shahid Bhagat Singh Nagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,18.9,3.9,40,28,31,NEX-GDDP-CMIP6
+Punjab,Shahid Bhagat Singh Nagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,40.3,16.3,63,30,31,NEX-GDDP-CMIP6
+Punjab,Shahid Bhagat Singh Nagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,22.3,4.6,37.8,31,32,NEX-GDDP-CMIP6
+Punjab,Shahid Bhagat Singh Nagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,51.7,35.9,74.1,32,32,NEX-GDDP-CMIP6
+Punjab,Shahid Bhagat Singh Nagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,18.3,4.9,36.1,26,28,NEX-GDDP-CMIP6
+Punjab,Shahid Bhagat Singh Nagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,37.7,17.3,54.4,28,28,NEX-GDDP-CMIP6
+Punjab,Tarn Taran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,16.6,-2.4,34.2,27,31,NEX-GDDP-CMIP6
+Punjab,Tarn Taran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,35.7,10.8,47.6,31,31,NEX-GDDP-CMIP6
+Punjab,Tarn Taran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,22.6,5.8,36.5,30,32,NEX-GDDP-CMIP6
+Punjab,Tarn Taran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,50.1,27,59.4,31,32,NEX-GDDP-CMIP6
+Punjab,Tarn Taran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,17.8,2.8,28.1,26,28,NEX-GDDP-CMIP6
+Punjab,Tarn Taran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,35.9,16,45.3,27,28,NEX-GDDP-CMIP6
+Punjab,Amritsar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.8,0.1,7.6,30,31,NEX-GDDP-CMIP6
+Punjab,Amritsar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,6.3,1.2,19.4,31,31,NEX-GDDP-CMIP6
+Punjab,Amritsar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.1,0.3,12.4,31,32,NEX-GDDP-CMIP6
+Punjab,Amritsar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,9.4,3.8,30.4,32,32,NEX-GDDP-CMIP6
+Punjab,Amritsar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.9,0.4,5.4,28,28,NEX-GDDP-CMIP6
+Punjab,Amritsar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,4.3,2.4,12.9,28,28,NEX-GDDP-CMIP6
+Punjab,Barnala,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,8.1,3,17.3,31,31,NEX-GDDP-CMIP6
+Punjab,Barnala,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,16.3,9.9,40.7,31,31,NEX-GDDP-CMIP6
+Punjab,Barnala,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,9.5,2.7,20.6,32,32,NEX-GDDP-CMIP6
+Punjab,Barnala,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,25,16.1,56,32,32,NEX-GDDP-CMIP6
+Punjab,Barnala,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.3,2.9,15.9,28,28,NEX-GDDP-CMIP6
+Punjab,Barnala,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,16.4,9.6,29.1,28,28,NEX-GDDP-CMIP6
+Punjab,Bathinda,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,8.7,4.4,20.9,31,31,NEX-GDDP-CMIP6
+Punjab,Bathinda,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,19.9,12.3,45.4,31,31,NEX-GDDP-CMIP6
+Punjab,Bathinda,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,10.2,3.7,22.9,32,32,NEX-GDDP-CMIP6
+Punjab,Bathinda,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,29,18,61.5,32,32,NEX-GDDP-CMIP6
+Punjab,Bathinda,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,8.1,3.3,20.1,28,28,NEX-GDDP-CMIP6
+Punjab,Bathinda,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,20.1,11.2,34.4,28,28,NEX-GDDP-CMIP6
+Punjab,Faridkot,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,8.9,4.1,21.9,31,31,NEX-GDDP-CMIP6
+Punjab,Faridkot,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,18.2,11.9,46.9,31,31,NEX-GDDP-CMIP6
+Punjab,Faridkot,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,10.4,3.9,23.2,32,32,NEX-GDDP-CMIP6
+Punjab,Faridkot,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,30.1,18.6,62.9,32,32,NEX-GDDP-CMIP6
+Punjab,Faridkot,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,7.3,3.6,20.2,28,28,NEX-GDDP-CMIP6
+Punjab,Faridkot,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,18.8,11.1,35,28,28,NEX-GDDP-CMIP6
+Punjab,Fatehgarh Sahib,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.4,0.2,14.1,29,31,NEX-GDDP-CMIP6
+Punjab,Fatehgarh Sahib,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,8.7,2.8,26.7,31,31,NEX-GDDP-CMIP6
+Punjab,Fatehgarh Sahib,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.6,0.5,18.2,32,32,NEX-GDDP-CMIP6
+Punjab,Fatehgarh Sahib,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,14.1,6.7,38.7,32,32,NEX-GDDP-CMIP6
+Punjab,Fatehgarh Sahib,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.6,0.9,7.3,28,28,NEX-GDDP-CMIP6
+Punjab,Fatehgarh Sahib,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,6.9,4.4,16.3,28,28,NEX-GDDP-CMIP6
+Punjab,Fazilka,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,10.5,7,26.2,31,31,NEX-GDDP-CMIP6
+Punjab,Fazilka,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,23.9,15.4,52.3,31,31,NEX-GDDP-CMIP6
+Punjab,Fazilka,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,13.3,5.4,31.5,32,32,NEX-GDDP-CMIP6
+Punjab,Fazilka,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,36.6,22.5,65.7,32,32,NEX-GDDP-CMIP6
+Punjab,Fazilka,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,11,3.9,25.2,28,28,NEX-GDDP-CMIP6
+Punjab,Fazilka,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,23.8,13.4,40.3,28,28,NEX-GDDP-CMIP6
+Punjab,Firozpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,6.4,2,17.4,31,31,NEX-GDDP-CMIP6
+Punjab,Firozpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,14.1,8.9,44.6,31,31,NEX-GDDP-CMIP6
+Punjab,Firozpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,8.3,2.5,22.2,32,32,NEX-GDDP-CMIP6
+Punjab,Firozpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,23.2,15,57.2,32,32,NEX-GDDP-CMIP6
+Punjab,Firozpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.5,2.6,15.5,28,28,NEX-GDDP-CMIP6
+Punjab,Firozpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,14.4,9.1,29.1,28,28,NEX-GDDP-CMIP6
+Punjab,Gurdaspur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0,5.3,28,31,NEX-GDDP-CMIP6
+Punjab,Gurdaspur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.4,0.2,11.6,31,31,NEX-GDDP-CMIP6
+Punjab,Gurdaspur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1,0.1,8.6,30,32,NEX-GDDP-CMIP6
+Punjab,Gurdaspur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,5.6,2.1,19,32,32,NEX-GDDP-CMIP6
+Punjab,Gurdaspur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.8,0.2,3.3,28,28,NEX-GDDP-CMIP6
+Punjab,Gurdaspur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.3,0.7,9,28,28,NEX-GDDP-CMIP6
+Punjab,Hoshiarpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.3,0,4.7,29,31,NEX-GDDP-CMIP6
+Punjab,Hoshiarpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,2.2,0.2,9.4,31,31,NEX-GDDP-CMIP6
+Punjab,Hoshiarpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0,6.8,29,32,NEX-GDDP-CMIP6
+Punjab,Hoshiarpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,4,1.5,15.5,32,32,NEX-GDDP-CMIP6
+Punjab,Hoshiarpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0.1,2.4,28,28,NEX-GDDP-CMIP6
+Punjab,Hoshiarpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.7,0.4,6.5,28,28,NEX-GDDP-CMIP6
+Punjab,Jalandhar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.1,0,11.2,30,31,NEX-GDDP-CMIP6
+Punjab,Jalandhar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,8.2,2.5,28,31,31,NEX-GDDP-CMIP6
+Punjab,Jalandhar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.3,0.5,17.1,32,32,NEX-GDDP-CMIP6
+Punjab,Jalandhar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,11.4,5.6,39.9,32,32,NEX-GDDP-CMIP6
+Punjab,Jalandhar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.4,0.7,7,28,28,NEX-GDDP-CMIP6
+Punjab,Jalandhar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,6,3.4,15.7,28,28,NEX-GDDP-CMIP6
+Punjab,Kapurthala,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.3,0.1,9.4,30,31,NEX-GDDP-CMIP6
+Punjab,Kapurthala,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,7.2,1.7,25.8,31,31,NEX-GDDP-CMIP6
+Punjab,Kapurthala,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.2,0.4,15.1,32,32,NEX-GDDP-CMIP6
+Punjab,Kapurthala,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,10.4,4.7,37.1,32,32,NEX-GDDP-CMIP6
+Punjab,Kapurthala,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.1,0.6,6.3,28,28,NEX-GDDP-CMIP6
+Punjab,Kapurthala,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,5.1,2.8,14.5,28,28,NEX-GDDP-CMIP6
+Punjab,Ludhiana,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5,0.5,17.3,31,31,NEX-GDDP-CMIP6
+Punjab,Ludhiana,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,11.5,5,34.8,31,31,NEX-GDDP-CMIP6
+Punjab,Ludhiana,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5,1.2,20.8,32,32,NEX-GDDP-CMIP6
+Punjab,Ludhiana,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,18.3,10.4,46.4,32,32,NEX-GDDP-CMIP6
+Punjab,Ludhiana,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4,1.7,10.1,28,28,NEX-GDDP-CMIP6
+Punjab,Ludhiana,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,10.4,6,22,28,28,NEX-GDDP-CMIP6
+Punjab,Mansa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,8.7,3.3,18.5,31,31,NEX-GDDP-CMIP6
+Punjab,Mansa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,18.3,10.7,40,31,31,NEX-GDDP-CMIP6
+Punjab,Mansa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,9.7,2.7,20.5,32,32,NEX-GDDP-CMIP6
+Punjab,Mansa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,26.2,16.8,53.7,32,32,NEX-GDDP-CMIP6
+Punjab,Mansa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,7,2.9,17.8,28,28,NEX-GDDP-CMIP6
+Punjab,Mansa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,18.7,10.2,30.2,28,28,NEX-GDDP-CMIP6
+Punjab,Moga,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5.7,1.9,17.5,31,31,NEX-GDDP-CMIP6
+Punjab,Moga,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13.5,8.4,40.9,31,31,NEX-GDDP-CMIP6
+Punjab,Moga,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,7.8,2.3,22,32,32,NEX-GDDP-CMIP6
+Punjab,Moga,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,22,15,54.3,32,32,NEX-GDDP-CMIP6
+Punjab,Moga,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.4,2.5,14.7,28,28,NEX-GDDP-CMIP6
+Punjab,Moga,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,13.7,8.7,28.1,28,28,NEX-GDDP-CMIP6
+Punjab,Muktsar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,9.9,5.5,24.8,31,31,NEX-GDDP-CMIP6
+Punjab,Muktsar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,22.6,14.2,51,31,31,NEX-GDDP-CMIP6
+Punjab,Muktsar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,12.6,4.5,26.9,32,32,NEX-GDDP-CMIP6
+Punjab,Muktsar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,34,21.8,66.6,32,32,NEX-GDDP-CMIP6
+Punjab,Muktsar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,9.7,3.9,23.1,28,28,NEX-GDDP-CMIP6
+Punjab,Muktsar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,22.6,12.4,38.2,28,28,NEX-GDDP-CMIP6
+Punjab,Pathankot,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.2,0,2.2,27,31,NEX-GDDP-CMIP6
+Punjab,Pathankot,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.1,5.2,29,31,NEX-GDDP-CMIP6
+Punjab,Pathankot,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.3,0,2.9,29,32,NEX-GDDP-CMIP6
+Punjab,Pathankot,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.4,0.6,8.9,32,32,NEX-GDDP-CMIP6
+Punjab,Pathankot,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.2,0,1.5,27,28,NEX-GDDP-CMIP6
+Punjab,Pathankot,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.2,3.8,28,28,NEX-GDDP-CMIP6
+Punjab,Patiala,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.4,0.8,16.1,30,31,NEX-GDDP-CMIP6
+Punjab,Patiala,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,9.2,4.4,31.8,31,31,NEX-GDDP-CMIP6
+Punjab,Patiala,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3.9,1,19.7,32,32,NEX-GDDP-CMIP6
+Punjab,Patiala,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,17,8.6,43.6,32,32,NEX-GDDP-CMIP6
+Punjab,Patiala,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.6,1.2,9.4,28,28,NEX-GDDP-CMIP6
+Punjab,Patiala,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,9.4,6.2,20.2,28,28,NEX-GDDP-CMIP6
+Punjab,Rupnagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0,4.6,29,31,NEX-GDDP-CMIP6
+Punjab,Rupnagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.8,0.5,9.9,31,31,NEX-GDDP-CMIP6
+Punjab,Rupnagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.1,6.6,30,32,NEX-GDDP-CMIP6
+Punjab,Rupnagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,4.6,1.8,16.4,32,32,NEX-GDDP-CMIP6
+Punjab,Rupnagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0.1,2.7,28,28,NEX-GDDP-CMIP6
+Punjab,Rupnagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.2,0.8,6.5,28,28,NEX-GDDP-CMIP6
+Punjab,Sahibzada Ajit Singh Nagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.1,0.1,5.8,29,31,NEX-GDDP-CMIP6
+Punjab,Sahibzada Ajit Singh Nagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,5.9,1.1,14.7,31,31,NEX-GDDP-CMIP6
+Punjab,Sahibzada Ajit Singh Nagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.1,0.2,8,31,32,NEX-GDDP-CMIP6
+Punjab,Sahibzada Ajit Singh Nagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,7.5,2.9,23.7,32,32,NEX-GDDP-CMIP6
+Punjab,Sahibzada Ajit Singh Nagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1,0.3,4,28,28,NEX-GDDP-CMIP6
+Punjab,Sahibzada Ajit Singh Nagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,3.4,1.4,9.2,28,28,NEX-GDDP-CMIP6
+Punjab,Sangrur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,6.6,2.1,15,31,31,NEX-GDDP-CMIP6
+Punjab,Sangrur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,14.3,7.6,35.9,31,31,NEX-GDDP-CMIP6
+Punjab,Sangrur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,8,1.8,21.1,32,32,NEX-GDDP-CMIP6
+Punjab,Sangrur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,23.4,13.8,50.9,32,32,NEX-GDDP-CMIP6
+Punjab,Sangrur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.2,2.3,13.9,28,28,NEX-GDDP-CMIP6
+Punjab,Sangrur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,14.3,7.8,26.6,28,28,NEX-GDDP-CMIP6
+Punjab,Shahid Bhagat Singh Nagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.9,0,8.2,28,31,NEX-GDDP-CMIP6
+Punjab,Shahid Bhagat Singh Nagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,5.6,0.9,16.4,31,31,NEX-GDDP-CMIP6
+Punjab,Shahid Bhagat Singh Nagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.2,0.2,12.4,31,32,NEX-GDDP-CMIP6
+Punjab,Shahid Bhagat Singh Nagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,7,3.2,25.8,32,32,NEX-GDDP-CMIP6
+Punjab,Shahid Bhagat Singh Nagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.1,0.2,4.3,28,28,NEX-GDDP-CMIP6
+Punjab,Shahid Bhagat Singh Nagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,3.4,1.6,10.5,28,28,NEX-GDDP-CMIP6
+Punjab,Tarn Taran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4,0.5,12.9,31,31,NEX-GDDP-CMIP6
+Punjab,Tarn Taran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,9.5,3.6,33.8,31,31,NEX-GDDP-CMIP6
+Punjab,Tarn Taran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3.5,0.7,19.8,32,32,NEX-GDDP-CMIP6
+Punjab,Tarn Taran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,15,7,46.6,32,32,NEX-GDDP-CMIP6
+Punjab,Tarn Taran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.4,1,8.7,28,28,NEX-GDDP-CMIP6
+Punjab,Tarn Taran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,8.9,4.7,19.7,28,28,NEX-GDDP-CMIP6
 Punjab,Punjab (state),state,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,8.37,,,,,NOAA CPC Global Unified Temperature
 Punjab,Punjab (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,9.03,,,,,NOAA CPC Global Unified Temperature
 Punjab,Punjab (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,8.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
@@ -9,3 +405,135 @@ Punjab,Punjab (state),state,The hottest day of the year,observed average a year,
 Punjab,Punjab (state),state,The hottest day of the year,observed average a year,2016-2025,people,45.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Punjab,Punjab (state),state,The hottest day of the year,observed change across the record,1981-2025,area,0.22,,,,,NOAA CPC Global Unified Temperature
 Punjab,Punjab (state),state,The hottest day of the year,observed change across the record,1981-2025,people,0.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Punjab,Amritsar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.1,1.7,29,31,NEX-GDDP-CMIP6
+Punjab,Amritsar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.6,2.5,30,31,NEX-GDDP-CMIP6
+Punjab,Amritsar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0.3,1.8,31,32,NEX-GDDP-CMIP6
+Punjab,Amritsar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.2,1.2,3.3,32,32,NEX-GDDP-CMIP6
+Punjab,Amritsar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.3,1.3,28,28,NEX-GDDP-CMIP6
+Punjab,Amritsar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.8,2.5,28,28,NEX-GDDP-CMIP6
+Punjab,Barnala,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.2,1.4,31,31,NEX-GDDP-CMIP6
+Punjab,Barnala,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.6,2.4,31,31,NEX-GDDP-CMIP6
+Punjab,Barnala,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0.1,1.7,32,32,NEX-GDDP-CMIP6
+Punjab,Barnala,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,1.1,3.1,32,32,NEX-GDDP-CMIP6
+Punjab,Barnala,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.2,1.3,28,28,NEX-GDDP-CMIP6
+Punjab,Barnala,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.9,2.3,28,28,NEX-GDDP-CMIP6
+Punjab,Bathinda,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.3,1.4,31,31,NEX-GDDP-CMIP6
+Punjab,Bathinda,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.7,2.4,31,31,NEX-GDDP-CMIP6
+Punjab,Bathinda,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0.2,1.7,32,32,NEX-GDDP-CMIP6
+Punjab,Bathinda,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2,1.1,3.1,32,32,NEX-GDDP-CMIP6
+Punjab,Bathinda,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.3,1.3,28,28,NEX-GDDP-CMIP6
+Punjab,Bathinda,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.8,2.3,28,28,NEX-GDDP-CMIP6
+Punjab,Faridkot,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.2,1.4,31,31,NEX-GDDP-CMIP6
+Punjab,Faridkot,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.7,2.4,31,31,NEX-GDDP-CMIP6
+Punjab,Faridkot,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0.2,1.7,31,32,NEX-GDDP-CMIP6
+Punjab,Faridkot,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2,1.2,3.1,32,32,NEX-GDDP-CMIP6
+Punjab,Faridkot,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.3,1.4,28,28,NEX-GDDP-CMIP6
+Punjab,Faridkot,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.9,2.4,28,28,NEX-GDDP-CMIP6
+Punjab,Fatehgarh Sahib,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.2,1.5,30,31,NEX-GDDP-CMIP6
+Punjab,Fatehgarh Sahib,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.6,2.3,31,31,NEX-GDDP-CMIP6
+Punjab,Fatehgarh Sahib,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.9,0,1.5,29,32,NEX-GDDP-CMIP6
+Punjab,Fatehgarh Sahib,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.1,1.1,2.9,32,32,NEX-GDDP-CMIP6
+Punjab,Fatehgarh Sahib,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.1,1.3,28,28,NEX-GDDP-CMIP6
+Punjab,Fatehgarh Sahib,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.8,2.3,28,28,NEX-GDDP-CMIP6
+Punjab,Fazilka,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.2,1.4,31,31,NEX-GDDP-CMIP6
+Punjab,Fazilka,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.8,2.5,31,31,NEX-GDDP-CMIP6
+Punjab,Fazilka,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0.2,1.7,31,32,NEX-GDDP-CMIP6
+Punjab,Fazilka,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.2,1.3,3.1,32,32,NEX-GDDP-CMIP6
+Punjab,Fazilka,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.3,1.3,28,28,NEX-GDDP-CMIP6
+Punjab,Fazilka,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.8,2.5,28,28,NEX-GDDP-CMIP6
+Punjab,Firozpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.1,1.5,31,31,NEX-GDDP-CMIP6
+Punjab,Firozpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.7,2.5,31,31,NEX-GDDP-CMIP6
+Punjab,Firozpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.2,1.7,30,32,NEX-GDDP-CMIP6
+Punjab,Firozpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.2,1.2,3.2,32,32,NEX-GDDP-CMIP6
+Punjab,Firozpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.3,1.3,28,28,NEX-GDDP-CMIP6
+Punjab,Firozpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.9,2.5,28,28,NEX-GDDP-CMIP6
+Punjab,Gurdaspur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.1,1.7,30,31,NEX-GDDP-CMIP6
+Punjab,Gurdaspur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.6,2.5,30,31,NEX-GDDP-CMIP6
+Punjab,Gurdaspur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.2,1.7,31,32,NEX-GDDP-CMIP6
+Punjab,Gurdaspur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.3,1.2,3.4,32,32,NEX-GDDP-CMIP6
+Punjab,Gurdaspur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.2,1.3,28,28,NEX-GDDP-CMIP6
+Punjab,Gurdaspur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.5,0.8,2.5,28,28,NEX-GDDP-CMIP6
+Punjab,Hoshiarpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.2,1.6,29,31,NEX-GDDP-CMIP6
+Punjab,Hoshiarpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.6,2.5,30,31,NEX-GDDP-CMIP6
+Punjab,Hoshiarpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.2,1.5,31,32,NEX-GDDP-CMIP6
+Punjab,Hoshiarpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.2,1.2,3,32,32,NEX-GDDP-CMIP6
+Punjab,Hoshiarpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.2,1.4,28,28,NEX-GDDP-CMIP6
+Punjab,Hoshiarpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.8,2.5,28,28,NEX-GDDP-CMIP6
+Punjab,Jalandhar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.1,1.5,30,31,NEX-GDDP-CMIP6
+Punjab,Jalandhar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.5,2.4,30,31,NEX-GDDP-CMIP6
+Punjab,Jalandhar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.2,1.7,31,32,NEX-GDDP-CMIP6
+Punjab,Jalandhar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.2,1.2,3.1,32,32,NEX-GDDP-CMIP6
+Punjab,Jalandhar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.3,1.3,28,28,NEX-GDDP-CMIP6
+Punjab,Jalandhar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.9,2.5,28,28,NEX-GDDP-CMIP6
+Punjab,Kapurthala,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.1,1.6,30,31,NEX-GDDP-CMIP6
+Punjab,Kapurthala,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.7,0.6,2.5,30,31,NEX-GDDP-CMIP6
+Punjab,Kapurthala,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.2,1.7,31,32,NEX-GDDP-CMIP6
+Punjab,Kapurthala,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.2,1.2,3.3,32,32,NEX-GDDP-CMIP6
+Punjab,Kapurthala,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.3,1.3,28,28,NEX-GDDP-CMIP6
+Punjab,Kapurthala,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.9,2.6,28,28,NEX-GDDP-CMIP6
+Punjab,Ludhiana,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.2,1.5,31,31,NEX-GDDP-CMIP6
+Punjab,Ludhiana,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.6,2.4,31,31,NEX-GDDP-CMIP6
+Punjab,Ludhiana,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.1,1.6,30,32,NEX-GDDP-CMIP6
+Punjab,Ludhiana,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.1,1.1,3,32,32,NEX-GDDP-CMIP6
+Punjab,Ludhiana,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.2,1.3,28,28,NEX-GDDP-CMIP6
+Punjab,Ludhiana,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.9,2.4,28,28,NEX-GDDP-CMIP6
+Punjab,Mansa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.3,1.4,31,31,NEX-GDDP-CMIP6
+Punjab,Mansa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.8,2.3,31,31,NEX-GDDP-CMIP6
+Punjab,Mansa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0.1,1.7,31,32,NEX-GDDP-CMIP6
+Punjab,Mansa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2,1.1,3,32,32,NEX-GDDP-CMIP6
+Punjab,Mansa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.2,1.3,28,28,NEX-GDDP-CMIP6
+Punjab,Mansa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.9,2.3,28,28,NEX-GDDP-CMIP6
+Punjab,Moga,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.2,1.4,31,31,NEX-GDDP-CMIP6
+Punjab,Moga,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.6,2.4,31,31,NEX-GDDP-CMIP6
+Punjab,Moga,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.1,1.7,31,32,NEX-GDDP-CMIP6
+Punjab,Moga,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2,1.2,3.1,32,32,NEX-GDDP-CMIP6
+Punjab,Moga,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.3,1.3,28,28,NEX-GDDP-CMIP6
+Punjab,Moga,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.9,2.4,28,28,NEX-GDDP-CMIP6
+Punjab,Muktsar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.3,1.4,31,31,NEX-GDDP-CMIP6
+Punjab,Muktsar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.7,2.5,31,31,NEX-GDDP-CMIP6
+Punjab,Muktsar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0.2,1.7,31,32,NEX-GDDP-CMIP6
+Punjab,Muktsar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.1,1.2,3.1,32,32,NEX-GDDP-CMIP6
+Punjab,Muktsar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.3,1.3,28,28,NEX-GDDP-CMIP6
+Punjab,Muktsar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.8,2.4,28,28,NEX-GDDP-CMIP6
+Punjab,Pathankot,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.1,1.7,27,31,NEX-GDDP-CMIP6
+Punjab,Pathankot,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.3,0.6,2.6,30,31,NEX-GDDP-CMIP6
+Punjab,Pathankot,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.2,1.6,31,32,NEX-GDDP-CMIP6
+Punjab,Pathankot,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.1,1.1,3.3,32,32,NEX-GDDP-CMIP6
+Punjab,Pathankot,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.1,1.4,28,28,NEX-GDDP-CMIP6
+Punjab,Pathankot,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.8,2.5,28,28,NEX-GDDP-CMIP6
+Punjab,Patiala,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.2,1.3,31,31,NEX-GDDP-CMIP6
+Punjab,Patiala,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.6,2.3,31,31,NEX-GDDP-CMIP6
+Punjab,Patiala,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.9,0,1.6,28,32,NEX-GDDP-CMIP6
+Punjab,Patiala,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,1.1,3,32,32,NEX-GDDP-CMIP6
+Punjab,Patiala,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.1,1.3,28,28,NEX-GDDP-CMIP6
+Punjab,Patiala,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.9,2.2,28,28,NEX-GDDP-CMIP6
+Punjab,Rupnagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0,1.6,27,31,NEX-GDDP-CMIP6
+Punjab,Rupnagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.8,0.6,2.3,31,31,NEX-GDDP-CMIP6
+Punjab,Rupnagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.9,0,1.4,28,32,NEX-GDDP-CMIP6
+Punjab,Rupnagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.1,1.2,2.9,32,32,NEX-GDDP-CMIP6
+Punjab,Rupnagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.1,1.3,27,28,NEX-GDDP-CMIP6
+Punjab,Rupnagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.7,2.4,28,28,NEX-GDDP-CMIP6
+Punjab,Sahibzada Ajit Singh Nagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.1,1.4,29,31,NEX-GDDP-CMIP6
+Punjab,Sahibzada Ajit Singh Nagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.6,2.4,31,31,NEX-GDDP-CMIP6
+Punjab,Sahibzada Ajit Singh Nagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.9,0,1.5,28,32,NEX-GDDP-CMIP6
+Punjab,Sahibzada Ajit Singh Nagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.1,1.1,2.8,32,32,NEX-GDDP-CMIP6
+Punjab,Sahibzada Ajit Singh Nagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.1,1.2,27,28,NEX-GDDP-CMIP6
+Punjab,Sahibzada Ajit Singh Nagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.7,2.3,28,28,NEX-GDDP-CMIP6
+Punjab,Sangrur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.2,1.3,31,31,NEX-GDDP-CMIP6
+Punjab,Sangrur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.7,2.3,31,31,NEX-GDDP-CMIP6
+Punjab,Sangrur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0,1.7,30,32,NEX-GDDP-CMIP6
+Punjab,Sangrur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,1,3,32,32,NEX-GDDP-CMIP6
+Punjab,Sangrur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.2,1.3,28,28,NEX-GDDP-CMIP6
+Punjab,Sangrur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.9,2.2,28,28,NEX-GDDP-CMIP6
+Punjab,Shahid Bhagat Singh Nagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.1,1.6,30,31,NEX-GDDP-CMIP6
+Punjab,Shahid Bhagat Singh Nagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.6,2.2,31,31,NEX-GDDP-CMIP6
+Punjab,Shahid Bhagat Singh Nagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0,1.4,30,32,NEX-GDDP-CMIP6
+Punjab,Shahid Bhagat Singh Nagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.2,1.2,2.9,32,32,NEX-GDDP-CMIP6
+Punjab,Shahid Bhagat Singh Nagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.2,1.2,28,28,NEX-GDDP-CMIP6
+Punjab,Shahid Bhagat Singh Nagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.8,2.4,28,28,NEX-GDDP-CMIP6
+Punjab,Tarn Taran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.1,1.5,30,31,NEX-GDDP-CMIP6
+Punjab,Tarn Taran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.6,2.5,31,31,NEX-GDDP-CMIP6
+Punjab,Tarn Taran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0.3,1.7,30,32,NEX-GDDP-CMIP6
+Punjab,Tarn Taran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.2,1.2,3.3,32,32,NEX-GDDP-CMIP6
+Punjab,Tarn Taran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.3,1.3,28,28,NEX-GDDP-CMIP6
+Punjab,Tarn Taran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.9,2.5,28,28,NEX-GDDP-CMIP6

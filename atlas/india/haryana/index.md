@@ -5,13 +5,13 @@ updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
-> Haryana, as a whole: days over 40 °C, warm nights and the hottest day, observed since 1981, each with its source and the check it passed.
+> Haryana, as a whole: days over 40 °C, warm nights and the hottest day, observed since 1981 and projected to 2060, each with its source and the check it passed.
 
 Understand · [India, district by district](https://beattheheat.asia/atlas/india/)
 
 # Haryana: how the hot season has changed
 
-Days over 40 °C observed: not shown here: the record and the observations disagree by more than the test allows.
+Days over 40 °C from March to May, averaged over the state: 24 days a year, 1991-2020; change across 1981-2025: +5 days, not a clear trend at the 5% level; projected change by 2041-2060 under SSP2-4.5: +11 days (+5 days to +19 days; 31 of 31 models agree on the direction).
 
 ## The map
 
@@ -33,7 +33,7 @@ Observed: The median district holds 0.65 of one grid cell (about 2706 km²), so 
 
 Held back here
 
-Days over 40 °C, March to May; Nights above 26 °C; Nights above 30 °C. Not shown here: the record and the observations disagree by more than the test allows.
+Nights above 26 °C; Nights above 30 °C. Not shown here: the record and the observations disagree by more than the test allows.
 
 [Download the districts as CSV](https://beattheheat.asia/atlas/india/haryana/districts.csv) · [Print this state on two pages](https://beattheheat.asia/print/atlas-india-haryana/)
 
@@ -43,35 +43,303 @@ In alphabetical order, one table per measure. Observed and projected figures com
 
 **Days over 40 °C, March to May**
 
-Days over 40 °C, March to May, days a year. Observed: NOAA CPC, 1981-2025, averaged over the area.State | 1991-2020, a year | Last ten years, a year | Change across the record |
-Haryana | Not shown: did not pass the check | | |
+Days over 40 °C, March to May, days a year. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Ambala (shown for the state as a whole) | 24 days a year | 24 days a year | +5 days (not clear) | **+10 days**
++4 to +18; 31 of 31 agree | **+9 days**
++6 to +15; 28 of 28 agree |
+Bhiwani (shown for the state as a whole) | 24 days a year | 24 days a year | +5 days (not clear) | **+12 days**
++6 to +19; 31 of 31 agree | **+10 days**
++7 to +17; 28 of 28 agree |
+Faridabad (shown for the state as a whole) | 24 days a year | 24 days a year | +5 days (not clear) | **+12 days**
++7 to +21; 31 of 31 agree | **+10 days**
++7 to +17; 28 of 28 agree |
+Fatehabad (shown for the state as a whole) | 24 days a year | 24 days a year | +5 days (not clear) | **+10 days**
++5 to +18; 31 of 31 agree | **+9 days**
++6 to +16; 28 of 28 agree |
+Gurgaon (shown for the state as a whole) | 24 days a year | 24 days a year | +5 days (not clear) | **+11 days**
++6 to +20; 31 of 31 agree | **+10 days**
++7 to +17; 28 of 28 agree |
+Hisar (shown for the state as a whole) | 24 days a year | 24 days a year | +5 days (not clear) | **+11 days**
++5 to +18; 31 of 31 agree | **+9 days**
++6 to +17; 28 of 28 agree |
+Jhajjar (shown for the state as a whole) | 24 days a year | 24 days a year | +5 days (not clear) | **+11 days**
++6 to +20; 31 of 31 agree | **+10 days**
++7 to +17; 28 of 28 agree |
+Jind (shown for the state as a whole) | 24 days a year | 24 days a year | +5 days (not clear) | **+10 days**
++5 to +19; 31 of 31 agree | **+9 days**
++6 to +16; 28 of 28 agree |
+Kaithal (shown for the state as a whole) | 24 days a year | 24 days a year | +5 days (not clear) | **+10 days**
++5 to +19; 31 of 31 agree | **+9 days**
++6 to +16; 28 of 28 agree |
+Karnal (shown for the state as a whole) | 24 days a year | 24 days a year | +5 days (not clear) | **+10 days**
++5 to +19; 31 of 31 agree | **+9 days**
++6 to +16; 28 of 28 agree |
+Kurukshetra (shown for the state as a whole) | 24 days a year | 24 days a year | +5 days (not clear) | **+10 days**
++5 to +19; 31 of 31 agree | **+9 days**
++6 to +16; 28 of 28 agree |
+Mahendragarh (shown for the state as a whole) | 24 days a year | 24 days a year | +5 days (not clear) | **+13 days**
++6 to +20; 31 of 31 agree | **+10 days**
++8 to +17; 28 of 28 agree |
+Mewat (shown for the state as a whole) | 24 days a year | 24 days a year | +5 days (not clear) | **+12 days**
++7 to +21; 31 of 31 agree | **+11 days**
++7 to +18; 28 of 28 agree |
+Palwal (shown for the state as a whole) | 24 days a year | 24 days a year | +5 days (not clear) | **+12 days**
++7 to +21; 31 of 31 agree | **+11 days**
++7 to +18; 28 of 28 agree |
+Panchkula (shown for the state as a whole) | 24 days a year | 24 days a year | +5 days (not clear) | **+6 days**
++2 to +11; 31 of 31 agree | **+6 days**
++2 to +10; 28 of 28 agree |
+Panipat (shown for the state as a whole) | 24 days a year | 24 days a year | +5 days (not clear) | **+10 days**
++5 to +19; 31 of 31 agree | **+9 days**
++7 to +16; 28 of 28 agree |
+Rewari (shown for the state as a whole) | 24 days a year | 24 days a year | +5 days (not clear) | **+13 days**
++6 to +20; 31 of 31 agree | **+10 days**
++7 to +18; 28 of 28 agree |
+Rohtak (shown for the state as a whole) | 24 days a year | 24 days a year | +5 days (not clear) | **+11 days**
++5 to +19; 31 of 31 agree | **+10 days**
++6 to +17; 28 of 28 agree |
+Sirsa (shown for the state as a whole) | 24 days a year | 24 days a year | +5 days (not clear) | **+10 days**
++5 to +17; 31 of 31 agree | **+9 days**
++6 to +15; 28 of 28 agree |
+Sonipat (shown for the state as a whole) | 24 days a year | 24 days a year | +5 days (not clear) | **+10 days**
++5 to +19; 31 of 31 agree | **+9 days**
++7 to +16; 28 of 28 agree |
+Yamunanagar (shown for the state as a whole) | 24 days a year | 24 days a year | +5 days (not clear) | **+10 days**
++4 to +17; 31 of 31 agree | **+9 days**
++5 to +15; 28 of 28 agree |
 
 **Nights above 26 °C**
 
-Nights above 26 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area.State | 1991-2020, a year | Last ten years, a year | Change across the record |
-Haryana | Not shown: did not pass the check | | |
+Nights above 26 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Ambala | Not shown: did not pass the check | | | **+46 nights**
++22 to +64; 30 of 31 agree | **+43 nights**
++17 to +60; 28 of 28 agree |
+Bhiwani | Not shown: did not pass the check | | | **+37 nights**
++16 to +54; 30 of 31 agree | **+35 nights**
++15 to +50; 27 of 28 agree |
+Faridabad | Not shown: did not pass the check | | | **+35 nights**
++19 to +52; 30 of 31 agree | **+32 nights**
++17 to +48; 27 of 28 agree |
+Fatehabad | Not shown: did not pass the check | | | **+33 nights**
++18 to +46; 30 of 31 agree | **+31 nights**
++13 to +42; 27 of 28 agree |
+Gurgaon | Not shown: did not pass the check | | | **+37 nights**
++19 to +55; 30 of 31 agree | **+33 nights**
++17 to +53; 27 of 28 agree |
+Hisar | Not shown: did not pass the check | | | **+36 nights**
++17 to +48; 30 of 31 agree | **+32 nights**
++13 to +46; 27 of 28 agree |
+Jhajjar | Not shown: did not pass the check | | | **+37 nights**
++16 to +53; 30 of 31 agree | **+33 nights**
++14 to +51; 27 of 28 agree |
+Jind | Not shown: did not pass the check | | | **+40 nights**
++18 to +53; 30 of 31 agree | **+33 nights**
++15 to +51; 27 of 28 agree |
+Kaithal | Not shown: did not pass the check | | | **+42 nights**
++18 to +55; 29 of 31 agree | **+35 nights**
++14 to +52; 27 of 28 agree |
+Karnal | Not shown: did not pass the check | | | **+42 nights**
++20 to +60; 30 of 31 agree | **+39 nights**
++16 to +57; 27 of 28 agree |
+Kurukshetra | Not shown: did not pass the check | | | **+43 nights**
++19 to +60; 30 of 31 agree | **+41 nights**
++15 to +58; 28 of 28 agree |
+Mahendragarh | Not shown: did not pass the check | | | **+37 nights**
++18 to +55; 31 of 31 agree | **+34 nights**
++17 to +50; 27 of 28 agree |
+Mewat | Not shown: did not pass the check | | | **+37 nights**
++21 to +53; 30 of 31 agree | **+35 nights**
++18 to +50; 27 of 28 agree |
+Palwal | Not shown: did not pass the check | | | **+35 nights**
++20 to +51; 30 of 31 agree | **+34 nights**
++17 to +48; 27 of 28 agree |
+Panchkula | Not shown: did not pass the check | | | **+33 nights**
++17 to +55; 30 of 31 agree | **+30 nights**
++16 to +44; 28 of 28 agree |
+Panipat | Not shown: did not pass the check | | | **+38 nights**
++18 to +57; 30 of 31 agree | **+34 nights**
++16 to +55; 27 of 28 agree |
+Rewari | Not shown: did not pass the check | | | **+40 nights**
++17 to +54; 31 of 31 agree | **+34 nights**
++17 to +52; 27 of 28 agree |
+Rohtak | Not shown: did not pass the check | | | **+39 nights**
++17 to +53; 30 of 31 agree | **+33 nights**
++13 to +52; 27 of 28 agree |
+Sirsa | Not shown: did not pass the check | | | **+32 nights**
++17 to +42; 30 of 31 agree | **+28 nights**
++14 to +37; 27 of 28 agree |
+Sonipat | Not shown: did not pass the check | | | **+36 nights**
++17 to +55; 30 of 31 agree | **+32 nights**
++14 to +53; 27 of 28 agree |
+Yamunanagar | Not shown: did not pass the check | | | **+47 nights**
++22 to +64; 31 of 31 agree | **+46 nights**
++19 to +62; 28 of 28 agree |
 
 **Nights above 30 °C**
 
-Nights above 30 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area.State | 1991-2020, a year | Last ten years, a year | Change across the record |
-Haryana | Not shown: did not pass the check | | |
+Nights above 30 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Ambala | Not shown: did not pass the check | | | **+5 nights**
++2 to +18; 31 of 31 agree | **+4 nights**
++2 to +11; 28 of 28 agree |
+Bhiwani | Not shown: did not pass the check | | | **+18 nights**
++9 to +35; 31 of 31 agree | **+19 nights**
++10 to +28; 28 of 28 agree |
+Faridabad | Not shown: did not pass the check | | | **+18 nights**
++8 to +32; 31 of 31 agree | **+16 nights**
++8 to +25; 28 of 28 agree |
+Fatehabad | Not shown: did not pass the check | | | **+18 nights**
++11 to +36; 31 of 31 agree | **+19 nights**
++10 to +29; 28 of 28 agree |
+Gurgaon | Not shown: did not pass the check | | | **+16 nights**
++8 to +33; 31 of 31 agree | **+16 nights**
++9 to +25; 28 of 28 agree |
+Hisar | Not shown: did not pass the check | | | **+19 nights**
++11 to +35; 31 of 31 agree | **+19 nights**
++10 to +28; 28 of 28 agree |
+Jhajjar | Not shown: did not pass the check | | | **+18 nights**
++8 to +36; 31 of 31 agree | **+16 nights**
++9 to +27; 28 of 28 agree |
+Jind | Not shown: did not pass the check | | | **+15 nights**
++8 to +33; 31 of 31 agree | **+13 nights**
++8 to +26; 28 of 28 agree |
+Kaithal | Not shown: did not pass the check | | | **+11 nights**
++6 to +31; 31 of 31 agree | **+10 nights**
++7 to +23; 28 of 28 agree |
+Karnal | Not shown: did not pass the check | | | **+8 nights**
++3 to +28; 31 of 31 agree | **+7 nights**
++5 to +18; 28 of 28 agree |
+Kurukshetra | Not shown: did not pass the check | | | **+6 nights**
++2 to +25; 31 of 31 agree | **+6 nights**
++4 to +16; 28 of 28 agree |
+Mahendragarh | Not shown: did not pass the check | | | **+18 nights**
++8 to +36; 31 of 31 agree | **+17 nights**
++10 to +29; 28 of 28 agree |
+Mewat | Not shown: did not pass the check | | | **+17 nights**
++8 to +34; 31 of 31 agree | **+16 nights**
++9 to +25; 28 of 28 agree |
+Palwal | Not shown: did not pass the check | | | **+17 nights**
++8 to +32; 31 of 31 agree | **+16 nights**
++8 to +25; 28 of 28 agree |
+Panchkula | Not shown: did not pass the check | | | **+3 nights**
++0 to +7; 29 of 31 agree | **+2 nights**
++1 to +4; 28 of 28 agree |
+Panipat | Not shown: did not pass the check | | | **+13 nights**
++5 to +33; 31 of 31 agree | **+11 nights**
++6 to +22; 28 of 28 agree |
+Rewari | Not shown: did not pass the check | | | **+17 nights**
++10 to +36; 31 of 31 agree | **+17 nights**
++9 to +27; 28 of 28 agree |
+Rohtak | Not shown: did not pass the check | | | **+17 nights**
++9 to +35; 31 of 31 agree | **+16 nights**
++9 to +27; 28 of 28 agree |
+Sirsa | Not shown: did not pass the check | | | **+21 nights**
++13 to +41; 31 of 31 agree | **+20 nights**
++11 to +33; 28 of 28 agree |
+Sonipat | Not shown: did not pass the check | | | **+15 nights**
++6 to +32; 31 of 31 agree | **+13 nights**
++8 to +24; 28 of 28 agree |
+Yamunanagar | Not shown: did not pass the check | | | **+3 nights**
++1 to +12; 30 of 31 agree | **+3 nights**
++1 to +8; 28 of 28 agree |
 
 **Longest run of days over 40 °C, March to May**
 
-Longest run of days over 40 °C, March to May, days in a row. Observed: NOAA CPC, 1981-2025, averaged over the area.State | 1991-2020, a year | Last ten years, a year | Change across the record |
-Haryana | 12 days in a row | 11 days in a row | +1 day (not clear) |
+Longest run of days over 40 °C, March to May, days in a row. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
+Ambala (shown for the state as a whole) | 12 days in a row | 11 days in a row | +1 day (not clear) |
+Bhiwani (shown for the state as a whole) | 12 days in a row | 11 days in a row | +1 day (not clear) |
+Faridabad (shown for the state as a whole) | 12 days in a row | 11 days in a row | +1 day (not clear) |
+Fatehabad (shown for the state as a whole) | 12 days in a row | 11 days in a row | +1 day (not clear) |
+Gurgaon (shown for the state as a whole) | 12 days in a row | 11 days in a row | +1 day (not clear) |
+Hisar (shown for the state as a whole) | 12 days in a row | 11 days in a row | +1 day (not clear) |
+Jhajjar (shown for the state as a whole) | 12 days in a row | 11 days in a row | +1 day (not clear) |
+Jind (shown for the state as a whole) | 12 days in a row | 11 days in a row | +1 day (not clear) |
+Kaithal (shown for the state as a whole) | 12 days in a row | 11 days in a row | +1 day (not clear) |
+Karnal (shown for the state as a whole) | 12 days in a row | 11 days in a row | +1 day (not clear) |
+Kurukshetra (shown for the state as a whole) | 12 days in a row | 11 days in a row | +1 day (not clear) |
+Mahendragarh (shown for the state as a whole) | 12 days in a row | 11 days in a row | +1 day (not clear) |
+Mewat (shown for the state as a whole) | 12 days in a row | 11 days in a row | +1 day (not clear) |
+Palwal (shown for the state as a whole) | 12 days in a row | 11 days in a row | +1 day (not clear) |
+Panchkula (shown for the state as a whole) | 12 days in a row | 11 days in a row | +1 day (not clear) |
+Panipat (shown for the state as a whole) | 12 days in a row | 11 days in a row | +1 day (not clear) |
+Rewari (shown for the state as a whole) | 12 days in a row | 11 days in a row | +1 day (not clear) |
+Rohtak (shown for the state as a whole) | 12 days in a row | 11 days in a row | +1 day (not clear) |
+Sirsa (shown for the state as a whole) | 12 days in a row | 11 days in a row | +1 day (not clear) |
+Sonipat (shown for the state as a whole) | 12 days in a row | 11 days in a row | +1 day (not clear) |
+Yamunanagar (shown for the state as a whole) | 12 days in a row | 11 days in a row | +1 day (not clear) |
 
 **The hottest day of the year**
 
-The hottest day of the year, °C. Observed: NOAA CPC, 1981-2025, averaged over the area.State | 1991-2020, a year | Last ten years, a year | Change across the record |
-Haryana | 45.3 °C | 45.4 °C | +0.1 °C (not clear) |
+The hottest day of the year, °C. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Ambala (shown for the state as a whole) | 45.3 °C | 45.4 °C | +0.1 °C (not clear) | **+1.6 °C**
++0.5 to +2.3; 31 of 31 agree | **+1.3 °C**
++0.6 to +2.3; 28 of 28 agree |
+Bhiwani (shown for the state as a whole) | 45.3 °C | 45.4 °C | +0.1 °C (not clear) | **+1.4 °C**
++0.9 to +2.3; 31 of 31 agree | **+1.4 °C**
++0.9 to +2.0; 28 of 28 agree |
+Faridabad (shown for the state as a whole) | 45.3 °C | 45.4 °C | +0.1 °C (not clear) | **+1.6 °C**
++0.7 to +2.2; 31 of 31 agree | **+1.3 °C**
++0.6 to +2.1; 28 of 28 agree |
+Fatehabad (shown for the state as a whole) | 45.3 °C | 45.4 °C | +0.1 °C (not clear) | **+1.5 °C**
++0.9 to +2.3; 31 of 31 agree | **+1.4 °C**
++0.9 to +2.2; 28 of 28 agree |
+Gurgaon (shown for the state as a whole) | 45.3 °C | 45.4 °C | +0.1 °C (not clear) | **+1.5 °C**
++0.8 to +2.3; 31 of 31 agree | **+1.3 °C**
++0.7 to +2.1; 28 of 28 agree |
+Hisar (shown for the state as a whole) | 45.3 °C | 45.4 °C | +0.1 °C (not clear) | **+1.5 °C**
++0.9 to +2.3; 31 of 31 agree | **+1.4 °C**
++0.8 to +2.1; 28 of 28 agree |
+Jhajjar (shown for the state as a whole) | 45.3 °C | 45.4 °C | +0.1 °C (not clear) | **+1.5 °C**
++0.8 to +2.3; 31 of 31 agree | **+1.3 °C**
++0.7 to +2.1; 28 of 28 agree |
+Jind (shown for the state as a whole) | 45.3 °C | 45.4 °C | +0.1 °C (not clear) | **+1.5 °C**
++0.8 to +2.3; 31 of 31 agree | **+1.3 °C**
++0.8 to +2.1; 28 of 28 agree |
+Kaithal (shown for the state as a whole) | 45.3 °C | 45.4 °C | +0.1 °C (not clear) | **+1.5 °C**
++0.8 to +2.3; 31 of 31 agree | **+1.3 °C**
++0.8 to +2.2; 28 of 28 agree |
+Karnal (shown for the state as a whole) | 45.3 °C | 45.4 °C | +0.1 °C (not clear) | **+1.6 °C**
++0.7 to +2.4; 31 of 31 agree | **+1.3 °C**
++0.7 to +2.2; 28 of 28 agree |
+Kurukshetra (shown for the state as a whole) | 45.3 °C | 45.4 °C | +0.1 °C (not clear) | **+1.5 °C**
++0.6 to +2.4; 31 of 31 agree | **+1.2 °C**
++0.7 to +2.2; 28 of 28 agree |
+Mahendragarh (shown for the state as a whole) | 45.3 °C | 45.4 °C | +0.1 °C (not clear) | **+1.6 °C**
++0.9 to +2.3; 31 of 31 agree | **+1.4 °C**
++0.9 to +2.2; 28 of 28 agree |
+Mewat (shown for the state as a whole) | 45.3 °C | 45.4 °C | +0.1 °C (not clear) | **+1.4 °C**
++0.9 to +2.3; 31 of 31 agree | **+1.3 °C**
++0.7 to +2.1; 28 of 28 agree |
+Palwal (shown for the state as a whole) | 45.3 °C | 45.4 °C | +0.1 °C (not clear) | **+1.5 °C**
++0.8 to +2.2; 31 of 31 agree | **+1.3 °C**
++0.7 to +2.1; 28 of 28 agree |
+Panchkula (shown for the state as a whole) | 45.3 °C | 45.4 °C | +0.1 °C (not clear) | **+1.7 °C**
++0.6 to +2.4; 31 of 31 agree | **+1.4 °C**
++0.6 to +2.3; 28 of 28 agree |
+Panipat (shown for the state as a whole) | 45.3 °C | 45.4 °C | +0.1 °C (not clear) | **+1.6 °C**
++0.7 to +2.3; 31 of 31 agree | **+1.3 °C**
++0.6 to +2.2; 28 of 28 agree |
+Rewari (shown for the state as a whole) | 45.3 °C | 45.4 °C | +0.1 °C (not clear) | **+1.5 °C**
++0.9 to +2.3; 31 of 31 agree | **+1.3 °C**
++0.8 to +2.1; 28 of 28 agree |
+Rohtak (shown for the state as a whole) | 45.3 °C | 45.4 °C | +0.1 °C (not clear) | **+1.5 °C**
++0.8 to +2.3; 31 of 31 agree | **+1.3 °C**
++0.7 to +2.1; 28 of 28 agree |
+Sirsa (shown for the state as a whole) | 45.3 °C | 45.4 °C | +0.1 °C (not clear) | **+1.6 °C**
++0.9 to +2.4; 31 of 31 agree | **+1.4 °C**
++0.9 to +2.3; 28 of 28 agree |
+Sonipat (shown for the state as a whole) | 45.3 °C | 45.4 °C | +0.1 °C (not clear) | **+1.6 °C**
++0.7 to +2.3; 31 of 31 agree | **+1.3 °C**
++0.6 to +2.2; 28 of 28 agree |
+Yamunanagar (shown for the state as a whole) | 45.3 °C | 45.4 °C | +0.1 °C (not clear) | **+1.6 °C**
++0.4 to +2.4; 31 of 31 agree | **+1.4 °C**
++0.5 to +2.4; 28 of 28 agree |
 
 ## The check against India's own record
 
 Each measure is set against India Meteorological Department's gridded record and the weather stations that pass the completeness rules. The test was fixed before any figure was seen.
 
 Measure | Result | Years compared | Bias | Correlation | Hot days caught | Stations used |
-Days over 40 °C, March to May | Held: hot days caught | 43 | 3.8 (needs within ±4.9) | 0.95 (needs at least 0.70) | 0.11 (needs at least 0.60) | 1 |
+Days over 40 °C, March to May | Passed | 43 | 3.8 (needs within ±4.9) | 0.95 (needs at least 0.70) | 0.91 (needs at least 0.60) | 1 |
 Nights above 26 °C | Held: bias, year-to-year correlation | 43 | 29.5 (needs within ±13.9) | 0.48 (needs at least 0.70) | not tested not tested for this indicator: the day-by-day comparison was kept for days over 40 °C only | 1 |
 Nights above 30 °C | Held: bias | 43 | 7.2 (needs within ±3.0) | 0.77 (needs at least 0.70) | not tested not tested for this indicator: the day-by-day comparison was kept for days over 40 °C only | 1 |
 Longest run of days over 40 °C, March to May | Passed | 43 | 0.9 (needs within ±3.0) | 0.93 (needs at least 0.70) | not tested not tested for this indicator: the day-by-day comparison was kept for days over 40 °C only | 1 |
@@ -175,11 +443,22 @@ From the [India heat action plan archive](https://beattheheat.asia/resources/hea
 - **The check.** Before any figure was seen, the test was fixed: for each state and measure, the yearly counts are set against India Meteorological Department's gridded record (1 degree) and every NOAA GSOD weather station in the state that passes the same completeness rules. A measure shows in a state only when its bias, its year-to-year correlation and, for days over 40 °C, the share of hot days caught, all pass. The scores are listed state by state below.
 - **The finest unit the data supports.** A figure is published for districts only where the median district holds at least one whole grid cell; otherwise the state's figure alone is shown, with the reason. The projections, on a finer grid, reach sub-districts in a few states for the same reason.
 - **Trends.** Theil-Sen slopes, tested with a modified Mann-Kendall test that allows for one year resembling the next (Hamed and Rao, 1998). A change is the slope across the whole record; it is called clear only at the 5% level.
+- **The projections.** NASA's NEX-GDDP-CMIP6, daily, downscaled and bias-corrected to 0.25 degree, every model with the scenarios used. Each model's change is measured from its own 1995-2014 average; the page shows the median model, the 10th to 90th percentile across models and how many agree on the direction (the IPCC AR6 Atlas's simple approach: at least 80% of at least five models). Warming levels use each model's own 20-year window from the IPCC Atlas's table.
+- **Levels from the models.** A projected level (not only a change) appears only where the indicator passed the observed check and the models' own 1995-2014 median sits close enough to the record for the same years.
 - **A rerun.** The pipeline is a set of scripts with fixed inputs; rerunning it from the cached raw files gives the same files, byte for byte.
 
 Inspiration and benchmark
 
 The Telangana Climate Atlas, by the Bharti Institute of Public Policy at the Indian School of Business, showed what a state's climate atlas can be, and is this atlas's benchmark: its own figures for Telangana are set beside the ones computed here, with every difference named. [Telangana Climate Atlas](https://telanganaclimateatlas.in/climate)
+
+### This atlas beside the Telangana Climate Atlas
+
+Measure and period | Telangana Climate Atlas | This atlas: median of the models (10th to 90th percentile) |
+Days above 40 °C, March to May, 1985-2014 | 26.7 a year | 27.6 a year (26.3 to 29.6) |
+Days above 40 °C, March to May, 2027-2047, SSP2-4.5 | 39.2 a year | 37.3 a year (31.6 to 46.1) |
+Nights above 30 °C, 1985-2014 | 0.2 a year | 4.3 a year (1.9 to 6.0) |
+
+Days above 40 °C agree within the tolerance this atlas uses. Warm nights differ in level for three reasons of method, not of climate. The Telangana atlas takes the median of its models at each grid point and year before averaging, which pulls a rare count towards none; this atlas counts each model's nights first and takes the median last. The Telangana atlas shows a state's median grid point; this atlas averages the whole state. This atlas counts warm nights over the whole year. The two answer slightly different questions: the typical place, and the state as a whole.
 
 ### Published studies the trends are read beside
 
@@ -189,9 +468,10 @@ The Telangana Climate Atlas, by the Bharti Institute of Public Policy at the Ind
 
 ## Limits
 
-- A grid cell covers about 55 km on a side for the observed record. It does not see a city's own heat, a street or a building; a district figure describes the district's area as the grid sees it.
+- A grid cell covers about 55 km on a side for the observed record and about 27 km for the projections. Neither sees a city's own heat, a street or a building; a district figure describes the district's area as the grid sees it.
 - The observed record is an analysis built from weather stations. Where stations are few, such as in the mountains and the northeast, it fills in between them, which is one reason the check exists.
 - Heat stress measures that include humidity, wind and sun (WBGT, UTCI) are not shown by district: the hourly data they need could not be read for every district without an account. They stay out until they can be computed and checked the same way.
+- Projections describe what climate models give for a scenario, not a forecast for any year. The spread between models is shown, never hidden behind a single number.
 - Nothing here is a warning, a safety threshold or advice. For today's heat, follow India Meteorological Department and the local authority.
 - Nothing is ranked. Tables are in alphabetical order, and the colours show a value, not a grade.
 - Colours use one scale for the whole country, so a colour means the same figure on every page of the atlas.

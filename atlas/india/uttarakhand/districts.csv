@@ -77,6 +77,162 @@ Uttarakhand,Uttarkashi,district,"Days over 40 °C, March to May",observed averag
 Uttarakhand,Uttarkashi,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Uttarakhand,Uttarkashi,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Uttarakhand,Uttarkashi,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Almora,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,16,31,NEX-GDDP-CMIP6
+Uttarakhand,Almora,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.1,24,31,NEX-GDDP-CMIP6
+Uttarakhand,Almora,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,17,32,NEX-GDDP-CMIP6
+Uttarakhand,Almora,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.1,0,0.2,30,32,NEX-GDDP-CMIP6
+Uttarakhand,Almora,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,19,28,NEX-GDDP-CMIP6
+Uttarakhand,Almora,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.1,23,28,NEX-GDDP-CMIP6
+Uttarakhand,Bageshwar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,5,31,NEX-GDDP-CMIP6
+Uttarakhand,Bageshwar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,11,31,NEX-GDDP-CMIP6
+Uttarakhand,Bageshwar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,6,32,NEX-GDDP-CMIP6
+Uttarakhand,Bageshwar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,15,32,NEX-GDDP-CMIP6
+Uttarakhand,Bageshwar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,6,28,NEX-GDDP-CMIP6
+Uttarakhand,Bageshwar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,11,28,NEX-GDDP-CMIP6
+Uttarakhand,Chamoli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,2,31,NEX-GDDP-CMIP6
+Uttarakhand,Chamoli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,5,31,NEX-GDDP-CMIP6
+Uttarakhand,Chamoli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Uttarakhand,Chamoli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,4,32,NEX-GDDP-CMIP6
+Uttarakhand,Chamoli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Uttarakhand,Chamoli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,4,28,NEX-GDDP-CMIP6
+Uttarakhand,Champawat,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,-0.1,0.8,26,31,NEX-GDDP-CMIP6
+Uttarakhand,Champawat,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.3,0.4,2.7,31,31,NEX-GDDP-CMIP6
+Uttarakhand,Champawat,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,0,0.9,28,32,NEX-GDDP-CMIP6
+Uttarakhand,Champawat,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.2,0.9,4.3,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Champawat,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,0.9,24,28,NEX-GDDP-CMIP6
+Uttarakhand,Champawat,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.4,2.3,27,28,NEX-GDDP-CMIP6
+Uttarakhand,Dehradun,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,-0.1,1,26,31,NEX-GDDP-CMIP6
+Uttarakhand,Dehradun,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.3,0.5,2.9,30,31,NEX-GDDP-CMIP6
+Uttarakhand,Dehradun,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,0.1,1.4,30,32,NEX-GDDP-CMIP6
+Uttarakhand,Dehradun,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.5,0.8,4.3,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Dehradun,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,1.1,26,28,NEX-GDDP-CMIP6
+Uttarakhand,Dehradun,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0.4,2.7,27,28,NEX-GDDP-CMIP6
+Uttarakhand,Garhwal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0,0.9,27,31,NEX-GDDP-CMIP6
+Uttarakhand,Garhwal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.4,2.6,30,31,NEX-GDDP-CMIP6
+Uttarakhand,Garhwal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0,1.2,29,32,NEX-GDDP-CMIP6
+Uttarakhand,Garhwal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.2,0.8,3.7,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Garhwal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,0.9,25,28,NEX-GDDP-CMIP6
+Uttarakhand,Garhwal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.4,2.5,27,28,NEX-GDDP-CMIP6
+Uttarakhand,Hardwar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.1,0.8,8.3,29,31,NEX-GDDP-CMIP6
+Uttarakhand,Hardwar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,9.2,4.1,16,31,31,NEX-GDDP-CMIP6
+Uttarakhand,Hardwar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3.9,0.4,7.9,30,32,NEX-GDDP-CMIP6
+Uttarakhand,Hardwar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,12.4,6.8,18.9,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Hardwar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.3,0.9,7.6,26,28,NEX-GDDP-CMIP6
+Uttarakhand,Hardwar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,8.1,4.9,14.3,27,28,NEX-GDDP-CMIP6
+Uttarakhand,Nainital,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.4,0.1,3.7,28,31,NEX-GDDP-CMIP6
+Uttarakhand,Nainital,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,4,1.3,7.3,31,31,NEX-GDDP-CMIP6
+Uttarakhand,Nainital,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.8,-0.1,3.3,28,32,NEX-GDDP-CMIP6
+Uttarakhand,Nainital,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,5.9,2.7,9.6,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Nainital,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.5,0.1,3,26,28,NEX-GDDP-CMIP6
+Uttarakhand,Nainital,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,3.8,2,6.5,27,28,NEX-GDDP-CMIP6
+Uttarakhand,Pithoragarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,11,31,NEX-GDDP-CMIP6
+Uttarakhand,Pithoragarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,19,31,NEX-GDDP-CMIP6
+Uttarakhand,Pithoragarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,9,32,NEX-GDDP-CMIP6
+Uttarakhand,Pithoragarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,18,32,NEX-GDDP-CMIP6
+Uttarakhand,Pithoragarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,12,28,NEX-GDDP-CMIP6
+Uttarakhand,Pithoragarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,17,28,NEX-GDDP-CMIP6
+Uttarakhand,Rudraprayag,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Uttarakhand,Rudraprayag,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,2,31,NEX-GDDP-CMIP6
+Uttarakhand,Rudraprayag,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Uttarakhand,Rudraprayag,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Uttarakhand,Rudraprayag,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Uttarakhand,Rudraprayag,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,3,28,NEX-GDDP-CMIP6
+Uttarakhand,Tehri Garhwal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,25,31,NEX-GDDP-CMIP6
+Uttarakhand,Tehri Garhwal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.1,28,31,NEX-GDDP-CMIP6
+Uttarakhand,Tehri Garhwal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,25,32,NEX-GDDP-CMIP6
+Uttarakhand,Tehri Garhwal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.1,0,0.2,31,32,NEX-GDDP-CMIP6
+Uttarakhand,Tehri Garhwal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,25,28,NEX-GDDP-CMIP6
+Uttarakhand,Tehri Garhwal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.1,24,28,NEX-GDDP-CMIP6
+Uttarakhand,Udham Singh Nagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.6,-0.1,11.7,27,31,NEX-GDDP-CMIP6
+Uttarakhand,Udham Singh Nagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,10.2,4.6,19.8,31,31,NEX-GDDP-CMIP6
+Uttarakhand,Udham Singh Nagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.1,-0.4,9.7,28,32,NEX-GDDP-CMIP6
+Uttarakhand,Udham Singh Nagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,14.3,9.4,23.5,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Udham Singh Nagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.5,0.7,9.3,26,28,NEX-GDDP-CMIP6
+Uttarakhand,Udham Singh Nagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,10.6,5.5,16.5,27,28,NEX-GDDP-CMIP6
+Uttarakhand,Uttarkashi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Uttarakhand,Uttarkashi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Uttarakhand,Uttarkashi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Uttarakhand,Uttarkashi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Uttarakhand,Uttarkashi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Uttarakhand,Uttarkashi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Uttarakhand,Almora,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,0,0.3,24,31,NEX-GDDP-CMIP6
+Uttarakhand,Almora,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.2,0,1.1,29,31,NEX-GDDP-CMIP6
+Uttarakhand,Almora,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,0,0.4,29,32,NEX-GDDP-CMIP6
+Uttarakhand,Almora,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.5,0,2.3,31,32,NEX-GDDP-CMIP6
+Uttarakhand,Almora,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.3,22,28,NEX-GDDP-CMIP6
+Uttarakhand,Almora,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.2,0,0.6,27,28,NEX-GDDP-CMIP6
+Uttarakhand,Bageshwar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,9,31,NEX-GDDP-CMIP6
+Uttarakhand,Bageshwar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.3,13,31,NEX-GDDP-CMIP6
+Uttarakhand,Bageshwar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,12,32,NEX-GDDP-CMIP6
+Uttarakhand,Bageshwar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.4,18,32,NEX-GDDP-CMIP6
+Uttarakhand,Bageshwar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,10,28,NEX-GDDP-CMIP6
+Uttarakhand,Bageshwar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.1,15,28,NEX-GDDP-CMIP6
+Uttarakhand,Chamoli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,4,31,NEX-GDDP-CMIP6
+Uttarakhand,Chamoli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,13,31,NEX-GDDP-CMIP6
+Uttarakhand,Chamoli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,11,32,NEX-GDDP-CMIP6
+Uttarakhand,Chamoli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.1,16,32,NEX-GDDP-CMIP6
+Uttarakhand,Chamoli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,6,28,NEX-GDDP-CMIP6
+Uttarakhand,Chamoli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,11,28,NEX-GDDP-CMIP6
+Uttarakhand,Champawat,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.4,0.6,5.8,31,31,NEX-GDDP-CMIP6
+Uttarakhand,Champawat,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,4.9,1.8,13.2,31,31,NEX-GDDP-CMIP6
+Uttarakhand,Champawat,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.4,0.5,5.9,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Champawat,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,8.6,4.4,21,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Champawat,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.7,0.6,4.5,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Champawat,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,4.9,2.3,7.7,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Dehradun,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.6,1.3,9.9,30,31,NEX-GDDP-CMIP6
+Uttarakhand,Dehradun,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,8.5,4,20.4,31,31,NEX-GDDP-CMIP6
+Uttarakhand,Dehradun,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.4,1.2,11.9,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Dehradun,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,14.2,8.5,29.8,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Dehradun,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3,1.5,8,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Dehradun,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,7.6,5.4,15.3,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Garhwal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.9,1,7.6,31,31,NEX-GDDP-CMIP6
+Uttarakhand,Garhwal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,6.4,2.7,15.8,31,31,NEX-GDDP-CMIP6
+Uttarakhand,Garhwal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3.4,0.9,9.4,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Garhwal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,10.4,6.8,24.2,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Garhwal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.5,1.1,5.9,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Garhwal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,6.8,3.7,11.3,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Hardwar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,16.9,7.3,38,31,31,NEX-GDDP-CMIP6
+Uttarakhand,Hardwar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,44.4,20.7,66.4,31,31,NEX-GDDP-CMIP6
+Uttarakhand,Hardwar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,21.1,6.7,35.7,31,32,NEX-GDDP-CMIP6
+Uttarakhand,Hardwar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,60.3,36.3,88.6,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Hardwar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,15.4,5.7,32.5,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Hardwar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,43.4,19.6,58.7,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Nainital,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,8.4,4,16,31,31,NEX-GDDP-CMIP6
+Uttarakhand,Nainital,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,20.2,8.3,34.1,31,31,NEX-GDDP-CMIP6
+Uttarakhand,Nainital,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,10.6,3.9,19.3,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Nainital,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,30.2,21.5,48.4,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Nainital,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,8.3,3.7,14,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Nainital,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,21,9.2,28.1,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Pithoragarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,11,31,NEX-GDDP-CMIP6
+Uttarakhand,Pithoragarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.1,20,31,NEX-GDDP-CMIP6
+Uttarakhand,Pithoragarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,13,32,NEX-GDDP-CMIP6
+Uttarakhand,Pithoragarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.3,21,32,NEX-GDDP-CMIP6
+Uttarakhand,Pithoragarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,11,28,NEX-GDDP-CMIP6
+Uttarakhand,Pithoragarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.1,17,28,NEX-GDDP-CMIP6
+Uttarakhand,Rudraprayag,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,5,31,NEX-GDDP-CMIP6
+Uttarakhand,Rudraprayag,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.1,12,31,NEX-GDDP-CMIP6
+Uttarakhand,Rudraprayag,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,10,32,NEX-GDDP-CMIP6
+Uttarakhand,Rudraprayag,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.2,13,32,NEX-GDDP-CMIP6
+Uttarakhand,Rudraprayag,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,6,28,NEX-GDDP-CMIP6
+Uttarakhand,Rudraprayag,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.1,10,28,NEX-GDDP-CMIP6
+Uttarakhand,Tehri Garhwal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,0,0.5,29,31,NEX-GDDP-CMIP6
+Uttarakhand,Tehri Garhwal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.3,0.1,1.3,31,31,NEX-GDDP-CMIP6
+Uttarakhand,Tehri Garhwal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,0,0.6,31,32,NEX-GDDP-CMIP6
+Uttarakhand,Tehri Garhwal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.6,0.2,2.8,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Tehri Garhwal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,0,0.4,27,28,NEX-GDDP-CMIP6
+Uttarakhand,Tehri Garhwal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.3,0.1,0.8,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Udham Singh Nagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,21.8,8.3,42.4,31,31,NEX-GDDP-CMIP6
+Uttarakhand,Udham Singh Nagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,51.7,22.7,69.9,31,31,NEX-GDDP-CMIP6
+Uttarakhand,Udham Singh Nagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,27.2,10.5,42.9,31,32,NEX-GDDP-CMIP6
+Uttarakhand,Udham Singh Nagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,68.3,45.3,88.8,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Udham Singh Nagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,22.4,8.6,41.7,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Udham Singh Nagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,49.8,21,66.5,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Uttarkashi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,4,31,NEX-GDDP-CMIP6
+Uttarakhand,Uttarkashi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.1,11,31,NEX-GDDP-CMIP6
+Uttarakhand,Uttarkashi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,9,32,NEX-GDDP-CMIP6
+Uttarakhand,Uttarkashi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.1,17,32,NEX-GDDP-CMIP6
+Uttarakhand,Uttarkashi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,4,28,NEX-GDDP-CMIP6
+Uttarakhand,Uttarkashi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,10,28,NEX-GDDP-CMIP6
 Uttarakhand,Almora,district,Nights above 30 °C,observed average a year,1991-2020,area,0.02,,,,,NOAA CPC Global Unified Temperature
 Uttarakhand,Almora,district,Nights above 30 °C,observed average a year,1991-2020,people,0.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Uttarakhand,Almora,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
@@ -155,6 +311,84 @@ Uttarakhand,Uttarkashi,district,Nights above 30 °C,observed average a year,2016
 Uttarakhand,Uttarkashi,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Uttarakhand,Uttarkashi,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Uttarakhand,Uttarkashi,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Almora,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Uttarakhand,Almora,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,4,31,NEX-GDDP-CMIP6
+Uttarakhand,Almora,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,2,32,NEX-GDDP-CMIP6
+Uttarakhand,Almora,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,12,32,NEX-GDDP-CMIP6
+Uttarakhand,Almora,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Uttarakhand,Almora,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,6,28,NEX-GDDP-CMIP6
+Uttarakhand,Bageshwar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Uttarakhand,Bageshwar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Uttarakhand,Bageshwar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Uttarakhand,Bageshwar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Uttarakhand,Bageshwar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Uttarakhand,Bageshwar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Uttarakhand,Chamoli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Uttarakhand,Chamoli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Uttarakhand,Chamoli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Uttarakhand,Chamoli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Uttarakhand,Chamoli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Uttarakhand,Chamoli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Uttarakhand,Champawat,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.2,29,31,NEX-GDDP-CMIP6
+Uttarakhand,Champawat,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.1,0,0.8,30,31,NEX-GDDP-CMIP6
+Uttarakhand,Champawat,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.3,29,32,NEX-GDDP-CMIP6
+Uttarakhand,Champawat,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.2,0,1.8,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Champawat,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.1,25,28,NEX-GDDP-CMIP6
+Uttarakhand,Champawat,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.1,0,0.3,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Dehradun,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.3,23,31,NEX-GDDP-CMIP6
+Uttarakhand,Dehradun,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.1,0,1,27,31,NEX-GDDP-CMIP6
+Uttarakhand,Dehradun,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.4,25,32,NEX-GDDP-CMIP6
+Uttarakhand,Dehradun,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.3,0,1.6,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Dehradun,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.2,22,28,NEX-GDDP-CMIP6
+Uttarakhand,Dehradun,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.1,0,0.4,27,28,NEX-GDDP-CMIP6
+Uttarakhand,Garhwal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.3,27,31,NEX-GDDP-CMIP6
+Uttarakhand,Garhwal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.1,0,0.8,28,31,NEX-GDDP-CMIP6
+Uttarakhand,Garhwal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.4,29,32,NEX-GDDP-CMIP6
+Uttarakhand,Garhwal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.4,0,2.1,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Garhwal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.2,26,28,NEX-GDDP-CMIP6
+Uttarakhand,Garhwal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.2,0,0.5,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Hardwar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,0,3.7,30,31,NEX-GDDP-CMIP6
+Uttarakhand,Hardwar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.3,0.2,8.6,29,31,NEX-GDDP-CMIP6
+Uttarakhand,Hardwar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0,5,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Hardwar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,3.5,0.7,15.7,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Hardwar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0.1,2.3,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Hardwar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.5,0.3,5.2,27,28,NEX-GDDP-CMIP6
+Uttarakhand,Nainital,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.2,0,1.4,28,31,NEX-GDDP-CMIP6
+Uttarakhand,Nainital,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.8,0,4,30,31,NEX-GDDP-CMIP6
+Uttarakhand,Nainital,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.3,0,2.1,30,32,NEX-GDDP-CMIP6
+Uttarakhand,Nainital,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,0.2,6.2,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Nainital,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.2,0,1.1,27,28,NEX-GDDP-CMIP6
+Uttarakhand,Nainital,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.7,0.1,2.1,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Pithoragarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Uttarakhand,Pithoragarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Uttarakhand,Pithoragarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Uttarakhand,Pithoragarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Uttarakhand,Pithoragarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Uttarakhand,Pithoragarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,2,28,NEX-GDDP-CMIP6
+Uttarakhand,Rudraprayag,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Uttarakhand,Rudraprayag,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Uttarakhand,Rudraprayag,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Uttarakhand,Rudraprayag,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Uttarakhand,Rudraprayag,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Uttarakhand,Rudraprayag,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Uttarakhand,Tehri Garhwal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,8,31,NEX-GDDP-CMIP6
+Uttarakhand,Tehri Garhwal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,16,31,NEX-GDDP-CMIP6
+Uttarakhand,Tehri Garhwal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,14,32,NEX-GDDP-CMIP6
+Uttarakhand,Tehri Garhwal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.1,23,32,NEX-GDDP-CMIP6
+Uttarakhand,Tehri Garhwal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,4,28,NEX-GDDP-CMIP6
+Uttarakhand,Tehri Garhwal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,13,28,NEX-GDDP-CMIP6
+Uttarakhand,Udham Singh Nagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.2,0,5.5,29,31,NEX-GDDP-CMIP6
+Uttarakhand,Udham Singh Nagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,5,0.5,15.5,31,31,NEX-GDDP-CMIP6
+Uttarakhand,Udham Singh Nagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.7,0.1,7.4,31,32,NEX-GDDP-CMIP6
+Uttarakhand,Udham Singh Nagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,7.9,1.3,22.1,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Udham Singh Nagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.1,0.2,4.4,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Udham Singh Nagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,3.4,0.8,9,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Uttarkashi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Uttarakhand,Uttarkashi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Uttarakhand,Uttarkashi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Uttarakhand,Uttarkashi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Uttarakhand,Uttarkashi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Uttarakhand,Uttarkashi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
 Uttarakhand,Almora,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.02,,,,,NOAA CPC Global Unified Temperature
 Uttarakhand,Almora,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Uttarakhand,Almora,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
@@ -233,3 +467,81 @@ Uttarakhand,Uttarkashi,district,"Longest run of days over 40 °C, March to May",
 Uttarakhand,Uttarkashi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Uttarakhand,Uttarkashi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Uttarakhand,Uttarkashi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Almora,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.1,1.2,29,31,NEX-GDDP-CMIP6
+Uttarakhand,Almora,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.5,2.3,31,31,NEX-GDDP-CMIP6
+Uttarakhand,Almora,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0.1,1.4,29,32,NEX-GDDP-CMIP6
+Uttarakhand,Almora,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.2,1.1,2.7,31,32,NEX-GDDP-CMIP6
+Uttarakhand,Almora,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,-0.1,1.4,24,28,NEX-GDDP-CMIP6
+Uttarakhand,Almora,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.5,2.2,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Bageshwar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.2,1.3,29,31,NEX-GDDP-CMIP6
+Uttarakhand,Bageshwar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.6,2.4,31,31,NEX-GDDP-CMIP6
+Uttarakhand,Bageshwar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0,1.2,29,32,NEX-GDDP-CMIP6
+Uttarakhand,Bageshwar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.2,1.3,3,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Bageshwar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0,1.3,25,28,NEX-GDDP-CMIP6
+Uttarakhand,Bageshwar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0.7,2.2,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Chamoli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0,1.7,28,31,NEX-GDDP-CMIP6
+Uttarakhand,Chamoli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.4,2.6,31,31,NEX-GDDP-CMIP6
+Uttarakhand,Chamoli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0.2,1.7,31,32,NEX-GDDP-CMIP6
+Uttarakhand,Chamoli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.1,1.3,3.5,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Chamoli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0.1,1.6,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Chamoli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.7,2.5,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Champawat,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,0,1,27,31,NEX-GDDP-CMIP6
+Uttarakhand,Champawat,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.6,2.3,30,31,NEX-GDDP-CMIP6
+Uttarakhand,Champawat,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.2,1.3,28,32,NEX-GDDP-CMIP6
+Uttarakhand,Champawat,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.1,1.1,2.7,31,32,NEX-GDDP-CMIP6
+Uttarakhand,Champawat,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,-0.2,1.2,24,28,NEX-GDDP-CMIP6
+Uttarakhand,Champawat,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.5,2.1,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Dehradun,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.1,1.2,29,31,NEX-GDDP-CMIP6
+Uttarakhand,Dehradun,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.4,2.3,31,31,NEX-GDDP-CMIP6
+Uttarakhand,Dehradun,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.1,1.5,28,32,NEX-GDDP-CMIP6
+Uttarakhand,Dehradun,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.2,1.2,3,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Dehradun,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0,1.6,27,28,NEX-GDDP-CMIP6
+Uttarakhand,Dehradun,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.8,2.5,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Garhwal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.1,1.2,28,31,NEX-GDDP-CMIP6
+Uttarakhand,Garhwal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.6,2.4,31,31,NEX-GDDP-CMIP6
+Uttarakhand,Garhwal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0,1.5,28,32,NEX-GDDP-CMIP6
+Uttarakhand,Garhwal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.2,1.1,2.9,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Garhwal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0,1.5,26,28,NEX-GDDP-CMIP6
+Uttarakhand,Garhwal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.5,0.7,2.3,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Hardwar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.2,1,30,31,NEX-GDDP-CMIP6
+Uttarakhand,Hardwar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.5,2.3,31,31,NEX-GDDP-CMIP6
+Uttarakhand,Hardwar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0,1.5,27,32,NEX-GDDP-CMIP6
+Uttarakhand,Hardwar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.1,1.1,3,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Hardwar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0.1,1.4,27,28,NEX-GDDP-CMIP6
+Uttarakhand,Hardwar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.6,2.4,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Nainital,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.1,1,30,31,NEX-GDDP-CMIP6
+Uttarakhand,Nainital,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.6,2.2,31,31,NEX-GDDP-CMIP6
+Uttarakhand,Nainital,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,-0.2,1.3,28,32,NEX-GDDP-CMIP6
+Uttarakhand,Nainital,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.1,1.2,2.7,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Nainital,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.7,-0.1,1.3,24,28,NEX-GDDP-CMIP6
+Uttarakhand,Nainital,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0.4,2.2,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Pithoragarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0.1,1.4,29,31,NEX-GDDP-CMIP6
+Uttarakhand,Pithoragarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.6,2.3,31,31,NEX-GDDP-CMIP6
+Uttarakhand,Pithoragarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.1,1.3,31,32,NEX-GDDP-CMIP6
+Uttarakhand,Pithoragarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.1,1.4,3.2,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Pithoragarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0,1.3,25,28,NEX-GDDP-CMIP6
+Uttarakhand,Pithoragarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.7,2.3,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Rudraprayag,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,-0.2,1.5,27,31,NEX-GDDP-CMIP6
+Uttarakhand,Rudraprayag,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.5,2.6,31,31,NEX-GDDP-CMIP6
+Uttarakhand,Rudraprayag,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0.1,1.7,29,32,NEX-GDDP-CMIP6
+Uttarakhand,Rudraprayag,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.1,1.1,3.3,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Rudraprayag,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,1.6,25,28,NEX-GDDP-CMIP6
+Uttarakhand,Rudraprayag,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.7,2.6,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Tehri Garhwal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0,1.3,26,31,NEX-GDDP-CMIP6
+Uttarakhand,Tehri Garhwal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.5,2.5,31,31,NEX-GDDP-CMIP6
+Uttarakhand,Tehri Garhwal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0,1.5,28,32,NEX-GDDP-CMIP6
+Uttarakhand,Tehri Garhwal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.1,0.9,3,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Tehri Garhwal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,1.5,25,28,NEX-GDDP-CMIP6
+Uttarakhand,Tehri Garhwal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.6,2.4,28,28,NEX-GDDP-CMIP6
+Uttarakhand,Udham Singh Nagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.1,1.1,29,31,NEX-GDDP-CMIP6
+Uttarakhand,Udham Singh Nagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.6,2.2,31,31,NEX-GDDP-CMIP6
+Uttarakhand,Udham Singh Nagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,-0.1,1.3,28,32,NEX-GDDP-CMIP6
+Uttarakhand,Udham Singh Nagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.2,1.2,2.7,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Udham Singh Nagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.7,0,1.3,24,28,NEX-GDDP-CMIP6
+Uttarakhand,Udham Singh Nagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0.4,2.1,27,28,NEX-GDDP-CMIP6
+Uttarakhand,Uttarkashi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.2,1.8,27,31,NEX-GDDP-CMIP6
+Uttarakhand,Uttarkashi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.7,2.7,31,31,NEX-GDDP-CMIP6
+Uttarakhand,Uttarkashi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0.2,1.7,29,32,NEX-GDDP-CMIP6
+Uttarakhand,Uttarkashi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2,1.1,3.4,32,32,NEX-GDDP-CMIP6
+Uttarakhand,Uttarkashi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,1.6,26,28,NEX-GDDP-CMIP6
+Uttarakhand,Uttarkashi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.6,2.5,27,28,NEX-GDDP-CMIP6

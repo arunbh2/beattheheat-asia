@@ -1,6 +1,30 @@
 state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+Chandigarh,Chandigarh (state),state,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.7,0.7,8.7,30,31,NEX-GDDP-CMIP6
+Chandigarh,Chandigarh (state),state,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,8.3,3.2,14.7,31,31,NEX-GDDP-CMIP6
+Chandigarh,Chandigarh (state),state,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3.8,1,7.5,29,32,NEX-GDDP-CMIP6
+Chandigarh,Chandigarh (state),state,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,12.1,6.6,18.3,32,32,NEX-GDDP-CMIP6
+Chandigarh,Chandigarh (state),state,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.1,0.6,7.3,27,28,NEX-GDDP-CMIP6
+Chandigarh,Chandigarh (state),state,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,7.7,3.9,13.5,28,28,NEX-GDDP-CMIP6
+Chandigarh,Chandigarh (state),state,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,17.4,6.6,38.6,30,31,NEX-GDDP-CMIP6
+Chandigarh,Chandigarh (state),state,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,41.5,21.4,62.5,30,31,NEX-GDDP-CMIP6
+Chandigarh,Chandigarh (state),state,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,23.3,6.6,38,31,32,NEX-GDDP-CMIP6
+Chandigarh,Chandigarh (state),state,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,56,38.8,76.5,32,32,NEX-GDDP-CMIP6
+Chandigarh,Chandigarh (state),state,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,16.9,4.7,33.5,28,28,NEX-GDDP-CMIP6
+Chandigarh,Chandigarh (state),state,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,39.5,19.4,55.5,28,28,NEX-GDDP-CMIP6
+Chandigarh,Chandigarh (state),state,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1,0.1,4.9,29,31,NEX-GDDP-CMIP6
+Chandigarh,Chandigarh (state),state,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,5.4,0.9,12.8,31,31,NEX-GDDP-CMIP6
+Chandigarh,Chandigarh (state),state,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1,0.2,6.6,31,32,NEX-GDDP-CMIP6
+Chandigarh,Chandigarh (state),state,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,7,2.7,21.2,32,32,NEX-GDDP-CMIP6
+Chandigarh,Chandigarh (state),state,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.9,0.2,3.7,28,28,NEX-GDDP-CMIP6
+Chandigarh,Chandigarh (state),state,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,3,1.2,8,28,28,NEX-GDDP-CMIP6
 Chandigarh,Chandigarh (state),state,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,4.97,,,,,NOAA CPC Global Unified Temperature
 Chandigarh,Chandigarh (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.8,,,,,NOAA CPC Global Unified Temperature
 Chandigarh,Chandigarh (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.8,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Chandigarh,Chandigarh (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.67,,,,,NOAA CPC Global Unified Temperature
 Chandigarh,Chandigarh (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chandigarh,Chandigarh (state),state,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.1,1.4,29,31,NEX-GDDP-CMIP6
+Chandigarh,Chandigarh (state),state,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.6,2.4,31,31,NEX-GDDP-CMIP6
+Chandigarh,Chandigarh (state),state,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.9,0,1.5,28,32,NEX-GDDP-CMIP6
+Chandigarh,Chandigarh (state),state,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.1,1.1,2.8,32,32,NEX-GDDP-CMIP6
+Chandigarh,Chandigarh (state),state,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0.1,1.3,27,28,NEX-GDDP-CMIP6
+Chandigarh,Chandigarh (state),state,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.7,2.3,28,28,NEX-GDDP-CMIP6

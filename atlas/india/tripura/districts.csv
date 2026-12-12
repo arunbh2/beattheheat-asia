@@ -4,13 +4,205 @@ Tripura,Tripura (state),state,"Days over 40 °C, March to May",observed average 
 Tripura,Tripura (state),state,"Days over 40 °C, March to May",observed average a year,2016-2025,people,0.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Tripura,Tripura (state),state,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Tripura,Tripura (state),state,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tripura,Dhalai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,-0.1,0.2,18,31,NEX-GDDP-CMIP6
+Tripura,Dhalai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.3,0,0.7,26,31,NEX-GDDP-CMIP6
+Tripura,Dhalai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,-0.1,0.3,18,32,NEX-GDDP-CMIP6
+Tripura,Dhalai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.4,0,1.4,30,32,NEX-GDDP-CMIP6
+Tripura,Dhalai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,-0.1,0.2,20,28,NEX-GDDP-CMIP6
+Tripura,Dhalai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.2,0,0.6,21,28,NEX-GDDP-CMIP6
+Tripura,Gomati,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,-0.2,0.2,19,31,NEX-GDDP-CMIP6
+Tripura,Gomati,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.3,0,0.6,27,31,NEX-GDDP-CMIP6
+Tripura,Gomati,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,-0.1,0.4,16,32,NEX-GDDP-CMIP6
+Tripura,Gomati,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.4,0,1.2,27,32,NEX-GDDP-CMIP6
+Tripura,Gomati,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,-0.1,0.2,19,28,NEX-GDDP-CMIP6
+Tripura,Gomati,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.2,0,0.6,22,28,NEX-GDDP-CMIP6
+Tripura,Khowai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,-0.1,0.3,15,31,NEX-GDDP-CMIP6
+Tripura,Khowai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.3,0,1,26,31,NEX-GDDP-CMIP6
+Tripura,Khowai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,-0.1,0.5,18,32,NEX-GDDP-CMIP6
+Tripura,Khowai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.5,0,1.6,28,32,NEX-GDDP-CMIP6
+Tripura,Khowai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,-0.1,0.2,21,28,NEX-GDDP-CMIP6
+Tripura,Khowai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.2,-0.1,0.7,22,28,NEX-GDDP-CMIP6
+Tripura,North Tripura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,-0.1,0.2,16,31,NEX-GDDP-CMIP6
+Tripura,North Tripura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.1,0,0.8,24,31,NEX-GDDP-CMIP6
+Tripura,North Tripura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,-0.1,0.2,17,32,NEX-GDDP-CMIP6
+Tripura,North Tripura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.3,0,1.2,29,32,NEX-GDDP-CMIP6
+Tripura,North Tripura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.1,17,28,NEX-GDDP-CMIP6
+Tripura,North Tripura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.1,0,0.5,21,28,NEX-GDDP-CMIP6
+Tripura,Sipahijula,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,-0.2,0.2,17,31,NEX-GDDP-CMIP6
+Tripura,Sipahijula,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.3,0,0.7,26,31,NEX-GDDP-CMIP6
+Tripura,Sipahijula,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,-0.1,0.4,18,32,NEX-GDDP-CMIP6
+Tripura,Sipahijula,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.4,0,1.2,28,32,NEX-GDDP-CMIP6
+Tripura,Sipahijula,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,-0.1,0.2,21,28,NEX-GDDP-CMIP6
+Tripura,Sipahijula,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.2,0,0.7,23,28,NEX-GDDP-CMIP6
+Tripura,South Tripura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,-0.1,0.3,18,31,NEX-GDDP-CMIP6
+Tripura,South Tripura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.3,0,0.7,26,31,NEX-GDDP-CMIP6
+Tripura,South Tripura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,-0.1,0.4,18,32,NEX-GDDP-CMIP6
+Tripura,South Tripura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.4,0,1.3,28,32,NEX-GDDP-CMIP6
+Tripura,South Tripura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,-0.1,0.2,18,28,NEX-GDDP-CMIP6
+Tripura,South Tripura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.2,-0.1,0.7,21,28,NEX-GDDP-CMIP6
+Tripura,Unokoti,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,-0.1,0.3,16,31,NEX-GDDP-CMIP6
+Tripura,Unokoti,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.2,0,1,25,31,NEX-GDDP-CMIP6
+Tripura,Unokoti,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,-0.1,0.3,19,32,NEX-GDDP-CMIP6
+Tripura,Unokoti,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.5,0,1.6,28,32,NEX-GDDP-CMIP6
+Tripura,Unokoti,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,-0.1,0.2,19,28,NEX-GDDP-CMIP6
+Tripura,Unokoti,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.1,-0.1,0.8,22,28,NEX-GDDP-CMIP6
+Tripura,West Tripura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,-0.2,0.3,17,31,NEX-GDDP-CMIP6
+Tripura,West Tripura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.3,0,0.9,27,31,NEX-GDDP-CMIP6
+Tripura,West Tripura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,-0.1,0.5,18,32,NEX-GDDP-CMIP6
+Tripura,West Tripura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.4,0,1.3,26,32,NEX-GDDP-CMIP6
+Tripura,West Tripura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,-0.1,0.2,23,28,NEX-GDDP-CMIP6
+Tripura,West Tripura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.2,0,0.7,23,28,NEX-GDDP-CMIP6
+Tripura,Dhalai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,9.4,3,36.5,31,31,NEX-GDDP-CMIP6
+Tripura,Dhalai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,41.8,17.5,106.6,31,31,NEX-GDDP-CMIP6
+Tripura,Dhalai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,16.1,4.8,45.7,32,32,NEX-GDDP-CMIP6
+Tripura,Dhalai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,72.6,34.2,138.2,32,32,NEX-GDDP-CMIP6
+Tripura,Dhalai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,13.7,3,32.1,28,28,NEX-GDDP-CMIP6
+Tripura,Dhalai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,46.6,19.5,70.7,28,28,NEX-GDDP-CMIP6
+Tripura,Gomati,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,28.2,7.8,65.5,31,31,NEX-GDDP-CMIP6
+Tripura,Gomati,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,74.1,19.9,126.1,31,31,NEX-GDDP-CMIP6
+Tripura,Gomati,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,32,9.3,74,31,32,NEX-GDDP-CMIP6
+Tripura,Gomati,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,108.1,49.6,153.9,32,32,NEX-GDDP-CMIP6
+Tripura,Gomati,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,32.2,7.9,57.4,28,28,NEX-GDDP-CMIP6
+Tripura,Gomati,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,76.3,26.5,97.9,28,28,NEX-GDDP-CMIP6
+Tripura,Khowai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,28.9,6.8,62.8,31,31,NEX-GDDP-CMIP6
+Tripura,Khowai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,72.9,23,115.9,31,31,NEX-GDDP-CMIP6
+Tripura,Khowai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,32.5,15.5,75.3,32,32,NEX-GDDP-CMIP6
+Tripura,Khowai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,97.2,56,146.1,32,32,NEX-GDDP-CMIP6
+Tripura,Khowai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,32.8,8.9,56.7,28,28,NEX-GDDP-CMIP6
+Tripura,Khowai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,75.3,31.1,93,28,28,NEX-GDDP-CMIP6
+Tripura,North Tripura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5.6,1.3,27.3,31,31,NEX-GDDP-CMIP6
+Tripura,North Tripura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,33.3,9.4,89.8,31,31,NEX-GDDP-CMIP6
+Tripura,North Tripura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,10.9,2.5,36,32,32,NEX-GDDP-CMIP6
+Tripura,North Tripura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,53,25.9,121.3,32,32,NEX-GDDP-CMIP6
+Tripura,North Tripura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,9.2,1.8,22.2,28,28,NEX-GDDP-CMIP6
+Tripura,North Tripura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,33.3,14,52,28,28,NEX-GDDP-CMIP6
+Tripura,Sipahijula,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,50.3,14,87.5,31,31,NEX-GDDP-CMIP6
+Tripura,Sipahijula,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,102.5,33.6,128,31,31,NEX-GDDP-CMIP6
+Tripura,Sipahijula,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,52.9,20.7,88.9,31,32,NEX-GDDP-CMIP6
+Tripura,Sipahijula,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,123.4,78.2,152,32,32,NEX-GDDP-CMIP6
+Tripura,Sipahijula,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,50.1,15.3,82.9,28,28,NEX-GDDP-CMIP6
+Tripura,Sipahijula,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,94.5,38.7,118.9,28,28,NEX-GDDP-CMIP6
+Tripura,South Tripura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,46.7,15,86.2,31,31,NEX-GDDP-CMIP6
+Tripura,South Tripura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,96.2,29.5,137.2,31,31,NEX-GDDP-CMIP6
+Tripura,South Tripura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,46.4,14,91.5,31,32,NEX-GDDP-CMIP6
+Tripura,South Tripura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,123.9,74.5,159.4,32,32,NEX-GDDP-CMIP6
+Tripura,South Tripura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,45.2,11,79.7,28,28,NEX-GDDP-CMIP6
+Tripura,South Tripura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,93.5,37.9,119.6,28,28,NEX-GDDP-CMIP6
+Tripura,Unokoti,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,15.9,4.6,47.1,31,31,NEX-GDDP-CMIP6
+Tripura,Unokoti,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,55.3,24.1,110.8,31,31,NEX-GDDP-CMIP6
+Tripura,Unokoti,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,20.5,7.8,60.2,32,32,NEX-GDDP-CMIP6
+Tripura,Unokoti,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,79.8,40.4,140,32,32,NEX-GDDP-CMIP6
+Tripura,Unokoti,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,19.9,5,42.6,28,28,NEX-GDDP-CMIP6
+Tripura,Unokoti,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,59.7,24.4,79.4,28,28,NEX-GDDP-CMIP6
+Tripura,West Tripura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,48.6,14.7,78.8,31,31,NEX-GDDP-CMIP6
+Tripura,West Tripura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,93.1,32.5,120.9,31,31,NEX-GDDP-CMIP6
+Tripura,West Tripura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,48.8,20.4,87,31,32,NEX-GDDP-CMIP6
+Tripura,West Tripura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,114.2,70.8,149.7,32,32,NEX-GDDP-CMIP6
+Tripura,West Tripura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,47.6,14.2,79.4,28,28,NEX-GDDP-CMIP6
+Tripura,West Tripura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,90.9,39.7,110.8,28,28,NEX-GDDP-CMIP6
 Tripura,Tripura (state),state,Nights above 30 °C,observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
 Tripura,Tripura (state),state,Nights above 30 °C,observed average a year,2016-2025,area,0.01,,,,,NOAA CPC Global Unified Temperature
 Tripura,Tripura (state),state,Nights above 30 °C,observed average a year,2016-2025,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Tripura,Tripura (state),state,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Tripura,Tripura (state),state,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tripura,Dhalai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,5,31,NEX-GDDP-CMIP6
+Tripura,Dhalai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.1,11,31,NEX-GDDP-CMIP6
+Tripura,Dhalai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,6,32,NEX-GDDP-CMIP6
+Tripura,Dhalai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.1,16,32,NEX-GDDP-CMIP6
+Tripura,Dhalai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,5,28,NEX-GDDP-CMIP6
+Tripura,Dhalai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.1,11,28,NEX-GDDP-CMIP6
+Tripura,Gomati,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,5,31,NEX-GDDP-CMIP6
+Tripura,Gomati,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.1,13,31,NEX-GDDP-CMIP6
+Tripura,Gomati,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,5,32,NEX-GDDP-CMIP6
+Tripura,Gomati,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.3,24,32,NEX-GDDP-CMIP6
+Tripura,Gomati,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,6,28,NEX-GDDP-CMIP6
+Tripura,Gomati,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.2,13,28,NEX-GDDP-CMIP6
+Tripura,Khowai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,4,31,NEX-GDDP-CMIP6
+Tripura,Khowai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.2,10,31,NEX-GDDP-CMIP6
+Tripura,Khowai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,5,32,NEX-GDDP-CMIP6
+Tripura,Khowai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.3,19,32,NEX-GDDP-CMIP6
+Tripura,Khowai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,6,28,NEX-GDDP-CMIP6
+Tripura,Khowai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.1,14,28,NEX-GDDP-CMIP6
+Tripura,North Tripura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,3,31,NEX-GDDP-CMIP6
+Tripura,North Tripura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,8,31,NEX-GDDP-CMIP6
+Tripura,North Tripura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,4,32,NEX-GDDP-CMIP6
+Tripura,North Tripura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.1,15,32,NEX-GDDP-CMIP6
+Tripura,North Tripura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,4,28,NEX-GDDP-CMIP6
+Tripura,North Tripura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,9,28,NEX-GDDP-CMIP6
+Tripura,Sipahijula,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,6,31,NEX-GDDP-CMIP6
+Tripura,Sipahijula,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.2,15,31,NEX-GDDP-CMIP6
+Tripura,Sipahijula,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,7,32,NEX-GDDP-CMIP6
+Tripura,Sipahijula,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.1,0,0.7,23,32,NEX-GDDP-CMIP6
+Tripura,Sipahijula,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.1,7,28,NEX-GDDP-CMIP6
+Tripura,Sipahijula,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.2,15,28,NEX-GDDP-CMIP6
+Tripura,South Tripura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,7,31,NEX-GDDP-CMIP6
+Tripura,South Tripura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.2,17,31,NEX-GDDP-CMIP6
+Tripura,South Tripura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,6,32,NEX-GDDP-CMIP6
+Tripura,South Tripura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.5,25,32,NEX-GDDP-CMIP6
+Tripura,South Tripura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,8,28,NEX-GDDP-CMIP6
+Tripura,South Tripura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.3,19,28,NEX-GDDP-CMIP6
+Tripura,Unokoti,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,3,31,NEX-GDDP-CMIP6
+Tripura,Unokoti,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.1,10,31,NEX-GDDP-CMIP6
+Tripura,Unokoti,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,4,32,NEX-GDDP-CMIP6
+Tripura,Unokoti,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.2,13,32,NEX-GDDP-CMIP6
+Tripura,Unokoti,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,4,28,NEX-GDDP-CMIP6
+Tripura,Unokoti,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,8,28,NEX-GDDP-CMIP6
+Tripura,West Tripura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,8,31,NEX-GDDP-CMIP6
+Tripura,West Tripura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.2,14,31,NEX-GDDP-CMIP6
+Tripura,West Tripura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,8,32,NEX-GDDP-CMIP6
+Tripura,West Tripura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.1,0,0.6,23,32,NEX-GDDP-CMIP6
+Tripura,West Tripura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.1,8,28,NEX-GDDP-CMIP6
+Tripura,West Tripura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.1,14,28,NEX-GDDP-CMIP6
 Tripura,Tripura (state),state,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
 Tripura,Tripura (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.02,,,,,NOAA CPC Global Unified Temperature
 Tripura,Tripura (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Tripura,Tripura (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Tripura,Tripura (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tripura,Dhalai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,-0.4,1.1,19,31,NEX-GDDP-CMIP6
+Tripura,Dhalai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.9,0.1,1.8,30,31,NEX-GDDP-CMIP6
+Tripura,Dhalai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,-0.5,1.1,21,32,NEX-GDDP-CMIP6
+Tripura,Dhalai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,0.6,2.6,32,32,NEX-GDDP-CMIP6
+Tripura,Dhalai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.2,-0.3,1,15,28,NEX-GDDP-CMIP6
+Tripura,Dhalai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.7,-0.2,1.9,22,28,NEX-GDDP-CMIP6
+Tripura,Gomati,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,-0.5,0.9,18,31,NEX-GDDP-CMIP6
+Tripura,Gomati,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.9,0.1,1.3,29,31,NEX-GDDP-CMIP6
+Tripura,Gomati,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,-0.4,1.1,20,32,NEX-GDDP-CMIP6
+Tripura,Gomati,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.6,2.3,32,32,NEX-GDDP-CMIP6
+Tripura,Gomati,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,-0.4,1,16,28,NEX-GDDP-CMIP6
+Tripura,Gomati,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.7,-0.2,1.9,22,28,NEX-GDDP-CMIP6
+Tripura,Khowai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,-0.3,1,18,31,NEX-GDDP-CMIP6
+Tripura,Khowai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.8,0.1,1.8,29,31,NEX-GDDP-CMIP6
+Tripura,Khowai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.3,-0.4,1.2,23,32,NEX-GDDP-CMIP6
+Tripura,Khowai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.6,0.6,2.6,31,32,NEX-GDDP-CMIP6
+Tripura,Khowai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.2,-0.3,1,16,28,NEX-GDDP-CMIP6
+Tripura,Khowai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.7,-0.1,1.9,24,28,NEX-GDDP-CMIP6
+Tripura,North Tripura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.2,-0.2,1,19,31,NEX-GDDP-CMIP6
+Tripura,North Tripura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.1,1.7,30,31,NEX-GDDP-CMIP6
+Tripura,North Tripura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.2,-0.6,1.2,22,32,NEX-GDDP-CMIP6
+Tripura,North Tripura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.6,0.6,2.7,32,32,NEX-GDDP-CMIP6
+Tripura,North Tripura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,-0.3,1.1,16,28,NEX-GDDP-CMIP6
+Tripura,North Tripura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.8,-0.2,1.8,23,28,NEX-GDDP-CMIP6
+Tripura,Sipahijula,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,-0.5,0.9,16,31,NEX-GDDP-CMIP6
+Tripura,Sipahijula,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.8,0.2,1.4,29,31,NEX-GDDP-CMIP6
+Tripura,Sipahijula,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.2,-0.4,1.1,24,32,NEX-GDDP-CMIP6
+Tripura,Sipahijula,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,0.6,2.2,32,32,NEX-GDDP-CMIP6
+Tripura,Sipahijula,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,-0.5,0.9,17,28,NEX-GDDP-CMIP6
+Tripura,Sipahijula,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.6,-0.2,1.9,21,28,NEX-GDDP-CMIP6
+Tripura,South Tripura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,-0.5,1,18,31,NEX-GDDP-CMIP6
+Tripura,South Tripura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.9,0.1,1.3,29,31,NEX-GDDP-CMIP6
+Tripura,South Tripura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.2,-0.4,1,22,32,NEX-GDDP-CMIP6
+Tripura,South Tripura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.5,2.2,32,32,NEX-GDDP-CMIP6
+Tripura,South Tripura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,-0.4,0.9,14,28,NEX-GDDP-CMIP6
+Tripura,South Tripura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.8,-0.2,1.8,21,28,NEX-GDDP-CMIP6
+Tripura,Unokoti,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.2,-0.2,1,20,31,NEX-GDDP-CMIP6
+Tripura,Unokoti,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.1,1.8,30,31,NEX-GDDP-CMIP6
+Tripura,Unokoti,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.2,-0.5,1.3,23,32,NEX-GDDP-CMIP6
+Tripura,Unokoti,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,0.6,2.7,31,32,NEX-GDDP-CMIP6
+Tripura,Unokoti,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,-0.3,1.1,19,28,NEX-GDDP-CMIP6
+Tripura,Unokoti,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.8,-0.2,1.8,24,28,NEX-GDDP-CMIP6
+Tripura,West Tripura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,-0.3,0.9,18,31,NEX-GDDP-CMIP6
+Tripura,West Tripura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.9,0.2,1.6,29,31,NEX-GDDP-CMIP6
+Tripura,West Tripura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.3,-0.3,1.2,24,32,NEX-GDDP-CMIP6
+Tripura,West Tripura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,0.6,2.4,31,32,NEX-GDDP-CMIP6
+Tripura,West Tripura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,-0.3,1,18,28,NEX-GDDP-CMIP6
+Tripura,West Tripura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.7,-0.2,1.9,24,28,NEX-GDDP-CMIP6

@@ -5,13 +5,13 @@ updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
-> West Bengal, district by district: days over 40 °C, warm nights and the hottest day, observed since 1981, each with its source and the check it passed.
+> West Bengal, district by district: days over 40 °C, warm nights and the hottest day, observed since 1981 and projected to 2060, each with its source and the check it passed.
 
 Understand · [India, district by district](https://beattheheat.asia/atlas/india/)
 
 # West Bengal: how the hot season has changed
 
-Days over 40 °C observed: not shown here: the record and the observations disagree by more than the test allows.
+Days over 40 °C from March to May, averaged over the state: 5 days a year, 1991-2020; change across 1981-2025: +2 days, not a clear trend at the 5% level; projected change by 2041-2060 under SSP2-4.5: +7 days (+1 day to +11 days; 29 of 31 models agree on the direction).
 
 ## The map
 
@@ -29,11 +29,11 @@ Not shown: did not pass the check, or too small for the grid.
 
 Why some figures are for the whole state
 
-Observed: The median sub-district holds 0.08 of one grid cell (about 2831 km²), so the data cannot tell neighbouring sub-districts apart.
+Observed: The median sub-district holds 0.08 of one grid cell (about 2831 km²), so the data cannot tell neighbouring sub-districts apart. Projected: The median sub-district holds 0.30 of one grid cell (about 708 km²), so the data cannot tell neighbouring sub-districts apart.
 
 Held back here
 
-Days over 40 °C, March to May; Nights above 26 °C. Not shown here: the record and the observations disagree by more than the test allows.
+Nights above 26 °C. Not shown here: the record and the observations disagree by more than the test allows.
 
 [Download the districts as CSV](https://beattheheat.asia/atlas/india/west-bengal/districts.csv) · [Print this state on two pages](https://beattheheat.asia/print/atlas-india-west-bengal/)
 
@@ -43,84 +43,222 @@ In alphabetical order, one table per measure. Observed and projected figures com
 
 **Days over 40 °C, March to May**
 
-Days over 40 °C, March to May, days a year. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
-Alipurduar | Not shown: did not pass the check | | |
-Bankura | Not shown: did not pass the check | | |
-Barddhaman | Not shown: did not pass the check | | |
-Birbhum | Not shown: did not pass the check | | |
-Dakshin Dinajpur | Not shown: did not pass the check | | |
-Darjiling | Not shown: did not pass the check | | |
-Haora | Not shown: did not pass the check | | |
-Hugli | Not shown: did not pass the check | | |
-Jalpaiguri | Not shown: did not pass the check | | |
-Jhargram | Not shown: did not pass the check | | |
-Kalimpong | Not shown: did not pass the check | | |
-Koch Bihar | Not shown: did not pass the check | | |
-Kolkata | Not shown: did not pass the check | | |
-Maldah | Not shown: did not pass the check | | |
-Murshidabad | Not shown: did not pass the check | | |
-Nadia | Not shown: did not pass the check | | |
-North Twenty Four Parganas | Not shown: did not pass the check | | |
-Paschim Barddhaman | Not shown: did not pass the check | | |
-Paschim Medinipur | Not shown: did not pass the check | | |
-Purba Medinipur | Not shown: did not pass the check | | |
-Puruliya | Not shown: did not pass the check | | |
-South Twenty Four Parganas | Not shown: did not pass the check | | |
-Uttar Dinajpur | Not shown: did not pass the check | | |
+Days over 40 °C, March to May, days a year. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Alipurduar | 0 days a year | 0 days a year | 0 days (not clear) | **0 days**
+0 to +0; 17 of 31 agree | **0 days**
+0 to +0; 14 of 28 agree |
+Bankura | 14 days a year | 12 days a year | +6 days (not clear) | **+14 days**
++2 to +22; 30 of 31 agree | **+10 days**
++1 to +21; 26 of 28 agree |
+Barddhaman | 8 days a year | 8 days a year | +2 days (not clear) | **+12 days**
++1 to +19; 29 of 31 agree | **+9 days**
++0 to +18; 26 of 28 agree |
+Birbhum | 10 days a year | 9 days a year | +4 days (not clear) | **+13 days**
++1 to +21; 28 of 31 agree | **+9 days**
+-1 to +20; 25 of 28 agree |
+Dakshin Dinajpur | 0 days a year | 1 day a year | 0 days (not clear) | **+2 days**
++0 to +4; 29 of 31 agree | **+1 day**
++0 to +3; 26 of 28 agree |
+Darjiling | 0 days a year | 0 days a year | 0 days (not clear) | **0 days**
+0 to +0; 24 of 31 agree | **0 days**
+0 to +0; 24 of 28 agree |
+Haora | 3 days a year | 3 days a year | 0 days (not clear) | **+6 days**
++1 to +10; 30 of 31 agree | **+5 days**
++1 to +9; 27 of 28 agree |
+Hugli | 5 days a year | 5 days a year | +1 day (not clear) | **+9 days**
++1 to +15; 30 of 31 agree | **+7 days**
++1 to +14; 27 of 28 agree |
+Jalpaiguri | 0 days a year | 0 days a year | 0 days (not clear) | **0 days**
+0 to +0; 21 of 31 agree | **0 days**
+0 to +0; 21 of 28 agree |
+Jhargram | 10 days a year | 9 days a year | +4 days (not clear) | **+12 days**
++4 to +19; 30 of 31 agree | **+9 days**
++1 to +19; 27 of 28 agree |
+Kalimpong | 0 days a year | 0 days a year | 0 days (not clear) | **0 days**
+0 to 0; 10 of 31 agree | **0 days**
+0 to 0; 7 of 28 agree |
+Koch Bihar | 0 days a year | 0 days a year | 0 days (not clear) | **0 days**
+0 to +0; 22 of 31 agree | **0 days**
+0 to +0; 20 of 28 agree |
+Kolkata | 3 days a year | 4 days a year | 0 days (not clear) | **+4 days**
++1 to +7; 30 of 31 agree | **+3 days**
++1 to +7; 27 of 28 agree |
+Maldah | 2 days a year | 2 days a year | +1 day (not clear) | **+5 days**
++1 to +11; 29 of 31 agree | **+4 days**
++0 to +8; 25 of 28 agree |
+Murshidabad | 5 days a year | 6 days a year | +2 days (not clear) | **+10 days**
++2 to +16; 29 of 31 agree | **+6 days**
+-1 to +14; 24 of 28 agree |
+Nadia | 5 days a year | 6 days a year | +1 day (not clear) | **+9 days**
++2 to +16; 29 of 31 agree | **+6 days**
+-0 to +14; 24 of 28 agree |
+North Twenty Four Parganas | 2 days a year | 2 days a year | 0 days (not clear) | **+4 days**
++1 to +6; 30 of 31 agree | **+3 days**
++1 to +6; 27 of 28 agree |
+Paschim Barddhaman | 14 days a year | 12 days a year | +5 days (not clear) | **+14 days**
++1 to +22; 28 of 31 agree | **+10 days**
++0 to +21; 25 of 28 agree |
+Paschim Medinipur | 7 days a year | 6 days a year | +3 days (not clear) | **+10 days**
++3 to +15; 31 of 31 agree | **+8 days**
++1 to +15; 27 of 28 agree |
+Purba Medinipur | 1 day a year | 1 day a year | 0 days (not clear) | **+3 days**
++1 to +5; 30 of 31 agree | **+2 days**
++1 to +4; 27 of 28 agree |
+Puruliya | 17 days a year | 15 days a year | +8 days (not clear) | **+14 days**
++2 to +21; 28 of 31 agree | **+9 days**
++1 to +21; 25 of 28 agree |
+South Twenty Four Parganas | 0 days a year | 0 days a year | 0 days (not clear) | **+1 day**
++0 to +1; 29 of 31 agree | **+1 day**
++0 to +1; 27 of 28 agree |
+Uttar Dinajpur | 0 days a year | 0 days a year | 0 days (not clear) | **+1 day**
++0 to +2; 29 of 31 agree | **+1 day**
++0 to +2; 26 of 28 agree |
 
 **Nights above 26 °C**
 
-Nights above 26 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
-Alipurduar | Not shown: did not pass the check | | |
-Bankura | Not shown: did not pass the check | | |
-Barddhaman | Not shown: did not pass the check | | |
-Birbhum | Not shown: did not pass the check | | |
-Dakshin Dinajpur | Not shown: did not pass the check | | |
-Darjiling | Not shown: did not pass the check | | |
-Haora | Not shown: did not pass the check | | |
-Hugli | Not shown: did not pass the check | | |
-Jalpaiguri | Not shown: did not pass the check | | |
-Jhargram | Not shown: did not pass the check | | |
-Kalimpong | Not shown: did not pass the check | | |
-Koch Bihar | Not shown: did not pass the check | | |
-Kolkata | Not shown: did not pass the check | | |
-Maldah | Not shown: did not pass the check | | |
-Murshidabad | Not shown: did not pass the check | | |
-Nadia | Not shown: did not pass the check | | |
-North Twenty Four Parganas | Not shown: did not pass the check | | |
-Paschim Barddhaman | Not shown: did not pass the check | | |
-Paschim Medinipur | Not shown: did not pass the check | | |
-Purba Medinipur | Not shown: did not pass the check | | |
-Puruliya | Not shown: did not pass the check | | |
-South Twenty Four Parganas | Not shown: did not pass the check | | |
-Uttar Dinajpur | Not shown: did not pass the check | | |
+Nights above 26 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Alipurduar | Not shown: did not pass the check | | | **+60 nights**
++36 to +77; 31 of 31 agree | **+61 nights**
++41 to +71; 28 of 28 agree |
+Bankura | Not shown: did not pass the check | | | **+81 nights**
++56 to +103; 31 of 31 agree | **+78 nights**
++34 to +101; 28 of 28 agree |
+Barddhaman | Not shown: did not pass the check | | | **+79 nights**
++45 to +98; 30 of 31 agree | **+73 nights**
++26 to +95; 28 of 28 agree |
+Birbhum | Not shown: did not pass the check | | | **+82 nights**
++51 to +105; 30 of 31 agree | **+77 nights**
++24 to +101; 28 of 28 agree |
+Dakshin Dinajpur | Not shown: did not pass the check | | | **+54 nights**
++23 to +71; 30 of 31 agree | **+51 nights**
++19 to +65; 28 of 28 agree |
+Darjiling | Not shown: did not pass the check | | | **+18 nights**
++8 to +32; 31 of 31 agree | **+16 nights**
++10 to +22; 28 of 28 agree |
+Haora | Not shown: did not pass the check | | | **+54 nights**
++33 to +63; 31 of 31 agree | **+52 nights**
++24 to +65; 28 of 28 agree |
+Hugli | Not shown: did not pass the check | | | **+70 nights**
++38 to +78; 31 of 31 agree | **+63 nights**
++23 to +83; 28 of 28 agree |
+Jalpaiguri | Not shown: did not pass the check | | | **+47 nights**
++24 to +70; 31 of 31 agree | **+43 nights**
++27 to +58; 28 of 28 agree |
+Jhargram | Not shown: did not pass the check | | | **+83 nights**
++55 to +104; 31 of 31 agree | **+82 nights**
++41 to +102; 28 of 28 agree |
+Kalimpong | Not shown: did not pass the check | | | **+5 nights**
++1 to +11; 31 of 31 agree | **+4 nights**
++2 to +8; 28 of 28 agree |
+Koch Bihar | Not shown: did not pass the check | | | **+75 nights**
++46 to +96; 31 of 31 agree | **+70 nights**
++50 to +86; 28 of 28 agree |
+Kolkata | Not shown: did not pass the check | | | **+56 nights**
++33 to +67; 31 of 31 agree | **+53 nights**
++23 to +68; 28 of 28 agree |
+Maldah | Not shown: did not pass the check | | | **+66 nights**
++33 to +84; 30 of 31 agree | **+61 nights**
++21 to +79; 28 of 28 agree |
+Murshidabad | Not shown: did not pass the check | | | **+74 nights**
++39 to +91; 30 of 31 agree | **+67 nights**
++24 to +88; 28 of 28 agree |
+Nadia | Not shown: did not pass the check | | | **+80 nights**
++41 to +97; 30 of 31 agree | **+73 nights**
++30 to +89; 28 of 28 agree |
+North Twenty Four Parganas | Not shown: did not pass the check | | | **+59 nights**
++34 to +70; 31 of 31 agree | **+55 nights**
++27 to +73; 28 of 28 agree |
+Paschim Barddhaman | Not shown: did not pass the check | | | **+84 nights**
++59 to +106; 31 of 31 agree | **+78 nights**
++27 to +102; 28 of 28 agree |
+Paschim Medinipur | Not shown: did not pass the check | | | **+76 nights**
++44 to +86; 31 of 31 agree | **+71 nights**
++35 to +91; 28 of 28 agree |
+Purba Medinipur | Not shown: did not pass the check | | | **+57 nights**
++35 to +63; 31 of 31 agree | **+52 nights**
++24 to +68; 28 of 28 agree |
+Puruliya | Not shown: did not pass the check | | | **+70 nights**
++46 to +97; 31 of 31 agree | **+65 nights**
++26 to +87; 28 of 28 agree |
+South Twenty Four Parganas | Not shown: did not pass the check | | | **+54 nights**
++31 to +62; 31 of 31 agree | **+47 nights**
++27 to +65; 28 of 28 agree |
+Uttar Dinajpur | Not shown: did not pass the check | | | **+71 nights**
++45 to +99; 31 of 31 agree | **+70 nights**
++35 to +88; 28 of 28 agree |
 
 **Nights above 30 °C**
 
-Nights above 30 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
-Alipurduar | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Bankura | 0 nights a year | 0 nights a year | 0 nights |
-Barddhaman | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Birbhum | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Dakshin Dinajpur | 1 night a year | 0 nights a year | 0 nights (not clear) |
-Darjiling | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Haora | 1 night a year | 1 night a year | 0 nights (not clear) |
-Hugli | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Jalpaiguri | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Jhargram | 0 nights a year | 0 nights a year | 0 nights |
-Kalimpong | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Koch Bihar | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Kolkata | 0 nights a year | 1 night a year | 0 nights (not clear) |
-Maldah | 1 night a year | 0 nights a year | 0 nights (not clear) |
-Murshidabad | 1 night a year | 0 nights a year | 0 nights (not clear) |
-Nadia | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-North Twenty Four Parganas | 0 nights a year | 1 night a year | 0 nights (not clear) |
-Paschim Barddhaman | 0 nights a year | 0 nights a year | 0 nights |
-Paschim Medinipur | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Purba Medinipur | 1 night a year | 1 night a year | 0 nights (not clear) |
-Puruliya | 0 nights a year | 0 nights a year | 0 nights |
-South Twenty Four Parganas | 2 nights a year | 2 nights a year | 0 nights (not clear) |
-Uttar Dinajpur | 0 nights a year | 0 nights a year | 0 nights (not clear) |
+Nights above 30 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Alipurduar | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +0; 15 of 31 agree | **0 nights**
+0 to 0; 14 of 28 agree |
+Bankura | 0 nights a year | 0 nights a year | 0 nights | **+5 nights**
++1 to +12; 30 of 31 agree | **+3 nights**
++1 to +12; 28 of 28 agree |
+Barddhaman | 0 nights a year | 0 nights a year | 0 nights (not clear) | **+3 nights**
++0 to +8; 30 of 31 agree | **+2 nights**
++1 to +8; 28 of 28 agree |
+Birbhum | 0 nights a year | 0 nights a year | 0 nights (not clear) | **+3 nights**
++0 to +10; 30 of 31 agree | **+2 nights**
++0 to +8; 28 of 28 agree |
+Dakshin Dinajpur | 1 night a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +3; 28 of 31 agree | **0 nights**
+0 to +2; 26 of 28 agree |
+Darjiling | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to 0; 10 of 31 agree | **0 nights**
+0 to 0; 10 of 28 agree |
+Haora | 1 night a year | 1 night a year | 0 nights (not clear) | **+4 nights**
++1 to +12; 31 of 31 agree | **+3 nights**
++1 to +10; 28 of 28 agree |
+Hugli | 0 nights a year | 0 nights a year | 0 nights (not clear) | **+4 nights**
++1 to +11; 30 of 31 agree | **+3 nights**
++1 to +9; 28 of 28 agree |
+Jalpaiguri | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +0; 10 of 31 agree | **0 nights**
+0 to 0; 7 of 28 agree |
+Jhargram | 0 nights a year | 0 nights a year | 0 nights | **+6 nights**
++1 to +10; 31 of 31 agree | **+4 nights**
++1 to +12; 28 of 28 agree |
+Kalimpong | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to 0; 6 of 31 agree | **0 nights**
+0 to 0; 3 of 28 agree |
+Koch Bihar | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +0; 15 of 31 agree | **0 nights**
+0 to 0; 11 of 28 agree |
+Kolkata | 0 nights a year | 1 night a year | 0 nights (not clear) | **+3 nights**
++1 to +8; 30 of 31 agree | **+2 nights**
++1 to +8; 28 of 28 agree |
+Maldah | 1 night a year | 0 nights a year | 0 nights (not clear) | **+1 night**
++0 to +4; 29 of 31 agree | **+1 night**
++0 to +4; 27 of 28 agree |
+Murshidabad | 1 night a year | 0 nights a year | 0 nights (not clear) | **+3 nights**
++0 to +6; 29 of 31 agree | **+2 nights**
++0 to +6; 28 of 28 agree |
+Nadia | 0 nights a year | 0 nights a year | 0 nights (not clear) | **+2 nights**
++0 to +4; 29 of 31 agree | **+1 night**
++0 to +5; 28 of 28 agree |
+North Twenty Four Parganas | 0 nights a year | 1 night a year | 0 nights (not clear) | **+2 nights**
++0 to +5; 30 of 31 agree | **+1 night**
++0 to +5; 28 of 28 agree |
+Paschim Barddhaman | 0 nights a year | 0 nights a year | 0 nights | **+4 nights**
++0 to +12; 30 of 31 agree | **+3 nights**
++0 to +10; 28 of 28 agree |
+Paschim Medinipur | 0 nights a year | 0 nights a year | 0 nights (not clear) | **+5 nights**
++1 to +12; 31 of 31 agree | **+4 nights**
++1 to +11; 28 of 28 agree |
+Purba Medinipur | 1 night a year | 1 night a year | 0 nights (not clear) | **+4 nights**
++1 to +12; 31 of 31 agree | **+4 nights**
++1 to +11; 28 of 28 agree |
+Puruliya | 0 nights a year | 0 nights a year | 0 nights | **+6 nights**
++0 to +13; 31 of 31 agree | **+4 nights**
++1 to +12; 28 of 28 agree |
+South Twenty Four Parganas | 2 nights a year | 2 nights a year | 0 nights (not clear) | **+3 nights**
++1 to +6; 31 of 31 agree | **+2 nights**
++1 to +6; 28 of 28 agree |
+Uttar Dinajpur | 0 nights a year | 0 nights a year | 0 nights (not clear) | **0 nights**
+0 to +1; 24 of 31 agree | **0 nights**
+0 to +1; 24 of 28 agree |
 
 **Longest run of days over 40 °C, March to May**
 
@@ -151,37 +289,83 @@ Uttar Dinajpur | 0 days in a row | 0 days in a row | 0 days (not clear) |
 
 **The hottest day of the year**
 
-The hottest day of the year, °C. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
-Alipurduar | 33.4 °C | 34.3 °C | +0.6 °C (not clear) |
-Bankura | 42.9 °C | 42.7 °C | +0.8 °C (not clear) |
-Barddhaman | 41.9 °C | 41.7 °C | +0.2 °C (not clear) |
-Birbhum | 42.2 °C | 42.0 °C | +0.3 °C (not clear) |
-Dakshin Dinajpur | 38.5 °C | 38.8 °C | -0.6 °C (not clear) |
-Darjiling | 32.3 °C | 32.2 °C | -0.2 °C (not clear) |
-Haora | 40.3 °C | 40.1 °C | +0.3 °C (not clear) |
-Hugli | 41.1 °C | 40.9 °C | +0.2 °C (not clear) |
-Jalpaiguri | 35.3 °C | 35.9 °C | +0.2 °C (not clear) |
-Jhargram | 42.4 °C | 41.8 °C | +0.1 °C (not clear) |
-Kalimpong | 28.6 °C | 28.8 °C | -0.4 °C (not clear) |
-Koch Bihar | 36.3 °C | 37.2 °C | +0.3 °C (not clear) |
-Kolkata | 40.6 °C | 40.5 °C | +0.3 °C (not clear) |
-Maldah | 39.6 °C | 39.9 °C | +0.6 °C (not clear) |
-Murshidabad | 41.2 °C | 41.3 °C | +0.4 °C (not clear) |
-Nadia | 41.2 °C | 41.0 °C | +0.3 °C (not clear) |
-North Twenty Four Parganas | 39.9 °C | 39.9 °C | +0.5 °C (not clear) |
-Paschim Barddhaman | 42.9 °C | 42.7 °C | +0.6 °C (not clear) |
-Paschim Medinipur | 41.6 °C | 41.0 °C | +0.1 °C (not clear) |
-Purba Medinipur | 39.3 °C | 39.0 °C | +0.5 °C (not clear) |
-Puruliya | 43.1 °C | 42.6 °C | +0.8 °C (not clear) |
-South Twenty Four Parganas | 37.9 °C | 38.0 °C | +0.7 °C (not clear) |
-Uttar Dinajpur | 37.8 °C | 38.5 °C | +0.8 °C (not clear) |
+The hottest day of the year, °C. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Alipurduar | 33.4 °C | 34.3 °C | +0.6 °C (not clear) | **+1.3 °C**
++0.5 to +1.9; 30 of 31 agree | **+1.1 °C**
++0.4 to +1.7; 27 of 28 agree |
+Bankura | 42.9 °C | 42.7 °C | +0.8 °C (not clear) | **+1.2 °C**
++0.5 to +2.3; 29 of 31 agree | **+0.8 °C**
+-0.1 to +2.1; 25 of 28 agree |
+Barddhaman | 41.9 °C | 41.7 °C | +0.2 °C (not clear) | **+1.1 °C**
++0.4 to +2.1; 28 of 31 agree | **+1.0 °C**
+-0.4 to +2.1; 24 of 28 agree |
+Birbhum | 42.2 °C | 42.0 °C | +0.3 °C (not clear) | **+1.3 °C**
++0.4 to +2.2; 28 of 31 agree | **+1.1 °C**
+-0.2 to +2.4; 24 of 28 agree |
+Dakshin Dinajpur | 38.5 °C | 38.8 °C | -0.6 °C (not clear) | **+1.1 °C**
++0.1 to +2.0; 29 of 31 agree | **+1.0 °C**
+-0.4 to +2.1; 24 of 28 agree |
+Darjiling | 32.3 °C | 32.2 °C | -0.2 °C (not clear) | **+1.2 °C**
++0.5 to +1.8; 31 of 31 agree | **+1.1 °C**
++0.5 to +1.7; 27 of 28 agree |
+Haora | 40.3 °C | 40.1 °C | +0.3 °C (not clear) | **+1.0 °C**
++0.3 to +2.1; 28 of 31 agree | **+0.9 °C**
+-0.2 to +1.9; 24 of 28 agree |
+Hugli | 41.1 °C | 40.9 °C | +0.2 °C (not clear) | **+1.1 °C**
++0.4 to +2.1; 28 of 31 agree | **+0.9 °C**
+-0.3 to +2.0; 24 of 28 agree |
+Jalpaiguri | 35.3 °C | 35.9 °C | +0.2 °C (not clear) | **+1.3 °C**
++0.6 to +1.9; 31 of 31 agree | **+1.2 °C**
++0.5 to +1.7; 27 of 28 agree |
+Jhargram | 42.4 °C | 41.8 °C | +0.1 °C (not clear) | **+1.4 °C**
++0.1 to +2.2; 30 of 31 agree | **+1.0 °C**
++0.2 to +2.2; 26 of 28 agree |
+Kalimpong | 28.6 °C | 28.8 °C | -0.4 °C (not clear) | **+1.2 °C**
++0.5 to +1.9; 31 of 31 agree | **+1.0 °C**
++0.4 to +1.8; 27 of 28 agree |
+Koch Bihar | 36.3 °C | 37.2 °C | +0.3 °C (not clear) | **+1.3 °C**
++0.4 to +1.9; 30 of 31 agree | **+1.1 °C**
++0.2 to +1.7; 26 of 28 agree |
+Kolkata | 40.6 °C | 40.5 °C | +0.3 °C (not clear) | **+0.9 °C**
++0.2 to +2.0; 28 of 31 agree | **+0.9 °C**
+-0.2 to +1.9; 24 of 28 agree |
+Maldah | 39.6 °C | 39.9 °C | +0.6 °C (not clear) | **+1.1 °C**
++0.3 to +2.2; 29 of 31 agree | **+1.1 °C**
+-0.5 to +2.3; 24 of 28 agree |
+Murshidabad | 41.2 °C | 41.3 °C | +0.4 °C (not clear) | **+1.3 °C**
++0.4 to +2.1; 28 of 31 agree | **+1.1 °C**
+-0.4 to +2.1; 23 of 28 agree |
+Nadia | 41.2 °C | 41.0 °C | +0.3 °C (not clear) | **+1.0 °C**
++0.2 to +1.9; 28 of 31 agree | **+0.9 °C**
+-0.4 to +1.9; 23 of 28 agree |
+North Twenty Four Parganas | 39.9 °C | 39.9 °C | +0.5 °C (not clear) | **+0.9 °C**
+0.0 to +2.0; 28 of 31 agree | **+0.8 °C**
+-0.3 to +1.8; 24 of 28 agree |
+Paschim Barddhaman | 42.9 °C | 42.7 °C | +0.6 °C (not clear) | **+1.4 °C**
++0.5 to +2.2; 28 of 31 agree | **+1.1 °C**
+-0.1 to +2.3; 25 of 28 agree |
+Paschim Medinipur | 41.6 °C | 41.0 °C | +0.1 °C (not clear) | **+1.2 °C**
++0.2 to +2.2; 28 of 31 agree | **+0.9 °C**
++0.1 to +2.0; 25 of 28 agree |
+Purba Medinipur | 39.3 °C | 39.0 °C | +0.5 °C (not clear) | **+1.1 °C**
++0.1 to +2.0; 29 of 31 agree | **+0.8 °C**
++0.1 to +1.8; 27 of 28 agree |
+Puruliya | 43.1 °C | 42.6 °C | +0.8 °C (not clear) | **+1.4 °C**
++0.7 to +2.2; 29 of 31 agree | **+1.1 °C**
++0.2 to +2.2; 25 of 28 agree |
+South Twenty Four Parganas | 37.9 °C | 38.0 °C | +0.7 °C (not clear) | **+1.0 °C**
++0.1 to +1.9; 29 of 31 agree | **+0.8 °C**
++0.1 to +1.6; 27 of 28 agree |
+Uttar Dinajpur | 37.8 °C | 38.5 °C | +0.8 °C (not clear) | **+1.1 °C**
++0.3 to +2.0; 29 of 31 agree | **+1.1 °C**
+-0.2 to +2.1; 24 of 28 agree |
 
 ## The check against India's own record
 
 Each measure is set against India Meteorological Department's gridded record and the weather stations that pass the completeness rules. The test was fixed before any figure was seen.
 
 Measure | Result | Years compared | Bias | Correlation | Hot days caught | Stations used |
-Days over 40 °C, March to May | Held: hot days caught | 43 | 2.3 (needs within ±3.0) | 0.84 (needs at least 0.70) | 0.09 (needs at least 0.60) | 1 |
+Days over 40 °C, March to May | Passed | 43 | 2.3 (needs within ±3.0) | 0.84 (needs at least 0.70) | 0.80 (needs at least 0.60) | 1 |
 Nights above 26 °C | Held: bias | 43 | 19.6 (needs within ±16.0) | 0.85 (needs at least 0.70) | not tested not tested for this indicator: the day-by-day comparison was kept for days over 40 °C only | 1 |
 Nights above 30 °C | Passed | 43 | 0.5 (needs within ±3.0) | not tested | not tested | 1 |
 Longest run of days over 40 °C, March to May | Passed | 43 | 0.8 (needs within ±3.0) | 0.86 (needs at least 0.70) | not tested not tested for this indicator: the day-by-day comparison was kept for days over 40 °C only | 1 |
@@ -260,7 +444,11 @@ These describe conditions as the census recorded them in 2011, not a government'
 
 Two lines, fixed before any figure was seen: the yearly count of days over 40 °C from March to May rose by at least 5 days across the observed record, and fewer than 50% of households had drinking water within the premises in 2011. A district meets both or it does not. Districts are listed in alphabetical order.
 
-Not shown here: days over 40 °C did not pass the check in this state, or the conditions have not been read yet.
+Where the two fixed lines meet: West Bengal. Boundaries are indicative. They are drawn to place the figures, not to settle any boundary.
+
+Meets both lines · Does not meet both · Not in both records
+
+**Meets both lines**, in alphabetical order: [Bankura](#c-bankura), [Paschim Barddhaman](#c-paschim-barddhaman), [Puruliya](#c-puruliya).
 
 - The first line reads the observed record of this atlas (NOAA CPC, checked against India Meteorological Department's record); it is used only where days over 40 °C passed that check.
 - The second line reads Census 2011 table HL-14.
@@ -284,11 +472,22 @@ From the [India heat action plan archive](https://beattheheat.asia/resources/hea
 - **The check.** Before any figure was seen, the test was fixed: for each state and measure, the yearly counts are set against India Meteorological Department's gridded record (1 degree) and every NOAA GSOD weather station in the state that passes the same completeness rules. A measure shows in a state only when its bias, its year-to-year correlation and, for days over 40 °C, the share of hot days caught, all pass. The scores are listed state by state below.
 - **The finest unit the data supports.** A figure is published for districts only where the median district holds at least one whole grid cell; otherwise the state's figure alone is shown, with the reason. The projections, on a finer grid, reach sub-districts in a few states for the same reason.
 - **Trends.** Theil-Sen slopes, tested with a modified Mann-Kendall test that allows for one year resembling the next (Hamed and Rao, 1998). A change is the slope across the whole record; it is called clear only at the 5% level.
+- **The projections.** NASA's NEX-GDDP-CMIP6, daily, downscaled and bias-corrected to 0.25 degree, every model with the scenarios used. Each model's change is measured from its own 1995-2014 average; the page shows the median model, the 10th to 90th percentile across models and how many agree on the direction (the IPCC AR6 Atlas's simple approach: at least 80% of at least five models). Warming levels use each model's own 20-year window from the IPCC Atlas's table.
+- **Levels from the models.** A projected level (not only a change) appears only where the indicator passed the observed check and the models' own 1995-2014 median sits close enough to the record for the same years.
 - **A rerun.** The pipeline is a set of scripts with fixed inputs; rerunning it from the cached raw files gives the same files, byte for byte.
 
 Inspiration and benchmark
 
 The Telangana Climate Atlas, by the Bharti Institute of Public Policy at the Indian School of Business, showed what a state's climate atlas can be, and is this atlas's benchmark: its own figures for Telangana are set beside the ones computed here, with every difference named. [Telangana Climate Atlas](https://telanganaclimateatlas.in/climate)
+
+### This atlas beside the Telangana Climate Atlas
+
+Measure and period | Telangana Climate Atlas | This atlas: median of the models (10th to 90th percentile) |
+Days above 40 °C, March to May, 1985-2014 | 26.7 a year | 27.6 a year (26.3 to 29.6) |
+Days above 40 °C, March to May, 2027-2047, SSP2-4.5 | 39.2 a year | 37.3 a year (31.6 to 46.1) |
+Nights above 30 °C, 1985-2014 | 0.2 a year | 4.3 a year (1.9 to 6.0) |
+
+Days above 40 °C agree within the tolerance this atlas uses. Warm nights differ in level for three reasons of method, not of climate. The Telangana atlas takes the median of its models at each grid point and year before averaging, which pulls a rare count towards none; this atlas counts each model's nights first and takes the median last. The Telangana atlas shows a state's median grid point; this atlas averages the whole state. This atlas counts warm nights over the whole year. The two answer slightly different questions: the typical place, and the state as a whole.
 
 ### Published studies the trends are read beside
 
@@ -298,9 +497,10 @@ The Telangana Climate Atlas, by the Bharti Institute of Public Policy at the Ind
 
 ## Limits
 
-- A grid cell covers about 55 km on a side for the observed record. It does not see a city's own heat, a street or a building; a district figure describes the district's area as the grid sees it.
+- A grid cell covers about 55 km on a side for the observed record and about 27 km for the projections. Neither sees a city's own heat, a street or a building; a district figure describes the district's area as the grid sees it.
 - The observed record is an analysis built from weather stations. Where stations are few, such as in the mountains and the northeast, it fills in between them, which is one reason the check exists.
 - Heat stress measures that include humidity, wind and sun (WBGT, UTCI) are not shown by district: the hourly data they need could not be read for every district without an account. They stay out until they can be computed and checked the same way.
+- Projections describe what climate models give for a scenario, not a forecast for any year. The spread between models is shown, never hidden behind a single number.
 - Nothing here is a warning, a safety threshold or advice. For today's heat, follow India Meteorological Department and the local authority.
 - Nothing is ranked. Tables are in alphabetical order, and the colours show a value, not a grade.
 - Colours use one scale for the whole country, so a colour means the same figure on every page of the atlas.

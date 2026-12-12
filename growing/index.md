@@ -5,7 +5,7 @@ updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 175 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 176 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-175 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+176 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -34,6 +34,22 @@ ReviewObserved figures show only where the check passed in that state, and the r
 [Open the atlas](https://beattheheat.asia/atlas/india/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=India%E2%80%99s%20heat%2C%20district%20by%20district&ref=g-india-heat-atlas#way-share)
+
+Tool improved · Evidence
+
+### Projections to 2060 in India’s heat atlas
+
+Added 12 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingEach district’s panel now adds how hot days, warm nights and the hottest day may change by 2041-2060 under two scenarios, the middle of the climate models with their spread and how many agree, and sub-districts where the finer grid can tell them apart.
+
+- India
+
+ReviewProjections describe what climate models give for a scenario, not a forecast for any year; India’s projected change agrees with the World Bank figures the site already shows, and Telangana’s with the Telangana atlas where the methods match..
+
+[Open the atlas](https://beattheheat.asia/atlas/india/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Projections%20to%202060%20in%20India%E2%80%99s%20heat%20atlas&ref=g-india-heat-atlas-projections#way-share)
 
 Evidence added · Evidence
 

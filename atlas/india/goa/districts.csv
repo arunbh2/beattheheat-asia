@@ -1,1 +1,49 @@
 state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+Goa,North Goa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,-0.1,0.1,17,31,NEX-GDDP-CMIP6
+Goa,North Goa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.2,0,0.6,25,31,NEX-GDDP-CMIP6
+Goa,North Goa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,-0.1,0.3,16,32,NEX-GDDP-CMIP6
+Goa,North Goa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.5,0,1.4,28,32,NEX-GDDP-CMIP6
+Goa,North Goa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,-0.1,0.2,14,28,NEX-GDDP-CMIP6
+Goa,North Goa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.2,0,0.5,24,28,NEX-GDDP-CMIP6
+Goa,South Goa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,-0.1,0.1,16,31,NEX-GDDP-CMIP6
+Goa,South Goa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.1,0,0.4,24,31,NEX-GDDP-CMIP6
+Goa,South Goa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,-0.1,0.2,16,32,NEX-GDDP-CMIP6
+Goa,South Goa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.4,0,1,29,32,NEX-GDDP-CMIP6
+Goa,South Goa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,-0.1,0.1,16,28,NEX-GDDP-CMIP6
+Goa,South Goa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.1,0,0.4,22,28,NEX-GDDP-CMIP6
+Goa,North Goa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,28,17.9,48.3,31,31,NEX-GDDP-CMIP6
+Goa,North Goa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,67.7,43.7,108.2,31,31,NEX-GDDP-CMIP6
+Goa,North Goa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,31.5,19.7,56.8,32,32,NEX-GDDP-CMIP6
+Goa,North Goa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,101.6,68.5,154.9,32,32,NEX-GDDP-CMIP6
+Goa,North Goa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,29.5,12.9,42.3,28,28,NEX-GDDP-CMIP6
+Goa,North Goa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,65.4,38.2,90.4,28,28,NEX-GDDP-CMIP6
+Goa,South Goa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,22.1,12,35.5,31,31,NEX-GDDP-CMIP6
+Goa,South Goa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,49.9,31.5,74.9,31,31,NEX-GDDP-CMIP6
+Goa,South Goa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,24.2,13.9,38.7,32,32,NEX-GDDP-CMIP6
+Goa,South Goa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,73.4,50.6,119.3,32,32,NEX-GDDP-CMIP6
+Goa,South Goa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,21.5,10.2,31.5,28,28,NEX-GDDP-CMIP6
+Goa,South Goa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,45.7,30.1,61.2,28,28,NEX-GDDP-CMIP6
+Goa,North Goa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,0,0.5,22,31,NEX-GDDP-CMIP6
+Goa,North Goa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0,2.3,28,31,NEX-GDDP-CMIP6
+Goa,North Goa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,0,0.8,27,32,NEX-GDDP-CMIP6
+Goa,North Goa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,0.4,7.4,31,32,NEX-GDDP-CMIP6
+Goa,North Goa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,0,0.6,22,28,NEX-GDDP-CMIP6
+Goa,North Goa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.3,0.1,2,27,28,NEX-GDDP-CMIP6
+Goa,South Goa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.2,17,31,NEX-GDDP-CMIP6
+Goa,South Goa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.5,0,1.2,26,31,NEX-GDDP-CMIP6
+Goa,South Goa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,0,0.3,26,32,NEX-GDDP-CMIP6
+Goa,South Goa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.9,0.1,4.3,31,32,NEX-GDDP-CMIP6
+Goa,South Goa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.2,21,28,NEX-GDDP-CMIP6
+Goa,South Goa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.2,0,1.1,26,28,NEX-GDDP-CMIP6
+Goa,North Goa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.3,-0.1,0.8,25,31,NEX-GDDP-CMIP6
+Goa,North Goa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.8,0.3,1.3,30,31,NEX-GDDP-CMIP6
+Goa,North Goa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,-0.2,1,26,32,NEX-GDDP-CMIP6
+Goa,North Goa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.5,2.1,32,32,NEX-GDDP-CMIP6
+Goa,North Goa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.3,0,0.7,24,28,NEX-GDDP-CMIP6
+Goa,North Goa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.8,0.4,1.4,28,28,NEX-GDDP-CMIP6
+Goa,South Goa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.2,-0.2,0.8,24,31,NEX-GDDP-CMIP6
+Goa,South Goa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.8,0.4,1.2,31,31,NEX-GDDP-CMIP6
+Goa,South Goa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,-0.1,1,24,32,NEX-GDDP-CMIP6
+Goa,South Goa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.6,2.1,32,32,NEX-GDDP-CMIP6
+Goa,South Goa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.2,-0.1,0.7,22,28,NEX-GDDP-CMIP6
+Goa,South Goa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.7,0.4,1.2,28,28,NEX-GDDP-CMIP6

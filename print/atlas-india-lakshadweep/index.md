@@ -5,7 +5,7 @@ updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
-> Days over 40 °C observed: not shown here: the record and the observations disagree by more than the test allows.
+> Days over 40 °C observed: not shown here: the record and the observations disagree by more than the test allows; projected change by 2041-2060 under SSP2-4.5: 0 days (0 days to 0 days; 0 of 31 models agree on the direction).
 
 **COMMON SHADE
 
@@ -13,19 +13,19 @@ India's heat, district by district
 
 # Lakshadweep: the hot season on two pages
 
-Days over 40 °C observed: not shown here: the record and the observations disagree by more than the test allows.
+Days over 40 °C observed: not shown here: the record and the observations disagree by more than the test allows; projected change by 2041-2060 under SSP2-4.5: 0 days (0 days to 0 days; 0 of 31 models agree on the direction).
 
 ## Days over 40 °C, March to May, 1991-2020
 
-State | 1991-2020, a year | Change across the record |
-Lakshadweep | Not shown: did not pass the check | |
+State | 1991-2020, a year | Change across the record | By 2041-2060, SSP2-4.5 (10th to 90th percentile) |
+Lakshadweep | Not shown: did not pass the check | | 0 days (0 days to 0 days) |
 
 ## Nights above 26 °C
 
-State | 1991-2020, a year | Change across the record |
-Lakshadweep | Not shown: did not pass the check | |
+State | 1991-2020, a year | Change across the record | By 2041-2060, SSP2-4.5 |
+Lakshadweep | Not shown: did not pass the check | | +3 nights (+2 nights to +5 nights) |
 
-Observed: NOAA CPC Global Unified Temperature, 1981-2025, checked against India Meteorological Department's gridded record. Boundaries are indicative. They are drawn to place the figures, not to settle any boundary. Each line is a counting line with its source, not a medical limit or a safety threshold. Not a forecast, a warning or advice. Every measure, district and source: beattheheat.asia/atlas/india/lakshadweep/
+Observed: NOAA CPC Global Unified Temperature, 1981-2025, checked against India Meteorological Department's gridded record. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average. Boundaries are indicative. They are drawn to place the figures, not to settle any boundary. Each line is a counting line with its source, not a medical limit or a safety threshold. Not a forecast, a warning or advice. Every measure, district and source: beattheheat.asia/atlas/india/lakshadweep/
 
 ## Sources
 

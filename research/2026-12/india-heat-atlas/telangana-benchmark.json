@@ -1,0 +1,64 @@
+{
+ "about": "Telangana, every model, area-weighted, on the Telangana atlas's periods (1985-2014 and 2027-2047). Compare with telangana-comparison.md.",
+ "models": 32,
+ "figures": {
+  "hot40": {
+   "tcaBase": {
+    "n": 32,
+    "median": 27.6,
+    "p10": 26.3,
+    "p90": 29.6,
+    "agree": 32,
+    "sign": 1,
+    "robust": true
+   },
+   "ssp245": {
+    "n": 31,
+    "median": 37.3,
+    "p10": 31.6,
+    "p90": 46.1,
+    "agree": 31,
+    "sign": 1,
+    "robust": true
+   },
+   "ssp585": {
+    "n": 32,
+    "median": 40.6,
+    "p10": 32.9,
+    "p90": 49.1,
+    "agree": 32,
+    "sign": 1,
+    "robust": true
+   }
+  },
+  "night30": {
+   "tcaBase": {
+    "n": 32,
+    "median": 4.3,
+    "p10": 1.9,
+    "p90": 6,
+    "agree": 32,
+    "sign": 1,
+    "robust": true
+   },
+   "ssp245": {
+    "n": 31,
+    "median": 9.9,
+    "p10": 4.3,
+    "p90": 17.1,
+    "agree": 31,
+    "sign": 1,
+    "robust": true
+   },
+   "ssp585": {
+    "n": 32,
+    "median": 11.8,
+    "p10": 6.5,
+    "p90": 19.7,
+    "agree": 32,
+    "sign": 1,
+    "robust": true
+   }
+  }
+ }
+}

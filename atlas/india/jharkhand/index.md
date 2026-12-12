@@ -5,13 +5,13 @@ updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
-> Jharkhand, district by district: days over 40 °C, warm nights and the hottest day, observed since 1981, each with its source and the check it passed.
+> Jharkhand, district by district: days over 40 °C, warm nights and the hottest day, observed since 1981 and projected to 2060, each with its source and the check it passed.
 
 Understand · [India, district by district](https://beattheheat.asia/atlas/india/)
 
 # Jharkhand: how the hot season has changed
 
-Days over 40 °C observed: not shown here: the record and the observations disagree by more than the test allows.
+Days over 40 °C from March to May, averaged over the state: 15 days a year, 1991-2020; change across 1981-2025: +8 days, a clear trend (modified Mann-Kendall test, 5% level); projected change by 2041-2060 under SSP2-4.5: +12 days (+2 days to +19 days; 30 of 31 models agree on the direction).
 
 ## The map
 
@@ -29,7 +29,7 @@ Not shown: did not pass the check, or too small for the grid.
 
 Held back here
 
-Days over 40 °C, March to May; Nights above 26 °C. Not shown here: the record and the observations disagree by more than the test allows.
+Nights above 26 °C. Not shown here: the record and the observations disagree by more than the test allows.
 
 [Download the districts as CSV](https://beattheheat.asia/atlas/india/jharkhand/districts.csv) · [Print this state on two pages](https://beattheheat.asia/print/atlas-india-jharkhand/)
 
@@ -39,87 +39,231 @@ In alphabetical order, one table per measure. Observed and projected figures com
 
 **Days over 40 °C, March to May**
 
-Days over 40 °C, March to May, days a year. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
-Bokaro | Not shown: did not pass the check | | |
-Chatra | Not shown: did not pass the check | | |
-Deoghar | Not shown: did not pass the check | | |
-Dhanbad | Not shown: did not pass the check | | |
-Dumka | Not shown: did not pass the check | | |
-Garhwa | Not shown: did not pass the check | | |
-Giridih | Not shown: did not pass the check | | |
-Godda | Not shown: did not pass the check | | |
-Gumla | Not shown: did not pass the check | | |
-Hazaribagh | Not shown: did not pass the check | | |
-Jamtara | Not shown: did not pass the check | | |
-Khunti | Not shown: did not pass the check | | |
-Kodarma | Not shown: did not pass the check | | |
-Latehar | Not shown: did not pass the check | | |
-Lohardaga | Not shown: did not pass the check | | |
-Pakur | Not shown: did not pass the check | | |
-Palamu | Not shown: did not pass the check | | |
-Pashchimi Singhbhum | Not shown: did not pass the check | | |
-Purbi Singhbhum | Not shown: did not pass the check | | |
-Ramgarh | Not shown: did not pass the check | | |
-Ranchi | Not shown: did not pass the check | | |
-Sahibganj | Not shown: did not pass the check | | |
-Saraikela-Kharsawan | Not shown: did not pass the check | | |
-Simdega | Not shown: did not pass the check | | |
+Days over 40 °C, March to May, days a year. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Bokaro | 15 days a year | 13 days a year | +7 days (not clear) | **+13 days**
++0 to +21; 29 of 31 agree | **+10 days**
++0 to +19; 26 of 28 agree |
+Chatra | 17 days a year | 15 days a year | +6 days (not clear) | **+13 days**
++2 to +20; 31 of 31 agree | **+11 days**
++2 to +18; 27 of 28 agree |
+Deoghar | 9 days a year | 8 days a year | +7 days (not clear) | **+11 days**
++2 to +19; 29 of 31 agree | **+9 days**
++0 to +16; 25 of 28 agree |
+Dhanbad | 16 days a year | 13 days a year | +7 days (not clear) | **+13 days**
++0 to +21; 28 of 31 agree | **+10 days**
+-0 to +20; 25 of 28 agree |
+Dumka | 9 days a year | 8 days a year | +5 days (not clear) | **+11 days**
++2 to +18; 29 of 31 agree | **+9 days**
+-0 to +16; 25 of 28 agree |
+Garhwa | 27 days a year | 25 days a year | +12 days | **+13 days**
++3 to +20; 31 of 31 agree | **+11 days**
++3 to +19; 27 of 28 agree |
+Giridih | 10 days a year | 9 days a year | +6 days (not clear) | **+12 days**
++2 to +20; 29 of 31 agree | **+9 days**
++1 to +16; 25 of 28 agree |
+Godda | 6 days a year | 5 days a year | +5 days | **+7 days**
++2 to +13; 29 of 31 agree | **+6 days**
++0 to +11; 25 of 28 agree |
+Gumla | 12 days a year | 10 days a year | +5 days (not clear) | **+11 days**
++4 to +17; 30 of 31 agree | **+9 days**
++2 to +15; 27 of 28 agree |
+Hazaribagh | 11 days a year | 11 days a year | +5 days (not clear) | **+13 days**
++2 to +19; 31 of 31 agree | **+9 days**
++2 to +16; 27 of 28 agree |
+Jamtara | 12 days a year | 10 days a year | +5 days (not clear) | **+13 days**
++1 to +21; 28 of 31 agree | **+10 days**
++0 to +20; 25 of 28 agree |
+Khunti | 14 days a year | 14 days a year | +7 days (not clear) | **+13 days**
++4 to +19; 30 of 31 agree | **+10 days**
++2 to +17; 27 of 28 agree |
+Kodarma | 12 days a year | 11 days a year | +5 days (not clear) | **+12 days**
++2 to +20; 30 of 31 agree | **+10 days**
++1 to +17; 26 of 28 agree |
+Latehar | 16 days a year | 16 days a year | +10 days (not clear) | **+13 days**
++3 to +19; 31 of 31 agree | **+10 days**
++2 to +16; 27 of 28 agree |
+Lohardaga | 12 days a year | 12 days a year | +6 days (not clear) | **+11 days**
++3 to +16; 31 of 31 agree | **+8 days**
++2 to +14; 27 of 28 agree |
+Pakur | 6 days a year | 6 days a year | +2 days (not clear) | **+9 days**
++3 to +16; 29 of 31 agree | **+7 days**
+-1 to +13; 25 of 28 agree |
+Palamu | 26 days a year | 25 days a year | +11 days | **+14 days**
++3 to +20; 30 of 31 agree | **+11 days**
++2 to +19; 27 of 28 agree |
+Pashchimi Singhbhum | 17 days a year | 16 days a year | +9 days (not clear) | **+13 days**
++4 to +21; 29 of 31 agree | **+10 days**
++3 to +19; 27 of 28 agree |
+Purbi Singhbhum | 16 days a year | 14 days a year | +9 days (not clear) | **+13 days**
++4 to +21; 30 of 31 agree | **+10 days**
++2 to +21; 27 of 28 agree |
+Ramgarh | 13 days a year | 13 days a year | +7 days (not clear) | **+13 days**
++2 to +20; 30 of 31 agree | **+10 days**
++1 to +18; 27 of 28 agree |
+Ranchi | 14 days a year | 13 days a year | +7 days (not clear) | **+13 days**
++2 to +18; 30 of 31 agree | **+9 days**
++2 to +17; 27 of 28 agree |
+Sahibganj | 4 days a year | 4 days a year | +1 day (not clear) | **+6 days**
++1 to +12; 29 of 31 agree | **+5 days**
+0 to +9; 25 of 28 agree |
+Saraikela-Kharsawan | 20 days a year | 17 days a year | +9 days (not clear) | **+14 days**
++4 to +20; 29 of 31 agree | **+10 days**
++2 to +21; 26 of 28 agree |
+Simdega | 21 days a year | 19 days a year | +7 days (not clear) | **+13 days**
++4 to +21; 29 of 31 agree | **+11 days**
++2 to +19; 26 of 28 agree |
 
 **Nights above 26 °C**
 
-Nights above 26 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
-Bokaro | Not shown: did not pass the check | | |
-Chatra | Not shown: did not pass the check | | |
-Deoghar | Not shown: did not pass the check | | |
-Dhanbad | Not shown: did not pass the check | | |
-Dumka | Not shown: did not pass the check | | |
-Garhwa | Not shown: did not pass the check | | |
-Giridih | Not shown: did not pass the check | | |
-Godda | Not shown: did not pass the check | | |
-Gumla | Not shown: did not pass the check | | |
-Hazaribagh | Not shown: did not pass the check | | |
-Jamtara | Not shown: did not pass the check | | |
-Khunti | Not shown: did not pass the check | | |
-Kodarma | Not shown: did not pass the check | | |
-Latehar | Not shown: did not pass the check | | |
-Lohardaga | Not shown: did not pass the check | | |
-Pakur | Not shown: did not pass the check | | |
-Palamu | Not shown: did not pass the check | | |
-Pashchimi Singhbhum | Not shown: did not pass the check | | |
-Purbi Singhbhum | Not shown: did not pass the check | | |
-Ramgarh | Not shown: did not pass the check | | |
-Ranchi | Not shown: did not pass the check | | |
-Sahibganj | Not shown: did not pass the check | | |
-Saraikela-Kharsawan | Not shown: did not pass the check | | |
-Simdega | Not shown: did not pass the check | | |
+Nights above 26 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Bokaro | Not shown: did not pass the check | | | **+50 nights**
++35 to +73; 31 of 31 agree | **+46 nights**
++21 to +66; 28 of 28 agree |
+Chatra | Not shown: did not pass the check | | | **+43 nights**
++26 to +58; 31 of 31 agree | **+37 nights**
++19 to +55; 28 of 28 agree |
+Deoghar | Not shown: did not pass the check | | | **+48 nights**
++28 to +80; 31 of 31 agree | **+43 nights**
++18 to +65; 28 of 28 agree |
+Dhanbad | Not shown: did not pass the check | | | **+64 nights**
++41 to +95; 31 of 31 agree | **+60 nights**
++22 to +83; 28 of 28 agree |
+Dumka | Not shown: did not pass the check | | | **+58 nights**
++37 to +89; 31 of 31 agree | **+55 nights**
++19 to +79; 28 of 28 agree |
+Garhwa | Not shown: did not pass the check | | | **+46 nights**
++29 to +61; 31 of 31 agree | **+41 nights**
++22 to +59; 28 of 28 agree |
+Giridih | Not shown: did not pass the check | | | **+39 nights**
++23 to +67; 31 of 31 agree | **+34 nights**
++16 to +54; 28 of 28 agree |
+Godda | Not shown: did not pass the check | | | **+57 nights**
++31 to +85; 30 of 31 agree | **+52 nights**
++20 to +76; 28 of 28 agree |
+Gumla | Not shown: did not pass the check | | | **+18 nights**
++8 to +28; 31 of 31 agree | **+17 nights**
++8 to +25; 28 of 28 agree |
+Hazaribagh | Not shown: did not pass the check | | | **+26 nights**
++16 to +41; 31 of 31 agree | **+23 nights**
++12 to +35; 28 of 28 agree |
+Jamtara | Not shown: did not pass the check | | | **+67 nights**
++43 to +100; 31 of 31 agree | **+63 nights**
++22 to +87; 28 of 28 agree |
+Khunti | Not shown: did not pass the check | | | **+23 nights**
++13 to +35; 31 of 31 agree | **+21 nights**
++13 to +31; 28 of 28 agree |
+Kodarma | Not shown: did not pass the check | | | **+44 nights**
++27 to +71; 31 of 31 agree | **+38 nights**
++19 to +62; 28 of 28 agree |
+Latehar | Not shown: did not pass the check | | | **+23 nights**
++13 to +34; 31 of 31 agree | **+20 nights**
++10 to +31; 28 of 28 agree |
+Lohardaga | Not shown: did not pass the check | | | **+17 nights**
++6 to +28; 31 of 31 agree | **+15 nights**
++7 to +25; 28 of 28 agree |
+Pakur | Not shown: did not pass the check | | | **+75 nights**
++48 to +105; 30 of 31 agree | **+65 nights**
++24 to +94; 28 of 28 agree |
+Palamu | Not shown: did not pass the check | | | **+53 nights**
++34 to +72; 31 of 31 agree | **+50 nights**
++21 to +71; 28 of 28 agree |
+Pashchimi Singhbhum | Not shown: did not pass the check | | | **+34 nights**
++17 to +53; 31 of 31 agree | **+32 nights**
++19 to +42; 28 of 28 agree |
+Purbi Singhbhum | Not shown: did not pass the check | | | **+77 nights**
++53 to +103; 31 of 31 agree | **+74 nights**
++38 to +92; 28 of 28 agree |
+Ramgarh | Not shown: did not pass the check | | | **+29 nights**
++17 to +45; 31 of 31 agree | **+28 nights**
++15 to +41; 28 of 28 agree |
+Ranchi | Not shown: did not pass the check | | | **+26 nights**
++15 to +42; 31 of 31 agree | **+24 nights**
++13 to +36; 28 of 28 agree |
+Sahibganj | Not shown: did not pass the check | | | **+68 nights**
++40 to +97; 30 of 31 agree | **+62 nights**
++23 to +88; 28 of 28 agree |
+Saraikela-Kharsawan | Not shown: did not pass the check | | | **+60 nights**
++37 to +86; 31 of 31 agree | **+57 nights**
++28 to +74; 28 of 28 agree |
+Simdega | Not shown: did not pass the check | | | **+28 nights**
++15 to +46; 31 of 31 agree | **+27 nights**
++16 to +37; 28 of 28 agree |
 
 **Nights above 30 °C**
 
-Nights above 30 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
-Bokaro | 0 nights a year | 0 nights a year | 0 nights |
-Chatra | 1 night a year | 0 nights a year | 0 nights (not clear) |
-Deoghar | 1 night a year | 0 nights a year | 0 nights (not clear) |
-Dhanbad | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Dumka | 1 night a year | 0 nights a year | 0 nights (not clear) |
-Garhwa | 3 nights a year | 3 nights a year | +3 nights |
-Giridih | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Godda | 4 nights a year | 0 nights a year | 0 nights (not clear) |
-Gumla | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Hazaribagh | 0 nights a year | 0 nights a year | 0 nights |
-Jamtara | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Khunti | 0 nights a year | 0 nights a year | 0 nights |
-Kodarma | 0 nights a year | 0 nights a year | 0 nights |
-Latehar | 1 night a year | 0 nights a year | 0 nights (not clear) |
-Lohardaga | 0 nights a year | 0 nights a year | 0 nights (not clear) |
-Pakur | 2 nights a year | 0 nights a year | 0 nights (not clear) |
-Palamu | 2 nights a year | 3 nights a year | +2 nights (not clear) |
-Pashchimi Singhbhum | 0 nights a year | 0 nights a year | 0 nights |
-Purbi Singhbhum | 1 night a year | 0 nights a year | -1 night |
-Ramgarh | 0 nights a year | 0 nights a year | 0 nights |
-Ranchi | 0 nights a year | 0 nights a year | -1 night |
-Sahibganj | 2 nights a year | 0 nights a year | 0 nights (not clear) |
-Saraikela-Kharsawan | 1 night a year | 0 nights a year | -1 night |
-Simdega | 1 night a year | 0 nights a year | -1 night |
+Nights above 30 °C, nights a year. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Bokaro | 0 nights a year | 0 nights a year | 0 nights | **+5 nights**
++0 to +13; 31 of 31 agree | **+4 nights**
++1 to +10; 28 of 28 agree |
+Chatra | 1 night a year | 0 nights a year | 0 nights (not clear) | **+6 nights**
++1 to +11; 31 of 31 agree | **+5 nights**
++2 to +11; 28 of 28 agree |
+Deoghar | 1 night a year | 0 nights a year | 0 nights (not clear) | **+3 nights**
+0 to +7; 28 of 31 agree | **+2 nights**
+0 to +6; 28 of 28 agree |
+Dhanbad | 0 nights a year | 0 nights a year | 0 nights (not clear) | **+4 nights**
++0 to +13; 31 of 31 agree | **+4 nights**
++0 to +9; 28 of 28 agree |
+Dumka | 1 night a year | 0 nights a year | 0 nights (not clear) | **+2 nights**
+0 to +7; 27 of 31 agree | **+1 night**
+0 to +6; 28 of 28 agree |
+Garhwa | 3 nights a year | 3 nights a year | +3 nights | **+7 nights**
++1 to +13; 31 of 31 agree | **+6 nights**
++3 to +13; 28 of 28 agree |
+Giridih | 0 nights a year | 0 nights a year | 0 nights (not clear) | **+3 nights**
++0 to +9; 31 of 31 agree | **+3 nights**
++0 to +7; 28 of 28 agree |
+Godda | 4 nights a year | 0 nights a year | 0 nights (not clear) | **+1 night**
+0 to +3; 28 of 31 agree | **+1 night**
+0 to +4; 27 of 28 agree |
+Gumla | 0 nights a year | 0 nights a year | 0 nights (not clear) | **+3 nights**
++0 to +6; 31 of 31 agree | **+2 nights**
++0 to +6; 26 of 28 agree |
+Hazaribagh | 0 nights a year | 0 nights a year | 0 nights | **+4 nights**
++0 to +8; 31 of 31 agree | **+3 nights**
++0 to +7; 28 of 28 agree |
+Jamtara | 0 nights a year | 0 nights a year | 0 nights (not clear) | **+3 nights**
++0 to +11; 30 of 31 agree | **+3 nights**
++0 to +8; 28 of 28 agree |
+Khunti | 0 nights a year | 0 nights a year | 0 nights | **+4 nights**
++0 to +8; 30 of 31 agree | **+2 nights**
++0 to +8; 28 of 28 agree |
+Kodarma | 0 nights a year | 0 nights a year | 0 nights | **+5 nights**
++0 to +8; 31 of 31 agree | **+4 nights**
++1 to +8; 28 of 28 agree |
+Latehar | 1 night a year | 0 nights a year | 0 nights (not clear) | **+4 nights**
++0 to +8; 31 of 31 agree | **+3 nights**
++1 to +8; 28 of 28 agree |
+Lohardaga | 0 nights a year | 0 nights a year | 0 nights (not clear) | **+2 nights**
++0 to +6; 29 of 31 agree | **+2 nights**
++0 to +6; 27 of 28 agree |
+Pakur | 2 nights a year | 0 nights a year | 0 nights (not clear) | **+2 nights**
++0 to +6; 29 of 31 agree | **+1 night**
++0 to +5; 28 of 28 agree |
+Palamu | 2 nights a year | 3 nights a year | +2 nights (not clear) | **+7 nights**
++1 to +13; 31 of 31 agree | **+6 nights**
++3 to +14; 28 of 28 agree |
+Pashchimi Singhbhum | 0 nights a year | 0 nights a year | 0 nights | **+5 nights**
++0 to +11; 31 of 31 agree | **+4 nights**
++0 to +11; 28 of 28 agree |
+Purbi Singhbhum | 1 night a year | 0 nights a year | -1 night | **+6 nights**
++0 to +12; 31 of 31 agree | **+5 nights**
++1 to +13; 28 of 28 agree |
+Ramgarh | 0 nights a year | 0 nights a year | 0 nights | **+5 nights**
++0 to +10; 31 of 31 agree | **+3 nights**
++0 to +9; 28 of 28 agree |
+Ranchi | 0 nights a year | 0 nights a year | -1 night | **+4 nights**
++0 to +8; 31 of 31 agree | **+3 nights**
++0 to +8; 28 of 28 agree |
+Sahibganj | 2 nights a year | 0 nights a year | 0 nights (not clear) | **+1 night**
+0 to +3; 29 of 31 agree | **+1 night**
+0 to +3; 25 of 28 agree |
+Saraikela-Kharsawan | 1 night a year | 0 nights a year | -1 night | **+7 nights**
++0 to +14; 31 of 31 agree | **+5 nights**
++1 to +14; 28 of 28 agree |
+Simdega | 1 night a year | 0 nights a year | -1 night | **+7 nights**
++0 to +13; 30 of 31 agree | **+4 nights**
++1 to +13; 28 of 28 agree |
 
 **Longest run of days over 40 °C, March to May**
 
@@ -151,38 +295,86 @@ Simdega | 10 days in a row | 8 days in a row | +3 days (not clear) |
 
 **The hottest day of the year**
 
-The hottest day of the year, °C. Observed: NOAA CPC, 1981-2025, averaged over the area.District | 1991-2020, a year | Last ten years, a year | Change across the record |
-Bokaro | 42.5 °C | 42.1 °C | +0.1 °C (not clear) |
-Chatra | 43.2 °C | 42.9 °C | -0.4 °C (not clear) |
-Deoghar | 42.0 °C | 41.6 °C | +0.7 °C (not clear) |
-Dhanbad | 42.8 °C | 42.4 °C | +0.4 °C (not clear) |
-Dumka | 42.0 °C | 41.6 °C | +0.6 °C (not clear) |
-Garhwa | 44.5 °C | 44.1 °C | +0.1 °C (not clear) |
-Giridih | 41.9 °C | 41.6 °C | 0.0 °C (not clear) |
-Godda | 41.4 °C | 40.9 °C | +1.5 °C (not clear) |
-Gumla | 42.1 °C | 41.5 °C | -0.2 °C (not clear) |
-Hazaribagh | 42.1 °C | 41.8 °C | -0.3 °C (not clear) |
-Jamtara | 42.5 °C | 42.2 °C | +0.6 °C (not clear) |
-Khunti | 42.5 °C | 42.0 °C | 0.0 °C (not clear) |
-Kodarma | 42.3 °C | 42.1 °C | -0.2 °C (not clear) |
-Latehar | 42.9 °C | 42.5 °C | -0.1 °C (not clear) |
-Lohardaga | 42.3 °C | 41.8 °C | -0.1 °C (not clear) |
-Pakur | 41.3 °C | 41.1 °C | +0.5 °C (not clear) |
-Palamu | 44.5 °C | 44.1 °C | -0.1 °C (not clear) |
-Pashchimi Singhbhum | 42.9 °C | 42.5 °C | +0.6 °C (not clear) |
-Purbi Singhbhum | 43.3 °C | 42.8 °C | +0.6 °C (not clear) |
-Ramgarh | 42.3 °C | 41.9 °C | -0.1 °C (not clear) |
-Ranchi | 42.4 °C | 41.9 °C | 0.0 °C (not clear) |
-Sahibganj | 40.5 °C | 40.4 °C | +0.9 °C (not clear) |
-Saraikela-Kharsawan | 43.5 °C | 42.9 °C | +0.5 °C (not clear) |
-Simdega | 43.3 °C | 42.7 °C | -0.2 °C (not clear) |
+The hottest day of the year, °C. Observed: NOAA CPC, 1981-2025, averaged over the area. Projected: NEX-GDDP-CMIP6, change from the models' own 1995-2014 average, median, with the 10th to 90th percentile across models and how many agree on the direction.District | 1991-2020, a year | Last ten years, a year | Change across the record | By 2041-2060, SSP2-4.5 | At 2 °C of warming |
+Bokaro | 42.5 °C | 42.1 °C | +0.1 °C (not clear) | **+1.5 °C**
++0.7 to +2.3; 29 of 31 agree | **+1.3 °C**
+0.0 to +2.1; 25 of 28 agree |
+Chatra | 43.2 °C | 42.9 °C | -0.4 °C (not clear) | **+1.7 °C**
++0.7 to +2.3; 29 of 31 agree | **+1.3 °C**
+0.0 to +2.2; 25 of 28 agree |
+Deoghar | 42.0 °C | 41.6 °C | +0.7 °C (not clear) | **+1.5 °C**
++0.6 to +2.4; 28 of 31 agree | **+1.2 °C**
++0.1 to +2.1; 25 of 28 agree |
+Dhanbad | 42.8 °C | 42.4 °C | +0.4 °C (not clear) | **+1.4 °C**
++0.6 to +2.2; 29 of 31 agree | **+1.1 °C**
+0.0 to +2.1; 25 of 28 agree |
+Dumka | 42.0 °C | 41.6 °C | +0.6 °C (not clear) | **+1.5 °C**
++0.5 to +2.4; 28 of 31 agree | **+1.2 °C**
+0.0 to +2.2; 25 of 28 agree |
+Garhwa | 44.5 °C | 44.1 °C | +0.1 °C (not clear) | **+1.5 °C**
++0.5 to +2.4; 31 of 31 agree | **+1.2 °C**
++0.4 to +2.3; 26 of 28 agree |
+Giridih | 41.9 °C | 41.6 °C | 0.0 °C (not clear) | **+1.6 °C**
++0.6 to +2.2; 29 of 31 agree | **+1.2 °C**
+0.0 to +2.1; 25 of 28 agree |
+Godda | 41.4 °C | 40.9 °C | +1.5 °C (not clear) | **+1.4 °C**
++0.4 to +2.4; 28 of 31 agree | **+1.1 °C**
+-0.2 to +2.3; 25 of 28 agree |
+Gumla | 42.1 °C | 41.5 °C | -0.2 °C (not clear) | **+1.3 °C**
++0.5 to +2.4; 30 of 31 agree | **+1.2 °C**
++0.4 to +2.1; 25 of 28 agree |
+Hazaribagh | 42.1 °C | 41.8 °C | -0.3 °C (not clear) | **+1.6 °C**
++0.7 to +2.3; 29 of 31 agree | **+1.3 °C**
+-0.1 to +2.1; 24 of 28 agree |
+Jamtara | 42.5 °C | 42.2 °C | +0.6 °C (not clear) | **+1.5 °C**
++0.5 to +2.2; 28 of 31 agree | **+1.2 °C**
+0.0 to +2.2; 25 of 28 agree |
+Khunti | 42.5 °C | 42.0 °C | 0.0 °C (not clear) | **+1.3 °C**
++0.7 to +2.2; 30 of 31 agree | **+1.2 °C**
++0.3 to +2.1; 25 of 28 agree |
+Kodarma | 42.3 °C | 42.1 °C | -0.2 °C (not clear) | **+1.5 °C**
++0.5 to +2.2; 29 of 31 agree | **+1.3 °C**
+0.0 to +2.3; 25 of 28 agree |
+Latehar | 42.9 °C | 42.5 °C | -0.1 °C (not clear) | **+1.6 °C**
++0.6 to +2.4; 30 of 31 agree | **+1.2 °C**
++0.2 to +2.2; 25 of 28 agree |
+Lohardaga | 42.3 °C | 41.8 °C | -0.1 °C (not clear) | **+1.6 °C**
++0.5 to +2.4; 30 of 31 agree | **+1.2 °C**
++0.3 to +2.1; 25 of 28 agree |
+Pakur | 41.3 °C | 41.1 °C | +0.5 °C (not clear) | **+1.4 °C**
++0.3 to +2.3; 28 of 31 agree | **+1.1 °C**
+-0.1 to +2.2; 23 of 28 agree |
+Palamu | 44.5 °C | 44.1 °C | -0.1 °C (not clear) | **+1.5 °C**
++0.6 to +2.3; 30 of 31 agree | **+1.3 °C**
++0.2 to +2.4; 26 of 28 agree |
+Pashchimi Singhbhum | 42.9 °C | 42.5 °C | +0.6 °C (not clear) | **+1.3 °C**
++0.7 to +2.3; 30 of 31 agree | **+1.0 °C**
++0.3 to +2.1; 26 of 28 agree |
+Purbi Singhbhum | 43.3 °C | 42.8 °C | +0.6 °C (not clear) | **+1.5 °C**
++0.6 to +2.3; 30 of 31 agree | **+1.1 °C**
++0.3 to +2.1; 26 of 28 agree |
+Ramgarh | 42.3 °C | 41.9 °C | -0.1 °C (not clear) | **+1.7 °C**
++0.6 to +2.4; 29 of 31 agree | **+1.3 °C**
++0.1 to +2.0; 25 of 28 agree |
+Ranchi | 42.4 °C | 41.9 °C | 0.0 °C (not clear) | **+1.6 °C**
++0.6 to +2.3; 30 of 31 agree | **+1.2 °C**
++0.3 to +2.0; 25 of 28 agree |
+Sahibganj | 40.5 °C | 40.4 °C | +0.9 °C (not clear) | **+1.2 °C**
++0.4 to +2.3; 28 of 31 agree | **+1.2 °C**
+-0.5 to +2.3; 24 of 28 agree |
+Saraikela-Kharsawan | 43.5 °C | 42.9 °C | +0.5 °C (not clear) | **+1.4 °C**
++0.7 to +2.3; 30 of 31 agree | **+1.1 °C**
++0.4 to +2.1; 26 of 28 agree |
+Simdega | 43.3 °C | 42.7 °C | -0.2 °C (not clear) | **+1.2 °C**
++0.5 to +2.5; 30 of 31 agree | **+1.0 °C**
++0.4 to +2.0; 26 of 28 agree |
 
 ## The check against India's own record
 
 Each measure is set against India Meteorological Department's gridded record and the weather stations that pass the completeness rules. The test was fixed before any figure was seen.
 
 Measure | Result | Years compared | Bias | Correlation | Hot days caught | Stations used |
-Days over 40 °C, March to May | Held: hot days caught | 43 | 0.2 (needs within ±3.3) | 0.85 (needs at least 0.70) | 0.26 (needs at least 0.60) | 0 |
+Days over 40 °C, March to May | Passed | 43 | 0.2 (needs within ±3.3) | 0.85 (needs at least 0.70) | 0.66 (needs at least 0.60) | 0 |
 Nights above 26 °C | Held: bias | 43 | 7.9 (needs within ±6.3) | 0.77 (needs at least 0.70) | not tested not tested for this indicator: the day-by-day comparison was kept for days over 40 °C only | 0 |
 Nights above 30 °C | Passed | 43 | 0.8 (needs within ±3.0) | not tested | not tested | 0 |
 Longest run of days over 40 °C, March to May | Passed | 43 | -0.8 (needs within ±3.0) | 0.72 (needs at least 0.70) | not tested not tested for this indicator: the day-by-day comparison was kept for days over 40 °C only | 0 |
@@ -261,7 +453,11 @@ These describe conditions as the census recorded them in 2011, not a government'
 
 Two lines, fixed before any figure was seen: the yearly count of days over 40 °C from March to May rose by at least 5 days across the observed record, and fewer than 50% of households had drinking water within the premises in 2011. A district meets both or it does not. Districts are listed in alphabetical order.
 
-Not shown here: days over 40 °C did not pass the check in this state, or the conditions have not been read yet.
+Where the two fixed lines meet: Jharkhand. Boundaries are indicative. They are drawn to place the figures, not to settle any boundary.
+
+Meets both lines · Does not meet both · Not in both records
+
+**Meets both lines**, in alphabetical order: [Bokaro](#c-bokaro), [Chatra](#c-chatra), [Deoghar](#c-deoghar), [Dhanbad](#c-dhanbad), [Dumka](#c-dumka), [Garhwa](#c-garhwa), [Giridih](#c-giridih), [Godda](#c-godda), [Hazaribagh](#c-hazaribagh), [Jamtara](#c-jamtara), [Khunti](#c-khunti), [Latehar](#c-latehar), [Lohardaga](#c-lohardaga), [Palamu](#c-palamu), [Pashchimi Singhbhum](#c-pashchimi-singhbhum), [Purbi Singhbhum](#c-purbi-singhbhum), [Ramgarh](#c-ramgarh), [Ranchi](#c-ranchi), [Saraikela-Kharsawan](#c-saraikela-kharsawan), [Simdega](#c-simdega).
 
 - The first line reads the observed record of this atlas (NOAA CPC, checked against India Meteorological Department's record); it is used only where days over 40 °C passed that check.
 - The second line reads Census 2011 table HL-14.
@@ -284,11 +480,22 @@ From the [India heat action plan archive](https://beattheheat.asia/resources/hea
 - **The check.** Before any figure was seen, the test was fixed: for each state and measure, the yearly counts are set against India Meteorological Department's gridded record (1 degree) and every NOAA GSOD weather station in the state that passes the same completeness rules. A measure shows in a state only when its bias, its year-to-year correlation and, for days over 40 °C, the share of hot days caught, all pass. The scores are listed state by state below.
 - **The finest unit the data supports.** A figure is published for districts only where the median district holds at least one whole grid cell; otherwise the state's figure alone is shown, with the reason. The projections, on a finer grid, reach sub-districts in a few states for the same reason.
 - **Trends.** Theil-Sen slopes, tested with a modified Mann-Kendall test that allows for one year resembling the next (Hamed and Rao, 1998). A change is the slope across the whole record; it is called clear only at the 5% level.
+- **The projections.** NASA's NEX-GDDP-CMIP6, daily, downscaled and bias-corrected to 0.25 degree, every model with the scenarios used. Each model's change is measured from its own 1995-2014 average; the page shows the median model, the 10th to 90th percentile across models and how many agree on the direction (the IPCC AR6 Atlas's simple approach: at least 80% of at least five models). Warming levels use each model's own 20-year window from the IPCC Atlas's table.
+- **Levels from the models.** A projected level (not only a change) appears only where the indicator passed the observed check and the models' own 1995-2014 median sits close enough to the record for the same years.
 - **A rerun.** The pipeline is a set of scripts with fixed inputs; rerunning it from the cached raw files gives the same files, byte for byte.
 
 Inspiration and benchmark
 
 The Telangana Climate Atlas, by the Bharti Institute of Public Policy at the Indian School of Business, showed what a state's climate atlas can be, and is this atlas's benchmark: its own figures for Telangana are set beside the ones computed here, with every difference named. [Telangana Climate Atlas](https://telanganaclimateatlas.in/climate)
+
+### This atlas beside the Telangana Climate Atlas
+
+Measure and period | Telangana Climate Atlas | This atlas: median of the models (10th to 90th percentile) |
+Days above 40 °C, March to May, 1985-2014 | 26.7 a year | 27.6 a year (26.3 to 29.6) |
+Days above 40 °C, March to May, 2027-2047, SSP2-4.5 | 39.2 a year | 37.3 a year (31.6 to 46.1) |
+Nights above 30 °C, 1985-2014 | 0.2 a year | 4.3 a year (1.9 to 6.0) |
+
+Days above 40 °C agree within the tolerance this atlas uses. Warm nights differ in level for three reasons of method, not of climate. The Telangana atlas takes the median of its models at each grid point and year before averaging, which pulls a rare count towards none; this atlas counts each model's nights first and takes the median last. The Telangana atlas shows a state's median grid point; this atlas averages the whole state. This atlas counts warm nights over the whole year. The two answer slightly different questions: the typical place, and the state as a whole.
 
 ### Published studies the trends are read beside
 
@@ -298,9 +505,10 @@ The Telangana Climate Atlas, by the Bharti Institute of Public Policy at the Ind
 
 ## Limits
 
-- A grid cell covers about 55 km on a side for the observed record. It does not see a city's own heat, a street or a building; a district figure describes the district's area as the grid sees it.
+- A grid cell covers about 55 km on a side for the observed record and about 27 km for the projections. Neither sees a city's own heat, a street or a building; a district figure describes the district's area as the grid sees it.
 - The observed record is an analysis built from weather stations. Where stations are few, such as in the mountains and the northeast, it fills in between them, which is one reason the check exists.
 - Heat stress measures that include humidity, wind and sun (WBGT, UTCI) are not shown by district: the hourly data they need could not be read for every district without an account. They stay out until they can be computed and checked the same way.
+- Projections describe what climate models give for a scenario, not a forecast for any year. The spread between models is shown, never hidden behind a single number.
 - Nothing here is a warning, a safety threshold or advice. For today's heat, follow India Meteorological Department and the local authority.
 - Nothing is ranked. Tables are in alphabetical order, and the colours show a value, not a grade.
 - Colours use one scale for the whole country, so a colour means the same figure on every page of the atlas.

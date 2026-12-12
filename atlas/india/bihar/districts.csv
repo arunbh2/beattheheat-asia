@@ -1,4 +1,693 @@
 state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+Bihar,Bihar (state),state,"Days over 40 °C, March to May",observed average a year,1991-2020,area,9.81,,,,,NOAA CPC Global Unified Temperature
+Bihar,Bihar (state),state,"Days over 40 °C, March to May",observed average a year,2016-2025,area,7.87,,,,,NOAA CPC Global Unified Temperature
+Bihar,Bihar (state),state,"Days over 40 °C, March to May",observed average a year,2016-2025,people,7.21,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Bihar,Bihar (state),state,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,2.31,,,,,NOAA CPC Global Unified Temperature
+Bihar,Bihar (state),state,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,1.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Bihar,Araria,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.3,-0.5,1.2,22,31,NEX-GDDP-CMIP6
+Bihar,Araria,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.1,3.4,28,31,NEX-GDDP-CMIP6
+Bihar,Araria,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.3,-0.1,1.5,24,32,NEX-GDDP-CMIP6
+Bihar,Araria,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.4,0.5,7.6,30,32,NEX-GDDP-CMIP6
+Bihar,Araria,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.2,1.1,23,28,NEX-GDDP-CMIP6
+Bihar,Araria,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.1,2.9,26,28,NEX-GDDP-CMIP6
+Bihar,Arwal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.8,-7.3,11.8,23,31,NEX-GDDP-CMIP6
+Bihar,Arwal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13.3,3.1,20.6,29,31,NEX-GDDP-CMIP6
+Bihar,Arwal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6.2,-6.9,12.7,26,32,NEX-GDDP-CMIP6
+Bihar,Arwal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,16.4,5,23.3,30,32,NEX-GDDP-CMIP6
+Bihar,Arwal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.2,-5.5,13,21,28,NEX-GDDP-CMIP6
+Bihar,Arwal,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,9.8,0.9,20.3,25,28,NEX-GDDP-CMIP6
+Bihar,Aurangabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.9,-4.8,11.6,23,31,NEX-GDDP-CMIP6
+Bihar,Aurangabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,12.4,4.4,19.2,29,31,NEX-GDDP-CMIP6
+Bihar,Aurangabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6,-5.7,12.1,26,32,NEX-GDDP-CMIP6
+Bihar,Aurangabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,15.5,5.8,21.6,31,32,NEX-GDDP-CMIP6
+Bihar,Aurangabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.8,-5.6,13,22,28,NEX-GDDP-CMIP6
+Bihar,Aurangabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,9.6,1.6,19.9,26,28,NEX-GDDP-CMIP6
+Bihar,Banka,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.4,-2.4,9.4,22,31,NEX-GDDP-CMIP6
+Bihar,Banka,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,9.4,3,16.7,29,31,NEX-GDDP-CMIP6
+Bihar,Banka,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.3,-2.4,8.9,27,32,NEX-GDDP-CMIP6
+Bihar,Banka,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,13.2,4.6,24.7,30,32,NEX-GDDP-CMIP6
+Bihar,Banka,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.1,-1.4,8,23,28,NEX-GDDP-CMIP6
+Bihar,Banka,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,8.6,0,14,25,28,NEX-GDDP-CMIP6
+Bihar,Begusarai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.2,-2.8,9,23,31,NEX-GDDP-CMIP6
+Bihar,Begusarai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,10.4,2.2,18.9,29,31,NEX-GDDP-CMIP6
+Bihar,Begusarai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.4,-1.6,10,27,32,NEX-GDDP-CMIP6
+Bihar,Begusarai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,13.8,4.7,25.7,31,32,NEX-GDDP-CMIP6
+Bihar,Begusarai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.8,-1.3,8.9,23,28,NEX-GDDP-CMIP6
+Bihar,Begusarai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,9.5,0.1,14.6,25,28,NEX-GDDP-CMIP6
+Bihar,Bhagalpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.4,-1.9,6.5,23,31,NEX-GDDP-CMIP6
+Bihar,Bhagalpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,7.1,1.3,13.8,29,31,NEX-GDDP-CMIP6
+Bihar,Bhagalpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3.3,-1.1,7.1,27,32,NEX-GDDP-CMIP6
+Bihar,Bhagalpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,9.7,3.9,20.6,30,32,NEX-GDDP-CMIP6
+Bihar,Bhagalpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2,-0.5,5.8,24,28,NEX-GDDP-CMIP6
+Bihar,Bhagalpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,6,0.1,10.9,25,28,NEX-GDDP-CMIP6
+Bihar,Bhojpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.8,-5.9,11.3,23,31,NEX-GDDP-CMIP6
+Bihar,Bhojpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,14.3,3.3,21.1,29,31,NEX-GDDP-CMIP6
+Bihar,Bhojpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6,-5.8,13.3,26,32,NEX-GDDP-CMIP6
+Bihar,Bhojpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,16.7,5.3,24.7,31,32,NEX-GDDP-CMIP6
+Bihar,Bhojpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.4,-5,12.2,21,28,NEX-GDDP-CMIP6
+Bihar,Bhojpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,10.2,1.1,19.3,25,28,NEX-GDDP-CMIP6
+Bihar,Buxar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4,-4.1,11.3,23,31,NEX-GDDP-CMIP6
+Bihar,Buxar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,14.3,4.9,21.1,29,31,NEX-GDDP-CMIP6
+Bihar,Buxar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6.6,-5.5,12.9,25,32,NEX-GDDP-CMIP6
+Bihar,Buxar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,16.5,4.8,23.8,31,32,NEX-GDDP-CMIP6
+Bihar,Buxar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.6,-4.6,12.8,20,28,NEX-GDDP-CMIP6
+Bihar,Buxar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,10.6,1.4,20,25,28,NEX-GDDP-CMIP6
+Bihar,Darbhanga,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.1,-1.6,5.2,22,31,NEX-GDDP-CMIP6
+Bihar,Darbhanga,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,7.7,1.3,14.3,30,31,NEX-GDDP-CMIP6
+Bihar,Darbhanga,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.8,-0.8,7.7,25,32,NEX-GDDP-CMIP6
+Bihar,Darbhanga,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,9.9,3.5,20.8,31,32,NEX-GDDP-CMIP6
+Bihar,Darbhanga,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.1,-0.6,5.1,24,28,NEX-GDDP-CMIP6
+Bihar,Darbhanga,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,6,0.4,10.2,25,28,NEX-GDDP-CMIP6
+Bihar,Gaya,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.3,-5.5,12.1,23,31,NEX-GDDP-CMIP6
+Bihar,Gaya,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,14.1,2.9,20.1,29,31,NEX-GDDP-CMIP6
+Bihar,Gaya,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6.5,-6.1,11.9,26,32,NEX-GDDP-CMIP6
+Bihar,Gaya,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,15.7,4.9,23.2,31,32,NEX-GDDP-CMIP6
+Bihar,Gaya,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.1,-5.5,12.9,22,28,NEX-GDDP-CMIP6
+Bihar,Gaya,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,10.4,1,19.9,26,28,NEX-GDDP-CMIP6
+Bihar,Gopalganj,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.5,-3,12.6,23,31,NEX-GDDP-CMIP6
+Bihar,Gopalganj,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,15,2.5,21.6,31,31,NEX-GDDP-CMIP6
+Bihar,Gopalganj,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.8,-2.3,13.5,26,32,NEX-GDDP-CMIP6
+Bihar,Gopalganj,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,16.9,6.5,28.7,31,32,NEX-GDDP-CMIP6
+Bihar,Gopalganj,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.4,-2.6,11.8,23,28,NEX-GDDP-CMIP6
+Bihar,Gopalganj,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,12.8,1.8,19.1,26,28,NEX-GDDP-CMIP6
+Bihar,Jamui,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.3,-2.3,10.4,24,31,NEX-GDDP-CMIP6
+Bihar,Jamui,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,11,1.9,19.1,29,31,NEX-GDDP-CMIP6
+Bihar,Jamui,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.8,-1.7,9.9,26,32,NEX-GDDP-CMIP6
+Bihar,Jamui,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,14.1,5.2,26.1,31,32,NEX-GDDP-CMIP6
+Bihar,Jamui,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.5,-2.1,8.9,24,28,NEX-GDDP-CMIP6
+Bihar,Jamui,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,9.3,0.3,15.7,25,28,NEX-GDDP-CMIP6
+Bihar,Jehanabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.8,-7.1,11.9,23,31,NEX-GDDP-CMIP6
+Bihar,Jehanabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,14.3,2,21,29,31,NEX-GDDP-CMIP6
+Bihar,Jehanabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6.1,-6.8,12.8,26,32,NEX-GDDP-CMIP6
+Bihar,Jehanabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,16.1,4.4,24.9,30,32,NEX-GDDP-CMIP6
+Bihar,Jehanabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.2,-5.6,12.6,21,28,NEX-GDDP-CMIP6
+Bihar,Jehanabad,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,10,0.6,19.9,25,28,NEX-GDDP-CMIP6
+Bihar,Kaimur (Bhabua),district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.9,-1.5,12.2,25,31,NEX-GDDP-CMIP6
+Bihar,Kaimur (Bhabua),district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13.5,5.4,20.3,30,31,NEX-GDDP-CMIP6
+Bihar,Kaimur (Bhabua),district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6.8,-5,12.9,27,32,NEX-GDDP-CMIP6
+Bihar,Kaimur (Bhabua),district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,15.3,5.2,22.5,30,32,NEX-GDDP-CMIP6
+Bihar,Kaimur (Bhabua),district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.2,-3.9,11.8,23,28,NEX-GDDP-CMIP6
+Bihar,Kaimur (Bhabua),district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,10.3,3.2,19.4,27,28,NEX-GDDP-CMIP6
+Bihar,Katihar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.8,-0.8,2.7,22,31,NEX-GDDP-CMIP6
+Bihar,Katihar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.5,0.5,7.6,29,31,NEX-GDDP-CMIP6
+Bihar,Katihar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.1,-0.2,2.8,27,32,NEX-GDDP-CMIP6
+Bihar,Katihar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,4.7,1.5,12.7,30,32,NEX-GDDP-CMIP6
+Bihar,Katihar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1,-0.1,2.6,25,28,NEX-GDDP-CMIP6
+Bihar,Katihar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.4,0.4,5.7,26,28,NEX-GDDP-CMIP6
+Bihar,Khagaria,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.3,-2.3,6.9,22,31,NEX-GDDP-CMIP6
+Bihar,Khagaria,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,8.3,1.9,15.1,29,31,NEX-GDDP-CMIP6
+Bihar,Khagaria,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3.4,-1.1,7.8,25,32,NEX-GDDP-CMIP6
+Bihar,Khagaria,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,10.4,4.1,21,31,32,NEX-GDDP-CMIP6
+Bihar,Khagaria,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.2,-0.7,6.5,24,28,NEX-GDDP-CMIP6
+Bihar,Khagaria,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,6.9,0.1,11.5,25,28,NEX-GDDP-CMIP6
+Bihar,Kishanganj,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,-0.2,0.4,22,31,NEX-GDDP-CMIP6
+Bihar,Kishanganj,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.5,0.1,1.1,29,31,NEX-GDDP-CMIP6
+Bihar,Kishanganj,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,-0.1,0.6,22,32,NEX-GDDP-CMIP6
+Bihar,Kishanganj,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.8,0.1,3,30,32,NEX-GDDP-CMIP6
+Bihar,Kishanganj,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,-0.1,0.4,23,28,NEX-GDDP-CMIP6
+Bihar,Kishanganj,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.4,0.1,1,27,28,NEX-GDDP-CMIP6
+Bihar,Lakhisarai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.7,-2.6,10.2,24,31,NEX-GDDP-CMIP6
+Bihar,Lakhisarai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,11.3,1.6,20,29,31,NEX-GDDP-CMIP6
+Bihar,Lakhisarai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.7,-2.2,10.6,26,32,NEX-GDDP-CMIP6
+Bihar,Lakhisarai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,14.6,5.2,26.5,31,32,NEX-GDDP-CMIP6
+Bihar,Lakhisarai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.5,-2.2,9.5,23,28,NEX-GDDP-CMIP6
+Bihar,Lakhisarai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,9.8,0.3,16.2,25,28,NEX-GDDP-CMIP6
+Bihar,Madhepura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.3,-1.1,2.9,23,31,NEX-GDDP-CMIP6
+Bihar,Madhepura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,4.5,0.4,9.9,29,31,NEX-GDDP-CMIP6
+Bihar,Madhepura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.7,-0.4,5.3,26,32,NEX-GDDP-CMIP6
+Bihar,Madhepura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,6.8,1.7,15.7,30,32,NEX-GDDP-CMIP6
+Bihar,Madhepura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.4,-0.6,3.5,24,28,NEX-GDDP-CMIP6
+Bihar,Madhepura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,3.6,0.3,7.3,25,28,NEX-GDDP-CMIP6
+Bihar,Madhubani,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.2,-1.1,2.9,23,31,NEX-GDDP-CMIP6
+Bihar,Madhubani,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,5,0.7,10,31,31,NEX-GDDP-CMIP6
+Bihar,Madhubani,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.9,-0.4,4.1,24,32,NEX-GDDP-CMIP6
+Bihar,Madhubani,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,6.8,2.2,17.2,31,32,NEX-GDDP-CMIP6
+Bihar,Madhubani,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.3,-0.4,3.2,23,28,NEX-GDDP-CMIP6
+Bihar,Madhubani,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,3.3,0.5,7.7,25,28,NEX-GDDP-CMIP6
+Bihar,Munger,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.3,-2.5,8.8,22,31,NEX-GDDP-CMIP6
+Bihar,Munger,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,9.1,3,17.1,29,31,NEX-GDDP-CMIP6
+Bihar,Munger,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3.9,-1.8,9.1,27,32,NEX-GDDP-CMIP6
+Bihar,Munger,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,12.4,4.4,24,31,32,NEX-GDDP-CMIP6
+Bihar,Munger,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.9,-1.1,8,23,28,NEX-GDDP-CMIP6
+Bihar,Munger,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,8.9,0,13.3,25,28,NEX-GDDP-CMIP6
+Bihar,Muzaffarpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.5,-2.2,8.9,24,31,NEX-GDDP-CMIP6
+Bihar,Muzaffarpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,11.2,2.4,18.6,31,31,NEX-GDDP-CMIP6
+Bihar,Muzaffarpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.4,-1.4,10.9,26,32,NEX-GDDP-CMIP6
+Bihar,Muzaffarpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,14.5,6.3,25.7,31,32,NEX-GDDP-CMIP6
+Bihar,Muzaffarpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.1,-1.1,9.8,24,28,NEX-GDDP-CMIP6
+Bihar,Muzaffarpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,9.8,0.9,15.5,26,28,NEX-GDDP-CMIP6
+Bihar,Nalanda,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.3,-4.6,11.5,22,31,NEX-GDDP-CMIP6
+Bihar,Nalanda,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,14.4,1.3,21,29,31,NEX-GDDP-CMIP6
+Bihar,Nalanda,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6,-4.3,13,26,32,NEX-GDDP-CMIP6
+Bihar,Nalanda,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,15.6,5.1,25.8,31,32,NEX-GDDP-CMIP6
+Bihar,Nalanda,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.3,-3.7,11.2,21,28,NEX-GDDP-CMIP6
+Bihar,Nalanda,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,10.5,0.6,19,26,28,NEX-GDDP-CMIP6
+Bihar,Nawada,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.8,-3.5,12.1,22,31,NEX-GDDP-CMIP6
+Bihar,Nawada,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13.9,0.5,21,28,31,NEX-GDDP-CMIP6
+Bihar,Nawada,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6.4,-3.5,11.6,26,32,NEX-GDDP-CMIP6
+Bihar,Nawada,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,16.1,4.6,24.7,31,32,NEX-GDDP-CMIP6
+Bihar,Nawada,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.6,-3.9,11.4,23,28,NEX-GDDP-CMIP6
+Bihar,Nawada,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,10.5,0,19.1,25,28,NEX-GDDP-CMIP6
+Bihar,Pashchim Champaran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3,-1.5,11.7,25,31,NEX-GDDP-CMIP6
+Bihar,Pashchim Champaran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,12.7,3.3,19.8,31,31,NEX-GDDP-CMIP6
+Bihar,Pashchim Champaran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.7,-1.5,13.4,27,32,NEX-GDDP-CMIP6
+Bihar,Pashchim Champaran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,14.8,6.6,27,31,32,NEX-GDDP-CMIP6
+Bihar,Pashchim Champaran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.3,-1.3,11.1,24,28,NEX-GDDP-CMIP6
+Bihar,Pashchim Champaran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,10.5,1.4,17.8,26,28,NEX-GDDP-CMIP6
+Bihar,Patna,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3,-4.7,11,22,31,NEX-GDDP-CMIP6
+Bihar,Patna,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,14.4,1.8,20.8,29,31,NEX-GDDP-CMIP6
+Bihar,Patna,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.5,-4.3,13.6,26,32,NEX-GDDP-CMIP6
+Bihar,Patna,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,15.5,5.3,25.3,31,32,NEX-GDDP-CMIP6
+Bihar,Patna,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.3,-3.4,10.6,22,28,NEX-GDDP-CMIP6
+Bihar,Patna,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,10.6,1.1,18.1,26,28,NEX-GDDP-CMIP6
+Bihar,Purba Champaran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.7,-1.8,10,25,31,NEX-GDDP-CMIP6
+Bihar,Purba Champaran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,12.5,3.3,19.1,31,31,NEX-GDDP-CMIP6
+Bihar,Purba Champaran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.2,-2.2,11.9,27,32,NEX-GDDP-CMIP6
+Bihar,Purba Champaran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,15.1,6.2,25.7,31,32,NEX-GDDP-CMIP6
+Bihar,Purba Champaran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.4,-1.4,11.1,24,28,NEX-GDDP-CMIP6
+Bihar,Purba Champaran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,10.2,1.3,16.1,26,28,NEX-GDDP-CMIP6
+Bihar,Purnia,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,-0.7,2,22,31,NEX-GDDP-CMIP6
+Bihar,Purnia,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,2.8,0.1,5.8,29,31,NEX-GDDP-CMIP6
+Bihar,Purnia,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,-0.2,3.1,26,32,NEX-GDDP-CMIP6
+Bihar,Purnia,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,4,1,10.5,30,32,NEX-GDDP-CMIP6
+Bihar,Purnia,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.9,-0.4,2.2,24,28,NEX-GDDP-CMIP6
+Bihar,Purnia,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.1,0.3,4.6,26,28,NEX-GDDP-CMIP6
+Bihar,Rohtas,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.1,-2.1,11.7,23,31,NEX-GDDP-CMIP6
+Bihar,Rohtas,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,12.8,5.4,20,29,31,NEX-GDDP-CMIP6
+Bihar,Rohtas,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6.5,-5.4,12.6,26,32,NEX-GDDP-CMIP6
+Bihar,Rohtas,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,15.5,5.2,22.1,31,32,NEX-GDDP-CMIP6
+Bihar,Rohtas,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5,-4.5,12.2,22,28,NEX-GDDP-CMIP6
+Bihar,Rohtas,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,9.5,1.8,19.9,26,28,NEX-GDDP-CMIP6
+Bihar,Saharsa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2,-1.5,4.4,22,31,NEX-GDDP-CMIP6
+Bihar,Saharsa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,6.3,1.2,12.8,29,31,NEX-GDDP-CMIP6
+Bihar,Saharsa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.6,-0.6,6.7,26,32,NEX-GDDP-CMIP6
+Bihar,Saharsa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,8.6,2.9,17.4,31,32,NEX-GDDP-CMIP6
+Bihar,Saharsa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.9,-0.8,4.7,24,28,NEX-GDDP-CMIP6
+Bihar,Saharsa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,5.2,0.2,9.1,25,28,NEX-GDDP-CMIP6
+Bihar,Samastipur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.2,-2.6,8.4,23,31,NEX-GDDP-CMIP6
+Bihar,Samastipur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,10,2.2,18.3,31,31,NEX-GDDP-CMIP6
+Bihar,Samastipur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.2,-1.2,10.2,25,32,NEX-GDDP-CMIP6
+Bihar,Samastipur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,13.9,5.4,25.2,31,32,NEX-GDDP-CMIP6
+Bihar,Samastipur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.8,-1.1,8.3,23,28,NEX-GDDP-CMIP6
+Bihar,Samastipur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,9.1,0.3,14.5,26,28,NEX-GDDP-CMIP6
+Bihar,Saran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3,-3.7,10.7,22,31,NEX-GDDP-CMIP6
+Bihar,Saran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,14.5,2,21.7,30,31,NEX-GDDP-CMIP6
+Bihar,Saran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.3,-2.9,14,26,32,NEX-GDDP-CMIP6
+Bihar,Saran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,16.6,6,27.1,31,32,NEX-GDDP-CMIP6
+Bihar,Saran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.8,-2.7,10.4,23,28,NEX-GDDP-CMIP6
+Bihar,Saran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,12.2,1.4,18.4,26,28,NEX-GDDP-CMIP6
+Bihar,Sheikhpura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.8,-4.1,11.6,21,31,NEX-GDDP-CMIP6
+Bihar,Sheikhpura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13,0.3,21.8,29,31,NEX-GDDP-CMIP6
+Bihar,Sheikhpura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.3,-3.4,11.3,26,32,NEX-GDDP-CMIP6
+Bihar,Sheikhpura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,16.7,5.1,25.7,31,32,NEX-GDDP-CMIP6
+Bihar,Sheikhpura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.3,-3.8,10.5,22,28,NEX-GDDP-CMIP6
+Bihar,Sheikhpura,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,10.9,0.6,17.8,25,28,NEX-GDDP-CMIP6
+Bihar,Sheohar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.7,-1.7,7.7,25,31,NEX-GDDP-CMIP6
+Bihar,Sheohar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,10,3.1,16.7,31,31,NEX-GDDP-CMIP6
+Bihar,Sheohar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3.8,-1.5,10.1,26,32,NEX-GDDP-CMIP6
+Bihar,Sheohar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,13.3,5,24.3,31,32,NEX-GDDP-CMIP6
+Bihar,Sheohar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3,-0.8,8.1,25,28,NEX-GDDP-CMIP6
+Bihar,Sheohar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,7.9,1,13.7,26,28,NEX-GDDP-CMIP6
+Bihar,Sitamarhi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.4,-1.4,5.5,25,31,NEX-GDDP-CMIP6
+Bihar,Sitamarhi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,8.5,2.1,14.6,31,31,NEX-GDDP-CMIP6
+Bihar,Sitamarhi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3.4,-1.2,7.8,25,32,NEX-GDDP-CMIP6
+Bihar,Sitamarhi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,11.3,4.2,22.8,31,32,NEX-GDDP-CMIP6
+Bihar,Sitamarhi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.7,-0.5,5.6,25,28,NEX-GDDP-CMIP6
+Bihar,Sitamarhi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,6.1,0.9,11.5,26,28,NEX-GDDP-CMIP6
+Bihar,Siwan,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.2,-4.4,11.9,22,31,NEX-GDDP-CMIP6
+Bihar,Siwan,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,15.1,2.7,21.4,31,31,NEX-GDDP-CMIP6
+Bihar,Siwan,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.9,-3.5,14.7,26,32,NEX-GDDP-CMIP6
+Bihar,Siwan,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,17.1,5.7,27.5,31,32,NEX-GDDP-CMIP6
+Bihar,Siwan,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.1,-3,11.4,21,28,NEX-GDDP-CMIP6
+Bihar,Siwan,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,12.7,1.8,18.7,26,28,NEX-GDDP-CMIP6
+Bihar,Supaul,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.9,-0.5,1.7,23,31,NEX-GDDP-CMIP6
+Bihar,Supaul,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,2.4,0.2,5.9,30,31,NEX-GDDP-CMIP6
+Bihar,Supaul,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.9,-0.1,2.4,26,32,NEX-GDDP-CMIP6
+Bihar,Supaul,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,4.2,0.9,10.7,30,32,NEX-GDDP-CMIP6
+Bihar,Supaul,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.8,-0.4,2.1,24,28,NEX-GDDP-CMIP6
+Bihar,Supaul,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.7,0.3,5.1,25,28,NEX-GDDP-CMIP6
+Bihar,Vaishali,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.2,-2.6,9.7,23,31,NEX-GDDP-CMIP6
+Bihar,Vaishali,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,11.6,1.9,20.6,31,31,NEX-GDDP-CMIP6
+Bihar,Vaishali,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5,-2,12.8,26,32,NEX-GDDP-CMIP6
+Bihar,Vaishali,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,15.4,6.3,25.7,31,32,NEX-GDDP-CMIP6
+Bihar,Vaishali,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4,-1.9,10.1,23,28,NEX-GDDP-CMIP6
+Bihar,Vaishali,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,11.1,1.1,17.6,26,28,NEX-GDDP-CMIP6
+Bihar,Araria,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,29.4,14.5,53.4,30,31,NEX-GDDP-CMIP6
+Bihar,Araria,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,71,40.2,103.3,31,31,NEX-GDDP-CMIP6
+Bihar,Araria,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,39.9,22.3,59.8,31,32,NEX-GDDP-CMIP6
+Bihar,Araria,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,90.3,58.9,127.2,32,32,NEX-GDDP-CMIP6
+Bihar,Araria,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,33.6,9.5,47,28,28,NEX-GDDP-CMIP6
+Bihar,Araria,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,69.8,38.1,87.9,28,28,NEX-GDDP-CMIP6
+Bihar,Arwal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,14.2,-4.4,29.1,23,31,NEX-GDDP-CMIP6
+Bihar,Arwal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,38.4,22.2,48.9,31,31,NEX-GDDP-CMIP6
+Bihar,Arwal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,17.7,-2.5,33.1,28,32,NEX-GDDP-CMIP6
+Bihar,Arwal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,46.4,26.7,59.7,32,32,NEX-GDDP-CMIP6
+Bihar,Arwal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,18.1,-10,31.9,22,28,NEX-GDDP-CMIP6
+Bihar,Arwal,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,35.7,10.1,46.8,26,28,NEX-GDDP-CMIP6
+Bihar,Aurangabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,23.5,1.8,39.6,28,31,NEX-GDDP-CMIP6
+Bihar,Aurangabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,49.4,21.2,61.2,31,31,NEX-GDDP-CMIP6
+Bihar,Aurangabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,24.7,1.9,43.7,29,32,NEX-GDDP-CMIP6
+Bihar,Aurangabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,62.2,37.3,76.8,32,32,NEX-GDDP-CMIP6
+Bihar,Aurangabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,23.3,-3.5,42.9,23,28,NEX-GDDP-CMIP6
+Bihar,Aurangabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,46.2,14.8,62.8,27,28,NEX-GDDP-CMIP6
+Bihar,Banka,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,24.6,10.9,44.7,30,31,NEX-GDDP-CMIP6
+Bihar,Banka,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,65.9,34.2,96.8,31,31,NEX-GDDP-CMIP6
+Bihar,Banka,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,28.6,13.8,51.8,31,32,NEX-GDDP-CMIP6
+Bihar,Banka,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,91.9,51.3,128.1,32,32,NEX-GDDP-CMIP6
+Bihar,Banka,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,25.1,7.4,45.5,27,28,NEX-GDDP-CMIP6
+Bihar,Banka,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,59.8,22.8,86.2,28,28,NEX-GDDP-CMIP6
+Bihar,Begusarai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,32.1,10.7,58,28,31,NEX-GDDP-CMIP6
+Bihar,Begusarai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,73.9,42.5,91.6,31,31,NEX-GDDP-CMIP6
+Bihar,Begusarai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,38.2,22.1,64.7,31,32,NEX-GDDP-CMIP6
+Bihar,Begusarai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,86,58.1,107.2,32,32,NEX-GDDP-CMIP6
+Bihar,Begusarai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,32.6,9.5,59.5,27,28,NEX-GDDP-CMIP6
+Bihar,Begusarai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,65.8,28.2,86.6,28,28,NEX-GDDP-CMIP6
+Bihar,Bhagalpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,31.8,14.5,55.6,30,31,NEX-GDDP-CMIP6
+Bihar,Bhagalpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,76.5,42.4,105.7,30,31,NEX-GDDP-CMIP6
+Bihar,Bhagalpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,37.9,23.7,66.6,31,32,NEX-GDDP-CMIP6
+Bihar,Bhagalpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,96,60.7,128.7,32,32,NEX-GDDP-CMIP6
+Bihar,Bhagalpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,32.5,10.3,55.6,27,28,NEX-GDDP-CMIP6
+Bihar,Bhagalpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,71.1,28,94.8,28,28,NEX-GDDP-CMIP6
+Bihar,Bhojpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,15.1,-6.8,31.9,24,31,NEX-GDDP-CMIP6
+Bihar,Bhojpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,41.3,21.2,53.4,31,31,NEX-GDDP-CMIP6
+Bihar,Bhojpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,19.9,-1,36.6,27,32,NEX-GDDP-CMIP6
+Bihar,Bhojpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,50.8,29.7,64.6,32,32,NEX-GDDP-CMIP6
+Bihar,Bhojpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,17.5,-5.8,35.7,21,28,NEX-GDDP-CMIP6
+Bihar,Bhojpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,38.1,10,51.7,26,28,NEX-GDDP-CMIP6
+Bihar,Buxar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,20,-4.6,34.6,24,31,NEX-GDDP-CMIP6
+Bihar,Buxar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,44.6,21.5,56.5,31,31,NEX-GDDP-CMIP6
+Bihar,Buxar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,23.2,-2.5,39.6,28,32,NEX-GDDP-CMIP6
+Bihar,Buxar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,53.4,32.6,70.5,32,32,NEX-GDDP-CMIP6
+Bihar,Buxar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,19.6,-4.8,40.1,21,28,NEX-GDDP-CMIP6
+Bihar,Buxar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,40.8,10.5,56.8,27,28,NEX-GDDP-CMIP6
+Bihar,Darbhanga,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,36.8,9,57.9,28,31,NEX-GDDP-CMIP6
+Bihar,Darbhanga,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,77.1,52,94.8,31,31,NEX-GDDP-CMIP6
+Bihar,Darbhanga,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,43.4,21.7,66.7,31,32,NEX-GDDP-CMIP6
+Bihar,Darbhanga,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,89.3,61.6,113.8,32,32,NEX-GDDP-CMIP6
+Bihar,Darbhanga,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,34.3,8.5,58.6,28,28,NEX-GDDP-CMIP6
+Bihar,Darbhanga,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,72.3,39.5,90.2,28,28,NEX-GDDP-CMIP6
+Bihar,Gaya,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,24,0.8,40.9,28,31,NEX-GDDP-CMIP6
+Bihar,Gaya,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,52.5,22.6,64.9,31,31,NEX-GDDP-CMIP6
+Bihar,Gaya,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,23.7,0.8,46.9,29,32,NEX-GDDP-CMIP6
+Bihar,Gaya,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,66.1,35.7,81.6,32,32,NEX-GDDP-CMIP6
+Bihar,Gaya,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,24,-3,44.3,24,28,NEX-GDDP-CMIP6
+Bihar,Gaya,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,49.2,17.2,66,28,28,NEX-GDDP-CMIP6
+Bihar,Gopalganj,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,23.4,8.8,47.1,29,31,NEX-GDDP-CMIP6
+Bihar,Gopalganj,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,59.9,39.3,73.4,31,31,NEX-GDDP-CMIP6
+Bihar,Gopalganj,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,33.8,14.8,51.9,31,32,NEX-GDDP-CMIP6
+Bihar,Gopalganj,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,71.4,53.8,89.8,32,32,NEX-GDDP-CMIP6
+Bihar,Gopalganj,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,25.9,7.5,49.8,26,28,NEX-GDDP-CMIP6
+Bihar,Gopalganj,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,55.2,27.8,74.1,27,28,NEX-GDDP-CMIP6
+Bihar,Jamui,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,23.1,7.4,39.9,30,31,NEX-GDDP-CMIP6
+Bihar,Jamui,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,61.8,36.6,95.4,31,31,NEX-GDDP-CMIP6
+Bihar,Jamui,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,29.2,12.5,46.8,31,32,NEX-GDDP-CMIP6
+Bihar,Jamui,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,87.3,47.9,120.2,32,32,NEX-GDDP-CMIP6
+Bihar,Jamui,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,25,5.2,46.6,27,28,NEX-GDDP-CMIP6
+Bihar,Jamui,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,57,21.8,82.7,28,28,NEX-GDDP-CMIP6
+Bihar,Jehanabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,14.2,-6.4,28.5,23,31,NEX-GDDP-CMIP6
+Bihar,Jehanabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,37,22.8,49.4,29,31,NEX-GDDP-CMIP6
+Bihar,Jehanabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,18.5,-4.2,31,27,32,NEX-GDDP-CMIP6
+Bihar,Jehanabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,45.7,26.1,60.7,32,32,NEX-GDDP-CMIP6
+Bihar,Jehanabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,16.9,-8.8,30.3,22,28,NEX-GDDP-CMIP6
+Bihar,Jehanabad,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,35,10.5,46,26,28,NEX-GDDP-CMIP6
+Bihar,Kaimur (Bhabua),district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,20.2,4.1,35.2,29,31,NEX-GDDP-CMIP6
+Bihar,Kaimur (Bhabua),district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,48.2,28.3,63,31,31,NEX-GDDP-CMIP6
+Bihar,Kaimur (Bhabua),district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,23.2,1.8,41.3,30,32,NEX-GDDP-CMIP6
+Bihar,Kaimur (Bhabua),district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,60.4,35.7,81.4,32,32,NEX-GDDP-CMIP6
+Bihar,Kaimur (Bhabua),district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,21.1,0.4,44,25,28,NEX-GDDP-CMIP6
+Bihar,Kaimur (Bhabua),district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,44.3,15.2,63.3,28,28,NEX-GDDP-CMIP6
+Bihar,Katihar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,36.2,13.5,59.8,30,31,NEX-GDDP-CMIP6
+Bihar,Katihar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,77.6,45.2,104,30,31,NEX-GDDP-CMIP6
+Bihar,Katihar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,44.2,25.7,66.3,31,32,NEX-GDDP-CMIP6
+Bihar,Katihar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,93.9,59.4,124.3,32,32,NEX-GDDP-CMIP6
+Bihar,Katihar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,35.2,12.3,57.2,27,28,NEX-GDDP-CMIP6
+Bihar,Katihar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,72.4,30.3,95.1,28,28,NEX-GDDP-CMIP6
+Bihar,Khagaria,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,35.5,10,56.7,29,31,NEX-GDDP-CMIP6
+Bihar,Khagaria,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,79.2,49.5,98.7,31,31,NEX-GDDP-CMIP6
+Bihar,Khagaria,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,43.4,24.4,68.9,31,32,NEX-GDDP-CMIP6
+Bihar,Khagaria,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,96.5,60.1,119.9,32,32,NEX-GDDP-CMIP6
+Bihar,Khagaria,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,36.5,11.3,61.6,27,28,NEX-GDDP-CMIP6
+Bihar,Khagaria,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,72.6,32.2,96.5,28,28,NEX-GDDP-CMIP6
+Bihar,Kishanganj,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,31.6,13.8,54.3,31,31,NEX-GDDP-CMIP6
+Bihar,Kishanganj,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,71.3,36.5,104.3,31,31,NEX-GDDP-CMIP6
+Bihar,Kishanganj,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,39.2,22.7,57.7,31,32,NEX-GDDP-CMIP6
+Bihar,Kishanganj,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,90.9,59.2,126.7,32,32,NEX-GDDP-CMIP6
+Bihar,Kishanganj,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,35.2,9.8,47.2,28,28,NEX-GDDP-CMIP6
+Bihar,Kishanganj,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,68.7,39.9,88.4,28,28,NEX-GDDP-CMIP6
+Bihar,Lakhisarai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,31.3,9.2,53.2,29,31,NEX-GDDP-CMIP6
+Bihar,Lakhisarai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,72.5,43,86.5,30,31,NEX-GDDP-CMIP6
+Bihar,Lakhisarai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,37.7,21.6,62.2,31,32,NEX-GDDP-CMIP6
+Bihar,Lakhisarai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,85.8,53.4,110.6,32,32,NEX-GDDP-CMIP6
+Bihar,Lakhisarai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,32.5,8.5,60.1,27,28,NEX-GDDP-CMIP6
+Bihar,Lakhisarai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,65.5,27.6,89.5,28,28,NEX-GDDP-CMIP6
+Bihar,Madhepura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,35.1,9.8,57.5,30,31,NEX-GDDP-CMIP6
+Bihar,Madhepura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,77.9,50.7,104.1,31,31,NEX-GDDP-CMIP6
+Bihar,Madhepura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,38.9,24.3,69.2,31,32,NEX-GDDP-CMIP6
+Bihar,Madhepura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,94.3,59.2,126.9,32,32,NEX-GDDP-CMIP6
+Bihar,Madhepura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,34.6,11.1,53,27,28,NEX-GDDP-CMIP6
+Bihar,Madhepura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,73.5,37.1,93.8,28,28,NEX-GDDP-CMIP6
+Bihar,Madhubani,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,37.4,12.1,58.2,31,31,NEX-GDDP-CMIP6
+Bihar,Madhubani,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,76.2,49.7,99.6,31,31,NEX-GDDP-CMIP6
+Bihar,Madhubani,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,44.5,22.4,64.7,32,32,NEX-GDDP-CMIP6
+Bihar,Madhubani,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,92,63,119.2,32,32,NEX-GDDP-CMIP6
+Bihar,Madhubani,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,37.1,12.9,58.1,28,28,NEX-GDDP-CMIP6
+Bihar,Madhubani,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,72.4,45.1,92.4,28,28,NEX-GDDP-CMIP6
+Bihar,Munger,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,31.8,12.2,50.4,29,31,NEX-GDDP-CMIP6
+Bihar,Munger,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,75.3,45,102.1,30,31,NEX-GDDP-CMIP6
+Bihar,Munger,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,37.1,20.1,64.2,31,32,NEX-GDDP-CMIP6
+Bihar,Munger,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,95,55.7,121.7,32,32,NEX-GDDP-CMIP6
+Bihar,Munger,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,34.2,10.8,57.5,27,28,NEX-GDDP-CMIP6
+Bihar,Munger,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,66.5,28.1,93.8,28,28,NEX-GDDP-CMIP6
+Bihar,Muzaffarpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,23.6,7.6,46.5,29,31,NEX-GDDP-CMIP6
+Bihar,Muzaffarpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,60.7,36.6,71.1,31,31,NEX-GDDP-CMIP6
+Bihar,Muzaffarpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,32,15.5,52.5,32,32,NEX-GDDP-CMIP6
+Bihar,Muzaffarpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,71.8,52.6,87.3,32,32,NEX-GDDP-CMIP6
+Bihar,Muzaffarpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,24.8,7.3,47.9,26,28,NEX-GDDP-CMIP6
+Bihar,Muzaffarpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,53.8,25.9,71.8,28,28,NEX-GDDP-CMIP6
+Bihar,Nalanda,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,16.8,-3.1,35.3,24,31,NEX-GDDP-CMIP6
+Bihar,Nalanda,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,47,22.4,57.1,30,31,NEX-GDDP-CMIP6
+Bihar,Nalanda,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,23.2,-5.1,40.1,28,32,NEX-GDDP-CMIP6
+Bihar,Nalanda,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,55.3,32.8,70.1,32,32,NEX-GDDP-CMIP6
+Bihar,Nalanda,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,19.4,-5.6,36.8,22,28,NEX-GDDP-CMIP6
+Bihar,Nalanda,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,44.3,13.9,56.6,26,28,NEX-GDDP-CMIP6
+Bihar,Nawada,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,26.8,6.4,47.6,30,31,NEX-GDDP-CMIP6
+Bihar,Nawada,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,65.4,36.8,78.9,31,31,NEX-GDDP-CMIP6
+Bihar,Nawada,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,31.7,9.5,59.2,30,32,NEX-GDDP-CMIP6
+Bihar,Nawada,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,80,48.3,102.4,32,32,NEX-GDDP-CMIP6
+Bihar,Nawada,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,28.4,1.4,55.6,25,28,NEX-GDDP-CMIP6
+Bihar,Nawada,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,57.8,21.1,82.5,28,28,NEX-GDDP-CMIP6
+Bihar,Pashchim Champaran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,28.9,10.4,48.2,31,31,NEX-GDDP-CMIP6
+Bihar,Pashchim Champaran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,63.9,42.6,82.8,31,31,NEX-GDDP-CMIP6
+Bihar,Pashchim Champaran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,37.7,23.3,53.8,32,32,NEX-GDDP-CMIP6
+Bihar,Pashchim Champaran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,78.5,62.1,102.2,32,32,NEX-GDDP-CMIP6
+Bihar,Pashchim Champaran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,32.8,14.2,49.3,28,28,NEX-GDDP-CMIP6
+Bihar,Pashchim Champaran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,61.7,37,77.8,28,28,NEX-GDDP-CMIP6
+Bihar,Patna,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,15.1,-10.4,33.7,26,31,NEX-GDDP-CMIP6
+Bihar,Patna,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,44,21.2,56.1,31,31,NEX-GDDP-CMIP6
+Bihar,Patna,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,22.9,-4.2,37.3,28,32,NEX-GDDP-CMIP6
+Bihar,Patna,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,53.5,32.8,68.7,32,32,NEX-GDDP-CMIP6
+Bihar,Patna,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,19.2,-4.9,33.7,23,28,NEX-GDDP-CMIP6
+Bihar,Patna,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,41.8,13.3,54.3,26,28,NEX-GDDP-CMIP6
+Bihar,Purba Champaran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,26.9,9.6,44.7,31,31,NEX-GDDP-CMIP6
+Bihar,Purba Champaran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,58.5,38.7,69.2,31,31,NEX-GDDP-CMIP6
+Bihar,Purba Champaran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,34,17.3,51.3,32,32,NEX-GDDP-CMIP6
+Bihar,Purba Champaran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,70.8,54.3,86.8,32,32,NEX-GDDP-CMIP6
+Bihar,Purba Champaran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,28,9.8,48.8,26,28,NEX-GDDP-CMIP6
+Bihar,Purba Champaran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,54.1,28.8,70.9,27,28,NEX-GDDP-CMIP6
+Bihar,Purnia,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,34.3,13,56.5,30,31,NEX-GDDP-CMIP6
+Bihar,Purnia,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,75.5,47.1,103.2,31,31,NEX-GDDP-CMIP6
+Bihar,Purnia,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,40.9,25,65.2,31,32,NEX-GDDP-CMIP6
+Bihar,Purnia,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,92.4,59.8,127.2,32,32,NEX-GDDP-CMIP6
+Bihar,Purnia,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,33.8,11.2,54.8,27,28,NEX-GDDP-CMIP6
+Bihar,Purnia,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,71.2,34.6,91.3,28,28,NEX-GDDP-CMIP6
+Bihar,Rohtas,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,20.8,1.9,36,28,31,NEX-GDDP-CMIP6
+Bihar,Rohtas,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,49.3,22.7,62.4,31,31,NEX-GDDP-CMIP6
+Bihar,Rohtas,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,24.9,1.2,43.2,29,32,NEX-GDDP-CMIP6
+Bihar,Rohtas,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,58.3,33.6,79.5,32,32,NEX-GDDP-CMIP6
+Bihar,Rohtas,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,21.5,-2.3,41.3,23,28,NEX-GDDP-CMIP6
+Bihar,Rohtas,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,45.6,14.2,63.3,27,28,NEX-GDDP-CMIP6
+Bihar,Saharsa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,37.1,8.3,58.8,28,31,NEX-GDDP-CMIP6
+Bihar,Saharsa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,78.2,54.1,102.2,31,31,NEX-GDDP-CMIP6
+Bihar,Saharsa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,43,22.7,69.1,31,32,NEX-GDDP-CMIP6
+Bihar,Saharsa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,94.1,59.4,122,32,32,NEX-GDDP-CMIP6
+Bihar,Saharsa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,34.9,10.2,58.3,27,28,NEX-GDDP-CMIP6
+Bihar,Saharsa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,74,37.9,94.6,28,28,NEX-GDDP-CMIP6
+Bihar,Samastipur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,28.3,9.5,50.8,28,31,NEX-GDDP-CMIP6
+Bihar,Samastipur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,66.1,37.8,80.4,31,31,NEX-GDDP-CMIP6
+Bihar,Samastipur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,35,14.6,57.3,31,32,NEX-GDDP-CMIP6
+Bihar,Samastipur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,79.4,53.6,96.6,32,32,NEX-GDDP-CMIP6
+Bihar,Samastipur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,30.1,6,51.4,27,28,NEX-GDDP-CMIP6
+Bihar,Samastipur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,59.2,27.6,76.4,28,28,NEX-GDDP-CMIP6
+Bihar,Saran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,16.1,-1.8,35.3,26,31,NEX-GDDP-CMIP6
+Bihar,Saran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,44.6,21.3,58.6,31,31,NEX-GDDP-CMIP6
+Bihar,Saran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,23,2,40.4,30,32,NEX-GDDP-CMIP6
+Bihar,Saran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,56.9,40.3,69.5,32,32,NEX-GDDP-CMIP6
+Bihar,Saran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,17.3,-1.6,37.7,23,28,NEX-GDDP-CMIP6
+Bihar,Saran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,42.1,13.9,59.3,27,28,NEX-GDDP-CMIP6
+Bihar,Sheikhpura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,25.9,3.5,50.4,28,31,NEX-GDDP-CMIP6
+Bihar,Sheikhpura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,64.3,28.2,76.4,30,31,NEX-GDDP-CMIP6
+Bihar,Sheikhpura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,33.5,13.7,57,30,32,NEX-GDDP-CMIP6
+Bihar,Sheikhpura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,75.4,46.3,94,32,32,NEX-GDDP-CMIP6
+Bihar,Sheikhpura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,28.7,3.2,55.5,26,28,NEX-GDDP-CMIP6
+Bihar,Sheikhpura,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,60.8,21,75.3,28,28,NEX-GDDP-CMIP6
+Bihar,Sheohar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,30.1,14.1,50.2,31,31,NEX-GDDP-CMIP6
+Bihar,Sheohar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,65.8,40,74.7,31,31,NEX-GDDP-CMIP6
+Bihar,Sheohar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,37.8,18.2,57.5,32,32,NEX-GDDP-CMIP6
+Bihar,Sheohar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,77.6,57.2,95.8,32,32,NEX-GDDP-CMIP6
+Bihar,Sheohar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,30.7,13.8,54.3,26,28,NEX-GDDP-CMIP6
+Bihar,Sheohar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,60.8,30.4,75.4,28,28,NEX-GDDP-CMIP6
+Bihar,Sitamarhi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,34.6,17.9,54.4,31,31,NEX-GDDP-CMIP6
+Bihar,Sitamarhi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,69.5,44.5,83.4,31,31,NEX-GDDP-CMIP6
+Bihar,Sitamarhi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,39.3,21.2,61.5,32,32,NEX-GDDP-CMIP6
+Bihar,Sitamarhi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,83.3,60.4,104.1,32,32,NEX-GDDP-CMIP6
+Bihar,Sitamarhi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,34,18.3,57.4,28,28,NEX-GDDP-CMIP6
+Bihar,Sitamarhi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,66.3,34.8,82.5,28,28,NEX-GDDP-CMIP6
+Bihar,Siwan,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,20.4,4.4,41.4,29,31,NEX-GDDP-CMIP6
+Bihar,Siwan,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,55.1,29.8,68.5,31,31,NEX-GDDP-CMIP6
+Bihar,Siwan,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,27.3,13.7,47.4,31,32,NEX-GDDP-CMIP6
+Bihar,Siwan,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,66,47.2,82.4,32,32,NEX-GDDP-CMIP6
+Bihar,Siwan,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,20.8,1.5,45.2,25,28,NEX-GDDP-CMIP6
+Bihar,Siwan,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,50.6,22.5,70,27,28,NEX-GDDP-CMIP6
+Bihar,Supaul,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,32.7,12.5,54.3,31,31,NEX-GDDP-CMIP6
+Bihar,Supaul,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,73.1,44.6,100.9,31,31,NEX-GDDP-CMIP6
+Bihar,Supaul,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,41.9,23.6,63.9,31,32,NEX-GDDP-CMIP6
+Bihar,Supaul,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,92.8,57,123.3,32,32,NEX-GDDP-CMIP6
+Bihar,Supaul,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,34.4,9.5,46.4,28,28,NEX-GDDP-CMIP6
+Bihar,Supaul,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,70.3,39.6,89.9,28,28,NEX-GDDP-CMIP6
+Bihar,Vaishali,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,17.5,-5.2,36.1,26,31,NEX-GDDP-CMIP6
+Bihar,Vaishali,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,49,27,60.4,31,31,NEX-GDDP-CMIP6
+Bihar,Vaishali,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,24.4,5.7,39.5,29,32,NEX-GDDP-CMIP6
+Bihar,Vaishali,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,58.9,38.1,71.5,32,32,NEX-GDDP-CMIP6
+Bihar,Vaishali,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,19.9,-3.8,36.1,23,28,NEX-GDDP-CMIP6
+Bihar,Vaishali,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,44.9,14.2,59.4,27,28,NEX-GDDP-CMIP6
+Bihar,Araria,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.1,14,31,NEX-GDDP-CMIP6
+Bihar,Araria,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.7,22,31,NEX-GDDP-CMIP6
+Bihar,Araria,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.3,16,32,NEX-GDDP-CMIP6
+Bihar,Araria,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.2,0,1.9,27,32,NEX-GDDP-CMIP6
+Bihar,Araria,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.3,13,28,NEX-GDDP-CMIP6
+Bihar,Araria,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.6,23,28,NEX-GDDP-CMIP6
+Bihar,Arwal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3,1.2,11.7,30,31,NEX-GDDP-CMIP6
+Bihar,Arwal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,10.2,2.6,20,31,31,NEX-GDDP-CMIP6
+Bihar,Arwal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.9,0.4,12.3,29,32,NEX-GDDP-CMIP6
+Bihar,Arwal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,14.9,6.5,29.5,32,32,NEX-GDDP-CMIP6
+Bihar,Arwal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.5,0.7,11.1,26,28,NEX-GDDP-CMIP6
+Bihar,Arwal,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,8.6,4.8,17.4,28,28,NEX-GDDP-CMIP6
+Bihar,Aurangabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.1,1.1,12.2,30,31,NEX-GDDP-CMIP6
+Bihar,Aurangabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,11.2,3.8,19.5,31,31,NEX-GDDP-CMIP6
+Bihar,Aurangabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.3,-0.1,11.7,28,32,NEX-GDDP-CMIP6
+Bihar,Aurangabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,16,6.8,27.2,32,32,NEX-GDDP-CMIP6
+Bihar,Aurangabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.6,0.4,11.6,26,28,NEX-GDDP-CMIP6
+Bihar,Aurangabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,8.9,3.9,17.7,28,28,NEX-GDDP-CMIP6
+Bihar,Banka,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.3,0,1.9,21,31,NEX-GDDP-CMIP6
+Bihar,Banka,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.9,0,6.1,28,31,NEX-GDDP-CMIP6
+Bihar,Banka,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,0,3.3,25,32,NEX-GDDP-CMIP6
+Bihar,Banka,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,3.2,0.1,10.9,31,32,NEX-GDDP-CMIP6
+Bihar,Banka,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.2,0,2.3,22,28,NEX-GDDP-CMIP6
+Bihar,Banka,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0,5,27,28,NEX-GDDP-CMIP6
+Bihar,Begusarai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.8,0,3,23,31,NEX-GDDP-CMIP6
+Bihar,Begusarai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.4,0.1,10.1,30,31,NEX-GDDP-CMIP6
+Bihar,Begusarai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.4,0,4.7,25,32,NEX-GDDP-CMIP6
+Bihar,Begusarai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,6.3,0.1,15.4,32,32,NEX-GDDP-CMIP6
+Bihar,Begusarai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.7,0,3,22,28,NEX-GDDP-CMIP6
+Bihar,Begusarai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.4,0.1,6.3,28,28,NEX-GDDP-CMIP6
+Bihar,Bhagalpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,0,1.5,20,31,NEX-GDDP-CMIP6
+Bihar,Bhagalpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0,4.6,27,31,NEX-GDDP-CMIP6
+Bihar,Bhagalpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.2,0,2,24,32,NEX-GDDP-CMIP6
+Bihar,Bhagalpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.1,0,8,30,32,NEX-GDDP-CMIP6
+Bihar,Bhagalpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.2,0,1.6,22,28,NEX-GDDP-CMIP6
+Bihar,Bhagalpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.7,0,3.3,26,28,NEX-GDDP-CMIP6
+Bihar,Bhojpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.7,0.5,10.1,30,31,NEX-GDDP-CMIP6
+Bihar,Bhojpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,9.2,1.9,17.5,31,31,NEX-GDDP-CMIP6
+Bihar,Bhojpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.4,0,11,28,32,NEX-GDDP-CMIP6
+Bihar,Bhojpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,13.5,5.6,27,32,32,NEX-GDDP-CMIP6
+Bihar,Bhojpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.9,0.2,10.5,26,28,NEX-GDDP-CMIP6
+Bihar,Bhojpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,7.5,4.1,15.6,28,28,NEX-GDDP-CMIP6
+Bihar,Buxar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.9,0.6,11,30,31,NEX-GDDP-CMIP6
+Bihar,Buxar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,10.3,2.6,18.4,31,31,NEX-GDDP-CMIP6
+Bihar,Buxar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.8,0.4,9.9,29,32,NEX-GDDP-CMIP6
+Bihar,Buxar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,14,6,29.8,32,32,NEX-GDDP-CMIP6
+Bihar,Buxar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.8,0.1,11,26,28,NEX-GDDP-CMIP6
+Bihar,Buxar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,7.5,4.3,16.5,28,28,NEX-GDDP-CMIP6
+Bihar,Darbhanga,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,0,1.3,21,31,NEX-GDDP-CMIP6
+Bihar,Darbhanga,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0,5.5,29,31,NEX-GDDP-CMIP6
+Bihar,Darbhanga,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.4,-0.1,2.4,21,32,NEX-GDDP-CMIP6
+Bihar,Darbhanga,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,3.3,0.1,9,30,32,NEX-GDDP-CMIP6
+Bihar,Darbhanga,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.2,0,1.4,20,28,NEX-GDDP-CMIP6
+Bihar,Darbhanga,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.8,0,3.8,27,28,NEX-GDDP-CMIP6
+Bihar,Gaya,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.9,0.3,9.3,30,31,NEX-GDDP-CMIP6
+Bihar,Gaya,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,9.3,2.3,17.4,31,31,NEX-GDDP-CMIP6
+Bihar,Gaya,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.6,-0.3,10.4,28,32,NEX-GDDP-CMIP6
+Bihar,Gaya,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,14.5,5.4,25.1,32,32,NEX-GDDP-CMIP6
+Bihar,Gaya,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.3,0.4,9.4,26,28,NEX-GDDP-CMIP6
+Bihar,Gaya,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,7.9,3.7,15.8,28,28,NEX-GDDP-CMIP6
+Bihar,Gopalganj,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.9,0,6.8,28,31,NEX-GDDP-CMIP6
+Bihar,Gopalganj,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,4.5,0.6,14.5,31,31,NEX-GDDP-CMIP6
+Bihar,Gopalganj,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2,0,8.8,29,32,NEX-GDDP-CMIP6
+Bihar,Gopalganj,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,8.4,2.2,22.7,32,32,NEX-GDDP-CMIP6
+Bihar,Gopalganj,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.1,-0.1,5.1,25,28,NEX-GDDP-CMIP6
+Bihar,Gopalganj,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,4,1.2,9.6,28,28,NEX-GDDP-CMIP6
+Bihar,Jamui,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.8,-0.1,2.4,23,31,NEX-GDDP-CMIP6
+Bihar,Jamui,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3,0.1,9.3,31,31,NEX-GDDP-CMIP6
+Bihar,Jamui,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.3,-0.1,4.7,28,32,NEX-GDDP-CMIP6
+Bihar,Jamui,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,5.7,0.5,13.2,32,32,NEX-GDDP-CMIP6
+Bihar,Jamui,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0,3,24,28,NEX-GDDP-CMIP6
+Bihar,Jamui,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.7,0.2,6.2,28,28,NEX-GDDP-CMIP6
+Bihar,Jehanabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3,0.8,10.4,30,31,NEX-GDDP-CMIP6
+Bihar,Jehanabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,9.8,2.3,18.9,31,31,NEX-GDDP-CMIP6
+Bihar,Jehanabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.6,0.1,12.1,29,32,NEX-GDDP-CMIP6
+Bihar,Jehanabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,14.2,5.6,28.8,32,32,NEX-GDDP-CMIP6
+Bihar,Jehanabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.5,0.4,10.4,26,28,NEX-GDDP-CMIP6
+Bihar,Jehanabad,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,8.5,4,16.7,28,28,NEX-GDDP-CMIP6
+Bihar,Kaimur (Bhabua),district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.1,0.9,11.2,29,31,NEX-GDDP-CMIP6
+Bihar,Kaimur (Bhabua),district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,10.4,3.1,17.2,31,31,NEX-GDDP-CMIP6
+Bihar,Kaimur (Bhabua),district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.9,0.6,10.2,29,32,NEX-GDDP-CMIP6
+Bihar,Kaimur (Bhabua),district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,14.3,6.1,26.4,32,32,NEX-GDDP-CMIP6
+Bihar,Kaimur (Bhabua),district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.1,0.1,11.5,25,28,NEX-GDDP-CMIP6
+Bihar,Kaimur (Bhabua),district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,8.1,4.2,16.3,28,28,NEX-GDDP-CMIP6
+Bihar,Katihar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,0,0.8,20,31,NEX-GDDP-CMIP6
+Bihar,Katihar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.6,0,1.5,25,31,NEX-GDDP-CMIP6
+Bihar,Katihar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,0,0.8,24,32,NEX-GDDP-CMIP6
+Bihar,Katihar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.8,0,4.4,29,32,NEX-GDDP-CMIP6
+Bihar,Katihar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,0,0.9,20,28,NEX-GDDP-CMIP6
+Bihar,Katihar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.2,0,2,26,28,NEX-GDDP-CMIP6
+Bihar,Khagaria,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.2,0,1.9,22,31,NEX-GDDP-CMIP6
+Bihar,Khagaria,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.7,0,5.4,27,31,NEX-GDDP-CMIP6
+Bihar,Khagaria,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,-0.1,2.8,21,32,NEX-GDDP-CMIP6
+Bihar,Khagaria,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,3.2,0,10,29,32,NEX-GDDP-CMIP6
+Bihar,Khagaria,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.2,0,1.8,21,28,NEX-GDDP-CMIP6
+Bihar,Khagaria,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.1,3.9,27,28,NEX-GDDP-CMIP6
+Bihar,Kishanganj,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,11,31,NEX-GDDP-CMIP6
+Bihar,Kishanganj,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.3,16,31,NEX-GDDP-CMIP6
+Bihar,Kishanganj,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.1,12,32,NEX-GDDP-CMIP6
+Bihar,Kishanganj,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.1,0,0.9,26,32,NEX-GDDP-CMIP6
+Bihar,Kishanganj,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.1,10,28,NEX-GDDP-CMIP6
+Bihar,Kishanganj,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.2,17,28,NEX-GDDP-CMIP6
+Bihar,Lakhisarai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.2,0,3.2,26,31,NEX-GDDP-CMIP6
+Bihar,Lakhisarai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.9,0.2,10.9,31,31,NEX-GDDP-CMIP6
+Bihar,Lakhisarai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.8,0,5.2,29,32,NEX-GDDP-CMIP6
+Bihar,Lakhisarai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,7.1,0.6,15.5,32,32,NEX-GDDP-CMIP6
+Bihar,Lakhisarai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.1,0,3.2,25,28,NEX-GDDP-CMIP6
+Bihar,Lakhisarai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,3.5,0.3,6.9,28,28,NEX-GDDP-CMIP6
+Bihar,Madhepura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,1,18,31,NEX-GDDP-CMIP6
+Bihar,Madhepura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.6,0,2.7,27,31,NEX-GDDP-CMIP6
+Bihar,Madhepura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,0,1.1,22,32,NEX-GDDP-CMIP6
+Bihar,Madhepura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.1,0,5.4,27,32,NEX-GDDP-CMIP6
+Bihar,Madhepura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,0,1,17,28,NEX-GDDP-CMIP6
+Bihar,Madhepura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.4,0,2.1,25,28,NEX-GDDP-CMIP6
+Bihar,Madhubani,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,0,0.6,19,31,NEX-GDDP-CMIP6
+Bihar,Madhubani,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.4,0,2.8,28,31,NEX-GDDP-CMIP6
+Bihar,Madhubani,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,0,1.3,22,32,NEX-GDDP-CMIP6
+Bihar,Madhubani,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,0,5.4,29,32,NEX-GDDP-CMIP6
+Bihar,Madhubani,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,0,0.6,18,28,NEX-GDDP-CMIP6
+Bihar,Madhubani,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.3,0,1.6,26,28,NEX-GDDP-CMIP6
+Bihar,Munger,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,-0.1,2.3,20,31,NEX-GDDP-CMIP6
+Bihar,Munger,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,2.3,0,6.9,28,31,NEX-GDDP-CMIP6
+Bihar,Munger,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,-0.1,3.7,25,32,NEX-GDDP-CMIP6
+Bihar,Munger,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,3.9,0.1,10.5,31,32,NEX-GDDP-CMIP6
+Bihar,Munger,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.3,0,2.2,22,28,NEX-GDDP-CMIP6
+Bihar,Munger,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0,4.7,28,28,NEX-GDDP-CMIP6
+Bihar,Muzaffarpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0,4,27,31,NEX-GDDP-CMIP6
+Bihar,Muzaffarpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,2.9,0.3,10.3,31,31,NEX-GDDP-CMIP6
+Bihar,Muzaffarpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.3,0,5,28,32,NEX-GDDP-CMIP6
+Bihar,Muzaffarpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,6.7,0.9,16.3,32,32,NEX-GDDP-CMIP6
+Bihar,Muzaffarpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0,3.5,25,28,NEX-GDDP-CMIP6
+Bihar,Muzaffarpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.2,0.4,6.5,28,28,NEX-GDDP-CMIP6
+Bihar,Nalanda,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.8,0.3,7,30,31,NEX-GDDP-CMIP6
+Bihar,Nalanda,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,8,1.1,14,31,31,NEX-GDDP-CMIP6
+Bihar,Nalanda,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3.6,-0.2,8.3,28,32,NEX-GDDP-CMIP6
+Bihar,Nalanda,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,12,2.9,24.5,32,32,NEX-GDDP-CMIP6
+Bihar,Nalanda,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.5,0.1,7.2,25,28,NEX-GDDP-CMIP6
+Bihar,Nalanda,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,6.6,1.9,12.7,28,28,NEX-GDDP-CMIP6
+Bihar,Nawada,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.9,0.1,4.7,28,31,NEX-GDDP-CMIP6
+Bihar,Nawada,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,6.1,0.7,10.6,31,31,NEX-GDDP-CMIP6
+Bihar,Nawada,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3,-0.2,7.2,27,32,NEX-GDDP-CMIP6
+Bihar,Nawada,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,10.8,1.9,19.1,32,32,NEX-GDDP-CMIP6
+Bihar,Nawada,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.9,0,5.4,25,28,NEX-GDDP-CMIP6
+Bihar,Nawada,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,5.8,1.5,10.7,28,28,NEX-GDDP-CMIP6
+Bihar,Pashchim Champaran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.3,0,4.2,27,31,NEX-GDDP-CMIP6
+Bihar,Pashchim Champaran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,2,0,9.4,30,31,NEX-GDDP-CMIP6
+Bihar,Pashchim Champaran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0,4.3,28,32,NEX-GDDP-CMIP6
+Bihar,Pashchim Champaran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,4.1,0.5,16.4,32,32,NEX-GDDP-CMIP6
+Bihar,Pashchim Champaran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.3,0,2.4,25,28,NEX-GDDP-CMIP6
+Bihar,Pashchim Champaran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.7,0.2,5.9,28,28,NEX-GDDP-CMIP6
+Bihar,Patna,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.9,0.3,7.6,30,31,NEX-GDDP-CMIP6
+Bihar,Patna,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,8,1.1,15.2,31,31,NEX-GDDP-CMIP6
+Bihar,Patna,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3.7,-0.1,8.9,28,32,NEX-GDDP-CMIP6
+Bihar,Patna,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,11.7,3.2,25.8,32,32,NEX-GDDP-CMIP6
+Bihar,Patna,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.2,0.3,8.2,26,28,NEX-GDDP-CMIP6
+Bihar,Patna,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,6.2,2.2,13,28,28,NEX-GDDP-CMIP6
+Bihar,Purba Champaran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0,4.8,28,31,NEX-GDDP-CMIP6
+Bihar,Purba Champaran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,2.2,0.1,10.2,30,31,NEX-GDDP-CMIP6
+Bihar,Purba Champaran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1,-0.1,4.6,28,32,NEX-GDDP-CMIP6
+Bihar,Purba Champaran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,5.3,0.6,16.5,32,32,NEX-GDDP-CMIP6
+Bihar,Purba Champaran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,-0.1,3,24,28,NEX-GDDP-CMIP6
+Bihar,Purba Champaran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.2,0.3,5.7,28,28,NEX-GDDP-CMIP6
+Bihar,Purnia,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.5,18,31,NEX-GDDP-CMIP6
+Bihar,Purnia,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.2,0,1.3,24,31,NEX-GDDP-CMIP6
+Bihar,Purnia,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.7,23,32,NEX-GDDP-CMIP6
+Bihar,Purnia,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.7,0,3.5,28,32,NEX-GDDP-CMIP6
+Bihar,Purnia,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.8,18,28,NEX-GDDP-CMIP6
+Bihar,Purnia,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.1,0,1.5,25,28,NEX-GDDP-CMIP6
+Bihar,Rohtas,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.3,0.8,11.2,29,31,NEX-GDDP-CMIP6
+Bihar,Rohtas,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,10.9,3,18.2,31,31,NEX-GDDP-CMIP6
+Bihar,Rohtas,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5,0.3,11,29,32,NEX-GDDP-CMIP6
+Bihar,Rohtas,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,15,6.3,27.5,32,32,NEX-GDDP-CMIP6
+Bihar,Rohtas,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.3,0.2,11.5,26,28,NEX-GDDP-CMIP6
+Bihar,Rohtas,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,8.4,4.4,17,28,28,NEX-GDDP-CMIP6
+Bihar,Saharsa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,0,1.3,19,31,NEX-GDDP-CMIP6
+Bihar,Saharsa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.2,0,4.3,26,31,NEX-GDDP-CMIP6
+Bihar,Saharsa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.2,-0.1,1.8,21,32,NEX-GDDP-CMIP6
+Bihar,Saharsa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.3,0,7.9,30,32,NEX-GDDP-CMIP6
+Bihar,Saharsa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,0,1.4,21,28,NEX-GDDP-CMIP6
+Bihar,Saharsa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.6,0,3,25,28,NEX-GDDP-CMIP6
+Bihar,Samastipur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,-0.1,3,24,31,NEX-GDDP-CMIP6
+Bihar,Samastipur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.1,0.1,10.5,30,31,NEX-GDDP-CMIP6
+Bihar,Samastipur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.2,-0.1,5,27,32,NEX-GDDP-CMIP6
+Bihar,Samastipur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,6.5,0.2,15.4,32,32,NEX-GDDP-CMIP6
+Bihar,Samastipur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.7,0,3,23,28,NEX-GDDP-CMIP6
+Bihar,Samastipur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.3,0.3,6.5,28,28,NEX-GDDP-CMIP6
+Bihar,Saran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.4,0,6.7,27,31,NEX-GDDP-CMIP6
+Bihar,Saran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,6.3,0.8,15.3,31,31,NEX-GDDP-CMIP6
+Bihar,Saran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.8,0.1,8.7,29,32,NEX-GDDP-CMIP6
+Bihar,Saran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,10.9,2.9,23.8,32,32,NEX-GDDP-CMIP6
+Bihar,Saran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.8,-0.1,7.5,25,28,NEX-GDDP-CMIP6
+Bihar,Saran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,4.6,2,11.1,28,28,NEX-GDDP-CMIP6
+Bihar,Sheikhpura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.6,0,4.4,27,31,NEX-GDDP-CMIP6
+Bihar,Sheikhpura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,5.5,0.4,12.2,31,31,NEX-GDDP-CMIP6
+Bihar,Sheikhpura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.8,-0.2,6.5,28,32,NEX-GDDP-CMIP6
+Bihar,Sheikhpura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,9.8,1.8,20.2,32,32,NEX-GDDP-CMIP6
+Bihar,Sheikhpura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.6,0,4.8,25,28,NEX-GDDP-CMIP6
+Bihar,Sheikhpura,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,5,0.6,9.6,28,28,NEX-GDDP-CMIP6
+Bihar,Sheohar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.3,0,2.9,25,31,NEX-GDDP-CMIP6
+Bihar,Sheohar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0,8.2,28,31,NEX-GDDP-CMIP6
+Bihar,Sheohar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0,3.5,25,32,NEX-GDDP-CMIP6
+Bihar,Sheohar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,4.6,0.3,13.7,31,32,NEX-GDDP-CMIP6
+Bihar,Sheohar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,2.2,22,28,NEX-GDDP-CMIP6
+Bihar,Sheohar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.1,4,28,28,NEX-GDDP-CMIP6
+Bihar,Sitamarhi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.2,0,2.3,23,31,NEX-GDDP-CMIP6
+Bihar,Sitamarhi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.9,0,6.2,27,31,NEX-GDDP-CMIP6
+Bihar,Sitamarhi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.3,0,3,24,32,NEX-GDDP-CMIP6
+Bihar,Sitamarhi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.9,0.1,10.4,31,32,NEX-GDDP-CMIP6
+Bihar,Sitamarhi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.2,0,1.4,21,28,NEX-GDDP-CMIP6
+Bihar,Sitamarhi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.8,0.1,2.5,27,28,NEX-GDDP-CMIP6
+Bihar,Siwan,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.4,0,7.3,28,31,NEX-GDDP-CMIP6
+Bihar,Siwan,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,6.3,1,15.6,31,31,NEX-GDDP-CMIP6
+Bihar,Siwan,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.8,0.1,9.6,29,32,NEX-GDDP-CMIP6
+Bihar,Siwan,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,10.3,3,24.1,32,32,NEX-GDDP-CMIP6
+Bihar,Siwan,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.9,-0.1,6.9,25,28,NEX-GDDP-CMIP6
+Bihar,Siwan,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,4.7,2.4,11.3,28,28,NEX-GDDP-CMIP6
+Bihar,Supaul,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.4,15,31,NEX-GDDP-CMIP6
+Bihar,Supaul,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.2,0,1.5,26,31,NEX-GDDP-CMIP6
+Bihar,Supaul,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.5,19,32,NEX-GDDP-CMIP6
+Bihar,Supaul,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.5,0,2.8,28,32,NEX-GDDP-CMIP6
+Bihar,Supaul,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.4,15,28,NEX-GDDP-CMIP6
+Bihar,Supaul,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.1,0,0.9,24,28,NEX-GDDP-CMIP6
+Bihar,Vaishali,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.8,0,5.4,28,31,NEX-GDDP-CMIP6
+Bihar,Vaishali,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,5.2,0.4,14.2,31,31,NEX-GDDP-CMIP6
+Bihar,Vaishali,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.4,0.1,6.8,29,32,NEX-GDDP-CMIP6
+Bihar,Vaishali,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,9.8,1.3,22,32,32,NEX-GDDP-CMIP6
+Bihar,Vaishali,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.1,0,5.5,25,28,NEX-GDDP-CMIP6
+Bihar,Vaishali,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,4.2,1,9.2,28,28,NEX-GDDP-CMIP6
 Bihar,Bihar (state),state,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,4.69,,,,,NOAA CPC Global Unified Temperature
 Bihar,Bihar (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,3.57,,,,,NOAA CPC Global Unified Temperature
 Bihar,Bihar (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,3.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
@@ -9,3 +698,231 @@ Bihar,Bihar (state),state,The hottest day of the year,observed average a year,20
 Bihar,Bihar (state),state,The hottest day of the year,observed average a year,2016-2025,people,41.31,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Bihar,Bihar (state),state,The hottest day of the year,observed change across the record,1981-2025,area,0.14,,,,,NOAA CPC Global Unified Temperature
 Bihar,Bihar (state),state,The hottest day of the year,observed change across the record,1981-2025,people,0.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Bihar,Araria,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,-0.8,0.8,21,31,NEX-GDDP-CMIP6
+Bihar,Araria,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.3,0.4,2.1,29,31,NEX-GDDP-CMIP6
+Bihar,Araria,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,-0.4,1.4,23,32,NEX-GDDP-CMIP6
+Bihar,Araria,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.6,0.6,3.1,31,32,NEX-GDDP-CMIP6
+Bihar,Araria,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.3,-0.6,1.3,19,28,NEX-GDDP-CMIP6
+Bihar,Araria,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,-0.2,2,22,28,NEX-GDDP-CMIP6
+Bihar,Arwal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.4,1.5,26,31,NEX-GDDP-CMIP6
+Bihar,Arwal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.3,2.5,30,31,NEX-GDDP-CMIP6
+Bihar,Arwal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.2,-0.6,1.7,25,32,NEX-GDDP-CMIP6
+Bihar,Arwal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.3,0.7,2.9,31,32,NEX-GDDP-CMIP6
+Bihar,Arwal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,-0.2,1.6,22,28,NEX-GDDP-CMIP6
+Bihar,Arwal,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.5,0,2.3,25,28,NEX-GDDP-CMIP6
+Bihar,Aurangabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,-0.3,1.6,26,31,NEX-GDDP-CMIP6
+Bihar,Aurangabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.5,2.5,30,31,NEX-GDDP-CMIP6
+Bihar,Aurangabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.2,-0.6,1.8,25,32,NEX-GDDP-CMIP6
+Bihar,Aurangabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.2,0.8,3,31,32,NEX-GDDP-CMIP6
+Bihar,Aurangabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,-0.3,1.8,21,28,NEX-GDDP-CMIP6
+Bihar,Aurangabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.5,0,2.4,25,28,NEX-GDDP-CMIP6
+Bihar,Banka,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.8,1.2,22,31,NEX-GDDP-CMIP6
+Bihar,Banka,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.4,2.4,28,31,NEX-GDDP-CMIP6
+Bihar,Banka,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,-0.4,1.7,27,32,NEX-GDDP-CMIP6
+Bihar,Banka,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,0.4,2.8,30,32,NEX-GDDP-CMIP6
+Bihar,Banka,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.9,1.4,20,28,NEX-GDDP-CMIP6
+Bihar,Banka,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,-0.1,2.2,25,28,NEX-GDDP-CMIP6
+Bihar,Begusarai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.9,1.2,24,31,NEX-GDDP-CMIP6
+Bihar,Begusarai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.4,2.4,28,31,NEX-GDDP-CMIP6
+Bihar,Begusarai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.4,1.5,28,32,NEX-GDDP-CMIP6
+Bihar,Begusarai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.1,0.5,3,31,32,NEX-GDDP-CMIP6
+Bihar,Begusarai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.7,1.3,22,28,NEX-GDDP-CMIP6
+Bihar,Begusarai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,-0.1,2.3,24,28,NEX-GDDP-CMIP6
+Bihar,Bhagalpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,-0.8,1.1,23,31,NEX-GDDP-CMIP6
+Bihar,Bhagalpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.2,2.3,28,31,NEX-GDDP-CMIP6
+Bihar,Bhagalpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.9,1.6,25,32,NEX-GDDP-CMIP6
+Bihar,Bhagalpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.5,3,30,32,NEX-GDDP-CMIP6
+Bihar,Bhagalpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-1,1.4,21,28,NEX-GDDP-CMIP6
+Bihar,Bhagalpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,-0.5,2.3,23,28,NEX-GDDP-CMIP6
+Bihar,Bhojpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,-0.3,1.7,25,31,NEX-GDDP-CMIP6
+Bihar,Bhojpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.4,2.5,30,31,NEX-GDDP-CMIP6
+Bihar,Bhojpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.1,-0.5,1.9,25,32,NEX-GDDP-CMIP6
+Bihar,Bhojpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.2,0.9,3.1,31,32,NEX-GDDP-CMIP6
+Bihar,Bhojpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,-0.2,1.7,22,28,NEX-GDDP-CMIP6
+Bihar,Bhojpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.5,0.1,2.5,25,28,NEX-GDDP-CMIP6
+Bihar,Buxar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,-0.4,1.7,25,31,NEX-GDDP-CMIP6
+Bihar,Buxar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.7,0.6,2.5,30,31,NEX-GDDP-CMIP6
+Bihar,Buxar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.1,-0.5,1.8,25,32,NEX-GDDP-CMIP6
+Bihar,Buxar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.3,0.9,2.9,31,32,NEX-GDDP-CMIP6
+Bihar,Buxar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,-0.1,1.9,23,28,NEX-GDDP-CMIP6
+Bihar,Buxar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.2,2.5,25,28,NEX-GDDP-CMIP6
+Bihar,Darbhanga,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,-0.8,1.1,22,31,NEX-GDDP-CMIP6
+Bihar,Darbhanga,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.3,2.3,30,31,NEX-GDDP-CMIP6
+Bihar,Darbhanga,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,-0.6,1.5,25,32,NEX-GDDP-CMIP6
+Bihar,Darbhanga,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,0.6,3.1,31,32,NEX-GDDP-CMIP6
+Bihar,Darbhanga,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.3,-0.7,1.6,21,28,NEX-GDDP-CMIP6
+Bihar,Darbhanga,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,-0.3,2.3,24,28,NEX-GDDP-CMIP6
+Bihar,Gaya,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,-0.4,1.3,26,31,NEX-GDDP-CMIP6
+Bihar,Gaya,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.4,2.3,29,31,NEX-GDDP-CMIP6
+Bihar,Gaya,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.1,-0.5,1.7,26,32,NEX-GDDP-CMIP6
+Bihar,Gaya,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.2,0.6,2.9,31,32,NEX-GDDP-CMIP6
+Bihar,Gaya,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,-0.4,1.5,23,28,NEX-GDDP-CMIP6
+Bihar,Gaya,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0,2.4,25,28,NEX-GDDP-CMIP6
+Bihar,Gopalganj,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,-0.5,1.3,23,31,NEX-GDDP-CMIP6
+Bihar,Gopalganj,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.8,2.5,29,31,NEX-GDDP-CMIP6
+Bihar,Gopalganj,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.1,1.7,26,32,NEX-GDDP-CMIP6
+Bihar,Gopalganj,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2,0.9,3,31,32,NEX-GDDP-CMIP6
+Bihar,Gopalganj,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,-0.3,1.7,23,28,NEX-GDDP-CMIP6
+Bihar,Gopalganj,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.3,2.3,26,28,NEX-GDDP-CMIP6
+Bihar,Jamui,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.7,1.3,22,31,NEX-GDDP-CMIP6
+Bihar,Jamui,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.7,2.3,28,31,NEX-GDDP-CMIP6
+Bihar,Jamui,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.1,1.7,27,32,NEX-GDDP-CMIP6
+Bihar,Jamui,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2,0.3,2.9,30,32,NEX-GDDP-CMIP6
+Bihar,Jamui,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.6,1.4,23,28,NEX-GDDP-CMIP6
+Bihar,Jamui,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0.3,2.3,26,28,NEX-GDDP-CMIP6
+Bihar,Jehanabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,-0.4,1.3,25,31,NEX-GDDP-CMIP6
+Bihar,Jehanabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.3,2.4,30,31,NEX-GDDP-CMIP6
+Bihar,Jehanabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1,-0.6,1.7,26,32,NEX-GDDP-CMIP6
+Bihar,Jehanabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.2,0.7,3,31,32,NEX-GDDP-CMIP6
+Bihar,Jehanabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,-0.2,1.3,23,28,NEX-GDDP-CMIP6
+Bihar,Jehanabad,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0,2.2,25,28,NEX-GDDP-CMIP6
+Bihar,Kaimur (Bhabua),district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.2,1.8,25,31,NEX-GDDP-CMIP6
+Bihar,Kaimur (Bhabua),district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.6,2.4,31,31,NEX-GDDP-CMIP6
+Bihar,Kaimur (Bhabua),district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1,-0.4,2,26,32,NEX-GDDP-CMIP6
+Bihar,Kaimur (Bhabua),district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.2,0.9,3,31,32,NEX-GDDP-CMIP6
+Bihar,Kaimur (Bhabua),district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,-0.1,1.8,22,28,NEX-GDDP-CMIP6
+Bihar,Kaimur (Bhabua),district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.2,2.4,25,28,NEX-GDDP-CMIP6
+Bihar,Katihar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,-0.8,0.9,21,31,NEX-GDDP-CMIP6
+Bihar,Katihar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.2,2.4,29,31,NEX-GDDP-CMIP6
+Bihar,Katihar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,-0.9,1.5,26,32,NEX-GDDP-CMIP6
+Bihar,Katihar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.6,3.2,30,32,NEX-GDDP-CMIP6
+Bihar,Katihar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.3,-0.9,1.4,19,28,NEX-GDDP-CMIP6
+Bihar,Katihar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,-0.4,2.2,24,28,NEX-GDDP-CMIP6
+Bihar,Khagaria,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.3,-0.9,1.1,24,31,NEX-GDDP-CMIP6
+Bihar,Khagaria,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.2,2.3,28,31,NEX-GDDP-CMIP6
+Bihar,Khagaria,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.8,1.6,26,32,NEX-GDDP-CMIP6
+Bihar,Khagaria,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,0.5,3,30,32,NEX-GDDP-CMIP6
+Bihar,Khagaria,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,-0.9,1.4,22,28,NEX-GDDP-CMIP6
+Bihar,Khagaria,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,-0.5,2.3,24,28,NEX-GDDP-CMIP6
+Bihar,Kishanganj,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,-0.5,0.8,22,31,NEX-GDDP-CMIP6
+Bihar,Kishanganj,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.5,1.8,31,31,NEX-GDDP-CMIP6
+Bihar,Kishanganj,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,-0.1,1.3,27,32,NEX-GDDP-CMIP6
+Bihar,Kishanganj,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.7,2.8,31,32,NEX-GDDP-CMIP6
+Bihar,Kishanganj,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.3,-0.4,1.2,20,28,NEX-GDDP-CMIP6
+Bihar,Kishanganj,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0,1.8,25,28,NEX-GDDP-CMIP6
+Bihar,Lakhisarai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.8,1.4,24,31,NEX-GDDP-CMIP6
+Bihar,Lakhisarai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.5,2.4,28,31,NEX-GDDP-CMIP6
+Bihar,Lakhisarai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.2,1.6,28,32,NEX-GDDP-CMIP6
+Bihar,Lakhisarai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2,0.4,2.9,30,32,NEX-GDDP-CMIP6
+Bihar,Lakhisarai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.6,1.3,22,28,NEX-GDDP-CMIP6
+Bihar,Lakhisarai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0.1,2.3,25,28,NEX-GDDP-CMIP6
+Bihar,Madhepura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,-0.9,1,22,31,NEX-GDDP-CMIP6
+Bihar,Madhepura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.3,0.1,2.5,29,31,NEX-GDDP-CMIP6
+Bihar,Madhepura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,-0.8,1.6,24,32,NEX-GDDP-CMIP6
+Bihar,Madhepura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.7,3.1,31,32,NEX-GDDP-CMIP6
+Bihar,Madhepura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,-0.8,1.5,22,28,NEX-GDDP-CMIP6
+Bihar,Madhepura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,-0.5,2.3,24,28,NEX-GDDP-CMIP6
+Bihar,Madhubani,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.6,0.9,23,31,NEX-GDDP-CMIP6
+Bihar,Madhubani,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.3,0.5,2.2,31,31,NEX-GDDP-CMIP6
+Bihar,Madhubani,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.4,-0.7,1.5,24,32,NEX-GDDP-CMIP6
+Bihar,Madhubani,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.6,0.7,3.2,31,32,NEX-GDDP-CMIP6
+Bihar,Madhubani,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.6,1.4,21,28,NEX-GDDP-CMIP6
+Bihar,Madhubani,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,-0.3,2.1,24,28,NEX-GDDP-CMIP6
+Bihar,Munger,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.9,1.2,23,31,NEX-GDDP-CMIP6
+Bihar,Munger,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.3,2.4,28,31,NEX-GDDP-CMIP6
+Bihar,Munger,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.4,1.6,26,32,NEX-GDDP-CMIP6
+Bihar,Munger,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,0.4,2.9,30,32,NEX-GDDP-CMIP6
+Bihar,Munger,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,-0.8,1.3,22,28,NEX-GDDP-CMIP6
+Bihar,Munger,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,-0.2,2.3,24,28,NEX-GDDP-CMIP6
+Bihar,Muzaffarpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.6,1.3,23,31,NEX-GDDP-CMIP6
+Bihar,Muzaffarpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.5,2.4,29,31,NEX-GDDP-CMIP6
+Bihar,Muzaffarpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.3,1.7,25,32,NEX-GDDP-CMIP6
+Bihar,Muzaffarpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.1,0.6,3.1,31,32,NEX-GDDP-CMIP6
+Bihar,Muzaffarpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.4,1.5,21,28,NEX-GDDP-CMIP6
+Bihar,Muzaffarpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.1,2.2,26,28,NEX-GDDP-CMIP6
+Bihar,Nalanda,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.4,1.2,24,31,NEX-GDDP-CMIP6
+Bihar,Nalanda,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.6,2.3,29,31,NEX-GDDP-CMIP6
+Bihar,Nalanda,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1,-0.3,1.7,27,32,NEX-GDDP-CMIP6
+Bihar,Nalanda,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.2,0.5,3,31,32,NEX-GDDP-CMIP6
+Bihar,Nalanda,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,-0.2,1.2,23,28,NEX-GDDP-CMIP6
+Bihar,Nalanda,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.2,2.1,25,28,NEX-GDDP-CMIP6
+Bihar,Nawada,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.3,1.2,24,31,NEX-GDDP-CMIP6
+Bihar,Nawada,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.6,2.3,29,31,NEX-GDDP-CMIP6
+Bihar,Nawada,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1,-0.2,1.8,28,32,NEX-GDDP-CMIP6
+Bihar,Nawada,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.2,0.3,2.8,31,32,NEX-GDDP-CMIP6
+Bihar,Nawada,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.2,1.3,24,28,NEX-GDDP-CMIP6
+Bihar,Nawada,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0.1,2.3,26,28,NEX-GDDP-CMIP6
+Bihar,Pashchim Champaran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.4,1.5,23,31,NEX-GDDP-CMIP6
+Bihar,Pashchim Champaran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.6,2.2,31,31,NEX-GDDP-CMIP6
+Bihar,Pashchim Champaran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,-0.2,1.6,26,32,NEX-GDDP-CMIP6
+Bihar,Pashchim Champaran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2,1,3.2,31,32,NEX-GDDP-CMIP6
+Bihar,Pashchim Champaran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,-0.3,1.4,23,28,NEX-GDDP-CMIP6
+Bihar,Pashchim Champaran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.5,2.2,26,28,NEX-GDDP-CMIP6
+Bihar,Patna,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,-0.4,1.3,24,31,NEX-GDDP-CMIP6
+Bihar,Patna,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.5,2.3,30,31,NEX-GDDP-CMIP6
+Bihar,Patna,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.9,-0.3,1.7,27,32,NEX-GDDP-CMIP6
+Bihar,Patna,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.2,0.7,3.2,31,32,NEX-GDDP-CMIP6
+Bihar,Patna,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,-0.1,1.3,23,28,NEX-GDDP-CMIP6
+Bihar,Patna,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.2,2.2,25,28,NEX-GDDP-CMIP6
+Bihar,Purba Champaran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.4,1.4,23,31,NEX-GDDP-CMIP6
+Bihar,Purba Champaran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.7,0.6,2.3,31,31,NEX-GDDP-CMIP6
+Bihar,Purba Champaran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,-0.5,1.5,25,32,NEX-GDDP-CMIP6
+Bihar,Purba Champaran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.1,0.8,3.2,31,32,NEX-GDDP-CMIP6
+Bihar,Purba Champaran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.4,1.5,21,28,NEX-GDDP-CMIP6
+Bihar,Purba Champaran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0.3,2.2,26,28,NEX-GDDP-CMIP6
+Bihar,Purnia,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,-0.9,0.8,21,31,NEX-GDDP-CMIP6
+Bihar,Purnia,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.3,0.1,2.4,29,31,NEX-GDDP-CMIP6
+Bihar,Purnia,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,-0.9,1.6,24,32,NEX-GDDP-CMIP6
+Bihar,Purnia,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.5,3,31,32,NEX-GDDP-CMIP6
+Bihar,Purnia,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.3,-0.7,1.4,20,28,NEX-GDDP-CMIP6
+Bihar,Purnia,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,-0.4,2.2,23,28,NEX-GDDP-CMIP6
+Bihar,Rohtas,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,-0.3,1.8,25,31,NEX-GDDP-CMIP6
+Bihar,Rohtas,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.6,2.4,30,31,NEX-GDDP-CMIP6
+Bihar,Rohtas,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.1,-0.6,1.9,26,32,NEX-GDDP-CMIP6
+Bihar,Rohtas,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.1,1,2.9,31,32,NEX-GDDP-CMIP6
+Bihar,Rohtas,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,-0.2,1.8,23,28,NEX-GDDP-CMIP6
+Bihar,Rohtas,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.1,2.4,25,28,NEX-GDDP-CMIP6
+Bihar,Saharsa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,-0.9,1,22,31,NEX-GDDP-CMIP6
+Bihar,Saharsa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.3,0.2,2.4,29,31,NEX-GDDP-CMIP6
+Bihar,Saharsa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,-0.8,1.6,25,32,NEX-GDDP-CMIP6
+Bihar,Saharsa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2,0.6,3.2,31,32,NEX-GDDP-CMIP6
+Bihar,Saharsa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,-0.8,1.5,22,28,NEX-GDDP-CMIP6
+Bihar,Saharsa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,-0.5,2.3,24,28,NEX-GDDP-CMIP6
+Bihar,Samastipur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.8,1.1,24,31,NEX-GDDP-CMIP6
+Bihar,Samastipur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.4,2.5,29,31,NEX-GDDP-CMIP6
+Bihar,Samastipur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,-0.4,1.7,27,32,NEX-GDDP-CMIP6
+Bihar,Samastipur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.1,0.4,3.1,31,32,NEX-GDDP-CMIP6
+Bihar,Samastipur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.5,1.5,23,28,NEX-GDDP-CMIP6
+Bihar,Samastipur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,-0.1,2.3,24,28,NEX-GDDP-CMIP6
+Bihar,Saran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,-0.4,1.4,24,31,NEX-GDDP-CMIP6
+Bihar,Saran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.7,2.5,30,31,NEX-GDDP-CMIP6
+Bihar,Saran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1,-0.3,1.8,27,32,NEX-GDDP-CMIP6
+Bihar,Saran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.2,0.8,3.3,31,32,NEX-GDDP-CMIP6
+Bihar,Saran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,-0.1,1.6,23,28,NEX-GDDP-CMIP6
+Bihar,Saran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.4,2.4,26,28,NEX-GDDP-CMIP6
+Bihar,Sheikhpura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.7,1.4,24,31,NEX-GDDP-CMIP6
+Bihar,Sheikhpura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.7,2.4,28,31,NEX-GDDP-CMIP6
+Bihar,Sheikhpura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,-0.1,1.8,28,32,NEX-GDDP-CMIP6
+Bihar,Sheikhpura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.1,0.4,2.9,31,32,NEX-GDDP-CMIP6
+Bihar,Sheikhpura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.4,1.3,23,28,NEX-GDDP-CMIP6
+Bihar,Sheikhpura,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0.3,2.3,26,28,NEX-GDDP-CMIP6
+Bihar,Sheohar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.5,1.2,22,31,NEX-GDDP-CMIP6
+Bihar,Sheohar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.5,2.2,31,31,NEX-GDDP-CMIP6
+Bihar,Sheohar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,-0.7,1.5,24,32,NEX-GDDP-CMIP6
+Bihar,Sheohar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2,0.7,3.2,31,32,NEX-GDDP-CMIP6
+Bihar,Sheohar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.4,1.4,20,28,NEX-GDDP-CMIP6
+Bihar,Sheohar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0,2.1,25,28,NEX-GDDP-CMIP6
+Bihar,Sitamarhi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.4,1.1,22,31,NEX-GDDP-CMIP6
+Bihar,Sitamarhi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.4,2.2,31,31,NEX-GDDP-CMIP6
+Bihar,Sitamarhi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,-0.7,1.6,25,32,NEX-GDDP-CMIP6
+Bihar,Sitamarhi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,0.8,3.3,31,32,NEX-GDDP-CMIP6
+Bihar,Sitamarhi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.4,1.4,21,28,NEX-GDDP-CMIP6
+Bihar,Sitamarhi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0,2.1,24,28,NEX-GDDP-CMIP6
+Bihar,Siwan,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,-0.4,1.6,22,31,NEX-GDDP-CMIP6
+Bihar,Siwan,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.9,2.4,30,31,NEX-GDDP-CMIP6
+Bihar,Siwan,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.9,-0.2,1.6,27,32,NEX-GDDP-CMIP6
+Bihar,Siwan,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.1,0.9,3.1,31,32,NEX-GDDP-CMIP6
+Bihar,Siwan,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,-0.2,1.8,22,28,NEX-GDDP-CMIP6
+Bihar,Siwan,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.4,2.4,26,28,NEX-GDDP-CMIP6
+Bihar,Supaul,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,-0.8,0.9,22,31,NEX-GDDP-CMIP6
+Bihar,Supaul,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.3,0.4,2.3,31,31,NEX-GDDP-CMIP6
+Bihar,Supaul,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.4,-0.5,1.5,23,32,NEX-GDDP-CMIP6
+Bihar,Supaul,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,0.8,3.2,31,32,NEX-GDDP-CMIP6
+Bihar,Supaul,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.3,-0.6,1.3,21,28,NEX-GDDP-CMIP6
+Bihar,Supaul,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,-0.3,2.1,24,28,NEX-GDDP-CMIP6
+Bihar,Vaishali,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.4,1.2,23,31,NEX-GDDP-CMIP6
+Bihar,Vaishali,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.6,2.4,29,31,NEX-GDDP-CMIP6
+Bihar,Vaishali,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,-0.3,1.7,26,32,NEX-GDDP-CMIP6
+Bihar,Vaishali,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.2,0.6,3.3,31,32,NEX-GDDP-CMIP6
+Bihar,Vaishali,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,-0.2,1.4,22,28,NEX-GDDP-CMIP6
+Bihar,Vaishali,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.2,2.3,26,28,NEX-GDDP-CMIP6

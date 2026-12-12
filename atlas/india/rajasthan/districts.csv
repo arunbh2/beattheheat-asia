@@ -1,4 +1,796 @@
 state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+Rajasthan,Ajmer,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,27.69,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Ajmer,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,27.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Ajmer,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,27.83,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Ajmer,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,28.54,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Ajmer,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,4.23,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Ajmer,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,5.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Alwar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,24.26,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Alwar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,24.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Alwar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,24.92,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Alwar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,25.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Alwar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,6.98,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Alwar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,6.89,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Banswara,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,35.44,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Banswara,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,35.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Banswara,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,31.81,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Banswara,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,31.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Banswara,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0.1,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Banswara,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Baran,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,37.93,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Baran,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,38.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Baran,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,37.07,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Baran,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,37.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Baran,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,8.59,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Baran,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,8.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Barmer,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,37.42,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Barmer,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,36.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Barmer,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,44.17,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Barmer,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,42.79,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Barmer,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,19.82,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Barmer,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,18.85,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bharatpur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,28,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bharatpur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,28.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bharatpur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,29.1,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bharatpur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,29.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bharatpur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,3.52,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bharatpur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,3.81,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bhilwara,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,25.72,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bhilwara,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,26.21,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bhilwara,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,23.26,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bhilwara,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,24.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bhilwara,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,1.88,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bhilwara,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,2.86,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bikaner,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,34.26,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bikaner,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,34.65,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bikaner,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,38.68,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bikaner,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,39.62,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bikaner,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,9.61,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bikaner,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,10.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bundi,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,32.55,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bundi,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,32.85,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bundi,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,25.41,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bundi,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,25.94,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bundi,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,2.23,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bundi,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,1.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Chittaurgarh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,28,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Chittaurgarh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,27.46,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Chittaurgarh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,28.43,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Chittaurgarh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,28.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Chittaurgarh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,9.84,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Chittaurgarh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,10.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Churu,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,33.07,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Churu,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,32.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Churu,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,38.29,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Churu,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,38.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Churu,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,11.66,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Churu,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,11.73,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Dausa,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,26.82,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Dausa,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,26.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Dausa,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,24.59,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Dausa,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,24.87,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Dausa,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0.21,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Dausa,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Dhaulpur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,31.54,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Dhaulpur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,31.94,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Dhaulpur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,30.79,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Dhaulpur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,31.71,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Dhaulpur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.17,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Dhaulpur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Dungarpur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,36.51,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Dungarpur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,36.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Dungarpur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,35.29,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Dungarpur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,35.71,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Dungarpur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,4.76,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Dungarpur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,5.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Ganganagar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,31.67,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Ganganagar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,31.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Ganganagar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,35.33,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Ganganagar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,34.71,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Ganganagar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,12.22,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Ganganagar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,12.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Hanumangarh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,32.59,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Hanumangarh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,32.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Hanumangarh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,35.13,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Hanumangarh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,34.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Hanumangarh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,9.6,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Hanumangarh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,9.82,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jaipur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,25.63,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jaipur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,26.49,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jaipur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,25.12,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jaipur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,26.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jaipur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,3.71,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jaipur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,3.45,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jaisalmer,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,36.96,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jaisalmer,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,35.63,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jaisalmer,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,44.37,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jaisalmer,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,42.21,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jaisalmer,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,17.08,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jaisalmer,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,15.46,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jalor,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,30.94,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jalor,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,30.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jalor,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,25.41,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jalor,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,24.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jalor,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,6.72,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jalor,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,6.75,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jhalawar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,38.17,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jhalawar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,38.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jhalawar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,39.48,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jhalawar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,39.72,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jhalawar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,10.63,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jhalawar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,10.66,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jhunjhunun,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,27,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jhunjhunun,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,26.97,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jhunjhunun,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,29.06,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jhunjhunun,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,29.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jhunjhunun,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,7.3,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jhunjhunun,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,7.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jodhpur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,30.96,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jodhpur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,30.97,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jodhpur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,33.51,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jodhpur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,33.72,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jodhpur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,5.45,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jodhpur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,4.63,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Karauli,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,28.28,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Karauli,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,28.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Karauli,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,24.14,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Karauli,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,24.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Karauli,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.28,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Karauli,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Kota,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,36.96,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Kota,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,35.87,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Kota,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,34.21,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Kota,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,32.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Kota,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,3.65,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Kota,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,3.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Nagaur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,29.94,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Nagaur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,29.5,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Nagaur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,34.01,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Nagaur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,33.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Nagaur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,7.79,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Nagaur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,7.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Pali,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,23.15,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Pali,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,22.54,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Pali,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,19.99,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Pali,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,19.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Pali,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.92,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Pali,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Pratapgarh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,29.07,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Pratapgarh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,29.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Pratapgarh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,27.51,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Pratapgarh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,28.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Pratapgarh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,6.5,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Pratapgarh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,6.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Rajsamand,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,13.92,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Rajsamand,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,14.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Rajsamand,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,11.7,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Rajsamand,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,12.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Rajsamand,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,2.8,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Rajsamand,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,3.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Sawai Madhopur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,29.6,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Sawai Madhopur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,29.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Sawai Madhopur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,22.71,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Sawai Madhopur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,22.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Sawai Madhopur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0.2,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Sawai Madhopur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Sikar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,24.91,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Sikar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,24.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Sikar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,27.18,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Sikar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,26.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Sikar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,6.35,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Sikar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,6.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Sirohi,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,16.36,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Sirohi,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,15.36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Sirohi,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,9.15,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Sirohi,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,8.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Sirohi,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,1.3,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Sirohi,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Tonk,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,30.14,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Tonk,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,30.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Tonk,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,23.53,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Tonk,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,23.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Tonk,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0.53,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Tonk,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Udaipur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,17.21,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Udaipur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,16.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Udaipur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,14.83,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Udaipur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,14.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Udaipur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,6.36,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Udaipur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,6.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Ajmer,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,7.7,2.9,12.6,31,31,NEX-GDDP-CMIP6
+Rajasthan,Ajmer,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,15.4,9.8,22.3,31,31,NEX-GDDP-CMIP6
+Rajasthan,Ajmer,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,9.8,3.8,13.9,31,32,NEX-GDDP-CMIP6
+Rajasthan,Ajmer,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,19,12.1,24.1,32,32,NEX-GDDP-CMIP6
+Rajasthan,Ajmer,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,8.4,3.6,12.8,28,28,NEX-GDDP-CMIP6
+Rajasthan,Ajmer,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,13.8,10.5,20,28,28,NEX-GDDP-CMIP6
+Rajasthan,Alwar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5.4,2.3,12.4,30,31,NEX-GDDP-CMIP6
+Rajasthan,Alwar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13.1,7.2,21.3,31,31,NEX-GDDP-CMIP6
+Rajasthan,Alwar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,7.5,1.7,11.7,29,32,NEX-GDDP-CMIP6
+Rajasthan,Alwar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,17.5,9.1,23.2,32,32,NEX-GDDP-CMIP6
+Rajasthan,Alwar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.6,3,11.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Alwar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,10.8,8.1,17.8,28,28,NEX-GDDP-CMIP6
+Rajasthan,Banswara,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,9.7,3.7,15.5,31,31,NEX-GDDP-CMIP6
+Rajasthan,Banswara,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,16.8,11.9,25.4,31,31,NEX-GDDP-CMIP6
+Rajasthan,Banswara,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,12.1,2.5,14.4,30,32,NEX-GDDP-CMIP6
+Rajasthan,Banswara,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,21.5,13.7,27.7,32,32,NEX-GDDP-CMIP6
+Rajasthan,Banswara,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,9.8,4.9,14.1,28,28,NEX-GDDP-CMIP6
+Rajasthan,Banswara,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,16.2,11.2,21.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Baran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,6.9,2.8,11.2,29,31,NEX-GDDP-CMIP6
+Rajasthan,Baran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,12.3,8.2,20.6,31,31,NEX-GDDP-CMIP6
+Rajasthan,Baran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,9.1,1.4,12.1,29,32,NEX-GDDP-CMIP6
+Rajasthan,Baran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,16.3,11.4,21,31,32,NEX-GDDP-CMIP6
+Rajasthan,Baran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,7.1,3.3,10.9,27,28,NEX-GDDP-CMIP6
+Rajasthan,Baran,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,12.2,6.5,16.9,28,28,NEX-GDDP-CMIP6
+Rajasthan,Barmer,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,9,4.2,13.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Barmer,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,14.8,11.1,21.4,31,31,NEX-GDDP-CMIP6
+Rajasthan,Barmer,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,9.9,6.1,12.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Barmer,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,19.5,14,24,32,32,NEX-GDDP-CMIP6
+Rajasthan,Barmer,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,8.8,4.2,12.6,28,28,NEX-GDDP-CMIP6
+Rajasthan,Barmer,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,14.3,10.5,19.9,28,28,NEX-GDDP-CMIP6
+Rajasthan,Bharatpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5.2,1.2,11.5,31,31,NEX-GDDP-CMIP6
+Rajasthan,Bharatpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,12.7,7.8,20.3,31,31,NEX-GDDP-CMIP6
+Rajasthan,Bharatpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,7.4,1.1,11.5,29,32,NEX-GDDP-CMIP6
+Rajasthan,Bharatpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,16,10.1,20.3,32,32,NEX-GDDP-CMIP6
+Rajasthan,Bharatpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.7,2.4,11.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Bharatpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,10.7,6.7,18.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Bhilwara,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,8,3.7,13.5,31,31,NEX-GDDP-CMIP6
+Rajasthan,Bhilwara,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,15.7,9.9,24.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Bhilwara,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,9.6,3.8,14,31,32,NEX-GDDP-CMIP6
+Rajasthan,Bhilwara,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,19.9,12.9,26.3,32,32,NEX-GDDP-CMIP6
+Rajasthan,Bhilwara,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,8.2,3.8,13.4,28,28,NEX-GDDP-CMIP6
+Rajasthan,Bhilwara,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,15,10.6,20.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Bikaner,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5.7,1.7,10.4,31,31,NEX-GDDP-CMIP6
+Rajasthan,Bikaner,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,11.6,7.3,17.1,31,31,NEX-GDDP-CMIP6
+Rajasthan,Bikaner,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,8.1,3.6,10,31,32,NEX-GDDP-CMIP6
+Rajasthan,Bikaner,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,15.4,8.5,19.4,32,32,NEX-GDDP-CMIP6
+Rajasthan,Bikaner,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.5,2.7,9.9,28,28,NEX-GDDP-CMIP6
+Rajasthan,Bikaner,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,10.9,8.2,15.8,28,28,NEX-GDDP-CMIP6
+Rajasthan,Bundi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,7.1,2.7,11.6,31,31,NEX-GDDP-CMIP6
+Rajasthan,Bundi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13.1,8.7,20.6,31,31,NEX-GDDP-CMIP6
+Rajasthan,Bundi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,9.5,2.8,12.9,30,32,NEX-GDDP-CMIP6
+Rajasthan,Bundi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,17,12.5,21,32,32,NEX-GDDP-CMIP6
+Rajasthan,Bundi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,7.5,3.8,11.3,28,28,NEX-GDDP-CMIP6
+Rajasthan,Bundi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,12.6,7.8,17.6,28,28,NEX-GDDP-CMIP6
+Rajasthan,Chittaurgarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,8.2,3.8,14.5,31,31,NEX-GDDP-CMIP6
+Rajasthan,Chittaurgarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,16.1,10,25.7,31,31,NEX-GDDP-CMIP6
+Rajasthan,Chittaurgarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,10,2.9,14.8,30,32,NEX-GDDP-CMIP6
+Rajasthan,Chittaurgarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,21,13.8,27.4,32,32,NEX-GDDP-CMIP6
+Rajasthan,Chittaurgarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,8.4,4.3,13.6,28,28,NEX-GDDP-CMIP6
+Rajasthan,Chittaurgarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,15.7,11.2,21.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Churu,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5.9,1.7,11.8,30,31,NEX-GDDP-CMIP6
+Rajasthan,Churu,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,12,7.9,18.4,31,31,NEX-GDDP-CMIP6
+Rajasthan,Churu,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,8,2.2,11.1,31,32,NEX-GDDP-CMIP6
+Rajasthan,Churu,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,16.5,9.1,20.7,32,32,NEX-GDDP-CMIP6
+Rajasthan,Churu,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.9,2.9,10.5,28,28,NEX-GDDP-CMIP6
+Rajasthan,Churu,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,10.7,8.1,17,28,28,NEX-GDDP-CMIP6
+Rajasthan,Dausa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,6.3,2.2,12.1,31,31,NEX-GDDP-CMIP6
+Rajasthan,Dausa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13.7,8.6,21.4,31,31,NEX-GDDP-CMIP6
+Rajasthan,Dausa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,8.7,1.8,12,30,32,NEX-GDDP-CMIP6
+Rajasthan,Dausa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,17.3,10.6,22,32,32,NEX-GDDP-CMIP6
+Rajasthan,Dausa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,7.2,3,11.6,28,28,NEX-GDDP-CMIP6
+Rajasthan,Dausa,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,11.7,9,19.1,28,28,NEX-GDDP-CMIP6
+Rajasthan,Dhaulpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.5,1.3,10.6,31,31,NEX-GDDP-CMIP6
+Rajasthan,Dhaulpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,11.8,6.8,18.1,31,31,NEX-GDDP-CMIP6
+Rajasthan,Dhaulpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6.8,-1.9,10.4,28,32,NEX-GDDP-CMIP6
+Rajasthan,Dhaulpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,14.3,9.3,18.6,32,32,NEX-GDDP-CMIP6
+Rajasthan,Dhaulpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.2,1.6,10.3,26,28,NEX-GDDP-CMIP6
+Rajasthan,Dhaulpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,10.4,5.1,16.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Dungarpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,8.9,3.8,14.9,31,31,NEX-GDDP-CMIP6
+Rajasthan,Dungarpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,16.5,11.4,25.8,31,31,NEX-GDDP-CMIP6
+Rajasthan,Dungarpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,11.5,2.9,14.2,31,32,NEX-GDDP-CMIP6
+Rajasthan,Dungarpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,21.6,14.7,27.3,32,32,NEX-GDDP-CMIP6
+Rajasthan,Dungarpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,9.8,4.9,14.1,28,28,NEX-GDDP-CMIP6
+Rajasthan,Dungarpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,16.4,11.3,21.5,28,28,NEX-GDDP-CMIP6
+Rajasthan,Ganganagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.8,0.9,10.4,30,31,NEX-GDDP-CMIP6
+Rajasthan,Ganganagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,11.7,4.2,15.7,31,31,NEX-GDDP-CMIP6
+Rajasthan,Ganganagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6.7,1.8,9.1,31,32,NEX-GDDP-CMIP6
+Rajasthan,Ganganagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,14.3,6.3,18.1,32,32,NEX-GDDP-CMIP6
+Rajasthan,Ganganagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.4,2.1,10.1,28,28,NEX-GDDP-CMIP6
+Rajasthan,Ganganagar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,9.5,6,14.3,28,28,NEX-GDDP-CMIP6
+Rajasthan,Hanumangarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.8,1,10.3,30,31,NEX-GDDP-CMIP6
+Rajasthan,Hanumangarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,10.4,5,16.9,31,31,NEX-GDDP-CMIP6
+Rajasthan,Hanumangarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6.6,1.9,9.7,30,32,NEX-GDDP-CMIP6
+Rajasthan,Hanumangarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,15.1,6.9,18.8,32,32,NEX-GDDP-CMIP6
+Rajasthan,Hanumangarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.4,2.4,9.6,28,28,NEX-GDDP-CMIP6
+Rajasthan,Hanumangarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,9.6,6.4,15.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jaipur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,6.4,2.6,12.7,30,31,NEX-GDDP-CMIP6
+Rajasthan,Jaipur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,14.8,9,22,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jaipur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,8.6,2.1,12.7,31,32,NEX-GDDP-CMIP6
+Rajasthan,Jaipur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,17.9,10.5,23.5,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jaipur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,7.6,3.5,11.6,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jaipur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,11.9,9.8,18.9,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jaisalmer,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,6.5,2.2,10.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jaisalmer,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,12.1,8.9,17,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jaisalmer,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,8.5,4.7,10.7,31,32,NEX-GDDP-CMIP6
+Rajasthan,Jaisalmer,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,16.5,10.3,19.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jaisalmer,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,7,3.1,10,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jaisalmer,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,11.3,9.2,16.7,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jalor,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,9.2,4.3,13.8,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jalor,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,15.5,11.9,23.3,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jalor,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,10.3,5.2,13.8,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jalor,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,20.5,14.9,25.6,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jalor,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,9.1,4.9,13.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jalor,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,14.9,11,20.4,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jhalawar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,7.2,2.7,12.8,30,31,NEX-GDDP-CMIP6
+Rajasthan,Jhalawar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13.9,9.5,22.1,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jhalawar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,10.4,0.5,13.2,30,32,NEX-GDDP-CMIP6
+Rajasthan,Jhalawar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,18.5,11.9,23.3,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jhalawar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,7.8,3.1,11.9,27,28,NEX-GDDP-CMIP6
+Rajasthan,Jhalawar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,13.4,8.3,18.4,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jhunjhunun,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5.7,2.8,12.4,29,31,NEX-GDDP-CMIP6
+Rajasthan,Jhunjhunun,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13.7,7.4,20.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jhunjhunun,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,7.6,2.3,12,31,32,NEX-GDDP-CMIP6
+Rajasthan,Jhunjhunun,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,17.5,10,22.8,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jhunjhunun,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.8,3.2,11.3,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jhunjhunun,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,11,8.5,17.4,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jodhpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,7.5,2.6,11,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jodhpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13.1,9.9,18.9,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jodhpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,9.1,5.1,12.2,31,32,NEX-GDDP-CMIP6
+Rajasthan,Jodhpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,17.2,11,21.2,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jodhpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,7.9,3.5,10.8,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jodhpur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,12,9.4,17.5,28,28,NEX-GDDP-CMIP6
+Rajasthan,Karauli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5.6,2,11.7,31,31,NEX-GDDP-CMIP6
+Rajasthan,Karauli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13.7,7.3,20.1,31,31,NEX-GDDP-CMIP6
+Rajasthan,Karauli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,8.4,1.8,11.6,29,32,NEX-GDDP-CMIP6
+Rajasthan,Karauli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,15.7,10.9,20.1,32,32,NEX-GDDP-CMIP6
+Rajasthan,Karauli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,7.3,2.9,11.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Karauli,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,11.8,7.1,18,28,28,NEX-GDDP-CMIP6
+Rajasthan,Kota,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,7,2.6,11.4,30,31,NEX-GDDP-CMIP6
+Rajasthan,Kota,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,12.7,8.3,20.7,31,31,NEX-GDDP-CMIP6
+Rajasthan,Kota,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,9.2,1.8,12.4,29,32,NEX-GDDP-CMIP6
+Rajasthan,Kota,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,16.7,12.2,21.2,32,32,NEX-GDDP-CMIP6
+Rajasthan,Kota,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,7.1,3.7,11.1,27,28,NEX-GDDP-CMIP6
+Rajasthan,Kota,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,12.2,7.4,17,28,28,NEX-GDDP-CMIP6
+Rajasthan,Nagaur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,6.8,2.7,11.6,31,31,NEX-GDDP-CMIP6
+Rajasthan,Nagaur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13.9,9,19.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Nagaur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,9.6,3.1,11.9,31,32,NEX-GDDP-CMIP6
+Rajasthan,Nagaur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,17.3,10,21.6,32,32,NEX-GDDP-CMIP6
+Rajasthan,Nagaur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,7.7,3.4,11.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Nagaur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,12.4,9.8,17.4,28,28,NEX-GDDP-CMIP6
+Rajasthan,Pali,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,8.4,3.8,12.8,31,31,NEX-GDDP-CMIP6
+Rajasthan,Pali,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,14.7,11.2,22.6,31,31,NEX-GDDP-CMIP6
+Rajasthan,Pali,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,9.7,5.3,13.1,31,32,NEX-GDDP-CMIP6
+Rajasthan,Pali,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,19.6,12.8,24.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Pali,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,8.5,4,12,28,28,NEX-GDDP-CMIP6
+Rajasthan,Pali,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,14.4,10.4,19,28,28,NEX-GDDP-CMIP6
+Rajasthan,Pratapgarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,8,4.2,15.3,31,31,NEX-GDDP-CMIP6
+Rajasthan,Pratapgarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,16.5,10.2,26.4,31,31,NEX-GDDP-CMIP6
+Rajasthan,Pratapgarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,11.2,3.7,14.7,30,32,NEX-GDDP-CMIP6
+Rajasthan,Pratapgarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,22.2,14.5,28.1,32,32,NEX-GDDP-CMIP6
+Rajasthan,Pratapgarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,9.5,4.5,14.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Pratapgarh,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,16.2,11.4,21.9,28,28,NEX-GDDP-CMIP6
+Rajasthan,Rajsamand,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,6,3.2,9.6,31,31,NEX-GDDP-CMIP6
+Rajasthan,Rajsamand,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,11.9,7.6,20.3,31,31,NEX-GDDP-CMIP6
+Rajasthan,Rajsamand,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6.5,2.6,12.1,32,32,NEX-GDDP-CMIP6
+Rajasthan,Rajsamand,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,17.2,10.4,22.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Rajsamand,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.3,2.6,9.7,28,28,NEX-GDDP-CMIP6
+Rajasthan,Rajsamand,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,11.7,7.8,17.6,28,28,NEX-GDDP-CMIP6
+Rajasthan,Sawai Madhopur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,6.1,1.7,10.9,31,31,NEX-GDDP-CMIP6
+Rajasthan,Sawai Madhopur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13,7.9,20,31,31,NEX-GDDP-CMIP6
+Rajasthan,Sawai Madhopur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,9,2.3,11.6,29,32,NEX-GDDP-CMIP6
+Rajasthan,Sawai Madhopur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,15.9,11,20.4,32,32,NEX-GDDP-CMIP6
+Rajasthan,Sawai Madhopur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,7.3,3.2,11,28,28,NEX-GDDP-CMIP6
+Rajasthan,Sawai Madhopur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,12.2,7.7,17.7,28,28,NEX-GDDP-CMIP6
+Rajasthan,Sikar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,6.2,3.4,12.5,30,31,NEX-GDDP-CMIP6
+Rajasthan,Sikar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,14.1,8.3,21,31,31,NEX-GDDP-CMIP6
+Rajasthan,Sikar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,8,3,12.3,31,32,NEX-GDDP-CMIP6
+Rajasthan,Sikar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,18.2,10.1,23.1,32,32,NEX-GDDP-CMIP6
+Rajasthan,Sikar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,7.5,3.2,11.3,28,28,NEX-GDDP-CMIP6
+Rajasthan,Sikar,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,11.4,9.5,17.8,28,28,NEX-GDDP-CMIP6
+Rajasthan,Sirohi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,6.7,3.5,11.8,31,31,NEX-GDDP-CMIP6
+Rajasthan,Sirohi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,14,9.9,22.8,31,31,NEX-GDDP-CMIP6
+Rajasthan,Sirohi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,8.4,3.7,13.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Sirohi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,19.8,12.5,25.6,32,32,NEX-GDDP-CMIP6
+Rajasthan,Sirohi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,7.9,3.3,11.5,28,28,NEX-GDDP-CMIP6
+Rajasthan,Sirohi,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,13.6,9.3,20.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Tonk,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,7,2.6,11.5,31,31,NEX-GDDP-CMIP6
+Rajasthan,Tonk,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,14.2,9,21.3,31,31,NEX-GDDP-CMIP6
+Rajasthan,Tonk,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,9.7,3,12.6,30,32,NEX-GDDP-CMIP6
+Rajasthan,Tonk,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,17,11.9,21.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Tonk,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,7.7,3.7,11.8,28,28,NEX-GDDP-CMIP6
+Rajasthan,Tonk,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,12.8,9.3,18.9,28,28,NEX-GDDP-CMIP6
+Rajasthan,Udaipur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4,2.1,8.3,31,31,NEX-GDDP-CMIP6
+Rajasthan,Udaipur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,10.2,5.6,17.3,31,31,NEX-GDDP-CMIP6
+Rajasthan,Udaipur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.4,1.8,10.6,31,32,NEX-GDDP-CMIP6
+Rajasthan,Udaipur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,14.5,7.9,20.7,32,32,NEX-GDDP-CMIP6
+Rajasthan,Udaipur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.3,2,7.7,28,28,NEX-GDDP-CMIP6
+Rajasthan,Udaipur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,10.1,6.4,15,28,28,NEX-GDDP-CMIP6
+Rajasthan,Ajmer,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,15.8,9.5,33.1,31,31,NEX-GDDP-CMIP6
+Rajasthan,Ajmer,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,31.3,21.1,57.6,31,31,NEX-GDDP-CMIP6
+Rajasthan,Ajmer,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,18,10.4,33.7,32,32,NEX-GDDP-CMIP6
+Rajasthan,Ajmer,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,46.4,25.7,75.1,32,32,NEX-GDDP-CMIP6
+Rajasthan,Ajmer,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,16.9,7,29.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Ajmer,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,33.5,17.5,47,28,28,NEX-GDDP-CMIP6
+Rajasthan,Alwar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,16.7,4.9,31.5,29,31,NEX-GDDP-CMIP6
+Rajasthan,Alwar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,35.5,18.5,57.4,31,31,NEX-GDDP-CMIP6
+Rajasthan,Alwar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,21.6,7.5,30.8,31,32,NEX-GDDP-CMIP6
+Rajasthan,Alwar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,49.9,29.1,70.4,32,32,NEX-GDDP-CMIP6
+Rajasthan,Alwar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,16.7,4.9,30,28,28,NEX-GDDP-CMIP6
+Rajasthan,Alwar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,35.1,18.4,47.8,28,28,NEX-GDDP-CMIP6
+Rajasthan,Banswara,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,15,8.5,29.1,31,31,NEX-GDDP-CMIP6
+Rajasthan,Banswara,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,29.2,18,65.3,31,31,NEX-GDDP-CMIP6
+Rajasthan,Banswara,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,16.1,9.5,33.8,32,32,NEX-GDDP-CMIP6
+Rajasthan,Banswara,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,41.8,23.8,89.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Banswara,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,14.3,7.9,27.8,28,28,NEX-GDDP-CMIP6
+Rajasthan,Banswara,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,29,18.2,44.9,28,28,NEX-GDDP-CMIP6
+Rajasthan,Baran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,15.1,8.2,39.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Baran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,29.2,19.6,61.4,31,31,NEX-GDDP-CMIP6
+Rajasthan,Baran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,17.6,6.6,32.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Baran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,45.8,23.8,81.1,32,32,NEX-GDDP-CMIP6
+Rajasthan,Baran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,15.5,7,27.1,28,28,NEX-GDDP-CMIP6
+Rajasthan,Baran,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,31.2,19.5,48.3,28,28,NEX-GDDP-CMIP6
+Rajasthan,Barmer,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,23.9,13.9,37,31,31,NEX-GDDP-CMIP6
+Rajasthan,Barmer,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,37.1,25.7,59.6,31,31,NEX-GDDP-CMIP6
+Rajasthan,Barmer,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,25.7,13.2,40.1,32,32,NEX-GDDP-CMIP6
+Rajasthan,Barmer,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,52.4,35.6,78.2,32,32,NEX-GDDP-CMIP6
+Rajasthan,Barmer,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,23.5,8.7,33.5,28,28,NEX-GDDP-CMIP6
+Rajasthan,Barmer,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,38.8,20.9,51.5,28,28,NEX-GDDP-CMIP6
+Rajasthan,Bharatpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,19.1,1.7,30.7,28,31,NEX-GDDP-CMIP6
+Rajasthan,Bharatpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,40.1,24,53.9,31,31,NEX-GDDP-CMIP6
+Rajasthan,Bharatpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,23.9,7.2,37.7,30,32,NEX-GDDP-CMIP6
+Rajasthan,Bharatpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,53.7,27,68.4,32,32,NEX-GDDP-CMIP6
+Rajasthan,Bharatpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,19.3,5.3,30,27,28,NEX-GDDP-CMIP6
+Rajasthan,Bharatpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,39.1,20.2,48,27,28,NEX-GDDP-CMIP6
+Rajasthan,Bhilwara,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,15,10.3,31.8,31,31,NEX-GDDP-CMIP6
+Rajasthan,Bhilwara,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,27.1,20,57.7,31,31,NEX-GDDP-CMIP6
+Rajasthan,Bhilwara,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,16.1,10.8,33.1,32,32,NEX-GDDP-CMIP6
+Rajasthan,Bhilwara,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,42.6,23.3,79,32,32,NEX-GDDP-CMIP6
+Rajasthan,Bhilwara,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,15.4,7,28.1,28,28,NEX-GDDP-CMIP6
+Rajasthan,Bhilwara,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,29.7,17.8,45.9,28,28,NEX-GDDP-CMIP6
+Rajasthan,Bikaner,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,18.7,11.3,24.4,30,31,NEX-GDDP-CMIP6
+Rajasthan,Bikaner,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,32.4,19.9,39.6,31,31,NEX-GDDP-CMIP6
+Rajasthan,Bikaner,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,20.5,8.1,29,31,32,NEX-GDDP-CMIP6
+Rajasthan,Bikaner,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,41.9,26.5,52.7,32,32,NEX-GDDP-CMIP6
+Rajasthan,Bikaner,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,18.3,8.1,25.9,26,28,NEX-GDDP-CMIP6
+Rajasthan,Bikaner,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,29.7,17.1,39.9,28,28,NEX-GDDP-CMIP6
+Rajasthan,Bundi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,17.1,8.8,39,31,31,NEX-GDDP-CMIP6
+Rajasthan,Bundi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,37.3,22.4,64.8,31,31,NEX-GDDP-CMIP6
+Rajasthan,Bundi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,19.4,7.8,39.2,32,32,NEX-GDDP-CMIP6
+Rajasthan,Bundi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,54.6,30.6,85,32,32,NEX-GDDP-CMIP6
+Rajasthan,Bundi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,18.4,7.3,30.8,28,28,NEX-GDDP-CMIP6
+Rajasthan,Bundi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,39.1,22.2,53,28,28,NEX-GDDP-CMIP6
+Rajasthan,Chittaurgarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,14.9,9,29.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Chittaurgarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,25.6,17.8,55,31,31,NEX-GDDP-CMIP6
+Rajasthan,Chittaurgarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,15.9,9.9,31.3,32,32,NEX-GDDP-CMIP6
+Rajasthan,Chittaurgarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,37.2,22.9,75.5,32,32,NEX-GDDP-CMIP6
+Rajasthan,Chittaurgarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,14,7.3,26.3,28,28,NEX-GDDP-CMIP6
+Rajasthan,Chittaurgarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,27.4,17.4,43.6,28,28,NEX-GDDP-CMIP6
+Rajasthan,Churu,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,20,8.4,28.8,30,31,NEX-GDDP-CMIP6
+Rajasthan,Churu,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,35.5,20.7,43.7,31,31,NEX-GDDP-CMIP6
+Rajasthan,Churu,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,20.7,7.5,31.3,31,32,NEX-GDDP-CMIP6
+Rajasthan,Churu,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,46.9,30.7,57.2,31,32,NEX-GDDP-CMIP6
+Rajasthan,Churu,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,18.6,6.9,27.5,26,28,NEX-GDDP-CMIP6
+Rajasthan,Churu,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,33.4,16.3,42.3,27,28,NEX-GDDP-CMIP6
+Rajasthan,Dausa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,17.8,5,35.9,31,31,NEX-GDDP-CMIP6
+Rajasthan,Dausa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,35.2,17.8,59.9,31,31,NEX-GDDP-CMIP6
+Rajasthan,Dausa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,22.4,8.6,35.5,32,32,NEX-GDDP-CMIP6
+Rajasthan,Dausa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,51.5,28.5,74.5,32,32,NEX-GDDP-CMIP6
+Rajasthan,Dausa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,17.7,6,30,28,28,NEX-GDDP-CMIP6
+Rajasthan,Dausa,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,35.2,20.2,49.7,28,28,NEX-GDDP-CMIP6
+Rajasthan,Dhaulpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,20.8,4.1,30.1,28,31,NEX-GDDP-CMIP6
+Rajasthan,Dhaulpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,40,23.4,56.3,31,31,NEX-GDDP-CMIP6
+Rajasthan,Dhaulpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,24,6.8,35.5,30,32,NEX-GDDP-CMIP6
+Rajasthan,Dhaulpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,57.9,26.6,71.3,32,32,NEX-GDDP-CMIP6
+Rajasthan,Dhaulpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,19.2,6.2,31.1,27,28,NEX-GDDP-CMIP6
+Rajasthan,Dhaulpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,38.7,21.4,50.8,27,28,NEX-GDDP-CMIP6
+Rajasthan,Dungarpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,15.5,10.2,31.8,31,31,NEX-GDDP-CMIP6
+Rajasthan,Dungarpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,29.9,19.4,69.8,31,31,NEX-GDDP-CMIP6
+Rajasthan,Dungarpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,18.1,11,35.6,32,32,NEX-GDDP-CMIP6
+Rajasthan,Dungarpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,47.1,26.1,92.6,32,32,NEX-GDDP-CMIP6
+Rajasthan,Dungarpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,15.2,9.4,30.6,28,28,NEX-GDDP-CMIP6
+Rajasthan,Dungarpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,32.2,20,47.4,28,28,NEX-GDDP-CMIP6
+Rajasthan,Ganganagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,15.4,7,23.7,30,31,NEX-GDDP-CMIP6
+Rajasthan,Ganganagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,30,16.5,35.2,30,31,NEX-GDDP-CMIP6
+Rajasthan,Ganganagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,17.4,8.3,27.6,31,32,NEX-GDDP-CMIP6
+Rajasthan,Ganganagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,37.1,22.2,47.4,31,32,NEX-GDDP-CMIP6
+Rajasthan,Ganganagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,15,7.4,23.1,26,28,NEX-GDDP-CMIP6
+Rajasthan,Ganganagar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,25.9,15.2,33.3,27,28,NEX-GDDP-CMIP6
+Rajasthan,Hanumangarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,16.5,5.8,25.3,30,31,NEX-GDDP-CMIP6
+Rajasthan,Hanumangarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,31.7,17.9,40.2,30,31,NEX-GDDP-CMIP6
+Rajasthan,Hanumangarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,19.2,6.4,29.4,31,32,NEX-GDDP-CMIP6
+Rajasthan,Hanumangarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,41,24.8,50.4,31,32,NEX-GDDP-CMIP6
+Rajasthan,Hanumangarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,16.7,5.3,24.6,26,28,NEX-GDDP-CMIP6
+Rajasthan,Hanumangarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,28,15,38.3,27,28,NEX-GDDP-CMIP6
+Rajasthan,Jaipur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,16.4,6.9,31.5,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jaipur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,33.3,19,56.6,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jaipur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,20.9,7.2,33.3,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jaipur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,47.1,31.4,72.4,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jaipur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,16.2,6.1,29.3,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jaipur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,33.2,17.2,48.1,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jaisalmer,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,20.7,14.1,32,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jaisalmer,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,32.8,23.7,50.5,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jaisalmer,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,23.1,11.8,33.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jaisalmer,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,47.2,32.9,65.5,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jaisalmer,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,21.2,7.8,30.4,27,28,NEX-GDDP-CMIP6
+Rajasthan,Jaisalmer,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,32.3,20.1,45.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jalor,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,21.2,12.3,37.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jalor,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,37.8,25.7,60.1,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jalor,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,25.5,14.3,39.2,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jalor,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,54.2,36.8,81.1,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jalor,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,23.8,9.4,33.5,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jalor,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,40.9,21.5,50.9,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jhalawar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,12.4,5.4,32.5,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jhalawar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,24.1,16.3,54.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jhalawar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,12.4,5.2,30.2,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jhalawar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,38.6,21,76.6,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jhalawar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,12.2,6.1,24.8,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jhalawar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,24.1,15.2,41.6,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jhunjhunun,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,18.5,4.8,33.2,30,31,NEX-GDDP-CMIP6
+Rajasthan,Jhunjhunun,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,36.5,18.2,54.3,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jhunjhunun,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,21.5,6.4,32.7,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jhunjhunun,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,49.6,32.3,65.7,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jhunjhunun,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,18,5.7,28.8,27,28,NEX-GDDP-CMIP6
+Rajasthan,Jhunjhunun,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,36.1,14.7,47.6,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jodhpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,20.9,11.6,29.8,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jodhpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,34.4,23.8,49.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jodhpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,22,12,32.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jodhpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,48.3,31.6,64.6,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jodhpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,20.1,7.3,28.9,27,28,NEX-GDDP-CMIP6
+Rajasthan,Jodhpur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,34.2,19.7,44.8,28,28,NEX-GDDP-CMIP6
+Rajasthan,Karauli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,19.9,5.7,37.7,31,31,NEX-GDDP-CMIP6
+Rajasthan,Karauli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,37.2,21.1,62.4,31,31,NEX-GDDP-CMIP6
+Rajasthan,Karauli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,22.8,7.9,37,31,32,NEX-GDDP-CMIP6
+Rajasthan,Karauli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,53.8,27.9,74.7,32,32,NEX-GDDP-CMIP6
+Rajasthan,Karauli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,18.6,7,30.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Karauli,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,38.8,21.2,50.9,28,28,NEX-GDDP-CMIP6
+Rajasthan,Kota,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,18,8.3,40.4,31,31,NEX-GDDP-CMIP6
+Rajasthan,Kota,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,32.9,21.1,65.6,31,31,NEX-GDDP-CMIP6
+Rajasthan,Kota,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,19.2,7.5,37.1,32,32,NEX-GDDP-CMIP6
+Rajasthan,Kota,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,51.1,28.6,86.3,32,32,NEX-GDDP-CMIP6
+Rajasthan,Kota,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,18.3,7.4,29.8,28,28,NEX-GDDP-CMIP6
+Rajasthan,Kota,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,35,21,52.8,28,28,NEX-GDDP-CMIP6
+Rajasthan,Nagaur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,20,10.2,29.5,31,31,NEX-GDDP-CMIP6
+Rajasthan,Nagaur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,34.1,21.4,49.3,31,31,NEX-GDDP-CMIP6
+Rajasthan,Nagaur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,20.9,10.5,32.6,32,32,NEX-GDDP-CMIP6
+Rajasthan,Nagaur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,46.9,29.9,63.4,32,32,NEX-GDDP-CMIP6
+Rajasthan,Nagaur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,18.9,7.1,28.6,28,28,NEX-GDDP-CMIP6
+Rajasthan,Nagaur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,34.9,16.6,43.9,28,28,NEX-GDDP-CMIP6
+Rajasthan,Pali,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,19,11.2,31.8,31,31,NEX-GDDP-CMIP6
+Rajasthan,Pali,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,32.6,23,59.1,31,31,NEX-GDDP-CMIP6
+Rajasthan,Pali,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,21.3,12.4,33.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Pali,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,49.1,27.1,76.8,32,32,NEX-GDDP-CMIP6
+Rajasthan,Pali,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,18.8,7.9,30.6,28,28,NEX-GDDP-CMIP6
+Rajasthan,Pali,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,35.5,19.1,45.7,28,28,NEX-GDDP-CMIP6
+Rajasthan,Pratapgarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,14.4,7.9,27,31,31,NEX-GDDP-CMIP6
+Rajasthan,Pratapgarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,25.2,17.2,53.1,31,31,NEX-GDDP-CMIP6
+Rajasthan,Pratapgarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,15.8,9.2,32.3,32,32,NEX-GDDP-CMIP6
+Rajasthan,Pratapgarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,35.3,23.6,77.2,32,32,NEX-GDDP-CMIP6
+Rajasthan,Pratapgarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,14.2,6.9,25.1,28,28,NEX-GDDP-CMIP6
+Rajasthan,Pratapgarh,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,26.4,15.5,41.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Rajsamand,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,16.1,9.3,27.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Rajsamand,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,25.9,19.2,54,31,31,NEX-GDDP-CMIP6
+Rajasthan,Rajsamand,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,16.9,10.9,29.8,32,32,NEX-GDDP-CMIP6
+Rajasthan,Rajsamand,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,37.2,24.2,69.8,32,32,NEX-GDDP-CMIP6
+Rajasthan,Rajsamand,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,15.4,7.6,25,28,28,NEX-GDDP-CMIP6
+Rajasthan,Rajsamand,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,26.1,18,41.3,28,28,NEX-GDDP-CMIP6
+Rajasthan,Sawai Madhopur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,18.3,6.6,41.5,31,31,NEX-GDDP-CMIP6
+Rajasthan,Sawai Madhopur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,39.6,19.3,63.6,31,31,NEX-GDDP-CMIP6
+Rajasthan,Sawai Madhopur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,22.4,6.7,38.6,32,32,NEX-GDDP-CMIP6
+Rajasthan,Sawai Madhopur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,54.3,30.4,77.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Sawai Madhopur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,19.3,7.1,31.8,28,28,NEX-GDDP-CMIP6
+Rajasthan,Sawai Madhopur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,38.8,22.6,51.4,28,28,NEX-GDDP-CMIP6
+Rajasthan,Sikar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,17.8,7.7,30.4,31,31,NEX-GDDP-CMIP6
+Rajasthan,Sikar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,33.6,20.1,51.4,31,31,NEX-GDDP-CMIP6
+Rajasthan,Sikar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,22.4,9.2,31.7,32,32,NEX-GDDP-CMIP6
+Rajasthan,Sikar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,46.8,32.9,67.5,32,32,NEX-GDDP-CMIP6
+Rajasthan,Sikar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,16.6,6.1,27.9,27,28,NEX-GDDP-CMIP6
+Rajasthan,Sikar,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,33.4,16.3,44.5,28,28,NEX-GDDP-CMIP6
+Rajasthan,Sirohi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,19.3,12.3,33.7,31,31,NEX-GDDP-CMIP6
+Rajasthan,Sirohi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,31.5,23.6,62.8,31,31,NEX-GDDP-CMIP6
+Rajasthan,Sirohi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,19.6,11.9,34.7,32,32,NEX-GDDP-CMIP6
+Rajasthan,Sirohi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,45.4,32.7,79,32,32,NEX-GDDP-CMIP6
+Rajasthan,Sirohi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,18.4,8.3,29.8,28,28,NEX-GDDP-CMIP6
+Rajasthan,Sirohi,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,31.8,21,47.6,28,28,NEX-GDDP-CMIP6
+Rajasthan,Tonk,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,16.1,8.2,38.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Tonk,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,36.4,19.3,61.9,31,31,NEX-GDDP-CMIP6
+Rajasthan,Tonk,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,19.3,8.4,38.3,32,32,NEX-GDDP-CMIP6
+Rajasthan,Tonk,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,52.2,29.4,77.6,32,32,NEX-GDDP-CMIP6
+Rajasthan,Tonk,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,18,6.3,30.7,28,28,NEX-GDDP-CMIP6
+Rajasthan,Tonk,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,36.8,20.2,51.7,28,28,NEX-GDDP-CMIP6
+Rajasthan,Udaipur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,12.9,8,22.3,31,31,NEX-GDDP-CMIP6
+Rajasthan,Udaipur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,23.3,16.6,47.8,31,31,NEX-GDDP-CMIP6
+Rajasthan,Udaipur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,14.9,7.3,24,32,32,NEX-GDDP-CMIP6
+Rajasthan,Udaipur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,35.2,23.2,65.1,32,32,NEX-GDDP-CMIP6
+Rajasthan,Udaipur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,13,6.5,20.7,28,28,NEX-GDDP-CMIP6
+Rajasthan,Udaipur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,24.7,16.2,37,28,28,NEX-GDDP-CMIP6
+Rajasthan,Ajmer,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,9.4,4.1,15,31,31,NEX-GDDP-CMIP6
+Rajasthan,Ajmer,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,16.8,9.3,33.7,31,31,NEX-GDDP-CMIP6
+Rajasthan,Ajmer,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,9.1,4.7,18.8,32,32,NEX-GDDP-CMIP6
+Rajasthan,Ajmer,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,26.5,16.3,46.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Ajmer,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,8,3.6,14.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Ajmer,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,16.8,10.9,26.1,28,28,NEX-GDDP-CMIP6
+Rajasthan,Alwar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,7.7,1.7,17.7,30,31,NEX-GDDP-CMIP6
+Rajasthan,Alwar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,16.7,8.6,32.5,31,31,NEX-GDDP-CMIP6
+Rajasthan,Alwar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,8,2.2,18.3,32,32,NEX-GDDP-CMIP6
+Rajasthan,Alwar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,23.4,12.6,43.4,32,32,NEX-GDDP-CMIP6
+Rajasthan,Alwar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,7.4,2.8,13.5,28,28,NEX-GDDP-CMIP6
+Rajasthan,Alwar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,15.2,9.8,26.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Banswara,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.1,0.7,5.4,30,31,NEX-GDDP-CMIP6
+Rajasthan,Banswara,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,8.2,3.3,20.9,31,31,NEX-GDDP-CMIP6
+Rajasthan,Banswara,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.8,1.4,6.7,32,32,NEX-GDDP-CMIP6
+Rajasthan,Banswara,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,15.4,3.5,29.6,32,32,NEX-GDDP-CMIP6
+Rajasthan,Banswara,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.7,1,6.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Banswara,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,9,2.9,14.9,28,28,NEX-GDDP-CMIP6
+Rajasthan,Baran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,10.4,3.8,17.8,30,31,NEX-GDDP-CMIP6
+Rajasthan,Baran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,19.5,10.9,35,31,31,NEX-GDDP-CMIP6
+Rajasthan,Baran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,11.9,4.4,22.1,32,32,NEX-GDDP-CMIP6
+Rajasthan,Baran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,29.5,15.8,42.5,32,32,NEX-GDDP-CMIP6
+Rajasthan,Baran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,9,5.1,15.9,28,28,NEX-GDDP-CMIP6
+Rajasthan,Baran,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,19.3,13,28.1,28,28,NEX-GDDP-CMIP6
+Rajasthan,Barmer,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.1,1.7,6.9,31,31,NEX-GDDP-CMIP6
+Rajasthan,Barmer,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,9.4,4.1,20.7,31,31,NEX-GDDP-CMIP6
+Rajasthan,Barmer,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.9,1.9,8,32,32,NEX-GDDP-CMIP6
+Rajasthan,Barmer,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,16,7.9,33.7,32,32,NEX-GDDP-CMIP6
+Rajasthan,Barmer,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.6,1.4,7.9,28,28,NEX-GDDP-CMIP6
+Rajasthan,Barmer,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,8.4,4.1,17,28,28,NEX-GDDP-CMIP6
+Rajasthan,Bharatpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,7.1,3.1,16,30,31,NEX-GDDP-CMIP6
+Rajasthan,Bharatpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,16.3,9.1,33,31,31,NEX-GDDP-CMIP6
+Rajasthan,Bharatpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,8.8,2.6,18.8,31,32,NEX-GDDP-CMIP6
+Rajasthan,Bharatpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,24.7,15.5,42.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Bharatpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,7.6,3.8,14.3,28,28,NEX-GDDP-CMIP6
+Rajasthan,Bharatpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,17.3,10.1,25.4,28,28,NEX-GDDP-CMIP6
+Rajasthan,Bhilwara,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,7,1.8,10.6,31,31,NEX-GDDP-CMIP6
+Rajasthan,Bhilwara,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,12,6.3,27.7,31,31,NEX-GDDP-CMIP6
+Rajasthan,Bhilwara,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6.5,2.3,12.7,32,32,NEX-GDDP-CMIP6
+Rajasthan,Bhilwara,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,21.4,11.8,38.5,32,32,NEX-GDDP-CMIP6
+Rajasthan,Bhilwara,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.3,2.2,10.4,28,28,NEX-GDDP-CMIP6
+Rajasthan,Bhilwara,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,13,8,20.5,28,28,NEX-GDDP-CMIP6
+Rajasthan,Bikaner,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,14.7,8.3,26,31,31,NEX-GDDP-CMIP6
+Rajasthan,Bikaner,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,26.4,17,50.5,31,31,NEX-GDDP-CMIP6
+Rajasthan,Bikaner,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,16.6,8.5,29.6,32,32,NEX-GDDP-CMIP6
+Rajasthan,Bikaner,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,37.4,25.6,65.1,32,32,NEX-GDDP-CMIP6
+Rajasthan,Bikaner,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,12.6,6,25.4,28,28,NEX-GDDP-CMIP6
+Rajasthan,Bikaner,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,26.5,15,39.7,28,28,NEX-GDDP-CMIP6
+Rajasthan,Bundi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,12.5,5.4,20.4,31,31,NEX-GDDP-CMIP6
+Rajasthan,Bundi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,21.1,13.3,40.7,31,31,NEX-GDDP-CMIP6
+Rajasthan,Bundi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,12.9,6.4,23.2,32,32,NEX-GDDP-CMIP6
+Rajasthan,Bundi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,31.1,17.3,49.8,32,32,NEX-GDDP-CMIP6
+Rajasthan,Bundi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,11.1,5.8,19.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Bundi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,21.8,15.1,31.4,28,28,NEX-GDDP-CMIP6
+Rajasthan,Chittaurgarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.3,1.1,7.6,31,31,NEX-GDDP-CMIP6
+Rajasthan,Chittaurgarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,9.2,3.9,22.5,31,31,NEX-GDDP-CMIP6
+Rajasthan,Chittaurgarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.5,1.3,8.4,32,32,NEX-GDDP-CMIP6
+Rajasthan,Chittaurgarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,16.6,7.7,32.1,32,32,NEX-GDDP-CMIP6
+Rajasthan,Chittaurgarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.4,1.3,7.4,28,28,NEX-GDDP-CMIP6
+Rajasthan,Chittaurgarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,9.7,5.1,16.5,28,28,NEX-GDDP-CMIP6
+Rajasthan,Churu,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,11.6,4.8,19.5,31,31,NEX-GDDP-CMIP6
+Rajasthan,Churu,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,20.9,13.8,43.6,31,31,NEX-GDDP-CMIP6
+Rajasthan,Churu,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,13.3,4.8,25.8,32,32,NEX-GDDP-CMIP6
+Rajasthan,Churu,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,32.1,18.8,59.3,32,32,NEX-GDDP-CMIP6
+Rajasthan,Churu,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,10.4,5.8,19,28,28,NEX-GDDP-CMIP6
+Rajasthan,Churu,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,22.3,13.2,32.3,28,28,NEX-GDDP-CMIP6
+Rajasthan,Dausa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,8.5,2.8,17.4,30,31,NEX-GDDP-CMIP6
+Rajasthan,Dausa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,18.1,10.8,35.1,31,31,NEX-GDDP-CMIP6
+Rajasthan,Dausa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,9.3,3,21.1,31,32,NEX-GDDP-CMIP6
+Rajasthan,Dausa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,25.5,14.4,45.6,32,32,NEX-GDDP-CMIP6
+Rajasthan,Dausa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,8.2,4.2,14.9,28,28,NEX-GDDP-CMIP6
+Rajasthan,Dausa,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,16.6,12.1,28.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Dhaulpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,7.3,3.5,18.1,30,31,NEX-GDDP-CMIP6
+Rajasthan,Dhaulpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,17.9,10.2,32.6,31,31,NEX-GDDP-CMIP6
+Rajasthan,Dhaulpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,9.1,2.5,18.7,31,32,NEX-GDDP-CMIP6
+Rajasthan,Dhaulpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,25.8,16,41,32,32,NEX-GDDP-CMIP6
+Rajasthan,Dhaulpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,8.1,4.4,14.9,28,28,NEX-GDDP-CMIP6
+Rajasthan,Dhaulpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,18.1,10.9,24.6,28,28,NEX-GDDP-CMIP6
+Rajasthan,Dungarpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3,0.7,5.4,30,31,NEX-GDDP-CMIP6
+Rajasthan,Dungarpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,8.3,3.1,20.1,31,31,NEX-GDDP-CMIP6
+Rajasthan,Dungarpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4,1.3,7,32,32,NEX-GDDP-CMIP6
+Rajasthan,Dungarpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,15.5,4.2,28.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Dungarpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.5,1.2,6.4,28,28,NEX-GDDP-CMIP6
+Rajasthan,Dungarpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,8.5,3.1,15.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Ganganagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,13.5,8,27.6,31,31,NEX-GDDP-CMIP6
+Rajasthan,Ganganagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,25.1,19.1,51.6,31,31,NEX-GDDP-CMIP6
+Rajasthan,Ganganagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,15.2,7,28.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Ganganagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,37.9,24.8,65.3,32,32,NEX-GDDP-CMIP6
+Rajasthan,Ganganagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,12.7,5.9,26.4,28,28,NEX-GDDP-CMIP6
+Rajasthan,Ganganagar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,26.5,12.6,40.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Hanumangarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,11.6,6.2,23.1,31,31,NEX-GDDP-CMIP6
+Rajasthan,Hanumangarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,22.4,15.2,45.5,31,31,NEX-GDDP-CMIP6
+Rajasthan,Hanumangarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,13.9,5.6,25.3,32,32,NEX-GDDP-CMIP6
+Rajasthan,Hanumangarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,32.3,21.9,64,32,32,NEX-GDDP-CMIP6
+Rajasthan,Hanumangarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,11.3,5.2,20.5,28,28,NEX-GDDP-CMIP6
+Rajasthan,Hanumangarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,22.9,12.4,34.8,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jaipur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,8.5,2.3,16.9,30,31,NEX-GDDP-CMIP6
+Rajasthan,Jaipur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,16.5,7.5,32.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jaipur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,8.7,2.5,20.8,31,32,NEX-GDDP-CMIP6
+Rajasthan,Jaipur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,24.8,13.9,46.3,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jaipur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,7.7,3.1,12.8,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jaipur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,15.3,10.1,27.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jaisalmer,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,8.2,3.3,11,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jaisalmer,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,15.4,6.6,29.3,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jaisalmer,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,7.7,4.4,15,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jaisalmer,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,23.5,13.7,44,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jaisalmer,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.4,2.9,12,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jaisalmer,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,14,8.7,23.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jalor,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.8,2.1,8.3,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jalor,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,10.4,4.6,26.3,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jalor,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.3,2.1,10.2,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jalor,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,17.9,9.2,39.5,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jalor,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.7,1.7,9,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jalor,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,9.9,4.8,19.3,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jhalawar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,7.9,1.6,13.4,30,31,NEX-GDDP-CMIP6
+Rajasthan,Jhalawar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,14.9,7.6,26.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jhalawar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,8.7,2.7,15.3,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jhalawar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,25.8,10.8,38.8,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jhalawar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.2,3.5,11.4,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jhalawar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,14.6,9.8,22.1,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jhunjhunun,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,8.3,2.4,17.9,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jhunjhunun,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,18.1,6.8,35.7,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jhunjhunun,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,9.6,2.4,20.2,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jhunjhunun,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,25.3,12.8,44.4,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jhunjhunun,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,8.7,2.5,14.6,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jhunjhunun,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,17,10.2,27.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jodhpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,11.7,5.9,18.7,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jodhpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,20.2,10.8,40,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jodhpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,11.5,5.8,22.5,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jodhpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,33.2,19.8,58.2,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jodhpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,9.5,5,18.7,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jodhpur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,21.7,12.4,32.7,28,28,NEX-GDDP-CMIP6
+Rajasthan,Karauli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,9,3.4,18.8,30,31,NEX-GDDP-CMIP6
+Rajasthan,Karauli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,18.9,11.7,35.7,31,31,NEX-GDDP-CMIP6
+Rajasthan,Karauli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,9.5,3.5,20.1,31,32,NEX-GDDP-CMIP6
+Rajasthan,Karauli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,25.7,14.8,42.6,32,32,NEX-GDDP-CMIP6
+Rajasthan,Karauli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,8.2,4.7,14.4,28,28,NEX-GDDP-CMIP6
+Rajasthan,Karauli,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,18.2,12.8,26.9,28,28,NEX-GDDP-CMIP6
+Rajasthan,Kota,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,11.6,4.9,19.1,30,31,NEX-GDDP-CMIP6
+Rajasthan,Kota,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,21.6,12.2,37.8,31,31,NEX-GDDP-CMIP6
+Rajasthan,Kota,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,12.9,5.3,22.2,32,32,NEX-GDDP-CMIP6
+Rajasthan,Kota,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,31.1,16.3,47.3,32,32,NEX-GDDP-CMIP6
+Rajasthan,Kota,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,9.9,5.4,17.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Kota,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,20.9,14.2,29.8,28,28,NEX-GDDP-CMIP6
+Rajasthan,Nagaur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,13.2,5.7,21.6,31,31,NEX-GDDP-CMIP6
+Rajasthan,Nagaur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,20.2,13.4,44.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Nagaur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,12.6,5.8,25,32,32,NEX-GDDP-CMIP6
+Rajasthan,Nagaur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,32,21,60.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Nagaur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,10,5.6,19.8,28,28,NEX-GDDP-CMIP6
+Rajasthan,Nagaur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,21.9,14.9,32.6,28,28,NEX-GDDP-CMIP6
+Rajasthan,Pali,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,6.8,3.3,12.6,31,31,NEX-GDDP-CMIP6
+Rajasthan,Pali,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,13.7,8.4,29.9,31,31,NEX-GDDP-CMIP6
+Rajasthan,Pali,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,8.1,4.1,15.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Pali,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,25.3,14.9,45.2,32,32,NEX-GDDP-CMIP6
+Rajasthan,Pali,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.6,3.1,13.4,28,28,NEX-GDDP-CMIP6
+Rajasthan,Pali,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,15.2,9.1,24.5,28,28,NEX-GDDP-CMIP6
+Rajasthan,Pratapgarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2,0.4,4.1,31,31,NEX-GDDP-CMIP6
+Rajasthan,Pratapgarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,5.4,2.3,16.9,31,31,NEX-GDDP-CMIP6
+Rajasthan,Pratapgarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.8,0.9,4.6,32,32,NEX-GDDP-CMIP6
+Rajasthan,Pratapgarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,11,2.9,24.3,32,32,NEX-GDDP-CMIP6
+Rajasthan,Pratapgarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.7,0.6,4.9,28,28,NEX-GDDP-CMIP6
+Rajasthan,Pratapgarh,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,6.2,2.2,11.3,28,28,NEX-GDDP-CMIP6
+Rajasthan,Rajsamand,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.1,0.4,2.7,31,31,NEX-GDDP-CMIP6
+Rajasthan,Rajsamand,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.7,1.1,10.1,31,31,NEX-GDDP-CMIP6
+Rajasthan,Rajsamand,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.4,0.4,3.5,32,32,NEX-GDDP-CMIP6
+Rajasthan,Rajsamand,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,7.3,2.1,16.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Rajsamand,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.2,0.2,3.1,28,28,NEX-GDDP-CMIP6
+Rajasthan,Rajsamand,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,3.4,1.4,8.3,28,28,NEX-GDDP-CMIP6
+Rajasthan,Sawai Madhopur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,10.9,5,20.4,30,31,NEX-GDDP-CMIP6
+Rajasthan,Sawai Madhopur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,20.8,13.4,39,31,31,NEX-GDDP-CMIP6
+Rajasthan,Sawai Madhopur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,11.4,4.5,22.6,32,32,NEX-GDDP-CMIP6
+Rajasthan,Sawai Madhopur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,27.9,16,47,32,32,NEX-GDDP-CMIP6
+Rajasthan,Sawai Madhopur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,10.2,5.4,16.8,28,28,NEX-GDDP-CMIP6
+Rajasthan,Sawai Madhopur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,20.5,14.3,30,28,28,NEX-GDDP-CMIP6
+Rajasthan,Sikar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,8.2,2.2,16.1,31,31,NEX-GDDP-CMIP6
+Rajasthan,Sikar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,16.2,7.4,31.7,31,31,NEX-GDDP-CMIP6
+Rajasthan,Sikar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,8.8,1.7,19.2,32,32,NEX-GDDP-CMIP6
+Rajasthan,Sikar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,24.7,13.6,44.5,32,32,NEX-GDDP-CMIP6
+Rajasthan,Sikar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,7.5,2.5,13.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Sikar,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,15.1,8.6,25.1,28,28,NEX-GDDP-CMIP6
+Rajasthan,Sirohi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.2,0.4,3,30,31,NEX-GDDP-CMIP6
+Rajasthan,Sirohi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.8,1.1,9,31,31,NEX-GDDP-CMIP6
+Rajasthan,Sirohi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.3,0.3,3,32,32,NEX-GDDP-CMIP6
+Rajasthan,Sirohi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,6.8,2.3,15.1,32,32,NEX-GDDP-CMIP6
+Rajasthan,Sirohi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.1,0.4,3.6,28,28,NEX-GDDP-CMIP6
+Rajasthan,Sirohi,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,3.2,1.3,7.7,28,28,NEX-GDDP-CMIP6
+Rajasthan,Tonk,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,11.7,5.5,19.2,30,31,NEX-GDDP-CMIP6
+Rajasthan,Tonk,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,21.4,12.2,37,31,31,NEX-GDDP-CMIP6
+Rajasthan,Tonk,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,11.1,5.1,23.8,32,32,NEX-GDDP-CMIP6
+Rajasthan,Tonk,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,30,16.7,48.2,32,32,NEX-GDDP-CMIP6
+Rajasthan,Tonk,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,10.3,4.8,17.3,28,28,NEX-GDDP-CMIP6
+Rajasthan,Tonk,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,20.3,13.8,29.8,28,28,NEX-GDDP-CMIP6
+Rajasthan,Udaipur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.1,1.1,30,31,NEX-GDDP-CMIP6
+Rajasthan,Udaipur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.9,0.5,5.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Udaipur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0.2,1.6,32,32,NEX-GDDP-CMIP6
+Rajasthan,Udaipur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,3.7,0.7,9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Udaipur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0.2,1.6,28,28,NEX-GDDP-CMIP6
+Rajasthan,Udaipur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.7,0.5,4.2,28,28,NEX-GDDP-CMIP6
 Rajasthan,Ajmer,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,14.84,,,,,NOAA CPC Global Unified Temperature
 Rajasthan,Ajmer,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,14.81,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Rajasthan,Ajmer,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,12.47,,,,,NOAA CPC Global Unified Temperature
@@ -395,3 +1187,201 @@ Rajasthan,Udaipur,district,The hottest day of the year,observed average a year,2
 Rajasthan,Udaipur,district,The hottest day of the year,observed average a year,2016-2025,people,42.71,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Rajasthan,Udaipur,district,The hottest day of the year,observed change across the record,1981-2025,area,1.24,,,,,NOAA CPC Global Unified Temperature
 Rajasthan,Udaipur,district,The hottest day of the year,observed change across the record,1981-2025,people,1.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Ajmer,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0.2,1.3,30,31,NEX-GDDP-CMIP6
+Rajasthan,Ajmer,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,1,2.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Ajmer,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.9,0.3,1.5,31,32,NEX-GDDP-CMIP6
+Rajasthan,Ajmer,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,1,2.7,32,32,NEX-GDDP-CMIP6
+Rajasthan,Ajmer,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.7,0.3,1.4,27,28,NEX-GDDP-CMIP6
+Rajasthan,Ajmer,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.8,2.1,28,28,NEX-GDDP-CMIP6
+Rajasthan,Alwar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.3,1.4,31,31,NEX-GDDP-CMIP6
+Rajasthan,Alwar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.9,2.4,31,31,NEX-GDDP-CMIP6
+Rajasthan,Alwar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.9,0.3,1.7,30,32,NEX-GDDP-CMIP6
+Rajasthan,Alwar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,1.1,2.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Alwar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.4,1.4,28,28,NEX-GDDP-CMIP6
+Rajasthan,Alwar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.8,2.3,28,28,NEX-GDDP-CMIP6
+Rajasthan,Banswara,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0,1.1,27,31,NEX-GDDP-CMIP6
+Rajasthan,Banswara,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.7,2.1,31,31,NEX-GDDP-CMIP6
+Rajasthan,Banswara,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.1,1.5,27,32,NEX-GDDP-CMIP6
+Rajasthan,Banswara,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,0.8,2.3,32,32,NEX-GDDP-CMIP6
+Rajasthan,Banswara,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.8,0,1,25,28,NEX-GDDP-CMIP6
+Rajasthan,Banswara,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.5,1.9,28,28,NEX-GDDP-CMIP6
+Rajasthan,Baran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.1,1.3,29,31,NEX-GDDP-CMIP6
+Rajasthan,Baran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,1,2.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Baran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.9,0.1,1.2,30,32,NEX-GDDP-CMIP6
+Rajasthan,Baran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,1,2.7,32,32,NEX-GDDP-CMIP6
+Rajasthan,Baran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.7,0.1,1.2,26,28,NEX-GDDP-CMIP6
+Rajasthan,Baran,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.7,2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Barmer,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0.2,1.2,30,31,NEX-GDDP-CMIP6
+Rajasthan,Barmer,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,1,2.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Barmer,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.3,1.3,30,32,NEX-GDDP-CMIP6
+Rajasthan,Barmer,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,1.2,2.4,32,32,NEX-GDDP-CMIP6
+Rajasthan,Barmer,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.8,0.3,1.2,27,28,NEX-GDDP-CMIP6
+Rajasthan,Barmer,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.8,2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Bharatpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0.2,1.4,29,31,NEX-GDDP-CMIP6
+Rajasthan,Bharatpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.9,2.3,31,31,NEX-GDDP-CMIP6
+Rajasthan,Bharatpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0.2,1.4,30,32,NEX-GDDP-CMIP6
+Rajasthan,Bharatpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2,1.1,2.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Bharatpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.3,1.5,27,28,NEX-GDDP-CMIP6
+Rajasthan,Bharatpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.7,2.3,28,28,NEX-GDDP-CMIP6
+Rajasthan,Bhilwara,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.1,1.2,29,31,NEX-GDDP-CMIP6
+Rajasthan,Bhilwara,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.9,2.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Bhilwara,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.2,1.4,30,32,NEX-GDDP-CMIP6
+Rajasthan,Bhilwara,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,1,2.6,32,32,NEX-GDDP-CMIP6
+Rajasthan,Bhilwara,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.7,0.2,1.3,27,28,NEX-GDDP-CMIP6
+Rajasthan,Bhilwara,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.7,2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Bikaner,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0.2,1.4,31,31,NEX-GDDP-CMIP6
+Rajasthan,Bikaner,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.9,2.4,31,31,NEX-GDDP-CMIP6
+Rajasthan,Bikaner,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.9,0.3,1.4,31,32,NEX-GDDP-CMIP6
+Rajasthan,Bikaner,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,1.2,2.7,32,32,NEX-GDDP-CMIP6
+Rajasthan,Bikaner,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.8,0.3,1.3,28,28,NEX-GDDP-CMIP6
+Rajasthan,Bikaner,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.5,0.9,2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Bundi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.1,1.4,30,31,NEX-GDDP-CMIP6
+Rajasthan,Bundi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,1,2.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Bundi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.2,1.3,30,32,NEX-GDDP-CMIP6
+Rajasthan,Bundi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,1,2.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Bundi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.7,0.1,1.3,26,28,NEX-GDDP-CMIP6
+Rajasthan,Bundi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.7,2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Chittaurgarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.1,1.1,29,31,NEX-GDDP-CMIP6
+Rajasthan,Chittaurgarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.9,2.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Chittaurgarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.1,1.4,30,32,NEX-GDDP-CMIP6
+Rajasthan,Chittaurgarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,1,2.5,32,32,NEX-GDDP-CMIP6
+Rajasthan,Chittaurgarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.8,0.1,1.2,26,28,NEX-GDDP-CMIP6
+Rajasthan,Chittaurgarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.7,1.8,28,28,NEX-GDDP-CMIP6
+Rajasthan,Churu,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0.2,1.4,31,31,NEX-GDDP-CMIP6
+Rajasthan,Churu,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.9,2.3,31,31,NEX-GDDP-CMIP6
+Rajasthan,Churu,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.9,0.4,1.4,31,32,NEX-GDDP-CMIP6
+Rajasthan,Churu,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,1.2,2.8,32,32,NEX-GDDP-CMIP6
+Rajasthan,Churu,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.7,0.3,1.3,28,28,NEX-GDDP-CMIP6
+Rajasthan,Churu,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.5,0.9,2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Dausa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0.2,1.5,31,31,NEX-GDDP-CMIP6
+Rajasthan,Dausa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.9,2.3,31,31,NEX-GDDP-CMIP6
+Rajasthan,Dausa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.3,1.6,30,32,NEX-GDDP-CMIP6
+Rajasthan,Dausa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,1.2,2.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Dausa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.3,1.4,27,28,NEX-GDDP-CMIP6
+Rajasthan,Dausa,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.8,2.3,28,28,NEX-GDDP-CMIP6
+Rajasthan,Dhaulpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.2,1.6,29,31,NEX-GDDP-CMIP6
+Rajasthan,Dhaulpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.8,2.4,31,31,NEX-GDDP-CMIP6
+Rajasthan,Dhaulpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.3,1.5,29,32,NEX-GDDP-CMIP6
+Rajasthan,Dhaulpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2,1.2,2.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Dhaulpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.7,0.3,1.5,27,28,NEX-GDDP-CMIP6
+Rajasthan,Dhaulpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.5,0.7,2.1,28,28,NEX-GDDP-CMIP6
+Rajasthan,Dungarpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,-0.1,1.2,27,31,NEX-GDDP-CMIP6
+Rajasthan,Dungarpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.3,0.8,2.1,31,31,NEX-GDDP-CMIP6
+Rajasthan,Dungarpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,-0.1,1.5,27,32,NEX-GDDP-CMIP6
+Rajasthan,Dungarpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,0.9,2.3,32,32,NEX-GDDP-CMIP6
+Rajasthan,Dungarpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.7,0,1.1,25,28,NEX-GDDP-CMIP6
+Rajasthan,Dungarpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.5,1.9,28,28,NEX-GDDP-CMIP6
+Rajasthan,Ganganagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.3,1.4,30,31,NEX-GDDP-CMIP6
+Rajasthan,Ganganagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.9,2.4,31,31,NEX-GDDP-CMIP6
+Rajasthan,Ganganagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.3,1.4,31,32,NEX-GDDP-CMIP6
+Rajasthan,Ganganagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2,1.1,2.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Ganganagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.3,1.4,28,28,NEX-GDDP-CMIP6
+Rajasthan,Ganganagar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.8,2.4,28,28,NEX-GDDP-CMIP6
+Rajasthan,Hanumangarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.3,1.4,31,31,NEX-GDDP-CMIP6
+Rajasthan,Hanumangarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.9,2.3,31,31,NEX-GDDP-CMIP6
+Rajasthan,Hanumangarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.3,1.4,31,32,NEX-GDDP-CMIP6
+Rajasthan,Hanumangarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,1.2,2.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Hanumangarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.7,0.3,1.3,28,28,NEX-GDDP-CMIP6
+Rajasthan,Hanumangarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.9,2.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jaipur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.3,1.4,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jaipur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.9,2.3,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jaipur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.9,0.4,1.6,31,32,NEX-GDDP-CMIP6
+Rajasthan,Jaipur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,1.2,2.8,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jaipur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.3,1.4,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jaipur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.9,2.3,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jaisalmer,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0.3,1.4,30,31,NEX-GDDP-CMIP6
+Rajasthan,Jaisalmer,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.9,2.4,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jaisalmer,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.4,1.5,31,32,NEX-GDDP-CMIP6
+Rajasthan,Jaisalmer,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,1.3,2.7,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jaisalmer,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.7,0.3,1.5,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jaisalmer,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.5,0.8,2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jalor,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0.3,1.1,30,31,NEX-GDDP-CMIP6
+Rajasthan,Jalor,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,1.1,2.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jalor,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.1,1.4,29,32,NEX-GDDP-CMIP6
+Rajasthan,Jalor,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,1.1,2.4,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jalor,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.8,0.3,1.2,27,28,NEX-GDDP-CMIP6
+Rajasthan,Jalor,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.7,2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jhalawar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0,1.1,27,31,NEX-GDDP-CMIP6
+Rajasthan,Jhalawar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.3,0.8,2.1,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jhalawar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0,1.3,27,32,NEX-GDDP-CMIP6
+Rajasthan,Jhalawar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,0.9,2.5,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jhalawar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.7,0,1,25,28,NEX-GDDP-CMIP6
+Rajasthan,Jhalawar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.6,1.8,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jhunjhunun,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.3,1.4,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jhunjhunun,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.8,2.3,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jhunjhunun,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.9,0.4,1.8,31,32,NEX-GDDP-CMIP6
+Rajasthan,Jhunjhunun,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,1.2,2.8,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jhunjhunun,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.4,1.3,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jhunjhunun,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.9,2.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Jodhpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0.2,1.2,30,31,NEX-GDDP-CMIP6
+Rajasthan,Jodhpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,1,2.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Jodhpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.9,0.4,1.4,31,32,NEX-GDDP-CMIP6
+Rajasthan,Jodhpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,1.2,2.6,32,32,NEX-GDDP-CMIP6
+Rajasthan,Jodhpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.9,0.3,1.3,27,28,NEX-GDDP-CMIP6
+Rajasthan,Jodhpur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.5,0.9,2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Karauli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0.2,1.5,30,31,NEX-GDDP-CMIP6
+Rajasthan,Karauli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,1,2.3,31,31,NEX-GDDP-CMIP6
+Rajasthan,Karauli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.4,1.4,30,32,NEX-GDDP-CMIP6
+Rajasthan,Karauli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,1.2,2.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Karauli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.7,0.2,1.5,27,28,NEX-GDDP-CMIP6
+Rajasthan,Karauli,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.8,2.3,28,28,NEX-GDDP-CMIP6
+Rajasthan,Kota,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.1,1.2,29,31,NEX-GDDP-CMIP6
+Rajasthan,Kota,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.9,2.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Kota,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.9,0.1,1.2,30,32,NEX-GDDP-CMIP6
+Rajasthan,Kota,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,1,2.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Kota,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.7,0.1,1.2,26,28,NEX-GDDP-CMIP6
+Rajasthan,Kota,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.7,1.9,28,28,NEX-GDDP-CMIP6
+Rajasthan,Nagaur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0.2,1.4,31,31,NEX-GDDP-CMIP6
+Rajasthan,Nagaur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,1.1,2.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Nagaur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.9,0.4,1.4,31,32,NEX-GDDP-CMIP6
+Rajasthan,Nagaur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,1.1,2.7,32,32,NEX-GDDP-CMIP6
+Rajasthan,Nagaur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.8,0.3,1.3,27,28,NEX-GDDP-CMIP6
+Rajasthan,Nagaur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.6,0.9,2.1,28,28,NEX-GDDP-CMIP6
+Rajasthan,Pali,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0.2,1.2,30,31,NEX-GDDP-CMIP6
+Rajasthan,Pali,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,1,2.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Pali,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.3,1.4,30,32,NEX-GDDP-CMIP6
+Rajasthan,Pali,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,1.1,2.6,32,32,NEX-GDDP-CMIP6
+Rajasthan,Pali,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.8,0.3,1.3,27,28,NEX-GDDP-CMIP6
+Rajasthan,Pali,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.5,0.8,2.1,28,28,NEX-GDDP-CMIP6
+Rajasthan,Pratapgarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.1,1,28,31,NEX-GDDP-CMIP6
+Rajasthan,Pratapgarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.3,0.8,2.1,31,31,NEX-GDDP-CMIP6
+Rajasthan,Pratapgarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0,1.4,28,32,NEX-GDDP-CMIP6
+Rajasthan,Pratapgarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,1,2.4,32,32,NEX-GDDP-CMIP6
+Rajasthan,Pratapgarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.8,0.1,1,25,28,NEX-GDDP-CMIP6
+Rajasthan,Pratapgarh,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.6,1.9,28,28,NEX-GDDP-CMIP6
+Rajasthan,Rajsamand,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0.1,1.1,29,31,NEX-GDDP-CMIP6
+Rajasthan,Rajsamand,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,1,2.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Rajsamand,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.2,1.4,30,32,NEX-GDDP-CMIP6
+Rajasthan,Rajsamand,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,1,2.6,32,32,NEX-GDDP-CMIP6
+Rajasthan,Rajsamand,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.8,0.2,1.3,27,28,NEX-GDDP-CMIP6
+Rajasthan,Rajsamand,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.8,2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Sawai Madhopur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.2,1.5,31,31,NEX-GDDP-CMIP6
+Rajasthan,Sawai Madhopur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.5,0.9,2.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Sawai Madhopur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.3,1.5,30,32,NEX-GDDP-CMIP6
+Rajasthan,Sawai Madhopur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,1.1,2.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Sawai Madhopur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.7,0.3,1.4,27,28,NEX-GDDP-CMIP6
+Rajasthan,Sawai Madhopur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.8,2.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Sikar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.3,1.5,31,31,NEX-GDDP-CMIP6
+Rajasthan,Sikar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.6,0.9,2.3,31,31,NEX-GDDP-CMIP6
+Rajasthan,Sikar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.9,0.5,1.7,31,32,NEX-GDDP-CMIP6
+Rajasthan,Sikar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,1.1,2.8,32,32,NEX-GDDP-CMIP6
+Rajasthan,Sikar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.3,1.4,28,28,NEX-GDDP-CMIP6
+Rajasthan,Sikar,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.9,2.3,28,28,NEX-GDDP-CMIP6
+Rajasthan,Sirohi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,0.3,1.1,29,31,NEX-GDDP-CMIP6
+Rajasthan,Sirohi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,1,2.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Sirohi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.1,1.4,29,32,NEX-GDDP-CMIP6
+Rajasthan,Sirohi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,1.1,2.4,32,32,NEX-GDDP-CMIP6
+Rajasthan,Sirohi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.8,0.2,1.2,26,28,NEX-GDDP-CMIP6
+Rajasthan,Sirohi,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.6,2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Tonk,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.2,1.4,31,31,NEX-GDDP-CMIP6
+Rajasthan,Tonk,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.9,2.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Tonk,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.3,1.4,31,32,NEX-GDDP-CMIP6
+Rajasthan,Tonk,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,1.1,2.9,32,32,NEX-GDDP-CMIP6
+Rajasthan,Tonk,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.7,0.2,1.4,27,28,NEX-GDDP-CMIP6
+Rajasthan,Tonk,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.8,2.2,28,28,NEX-GDDP-CMIP6
+Rajasthan,Udaipur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.1,1.1,29,31,NEX-GDDP-CMIP6
+Rajasthan,Udaipur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.9,2.2,31,31,NEX-GDDP-CMIP6
+Rajasthan,Udaipur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0,1.4,28,32,NEX-GDDP-CMIP6
+Rajasthan,Udaipur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.9,1,2.4,32,32,NEX-GDDP-CMIP6
+Rajasthan,Udaipur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.8,0.1,1.2,26,28,NEX-GDDP-CMIP6
+Rajasthan,Udaipur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.6,1.9,28,28,NEX-GDDP-CMIP6

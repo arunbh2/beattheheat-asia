@@ -4,13 +4,277 @@ Mizoram,Mizoram (state),state,"Days over 40 °C, March to May",observed average 
 Mizoram,Mizoram (state),state,"Days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Mizoram,Mizoram (state),state,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Mizoram,Mizoram (state),state,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Mizoram,Aizawl,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,5,31,NEX-GDDP-CMIP6
+Mizoram,Aizawl,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,14,31,NEX-GDDP-CMIP6
+Mizoram,Aizawl,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,5,32,NEX-GDDP-CMIP6
+Mizoram,Aizawl,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.1,16,32,NEX-GDDP-CMIP6
+Mizoram,Aizawl,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,6,28,NEX-GDDP-CMIP6
+Mizoram,Aizawl,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,11,28,NEX-GDDP-CMIP6
+Mizoram,Champhai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Mizoram,Champhai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Mizoram,Champhai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Mizoram,Champhai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Mizoram,Champhai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Mizoram,Champhai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Mizoram,Hnahthial,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,6,31,NEX-GDDP-CMIP6
+Mizoram,Hnahthial,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,4,31,NEX-GDDP-CMIP6
+Mizoram,Hnahthial,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,4,32,NEX-GDDP-CMIP6
+Mizoram,Hnahthial,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.1,10,32,NEX-GDDP-CMIP6
+Mizoram,Hnahthial,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,4,28,NEX-GDDP-CMIP6
+Mizoram,Hnahthial,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,5,28,NEX-GDDP-CMIP6
+Mizoram,Khawzawl,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Mizoram,Khawzawl,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,0,31,NEX-GDDP-CMIP6
+Mizoram,Khawzawl,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Mizoram,Khawzawl,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,0,32,NEX-GDDP-CMIP6
+Mizoram,Khawzawl,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Mizoram,Khawzawl,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Mizoram,Kolasib,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.1,7,31,NEX-GDDP-CMIP6
+Mizoram,Kolasib,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.2,17,31,NEX-GDDP-CMIP6
+Mizoram,Kolasib,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,8,32,NEX-GDDP-CMIP6
+Mizoram,Kolasib,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.3,19,32,NEX-GDDP-CMIP6
+Mizoram,Kolasib,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,9,28,NEX-GDDP-CMIP6
+Mizoram,Kolasib,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.1,14,28,NEX-GDDP-CMIP6
+Mizoram,Lawngtlai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,-0.1,0.1,17,31,NEX-GDDP-CMIP6
+Mizoram,Lawngtlai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.1,0,0.2,24,31,NEX-GDDP-CMIP6
+Mizoram,Lawngtlai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,-0.1,0.1,17,32,NEX-GDDP-CMIP6
+Mizoram,Lawngtlai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.1,0,0.4,25,32,NEX-GDDP-CMIP6
+Mizoram,Lawngtlai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.1,15,28,NEX-GDDP-CMIP6
+Mizoram,Lawngtlai,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.2,23,28,NEX-GDDP-CMIP6
+Mizoram,Lunglei,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,-0.1,0.2,17,31,NEX-GDDP-CMIP6
+Mizoram,Lunglei,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.1,0,0.3,26,31,NEX-GDDP-CMIP6
+Mizoram,Lunglei,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,-0.1,0.2,17,32,NEX-GDDP-CMIP6
+Mizoram,Lunglei,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.2,0,0.7,29,32,NEX-GDDP-CMIP6
+Mizoram,Lunglei,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.1,21,28,NEX-GDDP-CMIP6
+Mizoram,Lunglei,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.1,0,0.3,22,28,NEX-GDDP-CMIP6
+Mizoram,Mamit,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.1,13,31,NEX-GDDP-CMIP6
+Mizoram,Mamit,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.2,24,31,NEX-GDDP-CMIP6
+Mizoram,Mamit,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,-0.1,0,14,32,NEX-GDDP-CMIP6
+Mizoram,Mamit,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.1,0,0.5,26,32,NEX-GDDP-CMIP6
+Mizoram,Mamit,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,17,28,NEX-GDDP-CMIP6
+Mizoram,Mamit,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.2,18,28,NEX-GDDP-CMIP6
+Mizoram,Saiha,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.1,13,31,NEX-GDDP-CMIP6
+Mizoram,Saiha,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0.1,19,31,NEX-GDDP-CMIP6
+Mizoram,Saiha,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,15,32,NEX-GDDP-CMIP6
+Mizoram,Saiha,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.2,23,32,NEX-GDDP-CMIP6
+Mizoram,Saiha,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,14,28,NEX-GDDP-CMIP6
+Mizoram,Saiha,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.1,20,28,NEX-GDDP-CMIP6
+Mizoram,Saitual,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Mizoram,Saitual,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,7,31,NEX-GDDP-CMIP6
+Mizoram,Saitual,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Mizoram,Saitual,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,10,32,NEX-GDDP-CMIP6
+Mizoram,Saitual,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Mizoram,Saitual,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,0,28,NEX-GDDP-CMIP6
+Mizoram,Serchhip,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,9,31,NEX-GDDP-CMIP6
+Mizoram,Serchhip,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,15,31,NEX-GDDP-CMIP6
+Mizoram,Serchhip,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,8,32,NEX-GDDP-CMIP6
+Mizoram,Serchhip,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,20,32,NEX-GDDP-CMIP6
+Mizoram,Serchhip,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,9,28,NEX-GDDP-CMIP6
+Mizoram,Serchhip,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,15,28,NEX-GDDP-CMIP6
+Mizoram,Aizawl,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.1,20,31,NEX-GDDP-CMIP6
+Mizoram,Aizawl,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.2,0,1.4,27,31,NEX-GDDP-CMIP6
+Mizoram,Aizawl,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.2,22,32,NEX-GDDP-CMIP6
+Mizoram,Aizawl,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.7,0.1,7.6,31,32,NEX-GDDP-CMIP6
+Mizoram,Aizawl,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0.1,22,28,NEX-GDDP-CMIP6
+Mizoram,Aizawl,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.2,0,0.7,28,28,NEX-GDDP-CMIP6
+Mizoram,Champhai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Mizoram,Champhai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,2,31,NEX-GDDP-CMIP6
+Mizoram,Champhai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Mizoram,Champhai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,7,32,NEX-GDDP-CMIP6
+Mizoram,Champhai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Mizoram,Champhai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,2,28,NEX-GDDP-CMIP6
+Mizoram,Hnahthial,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,8,31,NEX-GDDP-CMIP6
+Mizoram,Hnahthial,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.1,0,0.5,20,31,NEX-GDDP-CMIP6
+Mizoram,Hnahthial,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.1,11,32,NEX-GDDP-CMIP6
+Mizoram,Hnahthial,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.1,0,0.8,25,32,NEX-GDDP-CMIP6
+Mizoram,Hnahthial,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,12,28,NEX-GDDP-CMIP6
+Mizoram,Hnahthial,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.2,24,28,NEX-GDDP-CMIP6
+Mizoram,Khawzawl,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Mizoram,Khawzawl,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,2,31,NEX-GDDP-CMIP6
+Mizoram,Khawzawl,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Mizoram,Khawzawl,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,2,32,NEX-GDDP-CMIP6
+Mizoram,Khawzawl,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Mizoram,Khawzawl,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,2,28,NEX-GDDP-CMIP6
+Mizoram,Kolasib,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.3,0,1.5,28,31,NEX-GDDP-CMIP6
+Mizoram,Kolasib,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,2.3,0.2,19.2,31,31,NEX-GDDP-CMIP6
+Mizoram,Kolasib,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0.1,2.7,29,32,NEX-GDDP-CMIP6
+Mizoram,Kolasib,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,6.3,1.1,51.5,32,32,NEX-GDDP-CMIP6
+Mizoram,Kolasib,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.3,0,1.6,27,28,NEX-GDDP-CMIP6
+Mizoram,Kolasib,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,2.4,0.4,6.2,28,28,NEX-GDDP-CMIP6
+Mizoram,Lawngtlai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0,4.7,28,31,NEX-GDDP-CMIP6
+Mizoram,Lawngtlai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.5,0.4,17.5,31,31,NEX-GDDP-CMIP6
+Mizoram,Lawngtlai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1,0.1,4.5,30,32,NEX-GDDP-CMIP6
+Mizoram,Lawngtlai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,11,2.3,45.2,32,32,NEX-GDDP-CMIP6
+Mizoram,Lawngtlai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0,2.6,25,28,NEX-GDDP-CMIP6
+Mizoram,Lawngtlai,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,3.5,0.9,9.2,28,28,NEX-GDDP-CMIP6
+Mizoram,Lunglei,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.9,1.3,16.4,31,31,NEX-GDDP-CMIP6
+Mizoram,Lunglei,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,16.7,5.9,39.3,31,31,NEX-GDDP-CMIP6
+Mizoram,Lunglei,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.8,1.5,16,32,32,NEX-GDDP-CMIP6
+Mizoram,Lunglei,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,27.1,10.7,63.1,32,32,NEX-GDDP-CMIP6
+Mizoram,Lunglei,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.4,1.3,12.2,28,28,NEX-GDDP-CMIP6
+Mizoram,Lunglei,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,15.9,8.4,24.2,28,28,NEX-GDDP-CMIP6
+Mizoram,Mamit,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.3,0,3.2,30,31,NEX-GDDP-CMIP6
+Mizoram,Mamit,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,2.7,0.2,22.5,30,31,NEX-GDDP-CMIP6
+Mizoram,Mamit,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.8,0.1,5.3,30,32,NEX-GDDP-CMIP6
+Mizoram,Mamit,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,8,2.1,51,32,32,NEX-GDDP-CMIP6
+Mizoram,Mamit,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0,2,28,28,NEX-GDDP-CMIP6
+Mizoram,Mamit,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,3.2,0.7,7.7,28,28,NEX-GDDP-CMIP6
+Mizoram,Saiha,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,0,0.7,26,31,NEX-GDDP-CMIP6
+Mizoram,Saiha,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.4,0,2.2,31,31,NEX-GDDP-CMIP6
+Mizoram,Saiha,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,0,0.7,29,32,NEX-GDDP-CMIP6
+Mizoram,Saiha,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.3,0.2,8.4,32,32,NEX-GDDP-CMIP6
+Mizoram,Saiha,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,0,0.5,25,28,NEX-GDDP-CMIP6
+Mizoram,Saiha,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.4,0.1,1.4,27,28,NEX-GDDP-CMIP6
+Mizoram,Saitual,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,7,31,NEX-GDDP-CMIP6
+Mizoram,Saitual,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,20,31,NEX-GDDP-CMIP6
+Mizoram,Saitual,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,12,32,NEX-GDDP-CMIP6
+Mizoram,Saitual,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.1,26,32,NEX-GDDP-CMIP6
+Mizoram,Saitual,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,10,28,NEX-GDDP-CMIP6
+Mizoram,Saitual,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,17,28,NEX-GDDP-CMIP6
+Mizoram,Serchhip,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,19,31,NEX-GDDP-CMIP6
+Mizoram,Serchhip,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.1,0,0.4,25,31,NEX-GDDP-CMIP6
+Mizoram,Serchhip,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0.1,24,32,NEX-GDDP-CMIP6
+Mizoram,Serchhip,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.1,0,1,30,32,NEX-GDDP-CMIP6
+Mizoram,Serchhip,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,19,28,NEX-GDDP-CMIP6
+Mizoram,Serchhip,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0.1,27,28,NEX-GDDP-CMIP6
 Mizoram,Mizoram (state),state,Nights above 30 °C,observed average a year,1991-2020,area,0.09,,,,,NOAA CPC Global Unified Temperature
 Mizoram,Mizoram (state),state,Nights above 30 °C,observed average a year,2016-2025,area,0.01,,,,,NOAA CPC Global Unified Temperature
 Mizoram,Mizoram (state),state,Nights above 30 °C,observed average a year,2016-2025,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Mizoram,Mizoram (state),state,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Mizoram,Mizoram (state),state,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Mizoram,Aizawl,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Mizoram,Aizawl,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Mizoram,Aizawl,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Mizoram,Aizawl,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,3,32,NEX-GDDP-CMIP6
+Mizoram,Aizawl,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Mizoram,Aizawl,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,3,28,NEX-GDDP-CMIP6
+Mizoram,Champhai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Mizoram,Champhai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Mizoram,Champhai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Mizoram,Champhai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Mizoram,Champhai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Mizoram,Champhai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Mizoram,Hnahthial,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Mizoram,Hnahthial,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Mizoram,Hnahthial,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Mizoram,Hnahthial,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Mizoram,Hnahthial,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Mizoram,Hnahthial,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,2,28,NEX-GDDP-CMIP6
+Mizoram,Khawzawl,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Mizoram,Khawzawl,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Mizoram,Khawzawl,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Mizoram,Khawzawl,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Mizoram,Khawzawl,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Mizoram,Khawzawl,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Mizoram,Kolasib,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Mizoram,Kolasib,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,4,31,NEX-GDDP-CMIP6
+Mizoram,Kolasib,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Mizoram,Kolasib,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,4,32,NEX-GDDP-CMIP6
+Mizoram,Kolasib,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Mizoram,Kolasib,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,3,28,NEX-GDDP-CMIP6
+Mizoram,Lawngtlai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,3,31,NEX-GDDP-CMIP6
+Mizoram,Lawngtlai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,6,31,NEX-GDDP-CMIP6
+Mizoram,Lawngtlai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,4,32,NEX-GDDP-CMIP6
+Mizoram,Lawngtlai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.1,12,32,NEX-GDDP-CMIP6
+Mizoram,Lawngtlai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,4,28,NEX-GDDP-CMIP6
+Mizoram,Lawngtlai,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,5,28,NEX-GDDP-CMIP6
+Mizoram,Lunglei,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,4,31,NEX-GDDP-CMIP6
+Mizoram,Lunglei,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,12,31,NEX-GDDP-CMIP6
+Mizoram,Lunglei,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,6,32,NEX-GDDP-CMIP6
+Mizoram,Lunglei,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0.1,15,32,NEX-GDDP-CMIP6
+Mizoram,Lunglei,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,7,28,NEX-GDDP-CMIP6
+Mizoram,Lunglei,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,15,28,NEX-GDDP-CMIP6
+Mizoram,Mamit,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,2,31,NEX-GDDP-CMIP6
+Mizoram,Mamit,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,6,31,NEX-GDDP-CMIP6
+Mizoram,Mamit,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,2,32,NEX-GDDP-CMIP6
+Mizoram,Mamit,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,8,32,NEX-GDDP-CMIP6
+Mizoram,Mamit,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,2,28,NEX-GDDP-CMIP6
+Mizoram,Mamit,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,7,28,NEX-GDDP-CMIP6
+Mizoram,Saiha,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,4,31,NEX-GDDP-CMIP6
+Mizoram,Saiha,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,7,31,NEX-GDDP-CMIP6
+Mizoram,Saiha,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,3,32,NEX-GDDP-CMIP6
+Mizoram,Saiha,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,6,32,NEX-GDDP-CMIP6
+Mizoram,Saiha,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,2,28,NEX-GDDP-CMIP6
+Mizoram,Saiha,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,5,28,NEX-GDDP-CMIP6
+Mizoram,Saitual,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Mizoram,Saitual,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Mizoram,Saitual,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Mizoram,Saitual,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Mizoram,Saitual,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Mizoram,Saitual,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Mizoram,Serchhip,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0,1,31,NEX-GDDP-CMIP6
+Mizoram,Serchhip,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0,0,0,2,31,NEX-GDDP-CMIP6
+Mizoram,Serchhip,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,0,0,1,32,NEX-GDDP-CMIP6
+Mizoram,Serchhip,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0,0,0,4,32,NEX-GDDP-CMIP6
+Mizoram,Serchhip,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,0,0,1,28,NEX-GDDP-CMIP6
+Mizoram,Serchhip,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0,0,0,2,28,NEX-GDDP-CMIP6
 Mizoram,Mizoram (state),state,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
 Mizoram,Mizoram (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Mizoram,Mizoram (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Mizoram,Mizoram (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Mizoram,Mizoram (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Mizoram,Aizawl,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,-0.7,1.1,23,31,NEX-GDDP-CMIP6
+Mizoram,Aizawl,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.9,0.1,1.7,29,31,NEX-GDDP-CMIP6
+Mizoram,Aizawl,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.2,-0.8,1.3,21,32,NEX-GDDP-CMIP6
+Mizoram,Aizawl,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.6,0.2,2.7,31,32,NEX-GDDP-CMIP6
+Mizoram,Aizawl,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,-0.5,1,16,28,NEX-GDDP-CMIP6
+Mizoram,Aizawl,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.8,-0.3,1.9,21,28,NEX-GDDP-CMIP6
+Mizoram,Champhai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,-0.7,1,18,31,NEX-GDDP-CMIP6
+Mizoram,Champhai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.8,0,1.7,27,31,NEX-GDDP-CMIP6
+Mizoram,Champhai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.2,-0.9,1.3,19,32,NEX-GDDP-CMIP6
+Mizoram,Champhai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.2,2.8,30,32,NEX-GDDP-CMIP6
+Mizoram,Champhai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.2,-0.7,1,16,28,NEX-GDDP-CMIP6
+Mizoram,Champhai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.7,-0.4,1.9,21,28,NEX-GDDP-CMIP6
+Mizoram,Hnahthial,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,-0.7,1.1,17,31,NEX-GDDP-CMIP6
+Mizoram,Hnahthial,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.8,0.1,1.6,29,31,NEX-GDDP-CMIP6
+Mizoram,Hnahthial,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,-0.6,1.4,18,32,NEX-GDDP-CMIP6
+Mizoram,Hnahthial,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.3,2.8,31,32,NEX-GDDP-CMIP6
+Mizoram,Hnahthial,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,-0.6,1,16,28,NEX-GDDP-CMIP6
+Mizoram,Hnahthial,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.7,-0.3,1.9,22,28,NEX-GDDP-CMIP6
+Mizoram,Khawzawl,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.2,-0.8,1,19,31,NEX-GDDP-CMIP6
+Mizoram,Khawzawl,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.8,0,1.7,27,31,NEX-GDDP-CMIP6
+Mizoram,Khawzawl,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.2,-0.9,1.4,19,32,NEX-GDDP-CMIP6
+Mizoram,Khawzawl,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,0.2,2.8,30,32,NEX-GDDP-CMIP6
+Mizoram,Khawzawl,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.2,-0.7,1,17,28,NEX-GDDP-CMIP6
+Mizoram,Khawzawl,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.8,-0.5,1.9,21,28,NEX-GDDP-CMIP6
+Mizoram,Kolasib,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.2,-0.4,1.1,24,31,NEX-GDDP-CMIP6
+Mizoram,Kolasib,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.9,0.2,1.7,29,31,NEX-GDDP-CMIP6
+Mizoram,Kolasib,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.3,-0.7,1.2,20,32,NEX-GDDP-CMIP6
+Mizoram,Kolasib,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,0.4,2.6,31,32,NEX-GDDP-CMIP6
+Mizoram,Kolasib,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,-0.4,1,17,28,NEX-GDDP-CMIP6
+Mizoram,Kolasib,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.8,-0.2,1.9,21,28,NEX-GDDP-CMIP6
+Mizoram,Lawngtlai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,-0.5,1.1,16,31,NEX-GDDP-CMIP6
+Mizoram,Lawngtlai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.8,0.1,1.5,29,31,NEX-GDDP-CMIP6
+Mizoram,Lawngtlai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,-0.6,1.3,16,32,NEX-GDDP-CMIP6
+Mizoram,Lawngtlai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.2,2.7,31,32,NEX-GDDP-CMIP6
+Mizoram,Lawngtlai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,-0.5,1,16,28,NEX-GDDP-CMIP6
+Mizoram,Lawngtlai,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.7,-0.2,2,22,28,NEX-GDDP-CMIP6
+Mizoram,Lunglei,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,-0.6,1.3,18,31,NEX-GDDP-CMIP6
+Mizoram,Lunglei,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.9,0.1,1.5,29,31,NEX-GDDP-CMIP6
+Mizoram,Lunglei,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,-0.5,1.3,19,32,NEX-GDDP-CMIP6
+Mizoram,Lunglei,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.3,2.7,32,32,NEX-GDDP-CMIP6
+Mizoram,Lunglei,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,-0.4,1.1,16,28,NEX-GDDP-CMIP6
+Mizoram,Lunglei,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.7,-0.3,2,23,28,NEX-GDDP-CMIP6
+Mizoram,Mamit,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,-0.5,1.2,23,31,NEX-GDDP-CMIP6
+Mizoram,Mamit,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.1,1.6,29,31,NEX-GDDP-CMIP6
+Mizoram,Mamit,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.2,-0.7,1.2,20,32,NEX-GDDP-CMIP6
+Mizoram,Mamit,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,0.4,2.7,32,32,NEX-GDDP-CMIP6
+Mizoram,Mamit,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0,-0.4,1,14,28,NEX-GDDP-CMIP6
+Mizoram,Mamit,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.7,-0.2,1.9,22,28,NEX-GDDP-CMIP6
+Mizoram,Saiha,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,-0.5,1,17,31,NEX-GDDP-CMIP6
+Mizoram,Saiha,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.8,0.2,1.6,29,31,NEX-GDDP-CMIP6
+Mizoram,Saiha,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0,-0.6,1.5,17,32,NEX-GDDP-CMIP6
+Mizoram,Saiha,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.1,2.8,31,32,NEX-GDDP-CMIP6
+Mizoram,Saiha,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,-0.6,1.2,17,28,NEX-GDDP-CMIP6
+Mizoram,Saiha,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.6,-0.2,2,22,28,NEX-GDDP-CMIP6
+Mizoram,Saitual,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,-0.7,1.1,22,31,NEX-GDDP-CMIP6
+Mizoram,Saitual,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.9,0.1,1.7,28,31,NEX-GDDP-CMIP6
+Mizoram,Saitual,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.2,-0.8,1.3,20,32,NEX-GDDP-CMIP6
+Mizoram,Saitual,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,0.3,2.7,31,32,NEX-GDDP-CMIP6
+Mizoram,Saitual,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.2,-0.5,1,16,28,NEX-GDDP-CMIP6
+Mizoram,Saitual,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.8,-0.5,1.9,21,28,NEX-GDDP-CMIP6
+Mizoram,Serchhip,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.1,-0.7,1.1,18,31,NEX-GDDP-CMIP6
+Mizoram,Serchhip,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.8,0.2,1.7,28,31,NEX-GDDP-CMIP6
+Mizoram,Serchhip,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,-0.8,1.3,19,32,NEX-GDDP-CMIP6
+Mizoram,Serchhip,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.2,2.7,31,32,NEX-GDDP-CMIP6
+Mizoram,Serchhip,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,-0.6,1,17,28,NEX-GDDP-CMIP6
+Mizoram,Serchhip,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.7,-0.3,1.8,21,28,NEX-GDDP-CMIP6

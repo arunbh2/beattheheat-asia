@@ -1,4 +1,244 @@
 state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+Andhra Pradesh,Anantapur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,14.48,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Anantapur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,15.36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Anantapur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,21.82,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Anantapur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,22.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Anantapur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,1.06,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Anantapur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0.87,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Chittoor,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,6.24,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Chittoor,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,6.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Chittoor,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,9.76,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Chittoor,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,10.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Chittoor,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.36,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Chittoor,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.41,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,East Godavari,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,4.04,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,East Godavari,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,4.86,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,East Godavari,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,2.87,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,East Godavari,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,3.14,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,East Godavari,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.72,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,East Godavari,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Guntur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,13.95,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Guntur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,11.94,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Guntur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,14.27,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Guntur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,11.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Guntur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.86,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Guntur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.63,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Kadapa(YSR),district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,21.82,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Kadapa(YSR),district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,22.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Kadapa(YSR),district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,28.48,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Kadapa(YSR),district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,28.96,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Kadapa(YSR),district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.55,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Kadapa(YSR),district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.74,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Krishna,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,9.9,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Krishna,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,9.65,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Krishna,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,11.19,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Krishna,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,10.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Krishna,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,1.78,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Krishna,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,1.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Kurnool,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,29.76,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Kurnool,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,31.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Kurnool,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,35.95,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Kurnool,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,38.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Kurnool,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-3.11,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Kurnool,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-3.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Prakasam,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,16.98,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Prakasam,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,15.62,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Prakasam,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,13.74,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Prakasam,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,11.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Prakasam,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-6.71,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Prakasam,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-6.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Visakhapatnam,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,0.18,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Visakhapatnam,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,0.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Visakhapatnam,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,0.28,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Visakhapatnam,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,0.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Visakhapatnam,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Visakhapatnam,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Vizianagaram,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,0.01,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Vizianagaram,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Vizianagaram,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,0.11,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Vizianagaram,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,0.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Vizianagaram,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Vizianagaram,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,West Godavari,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,6.57,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,West Godavari,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,6.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,West Godavari,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,5.21,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,West Godavari,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,4.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,West Godavari,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.92,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,West Godavari,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Yanam,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,4.9,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Yanam,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,4.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Yanam,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,3,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Yanam,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Yanam,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Andhra Pradesh,Yanam,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Anantapur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,7.5,3.7,12.5,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Anantapur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,16.3,8.3,28.7,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Anantapur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,8.8,3.5,15.3,30,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Anantapur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,24,14.3,34.5,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Anantapur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,6.3,1.9,14.9,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Anantapur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,13.7,8,23.4,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Chittoor,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3,1,5.5,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Chittoor,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,6.8,2.9,13.8,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Chittoor,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3.3,1.1,7.5,30,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Chittoor,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,11.1,4.7,17.5,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Chittoor,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.2,0.6,6.2,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Chittoor,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,5.6,3.2,11.6,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,East Godavari,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.3,-0.4,5.4,25,31,NEX-GDDP-CMIP6
+Andhra Pradesh,East Godavari,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.4,1.6,7.9,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,East Godavari,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.6,0.1,3.5,30,32,NEX-GDDP-CMIP6
+Andhra Pradesh,East Godavari,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,6,2.8,9.4,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,East Godavari,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.1,-0.1,3,24,28,NEX-GDDP-CMIP6
+Andhra Pradesh,East Godavari,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,3.3,1.1,6.2,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Guntur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,4.4,1.3,9.3,28,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Guntur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,9.6,5.3,18.1,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Guntur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.8,0.9,11.6,30,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Guntur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,14.9,8.7,20.5,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Guntur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.7,-0.3,8.1,24,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Guntur,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,9.1,4.3,14,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Kadapa(YSR),district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,7.1,3.1,10.4,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Kadapa(YSR),district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,15.8,7.1,26.6,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Kadapa(YSR),district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,9,2.5,14.7,30,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Kadapa(YSR),district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,19.8,13.1,31,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Kadapa(YSR),district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,5.7,2.2,13.1,26,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Kadapa(YSR),district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,12.8,7.6,20.8,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Krishna,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.7,-0.7,8.3,27,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Krishna,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,7.3,3.6,13.4,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Krishna,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3,-0.2,7.9,28,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Krishna,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,10.6,5.2,15.2,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Krishna,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.8,-0.3,5.6,23,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Krishna,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,6.2,2,11.1,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Kurnool,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,9.2,4.9,15.1,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Kurnool,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,18.5,10.1,29,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Kurnool,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,11,4.3,17.3,30,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Kurnool,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,25.3,17.5,32.8,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Kurnool,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,7.5,2.8,15.7,27,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Kurnool,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,16.7,9.7,25,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Prakasam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5.6,2.6,9.6,29,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Prakasam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,12.3,6.9,22.1,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Prakasam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6.1,1.6,13.1,30,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Prakasam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,18.6,11.1,24.7,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Prakasam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.5,0.3,10.9,26,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Prakasam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,10.8,6.2,17.1,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Sri Potti Sriramulu Nellore,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5.7,1.1,9.3,29,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Sri Potti Sriramulu Nellore,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,12.1,6,19.9,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Sri Potti Sriramulu Nellore,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6.1,1.8,12.3,30,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Sri Potti Sriramulu Nellore,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,18.1,10.4,23.6,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Sri Potti Sriramulu Nellore,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.4,0.3,10.1,25,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Sri Potti Sriramulu Nellore,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,9.7,5.8,15.2,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Srikakulam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0,0,0.2,24,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Srikakulam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,0.2,0.1,0.6,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Srikakulam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.1,0,0.2,24,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Srikakulam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,0.4,0.1,1.3,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Srikakulam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.1,0,0.2,23,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Srikakulam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.1,0,0.4,27,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Visakhapatnam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,0,1.2,27,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Visakhapatnam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.5,2.4,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Visakhapatnam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.4,0,1.1,28,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Visakhapatnam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,0.8,3.2,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Visakhapatnam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,0.9,26,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Visakhapatnam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.8,0.3,1.9,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Vizianagaram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,0,1,27,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Vizianagaram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1,0.5,2.5,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Vizianagaram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.4,0,1,28,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Vizianagaram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.6,0.7,3.6,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Vizianagaram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,0.8,26,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Vizianagaram,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.7,0.2,2,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,West Godavari,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.9,-1,7.6,25,31,NEX-GDDP-CMIP6
+Andhra Pradesh,West Godavari,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,5.4,2.6,10.6,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,West Godavari,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.4,-0.3,6.5,27,32,NEX-GDDP-CMIP6
+Andhra Pradesh,West Godavari,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,8.9,3.7,12.9,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,West Godavari,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.4,-0.1,5.1,24,28,NEX-GDDP-CMIP6
+Andhra Pradesh,West Godavari,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,5.1,1.7,9.8,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Yanam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.9,0.1,2.5,29,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Yanam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,2.6,1,5.3,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Yanam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.9,-0.1,2.2,28,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Yanam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,3.8,2.2,6.6,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Yanam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.8,0,2,25,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Yanam,district,"Days over 40 °C, March to May",projected change from the models' own 1995-2014 average,2 °C of global warming,area,2,0.8,4,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Anantapur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,13.4,5.9,21.5,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Anantapur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,27.6,16.6,53,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Anantapur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,16.1,9,26,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Anantapur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,44.7,29.3,81.7,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Anantapur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,14.4,6.4,21.2,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Anantapur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,28.4,17.8,37.4,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Chittoor,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,15.1,8.4,25.6,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Chittoor,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,30.3,20.7,57.6,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Chittoor,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,18.4,11.2,29.5,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Chittoor,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,46.5,33.8,78.1,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Chittoor,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,15,7.3,24.2,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Chittoor,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,28.6,21,41.3,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,East Godavari,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,30.8,19.4,53.3,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,East Godavari,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,61.6,45.1,80.9,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,East Godavari,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,31.5,23.8,53.8,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,East Godavari,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,80.3,62.6,105.3,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,East Godavari,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,31.7,12.4,51.7,27,28,NEX-GDDP-CMIP6
+Andhra Pradesh,East Godavari,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,58.8,37.7,74.9,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Guntur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,32.2,13.7,55.9,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Guntur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,63.4,41.9,87.9,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Guntur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,36.1,19.9,62.7,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Guntur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,87.6,64.2,128.7,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Guntur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,35.2,11.5,45.6,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Guntur,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,68.1,35.9,83.3,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Kadapa(YSR),district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,23.5,10.8,40.9,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Kadapa(YSR),district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,45.2,31.1,89.2,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Kadapa(YSR),district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,27.3,16.6,50,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Kadapa(YSR),district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,69,48.4,116.5,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Kadapa(YSR),district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,25,8.1,32.6,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Kadapa(YSR),district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,50.7,27.5,64.9,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Krishna,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,34.5,15.9,59.7,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Krishna,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,66.8,46.9,91.5,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Krishna,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,35,20.1,65.9,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Krishna,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,89.9,66.2,127.1,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Krishna,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,36.5,13.2,51.7,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Krishna,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,73.1,41.1,87,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Kurnool,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,18.7,7.9,28.4,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Kurnool,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,34.7,23.8,58.9,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Kurnool,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,21.5,11.7,30.9,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Kurnool,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,53.3,36.3,97.3,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Kurnool,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,17.8,9.1,26.7,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Kurnool,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,36.1,22.6,48.1,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Prakasam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,28.5,13.3,42.7,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Prakasam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,53.7,35.5,75.8,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Prakasam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,30.5,17.9,50.7,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Prakasam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,72.3,53.6,115,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Prakasam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,31,9.7,37.1,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Prakasam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,56.5,30.2,67.2,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Sri Potti Sriramulu Nellore,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,28.8,13.4,47.6,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Sri Potti Sriramulu Nellore,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,57.2,39.2,74.9,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Sri Potti Sriramulu Nellore,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,31.6,20.1,50,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Sri Potti Sriramulu Nellore,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,73.7,54.2,97.2,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Sri Potti Sriramulu Nellore,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,30.6,7.8,40.4,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Sri Potti Sriramulu Nellore,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,53.2,33,65.9,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Srikakulam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,32,15.3,52.9,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Srikakulam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,68.7,48.4,95.5,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Srikakulam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,33.1,15.5,59.5,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Srikakulam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,93.8,67.9,125.5,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Srikakulam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,31.4,10.6,53,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Srikakulam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,67.3,42.3,83.8,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Visakhapatnam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,19.1,11.9,34.2,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Visakhapatnam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,40,29.6,57,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Visakhapatnam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,20.6,12.3,35.6,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Visakhapatnam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,53.8,41.9,73.5,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Visakhapatnam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,19.3,8.1,31.6,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Visakhapatnam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,39.5,23.8,49.6,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Vizianagaram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,34.5,18.6,50.2,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Vizianagaram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,63.1,45.8,83.4,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Vizianagaram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,33.6,18,52.5,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Vizianagaram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,83.1,62.8,113.8,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Vizianagaram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,30.7,13.2,48.2,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Vizianagaram,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,61.1,40.1,74.1,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,West Godavari,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,34.2,17.9,61.4,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,West Godavari,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,67.2,52.4,88.5,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,West Godavari,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,34.2,21.3,64.8,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,West Godavari,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,87.7,71,120.3,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,West Godavari,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,37.4,13.8,55.1,27,28,NEX-GDDP-CMIP6
+Andhra Pradesh,West Godavari,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,70.1,42.5,83,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Yanam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,36.7,22.5,66.3,30,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Yanam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,72.8,49.5,92.2,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Yanam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,42.3,23.9,70.9,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Yanam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,96.8,67.7,115.1,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Yanam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,36.7,18.1,64.8,27,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Yanam,district,Nights above 26 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,71.7,49.7,94.4,28,28,NEX-GDDP-CMIP6
 Andhra Pradesh,Anantapur,district,Nights above 30 °C,observed average a year,1991-2020,area,0.22,,,,,NOAA CPC Global Unified Temperature
 Andhra Pradesh,Anantapur,district,Nights above 30 °C,observed average a year,1991-2020,people,0.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Andhra Pradesh,Anantapur,district,Nights above 30 °C,observed average a year,2016-2025,area,0.18,,,,,NOAA CPC Global Unified Temperature
@@ -71,6 +311,90 @@ Andhra Pradesh,Yanam,district,Nights above 30 °C,observed average a year,2016-2
 Andhra Pradesh,Yanam,district,Nights above 30 °C,observed average a year,2016-2025,people,2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Andhra Pradesh,Yanam,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Andhra Pradesh,Yanam,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Anantapur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.4,0,1.5,28,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Anantapur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.8,0.1,5.9,30,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Anantapur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0,2.1,30,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Anantapur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,4.5,0.7,10.4,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Anantapur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0,2,27,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Anantapur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.4,0.1,5.9,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Chittoor,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.1,1.6,30,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Chittoor,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.4,0.2,6.1,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Chittoor,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0.2,2,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Chittoor,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,3.5,1.1,8.8,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Chittoor,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0.1,1.5,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Chittoor,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0.3,3.7,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,East Godavari,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.4,0.4,3,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,East Godavari,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,5.6,2.1,10.5,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,East Godavari,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,1.5,0.3,3.9,31,32,NEX-GDDP-CMIP6
+Andhra Pradesh,East Godavari,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,8.9,3.8,19.2,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,East Godavari,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.4,0.5,3,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,East Godavari,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,4.3,1.8,7.5,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Guntur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.8,1.7,8.7,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Guntur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,11.8,4.1,22.7,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Guntur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.3,1.7,10.4,31,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Guntur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,17.7,9.6,31.3,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Guntur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.7,1.9,8.1,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Guntur,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,8.9,6.8,16.9,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Kadapa(YSR),district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.3,0.6,5.9,30,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Kadapa(YSR),district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,7.1,1.3,18.5,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Kadapa(YSR),district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,3.4,0.7,6.8,31,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Kadapa(YSR),district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,12.8,4,26,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Kadapa(YSR),district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.5,0.5,6,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Kadapa(YSR),district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,6.6,2.4,13,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Krishna,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.2,1.3,7.7,30,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Krishna,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,10.7,3.9,19,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Krishna,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,4.1,1.4,8.6,31,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Krishna,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,15.7,8,29.1,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Krishna,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.2,1.8,5.7,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Krishna,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,7.8,5.8,14.4,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Kurnool,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1.9,0,4.7,27,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Kurnool,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,6.3,0.9,14.5,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Kurnool,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.7,0.3,5.6,31,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Kurnool,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,13.8,2.9,21.8,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Kurnool,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,1.4,0.4,6.7,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Kurnool,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,5.5,1.4,12,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Prakasam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,3.9,1.2,7.6,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Prakasam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,10.4,3.6,22.2,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Prakasam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,5.2,1.4,8.7,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Prakasam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,17.4,8.6,30,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Prakasam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,3.9,1.7,8,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Prakasam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,8.6,6,16.5,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Sri Potti Sriramulu Nellore,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,5.4,2.3,10.5,30,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Sri Potti Sriramulu Nellore,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,12.5,4.8,29,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Sri Potti Sriramulu Nellore,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,6.3,1.9,13.1,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Sri Potti Sriramulu Nellore,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,20.4,9.7,43.1,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Sri Potti Sriramulu Nellore,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,4.6,1.8,10.5,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Sri Potti Sriramulu Nellore,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,10.7,7,19.9,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Srikakulam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.3,0,2,26,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Srikakulam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.9,0,5.1,28,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Srikakulam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.3,0,2,27,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Srikakulam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,2.7,0.3,8.9,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Srikakulam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.2,0,1.4,26,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Srikakulam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.2,0.1,3.1,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Visakhapatnam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.1,1,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Visakhapatnam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,2,0.3,3.7,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Visakhapatnam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.4,0.1,1.4,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Visakhapatnam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,3.4,0.6,7.7,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Visakhapatnam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.3,0.1,1.5,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Visakhapatnam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.3,0.4,3.1,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Vizianagaram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.1,2.4,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Vizianagaram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,3.3,0.5,6.8,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Vizianagaram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0.1,2.4,30,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Vizianagaram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,5.4,1.2,12.8,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Vizianagaram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.6,0.2,2.4,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Vizianagaram,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,2,0.6,5.3,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,West Godavari,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,2.3,0.6,5,30,31,NEX-GDDP-CMIP6
+Andhra Pradesh,West Godavari,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,8.9,3.3,15.9,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,West Godavari,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,2.5,0.5,6.7,31,32,NEX-GDDP-CMIP6
+Andhra Pradesh,West Godavari,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,13.5,6.3,26.9,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,West Godavari,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,2.4,1,4.3,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,West Godavari,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,6.8,3.6,11.9,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Yanam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,1,0.4,2.9,30,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Yanam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,4.4,1.7,9.3,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Yanam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.9,0.3,2.7,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Yanam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,8.2,3.2,21.6,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Yanam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.9,0.2,2.4,27,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Yanam,district,Nights above 30 °C,projected change from the models' own 1995-2014 average,2 °C of global warming,area,3.3,1.6,6.4,28,28,NEX-GDDP-CMIP6
 Andhra Pradesh,Anantapur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,6.03,,,,,NOAA CPC Global Unified Temperature
 Andhra Pradesh,Anantapur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,6.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Andhra Pradesh,Anantapur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,9.47,,,,,NOAA CPC Global Unified Temperature
@@ -143,3 +467,87 @@ Andhra Pradesh,Yanam,district,"Longest run of days over 40 °C, March to May",ob
 Andhra Pradesh,Yanam,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,2.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
 Andhra Pradesh,Yanam,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
 Andhra Pradesh,Yanam,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Andhra Pradesh,Anantapur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.2,0.9,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Anantapur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.2,0.8,1.8,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Anantapur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.7,0.2,1.2,30,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Anantapur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.8,1.1,2.3,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Anantapur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.5,0.1,1.1,26,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Anantapur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1.1,0.6,1.7,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Chittoor,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.1,1,29,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Chittoor,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.5,2,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Chittoor,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0.1,1.1,30,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Chittoor,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,0.8,2.3,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Chittoor,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,0.9,25,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Chittoor,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.6,1.5,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,East Godavari,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.1,1.2,26,31,NEX-GDDP-CMIP6
+Andhra Pradesh,East Godavari,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.2,0.6,1.8,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,East Godavari,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,-0.2,1.2,27,32,NEX-GDDP-CMIP6
+Andhra Pradesh,East Godavari,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.3,0.9,2.3,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,East Godavari,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.3,-0.1,1,25,28,NEX-GDDP-CMIP6
+Andhra Pradesh,East Godavari,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.8,0.5,1.4,27,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Guntur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0,1.2,28,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Guntur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.2,0.6,2,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Guntur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,-0.2,1.2,28,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Guntur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,0.9,2.5,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Guntur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,0.9,25,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Guntur,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.6,1.5,27,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Kadapa(YSR),district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.1,0.9,30,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Kadapa(YSR),district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.3,0.6,1.9,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Kadapa(YSR),district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0,1.3,29,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Kadapa(YSR),district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,0.9,2.5,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Kadapa(YSR),district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0.1,1,25,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Kadapa(YSR),district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.6,1.5,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Krishna,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.1,1.3,25,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Krishna,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.2,0.6,1.9,30,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Krishna,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,-0.2,1.2,27,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Krishna,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,0.9,2.5,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Krishna,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.3,-0.1,1,25,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Krishna,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.8,0.6,1.5,26,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Kurnool,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.1,1,30,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Kurnool,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.2,0.7,1.8,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Kurnool,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0,1.3,29,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Kurnool,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,0.9,2.5,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Kurnool,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0.1,1.1,26,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Kurnool,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.6,1.6,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Prakasam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0.1,1.2,30,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Prakasam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.7,2,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Prakasam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,0,1.2,28,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Prakasam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.7,1,2.5,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Prakasam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0.1,1,26,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Prakasam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.6,1.4,27,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Sri Potti Sriramulu Nellore,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,0.2,1.1,29,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Sri Potti Sriramulu Nellore,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.6,2,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Sri Potti Sriramulu Nellore,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,0,1.1,28,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Sri Potti Sriramulu Nellore,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,0.8,2.3,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Sri Potti Sriramulu Nellore,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0.1,0.9,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Sri Potti Sriramulu Nellore,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.9,0.6,1.5,28,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Srikakulam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,-0.1,1.1,27,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Srikakulam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.2,0.6,1.9,30,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Srikakulam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,-0.2,1.2,26,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Srikakulam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.9,2.3,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Srikakulam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,-0.1,1,23,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Srikakulam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.4,1.6,27,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Visakhapatnam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.6,-0.1,1.2,26,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Visakhapatnam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.2,0.6,1.9,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Visakhapatnam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,-0.1,1.3,27,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Visakhapatnam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,0.9,2.3,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Visakhapatnam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,1,25,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Visakhapatnam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.5,1.5,27,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Vizianagaram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.7,-0.1,1.2,25,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Vizianagaram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.2,0.6,2,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Vizianagaram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.6,-0.1,1.3,27,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Vizianagaram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.5,1,2.4,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Vizianagaram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0.1,1,25,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Vizianagaram,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,1,0.5,1.5,27,28,NEX-GDDP-CMIP6
+Andhra Pradesh,West Godavari,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,-0.1,1.4,26,31,NEX-GDDP-CMIP6
+Andhra Pradesh,West Godavari,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.2,0.5,2,30,31,NEX-GDDP-CMIP6
+Andhra Pradesh,West Godavari,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,-0.3,1.2,27,32,NEX-GDDP-CMIP6
+Andhra Pradesh,West Godavari,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.4,0.9,2.5,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,West Godavari,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.3,-0.1,1.1,24,28,NEX-GDDP-CMIP6
+Andhra Pradesh,West Godavari,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.8,0.5,1.5,26,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Yanam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP2-4.5",area,0.5,0,1.1,27,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Yanam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP2-4.5",area,1.1,0.6,1.6,31,31,NEX-GDDP-CMIP6
+Andhra Pradesh,Yanam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2021-2040, SSP5-8.5",area,0.5,0,0.9,29,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Yanam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,"2041-2060, SSP5-8.5",area,1.3,1,2,32,32,NEX-GDDP-CMIP6
+Andhra Pradesh,Yanam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,1.5 °C of global warming,area,0.4,0,0.9,25,28,NEX-GDDP-CMIP6
+Andhra Pradesh,Yanam,district,The hottest day of the year,projected change from the models' own 1995-2014 average,2 °C of global warming,area,0.8,0.5,1.3,27,28,NEX-GDDP-CMIP6
