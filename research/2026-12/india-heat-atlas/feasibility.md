@@ -75,6 +75,22 @@ Sources are staged for the content check in `data/inbox/2026-12-india-heat-atlas
   - Fewer than 50% of households have drinking water on premises.
 - **Trend.** Theil-Sen with the modified Mann-Kendall test (Hamed and Rao 1998), α = 0.05. It matches pymannkendall's `hamed_rao_modification_test` on the fixture in `tools/check-atlas-india.js`.
 
+## Outcome of the spine run (12 December 2026)
+
+The rules above were fixed before the run. Two of them did not pass, and the lines stay where they are.
+
+- **Area test: 88.9%.** 569 of the 640 Census 2011 districts have a polygon area within 10% of the area the Census prints, against a fixed line of 90%. The median gap is under 1%. The 71 districts outside it fall into three groups:
+  - Jammu and Kashmir and Ladakh (17): the Census areas and the drawn boundaries do not describe the same ground, and districts carved in 2006-07 (Kishtwar from Doda, Bandipore from Baramula and others) are drawn to the newer lines.
+  - Districts split in 2011 or soon after (Ghaziabad and Hapur, Shrawasti and others): the open 2011 boundary set draws some of them to the newer line, so one polygon holds land the Census counted in its neighbour.
+  - Coasts and islands (Lakshadweep, Kolkata, South 24 Parganas and others): the polygon takes in lagoon, river or tidal water the Census leaves out.
+- **Consequence.** Population is still exact by state: every 2011 state's total is shared out to today's districts by largest remainder. But a 2011 district outside the tolerance may lend a wrong share of its people to the district it was split into. Every page whose state holds one of these districts says so, names them beside the population figures, and treats the figures as approximate there. Heat indicators are area-weighted on today's boundaries, so they are unaffected.
+- **State areas outside 3%.** Islands are drawn with their reefs and lagoons, so these two are recorded, not tuned:
+  - State area, Andaman & Nicobar: 7426 km² against 8249 km². The open boundary is simplified around many small islands.
+  - State area, Lakshadweep: 211 km² against 30 km². The polygon includes the lagoons.
+  Heat figures there are read on the drawn polygons, and the unit rule decides whether a district or only the state is shown; the pages for both carry this note.
+
+`tools/check-atlas-india.js` fails if either record is missing or if a district outside the tolerance is not named on its state's record.
+
 ## The Telangana dry run (three figures)
 
 The benchmark figures, read from the key messages (staged `iha-tca-km`):
