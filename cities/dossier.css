@@ -1,6 +1,9 @@
 /* The city dossier (December 2026, the owner's request): hero with the live card beside it, a rail of the sections a
    city has (220px, sticky) beside a reading column of at most 760px on desktop, a bar of jump pills under the header
    on phones and tablets. Built by tools/build-static.js and tools/city-dossier.js. Plain CSS, no images. */
+/* fallbacks sized to the web fonts, so text does not move when they arrive (city pages do not load styles.css) */
+@font-face { font-family: "Anton fallback"; src: local("Arial"), local("ArialMT"), local("Roboto"), local("Roboto-Regular"), local("Liberation Sans"), local("Helvetica"); size-adjust: 72.5%; }
+@font-face { font-family: "Hanken fallback"; src: local("Arial"), local("ArialMT"), local("Roboto"), local("Roboto-Regular"), local("Liberation Sans"), local("Helvetica"); size-adjust: 102%; }
 :root {
   /* city pages do not load styles.css, so the tokens they use are set here with the same values */
   --ink: #16202B; --orange: #F26430; --amber: #F5A623; --canvas: #FAF7F2; --white: #FFFFFF; --line: #E6DFD4;
@@ -121,3 +124,6 @@ figure.dz-media { margin: 0 0 var(--sp-4); max-width: 360px; padding: var(--pad-
 
 @media (prefers-reduced-motion: no-preference) { html:has(.dz-main) { scroll-behavior: smooth; } }
 @media print { .dz-rail, .dz-media, .dz-btns { display: none; } .dz-body { display: block; } }
+
+/* the table's hidden reasons stay inside its scrolling box */
+.dz-main .br-tablewrap { position: relative; }
