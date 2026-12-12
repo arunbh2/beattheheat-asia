@@ -1,7 +1,7 @@
 ---
 title: "CoolAnt / Ant Studio: evaporative coolers"
 url: https://beattheheat.asia/heat-economy/businesses/coolant/
-updated: 2026-12-05
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -61,7 +61,7 @@ Best in dry heat
 
 #### Can help break
 
-[The energy-poverty trap](https://beattheheat.asia/#loop-energypoverty) · [The cooling trap](https://beattheheat.asia/#loop-cooling) · [The energy–water loop](https://beattheheat.asia/#loop-energywater)
+[The energy-poverty trap](https://beattheheat.asia/story/#loop-energypoverty) · [The cooling trap](https://beattheheat.asia/story/#loop-cooling) · [The energy–water loop](https://beattheheat.asia/story/#loop-energywater)
 
 #### Website
 

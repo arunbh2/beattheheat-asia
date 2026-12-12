@@ -1,7 +1,7 @@
 ---
 title: "Heat and the health of mothers, children and minds"
 url: https://beattheheat.asia/briefs/heat-mothers-children-minds/
-updated: 2026-11-07
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -117,12 +117,12 @@ Uncertain
 
 Possibilities the evidence points to. Each is described on the map, with who could act.
 
-- [Heat-safe pregnancy and newborn care](https://beattheheat.asia/#break-maternalheat) Heat advice and checks in antenatal care, lighter work and rest for pregnant workers, cool labour wards and newborn units, and visits to new mothers in a heatwave.
-- [Safe water and rehydration for young children](https://beattheheat.asia/#break-childwater) Safe drinking water, handwashing and oral rehydration salts in place before the hot months, carried to families by clinics and community health workers.
-- [Mental health in heat plans](https://beattheheat.asia/#break-mindheat) Heat plans that include mental health: support that reaches farm households after crop losses, services that stay open through heatwaves, and warnings that reach people in mental health care.
-- [Violence prevention in heat planning](https://beattheheat.asia/#break-safeathome) Helplines, shelters and women’s groups included in heat plans and kept open in heatwaves, income support in hot seasons, and health workers trained to recognise violence on their visits.
-- [Heat-ready health services](https://beattheheat.asia/#break-readyclinics) Cooling, backup power, surge plans and trained frontline workers keep clinics working through heatwaves.
-- [Cooling centres and check-ins](https://beattheheat.asia/#break-coolingcentres) Public cooling spaces, water points and check-ins on older people living alone can offer relief in a heatwave. How much they protect health depends on who can reach them, how long people stay, and how hot it is once they leave.
+- [Heat-safe pregnancy and newborn care](https://beattheheat.asia/story/#break-maternalheat) Heat advice and checks in antenatal care, lighter work and rest for pregnant workers, cool labour wards and newborn units, and visits to new mothers in a heatwave.
+- [Safe water and rehydration for young children](https://beattheheat.asia/story/#break-childwater) Safe drinking water, handwashing and oral rehydration salts in place before the hot months, carried to families by clinics and community health workers.
+- [Mental health in heat plans](https://beattheheat.asia/story/#break-mindheat) Heat plans that include mental health: support that reaches farm households after crop losses, services that stay open through heatwaves, and warnings that reach people in mental health care.
+- [Violence prevention in heat planning](https://beattheheat.asia/story/#break-safeathome) Helplines, shelters and women’s groups included in heat plans and kept open in heatwaves, income support in hot seasons, and health workers trained to recognise violence on their visits.
+- [Heat-ready health services](https://beattheheat.asia/story/#break-readyclinics) Cooling, backup power, surge plans and trained frontline workers keep clinics working through heatwaves.
+- [Cooling centres and check-ins](https://beattheheat.asia/story/#break-coolingcentres) Public cooling spaces, water points and check-ins on older people living alone can offer relief in a heatwave. How much they protect health depends on who can reach them, how long people stay, and how hot it is once they leave.
 
 ## Five questions research could answer
 

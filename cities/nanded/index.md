@@ -11,7 +11,7 @@ licence: CC BY 4.0
 
 A Marathwada city where summer heat arrives as lakes and dams run low. Heat plan: no published city heat plan found.
 
-[Open the interactive map](https://beattheheat.asia/#explore)
+[Open the interactive map](https://beattheheat.asia/story/#explore)
 [Where this happens: Nanded on the Atlas](https://beattheheat.asia/atlas/#city-nanded)**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 ## Heat action plan: No published city heat plan found
@@ -36,7 +36,7 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
-The week’s forecast is on [the interactive map](https://beattheheat.asia/#city-nanded). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-nanded). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
 ## Heat over time, 1991 to 2025
 
@@ -190,7 +190,7 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 
 In May 2024 around 35 lakes in Nanded district had dried up completely and 114 villages faced water scarcity, after low rainfall the year before. Source: [Free Press Journal, 2024: Water crisis deepens in Nanded district as lakes dry up and dams reach critical levels](https://www.freepressjournal.in/pune/water-crisis-deepens-in-nanded-district-as-lakes-dry-up-and-dams-reach-critical-levels)
 
-Dry fields need more water, so farmers pump harder, aquifers fall and the shortage deepens. [Follow it on the map](https://beattheheat.asia/#loop-pumping).
+Dry fields need more water, so farmers pump harder, aquifers fall and the shortage deepens. [Follow it on the map](https://beattheheat.asia/story/#loop-pumping).
 
 Does this page feel right for Nanded?
 

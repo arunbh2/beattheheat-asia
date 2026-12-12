@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Chattogram: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/chattogram/
-updated: 2026-12-11
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -11,7 +11,7 @@ licence: CC BY 4.0
 
 Bangladesh’s port city, which had the country’s highest climate-driven heat exposure in a recent summer. Heat plan: no published city heat plan found.
 
-[Open the interactive map](https://beattheheat.asia/#explore)
+[Open the interactive map](https://beattheheat.asia/story/#explore)
 [Where this happens: Chattogram on the Atlas](https://beattheheat.asia/atlas/#city-chattogram)**Heat type:** Mostly humid coastal heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 ## Heat action plan: No published city heat plan found
@@ -36,7 +36,7 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
-The week’s forecast is on [the interactive map](https://beattheheat.asia/#city-chattogram). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-chattogram). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
 ## Heat over time, 1991 to 2025
 
@@ -128,13 +128,13 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 
 A mild heatwave in April 2024 brought a rise in fever, cough and diarrhoea, seen in private clinics and the medicine ward of Chittagong Medical College Hospital. Source: [The Daily Star, 2024](https://www.thedailystar.net/node/3587946)
 
-Heat illness floods clinics. Overwhelmed clinics treat people later, and more cases become severe. [Follow it on the map](https://beattheheat.asia/#loop-clinic).
+Heat illness floods clinics. Overwhelmed clinics treat people later, and more cases become severe. [Follow it on the map](https://beattheheat.asia/story/#loop-clinic).
 
 ### [The energy-poverty trap](https://beattheheat.asia/loops/#energypoverty)
 
 Across Bangladesh, households facing heat spend large sums on fans, refrigerators and air conditioners, and more on cooler travel, straining their budgets. Source: [Climate Home News, 2025](https://www.climatechangenews.com/2025/08/29/bangladesh-heatwaves-hit-health-hard-making-life-a-costly-business/)
 
-People who can’t afford to cool fall ill. Illness brings debt, and debt puts cooling even further out of reach. [Follow it on the map](https://beattheheat.asia/#loop-energypoverty).
+People who can’t afford to cool fall ill. Illness brings debt, and debt puts cooling even further out of reach. [Follow it on the map](https://beattheheat.asia/story/#loop-energypoverty).
 
 Does this page feel right for Chattogram?
 

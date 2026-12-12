@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Hyderabad: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/hyderabad/
-updated: 2026-12-11
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -11,7 +11,7 @@ licence: CC BY 4.0
 
 A fast-growing Deccan city in a state that classes heatwaves as a disaster. Heat plan: parts in place, no full plan found.
 
-[Open the interactive map](https://beattheheat.asia/#explore)
+[Open the interactive map](https://beattheheat.asia/story/#explore)
 [Where this happens: Hyderabad on the Atlas](https://beattheheat.asia/atlas/#city-hyderabad)**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 ## Heat action plan: Parts in place, no full plan found
@@ -36,7 +36,7 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
-The week’s forecast is on [the interactive map](https://beattheheat.asia/#city-hyderabad). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-hyderabad). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
 ## Heat over time, 1991 to 2025
 
@@ -195,13 +195,13 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 
 During heat alerts, Telangana’s plan moves outdoor work out of the hours from 12 noon to 3 pm. Source: [Telangana Today: Telangana rolls out heatwave action plan](https://telanganatoday.com/telangana-rolls-out-heatwave-action-plan-schools-to-implement-water-bells-cooling-centres-set-up)
 
-People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable. [Follow it on the map](https://beattheheat.asia/#loop-poverty).
+People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable. [Follow it on the map](https://beattheheat.asia/story/#loop-poverty).
 
 ### [The lost-schooling loop](https://beattheheat.asia/loops/#school)
 
 Telangana’s plan sets water bells in schools, avoids open-air classes and closes anganwadi centres by 11 am. Source: [Telangana Today: Telangana rolls out heatwave action plan](https://telanganatoday.com/telangana-rolls-out-heatwave-action-plan-schools-to-implement-water-bells-cooling-centres-set-up)
 
-Children pulled out of school earn less as adults, and poorer families pull more children out of school. [Follow it on the map](https://beattheheat.asia/#loop-school).
+Children pulled out of school earn less as adults, and poorer families pull more children out of school. [Follow it on the map](https://beattheheat.asia/story/#loop-school).
 
 Does this page feel right for Hyderabad?
 

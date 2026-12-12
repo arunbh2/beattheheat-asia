@@ -1,7 +1,7 @@
 ---
 title: "Who could help a household through a hot season"
 url: https://beattheheat.asia/social-protection/
-updated: 2026-11-30
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -1312,7 +1312,7 @@ Sources: [Government Public Relations Department, 2026: Launch of Nationwide Dis
 
 ## Why heat reaches household budgets
 
-Heat cuts the hours people can safely work, and illness brings costs and lost days. On the map these are [Lost work hours and wages](https://beattheheat.asia/#lost), [Medical costs and debt](https://beattheheat.asia/#debt) and [Heatstroke and heat exhaustion](https://beattheheat.asia/#heatstroke). Public schemes can cushion part of that shock. What the studies show:
+Heat cuts the hours people can safely work, and illness brings costs and lost days. On the map these are [Lost work hours and wages](https://beattheheat.asia/story/#lost), [Medical costs and debt](https://beattheheat.asia/story/#debt) and [Heatstroke and heat exhaustion](https://beattheheat.asia/story/#heatstroke). Public schemes can cushion part of that shock. What the studies show:
 
 - **Bangladesh:** UNCERTAIN, self-reported: the simulation delivered a BDT 2,400 top-up. It demonstrates a tested delivery route, not a measured reduction in heat illness or lost income. unclear Limit: No independent causal heat-outcome assessment; report date and citation year differ.Sources: [Red Cross Red Crescent Climate Centre and implementing partners, 2026: When social protection anticipates risk: Lessons from a shock responsive social protection simulation in Rajshahi city, Bangladesh ](https://www.anticipation-hub.org/Documents/Reports/0_RCCC_SRSP_simulation_Rajshahi_Advocacy_brief_V3.pdf)
 

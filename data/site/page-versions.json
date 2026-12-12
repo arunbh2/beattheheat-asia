@@ -1,4 +1,8 @@
 {
+ "/": {
+  "hash": "9753348c727cbc3e",
+  "changed": "2026-12-12"
+ },
  "/.agents/skills/stick-scene/site/": {
   "hash": "8f7caeca0429bc3f",
   "changed": "2026-10-01"
@@ -13585,7 +13589,7 @@
  },
  "/a-livable-future/": {
   "hash": "3acdee71f0e7d4f2",
-  "changed": "2026-12-11"
+  "changed": "2026-12-12"
  },
  "/a-night-in-the-heat/": {
   "hash": "4268392086a1313b",
@@ -13593,7 +13597,7 @@
  },
  "/a-week-in-the-heat/": {
   "hash": "df010daadc111fca",
-  "changed": "2026-12-04"
+  "changed": "2026-12-12"
  },
  "/act/": {
   "hash": "82f79d7108b1f678",
@@ -13601,15 +13605,15 @@
  },
  "/act/workplace-heat-law/": {
   "hash": "90b16815aa3f41c6",
-  "changed": "2026-12-11"
+  "changed": "2026-12-12"
  },
  "/actions/": {
-  "hash": "0228de054d38cada",
-  "changed": "2026-12-11"
+  "hash": "b0444f5d3ec6375a",
+  "changed": "2026-12-12"
  },
  "/approach/": {
-  "hash": "e89e4d4a4230d3af",
-  "changed": "2026-11-19"
+  "hash": "9543546e725ed577",
+  "changed": "2026-12-12"
  },
  "/atlas/": {
   "hash": "9fa15ee269250187",
@@ -13776,16 +13780,16 @@
   "changed": "2026-12-12"
  },
  "/brand/": {
-  "hash": "8f21c1694169dd77",
-  "changed": "2026-12-07"
+  "hash": "52533eabf05b3dfa",
+  "changed": "2026-12-12"
  },
  "/briefs/": {
   "hash": "bda291fed3d1631c",
   "changed": "2026-11-15"
  },
  "/briefs/heat-mothers-children-minds/": {
-  "hash": "81f185f1492d0eed",
-  "changed": "2026-11-07"
+  "hash": "e9cfea2ef2474fb8",
+  "changed": "2026-12-12"
  },
  "/briefs/heat-ready-social-security/": {
   "hash": "1e7256e6c43fa686",
@@ -13804,67 +13808,67 @@
   "changed": "2026-12-06"
  },
  "/cities/": {
-  "hash": "faa4610c47f389d7",
-  "changed": "2026-12-09"
+  "hash": "98fcead74525c6fd",
+  "changed": "2026-12-12"
  },
  "/cities/ahmedabad/": {
-  "hash": "fd90bd2ed2a35c78",
-  "changed": "2026-12-11"
+  "hash": "3022f9b0c2b5f1fe",
+  "changed": "2026-12-12"
  },
  "/cities/ahmedabad/who-is-doing-what/": {
   "hash": "c61084188aa6d14c",
   "changed": "2026-12-09"
  },
  "/cities/akola/": {
-  "hash": "1062a497572caf7c",
+  "hash": "e4aaf4a4ad3e7e0a",
   "changed": "2026-12-12"
  },
  "/cities/bangkok/": {
-  "hash": "927f6b3bdd0ec4f3",
-  "changed": "2026-12-11"
+  "hash": "6b904044858b0933",
+  "changed": "2026-12-12"
  },
  "/cities/bangkok/who-is-doing-what/": {
   "hash": "99bd6c843f5a8964",
   "changed": "2026-10-01"
  },
  "/cities/bengaluru/": {
-  "hash": "0031a674fa197873",
-  "changed": "2026-12-11"
+  "hash": "4e2a2b4cee7aa794",
+  "changed": "2026-12-12"
  },
  "/cities/bengaluru/who-is-doing-what/": {
   "hash": "8f5b91f35e997bb5",
   "changed": "2026-11-30"
  },
  "/cities/bhubaneswar/": {
-  "hash": "37421b1f1374ac0d",
-  "changed": "2026-12-11"
+  "hash": "706d0a304b8b34f0",
+  "changed": "2026-12-12"
  },
  "/cities/bhubaneswar/who-is-doing-what/": {
   "hash": "caa4eb2eac041438",
   "changed": "2026-12-09"
  },
  "/cities/chattogram/": {
-  "hash": "5cded2195fcc2558",
-  "changed": "2026-12-11"
+  "hash": "841abc7728fe4604",
+  "changed": "2026-12-12"
  },
  "/cities/chennai/": {
-  "hash": "4754a1371122ca92",
-  "changed": "2026-12-11"
+  "hash": "49166b5c7c05d978",
+  "changed": "2026-12-12"
  },
  "/cities/chennai/who-is-doing-what/": {
   "hash": "345653a8922cfb76",
   "changed": "2026-12-09"
  },
  "/cities/chiangmai/": {
-  "hash": "a9ac47324162e38d",
-  "changed": "2026-12-11"
+  "hash": "d71e9774f3909282",
+  "changed": "2026-12-12"
  },
  "/cities/colombo/": {
-  "hash": "9c6413b4671ba507",
-  "changed": "2026-12-11"
+  "hash": "c79be5d80d67482d",
+  "changed": "2026-12-12"
  },
  "/cities/delhi/": {
-  "hash": "ed2c22ffbe45f51b",
+  "hash": "98df4a14b03ac460",
   "changed": "2026-12-12"
  },
  "/cities/delhi/who-is-doing-what/": {
@@ -13872,63 +13876,63 @@
   "changed": "2026-12-09"
  },
  "/cities/dhaka/": {
-  "hash": "de9d980ccd637652",
-  "changed": "2026-12-11"
+  "hash": "f60d8ec62ced53b3",
+  "changed": "2026-12-12"
  },
  "/cities/dhaka/who-is-doing-what/": {
   "hash": "f895664fb0a29b62",
   "changed": "2026-12-09"
  },
  "/cities/hanoi/": {
-  "hash": "1e030c26696d4b65",
-  "changed": "2026-12-11"
+  "hash": "2da8f3368f8397f6",
+  "changed": "2026-12-12"
  },
  "/cities/hochiminh/": {
-  "hash": "2568f2b4cf884407",
-  "changed": "2026-12-11"
+  "hash": "cc81be4bed78a5ff",
+  "changed": "2026-12-12"
  },
  "/cities/hyderabad/": {
-  "hash": "b4c18a79a9c11ea4",
-  "changed": "2026-12-11"
+  "hash": "89e9348f794e6632",
+  "changed": "2026-12-12"
  },
  "/cities/hyderabad/who-is-doing-what/": {
   "hash": "44c6be62ded6e7ff",
   "changed": "2026-12-09"
  },
  "/cities/jakarta/": {
-  "hash": "6bad91d42a59b421",
-  "changed": "2026-12-11"
+  "hash": "98b31c52f4d08ab8",
+  "changed": "2026-12-12"
  },
  "/cities/jakarta/who-is-doing-what/": {
   "hash": "77ed594af17049bd",
   "changed": "2026-12-09"
  },
  "/cities/jalgaon/": {
-  "hash": "8f1e47ecda002368",
+  "hash": "9ae023f393438b3d",
   "changed": "2026-12-12"
  },
  "/cities/kathmandu/": {
-  "hash": "605d72e8b9cddbed",
-  "changed": "2026-12-11"
+  "hash": "8c320c727faed73b",
+  "changed": "2026-12-12"
  },
  "/cities/kathmandu/who-is-doing-what/": {
   "hash": "60271a0f427a5ccf",
   "changed": "2026-12-09"
  },
  "/cities/kolkata/": {
-  "hash": "3052eb51fbf76f9c",
-  "changed": "2026-12-11"
+  "hash": "f1d4748d32445dd0",
+  "changed": "2026-12-12"
  },
  "/cities/kolkata/who-is-doing-what/": {
   "hash": "8f7e4aadbae6e59a",
   "changed": "2026-12-09"
  },
  "/cities/manila/": {
-  "hash": "ee3541c2ed0d9842",
-  "changed": "2026-12-11"
+  "hash": "5377aa3b30ec93f1",
+  "changed": "2026-12-12"
  },
  "/cities/mumbai/": {
-  "hash": "f162b7cdb6e612f2",
+  "hash": "9584f0bada00cd7d",
   "changed": "2026-12-12"
  },
  "/cities/mumbai/who-is-doing-what/": {
@@ -13936,28 +13940,28 @@
   "changed": "2026-12-09"
  },
  "/cities/nanded/": {
-  "hash": "7113dbae214bf8e9",
+  "hash": "b4aeb36f161379f9",
   "changed": "2026-12-12"
  },
  "/cities/phnompenh/": {
-  "hash": "717a20014e612a02",
-  "changed": "2026-12-11"
+  "hash": "ba5979114b3a0b49",
+  "changed": "2026-12-12"
  },
  "/cities/quezoncity/": {
-  "hash": "e4fba8f6598f4d8e",
-  "changed": "2026-12-11"
+  "hash": "8e0ee87ee18dc6e6",
+  "changed": "2026-12-12"
  },
  "/cities/singapore/": {
-  "hash": "f2e8b3c35d145bb9",
-  "changed": "2026-12-11"
+  "hash": "be9561ac72ddddf7",
+  "changed": "2026-12-12"
  },
  "/cities/singapore/who-is-doing-what/": {
   "hash": "67d2cfd2f7def236",
   "changed": "2026-10-01"
  },
  "/cities/surabaya/": {
-  "hash": "bb2fbffe230fb1af",
-  "changed": "2026-12-11"
+  "hash": "ea4ad7d84ba1a3c2",
+  "changed": "2026-12-12"
  },
  "/community-cooling-spaces/": {
   "hash": "955d3f28f8193953",
@@ -13976,8 +13980,8 @@
   "changed": "2026-12-07"
  },
  "/cooling-options/": {
-  "hash": "904b8c828c07f47e",
-  "changed": "2026-12-10"
+  "hash": "ebe9326e613ece3d",
+  "changed": "2026-12-12"
  },
  "/corrections/": {
   "hash": "93c9779b5c778771",
@@ -13989,11 +13993,11 @@
  },
  "/countries/": {
   "hash": "b3ffff3feb63ee0e",
-  "changed": "2026-11-26"
+  "changed": "2026-12-12"
  },
  "/countries/bangladesh/": {
   "hash": "501e1d5adc01fc7b",
-  "changed": "2026-12-11"
+  "changed": "2026-12-12"
  },
  "/countries/india/": {
   "hash": "755424c45d255bbb",
@@ -14001,34 +14005,34 @@
  },
  "/countries/indonesia/": {
   "hash": "e27dadf5f32ef658",
-  "changed": "2026-12-11"
+  "changed": "2026-12-12"
  },
  "/countries/nepal/": {
   "hash": "638cff681530c8cc",
-  "changed": "2026-12-11"
+  "changed": "2026-12-12"
  },
  "/countries/philippines/": {
   "hash": "0bdea20dbd0a6b05",
-  "changed": "2026-12-11"
+  "changed": "2026-12-12"
  },
  "/countries/sri-lanka/": {
   "hash": "a4570e306ea5f589",
-  "changed": "2026-12-11"
+  "changed": "2026-12-12"
  },
  "/countries/thailand/": {
   "hash": "275d6a3ef6465844",
-  "changed": "2026-12-11"
+  "changed": "2026-12-12"
  },
  "/el-nino-and-cities/": {
-  "hash": "53ef458e86186d80",
-  "changed": "2026-12-11"
+  "hash": "d9dc3d2976f5166f",
+  "changed": "2026-12-12"
  },
  "/el-nino/": {
   "hash": "4024ce13ec3ae62b",
   "changed": "2026-12-11"
  },
  "/evidence-map/": {
-  "hash": "b1577752f7a6b442",
+  "hash": "1de6bfd38825922c",
   "changed": "2026-12-12"
  },
  "/evidence/": {
@@ -14045,10 +14049,10 @@
  },
  "/finance/": {
   "hash": "9c36d2a913a6d439",
-  "changed": "2026-12-04"
+  "changed": "2026-12-12"
  },
  "/for-ai/": {
-  "hash": "b5702da44e7bcd27",
+  "hash": "3f674527577074ea",
   "changed": "2026-12-12"
  },
  "/fund/": {
@@ -14056,8 +14060,8 @@
   "changed": "2026-12-10"
  },
  "/fund/banks-regulators/": {
-  "hash": "9c919892c602d353",
-  "changed": "2026-12-10"
+  "hash": "32788a0fa2557888",
+  "changed": "2026-12-12"
  },
  "/fund/private-capital/": {
   "hash": "d327bae1c1914a3d",
@@ -14065,19 +14069,19 @@
  },
  "/fund/public-finance/": {
   "hash": "a4a753c636df0a39",
-  "changed": "2026-12-11"
+  "changed": "2026-12-12"
  },
  "/glossary/": {
-  "hash": "6ad0d2be92ad47e6",
-  "changed": "2026-12-06"
+  "hash": "a263fcda621b24d8",
+  "changed": "2026-12-12"
  },
  "/growing/": {
-  "hash": "921776702a81823d",
+  "hash": "3ef407ab3bdefb6f",
   "changed": "2026-12-12"
  },
  "/guide/": {
   "hash": "2c7d2aacf77f240a",
-  "changed": "2026-11-26"
+  "changed": "2026-12-12"
  },
  "/heat-and-disability/": {
   "hash": "0cd195c5f8aeb4e5",
@@ -14088,800 +14092,800 @@
   "changed": "2026-11-30"
  },
  "/heat-and-security/": {
-  "hash": "24e9c98e6b8bdeef",
-  "changed": "2026-12-11"
+  "hash": "544e59eb4f910e49",
+  "changed": "2026-12-12"
  },
  "/heat-assembly/": {
-  "hash": "e1a3635e4ec4e64b",
-  "changed": "2026-12-11"
+  "hash": "c93367f48716e10c",
+  "changed": "2026-12-12"
  },
  "/heat-economic-risk/": {
   "hash": "2c194200c3a96413",
   "changed": "2026-12-11"
  },
  "/heat-economy/": {
-  "hash": "6fd15f9bec258fe6",
-  "changed": "2026-12-05"
+  "hash": "41cad979aff06fd0",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/": {
   "hash": "0952bcfcdb41c3f1",
-  "changed": "2026-12-05"
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/75f/": {
-  "hash": "79d02d81695c7c95",
-  "changed": "2026-12-05"
+  "hash": "5c4e420851a80cd8",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/a-gas/": {
-  "hash": "9087ebf99ae31f37",
-  "changed": "2026-12-05"
+  "hash": "09a6fa5bf62874e7",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/abans/": {
-  "hash": "84abd732b060d039",
-  "changed": "2026-12-05"
+  "hash": "214a2693e5081f37",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/acson-my/": {
-  "hash": "02a015983e70f65b",
-  "changed": "2026-12-05"
+  "hash": "0782b216bc400e20",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/airveda/": {
-  "hash": "fa18d564ed1638b7",
-  "changed": "2026-12-05"
+  "hash": "e048b8f25b264eb3",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/akzonobel/": {
-  "hash": "5d60f0a3aaf6f435",
-  "changed": "2026-12-05"
+  "hash": "0776c1a3734832ed",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/ambee/": {
-  "hash": "bf9286ee36d4d99d",
-  "changed": "2026-12-05"
+  "hash": "22a26884d93e5e2b",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/ambiator/": {
-  "hash": "58203f600446ca28",
-  "changed": "2026-12-05"
+  "hash": "2cd17563b03f6794",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/arashi/": {
-  "hash": "0d563433695f6396",
-  "changed": "2026-12-05"
+  "hash": "238e2d6ddfe2536d",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/arbol/": {
-  "hash": "f08200620db76f08",
-  "changed": "2026-12-05"
+  "hash": "3240ce8bfbecf92a",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/asianpaints/": {
-  "hash": "6abd0d78ca95529e",
-  "changed": "2026-12-05"
+  "hash": "c94171ad552abaac",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/atomberg/": {
-  "hash": "939a7f202db2099a",
-  "changed": "2026-12-05"
+  "hash": "9801eb769b1e65b7",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/aurassure/": {
-  "hash": "5702ae385ac8bbad",
-  "changed": "2026-12-05"
+  "hash": "82d0641605b900f4",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/axa/": {
-  "hash": "4c3a69dcb35731b8",
-  "changed": "2026-12-05"
+  "hash": "77b7e02b61fa660f",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/azendian/": {
-  "hash": "ed8868224fcc9ef7",
-  "changed": "2026-12-05"
+  "hash": "57e046f1c82a9d7b",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/bajaj-allianz-weather/": {
-  "hash": "7a759040aa76a26e",
-  "changed": "2026-12-05"
+  "hash": "94032c980100c995",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/bajaj/": {
-  "hash": "eee1409e0ba74049",
-  "changed": "2026-12-05"
+  "hash": "efa4cb86826c90d2",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/bbp/": {
-  "hash": "1ec2fa10bd59dc33",
-  "changed": "2026-12-05"
+  "hash": "5fc3e1057ca89b7b",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/beebryte/": {
-  "hash": "e6f30a90f12db296",
-  "changed": "2026-12-05"
+  "hash": "1c1a43d1671df571",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/berger/": {
-  "hash": "943f257124eab61f",
-  "changed": "2026-12-05"
+  "hash": "86414e57eb614966",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/big-ass-fans/": {
-  "hash": "1f360f4e545d1fd0",
-  "changed": "2026-12-05"
+  "hash": "316186899bcb741c",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/blue-marble/": {
-  "hash": "f89002825039a476",
-  "changed": "2026-12-05"
+  "hash": "3ec58738720b658e",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/blue-star-water/": {
-  "hash": "99c2491b5cae34b2",
-  "changed": "2026-12-05"
+  "hash": "542563b6d4823dad",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/bluefrontier/": {
-  "hash": "a5a39ad06d6765d5",
-  "changed": "2026-12-05"
+  "hash": "5e9996a960b06e1c",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/bluestar/": {
-  "hash": "6cdf280f6a1be6b9",
-  "changed": "2026-12-05"
+  "hash": "6cd306330d0982e2",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/bmedical/": {
-  "hash": "6930ba32e9dc88be",
-  "changed": "2026-12-05"
+  "hash": "a25f4daf7f3c4db6",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/bodytrak/": {
-  "hash": "a160bf9481e5788b",
-  "changed": "2026-12-05"
+  "hash": "03ecef9ed848cc93",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/carrier-ph/": {
-  "hash": "789c818c3a0e55ca",
-  "changed": "2026-12-05"
+  "hash": "8911aac3c4a8a9e4",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/carrier/": {
-  "hash": "658f032e5d536ea7",
-  "changed": "2026-12-05"
+  "hash": "3b3c08540436e3f0",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/climatex/": {
-  "hash": "1e7db4180d329c47",
-  "changed": "2026-12-05"
+  "hash": "084d5c0cc3a86421",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/climax-fans/": {
-  "hash": "0ff0c34c053b0a94",
-  "changed": "2026-12-05"
+  "hash": "13fc400244d3f171",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/coldhubs/": {
-  "hash": "81807cbf0c3c477e",
-  "changed": "2026-12-05"
+  "hash": "3008cadfe2faf1d5",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/coldspace/": {
-  "hash": "a3451101dd9a8827",
-  "changed": "2026-12-05"
+  "hash": "f95f559516683536",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/coldstar/": {
-  "hash": "85478b2f1ea6c75c",
-  "changed": "2026-12-05"
+  "hash": "2b9478b00c2d4e1b",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/coolant/": {
-  "hash": "1a611f359da27545",
-  "changed": "2026-12-05"
+  "hash": "48c327623a9c565d",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/coolar/": {
-  "hash": "0a406511e97d93b7",
-  "changed": "2026-12-05"
+  "hash": "64f0c316029e4ecb",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/coolcore/": {
-  "hash": "8817163654e59075",
-  "changed": "2026-12-05"
+  "hash": "e1289a41f254374a",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/coolcrop/": {
-  "hash": "45de4b3ac1de0af4",
-  "changed": "2026-12-05"
+  "hash": "4bf880d620e8b215",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/coolfinity/": {
-  "hash": "adfeb26b852e945c",
-  "changed": "2026-12-05"
+  "hash": "b1f867d97dca6b80",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/cosmos-id/": {
-  "hash": "67e85842d6bf6f67",
-  "changed": "2026-12-05"
+  "hash": "29c8a4b1589a6236",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/crompton/": {
-  "hash": "5e548771c699fa90",
-  "changed": "2026-12-05"
+  "hash": "eb53005d2b6f3f4a",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/daikin-vn/": {
-  "hash": "4a03cef00c870275",
-  "changed": "2026-12-05"
+  "hash": "68343cd3cbe1482b",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/daikin/": {
-  "hash": "e4835256eb05bb84",
-  "changed": "2026-12-05"
+  "hash": "5fc5f385702a4ff5",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/dawlance/": {
-  "hash": "aa3f00bee3dfa9bb",
-  "changed": "2026-12-05"
+  "hash": "617021ff92291edc",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/descartes/": {
-  "hash": "534cba0899193df4",
-  "changed": "2026-12-05"
+  "hash": "b87ac6173c2be2be",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/devidayal/": {
-  "hash": "c274e74b6512c714",
-  "changed": "2026-12-05"
+  "hash": "c8ecc0f8acd7a98c",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/dien-quang/": {
-  "hash": "2d7409c8fba57601",
-  "changed": "2026-12-05"
+  "hash": "35396e0111228c9d",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/dimo/": {
-  "hash": "5d923baf173fa4d7",
-  "changed": "2026-12-05"
+  "hash": "68704344c435aed1",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/dri/": {
-  "hash": "ff4f6dac7d52d064",
-  "changed": "2026-12-05"
+  "hash": "ba86f8e15071f001",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/dulas/": {
-  "hash": "c09a5d68ad861a48",
-  "changed": "2026-12-05"
+  "hash": "49baf21ee8e92814",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/ecozen/": {
-  "hash": "6f84de1ce746fcbe",
-  "changed": "2026-12-05"
+  "hash": "9e70b1a4f62637b6",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/elanpro/": {
-  "hash": "cc047d9dadbda0b4",
-  "changed": "2026-12-05"
+  "hash": "812439ed4f04b7ea",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/engie/": {
-  "hash": "b1700ffa4c400259",
-  "changed": "2026-12-05"
+  "hash": "9c10dc254890ed49",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/environmental-design/": {
-  "hash": "b689720781c8c5cb",
-  "changed": "2026-12-05"
+  "hash": "b010ace6bf8abd1a",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/epicore/": {
-  "hash": "149977a4bc3dce17",
-  "changed": "2026-12-05"
+  "hash": "57b9e930295e58d8",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/ergodyne/": {
-  "hash": "0dc81d571702437b",
-  "changed": "2026-12-05"
+  "hash": "6eb143a479db24a5",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/everest-roofing/": {
-  "hash": "c236f4c4c7ecca5f",
-  "changed": "2026-12-05"
+  "hash": "49bb383a5ece2756",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/ezcooldown/": {
-  "hash": "e8210f0fc6a9c995",
-  "changed": "2026-12-05"
+  "hash": "3b8f396e90dbe964",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/fanco-sg/": {
-  "hash": "4bba65cb6a3b73e1",
-  "changed": "2026-12-05"
+  "hash": "42149ebce675ce9d",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/freshbox-ke/": {
-  "hash": "564bdeb1291f82c2",
-  "changed": "2026-12-05"
+  "hash": "ee0e062017bf7254",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/funiki/": {
-  "hash": "9835b0d1297c9b72",
-  "changed": "2026-12-05"
+  "hash": "260316d6f6c5bf04",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/glacier-tek/": {
-  "hash": "6542e5ee904dec94",
-  "changed": "2026-12-05"
+  "hash": "fb05db0a48d4121f",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/godrej/": {
-  "hash": "3edef5157937672e",
-  "changed": "2026-12-05"
+  "hash": "55cfc89b87af1137",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/gradient/": {
-  "hash": "dfd3d70bf6e9aef7",
-  "changed": "2026-12-05"
+  "hash": "80f6a7a28b16f9bf",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/gree-id/": {
-  "hash": "2b0dff2561cdb35d",
-  "changed": "2026-12-05"
+  "hash": "efd68c74cd82047d",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/gree/": {
-  "hash": "6333f155da1c5fa8",
-  "changed": "2026-12-05"
+  "hash": "ac0ec85fe9bcd018",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/greenjams/": {
-  "hash": "5273258526653514",
-  "changed": "2026-12-05"
+  "hash": "b155264085e953cd",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/greentech-knowledge/": {
-  "hash": "5b71f688423b2ea1",
-  "changed": "2026-12-05"
+  "hash": "6ecd81b29a0edc34",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/gush/": {
-  "hash": "65229c41f83d4b1a",
-  "changed": "2026-12-05"
+  "hash": "8aec53ab33dd1c51",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/haier-biomedical/": {
-  "hash": "3718d5fa14d36814",
-  "changed": "2026-12-05"
+  "hash": "ae197d5921e0e80a",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/haier-pk/": {
-  "hash": "41154e6ff8e05dc4",
-  "changed": "2026-12-05"
+  "hash": "ea8fd4231925eb7d",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/haier-th/": {
-  "hash": "3d0787ad6b4b1629",
-  "changed": "2026-12-05"
+  "hash": "d75a5dccf230230f",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/haier/": {
-  "hash": "9dbec898a6668e3a",
-  "changed": "2026-12-05"
+  "hash": "8a8fa6c41064078e",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/hatari/": {
-  "hash": "a4a81c52b7aa5d49",
-  "changed": "2026-12-05"
+  "hash": "6d66bccfd179282e",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/havells/": {
-  "hash": "3693d9b075ef87ed",
-  "changed": "2026-12-05"
+  "hash": "31a9061110ad768a",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/hayleys-fentons/": {
-  "hash": "352f5dd237cd82a5",
-  "changed": "2026-12-05"
+  "hash": "d14cb429479c6c41",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/himstar-np/": {
-  "hash": "26ad93d16d656abb",
-  "changed": "2026-12-05"
+  "hash": "48a3c87bfdf30c24",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/hindware-coolers/": {
-  "hash": "69a22a659e72420e",
-  "changed": "2026-12-05"
+  "hash": "fa9e9195f94ffc86",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/i2cool/": {
-  "hash": "0a2399daf87e783c",
-  "changed": "2026-12-05"
+  "hash": "3adb4c000f2ddb43",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/ibisa/": {
-  "hash": "3c86e9946f6e3084",
-  "changed": "2026-12-05"
+  "hash": "3bfe99fbab76d945",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/icici/": {
-  "hash": "784f8de4d16d0f25",
-  "changed": "2026-12-05"
+  "hash": "381f30b1d609c43b",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/igloo/": {
-  "hash": "8873b363829301d0",
-  "changed": "2026-12-05"
+  "hash": "1a4e2cfc6a092cf7",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/indigo-paints/": {
-  "hash": "e5cebc2341f08693",
-  "changed": "2026-12-05"
+  "hash": "4ac34b0854bb6a8c",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/inficold/": {
-  "hash": "c9224bf441fe5558",
-  "changed": "2026-12-05"
+  "hash": "0f84f571d2e77c1d",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/inspirafarms/": {
-  "hash": "e90183d830e13295",
-  "changed": "2026-12-05"
+  "hash": "527ed30ea95761f8",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/inuteq/": {
-  "hash": "b4b73b1691b21d05",
-  "changed": "2026-12-05"
+  "hash": "bbc6f604953e58c8",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/jci/": {
-  "hash": "a2ca22b6b97a50fc",
-  "changed": "2026-12-05"
+  "hash": "ca1c6bca4c11a223",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/jupiter/": {
-  "hash": "35b6facab7051d90",
-  "changed": "2026-12-05"
+  "hash": "eebb299875d3719d",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/kaer/": {
-  "hash": "4862fbded8fae7d3",
-  "changed": "2026-12-05"
+  "hash": "24390fcd172721b2",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/kangaroo/": {
-  "hash": "a3bf4f0f1c6b8adf",
-  "changed": "2026-12-05"
+  "hash": "5ead3236298efb62",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/kansai-nerolac/": {
-  "hash": "816a64560be07618",
-  "changed": "2026-12-05"
+  "hash": "995b1f05d577df9c",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/kdk-my/": {
-  "hash": "04df1aadf2e99c98",
-  "changed": "2026-12-05"
+  "hash": "c230756e9a10f6f5",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/keepitcool/": {
-  "hash": "679d465d9a7e2737",
-  "changed": "2026-12-05"
+  "hash": "88779de879b5f4c8",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/kenstar/": {
-  "hash": "e73f520a3c540fd0",
-  "changed": "2026-12-05"
+  "hash": "a55e40d23a191f53",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/kenzen/": {
-  "hash": "ec4a3506939f176e",
-  "changed": "2026-12-05"
+  "hash": "ce9bf0910460bacf",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/kestrel/": {
-  "hash": "2bd4f4c53b669a0d",
-  "changed": "2026-12-05"
+  "hash": "f8ada918dbb9544e",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/khind/": {
-  "hash": "9fab0246d0f83185",
-  "changed": "2026-12-05"
+  "hash": "358adbf31ea5dbaa",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/kirloskar-chillers/": {
-  "hash": "8f7a89f50709b46a",
-  "changed": "2026-12-05"
+  "hash": "7360ccf56bdf7d23",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/kirloskar-pneumatic/": {
-  "hash": "37cc701dd71478ce",
-  "changed": "2026-12-05"
+  "hash": "e90723e95b136ebd",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/koolboks/": {
-  "hash": "2320fcf871355834",
-  "changed": "2026-12-05"
+  "hash": "f151dfcb6e71f2dd",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/kooltech/": {
-  "hash": "0fa9effaf8b00e02",
-  "changed": "2026-12-05"
+  "hash": "ca0aa7764bd72aba",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/koppel/": {
-  "hash": "ec9ac5dfb7ea32ba",
-  "changed": "2026-12-05"
+  "hash": "3a9c893341c23990",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/kuchofuku/": {
-  "hash": "7078e1f56e648169",
-  "changed": "2026-12-05"
+  "hash": "4368427d5bbd9d48",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/lg/": {
-  "hash": "15b5e2e278b0852b",
-  "changed": "2026-12-05"
+  "hash": "dd2221a418a7c458",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/llumar/": {
-  "hash": "9657b3073f7e5201",
-  "changed": "2026-12-05"
+  "hash": "fe3ada889179de13",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/mahila-housing-trust/": {
-  "hash": "df800f8608fff474",
-  "changed": "2026-12-05"
+  "hash": "5ae827fedfe33e11",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/mahyco/": {
-  "hash": "845e61ef559e1b6f",
-  "changed": "2026-12-05"
+  "hash": "1e96294f75673442",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/marcel-bd/": {
-  "hash": "9a8eaad05864ddd2",
-  "changed": "2026-12-05"
+  "hash": "e319de0976ee8603",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/masterkool/": {
-  "hash": "04dc79c1b4d4fa1b",
-  "changed": "2026-12-05"
+  "hash": "72bfc03989fcdd4b",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/meteomatics/": {
-  "hash": "66ee78cac925ded3",
-  "changed": "2026-12-05"
+  "hash": "c014ac3cb086e88f",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/midea/": {
-  "hash": "e6e920aed40b52ac",
-  "changed": "2026-12-05"
+  "hash": "b3896674aea86eb4",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/minister-bd/": {
-  "hash": "0952f805eedca7f2",
-  "changed": "2026-12-05"
+  "hash": "c873abc5fd48b998",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/mitsubishi/": {
-  "hash": "0f3bd81aa1ae1944",
-  "changed": "2026-12-05"
+  "hash": "9109bbe8d62d2f4c",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/miyako/": {
-  "hash": "922e77d324a95a58",
-  "changed": "2026-12-05"
+  "hash": "b89f903d479b9902",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/munters/": {
-  "hash": "9c0834761a3f0888",
-  "changed": "2026-12-05"
+  "hash": "946d2f4ae2f3d05e",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/nagakawa/": {
-  "hash": "4608c8f2bf3ea1ac",
-  "changed": "2026-12-05"
+  "hash": "f02ef5be868f2c54",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/nas-gas/": {
-  "hash": "e6c5c06b261eb837",
-  "changed": "2026-12-05"
+  "hash": "0d507f1962547c27",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/netafim/": {
-  "hash": "84a8e30a2ac2d106",
-  "changed": "2026-12-05"
+  "hash": "4fb4f9dced06b9fa",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/newleaf/": {
-  "hash": "b754d6635cbfd5f1",
-  "changed": "2026-12-05"
+  "hash": "abb38b3d3d7f2da0",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/nexleaf/": {
-  "hash": "7f3138345d1fc2d5",
-  "changed": "2026-12-05"
+  "hash": "9a490ffcc622a16b",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/nippon/": {
-  "hash": "fc71118f2c063b96",
-  "changed": "2026-12-05"
+  "hash": "53e52e4af4f06bc0",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/oizom/": {
-  "hash": "3ccdcb666c987215",
-  "changed": "2026-12-05"
+  "hash": "4876c9806df0ccc9",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/onida/": {
-  "hash": "1e3f2bb35bc03abd",
-  "changed": "2026-12-05"
+  "hash": "b8ee76e3e80a09d1",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/onkar-crystal/": {
-  "hash": "7cac372315c79346",
-  "changed": "2026-12-05"
+  "hash": "30d8c1ed28ad526e",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/orient-pk/": {
-  "hash": "9d28a9a490533156",
-  "changed": "2026-12-05"
+  "hash": "805d4c5d98e46f19",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/orient/": {
-  "hash": "ff557429d4d676eb",
-  "changed": "2026-12-05"
+  "hash": "cbc1dcd8a2066707",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/owens-corning/": {
-  "hash": "18a42d4c26572493",
-  "changed": "2026-12-05"
+  "hash": "f594235b2a85c8b8",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/oxycool/": {
-  "hash": "d2e90372ae748f82",
-  "changed": "2026-12-05"
+  "hash": "c572ae8b24e23478",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/panasonic/": {
-  "hash": "60def996ec5f667a",
-  "changed": "2026-12-05"
+  "hash": "90cbdc93e5759a95",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/paxel/": {
-  "hash": "7ec6f105a65acda5",
-  "changed": "2026-12-05"
+  "hash": "cb4a276fbd174a09",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/pensonic/": {
-  "hash": "b3fc8855a5f5dcf8",
-  "changed": "2026-12-05"
+  "hash": "5ca1b2e371d5d40e",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/phaesun/": {
-  "hash": "bba99fb306ebbc86",
-  "changed": "2026-12-05"
+  "hash": "a2b68b35310bafcd",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/pidilite/": {
-  "hash": "c77d013b5bab3ef8",
-  "changed": "2026-12-05"
+  "hash": "51a784c2f1223cf5",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/pluss/": {
-  "hash": "664f6c6126886842",
-  "changed": "2026-12-05"
+  "hash": "8f273d807ad92cc4",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/polar-products/": {
-  "hash": "90bc9eb2b0574382",
-  "changed": "2026-12-05"
+  "hash": "1790492a08508ceb",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/polytron/": {
-  "hash": "6f9f0a3e1a42804f",
-  "changed": "2026-12-05"
+  "hash": "8120a85ec57c01d3",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/portacool/": {
-  "hash": "f094d020e54db767",
-  "changed": "2026-12-05"
+  "hash": "36e85339900d25aa",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/promethean/": {
-  "hash": "4c34339b815d37da",
-  "changed": "2026-12-05"
+  "hash": "f129407d58d361bf",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/qore/": {
-  "hash": "974100ff9db2d3f3",
-  "changed": "2026-12-05"
+  "hash": "6ded40447219b051",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/radi-cool/": {
-  "hash": "9fd8155653b12557",
-  "changed": "2026-12-05"
+  "hash": "7b241f7233d337b2",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/ram-coolers/": {
-  "hash": "5e1ffb33fd977c3a",
-  "changed": "2026-12-05"
+  "hash": "c99cb9f46f8e3af3",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/recoolit/": {
-  "hash": "e3b18d15d895e016",
-  "changed": "2026-12-05"
+  "hash": "6e0945c777ea39eb",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/reetech/": {
-  "hash": "fe9c4bb62081f69a",
-  "changed": "2026-12-05"
+  "hash": "f8b1153492aa783f",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/rivulis/": {
-  "hash": "cb5a2b51e17f84d0",
-  "changed": "2026-12-05"
+  "hash": "a67ae75398e545e5",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/rockwell/": {
-  "hash": "e3c7e8c6aeb67857",
-  "changed": "2026-12-05"
+  "hash": "8e959ab2ab5aaebb",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/rockwool/": {
-  "hash": "35a15ae199ae274b",
-  "changed": "2026-12-05"
+  "hash": "24f6a029ab23b982",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/rukart/": {
-  "hash": "a80044d5370d71a9",
-  "changed": "2026-12-05"
+  "hash": "1e5163b988136a8b",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/saijo-denki/": {
-  "hash": "b0a5295feb3b1bb7",
-  "changed": "2026-12-05"
+  "hash": "c66c5dac55184649",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/saintgobain/": {
-  "hash": "a0166b103ec85c37",
-  "changed": "2026-12-05"
+  "hash": "d5d61e5907f59943",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/sankalptaru/": {
-  "hash": "dd54e57a79d9f177",
-  "changed": "2026-12-05"
+  "hash": "4df4217eee912cb1",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/saytrees/": {
-  "hash": "44b1a0a1579700b1",
-  "changed": "2026-12-05"
+  "hash": "a5f110572fe1589d",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/scgjwd/": {
-  "hash": "40c53517af83ed9c",
-  "changed": "2026-12-05"
+  "hash": "1a93a04f1bd41690",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/seeley/": {
-  "hash": "d9c636407a8c0a39",
-  "changed": "2026-12-05"
+  "hash": "0723827cc72df95b",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/sensorflow/": {
-  "hash": "f215899a117eed2b",
-  "changed": "2026-12-05"
+  "hash": "9230cf8091fefbef",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/sharp-id/": {
-  "hash": "b8f1021783f18727",
-  "changed": "2026-12-05"
+  "hash": "d73942e765d292a4",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/skycool/": {
-  "hash": "a898b3517b72f243",
-  "changed": "2026-12-05"
+  "hash": "e9f83059b68e0c4f",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/smartjoules/": {
-  "hash": "4ac93b69f334453a",
-  "changed": "2026-12-05"
+  "hash": "840a5916cb112406",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/sokofresh/": {
-  "hash": "87d3de322c004016",
-  "changed": "2026-12-05"
+  "hash": "90c05f56dcbfbae0",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/solar-gard/": {
-  "hash": "fded8c7ee78103c7",
-  "changed": "2026-12-05"
+  "hash": "2325f76ec7ae25e4",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/spacecool/": {
-  "hash": "9f86d812d1e1072b",
-  "changed": "2026-12-05"
+  "hash": "0d9ff25a683fef02",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/spgroup/": {
-  "hash": "7843c9920b6183ec",
-  "changed": "2026-12-05"
+  "hash": "ea5b3269515f27be",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/stellapps/": {
-  "hash": "aea05a713c319f40",
-  "changed": "2026-12-05"
+  "hash": "8b39a16efb3151a0",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/sugi/": {
-  "hash": "2f2ad01fa45391a8",
-  "changed": "2026-12-05"
+  "hash": "1005045804b58a80",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/sundanzer/": {
-  "hash": "114db86f3ef80524",
-  "changed": "2026-12-05"
+  "hash": "7bd43e2bdc7f4e5a",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/sunhouse/": {
-  "hash": "eed51157a7ce16bc",
-  "changed": "2026-12-05"
+  "hash": "51b19b3cabff0471",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/superfan/": {
-  "hash": "d4fced1d5c6cbc93",
-  "changed": "2026-12-05"
+  "hash": "fbedce7642f67fd4",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/superkul/": {
-  "hash": "4a99e5d7abbd1a30",
-  "changed": "2026-12-05"
+  "hash": "7f8b41b89a334db5",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/swissre/": {
-  "hash": "a29e14d9e4ef8e85",
-  "changed": "2026-12-05"
+  "hash": "534c07a25b590edf",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/symphony/": {
-  "hash": "12e51f66fe5034d0",
-  "changed": "2026-12-05"
+  "hash": "e8c58fdd5c529491",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/tabreed/": {
-  "hash": "0b6debe5a517547d",
-  "changed": "2026-12-05"
+  "hash": "301af9e9516da2c9",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/tamoor-fans/": {
-  "hash": "995babf2806e084d",
-  "changed": "2026-12-05"
+  "hash": "330b7a98780698d1",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/tan90/": {
-  "hash": "fc80c30c19b19cc7",
-  "changed": "2026-12-05"
+  "hash": "a0e1aa9fd061f2b5",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/tata-steel-colors/": {
-  "hash": "7fdc37e19957e7fd",
-  "changed": "2026-12-05"
+  "hash": "3c4b7efe71bce3a0",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/tcl-pk/": {
-  "hash": "0943e430b6f585f1",
-  "changed": "2026-12-05"
+  "hash": "445e73a8e0243018",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/techniche/": {
-  "hash": "7f1383da2a3d11ca",
-  "changed": "2026-12-05"
+  "hash": "9c6f2a1218a30bcb",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/tessol/": {
-  "hash": "31579ce43b73b5f1",
-  "changed": "2026-12-05"
+  "hash": "c29a1cd6acb3fd4f",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/tomorrow/": {
-  "hash": "c632318c10e5c047",
-  "changed": "2026-12-05"
+  "hash": "2d75aaf8cd5066f4",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/tradewater/": {
-  "hash": "5fb297c630616674",
-  "changed": "2026-12-05"
+  "hash": "c54b88a593726f40",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/trane/": {
-  "hash": "8a39bb64cbf20da3",
-  "changed": "2026-12-05"
+  "hash": "ce9de06a0eaeb990",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/transcom-digital/": {
-  "hash": "96494faa33f6324a",
-  "changed": "2026-12-05"
+  "hash": "8c2cd0d4e7bdeb3e",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/transimex/": {
-  "hash": "056d1c639cd894e3",
-  "changed": "2026-12-05"
+  "hash": "659ecc021bde6f84",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/tsi/": {
-  "hash": "401062bddbbd7838",
-  "changed": "2026-12-05"
+  "hash": "04e9e7c8234109d9",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/usha/": {
-  "hash": "02408b1caca29a82",
-  "changed": "2026-12-05"
+  "hash": "295fb2a99650e8bd",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/v-kool/": {
-  "hash": "ee3995f126b80f53",
-  "changed": "2026-12-05"
+  "hash": "c65220d4fa7363d4",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/vestfrost/": {
-  "hash": "51320d78cfbbb144",
-  "changed": "2026-12-05"
+  "hash": "4432923023eea343",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/vguard/": {
-  "hash": "e307e8ea48ea1001",
-  "changed": "2026-12-05"
+  "hash": "6538fd0e301ebf23",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/vision-rfl/": {
-  "hash": "e6e637ee7575dcce",
-  "changed": "2026-12-05"
+  "hash": "02f9f4b98489f2c7",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/voltas/": {
-  "hash": "4e56bf3c6b6e691d",
-  "changed": "2026-12-05"
+  "hash": "b9774e2dd4ee13f0",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/walton/": {
-  "hash": "59530d3ce455f989",
-  "changed": "2026-12-05"
+  "hash": "a38db665538f312c",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/western-refrigeration/": {
-  "hash": "fdce908acc848c24",
-  "changed": "2026-12-05"
+  "hash": "0f3f09d8b65261f7",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/windmill/": {
-  "hash": "805d151bc4f467ba",
-  "changed": "2026-12-05"
+  "hash": "2e59ba44e60d87db",
+  "changed": "2026-12-12"
  },
  "/heat-economy/businesses/xdi/": {
-  "hash": "ef4421bd024d6036",
-  "changed": "2026-12-05"
+  "hash": "d246a17fc8ebe9e9",
+  "changed": "2026-12-12"
  },
  "/heat-economy/conditions/": {
   "hash": "ac27c8e12dea8de3",
-  "changed": "2026-12-05"
+  "changed": "2026-12-12"
  },
  "/heat-economy/flows/": {
-  "hash": "8ef3ff4b53ae4e41",
-  "changed": "2026-12-06"
+  "hash": "91fb57832c9b9758",
+  "changed": "2026-12-12"
  },
  "/heat-economy/money/": {
   "hash": "ca4d6911219b4eaf",
@@ -14896,8 +14900,8 @@
   "changed": "2026-12-05"
  },
  "/heat-economy/opportunities/": {
-  "hash": "3b36b0f8432d771b",
-  "changed": "2026-12-10"
+  "hash": "ca432d47cf0c046a",
+  "changed": "2026-12-12"
  },
  "/heat-economy/where-costs-land/": {
   "hash": "c705641114ecb014",
@@ -14924,7 +14928,7 @@
   "changed": "2026-12-11"
  },
  "/heat-network/": {
-  "hash": "10450cfbe84ead0c",
+  "hash": "5bedd54e2727efdb",
   "changed": "2026-12-12"
  },
  "/heat-risk-assessment/": {
@@ -15096,8 +15100,8 @@
   "changed": "2026-12-10"
  },
  "/heatwaves/": {
-  "hash": "a0b2e4a97acb5add",
-  "changed": "2026-11-26"
+  "hash": "7ffe0245f5599fe9",
+  "changed": "2026-12-12"
  },
  "/home-is-also-the-workplace/": {
   "hash": "1e7a9c233af56e2b",
@@ -15108,8 +15112,8 @@
   "changed": "2026-11-30"
  },
  "/how-heat-is-reported/": {
-  "hash": "f4157088a157e36f",
-  "changed": "2026-12-10"
+  "hash": "97881fd749a99553",
+  "changed": "2026-12-12"
  },
  "/intersections/": {
   "hash": "980eb07c4c1858b7",
@@ -15129,11 +15133,11 @@
  },
  "/lancet-countdown-2026/": {
   "hash": "8e9c2566a71637dc",
-  "changed": "2026-11-26"
+  "changed": "2026-12-12"
  },
  "/live-through-a-heatwave/": {
-  "hash": "aef0e3542ac05b5b",
-  "changed": "2026-12-11"
+  "hash": "b0cb65c270f67ebf",
+  "changed": "2026-12-12"
  },
  "/living-knowledge/": {
   "hash": "518992bb5de1e74b",
@@ -15588,8 +15592,8 @@
   "changed": "2026-11-30"
  },
  "/loops/": {
-  "hash": "47f4036452ce3639",
-  "changed": "2026-12-06"
+  "hash": "73987e51f2c6ac95",
+  "changed": "2026-12-12"
  },
  "/market-heat/": {
   "hash": "43d37521eaeced80",
@@ -15856,12 +15860,12 @@
   "changed": "2026-12-11"
  },
  "/practical-actions/": {
-  "hash": "45447f7847a0fbc8",
-  "changed": "2026-12-07"
+  "hash": "985852b64ce92f83",
+  "changed": "2026-12-12"
  },
  "/practical/": {
   "hash": "66d9513f4d0a2de8",
-  "changed": "2026-12-07"
+  "changed": "2026-12-12"
  },
  "/print/": {
   "hash": "3482d18e02cf8bf7",
@@ -16048,103 +16052,103 @@
   "changed": "2026-12-07"
  },
  "/print/city-ahmedabad/": {
-  "hash": "804e84c4f5ef702c",
+  "hash": "d279e848c3cb0bad",
   "changed": "2026-12-12"
  },
  "/print/city-akola/": {
-  "hash": "424dc75cd3fd61ac",
+  "hash": "f8df1d79eac2273f",
   "changed": "2026-12-12"
  },
  "/print/city-bangkok/": {
-  "hash": "06ea9b7ac5e17574",
+  "hash": "c85d930a92fde571",
   "changed": "2026-12-12"
  },
  "/print/city-bengaluru/": {
-  "hash": "279b408ddf845de3",
+  "hash": "49c1c5657c3757bc",
   "changed": "2026-12-12"
  },
  "/print/city-bhubaneswar/": {
-  "hash": "46f0d5bba50d57ab",
+  "hash": "348100c1eb84bee3",
   "changed": "2026-12-12"
  },
  "/print/city-chattogram/": {
-  "hash": "b6cdbaa2fc3837f7",
+  "hash": "1e2238039378e107",
   "changed": "2026-12-12"
  },
  "/print/city-chennai/": {
-  "hash": "7fd32aba6db7bced",
+  "hash": "68c9c63949d7cff7",
   "changed": "2026-12-12"
  },
  "/print/city-chiangmai/": {
-  "hash": "ee2e0d7e8b3c521b",
+  "hash": "d9e021e5aae92aed",
   "changed": "2026-12-12"
  },
  "/print/city-colombo/": {
-  "hash": "c3f4143438a7e40b",
+  "hash": "b8648c2f90daf3de",
   "changed": "2026-12-12"
  },
  "/print/city-delhi/": {
-  "hash": "4a8df1900f0de055",
+  "hash": "6fa41d41042e0ad7",
   "changed": "2026-12-12"
  },
  "/print/city-dhaka/": {
-  "hash": "6745b72af3ecf55d",
+  "hash": "64e89040740b4c45",
   "changed": "2026-12-12"
  },
  "/print/city-hanoi/": {
-  "hash": "0cd7a901de914126",
+  "hash": "2d6df5fd6c64b2e0",
   "changed": "2026-12-12"
  },
  "/print/city-hochiminh/": {
-  "hash": "efc80f3b7561656d",
+  "hash": "1b8bce9516ee8822",
   "changed": "2026-12-12"
  },
  "/print/city-hyderabad/": {
-  "hash": "8c880b26d3cb425e",
+  "hash": "9208fa4f9653d16f",
   "changed": "2026-12-12"
  },
  "/print/city-jakarta/": {
-  "hash": "ed1c46be832cca9a",
+  "hash": "220290677732eb70",
   "changed": "2026-12-12"
  },
  "/print/city-jalgaon/": {
-  "hash": "92bb029818d7d6bf",
+  "hash": "236834ff22ed8722",
   "changed": "2026-12-12"
  },
  "/print/city-kathmandu/": {
-  "hash": "ae06f4ca579d3d46",
+  "hash": "a38ac4e510303385",
   "changed": "2026-12-12"
  },
  "/print/city-kolkata/": {
-  "hash": "fe2f12e72d4f6428",
+  "hash": "9a8045e530c002b8",
   "changed": "2026-12-12"
  },
  "/print/city-manila/": {
-  "hash": "7f8a73975cf7cd41",
+  "hash": "1ee3bb601d6242a2",
   "changed": "2026-12-12"
  },
  "/print/city-mumbai/": {
-  "hash": "6cf8a50242bbd4f0",
+  "hash": "27dc1e127287302c",
   "changed": "2026-12-12"
  },
  "/print/city-nanded/": {
-  "hash": "fcaedd7e8594676a",
+  "hash": "e8c05789a18cade5",
   "changed": "2026-12-12"
  },
  "/print/city-phnompenh/": {
-  "hash": "a2f7f8ce1a27f2e3",
+  "hash": "b085b53f9dcc639a",
   "changed": "2026-12-12"
  },
  "/print/city-quezoncity/": {
-  "hash": "65eeaecad96834af",
+  "hash": "881aa77ccaa44fed",
   "changed": "2026-12-12"
  },
  "/print/city-singapore/": {
-  "hash": "5e64b73022c6d35a",
+  "hash": "4a629646380da1a2",
   "changed": "2026-12-12"
  },
  "/print/city-surabaya/": {
-  "hash": "7e251fc074730cd3",
+  "hash": "dd05796d11171e7e",
   "changed": "2026-12-12"
  },
  "/print/community-workshop-guide/": {
@@ -16152,15 +16156,15 @@
   "changed": "2026-12-12"
  },
  "/print/cooling-dry/": {
-  "hash": "d6e9e42bad3d8d55",
+  "hash": "a47a333b8343d1c6",
   "changed": "2026-12-12"
  },
  "/print/cooling-flood/": {
-  "hash": "e4594ca65f13e84b",
+  "hash": "6651ec4a5651e0d0",
   "changed": "2026-12-12"
  },
  "/print/cooling-homes/": {
-  "hash": "22d9099ea3d245fd",
+  "hash": "1cffc068da4ae2a1",
   "changed": "2026-12-12"
  },
  "/print/cooling-investment-india/": {
@@ -16168,15 +16172,15 @@
   "changed": "2026-12-07"
  },
  "/print/cooling-markets/": {
-  "hash": "ad3fb2c668ad8851",
+  "hash": "9c7c2d5185be5ef9",
   "changed": "2026-12-12"
  },
  "/print/cooling-schools/": {
-  "hash": "96b718c1f3afd41c",
+  "hash": "8c4bed228bfae7e9",
   "changed": "2026-12-12"
  },
  "/print/cooling-system/": {
-  "hash": "8de77e6882519388",
+  "hash": "4124216a3f687a5e",
   "changed": "2026-12-12"
  },
  "/print/cooling-trap/": {
@@ -16184,11 +16188,11 @@
   "changed": "2026-12-10"
  },
  "/print/cooling-waiting/": {
-  "hash": "101c9de2f9cedcf6",
+  "hash": "abfa307186a28bcf",
   "changed": "2026-12-12"
  },
  "/print/cooling-work/": {
-  "hash": "a12c9e92336153ca",
+  "hash": "6f5571cb6f1ecf5a",
   "changed": "2026-12-12"
  },
  "/print/corporate-esg/": {
@@ -16228,7 +16232,7 @@
   "changed": "2026-12-10"
  },
  "/print/dry-and-humid-heat/": {
-  "hash": "b5229c44970fed3a",
+  "hash": "ca3f2a337a420301",
   "changed": "2026-12-12"
  },
  "/print/el-nino-briefing/": {
@@ -16244,7 +16248,7 @@
   "changed": "2026-12-07"
  },
  "/print/four-heats/": {
-  "hash": "9d239aa893db2e02",
+  "hash": "cb82243e05d33485",
   "changed": "2026-12-12"
  },
  "/print/heat-and-security/": {
@@ -16292,7 +16296,7 @@
   "changed": "2026-12-11"
  },
  "/print/heatwaves/": {
-  "hash": "3bd6161dc2bd8eeb",
+  "hash": "9d7ecd0b5c7834d3",
   "changed": "2026-12-12"
  },
  "/print/paying-for-protection/": {
@@ -16320,7 +16324,7 @@
   "changed": "2026-12-09"
  },
  "/print/weather-work-person/": {
-  "hash": "b286d4b575d98817",
+  "hash": "495177f6b444adcd",
   "changed": "2026-12-12"
  },
  "/print/workplace-heat-law/": {
@@ -16332,8 +16336,8 @@
   "changed": "2026-12-12"
  },
  "/privacy/": {
-  "hash": "56f06e13aafb42a8",
-  "changed": "2026-12-11"
+  "hash": "3b0797418043b3f8",
+  "changed": "2026-12-12"
  },
  "/resources/": {
   "hash": "a08671d2bf20c1da",
@@ -16368,15 +16372,15 @@
   "changed": "2026-12-11"
  },
  "/social-protection/": {
-  "hash": "ca9216e510189631",
-  "changed": "2026-11-30"
+  "hash": "d1d7b060392bda2e",
+  "changed": "2026-12-12"
  },
  "/solutions/": {
-  "hash": "6ca6eb471cb86e69",
-  "changed": "2026-12-10"
+  "hash": "742682e63ba575ea",
+  "changed": "2026-12-12"
  },
  "/sources/": {
-  "hash": "460f7016c3887e27",
+  "hash": "b0ceae27ac0c75a8",
   "changed": "2026-12-12"
  },
  "/sources/open-data/": {
@@ -16384,20 +16388,20 @@
   "changed": "2026-12-11"
  },
  "/the-web/": {
-  "hash": "e221a1a3b86c09fe",
-  "changed": "2026-12-06"
+  "hash": "89c159057f905ee2",
+  "changed": "2026-12-12"
  },
  "/together/": {
   "hash": "75f693b786ade955",
-  "changed": "2026-11-26"
+  "changed": "2026-12-12"
  },
  "/understand/": {
-  "hash": "1c3c9ba3b66e2afc",
+  "hash": "feb294e41faa21e8",
   "changed": "2026-12-12"
  },
  "/understand/cooling-trap/": {
-  "hash": "9878ee7cb41f2dbc",
-  "changed": "2026-12-10"
+  "hash": "6e7a03b4b209b586",
+  "changed": "2026-12-12"
  },
  "/understand/corporate-esg/": {
   "hash": "82416e83d9c695ab",
@@ -16408,8 +16412,8 @@
   "changed": "2026-12-10"
  },
  "/understand/food-and-agriculture/": {
-  "hash": "e9d2e8ba0191b7db",
-  "changed": "2026-12-10"
+  "hash": "fde9f971a4765b8c",
+  "changed": "2026-12-12"
  },
  "/use-with-ai/": {
   "hash": "6a0b73611039878b",
@@ -16436,11 +16440,11 @@
   "changed": "2026-11-19"
  },
  "/who-is-at-risk/": {
-  "hash": "cb985546eca415a6",
-  "changed": "2026-12-09"
+  "hash": "3858aeb4cace029b",
+  "changed": "2026-12-12"
  },
  "/worked-plans/": {
-  "hash": "b3e3624e1c30b13f",
-  "changed": "2026-11-29"
+  "hash": "9c5393dca39739c3",
+  "changed": "2026-12-12"
  }
 }

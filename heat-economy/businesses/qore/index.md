@@ -1,7 +1,7 @@
 ---
 title: "Qore Performance: cooling for workers"
 url: https://beattheheat.asia/heat-economy/businesses/qore/
-updated: 2026-12-05
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -57,7 +57,7 @@ Works in dry and humid heat
 
 #### Can help break
 
-[The poverty–heat trap](https://beattheheat.asia/#loop-poverty) · [The overwhelmed-clinic loop](https://beattheheat.asia/#loop-clinic)
+[The poverty–heat trap](https://beattheheat.asia/story/#loop-poverty) · [The overwhelmed-clinic loop](https://beattheheat.asia/story/#loop-clinic)
 
 #### Website
 

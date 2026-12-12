@@ -13,32 +13,13 @@ vm.runInContext(fs.readFileSync(path.join(ROOT, "data.js"), "utf8") +
   ";Object.assign(this,{CONSEQUENCES,LOOPS,LEVERS,ORGANISATIONS,HEATWAVES,GUIDE})", ctx);
 Object.assign(ctx, require("./data-blocks.js")());   // plus build-only blocks (not in data.js)
 const D = ctx, C = require("./site-counts.js").all();
-const NEED = ["sources", "studies", "learningQuestions", "lancetReferences", "newsSources", "mediaArticles", "solutions", "hapVerified",
-  "schemes", "instruments", "businesses", "funders", "countries"];
+const NEED = require("./collections.js").NEED;
 const missing = NEED.filter(k => !Number.isInteger(C[k]));
 if (missing.length) throw new Error(`build-everything: data/site/counts.json has no ${missing.join(", ")}. Run node tools/build-static.js, which records them.`);
 const n = x => x.toLocaleString("en-GB");
 
-// the map of everything: four groups, each a set of doors. [number, what it counts, the rest of the line, page]
-const GROUPS = [
-  { id: "understand", name: "Understand heat", items: [
-    [D.CONSEQUENCES.length, "consequences mapped", `with ${D.LOOPS.length} vicious cycles and ${D.LEVERS.length} ways to break them`, "/"],
-    [D.CITY_PROFILES.length, "city profiles", `and ${C.countries} country snapshots`, "/cities/"],
-    [D.HEATWAVES.length, "heatwaves", "that shaped South and Southeast Asia", "/heatwaves/"]] },
-  { id: "evidence", name: "The evidence", items: [
-    [C.sources, "sources", "cited, every one listed", "/sources/"],
-    [C.studies, "studies graded", "cycle by cycle, on the evidence map", "/evidence-map/"],
-    [C.learningQuestions, "learning questions", "nobody has answered yet", "/evidence-map/#questions"],
-    [C.lancetReferences, "report references", "the Lancet Countdown 2026, in plain language", "/lancet-countdown-2026/"],
-    [C.newsSources, "news headlines", `and ${C.mediaArticles} articles studied for how heat is reported`, "/news/"]] },
-  { id: "act", name: "What helps", items: [
-    [C.solutions, "solutions", "each with an evidence label", "/solutions/"],
-    [C.hapVerified, "heat action plans", "verified, from India", "/resources/heat-action-plans/india/"],
-    [D.GUIDE.toolkit.length, "planning tools", "from a week in the heat to a plan of your own", "/guide/"]] },
-  { id: "fund", name: "Money and people", items: [
-    [C.schemes, "schemes", `and ${C.instruments} financial instruments, and whether they paid`, "/paying-when-heat-strikes/"],
-    [C.businesses, "businesses", `and ${C.funders} funders in the heat economy`, "/heat-economy/"],
-    [D.ORGANISATIONS.length, "organisations", "mapped, each with a profile", "/heat-network/"]] }];
+// the map of everything: four groups, each a set of doors (tools/collections.js, shared with the homepage's "The scale of Common Shade")
+const GROUPS = require("./collections.js").groups(D, C);
 
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 // the card: a close button, then two panels. The dark side panel carries the drawing of the common shade, the headline,
@@ -50,11 +31,11 @@ const HTML = `<div class="csx__side">
 <div class="csx__art"><img data-src="/images/common-shade-banner.svg" alt="" width="1200" height="300"></div>
 <div class="csx__side-in"><p class="csx__k">Before you go</p><h2 class="csx__h" id="csx-h">Everything Common Shade covers</h2>
 <p class="csx__p">One free, open evidence base on extreme heat in South and Southeast Asia. All of it, in one place.</p>
-<a class="csx__map" href="/" data-csx-map><picture><source type="image/webp" data-srcset="/images/map-preview.webp"><img data-src="/images/map-preview.jpg" alt="" width="520" height="500"></picture><span><b>Open the map <span aria-hidden="true">→</span></b><small>${n(D.CONSEQUENCES.length)} consequences of heat, and how one leads to the next</small></span></a>
+<a class="csx__map" href="/story/#explore" data-csx-map><picture><source type="image/webp" data-srcset="/images/map-preview.webp"><img data-src="/images/map-preview.jpg" alt="" width="520" height="500"></picture><span><b>Open the map <span aria-hidden="true">→</span></b><small>${n(D.CONSEQUENCES.length)} consequences of heat, and how one leads to the next</small></span></a>
 <div class="csx__ways"><a class="csx__sig" href="/signals/?from=exit">Signals: which way heat policy is moving</a><a class="csx__grow" href="/growing/?from=exit#canopy" data-csx-grow><svg class="csx__grow-i" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 12c2-6 16-6 18 0" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 12v8M12 16l-4 4M12 16l4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span data-csx-grow-l>Watch Common Shade grow</span></a><a class="csx__join" href="/join/">Help build Common Shade</a></div></div></div>
 <div class="csx__groups">${GROUPS.map(g => `<section class="csx__g csx__g--${g.id}" aria-labelledby="csx-${g.id}"><h3 class="csx__gh" id="csx-${g.id}">${esc(g.name)}</h3><ul>${g.items.map(([num, what, rest, href]) =>
   `<li><a href="${href}"><b>${n(num)}</b><span><em>${esc(what)}</em><i> ${esc(rest)}</i></span></a></li>`).join("")}</ul></section>`).join("")}</div>`;
-const FOOT = `<div class="csx__foot"><a class="csx__go" href="/" data-csx-map>Open the map</a><form method="dialog"><button class="csx__stay">Keep reading</button></form></div>`;
+const FOOT = `<div class="csx__foot"><a class="csx__go" href="/story/#explore" data-csx-map>Open the map</a><form method="dialog"><button class="csx__stay">Keep reading</button></form></div>`;
 
 const CSS = `.csx{width:min(1060px,calc(100vw - 24px));max-height:calc(100dvh - 24px);margin:auto;padding:0;border:0;border-radius:22px;background:#FAF7F2;color:#16202B;box-shadow:0 40px 90px -30px rgba(0,0,0,.6);font-family:"Hanken Grotesk","Segoe UI",Roboto,Arial,sans-serif;line-height:1.45;overflow:hidden}
 .csx[open]{display:flex;flex-direction:column}

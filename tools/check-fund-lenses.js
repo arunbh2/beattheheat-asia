@@ -69,7 +69,7 @@ const nav = JSON.parse(read("data/site/nav.json")), fund = nav.groups.find(g => 
 const five = fund ? [fund.lead[0], ...fund.items.filter(i => i[3] === 1).map(i => i[0])] : [];
 ok(JSON.stringify(five) === JSON.stringify(["/paying-when-heat-strikes/", "/fund/public-finance/", "/fund/banks-regulators/", "/fund/private-capital/", "/opportunities/"]), "the Fund menu is Paying when heat strikes, the three lenses and Heat Opportunities", "set the Fund group's lead and tier 1 items in data/site/nav.json");
 const ufive = und ? [und.lead[0], ...und.items.filter(i => i[3] === 1).map(i => i[0])] : [];
-ok(JSON.stringify(ufive) === JSON.stringify(["/#explore", "/#loops", "/understand/cooling-trap/", "/understand/food-and-agriculture/", "/heat-and-security/"]), "the Understand menu is Systems and consequences, Vicious cycles and break points, The cooling trap, Food, seeds and cold chains, and Heat and security", "set the Understand group's lead and tier 1 items in data/site/nav.json");
+ok(JSON.stringify(ufive) === JSON.stringify(["/story/#explore", "/story/#loops", "/understand/cooling-trap/", "/understand/food-and-agriculture/", "/heat-and-security/"]), "the Understand menu is Systems and consequences, Vicious cycles and break points, The cooling trap, Food, seeds and cold chains, and Heat and security", "set the Understand group's lead and tier 1 items in data/site/nav.json");
 ok(!!und && und.items.some(i => i[0] === "/understand/#lenses"), "the Understand hub still lists the lenses grid", "keep /understand/#lenses as a tier 2 item of the Understand group");
 
 // llms, search, share, data

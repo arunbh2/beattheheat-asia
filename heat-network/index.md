@@ -23,7 +23,7 @@ Organisations already at work, by the part they play.
 
 387 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
 
-[Open the interactive network](https://beattheheat.asia/#network)
+[Open the interactive network](https://beattheheat.asia/story/#network)
 
 Choose a place, an action, a part played, a kind of organisation or a focus of the work to narrow the list. A place is where the listed work is, as each listing describes it; it is not where an organisation has its office. The list shows what this site has found so far, so a short list for a place describes this list, not that place.
 

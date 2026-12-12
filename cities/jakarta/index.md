@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Jakarta: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/jakarta/
-updated: 2026-12-11
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -13,7 +13,7 @@ licence: CC BY 4.0
 
 A sinking, sprawling capital in the country where half of Southeast Asia’s air conditioners could be. Heat plan: parts in place, no full plan found.
 
-[Open the interactive map](https://beattheheat.asia/#explore)
+[Open the interactive map](https://beattheheat.asia/story/#explore)
 [Where this happens: Jakarta on the Atlas](https://beattheheat.asia/atlas/#city-jakarta)**Heat type:** Humid heat, all year round. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 ## Heat action plan: Parts in place, no full plan found
@@ -38,7 +38,7 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
-The week’s forecast is on [the interactive map](https://beattheheat.asia/#city-jakarta). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-jakarta). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
 ## Heat over time, 1991 to 2025
 
@@ -212,19 +212,19 @@ Sources: [geoBoundaries district outlines (ADM2)](https://github.com/wmgeolab/ge
 
 Half of Southeast Asia’s projected 300 million air conditioners in 2040 could be in Indonesia. Source: [International Energy Agency, 2019](https://www.iea.org/reports/the-future-of-cooling-in-southeast-asia)
 
-Cooling powered by fossil fuels adds to the warming that makes us need more cooling. [Follow it on the map](https://beattheheat.asia/#loop-global).
+Cooling powered by fossil fuels adds to the warming that makes us need more cooling. [Follow it on the map](https://beattheheat.asia/story/#loop-global).
 
 ### [The wildfire loop](https://beattheheat.asia/loops/#fire)
 
 Indonesia’s 2015 forest and peat fires cost an estimated US$16.1 billion. Source: [World Bank, 2016](https://documents1.worldbank.org/curated/en/776101467990969768/pdf/103668-BRI-Cost-of-Fires-Knowledge-Note-PUBLIC-ADD-NEW-SERIES-Indonesia-Sustainable-Landscapes-Knowledge-Note.pdf)
 
-Heat dries forests into fuel. Fires release carbon and strip away the trees that cool the land. [Follow it on the map](https://beattheheat.asia/#loop-fire).
+Heat dries forests into fuel. Fires release carbon and strip away the trees that cool the land. [Follow it on the map](https://beattheheat.asia/story/#loop-fire).
 
 ### [The dying-green loop](https://beattheheat.asia/loops/#deadgreen)
 
 Among the hot, fast-growing cities where urban trees are at risk. Source: [Esperon-Rodriguez et al., Nature Climate Change, 2022](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf)
 
-Heat and drought kill city trees. Without their shade the streets get hotter, and hotter streets kill more trees. [Follow it on the map](https://beattheheat.asia/#loop-deadgreen).
+Heat and drought kill city trees. Without their shade the streets get hotter, and hotter streets kill more trees. [Follow it on the map](https://beattheheat.asia/story/#loop-deadgreen).
 
 Does this page feel right for Jakarta?
 

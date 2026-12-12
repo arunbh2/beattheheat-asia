@@ -55,7 +55,7 @@ With no store to wait in and debts to repay, growers sell at harvest below the g
 - Peer-reviewed **[Understanding Distress Sales in Indian Wheat Markets: An Empirical Analysis of Sub-MSP Transactions and Rural Welfare Implications](https://www.isaeindia.com/view-pdf/469)** Indian Journal of Agricultural Economics, 2025 · India · National sample survey data, 2012–13 and 2018–19
 Its limit: An association in survey data for wheat only; it does not show that debt causes the low price.
 
-[See this cycle on the map](https://beattheheat.asia/#loop-coldgap)
+[See this cycle on the map](https://beattheheat.asia/story/#loop-coldgap)
 
 The protection-gap loopEvidence emerging
 *A**A***
@@ -77,7 +77,7 @@ Its limit: English only; four databases; the small number found is itself the fi
 
 Open question: [How large are uninsured losses from heat, and could money arranged in advance narrow the gap?](#q-protection-gap)
 
-[See this cycle on the map](https://beattheheat.asia/#loop-protection)
+[See this cycle on the map](https://beattheheat.asia/story/#loop-protection)
 
 The medical-debt trapEvidence emerging
 *A**A**A*
@@ -98,7 +98,7 @@ Its limit: Reported experiences; it does not measure how often loans followed he
 
 Open question: [How often does heat illness lead households to borrow, and how much?](#q-heat-debt)
 
-[See this cycle on the map](https://beattheheat.asia/#loop-debt)
+[See this cycle on the map](https://beattheheat.asia/story/#loop-debt)
 
 The energy-poverty trapEvidence emerging
 *****A*****
@@ -127,7 +127,7 @@ Its limit: SEforALL's own estimates and risk groups, based on income lines and e
 
 Open question: [Who cannot afford to keep cool, measured directly rather than estimated?](#q-cooling-access)
 
-[See this cycle on the map](https://beattheheat.asia/#loop-energypoverty)
+[See this cycle on the map](https://beattheheat.asia/story/#loop-energypoverty)
 
 The heat credit squeezeEvidence emerging
 *****A**A**A**A*
@@ -154,7 +154,7 @@ Its limit: Dealers’ own account; the link to their loans is not measured.
 
 Open question: [How do small firms and their lenders in Asia respond when a heatwave empties streets and shops?](#q-credit-squeeze)
 
-[See this cycle on the map](https://beattheheat.asia/#loop-squeeze)
+[See this cycle on the map](https://beattheheat.asia/story/#loop-squeeze)
 
 The lost-schooling loopEvidence emerging
 *****A**A****A*
@@ -183,7 +183,7 @@ Its limit: One school, boys only, convenience sample, ear temperature rather tha
 
 Open question: [How much learning do children lose in hot classrooms and heat closures in Asia?](#q-classroom-heat)
 
-[See this cycle on the map](https://beattheheat.asia/#loop-school)
+[See this cycle on the map](https://beattheheat.asia/story/#loop-school)
 
 The displacement loopEvidence emerging
 *A****A******A*
@@ -214,7 +214,7 @@ Its limit: Exposure, not health or livelihood outcomes.
 
 Open question: [Does heat, on its own, push people to move within Asian countries, and where do they land?](#q-heat-moves)
 
-[See this cycle on the map](https://beattheheat.asia/#loop-displacement)
+[See this cycle on the map](https://beattheheat.asia/story/#loop-displacement)
 
 The dying-green loopEvidence emerging
 ***A****A**A*
@@ -241,7 +241,7 @@ Its limit: Snowball sample of people fluent in English, Hindi or Tamil.
 
 Open question: [Which street trees in humid Asian cities survive repeated heatwaves, and what care keeps them alive?](#q-street-trees)
 
-[See this cycle on the map](https://beattheheat.asia/#loop-deadgreen)
+[See this cycle on the map](https://beattheheat.asia/story/#loop-deadgreen)
 
 The farm-debt loopEvidence emerging
 *A**A**A****A**A*
@@ -268,7 +268,7 @@ Its limit: An expert reading of one season, not a measured trial.
 
 Open question: [When heat cuts a harvest, how often does debt follow, and what helps farmers recover?](#q-farm-debt)
 
-[See this cycle on the map](https://beattheheat.asia/#loop-farmdebt)
+[See this cycle on the map](https://beattheheat.asia/story/#loop-farmdebt)
 
 The green-displacement loopEvidence emerging
 *****A******A**A*
@@ -300,7 +300,7 @@ Its limit: A map of green space, not of temperature or health.
 
 Open question: [When Asian cities add parks and trees, do rents rise and do residents move?](#q-green-rents)
 
-[See this cycle on the map](https://beattheheat.asia/#loop-greendisplace)
+[See this cycle on the map](https://beattheheat.asia/story/#loop-greendisplace)
 
 The reactive-spending loopEvidence emerging
 *A******A**A**A**A**A**A**A**A*****
@@ -349,7 +349,7 @@ Its limit: A guidance method; it does not report outcomes for people.
 
 Open question: [Does money spent on prevention before summer reduce what is spent during heatwaves?](#q-prevention-pays)
 
-[See this cycle on the map](https://beattheheat.asia/#loop-reactive)
+[See this cycle on the map](https://beattheheat.asia/story/#loop-reactive)
 
 The invisible-deaths loopEvidence emerging
 *A**A**A**A**A******A********A**A**A**A**A**A**A**A**A**A**A**A**A*
@@ -431,7 +431,7 @@ Its limit: A review of practice and tools, not a validation study.
 
 Open question: [How many heat deaths go uncounted, and which ways of counting close the gap?](#q-uncounted)
 
-[See this cycle on the map](https://beattheheat.asia/#loop-invisible)
+[See this cycle on the map](https://beattheheat.asia/story/#loop-invisible)
 
 The overwhelmed-clinic loopEvidence emerging
 ***A******************************A**A******A**A**A******A**A**A**A**A**A**A*
@@ -540,7 +540,7 @@ Its limit: Self-reported complications recalled over five years; district-level 
 
 Open question: [How much of the load on clinics in South and Southeast Asia during a heatwave is heat illness, and which early actions lower it?](#q-clinic-load)
 
-[See this cycle on the map](https://beattheheat.asia/#loop-clinic)
+[See this cycle on the map](https://beattheheat.asia/story/#loop-clinic)
 
 The global cooling loopWell established
 *A****A*
@@ -560,7 +560,7 @@ Its limit: A projection to 2050 that assumes current trends; better efficiency c
 A projection finds AC in India could reach around 40% of households by 2050 in a high-warming scenario, cutting heat exposure while adding about 15% to today's electricity use. Cooling that protects people can also add to the emissions that warm the climate. **What was measured:** energy and water use **Kind of result:** modelled result **How far it travels:** Evidence from the place studied
 Its limit: Projection under one high-warming scenario; emissions assume today's power mix.
 
-[See this cycle on the map](https://beattheheat.asia/#loop-global)
+[See this cycle on the map](https://beattheheat.asia/story/#loop-global)
 
 The melting-ice loopWell established
 *A***
@@ -577,7 +577,7 @@ Its limit: One site; the 2030 date is the authors’ estimate.
 - Official and agency **[Water, ice, society, and ecosystems in the Hindu Kush Himalaya: an outlook](https://lib.icimod.org/record/36322)** ICIMOD, 2023 · Hindu Kush Himalaya · Region-wide synthesis
 Its limit: Volume losses are projections that depend on how much warming happens.
 
-[See this cycle on the map](https://beattheheat.asia/#loop-ice)
+[See this cycle on the map](https://beattheheat.asia/story/#loop-ice)
 
 The dry-soil loopWell established
 ***A*
@@ -597,7 +597,7 @@ Its limit: Read through its abstract; one event cannot show how much every heatw
 
 Open question: [Does keeping soils moist lower afternoon heat without raising the humid heat that farmworkers feel?](#q-soil-moisture)
 
-[See this cycle on the map](https://beattheheat.asia/#loop-soil)
+[See this cycle on the map](https://beattheheat.asia/story/#loop-soil)
 
 The wildfire loopWell established
 *A****A*
@@ -617,7 +617,7 @@ Its limit: Global projections; not broken down for Asian countries.
 In northern Thailand, both fire smoke and extreme heat days were each associated with more deaths, but the study found no extra effect when they came together. Compound events add up; this one did not multiply. **Effect:** 12.8% (95% CI 10.5 to 15.1) higher mortality on extreme heat days **What was measured:** clinical health outcome **Kind of result:** observational association **How far it travels:** Evidence from the place studied
 Its limit: One region; smoke attributed to fires by modelling.
 
-[See this cycle on the map](https://beattheheat.asia/#loop-fire)
+[See this cycle on the map](https://beattheheat.asia/story/#loop-fire)
 
 The groundwater loopWell established
 *A**A*
@@ -634,7 +634,7 @@ Its limit: Sinking rates vary across the delta; the top rate is not everywhere.
 - Peer-reviewed **[Satellite-based estimates of groundwater depletion in India](https://www.nature.com/articles/nature08238)** Rodell, Velicogna and Famiglietti, Nature, 2009 · Rajasthan, Punjab and Haryana, India · Three states, 2002–2008
 Its limit: An older period; it measures water lost, not the heat link itself.
 
-[See this cycle on the map](https://beattheheat.asia/#loop-pumping)
+[See this cycle on the map](https://beattheheat.asia/story/#loop-pumping)
 
 The energy–water loopWell established
 *A**A**A******A*******
@@ -674,7 +674,7 @@ Its limit: One storm in one US state; power loss was recorded by facility, and h
 
 Open question: [How much extra heat do people face when the power fails during a hot, low-water spell?](#q-outage-heat)
 
-[See this cycle on the map](https://beattheheat.asia/#loop-energywater)
+[See this cycle on the map](https://beattheheat.asia/story/#loop-energywater)
 
 The sleepless-nights loopWell established
 *A******A**A**A**A**A**A**A**A**A***
@@ -723,7 +723,7 @@ Its limit: The zones are indicative, drawn from other studies; city examples use
 
 Open question: [Does a practical cooling package for workers' dormitories improve sleep after hot shifts?](#q-dormitory-nights)
 
-[See this cycle on the map](https://beattheheat.asia/#loop-sleep)
+[See this cycle on the map](https://beattheheat.asia/story/#loop-sleep)
 
 The cooling trapWell established
 *****A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A*
@@ -789,7 +789,7 @@ Its limit: A review chapter; the Jodhpur finding is cited from another study.
 
 Open question: [Does moving air conditioner condensers lower street heat and later electricity use in real neighbourhoods?](#q-waste-heat)
 
-[See this cycle on the map](https://beattheheat.asia/#loop-cooling)
+[See this cycle on the map](https://beattheheat.asia/story/#loop-cooling)
 
 The poverty–heat trapWell established
 *A****A******A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A**A****A*
@@ -888,7 +888,7 @@ Its limit: A report drawing on other sources for its heat figures.
 
 Open question: [Which protections lower heat risks in pregnancy in South and Southeast Asia: rest and lighter work, cooler homes, antenatal advice, or cash that lets women stop work?](#q-pregnancy-heat)
 
-[See this cycle on the map](https://beattheheat.asia/#loop-poverty)
+[See this cycle on the map](https://beattheheat.asia/story/#loop-poverty)
 
 ## Stronger evidence, little funding traced
 

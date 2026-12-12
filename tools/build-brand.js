@@ -42,23 +42,23 @@ const token = t => { const m = ROOTCSS.match(new RegExp(t.replace(/-/g, "\\-") +
 function films() {
   const c = {}; vm.createContext(c);
   vm.runInContext(fs.readFileSync(path.join(ROOT, "data.js"), "utf8") + ";this.D={SECTION_FILMS,GLOSSARY,LOOPS,HEATWAVE_DAY,STALLS,FINANCE}", c);
-  const D = c.D, home = fs.readFileSync(path.join(ROOT, "index.html"), "utf8");
-  const anchor = id => (id && home.includes(`id="${id}"`) ? `/#${id}` : "/");
+  const D = c.D, home = fs.readFileSync(path.join(ROOT, "story", "index.html"), "utf8");   // the five-act story, where the films play
+  const anchor = id => (id && home.includes(`id="${id}"`) ? `/story/#${id}` : "/story/");
   const first = (s, n = 220) => { s = String(s || "").replace(/\*/g, "").trim(); if (s.length <= n) return s; const cut = s.slice(0, n), dot = cut.lastIndexOf(". "); return dot > 80 ? cut.slice(0, dot + 1) : cut.replace(/\s+\S*$/, "") + "…"; };
   const out = [];
   const add = (r) => { r.file = r.file.replace(/^\//, "").replace(/\?.*$/, ""); out.push(r); };
-  // the homepage film
-  const fm = home.match(/<h2 id="film-title"[^>]*>([^<]+)</), fs0 = (home.match(/<source src="(media\/extreme-heat-wicked-problem\.mp4)[^"]*"/) || [])[1];
-  if (fs0) add({ id: "film-wicked-problem", collection: "films", title: fm ? fm[1].trim() : "Extreme heat is a wicked problem", text: "The site’s opening film: why extreme heat is a wicked problem, with harms that feed one another across health, work, homes and services.", file: fs0, pages: [["/", "The map of extreme heat"]], captionsNote: "" });
-  D.SECTION_FILMS.forEach(f => add({ id: `film-${f.id}`, collection: "films", title: f.title, text: first(f.text), file: f.video, pages: [[anchor(f.back && f.back.act), "On the homepage"]] }));
+  // the story's opening film (the homepage film until December 2026)
+  const fm = home.match(/<h2 id="film-title"[^>]*>([^<]+)</), fs0 = (home.match(/<source src="\/?(media\/extreme-heat-wicked-problem\.mp4)[^"]*"/) || [])[1];
+  if (fs0) add({ id: "film-wicked-problem", collection: "films", title: fm ? fm[1].trim() : "Extreme heat is a wicked problem", text: "The site’s opening film: why extreme heat is a wicked problem, with harms that feed one another across health, work, homes and services.", file: fs0, pages: [["/story/", "The story of extreme heat"]], captionsNote: "" });
+  D.SECTION_FILMS.forEach(f => add({ id: `film-${f.id}`, collection: "films", title: f.title, text: first(f.text), file: f.video, pages: [[anchor(f.back && f.back.act), "In the story"]] }));
   const L = D.FINANCE && D.FINANCE.lenders;
   if (L && L.video) add({ id: "film-heat-and-lenders", collection: "films", title: L.title, text: first(L.intro), file: L.video.src, poster: L.video.poster, vtt: L.video.captions, pages: [["/paying-for-protection/", "Paying for protection"]] });
   require("./explainers/site.js").forEach(f => add({ id: `explainer-${f.id}`, collection: "page-explainers", title: f.watch || f.term, text: first(((f.scenes || [])[0] || {}).q || f.label), file: `media/explainers/${f.id}.mp4`, pages: [["/" + f.page.replace(/index\.html$/, ""), ""]], captionsNote: "Captions in the picture" }));
   require("./shorts/shorts.js").forEach(f => add({ id: `short-${f.id}`, collection: "page-shorts", title: f.title, text: first((s0 => s0.sub || s0.say || s0.p || "")(((f.scenes || [])[0] || {}))), file: `media/shorts/${f.id}.mp4`, pages: [["/" + f.page.replace(/index\.html$/, ""), ""]] }));
   D.GLOSSARY.filter(g => g.video).forEach(g => add({ id: `glossary-${g.id}`, collection: "glossary", title: g.term, text: first(g.text), file: g.video, pages: [[`/glossary/#${g.id}`, "Glossary"]], captionsNote: fs.existsSync(path.join(__dirname, "explainers", g.id + ".html")) ? "Captions in the picture" : "" }));
   D.LOOPS.filter(l => l.video).forEach(l => add({ id: `cycle-${l.id}`, collection: "cycles", title: l.name, text: first(l.summary), file: l.video, pages: [[`/loops/#${l.id}`, "Vicious cycles"]] }));
-  D.HEATWAVE_DAY.filter(h => h.video).forEach(h => add({ id: `day-${h.time.replace(":", "")}`, collection: "day", title: `${h.time}: ${h.title}`, text: first(`${h.who}. ${h.text}`), file: h.video, pages: [[anchor("day"), "On the homepage"]] }));
-  D.STALLS.filter(s => s.video).forEach(s => add({ id: `stall-${s.id}`, collection: "stalls", title: s.name, text: first(s.sign), file: s.video, pages: [[anchor("stalls"), "On the homepage"]] }));
+  D.HEATWAVE_DAY.filter(h => h.video).forEach(h => add({ id: `day-${h.time.replace(":", "")}`, collection: "day", title: `${h.time}: ${h.title}`, text: first(`${h.who}. ${h.text}`), file: h.video, pages: [[anchor("day"), "In the story"]] }));
+  D.STALLS.filter(s => s.video).forEach(s => add({ id: `stall-${s.id}`, collection: "stalls", title: s.name, text: first(s.sign), file: s.video, pages: [[anchor("stalls"), "In the story"]] }));
   // facts from the files
   const seen = new Set(), recs = [];
   for (const r of out) {

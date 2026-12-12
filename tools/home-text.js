@@ -1,0 +1,96 @@
+// Common Shade: the homepage's own words (tools/build-home.js). The homepage is a front door: it names the subject,
+// shows the map, opens the collections, the lenses and the routes into action, says how far the evidence goes, and
+// keeps the human story one tap away (the five acts live whole at /story/). Every number is read from data at build
+// time and filled into these words as a function argument; nothing here is a typed count. The collections and their
+// counts are tools/collections.js (shared with the exit card); the six lenses are LENSES in tools/fund-lenses-text.js
+// (shared with /understand/#lenses); the hours of the day are HEATWAVE_DAY in data/core.
+"use strict";
+
+const META = {
+  title: "Common Shade · Extreme heat in Asia, an open evidence platform",
+  desc: "An open evidence platform on extreme heat in South and Southeast Asia: how heat breaks the systems people rely on, who it reaches first, and what helps.",
+};
+
+const OPEN = {
+  k: "Common Shade · South and Southeast Asia",
+  h: "Extreme heat in Asia",
+  lede: "How heat breaks the systems people rely on, who it reaches first, and what helps.",
+  sub: "An open evidence platform for city officials, health workers, unions, funders and researchers. Every claim names its source; where the evidence is thin, the pages say so.",
+  searchLabel: "Search Common Shade",
+  searchHint: "A city, a country, a topic or a question",
+  searchGo: "Search",
+  tryK: "Try",
+  // [label, page]: the build stops when a page does not exist
+  tries: [["Dhaka", "/cities/dhaka/"], ["India", "/countries/india/"], ["Heat action plans", "/resources/heat-action-plans/india/"], ["Heat insurance", "/paying-when-heat-strikes/insurance/"], ["Workplace heat law", "/act/workplace-heat-law/"]],
+  ways: [["/story/", "Read it as a story, in five acts"], ["/paths/", "Short paths for your role"]],
+};
+
+const MAP = {
+  label: "The map of extreme heat",
+  caption: (n) => `Extreme heat at the centre, ${n.systems} systems around it, ${n.consequences} consequences, ${n.loops} vicious cycles and ${n.levers} places where a cycle can be broken. Every link is sourced; where the evidence is thin, the map says so.`,
+  go: "Open the interactive map",
+  sysK: "Start from a system",
+};
+
+const SCALE = {
+  k: "Authority",
+  h: "The scale of Common Shade",
+  lede: "One open evidence base, built source by source. Every figure opens its collection.",
+};
+
+const SECTORS = {
+  k: "Relevance",
+  h: "Explore heat by sector",
+  lede: "Cooling markets, food systems, defence planners, treasuries, banks and investors each see heat through their own models. Each lens reads their documents in their own checked words, then asks what it does not yet see about the people who live with heat.",
+  all: ["/understand/#lenses", "Every lens, side by side"],
+  // which system of the map each lens sits closest to: its wedge is drawn on the card (an editorial reading, aria-hidden)
+  sys: { "/understand/cooling-trap/": "energy", "/understand/food-and-agriculture/": "food", "/heat-and-security/": "society", "/fund/public-finance/": "gov", "/fund/banks-regulators/": "gov", "/fund/private-capital/": "work" },
+};
+
+const DO = {
+  k: "Utility",
+  h: "What can you do with it?",
+  lede: "Three routes from the evidence to a decision.",
+  routes: (n) => [
+    { id: "plan", k: "Plan", h: "Plan a response", p: "Turn the evidence into a heat plan for a city, a district or a country, step by step. What you enter stays in your browser.",
+      lead: ["/plan/", "Open the planning workbook"],
+      more: [["/plan/national/", "National heat plan workbook"], ["/solutions/", `${n.solutions} solutions, each with its evidence and limits`], ["/heat-tools/", `${n.heatTools} tools in the Heat Tool Finder`]] },
+    { id: "fund", k: "Fund", h: "Find funding, or make the case", p: "See who funds heat work, which calls are open, and how protection is paid for when heat strikes.",
+      lead: ["/opportunities/", "Open calls, grants, tenders and jobs"],
+      more: [["/heat-economy/money/#landscape", "The funding landscape"], ["/paying-when-heat-strikes/", "Paying when heat strikes"], ["/understand/csr/", "Company giving and heat"]] },
+    { id: "brief", k: "Brief", h: "Brief a colleague, a board or a minister", p: "Short, sourced material to carry into a meeting, ready to print, share or cite.",
+      lead: ["/whats-new/", "State of the field, the monthly briefing"],
+      more: [["/print/", "Printable sheets"], ["/use-with-ai/", "Evidence packs for your own AI"], ["/cite/", "How to cite Common Shade"]] }],
+};
+
+const EVIDENCE = {
+  k: "Honesty",
+  h: "How far does the evidence go?",
+  lede: "Every claim names its source. Where the evidence is thin, the pages say so, and missing public evidence is never read as missing action.",
+  kinds: {
+    title: (peer, total) => `${peer} of the ${total} studies on the evidence map are peer-reviewed`,
+    sub: "Studies on the evidence map, by kind, from each study's own description. It grades the knowledge, never a place.",
+    src: ["/evidence-map/studies.csv", "Download the studies (CSV)"],
+    go: ["/evidence-map/", "Open the evidence map"],
+  },
+  checks: {
+    title: (ok, total) => `${ok} of ${total} sources passed a word-for-word check`,
+    sub: "Each source is read for the exact words a claim rests on. A page that only opened is not evidence.",
+    parts: ["Every word a claim rests on was found", "Not every word found, or the page could not be opened automatically"],
+    note: "Lines resting on words not found stay off the pages until their source passes.",
+    go: ["/approach/", "How Common Shade checks a claim"],
+  },
+  open: (q) => [["/evidence-map/#questions", `${q} questions nobody has answered yet`], ["/corrections/", "Corrections, made in the open"], ["/sources/", "Every source, listed"]],
+};
+
+const DAY = {
+  k: "Lived reality",
+  h: "Spend a day in the heat",
+  lede: "One hot day across the region, hour by hour. The people here are illustrative composites, not real individuals; the cycles they are caught in are on the map.",
+  watch: "Watch",
+  go: ["/story/#day", "Spend the day"],
+  story: ["/story/", "Read the whole story, in five acts"],
+  storyNote: "About fifteen minutes",
+};
+
+module.exports = { META, OPEN, MAP, SCALE, SECTORS, DO, EVIDENCE, DAY };

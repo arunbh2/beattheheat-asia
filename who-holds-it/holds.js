@@ -41,7 +41,7 @@
         (flag === "gap" ? '<p class="who-flag who-flag--gap">No one found yet in our research: a task to solve together.</p>' : flag === "single" ? '<p class="who-flag">Held by one body in our research.</p>' : "") +
         "</section>";
     }).join("");
-    main.innerHTML = '<div class="who-head"><p class="eyebrow">' + esc((W.packages.find(function (p) { return p[0] === l.pk; }) || [])[1] || "") + "</p><h2>" + esc(l.t) + "</h2><p>" + esc(l.x) + '</p><p class="who-links"><a href="/#break-' + l.id + '">See it on the map</a> · <a href="/together/">Agree who does what in one place</a></p></div>' +
+    main.innerHTML = '<div class="who-head"><p class="eyebrow">' + esc((W.packages.find(function (p) { return p[0] === l.pk; }) || [])[1] || "") + "</p><h2>" + esc(l.t) + "</h2><p>" + esc(l.x) + '</p><p class="who-links"><a href="/story/#break-' + l.id + '">See it on the map</a> · <a href="/together/">Agree who does what in one place</a></p></div>' +
       '<div class="who-toggles" role="group" aria-label="Highlight"><label><input type="checkbox" data-t="single"' + (S.single ? " checked" : "") + '> Parts held by one body</label><label><input type="checkbox" data-t="gaps"' + (S.gaps ? " checked" : "") + "> Parts where we found no one yet</label></div>" +
       '<div class="who-cols">' + cols + "</div>";
     main.querySelectorAll("[data-t]").forEach(function (c) { c.addEventListener("change", function () { S[c.dataset.t] = c.checked; drawMain(); }); });

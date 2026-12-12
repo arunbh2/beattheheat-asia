@@ -40,9 +40,10 @@ systems to who is exposed, what works and its limits, who can pay, and which ins
   group in `data/site/nav.json` has exactly five tier 1 items, and the menu carries no "More in" list. Every other page is
   tier 2 and listed on its hub page (/understand/, /act/, /fund/, /evidence/), so every page is at most two taps away.
   `tools/check-nav-coverage.js` keeps both rules.
-- **Homepage (planned, phase 3):** a calm launchpad with search and five doors (Cities and people; Action and plans;
-  Capital, banks and insurance; Continuity of essential services; Signals and open data), with the five-act story kept
-  whole at /story/. Until then the homepage stays as set in `docs/homepage-opening.md`.
+- **Homepage (phase 3, done 12 December 2026):** built as a front door in six bands (the map with search, the scale of
+  the collections, heat by sector, plan, fund and brief, how far the evidence goes, a day in the heat), the owner's
+  brief of that day, in place of the five doors first planned here; the five-act story is kept whole at /story/. See
+  `docs/homepage-opening.md`.
 - **One home per concept.** Every job, grant, tender and fellowship is on /opportunities/ (done). Counts come from the
   build: `data/site/counts.json` (corrected: the brief named `data/stats.json`, which does not exist).
 - **Search** ranks guides and syntheses above directories of businesses and organisations.

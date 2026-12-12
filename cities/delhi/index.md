@@ -13,7 +13,7 @@ licence: CC BY 4.0
 
 A capital of extreme pre-monsoon heat, street trade and falling groundwater. Heat plan: heat plan in force.
 
-[Open the interactive map](https://beattheheat.asia/#explore)
+[Open the interactive map](https://beattheheat.asia/story/#explore)
 [Where this happens: Delhi on the Atlas](https://beattheheat.asia/atlas/#city-delhi)**Heat type:** Dry heat before the monsoon, then humid heat during it. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 ## Heat action plan: Heat plan in force
@@ -38,7 +38,7 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
-The week’s forecast is on [the interactive map](https://beattheheat.asia/#city-delhi). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-delhi). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
 ## Heat over time, 1991 to 2025
 
@@ -211,25 +211,25 @@ Sources: [geoBoundaries district outlines (ADM2)](https://github.com/wmgeolab/ge
 
 Of 721 Delhi street vendors surveyed in 2024, 80% saw fewer customers in heatwaves and 49% lost income. Source: [Greenpeace India and National Hawkers Federation, 2024](https://www.greenpeace.org/india/en/press/16737/new-report-by-greenpeace-india-and-national-hawkers-federation-reveals-harsh-heatwave-toll-on-street-vendors/)
 
-Heat empties shops and small firms miss repayments. Banks tighten credit, so firms can’t afford to adapt, and the next heatwave hits harder. [Follow it on the map](https://beattheheat.asia/#loop-squeeze).
+Heat empties shops and small firms miss repayments. Banks tighten credit, so firms can’t afford to adapt, and the next heatwave hits harder. [Follow it on the map](https://beattheheat.asia/story/#loop-squeeze).
 
 ### [The dying-green loop](https://beattheheat.asia/loops/#deadgreen)
 
 New Delhi is among the cities where every urban tree species studied is at risk from rising heat. Source: [Esperon-Rodriguez et al., Nature Climate Change, 2022](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf)
 
-Heat and drought kill city trees. Without their shade the streets get hotter, and hotter streets kill more trees. [Follow it on the map](https://beattheheat.asia/#loop-deadgreen).
+Heat and drought kill city trees. Without their shade the streets get hotter, and hotter streets kill more trees. [Follow it on the map](https://beattheheat.asia/story/#loop-deadgreen).
 
 ### [The groundwater loop](https://beattheheat.asia/loops/#pumping)
 
 North-west India (Rajasthan, Punjab and Haryana) lost 109 km³ of groundwater in six years, mainly to irrigation. Source: [Rodell, Velicogna and Famiglietti, Nature, 2009](https://www.nature.com/articles/nature08238)
 
-Dry fields need more water, so farmers pump harder, aquifers fall and the shortage deepens. [Follow it on the map](https://beattheheat.asia/#loop-pumping).
+Dry fields need more water, so farmers pump harder, aquifers fall and the shortage deepens. [Follow it on the map](https://beattheheat.asia/story/#loop-pumping).
 
 ### [The invisible-deaths loop](https://beattheheat.asia/loops/#invisible)
 
 India confirmed 185 heatstroke deaths against 48,385 suspected cases in 2024, up to 28 July. Source: [Ministry of Health and Family Welfare, reply in India’s Rajya Sabha, 6 August 2024](https://rsdebate.nic.in/bitstream/123456789/750681/1/PQ_265_06082024_U1693_p358_p362.pdf)
 
-Heat deaths go uncounted, so heat protection goes unfunded, so more people die uncounted. [Follow it on the map](https://beattheheat.asia/#loop-invisible).
+Heat deaths go uncounted, so heat protection goes unfunded, so more people die uncounted. [Follow it on the map](https://beattheheat.asia/story/#loop-invisible).
 
 Does this page feel right for Delhi?
 
@@ -359,7 +359,7 @@ Each record links to its source on Where heat's costs land; where a cost lands i
 
 No record names this city; these are listed for India as a whole. Companies describe their own products; being listed is not a recommendation. A short list describes the records gathered so far, not the market. [See them with filters](https://beattheheat.asia/heat-economy/businesses/?country=in) · [What the market has not built yet](https://beattheheat.asia/heat-economy/businesses/#not-built)
 
-**Where the food comes from.** Much of a city's food is grown, cooled and carried from beyond its boundary, so heat in farming districts and the markets and vendors between can reach households here through prices and supply. [From seed to plate: heat across the food system](https://beattheheat.asia/understand/food-and-agriculture/) · [From a hot field to a city's prices](https://beattheheat.asia/understand/food-and-agriculture/#prices) · [The household squeeze, on the map](https://beattheheat.asia/#route-squeeze4)
+**Where the food comes from.** Much of a city's food is grown, cooled and carried from beyond its boundary, so heat in farming districts and the markets and vendors between can reach households here through prices and supply. [From seed to plate: heat across the food system](https://beattheheat.asia/understand/food-and-agriculture/) · [From a hot field to a city's prices](https://beattheheat.asia/understand/food-and-agriculture/#prices) · [The household squeeze, on the map](https://beattheheat.asia/story/#route-squeeze4)
 
 ## Read on the newest pages
 

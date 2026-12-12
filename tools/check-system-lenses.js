@@ -71,7 +71,7 @@ ok(!has("cooling-trap/index.html") && !has("food-and-agriculture/index.html") &&
 // the menu and the grid
 const nav = JSON.parse(read("data/site/nav.json")), und = nav.groups.find(g => g.hub === "/understand/");
 const five = und ? [und.lead, ...und.items.filter(i => i[3] === 1)].map(i => i[0]) : [];
-ok(JSON.stringify(five) === JSON.stringify(["/#explore", "/#loops", "/understand/cooling-trap/", "/understand/food-and-agriculture/", "/heat-and-security/"]), "the Understand menu holds exactly its five links, in order", "set the Understand group's lead and tier 1 items in data/site/nav.json");
+ok(JSON.stringify(five) === JSON.stringify(["/story/#explore", "/story/#loops", "/understand/cooling-trap/", "/understand/food-and-agriculture/", "/heat-and-security/"]), "the Understand menu holds exactly its five links, in order", "set the Understand group's lead and tier 1 items in data/site/nav.json");
 const L = require("./fund-lenses-text.js").LENSES, U = read("understand/index.html");
 ok(L.cards.length === 6 && L.cards.slice(0, 3).map(c => c.u).join(" ") === "/understand/cooling-trap/ /understand/food-and-agriculture/ /heat-and-security/" && L.cards.filter(c => c.tag === "Fund").length === 3, "the lenses grid holds the three Understand lenses first, then the three Fund lenses", "set LENSES.cards in tools/fund-lenses-text.js");
 ok(L.cards.every(c => U.includes(`href="${c.u}"`)), "/understand/ shows all six cards", BUILD);
@@ -118,7 +118,7 @@ ok(T.PAGES.flatMap(p => p.QUESTIONS || []).every(q => LA.some(x => x.id === q.id
     ok(p.MAP.routes.every(id => ST[id] && ST[id].steps.every(x => x.edges.every(([a, b]) => edge.has(a + ">" + b) || a === "heat"))), `${p.short}: every route it names runs on real links`, MAPFIX);
     ok(p.MAP.levers.every(id => LV.some(v => v.id === id && edge.has(v.edge.join(">")))), `${p.short}: every lever it names sits on a real link`, MAPFIX);
     const h = read(`${p.slug}/index.html`);
-    ok(/id="on-the-map"/.test(h) && p.MAP.cycles.every(id => h.includes(`href="/#loop-${id}"`)) && p.MAP.routes.every(id => h.includes(`href="/#route-${id}"`)), `${p.short}: "On the map" links its cycles and routes on the map`, BUILD);
+    ok(/id="on-the-map"/.test(h) && p.MAP.cycles.every(id => h.includes(`href="/story/#loop-${id}"`)) && p.MAP.routes.every(id => h.includes(`href="/story/#route-${id}"`)), `${p.short}: "On the map" links its cycles and routes on the map`, BUILD);
     ok(/id="moving"/.test(h) && /href="\/signals\/\?topic=/.test(h), `${p.short}: "Moving now in this field" lists Signals records with its topic`, BUILD);
   }
   const passedUrl = u => { const s = [...fs.readdirSync(path.join(ROOT, "data/inbox"))].flatMap(b => { try { return JSON.parse(read(`data/inbox/${b}/sources.json`)); } catch (e) { return []; } }).find(x => x && x.url === u); return !!(s && G.passed(s.id)) || !!(s && G.get(s.id) && G.get(s.id).opened); };

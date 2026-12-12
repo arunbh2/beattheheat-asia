@@ -44,11 +44,11 @@
   function reachOf(setIds) { return loopsOf(B.cards.filter(function (c) { return setIds.indexOf(c.s) > -1; }).map(function (c) { return c.id; })); }
   function split(hit, reach) { var inR = B.loops.filter(function (l) { return reach[l.id]; });
     return { inR: inR, gap: inR.filter(function (l) { return !hit[l.id]; }), beyond: B.loops.filter(function (l) { return !reach[l.id]; }) }; }
-  var loopLi = function (l) { return '<li><a href="/#loop-' + l.id + '">' + esc(l.n) + "</a></li>"; };
+  var loopLi = function (l) { return '<li><a href="/story/#loop-' + l.id + '">' + esc(l.n) + "</a></li>"; };
   function ring(hit) {
     return '<div class="bp-ring">' + B.groups.map(function (g) {
       return '<div class="bp-rg"><p>' + esc(g[1]) + '</p><ul>' + B.loops.filter(function (l) { return l.g === g[0]; }).map(function (l) {
-        return '<li class="' + (hit[l.id] ? "is-on" : "") + '"><a href="/#loop-' + l.id + '" title="' + esc(l.n) + '"><i></i><span>' + esc(l.n) + "</span></a></li>"; }).join("") + "</ul></div>";
+        return '<li class="' + (hit[l.id] ? "is-on" : "") + '"><a href="/story/#loop-' + l.id + '" title="' + esc(l.n) + '"><i></i><span>' + esc(l.n) + "</span></a></li>"; }).join("") + "</ul></div>";
     }).join("") + "</div>";
   }
   var evChip = function (c) { var e = B.ev[c.ev] || [c.ev, ""]; return '<span class="ev-tag ev-tag--' + esc(c.ev) + '" title="' + esc(e[1]) + '">' + esc(e[0]) + "</span>"; };

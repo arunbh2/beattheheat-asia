@@ -1,7 +1,7 @@
 ---
 title: "Blue Star - water coolers: drinking water in the heat"
 url: https://beattheheat.asia/heat-economy/businesses/blue-star-water/
-updated: 2026-12-05
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -65,7 +65,7 @@ Works in dry and humid heat
 
 #### Can help break
 
-[The poverty–heat trap](https://beattheheat.asia/#loop-poverty)
+[The poverty–heat trap](https://beattheheat.asia/story/#loop-poverty)
 
 #### Website
 

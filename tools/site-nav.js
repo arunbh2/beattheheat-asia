@@ -86,7 +86,7 @@ function header(pathname, title) {
     </nav>
     <div class="csn__tools">
       <a class="csn__signals" href="/signals/"${pathname.startsWith("/signals/") ? ' aria-current="page"' : ""} aria-label="Signals: which way heat policy is moving">${SIGI}<span>Signals</span></a>
-      <a class="csn__map" href="/#explore" aria-label="The map: every consequence of heat and how one leads to the next">${MAPI}<span>The map</span></a>
+      <a class="csn__map" href="/story/#explore" aria-label="The map: every consequence of heat and how one leads to the next">${MAPI}<span>The map</span></a>
       <button type="button" class="csn__search" data-csn-search aria-label="Search the site">${LENS}<span>Search</span><kbd aria-hidden="true">/</kbd></button>
       <button type="button" class="csn__start" data-csn-paths><span class="csn__dot" aria-hidden="true"></span><span data-csn-pathlabel>Start here</span></button>
       <button type="button" class="csn__burger" aria-expanded="false" aria-controls="csn-sheet"><span class="csn__bars" aria-hidden="true"><i></i><i></i><i></i></span>Menu</button>
@@ -95,7 +95,7 @@ function header(pathname, title) {
   ${c.length > 1 ? `<nav class="csn__crumbs" aria-label="You are here"><ol>${c.map(([u, t], i) => i === c.length - 1 ? `<li aria-current="page">${esc(t)}</li>` : `<li><a href="${u}">${esc(t)}</a></li>`).join("")}</ol></nav><script>${NOTE_JS}</script>` : ""}
   <div class="csn__pathbar" data-csn-pathbar hidden></div>
   <div class="csn__sheet" id="csn-sheet" role="region" aria-label="Menu" hidden>
-    <div class="csn__sheet-tools"><a class="csn__btn csn__btn--wide csn__btn--signals" href="/signals/">${SIGI} Signals: which way heat policy is moving</a><a class="csn__btn csn__btn--wide csn__btn--map" href="/#explore">${MAPI} Open the map</a><button type="button" class="csn__btn csn__btn--wide" data-csn-search>${LENS} Search the site</button><button type="button" class="csn__btn csn__btn--wide csn__btn--warm" data-csn-paths>Start here: choose a path by role</button></div>
+    <div class="csn__sheet-tools"><a class="csn__btn csn__btn--wide csn__btn--signals" href="/signals/">${SIGI} Signals: which way heat policy is moving</a><a class="csn__btn csn__btn--wide csn__btn--map" href="/story/#explore">${MAPI} Open the map</a><button type="button" class="csn__btn csn__btn--wide" data-csn-search>${LENS} Search the site</button><button type="button" class="csn__btn csn__btn--wide csn__btn--warm" data-csn-paths>Start here: choose a path by role</button></div>
     ${GROUPS.map(g => `<details class="csn__acc"${g === g0 ? " open" : ""}><summary>${esc(g.h)}${GDOT(g)}${CHEV}</summary><ul>
       <li><a class="csn__acc-lead" href="${g.lead[0]}"><b>${esc(g.lead[1])}</b><small>${esc(fill(g.lead[2]))}</small></a></li>
       ${items(g).filter(i => i.tier === 1).map(i => li(i, cur)).join("")}

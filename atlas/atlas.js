@@ -74,11 +74,11 @@
         '<p class="atl-st atl-st--' + esc(c.st) + '">' + esc(A.hap[c.st] || "") + "</p><p>" + esc(c.tx) + "</p>" +
         (t ? '<p class="atl-live"><b>' + Math.round(t.t) + "°C</b> now, feels like " + Math.round(t.a) + '°C. <span class="atl-muted">' + esc(A.note) + "</span></p>" : "") +
         (c.loops.length ? '<p><b>Vicious cycles tied to it.</b> ' + c.loops.map(function (l) { return '<a href="/loops/#' + esc(l[0]) + '">' + esc(l[1]) + "</a>"; }).join(" · ") + "</p>" : "") +
-        "<p><b>Already at work here.</b> " + (c.orgs ? c.orgs + " organisation" + (c.orgs === 1 ? "" : "s") + ' listed. <a href="/cities/' + c.id + '/#orgs">See who</a>' : 'Not found yet in <a href="/heat-network/">the heat network</a>; this describes the list, not the city.') + "</p>" +
+        "<p><b>Already at work here.</b> " + (c.orgs ? c.orgs + " organisation" + (c.orgs === 1 ? "" : "s") + ' listed. <a href="/cities/' + c.id + '/story/#orgs">See who</a>' : 'Not found yet in <a href="/heat-network/">the heat network</a>; this describes the list, not the city.') + "</p>" +
         (c.sp ? '<p><a href="/social-protection/">Who could help a household through a hot season in ' + esc(c.c) + ' <span aria-hidden="true">→</span></a></p>' : "") +
         (c.warn ? '<p class="atl-src">Official warnings: ' + ext(c.warn) + "</p>" : "") +
-        '<p><a href="/cities/' + c.id + '/">Read the full city page <span aria-hidden="true">→</span></a><br><a href="/cities/' + c.id + '/#heat-today">Heat today and the next three days <span aria-hidden="true">→</span></a>' +
-        (c.dist ? '<br><a href="/cities/' + c.id + '/#districts">Its districts side by side <span aria-hidden="true">→</span></a>' : "") + "</p>" +
+        '<p><a href="/cities/' + c.id + '/">Read the full city page <span aria-hidden="true">→</span></a><br><a href="/cities/' + c.id + '/story/#heat-today">Heat today and the next three days <span aria-hidden="true">→</span></a>' +
+        (c.dist ? '<br><a href="/cities/' + c.id + '/story/#districts">Its districts side by side <span aria-hidden="true">→</span></a>' : "") + "</p>" +
         '<p><label class="atl-cmp">Compare with <select data-cmp><option value="">Choose a city</option>' + A.cities.filter(function (x) { return x.id !== c.id; }).slice().sort(function (a, b) { return a.n.localeCompare(b.n); })
           .map(function (x) { return '<option value="' + x.id + '"' + (S.cmp === x.id ? " selected" : "") + ">" + esc(x.n) + "</option>"; }).join("") + "</select></label></p>" +
         (o ? compare(c, o) : "");
@@ -97,7 +97,7 @@
       row("Heat plan", function (c) { return esc(A.hap[c.st] || "–"); }) +
       row("Vicious cycles tied to it", function (c) { return c.loops.length ? c.loops.map(function (l) { return esc(l[1]); }).join("<br>") : "–"; }) +
       row("Organisations listed", function (c) { return c.orgs ? String(c.orgs) : "Not found yet"; }) +
-      row("District picture", function (c) { return c.dist ? '<a href="/cities/' + c.id + '/#districts">Yes</a>' : "Not yet"; }) +
+      row("District picture", function (c) { return c.dist ? '<a href="/cities/' + c.id + '/story/#districts">Yes</a>' : "Not yet"; }) +
       (S.live ? row("Right now", live) : "") + "</tbody></table>" + '<p class="atl-muted">Side by side, never ranked: each city faces its own heat and builds from where it is.</p>';
   }
   // a city label that would overlap one already shown is hidden (the selected city goes first); its point stays

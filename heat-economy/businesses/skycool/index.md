@@ -1,7 +1,7 @@
 ---
 title: "SkyCool Systems: power for cooling"
 url: https://beattheheat.asia/heat-economy/businesses/skycool/
-updated: 2026-12-05
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -57,7 +57,7 @@ Works in dry and humid heat
 
 #### Can help break
 
-[The cooling trap](https://beattheheat.asia/#loop-cooling) · [The global cooling loop](https://beattheheat.asia/#loop-global)
+[The cooling trap](https://beattheheat.asia/story/#loop-cooling) · [The global cooling loop](https://beattheheat.asia/story/#loop-global)
 
 #### Website
 

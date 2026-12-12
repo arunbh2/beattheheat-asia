@@ -74,7 +74,7 @@ module.exports = function socialProtection({ page, write, esc, hero, V, D }) {
       <p class="sp-empty" id="sp-empty" hidden>No scheme in the checked set matches all of these. Try fewer choices; a scheme missing here may still exist.</p></section>
 
     <section id="why" class="sp-sec" aria-labelledby="why-h"><h2 id="why-h" class="sp-h2">Why heat reaches household budgets</h2>
-      <p>Heat cuts the hours people can safely work, and illness brings costs and lost days. On the map these are <a href="/#lost">Lost work hours and wages</a>, <a href="/#debt">Medical costs and debt</a> and <a href="/#heatstroke">Heatstroke and heat exhaustion</a>. Public schemes can cushion part of that shock. What the studies show:</p>
+      <p>Heat cuts the hours people can safely work, and illness brings costs and lost days. On the map these are <a href="/story/#lost">Lost work hours and wages</a>, <a href="/story/#debt">Medical costs and debt</a> and <a href="/story/#heatstroke">Heatstroke and heat exhaustion</a>. Public schemes can cushion part of that shock. What the studies show:</p>
       <ul class="sp-evidence">${evidence.map(({ e, c }) => `<li><b>${esc(c.name)}:</b> ${esc(e.finding)}${e.effect ? ` <span class="sp-meta">${esc(e.effect)}</span>` : ""} <span class="sp-meta">Limit: ${esc(e.limit)}</span>${srcs(e.sources)}</li>`).join("")}</ul></section>
 
     <section id="steps" class="sp-sec" aria-labelledby="steps-h"><h2 id="steps-h" class="sp-h2">Steps of access</h2>

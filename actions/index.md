@@ -1,7 +1,7 @@
 ---
 title: "Actions that break the vicious cycles of extreme heat | Common Shade"
 url: https://beattheheat.asia/actions/
-updated: 2026-12-11
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -13,7 +13,7 @@ licence: CC BY 4.0
 
 37 actions that cut a link in one or more vicious cycles of extreme heat: who can take each one, how soon it works, examples from Asia and practical guides.
 
-[See the actions on the interactive map](https://beattheheat.asia/#package-all)
+[See the actions on the interactive map](https://beattheheat.asia/story/#package-all)
 
 ## Deep emission cuts
 
@@ -34,7 +34,7 @@ Sources: [OECD Economics Department, Working Paper No. 1828, 2024](https://doi.o
 - [AR6 Synthesis Report: Climate Change 2023](https://www.ipcc.ch/report/ar6/syr/) Intergovernmental Panel on Climate Change, 2023
 - [The heat is on: Heat stress, productivity and adaptation among firms](https://doi.org/10.1787/19d94638-en) OECD Economics Department, 2024
 
-[See it on the map](https://beattheheat.asia/#break-emissions)
+[See it on the map](https://beattheheat.asia/story/#break-emissions)
 
 ## Clean, efficient cooling
 
@@ -54,7 +54,7 @@ Sources: [UNEP, reported by IISD: Kigali Amendment enters into force](https://sd
 
 - [India Cooling Action Plan](https://ozonecell.nic.in/home-page/resource-informations/reports-publications/india-cooling-action-plan/) Ministry of Environment, Forest and Climate Change, India, 2019
 
-[See it on the map](https://beattheheat.asia/#break-cleancool) · [Who works on this](https://beattheheat.asia/heat-network/?action=cleancool)
+[See it on the map](https://beattheheat.asia/story/#break-cleancool) · [Who works on this](https://beattheheat.asia/heat-network/?action=cleancool)
 
 Moving now [Governments back a heat resilience and sustainable cooling roadmap at the Cooling Ministerial](https://beattheheat.asia/signals/#sig-cop31-cooling-ministerial-2026) (Funded, original checked, 16 November 2026); [The Antalya Compact for Energy Efficient Buildings opens for endorsement](https://beattheheat.asia/signals/#sig-cop31-antalya-compact-2026) (Announced, original checked, 29 October 2026) · [All 8 on Signals](https://beattheheat.asia/signals/?lever=cleancool)
 
@@ -68,7 +68,7 @@ Cuts the link: Drying soils → Extreme heat. How soon it works: 1–3 years. Wh
 
 **Watch for:** No side effect is documented for this action itself in the sources read so far. What could stop it, its limits and its trade-offs are recorded on the cards of the linked solutions: [Solar/hybrid pumping with water storage for resilient water service](https://beattheheat.asia/solutions/#system_water_power_resilience), [Retain or restore urban lakes and ponds with climate screening](https://beattheheat.asia/solutions/#passive_urban_waterbodies), [Blue-green river corridors and naturalised drainage landscapes](https://beattheheat.asia/solutions/#passive_bluegreen_corridors), [Permeable pavements retaining rainfall for evaporative surface cooling](https://beattheheat.asia/solutions/#passive_permeable_pavements) and 4 more in the solutions library.
 
-[See it on the map](https://beattheheat.asia/#break-soilwater) · [Who works on this](https://beattheheat.asia/heat-network/?action=soilwater)
+[See it on the map](https://beattheheat.asia/story/#break-soilwater) · [Who works on this](https://beattheheat.asia/heat-network/?action=soilwater)
 
 ## Cut black carbon
 
@@ -84,7 +84,7 @@ Cuts the link: Glacier and snow melt → Extreme heat. How soon it works: 1–3 
 
 - [Cleaner brick production: a natural-draught zig-zag kiln case study](https://www.ccacoalition.org/resources/cleaner-brick-production-case-study-2-production-bricks-through-natural-draft-zigzag-kiln) Climate and Clean Air Coalition
 
-[See it on the map](https://beattheheat.asia/#break-blackcarbon) · [Who works on this](https://beattheheat.asia/heat-network/?action=blackcarbon)
+[See it on the map](https://beattheheat.asia/story/#break-blackcarbon) · [Who works on this](https://beattheheat.asia/heat-network/?action=blackcarbon)
 
 ## Fire-smart landscapes
 
@@ -100,7 +100,7 @@ Cuts the link: Wildfires → Extreme heat. How soon it works: 1–3 years. Who c
 
 - [Spreading like Wildfire: The Rising Threat of Extraordinary Landscape Fires](https://www.unep.org/resources/report/spreading-wildfire-rising-threat-extraordinary-landscape-fires) UNEP and GRID-Arendal, 2022
 
-[See it on the map](https://beattheheat.asia/#break-firesmart)
+[See it on the map](https://beattheheat.asia/story/#break-firesmart)
 
 ## Cool by design
 
@@ -126,7 +126,7 @@ Sources: [Vellingiri et al., 2020: Combating Climate Change-induced Heat Stress:
 - [Institutionalisation of Climate Actions (Learning Note 4): a climate checklist for every project before approval, which asks whether it will increase flood or heat risk](https://niua.in/publication-details/Institutionalisation_of_Climate_Actions) National Institute of Urban Affairs, Climate Centre for Cities (C-Cube), 2026
 - [House Owners' Guide to Alternate Roof Cooling Solutions: the roof contributes up to 70% of a building's heat gain, and the guide sets out low-cost roof cooling for existing homes, from cool roof paint and green net shading to inverted earthen pots and mud phuska](https://ndma.gov.in/sites/default/files/PDF/Guidelines/Cool-Roof-Handbook.pdf) National Disaster Management Authority, India, 2021
 
-[See it on the map](https://beattheheat.asia/#break-coolbydesign) · [Who works on this](https://beattheheat.asia/heat-network/?action=coolbydesign)
+[See it on the map](https://beattheheat.asia/story/#break-coolbydesign) · [Who works on this](https://beattheheat.asia/heat-network/?action=coolbydesign)
 
 Moving now [Governments back a heat resilience and sustainable cooling roadmap at the Cooling Ministerial](https://beattheheat.asia/signals/#sig-cop31-cooling-ministerial-2026) (Funded, original checked, 16 November 2026); [The Antalya Compact for Energy Efficient Buildings opens for endorsement](https://beattheheat.asia/signals/#sig-cop31-antalya-compact-2026) (Announced, original checked, 29 October 2026) · [All 7 on Signals](https://beattheheat.asia/signals/?lever=coolbydesign)
 
@@ -152,7 +152,7 @@ Sources: [Cooling Singapore: digital urban climate twin](https://www.thegpsc.org
 - [Climate Change Adaptation Actions in Indian Cities (Learning Note 2): show results by pairing what is built, such as hectares of green cover added, with what changes for people (pp. 53-54)](https://niua.in/publication-details/Climate_Change_Adaptation_Actions_in_Indian_Cities) National Institute of Urban Affairs, Climate Centre for Cities (C-Cube), with GIZ India, 2026
 - [Climate Considerations in City Plans, a study of 20 master plans: green cover is widely planned, but heat islands are seldom studied through microclimate analysis, and vulnerability mapping often does not directly inform the plans](https://niua.in/publication-details/Climate_Considerations_in_City_Plans:_A_Study_of_20_Global_and_Indian_Cities) National Institute of Urban Affairs, Climate Centre for Cities (C-Cube), 2024
 
-[See it on the map](https://beattheheat.asia/#break-greencity) · [Who works on this](https://beattheheat.asia/heat-network/?action=greencity)
+[See it on the map](https://beattheheat.asia/story/#break-greencity) · [Who works on this](https://beattheheat.asia/heat-network/?action=greencity)
 
 Moving now [World Bank: extreme heat already costs jobs and growth in South Asia's cities](https://beattheheat.asia/signals/#sig-world-bank-livable-future-2026) (Finding, 29 July 2026)
 
@@ -174,7 +174,7 @@ Sources: [Hansen et al., chapter 10 in Nature-Based Solutions for Cities, 2023](
 
 - [Climate change increases global risk to urban forests: which city tree species are at risk](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf) Esperon-Rodriguez et al., Nature Climate Change, 2022
 
-[See it on the map](https://beattheheat.asia/#break-keepgreen)
+[See it on the map](https://beattheheat.asia/story/#break-keepgreen)
 
 ## Green without pushing people out
 
@@ -195,7 +195,7 @@ Sources: [Christian Science Monitor, 2019: when a city of canals floods, what ha
 - [Urban green space, public health and environmental justice: the challenge of making cities “just green enough”](https://doi.org/10.1016/j.landurbplan.2014.01.017) Wolch, Byrne and Newell, Landscape and Urban Planning, 2014
 - [Greening without gentrification: anti-displacement strategies for parks](https://urbanwaterslearningnetwork.org/wp-content/uploads/2019/09/Parks-Related-Anti-Displacement-Strategies-report-with-appendix.pdf) Urban Waters Learning Network
 
-[See it on the map](https://beattheheat.asia/#break-fairgreen)
+[See it on the map](https://beattheheat.asia/story/#break-fairgreen)
 
 ## Power that doesn’t need water
 
@@ -207,7 +207,7 @@ Cuts the link: Water shortages → Power plants cut output. How soon it works: A
 
 **Watch for:** No side effect is documented for this action itself in the sources read so far.
 
-[See it on the map](https://beattheheat.asia/#break-drypower) · [Who works on this](https://beattheheat.asia/heat-network/?action=drypower)
+[See it on the map](https://beattheheat.asia/story/#break-drypower) · [Who works on this](https://beattheheat.asia/heat-network/?action=drypower)
 
 ## Backup power for water
 
@@ -223,7 +223,7 @@ Cuts the link: Power cuts and grid stress → Water shortages. How soon it works
 
 - [Climate-resilient water safety plans: managing health risks associated with climate variability and change](https://www.who.int/publications/i/item/9789241512794) World Health Organization, 2017
 
-[See it on the map](https://beattheheat.asia/#break-pumpbackup) · [Who works on this](https://beattheheat.asia/heat-network/?action=pumpbackup)
+[See it on the map](https://beattheheat.asia/story/#break-pumpbackup) · [Who works on this](https://beattheheat.asia/heat-network/?action=pumpbackup)
 
 ## Smart irrigation and groundwater rules
 
@@ -241,7 +241,7 @@ Sources: [Mishra et al., 2020: moist heat stress extremes in India enhanced by i
 
 - [Atal Bhujal Yojana: India’s scheme for community-led groundwater management](https://www.ceew.in/publications/atal-bhujal-yojana-scheme-for-sustainable-participatory-groundwater-resources-management) Council on Energy, Environment and Water (CEEW)
 
-[See it on the map](https://beattheheat.asia/#break-irrigate) · [Who works on this](https://beattheheat.asia/heat-network/?action=irrigate)
+[See it on the map](https://beattheheat.asia/story/#break-irrigate) · [Who works on this](https://beattheheat.asia/heat-network/?action=irrigate)
 
 ## Crop insurance and fair credit
 
@@ -257,7 +257,7 @@ Cuts the link: Failing harvests → Farmers fall into debt. How soon it works: 1
 
 - [Pradhan Mantri Fasal Bima Yojana, India’s national crop insurance scheme](https://pmfby.gov.in/) Ministry of Agriculture and Farmers Welfare, India
 
-[See it on the map](https://beattheheat.asia/#break-farmcredit) · [Who works on this](https://beattheheat.asia/heat-network/?action=farmcredit)
+[See it on the map](https://beattheheat.asia/story/#break-farmcredit) · [Who works on this](https://beattheheat.asia/heat-network/?action=farmcredit)
 
 Moving now [Crop insurance claims still pending](https://beattheheat.asia/signals/#sig-pmfby-pending-claims-2026) (Finding, July 2026); [Debt, storage and wheat sold below the support price](https://beattheheat.asia/signals/#sig-wheat-distress-sales-2025) (Finding, 2025)
 
@@ -292,7 +292,7 @@ Sources: [Scientific Reports, 2025: widespread heat stress will become the norm 
 - [Extreme Heat in India: how heat action plans are moving from short-term response to ward-level risk assessment, department roles and financing](https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf) Natural Resources Defense Council (NRDC), 2026
 - [Institutionalisation of Climate Actions (Learning Note 4): a heat action plan's roles by department, from health (warnings and outreach) and engineering (shade, cool roofs, water points) to disaster management and ward offices](https://niua.in/publication-details/Institutionalisation_of_Climate_Actions) National Institute of Urban Affairs, Climate Centre for Cities (C-Cube), 2026
 
-[See it on the map](https://beattheheat.asia/#break-hap) · [Who works on this](https://beattheheat.asia/heat-network/?action=hap)
+[See it on the map](https://beattheheat.asia/story/#break-hap) · [Who works on this](https://beattheheat.asia/heat-network/?action=hap)
 
 Moving now [59 Belém Adaptation Indicators to measure progress on adaptation](https://beattheheat.asia/signals/#sig-belem-adaptation-indicators-2025) (Adopted, original checked, 22 November 2026); [COP31 lets the Adaptation Fund receive a share of carbon-market proceeds](https://beattheheat.asia/signals/#sig-cop31-adaptation-fund-2026) (Adopted, reported, 22 November 2026) · [All 26 on Signals](https://beattheheat.asia/signals/?lever=hap)
 
@@ -316,7 +316,7 @@ Sources: [Thomson Reuters Foundation, via Eco-Business: Brahmaputra boat clinic 
 - [Climate change and health: heat-illness guidelines, emergency cooling guidance and heat stroke units](https://ncdc.mohfw.gov.in/includes/About/CentresAndDivision/CEOH.php) National Centre for Disease Control, India
 - [India in a Warming World: Strengthening Heat-Health Action](https://www.ceew.in/publications/india-heat-health-action) Council on Energy, Environment and Water (CEEW), for the GHHIN South Asia hub, 2026
 
-[See it on the map](https://beattheheat.asia/#break-readyclinics) · [Who works on this](https://beattheheat.asia/heat-network/?action=readyclinics)
+[See it on the map](https://beattheheat.asia/story/#break-readyclinics) · [Who works on this](https://beattheheat.asia/heat-network/?action=readyclinics)
 
 Moving now [The Antalya Initiative for Health Resilience (AIR) launches on Health Day](https://beattheheat.asia/signals/#sig-cop31-air-2026) (Announced, original checked, 9 November 2026); [WHO responds to El Niño's health risks at Grade 3](https://beattheheat.asia/signals/#sig-who-el-nino-response-2026) (Adopted, original checked, November 2026) · [All 8 on Signals](https://beattheheat.asia/signals/?lever=readyclinics)
 
@@ -344,7 +344,7 @@ Illustrative drawing of the watch-out above: an outdoor cleaner sweeping in the 
 - [Heat Resilient Cities Framework: occupational heat protection for informal workers indoors and out, and who carries duties where there is no single employer (pp. 4, 8)](https://niua.in/publication-details/Heat_Resilient_Cities_Framework) National Institute of Urban Affairs, Climate Centre for Cities (C-Cube), 2026
 - [Code of practice on safety and health in textiles, clothing, leather and footwear](https://www.ilo.org/resource/other/code-practice-safety-and-health-textiles-clothing-leather-and-footwear) International Labour Organization, 2022
 
-[See it on the map](https://beattheheat.asia/#break-heatrules) · [Who works on this](https://beattheheat.asia/heat-network/?action=heatrules)
+[See it on the map](https://beattheheat.asia/story/#break-heatrules) · [Who works on this](https://beattheheat.asia/heat-network/?action=heatrules)
 
 Moving now [Singapore makes heat stress measures mandatory for outdoor work from 1 December 2026](https://beattheheat.asia/signals/#sig-singapore-mandatory-heat-measures-2026) (Adopted, original checked, 1 December 2026); [The International Accord pilots heat stress assessments at garment factories](https://beattheheat.asia/signals/#sig-accord-heat-stress-pilot-2026) (Delivered, original checked, 18 November 2026) · [All 16 on Signals](https://beattheheat.asia/signals/?lever=heatrules)
 
@@ -374,7 +374,7 @@ Sources: [CGAP, 2026: Confronting the climate and health nexus: lessons from SEW
 - [Parametric heat and rainfall insurance for informal women workers](https://www.sewainsurance.org/wp-content/uploads/2025/12/Parametric-Heat-and-Rainfall-Insurance-for-Informal-Women-Workers.pdf) VimoSEWA, 2025
 - [Confronting the climate and health nexus: lessons from the Self-Employed Women’s Association (SEWA)](https://www.cgap.org/research/publication/confronting-climate-and-health-nexus-lessons-self-employed-womens-association) CGAP
 
-[See it on the map](https://beattheheat.asia/#break-heatcash) · [Who works on this](https://beattheheat.asia/heat-network/?action=heatcash)
+[See it on the map](https://beattheheat.asia/story/#break-heatcash) · [Who works on this](https://beattheheat.asia/heat-network/?action=heatcash)
 
 Moving now [The Philippines issues guidelines on heat stress at work, on compensation for heat illness and for delivery riders](https://beattheheat.asia/signals/#sig-philippines-heat-stress-advisories-2026) (Adopted, reported, 12 November 2026); [HERA and SEADRIF announce an Extreme Heat Insurance Accelerator for Southeast Asia](https://beattheheat.asia/signals/#sig-hera-seadrif-heat-insurance-accelerator-2026) (Announced, original checked, 8 October 2026) · [All 11 on Signals](https://beattheheat.asia/signals/?lever=heatcash)
 
@@ -396,7 +396,7 @@ Sources: [Anticipation Hub: shock-responsive social protection simulation for an
 
 - [Addressing the impacts of extreme heat through social protection](https://www.ilo.org/resource/article/addressing-impacts-extreme-heat-through-social-protection) International Labour Organization
 
-[See it on the map](https://beattheheat.asia/#break-socialprotection) · [Who works on this](https://beattheheat.asia/heat-network/?action=socialprotection)
+[See it on the map](https://beattheheat.asia/story/#break-socialprotection) · [Who works on this](https://beattheheat.asia/heat-network/?action=socialprotection)
 
 Moving now [Only 35% of countries report health early warning systems for heat-related illness](https://beattheheat.asia/signals/#sig-ifrc-heat-warnings-2026) (Finding, October 2026); [Heat, lost wages and kidney symptoms among informal workers in India](https://beattheheat.asia/signals/#sig-iied-heat-wages-kidney-2026) (Finding, July 2026) · [All 5 on Signals](https://beattheheat.asia/signals/?lever=socialprotection)
 
@@ -419,7 +419,7 @@ Sources: [Ministry of Health, Singapore: MediFund](https://www.moh.gov.sg/managi
 - [Climate change and health: heat-illness guidelines, emergency cooling guidance and heat stroke units](https://ncdc.mohfw.gov.in/includes/About/CentresAndDivision/CEOH.php) National Centre for Disease Control, India
 - [National Action Plan on Heat-Related Illness](https://ncdc.mohfw.gov.in/uploads/pdf/heat12.pdf) National Centre for Disease Control, Ministry of Health and Family Welfare, India, 2021
 
-[See it on the map](https://beattheheat.asia/#break-freecare) · [Who works on this](https://beattheheat.asia/heat-network/?action=freecare)
+[See it on the map](https://beattheheat.asia/story/#break-freecare) · [Who works on this](https://beattheheat.asia/heat-network/?action=freecare)
 
 ## Affordable cooling for the poorest
 
@@ -443,7 +443,7 @@ Sources: [Jay et al., 2021: electric fan use for cooling during hot weather, a b
 - [Chilling Prospects Special: Gender and Access to Cooling](https://www.seforall.org/our-work/research-analysis/chilling-prospects-series/chilling-prospects-special-gender) Sustainable Energy for All
 - [Heat Resilient Cities Framework: cooling access treated as a public service and a question of energy justice, including for tenants and informal settlements (pp. 8-9)](https://niua.in/publication-details/Heat_Resilient_Cities_Framework) National Institute of Urban Affairs, Climate Centre for Cities (C-Cube), 2026
 
-[See it on the map](https://beattheheat.asia/#break-affordablecool) · [Who works on this](https://beattheheat.asia/heat-network/?action=affordablecool)
+[See it on the map](https://beattheheat.asia/story/#break-affordablecool) · [Who works on this](https://beattheheat.asia/heat-network/?action=affordablecool)
 
 Moving now [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026) (Delivered, original checked, August 2026); [Delhi's rebate for efficient air conditioners and fans](https://beattheheat.asia/signals/#sig-delhi-ac-rebate-2025) (Adopted, original checked, June 2025)
 
@@ -468,7 +468,7 @@ Sources: [Vellingiri et al., 2020: cool roofs and indoor temperatures in Ahmedab
 - [Telangana’s cool roof policy: from pilot demonstration to policy](https://www.theclimategroup.org/our-work/publications/telanganas-cool-roof-policy-pilot-demonstration-policy-implementation) The Climate Group
 - [£17.5m for research testing heat adaptations, including a trial of reflective roof coatings with a site in India](https://wellcome.org/insights/articles/wellcome-awards-ps175m-support-global-research-drive) Wellcome
 
-[See it on the map](https://beattheheat.asia/#break-coolhousing) · [Who works on this](https://beattheheat.asia/heat-network/?action=coolhousing)
+[See it on the map](https://beattheheat.asia/story/#break-coolhousing) · [Who works on this](https://beattheheat.asia/heat-network/?action=coolhousing)
 
 ## Keep children in school
 
@@ -488,7 +488,7 @@ Sources: [Tamil Nadu State Planning Commission, Beating the Heat: Tamil Nadu Hea
 
 - [Learning Interrupted: global snapshot of climate-related school disruptions](https://www.unicef.org/reports/learning-interrupted) UNICEF, 2026
 
-[See it on the map](https://beattheheat.asia/#break-keepinschool) · [Who works on this](https://beattheheat.asia/heat-network/?action=keepinschool)
+[See it on the map](https://beattheheat.asia/story/#break-keepinschool) · [Who works on this](https://beattheheat.asia/heat-network/?action=keepinschool)
 
 ## Cool nights and support
 
@@ -505,7 +505,7 @@ Cuts the link: Sleepless hot nights → Mental health suffers. How soon it works
 - [How summer heat affects health, and how to keep cool, including cooling homes at night](https://www.who.int/europe/news/item/23-06-2025-how-summer-heat-impacts-health-and-how-to--keepcool) WHO Regional Office for Europe, 2025
 - [Climate and mental health: uncovering how heat affects anxiety, depression and psychosis](https://wellcome.org/research-funding/schemes/climate-and-mental-health-award-uncovering-mechanisms-between-heat-and) Wellcome
 
-[See it on the map](https://beattheheat.asia/#break-coolnights) · [Who works on this](https://beattheheat.asia/heat-network/?action=coolnights)
+[See it on the map](https://beattheheat.asia/story/#break-coolnights) · [Who works on this](https://beattheheat.asia/heat-network/?action=coolnights)
 
 Moving now [South Korea issues its first emergency heatwave warning under a new rating system](https://beattheheat.asia/signals/#sig-korea-heat-emergency-warning-2026) (Delivered, reported, 12 July 2026)
 
@@ -529,7 +529,7 @@ Sources: [WHO, 2026: climate change country profile, Timor-Leste](https://cdn.wh
 - [National Action Plan on Heat-Related Illness](https://ncdc.mohfw.gov.in/uploads/pdf/heat12.pdf) National Centre for Disease Control, Ministry of Health and Family Welfare, India, 2021
 - [Heat Resilient Cities Framework: heat-health surveillance and records of heat illness and deaths, disaggregated by social group and neighbourhood (pp. 9-10)](https://niua.in/publication-details/Heat_Resilient_Cities_Framework) National Institute of Urban Affairs, Climate Centre for Cities (C-Cube), 2026
 
-[See it on the map](https://beattheheat.asia/#break-countdeaths) · [Who works on this](https://beattheheat.asia/heat-network/?action=countdeaths)
+[See it on the map](https://beattheheat.asia/story/#break-countdeaths) · [Who works on this](https://beattheheat.asia/heat-network/?action=countdeaths)
 
 Moving now [59 Belém Adaptation Indicators to measure progress on adaptation](https://beattheheat.asia/signals/#sig-belem-adaptation-indicators-2025) (Adopted, original checked, 22 November 2026); [A climate and health funders coalition that names extreme heat](https://beattheheat.asia/signals/#sig-climate-health-funders-coalition-2025) (Funded, original checked, 9 November 2026) · [All 3 on Signals](https://beattheheat.asia/signals/?lever=countdeaths)
 
@@ -560,7 +560,7 @@ Sources: [UNDP and Bangkok Metropolitan Administration: Bangkok's financing stra
 - [Climate Change Adaptation Actions in Indian Cities (Learning Note 2): show results by pairing what is built, such as cooling centres created, with what changes for people (pp. 51-54)](https://niua.in/publication-details/Climate_Change_Adaptation_Actions_in_Indian_Cities) National Institute of Urban Affairs, Climate Centre for Cities (C-Cube), with GIZ India, 2026
 - [Guidelines for Cooling Centers: site selection in high-risk areas, retrofitting existing buildings, ventilation and cooling design, and operations and maintenance](https://heathealth.info/wp-content/uploads/NDMA-Cooling-centre-guidelines.pdf) National Disaster Management Authority, India, 2025 (in the GHHIN library)
 
-[See it on the map](https://beattheheat.asia/#break-coolingcentres) · [Who works on this](https://beattheheat.asia/heat-network/?action=coolingcentres)
+[See it on the map](https://beattheheat.asia/story/#break-coolingcentres) · [Who works on this](https://beattheheat.asia/heat-network/?action=coolingcentres)
 
 Moving now [Bangkok's heat plan opens 304 cooling centres](https://beattheheat.asia/signals/#sig-bangkok-heat-plan-2026) (Delivered, original checked, 2026); [Bangladesh's first urban heatwave action plan, for Narayanganj](https://beattheheat.asia/signals/#sig-narayanganj-hap) (Adopted, original checked, 22 September 2025)
 
@@ -584,7 +584,7 @@ Sources: [CEEW, Nepal in a Warming World, 2025](https://www.ceew.in/publications
 - [How is India adapting to heatwaves? An assessment of 37 heat action plans](https://cprindia.org/briefsreports/how-is-india-adapting-to-heatwaves-an-assessment-of-heat-action-plans-with-insights-for-transformative-climate-action/) Centre for Policy Research, India, 2023
 - [Understanding Urban Climate Finance (Learning Note 3): preparing a project for finance, with people protected from heat counted as a measurable outcome](https://niua.in/publication-details/Understanding_Urban_Climate_Finance) Climate Policy Initiative and National Institute of Urban Affairs, Climate Centre for Cities (C-Cube), 2026
 
-[See it on the map](https://beattheheat.asia/#break-heatbudget) · [Who works on this](https://beattheheat.asia/heat-network/?action=heatbudget)
+[See it on the map](https://beattheheat.asia/story/#break-heatbudget) · [Who works on this](https://beattheheat.asia/heat-network/?action=heatbudget)
 
 Moving now [COP31 lets the Adaptation Fund receive a share of carbon-market proceeds](https://beattheheat.asia/signals/#sig-cop31-adaptation-fund-2026) (Adopted, reported, 22 November 2026); [COP31 in Antalya](https://beattheheat.asia/signals/#sig-cop31-2026) (Gathering, 9 November 2026) · [All 9 on Signals](https://beattheheat.asia/signals/?lever=heatbudget)
 
@@ -608,7 +608,7 @@ Sources: [Red Cross Red Crescent Climate Centre, 2024](https://www.climatecentre
 - [Early warning systems: resources](https://zcralliance.org/resources-ews/) Zurich Climate Resilience Alliance
 - [Thriving in a Warming World: climate intelligence for extreme heat](https://www.ceew.in/sites/default/files/ceew-thriving-warming-world-climate-intelligence-extreme-heat.pdf) Council on Energy, Environment and Water (CEEW), 2026
 
-[See it on the map](https://beattheheat.asia/#break-anticipatory) · [Who works on this](https://beattheheat.asia/heat-network/?action=anticipatory)
+[See it on the map](https://beattheheat.asia/story/#break-anticipatory) · [Who works on this](https://beattheheat.asia/heat-network/?action=anticipatory)
 
 Moving now [A heat-tolerant hybrid rice line in IRRI's trials](https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) (Finding, December 2026); [COP31 in Antalya](https://beattheheat.asia/signals/#sig-cop31-2026) (Gathering, 9 November 2026) · [All 15 on Signals](https://beattheheat.asia/signals/?lever=anticipatory)
 
@@ -633,7 +633,7 @@ Sources: [Philstar: BSP expands calamity relief for banks and borrowers, 2025](h
 - [Policy library: environmental, social and climate risk rules for banks, country by country](https://www.sbfnetwork.org/) Sustainable Banking and Finance Network (regulators and banking associations from emerging markets)
 - [Inclusive finance and extreme heat: how small loans and parametric insurance can help people through deadly heatwaves](https://centerforfinancialinclusion.org/inclusive-finance-and-extreme-heat-how-small-loans-and-parametric-insurance-can-help-vulnerable-populations-manage-through-deadly-heat-waves) Center for Financial Inclusion, 2023
 
-[See it on the map](https://beattheheat.asia/#break-heatlending) · [Who works on this](https://beattheheat.asia/heat-network/?action=heatlending)
+[See it on the map](https://beattheheat.asia/story/#break-heatlending) · [Who works on this](https://beattheheat.asia/heat-network/?action=heatlending)
 
 ## Shared risk pools
 
@@ -654,7 +654,7 @@ Sources: [World Bank: sovereign catastrophe risk pools, 15 years on](https://blo
 - [Scaling Parametric Insurance in Asia: regulation, design, basis risk and why pilots stall](https://www.gaip.global/publications/scaling-parametric-insurance-in-asia/) Global Asia Insurance Partnership, 2026
 - [Global Shield against Climate Risks in Pakistan: pre-arranged finance for climate shocks](https://www.undp.org/pakistan/projects/global-shield-against-climate-risks) UNDP
 
-[See it on the map](https://beattheheat.asia/#break-riskpools) · [Who works on this](https://beattheheat.asia/heat-network/?action=riskpools)
+[See it on the map](https://beattheheat.asia/story/#break-riskpools) · [Who works on this](https://beattheheat.asia/heat-network/?action=riskpools)
 
 Moving now [HERA and SEADRIF announce an Extreme Heat Insurance Accelerator for Southeast Asia](https://beattheheat.asia/signals/#sig-hera-seadrif-heat-insurance-accelerator-2026) (Announced, original checked, 8 October 2026)
 
@@ -675,7 +675,7 @@ Sources: [Tamil Nadu Heat Mitigation Strategy, 2024](https://spc.tn.gov.in/wp-co
 - [Protecting maternal, newborn and child health from the impacts of climate change: a call for action](https://www.who.int/publications/i/item/9789240085350) WHO, UNICEF and UNFPA, 2023
 - [Heat and Pregnancy: Guidance for Healthcare Providers and Community Health Workers](https://india.unfpa.org/en/publications/heat-and-pregnancy-guidance-healthcare-providers-and-community-health-workers) Ministry of Health and Family Welfare and UNFPA India, 2026
 
-[See it on the map](https://beattheheat.asia/#break-maternalheat)
+[See it on the map](https://beattheheat.asia/story/#break-maternalheat)
 
 Moving now [98% of surveyed maternity and newborn clinicians say they have cared for a pregnant woman they believe heat harmed](https://beattheheat.asia/signals/#sig-clinicians-heat-pregnancy-2026) (Finding, September 2026)
 
@@ -691,7 +691,7 @@ Cuts the link: Mental health suffers → Suicides rise. How soon it works: 1–3
 
 - [Mental health and climate change: policy brief](https://www.who.int/publications/i/item/9789240045125) World Health Organization, 2022
 
-[See it on the map](https://beattheheat.asia/#break-mindheat)
+[See it on the map](https://beattheheat.asia/story/#break-mindheat)
 
 ## Violence prevention in heat planning
 
@@ -701,7 +701,7 @@ Cuts the link: Lost work hours and wages → Violence against women rises. How s
 
 **Watch for:** No side effect is documented for this action itself in the sources read so far.
 
-[See it on the map](https://beattheheat.asia/#break-safeathome)
+[See it on the map](https://beattheheat.asia/story/#break-safeathome)
 
 ## Safe water and rehydration for young children
 
@@ -715,7 +715,7 @@ Sources: [UNICEF, 2024: new guidelines launched to protect children and pregnant
 
 **Watch for:** No side effect is documented for this action itself in the sources read so far.
 
-[See it on the map](https://beattheheat.asia/#break-childwater)
+[See it on the map](https://beattheheat.asia/story/#break-childwater)
 
 ## Efficient air conditioners within reach
 
@@ -733,7 +733,7 @@ Sources: [ASEAN Centre for Energy, 2026: Transforming ASEAN's Room Air-Condition
 
 Sources: [Energy Efficiency Services Limited, 2026: EESL Corporate Presentation (27 August 2026)](https://events.development.asia/system/files/materials/2026/09/05-eesl-corporate-presentation_27082026_0.pdf)
 
-[See it on the map](https://beattheheat.asia/#break-efficientac)
+[See it on the map](https://beattheheat.asia/story/#break-efficientac)
 
 Moving now [EESL's efficient fans and air conditioners](https://beattheheat.asia/signals/#sig-eesl-efficient-appliances-2026) (Delivered, original checked, August 2026); [Green public procurement for room air conditioners in ASEAN](https://beattheheat.asia/signals/#sig-ace-asean-ac-green-procurement-2026) (Guidance, July 2026) · [All 11 on Signals](https://beattheheat.asia/signals/?lever=efficientac)
 
@@ -757,7 +757,7 @@ Sources: [CIMMYT, 2022: Wheat Versus Heat](https://www.cimmyt.org/blogs/wheat-ve
 
 Sources: [CGIAR Initiative on Market Intelligence, 2025: Seeds of Change: Farmer Responses to Varietal Replacement and Crop Diversification in Odisha, India](https://www.cgiar.org/news-events/news/seeds-of-change-farmer-responses-to-varietal-replacement-and-crop-diversification-in-odisha-india)
 
-[See it on the map](https://beattheheat.asia/#break-heatseed)
+[See it on the map](https://beattheheat.asia/story/#break-heatseed)
 
 Moving now [A heat-tolerant hybrid rice line in IRRI's trials](https://beattheheat.asia/signals/#sig-irri-heat-tolerant-hybrid-rice-2026) (Finding, December 2026); [Extreme heat and agriculture: the FAO-WMO joint report](https://beattheheat.asia/signals/#sig-fao-wmo-extreme-heat-agriculture-2026) (Finding, May 2026) · [All 3 on Signals](https://beattheheat.asia/signals/?lever=heatseed)
 
@@ -777,7 +777,7 @@ Sources: [GIZ / SNRD Asia, 2025: Affordable Access to Solar Powered Cold Storage
 
 Sources: [World Bank ESMAP, 2024: Sustainable Cooling in Off-Grid Rural Areas](https://documents1.worldbank.org/curated/en/099053124150533090/pdf/P174321194a3b10131a1ee1c550a837e664.pdf)
 
-[See it on the map](https://beattheheat.asia/#break-farmgatecold)
+[See it on the map](https://beattheheat.asia/story/#break-farmgatecold)
 
 Moving now [Haryana's first cold-chain development policy](https://beattheheat.asia/signals/#sig-haryana-cold-chain-policy-2026) (Adopted, original checked, April 2026); [Temperature moves India's vegetable prices more than rain](https://beattheheat.asia/signals/#sig-rbi-vegetable-prices-2025) (Finding, 2025) · [All 3 on Signals](https://beattheheat.asia/signals/?lever=farmgatecold)
 
@@ -795,7 +795,7 @@ Sources: [ICAR-CRIDA, 2022: Heat Wave 2022: Causes, Impacts and Way Forward for 
 
 Sources: [Journal of Veterinary and Animal Sciences, 2022: Effect of Seasonal Variation in Temperature Humidity Index on Milk Production and Its Composition in Murrah Buffaloes](https://jvas.in/article/effect-of-seasonal-variation-in-temperature-humidity-index-on-milk-production-and-its-composition-in-murrah-buffaloes/)
 
-[See it on the map](https://beattheheat.asia/#break-animalcool)
+[See it on the map](https://beattheheat.asia/story/#break-animalcool)
 
 Moving now [Extreme heat and agriculture: the FAO-WMO joint report](https://beattheheat.asia/signals/#sig-fao-wmo-extreme-heat-agriculture-2026) (Finding, May 2026)
 

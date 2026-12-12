@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Kathmandu: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/kathmandu/
-updated: 2026-12-11
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -13,7 +13,7 @@ licence: CC BY 4.0
 
 A valley city warming fast, below the Himalayan ice that feeds South Asia’s rivers. Heat plan: no published city heat plan found.
 
-[Open the interactive map](https://beattheheat.asia/#explore)
+[Open the interactive map](https://beattheheat.asia/story/#explore)
 [Where this happens: Kathmandu on the Atlas](https://beattheheat.asia/atlas/#city-kathmandu)**Heat type:** Milder heat at altitude, hottest before the monsoon. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 ## Heat action plan: No published city heat plan found
@@ -38,7 +38,7 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
-The week’s forecast is on [the interactive map](https://beattheheat.asia/#city-kathmandu). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-kathmandu). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
 ## Heat over time, 1991 to 2025
 
@@ -132,13 +132,13 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 
 The Hindu Kush Himalaya’s glaciers lost ice 65% faster in the 2010s, and could lose 30–50% of their volume by 2100. Source: [ICIMOD, 2023](https://lib.icimod.org/record/36322)
 
-Heat melts ice. Darker ground and water absorb more sunlight, and the melting speeds up. [Follow it on the map](https://beattheheat.asia/#loop-ice).
+Heat melts ice. Darker ground and water absorb more sunlight, and the melting speeds up. [Follow it on the map](https://beattheheat.asia/story/#loop-ice).
 
 ### [The medical-debt trap](https://beattheheat.asia/loops/#debt)
 
 In five cities in Nepal and Bangladesh, heat cut incomes and pushed some households towards high-interest loans. Source: [American Red Cross, Red Cross Red Crescent Climate Centre, Nepal Red Cross Society and Bangladesh Red Crescent Society, 2026](https://www.climatecentre.org/publications/17312/the-lived-experiences-of-vulnerable-populations-in-the-context-of-extreme-heat-a-comprehensive-narrative-report-based-on-survey-data-from-five-cities-in-nepal-and-bangladesh/)
 
-Treatment costs push families into debt. Debt removes any option to rest, and working through the heat brings more illness. [Follow it on the map](https://beattheheat.asia/#loop-debt).
+Treatment costs push families into debt. Debt removes any option to rest, and working through the heat brings more illness. [Follow it on the map](https://beattheheat.asia/story/#loop-debt).
 
 Does this page feel right for Kathmandu?
 

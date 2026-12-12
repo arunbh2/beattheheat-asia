@@ -290,7 +290,7 @@ const FOODSHED = {
   cities: ["bangkok", "delhi", "dhaka", "singapore"],
   text: "Much of a city's food is grown, cooled and carried from beyond its boundary, so heat in farming districts and the markets and vendors between can reach households here through prices and supply.",
   link: ["/understand/food-and-agriculture/", "From seed to plate: heat across the food system"],
-  route: ["/#route-squeeze4", "The household squeeze, on the map"],
+  route: ["/story/#route-squeeze4", "The household squeeze, on the map"],
 };
 
 const ALL = p => [...p.TABLE.rows, ...p.SECTIONS.flatMap(s => s.list)];

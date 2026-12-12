@@ -1,7 +1,7 @@
 ---
 title: "AXA Climate - parametric heat-risk solutions: heat insurance"
 url: https://beattheheat.asia/heat-economy/businesses/axa/
-updated: 2026-12-05
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -57,7 +57,7 @@ No complete country deployment list checked. No independently checked current us
 
 #### Can help break
 
-[The protection-gap loop](https://beattheheat.asia/#loop-protection) · [The heat credit squeeze](https://beattheheat.asia/#loop-squeeze)
+[The protection-gap loop](https://beattheheat.asia/story/#loop-protection) · [The heat credit squeeze](https://beattheheat.asia/story/#loop-squeeze)
 
 #### Website
 

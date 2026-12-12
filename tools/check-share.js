@@ -90,7 +90,7 @@ for (const f of list) {
     }
     const buttons = (html.match(/data-cs-share hidden/g) || []).length;
     if (buttons < 1) probs.push("no share button");
-    if (!/^\/(print\/|join\/)/.test(p) && p !== "/" && buttons < 2) probs.push("missing one of the two share buttons (near the title, and at the end)");
+    if (!/^\/(print\/|join\/)/.test(p) && p !== "/" && p !== "/story/" && buttons < 2) probs.push("missing one of the two share buttons (near the title, and at the end)");
   }
   if (probs.length) ok(false, `${p}: ${probs.join("; ")}`); else pagesOk++;
 }

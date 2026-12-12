@@ -9,6 +9,8 @@
   // visit counting (part 22 of data.js): GoatCounter, no cookies; nothing loads until a code is set
   const GC = typeof SITE_ANALYTICS !== "undefined" && /^[a-z0-9-]+$/.test(SITE_ANALYTICS.goatcounter || "") ? SITE_ANALYTICS.goatcounter : "";
   if (GC) { const sc = document.createElement("script"); sc.async = true; sc.src = "https://gc.zgo.at/count.js"; sc.dataset.goatcounter = `https://${GC}.goatcounter.com/count`; document.head.appendChild(sc); }
+  // the map's films and pictures are named from the site's root in data.js ("media/…"); the map lives at /story/
+  const siteUrl = u => /^(https?:|\/)/.test(u) ? u : "/" + u;
   // a few anonymous events show which tools get used: films watched, plans printed, cities checked
   // progressive disclosure on phones: whatever scrolls to, or links into, a collapsed section or list opens it first
   function reveal(el) {
@@ -1113,7 +1115,7 @@
     if (!t) return;
     // on a page of its own there is no map: open the map in its tab, at that item
     if (SUB_PAGE && !PLAN_PAGE) { const d = t.dataset, h = d.go ? d.go : d.story ? "loop-" + d.story : d.lever ? "break-" + d.lever : d.inst ? "who-" + d.inst : d.pkg ? "package-" + d.pkg : "";
-      if (h) { ev.preventDefault(); const w = window.open("/#" + h, "bth-map"); if (w) try { w.focus(); } catch (e) {} return; } }
+      if (h) { ev.preventDefault(); const w = window.open("/story/#" + h, "bth-map"); if (w) try { w.focus(); } catch (e) {} return; } }
     const run = fn => panel.contains(t) ? fn() : goToMap(fn);
     if (t.dataset.go) return run(() => select(t.dataset.go));
     if (t.dataset.story) return run(() => startStory(t.dataset.story));
@@ -2238,8 +2240,8 @@
     track("watch-" + key.replace(":", "-"));
     setMode("term"); termNow = c;
     filmTitle.innerHTML = `${esc(c.title)} <span>· ${esc(c.label)}, ${esc(c.length || "0:30")}</span>`;
-    termVideo.poster = c.video.replace(/\.mp4$/, ".jpg");
-    termVideo.src = c.video;
+    termVideo.poster = siteUrl(c.video).replace(/\.mp4$/, ".jpg");
+    termVideo.src = siteUrl(c.video);
     termVideo.setAttribute("aria-label", `${c.title}: a short film`);
     document.getElementById("term-note").innerHTML = c.note;
     const nextBtn = document.getElementById("term-next");
@@ -2304,7 +2306,7 @@
         ...VIDEO_HOURS.map(h => ({ term: `A day in a heatwave, ${h.time}: ${h.title}`, text: h.text, video: h.video, length: h.length })),
         ...SFILMS.filter(f => f.video).map(f => ({ term: f.title, text: f.text, video: f.video, length: f.length }))];
       ld.textContent = JSON.stringify(allClips.map(g => ({ "@context": "https://schema.org", "@type": "VideoObject", name: g.term, description: g.text,
-        thumbnailUrl: location.origin + location.pathname.replace(/[^/]*$/, "") + g.video.replace(/\.mp4$/, ".jpg"), contentUrl: location.origin + location.pathname.replace(/[^/]*$/, "") + g.video,
+        thumbnailUrl: location.origin + siteUrl(g.video).replace(/\.mp4$/, ".jpg"), contentUrl: location.origin + siteUrl(g.video),
         uploadDate: "2026-10-22", duration: "PT" + (g.length || "0:30").split(":").reduce((m, x, i) => i === 0 ? +x : `${m}M${+x}S`, 0), inLanguage: "en" })));
       document.head.appendChild(ld);
     }
@@ -3033,7 +3035,7 @@
   // so they add nothing to the first view of the homepage
   let CITIES = [], cityById = {}, profilesPromise = null, cityDrawn = false, cityWanted = null;
   function loadProfiles() {
-    if (!profilesPromise) profilesPromise = fetch("/cities/profiles.json?v=279").then(r => { if (!r.ok) throw new Error("profiles " + r.status); return r.json(); })
+    if (!profilesPromise) profilesPromise = fetch("/cities/profiles.json?v=280").then(r => { if (!r.ok) throw new Error("profiles " + r.status); return r.json(); })
       .then(list => { CITIES = Array.isArray(list) ? list.filter(p => LIVE.some(c => c.id === p.id)) : []; cityById = Object.fromEntries(CITIES.map(p => [p.id, p])); if (!CITIES.length) throw new Error("no profiles"); return CITIES; })
       .catch(e => { profilesPromise = null; throw e; });
     return profilesPromise;
@@ -3219,7 +3221,7 @@
     const sec = document.getElementById("city"), map = document.getElementById("city-map"), picks = document.getElementById("city-picks");
     cityDrawn = true;
     const pos = c => ({ x: (c.lon - MAPBOX.lon0) / (MAPBOX.lon1 - MAPBOX.lon0) * 100, y: (MAPBOX.lat1 - c.lat) / (MAPBOX.lat1 - MAPBOX.lat0) * 100 });
-    map.innerHTML = `<img src="images/asia-map.svg" alt="" class="cm__base" width="1000" height="721">` + CITIES.map(p => {
+    map.innerHTML = `<img src="/images/asia-map.svg" alt="" class="cm__base" width="1000" height="721">` + CITIES.map(p => {
       const c = LIVE.find(x => x.id === p.id); if (!c) return ""; const q = pos(c);
       return `<button type="button" class="cm__dot${LABEL_LEFT.has(p.id) ? " cm__dot--left" : LABEL_BELOW.has(p.id) ? " cm__dot--below" : ""}" data-city="${p.id}" tabindex="-1" aria-hidden="true" style="left:${q.x.toFixed(2)}%;top:${q.y.toFixed(2)}%">
         <span class="cm__pin"></span><span class="cm__lab">${esc(c.name)}<span class="cm__v"></span></span></button>`;
@@ -3495,7 +3497,7 @@
     if (/^practical(-|$)/.test(id) || /^(fin-|finance$)/.test(id)) { ev.preventDefault();
       const url = /^(fin-|finance$)/.test(id) ? FINANCE_URL : PRACTICAL_URL, here = location.pathname === url;
       if (here) location.hash = id; else window.open(url + (/-/.test(id) ? "#" + id : ""), "_blank", "noopener"); return; }
-    ev.preventDefault(); const w = window.open("/#" + id, "bth-map"); if (w) try { w.focus(); } catch (e) {}
+    ev.preventDefault(); const w = window.open("/story/#" + id, "bth-map"); if (w) try { w.focus(); } catch (e) {}
   }, true);
   window.addEventListener("storage", ev => {
     if (ev.key !== PLAN_KEY || !readPlan(ev.newValue)) return;

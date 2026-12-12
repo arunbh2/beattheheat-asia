@@ -1,7 +1,7 @@
 ---
 title: "Solar Gard window film: cooler building design"
 url: https://beattheheat.asia/heat-economy/businesses/solar-gard/
-updated: 2026-12-05
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -65,7 +65,7 @@ Works in dry and humid heat
 
 #### Can help break
 
-[The cooling trap](https://beattheheat.asia/#loop-cooling) · [The energy-poverty trap](https://beattheheat.asia/#loop-energypoverty) · [The sleepless-nights loop](https://beattheheat.asia/#loop-sleep)
+[The cooling trap](https://beattheheat.asia/story/#loop-cooling) · [The energy-poverty trap](https://beattheheat.asia/story/#loop-energypoverty) · [The sleepless-nights loop](https://beattheheat.asia/story/#loop-sleep)
 
 #### Website
 

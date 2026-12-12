@@ -1,7 +1,7 @@
 ---
 title: "Who extreme heat hits hardest | Common Shade"
 url: https://beattheheat.asia/who-is-at-risk/
-updated: 2026-12-09
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -31,7 +31,7 @@ Who is exposed, and why?
 
 The same heatwave lands differently. Who is harmed depends on how exposed people are and what stands between them and safety.
 
-[Open the interactive version](https://beattheheat.asia/#at-risk)
+[Open the interactive version](https://beattheheat.asia/story/#at-risk)
 
 ## Shared heat, unequal ground
 

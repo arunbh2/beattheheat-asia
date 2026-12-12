@@ -1,7 +1,7 @@
 ---
 title: "Plain-language glossary of extreme heat | Common Shade"
 url: https://beattheheat.asia/glossary/
-updated: 2026-12-06
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -11,7 +11,7 @@ licence: CC BY 4.0
 
 91 terms that come up again and again in extreme heat, explained in a sentence or two.
 
-[Open the glossary with its films](https://beattheheat.asia/#glossary)
+[Open the glossary with its films](https://beattheheat.asia/story/#glossary)
 
 ## What heat does to the body
 

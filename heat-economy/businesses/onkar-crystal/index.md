@@ -1,7 +1,7 @@
 ---
 title: "Crystal Group - cold chain: cold storage for food and medicine"
 url: https://beattheheat.asia/heat-economy/businesses/onkar-crystal/
-updated: 2026-12-05
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -65,7 +65,7 @@ Works in dry and humid heat
 
 #### Can help break
 
-[The farm-debt loop](https://beattheheat.asia/#loop-farmdebt) · [The heat credit squeeze](https://beattheheat.asia/#loop-squeeze)
+[The farm-debt loop](https://beattheheat.asia/story/#loop-farmdebt) · [The heat credit squeeze](https://beattheheat.asia/story/#loop-squeeze)
 
 #### Website
 

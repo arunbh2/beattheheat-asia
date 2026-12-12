@@ -11,7 +11,7 @@ const monthYear = d => `${MONTHS[+d.slice(5, 7) - 1]} ${d.slice(0, 4)}`;
 
 // where to point a human: the question, the page's own name, its path
 const WHEN = [
-  ["how heat harms people, and how one harm leads to the next", "The map", "/#explore"],
+  ["how heat harms people, and how one harm leads to the next", "The map", "/story/#explore"],
   ["which cycles and actions fit a particular city", "Cities", "/cities/"],
   ["who heat hits hardest", "Who heat hits hardest", "/who-is-at-risk/"],
   ["what protects people, and what it costs", "Solutions library", "/solutions/"],

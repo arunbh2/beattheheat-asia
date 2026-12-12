@@ -190,7 +190,7 @@ async function build() {
       <div class="box good" style="margin-top:6px"><b>For heat plans.</b> ${esc(H.plans)}</div>`;
     add("four-heats", { kind: "One-pager · For municipal heat officers and housing departments", title: "Four heats in a home", for: "Municipal heat officers and housing departments" },
       await sheet({ slug: "four-heats", kind: "One-pager · For municipal heat officers and housing departments", title: "Four heats in a home",
-        lede: "A heat warning gives one number. A family under a tin roof lives with four, and the worst of it often comes after dark.", body, live: "/#four-heats",
+        lede: "A heat warning gives one number. A family under a tin roof lives with four, and the worst of it often comes after dark.", body, live: "/story/#four-heats",
         sources: [...H.heats.filter(h => h.source).map(h => h.source), nights, ...H.facts.map(f => f.source), H.nuance.source, cpr].filter(Boolean) }));
   }
 
@@ -217,7 +217,7 @@ async function build() {
     const meta = { kind: "One-pager · For heat officers, employers and health departments", title: "Weather, work and the person", for: "Heat officers, employers and health departments" };
     add("weather-work-person", meta,
       await sheet({ slug: "weather-work-person", kind: meta.kind, title: meta.title,
-        lede: "The same thermometer reading can be safe for one person and dangerous for another. Heat strain is where the weather, the work and the person meet.", body, live: "/#strain",
+        lede: "The same thermometer reading can be safe for one person and dangerous for another. Heat strain is where the weather, the work and the person meet.", body, live: "/story/#strain",
         sources: [...S.parts.flatMap(x => [x.facts[0].source, x.facts[0].also]), ...S.groups.map(g => g.source)].filter(Boolean).filter((v, i, a) => a.findIndex(w => w.url === v.url) === i) }));
   }
 
@@ -250,7 +250,7 @@ async function build() {
       <p style="margin-top:6px"><b>Watch the 2-minute explainer:</b> beattheheat.asia/#watch-dryhumid</p>`;
     add("dry-and-humid-heat", { kind: "One-pager · For health, labour and disaster management officials", title: "Dry heat and humid heat", for: "Health, labour and disaster management officials" },
       await sheet({ slug: "dry-and-humid-heat", kind: "One-pager · For health, labour and disaster management officials", title: "Dry heat and humid heat",
-        lede: g ? g.text : "", body, live: "/#watch-dryhumid",
+        lede: g ? g.text : "", body, live: "/story/#watch-dryhumid",
         sources: [g && g.source, wb && wb.source, hi && hi.source, wbgt && wbgt.source,
           { label: "Coffel et al., Earth’s Future, 2025: more distinct dry and humid heat", url: "https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2024EF005770" },
           { label: "Ministry of Sustainability and the Environment, Singapore, 2023: Heat Stress Advisory", url: "https://mse.gov.sg/latest-news/press-release-heat-stress-advisory" }].filter(Boolean) }));
@@ -276,7 +276,7 @@ async function build() {
     const srcs = [...cp.hap.sources, ...loops.flatMap(x => { const ev = (D.LOOP_STAKES && D.LOOP_STAKES[x.l.id]) || null; return ev ? [{ label: ev.by, url: ev.url }] : []; }), cpr].filter(Boolean)
       .filter((s, i, a) => a.findIndex(z => z.url === s.url) === i).slice(0, 8);
     add(`city-${cp.id}`, { kind: `City brief · ${c.name}`, title: `Extreme heat in ${c.name}`, for: "City officials, partners and funders", group: "city" },
-      await sheet({ slug: `city-${cp.id}`, kind: "City brief · For city officials, partners and funders", title: `Extreme heat in ${c.name}`, lede: cp.tagline, body, live: `/#city-${cp.id}`, sources: srcs }));
+      await sheet({ slug: `city-${cp.id}`, kind: "City brief · For city officials, partners and funders", title: `Extreme heat in ${c.name}`, lede: cp.tagline, body, live: `/story/#city-${cp.id}`, sources: srcs }));
   }
 
   // 4. Lessons from Asia's heatwaves
@@ -293,7 +293,7 @@ async function build() {
       <p style="margin-top:6px;font-size:8.4pt;color:#5E6570">${esc(D.HEATWAVES_NOTE)}</p>`;
     add("heatwaves", { kind: "One-pager · For journalists, officials and funders", title: "Lessons from Asia’s heatwaves, 1998–2026", for: "Journalists, officials and funders" },
       await sheet({ slug: "heatwaves", kind: "One-pager · For journalists, officials and funders", title: "Lessons from Asia’s heatwaves, 1998–2026",
-        lede: `${D.HEATWAVES.length} heatwaves across South and Southeast Asia: what they cost, what changed afterwards, and what they teach.`, body, live: "/#heatwaves",
+        lede: `${D.HEATWAVES.length} heatwaves across South and Southeast Asia: what they cost, what changed afterwards, and what they teach.`, body, live: "/story/#heatwaves",
         sources: D.HEATWAVES.flatMap(h => h.sources.slice(0, 1)) }));
   }
 
@@ -439,7 +439,7 @@ async function build() {
       <p style="margin-top:5px;font-size:7.6pt;color:#5E6570">${esc(D.COOL_COST_NOTE)}</p>`;
     add(`cooling-${pl.id}`, { kind: `Cooling options · ${pl.name}`, title: `Cooling options: ${pl.name}`, for: "City engineers, planners and programme teams", group: "cooling" },
       await sheet({ slug: `cooling-${pl.id}`, kind: "Cooling options · For city engineers, planners and programme teams", title: `Cooling options: ${pl.name}`,
-        lede: "What to build or change, what keeps it working, the traps to avoid and rough costs.", body, live: `/#cool-${pl.id}`,
+        lede: "What to build or change, what keeps it working, the traps to avoid and rough costs.", body, live: `/story/#cool-${pl.id}`,
         sources: [...(pl.facts || []).map(f => f.source), pl.kitchen && pl.kitchen.source, ...pl.options.filter(o => o.cost && o.cost.src).map(o => o.cost.src), D.COOL_FX.source].filter(Boolean).filter((s, i, a) => a.findIndex(z => z.url === s.url) === i) }));
   }
 

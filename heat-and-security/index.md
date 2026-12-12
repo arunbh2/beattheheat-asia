@@ -1,7 +1,7 @@
 ---
 title: "Heat and security: what defence documents see, and what they miss"
 url: https://beattheheat.asia/heat-and-security/
-updated: 2026-12-11
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -69,7 +69,7 @@ Intelligence and foreign-policy documents read heat at the scale of states and r
 Common Shade's reading, not the documents'
 
 - In the documents read here, heat is mostly measured where an institution's own people and machines meet it: troops on exercise, aircraft on hot runways, installations and grids. The people who carry heat every day, at work and at home, appear mainly as displacement or as demand on systems. [Who is at risk](https://beattheheat.asia/who-is-at-risk/) · [A city under strain](https://beattheheat.asia/a-city-under-strain/)
-- The same chain the Dutch assessment describes, one failure setting off the next, runs through a household: a power cut at night stops a fan, a clinic's cold chain or a water pump, and the next day's work and income. Continuity of essential services is where the security reading and the household reading meet. [Vicious cycles](https://beattheheat.asia/#loops) · [Where heat's costs land](https://beattheheat.asia/heat-economy/where-costs-land/)
+- The same chain the Dutch assessment describes, one failure setting off the next, runs through a household: a power cut at night stops a fan, a clinic's cold chain or a water pump, and the next day's work and income. Continuity of essential services is where the security reading and the household reading meet. [Vicious cycles](https://beattheheat.asia/story/#loops) · [Where heat's costs land](https://beattheheat.asia/heat-economy/where-costs-land/)
 - Militaries plan rest, water, shade and protective clothing for people who train in heat. The documents read here do not ask what would make the same possible for outdoor and informal workers, for whom a break can mean a day's pay lost. [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/) · [Solutions library](https://beattheheat.asia/solutions/)
 - Limits found in young, healthy volunteers do not describe older persons, persons with disabilities, pregnant women or people working hard. A threshold set for soldiers is not a threshold for a city. [The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/) · [Disability and extreme heat](https://beattheheat.asia/heat-and-disability/)
 - Displacement figures count people who leave. They do not count people who stay in heat they cannot escape, or the social protection that could help a household through a hot season. [Who could help a household through a hot season](https://beattheheat.asia/social-protection/) · [Heat, health and equity](https://beattheheat.asia/heat-health-and-equity/)

@@ -18,7 +18,7 @@ const live = u => !!u && /^https?:/.test(u) && STATUS[u] !== "FAIL" && !/^https?
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const ext = (u, l) => live(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l || u)}<span class="visually-hidden"> (opens in a new tab)</span>&nbsp;<span aria-hidden="true">↗</span></a>` : "";
 const loopById = Object.fromEntries(D.LOOPS.map(l => [l.id, l]));
-const loopLinks = ids => `<span class="he-breaks">${(ids || []).filter(id => loopById[id]).map(id => `<a href="/#loop-${id}">${esc(loopById[id].name)}</a>`).join(" · ")}</span>`;
+const loopLinks = ids => `<span class="he-breaks">${(ids || []).filter(id => loopById[id]).map(id => `<a href="/story/#loop-${id}">${esc(loopById[id].name)}</a>`).join(" · ")}</span>`;
 const inst = id => (D.INSTITUTIONS.find(i => i.id === id) || {}).name || id;
 const has = v => v != null && v !== "" && !(Array.isArray(v) && !v.length);
 const f = (h, body) => has(body) ? `<div class="sol-f${h === "Can help break" ? " sol-f--break" : ""}"><h4>${esc(h)}</h4>${body}</div>` : "";
@@ -87,7 +87,7 @@ const SUITS = { both: "Works in dry and humid heat", "hot-dry": "Best in dry hea
 // ---- page template (as the solutions library) ----
 const ICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2316202B'/%3E%3Cpath d='M5 14 Q16 4 27 14' fill='none' stroke='%23F26430' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M9 13 V27 M23 13 V27' stroke='%23F6E7D7' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E";
 const V = (fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/styles\.css\?v=(\d+)/) || [, "1"])[1];
-const NAV = `<nav aria-label="Elsewhere on the site"><a href="/#explore">The map</a><a href="/practical/">Practical actions</a><a href="/solutions/">Solutions</a><a href="/plan/">Plan a response</a><a href="/news/">Heat in the news</a><a href="/join/">Help build Common Shade</a></nav>`;
+const NAV = `<nav aria-label="Elsewhere on the site"><a href="/story/#explore">The map</a><a href="/practical/">Practical actions</a><a href="/solutions/">Solutions</a><a href="/plan/">Plan a response</a><a href="/news/">Heat in the news</a><a href="/join/">Help build Common Shade</a></nav>`;
 const PAGES = [["", "Start here"], ["businesses", "Businesses"], ["flows", "Follow the money"], ["where-costs-land", "Where costs land"], ["who-keeps-it-running", "Who keeps it running"], ["work-it-through", "Work it through"], ["money", "Funding and support"], ["/opportunities/", "Open calls and jobs"], ["opportunities", "Ideas"], ["conditions", "Questions to ask"]];
 const subnav = cur => `<nav class="he-sub" aria-label="The heat economy">${PAGES.map(([s, n]) => `<a href="${s.startsWith("/") ? s : `/heat-economy/${s ? s + "/" : ""}`}"${s === cur ? ' aria-current="page"' : ""}>${esc(n)}</a>`).join("")}</nav>`;
 const ABOUT = `<p class="sol-caveat he-about"><b>About this section.</b> This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, <a href="/join/">tell us</a>.</p>`;
@@ -312,7 +312,7 @@ const ideaCard = o => {
           ${f("What needs to be in place", ul((o.must_be_true || []).map(tidy)))}
           ${f("Risks to watch", p(tidy(o.risks)))}
           <p class="sol-note">Before starting, see the <a href="/heat-economy/conditions/">questions to ask</a>.</p></details>
-        <p class="sol-go">An idea to explore and test locally, not a proven model. <a href="/#loop-${esc(o.loop)}">See the cycle it helps break</a>.</p>
+        <p class="sol-go">An idea to explore and test locally, not a proven model. <a href="/story/#loop-${esc(o.loop)}">See the cycle it helps break</a>.</p>
       </div>
     </details>`;
 };
@@ -320,7 +320,7 @@ const opportunities = shell("opportunities", "The heat economy · Ideas", "Ideas
   `${N.opp} ideas for new businesses and services, one or more for each of the 21 vicious cycles on the map. Each says who could pay, who it helps and what needs to be in place. They are ideas to explore and test, not proven models.`,
   `<p class="he-note"><b>What they have in common.</b> The strongest ideas sell protection that is <b>looked after over time</b>, not just a product. ${N.oppYes} could be paid for by customers. ${N.oppPublic} need public or shared funding to reach the people who need them most, and many of those could still be run by local businesses, co-operatives or community groups on contract.</p>
         <div class="sol-bar" role="search">${search("For example: trees, clinic, paid rest, school")}${sel("viable", "Who could pay", ["Any", ["yes", "Customers could pay"], ["public", "Needs public or shared funding"], ["no", "Public action, not a business"]])}<p class="sol-count" id="he-count" role="status" aria-live="polite"></p></div>
-        ${D.LOOP_GROUPS.map(g => { const ls = D.LOOPS.filter(l => l.group === g.id && OPP.some(o => o.loop === l.id)); return ls.length ? `<h2 class="he-shelf he-shelf--big">${esc(g.name)}</h2>${ls.map(l => `<section class="sol-group he-group" id="loop-${l.id}" aria-labelledby="h-${l.id}"><h3 class="sol-gh" id="h-${l.id}"><a href="/#loop-${l.id}">${esc(l.name)}</a></h3><p class="sol-gp">${esc(l.summary)}</p>
+        ${D.LOOP_GROUPS.map(g => { const ls = D.LOOPS.filter(l => l.group === g.id && OPP.some(o => o.loop === l.id)); return ls.length ? `<h2 class="he-shelf he-shelf--big">${esc(g.name)}</h2>${ls.map(l => `<section class="sol-group he-group" id="loop-${l.id}" aria-labelledby="h-${l.id}"><h3 class="sol-gh" id="h-${l.id}"><a href="/story/#loop-${l.id}">${esc(l.name)}</a></h3><p class="sol-gp">${esc(l.summary)}</p>
           ${OPP.filter(o => o.loop === l.id).map(ideaCard).join("\n")}</section>`).join("\n")}` : ""; }).join("\n")}
         <p class="sol-none" id="he-none" hidden>No idea matches. Try fewer filters.</p>
         <p class="tool-alt">Have an idea, or already doing one of these? <a href="/join/">Tell us</a>.</p>`);
@@ -406,7 +406,7 @@ const flows = shell("flows", "The heat economy · Follow the money", "Where fund
           <p class="he-note">Most of the funding we could trace is commercial growth for products with a paying customer. Fewer pieces take on risk, build evidence or build the field, and services such as paid rest or shared cool rooms rarely appear, because they are usually paid for from public budgets this trace does not cover.</p></section>
         <section class="cty-s" id="untraced"><h2>Cycles we have not yet traced funding to <span class="he-n">${untraced.length}</span></h2>
           <p class="he-intro">This may mean the money exists and we have not found it yet. If you know of funding for any of these, <a href="/corrections/">please tell us</a>.</p>
-          <ul class="fl-untraced">${untraced.map(l => `<li><a class="fl-u-h" href="/#loop-${l.id}">${esc(l.name)}</a><span>${esc(l.summary)}</span><a class="fl-u-go" href="/heat-economy/opportunities/#loop-${l.id}">Ideas for this cycle <span aria-hidden="true">→</span></a></li>`).join("")}</ul></section>
+          <ul class="fl-untraced">${untraced.map(l => `<li><a class="fl-u-h" href="/story/#loop-${l.id}">${esc(l.name)}</a><span>${esc(l.summary)}</span><a class="fl-u-go" href="/heat-economy/opportunities/#loop-${l.id}">Ideas for this cycle <span aria-hidden="true">→</span></a></li>`).join("")}</ul></section>
         <section class="cty-s" id="health"><h2>The health thread</h2>
           <div class="fl-callout"><p class="fl-big">US$3.3 bn <span>declared</span> · US$1.1 bn <span>committed</span></p><p>Forty-eight countries have put a price on what they need each year to protect health from climate change; international funding committed in 2024 covered about a third (Lancet Countdown 2026). Clinics, heat-illness surveillance and health warnings sit inside that gap.</p><p><a href="/lancet-countdown-2026/#for-money">What the Lancet Countdown means for funders <span aria-hidden="true">→</span></a></p></div></section>
         <section class="cty-s" id="risk"><h2>Risk finance</h2>

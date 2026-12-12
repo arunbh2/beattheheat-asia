@@ -1,7 +1,7 @@
 ---
 title: "Practical actions against extreme heat, by setting | Common Shade"
 url: https://beattheheat.asia/practical-actions/
-updated: 2026-12-07
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -57,7 +57,7 @@ Each card below says what it takes to run. [See who authorises, pays, runs and f
 
 Evidence labels: **Design concept**: Designed, but not yet tried by the people it is for. **Simulation or test**: Tried in a drill, simulation or small trial. **Reported, not evaluated**: Described by those running it or in the news; nobody independent has checked the results. **Official guidance or data**: What a government or UN agency advises or counts. It shows what is expected, not what works. **Measured in a study**: A study, survey or analysis measured it, often the size of the problem rather than the effect of the fix. **Independently evaluated**: Someone outside the programme measured whether the action worked.
 
-**Start from a question:** [How do I protect outdoor workers?](#work) · [How do I cool homes or classrooms?](#homes) · [What could our municipality do before summer?](#summer) · [Why are our interventions failing?](https://beattheheat.asia/#stalls) · [What would this mean for one worker?](#heatweek) · [How do we pay for protection?](https://beattheheat.asia/paying-for-protection/)
+**Start from a question:** [How do I protect outdoor workers?](#work) · [How do I cool homes or classrooms?](#homes) · [What could our municipality do before summer?](#summer) · [Why are our interventions failing?](https://beattheheat.asia/story/#stalls) · [What would this mean for one worker?](#heatweek) · [How do we pay for protection?](https://beattheheat.asia/paying-for-protection/)
 
 Guides by setting, in depth: [Factories](https://beattheheat.asia/factory-heat/) · [Markets and street vending](https://beattheheat.asia/market-heat/) · [Cotton, from field to gin](https://beattheheat.asia/cotton-and-heat/) · [Construction sites](https://beattheheat.asia/construction-heat/) · [Brick kilns](https://beattheheat.asia/kiln-heat/).
 

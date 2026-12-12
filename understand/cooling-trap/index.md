@@ -1,7 +1,7 @@
 ---
 title: "The cooling trap: air conditioners, refrigerants and passive cooling across South and Southeast Asia"
 url: https://beattheheat.asia/understand/cooling-trap/
-updated: 2026-12-10
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -106,14 +106,14 @@ Where this lens meets the systems map: the cycles it feeds, the routes heat trav
 
 ### Cycles
 
-- [The cooling trap](https://beattheheat.asia/#loop-cooling) A cycle: Cooling demand peaks → Cheap, inefficient air conditioners → Urban heat islands, and round again. Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners.
-- [The global cooling loop](https://beattheheat.asia/#loop-global) A cycle: heat → energy → Cooling demand peaks → Emissions from cooling rise, and round again. Cooling powered by fossil fuels adds to the warming that makes us need more cooling.
-- [The energy–water loop](https://beattheheat.asia/#loop-energywater) A cycle: Power cuts and grid stress → Water shortages → Power plants cut output, and round again. Water systems need power and power plants need water. In a heatwave, each failure deepens the other.
+- [The cooling trap](https://beattheheat.asia/story/#loop-cooling) A cycle: Cooling demand peaks → Cheap, inefficient air conditioners → Urban heat islands, and round again. Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners.
+- [The global cooling loop](https://beattheheat.asia/story/#loop-global) A cycle: heat → energy → Cooling demand peaks → Emissions from cooling rise, and round again. Cooling powered by fossil fuels adds to the warming that makes us need more cooling.
+- [The energy–water loop](https://beattheheat.asia/story/#loop-energywater) A cycle: Power cuts and grid stress → Water shortages → Power plants cut output, and round again. Water systems need power and power plants need water. In a heatwave, each failure deepens the other.
 
 ### Routes, not cycles
 
-- [From a shop counter to a night-time peak](https://beattheheat.asia/#route-nightpeak) A route, not a cycle, 3 steps. Where the grid cannot keep up, fans stop at home and clinics lose their cooling.
-- [The household squeeze](https://beattheheat.asia/#route-squeeze4) A route, not a cycle, 5 steps. Four pressures arrive in the same hot weeks; a household that can absorb one may not absorb four. That is why protection that reaches the household, not just one of its costs, matters.
+- [From a shop counter to a night-time peak](https://beattheheat.asia/story/#route-nightpeak) A route, not a cycle, 3 steps. Where the grid cannot keep up, fans stop at home and clinics lose their cooling.
+- [The household squeeze](https://beattheheat.asia/story/#route-squeeze4) A route, not a cycle, 5 steps. Four pressures arrive in the same hot weeks; a household that can absorb one may not absorb four. That is why protection that reaches the household, not just one of its costs, matters.
 
 ### Where it can break
 

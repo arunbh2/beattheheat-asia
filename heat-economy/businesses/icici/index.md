@@ -1,7 +1,7 @@
 ---
 title: "ICICI Lombard - Heat Index Cover: heat insurance"
 url: https://beattheheat.asia/heat-economy/businesses/icici/
-updated: 2026-12-05
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -53,7 +53,7 @@ Not found in the sources read.
 
 #### Can help break
 
-[The poverty–heat trap](https://beattheheat.asia/#loop-poverty) · [The protection-gap loop](https://beattheheat.asia/#loop-protection) · [The medical-debt trap](https://beattheheat.asia/#loop-debt)
+[The poverty–heat trap](https://beattheheat.asia/story/#loop-poverty) · [The protection-gap loop](https://beattheheat.asia/story/#loop-protection) · [The medical-debt trap](https://beattheheat.asia/story/#loop-debt)
 
 #### Website
 

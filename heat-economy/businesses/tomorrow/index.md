@@ -1,7 +1,7 @@
 ---
 title: "Tomorrow.io - WBGT data: heat warnings and data"
 url: https://beattheheat.asia/heat-economy/businesses/tomorrow/
-updated: 2026-12-05
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -49,7 +49,7 @@ No complete country deployment list checked. No independently checked current us
 
 #### Can help break
 
-[The reactive-spending loop](https://beattheheat.asia/#loop-reactive) · [The protection-gap loop](https://beattheheat.asia/#loop-protection)
+[The reactive-spending loop](https://beattheheat.asia/story/#loop-reactive) · [The protection-gap loop](https://beattheheat.asia/story/#loop-protection)
 
 #### Website
 

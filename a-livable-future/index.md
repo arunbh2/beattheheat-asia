@@ -1,7 +1,7 @@
 ---
 title: "A Livable Future, read for action"
 url: https://beattheheat.asia/a-livable-future/
-updated: 2026-12-11
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 

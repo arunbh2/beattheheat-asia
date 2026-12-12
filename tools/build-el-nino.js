@@ -182,7 +182,7 @@ module.exports = function elNino({ page, write, esc, hero, V }) {
     <p>${esc(T.REACH.fail)}</p>
     <p>${esc(T.REACH.equity)}</p>
     ${srcFold(T.REACH.claims)}
-    ${related([["/paying-for-protection/", "Paying for heat protection", "who pays, how money arrives, and whether it lasts"], ["/actions/#heatbudget", "Dedicated heat budgets", "including India's disaster mitigation funds for heatwave projects"], ["/practical-actions/#summer-forecast", "Release money on the forecast", "agree in advance what money moves, and when"], ["/#explore", "The systems map", "how heat, water, work and health connect"]])}
+    ${related([["/paying-for-protection/", "Paying for heat protection", "who pays, how money arrives, and whether it lasts"], ["/actions/#heatbudget", "Dedicated heat budgets", "including India's disaster mitigation funds for heatwave projects"], ["/practical-actions/#summer-forecast", "Release money on the forecast", "agree in advance what money moves, and when"], ["/story/#explore", "The systems map", "how heat, water, work and health connect"]])}
   </section>
 
   <section class="container en-sec" id="handout" aria-labelledby="en-hand-h">

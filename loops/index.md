@@ -1,7 +1,7 @@
 ---
 title: "Vicious cycles of extreme heat, and where they can be broken | Common Shade"
 url: https://beattheheat.asia/loops/
-updated: 2026-12-06
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -11,7 +11,7 @@ licence: CC BY 4.0
 
 22 vicious cycles in which extreme heat feeds itself, traps people or overwhelms institutions, with where each one plays out in Asia, the evidence, and the actions that could break it.
 
-[Open the cycles on the interactive map](https://beattheheat.asia/#loops)
+[Open the cycles on the interactive map](https://beattheheat.asia/story/#loops)
 
 ## Loops that feed the heat itself
 
@@ -40,7 +40,7 @@ Agency report, with projections · Southeast Asia · Region-wide energy model. L
 - The world’s stock of air conditioners is set to grow from 1.6 billion to 5.6 billion by 2050, and the energy they use to triple, unless efficiency improves. [International Energy Agency, 2018](https://www.iea.org/reports/the-future-of-cooling)
 Agency report, with projections · Global · Global energy model. Limit: A projection to 2050 that assumes current trends; better efficiency changes it.
 
-[Follow it on the map](https://beattheheat.asia/#loop-global) · [Watch the film (0:45)](https://beattheheat.asia/media/loops/global.mp4)
+[Follow it on the map](https://beattheheat.asia/story/#loop-global) · [Watch the film (0:45)](https://beattheheat.asia/media/loops/global.mp4)
 
 ### The dry-soil loop
 
@@ -63,7 +63,7 @@ What this cycle costs is not yet measured.
 - Reviews the evidence that dry soils amplify hot temperatures: with less water to evaporate, more of the sun’s energy goes into heating the air. [Seneviratne et al., Earth-Science Reviews, 2010](https://doi.org/10.1016/j.earscirev.2010.02.004)
 Peer-reviewed review · Global · Review of many studies. Limit: Explains a general mechanism; how strong it is varies by region and season.
 
-[Follow it on the map](https://beattheheat.asia/#loop-soil) · [Watch the film (0:46)](https://beattheheat.asia/media/loops/soil.mp4)
+[Follow it on the map](https://beattheheat.asia/story/#loop-soil) · [Watch the film (0:46)](https://beattheheat.asia/media/loops/soil.mp4)
 
 ### The melting-ice loop
 
@@ -90,7 +90,7 @@ Peer-reviewed study · Puncak Jaya, Indonesia · One glacier field, satellite an
 - Glaciers lost ice 65% faster in the 2010s than in the decade before. At 1.5–2 °C of warming, glaciers across the region lose 30–50% of their volume by 2100. [ICIMOD, 2023](https://lib.icimod.org/record/36322)
 Agency assessment · Hindu Kush Himalaya · Region-wide synthesis. Limit: Volume losses are projections that depend on how much warming happens.
 
-[Follow it on the map](https://beattheheat.asia/#loop-ice) · [Watch the film (0:48)](https://beattheheat.asia/media/loops/ice.mp4)
+[Follow it on the map](https://beattheheat.asia/story/#loop-ice) · [Watch the film (0:48)](https://beattheheat.asia/media/loops/ice.mp4)
 
 ### The wildfire loop
 
@@ -117,7 +117,7 @@ Agency report, economic estimate · Indonesia · National, one fire season (2015
 - Climate change and land-use change are making wildfires worse. Extreme fires are projected to rise by up to 14% by 2030 and 50% by the end of the century. [UNEP and GRID-Arendal, 2022](https://www.unep.org/resources/report/spreading-wildfire-rising-threat-extraordinary-landscape-fires)
 Agency report, with projections · Global · Global assessment. Limit: Global projections; not broken down for Asian countries.
 
-[Follow it on the map](https://beattheheat.asia/#loop-fire) · [Watch the film (0:47)](https://beattheheat.asia/media/loops/fire.mp4)
+[Follow it on the map](https://beattheheat.asia/story/#loop-fire) · [Watch the film (0:47)](https://beattheheat.asia/media/loops/fire.mp4)
 
 ## Loops that break the systems we rely on
 
@@ -155,7 +155,7 @@ Market study · Six Southeast Asian markets · National sales data, 2021. Limit:
 - Without policy intervention, demand driven by air conditioners could reach 120 GW by 2030. [India Energy and Climate Center, UC Berkeley, 2026](https://iecc.gspp.berkeley.edu/resources/reports/beating-the-heat-ac-efficiency-standards/)
 Modelling study · India · National projection to 2030. Limit: A projection that depends on its assumptions about sales and standards.
 
-[Follow it on the map](https://beattheheat.asia/#loop-cooling) · [Watch the film (0:41)](https://beattheheat.asia/media/loops/cooling.mp4) The film shows the cycle's core: air conditioning heats the street, and a hotter city needs more of it.
+[Follow it on the map](https://beattheheat.asia/story/#loop-cooling) · [Watch the film (0:41)](https://beattheheat.asia/media/loops/cooling.mp4) The film shows the cycle's core: air conditioning heats the street, and a hotter city needs more of it.
 
 ### The energy–water loop
 
@@ -191,7 +191,7 @@ Research institute analysis · India · 20 largest thermal utilities, 2013–201
 
 Our reading, an illustration of the connections; the evidence for the cycle is above. [Follow one market through a hot season](https://beattheheat.asia/shared-heat/).
 
-[Follow it on the map](https://beattheheat.asia/#loop-energywater) · [Watch the film (0:46)](https://beattheheat.asia/media/loops/energywater.mp4)
+[Follow it on the map](https://beattheheat.asia/story/#loop-energywater) · [Watch the film (0:46)](https://beattheheat.asia/media/loops/energywater.mp4)
 
 ### The groundwater loop
 
@@ -219,7 +219,7 @@ Peer-reviewed modelling study · Mekong delta, Vietnam · Delta-wide model. Limi
 Peer-reviewed study, satellite data · Rajasthan, Punjab and Haryana, India · Three states, 2002–2008. Limit: An older period; it measures water lost, not the heat link itself.
 **Our reading:** The heat link is ours: hotter, drier seasons raise the pull on groundwater that this study measures.
 
-[Follow it on the map](https://beattheheat.asia/#loop-pumping) · [Watch the film (0:49)](https://beattheheat.asia/media/loops/pumping.mp4)
+[Follow it on the map](https://beattheheat.asia/story/#loop-pumping) · [Watch the film (0:49)](https://beattheheat.asia/media/loops/pumping.mp4)
 
 ### The dying-green loop
 
@@ -247,7 +247,7 @@ Book chapter, peer-reviewed · Berlin, Jakarta, Melbourne and Santiago · Four c
 - Tree shade sharply lowers the radiant heat people feel by day, which is the cooling lost when trees die. [Middel et al., Bulletin of the American Meteorological Society](https://par.nsf.gov/biblio/10230332-grades-shade)
 Peer-reviewed study · Tempe, United States · Street-level measurements. Limit: A desert city; humid cities gain less from shade alone, though shade still cuts radiant heat.
 
-[Follow it on the map](https://beattheheat.asia/#loop-deadgreen) · [Watch the film (0:53)](https://beattheheat.asia/media/loops/deadgreen.mp4)
+[Follow it on the map](https://beattheheat.asia/story/#loop-deadgreen) · [Watch the film (0:53)](https://beattheheat.asia/media/loops/deadgreen.mp4)
 
 ### The overwhelmed-clinic loop
 
@@ -274,7 +274,7 @@ Peer-reviewed global assessment · Global · Global indicators. Limit: A global 
 - After Ahmedabad’s heat action plan prepared hospitals and warned the public, an estimated 1,190 deaths a year were avoided. [Hess et al., Journal of Environmental and Public Health, 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/)
 Peer-reviewed evaluation · Ahmedabad, India · One city, before and after the plan. Limit: A pilot evaluation; other changes over the same years could explain part of the drop.
 
-[Follow it on the map](https://beattheheat.asia/#loop-clinic) · [Watch the film (0:45)](https://beattheheat.asia/media/loops/clinic.mp4)
+[Follow it on the map](https://beattheheat.asia/story/#loop-clinic) · [Watch the film (0:45)](https://beattheheat.asia/media/loops/clinic.mp4)
 
 ## Loops that trap people
 
@@ -323,7 +323,7 @@ Agency report · Bangladesh · National survey and model. Limit: Combines survey
 
 Our reading, an illustration of the connections; the evidence for the cycle is above. [Follow one market through a hot season](https://beattheheat.asia/shared-heat/).
 
-[Follow it on the map](https://beattheheat.asia/#loop-poverty) · [Watch the film (0:50)](https://beattheheat.asia/media/loops/poverty.mp4)
+[Follow it on the map](https://beattheheat.asia/story/#loop-poverty) · [Watch the film (0:50)](https://beattheheat.asia/media/loops/poverty.mp4)
 
 ### The medical-debt trap
 
@@ -355,7 +355,7 @@ Peer-reviewed study · India · National household survey, 2011–12. Limit: Old
 - In a survey of more than 2,000 residents of five cities, heat harmed health, cut incomes and working hours, and pushed some households towards high-interest loans. Women and persons with disabilities faced the hardest trade-offs between health, work and care. [American Red Cross, Red Cross Red Crescent Climate Centre, Nepal Red Cross Society and Bangladesh Red Crescent Society, 2026](https://www.climatecentre.org/publications/17312/the-lived-experiences-of-vulnerable-populations-in-the-context-of-extreme-heat-a-comprehensive-narrative-report-based-on-survey-data-from-five-cities-in-nepal-and-bangladesh/)
 Survey · Five cities in Nepal and Bangladesh · More than 2,000 residents. Limit: Reported experiences; it does not measure how often loans followed heat.
 
-[Follow it on the map](https://beattheheat.asia/#loop-debt) · [Watch the film (0:43)](https://beattheheat.asia/media/loops/debt.mp4)
+[Follow it on the map](https://beattheheat.asia/story/#loop-debt) · [Watch the film (0:43)](https://beattheheat.asia/media/loops/debt.mp4)
 
 ### The energy-poverty trap
 
@@ -382,7 +382,7 @@ The cycle: Can’t afford to keep cool → Heatstroke and heat exhaustion → Me
 - 1.12 billion of the rural and urban poor are at high risk because they lack access to cooling. [Sustainable Energy for All, 2023](https://www.seforall.org/our-work/research-analysis/chilling-prospects-series/chilling-prospects-global-access-to-cooling-gaps-2023)
 Agency report · Global, with country estimates · Global model. Limit: Risk of lacking cooling, estimated from income, power and heat data, not a direct survey.
 
-[Follow it on the map](https://beattheheat.asia/#loop-energypoverty) · [Watch the film (0:40)](https://beattheheat.asia/media/loops/energypoverty.mp4)
+[Follow it on the map](https://beattheheat.asia/story/#loop-energypoverty) · [Watch the film (0:40)](https://beattheheat.asia/media/loops/energypoverty.mp4)
 
 ### The displacement loop
 
@@ -409,7 +409,7 @@ Agency report, with projections · East Asia and the Pacific · Regional model. 
 - Without action, climate change could force up to 216 million people to move within their own countries by 2050, including about 40 million in South Asia. [World Bank, 2021](https://openknowledge.worldbank.org/handle/10986/36248)
 Agency report, with projections · Six world regions · Global model. Limit: A worst-case scenario to 2050; covers all climate drivers, not heat alone.
 
-[Follow it on the map](https://beattheheat.asia/#loop-displacement) · [Watch the film (0:46)](https://beattheheat.asia/media/loops/displacement.mp4)
+[Follow it on the map](https://beattheheat.asia/story/#loop-displacement) · [Watch the film (0:46)](https://beattheheat.asia/media/loops/displacement.mp4)
 
 ### The lost-schooling loop
 
@@ -450,7 +450,7 @@ News report · Bangladesh and Cambodia · National, April 2024. Limit: News figu
 
 Our reading, an illustration of the connections; the evidence for the cycle is above. [Follow one market through a hot season](https://beattheheat.asia/shared-heat/).
 
-[Follow it on the map](https://beattheheat.asia/#loop-school) · [Watch the film (0:45)](https://beattheheat.asia/media/loops/school.mp4)
+[Follow it on the map](https://beattheheat.asia/story/#loop-school) · [Watch the film (0:45)](https://beattheheat.asia/media/loops/school.mp4)
 
 ### The sleepless-nights loop
 
@@ -492,7 +492,7 @@ Government strategy · Tamil Nadu, India · State-wide. Limit: State-level avera
 
 Our reading, an illustration of the connections; the evidence for the cycle is above. [Follow one market through a hot season](https://beattheheat.asia/shared-heat/).
 
-[Follow it on the map](https://beattheheat.asia/#loop-sleep) · [Watch the film (0:45)](https://beattheheat.asia/media/loops/sleep.mp4)
+[Follow it on the map](https://beattheheat.asia/story/#loop-sleep) · [Watch the film (0:45)](https://beattheheat.asia/media/loops/sleep.mp4)
 
 ### The green-displacement loop
 
@@ -522,7 +522,7 @@ Peer-reviewed field study · Bangkok, Thailand · One city, fieldwork. Limit: Qu
 - Nature-based solutions can deepen injustice when benefits flow to some and costs, including displacement, fall on others; procedural, distributional and recognition justice all need attention. [Chapter 3 in Nature-Based Solutions for Cities, 2023](https://doi.org/10.4337/9781800376762)
 Book chapter, peer-reviewed · Global · Review. Limit: A framework for justice, not a measure of harm.
 
-[Follow it on the map](https://beattheheat.asia/#loop-greendisplace) · [Watch the film (0:49)](https://beattheheat.asia/media/loops/greendisplace.mp4)
+[Follow it on the map](https://beattheheat.asia/story/#loop-greendisplace) · [Watch the film (0:49)](https://beattheheat.asia/media/loops/greendisplace.mp4)
 
 ### The heat credit squeeze
 
@@ -560,7 +560,7 @@ Survey · Delhi, India · 721 street vendors. Limit: Self-reported, from one cit
 - Car dealers said heat cut showroom footfall by about 15% in June 2024, leaving them with 62–67 days of unsold stock against a recommended three weeks. A sign of where to look; the link to their loans is not yet measured. [Federation of Automobile Dealers Associations, reported by Orissa Post, 2024](https://www.orissapost.com/passenger-vehicle-retail-sales-dip-7-in-june-as-heatwave-curtails-showroom-visits/amp/)
 News report of industry data · India · National car retail, one month. Limit: Dealers’ own account; the link to their loans is not measured.
 
-[Follow it on the map](https://beattheheat.asia/#loop-squeeze) · [Watch the film (0:53)](https://beattheheat.asia/media/loops/squeeze.mp4)
+[Follow it on the map](https://beattheheat.asia/story/#loop-squeeze) · [Watch the film (0:53)](https://beattheheat.asia/media/loops/squeeze.mp4)
 
 ### The farm-debt loop
 
@@ -597,7 +597,7 @@ Technical bulletin · Bathinda and Faridkot, Punjab, India · District field obs
 - Late-sown wheat was likely most affected in 2022 even though many varieties carry heat tolerance. [CIMMYT, 2022](https://www.cimmyt.org/blogs/wheat-versus-heat/)
 Research institute note · North-Western Plains, India · Regional reading of the 2022 season. Limit: An expert reading of one season, not a measured trial.
 
-[Follow it on the map](https://beattheheat.asia/#loop-farmdebt) · [Watch the film (0:47)](https://beattheheat.asia/media/loops/farmdebt.mp4)
+[Follow it on the map](https://beattheheat.asia/story/#loop-farmdebt) · [Watch the film (0:47)](https://beattheheat.asia/media/loops/farmdebt.mp4)
 
 ### The storage gap
 
@@ -618,7 +618,7 @@ The cycle: Farmers fall into debt → Harvests sold in distress → back to the 
 - Farmers indebted to moneylenders and other informal lenders were 2.6 percentage points less likely to sell at or above the support price, and distress sales went with significantly lower household incomes; the authors point to storage and short-term credit as ways out. [Indian Journal of Agricultural Economics, 2025](https://www.isaeindia.com/view-pdf/469)
 Peer-reviewed study · India · National sample survey data, 2012–13 and 2018–19. Limit: An association in survey data for wheat only; it does not show that debt causes the low price.
 
-[Follow it on the map](https://beattheheat.asia/#loop-coldgap)
+[Follow it on the map](https://beattheheat.asia/story/#loop-coldgap)
 
 ## Loops inside institutions
 
@@ -651,7 +651,7 @@ Government data, reported by the press · India · More than 51,000 reporting un
 - Monitors at 24 indoor and outdoor workplaces in Singapore found workers could face more heat stress than nearby national weather stations reported. [NUS Project HeatSafe, 2024](https://medicine.nus.edu.sg/wp-content/uploads/2024/03/PRESS-RELEASE_Project-HeatSafe-18MAR2024-FOR-IMMEDIATE-RELEASE.pdf)
 University research release · Singapore · 24 workplaces. Limit: One city; site conditions vary.
 
-[Follow it on the map](https://beattheheat.asia/#loop-invisible) · [Watch the film (0:46)](https://beattheheat.asia/media/loops/invisible.mp4)
+[Follow it on the map](https://beattheheat.asia/story/#loop-invisible) · [Watch the film (0:46)](https://beattheheat.asia/media/loops/invisible.mp4)
 
 ### The reactive-spending loop
 
@@ -695,7 +695,7 @@ Government statement, reported by the press · India · National. Limit: A rule 
 
 Our reading, an illustration of the connections; the evidence for the cycle is above. [Follow one market through a hot season](https://beattheheat.asia/shared-heat/).
 
-[Follow it on the map](https://beattheheat.asia/#loop-reactive) · [Watch the film (0:44)](https://beattheheat.asia/media/loops/reactive.mp4)
+[Follow it on the map](https://beattheheat.asia/story/#loop-reactive) · [Watch the film (0:44)](https://beattheheat.asia/media/loops/reactive.mp4)
 
 ### The protection-gap loop
 
@@ -723,7 +723,7 @@ Industry research, reported by the press · Asia · Region-wide, 2025. Limit: Co
 Industry research report · Asia · Region-wide review. Limit: A qualitative assessment; it does not measure the whole cycle in any one place.
 **Our reading:** We read it as the cycle on the map: repeated heat losses squeeze incomes, cover becomes harder to afford, and more of the loss falls on households and public budgets.
 
-[Follow it on the map](https://beattheheat.asia/#loop-protection) · [Watch the film (0:52)](https://beattheheat.asia/media/loops/protection.mp4)
+[Follow it on the map](https://beattheheat.asia/story/#loop-protection) · [Watch the film (0:52)](https://beattheheat.asia/media/loops/protection.mp4)
 
 ## Routes, not cycles
 
@@ -740,7 +740,7 @@ A route across systems
 - **Stopping work becomes impossible.** With food costing more, there is even less room to rest during the heat.
 - **And some don’t survive.** Working through the hottest hours, without rest, water or shade, can kill. From a dry field to a death that may never be counted as heat.
 
-[Follow it on the map](https://beattheheat.asia/#route-field)
+[Follow it on the map](https://beattheheat.asia/story/#route-field)
 
 ### The household squeeze
 
@@ -752,7 +752,7 @@ A route, not a cycle
 - **Wages stop.** Days too hot or too sick to work are days without pay.
 - **Four pressures, one household.** Four pressures arrive in the same hot weeks; a household that can absorb one may not absorb four. That is why protection that reaches the household, not just one of its costs, matters.
 
-[Follow it on the map](https://beattheheat.asia/#route-squeeze4)
+[Follow it on the map](https://beattheheat.asia/story/#route-squeeze4)
 
 ### From a shop counter to a night-time peak
 
@@ -762,7 +762,7 @@ A route, not a cycle
 - **The evening peak.** Millions of units switch on as people come home, keeping demand high after the sun has gone.
 - **When the grid gives way.** Where the grid cannot keep up, fans stop at home and clinics lose their cooling.
 
-[Follow it on the map](https://beattheheat.asia/#route-nightpeak)
+[Follow it on the map](https://beattheheat.asia/story/#route-nightpeak)
 
 ---
 Human edition: https://beattheheat.asia/loops/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

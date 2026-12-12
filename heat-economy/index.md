@@ -1,7 +1,7 @@
 ---
 title: "The heat economy"
 url: https://beattheheat.asia/heat-economy/
-updated: 2026-12-05
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -201,7 +201,7 @@ Paints, coatings and sheets that reflect sunlight, so less heat gets into the bu
 
 - Can tenants, women-headed households and persons with disabilities on upper floors get it, and who has to agree?
 
-**Can help break:** [The cooling trap](https://beattheheat.asia/#loop-cooling) · [The energy-poverty trap](https://beattheheat.asia/#loop-energypoverty) · [The sleepless-nights loop](https://beattheheat.asia/#loop-sleep) · [The poverty–heat trap](https://beattheheat.asia/#loop-poverty)
+**Can help break:** [The cooling trap](https://beattheheat.asia/story/#loop-cooling) · [The energy-poverty trap](https://beattheheat.asia/story/#loop-energypoverty) · [The sleepless-nights loop](https://beattheheat.asia/story/#loop-sleep) · [The poverty–heat trap](https://beattheheat.asia/story/#loop-poverty)
 
 [13 businesses offering this ](https://beattheheat.asia/heat-economy/businesses/?segment=cool-roofs)
 
@@ -221,7 +221,7 @@ Shading, insulation, false ceilings, ventilation and layouts that keep buildings
 
 - Does the design include step-free entry, accessible toilets and a cool room for people who cannot leave the building?
 
-**Can help break:** [The sleepless-nights loop](https://beattheheat.asia/#loop-sleep) · [The lost-schooling loop](https://beattheheat.asia/#loop-school) · [The cooling trap](https://beattheheat.asia/#loop-cooling) · [The energy-poverty trap](https://beattheheat.asia/#loop-energypoverty) · [The displacement loop](https://beattheheat.asia/#loop-displacement)
+**Can help break:** [The sleepless-nights loop](https://beattheheat.asia/story/#loop-sleep) · [The lost-schooling loop](https://beattheheat.asia/story/#loop-school) · [The cooling trap](https://beattheheat.asia/story/#loop-cooling) · [The energy-poverty trap](https://beattheheat.asia/story/#loop-energypoverty) · [The displacement loop](https://beattheheat.asia/story/#loop-displacement)
 
 [10 businesses offering this ](https://beattheheat.asia/heat-economy/businesses/?segment=passive-buildings)
 
@@ -241,7 +241,7 @@ Shade structures, trees and planting in streets, markets, bus stops and schoolya
 
 - Can persons who use wheelchairs, older persons and women vendors reach the shade, and is it safe after dark?
 
-**Can help break:** [The dying-green loop](https://beattheheat.asia/#loop-deadgreen) · [The green-displacement loop](https://beattheheat.asia/#loop-greendisplace) · [The cooling trap](https://beattheheat.asia/#loop-cooling) · [The poverty–heat trap](https://beattheheat.asia/#loop-poverty)
+**Can help break:** [The dying-green loop](https://beattheheat.asia/story/#loop-deadgreen) · [The green-displacement loop](https://beattheheat.asia/story/#loop-greendisplace) · [The cooling trap](https://beattheheat.asia/story/#loop-cooling) · [The poverty–heat trap](https://beattheheat.asia/story/#loop-poverty)
 
 [3 businesses offering this ](https://beattheheat.asia/heat-economy/businesses/?segment=shade-greening)
 
@@ -261,7 +261,7 @@ Fans that move air using much less electricity, and the people who install and r
 
 - Who in the household gets the fan: the person cooking, the older relative, the family member with a disability?
 
-**Can help break:** [The energy-poverty trap](https://beattheheat.asia/#loop-energypoverty) · [The sleepless-nights loop](https://beattheheat.asia/#loop-sleep) · [The cooling trap](https://beattheheat.asia/#loop-cooling) · [The global cooling loop](https://beattheheat.asia/#loop-global)
+**Can help break:** [The energy-poverty trap](https://beattheheat.asia/story/#loop-energypoverty) · [The sleepless-nights loop](https://beattheheat.asia/story/#loop-sleep) · [The cooling trap](https://beattheheat.asia/story/#loop-cooling) · [The global cooling loop](https://beattheheat.asia/story/#loop-global)
 
 [22 businesses offering this ](https://beattheheat.asia/heat-economy/businesses/?segment=efficient-fans)
 
@@ -281,7 +281,7 @@ Coolers that use water to cool the air. They work well in dry heat, but much les
 
 - Who refills and cleans it, and does that add unpaid work, often for women and girls?
 
-**Can help break:** [The energy-poverty trap](https://beattheheat.asia/#loop-energypoverty) · [The cooling trap](https://beattheheat.asia/#loop-cooling) · [The energy–water loop](https://beattheheat.asia/#loop-energywater)
+**Can help break:** [The energy-poverty trap](https://beattheheat.asia/story/#loop-energypoverty) · [The cooling trap](https://beattheheat.asia/story/#loop-cooling) · [The energy–water loop](https://beattheheat.asia/story/#loop-energywater)
 
 [15 businesses offering this ](https://beattheheat.asia/heat-economy/businesses/?segment=evaporative-cooling)
 
@@ -301,7 +301,7 @@ Air conditioners that use less electricity, sized and installed correctly, and s
 
 - Is there support for persons who rely on cooling or power for their health, so they can afford to run it?
 
-**Can help break:** [The cooling trap](https://beattheheat.asia/#loop-cooling) · [The global cooling loop](https://beattheheat.asia/#loop-global) · [The energy-poverty trap](https://beattheheat.asia/#loop-energypoverty) · [The sleepless-nights loop](https://beattheheat.asia/#loop-sleep) · [The overwhelmed-clinic loop](https://beattheheat.asia/#loop-clinic)
+**Can help break:** [The cooling trap](https://beattheheat.asia/story/#loop-cooling) · [The global cooling loop](https://beattheheat.asia/story/#loop-global) · [The energy-poverty trap](https://beattheheat.asia/story/#loop-energypoverty) · [The sleepless-nights loop](https://beattheheat.asia/story/#loop-sleep) · [The overwhelmed-clinic loop](https://beattheheat.asia/story/#loop-clinic)
 
 [37 businesses offering this ](https://beattheheat.asia/heat-economy/businesses/?segment=efficient-ac)
 
@@ -321,7 +321,7 @@ Trained technicians who service cooling equipment safely and collect old cooling
 
 - Are women recruited and trained as technicians, and is the training open to persons with disabilities?
 
-**Can help break:** [The global cooling loop](https://beattheheat.asia/#loop-global) · [The cooling trap](https://beattheheat.asia/#loop-cooling)
+**Can help break:** [The global cooling loop](https://beattheheat.asia/story/#loop-global) · [The cooling trap](https://beattheheat.asia/story/#loop-cooling)
 
 [3 businesses offering this ](https://beattheheat.asia/heat-economy/businesses/?segment=refrigerant-services)
 
@@ -341,7 +341,7 @@ Central plants that cool many buildings through pipes, and companies that sell c
 
 - Do the buildings connected include clinics, care homes and shelters that persons with disabilities and older persons rely on?
 
-**Can help break:** [The cooling trap](https://beattheheat.asia/#loop-cooling) · [The global cooling loop](https://beattheheat.asia/#loop-global) · [The energy–water loop](https://beattheheat.asia/#loop-energywater)
+**Can help break:** [The cooling trap](https://beattheheat.asia/story/#loop-cooling) · [The global cooling loop](https://beattheheat.asia/story/#loop-global) · [The energy–water loop](https://beattheheat.asia/story/#loop-energywater)
 
 [6 businesses offering this ](https://beattheheat.asia/heat-economy/businesses/?segment=district-cooling)
 
@@ -361,7 +361,7 @@ Cold rooms, milk chillers, fridges and transport that stop food and medicines sp
 
 - Can women traders and small farmers get space, and is there cold storage for medicines that need to stay cool?
 
-**Can help break:** [The farm-debt loop](https://beattheheat.asia/#loop-farmdebt) · [The heat credit squeeze](https://beattheheat.asia/#loop-squeeze) · [The overwhelmed-clinic loop](https://beattheheat.asia/#loop-clinic) · [The energy–water loop](https://beattheheat.asia/#loop-energywater)
+**Can help break:** [The farm-debt loop](https://beattheheat.asia/story/#loop-farmdebt) · [The heat credit squeeze](https://beattheheat.asia/story/#loop-squeeze) · [The overwhelmed-clinic loop](https://beattheheat.asia/story/#loop-clinic) · [The energy–water loop](https://beattheheat.asia/story/#loop-energywater)
 
 [31 businesses offering this ](https://beattheheat.asia/heat-economy/businesses/?segment=cold-chains)
 
@@ -381,7 +381,7 @@ Cooling vests, shaded and cooled rest areas, and similar protection for people w
 
 - Does it fit women's bodies and clothing, pregnant workers, and workers who use prostheses or wheelchairs?
 
-**Can help break:** [The poverty–heat trap](https://beattheheat.asia/#loop-poverty) · [The overwhelmed-clinic loop](https://beattheheat.asia/#loop-clinic)
+**Can help break:** [The poverty–heat trap](https://beattheheat.asia/story/#loop-poverty) · [The overwhelmed-clinic loop](https://beattheheat.asia/story/#loop-clinic)
 
 [8 businesses offering this ](https://beattheheat.asia/heat-economy/businesses/?segment=personal-cooling)
 
@@ -403,7 +403,7 @@ Instruments that measure how hot a workplace, classroom or home really is, combi
 
 - Are sensors placed where women work at home and where persons with disabilities live, not only outdoors?
 
-**Can help break:** [The invisible-deaths loop](https://beattheheat.asia/#loop-invisible) · [The overwhelmed-clinic loop](https://beattheheat.asia/#loop-clinic) · [The poverty–heat trap](https://beattheheat.asia/#loop-poverty)
+**Can help break:** [The invisible-deaths loop](https://beattheheat.asia/story/#loop-invisible) · [The overwhelmed-clinic loop](https://beattheheat.asia/story/#loop-clinic) · [The poverty–heat trap](https://beattheheat.asia/story/#loop-poverty)
 
 [7 businesses offering this ](https://beattheheat.asia/heat-economy/businesses/?segment=heat-sensing)
 
@@ -423,7 +423,7 @@ Forecasts, alerts and risk maps that help people and organisations prepare for h
 
 - Do warnings come by voice, text, sign language video and easy read, so persons with hearing, visual or intellectual disabilities receive them?
 
-**Can help break:** [The reactive-spending loop](https://beattheheat.asia/#loop-reactive) · [The invisible-deaths loop](https://beattheheat.asia/#loop-invisible) · [The poverty–heat trap](https://beattheheat.asia/#loop-poverty) · [The heat credit squeeze](https://beattheheat.asia/#loop-squeeze)
+**Can help break:** [The reactive-spending loop](https://beattheheat.asia/story/#loop-reactive) · [The invisible-deaths loop](https://beattheheat.asia/story/#loop-invisible) · [The poverty–heat trap](https://beattheheat.asia/story/#loop-poverty) · [The heat credit squeeze](https://beattheheat.asia/story/#loop-squeeze)
 
 [6 businesses offering this ](https://beattheheat.asia/heat-economy/businesses/?segment=heat-data-warnings)
 
@@ -443,7 +443,7 @@ Safe drinking-water points, refills and reliable supply during heatwaves.
 
 - Can persons with disabilities reach the tap and the toilet, and do women and girls have privacy and safety there?
 
-**Can help break:** [The energy–water loop](https://beattheheat.asia/#loop-energywater) · [The overwhelmed-clinic loop](https://beattheheat.asia/#loop-clinic) · [The poverty–heat trap](https://beattheheat.asia/#loop-poverty)
+**Can help break:** [The energy–water loop](https://beattheheat.asia/story/#loop-energywater) · [The overwhelmed-clinic loop](https://beattheheat.asia/story/#loop-clinic) · [The poverty–heat trap](https://beattheheat.asia/story/#loop-poverty)
 
 [2 businesses offering this ](https://beattheheat.asia/heat-economy/businesses/?segment=heat-water-services)
 
@@ -463,7 +463,7 @@ Help for employers to assess heat risk, plan rest breaks, train staff and follow
 
 - Does the plan include reasonable accommodation for workers with disabilities, and for pregnancy and breastfeeding, without loss of pay?
 
-**Can help break:** [The poverty–heat trap](https://beattheheat.asia/#loop-poverty) · [The overwhelmed-clinic loop](https://beattheheat.asia/#loop-clinic) · [The protection-gap loop](https://beattheheat.asia/#loop-protection)
+**Can help break:** [The poverty–heat trap](https://beattheheat.asia/story/#loop-poverty) · [The overwhelmed-clinic loop](https://beattheheat.asia/story/#loop-clinic) · [The protection-gap loop](https://beattheheat.asia/story/#loop-protection)
 
 [3 businesses offering this ](https://beattheheat.asia/heat-economy/businesses/?segment=workplace-heat-services)
 
@@ -483,7 +483,7 @@ Seeds that cope with heat, and advice that helps farmers and farm workers throug
 
 - Does it reduce or add to women's unpaid work at home and in the field?
 
-**Can help break:** [The farm-debt loop](https://beattheheat.asia/#loop-farmdebt) · [The dry-soil loop](https://beattheheat.asia/#loop-soil) · [The poverty–heat trap](https://beattheheat.asia/#loop-poverty)
+**Can help break:** [The farm-debt loop](https://beattheheat.asia/story/#loop-farmdebt) · [The dry-soil loop](https://beattheheat.asia/story/#loop-soil) · [The poverty–heat trap](https://beattheheat.asia/story/#loop-poverty)
 
 [3 businesses offering this ](https://beattheheat.asia/heat-economy/businesses/?segment=heat-resilient-agriculture)
 
@@ -503,7 +503,7 @@ Training, cooling and equipment that keep clinics working in a heatwave and help
 
 - Is the clinic step-free and reachable on hot days, with transport for persons with disabilities and women in labour?
 
-**Can help break:** [The overwhelmed-clinic loop](https://beattheheat.asia/#loop-clinic) · [The invisible-deaths loop](https://beattheheat.asia/#loop-invisible) · [The medical-debt trap](https://beattheheat.asia/#loop-debt) · [The reactive-spending loop](https://beattheheat.asia/#loop-reactive)
+**Can help break:** [The overwhelmed-clinic loop](https://beattheheat.asia/story/#loop-clinic) · [The invisible-deaths loop](https://beattheheat.asia/story/#loop-invisible) · [The medical-debt trap](https://beattheheat.asia/story/#loop-debt) · [The reactive-spending loop](https://beattheheat.asia/story/#loop-reactive)
 
 [8 businesses offering this ](https://beattheheat.asia/heat-economy/businesses/?segment=heat-ready-healthcare)
 
@@ -523,7 +523,7 @@ Controls, storage and backup that keep essential cooling running and ease pressu
 
 - Is there a voluntary register of persons who rely on power for medical devices, warned before planned cuts?
 
-**Can help break:** [The energy–water loop](https://beattheheat.asia/#loop-energywater) · [The cooling trap](https://beattheheat.asia/#loop-cooling) · [The overwhelmed-clinic loop](https://beattheheat.asia/#loop-clinic)
+**Can help break:** [The energy–water loop](https://beattheheat.asia/story/#loop-energywater) · [The cooling trap](https://beattheheat.asia/story/#loop-cooling) · [The overwhelmed-clinic loop](https://beattheheat.asia/story/#loop-clinic)
 
 [6 businesses offering this ](https://beattheheat.asia/heat-economy/businesses/?segment=cooling-power-flexibility)
 
@@ -545,7 +545,7 @@ Insurance that pays an agreed amount when a measured heat index passes a level s
 
 - Can women, informal workers and persons with disabilities enrol in formats they can use, and is disability an exclusion?
 
-**Can help break:** [The protection-gap loop](https://beattheheat.asia/#loop-protection) · [The poverty–heat trap](https://beattheheat.asia/#loop-poverty) · [The heat credit squeeze](https://beattheheat.asia/#loop-squeeze)
+**Can help break:** [The protection-gap loop](https://beattheheat.asia/story/#loop-protection) · [The poverty–heat trap](https://beattheheat.asia/story/#loop-poverty) · [The heat credit squeeze](https://beattheheat.asia/story/#loop-squeeze)
 
 [9 businesses offering this ](https://beattheheat.asia/heat-economy/businesses/?segment=heat-insurance)
 
@@ -565,7 +565,7 @@ Loans, pay-as-you-go plans, repayment through the electricity bill, and group bu
 
 - Can women without assets in their name, and persons with disabilities living on allowances, qualify?
 
-**Can help break:** [The energy-poverty trap](https://beattheheat.asia/#loop-energypoverty) · [The heat credit squeeze](https://beattheheat.asia/#loop-squeeze) · [The protection-gap loop](https://beattheheat.asia/#loop-protection)
+**Can help break:** [The energy-poverty trap](https://beattheheat.asia/story/#loop-energypoverty) · [The heat credit squeeze](https://beattheheat.asia/story/#loop-squeeze) · [The protection-gap loop](https://beattheheat.asia/story/#loop-protection)
 
 No business found yet. Know one? [Tell us](https://beattheheat.asia/join/).
 

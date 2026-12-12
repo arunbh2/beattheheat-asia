@@ -12,7 +12,8 @@
     "/whats-new/": ["role"]
   },
   "pages": {
-    "/": { "text": "Heat affects health, income, water, power and care together. Explore how these pressures connect across South and Southeast Asia, and where practical action could interrupt the cycles that make each heatwave worse than the last." },
+    "/": { "text": "An open evidence platform on extreme heat in South and Southeast Asia: one map of how heat breaks the systems people rely on, who it reaches first, what helps, who can pay, and how far the evidence goes." },
+    "/story/": { "text": "Heat affects health, income, water, power and care together. Follow the story in five acts across South and Southeast Asia, and see where practical action could interrupt the cycles that make each heatwave worse than the last." },
     "/the-web/": { "text": "Every consequence of extreme heat on Common Shade's map, system by system, in plain text: how heat reaches nature, food, water, energy, cities, health, work and education, and how one harm leads to the next, each with its evidence." },
     "/a-city-under-strain/": { "text": "What happens to a city's power, water, clinics and trees during a five-day heatwave? Choose what is in place, then watch where the strain spreads and what holds. A short simulation grounded in evidence from Asian cities." },
     "/a-night-in-the-heat/": { "text": "Stay with an older woman living alone, a pregnant woman or a family with a baby through a hot night and a clinic visit, and see what protects them: a cooler roof, a working fan, someone who checks in, a ready clinic." },
