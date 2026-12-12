@@ -1,0 +1,45 @@
+{
+ "box": [
+  264,
+  390,
+  272,
+  391
+ ],
+ "files": 404,
+ "lat0": 6.125,
+ "licence": "CC0 1.0 (NEX-GDDP-CMIP6, registry.opendata.aws/nex-gddp-cmip6)",
+ "lon0": 68.125,
+ "model": "TaiESM1",
+ "scenarios": {
+  "historical": {
+   "calendar": "365_day",
+   "member": "r1i1p1f1",
+   "missing": {
+    "tasmax": [],
+    "tasmin": []
+   }
+  },
+  "ssp245": {
+   "calendar": "365_day",
+   "member": "r1i1p1f1",
+   "missing": {
+    "tasmax": [],
+    "tasmin": []
+   }
+  },
+  "ssp585": {
+   "calendar": "365_day",
+   "member": "r1i1p1f1",
+   "missing": {
+    "tasmax": [],
+    "tasmin": []
+   }
+  }
+ },
+ "seconds": 1407,
+ "shape": [
+  126,
+  119
+ ],
+ "source": "https://nex-gddp-cmip6.s3-us-west-2.amazonaws.com"
+}
