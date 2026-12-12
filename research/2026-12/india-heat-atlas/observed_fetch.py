@@ -95,7 +95,11 @@ def cpc_year(v, y):
             assert np.allclose(lat[i], CLAT) and np.allclose(lon[j], CLON), "CPC grid changed"
             x = ds[v][:, min(i):max(i) + 1, min(j):max(j) + 1]
             x = np.ma.filled(x.astype("f4"), np.nan)
-            if lat[i[0]] > lat[i[-1]]: x = x[:, ::-1, :]  # CPC runs north to south; keep south to north
+            la = np.asarray(lat[min(i):max(i) + 1], float)
+            # CPC's file runs north to south; the stored grid runs south to north like CLAT. The test reads the file's
+            # own order (an earlier test read CLAT's, so it never flipped), and the assert confirms the rows now match.
+            if la[0] > la[-1]: x = x[:, ::-1, :]; la = la[::-1]
+            assert np.allclose(la, CLAT) and np.allclose(np.asarray(lon[min(j):max(j) + 1], float), CLON), "CPC rows or columns out of order"
     return x
 
 
