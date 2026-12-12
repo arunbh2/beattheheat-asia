@@ -91,8 +91,11 @@ const shot = async (p, name) => { if (SHOTS) await p.waitForTimeout(400), await 
     await q.close();
   }
   const h = await open("/");
-  ok(await h.isVisible(".cs-sh-home [data-cs-share]"), "the home page has its share button before the footer (the opening stays as the owner set it)");
+  ok(await h.isVisible(".cse [data-cs-share]") && !(await h.$(".cs-sh--top")), "the home page has its share button in the ending, before the footer, and none above the opening");
   await h.close();
+  const st = await open("/story/");
+  ok(await st.isVisible(".cs-sh-home [data-cs-share]"), "the story has its share button before the footer (its opening stays as the owner set it)");
+  await st.close();
   const nj = await b.newContext({ javaScriptEnabled: false }); const n = await nj.newPage(); await n.goto(B + "/el-nino/");
   ok(!(await n.isVisible("[data-cs-share]")), "without JavaScript the share buttons stay hidden (no dead buttons)");
   await nj.close();

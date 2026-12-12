@@ -33,9 +33,9 @@ const D = ctx, TODAY = new Date().toISOString().slice(0, 10);
     if (!(from in sysOf) || !(to in sysOf) || seen.has(id)) return; seen.add(id);
     if (flag !== "loop" && sysOf[from] !== sysOf[to]) cross++; });
   const STAT = { cross, systems: D.SYSTEMS.length, consequences: D.CONSEQUENCES.length, loops: D.LOOPS.length, levers: D.LEVERS.length, institutions: D.INSTITUTIONS.length, cities: live, orgs: D.ORGANISATIONS.length };
-  const file = path.join(ROOT, "index.html"), html = fs.readFileSync(file, "utf8"), unknown = new Set();
+  const file = path.join(ROOT, "story", "index.html"), html = fs.readFileSync(file, "utf8"), unknown = new Set();   // the five-act story
   const out = html.replace(/(data-stat="([a-z]+)"[^>]*>)([^<]*)(<)/g, (m, open, key, old, close) => key in STAT ? open + STAT[key] + close : (unknown.add(key), m));
-  if (unknown.size) throw new Error(`index.html: data-stat "${[...unknown].join('", "')}" has no value in tools/build-static.js (STAT). Add it there and in script.js renderStats().`);
+  if (unknown.size) throw new Error(`story/index.html: data-stat "${[...unknown].join('", "')}" has no value in tools/build-static.js (STAT). Add it there and in script.js renderStats().`);
   if (out !== html) fs.writeFileSync(file, out);
 }
 // ---- shared conditions: blocks on the hand-written homepage and plan page, filled between <!--sh:KEY--> markers from
@@ -43,7 +43,7 @@ const D = ctx, TODAY = new Date().toISOString().slice(0, 10);
 {
   const SH = require("./shared-heat-text.js"), e = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
   const BLOCKS = {
-    "index.html": { home: `<div class="cs-note sh-home" id="connected"><span class="cs-note__label">${e(SH.INTRO.h)}</span><p>${e(SH.INTRO.scene)}</p><p>${e(SH.INTRO.phrase)}</p><p>${e(SH.INTRO.resilience)} <a href="${SH.INTRO.go[0]}">${e(SH.INTRO.go[1])}&nbsp;<span aria-hidden="true">→</span></a></p></div>` },
+    "story/index.html": { home: `<div class="cs-note sh-home" id="connected"><span class="cs-note__label">${e(SH.INTRO.h)}</span><p>${e(SH.INTRO.scene)}</p><p>${e(SH.INTRO.phrase)}</p><p>${e(SH.INTRO.resilience)} <a href="${SH.INTRO.go[0]}">${e(SH.INTRO.go[1])}&nbsp;<span aria-hidden="true">→</span></a></p></div>` },
     "plan/index.html": { plan: `<section class="container sh-plan" id="shared-plan" aria-labelledby="shared-plan-h"><h2 class="h3" id="shared-plan-h">${e(SH.PLAN.h)}</h2><p>${e(SH.PLAN.intro)}</p><ol>${SH.PLAN.questions.map(q => `<li><b>${e(q.t)}.</b> ${e(q.d)}</li>`).join("")}</ol><p><a href="${SH.PLAN.go[0]}">${e(SH.PLAN.go[1])}&nbsp;<span aria-hidden="true">→</span></a></p></section>` }
   };
   Object.entries(BLOCKS).forEach(([f, keys]) => {
@@ -88,8 +88,8 @@ const PAGES = [
   { slug: "paying-for-protection", title: "Paying for heat protection: who pays, how money arrives, and whether it lasts", short: "Paying for protection" }
 ];
 // where each text page's "interactive version" button goes: the matching part of the site, never just the top of the homepage
-const INTERACTIVE = { "the-web": "/#explore", loops: "/#loops", actions: "/#package-all", "who-is-at-risk": "/#at-risk", "cooling-options": "/#cooling", "worked-plans": "/#plan",
-  glossary: "/#glossary", "heat-network": "/#network", cities: "/#city", heatwaves: "/atlas/", "practical-actions": "/practical/", "paying-for-protection": "/finance/" };
+const INTERACTIVE = { "the-web": "/story/#explore", loops: "/story/#loops", actions: "/story/#package-all", "who-is-at-risk": "/story/#at-risk", "cooling-options": "/story/#cooling", "worked-plans": "/story/#plan",
+  glossary: "/story/#glossary", "heat-network": "/story/#network", cities: "/story/#city", heatwaves: "/atlas/", "practical-actions": "/practical/", "paying-for-protection": "/finance/" };
 const INTERACTIVE_LABEL = { "the-web": "Open the interactive map", loops: "Open the cycles on the interactive map", actions: "See the actions on the interactive map", "who-is-at-risk": "Open the interactive version",
   "cooling-options": "Open the interactive cooling options", "worked-plans": "Open the interactive planner", glossary: "Open the glossary with its films", "heat-network": "Open the interactive network",
   cities: "Open the interactive city view", heatwaves: "Open the Atlas of Asia’s heat", "practical-actions": "Open the interactive practical actions", "paying-for-protection": "Open the interactive version" };
@@ -150,7 +150,7 @@ ${ld.map(x => `  <script type="application/ld+json">${JSON.stringify(x)}</script
   <main>
     <h1>${esc(p.title)}</h1>
     <p class="lede">${esc(intro)}</p>
-    <a class="cta" href="${INTERACTIVE[p.slug] || "/#explore"}">${esc(INTERACTIVE_LABEL[p.slug] || "Open the interactive map")}</a>
+    <a class="cta" href="${INTERACTIVE[p.slug] || "/story/#explore"}">${esc(INTERACTIVE_LABEL[p.slug] || "Open the interactive map")}</a>
 ${body}
   </main>
   <footer><p>${esc(DISCLAIMER)}</p><p>Text, data, films and illustrations © Common Shade contributors, shared under <a rel="license" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: copy, adapt and translate them, with credit and a link to beattheheat.asia. Code is under the MIT licence. Linked sources, quotations, and organisations’ names and logos remain their owners’.</p><p>Generated from the map’s data on ${TODAY}. The whole map as plain text: <a href="/llms-full.txt">llms-full.txt</a>.</p></footer>
@@ -175,7 +175,7 @@ const out = {};
     h += `<h2 id="${s.id}">${esc(plain(s.label))}</h2><p>${esc(s.desc)}</p>`; m.push(`### ${plain(s.label)}`, s.desc);
     D.CONSEQUENCES.filter(c => c.sys === s.id).forEach(c => {
       const outs = D.LINKS.filter(l => l[0] === c.id).map(l => `${name(l[1])} (${l[2]})`);
-      h += `<h3 id="${c.id}">${esc(plain(c.label))}</h3><p>${esc(c.desc)}</p>${outs.length ? `<p class="meta">Leads to: ${esc(outs.join("; "))}</p>` : ""}${srcs(c.sources)}<p class="meta"><a href="/#${c.id}">See it on the map</a></p>`;
+      h += `<h3 id="${c.id}">${esc(plain(c.label))}</h3><p>${esc(c.desc)}</p>${outs.length ? `<p class="meta">Leads to: ${esc(outs.join("; "))}</p>` : ""}${srcs(c.sources)}<p class="meta"><a href="/story/#${c.id}">See it on the map</a></p>`;
       m.push(`#### ${plain(c.label)}`, c.desc, outs.length ? `Leads to: ${outs.join("; ")}` : "", ...(c.sources || []).map(x => `Source: ${x.label} ${x.url}`));
     });
   });
@@ -212,7 +212,7 @@ const checkFor = (key, label) => `<aside class="cs-check" data-check="${key}" da
         ${(x => x ? `<p><strong>Solutions to try:</strong> ${x.note ? `${esc(x.note)} ` : ""}${x.items.map(i => `<a href="/solutions/#${i.id}">${esc(i.name)}</a> (${esc(i.why.replace(/\.$/, "").replace(/^./, c => c.toLowerCase()))})`).join("; ")}. A suggested match, not a measured effect on the cycle. <a href="/heat-economy/opportunities/#loop-${l.id}">Business ideas for this cycle</a>.</p>` : "")(D.LOOP_SOLUTIONS[l.id])}
         ${ev.length ? `<ul>${ev.map(e => `<li>${esc(e.finding)} ${ext(e.url, e.by)}${e.type ? `<br><span class="meta">${esc(e.type)} · ${esc(e.where)} · ${esc(e.scale)}. Limit: ${esc(e.limit)}</span>${e.reading ? `<br><span class="meta"><strong>Our reading:</strong> ${esc(e.reading)}</span>` : ""}` : ""}</li>`).join("")}</ul>` : ""}
         ${(x => x ? `<h4 id="${l.id}-shared">${esc(SH.LOOPS.label)}</h4><ul>${Object.keys(SH.LOOPS.heads).map(k => `<li><strong>${esc(SH.LOOPS.heads[k])}:</strong> ${esc(x[k])}</li>`).join("")}</ul><p class="meta">${esc(SH.LOOPS.note)} <a href="/${SH.SLUG}/">${esc(SH.INTRO.go[1])}</a>.</p>` : "")(SH.LOOPS.items[l.id])}
-        <p class="meta"><a href="/#loop-${l.id}">Follow it on the map</a>${l.video ? ` · <a href="/${l.video}">Watch the film (${esc(l.length)})</a>${l.film ? ` <span>${esc(l.film)}</span>` : ""}` : ""}</p>`;
+        <p class="meta"><a href="/story/#loop-${l.id}">Follow it on the map</a>${l.video ? ` · <a href="/${l.video}">Watch the film (${esc(l.length)})</a>${l.film ? ` <span>${esc(l.film)}</span>` : ""}` : ""}</p>`;
       m.push(`#### ${l.name}`, l.summary, `The cycle: ${l.path.map(name).join(" → ")} → back to the start.`,
         D.LOOP_STAKES[l.id] ? `${D.STAKES_LABEL[D.LOOP_STAKES[l.id].kind]} (${D.LOOP_STAKES[l.id].where}): ${D.LOOP_STAKES[l.id].n}. ${D.LOOP_STAKES[l.id].text} (${D.LOOP_STAKES[l.id].by}, ${D.LOOP_STAKES[l.id].url})` : `${D.STAKES_LABEL.none}.`,
         D.LOOP_STAKES[l.id] && D.LOOP_STAKES[l.id].sea ? `In Southeast Asia (${D.LOOP_STAKES[l.id].sea.where}): ${D.LOOP_STAKES[l.id].sea.n}. ${D.LOOP_STAKES[l.id].sea.text} (${D.LOOP_STAKES[l.id].sea.by}, ${D.LOOP_STAKES[l.id].sea.url})` : "", D.LOOP_PLACES[l.id] ? `Where it plays out: ${D.LOOP_PLACES[l.id]}` : "",
@@ -225,7 +225,7 @@ const checkFor = (key, label) => `<aside class="cs-check" data-check="${key}" da
     h += `<h2 id="routes">Routes, not cycles</h2><p>${esc(RI)}</p>`; m.push("### Routes, not cycles", RI);
     Object.entries(ST).forEach(([id, r]) => {
       const steps = r.steps.map(x => `<li><strong>${esc(x.title)}.</strong> ${esc(x.text)}</li>`).join("");
-      h += `<h3 id="route-${id}">${esc(r.title)}</h3><p class="meta">${esc(r.kicker === "Across systems" ? "A route across systems" : r.kicker)}</p><ol>${steps}</ol><p class="meta"><a href="/#route-${id}">Follow it on the map</a></p>`;
+      h += `<h3 id="route-${id}">${esc(r.title)}</h3><p class="meta">${esc(r.kicker === "Across systems" ? "A route across systems" : r.kicker)}</p><ol>${steps}</ol><p class="meta"><a href="/story/#route-${id}">Follow it on the map</a></p>`;
       m.push(`#### ${r.title}`, ...r.steps.map((x, i) => `${i + 1}. ${x.title}. ${x.text}`));
     });
   }
@@ -274,7 +274,7 @@ const leverSols = id => LEVER_SOLS.filter(o => (o.levers || []).includes(id));
       ${(v.watch || []).length ? "" : `<p><strong>Watch for:</strong> ${esc(NO_WATCH.text)}${(x => x.length ? ` ${esc(NO_WATCH.see)} ${x.slice(0, 4).map(o => `<a href="/solutions/#${o.id}">${esc(o.name)}</a>`).join(", ")}${x.length > 4 ? ` ${esc(NO_WATCH.more(x.length - 4))}` : ""}.` : "")(leverSols(v.id))}</p>`}
       ${SCENE_AT[v.id] ? sceneFig(SCENE_AT[v.id]) : ""}
       ${(v.guides || []).length ? `<h3>Practical guides</h3><ul>${v.guides.map(g => `<li>${ext(g.url, g.title)} <span class="meta">${esc(g.by)}</span></li>`).join("")}</ul>` : ""}
-      <p class="meta"><a href="/#break-${v.id}">See it on the map</a>${D.ORGANISATIONS.some(o => (o.levers || []).includes(v.id)) ? ` · <a href="/heat-network/?action=${v.id}">Who works on this</a>` : ""}</p>${require("./signals-context.js").leverLine(esc, v.id)}`;
+      <p class="meta"><a href="/story/#break-${v.id}">See it on the map</a>${D.ORGANISATIONS.some(o => (o.levers || []).includes(v.id)) ? ` · <a href="/heat-network/?action=${v.id}">Who works on this</a>` : ""}</p>${require("./signals-context.js").leverLine(esc, v.id)}`;
     m.push(`### ${v.title}`, v.text, `Cuts the link: ${name(v.edge[0])} → ${name(v.edge[1])}. Who can act: ${who.join(", ")}.`, ls.length ? `Could help interrupt: ${ls.map(l => l.name).join(", ")}` : "",
       v.example ? `In practice: ${v.example}` : "", ...(v.watch || []).map(w => `Watch for: ${w.text} (${w.sources.map(x => `${x.label}, ${x.url}`).join("; ")})`), (v.watch || []).length ? "" : `Watch for: ${NO_WATCH.text}${(x => x.length ? ` ${NO_WATCH.see} ${x.map(o => `${o.name} (${SITE}/solutions/#${o.id})`).join("; ")}.` : "")(leverSols(v.id))}`, SCENE_AT[v.id] ? `On the page: ${SCENE_AT[v.id].caption}` : "", ...(v.guides || []).map(g => `- Guide: ${g.title} (${g.by}) ${g.url}`));
   });
@@ -509,9 +509,9 @@ const SNAP_SLUG = { Bangladesh: "bangladesh", India: "india", Indonesia: "indone
     const status = D.CITY_HAP[cp.hap.status];
     h += `<h2 id="${cp.id}"><a href="/cities/${cp.id}/">${esc(c.name)}, ${esc(c.country)}</a></h2><p>${esc(cp.tagline)}</p><p class="meta">Heat plan: ${esc(status)}. Cycles tied to it: ${esc(loops.map(x => x.l.name).join(", "))}.</p>`;
     const body = `<a class="cs-where" href="/atlas/#city-${cp.id}">${PIN}Where this happens: ${esc(c.name)} on the Atlas <span aria-hidden="true">→</span></a>${cp.heat ? `<p><strong>Heat type:</strong> ${esc(cp.heat)} <a href="/glossary/#dryhumid">Dry heat and humid heat, explained</a>.</p>` : ""}<h2>Heat action plan: ${esc(status)}</h2><p>${esc(cp.hap.text)}</p><p class="src">Sources: ${cp.hap.sources.map(s => ext(s.url, s.label)).join(" · ")}</p>
-      ${cityHeat(c)}<p>The week’s forecast is on <a href="/#city-${cp.id}">the interactive map</a>. ${D.LIVE_FINGERPRINT ? `How much climate change shaped today’s heat: ${ext(D.LIVE_FINGERPRINT.map.url, D.LIVE_FINGERPRINT.map.label)}.` : ""}</p>
+      ${cityHeat(c)}<p>The week’s forecast is on <a href="/story/#city-${cp.id}">the interactive map</a>. ${D.LIVE_FINGERPRINT ? `How much climate change shaped today’s heat: ${ext(D.LIVE_FINGERPRINT.map.url, D.LIVE_FINGERPRINT.map.label)}.` : ""}</p>
       ${cityHistory(c).html}${cityBrief(cp).html}${require("./el-nino-city-text.js").html(cp.id, esc, ext)}${require("./city-news-text.js").html(c, esc)}<script>window.CN_WORDS=${JSON.stringify(require("./city-news-text.js").words()).replace(/</g, "\\u003c")};</script><script src="/cities/city-news.js?v=${CHV}" defer></script>${require("./water-pulse-text.js").html(c, esc)}${require("./open-map-text.js").html(c, esc)}${cityDistricts(c).html}
-      <h2>Vicious cycles the evidence ties to ${esc(c.name)}</h2>${loops.map(x => `<h3><a href="/loops/#${x.l.id}">${esc(x.l.name)}</a></h3><p>${esc(x.why)}${x.src ? ` <span class="src">Source: ${ext(x.src.url, x.src.label)}</span>` : ""}</p><p class="meta">${esc(x.l.summary)} <a href="/#loop-${x.l.id}">Follow it on the map</a>.</p>`).join("")}
+      <h2>Vicious cycles the evidence ties to ${esc(c.name)}</h2>${loops.map(x => `<h3><a href="/loops/#${x.l.id}">${esc(x.l.name)}</a></h3><p>${esc(x.why)}${x.src ? ` <span class="src">Source: ${ext(x.src.url, x.src.label)}</span>` : ""}</p><p class="meta">${esc(x.l.summary)} <a href="/story/#loop-${x.l.id}">Follow it on the map</a>.</p>`).join("")}
       ${checkFor("city-" + cp.id, c.name)}
       ${recentFor(["city-" + cp.id, "country-" + (SNAP_SLUG[c.country] || c.country.toLowerCase().replace(/\s+/g, "-"))])}
       <h2>Who heat hits hardest here</h2>${risks.length ? `<ul>${risks.map(g => `<li><a href="/who-is-at-risk/#${g.id}">${esc(g.name)}</a></li>`).join("")}</ul>` : `<p>Not found yet: the sources read for ${esc(c.name)} do not yet say which groups heat reaches first. This describes the record, not the city. <a href="/who-is-at-risk/">Who is at risk, across the region</a>.</p>`}
@@ -538,7 +538,7 @@ const SNAP_SLUG = { Bangladesh: "bangladesh", India: "india", Indonesia: "indone
   let h = "", m = [`## ${p.title}`, intro];
   D.HEATWAVES.forEach(x => {
     h += `<h2 id="${x.id}">${esc(x.when)}, ${esc(x.place)}: ${esc(x.title)}</h2><p><strong>Peak:</strong> ${esc(x.peak)}. <strong>Toll:</strong> ${esc(x.toll)}.</p><p>${esc(x.what)}</p><p><strong>What changed:</strong> ${esc(x.changed)}</p><p><a class="cs-where" href="/atlas/#${x.id}">${PIN}Where this happens: see it on the Atlas <span aria-hidden="true">→</span></a></p>
-      <p class="meta">On the map: ${x.nodes.map(n => `<a href="/#${n}">${esc(name(n))}</a>`).join(" · ")}</p>${srcs(x.sources)}`;
+      <p class="meta">On the map: ${x.nodes.map(n => `<a href="/story/#${n}">${esc(name(n))}</a>`).join(" · ")}</p>${srcs(x.sources)}`;
     m.push(`### ${x.when}, ${x.place}: ${x.title}`, `Peak: ${x.peak}. Toll: ${x.toll}.`, x.what, `What changed: ${x.changed}`, ...x.sources.map(s => `Source: ${s.label} ${s.url}`));
   });
   out[p.slug] = page(p, intro, h, [{ "@context": "https://schema.org", "@type": "ItemList", name: p.title, numberOfItems: D.HEATWAVES.length,
@@ -555,7 +555,7 @@ const SNAP_SLUG = { Bangladesh: "bangladesh", India: "india", Indonesia: "indone
   const val = (c, k) => k === "who" ? c.who.map(inst).join(", ") : k === "evidence" ? c.evidence.text : k === "worksIf" ? c.worksIf.join("; ") + "." : c[k];
   const EN = require("./el-nino-text.js");
   const RL = SH.RELIABLE;
-  let h = `${EN.promo(esc, "en-promo-practical", "p")}<h2 id="reliable">${esc(RL.h)}</h2><p>${esc(RL.intro)}</p><ul>${RL.items.map(x => `<li><strong>${esc(x.t)}:</strong> ${esc(x.d)}</li>`).join("")}</ul><p class="meta">Each card below says what it takes to run. <a href="/${SH.SLUG}/#resources">See who authorises, pays, runs and fixes each part in one worked example</a>.</p><p class="meta">Evidence labels: ${Object.values(D.EVIDENCE_STATUS).map(x => `<strong>${esc(x.name)}</strong>: ${esc(x.text)}`).join(" ")}</p><p><strong>Start from a question:</strong> ${D.ACTION_JOURNEYS.map(j => j.go === "stalls" ? `<a href="/#stalls">${esc(j.q)}</a>` : j.go === "finance" ? `<a href="/paying-for-protection/">${esc(j.q)}</a>` : `<a href="#${j.go}">${esc(j.q)}</a>`).join(" · ")}</p>`, m = [`## ${p.title}`, intro, EN.promoMd(), `### ${SH.RELIABLE.h}`, SH.RELIABLE.intro, ...SH.RELIABLE.items.map(x => `- ${x.t}: ${x.d}`)];
+  let h = `${EN.promo(esc, "en-promo-practical", "p")}<h2 id="reliable">${esc(RL.h)}</h2><p>${esc(RL.intro)}</p><ul>${RL.items.map(x => `<li><strong>${esc(x.t)}:</strong> ${esc(x.d)}</li>`).join("")}</ul><p class="meta">Each card below says what it takes to run. <a href="/${SH.SLUG}/#resources">See who authorises, pays, runs and fixes each part in one worked example</a>.</p><p class="meta">Evidence labels: ${Object.values(D.EVIDENCE_STATUS).map(x => `<strong>${esc(x.name)}</strong>: ${esc(x.text)}`).join(" ")}</p><p><strong>Start from a question:</strong> ${D.ACTION_JOURNEYS.map(j => j.go === "stalls" ? `<a href="/story/#stalls">${esc(j.q)}</a>` : j.go === "finance" ? `<a href="/paying-for-protection/">${esc(j.q)}</a>` : `<a href="#${j.go}">${esc(j.q)}</a>`).join(" · ")}</p>`, m = [`## ${p.title}`, intro, EN.promoMd(), `### ${SH.RELIABLE.h}`, SH.RELIABLE.intro, ...SH.RELIABLE.items.map(x => `- ${x.t}: ${x.d}`)];
   { const SG = require("./setting-guides.js"); h += `<p id="by-setting">${SG.line(esc, "Guides by setting, in depth")}</p>`; m.push(SG.lineText(SITE, "Guides by setting, in depth")); }
   D.ACTION_SETTINGS.forEach(st => {
     h += `<h2 id="${st.id}">${esc(st.name)}</h2><p>${esc(st.intro)} <a href="/print/actions-${st.id}/">Print these cards</a> · <a href="/practical/#practical-${st.id}">Open them in the interactive version</a>${st.cool ? ` · <a href="/cooling-options/#${st.cool}">Options, costs and traps</a>` : ""}${st.id === "summer" ? ` · <a href="/el-nino-and-cities/">El Niño and India's smaller cities: preparing for summer 2027</a>` : ""}${st.id === "work" ? ` · <a href="/factory-heat/">Heat inside factories: sources, measures and a worksheet</a>` : ""}</p>`;
@@ -745,7 +745,7 @@ require("./build-print")().then(list => {
   console.log("Wrote", list.length, "printable one-pagers");
   // last of all, once every page exists: one navigation on every page
   require("./build-ticker.js");
-  require("./growth-dates.js"); require("./news-status.js"); require("./build-pages.js"); require("./new-reads.js").fill(esc); require("./build-everything.js")({ llms: true }); require("./build-nav.js")(); require("./shorts/embed.js"); require("./explainers/embed.js");
+  require("./growth-dates.js"); require("./news-status.js"); require("./build-pages.js"); require("./new-reads.js").fill(esc); require("./build-everything.js")({ llms: true }); require("./build-home.js")(); require("./build-nav.js")(); require("./shorts/embed.js"); require("./explainers/embed.js");
   // the sitemap lists every page that exists, so new sections never go missing from search engines
   {
     const urls = [], skip = /^(tools|media|node_modules|research|data|images|feeds|\.git|\.github|\.claude|\.agents)$/;

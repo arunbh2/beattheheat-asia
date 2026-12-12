@@ -1,7 +1,7 @@
 ---
 title: "Bangladesh: heat country snapshot"
 url: https://beattheheat.asia/countries/bangladesh/
-updated: 2026-12-11
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 

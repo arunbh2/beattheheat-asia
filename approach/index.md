@@ -1,7 +1,7 @@
 ---
 title: "How Common Shade sees heat"
 url: https://beattheheat.asia/approach/
-updated: 2026-11-19
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -21,7 +21,7 @@ A shared map for everyone working to protect people from extreme heat in South a
 
 One hot night costs sleep; lost sleep costs a shift; a lost shift costs a repayment. The map follows these links, so protection can be aimed where a cycle breaks.
 
-[The map](https://beattheheat.asia/#explore)
+[The map](https://beattheheat.asia/story/#explore)
 
 - 2
 

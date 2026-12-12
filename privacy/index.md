@@ -1,7 +1,7 @@
 ---
 title: "Privacy and terms"
 url: https://beattheheat.asia/privacy/
-updated: 2026-12-11
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -19,7 +19,7 @@ There are no accounts and no sign-up. What you choose on the site, such as a map
 
 ## What the site asks other services for
 
-**Page counts**: A cookieless counter (GoatCounter) records that a page was opened and, in broad terms, the kind of screen and where the visit came from. On some pages it also counts presses on the site's own buttons and filters, each under a name the site gives it; it never records what you type. It uses no cookies, builds no profile and does not follow people between sites.
+**Page counts**: A cookieless counter (GoatCounter) records that a page was opened and, in broad terms, the kind of screen and where the visit came from. On some pages it also counts presses on the site's own buttons and filters, each under a name the site gives it; on the homepage, it counts which of its doors are pressed (the map, a collection, a sector, a route, an hour of the day), so the page can be arranged around what readers use. It never records what you type, including in the search box. It uses no cookies, builds no profile and does not follow people between sites.
 
 **Live temperature**: The live temperature strip, the homepage city view, each city page and the wet-bulb wall ask Open-Meteo, and for Singapore data.gov.sg, for the current weather and the next few days’ forecast of a city. Those services see the request, as any website does.
 

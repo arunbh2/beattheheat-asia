@@ -1,7 +1,7 @@
 ---
 title: "El Niño and India's smaller cities: preparing for summer 2027"
 url: https://beattheheat.asia/el-nino-and-cities/
-updated: 2026-12-11
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 

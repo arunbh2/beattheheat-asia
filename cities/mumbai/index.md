@@ -13,7 +13,7 @@ licence: CC BY 4.0
 
 A coastal megacity where the nights are heating faster than the days. Heat plan: parts in place, no full plan found.
 
-[Open the interactive map](https://beattheheat.asia/#explore)
+[Open the interactive map](https://beattheheat.asia/story/#explore)
 [Where this happens: Mumbai on the Atlas](https://beattheheat.asia/atlas/#city-mumbai)**Heat type:** Mostly humid coastal heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 ## Heat action plan: Parts in place, no full plan found
@@ -38,7 +38,7 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
-The week’s forecast is on [the interactive map](https://beattheheat.asia/#city-mumbai). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-mumbai). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
 ## Heat over time, 1991 to 2025
 
@@ -197,19 +197,19 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 
 Mumbai gained 15 very warm nights a summer over the last decade. Source: [Council on Energy, Environment and Water (CEEW), 2025](https://www.ceew.in/sites/default/files/ceew-how-extreme-heat-is-impacting-india-final-web-file.pdf)
 
-Hot nights wreck sleep. Poor sleep frays mental health, and stress makes sleep harder still. [Follow it on the map](https://beattheheat.asia/#loop-sleep).
+Hot nights wreck sleep. Poor sleep frays mental health, and stress makes sleep harder still. [Follow it on the map](https://beattheheat.asia/story/#loop-sleep).
 
 ### [The energy-poverty trap](https://beattheheat.asia/loops/#energypoverty)
 
 Tin-roofed informal settlements trap heat for people who can’t afford to cool.
 
-People who can’t afford to cool fall ill. Illness brings debt, and debt puts cooling even further out of reach. [Follow it on the map](https://beattheheat.asia/#loop-energypoverty).
+People who can’t afford to cool fall ill. Illness brings debt, and debt puts cooling even further out of reach. [Follow it on the map](https://beattheheat.asia/story/#loop-energypoverty).
 
 ### [The invisible-deaths loop](https://beattheheat.asia/loops/#invisible)
 
 Death certificates usually record the immediate cause, so heat as the trigger goes unrecorded. Source: [Down To Earth, 2024](https://www.downtoearth.org.in/climate-change/lost-in-the-heat-the-critical-miscalculation-in-indias-heatwave-mortality-data)
 
-Heat deaths go uncounted, so heat protection goes unfunded, so more people die uncounted. [Follow it on the map](https://beattheheat.asia/#loop-invisible).
+Heat deaths go uncounted, so heat protection goes unfunded, so more people die uncounted. [Follow it on the map](https://beattheheat.asia/story/#loop-invisible).
 
 Does this page feel right for Mumbai?
 

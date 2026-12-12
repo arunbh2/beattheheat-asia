@@ -13,7 +13,7 @@ const TICKER_CSS = ".ticker{--canvas:#FAF7F2;--orange:#F26430;--gutter:clamp(16p
   (STYLES.match(/\/\* live temperature ticker, above the header \*\/[\s\S]*?\.ticker__lv--2 \{[^}]*\}/) || [""])[0];
 const V = (fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/styles\.css\?v=(\d+)/) || [, "1"])[1];
 const TICKER = `<div class="ticker" id="cs-ticker" role="region" aria-label="Live temperatures in Asian cities" hidden>
-  <a class="ticker__k" href="/#heat-now"><span class="ticker__dot" aria-hidden="true"></span>Live</a>
+  <a class="ticker__k" href="/story/#heat-now"><span class="ticker__dot" aria-hidden="true"></span>Live</a>
   <div class="ticker__view"><p class="ticker__wait" data-ticker-wait>Reading live temperatures…</p><div class="ticker__track" id="cs-ticker-track"></div></div>
   <button type="button" class="ticker__pause" id="cs-ticker-pause" aria-pressed="false" hidden>Pause</button>
 </div>
@@ -30,10 +30,12 @@ const SHARE_JS = `/share.js?v=${V}`;
 const NO_SHARE = /^\/404\//;
 const SKIP = new Set(["node_modules", ".git", "research", "tools", "docs", "images", "media", "feeds"]);
 
+// the homepage (/) takes the shared header like any page; the five-act story (/story/) keeps its own opening (applyHome)
+const STORY = path.join(ROOT, "story");
 function pages(dir, out = []) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
     if (e.isDirectory() && !(dir === ROOT && SKIP.has(e.name)) && !(e.name === "node_modules" || e.name === ".git")) pages(path.join(dir, e.name), out);
-    else if (e.name === "index.html" && dir !== ROOT && !require("./moved.js").isMoved(path.relative(ROOT, dir))) out.push(path.join(dir, e.name));   // hand-overs (tools/moved.js) stay bare
+    else if (e.name === "index.html" && dir !== ROOT && dir !== STORY && !require("./moved.js").isMoved(path.relative(ROOT, dir))) out.push(path.join(dir, e.name));   // hand-overs (tools/moved.js) stay bare
   }
   return out;
 }
@@ -87,7 +89,7 @@ function apply(file, pn) {
   // a printable sheet keeps the sheet itself clean: its button joins the page tools above the sheet
   const tools = /^\/print\/./.test(pathname) && /<nav class="tools"[^>]*>[\s\S]*?<\/nav>/.test(html);
   if (!noShare && tools) html = html.replace(/(<nav class="tools"[^>]*>[\s\S]*?)(<\/nav>)/, (m, a, b) => `${a}<!--csn-->${SHARE.BUTTON("top")}<!--/csn-->${b}`);
-  else if (!noShare) html = html.replace(/(<main[\s\S]*?<h1\b[\s\S]*?<\/h1>)/, m => `${m}<!--csn--><p class="cs-sh-top">${SHARE.BUTTON("top")}</p><!--/csn-->`);
+  else if (!noShare && pathname !== "/") html = html.replace(/(<main[\s\S]*?<h1\b[\s\S]*?<\/h1>)/, m => `${m}<!--csn--><p class="cs-sh-top">${SHARE.BUTTON("top")}</p><!--/csn-->`);
 
   // the header: replace the page's old site header if it has one, otherwise put it straight after <body> (or its skip link)
   const head = `<!--csn-->${TICKER}${NAV.header(pathname, title)}<!--/csn-->`;
@@ -127,22 +129,23 @@ function apply(file, pn) {
 // loading, so they never compete with what a reader sees first on a slow phone (and stay out of check-weight's first load)
 const later = srcs => `<script>addEventListener("load",function(){setTimeout(function(){${JSON.stringify(srcs)}.forEach(function(s){var e=document.createElement("script");e.src=s;document.body.appendChild(e)})},2500)})</script>`;
 
-// the home page: the same header replaces its own (its live ticker stays where it is), and the same footer
+// the five-act story (/story/, the homepage until December 2026): the same header replaces its own (its live ticker
+// stays where it is), and the same footer
 function applyHome() {
-  const file = path.join(ROOT, "index.html");
+  const file = path.join(STORY, "index.html");
   // keep the header's place: the old header the first time, the marker of our own header after that
   let html = fs.readFileSync(file, "utf8").replace(/<!--csn--><header class="csn"[\s\S]*?<\/header>(?:<script>[\s\S]*?<\/script>)?<!--\/csn-->/, "<!--csn-header-->")
     ;
-  const share = SHARE.resolve("/", html); SHARED.push(share);
+  const share = SHARE.resolve("/story/", html); SHARED.push(share);
   html = SHARE.stripSocial(html.replace(/<!--csn-->[\s\S]*?<!--\/csn-->\n?/g, ""));
   html = html.replace("</head>", () => `<!--csn--><style id="csn-css">${NAV.CSS}</style>${NOSCRIPT}${SHARE.head(share, SHARE_JS)}<!--/csn-->\n</head>`);
-  const head = `<!--csn-->${NAV.header("/", "The map of extreme heat")}<!--/csn-->`;
+  const head = `<!--csn-->${NAV.header("/story/", "The map of extreme heat")}<!--/csn-->`;
   const hAt = html.search(/<header class="site-header"/);
   if (html.includes("<!--csn-header-->")) html = html.replace("<!--csn-header-->", () => head);
   else if (hAt > -1) { const end = html.indexOf("</header>", hAt) + "</header>".length; html = html.slice(0, hAt) + head + html.slice(end); }
   const fAt = html.lastIndexOf("<footer");
-  // the home page's opening stays as the owner set it (docs/homepage-opening.md): its share button closes the page
-  const foot = `<!--csn--><div class="cs-sh-home">${SHARE.BUTTON("end")}</div>${NAV.footer("/", "Extreme heat, in one map", UPDATED)}<script>${NAV.JS}</script>${later([`/everything.js?v=${V}`])}<!--/csn-->\n`;
+  // the story's opening stays as the owner set it (docs/homepage-opening.md): its share button closes the page
+  const foot = `<!--csn--><div class="cs-sh-home">${SHARE.BUTTON("end")}</div>${NAV.footer("/story/", "Extreme heat, in one map", UPDATED)}<script>${NAV.JS}</script>${later([`/everything.js?v=${V}`])}<!--/csn-->\n`;
   html = fAt > -1 ? html.slice(0, fAt) + foot + html.slice(fAt) : html.replace("</body>", () => foot + "</body>");
   fs.writeFileSync(file, html);
 }
@@ -151,6 +154,7 @@ module.exports = function buildNav() {
   const list = pages(ROOT);
   list.forEach(f => apply(f));
   if (fs.existsSync(path.join(ROOT, "404.html"))) apply(path.join(ROOT, "404.html"), "/404/");
+  apply(path.join(ROOT, "index.html"), "/");
   applyHome();
   fs.writeFileSync(VERS_FILE, JSON.stringify(Object.fromEntries(Object.entries(VERS).sort()), null, 1) + "\n");
   console.log("Navigation on", list.length, "pages");

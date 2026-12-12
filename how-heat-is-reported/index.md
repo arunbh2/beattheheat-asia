@@ -1,7 +1,7 @@
 ---
 title: "How extreme heat is reported in South and Southeast Asia"
 url: https://beattheheat.asia/how-heat-is-reported/
-updated: 2026-12-10
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -2323,9 +2323,9 @@ Five questions, and where this site answers them
 
 Every link between a harm and a response on Common Shade is a question someone can check: each claim carries its source and how strong the evidence is. A reporter following delivery riders, for example, can trace heat to pay per delivery, platform rules, rest spaces, city responsibilities and household budgets.
 
-- **What is happening?** The heat, where it falls and who is exposed. [The map ](https://beattheheat.asia/#explore)
-- **What does it change?** Health, work, income, homes and public services. [A day in a heatwave ](https://beattheheat.asia/#day)
-- **Why does it persist?** The cycles that feed it, and the gaps between institutions. [Breaking the cycles ](https://beattheheat.asia/#loops)
+- **What is happening?** The heat, where it falls and who is exposed. [The map ](https://beattheheat.asia/story/#explore)
+- **What does it change?** Health, work, income, homes and public services. [A day in a heatwave ](https://beattheheat.asia/story/#day)
+- **Why does it persist?** The cycles that feed it, and the gaps between institutions. [Breaking the cycles ](https://beattheheat.asia/story/#loops)
 - **What works?** Responses, their evidence, cost, limits and side effects. [Solutions library ](https://beattheheat.asia/solutions/)
 - **Who makes protection happen?** Who acts, who pays and who keeps it working. [The heat economy ](https://beattheheat.asia/heat-economy/)
 

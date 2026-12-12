@@ -1,7 +1,7 @@
 ---
 title: "Mahyco: heat-tolerant farming"
 url: https://beattheheat.asia/heat-economy/businesses/mahyco/
-updated: 2026-12-05
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -65,7 +65,7 @@ Works in dry and humid heat
 
 #### Can help break
 
-[The farm-debt loop](https://beattheheat.asia/#loop-farmdebt)
+[The farm-debt loop](https://beattheheat.asia/story/#loop-farmdebt)
 
 #### Website
 

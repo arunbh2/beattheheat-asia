@@ -1,7 +1,7 @@
 ---
 title: "The web of extreme heat: every consequence, system by system | Common Shade"
 url: https://beattheheat.asia/the-web/
-updated: 2026-12-06
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -21,7 +21,7 @@ Every consequence of heat and every link between them, each with its evidence.
 
 How extreme heat ripples through 10 systems: 92 consequences and the links between them, each with its evidence.
 
-[Open the interactive map](https://beattheheat.asia/#explore)
+[Open the interactive map](https://beattheheat.asia/story/#explore)
 
 **Watch: Ten systems, 90 consequences** · 0:32 · narrated, captions in the picture
 
@@ -49,7 +49,7 @@ Leads to: Wildfires (Parched land and vegetation burn more easily.); Water short
 
 Sources: [IPCC, AR6 Working Group I, Summary for Policymakers, 2021](https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_SPM.pdf)
 
-[See it on the map](https://beattheheat.asia/#droughts)
+[See it on the map](https://beattheheat.asia/story/#droughts)
 
 ### Wildfires
 
@@ -59,7 +59,7 @@ Leads to: Smoke, smog and ozone (Smoke travels hundreds of kilometres from the f
 
 Sources: [UNEP and GRID-Arendal, 2022: Spreading like wildfire](https://www.unep.org/resources/report/spreading-wildfire-rising-threat-extraordinary-landscape-fires)
 
-[See it on the map](https://beattheheat.asia/#wildfires)
+[See it on the map](https://beattheheat.asia/story/#wildfires)
 
 ### Forest dieback
 
@@ -69,7 +69,7 @@ Leads to: Wildfires (Stressed and dying trees become fuel.); Biodiversity loss (
 
 Sources: [Hammond et al., Nature Communications, 2022: a hotter-drought fingerprint for tree die-off](https://doi.org/10.1038/s41467-022-29289-2) · [Masuda et al., 2021: warming from tropical deforestation reduces worker productivity (PMC7952402)](https://pmc.ncbi.nlm.nih.gov/articles/PMC7952402/)
 
-[See it on the map](https://beattheheat.asia/#forest)
+[See it on the map](https://beattheheat.asia/story/#forest)
 
 ### Drying soils
 
@@ -79,7 +79,7 @@ Leads to: Failing harvests (Moisture vanishes just when crops need it most.); Ex
 
 Sources: [Seneviratne et al., Earth-Science Reviews, 2010](https://doi.org/10.1016/j.earscirev.2010.02.004) · [Ghatak et al., 2017: the role of local heating in the 2015 Indian heat wave (NASA abstract)](https://ntrs.nasa.gov/citations/20180003614) · [Aftab, Hagan et al., Earth System Science Data, 2026: a daily global data set and event catalogue for compound dry-hot extremes, 1961-2023 (open access)](https://doi.org/10.5194/essd-18-7981-2026)
 
-[See it on the map](https://beattheheat.asia/#drysoil)
+[See it on the map](https://beattheheat.asia/story/#drysoil)
 
 ### Glacier and snow melt
 
@@ -89,7 +89,7 @@ Leads to: Water shortages (Rivers fed by snow and ice run lower in the dry seaso
 
 Sources: [ICIMOD, 2023: glacier loss in the Hindu Kush Himalaya](https://lib.icimod.org/record/36322)
 
-[See it on the map](https://beattheheat.asia/#glacier)
+[See it on the map](https://beattheheat.asia/story/#glacier)
 
 ### Glacial lake outburst floods
 
@@ -99,7 +99,7 @@ Leads to: Roads, rails and runways strained (A burst lake sweeps away bridges an
 
 Sources: [ICIMOD, 2025: climate change played key role in the 2023 Sikkim lake outburst](https://www.icimod.org/press-release/new-scientific-study-confirms-climate-change-played-key-role-in-deadly-2023-lake-outburst-in-sikkim/) · [Sattar et al., Science, 2025: the Sikkim flood of October 2023](https://www.science.org/doi/10.1126/science.ads2659) · [Lovell et al., Journal of Glaciology, 2024: ice-dammed lake formation and drainage at Shisper Glacier](https://www.cambridge.org/core/journals/journal-of-glaciology/article/multiple-phases-of-icedammed-lake-formation-and-drainage-associated-with-a-surge-of-shisper-glacier-western-karakoram/EC032F0636796DB506AD584FA7E3961A)
 
-[See it on the map](https://beattheheat.asia/#glof)
+[See it on the map](https://beattheheat.asia/story/#glof)
 
 ### Marine heatwaves and coral bleaching
 
@@ -109,7 +109,7 @@ Leads to: Fisheries decline (Fish move away from warming water, and dying reefs 
 
 Sources: [NOAA and International Coral Reef Initiative, reported by Scientific American, 2025](https://www.scientificamerican.com/article/worst-coral-mass-bleaching-on-record-caused-by-warming-oceans) · [Earth Observatory of Singapore: field data from Asia’s coral reefs](https://earthobservatory.sg/news/blog/heat-stress-and-hope-how-field-data-from-asia-s-coral-reefs-can-help-us-improve-climate-resilience)
 
-[See it on the map](https://beattheheat.asia/#marine)
+[See it on the map](https://beattheheat.asia/story/#marine)
 
 ### Biodiversity loss
 
@@ -119,7 +119,7 @@ Leads to: Failing harvests (Fewer pollinators and natural pest-eaters mean lower
 
 Sources: [IPCC, AR6 Working Group II fact sheet: biodiversity, 2022](https://www.ipcc.ch/report/ar6/wg2/downloads/outreach/IPCC_AR6_WGII_FactSheet_Biodiversity.pdf)
 
-[See it on the map](https://beattheheat.asia/#biodiversity)
+[See it on the map](https://beattheheat.asia/story/#biodiversity)
 
 ### Wildlife moves into farms and villages
 
@@ -129,7 +129,7 @@ Leads to: Failing harvests (Elephants, wild boar and other animals raid crops.);
 
 Sources: [Abrahms et al., Nature Climate Change, 2023: climate change amplifies human–wildlife conflict](https://doi.org/10.1038/s41558-023-01608-5) · [Mongabay India, 2023: Assam farmers grow paddy for wild elephants](https://india.mongabay.com/2023/09/video-farmers-grow-paddy-for-wild-elephants-in-assam-to-reduce-conflicts/) · [Tamil Nadu State Planning Commission, Beating the Heat: Tamil Nadu Heat Mitigation Strategy, 2024](https://spc.tn.gov.in/wp-content/uploads/Heat_Mitigation_Strategy.pdf)
 
-[See it on the map](https://beattheheat.asia/#wildlife)
+[See it on the map](https://beattheheat.asia/story/#wildlife)
 
 ## Food and agriculture
 
@@ -143,7 +143,7 @@ Leads to: Food price spikes (Smaller harvests push up prices.); Farmers fall int
 
 Sources: [Lobell, Sibley and Ortiz-Monasterio, Nature Climate Change, 2012 (wheat in India)](https://fsi.stanford.edu/node/26622) · [Peng et al., PNAS, 2004 (rice in the Philippines)](https://doi.org/10.1073/pnas.0403720101) · [World Weather Attribution, 2022: extreme monsoon rainfall and flooding in Pakistan](https://www.worldweatherattribution.org/climate-change-likely-increased-extreme-monsoon-rainfall-flooding-highly-vulnerable-communities-in-pakistan/) · [USDA Foreign Agricultural Service, 2022: India — Extreme Temperatures Scorch Indian Wheat Production (GAIN Report IN2022-0045)](https://apps.fas.usda.gov/newgainapi/api/Report/DownloadReportByFileName?fileName=India%20-%20Extreme%20Temperatures%20Scorch%20Indian%20Wheat%20Production_New%20Delhi_India_IN2022-0045) · [FAO & World Meteorological Organization, 2026: Extreme Heat and Agriculture — FAO-WMO Joint Report](https://www.un.org/climatesecuritymechanism/sites/default/files/2026-05/FAO-WMO-Extreme-Heat-Report-2026_en.pdf)
 
-[See it on the map](https://beattheheat.asia/#harvests)
+[See it on the map](https://beattheheat.asia/story/#harvests)
 
 ### Livestock losses
 
@@ -153,7 +153,7 @@ Leads to: Hunger and malnutrition (Less milk, eggs and meat for families who rel
 
 Sources: [Eco-Business: climate stress is trampling productivity in India’s livestock sector](https://eco-business.com/news/climate-stress-is-trampling-productivity-in-indias-vulnerable-livestock-sector) · [ICAR-CRIDA, 2022: Heat Wave 2022: Causes, Impacts and Way Forward for Indian Agriculture (Technical Bulletin No. 01/2022)](https://www.icar-crida.res.in/assets/img/Technicalblletins/Heat%20wave%202022%20-%20Causes%20Impacts%20and%20way%20forward%20for%20Indian%20Agriculture.pdf) · [Journal of Veterinary and Animal Sciences, 2022: Effect of Seasonal Variation in Temperature Humidity Index on Milk Production and Its Composition in Murrah Buffaloes](https://jvas.in/article/effect-of-seasonal-variation-in-temperature-humidity-index-on-milk-production-and-its-composition-in-murrah-buffaloes/)
 
-[See it on the map](https://beattheheat.asia/#livestock)
+[See it on the map](https://beattheheat.asia/story/#livestock)
 
 ### Farmwork hours lost
 
@@ -163,7 +163,7 @@ Leads to: Failing harvests (Fields go untended in the hottest hours.); Lost work
 
 Sources: [International Labour Organization, 2019: agriculture bears 60% of working hours lost to heat](https://www.ilo.org/resource/news/increase-heat-stress-predicted-bring-productivity-loss-equivalent-80) · [Pradhan et al., Industrial Health, 2013: climate change and heat stress responses in the Tarai region of Nepal](https://www.jstage.jst.go.jp/article/indhealth/51/1/51_2012-0166/_article) · [FAO & World Meteorological Organization, 2026: Extreme Heat and Agriculture — FAO-WMO Joint Report](https://www.un.org/climatesecuritymechanism/sites/default/files/2026-05/FAO-WMO-Extreme-Heat-Report-2026_en.pdf) · [International Institute for Environment and Development, 2026: Too Hot to Work, Too Poor to Rest: Extreme Heat Costing Indian Workers Billions in Lost Wages](https://www.iied.org/extreme-heat-costing-indian-workers-billions-lost-wages)
 
-[See it on the map](https://beattheheat.asia/#farmwork)
+[See it on the map](https://beattheheat.asia/story/#farmwork)
 
 ### Pests and crop diseases spread
 
@@ -173,7 +173,7 @@ Leads to: Failing harvests (More pests and plant diseases mean more crops lost.)
 
 Sources: [Deutsch et al., Science, 2018, summarised by the University of Washington: crop losses to insect pests rise 10–25% per degree](https://www.washington.edu/news/2018/08/30/climate-change-insects-crops/)
 
-[See it on the map](https://beattheheat.asia/#pests)
+[See it on the map](https://beattheheat.asia/story/#pests)
 
 ### Fisheries decline
 
@@ -183,7 +183,7 @@ Leads to: Hunger and malnutrition (Coastal families lose a vital source of prote
 
 Sources: [Free et al., Science, 2019: warming has already cut fisheries productivity, by 15–35% in five regions including East Asian seas](https://www.climatechangepost.com/news/ocean-warming-already-decreased-global-marine-fisheries-production/) · [Mekong River Commission, 2024: Fisheries Research and Development in the Mekong Region](https://www.mrcmekong.org/wp-content/uploads/2024/08/Fisheries-research-and-development-in-the-Mekong-region.pdf) · [Frontiers in Climate, 2024: Climate Forecast Information and Decision Frameworks for Freshwater Aquaculture in Bangladesh](https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2024.1440671/full)
 
-[See it on the map](https://beattheheat.asia/#fisheries)
+[See it on the map](https://beattheheat.asia/story/#fisheries)
 
 ### Food spoils faster
 
@@ -193,7 +193,7 @@ Leads to: Food price spikes (Losses after harvest push up prices.); Diarrhoea in
 
 Sources: [UNEP and FAO, 2022: Sustainable Food Cold Chains (526 million tonnes of food lost for lack of refrigeration)](https://www.unep.org/resources/report/sustainable-food-cold-chains-opportunities-challenges-and-way-forward) · [UNEP and FAO, 2022: sustainable food cold chains (full report, download)](https://wedocs.unep.org/bitstreams/e3f8b701-b044-46b9-9deb-8afad6967607/download) · [ICRIER, 2024: Reducing Post-Harvest Losses in Indian Agriculture — A Case Study of Selected Crops (Policy Brief 20)](https://icrier.org/pdf/Policy_Brief_20.pdf)
 
-[See it on the map](https://beattheheat.asia/#spoilage)
+[See it on the map](https://beattheheat.asia/story/#spoilage)
 
 ### Food price spikes
 
@@ -203,7 +203,7 @@ Leads to: Hunger and malnutrition (The poorest spend most of their income on foo
 
 Sources: [Carbon Brief, 2025: 16 times extreme weather drove higher food prices (on Kotz et al., Environmental Research Letters)](https://www.carbonbrief.org/mapped-16-times-extreme-weather-drove-higher-food-prices-since-2022/) · [Inside Climate News, 2025: weather extremes are driving up food prices](https://insideclimatenews.org/news/21072025/weather-extremes-driving-up-food-prices/) · [Reserve Bank of India (RBI Bulletin), 2025: Impact of Weather Anomalies on Vegetable Prices in India](https://rbi.org.in/Scripts/BS_ViewBulletin.aspx?Id=23390) · [CETEx / London School of Economics, 2026: Rain, Shine and Rising Prices: Climate-Related Drivers of Food Inflation in India](https://cetex.org/wp-content/uploads/2026/06/Climate-related-drivers-food-inflation-India.pdf)
 
-[See it on the map](https://beattheheat.asia/#prices)
+[See it on the map](https://beattheheat.asia/story/#prices)
 
 ### Hunger and malnutrition
 
@@ -213,7 +213,7 @@ Leads to: Learning suffers in hot classrooms (Hungry children struggle to learn.
 
 Sources: [Lancet Countdown 2024, summarised by Wellcome: heatwaves and droughts linked to 151 million more people facing food insecurity](https://wellcome.org/insights/articles/wellcome-responds-2024-report-lancet-countdown-health-and-climate-change) · [Stainier et al., NBER working paper, 2025: hot weather, undernutrition and adaptation in rural India](https://www.nber.org/system/files/working_papers/w34047/w34047.pdf)
 
-[See it on the map](https://beattheheat.asia/#hunger)
+[See it on the map](https://beattheheat.asia/story/#hunger)
 
 ### Farmers fall into debt
 
@@ -223,7 +223,7 @@ Leads to: Failing harvests (Indebted farmers cut back on seed, water and fertili
 
 Sources: [Carleton, PNAS, 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5565417/) · [King’s College London, 2023: microfinance and climate shocks in Cambodia](https://www.kcl.ac.uk/news/new-study-finds-that-microfinance-is-exacerbating-climate-precarity-and-harm-in-cambodia)
 
-[See it on the map](https://beattheheat.asia/#farmdebt)
+[See it on the map](https://beattheheat.asia/story/#farmdebt)
 
 ### Harvests sold in distress
 
@@ -233,7 +233,7 @@ Leads to: Farmers fall into debt (Selling below the going price leaves household
 
 Sources: [Indian Journal of Agricultural Economics 80(3), 2025: Understanding Distress Sales in Indian Wheat Markets: An Empirical Analysis of Sub-MSP Transactions and Rural Welfare Implications](https://www.isaeindia.com/view-pdf/469) · [National Centre for Cold Chain Development, India, 2025: Energy Transition in Cold Chain Sector in India](https://nccd.gov.in/uploads/ET_in_cold_chain_sector_in_India_v8_3bfe3b8148.pdf)
 
-[See it on the map](https://beattheheat.asia/#distress)
+[See it on the map](https://beattheheat.asia/story/#distress)
 
 ## Water
 
@@ -247,7 +247,7 @@ Leads to: Longer trips to fetch water (Taps run dry, so someone has to fetch wat
 
 Sources: [World Resources Institute: Day Zero lessons from Cape Town and Chennai](https://www.wri.org/insights/responding-day-zero-equitably-water-crisis-lessons-cape-town-and-chennai) · [UNICEF Viet Nam Humanitarian Situation Report No. 1, 27 April 2024 (drought)](https://www.unicef.org/media/156076/file/Viet_Nam_Humanitarian_Situation_Report_No._01_%28drought%29_reporting_period__-27_April_2024.pdf)
 
-[See it on the map](https://beattheheat.asia/#scarcity)
+[See it on the map](https://beattheheat.asia/story/#scarcity)
 
 ### Buying water from tankers
 
@@ -257,7 +257,7 @@ Leads to: Deepening inequality (The poorest pay the most for each litre, or go w
 
 Sources: [Citizen Matters: water access a daily struggle for Bengaluru’s slum dwellers](https://citizenmatters.in/water-shortage-in-slums-low-income-households-80074) · [World Resources Institute: responding to Day Zero equitably, Cape Town and Chennai](https://www.wri.org/insights/responding-day-zero-equitably-water-crisis-lessons-cape-town-and-chennai)
 
-[See it on the map](https://beattheheat.asia/#tankers)
+[See it on the map](https://beattheheat.asia/story/#tankers)
 
 ### Water quality falls
 
@@ -267,7 +267,7 @@ Leads to: Infectious diseases spread (Contaminated water spreads disease.); Diar
 
 Sources: [Review in International Journal of Environmental Research and Public Health, 2022: cyanobacteria gain the advantage above 20 °C](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9223187/)
 
-[See it on the map](https://beattheheat.asia/#quality)
+[See it on the map](https://beattheheat.asia/story/#quality)
 
 ### Irrigation demand soars
 
@@ -277,7 +277,7 @@ Leads to: Groundwater over-pumped (Farmers pump harder and deeper to keep crops 
 
 Sources: [Rodell, Velicogna and Famiglietti, Nature, 2009](https://www.nature.com/articles/nature08238) · [Mishra et al., 2020: moist heat stress extremes in India enhanced by irrigation](https://impact.ornl.gov/en/publications/moist-heat-stress-extremes-in-india-enhanced-by-irrigation/)
 
-[See it on the map](https://beattheheat.asia/#irrigation)
+[See it on the map](https://beattheheat.asia/story/#irrigation)
 
 ### Groundwater over-pumped
 
@@ -287,7 +287,7 @@ Leads to: Water shortages (Aquifers fall and wells run dry.)
 
 Sources: [Rodell, Velicogna and Famiglietti, Nature, 2009](https://www.nature.com/articles/nature08238) · [Bhattarai et al., 2023: warming temperatures exacerbate groundwater depletion rates in India (USDA record)](https://www.ars.usda.gov/research/publications/publication/?seqNo115=387051)
 
-[See it on the map](https://beattheheat.asia/#groundwater)
+[See it on the map](https://beattheheat.asia/story/#groundwater)
 
 ### Competition for water
 
@@ -297,7 +297,7 @@ Leads to: Conflict over water and land (Scarce water becomes a source of conflic
 
 Sources: [World Resources Institute, 2018: 40% of India’s thermal power plants are in water-scarce areas](https://www.wri.org/insights/40-indias-thermal-power-plants-are-water-scarce-areas-threatening-shutdowns)
 
-[See it on the map](https://beattheheat.asia/#competition)
+[See it on the map](https://beattheheat.asia/story/#competition)
 
 ### Longer trips to fetch water
 
@@ -307,7 +307,7 @@ Leads to: Care burden falls on women and girls (Fetching water falls mostly on w
 
 Sources: [UNICEF, 2016: women and girls spend 200 million hours a day collecting water](https://www.unicef.org/press-releases/unicef-collecting-water-often-colossal-waste-time-women-and-girls)
 
-[See it on the map](https://beattheheat.asia/#fetching)
+[See it on the map](https://beattheheat.asia/story/#fetching)
 
 ### Sanitation and hygiene fail
 
@@ -317,7 +317,7 @@ Leads to: Infectious diseases spread (Poor hygiene spreads diarrhoea and other i
 
 Sources: [ACAPS, 2017: Sindh heatwave briefing (more use of unprotected water sources)](https://www.acaps.org/sites/acaps/files/products/files/170424_acaps_start_anticipatory_briefing_note_pakistan_heatwave.pdf)
 
-[See it on the map](https://beattheheat.asia/#sanitation)
+[See it on the map](https://beattheheat.asia/story/#sanitation)
 
 ## Energy
 
@@ -331,7 +331,7 @@ Leads to: Power cuts and grid stress (Peak demand pushes grids to the limit.); E
 
 Sources: [International Energy Agency, 2018: The Future of Cooling](https://www.iea.org/reports/the-future-of-cooling) · [International Energy Agency: The Future of Cooling in Southeast Asia](https://www.iea.org/reports/the-future-of-cooling-in-southeast-asia) · [Verma et al., Scientific Reports, 2026: air conditioner waste heat in hypothetical urban blocks, Rajkot](https://www.nature.com/articles/s41598-026-62477-4) · [Ministry of Environment, Forest and Climate Change (MoEFCC), India, 2019: India Cooling Action Plan (ICAP)](https://ozonecell.nic.in/wp-content/uploads/2019/03/INDIA-COOLING-ACTION-PLAN-e-circulation-version080319.pdf) · [ASEAN Centre for Energy, 2026: Transforming ASEAN's Room Air-Conditioner Market Through Green Public Procurement (Policy Brief No. 9)](https://storage.googleapis.com/aceweb-bucket-261225/pdf/publication/Transforming%20ASEAN%E2%80%99s%20Room%20Air-Conditioner%20Market%20through%20Green%20Public%20Procurement_NWJsYdaMRRkCOfkeT7F6n00Nt07Gagztc4TQO4UK.pdf)
 
-[See it on the map](https://beattheheat.asia/#demand)
+[See it on the map](https://beattheheat.asia/story/#demand)
 
 ### Power cuts and grid stress
 
@@ -341,7 +341,7 @@ Leads to: Diesel generators run longer (Outages drive those who can afford it to
 
 Sources: [World Bank estimate, reported by AFP via The Manila Times, 2023: Vietnam’s heat-driven power crisis](https://manilatimes.net/2023/08/12/business/foreign-business/power-crisis-cost-vietnam-14b-wb/1904920/amp) · [Vietnam Electricity, 7 June 2023: power supply in the hot season](https://en.evn.com.vn/d6/news/Ministry-of-Industry-and-Trade-informs-about-power-supply-situation-in-hot-season-66-163-3527.aspx) · [Bureau of Energy Efficiency & GIZ India, 2025: District Cooling Roadmap for India: Outlining Strategies for Scaling Shared Cooling Infrastructure](https://beeindia.gov.in/WriteReadData/L45218/0610832472181383.pdf) · [Institute for Energy Economics and Financial Analysis, 2025: Meeting India's Peak Power Demand with Clean Energy](https://ieefa.org/sites/default/files/2025-07/Meeting%20India%E2%80%99s%20Peak%20Power%20Demand%20with%20Clean%20Energy_0.pdf)
 
-[See it on the map](https://beattheheat.asia/#power)
+[See it on the map](https://beattheheat.asia/story/#power)
 
 ### Power plants cut output
 
@@ -351,7 +351,7 @@ Leads to: Power cuts and grid stress (Plants cut output just when demand peaks.)
 
 Sources: [World Resources Institute, 2018](https://www.wri.org/insights/40-indias-thermal-power-plants-are-water-scarce-areas-threatening-shutdowns)
 
-[See it on the map](https://beattheheat.asia/#thermal)
+[See it on the map](https://beattheheat.asia/story/#thermal)
 
 ### Hydropower falls
 
@@ -361,7 +361,7 @@ Leads to: Power cuts and grid stress (Low reservoirs mean less electricity.)
 
 Sources: [World Bank estimate, reported by AFP via The Manila Times, 2023: Vietnam’s reservoirs ran low](https://manilatimes.net/2023/08/12/business/foreign-business/power-crisis-cost-vietnam-14b-wb/1904920/amp)
 
-[See it on the map](https://beattheheat.asia/#hydro)
+[See it on the map](https://beattheheat.asia/story/#hydro)
 
 ### Diesel generators run longer
 
@@ -371,7 +371,7 @@ Leads to: Emissions from cooling rise (Diesel adds still more emissions.); Smoke
 
 Sources: [IFC, 2019: The Dirty Footprint of the Broken Grid (20–30 million back-up generator sites)](https://www.ifc.org/en/pressroom/2019/new-ifc-study-details-environmental-economic-health-costs-of-fossil-fuel-generators)
 
-[See it on the map](https://beattheheat.asia/#generators)
+[See it on the map](https://beattheheat.asia/story/#generators)
 
 ### Emissions from cooling rise
 
@@ -381,7 +381,7 @@ Leads to: Extreme heat (Emissions add to the warming that drives demand for cool
 
 Sources: [International Energy Agency, 2018: The Future of Cooling](https://www.iea.org/reports/the-future-of-cooling) · [UNEP and FAO, 2022: sustainable food cold chains (full report, download)](https://wedocs.unep.org/bitstreams/e3f8b701-b044-46b9-9deb-8afad6967607/download)
 
-[See it on the map](https://beattheheat.asia/#emissions)
+[See it on the map](https://beattheheat.asia/story/#emissions)
 
 ### Can’t afford to keep cool
 
@@ -391,7 +391,7 @@ Leads to: Heatstroke and heat exhaustion (With no way to cool down at home, heat
 
 Sources: [Sustainable Energy for All, 2023: Chilling Prospects](https://www.seforall.org/our-work/research-analysis/chilling-prospects-series/chilling-prospects-global-access-to-cooling-gaps-2023) · [Harish et al., 2020: impact of temperature on electricity demand in Delhi and Indian states](https://cprindia.org/journalarticles/impact-of-temperature-on-electricity-demand-evidence-from-delhi-and-indian-states/) · [World Bank, 2022: Climate Investment Opportunities in India's Cooling Sector](https://documents1.worldbank.org/curated/en/099920011222212474/pdf/P15743300f4cc10380b9f6051f8e7ed1147.pdf)
 
-[See it on the map](https://beattheheat.asia/#energypoverty)
+[See it on the map](https://beattheheat.asia/story/#energypoverty)
 
 ### Cold chains break
 
@@ -401,7 +401,7 @@ Leads to: Food spoils faster (Food rots without refrigeration.); Infectious dise
 
 Sources: [UNEP and FAO, 2022: Sustainable Food Cold Chains](https://www.unep.org/resources/report/sustainable-food-cold-chains-opportunities-challenges-and-way-forward) · [National Centre for Cold Chain Development, India, 2025: Energy Transition in Cold Chain Sector in India](https://nccd.gov.in/uploads/ET_in_cold_chain_sector_in_India_v8_3bfe3b8148.pdf) · [UNEP Cool Coalition, 2026: Scaling Up Investment in Clean and Efficient Cold-Chain in India (Project Brief)](https://coolcoalition.org/download/file/394b93ab-35d8-4603-a4c8-d7cc461aa870%3Ffilename%3DUNEP-Project%20Brief-29042026%20%282%29.pdf)
 
-[See it on the map](https://beattheheat.asia/#coldchain)
+[See it on the map](https://beattheheat.asia/story/#coldchain)
 
 ### Cheap, inefficient air conditioners
 
@@ -411,7 +411,7 @@ Leads to: Power cuts and grid stress (Inefficient units draw more at the peak, l
 
 Sources: [UNEP Ozone Secretariat & CLASP, 2023: Pathways to Prevent Dumping of Climate-Harming Air Conditioners in Southeast Asia](https://ozone.unep.org/system/files/documents/Pathways-to-Prevent-Dumping-of-Climate-Harming-ACs-in-SEA-Sep-2023.pdf) · [India Energy & Climate Center, UC Berkeley, 2026: Beating the Heat: How Air Conditioner Efficiency Standards Help India Avert Power Shortages and Cut Consumer Bills](https://iecc.gspp.berkeley.edu/resources/reports/beating-the-heat-ac-efficiency-standards/)
 
-[See it on the map](https://beattheheat.asia/#inefficientac)
+[See it on the map](https://beattheheat.asia/story/#inefficientac)
 
 ## Cities and infrastructure
 
@@ -425,7 +425,7 @@ Leads to: Cooling demand peaks (A hotter city needs even more cooling.); Sleeple
 
 Sources: [Cooling Singapore, citing Chow and Roth, 2006](https://www.thegpsc.org/sites/gpsc/files/cooling_singapore_-_digital_urban_climate_twin.pdf) · [Tamil Nadu State Planning Commission, 2024](https://spc.tn.gov.in/wp-content/uploads/Heat_Mitigation_Strategy.pdf) · [National Institute of Urban Affairs, Climate Centre for Cities, 2026: Climate Change Adaptation Actions in Indian Cities, Learning Note 2 (pp. 34, 51)](https://niua.in/publication-details/Climate_Change_Adaptation_Actions_in_Indian_Cities)
 
-[See it on the map](https://beattheheat.asia/#uhi)
+[See it on the map](https://beattheheat.asia/story/#uhi)
 
 ### Homes that trap heat
 
@@ -435,7 +435,7 @@ Leads to: Heatstroke and heat exhaustion (With no cool place to recover, heat bu
 
 Sources: [Frontiers in Built Environment, 2022: Ahmedabad informal settlements up to 7.6 °C hotter](https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2022.874751/full) · [Tasgaonkar et al., Scientific Data, 2022: indoor heat in low-income homes in South Asia](https://www.nature.com/articles/s41597-022-01314-5)
 
-[See it on the map](https://beattheheat.asia/#homes)
+[See it on the map](https://beattheheat.asia/story/#homes)
 
 ### Roads, rails and runways strained
 
@@ -445,7 +445,7 @@ Leads to: Transport disrupted (Buckled rails and softened roads slow everything 
 
 Sources: [Coffel, Thompson and Horton, Climatic Change, 2017, via NASA: rising temperatures and aircraft take-off](https://ntrs.nasa.gov/citations/20170007349) · [Network Rail: buckled rails in summer heat](https://www.networkrail.co.uk/running-the-railway/looking-after-the-railway/delays-explained/buckled-rail-and-summer-heat)
 
-[See it on the map](https://beattheheat.asia/#infrastructure)
+[See it on the map](https://beattheheat.asia/story/#infrastructure)
 
 ### Transport disrupted
 
@@ -455,7 +455,7 @@ Leads to: Supply chains disrupted (Goods stop moving.)
 
 Sources: [Network Rail: heat speed restrictions](https://www.networkrail.co.uk/running-the-railway/looking-after-the-railway/delays-explained/buckled-rail-and-summer-heat) · [World Bank estimate, reported by AFP via The Manila Times, 2023](https://manilatimes.net/2023/08/12/business/foreign-business/power-crisis-cost-vietnam-14b-wb/1904920/amp)
 
-[See it on the map](https://beattheheat.asia/#transport)
+[See it on the map](https://beattheheat.asia/story/#transport)
 
 ### Smoke, smog and ozone
 
@@ -465,7 +465,7 @@ Leads to: Breathing problems worsen (Ozone and smoke inflame the lungs.); Heat d
 
 Sources: [Air Quality News, 2026: heatwaves drive dangerous ozone pollution across India (npj Clean Air study)](https://airqualitynews.com/news/health-news/heatwaves-drive-dangerous-ozone-pollution-across-india/) · [Down To Earth, 2026: IIT Kharagpur study of heatwaves and ozone exposure in India in 2024 (npj Clean Air)](https://www.downtoearth.org.in/climate-change/heatwaves-may-have-driven-ozone-exposure-linked-to-26500-deaths-in-india-in-2024-finds-iit-study)
 
-[See it on the map](https://beattheheat.asia/#smog)
+[See it on the map](https://beattheheat.asia/story/#smog)
 
 ### Streets and parks unusable
 
@@ -475,7 +475,7 @@ Leads to: Small businesses close (Street trade and markets empty out.); Older pe
 
 Sources: [Greenpeace India and National Hawkers Federation, 2024](https://www.greenpeace.org/india/en/press/16737/new-report-by-greenpeace-india-and-national-hawkers-federation-reveals-harsh-heatwave-toll-on-street-vendors/) · [WIEGO and HomeNet Thailand, 2025](https://www.wiego.org/wp-content/uploads/2025/10/WIEGO-Policy-Brief-33-Climate-Change-and-Heat-Stress.pdf)
 
-[See it on the map](https://beattheheat.asia/#publicspace)
+[See it on the map](https://beattheheat.asia/story/#publicspace)
 
 ### City trees and parks die
 
@@ -485,7 +485,7 @@ Leads to: Urban heat islands (Fewer trees means less shade and less evaporative 
 
 Sources: [Esperon-Rodriguez et al., Nature Climate Change, 2022: climate change increases global risk to urban forests](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf) · [Hansen et al., chapter 10 in Nature-Based Solutions for Cities, 2023: more than 500 of 870 new trees died in a Berlin park](https://doi.org/10.4337/9781800376762)
 
-[See it on the map](https://beattheheat.asia/#treeloss)
+[See it on the map](https://beattheheat.asia/story/#treeloss)
 
 ### Green space follows wealth
 
@@ -495,7 +495,7 @@ Leads to: Urban heat islands (Neighbourhoods with little green run hotter.); Gre
 
 Sources: [Wolch, Byrne and Newell, Landscape and Urban Planning, 2014: making cities “just green enough”](https://doi.org/10.1016/j.landurbplan.2014.01.017) · [Hansen et al., chapter 10 in Nature-Based Solutions for Cities, 2023: tree survival tracks municipal budgets in Santiago](https://doi.org/10.4337/9781800376762)
 
-[See it on the map](https://beattheheat.asia/#greengap)
+[See it on the map](https://beattheheat.asia/story/#greengap)
 
 ### Phone and data networks fail
 
@@ -505,7 +505,7 @@ Leads to: Emergency services stretched (Warnings and calls for help don’t get 
 
 Sources: [Asia News Network, 2026: Bangladesh’s mobile signals weaken as blackouts spread](https://asianews.network/?p=269961)
 
-[See it on the map](https://beattheheat.asia/#telecom)
+[See it on the map](https://beattheheat.asia/story/#telecom)
 
 ## Health
 
@@ -519,7 +519,7 @@ Leads to: Heat deaths under-recorded (Most heat deaths are recorded as heart, ki
 
 Sources: [Robine et al., Comptes Rendus Biologies, 2008: death toll exceeded 70,000 in Europe in summer 2003](https://comptes-rendus.academie-sciences.fr/biologies/articles/en/10.1016/j.crvi.2007.12.001/) · [Phosri et al., International Journal of Biometeorology, 2025: air pollution, temperature and mortality in Thailand](https://link.springer.com/article/10.1007/s00484-025-02913-8)
 
-[See it on the map](https://beattheheat.asia/#deaths)
+[See it on the map](https://beattheheat.asia/story/#deaths)
 
 ### Heatstroke and heat exhaustion
 
@@ -529,7 +529,7 @@ Leads to: Heat deaths (Heatstroke kills if it is not treated quickly.); Health s
 
 Sources: [Ministry of Health and Family Welfare, reply in India’s Rajya Sabha, 6 August 2024](https://rsdebate.nic.in/bitstream/123456789/750681/1/PQ_265_06082024_U1693_p358_p362.pdf) · [Chea et al., BMC Public Health, 2025: heat stress among women garment workers in Cambodia, cool and hot months](https://link.springer.com/article/10.1186/s12889-025-22787-0)
 
-[See it on the map](https://beattheheat.asia/#heatstroke)
+[See it on the map](https://beattheheat.asia/story/#heatstroke)
 
 ### Kidney and heart strain
 
@@ -539,7 +539,7 @@ Leads to: Heat deaths (Many heat deaths are heart and kidney failures.); Lost wo
 
 Sources: [Kidney International Reports, 2023: heat stress and kidney health in Tamil Nadu salt-pan workers](https://doi.org/10.1016/j.ekir.2023.04.011) · [Tawatsupa et al., Journal of Epidemiology, 2012: occupational heat and kidney disease in the Thai Cohort Study](https://www.jstage.jst.go.jp/article/jea/22/3/22_JE20110082/_pdf/-char/en) · [De Silva et al., 2022: occupational heat exposure alone does not explain CKDu in Sri Lanka](https://scholars.duke.edu/publication/1572526)
 
-[See it on the map](https://beattheheat.asia/#kidney)
+[See it on the map](https://beattheheat.asia/story/#kidney)
 
 ### Breathing problems worsen
 
@@ -549,7 +549,7 @@ Leads to: Heat deaths (Breathing problems turn fatal in the heat.)
 
 Sources: [Air Quality News, 2026: heat-driven ozone and health in India](https://airqualitynews.com/news/health-news/heatwaves-drive-dangerous-ozone-pollution-across-india/) · [Aung et al., 2026: heat-related health impacts in ASEAN countries, a scoping review](https://researchprofiles.canberra.edu.au/en/publications/heat-related-health-impacts-in-asean-countries-a-scoping-review/)
 
-[See it on the map](https://beattheheat.asia/#respiratory)
+[See it on the map](https://beattheheat.asia/story/#respiratory)
 
 ### Risks in pregnancy
 
@@ -559,7 +559,7 @@ Leads to: Health systems overwhelmed (Complications add to the load on maternity
 
 Sources: [Chersich et al., BMJ, 2020: systematic review and meta-analysis of 70 studies in 27 countries](https://pubmed.ncbi.nlm.nih.gov/33148618/) · [Rekha et al., BJOG, 2023: occupational heat and pregnancy outcomes in 800 women workers, Tamil Nadu](https://pubmed.ncbi.nlm.nih.gov/37814395/) · [Preprint, not yet peer reviewed: prenatal extreme heat and newborn deaths in Bangladesh, 2015–2025 (medRxiv, 2026)](https://doi.org/10.64898/2026.10.23.26366352) · [WHO, UNICEF and UNFPA, 2023: Protecting maternal, newborn and child health from the impacts of climate change](https://www.who.int/publications/i/item/9789240085350)
 
-[See it on the map](https://beattheheat.asia/#pregnancy)
+[See it on the map](https://beattheheat.asia/story/#pregnancy)
 
 ### Babies and young children at risk
 
@@ -569,7 +569,7 @@ Leads to: Care burden falls on women and girls (Sick babies and children need so
 
 Sources: [Lancet Countdown 2024, India data sheet: infants faced 7.7 heatwave days a year](https://lancetcountdown.org/wp-content/uploads/2024/10/Lancet-Countdown-2024_INDIA.pdf) · [WHO, UNICEF and UNFPA, 2023: Protecting maternal, newborn and child health from the impacts of climate change](https://www.who.int/publications/i/item/9789240085350)
 
-[See it on the map](https://beattheheat.asia/#newborns)
+[See it on the map](https://beattheheat.asia/story/#newborns)
 
 ### Diarrhoea in young children
 
@@ -579,7 +579,7 @@ Leads to: Babies and young children at risk (Repeated diarrhoea leaves young chi
 
 Sources: [Carlton et al., International Journal of Epidemiology, 2016: temperature and diarrhoeal disease, 26 studies](https://pubmed.ncbi.nlm.nih.gov/26567313/) · [Dhaka hospital records, PLOS Global Public Health, 2024: heatwaves and diarrhoea admissions in children under 5](https://journals.plos.org/globalpublichealth/article?id=10.1371/journal.pgph.0003629)
 
-[See it on the map](https://beattheheat.asia/#childdiarrhoea)
+[See it on the map](https://beattheheat.asia/story/#childdiarrhoea)
 
 ### Mental health suffers
 
@@ -589,7 +589,7 @@ Leads to: Sleepless hot nights (Stress and anxiety make sleep even harder.); Vio
 
 Sources: [Thompson et al., The Lancet Planetary Health, 2023, summarised by Imperial College London](https://www.imperial.ac.uk/news/246058/rising-temperatures-associated-with-poorer-mental/) · [WHO, 2022: Mental health and climate change, policy brief](https://www.who.int/publications/i/item/9789240045125) · [WHO, UNICEF and UNFPA, 2023: Protecting maternal, newborn and child health from the impacts of climate change](https://www.who.int/publications/i/item/9789240085350) · [Tawatsupa et al., BMJ Open, 2012: heat stress, health and wellbeing in a national cohort of Thai adults](https://bmjopen.bmj.com/content/bmjopen/2/6/e001396.full.pdf)
 
-[See it on the map](https://beattheheat.asia/#mental)
+[See it on the map](https://beattheheat.asia/story/#mental)
 
 ### Suicides rise
 
@@ -597,7 +597,7 @@ In India, where one fifth of the world’s suicides occur, a 1 °C rise in a day
 
 Sources: [Carleton, PNAS, 2017: crop-damaging temperatures increase suicide rates in India](https://pubmed.ncbi.nlm.nih.gov/28760983/)
 
-[See it on the map](https://beattheheat.asia/#suicide)
+[See it on the map](https://beattheheat.asia/story/#suicide)
 
 ### Sleepless hot nights
 
@@ -607,7 +607,7 @@ Leads to: Mental health suffers (Poor sleep wears down mood and the ability to c
 
 Sources: [Minor et al., One Earth, 2022: rising temperatures erode human sleep](https://orbit.dtu.dk/en/publications/rising-temperatures-erode-human-sleep-globally/) · [Migrant workers in Singapore, 2023 (PMC10329802)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10329802/) · [Raja et al., Annals of Occupational and Environmental Medicine, 2026: heat and sleep among heat-exposed workers, a systematic review](https://www.aoemj.org/journal/view.php?doi=10.35371/aoem.2026.38.e3)
 
-[See it on the map](https://beattheheat.asia/#sleepless)
+[See it on the map](https://beattheheat.asia/story/#sleepless)
 
 ### Infectious diseases spread
 
@@ -617,7 +617,7 @@ Leads to: Health systems overwhelmed (Outbreaks add to the caseload.); Older peo
 
 Sources: [WHO Bangladesh, Dengue Situation Report 10, 30 October 2023](https://www.who.int/bangladesh/about-us/publications/m/item/dengue-situation-report-10-30-october-2023) · [WHO Disease Outbreak News: dengue in Bangladesh, August 2023](https://www.who.int/emergencies/disease-outbreak-news/item/2023-DON481)
 
-[See it on the map](https://beattheheat.asia/#infectious)
+[See it on the map](https://beattheheat.asia/story/#infectious)
 
 ### Injuries and accidents rise
 
@@ -627,7 +627,7 @@ Leads to: Health systems overwhelmed (More casualties to treat.); Lost work hour
 
 Sources: [APN: high temperatures and work-related injuries in Guangzhou, China](https://www.apn-gcr.org/publication/does-hot-weather-affect-work-related-injury-a-case-crossover-study-in-guangzhou-china/) · [Tan et al., Medicine & Science in Sports & Exercise, 2025: humid heat and balance in simulated construction work at height](https://ghhin.org/wp-content/uploads/msse-57-1579-1.pdf) · [Tan et al., Journal of Sport and Health Science, 2024: severe heat, brain temperature and executive function](https://doi.org/10.1016/j.jshs.2023.09.001) · [A counterpoint: no loss of executive function or risk-taking at modest heat strain (≤38.5 °C), 28 adults, PubMed Central](https://pmc.ncbi.nlm.nih.gov/articles/PMC12804366/)
 
-[See it on the map](https://beattheheat.asia/#injuries)
+[See it on the map](https://beattheheat.asia/story/#injuries)
 
 ### Health systems overwhelmed
 
@@ -637,7 +637,7 @@ Leads to: Heatstroke and heat exhaustion (Overstretched services treat people la
 
 Sources: [Context, 2024: India’s hospitals adapt to killer heat](https://www.context.news/climate-risks/ice-baths-and-ventilators-indias-hospitals-adapt-to-killer-heat) · [Interviews with people with disabilities in three Bangladesh locations, International Journal of Disaster Risk Science, 2026](https://link.springer.com/article/10.1007/s13753-026-00778-y) · [Lee et al., 2020: heat stress among health workers in India and Singapore during COVID-19](https://heathealth.info/wp-content/uploads/Lee-et-al.-2020-Heat-Stress-and-Thermal-Perception-amongst-Healthcare-Workers-during-the-COVID-19-Pandemic-in-India-and-Singapore.pdf)
 
-[See it on the map](https://beattheheat.asia/#hsys)
+[See it on the map](https://beattheheat.asia/story/#hsys)
 
 ## Work and economy
 
@@ -651,7 +651,7 @@ Leads to: Informal workers can’t stop work (Lost income leaves even less margi
 
 Sources: [International Labour Organization, 2019: heat stress predicted to cost the equivalent of 80 million jobs](https://www.ilo.org/resource/news/increase-heat-stress-predicted-bring-productivity-loss-equivalent-80)
 
-[See it on the map](https://beattheheat.asia/#lost)
+[See it on the map](https://beattheheat.asia/story/#lost)
 
 ### Informal workers can’t stop work
 
@@ -661,7 +661,7 @@ Leads to: Heatstroke and heat exhaustion (Working through the hottest hours with
 
 Sources: [World Bank, 2022, reported by Down To Earth](https://www.downtoearth.org.in/climate-change/heatwaves-in-india-could-soon-break-human-survivability-limit-says-world-bank-analysis-86431) · [NIUA Climate Centre for Cities, 2026: Heat Resilient Cities Framework, p. 8, citing WIEGO's statistical profile of informal workers in India](https://niua.in/publication-details/Heat_Resilient_Cities_Framework)
 
-[See it on the map](https://beattheheat.asia/#informal)
+[See it on the map](https://beattheheat.asia/story/#informal)
 
 ### Hot workplaces without toilets
 
@@ -671,7 +671,7 @@ Leads to: Kidney and heart strain (Dehydration at work strains the kidneys.)
 
 Sources: [Venugopal et al., Global Health Action, 2016: heat and inadequate sanitation for 312 women workers in India](https://pubmed.ncbi.nlm.nih.gov/27633034/)
 
-[See it on the map](https://beattheheat.asia/#womenwater)
+[See it on the map](https://beattheheat.asia/story/#womenwater)
 
 ### Migrant workers abroad
 
@@ -681,7 +681,7 @@ Leads to: Heat deaths (Heat strain kills workers far from home.); Lost work hour
 
 Sources: [Pradhan et al., Cardiology, 2019, summarised by ClimateCHIP: heat stress and cardiac deaths of Nepali workers in Qatar](https://www.climatechip.org/node/192) · [World Bank: personal remittances received, % of GDP (Nepal)](https://data.worldbank.org/indicator/BX.TRF.PWKR.DT.GD.ZS?locations=NP)
 
-[See it on the map](https://beattheheat.asia/#abroad)
+[See it on the map](https://beattheheat.asia/story/#abroad)
 
 ### Productivity falls
 
@@ -691,7 +691,7 @@ Leads to: Lost work hours and wages (Slower work means lower output and pay.); P
 
 Sources: [OECD Economics Department, Working Paper No. 1828, 2024](https://doi.org/10.1787/19d94638-en) · [ILO, 2026: impacts of heat stress on jobs and productivity in the Maldives](https://www.ilo.org/sites/default/files/2026-10/MALDIVES_Study_Oct27.pdf) · [Adhvaryu et al., MIT CEEPR working paper, 2017: the light and the heat, productivity co-benefits of energy-saving technology](https://ceepr.mit.edu/wp-content/uploads/2021/09/2017-019.pdf)
 
-[See it on the map](https://beattheheat.asia/#productivity)
+[See it on the map](https://beattheheat.asia/story/#productivity)
 
 ### Medical costs and debt
 
@@ -701,7 +701,7 @@ Leads to: Informal workers can’t stop work (Debt repayments remove any option 
 
 Sources: [Selvaraj, Farooqui and Karan, BMJ Open, 2018](https://bmjopen.bmj.com/content/8/5/e018020) · [IIED, 2026: health and economic impacts of heat on informal workers in urban Bangladesh](https://www.iied.org/sites/default/files/pdfs/2026-08/22755iied.pdf)
 
-[See it on the map](https://beattheheat.asia/#debt)
+[See it on the map](https://beattheheat.asia/story/#debt)
 
 ### Small businesses close
 
@@ -711,7 +711,7 @@ Leads to: Lost work hours and wages (Closed businesses mean lost jobs.); Deepeni
 
 Sources: [OECD Economics Department, Working Paper No. 1828, 2024](https://doi.org/10.1787/19d94638-en) · [Greenpeace India and National Hawkers Federation, 2024](https://www.greenpeace.org/india/en/press/16737/new-report-by-greenpeace-india-and-national-hawkers-federation-reveals-harsh-heatwave-toll-on-street-vendors/)
 
-[See it on the map](https://beattheheat.asia/#business)
+[See it on the map](https://beattheheat.asia/story/#business)
 
 ### Supply chains disrupted
 
@@ -721,7 +721,7 @@ Leads to: Food price spikes (Delays and losses push up prices.)
 
 Sources: [World Bank estimate, reported by AFP via The Manila Times, 2023: factories hit by Vietnam’s power cuts](https://manilatimes.net/2023/08/12/business/foreign-business/power-crisis-cost-vietnam-14b-wb/1904920/amp)
 
-[See it on the map](https://beattheheat.asia/#supply)
+[See it on the map](https://beattheheat.asia/story/#supply)
 
 ### Customers stay home
 
@@ -731,7 +731,7 @@ Leads to: Small businesses close (Fewer customers mean lost sales and spoiled st
 
 Sources: [Greenpeace India and National Hawkers Federation, 2024](https://www.greenpeace.org/india/en/press/16737/new-report-by-greenpeace-india-and-national-hawkers-federation-reveals-harsh-heatwave-toll-on-street-vendors/) · [Orissa Post, 2024: heat cut showroom footfall](https://www.orissapost.com/passenger-vehicle-retail-sales-dip-7-in-june-as-heatwave-curtails-showroom-visits/amp/)
 
-[See it on the map](https://beattheheat.asia/#customers)
+[See it on the map](https://beattheheat.asia/story/#customers)
 
 ### Tourism shifts away
 
@@ -741,7 +741,7 @@ Leads to: Lost work hours and wages (Fewer visitors, fewer jobs.)
 
 Sources: [Eco-Business, 2026: extreme heat reshapes travel in Asia (Booking.com survey)](https://www.eco-business.com/id/news/extreme-heat-reshapes-travel-in-asia-nearly-half-of-travellers-changing-plans-survey/) · [Hong Kong Polytechnic University: climate change and tourism demand risks from extreme heat](https://research.polyu.edu.hk/en/publications/climate-change-and-tourism-demand-risks-for-extreme-heat/)
 
-[See it on the map](https://beattheheat.asia/#tourism)
+[See it on the map](https://beattheheat.asia/story/#tourism)
 
 ## Education
 
@@ -755,7 +755,7 @@ Leads to: Learning suffers in hot classrooms (Lost school days mean lost learnin
 
 Sources: [UNICEF, 2025: Learning interrupted](https://www.unicef.org/reports/learning-interrupted-global-snapshot-2024) · [UNICEF Bangladesh, 2025: rebuilding education for climate and disaster resilience in Cox's Bazar](https://www.unicef.org/bangladesh/en/stories/rebuilding-education-climate-and-disaster-resilience-coxs-bazar)
 
-[See it on the map](https://beattheheat.asia/#schoolclose)
+[See it on the map](https://beattheheat.asia/story/#schoolclose)
 
 ### Learning suffers in hot classrooms
 
@@ -765,7 +765,7 @@ Leads to: Lower skills and earnings (Lost learning becomes lower earnings later.
 
 Sources: [Park, Goodman, Hurwitz and Smith, American Economic Journal: Economic Policy, 2020](https://www.aeaweb.org/doi/10.1257/pol.20180612) · [Vasilakopoulou et al., PLOS Climate, 2025: cumulative urban heat and learning, a systematic review](https://journals.plos.org/climate/article?id=10.1371/journal.pclm.0000618)
 
-[See it on the map](https://beattheheat.asia/#learning)
+[See it on the map](https://beattheheat.asia/story/#learning)
 
 ### Children pulled out of school
 
@@ -775,7 +775,7 @@ Leads to: Lower skills and earnings (Leaving school early limits a whole life’
 
 Sources: [Bakhtiar and Karim, IFPRI, 2025: extreme heat, schooling and child labour in rural Bangladesh](https://hdl.handle.net/10568/180558)
 
-[See it on the map](https://beattheheat.asia/#dropout)
+[See it on the map](https://beattheheat.asia/story/#dropout)
 
 ### Lower skills and earnings
 
@@ -785,7 +785,7 @@ Leads to: Deepening inequality (Gaps in learning become gaps in income.)
 
 Sources: [Garg, Jagnani and Taraz, 2020, summarised by Ideas for India: temperature and human capital in India](https://www.ideasforindia.in/topics/environment/temperature-and-human-capital-in-india)
 
-[See it on the map](https://beattheheat.asia/#youth)
+[See it on the map](https://beattheheat.asia/story/#youth)
 
 ## Society and security
 
@@ -799,7 +799,7 @@ Leads to: Green space follows wealth (Better-off districts can pay for trees and
 
 Sources: [FAO, 2024: heat stress widens the income gap between rural women and men](https://www.fao.org/newsroom/detail/fao-report--heatwaves-and-floods-affect-rural-women-and-men-differently--widen-income-gap) · [Frontiers in Built Environment, 2022: Ahmedabad](https://www.frontiersin.org/journals/built-environment/articles/10.3389/fbuil.2022.874751/full)
 
-[See it on the map](https://beattheheat.asia/#inequality)
+[See it on the map](https://beattheheat.asia/story/#inequality)
 
 ### Care burden falls on women and girls
 
@@ -809,7 +809,7 @@ Leads to: Deepening inequality (Unpaid care pulls women and girls out of paid wo
 
 Sources: [Climate Resilience for All, 2023, reported by Scientific American: women bear greater burdens from extreme heat](https://www.scientificamerican.com/article/women-experience-greater-burdens-from-extreme-heat) · [Older people and family members in Chiang Rai, Thailand, 2023 (PubMed 37372754)](https://pubmed.ncbi.nlm.nih.gov/37372754/)
 
-[See it on the map](https://beattheheat.asia/#care)
+[See it on the map](https://beattheheat.asia/story/#care)
 
 ### Older people isolated at home
 
@@ -819,7 +819,7 @@ Leads to: Heat deaths (Older people alone at home are among the most likely to d
 
 Sources: [Semenza et al., New England Journal of Medicine, 1996: heat-related deaths in the July 1995 Chicago heatwave](https://pubmed.ncbi.nlm.nih.gov/8649494/)
 
-[See it on the map](https://beattheheat.asia/#isolation)
+[See it on the map](https://beattheheat.asia/story/#isolation)
 
 ### Violence and crime rise
 
@@ -829,7 +829,7 @@ Leads to: Social trust frays (Violence erodes trust.)
 
 Sources: [Burke, Hsiang and Miguel, Annual Review of Economics, 2015 (NBER working paper)](https://www.nber.org/papers/w20598) · [Zhu et al., JAMA Psychiatry, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10308303/)
 
-[See it on the map](https://beattheheat.asia/#violence)
+[See it on the map](https://beattheheat.asia/story/#violence)
 
 ### Violence against women rises
 
@@ -839,7 +839,7 @@ Leads to: Mental health suffers (Violence leaves lasting harm to mental health.)
 
 Sources: [Zhu et al., JAMA Psychiatry, 2023: ambient temperature and intimate partner violence in India, Nepal and Pakistan](https://bell-lab.yale.edu/publications/association-ambient-temperature-prevalence-intimate-partner-violence-among-partnered)
 
-[See it on the map](https://beattheheat.asia/#gbv)
+[See it on the map](https://beattheheat.asia/story/#gbv)
 
 ### Conflict over water and land
 
@@ -849,7 +849,7 @@ Leads to: Forced migration (Conflict forces people from their homes.); Refugee c
 
 Sources: [Mach et al., Nature, 2019, summarised by Stanford University](https://news.stanford.edu/stories/2019/06/climate-change-cause-armed-conflict)
 
-[See it on the map](https://beattheheat.asia/#conflict)
+[See it on the map](https://beattheheat.asia/story/#conflict)
 
 ### Greening pushes people out
 
@@ -859,7 +859,7 @@ Leads to: Homes that trap heat (People pushed out often land in hotter, more cro
 
 Sources: [Anguelovski et al., Nature Communications, 2022: green gentrification in European and North American cities](https://doi.org/10.1038/s41467-022-31572-1) · [Bangkok: a master’s thesis on Pathumwananurak Park, built where the Rong Poon community lived](https://www.researchgate.net/publication/369538102_Green_Gentrification_and_The_Value_of_Urban_Nature_Case_Study_of_Pathumwananurak_Park_Bangkok)
 
-[See it on the map](https://beattheheat.asia/#greengent)
+[See it on the map](https://beattheheat.asia/story/#greengent)
 
 ### Forced migration
 
@@ -869,7 +869,7 @@ Leads to: Homes that trap heat (People forced to move often end up in crowded, p
 
 Sources: [World Bank, 2021: Groundswell Part II](https://www.worldbank.org/en/news/press-release/2021/09/13/climate-change-could-force-216-million-people-to-migrate-within-their-own-countries-by-2050)
 
-[See it on the map](https://beattheheat.asia/#migration)
+[See it on the map](https://beattheheat.asia/story/#migration)
 
 ### Refugee camps under tarpaulin
 
@@ -879,7 +879,7 @@ Leads to: Homes that trap heat (Tarpaulin shelters trap heat, with no way to coo
 
 Sources: [UNICEF Bangladesh: rebuilding education for climate resilience in Cox’s Bazar](https://www.unicef.org/bangladesh/en/stories/rebuilding-education-climate-and-disaster-resilience-coxs-bazar) · [Amnesty International Australia: conditions in Cox’s Bazar](https://www.amnesty.org.au/the-inhumane-conditions-in-coxs-bazar-and-what-must-be-done-to-support-refugees-looking-for-a-dignified-hopeful-future/) · [UNFPA: Cox’s Bazar](https://www.unfpa.org/coxs-bazar-bangladesh)
 
-[See it on the map](https://beattheheat.asia/#camps)
+[See it on the map](https://beattheheat.asia/story/#camps)
 
 ### Mass gatherings turn deadly
 
@@ -889,7 +889,7 @@ Leads to: Heat deaths (Crowds in the open sun turn deadly.); Emergency services 
 
 Sources: [Saudi Ministry of Health figures, reported by Gulf News, 2024: 1,301 deaths during Hajj](https://gulfnews.com/world/gulf/saudi/hajj-2024-saudi-arabia-says-1301-deaths-mostly-unregistered-pilgrims-1.1719169731102)
 
-[See it on the map](https://beattheheat.asia/#gatherings)
+[See it on the map](https://beattheheat.asia/story/#gatherings)
 
 ### Social trust frays
 
@@ -899,7 +899,7 @@ Leads to: Older people isolated at home (Weaker community ties leave more people
 
 Sources: [Burke, Hsiang and Miguel, Annual Review of Economics, 2015: heat raises conflict between groups](https://www.nber.org/papers/w20598)
 
-[See it on the map](https://beattheheat.asia/#cohesion)
+[See it on the map](https://beattheheat.asia/story/#cohesion)
 
 ## Governance and finance
 
@@ -913,7 +913,7 @@ Leads to: Heat deaths (When responders are stretched, help arrives too late.); P
 
 Sources: [Times of India via India Environment Portal, 2018: 10,000 heat emergencies in 15 days in Ahmedabad](https://indiaenvironmentportal.org.in/news-clippings/10000-heat-emergencies-in-15-days)
 
-[See it on the map](https://beattheheat.asia/#emergency)
+[See it on the map](https://beattheheat.asia/story/#emergency)
 
 ### Public budgets strained
 
@@ -923,7 +923,7 @@ Leads to: Heat protection underfunded (Stretched budgets leave little for heat p
 
 Sources: [Park and Rubinyi, World Bank, 2026: heat deaths in Bangkok cost more than its public health budget](https://openknowledge.worldbank.org/entities/publication/d8ba6f53-d778-47d2-b4a6-37dff7db2466/full)
 
-[See it on the map](https://beattheheat.asia/#budgets)
+[See it on the map](https://beattheheat.asia/story/#budgets)
 
 ### Insurance losses and retreat
 
@@ -933,7 +933,7 @@ Leads to: Public budgets strained (When insurers retreat, governments carry the 
 
 Sources: [Swiss Re Institute sigma, reported by Global Reinsurance](https://www.globalreinsurance.com/home/swiss-re-sigma-protection-gap-laid-bare-as-asian-cat-losses-hit-65bn/1458440.article)
 
-[See it on the map](https://beattheheat.asia/#insurance)
+[See it on the map](https://beattheheat.asia/story/#insurance)
 
 ### Heat deaths under-recorded
 
@@ -943,7 +943,7 @@ Leads to: Heat protection underfunded (What isn’t counted isn’t funded.)
 
 Sources: [Down To Earth, 2024: the miscalculation in India’s heatwave mortality data](https://www.downtoearth.org.in/climate-change/lost-in-the-heat-the-critical-miscalculation-in-indias-heatwave-mortality-data) · [NIUA Climate Centre for Cities, 2026: Heat Resilient Cities Framework, p. 10](https://niua.in/publication-details/Heat_Resilient_Cities_Framework) · [Deshpande et al., 2023: heat exposure among adult women in rural Tamil Nadu (PMC10785747)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10785747/) · [WHO, 2026: climate change country profile, Timor-Leste](https://cdn.who.int/media/docs/default-source/searo/hsd/country-profiles/tls-climate-change-cf-2026.pdf?download=true&sfvrsn=131a4a74_3)
 
-[See it on the map](https://beattheheat.asia/#underreport)
+[See it on the map](https://beattheheat.asia/story/#underreport)
 
 ### Heat protection underfunded
 
@@ -953,7 +953,7 @@ Leads to: Heat deaths (Without warnings, cooling centres and outreach, more peop
 
 Sources: [Centre for Policy Research, 2023: assessment of 37 heat action plans](https://cprindia.org/briefsreports/how-is-india-adapting-to-heatwaves-an-assessment-of-heat-action-plans-with-insights-for-transformative-climate-action/) · [Centre for Policy Research: Finding the Finance, a guide to identifying centrally sponsored schemes to fund heat resilience](https://cprindia.org/workingpapers/finding-the-finance-a-guide-to-identifying-centrally-sponsored-schemes-to-fund-heat-resilience-solutions/) · [Climate Policy Initiative and National Institute of Urban Affairs, 2026: Understanding Urban Climate Finance, Learning Note 3, citing the 2024 State of Cities Climate Finance report](https://niua.in/publication-details/Understanding_Urban_Climate_Finance)
 
-[See it on the map](https://beattheheat.asia/#underfund)
+[See it on the map](https://beattheheat.asia/story/#underfund)
 
 ### Help can’t reach remote places
 
@@ -963,7 +963,7 @@ Leads to: Heat deaths (When help is hours away, treatable heat illness turns fat
 
 Sources: [Mercy Corps, 2025: extreme heat in Nepal, policy brief](https://europe.mercycorps.org/sites/default/files/2025-09/extreme-heat-nepal-policy-brief.pdf)
 
-[See it on the map](https://beattheheat.asia/#remote)
+[See it on the map](https://beattheheat.asia/story/#remote)
 
 ### Loan repayments slip
 
@@ -973,7 +973,7 @@ Leads to: Borrowing costs rise (Lenders respond to missed repayments by charging
 
 Sources: [Aguilar-Gomez et al., summarised in VoxEU, 2024](https://cepr.org/voxeu/columns/heatwaves-ripple-financial-system) · [Sa-Dhan, reported by Business Standard, 2024](https://www.business-standard.com/finance/news/micro-loan-asset-quality-deteriorates-in-april-june-quarter-sa-dhan-124082700721_1.html)
 
-[See it on the map](https://beattheheat.asia/#repayments)
+[See it on the map](https://beattheheat.asia/story/#repayments)
 
 ### Borrowing costs rise
 
@@ -983,7 +983,7 @@ Leads to: Public budgets strained (Higher borrowing costs leave less to spend.);
 
 Sources: [Aguilar-Gomez et al., summarised in VoxEU, 2024](https://cepr.org/voxeu/columns/heatwaves-ripple-financial-system)
 
-[See it on the map](https://beattheheat.asia/#credit)
+[See it on the map](https://beattheheat.asia/story/#credit)
 
 ### Public services disrupted
 
@@ -993,7 +993,7 @@ Leads to: Social trust frays (Disruption to public services can test public trus
 
 Sources: [AFP via Malay Mail, 2 June 2024](https://www.malaymail.com/amp/news/world/2024/06/02/heatstroke-killed-33-indian-polling-staff-on-last-voting-day-says-state-election-chief/137732) · [Arab News, 2024: heatwave and election workers’ deaths](https://www.arabnews.com/node/2521366/amp)
 
-[See it on the map](https://beattheheat.asia/#elections)
+[See it on the map](https://beattheheat.asia/story/#elections)
 
 ---
 Human edition: https://beattheheat.asia/the-web/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

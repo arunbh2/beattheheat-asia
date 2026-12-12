@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Bengaluru: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/bengaluru/
-updated: 2026-12-11
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -11,7 +11,7 @@ licence: CC BY 4.0
 
 A plateau city that has lost most of its tree cover and lakes as it has grown and warmed. Heat plan: no published city heat plan found.
 
-[Open the interactive map](https://beattheheat.asia/#explore)
+[Open the interactive map](https://beattheheat.asia/story/#explore)
 [Where this happens: Bengaluru on the Atlas](https://beattheheat.asia/atlas/#city-bengaluru)**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 ## Heat action plan: No published city heat plan found
@@ -36,7 +36,7 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
-The week’s forecast is on [the interactive map](https://beattheheat.asia/#city-bengaluru). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-bengaluru). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
 ## Heat over time, 1991 to 2025
 
@@ -191,13 +191,13 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 
 Bengaluru’s green cover fell from 68% in 1973 to about 6%, and more than 79% of its waterbodies have vanished or been encroached upon. Source: [Down To Earth, 2025](https://www.downtoearth.org.in/climate-change/beyond-the-thermometer-bengalurus-race-to-modernise-ignored-climate-now-its-residents-are-paying-the-price)
 
-Heat and drought kill city trees. Without their shade the streets get hotter, and hotter streets kill more trees. [Follow it on the map](https://beattheheat.asia/#loop-deadgreen).
+Heat and drought kill city trees. Without their shade the streets get hotter, and hotter streets kill more trees. [Follow it on the map](https://beattheheat.asia/story/#loop-deadgreen).
 
 ### [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic)
 
 160 urban primary health centres serve 198 municipal wards: fewer than one per ward. Source: [Citizen Matters, 2025: Bengaluru failed to beat the heat](https://citizenmatters.in/bengaluru-failed-to-beat-the-heat-how-localised-approach-could-help-in-the-future/)
 
-Heat illness floods clinics. Overwhelmed clinics treat people later, and more cases become severe. [Follow it on the map](https://beattheheat.asia/#loop-clinic).
+Heat illness floods clinics. Overwhelmed clinics treat people later, and more cases become severe. [Follow it on the map](https://beattheheat.asia/story/#loop-clinic).
 
 Does this page feel right for Bengaluru?
 

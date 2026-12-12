@@ -1,7 +1,7 @@
 ---
 title: "Usha International: efficient fans"
 url: https://beattheheat.asia/heat-economy/businesses/usha/
-updated: 2026-12-05
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -57,7 +57,7 @@ Works in dry and humid heat
 
 #### Can help break
 
-[The energy-poverty trap](https://beattheheat.asia/#loop-energypoverty) · [The sleepless-nights loop](https://beattheheat.asia/#loop-sleep) · [The poverty–heat trap](https://beattheheat.asia/#loop-poverty)
+[The energy-poverty trap](https://beattheheat.asia/story/#loop-energypoverty) · [The sleepless-nights loop](https://beattheheat.asia/story/#loop-sleep) · [The poverty–heat trap](https://beattheheat.asia/story/#loop-poverty)
 
 #### Website
 

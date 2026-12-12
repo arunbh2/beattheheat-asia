@@ -1,7 +1,7 @@
 ---
 title: "Brand & Media"
 url: https://beattheheat.asia/brand/
-updated: 2026-12-07
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -176,7 +176,7 @@ The site’s opening film: why extreme heat is a wicked problem, with harms that
 
 1:41 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/extreme-heat-wicked-problem.mp4) [Read the related page](https://beattheheat.asia/) [Captions file](https://beattheheat.asia/media/extreme-heat-wicked-problem.en.vtt)
+[Watch video](https://beattheheat.asia/media/extreme-heat-wicked-problem.mp4) [Read the related page](https://beattheheat.asia/story/) [Captions file](https://beattheheat.asia/media/extreme-heat-wicked-problem.en.vtt)
 
 - 0:48
 
@@ -188,7 +188,7 @@ Two neighbours in a farming village face the same heatwave: a woman farming rain
 
 0:48 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/films/same-heatwave-different-barriers.mp4) [Read the related page](https://beattheheat.asia/#at-risk)
+[Watch video](https://beattheheat.asia/media/films/same-heatwave-different-barriers.mp4) [Read the related page](https://beattheheat.asia/story/#at-risk)
 
 - 0:47
 
@@ -200,7 +200,7 @@ When this film was made, 136 organisations on our list worked on heat, crowding 
 
 0:47 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/films/heat-network-gaps.mp4) [Read the related page](https://beattheheat.asia/#network)
+[Watch video](https://beattheheat.asia/media/films/heat-network-gaps.mp4) [Read the related page](https://beattheheat.asia/story/#network)
 
 - 0:52
 
@@ -212,7 +212,7 @@ An illustrative systems map: switching an action on shows which cycles it could 
 
 0:52 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/films/how-this-map-works.mp4) [Read the related page](https://beattheheat.asia/#method)
+[Watch video](https://beattheheat.asia/media/films/how-this-map-works.mp4) [Read the related page](https://beattheheat.asia/story/#method)
 
 - 1:25
 
@@ -224,7 +224,7 @@ Outdoor air, the roof, radiant heat from the ceiling and the air inside: why a t
 
 1:25 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/films/four-heats-in-a-home.mp4) [Read the related page](https://beattheheat.asia/#four-heats)
+[Watch video](https://beattheheat.asia/media/films/four-heats-in-a-home.mp4) [Read the related page](https://beattheheat.asia/story/#four-heats)
 
 - 1:30
 
@@ -236,7 +236,7 @@ Two people stand in the same heat. Heat strain is where the weather, the work an
 
 1:30 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/films/weather-work-and-the-person.mp4) [Read the related page](https://beattheheat.asia/#strain)
+[Watch video](https://beattheheat.asia/media/films/weather-work-and-the-person.mp4) [Read the related page](https://beattheheat.asia/story/#strain)
 
 - 1:19
 
@@ -248,7 +248,7 @@ A drawn guide walks through the map: extreme heat at the centre, the systems aro
 
 1:19 · English · Captions file (English, WebVTT)
 
-[Watch video](https://beattheheat.asia/media/mapguide/map-guide-16x9.mp4) [Read the related page](https://beattheheat.asia/#explore) [Captions file](https://beattheheat.asia/media/mapguide/map-guide.en.vtt)
+[Watch video](https://beattheheat.asia/media/mapguide/map-guide-16x9.mp4) [Read the related page](https://beattheheat.asia/story/#explore) [Captions file](https://beattheheat.asia/media/mapguide/map-guide.en.vtt)
 
 - 1:35
 
@@ -2192,7 +2192,7 @@ A garment worker in Dhaka. It is two in the morning and her tin-roofed room is s
 
 0:31 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/day/0200.mp4) [Read the related page](https://beattheheat.asia/#day)
+[Watch video](https://beattheheat.asia/media/day/0200.mp4) [Read the related page](https://beattheheat.asia/story/#day)
 
 - 0:29
 
@@ -2204,7 +2204,7 @@ A rice farmer in Viet Nam’s Mekong Delta. Before dawn he checks the canal besi
 
 0:29 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/day/0600.mp4) [Read the related page](https://beattheheat.asia/#day)
+[Watch video](https://beattheheat.asia/media/day/0600.mp4) [Read the related page](https://beattheheat.asia/story/#day)
 
 - 0:26
 
@@ -2216,7 +2216,7 @@ A woman farming rainfed land in Nepal’s Madhesh plains. The monsoon is late, a
 
 0:26 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/day/0900.mp4) [Read the related page](https://beattheheat.asia/#day)
+[Watch video](https://beattheheat.asia/media/day/0900.mp4) [Read the related page](https://beattheheat.asia/story/#day)
 
 - 0:27
 
@@ -2228,7 +2228,7 @@ A girl in rural Bangladesh. Her school shuts for the heat again. At home she fet
 
 0:27 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/day/1200.mp4) [Read the related page](https://beattheheat.asia/#day)
+[Watch video](https://beattheheat.asia/media/day/1200.mp4) [Read the related page](https://beattheheat.asia/story/#day)
 
 - 0:26
 
@@ -2240,7 +2240,7 @@ A delivery rider in Jakarta. At midday the road shimmers and the delivery app ke
 
 0:26 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/day/1300.mp4) [Read the related page](https://beattheheat.asia/#day)
+[Watch video](https://beattheheat.asia/media/day/1300.mp4) [Read the related page](https://beattheheat.asia/story/#day)
 
 - 0:30
 
@@ -2252,7 +2252,7 @@ A city at its peak. Every air conditioner is running. The grid fails, water pump
 
 0:30 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/day/1500.mp4) [Read the related page](https://beattheheat.asia/#day)
+[Watch video](https://beattheheat.asia/media/day/1500.mp4) [Read the related page](https://beattheheat.asia/story/#day)
 
 - 0:28
 
@@ -2264,7 +2264,7 @@ A street food vendor in Bangkok. Her stock spoiled in the heat, and her husband�
 
 0:28 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/day/1800.mp4) [Read the related page](https://beattheheat.asia/#day)
+[Watch video](https://beattheheat.asia/media/day/1800.mp4) [Read the related page](https://beattheheat.asia/story/#day)
 
 - 0:27
 
@@ -2276,7 +2276,7 @@ An older man living alone in Chennai. He dies at home in a room that stayed hot 
 
 0:27 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/day/2200.mp4) [Read the related page](https://beattheheat.asia/#day)
+[Watch video](https://beattheheat.asia/media/day/2200.mp4) [Read the related page](https://beattheheat.asia/story/#day)
 
 - 0:23
 
@@ -2288,7 +2288,7 @@ Heat sits between health, disaster, labour and urban departments, so no single d
 
 0:23 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/stalls/owner.mp4) [Read the related page](https://beattheheat.asia/#stalls)
+[Watch video](https://beattheheat.asia/media/stalls/owner.mp4) [Read the related page](https://beattheheat.asia/story/#stalls)
 
 - 0:21
 
@@ -2300,7 +2300,7 @@ Budgets are drawn up for relief, not prevention, and short political cycles rewa
 
 0:21 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/stalls/money.mp4) [Read the related page](https://beattheheat.asia/#stalls)
+[Watch video](https://beattheheat.asia/media/stalls/money.mp4) [Read the related page](https://beattheheat.asia/story/#stalls)
 
 - 0:19
 
@@ -2312,7 +2312,7 @@ Deaths are recorded as heart or kidney failure, local risk is not mapped, and he
 
 0:19 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/stalls/invisible.mp4) [Read the related page](https://beattheheat.asia/#stalls)
+[Watch video](https://beattheheat.asia/media/stalls/invisible.mp4) [Read the related page](https://beattheheat.asia/story/#stalls)
 
 - 0:20
 
@@ -2324,7 +2324,7 @@ Plans are often prepared with outside experts, and district teams may not get th
 
 0:20 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/stalls/skills.mp4) [Read the related page](https://beattheheat.asia/#stalls)
+[Watch video](https://beattheheat.asia/media/stalls/skills.mp4) [Read the related page](https://beattheheat.asia/story/#stalls)
 
 - 0:20
 
@@ -2336,7 +2336,7 @@ Advice exists, but rest breaks, building codes and cooling standards are often v
 
 0:20 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/stalls/rules.mp4) [Read the related page](https://beattheheat.asia/#stalls)
+[Watch video](https://beattheheat.asia/media/stalls/rules.mp4) [Read the related page](https://beattheheat.asia/story/#stalls)
 
 - 0:24
 
@@ -2348,7 +2348,7 @@ Plans are often made without hearing from women, outdoor workers, older people, 
 
 0:24 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/stalls/room.mp4) [Read the related page](https://beattheheat.asia/#stalls)
+[Watch video](https://beattheheat.asia/media/stalls/room.mp4) [Read the related page](https://beattheheat.asia/story/#stalls)
 
 - 0:22
 
@@ -2360,7 +2360,7 @@ Cool roofs, efficient cooling and heat insurance work in pilots, but prices stay
 
 0:22 · Captions: not stated
 
-[Watch video](https://beattheheat.asia/media/stalls/scale.mp4) [Read the related page](https://beattheheat.asia/#stalls)
+[Watch video](https://beattheheat.asia/media/stalls/scale.mp4) [Read the related page](https://beattheheat.asia/story/#stalls)
 
 All video links (183)
 

@@ -127,7 +127,7 @@
       '<p class="nhs-f"><label for="nhs-place">City, county or district</label><input id="nhs-place" type="text" value="' + esc(state.place) + '"></p>' +
       '<p class="nhs-f"><label for="nhs-currency">Currency the team works in</label><input id="nhs-currency" type="text" value="' + esc(state.currency) + '" aria-describedby="nhs-currency-h"><span class="sol-note" id="nhs-currency-h">' + esc(D.words.currency) + "</span></p>" +
       months("nhs-fy", "Budget year starts in", state.fy_start) + months("nhs-sf", "Hot season starts in", state.season_from) + months("nhs-st", "Hot season ends in", state.season_to) +
-      (country() ? '<p class="sol-note"><a href="/countries/' + esc(state.country) + '/#stage-by-stage">' + esc(D.words.see) + " " + esc(country().name) + "</a></p>" : "") + "</div>" +
+      (country() ? '<p class="sol-note"><a href="/countries/' + esc(state.country) + '/story/#stage-by-stage">' + esc(D.words.see) + " " + esc(country().name) + "</a></p>" : "") + "</div>" +
       moneyBlock() +
       '<ol class="nhs-acts">' + state.actions.map(action).join("") + "</ol>" +
       '<p><button type="button" class="btn" id="nhs-add">Add an action</button></p>' +

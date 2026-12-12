@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Surabaya: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/surabaya/
-updated: 2026-12-11
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -11,7 +11,7 @@ licence: CC BY 4.0
 
 Indonesia’s second city, long known for its heat, which put in public parks where others put in buildings. Heat plan: no published city heat plan found.
 
-[Open the interactive map](https://beattheheat.asia/#explore)
+[Open the interactive map](https://beattheheat.asia/story/#explore)
 [Where this happens: Surabaya on the Atlas](https://beattheheat.asia/atlas/#city-surabaya)**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 ## Heat action plan: No published city heat plan found
@@ -36,7 +36,7 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
-The week’s forecast is on [the interactive map](https://beattheheat.asia/#city-surabaya). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-surabaya). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
 ## Heat over time, 1991 to 2025
 
@@ -126,13 +126,13 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 
 The city added public parks where others added buildings, and has seen cooling, economic and creative benefits. Source: [360info, 2022](https://360info.org/surabayas-antidote-to-the-rise-of-concrete-jungles/)
 
-Heat and drought kill city trees. Without their shade the streets get hotter, and hotter streets kill more trees. [Follow it on the map](https://beattheheat.asia/#loop-deadgreen).
+Heat and drought kill city trees. Without their shade the streets get hotter, and hotter streets kill more trees. [Follow it on the map](https://beattheheat.asia/story/#loop-deadgreen).
 
 ### [The green-displacement loop](https://beattheheat.asia/loops/#greendisplace)
 
 A policy report on Surabaya’s kampungs notes that greening and other cooling measures tend to benefit wealthier groups first, and looks at small-scale cooling for dense kampungs. Source: [Center for Southeast Asian Studies, Kyoto University, 2025](https://kyoto.cseas.kyoto-u.ac.jp/wp-content/uploads/2025/03/FINAL20250214_G5GR.pdf)
 
-Green space follows wealth. When greening reaches poorer districts without protection, rents rise, residents are pushed into hotter housing, and the gap grows. [Follow it on the map](https://beattheheat.asia/#loop-greendisplace).
+Green space follows wealth. When greening reaches poorer districts without protection, rents rise, residents are pushed into hotter housing, and the gap grows. [Follow it on the map](https://beattheheat.asia/story/#loop-greendisplace).
 
 Does this page feel right for Surabaya?
 

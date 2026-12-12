@@ -1,7 +1,7 @@
 ---
 title: "Ideas for businesses and services that protect people from heat"
 url: https://beattheheat.asia/heat-economy/opportunities/
-updated: 2026-12-10
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -24,7 +24,7 @@ SearchWho could pay
 
 ## Loops that feed the heat itself
 
-### [The global cooling loop](https://beattheheat.asia/#loop-global)
+### [The global cooling loop](https://beattheheat.asia/story/#loop-global)
 
 Cooling powered by fossil fuels adds to the warming that makes us need more cooling.
 
@@ -68,7 +68,7 @@ Poor servicing, unsafe refrigerant substitution and rebound can increase energy 
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-global).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-global).
 
 Shared collection of old cooling gasesCustomers could paySmall contractors share a service that collects, stores and safely disposes of old cooling gases.
 
@@ -110,9 +110,9 @@ Venting, false recovery records, unsafe transport, contamination and unlicensed 
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-global).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-global).
 
-### [The dry-soil loop](https://beattheheat.asia/#loop-soil)
+### [The dry-soil loop](https://beattheheat.asia/story/#loop-soil)
 
 Heat dries the soil. Dry soil can’t cool itself, so the land heats up faster.
 
@@ -156,9 +156,9 @@ Biomass diversion, pests, fire load, plastic waste, added women’s unpaid work 
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-soil).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-soil).
 
-### [The melting-ice loop](https://beattheheat.asia/#loop-ice)
+### [The melting-ice loop](https://beattheheat.asia/story/#loop-ice)
 
 Heat melts ice. Darker ground and water absorb more sunlight, and the melting speeds up.
 
@@ -198,9 +198,9 @@ Speculative geoengineering, misleading glacier-rescue credits, tourism displacem
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-ice).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-ice).
 
-### [The wildfire loop](https://beattheheat.asia/#loop-fire)
+### [The wildfire loop](https://beattheheat.asia/story/#loop-fire)
 
 Heat dries forests into fuel. Fires release carbon and strip away the trees that cool the land.
 
@@ -240,11 +240,11 @@ Pressure over land use, unsafe unpaid firefighting, under-reporting of incidents
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-fire).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-fire).
 
 ## Loops that break the systems we rely on
 
-### [The cooling trap](https://beattheheat.asia/#loop-cooling)
+### [The cooling trap](https://beattheheat.asia/story/#loop-cooling)
 
 Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners.
 
@@ -288,7 +288,7 @@ Unsafe roofs, glare, moisture/fire problems, overclaimed indoor cooling, landlor
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-cooling).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-cooling).
 
 Cooling sold as a service, with safeguardsCustomers could payA provider owns, runs and maintains a building’s cooling and is paid for reliable comfort, within limits on power and water use.
 
@@ -330,9 +330,9 @@ Rewarding lower sensor readings while excluding vulnerable users, gaming baselin
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-cooling).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-cooling).
 
-### [The energy–water loop](https://beattheheat.asia/#loop-energywater)
+### [The energy–water loop](https://beattheheat.asia/story/#loop-energywater)
 
 Water systems need power and power plants need water. In a heatwave, each failure deepens the other.
 
@@ -376,7 +376,7 @@ Battery failure or fire, flood exposure, fuel dependence, over-pumping, monopoli
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-energywater).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-energywater).
 
 Easing pressure on the grid at peak timesCustomers could payBuildings agree to reduce non-essential cooling briefly at peak hours, for a payment. Essential services are never cut.
 
@@ -418,9 +418,9 @@ Rebound peaks, heating occupied rooms, interrupting care/water, private data acc
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-energywater).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-energywater).
 
-### [The groundwater loop](https://beattheheat.asia/#loop-pumping)
+### [The groundwater loop](https://beattheheat.asia/story/#loop-pumping)
 
 Dry fields need more water, so farmers pump harder, aquifers fall and the shortage deepens.
 
@@ -464,9 +464,9 @@ Free marginal pumping energy can worsen depletion; elite capture, unaffordable c
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-pumping).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-pumping).
 
-### [The dying-green loop](https://beattheheat.asia/#loop-deadgreen)
+### [The dying-green loop](https://beattheheat.asia/story/#loop-deadgreen)
 
 Heat and drought kill city trees. Without their shade the streets get hotter, and hotter streets kill more trees.
 
@@ -510,7 +510,7 @@ Water competition, root/infrastructure conflicts, falling branches, species fail
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-deadgreen).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-deadgreen).
 
 Inspecting and repairing shadeNeeds public or shared fundingA service checks and fixes shade structures, trees and watering within an agreed water budget.
 
@@ -552,9 +552,9 @@ Sensor dashboards without repair budgets, unsafe reclaimed water, pumping reboun
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-deadgreen).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-deadgreen).
 
-### [The overwhelmed-clinic loop](https://beattheheat.asia/#loop-clinic)
+### [The overwhelmed-clinic loop](https://beattheheat.asia/story/#loop-clinic)
 
 Heat illness floods clinics. Overwhelmed clinics treat people later, and more cases become severe.
 
@@ -594,7 +594,7 @@ Critical equipment failure, unsafe retrofit, refrigerant risks, exclusion of sma
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-clinic).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-clinic).
 
 Getting clinics ready before summerNeeds public or shared fundingA team prepares staff, supplies and referral plans before each hot season, and helps manage busy days.
 
@@ -632,11 +632,11 @@ Outsourcing accountability, unlicensed clinical advice, duplicated command struc
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-clinic).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-clinic).
 
 ## Loops that trap people
 
-### [The poverty–heat trap](https://beattheheat.asia/#loop-poverty)
+### [The poverty–heat trap](https://beattheheat.asia/story/#loop-poverty)
 
 People who can’t afford to stop working fall ill. Illness costs income, and lost income makes stopping even less affordable.
 
@@ -680,7 +680,7 @@ Compliance theatre, worker surveillance, exclusion of subcontractors or women, u
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-poverty).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-poverty).
 
 Worker-run support for lost incomeNeeds public or shared fundingWorker organisations help run support that replaces income lost on dangerous days.
 
@@ -722,9 +722,9 @@ Wrong triggers, basis risk, unpaid enrolment labour, benefit capture, privacy an
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-poverty).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-poverty).
 
-### [The medical-debt trap](https://beattheheat.asia/#loop-debt)
+### [The medical-debt trap](https://beattheheat.asia/story/#loop-debt)
 
 Treatment costs push families into debt. Debt removes any option to rest, and working through the heat brings more illness.
 
@@ -764,9 +764,9 @@ Unaffordable care hidden behind enrolment, denial of migrants, coercive medical 
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-debt).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-debt).
 
-### [The energy-poverty trap](https://beattheheat.asia/#loop-energypoverty)
+### [The energy-poverty trap](https://beattheheat.asia/story/#loop-energypoverty)
 
 People who can’t afford to cool fall ill. Illness brings debt, and debt puts cooling even further out of reach.
 
@@ -810,7 +810,7 @@ Unsafe fan use in extreme conditions, outage failure, e-waste, repayment stress,
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-energypoverty).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-energypoverty).
 
 Shared cool roomsNeeds public or shared fundingStaffed, accessible cool rooms open in neighbourhoods on the hottest days.
 
@@ -852,9 +852,9 @@ Empty/inaccessible rooms, unsafe travel, overcrowding, gender/child safeguarding
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-energypoverty).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-energypoverty).
 
-### [The displacement loop](https://beattheheat.asia/#loop-displacement)
+### [The displacement loop](https://beattheheat.asia/story/#loop-displacement)
 
 People forced to move often land in heat-trapping housing, fall ill, lose income, fall further behind, and are forced to move again.
 
@@ -894,9 +894,9 @@ Tenure loss, rent increases, unsafe/flammable materials, poor ventilation, asset
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-displacement).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-displacement).
 
-### [The lost-schooling loop](https://beattheheat.asia/#loop-school)
+### [The lost-schooling loop](https://beattheheat.asia/story/#loop-school)
 
 Children pulled out of school earn less as adults, and poorer families pull more children out of school.
 
@@ -936,7 +936,7 @@ Pressure to keep unsafe schools open, maintenance gaps, excluding disabled child
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-school).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-school).
 
 Learning that continues when schools closeNeeds public or shared fundingOffline lessons and safe childcare ready for days when heat closes schools.
 
@@ -974,9 +974,9 @@ Digital exclusion, risks to children’s data, unsafe household heat, extra unpa
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-school).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-school).
 
-### [The sleepless-nights loop](https://beattheheat.asia/#loop-sleep)
+### [The sleepless-nights loop](https://beattheheat.asia/story/#loop-sleep)
 
 Hot nights wreck sleep. Poor sleep frays mental health, and stress makes sleep harder still.
 
@@ -1016,9 +1016,9 @@ Unsafe open windows, gender-based safety concerns, surveillance, inaccessible re
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-sleep).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-sleep).
 
-### [The green-displacement loop](https://beattheheat.asia/#loop-greendisplace)
+### [The green-displacement loop](https://beattheheat.asia/story/#loop-greendisplace)
 
 Green space follows wealth. When greening reaches poorer districts without protection, rents rise, residents are pushed into hotter housing, and the gap grows.
 
@@ -1058,9 +1058,9 @@ Upgrade-linked eviction, higher rent/service charges, landlord capture, distant 
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-greendisplace).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-greendisplace).
 
-### [The heat credit squeeze](https://beattheheat.asia/#loop-squeeze)
+### [The heat credit squeeze](https://beattheheat.asia/story/#loop-squeeze)
 
 Heat empties shops and small firms miss repayments. Banks tighten credit, so firms can’t afford to adapt, and the next heatwave hits harder.
 
@@ -1104,7 +1104,7 @@ Discriminatory scoring, data sale, coercive collections, debt extensions without
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-squeeze).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-squeeze).
 
 Heat-safe marketsNeeds public or shared fundingMarket managers and traders share the cost of shade, water and cooling upkeep.
 
@@ -1146,9 +1146,9 @@ Higher market rents/fees, displacement of street vendors, waste heat, unsafe wat
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-squeeze).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-squeeze).
 
-### [The farm-debt loop](https://beattheheat.asia/#loop-farmdebt)
+### [The farm-debt loop](https://beattheheat.asia/story/#loop-farmdebt)
 
 A failed harvest pushes farmers into debt. Debt leaves less for seed, water and fertiliser, so the next harvest fails more easily.
 
@@ -1192,7 +1192,7 @@ Shade reducing suitable crop light, pest/humidity shifts, water depletion, indeb
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-farmdebt).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-farmdebt).
 
 Help to restart after a heat-hit harvestNeeds public or shared fundingSupport arranged in advance, and insurance where suitable, so farmers can buy seed again without heavy debt.
 
@@ -1234,11 +1234,11 @@ Basis risk, delayed funds, insurer withdrawal, unsuitable inputs, buyer dependen
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-farmdebt).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-farmdebt).
 
 ## Loops inside institutions
 
-### [The invisible-deaths loop](https://beattheheat.asia/#loop-invisible)
+### [The invisible-deaths loop](https://beattheheat.asia/story/#loop-invisible)
 
 Heat deaths go uncounted, so heat protection goes unfunded, so more people die uncounted.
 
@@ -1278,9 +1278,9 @@ Automatic heat-death attribution, coercive worker tracking, privacy breaches, co
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-invisible).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-invisible).
 
-### [The reactive-spending loop](https://beattheheat.asia/#loop-reactive)
+### [The reactive-spending loop](https://beattheheat.asia/story/#loop-reactive)
 
 Stretched budgets skimp on prevention. Emergencies multiply, and costly emergency response stretches budgets further.
 
@@ -1324,7 +1324,7 @@ Bankability replacing public need, consultant dependency, inflated pipeline clai
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-reactive).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-reactive).
 
 Ready-to-go summer contractsNeeds public or shared fundingContracts agreed in advance, so action starts as soon as a heatwave is forecast.
 
@@ -1366,9 +1366,9 @@ Forecast false positives/negatives, delayed authority, inaccessible alerts, dive
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-reactive).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-reactive).
 
-### [The protection-gap loop](https://beattheheat.asia/#loop-protection)
+### [The protection-gap loop](https://beattheheat.asia/story/#loop-protection)
 
 As insurers retreat, public budgets absorb the losses, protection is cut, and the risk drives insurers further away.
 
@@ -1412,7 +1412,7 @@ Unfunded guarantees, correlated losses, unaffordable premiums, basis risk, moral
 
 Before starting, see the [questions to ask](https://beattheheat.asia/heat-economy/conditions/).
 
-An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/#loop-protection).
+An idea to explore and test locally, not a proven model. [See the cycle it helps break](https://beattheheat.asia/story/#loop-protection).
 
 Have an idea, or already doing one of these? [Tell us](https://beattheheat.asia/join/).
 

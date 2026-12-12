@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in 25 Asian cities | Common Shade"
 url: https://beattheheat.asia/cities/
-updated: 2026-12-09
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -31,7 +31,7 @@ What is heat doing in our city?
 
 What extreme heat is doing in 25 Asian cities: whether each has a heat plan, the vicious cycles the evidence ties to it, who is hit hardest and who is already at work.
 
-[Open the interactive city view](https://beattheheat.asia/#city)
+[Open the interactive city view](https://beattheheat.asia/story/#city)
 City deep dive
 
 ## [Ahmedabad: who is doing what about heat?](https://beattheheat.asia/cities/ahmedabad/who-is-doing-what/)

@@ -67,13 +67,13 @@ Measure | What it adds | Who uses it |
 - Coffel et al., Earth’s Future, 2025: more distinct dry and humid heat. [agupubs.onlinelibrary.wiley.com/doi/10.1029/2024EF005770](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2024EF005770)
 - Ministry of Sustainability and the Environment, Singapore, 2023: Heat Stress Advisory. [mse.gov.sg/latest-news/press-release-heat-stress-advisory](https://mse.gov.sg/latest-news/press-release-heat-stress-advisory)
 
-**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/#watch-dryhumid
+**Common Shade** · A living map of extreme heat in South and Southeast Asia, updated as the evidence grows. Live page: beattheheat.asia/story/#watch-dryhumid
 
 Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
 **Licence:** © Common Shade contributors. Shared under Creative Commons Attribution 4.0 (CC BY 4.0, creativecommons.org/licenses/by/4.0): you may copy, adapt, translate and share this sheet, with credit to Common Shade and a link to beattheheat.asia. Sources cited remain their owners’. Printed from the map’s data on 2026-12-12; check the live page for updates.
 
-beattheheat.asia/#watch-dryhumid
+beattheheat.asia/story/#watch-dryhumid
 
 ---
 Human edition: https://beattheheat.asia/print/dry-and-humid-heat/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

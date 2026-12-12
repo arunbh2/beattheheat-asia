@@ -262,9 +262,9 @@ const T = {
     ["/actions/#heatrules", "Heat-safe work"],
     ["/actions/#coolingcentres", "Cooling centres and check-ins"],
     ["/actions/#heatcash", "Income protection in heatwaves"],
-    ["/#informal", "On the map: informal work in the heat"],
-    ["/#lost", "On the map: lost earnings"],
-    ["/#care", "On the map: care work"],
+    ["/story/#informal", "On the map: informal work in the heat"],
+    ["/story/#lost", "On the map: lost earnings"],
+    ["/story/#care", "On the map: care work"],
     ["/together/", "Make it work together"],
     ["/a-week-in-the-heat/", "A week in the heat"]
   ],

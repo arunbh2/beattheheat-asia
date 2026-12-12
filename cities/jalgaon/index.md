@@ -11,7 +11,7 @@ licence: CC BY 4.0
 
 A Khandesh city whose new climate action plan proposes passing a heat action plan. Heat plan: parts in place, no full plan found.
 
-[Open the interactive map](https://beattheheat.asia/#explore)
+[Open the interactive map](https://beattheheat.asia/story/#explore)
 [Where this happens: Jalgaon on the Atlas](https://beattheheat.asia/atlas/#city-jalgaon)**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 ## Heat action plan: Parts in place, no full plan found
@@ -36,7 +36,7 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
-The week’s forecast is on [the interactive map](https://beattheheat.asia/#city-jalgaon). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-jalgaon). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
 ## Heat over time, 1991 to 2025
 
@@ -193,13 +193,13 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 
 In May 2026, with temperatures at 46 °C, local reports described heat-related illnesses and deaths as rising in Jalgaon. Source: [Free Press Journal, 2026: Jalgaon: rising temperatures trigger increase in heatstroke deaths](https://www.freepressjournal.in/pune/jalgaon-rising-temperatures-trigger-increase-in-heatstroke-deaths-city-continues-to-reel-under-46c-heat)
 
-Heat illness floods clinics. Overwhelmed clinics treat people later, and more cases become severe. [Follow it on the map](https://beattheheat.asia/#loop-clinic).
+Heat illness floods clinics. Overwhelmed clinics treat people later, and more cases become severe. [Follow it on the map](https://beattheheat.asia/story/#loop-clinic).
 
 ### [The farm-debt loop](https://beattheheat.asia/loops/#farmdebt)
 
 The same heat damaged banana crops around the city, local reports said. Source: [Free Press Journal, 2026: Jalgaon: mercury touches 46°C as extreme heat empties streets across city](https://www.freepressjournal.in/pune/jalgaon-mercury-touches-46c-as-extreme-heat-empties-streets-across-city)
 
-A failed harvest pushes farmers into debt. Debt leaves less for seed, water and fertiliser, so the next harvest fails more easily. [Follow it on the map](https://beattheheat.asia/#loop-farmdebt).
+A failed harvest pushes farmers into debt. Debt leaves less for seed, water and fertiliser, so the next harvest fails more easily. [Follow it on the map](https://beattheheat.asia/story/#loop-farmdebt).
 
 Does this page feel right for Jalgaon?
 

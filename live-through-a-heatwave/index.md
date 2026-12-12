@@ -1,7 +1,7 @@
 ---
 title: "Live through a heatwave"
 url: https://beattheheat.asia/live-through-a-heatwave/
-updated: 2026-12-11
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -31,7 +31,7 @@ Stress-test a city’s power, water, clinics and trees through a five-day heatwa
 
 Each is a teaching exercise built from the evidence on this site, with composite, drawn people. None predicts what will happen to a real person or place.
 
-[Who heat hits hardest](https://beattheheat.asia/who-is-at-risk/) · [Practical actions by setting](https://beattheheat.asia/practical/) · [The vicious cycles](https://beattheheat.asia/#loops)
+[Who heat hits hardest](https://beattheheat.asia/who-is-at-risk/) · [Practical actions by setting](https://beattheheat.asia/practical/) · [The vicious cycles](https://beattheheat.asia/story/#loops)
 
 ## The Heat Assembly: a game for one person or a group
 

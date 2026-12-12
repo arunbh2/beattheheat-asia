@@ -55,9 +55,9 @@ const QUESTIONS = [
   ["Coordination", "Why do heat warnings, worker protection, cooling, health services and social protection so often sit with different institutions, and what does good coordination look like in one city?"],
 ];
 const LAYERS = [
-  ["What is happening?", "The heat, where it falls and who is exposed.", "/#explore", "The map"],
-  ["What does it change?", "Health, work, income, homes and public services.", "/#day", "A day in a heatwave"],
-  ["Why does it persist?", "The cycles that feed it, and the gaps between institutions.", "/#loops", "Breaking the cycles"],
+  ["What is happening?", "The heat, where it falls and who is exposed.", "/story/#explore", "The map"],
+  ["What does it change?", "Health, work, income, homes and public services.", "/story/#day", "A day in a heatwave"],
+  ["Why does it persist?", "The cycles that feed it, and the gaps between institutions.", "/story/#loops", "Breaking the cycles"],
   ["What works?", "Responses, their evidence, cost, limits and side effects.", "/solutions/", "Solutions library"],
   ["Who makes protection happen?", "Who acts, who pays and who keeps it working.", "/heat-economy/", "The heat economy"],
 ];

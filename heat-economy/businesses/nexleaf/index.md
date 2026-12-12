@@ -1,7 +1,7 @@
 ---
 title: "Nexleaf Analytics - vaccine cold chain: heat-ready health care"
 url: https://beattheheat.asia/heat-economy/businesses/nexleaf/
-updated: 2026-12-05
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -65,7 +65,7 @@ Works in dry and humid heat
 
 #### Can help break
 
-[The overwhelmed-clinic loop](https://beattheheat.asia/#loop-clinic)
+[The overwhelmed-clinic loop](https://beattheheat.asia/story/#loop-clinic)
 
 #### Website
 

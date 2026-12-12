@@ -16,7 +16,7 @@ const OUT = path.join(ROOT, "images", "share-systems-map.jpg");
   const b = await chromium.launch();
   // 1. the map, from the homepage, at twice the size it is shown on the card
   const p = await b.newPage({ viewport: { width: 1440, height: 1000 }, deviceScaleFactor: 1 });
-  await p.goto(BASE, { waitUntil: "networkidle" });
+  await p.goto(BASE.replace(/\/?$/, "/") + "story/", { waitUntil: "networkidle" });
   const st = await p.$("#map-stage"); await st.scrollIntoViewIfNeeded(); await p.waitForTimeout(2600);   // let the map settle
   await p.addStyleTag({ content: ".zoom,.wheel-hint,.map__hint,.panel{display:none!important}.node__label{display:none!important}.rim-label{font-size:96px!important}#map-stage{border:0!important;border-radius:0!important;box-shadow:none!important;background:#FAF7F2!important}#map-stage::before,#map-stage::after{display:none!important}" });  // controls, and labels too small to read at preview size
   await p.evaluate(() => {

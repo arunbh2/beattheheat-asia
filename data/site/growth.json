@@ -26,13 +26,13 @@
    "review": "Live data from Open-Meteo and data.gov.sg; readings are not checked by hand",
    "pages": [
     [
-     "/#heat-now",
+     "/story/#heat-now",
      "Heat right now"
     ]
    ],
    "action": [
     "Open the live readings",
-    "/#heat-now"
+    "/story/#heat-now"
    ],
    "links": [
     {
@@ -916,7 +916,7 @@
    ],
    "action": [
     "Explore this connection",
-    "/#explore"
+    "/story/#explore"
    ],
    "links": [
     {
@@ -3650,13 +3650,13 @@
    },
    "pages": [
     [
-     "/#drysoil",
+     "/story/#drysoil",
      "Drying soils on the map"
     ]
    ],
    "action": [
     "See drying soils on the map",
-    "/#drysoil"
+    "/story/#drysoil"
    ],
    "links": []
   },
@@ -6223,11 +6223,11 @@
    },
    "pages": [
     [
-     "/#loop-cooling",
+     "/story/#loop-cooling",
      "The cooling trap, on the map"
     ],
     [
-     "/#loop-coldgap",
+     "/story/#loop-coldgap",
      "The storage gap, on the map"
     ],
     [
@@ -6241,7 +6241,7 @@
    ],
    "action": [
     "Follow the household squeeze",
-    "/#route-squeeze4"
+    "/story/#route-squeeze4"
    ],
    "links": []
   },
@@ -8004,6 +8004,34 @@
   "action": [
    "Open the atlas",
    "/atlas/india/"
+  ],
+  "links": []
+ },
+ {
+  "id": "g-homepage-front-door",
+  "kind": "experience",
+  "root": "experience",
+  "added": "2026-12-12",
+  "pr": 500,
+  "title": "A new front door: the homepage",
+  "why": "The homepage now opens on the map itself, with search beside it, then shows how much sits behind Common Shade, heat by sector, three routes into action, how far the evidence goes and a day in the heat. The five-act story moved whole to its own page, and every old link still arrives.",
+  "places": [],
+  "people": [],
+  "topics": [],
+  "review": "A change to how the site is arranged, not to what it says: every figure on the homepage is read from the same data as the pages it opens.",
+  "pages": [
+   [
+    "/",
+    "Extreme heat in Asia"
+   ],
+   [
+    "/story/",
+    "The story in five acts"
+   ]
+  ],
+  "action": [
+   "Open the homepage",
+   "/"
   ],
   "links": []
  }

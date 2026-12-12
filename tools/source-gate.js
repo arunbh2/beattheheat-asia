@@ -2,6 +2,7 @@
 //   passed(id)  true when the staged source with that id (in any data/inbox/<batch>/sources.json) had every expected
 //               term found by verify-sources.yml (that batch's link-check.json)
 //   get(id)     the staged record { id, title, publisher, year, url, kind, expect, batch }
+//   all()       every staged record, each with ok (every expected term found) and opened
 //   found(id, terms)  true when every one of these terms was found on that source's page (for a long report staged with
 //               many terms, where a claim rests on a few of them; the page must have opened)
 // Used by tools/build-health-equity.js, tools/build-wb-heat.js (found) and their checks.
@@ -19,4 +20,6 @@ for (const b of fs.readdirSync(IN)) {
 }
 const passed = id => !!(BY[id] && BY[id].ok), get = id => BY[id] || null;
 const found = (id, terms) => { const r = BY[id]; return !!(r && (r.opened || r.ok) && terms.length && terms.every(t => r.terms[t] === true)); };
-module.exports = { passed, get, found };
+// every staged source with its check, for the homepage's count of what was read and what is held back (tools/build-home.js)
+const all = () => Object.values(BY);
+module.exports = { passed, get, found, all };

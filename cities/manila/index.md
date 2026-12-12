@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Manila: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/manila/
-updated: 2026-12-11
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -13,7 +13,7 @@ licence: CC BY 4.0
 
 A dense, humid metropolis where heat closes schools and pushes the heat index into danger. Heat plan: parts in place, no full plan found.
 
-[Open the interactive map](https://beattheheat.asia/#explore)
+[Open the interactive map](https://beattheheat.asia/story/#explore)
 [Where this happens: Manila on the Atlas](https://beattheheat.asia/atlas/#city-manila)**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 ## Heat action plan: Parts in place, no full plan found
@@ -38,7 +38,7 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
-The week’s forecast is on [the interactive map](https://beattheheat.asia/#city-manila). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-manila). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
 ## Heat over time, 1991 to 2025
 
@@ -199,19 +199,19 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 
 In April 2024, 5,288 schools in the Philippines moved to remote learning, affecting more than 3.6 million students. Source: [AFP via Malay Mail, April 2024](https://www.malaymail.com/news/world/2024/04/05/thousands-of-philippine-schools-suspend-in-person-classes-due-to-heat-says-education-dept/127511)
 
-Children pulled out of school earn less as adults, and poorer families pull more children out of school. [Follow it on the map](https://beattheheat.asia/#loop-school).
+Children pulled out of school earn less as adults, and poorer families pull more children out of school. [Follow it on the map](https://beattheheat.asia/story/#loop-school).
 
 ### [The cooling trap](https://beattheheat.asia/loops/#cooling)
 
 One of the dense, high-rise city cores where air-conditioner waste heat adds to the night. Source: [Salamanca et al., Journal of Geophysical Research, 2014 (summary by Arizona State University)](https://news.asu.edu/content/excess-heat-air-conditioners-causes-higher-nighttime-temperatures)
 
-Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners. [Follow it on the map](https://beattheheat.asia/#loop-cooling).
+Heat sells cheap air conditioners; cheap units pour more heat into the street; a hotter street sells more air conditioners. [Follow it on the map](https://beattheheat.asia/story/#loop-cooling).
 
 ### [The farm-debt loop](https://beattheheat.asia/loops/#farmdebt)
 
 Rice yields in the Philippines fell about 10% for each 1 °C rise in growing-season night temperature. Source: [Peng et al., PNAS, 2004](https://doi.org/10.1073/pnas.0403720101)
 
-A failed harvest pushes farmers into debt. Debt leaves less for seed, water and fertiliser, so the next harvest fails more easily. [Follow it on the map](https://beattheheat.asia/#loop-farmdebt).
+A failed harvest pushes farmers into debt. Debt leaves less for seed, water and fertiliser, so the next harvest fails more easily. [Follow it on the map](https://beattheheat.asia/story/#loop-farmdebt).
 
 Does this page feel right for Manila?
 

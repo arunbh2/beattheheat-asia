@@ -24,7 +24,7 @@ const lever = id => { const l = D.LEVERS.find(x => x.id === id); return l ? (l.n
 const ICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2316202B'/%3E%3Cpath d='M5 14 Q16 4 27 14' fill='none' stroke='%23F26430' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M9 13 V27 M23 13 V27' stroke='%23F6E7D7' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E";
 const V = (fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/styles\.css\?v=(\d+)/) || [, "1"])[1];
 const FOOT_CLOSE = (fs.readFileSync(path.join(ROOT, "practical", "index.html"), "utf8").match(/  <aside class="foot-close"[\s\S]*?<\/aside>\n/) || [""])[0];
-const NAV = `<nav aria-label="Elsewhere on the site"><a href="/#explore">The map</a><a href="/practical/">Practical actions</a><a href="/solutions/">Solutions</a><a href="/plan/">Plan a response</a><a href="/news/">Heat in the news</a><a href="/join/">Help build Common Shade</a></nav>`;
+const NAV = `<nav aria-label="Elsewhere on the site"><a href="/story/#explore">The map</a><a href="/practical/">Practical actions</a><a href="/solutions/">Solutions</a><a href="/plan/">Plan a response</a><a href="/news/">Heat in the news</a><a href="/join/">Help build Common Shade</a></nav>`;
 // research text sometimes runs a word into a year ("June2025"); space it, in visible text only, never inside links
 const spaceYears = html => html.replace(/>([^<]+)</g, (m, t) => ">" + t.replace(/(^|[\s(“"–-])([A-Za-z]*[a-z])((?:19|20)\d{2})(?=[\s,.;:)”"–-]|$)/g, "$1$2 $3") + "<");
 const page = ({ slug, title, desc, body, script = "" }) => spaceYears(`<!DOCTYPE html>
@@ -188,7 +188,7 @@ function card(rec, lib) {
         ${core("Moving it elsewhere", para(rec, rec.transferability))}
         ${(src => src ? `<div class="sol-f"><h4>Other sources</h4><ul class="sol-srcs">${src}</ul></div>` : "")(cardSources(rec, ev + ex + ef))}
         ${u.known || u.uncertain ? `<div class="sol-f sol-kiu"><h4>Known, inferred, uncertain</h4><p><b>Known:</b> ${esc(u.known || "")}</p>${u.inferred ? `<p><b>Inferred:</b> ${esc(u.inferred)}</p>` : ""}<p><b>Uncertain:</b> ${esc(u.uncertain || "")}</p></div>` : ""}
-        ${BREAKS[rec.id] ? `<p class="sol-go">On the map, it can help break: ${BREAKS[rec.id].map(l => `<a href="/#loop-${l}">${esc(loopName(l))}</a>`).join(" · ")}</p>` : ""}
+        ${BREAKS[rec.id] ? `<p class="sol-go">On the map, it can help break: ${BREAKS[rec.id].map(l => `<a href="/story/#loop-${l}">${esc(loopName(l))}</a>`).join(" · ")}</p>` : ""}
         ${settings.length ? `<p class="sol-go">Related practical actions: ${settings.map(s => `<a href="/practical/#practical-${s}">${esc(setting(s))}</a>`).join(" · ")}</p>` : ""}
       </div>
     </details>` };

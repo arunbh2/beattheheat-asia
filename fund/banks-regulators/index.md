@@ -1,7 +1,7 @@
 ---
 title: "Banks, microfinance and regulators: how financial supervision sees extreme heat"
 url: https://beattheheat.asia/fund/banks-regulators/
-updated: 2026-12-10
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -88,7 +88,7 @@ Some instruments that reach people facing heat already exist. Each is described 
 
 Common Shade's reading, not the documents'
 
-- In the supervisory documents read here, heat is often named among physical risks, but the exercises that turn risk into numbers mostly model floods and cyclones. A hot season that cuts earnings for weeks does not look like a flood on a balance sheet. [Vicious cycles](https://beattheheat.asia/#loops) · [Where heat's costs land](https://beattheheat.asia/heat-economy/where-costs-land/)
+- In the supervisory documents read here, heat is often named among physical risks, but the exercises that turn risk into numbers mostly model floods and cyclones. A hot season that cuts earnings for weeks does not look like a flood on a balance sheet. [Vicious cycles](https://beattheheat.asia/story/#loops) · [Where heat's costs land](https://beattheheat.asia/heat-economy/where-costs-land/)
 - Heat reaches lenders through borrowers' working hours, health and stock. The industry reviews read here name heat beside elections and debt stress, so its own share in missed repayments is not separated out. [When heat reaches lenders, a short film](https://beattheheat.asia/finance/#fin-lenders) · [Rest without losing income](https://beattheheat.asia/rest-without-losing-income/) · [Who is at risk](https://beattheheat.asia/who-is-at-risk/)
 - The lenders closest to people living with heat, small banks, cooperatives and microfinance institutions, sit partly outside the climate rules read here. That is where a heat shock is felt first. [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/) · [Who could help a household through a hot season](https://beattheheat.asia/social-protection/)
 - Rules for parametric insurance already exist in the region. Whether a payout reaches a worker in time, and matches the heat that stopped their work, depends on the trigger and the data behind it. [Heat insurance and financial protection](https://beattheheat.asia/paying-when-heat-strikes/insurance/) · [How it works](https://beattheheat.asia/paying-when-heat-strikes/insurance/how-it-works/)

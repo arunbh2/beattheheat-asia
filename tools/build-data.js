@@ -111,9 +111,9 @@ function checkHope(V) {
 // none is both open and folded, and every label is a short line.
 function checkHome(V) {
   if (!V.HOME_OPEN || !V.SECTION_SUMMARIES) return [];
-  const html = fs.readFileSync(path.join(ROOT, "index.html"), "utf8"), problems = [];
+  const html = fs.readFileSync(path.join(ROOT, "story", "index.html"), "utf8"), problems = [];   // the five-act story, the homepage until December 2026
   const sections = new Set([...html.matchAll(/<section\b[^>]*\bid="([^"]+)"/g)].map(m => m[1]));
-  V.HOME_OPEN.open.forEach(id => { if (!sections.has(id)) problems.push(`HOME_OPEN: "${id}" is not a section on the homepage`); });
+  V.HOME_OPEN.open.forEach(id => { if (!sections.has(id)) problems.push(`HOME_OPEN: "${id}" is not a section of the story (story/index.html)`); });
   Object.entries(V.SECTION_SUMMARIES).forEach(([id, label]) => {
     if (!sections.has(id)) problems.push(`SECTION_SUMMARIES: "${id}" is not a section on the homepage`);
     if (V.HOME_OPEN.open.includes(id)) problems.push(`"${id}" is both open (HOME_OPEN) and folded (SECTION_SUMMARIES)`);

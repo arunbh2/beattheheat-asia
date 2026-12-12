@@ -135,7 +135,7 @@ const FOOD = {
   empty: "Choose a food to follow it from seed to plate.",
   note: NOT_FOOD, noteLabel: "Not advice",
   groups: [["seed", "Seed and breed"], ["field", "In the field, the shed or the pond"], ["work", "The people who do the work"], ["store", "After harvest: storage and cold chains"], ["market", "Market and prices"], ["cover", "Insurance and claims"]],
-  more: [["/#loop-coldgap", "The storage gap, a cycle on the map"], ["/#route-field", "From the field, a route on the map"], ["/actions/#heatseed", "Heat-tolerant seed"], ["/actions/#farmgatecold", "Cold storage at the farm gate"]],
+  more: [["/story/#loop-coldgap", "The storage gap, a cycle on the map"], ["/story/#route-field", "From the field, a route on the map"], ["/actions/#heatseed", "Heat-tolerant seed"], ["/actions/#farmgatecold", "Cold storage at the farm gate"]],
   items: [
     I("seed", { food: ["wheat"] }, "Is the variety sown on time, and does it carry heat tolerance?", "late-sown wheat was likely most affected"),
     I("seed", { food: ["rice"] }, "Which heat-tolerant varieties are in trials or released here?", "IR173374H"),

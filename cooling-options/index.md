@@ -1,7 +1,7 @@
 ---
 title: "Cooling options by place, and what keeps them working | Common Shade"
 url: https://beattheheat.asia/cooling-options/
-updated: 2026-12-10
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -21,7 +21,7 @@ Cooling for workplaces and rest points, with what keeps it working.
 
 What to build or change where people are: homes, outdoor work, schools, markets, waiting areas, heat with waterlogging and greening where water is short. With what keeps each option working, rough costs and the traps to avoid.
 
-[Open the interactive cooling options](https://beattheheat.asia/#cooling)
+[Open the interactive cooling options](https://beattheheat.asia/story/#cooling)
 Costs are rough planning ranges for early budgeting, not quotes. They are Indian prices, from a practitioner’s planning workbook, shown in US dollars at about ₹95 to US$1 (mid-2026) with the rupee range alongside. India has some of the lowest building prices in Asia, so expect most Southeast Asian cities to pay more: see the regional prices below. Where a public figure exists, it is linked. Where no range is solid enough to share, the card says so: get local quotes.
 
 ## Homes

@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Hanoi: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/hanoi/
-updated: 2026-12-11
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -13,7 +13,7 @@ licence: CC BY 4.0
 
 A fast-growing northern capital whose power and water strain together in the heat. Heat plan: no published city heat plan found.
 
-[Open the interactive map](https://beattheheat.asia/#explore)
+[Open the interactive map](https://beattheheat.asia/story/#explore)
 [Where this happens: Hanoi on the Atlas](https://beattheheat.asia/atlas/#city-hanoi)**Heat type:** Mostly humid heat, in a hot, wet summer. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 ## Heat action plan: No published city heat plan found
@@ -38,7 +38,7 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
-The week’s forecast is on [the interactive map](https://beattheheat.asia/#city-hanoi). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-hanoi). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
 ## Heat over time, 1991 to 2025
 
@@ -195,13 +195,13 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 
 In May and June 2023 heat drove demand up as hydropower reservoirs ran low; blackouts in the north cost about US$1.4 billion. Source: [World Bank estimate, reported by AFP via The Manila Times, 2023](https://manilatimes.net/2023/08/12/business/foreign-business/power-crisis-cost-vietnam-14b-wb/1904920/amp)
 
-Water systems need power and power plants need water. In a heatwave, each failure deepens the other. [Follow it on the map](https://beattheheat.asia/#loop-energywater).
+Water systems need power and power plants need water. In a heatwave, each failure deepens the other. [Follow it on the map](https://beattheheat.asia/story/#loop-energywater).
 
 ### [The global cooling loop](https://beattheheat.asia/loops/#global)
 
 Southeast Asia’s air conditioners could rise from 40 million to 300 million by 2040. Source: [International Energy Agency, 2019](https://www.iea.org/reports/the-future-of-cooling-in-southeast-asia)
 
-Cooling powered by fossil fuels adds to the warming that makes us need more cooling. [Follow it on the map](https://beattheheat.asia/#loop-global).
+Cooling powered by fossil fuels adds to the warming that makes us need more cooling. [Follow it on the map](https://beattheheat.asia/story/#loop-global).
 
 Does this page feel right for Hanoi?
 

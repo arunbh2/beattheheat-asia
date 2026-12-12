@@ -1,7 +1,7 @@
 ---
 title: "Tradewater: safe servicing of cooling gases"
 url: https://beattheheat.asia/heat-economy/businesses/tradewater/
-updated: 2026-12-05
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -61,7 +61,7 @@ Not found in the sources read.
 
 #### Can help break
 
-[The cooling trap](https://beattheheat.asia/#loop-cooling) · [The global cooling loop](https://beattheheat.asia/#loop-global)
+[The cooling trap](https://beattheheat.asia/story/#loop-cooling) · [The global cooling loop](https://beattheheat.asia/story/#loop-global)
 
 #### Website
 

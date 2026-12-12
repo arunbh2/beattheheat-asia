@@ -83,7 +83,7 @@ module.exports = function brief({ page, write, esc, D, ROOT }) {
       [`The study covers three sectors in one country.`])}
 
     <section class="br-s" id="what-could-help"><h2>What could help</h2><p class="br-lede">Possibilities the evidence points to. Each is described on the map, with who could act.</p>
-      <ul class="br-acts">${["maternalheat", "childwater", "mindheat", "safeathome", "readyclinics", "coolingcentres"].map(id => LV(id)).filter(v => v.id).map(v => `<li><a href="/#break-${v.id}"><b>${esc(v.title)}</b></a> ${esc(v.text)}</li>`).join("")}</ul></section>
+      <ul class="br-acts">${["maternalheat", "childwater", "mindheat", "safeathome", "readyclinics", "coolingcentres"].map(id => LV(id)).filter(v => v.id).map(v => `<li><a href="/story/#break-${v.id}"><b>${esc(v.title)}</b></a> ${esc(v.text)}</li>`).join("")}</ul></section>
 
     <section class="br-s" id="questions"><h2>Five questions research could answer</h2><p class="br-lede">From the learning agenda on the <a href="/evidence-map/#questions">Evidence map</a>. What could answer each one, and at what scale, are our suggestions.</p>
       <ol class="br-qs">${Q.map(q => `<li><p class="br-q">${esc(q.q)}</p><dl><dt>What we have</dt><dd>${esc(q.have)}</dd><dt>What could answer it</dt><dd>${esc(q.could)}</dd><dt>Scale</dt><dd>${esc(q.scale)}</dd></dl></li>`).join("")}</ol></section>

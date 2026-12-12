@@ -3,9 +3,9 @@
  "groups": [
   { "id": "understand", "label": "Understand", "h": "Understand heat", "hub": "/understand/",
     "intro": "What extreme heat does, where, to whom, and how one harm leads to the next.",
-    "lead": ["/#explore", "Systems and consequences", "Every consequence of heat, how each leads to the next, and where the cycles can break."],
+    "lead": ["/story/#explore", "Systems and consequences", "Every consequence of heat, how each leads to the next, and where the cycles can break."],
     "items": [
-     ["/#loops", "Vicious cycles and break points", "{loops} vicious cycles, and where they can be cut", 1],
+     ["/story/#loops", "Vicious cycles and break points", "{loops} vicious cycles, and where they can be cut", 1],
      ["/understand/cooling-trap/", "The cooling trap", "Air conditioners, refrigerants, grids and passive cooling, and who the market leaves out", 1], ["/understand/food-and-agriculture/", "Food, seeds and cold chains", "How heat moves from seed to farm to market to a household’s budget", 1], ["/heat-and-security/", "Heat and security", "What defence and intelligence documents see in heat, and what they miss", 1],
      ["/understand/corporate-esg/", "Corporate ESG and supply chains", "What companies are asked to report about heat, in plain English, and what reporting does not yet see", 2], ["/understand/csr/", "Company giving and heat", "What CSR rules in seven countries can fund, and a concept note for a CSR committee", 2], ["/who-is-at-risk/", "Who heat hits hardest", "Same heatwave, different barriers", 2], ["/understand/#lenses", "Institutional and system lenses", "Six lenses: security, cooling, food, budgets, banks and investors, and what each does not yet see", 2], ["/heat-health-and-equity/", "Heat, health and the ability to act", "Who can use protection, what makes it possible, and who is left out", 2], ["/home-is-also-the-workplace/", "When home is also the workplace", "Heat where people earn, cook, care and sleep", 2], ["/care-through-heat/", "Care that continues through heat", "Who takes on care when services close in a heat wave", 2], ["/heat-and-disability/", "Disability and extreme heat", "Eight pathways where heat meets barriers, and who can change each", 2], ["/rest-without-losing-income/", "Rest without losing income", "What makes advice to stop working possible to follow", 2],
      ["/cities/", "Cities", "Heat, plans and cycles in {cities} cities", 2], ["/wet-bulb-wall/", "The wet-bulb wall", "How heat and humidity together limit the body’s ability to cool, with {cities} cities’ latest weather", 2], ["/heat-futures/", "Heat futures: 2035–2050", "Projected hot days and nights near {cities} cities, beside who could be protected", 2],
@@ -17,10 +17,10 @@
      ["/how-heat-became-visible/", "How heat became visible", "When science, health, labour and the UN began to notice heat", 2],
      ["/intersections/", "Intersections", "Same heat, different lives: a note and a game", 2],
      ["/shared-heat/", "Who shares the heat", "How a hot day ties lives together, and what makes protection last: one market through a season", 2],
-     ["/#day", "A day in a heatwave", "Eight hours, seven places across Asia", 2],
+     ["/story/#day", "A day in a heatwave", "Eight hours, seven places across Asia", 2],
      ["/the-web/", "The web of heat", "Every consequence, system by system, as text", 2],
      ["/loops/", "Vicious cycles", "Each cycle, its evidence and what breaks it, as text", 2],
-     ["/#heat-now", "Heat right now", "Live readings for {cities} cities", 2]
+     ["/story/#heat-now", "Heat right now", "Live readings for {cities} cities", 2]
     ] },
   { "id": "act", "label": "Act", "h": "Act", "hub": "/act/",
     "intro": "What can be done, in which setting, by whom, and what keeps it working.",

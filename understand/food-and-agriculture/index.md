@@ -1,7 +1,7 @@
 ---
 title: "From seed to plate: extreme heat across South and Southeast Asia's food system"
 url: https://beattheheat.asia/understand/food-and-agriculture/
-updated: 2026-12-10
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -110,14 +110,14 @@ Where this lens meets the systems map: the cycles it feeds, the routes heat trav
 
 ### Cycles
 
-- [The storage gap](https://beattheheat.asia/#loop-coldgap) A cycle, evidence emerging: Farmers fall into debt → Harvests sold in distress, and round again. With no store to wait in and debts to repay, growers sell at harvest below the going price; selling low leaves less to repay, so the next harvest is sold in a hurry too.
-- [The farm-debt loop](https://beattheheat.asia/#loop-farmdebt) A cycle, evidence emerging: Failing harvests → Farmers fall into debt, and round again. A failed harvest pushes farmers into debt. Debt leaves less for seed, water and fertiliser, so the next harvest fails more easily.
-- [The groundwater loop](https://beattheheat.asia/#loop-pumping) A cycle: Water shortages → Irrigation demand soars → Groundwater over-pumped, and round again. Dry fields need more water, so farmers pump harder, aquifers fall and the shortage deepens.
+- [The storage gap](https://beattheheat.asia/story/#loop-coldgap) A cycle, evidence emerging: Farmers fall into debt → Harvests sold in distress, and round again. With no store to wait in and debts to repay, growers sell at harvest below the going price; selling low leaves less to repay, so the next harvest is sold in a hurry too.
+- [The farm-debt loop](https://beattheheat.asia/story/#loop-farmdebt) A cycle, evidence emerging: Failing harvests → Farmers fall into debt, and round again. A failed harvest pushes farmers into debt. Debt leaves less for seed, water and fertiliser, so the next harvest fails more easily.
+- [The groundwater loop](https://beattheheat.asia/story/#loop-pumping) A cycle: Water shortages → Irrigation demand soars → Groundwater over-pumped, and round again. Dry fields need more water, so farmers pump harder, aquifers fall and the shortage deepens.
 
 ### Routes, not cycles
 
-- [From field to family](https://beattheheat.asia/#route-field) A route across systems, 6 steps. Working through the hottest hours, without rest, water or shade, can kill. From a dry field to a death that may never be counted as heat.
-- [The household squeeze](https://beattheheat.asia/#route-squeeze4) A route, not a cycle, 5 steps. Four pressures arrive in the same hot weeks; a household that can absorb one may not absorb four. That is why protection that reaches the household, not just one of its costs, matters.
+- [From field to family](https://beattheheat.asia/story/#route-field) A route across systems, 6 steps. Working through the hottest hours, without rest, water or shade, can kill. From a dry field to a death that may never be counted as heat.
+- [The household squeeze](https://beattheheat.asia/story/#route-squeeze4) A route, not a cycle, 5 steps. Four pressures arrive in the same hot weeks; a household that can absorb one may not absorb four. That is why protection that reaches the household, not just one of its costs, matters.
 
 ### Where it can break
 

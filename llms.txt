@@ -225,13 +225,13 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 
 ## Everything the site covers: understand heat
 
-- [92 consequences mapped](https://beattheheat.asia/index.md): with 22 vicious cycles and 37 ways to break them
+- [92 consequences mapped](https://beattheheat.asia/story/index.md): with 22 vicious cycles and 37 ways to break them
 - [25 city profiles](https://beattheheat.asia/cities/index.md): and 7 country snapshots
 - [10 heatwaves](https://beattheheat.asia/heatwaves/index.md): that shaped South and Southeast Asia
 
 ## Everything the site covers: the evidence
 
-- [2,794 sources](https://beattheheat.asia/sources/index.md): cited, every one listed
+- [2,789 sources](https://beattheheat.asia/sources/index.md): cited, every one listed
 - [200 studies graded](https://beattheheat.asia/evidence-map/index.md): cycle by cycle, on the evidence map
 - [63 learning questions](https://beattheheat.asia/evidence-map/index.md): nobody has answered yet
 - [397 report references](https://beattheheat.asia/lancet-countdown-2026/index.md): the Lancet Countdown 2026, in plain language

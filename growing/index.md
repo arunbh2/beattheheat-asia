@@ -5,7 +5,7 @@ updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 176 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 177 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-176 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+177 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -50,6 +50,21 @@ ReviewProjections describe what climate models give for a scenario, not a foreca
 [Open the atlas](https://beattheheat.asia/atlas/india/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Projections%20to%202060%20in%20India%E2%80%99s%20heat%20atlas&ref=g-india-heat-atlas-projections#way-share)
+
+Practical experience contributed · Experience
+
+### A new front door: the homepage
+
+Added 12 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingThe homepage now opens on the map itself, with search beside it, then shows how much sits behind Common Shade, heat by sector, three routes into action, how far the evidence goes and a day in the heat. The five-act story moved whole to its own page, and every old link still arrives.
+
+ReviewA change to how the site is arranged, not to what it says: every figure on the homepage is read from the same data as the pages it opens..
+
+[Open the homepage](https://beattheheat.asia/)
+[The story in five acts](https://beattheheat.asia/story/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=A%20new%20front%20door%3A%20the%20homepage&ref=g-homepage-front-door#way-share)
 
 Evidence added · Evidence
 
@@ -865,8 +880,8 @@ What it took to add this
 
 See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-map-cooling-food//link-check.json)
 
-[Follow the household squeeze](https://beattheheat.asia/#route-squeeze4)
-[The cooling trap, on the map](https://beattheheat.asia/#loop-cooling)[The storage gap, on the map](https://beattheheat.asia/#loop-coldgap)[Routes, not cycles](https://beattheheat.asia/loops/#routes)[Cooling on Signals](https://beattheheat.asia/signals/?topic=cooling)
+[Follow the household squeeze](https://beattheheat.asia/story/#route-squeeze4)
+[The cooling trap, on the map](https://beattheheat.asia/story/#loop-cooling)[The storage gap, on the map](https://beattheheat.asia/story/#loop-coldgap)[Routes, not cycles](https://beattheheat.asia/loops/#routes)[Cooling on Signals](https://beattheheat.asia/signals/?topic=cooling)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=The%20map%20tells%20the%20cooling%20and%20food%20stories%20itself&ref=g-map-cooling-food-1#way-share)
 
@@ -3116,7 +3131,7 @@ What it took to add this
 
 See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-11-compound-dry-hot/link-check.json)
 
-[See drying soils on the map](https://beattheheat.asia/#drysoil)
+[See drying soils on the map](https://beattheheat.asia/story/#drysoil)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Dry%20soils%20and%20heat%20arriving%20together%2C%20from%20a%20daily%20global%20record&ref=g-compound-dry-hot#way-share)
 
@@ -4643,7 +4658,7 @@ How it connects
 - [The map](https://beattheheat.asia/) Page · from the site's records
 The pairing uses the links already on the map.
 
-[Explore this connection](https://beattheheat.asia/#explore)
+[Explore this connection](https://beattheheat.asia/story/#explore)
 [The map](https://beattheheat.asia/)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Every%20harm%20paired%20with%20hope%3A%20the%20nearest%20places%20to%20act%2C%20or%20an%20honest%20gap&ref=g-harm-hope#way-share)
@@ -5207,7 +5222,7 @@ How it connects
 - [Anticipatory action](https://beattheheat.asia/actions/#anticipatory) Action · our reading
 Live readings and forecasts are where early action starts.
 
-[Open the live readings](https://beattheheat.asia/#heat-now)
+[Open the live readings](https://beattheheat.asia/story/#heat-now)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Heat%20right%20now%3A%20live%20readings%20for%20Asian%20cities&ref=g-live-heat#way-share)
 

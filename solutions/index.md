@@ -1,7 +1,7 @@
 ---
 title: "Solutions library"
 url: https://beattheheat.asia/solutions/
-updated: 2026-12-10
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -145,7 +145,7 @@ Check roof assembly, occupation schedule, sun exposure, humidity, night temperat
 
 **Uncertain:** Installed lifecycle costs, long-term performance, health and income effects, and locally equitable access require verification.
 
-On the map, it can help break: [The global cooling loop](https://beattheheat.asia/#loop-global) · [The cooling trap](https://beattheheat.asia/#loop-cooling) · [The energy-poverty trap](https://beattheheat.asia/#loop-energypoverty) · [The sleepless-nights loop](https://beattheheat.asia/#loop-sleep)
+On the map, it can help break: [The global cooling loop](https://beattheheat.asia/story/#loop-global) · [The cooling trap](https://beattheheat.asia/story/#loop-cooling) · [The energy-poverty trap](https://beattheheat.asia/story/#loop-energypoverty) · [The sleepless-nights loop](https://beattheheat.asia/story/#loop-sleep)
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
@@ -705,7 +705,7 @@ Check roof assembly, occupation schedule, sun exposure, humidity, night temperat
 
 **Uncertain:** Installed lifecycle costs, long-term performance, health and income effects, and locally equitable access require verification.
 
-On the map, it can help break: [The displacement loop](https://beattheheat.asia/#loop-displacement)
+On the map, it can help break: [The displacement loop](https://beattheheat.asia/story/#loop-displacement)
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
@@ -2532,7 +2532,7 @@ Do not use a universal diurnal threshold as a safety rule. Test local night prof
 
 **Uncertain:** Isolated real-world health/income benefits, comparable lifecycle cost, service life, and effectiveness in extreme hot nights remain unverified in this collection.
 
-On the map, it can help break: [The sleepless-nights loop](https://beattheheat.asia/#loop-sleep)
+On the map, it can help break: [The sleepless-nights loop](https://beattheheat.asia/story/#loop-sleep)
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools)
 
@@ -2915,7 +2915,7 @@ Use storage-demand and local climate assessment before replicating the Gujarat c
 
 **Uncertain:** Published thermal-effect size, full lifecycle cost and sustained adoption at these individual sites were not verified.
 
-On the map, it can help break: [The storage gap](https://beattheheat.asia/#loop-coldgap)
+On the map, it can help break: [The storage gap](https://beattheheat.asia/story/#loop-coldgap)
 
 Related practical actions: [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work)
 
@@ -3662,7 +3662,7 @@ Transfer mechanism rather than a numerical cooling promise. Check solar geometry
 
 **Uncertain:** Species-specific survival, long-term water demand, rent effects and health benefits are not established by these thermal studies.
 
-On the map, it can help break: [The cooling trap](https://beattheheat.asia/#loop-cooling) · [The dying-green loop](https://beattheheat.asia/#loop-deadgreen)
+On the map, it can help break: [The cooling trap](https://beattheheat.asia/story/#loop-cooling) · [The dying-green loop](https://beattheheat.asia/story/#loop-deadgreen)
 
 Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
@@ -3939,7 +3939,7 @@ Transfer mechanism rather than a numerical cooling promise. Check solar geometry
 
 **Uncertain:** Heat exposure benefits of the specific Sungei Tampines project were not verified.
 
-On the map, it can help break: [The dying-green loop](https://beattheheat.asia/#loop-deadgreen)
+On the map, it can help break: [The dying-green loop](https://beattheheat.asia/story/#loop-deadgreen)
 
 Related practical actions: [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
@@ -4037,7 +4037,7 @@ Transfer mechanism rather than a numerical cooling promise. Check solar geometry
 
 **Uncertain:** Local price, wind design, lifespan and population health effect are not established.
 
-On the map, it can help break: [The heat credit squeeze](https://beattheheat.asia/#loop-squeeze)
+On the map, it can help break: [The heat credit squeeze](https://beattheheat.asia/story/#loop-squeeze)
 
 Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
@@ -4218,7 +4218,7 @@ Transfer mechanism rather than a numerical cooling promise. Check solar geometry
 
 **Uncertain:** Second verified field place, item-level cost and human heat-exposure benefit remain gaps.
 
-On the map, it can help break: [The dry-soil loop](https://beattheheat.asia/#loop-soil) · [The dying-green loop](https://beattheheat.asia/#loop-deadgreen)
+On the map, it can help break: [The dry-soil loop](https://beattheheat.asia/story/#loop-soil) · [The dying-green loop](https://beattheheat.asia/story/#loop-deadgreen)
 
 Related practical actions: [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
@@ -4405,7 +4405,7 @@ Transfer mechanism rather than a numerical cooling promise. Check solar geometry
 
 **Uncertain:** Transferable LMIC cost, isolated thermal effect and long-term learning/health outcomes remain uncertain.
 
-On the map, it can help break: [The lost-schooling loop](https://beattheheat.asia/#loop-school)
+On the map, it can help break: [The lost-schooling loop](https://beattheheat.asia/story/#loop-school)
 
 Related practical actions: [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
@@ -4498,7 +4498,7 @@ In dry sites assess tree-water competition and establishment; humid sites requir
 
 **Uncertain:** Human health/income effects and affordable establishment/maintenance costs were not verified.
 
-On the map, it can help break: [The dry-soil loop](https://beattheheat.asia/#loop-soil) · [The groundwater loop](https://beattheheat.asia/#loop-pumping)
+On the map, it can help break: [The dry-soil loop](https://beattheheat.asia/story/#loop-soil) · [The groundwater loop](https://beattheheat.asia/story/#loop-pumping)
 
 Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
@@ -4866,7 +4866,7 @@ Shade density and ventilation would ideally match crop, season and humidity. Do 
 
 **Uncertain:** A universal optimum shading fraction, worker-health benefit and lowest-cost design were not established.
 
-On the map, it can help break: [The groundwater loop](https://beattheheat.asia/#loop-pumping) · [The farm-debt loop](https://beattheheat.asia/#loop-farmdebt)
+On the map, it can help break: [The groundwater loop](https://beattheheat.asia/story/#loop-pumping) · [The farm-debt loop](https://beattheheat.asia/story/#loop-farmdebt)
 
 Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
@@ -4962,7 +4962,7 @@ Transfer by soil, crop, rainfall, salinity, material and season. Separate coolin
 
 **Uncertain:** Net costs, labour distribution, long-term effects and human heat-health benefits were not verified.
 
-On the map, it can help break: [The dry-soil loop](https://beattheheat.asia/#loop-soil) · [The groundwater loop](https://beattheheat.asia/#loop-pumping) · [The farm-debt loop](https://beattheheat.asia/#loop-farmdebt)
+On the map, it can help break: [The dry-soil loop](https://beattheheat.asia/story/#loop-soil) · [The groundwater loop](https://beattheheat.asia/story/#loop-pumping) · [The farm-debt loop](https://beattheheat.asia/story/#loop-farmdebt)
 
 Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
@@ -5095,7 +5095,7 @@ Hot-climate building and laboratory findings would ideally be matched to climate
 
 **Uncertain:** Standalone safety, local affordability and performance in severe heat for each intended user.
 
-On the map, it can help break: [The cooling trap](https://beattheheat.asia/#loop-cooling) · [The energy-poverty trap](https://beattheheat.asia/#loop-energypoverty) · [The sleepless-nights loop](https://beattheheat.asia/#loop-sleep)
+On the map, it can help break: [The cooling trap](https://beattheheat.asia/story/#loop-cooling) · [The energy-poverty trap](https://beattheheat.asia/story/#loop-energypoverty) · [The sleepless-nights loop](https://beattheheat.asia/story/#loop-sleep)
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods)
 
@@ -5345,7 +5345,7 @@ Hot-climate building and laboratory findings would ideally be matched to climate
 
 **Uncertain:** Standalone safety, local affordability and performance in severe heat for each intended user.
 
-On the map, it can help break: [The cooling trap](https://beattheheat.asia/#loop-cooling)
+On the map, it can help break: [The cooling trap](https://beattheheat.asia/story/#loop-cooling)
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods)
 
@@ -5928,7 +5928,7 @@ Recheck hourly climate, building load, ventilation, occupancy, water/power suppl
 
 **Uncertain:** Long-term thermal/health impacts, installed lifecycle cost and access for the poorest require place-specific evidence.
 
-On the map, it can help break: [The global cooling loop](https://beattheheat.asia/#loop-global) · [The melting-ice loop](https://beattheheat.asia/#loop-ice)
+On the map, it can help break: [The global cooling loop](https://beattheheat.asia/story/#loop-global) · [The melting-ice loop](https://beattheheat.asia/story/#loop-ice)
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
@@ -7099,7 +7099,7 @@ Transfer mechanisms rather than copying equipment sizes, tariffs or reported out
 
 **Uncertain:** Independent thermal/food-loss/income effects, crop-specific operation, current fees, refrigerants and poorest-user affordability remain to verify.
 
-On the map, it can help break: [The storage gap](https://beattheheat.asia/#loop-coldgap)
+On the map, it can help break: [The storage gap](https://beattheheat.asia/story/#loop-coldgap)
 
 Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods)
 
@@ -7328,7 +7328,7 @@ Transfer mechanisms rather than copying equipment sizes, tariffs or reported out
 
 **Uncertain:** Backup duration, storage chemistry/capacity, room cooling performance, installed cost and service continuity require project-level verification.
 
-On the map, it can help break: [The overwhelmed-clinic loop](https://beattheheat.asia/#loop-clinic)
+On the map, it can help break: [The overwhelmed-clinic loop](https://beattheheat.asia/story/#loop-clinic)
 
 Related practical actions: [Health facilities](https://beattheheat.asia/practical/#practical-clinics)
 
@@ -7443,7 +7443,7 @@ Transfer mechanisms rather than copying equipment sizes, tariffs or reported out
 
 **Uncertain:** Heat-specific health effects, sustainable abstraction, actual outage performance, local installed/operating costs and poorest-user affordability remain unverified.
 
-On the map, it can help break: [The energy–water loop](https://beattheheat.asia/#loop-energywater)
+On the map, it can help break: [The energy–water loop](https://beattheheat.asia/story/#loop-energywater)
 
 Related practical actions: [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
@@ -7558,7 +7558,7 @@ Transfer mechanisms rather than copying equipment sizes, tariffs or reported out
 
 **Uncertain:** Independent event savings, rebound, marginal emissions, effects on vulnerable users and transfer costs require local verification.
 
-On the map, it can help break: [The energy–water loop](https://beattheheat.asia/#loop-energywater)
+On the map, it can help break: [The energy–water loop](https://beattheheat.asia/story/#loop-energywater)
 
 Related practical actions: [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics)
 
@@ -7673,7 +7673,7 @@ Transfer mechanisms rather than copying equipment sizes, tariffs or reported out
 
 **Uncertain:** Causal effects on outages, distributional service quality, costs and emissions compared with alternative portfolios are not established here.
 
-On the map, it can help break: [The energy–water loop](https://beattheheat.asia/#loop-energywater)
+On the map, it can help break: [The energy–water loop](https://beattheheat.asia/story/#loop-energywater)
 
 Related practical actions: [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
@@ -8258,7 +8258,7 @@ Transfer the service-design lesson, not Canadian laboratory effect size or Seoul
 
 **Uncertain:** Real-world morbidity/mortality effect, inclusive uptake, current site-by-site hours and recurrent cost were not verified here.
 
-On the map, it can help break: [The displacement loop](https://beattheheat.asia/#loop-displacement)
+On the map, it can help break: [The displacement loop](https://beattheheat.asia/story/#loop-displacement)
 
 Related practical actions: [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
@@ -8372,7 +8372,7 @@ Transfer institutional functions rather than legal thresholds, finance terms or 
 
 **Uncertain:** Country-wide achieved cooling access, savings, compliance and statutory status of the Bangladesh publication were not verified.
 
-On the map, it can help break: [The global cooling loop](https://beattheheat.asia/#loop-global) · [The melting-ice loop](https://beattheheat.asia/#loop-ice)
+On the map, it can help break: [The global cooling loop](https://beattheheat.asia/story/#loop-global) · [The melting-ice loop](https://beattheheat.asia/story/#loop-ice)
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
@@ -8712,7 +8712,7 @@ Transfer institutional functions rather than legal thresholds, finance terms or 
 
 **Uncertain:** Current numerical India thresholds and achieved aggregate energy/health impacts were not verified here.
 
-On the map, it can help break: [The global cooling loop](https://beattheheat.asia/#loop-global) · [The melting-ice loop](https://beattheheat.asia/#loop-ice) · [The energy–water loop](https://beattheheat.asia/#loop-energywater)
+On the map, it can help break: [The global cooling loop](https://beattheheat.asia/story/#loop-global) · [The melting-ice loop](https://beattheheat.asia/story/#loop-ice) · [The energy–water loop](https://beattheheat.asia/story/#loop-energywater)
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
@@ -9054,7 +9054,7 @@ Transfer institutional functions rather than legal thresholds, finance terms or 
 
 **Uncertain:** Current loan terms, universal bill savings, default/disconnection effects and transfer to informal Asian households are not established.
 
-On the map, it can help break: [The energy-poverty trap](https://beattheheat.asia/#loop-energypoverty)
+On the map, it can help break: [The energy-poverty trap](https://beattheheat.asia/story/#loop-energypoverty)
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
@@ -9419,7 +9419,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The reactive-spending loop](https://beattheheat.asia/#loop-reactive)
+On the map, it can help break: [The reactive-spending loop](https://beattheheat.asia/story/#loop-reactive)
 
 Related practical actions: [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods)
 
@@ -9665,7 +9665,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The wildfire loop](https://beattheheat.asia/#loop-fire) · [The overwhelmed-clinic loop](https://beattheheat.asia/#loop-clinic)
+On the map, it can help break: [The wildfire loop](https://beattheheat.asia/story/#loop-fire) · [The overwhelmed-clinic loop](https://beattheheat.asia/story/#loop-clinic)
 
 Related practical actions: [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work)
 
@@ -9909,7 +9909,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The displacement loop](https://beattheheat.asia/#loop-displacement) · [The green-displacement loop](https://beattheheat.asia/#loop-greendisplace)
+On the map, it can help break: [The displacement loop](https://beattheheat.asia/story/#loop-displacement) · [The green-displacement loop](https://beattheheat.asia/story/#loop-greendisplace)
 
 Related practical actions: [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer) · [Homes](https://beattheheat.asia/practical/#practical-homes)
 
@@ -10521,7 +10521,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The poverty–heat trap](https://beattheheat.asia/#loop-poverty)
+On the map, it can help break: [The poverty–heat trap](https://beattheheat.asia/story/#loop-poverty)
 
 Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work)
 
@@ -10644,7 +10644,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The poverty–heat trap](https://beattheheat.asia/#loop-poverty)
+On the map, it can help break: [The poverty–heat trap](https://beattheheat.asia/story/#loop-poverty)
 
 Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work)
 
@@ -11132,7 +11132,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The poverty–heat trap](https://beattheheat.asia/#loop-poverty) · [The heat credit squeeze](https://beattheheat.asia/#loop-squeeze) · [The farm-debt loop](https://beattheheat.asia/#loop-farmdebt) · [The storage gap](https://beattheheat.asia/#loop-coldgap)
+On the map, it can help break: [The poverty–heat trap](https://beattheheat.asia/story/#loop-poverty) · [The heat credit squeeze](https://beattheheat.asia/story/#loop-squeeze) · [The farm-debt loop](https://beattheheat.asia/story/#loop-farmdebt) · [The storage gap](https://beattheheat.asia/story/#loop-coldgap)
 
 Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Homes](https://beattheheat.asia/practical/#practical-homes)
 
@@ -11258,7 +11258,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The medical-debt trap](https://beattheheat.asia/#loop-debt)
+On the map, it can help break: [The medical-debt trap](https://beattheheat.asia/story/#loop-debt)
 
 Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Homes](https://beattheheat.asia/practical/#practical-homes)
 
@@ -11385,7 +11385,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The poverty–heat trap](https://beattheheat.asia/#loop-poverty) · [The medical-debt trap](https://beattheheat.asia/#loop-debt)
+On the map, it can help break: [The poverty–heat trap](https://beattheheat.asia/story/#loop-poverty) · [The medical-debt trap](https://beattheheat.asia/story/#loop-debt)
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
@@ -11507,7 +11507,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The wildfire loop](https://beattheheat.asia/#loop-fire) · [The farm-debt loop](https://beattheheat.asia/#loop-farmdebt) · [The reactive-spending loop](https://beattheheat.asia/#loop-reactive)
+On the map, it can help break: [The wildfire loop](https://beattheheat.asia/story/#loop-fire) · [The farm-debt loop](https://beattheheat.asia/story/#loop-farmdebt) · [The reactive-spending loop](https://beattheheat.asia/story/#loop-reactive)
 
 Related practical actions: [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods)
 
@@ -11632,7 +11632,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The invisible-deaths loop](https://beattheheat.asia/#loop-invisible) · [The reactive-spending loop](https://beattheheat.asia/#loop-reactive)
+On the map, it can help break: [The invisible-deaths loop](https://beattheheat.asia/story/#loop-invisible) · [The reactive-spending loop](https://beattheheat.asia/story/#loop-reactive)
 
 Related practical actions: [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
@@ -11754,7 +11754,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The reactive-spending loop](https://beattheheat.asia/#loop-reactive) · [The protection-gap loop](https://beattheheat.asia/#loop-protection)
+On the map, it can help break: [The reactive-spending loop](https://beattheheat.asia/story/#loop-reactive) · [The protection-gap loop](https://beattheheat.asia/story/#loop-protection)
 
 Related practical actions: [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
@@ -11882,7 +11882,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The heat credit squeeze](https://beattheheat.asia/#loop-squeeze)
+On the map, it can help break: [The heat credit squeeze](https://beattheheat.asia/story/#loop-squeeze)
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes)
 
@@ -12004,7 +12004,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The wildfire loop](https://beattheheat.asia/#loop-fire) · [The protection-gap loop](https://beattheheat.asia/#loop-protection)
+On the map, it can help break: [The wildfire loop](https://beattheheat.asia/story/#loop-fire) · [The protection-gap loop](https://beattheheat.asia/story/#loop-protection)
 
 Related practical actions: [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
@@ -12127,7 +12127,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The heat credit squeeze](https://beattheheat.asia/#loop-squeeze) · [The protection-gap loop](https://beattheheat.asia/#loop-protection)
+On the map, it can help break: [The heat credit squeeze](https://beattheheat.asia/story/#loop-squeeze) · [The protection-gap loop](https://beattheheat.asia/story/#loop-protection)
 
 Related practical actions: [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer) · [Homes](https://beattheheat.asia/practical/#practical-homes)
 
@@ -12249,7 +12249,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The protection-gap loop](https://beattheheat.asia/#loop-protection)
+On the map, it can help break: [The protection-gap loop](https://beattheheat.asia/story/#loop-protection)
 
 Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Homes](https://beattheheat.asia/practical/#practical-homes)
 
@@ -12371,7 +12371,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The overwhelmed-clinic loop](https://beattheheat.asia/#loop-clinic)
+On the map, it can help break: [The overwhelmed-clinic loop](https://beattheheat.asia/story/#loop-clinic)
 
 Related practical actions: [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
@@ -12493,7 +12493,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The overwhelmed-clinic loop](https://beattheheat.asia/#loop-clinic)
+On the map, it can help break: [The overwhelmed-clinic loop](https://beattheheat.asia/story/#loop-clinic)
 
 Related practical actions: [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
@@ -12616,7 +12616,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The medical-debt trap](https://beattheheat.asia/#loop-debt)
+On the map, it can help break: [The medical-debt trap](https://beattheheat.asia/story/#loop-debt)
 
 Related practical actions: [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Homes](https://beattheheat.asia/practical/#practical-homes)
 
@@ -12738,7 +12738,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The invisible-deaths loop](https://beattheheat.asia/#loop-invisible)
+On the map, it can help break: [The invisible-deaths loop](https://beattheheat.asia/story/#loop-invisible)
 
 Related practical actions: [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
@@ -12860,7 +12860,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The invisible-deaths loop](https://beattheheat.asia/#loop-invisible)
+On the map, it can help break: [The invisible-deaths loop](https://beattheheat.asia/story/#loop-invisible)
 
 Related practical actions: [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
@@ -12985,7 +12985,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The invisible-deaths loop](https://beattheheat.asia/#loop-invisible)
+On the map, it can help break: [The invisible-deaths loop](https://beattheheat.asia/story/#loop-invisible)
 
 Related practical actions: [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work)
 
@@ -13108,7 +13108,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The lost-schooling loop](https://beattheheat.asia/#loop-school)
+On the map, it can help break: [The lost-schooling loop](https://beattheheat.asia/story/#loop-school)
 
 Related practical actions: [Schools and childcare](https://beattheheat.asia/practical/#practical-schools)
 
@@ -13231,7 +13231,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The lost-schooling loop](https://beattheheat.asia/#loop-school)
+On the map, it can help break: [The lost-schooling loop](https://beattheheat.asia/story/#loop-school)
 
 Related practical actions: [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Homes](https://beattheheat.asia/practical/#practical-homes)
 
@@ -13356,7 +13356,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The lost-schooling loop](https://beattheheat.asia/#loop-school)
+On the map, it can help break: [The lost-schooling loop](https://beattheheat.asia/story/#loop-school)
 
 Related practical actions: [Schools and childcare](https://beattheheat.asia/practical/#practical-schools)
 
@@ -13478,7 +13478,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The medical-debt trap](https://beattheheat.asia/#loop-debt)
+On the map, it can help break: [The medical-debt trap](https://beattheheat.asia/story/#loop-debt)
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods)
 
@@ -13602,7 +13602,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The sleepless-nights loop](https://beattheheat.asia/#loop-sleep)
+On the map, it can help break: [The sleepless-nights loop](https://beattheheat.asia/story/#loop-sleep)
 
 Related practical actions: [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Homes](https://beattheheat.asia/practical/#practical-homes)
 
@@ -13729,7 +13729,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The green-displacement loop](https://beattheheat.asia/#loop-greendisplace)
+On the map, it can help break: [The green-displacement loop](https://beattheheat.asia/story/#loop-greendisplace)
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods)
 
@@ -13851,7 +13851,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The dying-green loop](https://beattheheat.asia/#loop-deadgreen) · [The green-displacement loop](https://beattheheat.asia/#loop-greendisplace)
+On the map, it can help break: [The dying-green loop](https://beattheheat.asia/story/#loop-deadgreen) · [The green-displacement loop](https://beattheheat.asia/story/#loop-greendisplace)
 
 Related practical actions: [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
 
@@ -14098,7 +14098,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The displacement loop](https://beattheheat.asia/#loop-displacement)
+On the map, it can help break: [The displacement loop](https://beattheheat.asia/story/#loop-displacement)
 
 Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods)
 
@@ -14341,7 +14341,7 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
-On the map, it can help break: [The energy-poverty trap](https://beattheheat.asia/#loop-energypoverty)
+On the map, it can help break: [The energy-poverty trap](https://beattheheat.asia/story/#loop-energypoverty)
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes)
 

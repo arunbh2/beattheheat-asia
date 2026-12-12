@@ -1,7 +1,7 @@
 ---
 title: "Nielsen-Kellerman - Kestrel heat instruments: heat sensors"
 url: https://beattheheat.asia/heat-economy/businesses/kestrel/
-updated: 2026-12-05
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -53,7 +53,7 @@ Not found in the sources read.
 
 #### Can help break
 
-[The poverty–heat trap](https://beattheheat.asia/#loop-poverty) · [The overwhelmed-clinic loop](https://beattheheat.asia/#loop-clinic)
+[The poverty–heat trap](https://beattheheat.asia/story/#loop-poverty) · [The overwhelmed-clinic loop](https://beattheheat.asia/story/#loop-clinic)
 
 #### Website
 

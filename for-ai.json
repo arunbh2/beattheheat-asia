@@ -37,7 +37,7 @@
     "city_profiles": 25,
     "country_snapshots": 7,
     "heatwaves": 10,
-    "sources": 2794,
+    "sources": 2789,
     "studies_graded": 200,
     "learning_questions": 63,
     "solutions": 131,
@@ -59,7 +59,7 @@
   "why_it_helps_you": [
     {
       "title": "You can check it instead of trusting it.",
-      "text": "2,794 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back."
+      "text": "2,789 sources are cited and every one is listed at /sources/. Each claim links to the source it rests on, so an answer built from this site can be traced back."
     },
     {
       "title": "It says how sure it is.",
@@ -78,7 +78,7 @@
     {
       "when": "Your human asks about how heat harms people, and how one harm leads to the next",
       "go_to": "The map",
-      "url": "https://beattheheat.asia/#explore"
+      "url": "https://beattheheat.asia/story/#explore"
     },
     {
       "when": "Your human asks about which cycles and actions fit a particular city",

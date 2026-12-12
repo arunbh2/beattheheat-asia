@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Quezon City: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/quezoncity/
-updated: 2026-12-11
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -11,7 +11,7 @@ licence: CC BY 4.0
 
 A Metro Manila city that has set up its own heat action team and opened libraries as cooling centres. Heat plan: parts in place, no full plan found.
 
-[Open the interactive map](https://beattheheat.asia/#explore)
+[Open the interactive map](https://beattheheat.asia/story/#explore)
 [Where this happens: Quezon City on the Atlas](https://beattheheat.asia/atlas/#city-quezoncity)**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 ## Heat action plan: Parts in place, no full plan found
@@ -36,7 +36,7 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
-The week’s forecast is on [the interactive map](https://beattheheat.asia/#city-quezoncity). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-quezoncity). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
 
 ## Heat over time, 1991 to 2025
 
@@ -130,13 +130,13 @@ Anyone can add a drinking water point, a public toilet, a shelter or a clinic to
 
 Heat indices averaged 42 to 44 °C in 2024 and 2025, and extreme heat drives up electricity use that strains family budgets. Source: [Quezon City Government, 2026: QC beefs up action vs extreme heat](https://quezoncity.gov.ph/qc-beefs-up-action-vs-extreme-heat-designates-chief-heat-action-officers/)
 
-People who can’t afford to cool fall ill. Illness brings debt, and debt puts cooling even further out of reach. [Follow it on the map](https://beattheheat.asia/#loop-energypoverty).
+People who can’t afford to cool fall ill. Illness brings debt, and debt puts cooling even further out of reach. [Follow it on the map](https://beattheheat.asia/story/#loop-energypoverty).
 
 ### [The energy–water loop](https://beattheheat.asia/loops/#energywater)
 
 Prolonged dry periods strain water access and raise the cost of essential goods and services. Source: [Quezon City Government, 2026: QC beefs up action vs extreme heat](https://quezoncity.gov.ph/qc-beefs-up-action-vs-extreme-heat-designates-chief-heat-action-officers/)
 
-Water systems need power and power plants need water. In a heatwave, each failure deepens the other. [Follow it on the map](https://beattheheat.asia/#loop-energywater).
+Water systems need power and power plants need water. In a heatwave, each failure deepens the other. [Follow it on the map](https://beattheheat.asia/story/#loop-energywater).
 
 Does this page feel right for Quezon City?
 

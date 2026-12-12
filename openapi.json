@@ -508,7 +508,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "---\ntitle: \"Extreme heat is a wicked problem | Common Shade\"\nurl: https://beattheheat.asia/\nupdated: 2026-12-12\nlicence: CC BY 4.0\n---"
+                "example": "---\ntitle: \"Common Shade · Extreme heat in Asia, an open evidence platform\"\nurl: https://beattheheat.asia/\nupdated: 2026-12-12\nlicence: CC BY 4.0\n---"
               }
             }
           }
@@ -1252,8 +1252,21 @@
                   ]
                 },
                 "example": {
-                  "updated": "2026-12-11T15:26:20.131Z",
-                  "keepDays": 14
+                  "updated": "2026-12-12T09:47:02.667Z",
+                  "keepDays": 14,
+                  "sources": [
+                    {
+                      "name": "regional news outlets",
+                      "ok": true,
+                      "found": 522
+                    },
+                    {
+                      "name": "GDELT Project",
+                      "ok": false,
+                      "found": 0,
+                      "error": "GDELT replied: Your query was too short or too long. "
+                    }
+                  ]
                 }
               }
             }

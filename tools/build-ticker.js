@@ -66,9 +66,9 @@ const js = `/* Common Shade: live temperature ticker for every page. Generated b
     var ok = LIVE.filter(function (c) { return data.cities[c.id] && age(data.cities[c.id]) < STALE; }); if (!ok.length) { down(); return; }
     var hot = ok.reduce(function (a, b) { return data.cities[b.id].feels > data.cities[a.id].feels ? b : a; }).id;
     var set = function (copy) { return '<ul class="ticker__set"' + (copy ? ' aria-hidden="true"' : "") + ">" + ok.map(function (c) { var d = data.cities[c.id], lv = level(c, d, data.wbgt);
-      return "<li" + (c.id === hot ? ' class="is-hot"' : "") + '><a href="/#city-' + c.id + '"' + (copy ? ' tabindex="-1"' : "") + '><span class="ticker__pin" style="background:' + color(d.feels) + '" aria-hidden="true"></span><b>' + esc(c.name) + "</b><span>" + deg(d.t) + '<span class="ticker__f">, feels like ' + deg(d.feels) + "</span></span>" +
+      return "<li" + (c.id === hot ? ' class="is-hot"' : "") + '><a href="/story/#city-' + c.id + '"' + (copy ? ' tabindex="-1"' : "") + '><span class="ticker__pin" style="background:' + color(d.feels) + '" aria-hidden="true"></span><b>' + esc(c.name) + "</b><span>" + deg(d.t) + '<span class="ticker__f">, feels like ' + deg(d.feels) + "</span></span>" +
         (c.id === hot ? '<span class="ticker__hot">Hottest now</span>' : "") + (lv ? '<span class="ticker__lv ticker__lv--' + Math.min(lv.rank, 2) + '">' + esc(lv.agency) + ": " + esc(lv.name) + '<span class="visually-hidden csn-vh"> (our estimate from ' + esc(lv.what) + ", not an official warning)</span></span>" : "") + "</a></li>"; }).join("") +
-      '<li class="ticker__more"><a href="/#heat-now"' + (copy ? ' tabindex="-1"' : "") + ">All " + ok.length + " cities and the week ahead</a></li></ul>"; };
+      '<li class="ticker__more"><a href="/story/#heat-now"' + (copy ? ' tabindex="-1"' : "") + ">All " + ok.length + " cities and the week ahead</a></li></ul>"; };
     rail.innerHTML = set(false) + set(true); if (wait) wait.remove(); if (pause) pause.hidden = false; bar.hidden = false;
     rail.style.setProperty("--ticker-dur", Math.max(30, Math.round(rail.scrollWidth / 2 / (reduce ? 22 : 45))) + "s");
   }

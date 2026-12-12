@@ -1,7 +1,7 @@
 ---
 title: "Questions to ask before you buy, fund or start"
 url: https://beattheheat.asia/heat-economy/conditions/
-updated: 2026-12-05
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
