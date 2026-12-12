@@ -20,7 +20,7 @@ concurrency:
 jobs:
   list:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     outputs:
       models: ${{ steps.pick.outputs.models }}
     steps:
@@ -76,7 +76,10 @@ jobs:
               mkdir data-branch && git -C data-branch init -b atlas-india-data && git -C data-branch remote add origin "https://x-access-token:$TOKEN@github.com/$REPO.git"
             fi
             mkdir -p data-branch/nex && cp out/"$MODEL".npz out/"$MODEL".json data-branch/nex/
-            git -C data-branch add nex && git -C data-branch commit -q -m "NEX-GDDP-CMIP6 yearly counts over India: $MODEL" || exit 0
+            git -C data-branch add nex
+            # nothing new for this model: done. The identity goes on the commit itself, since the clone has no config.
+            git -C data-branch diff --cached --quiet && exit 0
+            git -C data-branch -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -q -m "NEX-GDDP-CMIP6 yearly counts over India: $MODEL"
             git -C data-branch push origin atlas-india-data && exit 0
             sleep $((RANDOM % 30 + 10))
           done
