@@ -1,0 +1,11 @@
+state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+Haryana,Haryana (state),state,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,11.99,,,,,NOAA CPC Global Unified Temperature
+Haryana,Haryana (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,10.67,,,,,NOAA CPC Global Unified Temperature
+Haryana,Haryana (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,10.46,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Haryana,Haryana (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.5,,,,,NOAA CPC Global Unified Temperature
+Haryana,Haryana (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.97,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Haryana,Haryana (state),state,The hottest day of the year,observed average a year,1991-2020,area,45.3,,,,,NOAA CPC Global Unified Temperature
+Haryana,Haryana (state),state,The hottest day of the year,observed average a year,2016-2025,area,45.38,,,,,NOAA CPC Global Unified Temperature
+Haryana,Haryana (state),state,The hottest day of the year,observed average a year,2016-2025,people,45.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Haryana,Haryana (state),state,The hottest day of the year,observed change across the record,1981-2025,area,0.15,,,,,NOAA CPC Global Unified Temperature
+Haryana,Haryana (state),state,The hottest day of the year,observed change across the record,1981-2025,people,0.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020

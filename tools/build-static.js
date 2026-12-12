@@ -646,6 +646,7 @@ md.push(require("./cooling-spaces-text.js").md(SITE));
 md.push(require("./national-text.js").md(SITE));
 md.push(require("./esg-workplace-text.js").md(SITE));
 md.push(require("./csr-text.js").md(SITE));
+md.push(require("./build-atlas-india.js").llmsText());   // empty until the observed record exists (tools/atlas-india-text.js)
 md.push(require("./new-reads.js").md(SITE));
 { const FL = require("./fund-lenses-text.js"); md.push(FL.lensesMd(SITE)); FL.PAGES.forEach(p => md.push(FL.md(p, SITE))); }
 { const SL = require("./system-lenses-text.js"); SL.PAGES.forEach(p => md.push(SL.md(p, SITE))); }
@@ -793,4 +794,6 @@ require("./build-page-follow.js").context();   // "Read on the newest pages" on 
 require("./build-csr.js").context(ROOT);   // "Company giving rules here" on country and city pages (tools/csr-words.js PLACE)
 require("./build-open-data.js").context(s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;" })[c]));   // "Background figures from open data" on the country snapshots
 require("./build-national-scaffold.js").context();   // "Heat resilience, stage by stage" on the country snapshots
+require("./build-atlas-india.js").context();   // the district panel on the Akola, Nanded and Jalgaon pages (tools/atlas-india-text.js CITY)
+require("./build-atlas-india.js").openData();  // data/static/atlas-india/: the figures the pages show, for the partner API
 require("./build-heat-economy.js").exportData(ROOT);

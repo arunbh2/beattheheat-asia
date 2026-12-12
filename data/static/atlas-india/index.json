@@ -1,0 +1,3254 @@
+{
+ "_meta": {
+  "title": "India, district by district: how the hot season has changed",
+  "licence": "CC BY 4.0, Common Shade; each source keeps its own terms",
+  "page": "https://beattheheat.asia/atlas/india/",
+  "indicators": {
+   "hot40": "Days over 40 °C, March to May (days a year)",
+   "night26": "Nights above 26 °C (nights a year)",
+   "night30": "Nights above 30 °C (nights a year)",
+   "run": "Longest run of days over 40 °C, March to May (days in a row)",
+   "hottest": "The hottest day of the year (°C)"
+  },
+  "caveats": [
+   "Boundaries are indicative. They are drawn to place the figures, not to settle any boundary.",
+   "Each line is a counting line with its source, not a medical limit or a safety threshold.",
+   "A grid cell covers about 55 km on a side for the observed record. It does not see a city's own heat, a street or a building; a district figure describes the district's area as the grid sees it.",
+   "The observed record is an analysis built from weather stations. Where stations are few, such as in the mountains and the northeast, it fills in between them, which is one reason the check exists.",
+   "Heat stress measures that include humidity, wind and sun (WBGT, UTCI) are not shown by district: the hourly data they need could not be read for every district without an account. They stay out until they can be computed and checked the same way.",
+   "Nothing here is a warning, a safety threshold or advice. For today's heat, follow India Meteorological Department and the local authority.",
+   "Nothing is ranked. Tables are in alphabetical order, and the colours show a value, not a grade.",
+   "Colours use one scale for the whole country, so a colour means the same figure on every page of the atlas."
+  ]
+ },
+ "states": [
+  {
+   "id": "andaman-nicobar",
+   "name": "Andaman & Nicobar",
+   "file": "andaman-nicobar.json",
+   "url": "https://beattheheat.asia/atlas/india/andaman-nicobar/",
+   "districts": [
+    {
+     "id": "nicobars",
+     "name": "Nicobars"
+    },
+    {
+     "id": "north-middle-andaman",
+     "name": "North  & Middle Andaman"
+    },
+    {
+     "id": "south-andaman",
+     "name": "South Andaman"
+    }
+   ]
+  },
+  {
+   "id": "andhra-pradesh",
+   "name": "Andhra Pradesh",
+   "file": "andhra-pradesh.json",
+   "url": "https://beattheheat.asia/atlas/india/andhra-pradesh/",
+   "districts": [
+    {
+     "id": "anantapur",
+     "name": "Anantapur"
+    },
+    {
+     "id": "chittoor",
+     "name": "Chittoor"
+    },
+    {
+     "id": "east-godavari",
+     "name": "East Godavari"
+    },
+    {
+     "id": "guntur",
+     "name": "Guntur"
+    },
+    {
+     "id": "kadapa-ysr",
+     "name": "Kadapa(YSR)"
+    },
+    {
+     "id": "krishna",
+     "name": "Krishna"
+    },
+    {
+     "id": "kurnool",
+     "name": "Kurnool"
+    },
+    {
+     "id": "prakasam",
+     "name": "Prakasam"
+    },
+    {
+     "id": "sri-potti-sriramulu-nellore",
+     "name": "Sri Potti Sriramulu Nellore"
+    },
+    {
+     "id": "srikakulam",
+     "name": "Srikakulam"
+    },
+    {
+     "id": "visakhapatnam",
+     "name": "Visakhapatnam"
+    },
+    {
+     "id": "vizianagaram",
+     "name": "Vizianagaram"
+    },
+    {
+     "id": "west-godavari",
+     "name": "West Godavari"
+    },
+    {
+     "id": "yanam",
+     "name": "Yanam"
+    }
+   ]
+  },
+  {
+   "id": "arunachal-pradesh",
+   "name": "Arunachal Pradesh",
+   "file": "arunachal-pradesh.json",
+   "url": "https://beattheheat.asia/atlas/india/arunachal-pradesh/",
+   "districts": [
+    {
+     "id": "anjaw",
+     "name": "Anjaw"
+    },
+    {
+     "id": "changlang",
+     "name": "Changlang"
+    },
+    {
+     "id": "dibang-valley",
+     "name": "Dibang Valley"
+    },
+    {
+     "id": "east-kameng",
+     "name": "East Kameng"
+    },
+    {
+     "id": "east-siang",
+     "name": "East Siang"
+    },
+    {
+     "id": "kamle",
+     "name": "Kamle"
+    },
+    {
+     "id": "kra-daadi",
+     "name": "Kra Daadi"
+    },
+    {
+     "id": "kurung-kumey",
+     "name": "Kurung Kumey"
+    },
+    {
+     "id": "leparada",
+     "name": "Leparada"
+    },
+    {
+     "id": "lohit",
+     "name": "Lohit"
+    },
+    {
+     "id": "longding",
+     "name": "Longding"
+    },
+    {
+     "id": "lower-dibang-valley",
+     "name": "Lower Dibang Valley"
+    },
+    {
+     "id": "lower-siang",
+     "name": "Lower Siang"
+    },
+    {
+     "id": "lower-subansiri",
+     "name": "Lower Subansiri"
+    },
+    {
+     "id": "namsai",
+     "name": "Namsai"
+    },
+    {
+     "id": "pakke-kessang",
+     "name": "Pakke Kessang"
+    },
+    {
+     "id": "papum-pare",
+     "name": "Papum Pare"
+    },
+    {
+     "id": "shi-yomi",
+     "name": "Shi Yomi"
+    },
+    {
+     "id": "siang",
+     "name": "Siang"
+    },
+    {
+     "id": "tawang",
+     "name": "Tawang"
+    },
+    {
+     "id": "tirap",
+     "name": "Tirap"
+    },
+    {
+     "id": "upper-siang",
+     "name": "Upper Siang"
+    },
+    {
+     "id": "upper-subansiri",
+     "name": "Upper Subansiri"
+    },
+    {
+     "id": "west-kameng",
+     "name": "West Kameng"
+    },
+    {
+     "id": "west-siang",
+     "name": "West Siang"
+    }
+   ]
+  },
+  {
+   "id": "assam",
+   "name": "Assam",
+   "file": "assam.json",
+   "url": "https://beattheheat.asia/atlas/india/assam/",
+   "districts": [
+    {
+     "id": "baksa",
+     "name": "Baksa"
+    },
+    {
+     "id": "barpeta",
+     "name": "Barpeta"
+    },
+    {
+     "id": "biswanath",
+     "name": "Biswanath"
+    },
+    {
+     "id": "bongaigaon",
+     "name": "Bongaigaon"
+    },
+    {
+     "id": "cachar",
+     "name": "Cachar"
+    },
+    {
+     "id": "charaideo",
+     "name": "Charaideo"
+    },
+    {
+     "id": "chirang",
+     "name": "Chirang"
+    },
+    {
+     "id": "darrang",
+     "name": "Darrang"
+    },
+    {
+     "id": "dhemaji",
+     "name": "Dhemaji"
+    },
+    {
+     "id": "dhubri",
+     "name": "Dhubri"
+    },
+    {
+     "id": "dibrugarh",
+     "name": "Dibrugarh"
+    },
+    {
+     "id": "dima-hasao",
+     "name": "Dima Hasao"
+    },
+    {
+     "id": "goalpara",
+     "name": "Goalpara"
+    },
+    {
+     "id": "golaghat",
+     "name": "Golaghat"
+    },
+    {
+     "id": "hailakandi",
+     "name": "Hailakandi"
+    },
+    {
+     "id": "hojai",
+     "name": "Hojai"
+    },
+    {
+     "id": "jorhat",
+     "name": "Jorhat"
+    },
+    {
+     "id": "kamrup",
+     "name": "Kamrup"
+    },
+    {
+     "id": "kamrup-metropolitan",
+     "name": "Kamrup Metropolitan"
+    },
+    {
+     "id": "karbi-anglong-east",
+     "name": "Karbi Anglong East"
+    },
+    {
+     "id": "karbi-anglong-west",
+     "name": "Karbi Anglong West"
+    },
+    {
+     "id": "karimganj",
+     "name": "Karimganj"
+    },
+    {
+     "id": "kokrajhar",
+     "name": "Kokrajhar"
+    },
+    {
+     "id": "lakhimpur",
+     "name": "Lakhimpur"
+    },
+    {
+     "id": "majuli",
+     "name": "Majuli"
+    },
+    {
+     "id": "morigaon",
+     "name": "Morigaon"
+    },
+    {
+     "id": "nagaon",
+     "name": "Nagaon"
+    },
+    {
+     "id": "nalbari",
+     "name": "Nalbari"
+    },
+    {
+     "id": "sivasagar",
+     "name": "Sivasagar"
+    },
+    {
+     "id": "sonitpur",
+     "name": "Sonitpur"
+    },
+    {
+     "id": "south-salmara-mankachar",
+     "name": "South Salmara-Mankachar"
+    },
+    {
+     "id": "tinsukia",
+     "name": "Tinsukia"
+    },
+    {
+     "id": "udalguri",
+     "name": "Udalguri"
+    }
+   ]
+  },
+  {
+   "id": "bihar",
+   "name": "Bihar",
+   "file": "bihar.json",
+   "url": "https://beattheheat.asia/atlas/india/bihar/",
+   "districts": [
+    {
+     "id": "araria",
+     "name": "Araria"
+    },
+    {
+     "id": "arwal",
+     "name": "Arwal"
+    },
+    {
+     "id": "aurangabad",
+     "name": "Aurangabad"
+    },
+    {
+     "id": "banka",
+     "name": "Banka"
+    },
+    {
+     "id": "begusarai",
+     "name": "Begusarai"
+    },
+    {
+     "id": "bhagalpur",
+     "name": "Bhagalpur"
+    },
+    {
+     "id": "bhojpur",
+     "name": "Bhojpur"
+    },
+    {
+     "id": "buxar",
+     "name": "Buxar"
+    },
+    {
+     "id": "darbhanga",
+     "name": "Darbhanga"
+    },
+    {
+     "id": "gaya",
+     "name": "Gaya"
+    },
+    {
+     "id": "gopalganj",
+     "name": "Gopalganj"
+    },
+    {
+     "id": "jamui",
+     "name": "Jamui"
+    },
+    {
+     "id": "jehanabad",
+     "name": "Jehanabad"
+    },
+    {
+     "id": "kaimur-bhabua",
+     "name": "Kaimur (Bhabua)"
+    },
+    {
+     "id": "katihar",
+     "name": "Katihar"
+    },
+    {
+     "id": "khagaria",
+     "name": "Khagaria"
+    },
+    {
+     "id": "kishanganj",
+     "name": "Kishanganj"
+    },
+    {
+     "id": "lakhisarai",
+     "name": "Lakhisarai"
+    },
+    {
+     "id": "madhepura",
+     "name": "Madhepura"
+    },
+    {
+     "id": "madhubani",
+     "name": "Madhubani"
+    },
+    {
+     "id": "munger",
+     "name": "Munger"
+    },
+    {
+     "id": "muzaffarpur",
+     "name": "Muzaffarpur"
+    },
+    {
+     "id": "nalanda",
+     "name": "Nalanda"
+    },
+    {
+     "id": "nawada",
+     "name": "Nawada"
+    },
+    {
+     "id": "pashchim-champaran",
+     "name": "Pashchim Champaran"
+    },
+    {
+     "id": "patna",
+     "name": "Patna"
+    },
+    {
+     "id": "purba-champaran",
+     "name": "Purba Champaran"
+    },
+    {
+     "id": "purnia",
+     "name": "Purnia"
+    },
+    {
+     "id": "rohtas",
+     "name": "Rohtas"
+    },
+    {
+     "id": "saharsa",
+     "name": "Saharsa"
+    },
+    {
+     "id": "samastipur",
+     "name": "Samastipur"
+    },
+    {
+     "id": "saran",
+     "name": "Saran"
+    },
+    {
+     "id": "sheikhpura",
+     "name": "Sheikhpura"
+    },
+    {
+     "id": "sheohar",
+     "name": "Sheohar"
+    },
+    {
+     "id": "sitamarhi",
+     "name": "Sitamarhi"
+    },
+    {
+     "id": "siwan",
+     "name": "Siwan"
+    },
+    {
+     "id": "supaul",
+     "name": "Supaul"
+    },
+    {
+     "id": "vaishali",
+     "name": "Vaishali"
+    }
+   ]
+  },
+  {
+   "id": "chandigarh",
+   "name": "Chandigarh",
+   "file": "chandigarh.json",
+   "url": "https://beattheheat.asia/atlas/india/chandigarh/",
+   "districts": [
+    {
+     "id": "chandigarh",
+     "name": "Chandigarh"
+    }
+   ]
+  },
+  {
+   "id": "chhattisgarh",
+   "name": "Chhattisgarh",
+   "file": "chhattisgarh.json",
+   "url": "https://beattheheat.asia/atlas/india/chhattisgarh/",
+   "districts": [
+    {
+     "id": "balod",
+     "name": "Balod"
+    },
+    {
+     "id": "baloda-bazar",
+     "name": "Baloda Bazar"
+    },
+    {
+     "id": "balrampur",
+     "name": "Balrampur"
+    },
+    {
+     "id": "bastar",
+     "name": "Bastar"
+    },
+    {
+     "id": "bemetra",
+     "name": "Bemetra"
+    },
+    {
+     "id": "bijapur",
+     "name": "Bijapur"
+    },
+    {
+     "id": "bilaspur",
+     "name": "Bilaspur"
+    },
+    {
+     "id": "dakshin-bastar-dantewada",
+     "name": "Dakshin Bastar Dantewada"
+    },
+    {
+     "id": "dhamtari",
+     "name": "Dhamtari"
+    },
+    {
+     "id": "durg",
+     "name": "Durg"
+    },
+    {
+     "id": "gariaband",
+     "name": "Gariaband"
+    },
+    {
+     "id": "gaurella-pendra-marwahi",
+     "name": "Gaurella Pendra Marwahi"
+    },
+    {
+     "id": "janjgir-champa",
+     "name": "Janjgir-Champa"
+    },
+    {
+     "id": "jashpur",
+     "name": "Jashpur"
+    },
+    {
+     "id": "kabeerdham",
+     "name": "Kabeerdham"
+    },
+    {
+     "id": "kondagaon",
+     "name": "Kondagaon"
+    },
+    {
+     "id": "korba",
+     "name": "Korba"
+    },
+    {
+     "id": "koriya",
+     "name": "Koriya"
+    },
+    {
+     "id": "mahasamund",
+     "name": "Mahasamund"
+    },
+    {
+     "id": "mungeli",
+     "name": "Mungeli"
+    },
+    {
+     "id": "narayanpur",
+     "name": "Narayanpur"
+    },
+    {
+     "id": "raigarh",
+     "name": "Raigarh"
+    },
+    {
+     "id": "raipur",
+     "name": "Raipur"
+    },
+    {
+     "id": "rajnandgaon",
+     "name": "Rajnandgaon"
+    },
+    {
+     "id": "sukma",
+     "name": "Sukma"
+    },
+    {
+     "id": "surajpur",
+     "name": "Surajpur"
+    },
+    {
+     "id": "surguja",
+     "name": "Surguja"
+    },
+    {
+     "id": "uttar-bastar-kanker",
+     "name": "Uttar Bastar Kanker"
+    }
+   ]
+  },
+  {
+   "id": "dadra-and-nagar-haveli-and-daman-and-diu",
+   "name": "Dadra and Nagar Haveli and Daman and Diu",
+   "file": "dadra-and-nagar-haveli-and-daman-and-diu.json",
+   "url": "https://beattheheat.asia/atlas/india/dadra-and-nagar-haveli-and-daman-and-diu/",
+   "districts": [
+    {
+     "id": "dadra-nagar-haveli",
+     "name": "Dadra & Nagar Haveli"
+    },
+    {
+     "id": "daman",
+     "name": "Daman"
+    },
+    {
+     "id": "diu",
+     "name": "Diu"
+    }
+   ]
+  },
+  {
+   "id": "delhi",
+   "name": "Delhi",
+   "file": "delhi.json",
+   "url": "https://beattheheat.asia/atlas/india/delhi/",
+   "districts": [
+    {
+     "id": "central",
+     "name": "Central"
+    },
+    {
+     "id": "east",
+     "name": "East"
+    },
+    {
+     "id": "new-delhi",
+     "name": "New Delhi"
+    },
+    {
+     "id": "north",
+     "name": "North "
+    },
+    {
+     "id": "north-east",
+     "name": "North East"
+    },
+    {
+     "id": "north-west",
+     "name": "North West"
+    },
+    {
+     "id": "shahdara",
+     "name": "Shahdara"
+    },
+    {
+     "id": "south",
+     "name": "South"
+    },
+    {
+     "id": "south-east",
+     "name": "South East"
+    },
+    {
+     "id": "south-west",
+     "name": "South West"
+    },
+    {
+     "id": "west",
+     "name": "West"
+    }
+   ]
+  },
+  {
+   "id": "goa",
+   "name": "Goa",
+   "file": "goa.json",
+   "url": "https://beattheheat.asia/atlas/india/goa/",
+   "districts": [
+    {
+     "id": "north-goa",
+     "name": "North Goa"
+    },
+    {
+     "id": "south-goa",
+     "name": "South Goa"
+    }
+   ]
+  },
+  {
+   "id": "gujarat",
+   "name": "Gujarat",
+   "file": "gujarat.json",
+   "url": "https://beattheheat.asia/atlas/india/gujarat/",
+   "districts": [
+    {
+     "id": "ahmadabad",
+     "name": "Ahmadabad"
+    },
+    {
+     "id": "amreli",
+     "name": "Amreli"
+    },
+    {
+     "id": "anand",
+     "name": "Anand"
+    },
+    {
+     "id": "aravali",
+     "name": "Aravali"
+    },
+    {
+     "id": "banas-kantha",
+     "name": "Banas Kantha"
+    },
+    {
+     "id": "batod",
+     "name": "Batod"
+    },
+    {
+     "id": "bharuch",
+     "name": "Bharuch"
+    },
+    {
+     "id": "bhavnagar",
+     "name": "Bhavnagar"
+    },
+    {
+     "id": "chhota-udaipur",
+     "name": "Chhota Udaipur"
+    },
+    {
+     "id": "devbhumi-dwarka",
+     "name": "Devbhumi Dwarka"
+    },
+    {
+     "id": "dohad",
+     "name": "Dohad"
+    },
+    {
+     "id": "gandhinagar",
+     "name": "Gandhinagar"
+    },
+    {
+     "id": "gir-somnath",
+     "name": "Gir Somnath"
+    },
+    {
+     "id": "jamnagar",
+     "name": "Jamnagar"
+    },
+    {
+     "id": "junagadh",
+     "name": "Junagadh"
+    },
+    {
+     "id": "kachchh",
+     "name": "Kachchh"
+    },
+    {
+     "id": "kheda",
+     "name": "Kheda"
+    },
+    {
+     "id": "mahesana",
+     "name": "Mahesana"
+    },
+    {
+     "id": "mahisagar",
+     "name": "Mahisagar"
+    },
+    {
+     "id": "morbi",
+     "name": "Morbi"
+    },
+    {
+     "id": "narmada",
+     "name": "Narmada"
+    },
+    {
+     "id": "navsari",
+     "name": "Navsari"
+    },
+    {
+     "id": "panch-mahals",
+     "name": "Panch Mahals"
+    },
+    {
+     "id": "patan",
+     "name": "Patan"
+    },
+    {
+     "id": "porbandar",
+     "name": "Porbandar"
+    },
+    {
+     "id": "rajkot",
+     "name": "Rajkot"
+    },
+    {
+     "id": "sabar-kantha",
+     "name": "Sabar Kantha"
+    },
+    {
+     "id": "surat",
+     "name": "Surat"
+    },
+    {
+     "id": "surendranagar",
+     "name": "Surendranagar"
+    },
+    {
+     "id": "tapi",
+     "name": "Tapi"
+    },
+    {
+     "id": "the-dangs",
+     "name": "The Dangs"
+    },
+    {
+     "id": "vadodara",
+     "name": "Vadodara"
+    },
+    {
+     "id": "valsad",
+     "name": "Valsad"
+    }
+   ]
+  },
+  {
+   "id": "haryana",
+   "name": "Haryana",
+   "file": "haryana.json",
+   "url": "https://beattheheat.asia/atlas/india/haryana/",
+   "districts": [
+    {
+     "id": "ambala",
+     "name": "Ambala"
+    },
+    {
+     "id": "bhiwani",
+     "name": "Bhiwani"
+    },
+    {
+     "id": "faridabad",
+     "name": "Faridabad"
+    },
+    {
+     "id": "fatehabad",
+     "name": "Fatehabad"
+    },
+    {
+     "id": "gurgaon",
+     "name": "Gurgaon"
+    },
+    {
+     "id": "hisar",
+     "name": "Hisar"
+    },
+    {
+     "id": "jhajjar",
+     "name": "Jhajjar"
+    },
+    {
+     "id": "jind",
+     "name": "Jind"
+    },
+    {
+     "id": "kaithal",
+     "name": "Kaithal"
+    },
+    {
+     "id": "karnal",
+     "name": "Karnal"
+    },
+    {
+     "id": "kurukshetra",
+     "name": "Kurukshetra"
+    },
+    {
+     "id": "mahendragarh",
+     "name": "Mahendragarh"
+    },
+    {
+     "id": "mewat",
+     "name": "Mewat"
+    },
+    {
+     "id": "palwal",
+     "name": "Palwal"
+    },
+    {
+     "id": "panchkula",
+     "name": "Panchkula"
+    },
+    {
+     "id": "panipat",
+     "name": "Panipat"
+    },
+    {
+     "id": "rewari",
+     "name": "Rewari"
+    },
+    {
+     "id": "rohtak",
+     "name": "Rohtak"
+    },
+    {
+     "id": "sirsa",
+     "name": "Sirsa"
+    },
+    {
+     "id": "sonipat",
+     "name": "Sonipat"
+    },
+    {
+     "id": "yamunanagar",
+     "name": "Yamunanagar"
+    }
+   ]
+  },
+  {
+   "id": "himachal-pradesh",
+   "name": "Himachal Pradesh",
+   "file": "himachal-pradesh.json",
+   "url": "https://beattheheat.asia/atlas/india/himachal-pradesh/",
+   "districts": [
+    {
+     "id": "bilaspur",
+     "name": "Bilaspur"
+    },
+    {
+     "id": "chamba",
+     "name": "Chamba"
+    },
+    {
+     "id": "hamirpur",
+     "name": "Hamirpur"
+    },
+    {
+     "id": "kangra",
+     "name": "Kangra"
+    },
+    {
+     "id": "kinnaur",
+     "name": "Kinnaur"
+    },
+    {
+     "id": "kullu",
+     "name": "Kullu"
+    },
+    {
+     "id": "lahul-spiti",
+     "name": "Lahul & Spiti"
+    },
+    {
+     "id": "mandi",
+     "name": "Mandi"
+    },
+    {
+     "id": "shimla",
+     "name": "Shimla"
+    },
+    {
+     "id": "sirmaur",
+     "name": "Sirmaur"
+    },
+    {
+     "id": "solan",
+     "name": "Solan"
+    },
+    {
+     "id": "una",
+     "name": "Una"
+    }
+   ]
+  },
+  {
+   "id": "jammu-kashmir",
+   "name": "Jammu & Kashmir",
+   "file": "jammu-kashmir.json",
+   "url": "https://beattheheat.asia/atlas/india/jammu-kashmir/",
+   "districts": [
+    {
+     "id": "anantnag",
+     "name": "Anantnag"
+    },
+    {
+     "id": "badgam",
+     "name": "Badgam"
+    },
+    {
+     "id": "bandipore",
+     "name": "Bandipore"
+    },
+    {
+     "id": "baramula",
+     "name": "Baramula"
+    },
+    {
+     "id": "doda",
+     "name": "Doda"
+    },
+    {
+     "id": "ganderbal",
+     "name": "Ganderbal"
+    },
+    {
+     "id": "jammu",
+     "name": "Jammu"
+    },
+    {
+     "id": "kathua",
+     "name": "Kathua"
+    },
+    {
+     "id": "kishtwar",
+     "name": "Kishtwar"
+    },
+    {
+     "id": "kulgam",
+     "name": "Kulgam"
+    },
+    {
+     "id": "kupwara",
+     "name": "Kupwara"
+    },
+    {
+     "id": "pulwama",
+     "name": "Pulwama"
+    },
+    {
+     "id": "punch",
+     "name": "Punch"
+    },
+    {
+     "id": "rajouri",
+     "name": "Rajouri"
+    },
+    {
+     "id": "ramban",
+     "name": "Ramban"
+    },
+    {
+     "id": "reasi",
+     "name": "Reasi"
+    },
+    {
+     "id": "samba",
+     "name": "Samba"
+    },
+    {
+     "id": "shupiyan",
+     "name": "Shupiyan"
+    },
+    {
+     "id": "srinagar",
+     "name": "Srinagar"
+    },
+    {
+     "id": "udhampur",
+     "name": "Udhampur"
+    }
+   ]
+  },
+  {
+   "id": "jharkhand",
+   "name": "Jharkhand",
+   "file": "jharkhand.json",
+   "url": "https://beattheheat.asia/atlas/india/jharkhand/",
+   "districts": [
+    {
+     "id": "bokaro",
+     "name": "Bokaro"
+    },
+    {
+     "id": "chatra",
+     "name": "Chatra"
+    },
+    {
+     "id": "deoghar",
+     "name": "Deoghar"
+    },
+    {
+     "id": "dhanbad",
+     "name": "Dhanbad"
+    },
+    {
+     "id": "dumka",
+     "name": "Dumka"
+    },
+    {
+     "id": "garhwa",
+     "name": "Garhwa"
+    },
+    {
+     "id": "giridih",
+     "name": "Giridih"
+    },
+    {
+     "id": "godda",
+     "name": "Godda"
+    },
+    {
+     "id": "gumla",
+     "name": "Gumla"
+    },
+    {
+     "id": "hazaribagh",
+     "name": "Hazaribagh"
+    },
+    {
+     "id": "jamtara",
+     "name": "Jamtara"
+    },
+    {
+     "id": "khunti",
+     "name": "Khunti"
+    },
+    {
+     "id": "kodarma",
+     "name": "Kodarma"
+    },
+    {
+     "id": "latehar",
+     "name": "Latehar"
+    },
+    {
+     "id": "lohardaga",
+     "name": "Lohardaga"
+    },
+    {
+     "id": "pakur",
+     "name": "Pakur"
+    },
+    {
+     "id": "palamu",
+     "name": "Palamu"
+    },
+    {
+     "id": "pashchimi-singhbhum",
+     "name": "Pashchimi Singhbhum"
+    },
+    {
+     "id": "purbi-singhbhum",
+     "name": "Purbi Singhbhum"
+    },
+    {
+     "id": "ramgarh",
+     "name": "Ramgarh"
+    },
+    {
+     "id": "ranchi",
+     "name": "Ranchi"
+    },
+    {
+     "id": "sahibganj",
+     "name": "Sahibganj"
+    },
+    {
+     "id": "saraikela-kharsawan",
+     "name": "Saraikela-Kharsawan"
+    },
+    {
+     "id": "simdega",
+     "name": "Simdega"
+    }
+   ]
+  },
+  {
+   "id": "karnataka",
+   "name": "Karnataka",
+   "file": "karnataka.json",
+   "url": "https://beattheheat.asia/atlas/india/karnataka/",
+   "districts": [
+    {
+     "id": "bagalkot",
+     "name": "Bagalkot"
+    },
+    {
+     "id": "bangalore",
+     "name": "Bangalore"
+    },
+    {
+     "id": "bangalore-rural",
+     "name": "Bangalore Rural"
+    },
+    {
+     "id": "belgaum",
+     "name": "Belgaum"
+    },
+    {
+     "id": "bellary",
+     "name": "Bellary"
+    },
+    {
+     "id": "bidar",
+     "name": "Bidar"
+    },
+    {
+     "id": "bijapur",
+     "name": "Bijapur"
+    },
+    {
+     "id": "chamarajanagar",
+     "name": "Chamarajanagar"
+    },
+    {
+     "id": "chikkaballapura",
+     "name": "Chikkaballapura"
+    },
+    {
+     "id": "chikmagalur",
+     "name": "Chikmagalur"
+    },
+    {
+     "id": "chitradurga",
+     "name": "Chitradurga"
+    },
+    {
+     "id": "dakshina-kannada",
+     "name": "Dakshina Kannada"
+    },
+    {
+     "id": "davanagere",
+     "name": "Davanagere"
+    },
+    {
+     "id": "dharwad",
+     "name": "Dharwad"
+    },
+    {
+     "id": "gadag",
+     "name": "Gadag"
+    },
+    {
+     "id": "gulbarga",
+     "name": "Gulbarga"
+    },
+    {
+     "id": "hassan",
+     "name": "Hassan"
+    },
+    {
+     "id": "haveri",
+     "name": "Haveri"
+    },
+    {
+     "id": "kodagu",
+     "name": "Kodagu"
+    },
+    {
+     "id": "kolar",
+     "name": "Kolar"
+    },
+    {
+     "id": "koppal",
+     "name": "Koppal"
+    },
+    {
+     "id": "mandya",
+     "name": "Mandya"
+    },
+    {
+     "id": "mysore",
+     "name": "Mysore"
+    },
+    {
+     "id": "raichur",
+     "name": "Raichur"
+    },
+    {
+     "id": "ramanagara",
+     "name": "Ramanagara"
+    },
+    {
+     "id": "shimoga",
+     "name": "Shimoga"
+    },
+    {
+     "id": "tumkur",
+     "name": "Tumkur"
+    },
+    {
+     "id": "udupi",
+     "name": "Udupi"
+    },
+    {
+     "id": "uttara-kannada",
+     "name": "Uttara Kannada"
+    },
+    {
+     "id": "yadgir",
+     "name": "Yadgir"
+    }
+   ]
+  },
+  {
+   "id": "kerala",
+   "name": "Kerala",
+   "file": "kerala.json",
+   "url": "https://beattheheat.asia/atlas/india/kerala/",
+   "districts": [
+    {
+     "id": "alappuzha",
+     "name": "Alappuzha"
+    },
+    {
+     "id": "ernakulam",
+     "name": "Ernakulam"
+    },
+    {
+     "id": "idukki",
+     "name": "Idukki"
+    },
+    {
+     "id": "kannur",
+     "name": "Kannur"
+    },
+    {
+     "id": "kasaragod",
+     "name": "Kasaragod"
+    },
+    {
+     "id": "kollam",
+     "name": "Kollam"
+    },
+    {
+     "id": "kottayam",
+     "name": "Kottayam"
+    },
+    {
+     "id": "kozhikode",
+     "name": "Kozhikode"
+    },
+    {
+     "id": "malappuram",
+     "name": "Malappuram"
+    },
+    {
+     "id": "palakkad",
+     "name": "Palakkad"
+    },
+    {
+     "id": "pathanamthitta",
+     "name": "Pathanamthitta"
+    },
+    {
+     "id": "thiruvananthapuram",
+     "name": "Thiruvananthapuram"
+    },
+    {
+     "id": "thrissur",
+     "name": "Thrissur"
+    },
+    {
+     "id": "wayanad",
+     "name": "Wayanad"
+    }
+   ]
+  },
+  {
+   "id": "ladakh",
+   "name": "Ladakh",
+   "file": "ladakh.json",
+   "url": "https://beattheheat.asia/atlas/india/ladakh/",
+   "districts": [
+    {
+     "id": "data-not-available",
+     "name": "DATA NOT AVAILABLE"
+    },
+    {
+     "id": "kargil",
+     "name": "Kargil"
+    },
+    {
+     "id": "leh-ladakh",
+     "name": "Leh(Ladakh)"
+    }
+   ]
+  },
+  {
+   "id": "lakshadweep",
+   "name": "Lakshadweep",
+   "file": "lakshadweep.json",
+   "url": "https://beattheheat.asia/atlas/india/lakshadweep/",
+   "districts": [
+    {
+     "id": "lakshadweep",
+     "name": "Lakshadweep"
+    }
+   ]
+  },
+  {
+   "id": "madhya-pradesh",
+   "name": "Madhya Pradesh",
+   "file": "madhya-pradesh.json",
+   "url": "https://beattheheat.asia/atlas/india/madhya-pradesh/",
+   "districts": [
+    {
+     "id": "agar",
+     "name": "Agar"
+    },
+    {
+     "id": "alirajpur",
+     "name": "Alirajpur"
+    },
+    {
+     "id": "anuppur",
+     "name": "Anuppur"
+    },
+    {
+     "id": "ashoknagar",
+     "name": "Ashoknagar"
+    },
+    {
+     "id": "balaghat",
+     "name": "Balaghat"
+    },
+    {
+     "id": "barwani",
+     "name": "Barwani"
+    },
+    {
+     "id": "betul",
+     "name": "Betul"
+    },
+    {
+     "id": "bhind",
+     "name": "Bhind"
+    },
+    {
+     "id": "bhopal",
+     "name": "Bhopal"
+    },
+    {
+     "id": "burhanpur",
+     "name": "Burhanpur"
+    },
+    {
+     "id": "chhatarpur",
+     "name": "Chhatarpur"
+    },
+    {
+     "id": "chhindwara",
+     "name": "Chhindwara"
+    },
+    {
+     "id": "damoh",
+     "name": "Damoh"
+    },
+    {
+     "id": "datia",
+     "name": "Datia"
+    },
+    {
+     "id": "dewas",
+     "name": "Dewas"
+    },
+    {
+     "id": "dhar",
+     "name": "Dhar"
+    },
+    {
+     "id": "dindori",
+     "name": "Dindori"
+    },
+    {
+     "id": "guna",
+     "name": "Guna"
+    },
+    {
+     "id": "gwalior",
+     "name": "Gwalior"
+    },
+    {
+     "id": "harda",
+     "name": "Harda"
+    },
+    {
+     "id": "hoshangabad",
+     "name": "Hoshangabad"
+    },
+    {
+     "id": "indore",
+     "name": "Indore"
+    },
+    {
+     "id": "jabalpur",
+     "name": "Jabalpur"
+    },
+    {
+     "id": "jhabua",
+     "name": "Jhabua"
+    },
+    {
+     "id": "katni",
+     "name": "Katni"
+    },
+    {
+     "id": "khandwa-east-nimar",
+     "name": "Khandwa (East Nimar)"
+    },
+    {
+     "id": "khargone-west-nimar",
+     "name": "Khargone (West Nimar)"
+    },
+    {
+     "id": "mandla",
+     "name": "Mandla"
+    },
+    {
+     "id": "mandsaur",
+     "name": "Mandsaur"
+    },
+    {
+     "id": "morena",
+     "name": "Morena"
+    },
+    {
+     "id": "narsimhapur",
+     "name": "Narsimhapur"
+    },
+    {
+     "id": "neemuch",
+     "name": "Neemuch"
+    },
+    {
+     "id": "niwari",
+     "name": "Niwari"
+    },
+    {
+     "id": "panna",
+     "name": "Panna"
+    },
+    {
+     "id": "raisen",
+     "name": "Raisen"
+    },
+    {
+     "id": "rajgarh",
+     "name": "Rajgarh"
+    },
+    {
+     "id": "ratlam",
+     "name": "Ratlam"
+    },
+    {
+     "id": "rewa",
+     "name": "Rewa"
+    },
+    {
+     "id": "sagar",
+     "name": "Sagar"
+    },
+    {
+     "id": "satna",
+     "name": "Satna"
+    },
+    {
+     "id": "sehore",
+     "name": "Sehore"
+    },
+    {
+     "id": "seoni",
+     "name": "Seoni"
+    },
+    {
+     "id": "shahdol",
+     "name": "Shahdol"
+    },
+    {
+     "id": "shajapur",
+     "name": "Shajapur"
+    },
+    {
+     "id": "sheopur",
+     "name": "Sheopur"
+    },
+    {
+     "id": "shivpuri",
+     "name": "Shivpuri"
+    },
+    {
+     "id": "sidhi",
+     "name": "Sidhi"
+    },
+    {
+     "id": "singrauli",
+     "name": "Singrauli"
+    },
+    {
+     "id": "tikamgarh",
+     "name": "Tikamgarh"
+    },
+    {
+     "id": "ujjain",
+     "name": "Ujjain"
+    },
+    {
+     "id": "umaria",
+     "name": "Umaria"
+    },
+    {
+     "id": "vidisha",
+     "name": "Vidisha"
+    }
+   ]
+  },
+  {
+   "id": "maharashtra",
+   "name": "Maharashtra",
+   "file": "maharashtra.json",
+   "url": "https://beattheheat.asia/atlas/india/maharashtra/",
+   "districts": [
+    {
+     "id": "ahmadnagar",
+     "name": "Ahmadnagar"
+    },
+    {
+     "id": "akola",
+     "name": "Akola"
+    },
+    {
+     "id": "amravati",
+     "name": "Amravati"
+    },
+    {
+     "id": "aurangabad",
+     "name": "Aurangabad"
+    },
+    {
+     "id": "bhandara",
+     "name": "Bhandara"
+    },
+    {
+     "id": "bid",
+     "name": "Bid"
+    },
+    {
+     "id": "buldana",
+     "name": "Buldana"
+    },
+    {
+     "id": "chandrapur",
+     "name": "Chandrapur"
+    },
+    {
+     "id": "dhule",
+     "name": "Dhule"
+    },
+    {
+     "id": "gadchiroli",
+     "name": "Gadchiroli"
+    },
+    {
+     "id": "gondiya",
+     "name": "Gondiya"
+    },
+    {
+     "id": "hingoli",
+     "name": "Hingoli"
+    },
+    {
+     "id": "jalgaon",
+     "name": "Jalgaon"
+    },
+    {
+     "id": "jalna",
+     "name": "Jalna"
+    },
+    {
+     "id": "kolhapur",
+     "name": "Kolhapur"
+    },
+    {
+     "id": "latur",
+     "name": "Latur"
+    },
+    {
+     "id": "mumbai",
+     "name": "Mumbai"
+    },
+    {
+     "id": "mumbai-suburban",
+     "name": "Mumbai Suburban"
+    },
+    {
+     "id": "nagpur",
+     "name": "Nagpur"
+    },
+    {
+     "id": "nanded",
+     "name": "Nanded"
+    },
+    {
+     "id": "nandurbar",
+     "name": "Nandurbar"
+    },
+    {
+     "id": "nashik",
+     "name": "Nashik"
+    },
+    {
+     "id": "osmanabad",
+     "name": "Osmanabad"
+    },
+    {
+     "id": "palghar",
+     "name": "Palghar"
+    },
+    {
+     "id": "parbhani",
+     "name": "Parbhani"
+    },
+    {
+     "id": "pune",
+     "name": "Pune"
+    },
+    {
+     "id": "raigarh",
+     "name": "Raigarh"
+    },
+    {
+     "id": "ratnagiri",
+     "name": "Ratnagiri"
+    },
+    {
+     "id": "sangli",
+     "name": "Sangli"
+    },
+    {
+     "id": "satara",
+     "name": "Satara"
+    },
+    {
+     "id": "sindhudurg",
+     "name": "Sindhudurg"
+    },
+    {
+     "id": "solapur",
+     "name": "Solapur"
+    },
+    {
+     "id": "thane",
+     "name": "Thane"
+    },
+    {
+     "id": "wardha",
+     "name": "Wardha"
+    },
+    {
+     "id": "washim",
+     "name": "Washim"
+    },
+    {
+     "id": "yavatmal",
+     "name": "Yavatmal"
+    }
+   ]
+  },
+  {
+   "id": "manipur",
+   "name": "Manipur",
+   "file": "manipur.json",
+   "url": "https://beattheheat.asia/atlas/india/manipur/",
+   "districts": [
+    {
+     "id": "bishnupur",
+     "name": "Bishnupur"
+    },
+    {
+     "id": "chandel",
+     "name": "Chandel"
+    },
+    {
+     "id": "churachandpur",
+     "name": "Churachandpur"
+    },
+    {
+     "id": "imphal-east",
+     "name": "Imphal East"
+    },
+    {
+     "id": "imphal-west",
+     "name": "Imphal West"
+    },
+    {
+     "id": "jiribam",
+     "name": "Jiribam"
+    },
+    {
+     "id": "kakching",
+     "name": "Kakching"
+    },
+    {
+     "id": "kamjong",
+     "name": "Kamjong"
+    },
+    {
+     "id": "kangpokpi",
+     "name": "Kangpokpi"
+    },
+    {
+     "id": "noney",
+     "name": "Noney"
+    },
+    {
+     "id": "pherzawl",
+     "name": "Pherzawl"
+    },
+    {
+     "id": "senapati",
+     "name": "Senapati"
+    },
+    {
+     "id": "tamenglong",
+     "name": "Tamenglong"
+    },
+    {
+     "id": "tengnoupal",
+     "name": "Tengnoupal"
+    },
+    {
+     "id": "thoubal",
+     "name": "Thoubal"
+    },
+    {
+     "id": "ukhrul",
+     "name": "Ukhrul"
+    }
+   ]
+  },
+  {
+   "id": "meghalaya",
+   "name": "Meghalaya",
+   "file": "meghalaya.json",
+   "url": "https://beattheheat.asia/atlas/india/meghalaya/",
+   "districts": [
+    {
+     "id": "east-garo-hills",
+     "name": "East Garo Hills"
+    },
+    {
+     "id": "east-jaintia-hills",
+     "name": "East Jaintia Hills"
+    },
+    {
+     "id": "east-khasi-hills",
+     "name": "East Khasi Hills"
+    },
+    {
+     "id": "north-garo-hills",
+     "name": "North Garo Hills"
+    },
+    {
+     "id": "ribhoi",
+     "name": "Ribhoi"
+    },
+    {
+     "id": "south-garo-hills",
+     "name": "South Garo Hills"
+    },
+    {
+     "id": "south-west-garo-hills",
+     "name": "South West Garo Hills"
+    },
+    {
+     "id": "south-west-khasi-hills",
+     "name": "South West Khasi Hills"
+    },
+    {
+     "id": "west-garo-hills",
+     "name": "West Garo Hills"
+    },
+    {
+     "id": "west-jaintia-hills",
+     "name": "West Jaintia Hills"
+    },
+    {
+     "id": "west-khasi-hills",
+     "name": "West Khasi Hills"
+    }
+   ]
+  },
+  {
+   "id": "mizoram",
+   "name": "Mizoram",
+   "file": "mizoram.json",
+   "url": "https://beattheheat.asia/atlas/india/mizoram/",
+   "districts": [
+    {
+     "id": "aizawl",
+     "name": "Aizawl"
+    },
+    {
+     "id": "champhai",
+     "name": "Champhai"
+    },
+    {
+     "id": "hnahthial",
+     "name": "Hnahthial"
+    },
+    {
+     "id": "khawzawl",
+     "name": "Khawzawl"
+    },
+    {
+     "id": "kolasib",
+     "name": "Kolasib"
+    },
+    {
+     "id": "lawngtlai",
+     "name": "Lawngtlai"
+    },
+    {
+     "id": "lunglei",
+     "name": "Lunglei"
+    },
+    {
+     "id": "mamit",
+     "name": "Mamit"
+    },
+    {
+     "id": "saiha",
+     "name": "Saiha"
+    },
+    {
+     "id": "saitual",
+     "name": "Saitual"
+    },
+    {
+     "id": "serchhip",
+     "name": "Serchhip"
+    }
+   ]
+  },
+  {
+   "id": "nagaland",
+   "name": "Nagaland",
+   "file": "nagaland.json",
+   "url": "https://beattheheat.asia/atlas/india/nagaland/",
+   "districts": [
+    {
+     "id": "dimapur",
+     "name": "Dimapur"
+    },
+    {
+     "id": "kiphire",
+     "name": "Kiphire"
+    },
+    {
+     "id": "kohima",
+     "name": "Kohima"
+    },
+    {
+     "id": "longleng",
+     "name": "Longleng"
+    },
+    {
+     "id": "mokokchung",
+     "name": "Mokokchung"
+    },
+    {
+     "id": "mon",
+     "name": "Mon"
+    },
+    {
+     "id": "peren",
+     "name": "Peren"
+    },
+    {
+     "id": "phek",
+     "name": "Phek"
+    },
+    {
+     "id": "tuensang",
+     "name": "Tuensang"
+    },
+    {
+     "id": "wokha",
+     "name": "Wokha"
+    },
+    {
+     "id": "zunheboto",
+     "name": "Zunheboto"
+    }
+   ]
+  },
+  {
+   "id": "odisha",
+   "name": "Odisha",
+   "file": "odisha.json",
+   "url": "https://beattheheat.asia/atlas/india/odisha/",
+   "districts": [
+    {
+     "id": "anugul",
+     "name": "Anugul"
+    },
+    {
+     "id": "balangir",
+     "name": "Balangir"
+    },
+    {
+     "id": "baleshwar",
+     "name": "Baleshwar"
+    },
+    {
+     "id": "bargarh",
+     "name": "Bargarh"
+    },
+    {
+     "id": "baudh",
+     "name": "Baudh"
+    },
+    {
+     "id": "bhadrak",
+     "name": "Bhadrak"
+    },
+    {
+     "id": "cuttack",
+     "name": "Cuttack"
+    },
+    {
+     "id": "debagarh",
+     "name": "Debagarh"
+    },
+    {
+     "id": "dhenkanal",
+     "name": "Dhenkanal"
+    },
+    {
+     "id": "gajapati",
+     "name": "Gajapati"
+    },
+    {
+     "id": "ganjam",
+     "name": "Ganjam"
+    },
+    {
+     "id": "jagatsinghapur",
+     "name": "Jagatsinghapur"
+    },
+    {
+     "id": "jajapur",
+     "name": "Jajapur"
+    },
+    {
+     "id": "jharsuguda",
+     "name": "Jharsuguda"
+    },
+    {
+     "id": "kalahandi",
+     "name": "Kalahandi"
+    },
+    {
+     "id": "kandhamal",
+     "name": "Kandhamal"
+    },
+    {
+     "id": "kendrapara",
+     "name": "Kendrapara"
+    },
+    {
+     "id": "kendujhar",
+     "name": "Kendujhar"
+    },
+    {
+     "id": "khordha",
+     "name": "Khordha"
+    },
+    {
+     "id": "koraput",
+     "name": "Koraput"
+    },
+    {
+     "id": "malkangiri",
+     "name": "Malkangiri"
+    },
+    {
+     "id": "mayurbhanj",
+     "name": "Mayurbhanj"
+    },
+    {
+     "id": "nabarangapur",
+     "name": "Nabarangapur"
+    },
+    {
+     "id": "nayagarh",
+     "name": "Nayagarh"
+    },
+    {
+     "id": "nuapada",
+     "name": "Nuapada"
+    },
+    {
+     "id": "puri",
+     "name": "Puri"
+    },
+    {
+     "id": "rayagada",
+     "name": "Rayagada"
+    },
+    {
+     "id": "sambalpur",
+     "name": "Sambalpur"
+    },
+    {
+     "id": "subarnapur",
+     "name": "Subarnapur"
+    },
+    {
+     "id": "sundargarh",
+     "name": "Sundargarh"
+    }
+   ]
+  },
+  {
+   "id": "puducherry",
+   "name": "Puducherry",
+   "file": "puducherry.json",
+   "url": "https://beattheheat.asia/atlas/india/puducherry/",
+   "districts": [
+    {
+     "id": "karaikal",
+     "name": "Karaikal"
+    },
+    {
+     "id": "mahe",
+     "name": "Mahe"
+    },
+    {
+     "id": "puducherry",
+     "name": "Puducherry"
+    }
+   ]
+  },
+  {
+   "id": "punjab",
+   "name": "Punjab",
+   "file": "punjab.json",
+   "url": "https://beattheheat.asia/atlas/india/punjab/",
+   "districts": [
+    {
+     "id": "amritsar",
+     "name": "Amritsar"
+    },
+    {
+     "id": "barnala",
+     "name": "Barnala"
+    },
+    {
+     "id": "bathinda",
+     "name": "Bathinda"
+    },
+    {
+     "id": "faridkot",
+     "name": "Faridkot"
+    },
+    {
+     "id": "fatehgarh-sahib",
+     "name": "Fatehgarh Sahib"
+    },
+    {
+     "id": "fazilka",
+     "name": "Fazilka"
+    },
+    {
+     "id": "firozpur",
+     "name": "Firozpur"
+    },
+    {
+     "id": "gurdaspur",
+     "name": "Gurdaspur"
+    },
+    {
+     "id": "hoshiarpur",
+     "name": "Hoshiarpur"
+    },
+    {
+     "id": "jalandhar",
+     "name": "Jalandhar"
+    },
+    {
+     "id": "kapurthala",
+     "name": "Kapurthala"
+    },
+    {
+     "id": "ludhiana",
+     "name": "Ludhiana"
+    },
+    {
+     "id": "mansa",
+     "name": "Mansa"
+    },
+    {
+     "id": "moga",
+     "name": "Moga"
+    },
+    {
+     "id": "muktsar",
+     "name": "Muktsar"
+    },
+    {
+     "id": "pathankot",
+     "name": "Pathankot"
+    },
+    {
+     "id": "patiala",
+     "name": "Patiala"
+    },
+    {
+     "id": "rupnagar",
+     "name": "Rupnagar"
+    },
+    {
+     "id": "sahibzada-ajit-singh-nagar",
+     "name": "Sahibzada Ajit Singh Nagar"
+    },
+    {
+     "id": "sangrur",
+     "name": "Sangrur"
+    },
+    {
+     "id": "shahid-bhagat-singh-nagar",
+     "name": "Shahid Bhagat Singh Nagar"
+    },
+    {
+     "id": "tarn-taran",
+     "name": "Tarn Taran"
+    }
+   ]
+  },
+  {
+   "id": "rajasthan",
+   "name": "Rajasthan",
+   "file": "rajasthan.json",
+   "url": "https://beattheheat.asia/atlas/india/rajasthan/",
+   "districts": [
+    {
+     "id": "ajmer",
+     "name": "Ajmer"
+    },
+    {
+     "id": "alwar",
+     "name": "Alwar"
+    },
+    {
+     "id": "banswara",
+     "name": "Banswara"
+    },
+    {
+     "id": "baran",
+     "name": "Baran"
+    },
+    {
+     "id": "barmer",
+     "name": "Barmer"
+    },
+    {
+     "id": "bharatpur",
+     "name": "Bharatpur"
+    },
+    {
+     "id": "bhilwara",
+     "name": "Bhilwara"
+    },
+    {
+     "id": "bikaner",
+     "name": "Bikaner"
+    },
+    {
+     "id": "bundi",
+     "name": "Bundi"
+    },
+    {
+     "id": "chittaurgarh",
+     "name": "Chittaurgarh"
+    },
+    {
+     "id": "churu",
+     "name": "Churu"
+    },
+    {
+     "id": "dausa",
+     "name": "Dausa"
+    },
+    {
+     "id": "dhaulpur",
+     "name": "Dhaulpur"
+    },
+    {
+     "id": "dungarpur",
+     "name": "Dungarpur"
+    },
+    {
+     "id": "ganganagar",
+     "name": "Ganganagar"
+    },
+    {
+     "id": "hanumangarh",
+     "name": "Hanumangarh"
+    },
+    {
+     "id": "jaipur",
+     "name": "Jaipur"
+    },
+    {
+     "id": "jaisalmer",
+     "name": "Jaisalmer"
+    },
+    {
+     "id": "jalor",
+     "name": "Jalor"
+    },
+    {
+     "id": "jhalawar",
+     "name": "Jhalawar"
+    },
+    {
+     "id": "jhunjhunun",
+     "name": "Jhunjhunun"
+    },
+    {
+     "id": "jodhpur",
+     "name": "Jodhpur"
+    },
+    {
+     "id": "karauli",
+     "name": "Karauli"
+    },
+    {
+     "id": "kota",
+     "name": "Kota"
+    },
+    {
+     "id": "nagaur",
+     "name": "Nagaur"
+    },
+    {
+     "id": "pali",
+     "name": "Pali"
+    },
+    {
+     "id": "pratapgarh",
+     "name": "Pratapgarh"
+    },
+    {
+     "id": "rajsamand",
+     "name": "Rajsamand"
+    },
+    {
+     "id": "sawai-madhopur",
+     "name": "Sawai Madhopur"
+    },
+    {
+     "id": "sikar",
+     "name": "Sikar"
+    },
+    {
+     "id": "sirohi",
+     "name": "Sirohi"
+    },
+    {
+     "id": "tonk",
+     "name": "Tonk"
+    },
+    {
+     "id": "udaipur",
+     "name": "Udaipur"
+    }
+   ]
+  },
+  {
+   "id": "sikkim",
+   "name": "Sikkim",
+   "file": "sikkim.json",
+   "url": "https://beattheheat.asia/atlas/india/sikkim/",
+   "districts": [
+    {
+     "id": "east-district",
+     "name": "East District"
+    },
+    {
+     "id": "north-district",
+     "name": "North District"
+    },
+    {
+     "id": "south-district",
+     "name": "South District"
+    },
+    {
+     "id": "west-district",
+     "name": "West District"
+    }
+   ]
+  },
+  {
+   "id": "tamil-nadu",
+   "name": "Tamil Nadu",
+   "file": "tamil-nadu.json",
+   "url": "https://beattheheat.asia/atlas/india/tamil-nadu/",
+   "districts": [
+    {
+     "id": "ariyalur",
+     "name": "Ariyalur"
+    },
+    {
+     "id": "chengalputtu",
+     "name": "Chengalputtu"
+    },
+    {
+     "id": "chennai",
+     "name": "Chennai"
+    },
+    {
+     "id": "coimbatore",
+     "name": "Coimbatore"
+    },
+    {
+     "id": "cuddalore",
+     "name": "Cuddalore"
+    },
+    {
+     "id": "dharmapuri",
+     "name": "Dharmapuri"
+    },
+    {
+     "id": "dindigul",
+     "name": "Dindigul"
+    },
+    {
+     "id": "erode",
+     "name": "Erode"
+    },
+    {
+     "id": "kallakurichi",
+     "name": "Kallakurichi"
+    },
+    {
+     "id": "kancheepuram",
+     "name": "Kancheepuram"
+    },
+    {
+     "id": "kanniyakumari",
+     "name": "Kanniyakumari"
+    },
+    {
+     "id": "karur",
+     "name": "Karur"
+    },
+    {
+     "id": "krishnagiri",
+     "name": "Krishnagiri"
+    },
+    {
+     "id": "madurai",
+     "name": "Madurai"
+    },
+    {
+     "id": "mayiladuthurai",
+     "name": "Mayiladuthurai"
+    },
+    {
+     "id": "nagapattinam",
+     "name": "Nagapattinam"
+    },
+    {
+     "id": "namakkal",
+     "name": "Namakkal"
+    },
+    {
+     "id": "perambalur",
+     "name": "Perambalur"
+    },
+    {
+     "id": "pudukkottai",
+     "name": "Pudukkottai"
+    },
+    {
+     "id": "ramanathapuram",
+     "name": "Ramanathapuram"
+    },
+    {
+     "id": "ranipet",
+     "name": "Ranipet"
+    },
+    {
+     "id": "salem",
+     "name": "Salem"
+    },
+    {
+     "id": "sivaganga",
+     "name": "Sivaganga"
+    },
+    {
+     "id": "tenkasi",
+     "name": "Tenkasi"
+    },
+    {
+     "id": "thanjavur",
+     "name": "Thanjavur"
+    },
+    {
+     "id": "the-nilgiris",
+     "name": "The Nilgiris"
+    },
+    {
+     "id": "theni",
+     "name": "Theni"
+    },
+    {
+     "id": "thiruvallur",
+     "name": "Thiruvallur"
+    },
+    {
+     "id": "thiruvarur",
+     "name": "Thiruvarur"
+    },
+    {
+     "id": "thoothukkudi",
+     "name": "Thoothukkudi"
+    },
+    {
+     "id": "tiruchirappalli",
+     "name": "Tiruchirappalli"
+    },
+    {
+     "id": "tirunelveli",
+     "name": "Tirunelveli"
+    },
+    {
+     "id": "tirupathur",
+     "name": "Tirupathur"
+    },
+    {
+     "id": "tiruppur",
+     "name": "Tiruppur"
+    },
+    {
+     "id": "tiruvannamalai",
+     "name": "Tiruvannamalai"
+    },
+    {
+     "id": "vellore",
+     "name": "Vellore"
+    },
+    {
+     "id": "viluppuram",
+     "name": "Viluppuram"
+    },
+    {
+     "id": "virudhunagar",
+     "name": "Virudhunagar"
+    }
+   ]
+  },
+  {
+   "id": "telangana",
+   "name": "Telangana",
+   "file": "telangana.json",
+   "url": "https://beattheheat.asia/atlas/india/telangana/",
+   "districts": [
+    {
+     "id": "adilabad",
+     "name": "Adilabad"
+    },
+    {
+     "id": "bhadradri",
+     "name": "Bhadradri"
+    },
+    {
+     "id": "hydrabad",
+     "name": "Hydrabad"
+    },
+    {
+     "id": "jagtial",
+     "name": "Jagtial"
+    },
+    {
+     "id": "jangaon",
+     "name": "Jangaon"
+    },
+    {
+     "id": "jayashankar",
+     "name": "Jayashankar"
+    },
+    {
+     "id": "jogulamba",
+     "name": "Jogulamba"
+    },
+    {
+     "id": "kamareddy",
+     "name": "Kamareddy"
+    },
+    {
+     "id": "karimnagar",
+     "name": "Karimnagar"
+    },
+    {
+     "id": "khammam",
+     "name": "Khammam"
+    },
+    {
+     "id": "komaram-bheem",
+     "name": "Komaram Bheem"
+    },
+    {
+     "id": "mahabubabad",
+     "name": "Mahabubabad"
+    },
+    {
+     "id": "mahabubnagar",
+     "name": "Mahabubnagar"
+    },
+    {
+     "id": "mancherial",
+     "name": "Mancherial"
+    },
+    {
+     "id": "medak",
+     "name": "Medak"
+    },
+    {
+     "id": "medchal",
+     "name": "Medchal"
+    },
+    {
+     "id": "mulugu",
+     "name": "Mulugu"
+    },
+    {
+     "id": "nagarkurnool",
+     "name": "Nagarkurnool"
+    },
+    {
+     "id": "nalgonda",
+     "name": "Nalgonda"
+    },
+    {
+     "id": "narayanpet",
+     "name": "Narayanpet"
+    },
+    {
+     "id": "nirmal",
+     "name": "Nirmal"
+    },
+    {
+     "id": "nizamabad",
+     "name": "Nizamabad"
+    },
+    {
+     "id": "peddapalli",
+     "name": "Peddapalli"
+    },
+    {
+     "id": "rajanna-sircilla",
+     "name": "Rajanna Sircilla"
+    },
+    {
+     "id": "rangareddy",
+     "name": "Rangareddy"
+    },
+    {
+     "id": "sangareddy",
+     "name": "Sangareddy"
+    },
+    {
+     "id": "siddipet",
+     "name": "Siddipet"
+    },
+    {
+     "id": "suryapet",
+     "name": "Suryapet"
+    },
+    {
+     "id": "vikarabad",
+     "name": "Vikarabad"
+    },
+    {
+     "id": "wanaparthy",
+     "name": "Wanaparthy"
+    },
+    {
+     "id": "warangal-r",
+     "name": "Warangal (R)"
+    },
+    {
+     "id": "warangal-u",
+     "name": "Warangal (U)"
+    },
+    {
+     "id": "yadadri-bhongiri",
+     "name": "Yadadri Bhongiri"
+    }
+   ]
+  },
+  {
+   "id": "tripura",
+   "name": "Tripura",
+   "file": "tripura.json",
+   "url": "https://beattheheat.asia/atlas/india/tripura/",
+   "districts": [
+    {
+     "id": "dhalai",
+     "name": "Dhalai"
+    },
+    {
+     "id": "gomati",
+     "name": "Gomati"
+    },
+    {
+     "id": "khowai",
+     "name": "Khowai"
+    },
+    {
+     "id": "north-tripura",
+     "name": "North Tripura"
+    },
+    {
+     "id": "sipahijula",
+     "name": "Sipahijula"
+    },
+    {
+     "id": "south-tripura",
+     "name": "South Tripura"
+    },
+    {
+     "id": "unokoti",
+     "name": "Unokoti"
+    },
+    {
+     "id": "west-tripura",
+     "name": "West Tripura"
+    }
+   ]
+  },
+  {
+   "id": "uttar-pradesh",
+   "name": "Uttar Pradesh",
+   "file": "uttar-pradesh.json",
+   "url": "https://beattheheat.asia/atlas/india/uttar-pradesh/",
+   "districts": [
+    {
+     "id": "agra",
+     "name": "Agra"
+    },
+    {
+     "id": "aligarh",
+     "name": "Aligarh"
+    },
+    {
+     "id": "allahabad",
+     "name": "Allahabad"
+    },
+    {
+     "id": "ambedkar-nagar",
+     "name": "Ambedkar Nagar"
+    },
+    {
+     "id": "amethi",
+     "name": "Amethi"
+    },
+    {
+     "id": "auraiya",
+     "name": "Auraiya"
+    },
+    {
+     "id": "azamgarh",
+     "name": "Azamgarh"
+    },
+    {
+     "id": "baghpat",
+     "name": "Baghpat"
+    },
+    {
+     "id": "bahraich",
+     "name": "Bahraich"
+    },
+    {
+     "id": "ballia",
+     "name": "Ballia"
+    },
+    {
+     "id": "balrampur",
+     "name": "Balrampur"
+    },
+    {
+     "id": "banda",
+     "name": "Banda"
+    },
+    {
+     "id": "bara-banki",
+     "name": "Bara Banki"
+    },
+    {
+     "id": "bareilly",
+     "name": "Bareilly"
+    },
+    {
+     "id": "basti",
+     "name": "Basti"
+    },
+    {
+     "id": "bijnor",
+     "name": "Bijnor"
+    },
+    {
+     "id": "budaun",
+     "name": "Budaun"
+    },
+    {
+     "id": "bulandshahr",
+     "name": "Bulandshahr"
+    },
+    {
+     "id": "chandauli",
+     "name": "Chandauli"
+    },
+    {
+     "id": "chitrakoot",
+     "name": "Chitrakoot"
+    },
+    {
+     "id": "deoria",
+     "name": "Deoria"
+    },
+    {
+     "id": "etah",
+     "name": "Etah"
+    },
+    {
+     "id": "etawah",
+     "name": "Etawah"
+    },
+    {
+     "id": "faizabad",
+     "name": "Faizabad"
+    },
+    {
+     "id": "farrukhabad",
+     "name": "Farrukhabad"
+    },
+    {
+     "id": "fatehpur",
+     "name": "Fatehpur"
+    },
+    {
+     "id": "firozabad",
+     "name": "Firozabad"
+    },
+    {
+     "id": "gautam-buddha-nagar",
+     "name": "Gautam Buddha Nagar"
+    },
+    {
+     "id": "ghaziabad",
+     "name": "Ghaziabad"
+    },
+    {
+     "id": "ghazipur",
+     "name": "Ghazipur"
+    },
+    {
+     "id": "gonda",
+     "name": "Gonda"
+    },
+    {
+     "id": "gorakhpur",
+     "name": "Gorakhpur"
+    },
+    {
+     "id": "hamirpur",
+     "name": "Hamirpur"
+    },
+    {
+     "id": "hapur",
+     "name": "Hapur"
+    },
+    {
+     "id": "hardoi",
+     "name": "Hardoi"
+    },
+    {
+     "id": "jalaun",
+     "name": "Jalaun"
+    },
+    {
+     "id": "jaunpur",
+     "name": "Jaunpur"
+    },
+    {
+     "id": "jhansi",
+     "name": "Jhansi"
+    },
+    {
+     "id": "jyotiba-phule-nagar",
+     "name": "Jyotiba Phule Nagar"
+    },
+    {
+     "id": "kannauj",
+     "name": "Kannauj"
+    },
+    {
+     "id": "kanpur-dehat",
+     "name": "Kanpur Dehat"
+    },
+    {
+     "id": "kanpur-nagar",
+     "name": "Kanpur Nagar"
+    },
+    {
+     "id": "kanshiram-nagar",
+     "name": "Kanshiram Nagar"
+    },
+    {
+     "id": "kaushambi",
+     "name": "Kaushambi"
+    },
+    {
+     "id": "kheri",
+     "name": "Kheri"
+    },
+    {
+     "id": "kushinagar",
+     "name": "Kushinagar"
+    },
+    {
+     "id": "lalitpur",
+     "name": "Lalitpur"
+    },
+    {
+     "id": "lucknow",
+     "name": "Lucknow"
+    },
+    {
+     "id": "mahamaya-nagar",
+     "name": "Mahamaya Nagar"
+    },
+    {
+     "id": "mahoba",
+     "name": "Mahoba"
+    },
+    {
+     "id": "mahrajganj",
+     "name": "Mahrajganj"
+    },
+    {
+     "id": "mainpuri",
+     "name": "Mainpuri"
+    },
+    {
+     "id": "mathura",
+     "name": "Mathura"
+    },
+    {
+     "id": "mau",
+     "name": "Mau"
+    },
+    {
+     "id": "meerut",
+     "name": "Meerut"
+    },
+    {
+     "id": "mirzapur",
+     "name": "Mirzapur"
+    },
+    {
+     "id": "moradabad",
+     "name": "Moradabad"
+    },
+    {
+     "id": "muzaffarnagar",
+     "name": "Muzaffarnagar"
+    },
+    {
+     "id": "pilibhit",
+     "name": "Pilibhit"
+    },
+    {
+     "id": "pratapgarh",
+     "name": "Pratapgarh"
+    },
+    {
+     "id": "rae-bareli",
+     "name": "Rae Bareli"
+    },
+    {
+     "id": "rampur",
+     "name": "Rampur"
+    },
+    {
+     "id": "saharanpur",
+     "name": "Saharanpur"
+    },
+    {
+     "id": "sambhal",
+     "name": "Sambhal"
+    },
+    {
+     "id": "samli",
+     "name": "Samli"
+    },
+    {
+     "id": "sant-kabir-nagar",
+     "name": "Sant Kabir Nagar"
+    },
+    {
+     "id": "sant-ravidas-nagar-bhadohi",
+     "name": "Sant Ravidas Nagar (Bhadohi)"
+    },
+    {
+     "id": "shahjahanpur",
+     "name": "Shahjahanpur"
+    },
+    {
+     "id": "shrawasti",
+     "name": "Shrawasti"
+    },
+    {
+     "id": "siddharthnagar",
+     "name": "Siddharthnagar"
+    },
+    {
+     "id": "sitapur",
+     "name": "Sitapur"
+    },
+    {
+     "id": "sonbhadra",
+     "name": "Sonbhadra"
+    },
+    {
+     "id": "sultanpur",
+     "name": "Sultanpur"
+    },
+    {
+     "id": "unnao",
+     "name": "Unnao"
+    },
+    {
+     "id": "varanasi",
+     "name": "Varanasi"
+    }
+   ]
+  },
+  {
+   "id": "uttarakhand",
+   "name": "Uttarakhand",
+   "file": "uttarakhand.json",
+   "url": "https://beattheheat.asia/atlas/india/uttarakhand/",
+   "districts": [
+    {
+     "id": "almora",
+     "name": "Almora"
+    },
+    {
+     "id": "bageshwar",
+     "name": "Bageshwar"
+    },
+    {
+     "id": "chamoli",
+     "name": "Chamoli"
+    },
+    {
+     "id": "champawat",
+     "name": "Champawat"
+    },
+    {
+     "id": "dehradun",
+     "name": "Dehradun"
+    },
+    {
+     "id": "garhwal",
+     "name": "Garhwal"
+    },
+    {
+     "id": "hardwar",
+     "name": "Hardwar"
+    },
+    {
+     "id": "nainital",
+     "name": "Nainital"
+    },
+    {
+     "id": "pithoragarh",
+     "name": "Pithoragarh"
+    },
+    {
+     "id": "rudraprayag",
+     "name": "Rudraprayag"
+    },
+    {
+     "id": "tehri-garhwal",
+     "name": "Tehri Garhwal"
+    },
+    {
+     "id": "udham-singh-nagar",
+     "name": "Udham Singh Nagar"
+    },
+    {
+     "id": "uttarkashi",
+     "name": "Uttarkashi"
+    }
+   ]
+  },
+  {
+   "id": "west-bengal",
+   "name": "West Bengal",
+   "file": "west-bengal.json",
+   "url": "https://beattheheat.asia/atlas/india/west-bengal/",
+   "districts": [
+    {
+     "id": "alipurduar",
+     "name": "Alipurduar"
+    },
+    {
+     "id": "bankura",
+     "name": "Bankura"
+    },
+    {
+     "id": "barddhaman",
+     "name": "Barddhaman"
+    },
+    {
+     "id": "birbhum",
+     "name": "Birbhum"
+    },
+    {
+     "id": "dakshin-dinajpur",
+     "name": "Dakshin Dinajpur"
+    },
+    {
+     "id": "darjiling",
+     "name": "Darjiling"
+    },
+    {
+     "id": "haora",
+     "name": "Haora"
+    },
+    {
+     "id": "hugli",
+     "name": "Hugli"
+    },
+    {
+     "id": "jalpaiguri",
+     "name": "Jalpaiguri"
+    },
+    {
+     "id": "jhargram",
+     "name": "Jhargram"
+    },
+    {
+     "id": "kalimpong",
+     "name": "Kalimpong"
+    },
+    {
+     "id": "koch-bihar",
+     "name": "Koch Bihar"
+    },
+    {
+     "id": "kolkata",
+     "name": "Kolkata"
+    },
+    {
+     "id": "maldah",
+     "name": "Maldah"
+    },
+    {
+     "id": "murshidabad",
+     "name": "Murshidabad"
+    },
+    {
+     "id": "nadia",
+     "name": "Nadia"
+    },
+    {
+     "id": "north-twenty-four-parganas",
+     "name": "North Twenty Four Parganas"
+    },
+    {
+     "id": "paschim-barddhaman",
+     "name": "Paschim Barddhaman"
+    },
+    {
+     "id": "paschim-medinipur",
+     "name": "Paschim Medinipur"
+    },
+    {
+     "id": "purba-medinipur",
+     "name": "Purba Medinipur"
+    },
+    {
+     "id": "puruliya",
+     "name": "Puruliya"
+    },
+    {
+     "id": "south-twenty-four-parganas",
+     "name": "South Twenty Four Parganas"
+    },
+    {
+     "id": "uttar-dinajpur",
+     "name": "Uttar Dinajpur"
+    }
+   ]
+  }
+ ]
+}

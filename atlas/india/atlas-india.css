@@ -1,0 +1,51 @@
+/* India, district by district (tools/build-atlas-india.js). One national colour scale; hairlines, no stripes. */
+.iha-controls{display:flex;flex-wrap:wrap;gap:12px;margin:8px 0 4px}
+.iha-controls label{display:flex;flex-direction:column;gap:4px;font-size:var(--fs-14);font-weight:700;flex:1 1 240px;min-width:0}
+.iha-controls select{font-size:16px;min-height:44px;max-width:100%;padding:6px 10px;border:1px solid var(--line-strong);border-radius:var(--r-sm);background:#fff;color:var(--ink)}
+.iha-fig{margin:12px 0 0}
+.iha-fig figcaption{font-size:var(--fs-14);line-height:1.5;color:var(--grey-700);margin-top:8px}
+.iha-map{display:block;width:100%;height:auto;max-height:78vh;background:var(--canvas)}
+.iha-map path{stroke:#fff;stroke-width:.6;vector-effect:non-scaling-stroke;transition:fill 160ms ease-out}
+.iha-map a{outline:none}
+.iha-outline path{fill:none;stroke:var(--ink);stroke-width:.7;stroke-opacity:.55;vector-effect:non-scaling-stroke;pointer-events:none}
+.iha-map a:focus-visible path,.iha-map a:hover path{stroke:var(--ink);stroke-width:1.6}
+.iha-map a.is-on path{stroke:var(--ink);stroke-width:2.4}
+.iha-map--india .iha-st:hover path,.iha-map--india .iha-st:focus-visible path{stroke:var(--ink);stroke-width:1}
+.iha-grid{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:20px;align-items:start}
+@media (max-width:760px){.iha-grid{grid-template-columns:minmax(0,1fr)}}
+.iha-panel{position:sticky;top:12px;font-size:var(--fs-14);line-height:1.5}
+.iha-panel h3{font-size:var(--fs-18);line-height:1.15;margin:0 0 8px}
+.iha-panel dl{margin:0;display:grid;grid-template-columns:minmax(0,1fr);gap:8px}
+.iha-panel dt{font-weight:700}
+.iha-panel dd{margin:0}
+.iha-panel ul{padding-left:18px;margin:4px 0 0}
+.iha-panel dd li+li{margin-top:2px}
+.iha-legend{margin-top:12px;max-width:520px}
+.iha-legend__h{font-size:var(--fs-14);line-height:1.4;margin:0 0 6px}
+.iha-legend__bar{height:14px;border-radius:var(--r-sm);border:1px solid var(--line)}
+.iha-legend__ticks{display:flex;justify-content:space-between;font-size:var(--fs-12);color:var(--grey-700);margin-top:4px}
+.iha-legend__keys{font-size:var(--fs-12);color:var(--grey-700);margin:8px 0 0;line-height:1.5}
+.iha-key{display:inline-block;width:14px;height:14px;vertical-align:-2px;border:1px solid var(--line-strong);border-radius:3px}
+.iha-key--held{background:repeating-linear-gradient(45deg,#f4f1ec 0 3px,#c9c2b6 3px 5px)}
+.iha-chart{margin:16px 0 0}
+.iha-chart svg{display:block;width:100%;height:auto;max-width:680px}
+.iha-chart text{font-size:11px;fill:var(--grey-700)}
+.iha-chart figcaption{font-size:var(--fs-14);line-height:1.5;color:var(--grey-700);margin-top:6px}
+.iha-swatch{display:inline-block;width:18px;height:0;vertical-align:middle;margin:0 4px 0 8px}
+.iha-swatch--ours{border-top:2px solid var(--ember)}
+.iha-swatch--imd{border-top:2px dashed var(--ink)}
+.iha-table caption{text-align:left;font-size:var(--fs-14);line-height:1.5;color:var(--grey-700);padding:0 0 8px}
+.iha-table tbody tr:target{background:var(--sand-50)}
+.iha-table td{font-variant-numeric:tabular-nums}
+.iha-table tbody th{text-transform:none;letter-spacing:0;font-size:var(--fs-14);color:var(--ink)}
+.iha-det{border:1px solid var(--line);border-radius:var(--r-md);padding:var(--pad-compact);margin-top:12px;background:#fff}
+.iha-det>summary{cursor:pointer;min-height:24px}
+.iha-method li+li{margin-top:8px}
+.iha [hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){.iha-map path{transition:none}}
+@media print{.iha-controls,[data-iha-status],[data-iha-nojs]{display:none}.iha-panel{position:static}}
+.iha-cond{margin:var(--s-3,12px) 0;display:grid;gap:4px 0}
+.iha-cond dt{font-weight:700;margin-top:8px}
+.iha-cond dd{margin:0;font-size:var(--fs-14);line-height:1.5;color:var(--grey-700)}
+.iha-ctable{min-width:620px}
+.iha-ctable td,.iha-ctable thead th{white-space:nowrap}

@@ -20,9 +20,9 @@ const fail = (status: number, message: string, hint?: string) =>
 
 const mcp = createMcpHandler(() => createServer(), { route: "/mcp", allowedOriginHostnames: "*" });
 
-const ENDPOINTS = ["/v1/meta", "/v1/cities", "/v1/cities/{id}", "/v1/solutions", "/v1/solutions/{id}", "/v1/cycles", "/v1/cycles/{id}", "/v1/haps", "/v1/signals", "/v1/basis-risk", "/v1/actions", "/v1/aidmi-corpus", "/v1/system-lens-sources", "/v1/finance-sources", "/v1/water/pulse.json", "/v1/country-scaffold", "/v1/country-scaffold/{id}", "/v1/unit-costs", "/v1/unit-costs/{id}", "/v1/csr-rules", "/v1/csr-rules/{id}", "/v1/openapi.json", "/mcp"];
+const ENDPOINTS = ["/v1/meta", "/v1/cities", "/v1/cities/{id}", "/v1/solutions", "/v1/solutions/{id}", "/v1/cycles", "/v1/cycles/{id}", "/v1/haps", "/v1/signals", "/v1/basis-risk", "/v1/actions", "/v1/aidmi-corpus", "/v1/system-lens-sources", "/v1/finance-sources", "/v1/water/pulse.json", "/v1/country-scaffold", "/v1/country-scaffold/{id}", "/v1/unit-costs", "/v1/unit-costs/{id}", "/v1/csr-rules", "/v1/csr-rules/{id}", "/v1/district-heat", "/v1/district-heat/{id}", "/v1/openapi.json", "/mcp"];
 
-function route(url: URL): Response {
+function route(url: URL): Response | Promise<Response> {
   const g = (k: string) => url.searchParams.get(k) || undefined;
   const pg = <T>(rows: T[]) => C.page(rows, url.searchParams.get("limit"), url.searchParams.get("offset"));
   const parts = url.pathname.replace(/\/+$/, "").split("/").filter(Boolean).map(decodeURIComponent);
@@ -61,6 +61,9 @@ function route(url: URL): Response {
     case "csr-rules":
       if (id) { const c = C.csrRules(id, g("protection")); return send(c, c.url, [C.CAVEATS.csr]); }
       return send(C.listCsr(), C.CSR_URL, [C.CAVEATS.csr]);
+    case "district-heat":
+      if (id) return C.districtHeat(id, g("state")).then(c => send(c, c.url, [C.CAVEATS.atlas]));
+      { const l = C.listAtlas(g("state")); return send(l, (l as any).url || C.ATLAS_URL, [C.CAVEATS.atlas]); }
     case "water":
       // the daily file as written, from memory: the bundled copy or the hourly refresh
       if (id === "pulse.json") { const P = C.pulse(); if (!P) throw new C.ApiError(503, "The water pulse has not been read yet", `It is read daily; see ${C.PULSE_URL}`); return json(P); }
@@ -84,7 +87,7 @@ export default {
     if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: HEAD });
     if (request.method !== "GET" && request.method !== "HEAD") return fail(405, "This API is read-only: use GET");
     if (url.pathname === "/" || url.pathname === "") return Response.redirect(`${url.origin}/v1/meta`, 302);
-    try { return route(url); } catch (e) {
+    try { return await route(url); } catch (e) {
       if (e instanceof C.ApiError) return fail(e.status, e.message, e.hint);
       return fail(500, "The request could not be answered");
     }

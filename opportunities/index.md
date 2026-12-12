@@ -1,11 +1,11 @@
 ---
 title: "Heat Opportunities"
 url: https://beattheheat.asia/opportunities/
-updated: 2026-12-11
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
-> Find work, research and funding opportunities to help protect people from extreme heat. 22 open with direct or related heat relevance, each checked against its official listing.
+> Find work, research and funding opportunities to help protect people from extreme heat. 18 open with direct or related heat relevance, each checked against its official listing.
 
 Opportunities
 
@@ -15,153 +15,11 @@ Find work, research and funding opportunities to help protect people from extrem
 
 Jobs, individual consultancies, fellowships and research posts for people; grants, research calls, tenders and challenges for organisations. Each links to the official listing, says why it matters for heat, and shows when its source was last checked.
 
-[Jobs and consultancies8 open now · Paid roles and individual consultancies, each linked to the employer's own listing.](?view=jobs)[Funding and RFPs7 open now · Grants, research calls, tenders and challenges for organisations.](?view=funding)[Fellowships and research7 open now · Fellowships, studentships, internships, research posts and research funding calls.](?view=research)
+[Jobs and consultancies5 open now · Paid roles and individual consultancies, each linked to the employer's own listing.](?view=jobs)[Funding and RFPs6 open now · Grants, research calls, tenders and challenges for organisations.](?view=funding)[Fellowships and research7 open now · Fellowships, studentships, internships, research posts and research funding calls.](?view=research)
 
 Checked 9 of 387 network organisations in the latest review cycle (5 December 2026 to 10 December 2026). [How complete is this?](https://beattheheat.asia/opportunities/coverage/)
 
-22 open opportunities with direct or related heat relevance; 4 more at heat-network organisations; 15 in the archive.
-
-Individual consultancyFor individualsDirect heat relevanceDeadline dayVerified
-
-### [Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)](https://beattheheat.asia/opportunities/car-nrdcin-cehsc-analyst-2026/)
-
-[NRDC India](https://beattheheat.asia/heat-network/#org-nrdc-india)
-
-**Location**: Nagpur, Maharashtra, India. The listing also asks for the ability to work based in Mumbai or Nagpur, prefers candidates based in Nagpur and in Maharashtra, and mentions about 30% travel.
-
-**Why this is relevant to heat**: The role supports the Maharashtra Centre of Excellence for Heat Resilience and Sustainable Cooling, with research on heat action planning and sustainable cooling.
-
-**Deadline**: 11 December 2026 (cut-off time not published)As published: “Kindly send your application by December 11, 2026.”
-
-**Pay**: Not disclosed. The listing says competitive compensation aligned with qualifications, experience and scope.
-
-**Source checked**: 5 December 2026
-
-Eligibility and source details
-
-**Experience**: 2 - 3 years of relevant experience; the listing says candidates with greater experience are encouraged to apply.
-
-**Qualifications**: A bachelor's degree in public health, economics, public policy, development studies, engineering, urban planning or a related discipline; a master's is a plus. English and one more Indian language preferred.
-
-**Contract or duration**: Full-time consultant engagement for an initial one year, with a possible extension of a further year.
-
-**Who can apply and from where**: Not stated
-
-**How to apply**: By email, with a CV and a cover letter and the subject line the listing gives; the addresses are on the official listing.
-
-**From the listing**: “support its work on extreme heat and access to cooling”
-
-**Also titled**: Analyst Consultant CEHSC (careers page); Junior Consultant - Climate Resilience (the listing's position summary)
-
-**Sources**: [NRDC India: Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)](https://www.nrdcindia.org/jobdetail/Analyst-Consultant-CEHSC) · [NRDC India: Careers](https://www.nrdcindia.org/careers)
-
-[View official listing](https://www.nrdcindia.org/jobdetail/Analyst-Consultant-CEHSC)
-[Share on WhatsApp](https://wa.me/?text=Analyst%20(Consultant)%20-%20Centre%20of%20Excellence%20for%20Heat%20Resilience%20and%20Sustainable%20Cooling%20(CEHSC)%2C%20NRDC%20India%0ALocation%3A%20Nagpur%2C%20Maharashtra%2C%20India.%20The%20listing%20also%20asks%20for%20the%20ability%20to%20work%20based%20in%20Mumbai%20or%20Nagpur%2C%20prefers%20candidates%20based%20in%20Nagpur%20and%20in%20Maharashtra%2C%20and%20mentions%20about%2030%25%20travel.%0ADeadline%3A%2011%20December%202026%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nrdcin-cehsc-analyst-2026%2F)
-
-Consulting RFP or tenderFor organisationsDirect heat relevanceOpenConflicting information
-
-### [CEEW request for proposals: insurance broker for a heat insurance pilot in Delhi and Amravati](https://beattheheat.asia/opportunities/opp-ceew-incris-heat-insurance-broker-2026/)
-
-[Council on Energy, Environment and Water (CEEW)](https://beattheheat.asia/heat-network/#org-ceew)
-
-**Location**: Shalimar Bagh, North West Delhi, and Amravati district, Maharashtra, India.
-
-**Why this is relevant to heat**: The assignment places a heat insurance cover that pays informal workers when a heat threshold is crossed.
-
-**Deadline**: 11 December 2026, 23:59 IST · 6 hours leftAs published: “Section 8 asks for proposals by 11 December 2026, 11:59 p.m. IST”
-
-**Funding**: Not published
-
-**Source checked**: 9 December 2026, by the site owner: the source refuses automated readers
-
-Eligibility and source details
-
-**Experience**: Not stated
-
-**Contract or duration**: Not stated
-
-**Who can apply and from where**: Insurance brokers registered with IRDAI (direct broker, general, or composite broker), with the experience and declarations the terms of reference set out. An organisation may bid for only one of the two pilot roles.
-
-**How to apply**: As described on the official listing.
-
-**From the listing**: “Parametric heat income protection: an automatic cash payout when a heat threshold is crossed at the reference weather station.”
-
-**Sources**: [Council on Energy, Environment and Water (CEEW): Terms of reference: insurance broker for a parametric heat insurance pilot (InCRIS), Delhi and Amravati](https://www.ceew.in/careers/insurance-broker-parametric-heat-insurance-pilot)
-
-Conflicting informationThe terms of reference give two dates for proposals: 18 December 2026, 11:59 p.m. IST in the summary and the timeline, and 11 December 2026, 11:59 p.m. IST in section 8. The earlier date is shown here; check with CEEW.
-
-[View official listing](https://www.ceew.in/careers/insurance-broker-parametric-heat-insurance-pilot)
-[Share on WhatsApp](https://wa.me/?text=CEEW%20request%20for%20proposals%3A%20insurance%20broker%20for%20a%20heat%20insurance%20pilot%20in%20Delhi%20and%20Amravati%2C%20Council%20on%20Energy%2C%20Environment%20and%20Water%20(CEEW)%0ALocation%3A%20Shalimar%20Bagh%2C%20North%20West%20Delhi%2C%20and%20Amravati%20district%2C%20Maharashtra%2C%20India.%0ADeadline%3A%2011%20December%202026%2C%2023%3A59%20IST%20%C2%B7%206%20hours%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fopp-ceew-incris-heat-insurance-broker-2026%2F)
-
-Individual consultancyFor individualsDirect heat relevanceOpenVerified
-
-### [Energy Efficiency Specialist: ASEAN Cooling Strategy (United for Efficiency)](https://beattheheat.asia/opportunities/car-unep-u4e-ee-specialist-288890/)
-
-[UN Environment Programme](https://beattheheat.asia/heat-network/#org-unenvironmentprogramme)
-
-**Location**: Listed under the Paris duty station, with the work location given as remote. Remote
-
-**Why this is relevant to heat**: Supports the ASEAN Cooling Strategy project; experience on energy-efficient cooling is asked for.
-
-**Deadline**: 11 December 2026, 23:59 ET · 16 hours leftAs published: “Closes 12 December 2026, 04:59 UTC (11 December, 23:59 in New York)”
-
-**Pay**: Not disclosed
-
-**Source checked**: 9 December 2026
-
-Eligibility and source details
-
-**Experience**: Experienced
-
-**Contract or duration**: Consultancy, as the listing states.
-
-**Who can apply and from where**: Not stated
-
-**How to apply**: As described on the official listing.
-
-**Reference**: 288890
-
-**Sources**: [United Nations Careers (UNEP): Energy Efficiency Specialist, job opening data](https://careers.un.org/api/public/opening/jo/288890/en)
-
-[View official listing](https://careers.un.org/jobSearchDescription/288890?language=en)
-[Share on WhatsApp](https://wa.me/?text=Energy%20Efficiency%20Specialist%3A%20ASEAN%20Cooling%20Strategy%20(United%20for%20Efficiency)%2C%20UN%20Environment%20Programme%0ALocation%3A%20Listed%20under%20the%20Paris%20duty%20station%2C%20with%20the%20work%20location%20given%20as%20remote.%0ADeadline%3A%2011%20December%202026%2C%2023%3A59%20ET%20%C2%B7%2016%20hours%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-unep-u4e-ee-specialist-288890%2F)
-
-Individual consultancyFor individualsDirect heat relevanceDeadline dayVerified
-
-### [Senior Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)](https://beattheheat.asia/opportunities/car-nrdcin-cehsc-senior-analyst-2026/)
-
-[NRDC India](https://beattheheat.asia/heat-network/#org-nrdc-india)
-
-**Location**: Mumbai, Maharashtra, India. The listing also asks for the ability to work based in Mumbai or Nagpur, prefers candidates based in Maharashtra and in Mumbai, and mentions about 20-30% travel.
-
-**Why this is relevant to heat**: The role leads research on extreme heat and health and reviews heat action plans for the Maharashtra Centre of Excellence for Heat Resilience and Sustainable Cooling.
-
-**Deadline**: 11 December 2026 (cut-off time not published)As published: “Kindly send your application by December 11, 2026.”
-
-**Pay**: Not disclosed. The listing says competitive compensation aligned with qualifications, experience and scope.
-
-**Source checked**: 5 December 2026
-
-Eligibility and source details
-
-**Experience**: The header says 8 - 10 years of relevant experience; the requirements say a minimum of 8 years.
-
-**Qualifications**: A postgraduate degree, preferably in disaster management, public health or epidemiology, environmental science, engineering, science, social science or humanities.
-
-**Contract or duration**: Full-time consultant engagement for an initial one year, with a possible extension of a further year.
-
-**Who can apply and from where**: Not stated
-
-**How to apply**: By email, with a CV and a cover letter and the subject line the listing gives; the addresses are on the official listing.
-
-**From the listing**: “research on extreme heat”
-
-**Also titled**: Senior Analyst Consultant CEHSC (careers page); Senior Consultant - Climate Resilience (the listing's position summary)
-
-**Sources**: [NRDC India: Senior Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)](https://www.nrdcindia.org/jobdetail/Senior-Analyst-Consultant-CEHSC) · [NRDC India: Careers](https://www.nrdcindia.org/careers)
-
-[View official listing](https://www.nrdcindia.org/jobdetail/Senior-Analyst-Consultant-CEHSC)
-[Share on WhatsApp](https://wa.me/?text=Senior%20Analyst%20(Consultant)%20-%20Centre%20of%20Excellence%20for%20Heat%20Resilience%20and%20Sustainable%20Cooling%20(CEHSC)%2C%20NRDC%20India%0ALocation%3A%20Mumbai%2C%20Maharashtra%2C%20India.%20The%20listing%20also%20asks%20for%20the%20ability%20to%20work%20based%20in%20Mumbai%20or%20Nagpur%2C%20prefers%20candidates%20based%20in%20Maharashtra%20and%20in%20Mumbai%2C%20and%20mentions%20about%2020-30%25%20travel.%0ADeadline%3A%2011%20December%202026%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nrdcin-cehsc-senior-analyst-2026%2F)
+18 open opportunities with direct or related heat relevance; 4 more at heat-network organisations; 19 in the archive.
 
 Consulting RFP or tenderFor organisationsRelated to heat resilienceOpenVerified
 
@@ -272,7 +130,7 @@ Harvard Global Health Institute
 
 **Why this is relevant to heat**: Climate and health research; heat-related health is within its scope, though the fellowship is not heat-specific.
 
-**Deadline**: 3 January 2027, 23:59 ET · 23 days leftAs published: “January 3, 2027”
+**Deadline**: 3 January 2027, 23:59 ET · 22 days leftAs published: “January 3, 2027”
 
 **Pay**: Not disclosed
 
@@ -291,7 +149,7 @@ Eligibility and source details
 **Sources**: [Harvard Global Health Institute: HGHI Burke Fellowship](https://globalhealth.harvard.edu/fellowships/hghi-burke-fellowship/)
 
 [View official listing](https://globalhealth.harvard.edu/fellowships/hghi-burke-fellowship/)
-[Share on WhatsApp](https://wa.me/?text=HGHI-Salata%20Burke%20Climate%20and%20Health%20Research%20Fellowship%2C%202027%20to%202028%20cohort%2C%20Harvard%20Global%20Health%20Institute%0ALocation%3A%20Harvard%20University%3B%20applicants%20need%20a%20Harvard%20faculty%20mentor%20whose%20department%20hosts%20the%20fellow.%0ADeadline%3A%203%20January%202027%2C%2023%3A59%20ET%20%C2%B7%2023%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-hghi-burke-climate-2027%2F)
+[Share on WhatsApp](https://wa.me/?text=HGHI-Salata%20Burke%20Climate%20and%20Health%20Research%20Fellowship%2C%202027%20to%202028%20cohort%2C%20Harvard%20Global%20Health%20Institute%0ALocation%3A%20Harvard%20University%3B%20applicants%20need%20a%20Harvard%20faculty%20mentor%20whose%20department%20hosts%20the%20fellow.%0ADeadline%3A%203%20January%202027%2C%2023%3A59%20ET%20%C2%B7%2022%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-hghi-burke-climate-2027%2F)
 
 Innovation challenge or prizeFor organisationsDirect heat relevanceOpenVerified
 
@@ -876,6 +734,148 @@ Eligibility and source details
 ## Archive
 
 Listings whose deadline has passed, or that the provider closed or withdrew. Kept for the record; not open.
+
+Individual consultancyFor individualsDirect heat relevanceDeadline passedVerified
+
+### [Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)](https://beattheheat.asia/opportunities/car-nrdcin-cehsc-analyst-2026/)
+
+[NRDC India](https://beattheheat.asia/heat-network/#org-nrdc-india)
+
+**Location**: Nagpur, Maharashtra, India. The listing also asks for the ability to work based in Mumbai or Nagpur, prefers candidates based in Nagpur and in Maharashtra, and mentions about 30% travel.
+
+**Why this is relevant to heat**: The role supports the Maharashtra Centre of Excellence for Heat Resilience and Sustainable Cooling, with research on heat action planning and sustainable cooling.
+
+**Deadline**: 11 December 2026 (cut-off time not published)As published: “Kindly send your application by December 11, 2026.”
+
+**Pay**: Not disclosed. The listing says competitive compensation aligned with qualifications, experience and scope.
+
+**Source checked**: 5 December 2026
+
+Eligibility and source details
+
+**Experience**: 2 - 3 years of relevant experience; the listing says candidates with greater experience are encouraged to apply.
+
+**Qualifications**: A bachelor's degree in public health, economics, public policy, development studies, engineering, urban planning or a related discipline; a master's is a plus. English and one more Indian language preferred.
+
+**Contract or duration**: Full-time consultant engagement for an initial one year, with a possible extension of a further year.
+
+**Who can apply and from where**: Not stated
+
+**How to apply**: By email, with a CV and a cover letter and the subject line the listing gives; the addresses are on the official listing.
+
+**From the listing**: “support its work on extreme heat and access to cooling”
+
+**Also titled**: Analyst Consultant CEHSC (careers page); Junior Consultant - Climate Resilience (the listing's position summary)
+
+**Sources**: [NRDC India: Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)](https://www.nrdcindia.org/jobdetail/Analyst-Consultant-CEHSC) · [NRDC India: Careers](https://www.nrdcindia.org/careers)
+
+[View official listing](https://www.nrdcindia.org/jobdetail/Analyst-Consultant-CEHSC)
+[Share on WhatsApp](https://wa.me/?text=Analyst%20(Consultant)%20-%20Centre%20of%20Excellence%20for%20Heat%20Resilience%20and%20Sustainable%20Cooling%20(CEHSC)%2C%20NRDC%20India%0ALocation%3A%20Nagpur%2C%20Maharashtra%2C%20India.%20The%20listing%20also%20asks%20for%20the%20ability%20to%20work%20based%20in%20Mumbai%20or%20Nagpur%2C%20prefers%20candidates%20based%20in%20Nagpur%20and%20in%20Maharashtra%2C%20and%20mentions%20about%2030%25%20travel.%0ADeadline%3A%2011%20December%202026%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nrdcin-cehsc-analyst-2026%2F)
+
+Consulting RFP or tenderFor organisationsDirect heat relevanceDeadline passedConflicting information
+
+### [CEEW request for proposals: insurance broker for a heat insurance pilot in Delhi and Amravati](https://beattheheat.asia/opportunities/opp-ceew-incris-heat-insurance-broker-2026/)
+
+[Council on Energy, Environment and Water (CEEW)](https://beattheheat.asia/heat-network/#org-ceew)
+
+**Location**: Shalimar Bagh, North West Delhi, and Amravati district, Maharashtra, India.
+
+**Why this is relevant to heat**: The assignment places a heat insurance cover that pays informal workers when a heat threshold is crossed.
+
+**Deadline**: 11 December 2026, 23:59 ISTAs published: “Section 8 asks for proposals by 11 December 2026, 11:59 p.m. IST”
+
+**Funding**: Not published
+
+**Source checked**: 9 December 2026, by the site owner: the source refuses automated readers
+
+Eligibility and source details
+
+**Experience**: Not stated
+
+**Contract or duration**: Not stated
+
+**Who can apply and from where**: Insurance brokers registered with IRDAI (direct broker, general, or composite broker), with the experience and declarations the terms of reference set out. An organisation may bid for only one of the two pilot roles.
+
+**How to apply**: As described on the official listing.
+
+**From the listing**: “Parametric heat income protection: an automatic cash payout when a heat threshold is crossed at the reference weather station.”
+
+**Sources**: [Council on Energy, Environment and Water (CEEW): Terms of reference: insurance broker for a parametric heat insurance pilot (InCRIS), Delhi and Amravati](https://www.ceew.in/careers/insurance-broker-parametric-heat-insurance-pilot)
+
+Conflicting informationThe terms of reference give two dates for proposals: 18 December 2026, 11:59 p.m. IST in the summary and the timeline, and 11 December 2026, 11:59 p.m. IST in section 8. The earlier date is shown here; check with CEEW.
+
+[View official listing](https://www.ceew.in/careers/insurance-broker-parametric-heat-insurance-pilot)
+[Share on WhatsApp](https://wa.me/?text=CEEW%20request%20for%20proposals%3A%20insurance%20broker%20for%20a%20heat%20insurance%20pilot%20in%20Delhi%20and%20Amravati%2C%20Council%20on%20Energy%2C%20Environment%20and%20Water%20(CEEW)%0ALocation%3A%20Shalimar%20Bagh%2C%20North%20West%20Delhi%2C%20and%20Amravati%20district%2C%20Maharashtra%2C%20India.%0ADeadline%3A%2011%20December%202026%2C%2023%3A59%20IST%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fopp-ceew-incris-heat-insurance-broker-2026%2F)
+
+Individual consultancyFor individualsDirect heat relevanceDeadline passedVerified
+
+### [Energy Efficiency Specialist: ASEAN Cooling Strategy (United for Efficiency)](https://beattheheat.asia/opportunities/car-unep-u4e-ee-specialist-288890/)
+
+[UN Environment Programme](https://beattheheat.asia/heat-network/#org-unenvironmentprogramme)
+
+**Location**: Listed under the Paris duty station, with the work location given as remote. Remote
+
+**Why this is relevant to heat**: Supports the ASEAN Cooling Strategy project; experience on energy-efficient cooling is asked for.
+
+**Deadline**: 11 December 2026, 23:59 ETAs published: “Closes 12 December 2026, 04:59 UTC (11 December, 23:59 in New York)”
+
+**Pay**: Not disclosed
+
+**Source checked**: 9 December 2026
+
+Eligibility and source details
+
+**Experience**: Experienced
+
+**Contract or duration**: Consultancy, as the listing states.
+
+**Who can apply and from where**: Not stated
+
+**How to apply**: As described on the official listing.
+
+**Reference**: 288890
+
+**Sources**: [United Nations Careers (UNEP): Energy Efficiency Specialist, job opening data](https://careers.un.org/api/public/opening/jo/288890/en)
+
+[View official listing](https://careers.un.org/jobSearchDescription/288890?language=en)
+[Share on WhatsApp](https://wa.me/?text=Energy%20Efficiency%20Specialist%3A%20ASEAN%20Cooling%20Strategy%20(United%20for%20Efficiency)%2C%20UN%20Environment%20Programme%0ALocation%3A%20Listed%20under%20the%20Paris%20duty%20station%2C%20with%20the%20work%20location%20given%20as%20remote.%0ADeadline%3A%2011%20December%202026%2C%2023%3A59%20ET%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-unep-u4e-ee-specialist-288890%2F)
+
+Individual consultancyFor individualsDirect heat relevanceDeadline passedVerified
+
+### [Senior Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)](https://beattheheat.asia/opportunities/car-nrdcin-cehsc-senior-analyst-2026/)
+
+[NRDC India](https://beattheheat.asia/heat-network/#org-nrdc-india)
+
+**Location**: Mumbai, Maharashtra, India. The listing also asks for the ability to work based in Mumbai or Nagpur, prefers candidates based in Maharashtra and in Mumbai, and mentions about 20-30% travel.
+
+**Why this is relevant to heat**: The role leads research on extreme heat and health and reviews heat action plans for the Maharashtra Centre of Excellence for Heat Resilience and Sustainable Cooling.
+
+**Deadline**: 11 December 2026 (cut-off time not published)As published: “Kindly send your application by December 11, 2026.”
+
+**Pay**: Not disclosed. The listing says competitive compensation aligned with qualifications, experience and scope.
+
+**Source checked**: 5 December 2026
+
+Eligibility and source details
+
+**Experience**: The header says 8 - 10 years of relevant experience; the requirements say a minimum of 8 years.
+
+**Qualifications**: A postgraduate degree, preferably in disaster management, public health or epidemiology, environmental science, engineering, science, social science or humanities.
+
+**Contract or duration**: Full-time consultant engagement for an initial one year, with a possible extension of a further year.
+
+**Who can apply and from where**: Not stated
+
+**How to apply**: By email, with a CV and a cover letter and the subject line the listing gives; the addresses are on the official listing.
+
+**From the listing**: “research on extreme heat”
+
+**Also titled**: Senior Analyst Consultant CEHSC (careers page); Senior Consultant - Climate Resilience (the listing's position summary)
+
+**Sources**: [NRDC India: Senior Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)](https://www.nrdcindia.org/jobdetail/Senior-Analyst-Consultant-CEHSC) · [NRDC India: Careers](https://www.nrdcindia.org/careers)
+
+[View official listing](https://www.nrdcindia.org/jobdetail/Senior-Analyst-Consultant-CEHSC)
+[Share on WhatsApp](https://wa.me/?text=Senior%20Analyst%20(Consultant)%20-%20Centre%20of%20Excellence%20for%20Heat%20Resilience%20and%20Sustainable%20Cooling%20(CEHSC)%2C%20NRDC%20India%0ALocation%3A%20Mumbai%2C%20Maharashtra%2C%20India.%20The%20listing%20also%20asks%20for%20the%20ability%20to%20work%20based%20in%20Mumbai%20or%20Nagpur%2C%20prefers%20candidates%20based%20in%20Maharashtra%20and%20in%20Mumbai%2C%20and%20mentions%20about%2020-30%25%20travel.%0ADeadline%3A%2011%20December%202026%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nrdcin-cehsc-senior-analyst-2026%2F)
 
 Grant or funding callFor organisationsDirect heat relevanceDeadline passedVerified
 

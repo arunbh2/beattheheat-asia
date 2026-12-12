@@ -1,0 +1,811 @@
+state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+Odisha,Anugul,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,24.11,,,,,NOAA CPC Global Unified Temperature
+Odisha,Anugul,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,24.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Anugul,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,27.49,,,,,NOAA CPC Global Unified Temperature
+Odisha,Anugul,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,28.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Anugul,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,18.42,,,,,NOAA CPC Global Unified Temperature
+Odisha,Anugul,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,18.89,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Balangir,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,26.32,,,,,NOAA CPC Global Unified Temperature
+Odisha,Balangir,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,26.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Balangir,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,28.84,,,,,NOAA CPC Global Unified Temperature
+Odisha,Balangir,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,29.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Balangir,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,4.5,,,,,NOAA CPC Global Unified Temperature
+Odisha,Balangir,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,5.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baleshwar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,3.19,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baleshwar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,3.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baleshwar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,4.42,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baleshwar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,4.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baleshwar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0.25,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baleshwar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bargarh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,33.65,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bargarh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,34.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bargarh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,32.25,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bargarh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,32.8,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bargarh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,4.64,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bargarh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,5.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baudh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,21.29,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baudh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,23.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baudh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,23.66,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baudh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,25.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baudh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,12.03,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baudh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,12.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bhadrak,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,4.53,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bhadrak,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,4.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bhadrak,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,8.47,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bhadrak,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,8.31,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bhadrak,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,3.8,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bhadrak,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,3.65,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Cuttack,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,9.18,,,,,NOAA CPC Global Unified Temperature
+Odisha,Cuttack,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,7.5,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Cuttack,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,9.49,,,,,NOAA CPC Global Unified Temperature
+Odisha,Cuttack,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,7.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Cuttack,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,6.95,,,,,NOAA CPC Global Unified Temperature
+Odisha,Cuttack,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,5.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Debagarh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,28.46,,,,,NOAA CPC Global Unified Temperature
+Odisha,Debagarh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,28.46,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Debagarh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,28.79,,,,,NOAA CPC Global Unified Temperature
+Odisha,Debagarh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,28.88,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Debagarh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,12.46,,,,,NOAA CPC Global Unified Temperature
+Odisha,Debagarh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,12.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Dhenkanal,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,20.79,,,,,NOAA CPC Global Unified Temperature
+Odisha,Dhenkanal,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,20.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Dhenkanal,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,23.52,,,,,NOAA CPC Global Unified Temperature
+Odisha,Dhenkanal,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,22.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Dhenkanal,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,17.02,,,,,NOAA CPC Global Unified Temperature
+Odisha,Dhenkanal,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,16.88,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Gajapati,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,0.03,,,,,NOAA CPC Global Unified Temperature
+Odisha,Gajapati,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Gajapati,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,0.08,,,,,NOAA CPC Global Unified Temperature
+Odisha,Gajapati,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,0.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Gajapati,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Odisha,Gajapati,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Ganjam,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,0.54,,,,,NOAA CPC Global Unified Temperature
+Odisha,Ganjam,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,0.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Ganjam,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,0.41,,,,,NOAA CPC Global Unified Temperature
+Odisha,Ganjam,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,0.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Ganjam,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Odisha,Ganjam,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jajapur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,9.34,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jajapur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,8.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jajapur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,13.08,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jajapur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,12.31,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jajapur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,9.48,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jajapur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,8.58,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jharsuguda,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,34.78,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jharsuguda,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,34.79,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jharsuguda,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,32.82,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jharsuguda,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,32.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jharsuguda,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,9.82,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jharsuguda,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,9.88,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kalahandi,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,11.13,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kalahandi,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,12.72,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kalahandi,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,17.22,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kalahandi,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,18.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kalahandi,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,2.19,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kalahandi,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,2.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kandhamal,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,4.02,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kandhamal,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,2.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kandhamal,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,6.35,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kandhamal,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,5.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kandhamal,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,1.82,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kandhamal,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,1.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kendujhar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,11.97,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kendujhar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,11.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kendujhar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,15.78,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kendujhar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,14.89,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kendujhar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,12.71,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kendujhar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,12.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Khordha,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,4.29,,,,,NOAA CPC Global Unified Temperature
+Odisha,Khordha,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,5.31,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Khordha,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,3.39,,,,,NOAA CPC Global Unified Temperature
+Odisha,Khordha,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,4.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Khordha,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,2.15,,,,,NOAA CPC Global Unified Temperature
+Odisha,Khordha,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,2.89,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Koraput,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,1.25,,,,,NOAA CPC Global Unified Temperature
+Odisha,Koraput,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,1.58,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Koraput,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,1.25,,,,,NOAA CPC Global Unified Temperature
+Odisha,Koraput,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,1.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Koraput,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.07,,,,,NOAA CPC Global Unified Temperature
+Odisha,Koraput,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Malkangiri,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,4.83,,,,,NOAA CPC Global Unified Temperature
+Odisha,Malkangiri,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,5.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Malkangiri,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,6.26,,,,,NOAA CPC Global Unified Temperature
+Odisha,Malkangiri,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Malkangiri,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0.46,,,,,NOAA CPC Global Unified Temperature
+Odisha,Malkangiri,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Mayurbhanj,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,5.89,,,,,NOAA CPC Global Unified Temperature
+Odisha,Mayurbhanj,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,6.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Mayurbhanj,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,6.7,,,,,NOAA CPC Global Unified Temperature
+Odisha,Mayurbhanj,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,7.31,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Mayurbhanj,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,3.59,,,,,NOAA CPC Global Unified Temperature
+Odisha,Mayurbhanj,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,3.79,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nabarangapur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,8.8,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nabarangapur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,8.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nabarangapur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,9.18,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nabarangapur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,8.47,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nabarangapur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.18,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nabarangapur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nayagarh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,3.76,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nayagarh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,3.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nayagarh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,3.24,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nayagarh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,2.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nayagarh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,1.03,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nayagarh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0.99,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nuapada,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,25.47,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nuapada,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,25.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nuapada,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,25.62,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nuapada,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,26.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nuapada,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.6,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nuapada,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Rayagada,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,0.7,,,,,NOAA CPC Global Unified Temperature
+Odisha,Rayagada,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,0.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Rayagada,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,1.98,,,,,NOAA CPC Global Unified Temperature
+Odisha,Rayagada,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,1.54,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Rayagada,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Odisha,Rayagada,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sambalpur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,32.06,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sambalpur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,33.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sambalpur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,30.85,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sambalpur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,31.66,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sambalpur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,9.59,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sambalpur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,9.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Subarnapur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,29.92,,,,,NOAA CPC Global Unified Temperature
+Odisha,Subarnapur,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,30.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Subarnapur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,30.7,,,,,NOAA CPC Global Unified Temperature
+Odisha,Subarnapur,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,30.99,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Subarnapur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,10.41,,,,,NOAA CPC Global Unified Temperature
+Odisha,Subarnapur,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,10.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sundargarh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,27.69,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sundargarh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,29.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sundargarh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,26.26,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sundargarh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,27.81,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sundargarh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,9.31,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sundargarh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,9.97,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Anugul,district,Nights above 26 °C,observed average a year,1991-2020,area,32.39,,,,,NOAA CPC Global Unified Temperature
+Odisha,Anugul,district,Nights above 26 °C,observed average a year,1991-2020,people,33.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Anugul,district,Nights above 26 °C,observed average a year,2016-2025,area,24.97,,,,,NOAA CPC Global Unified Temperature
+Odisha,Anugul,district,Nights above 26 °C,observed average a year,2016-2025,people,26.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Anugul,district,Nights above 26 °C,observed change across the record,1981-2025,area,-3.04,,,,,NOAA CPC Global Unified Temperature
+Odisha,Anugul,district,Nights above 26 °C,observed change across the record,1981-2025,people,-1.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Balangir,district,Nights above 26 °C,observed average a year,1991-2020,area,42.86,,,,,NOAA CPC Global Unified Temperature
+Odisha,Balangir,district,Nights above 26 °C,observed average a year,1991-2020,people,43.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Balangir,district,Nights above 26 °C,observed average a year,2016-2025,area,38.26,,,,,NOAA CPC Global Unified Temperature
+Odisha,Balangir,district,Nights above 26 °C,observed average a year,2016-2025,people,38.73,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Balangir,district,Nights above 26 °C,observed change across the record,1981-2025,area,1.85,,,,,NOAA CPC Global Unified Temperature
+Odisha,Balangir,district,Nights above 26 °C,observed change across the record,1981-2025,people,1.72,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baleshwar,district,Nights above 26 °C,observed average a year,1991-2020,area,75.04,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baleshwar,district,Nights above 26 °C,observed average a year,1991-2020,people,76.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baleshwar,district,Nights above 26 °C,observed average a year,2016-2025,area,75.85,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baleshwar,district,Nights above 26 °C,observed average a year,2016-2025,people,76.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baleshwar,district,Nights above 26 °C,observed change across the record,1981-2025,area,-10.72,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baleshwar,district,Nights above 26 °C,observed change across the record,1981-2025,people,-10.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bargarh,district,Nights above 26 °C,observed average a year,1991-2020,area,49.11,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bargarh,district,Nights above 26 °C,observed average a year,1991-2020,people,51.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bargarh,district,Nights above 26 °C,observed average a year,2016-2025,area,36.14,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bargarh,district,Nights above 26 °C,observed average a year,2016-2025,people,37.75,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bargarh,district,Nights above 26 °C,observed change across the record,1981-2025,area,-6.55,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bargarh,district,Nights above 26 °C,observed change across the record,1981-2025,people,-6.49,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baudh,district,Nights above 26 °C,observed average a year,1991-2020,area,38.1,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baudh,district,Nights above 26 °C,observed average a year,1991-2020,people,40.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baudh,district,Nights above 26 °C,observed average a year,2016-2025,area,26.27,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baudh,district,Nights above 26 °C,observed average a year,2016-2025,people,27.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baudh,district,Nights above 26 °C,observed change across the record,1981-2025,area,-6.86,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baudh,district,Nights above 26 °C,observed change across the record,1981-2025,people,-8.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bhadrak,district,Nights above 26 °C,observed average a year,1991-2020,area,81.6,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bhadrak,district,Nights above 26 °C,observed average a year,1991-2020,people,80.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bhadrak,district,Nights above 26 °C,observed average a year,2016-2025,area,84.74,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bhadrak,district,Nights above 26 °C,observed average a year,2016-2025,people,83.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bhadrak,district,Nights above 26 °C,observed change across the record,1981-2025,area,2.43,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bhadrak,district,Nights above 26 °C,observed change across the record,1981-2025,people,0.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Cuttack,district,Nights above 26 °C,observed average a year,1991-2020,area,70.36,,,,,NOAA CPC Global Unified Temperature
+Odisha,Cuttack,district,Nights above 26 °C,observed average a year,1991-2020,people,78.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Cuttack,district,Nights above 26 °C,observed average a year,2016-2025,area,70.19,,,,,NOAA CPC Global Unified Temperature
+Odisha,Cuttack,district,Nights above 26 °C,observed average a year,2016-2025,people,78.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Cuttack,district,Nights above 26 °C,observed change across the record,1981-2025,area,17.52,,,,,NOAA CPC Global Unified Temperature
+Odisha,Cuttack,district,Nights above 26 °C,observed change across the record,1981-2025,people,18.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Debagarh,district,Nights above 26 °C,observed average a year,1991-2020,area,32.31,,,,,NOAA CPC Global Unified Temperature
+Odisha,Debagarh,district,Nights above 26 °C,observed average a year,1991-2020,people,32.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Debagarh,district,Nights above 26 °C,observed average a year,2016-2025,area,21.42,,,,,NOAA CPC Global Unified Temperature
+Odisha,Debagarh,district,Nights above 26 °C,observed average a year,2016-2025,people,21.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Debagarh,district,Nights above 26 °C,observed change across the record,1981-2025,area,-9.95,,,,,NOAA CPC Global Unified Temperature
+Odisha,Debagarh,district,Nights above 26 °C,observed change across the record,1981-2025,people,-9.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Dhenkanal,district,Nights above 26 °C,observed average a year,1991-2020,area,40.91,,,,,NOAA CPC Global Unified Temperature
+Odisha,Dhenkanal,district,Nights above 26 °C,observed average a year,1991-2020,people,44.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Dhenkanal,district,Nights above 26 °C,observed average a year,2016-2025,area,37.97,,,,,NOAA CPC Global Unified Temperature
+Odisha,Dhenkanal,district,Nights above 26 °C,observed average a year,2016-2025,people,41.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Dhenkanal,district,Nights above 26 °C,observed change across the record,1981-2025,area,6.09,,,,,NOAA CPC Global Unified Temperature
+Odisha,Dhenkanal,district,Nights above 26 °C,observed change across the record,1981-2025,people,9.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Gajapati,district,Nights above 26 °C,observed average a year,1991-2020,area,16.96,,,,,NOAA CPC Global Unified Temperature
+Odisha,Gajapati,district,Nights above 26 °C,observed average a year,1991-2020,people,25.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Gajapati,district,Nights above 26 °C,observed average a year,2016-2025,area,16.29,,,,,NOAA CPC Global Unified Temperature
+Odisha,Gajapati,district,Nights above 26 °C,observed average a year,2016-2025,people,25.31,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Gajapati,district,Nights above 26 °C,observed change across the record,1981-2025,area,-0.57,,,,,NOAA CPC Global Unified Temperature
+Odisha,Gajapati,district,Nights above 26 °C,observed change across the record,1981-2025,people,-0.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Ganjam,district,Nights above 26 °C,observed average a year,1991-2020,area,49.1,,,,,NOAA CPC Global Unified Temperature
+Odisha,Ganjam,district,Nights above 26 °C,observed average a year,1991-2020,people,64.14,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Ganjam,district,Nights above 26 °C,observed average a year,2016-2025,area,55.79,,,,,NOAA CPC Global Unified Temperature
+Odisha,Ganjam,district,Nights above 26 °C,observed average a year,2016-2025,people,75.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Ganjam,district,Nights above 26 °C,observed change across the record,1981-2025,area,20.78,,,,,NOAA CPC Global Unified Temperature
+Odisha,Ganjam,district,Nights above 26 °C,observed change across the record,1981-2025,people,30.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jajapur,district,Nights above 26 °C,observed average a year,1991-2020,area,69.05,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jajapur,district,Nights above 26 °C,observed average a year,1991-2020,people,77.97,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jajapur,district,Nights above 26 °C,observed average a year,2016-2025,area,70.64,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jajapur,district,Nights above 26 °C,observed average a year,2016-2025,people,79.82,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jajapur,district,Nights above 26 °C,observed change across the record,1981-2025,area,10.41,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jajapur,district,Nights above 26 °C,observed change across the record,1981-2025,people,13.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jharsuguda,district,Nights above 26 °C,observed average a year,1991-2020,area,48.54,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jharsuguda,district,Nights above 26 °C,observed average a year,1991-2020,people,48.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jharsuguda,district,Nights above 26 °C,observed average a year,2016-2025,area,29.53,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jharsuguda,district,Nights above 26 °C,observed average a year,2016-2025,people,29.61,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jharsuguda,district,Nights above 26 °C,observed change across the record,1981-2025,area,-14.65,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jharsuguda,district,Nights above 26 °C,observed change across the record,1981-2025,people,-14.72,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kalahandi,district,Nights above 26 °C,observed average a year,1991-2020,area,24.1,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kalahandi,district,Nights above 26 °C,observed average a year,1991-2020,people,26.83,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kalahandi,district,Nights above 26 °C,observed average a year,2016-2025,area,25.93,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kalahandi,district,Nights above 26 °C,observed average a year,2016-2025,people,29.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kalahandi,district,Nights above 26 °C,observed change across the record,1981-2025,area,5.57,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kalahandi,district,Nights above 26 °C,observed change across the record,1981-2025,people,6.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kandhamal,district,Nights above 26 °C,observed average a year,1991-2020,area,12.37,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kandhamal,district,Nights above 26 °C,observed average a year,1991-2020,people,10.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kandhamal,district,Nights above 26 °C,observed average a year,2016-2025,area,8.13,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kandhamal,district,Nights above 26 °C,observed average a year,2016-2025,people,6.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kandhamal,district,Nights above 26 °C,observed change across the record,1981-2025,area,-1.39,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kandhamal,district,Nights above 26 °C,observed change across the record,1981-2025,people,-1.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kendujhar,district,Nights above 26 °C,observed average a year,1991-2020,area,22.45,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kendujhar,district,Nights above 26 °C,observed average a year,1991-2020,people,25.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kendujhar,district,Nights above 26 °C,observed average a year,2016-2025,area,23.77,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kendujhar,district,Nights above 26 °C,observed average a year,2016-2025,people,27.21,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kendujhar,district,Nights above 26 °C,observed change across the record,1981-2025,area,1.78,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kendujhar,district,Nights above 26 °C,observed change across the record,1981-2025,people,2.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Khordha,district,Nights above 26 °C,observed average a year,1991-2020,area,77.15,,,,,NOAA CPC Global Unified Temperature
+Odisha,Khordha,district,Nights above 26 °C,observed average a year,1991-2020,people,80.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Khordha,district,Nights above 26 °C,observed average a year,2016-2025,area,82.01,,,,,NOAA CPC Global Unified Temperature
+Odisha,Khordha,district,Nights above 26 °C,observed average a year,2016-2025,people,83.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Khordha,district,Nights above 26 °C,observed change across the record,1981-2025,area,25.69,,,,,NOAA CPC Global Unified Temperature
+Odisha,Khordha,district,Nights above 26 °C,observed change across the record,1981-2025,people,24.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Koraput,district,Nights above 26 °C,observed average a year,1991-2020,area,5.76,,,,,NOAA CPC Global Unified Temperature
+Odisha,Koraput,district,Nights above 26 °C,observed average a year,1991-2020,people,5.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Koraput,district,Nights above 26 °C,observed average a year,2016-2025,area,4.24,,,,,NOAA CPC Global Unified Temperature
+Odisha,Koraput,district,Nights above 26 °C,observed average a year,2016-2025,people,3.81,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Koraput,district,Nights above 26 °C,observed change across the record,1981-2025,area,-2.73,,,,,NOAA CPC Global Unified Temperature
+Odisha,Koraput,district,Nights above 26 °C,observed change across the record,1981-2025,people,-2.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Malkangiri,district,Nights above 26 °C,observed average a year,1991-2020,area,25.19,,,,,NOAA CPC Global Unified Temperature
+Odisha,Malkangiri,district,Nights above 26 °C,observed average a year,1991-2020,people,27.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Malkangiri,district,Nights above 26 °C,observed average a year,2016-2025,area,25,,,,,NOAA CPC Global Unified Temperature
+Odisha,Malkangiri,district,Nights above 26 °C,observed average a year,2016-2025,people,27.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Malkangiri,district,Nights above 26 °C,observed change across the record,1981-2025,area,-1.35,,,,,NOAA CPC Global Unified Temperature
+Odisha,Malkangiri,district,Nights above 26 °C,observed change across the record,1981-2025,people,-0.86,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Mayurbhanj,district,Nights above 26 °C,observed average a year,1991-2020,area,31.43,,,,,NOAA CPC Global Unified Temperature
+Odisha,Mayurbhanj,district,Nights above 26 °C,observed average a year,1991-2020,people,41.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Mayurbhanj,district,Nights above 26 °C,observed average a year,2016-2025,area,33.31,,,,,NOAA CPC Global Unified Temperature
+Odisha,Mayurbhanj,district,Nights above 26 °C,observed average a year,2016-2025,people,43.74,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Mayurbhanj,district,Nights above 26 °C,observed change across the record,1981-2025,area,-3.9,,,,,NOAA CPC Global Unified Temperature
+Odisha,Mayurbhanj,district,Nights above 26 °C,observed change across the record,1981-2025,people,-5.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nabarangapur,district,Nights above 26 °C,observed average a year,1991-2020,area,11.32,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nabarangapur,district,Nights above 26 °C,observed average a year,1991-2020,people,10.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nabarangapur,district,Nights above 26 °C,observed average a year,2016-2025,area,9.88,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nabarangapur,district,Nights above 26 °C,observed average a year,2016-2025,people,9.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nabarangapur,district,Nights above 26 °C,observed change across the record,1981-2025,area,-1.91,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nabarangapur,district,Nights above 26 °C,observed change across the record,1981-2025,people,-1.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nayagarh,district,Nights above 26 °C,observed average a year,1991-2020,area,43.36,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nayagarh,district,Nights above 26 °C,observed average a year,1991-2020,people,47.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nayagarh,district,Nights above 26 °C,observed average a year,2016-2025,area,40.96,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nayagarh,district,Nights above 26 °C,observed average a year,2016-2025,people,45.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nayagarh,district,Nights above 26 °C,observed change across the record,1981-2025,area,10.62,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nayagarh,district,Nights above 26 °C,observed change across the record,1981-2025,people,12.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nuapada,district,Nights above 26 °C,observed average a year,1991-2020,area,34.7,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nuapada,district,Nights above 26 °C,observed average a year,1991-2020,people,36.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nuapada,district,Nights above 26 °C,observed average a year,2016-2025,area,34.88,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nuapada,district,Nights above 26 °C,observed average a year,2016-2025,people,36.81,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nuapada,district,Nights above 26 °C,observed change across the record,1981-2025,area,4.72,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nuapada,district,Nights above 26 °C,observed change across the record,1981-2025,people,6.14,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Rayagada,district,Nights above 26 °C,observed average a year,1991-2020,area,11.23,,,,,NOAA CPC Global Unified Temperature
+Odisha,Rayagada,district,Nights above 26 °C,observed average a year,1991-2020,people,10.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Rayagada,district,Nights above 26 °C,observed average a year,2016-2025,area,11.22,,,,,NOAA CPC Global Unified Temperature
+Odisha,Rayagada,district,Nights above 26 °C,observed average a year,2016-2025,people,10.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Rayagada,district,Nights above 26 °C,observed change across the record,1981-2025,area,-0.12,,,,,NOAA CPC Global Unified Temperature
+Odisha,Rayagada,district,Nights above 26 °C,observed change across the record,1981-2025,people,-0.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sambalpur,district,Nights above 26 °C,observed average a year,1991-2020,area,42.8,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sambalpur,district,Nights above 26 °C,observed average a year,1991-2020,people,46.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sambalpur,district,Nights above 26 °C,observed average a year,2016-2025,area,26.62,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sambalpur,district,Nights above 26 °C,observed average a year,2016-2025,people,29.58,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sambalpur,district,Nights above 26 °C,observed change across the record,1981-2025,area,-12.52,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sambalpur,district,Nights above 26 °C,observed change across the record,1981-2025,people,-12.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Subarnapur,district,Nights above 26 °C,observed average a year,1991-2020,area,50.37,,,,,NOAA CPC Global Unified Temperature
+Odisha,Subarnapur,district,Nights above 26 °C,observed average a year,1991-2020,people,51.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Subarnapur,district,Nights above 26 °C,observed average a year,2016-2025,area,36.66,,,,,NOAA CPC Global Unified Temperature
+Odisha,Subarnapur,district,Nights above 26 °C,observed average a year,2016-2025,people,37.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Subarnapur,district,Nights above 26 °C,observed change across the record,1981-2025,area,-6.71,,,,,NOAA CPC Global Unified Temperature
+Odisha,Subarnapur,district,Nights above 26 °C,observed change across the record,1981-2025,people,-6.99,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sundargarh,district,Nights above 26 °C,observed average a year,1991-2020,area,34.03,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sundargarh,district,Nights above 26 °C,observed average a year,1991-2020,people,36.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sundargarh,district,Nights above 26 °C,observed average a year,2016-2025,area,19.8,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sundargarh,district,Nights above 26 °C,observed average a year,2016-2025,people,22.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sundargarh,district,Nights above 26 °C,observed change across the record,1981-2025,area,-15.9,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sundargarh,district,Nights above 26 °C,observed change across the record,1981-2025,people,-16.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Anugul,district,Nights above 30 °C,observed average a year,1991-2020,area,0.55,,,,,NOAA CPC Global Unified Temperature
+Odisha,Anugul,district,Nights above 30 °C,observed average a year,1991-2020,people,0.46,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Anugul,district,Nights above 30 °C,observed average a year,2016-2025,area,0.04,,,,,NOAA CPC Global Unified Temperature
+Odisha,Anugul,district,Nights above 30 °C,observed average a year,2016-2025,people,0.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Anugul,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.1,,,,,NOAA CPC Global Unified Temperature
+Odisha,Anugul,district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Balangir,district,Nights above 30 °C,observed average a year,1991-2020,area,2.52,,,,,NOAA CPC Global Unified Temperature
+Odisha,Balangir,district,Nights above 30 °C,observed average a year,1991-2020,people,2.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Balangir,district,Nights above 30 °C,observed average a year,2016-2025,area,1,,,,,NOAA CPC Global Unified Temperature
+Odisha,Balangir,district,Nights above 30 °C,observed average a year,2016-2025,people,0.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Balangir,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.72,,,,,NOAA CPC Global Unified Temperature
+Odisha,Balangir,district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.82,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baleshwar,district,Nights above 30 °C,observed average a year,1991-2020,area,0.31,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baleshwar,district,Nights above 30 °C,observed average a year,1991-2020,people,0.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baleshwar,district,Nights above 30 °C,observed average a year,2016-2025,area,0.04,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baleshwar,district,Nights above 30 °C,observed average a year,2016-2025,people,0.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baleshwar,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baleshwar,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bargarh,district,Nights above 30 °C,observed average a year,1991-2020,area,4.52,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bargarh,district,Nights above 30 °C,observed average a year,1991-2020,people,4.79,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bargarh,district,Nights above 30 °C,observed average a year,2016-2025,area,1.08,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bargarh,district,Nights above 30 °C,observed average a year,2016-2025,people,1.14,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bargarh,district,Nights above 30 °C,observed change across the record,1981-2025,area,-1.93,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bargarh,district,Nights above 30 °C,observed change across the record,1981-2025,people,-2.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baudh,district,Nights above 30 °C,observed average a year,1991-2020,area,1.94,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baudh,district,Nights above 30 °C,observed average a year,1991-2020,people,2.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baudh,district,Nights above 30 °C,observed average a year,2016-2025,area,0.29,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baudh,district,Nights above 30 °C,observed average a year,2016-2025,people,0.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baudh,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.77,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baudh,district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.83,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bhadrak,district,Nights above 30 °C,observed average a year,1991-2020,area,0.31,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bhadrak,district,Nights above 30 °C,observed average a year,1991-2020,people,0.31,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bhadrak,district,Nights above 30 °C,observed average a year,2016-2025,area,0.04,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bhadrak,district,Nights above 30 °C,observed average a year,2016-2025,people,0.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bhadrak,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bhadrak,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Cuttack,district,Nights above 30 °C,observed average a year,1991-2020,area,0.5,,,,,NOAA CPC Global Unified Temperature
+Odisha,Cuttack,district,Nights above 30 °C,observed average a year,1991-2020,people,0.58,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Cuttack,district,Nights above 30 °C,observed average a year,2016-2025,area,0.14,,,,,NOAA CPC Global Unified Temperature
+Odisha,Cuttack,district,Nights above 30 °C,observed average a year,2016-2025,people,0.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Cuttack,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Odisha,Cuttack,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Debagarh,district,Nights above 30 °C,observed average a year,1991-2020,area,1.39,,,,,NOAA CPC Global Unified Temperature
+Odisha,Debagarh,district,Nights above 30 °C,observed average a year,1991-2020,people,1.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Debagarh,district,Nights above 30 °C,observed average a year,2016-2025,area,0.12,,,,,NOAA CPC Global Unified Temperature
+Odisha,Debagarh,district,Nights above 30 °C,observed average a year,2016-2025,people,0.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Debagarh,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.52,,,,,NOAA CPC Global Unified Temperature
+Odisha,Debagarh,district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Dhenkanal,district,Nights above 30 °C,observed average a year,1991-2020,area,0.25,,,,,NOAA CPC Global Unified Temperature
+Odisha,Dhenkanal,district,Nights above 30 °C,observed average a year,1991-2020,people,0.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Dhenkanal,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Odisha,Dhenkanal,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Dhenkanal,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Odisha,Dhenkanal,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Gajapati,district,Nights above 30 °C,observed average a year,1991-2020,area,0.05,,,,,NOAA CPC Global Unified Temperature
+Odisha,Gajapati,district,Nights above 30 °C,observed average a year,1991-2020,people,0.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Gajapati,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Odisha,Gajapati,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Gajapati,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Odisha,Gajapati,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Ganjam,district,Nights above 30 °C,observed average a year,1991-2020,area,0.27,,,,,NOAA CPC Global Unified Temperature
+Odisha,Ganjam,district,Nights above 30 °C,observed average a year,1991-2020,people,0.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Ganjam,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Odisha,Ganjam,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Ganjam,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Odisha,Ganjam,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jajapur,district,Nights above 30 °C,observed average a year,1991-2020,area,0.3,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jajapur,district,Nights above 30 °C,observed average a year,1991-2020,people,0.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jajapur,district,Nights above 30 °C,observed average a year,2016-2025,area,0.01,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jajapur,district,Nights above 30 °C,observed average a year,2016-2025,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jajapur,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jajapur,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jharsuguda,district,Nights above 30 °C,observed average a year,1991-2020,area,4.92,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jharsuguda,district,Nights above 30 °C,observed average a year,1991-2020,people,4.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jharsuguda,district,Nights above 30 °C,observed average a year,2016-2025,area,0.63,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jharsuguda,district,Nights above 30 °C,observed average a year,2016-2025,people,0.62,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jharsuguda,district,Nights above 30 °C,observed change across the record,1981-2025,area,-3.59,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jharsuguda,district,Nights above 30 °C,observed change across the record,1981-2025,people,-3.54,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kalahandi,district,Nights above 30 °C,observed average a year,1991-2020,area,0.68,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kalahandi,district,Nights above 30 °C,observed average a year,1991-2020,people,0.8,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kalahandi,district,Nights above 30 °C,observed average a year,2016-2025,area,0.42,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kalahandi,district,Nights above 30 °C,observed average a year,2016-2025,people,0.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kalahandi,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kalahandi,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kandhamal,district,Nights above 30 °C,observed average a year,1991-2020,area,0.27,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kandhamal,district,Nights above 30 °C,observed average a year,1991-2020,people,0.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kandhamal,district,Nights above 30 °C,observed average a year,2016-2025,area,0.05,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kandhamal,district,Nights above 30 °C,observed average a year,2016-2025,people,0.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kandhamal,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.06,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kandhamal,district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kendujhar,district,Nights above 30 °C,observed average a year,1991-2020,area,0.09,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kendujhar,district,Nights above 30 °C,observed average a year,1991-2020,people,0.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kendujhar,district,Nights above 30 °C,observed average a year,2016-2025,area,0.09,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kendujhar,district,Nights above 30 °C,observed average a year,2016-2025,people,0.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kendujhar,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kendujhar,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Khordha,district,Nights above 30 °C,observed average a year,1991-2020,area,0.66,,,,,NOAA CPC Global Unified Temperature
+Odisha,Khordha,district,Nights above 30 °C,observed average a year,1991-2020,people,0.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Khordha,district,Nights above 30 °C,observed average a year,2016-2025,area,0.13,,,,,NOAA CPC Global Unified Temperature
+Odisha,Khordha,district,Nights above 30 °C,observed average a year,2016-2025,people,0.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Khordha,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Odisha,Khordha,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Koraput,district,Nights above 30 °C,observed average a year,1991-2020,area,0.07,,,,,NOAA CPC Global Unified Temperature
+Odisha,Koraput,district,Nights above 30 °C,observed average a year,1991-2020,people,0.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Koraput,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Odisha,Koraput,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Koraput,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Odisha,Koraput,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Malkangiri,district,Nights above 30 °C,observed average a year,1991-2020,area,0.4,,,,,NOAA CPC Global Unified Temperature
+Odisha,Malkangiri,district,Nights above 30 °C,observed average a year,1991-2020,people,0.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Malkangiri,district,Nights above 30 °C,observed average a year,2016-2025,area,0.24,,,,,NOAA CPC Global Unified Temperature
+Odisha,Malkangiri,district,Nights above 30 °C,observed average a year,2016-2025,people,0.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Malkangiri,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Odisha,Malkangiri,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Mayurbhanj,district,Nights above 30 °C,observed average a year,1991-2020,area,0.11,,,,,NOAA CPC Global Unified Temperature
+Odisha,Mayurbhanj,district,Nights above 30 °C,observed average a year,1991-2020,people,0.14,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Mayurbhanj,district,Nights above 30 °C,observed average a year,2016-2025,area,0.01,,,,,NOAA CPC Global Unified Temperature
+Odisha,Mayurbhanj,district,Nights above 30 °C,observed average a year,2016-2025,people,0.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Mayurbhanj,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.03,,,,,NOAA CPC Global Unified Temperature
+Odisha,Mayurbhanj,district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nabarangapur,district,Nights above 30 °C,observed average a year,1991-2020,area,0.16,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nabarangapur,district,Nights above 30 °C,observed average a year,1991-2020,people,0.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nabarangapur,district,Nights above 30 °C,observed average a year,2016-2025,area,0.02,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nabarangapur,district,Nights above 30 °C,observed average a year,2016-2025,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nabarangapur,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nabarangapur,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nayagarh,district,Nights above 30 °C,observed average a year,1991-2020,area,0.27,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nayagarh,district,Nights above 30 °C,observed average a year,1991-2020,people,0.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nayagarh,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nayagarh,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nayagarh,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nayagarh,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nuapada,district,Nights above 30 °C,observed average a year,1991-2020,area,1.67,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nuapada,district,Nights above 30 °C,observed average a year,1991-2020,people,1.72,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nuapada,district,Nights above 30 °C,observed average a year,2016-2025,area,0.93,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nuapada,district,Nights above 30 °C,observed average a year,2016-2025,people,0.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nuapada,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nuapada,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Rayagada,district,Nights above 30 °C,observed average a year,1991-2020,area,0.07,,,,,NOAA CPC Global Unified Temperature
+Odisha,Rayagada,district,Nights above 30 °C,observed average a year,1991-2020,people,0.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Rayagada,district,Nights above 30 °C,observed average a year,2016-2025,area,0.02,,,,,NOAA CPC Global Unified Temperature
+Odisha,Rayagada,district,Nights above 30 °C,observed average a year,2016-2025,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Rayagada,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Odisha,Rayagada,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sambalpur,district,Nights above 30 °C,observed average a year,1991-2020,area,3.39,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sambalpur,district,Nights above 30 °C,observed average a year,1991-2020,people,4.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sambalpur,district,Nights above 30 °C,observed average a year,2016-2025,area,0.43,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sambalpur,district,Nights above 30 °C,observed average a year,2016-2025,people,0.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sambalpur,district,Nights above 30 °C,observed change across the record,1981-2025,area,-2.27,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sambalpur,district,Nights above 30 °C,observed change across the record,1981-2025,people,-2.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Subarnapur,district,Nights above 30 °C,observed average a year,1991-2020,area,4.07,,,,,NOAA CPC Global Unified Temperature
+Odisha,Subarnapur,district,Nights above 30 °C,observed average a year,1991-2020,people,4.21,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Subarnapur,district,Nights above 30 °C,observed average a year,2016-2025,area,0.79,,,,,NOAA CPC Global Unified Temperature
+Odisha,Subarnapur,district,Nights above 30 °C,observed average a year,2016-2025,people,0.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Subarnapur,district,Nights above 30 °C,observed change across the record,1981-2025,area,-1.67,,,,,NOAA CPC Global Unified Temperature
+Odisha,Subarnapur,district,Nights above 30 °C,observed change across the record,1981-2025,people,-1.68,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sundargarh,district,Nights above 30 °C,observed average a year,1991-2020,area,2.26,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sundargarh,district,Nights above 30 °C,observed average a year,1991-2020,people,2.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sundargarh,district,Nights above 30 °C,observed average a year,2016-2025,area,0.32,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sundargarh,district,Nights above 30 °C,observed average a year,2016-2025,people,0.36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sundargarh,district,Nights above 30 °C,observed change across the record,1981-2025,area,-1.87,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sundargarh,district,Nights above 30 °C,observed change across the record,1981-2025,people,-1.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Anugul,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,9.92,,,,,NOAA CPC Global Unified Temperature
+Odisha,Anugul,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,9.71,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Anugul,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,11.84,,,,,NOAA CPC Global Unified Temperature
+Odisha,Anugul,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,11.69,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Anugul,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,7.61,,,,,NOAA CPC Global Unified Temperature
+Odisha,Anugul,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,7.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Balangir,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,12.09,,,,,NOAA CPC Global Unified Temperature
+Odisha,Balangir,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,12.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Balangir,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,11.09,,,,,NOAA CPC Global Unified Temperature
+Odisha,Balangir,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,11.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Balangir,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.64,,,,,NOAA CPC Global Unified Temperature
+Odisha,Balangir,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baleshwar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,1.85,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baleshwar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,1.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baleshwar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,2.56,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baleshwar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,2.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baleshwar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.13,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baleshwar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.22,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bargarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,16.87,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bargarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,17.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bargarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,12.56,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bargarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,12.8,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bargarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.7,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bargarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baudh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,9.04,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baudh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,9.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baudh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,9.27,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baudh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,9.77,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baudh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,6.29,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baudh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,6.26,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bhadrak,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,2.44,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bhadrak,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,2.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bhadrak,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.21,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bhadrak,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bhadrak,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.37,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bhadrak,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Cuttack,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,3.76,,,,,NOAA CPC Global Unified Temperature
+Odisha,Cuttack,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,3.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Cuttack,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,4.46,,,,,NOAA CPC Global Unified Temperature
+Odisha,Cuttack,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,3.86,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Cuttack,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,3.1,,,,,NOAA CPC Global Unified Temperature
+Odisha,Cuttack,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Debagarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,12.56,,,,,NOAA CPC Global Unified Temperature
+Odisha,Debagarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,12.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Debagarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,12.6,,,,,NOAA CPC Global Unified Temperature
+Odisha,Debagarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,12.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Debagarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,3.71,,,,,NOAA CPC Global Unified Temperature
+Odisha,Debagarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,3.89,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Dhenkanal,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,7.83,,,,,NOAA CPC Global Unified Temperature
+Odisha,Dhenkanal,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,7.54,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Dhenkanal,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,9.87,,,,,NOAA CPC Global Unified Temperature
+Odisha,Dhenkanal,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,9.41,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Dhenkanal,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,6.64,,,,,NOAA CPC Global Unified Temperature
+Odisha,Dhenkanal,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,6.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Gajapati,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.02,,,,,NOAA CPC Global Unified Temperature
+Odisha,Gajapati,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Gajapati,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.06,,,,,NOAA CPC Global Unified Temperature
+Odisha,Gajapati,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Gajapati,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Odisha,Gajapati,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Ganjam,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.36,,,,,NOAA CPC Global Unified Temperature
+Odisha,Ganjam,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.21,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Ganjam,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.23,,,,,NOAA CPC Global Unified Temperature
+Odisha,Ganjam,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Ganjam,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Odisha,Ganjam,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jajapur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,3.95,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jajapur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,3.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jajapur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,7.33,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jajapur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,7.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jajapur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,4.4,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jajapur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,4,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jharsuguda,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,17.12,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jharsuguda,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,17.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jharsuguda,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,11.56,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jharsuguda,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,11.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jharsuguda,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.73,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jharsuguda,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kalahandi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,5.43,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kalahandi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,6.22,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kalahandi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,6.95,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kalahandi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,7.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kalahandi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.36,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kalahandi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.14,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kandhamal,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,2.04,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kandhamal,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,1.61,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kandhamal,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,2.98,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kandhamal,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,2.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kandhamal,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.1,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kandhamal,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.63,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kendujhar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,5.63,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kendujhar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,5.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kendujhar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,8.43,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kendujhar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,8.14,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kendujhar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,5,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kendujhar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,4.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Khordha,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,2.02,,,,,NOAA CPC Global Unified Temperature
+Odisha,Khordha,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,2.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Khordha,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,2,,,,,NOAA CPC Global Unified Temperature
+Odisha,Khordha,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,2.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Khordha,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.28,,,,,NOAA CPC Global Unified Temperature
+Odisha,Khordha,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.61,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Koraput,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.72,,,,,NOAA CPC Global Unified Temperature
+Odisha,Koraput,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Koraput,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.59,,,,,NOAA CPC Global Unified Temperature
+Odisha,Koraput,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.71,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Koraput,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.08,,,,,NOAA CPC Global Unified Temperature
+Odisha,Koraput,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Malkangiri,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,2.82,,,,,NOAA CPC Global Unified Temperature
+Odisha,Malkangiri,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,3.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Malkangiri,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,2.81,,,,,NOAA CPC Global Unified Temperature
+Odisha,Malkangiri,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,3.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Malkangiri,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.03,,,,,NOAA CPC Global Unified Temperature
+Odisha,Malkangiri,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Mayurbhanj,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,2.97,,,,,NOAA CPC Global Unified Temperature
+Odisha,Mayurbhanj,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,3.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Mayurbhanj,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,3.86,,,,,NOAA CPC Global Unified Temperature
+Odisha,Mayurbhanj,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,4.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Mayurbhanj,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.07,,,,,NOAA CPC Global Unified Temperature
+Odisha,Mayurbhanj,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nabarangapur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,4.83,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nabarangapur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,4.45,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nabarangapur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,4.31,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nabarangapur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,3.99,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nabarangapur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.7,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nabarangapur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.68,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nayagarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,1.98,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nayagarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,1.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nayagarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,1.57,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nayagarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,1.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nayagarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.72,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nayagarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.49,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nuapada,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,12.08,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nuapada,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,12.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nuapada,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,10.86,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nuapada,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,11.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nuapada,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.81,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nuapada,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.5,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Rayagada,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.39,,,,,NOAA CPC Global Unified Temperature
+Odisha,Rayagada,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.31,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Rayagada,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,1.11,,,,,NOAA CPC Global Unified Temperature
+Odisha,Rayagada,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.86,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Rayagada,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Odisha,Rayagada,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sambalpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,15.07,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sambalpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,15.83,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sambalpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,11.78,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sambalpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,11.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sambalpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,3.94,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sambalpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,3.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Subarnapur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,13.67,,,,,NOAA CPC Global Unified Temperature
+Odisha,Subarnapur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,13.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Subarnapur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,11.67,,,,,NOAA CPC Global Unified Temperature
+Odisha,Subarnapur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,11.79,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Subarnapur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,4.33,,,,,NOAA CPC Global Unified Temperature
+Odisha,Subarnapur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,3.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sundargarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,13.85,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sundargarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,14.8,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sundargarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,10.52,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sundargarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,11.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sundargarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.59,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sundargarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Anugul,district,The hottest day of the year,observed average a year,1991-2020,area,43.66,,,,,NOAA CPC Global Unified Temperature
+Odisha,Anugul,district,The hottest day of the year,observed average a year,1991-2020,people,43.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Anugul,district,The hottest day of the year,observed average a year,2016-2025,area,43.14,,,,,NOAA CPC Global Unified Temperature
+Odisha,Anugul,district,The hottest day of the year,observed average a year,2016-2025,people,43.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Anugul,district,The hottest day of the year,observed change across the record,1981-2025,area,0.78,,,,,NOAA CPC Global Unified Temperature
+Odisha,Anugul,district,The hottest day of the year,observed change across the record,1981-2025,people,0.79,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Balangir,district,The hottest day of the year,observed average a year,1991-2020,area,43.69,,,,,NOAA CPC Global Unified Temperature
+Odisha,Balangir,district,The hottest day of the year,observed average a year,1991-2020,people,43.72,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Balangir,district,The hottest day of the year,observed average a year,2016-2025,area,43.9,,,,,NOAA CPC Global Unified Temperature
+Odisha,Balangir,district,The hottest day of the year,observed average a year,2016-2025,people,43.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Balangir,district,The hottest day of the year,observed change across the record,1981-2025,area,0.54,,,,,NOAA CPC Global Unified Temperature
+Odisha,Balangir,district,The hottest day of the year,observed change across the record,1981-2025,people,0.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baleshwar,district,The hottest day of the year,observed average a year,1991-2020,area,41.62,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baleshwar,district,The hottest day of the year,observed average a year,1991-2020,people,41.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baleshwar,district,The hottest day of the year,observed average a year,2016-2025,area,40.97,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baleshwar,district,The hottest day of the year,observed average a year,2016-2025,people,40.89,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baleshwar,district,The hottest day of the year,observed change across the record,1981-2025,area,0.22,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baleshwar,district,The hottest day of the year,observed change across the record,1981-2025,people,0.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bargarh,district,The hottest day of the year,observed average a year,1991-2020,area,44.7,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bargarh,district,The hottest day of the year,observed average a year,1991-2020,people,44.75,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bargarh,district,The hottest day of the year,observed average a year,2016-2025,area,44.42,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bargarh,district,The hottest day of the year,observed average a year,2016-2025,people,44.49,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bargarh,district,The hottest day of the year,observed change across the record,1981-2025,area,0.24,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bargarh,district,The hottest day of the year,observed change across the record,1981-2025,people,0.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baudh,district,The hottest day of the year,observed average a year,1991-2020,area,43.26,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baudh,district,The hottest day of the year,observed average a year,1991-2020,people,43.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baudh,district,The hottest day of the year,observed average a year,2016-2025,area,42.82,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baudh,district,The hottest day of the year,observed average a year,2016-2025,people,43.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Baudh,district,The hottest day of the year,observed change across the record,1981-2025,area,0.67,,,,,NOAA CPC Global Unified Temperature
+Odisha,Baudh,district,The hottest day of the year,observed change across the record,1981-2025,people,0.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bhadrak,district,The hottest day of the year,observed average a year,1991-2020,area,41.85,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bhadrak,district,The hottest day of the year,observed average a year,1991-2020,people,41.86,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bhadrak,district,The hottest day of the year,observed average a year,2016-2025,area,41.88,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bhadrak,district,The hottest day of the year,observed average a year,2016-2025,people,41.86,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Bhadrak,district,The hottest day of the year,observed change across the record,1981-2025,area,1.4,,,,,NOAA CPC Global Unified Temperature
+Odisha,Bhadrak,district,The hottest day of the year,observed change across the record,1981-2025,people,1.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Cuttack,district,The hottest day of the year,observed average a year,1991-2020,area,42.68,,,,,NOAA CPC Global Unified Temperature
+Odisha,Cuttack,district,The hottest day of the year,observed average a year,1991-2020,people,42.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Cuttack,district,The hottest day of the year,observed average a year,2016-2025,area,41.72,,,,,NOAA CPC Global Unified Temperature
+Odisha,Cuttack,district,The hottest day of the year,observed average a year,2016-2025,people,41.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Cuttack,district,The hottest day of the year,observed change across the record,1981-2025,area,0.33,,,,,NOAA CPC Global Unified Temperature
+Odisha,Cuttack,district,The hottest day of the year,observed change across the record,1981-2025,people,0.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Debagarh,district,The hottest day of the year,observed average a year,1991-2020,area,43.88,,,,,NOAA CPC Global Unified Temperature
+Odisha,Debagarh,district,The hottest day of the year,observed average a year,1991-2020,people,43.88,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Debagarh,district,The hottest day of the year,observed average a year,2016-2025,area,43.6,,,,,NOAA CPC Global Unified Temperature
+Odisha,Debagarh,district,The hottest day of the year,observed average a year,2016-2025,people,43.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Debagarh,district,The hottest day of the year,observed change across the record,1981-2025,area,0.78,,,,,NOAA CPC Global Unified Temperature
+Odisha,Debagarh,district,The hottest day of the year,observed change across the record,1981-2025,people,0.77,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Dhenkanal,district,The hottest day of the year,observed average a year,1991-2020,area,43.74,,,,,NOAA CPC Global Unified Temperature
+Odisha,Dhenkanal,district,The hottest day of the year,observed average a year,1991-2020,people,43.8,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Dhenkanal,district,The hottest day of the year,observed average a year,2016-2025,area,43.08,,,,,NOAA CPC Global Unified Temperature
+Odisha,Dhenkanal,district,The hottest day of the year,observed average a year,2016-2025,people,43.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Dhenkanal,district,The hottest day of the year,observed change across the record,1981-2025,area,0.57,,,,,NOAA CPC Global Unified Temperature
+Odisha,Dhenkanal,district,The hottest day of the year,observed change across the record,1981-2025,people,0.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Gajapati,district,The hottest day of the year,observed average a year,1991-2020,area,35.73,,,,,NOAA CPC Global Unified Temperature
+Odisha,Gajapati,district,The hottest day of the year,observed average a year,1991-2020,people,35.75,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Gajapati,district,The hottest day of the year,observed average a year,2016-2025,area,36.8,,,,,NOAA CPC Global Unified Temperature
+Odisha,Gajapati,district,The hottest day of the year,observed average a year,2016-2025,people,37.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Gajapati,district,The hottest day of the year,observed change across the record,1981-2025,area,1.65,,,,,NOAA CPC Global Unified Temperature
+Odisha,Gajapati,district,The hottest day of the year,observed change across the record,1981-2025,people,1.68,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Ganjam,district,The hottest day of the year,observed average a year,1991-2020,area,38.54,,,,,NOAA CPC Global Unified Temperature
+Odisha,Ganjam,district,The hottest day of the year,observed average a year,1991-2020,people,38.26,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Ganjam,district,The hottest day of the year,observed average a year,2016-2025,area,37.96,,,,,NOAA CPC Global Unified Temperature
+Odisha,Ganjam,district,The hottest day of the year,observed average a year,2016-2025,people,37.77,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Ganjam,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.33,,,,,NOAA CPC Global Unified Temperature
+Odisha,Ganjam,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jajapur,district,The hottest day of the year,observed average a year,1991-2020,area,42.69,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jajapur,district,The hottest day of the year,observed average a year,1991-2020,people,42.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jajapur,district,The hottest day of the year,observed average a year,2016-2025,area,42.49,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jajapur,district,The hottest day of the year,observed average a year,2016-2025,people,42.46,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jajapur,district,The hottest day of the year,observed change across the record,1981-2025,area,1.19,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jajapur,district,The hottest day of the year,observed change across the record,1981-2025,people,1.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jharsuguda,district,The hottest day of the year,observed average a year,1991-2020,area,45.17,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jharsuguda,district,The hottest day of the year,observed average a year,1991-2020,people,45.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jharsuguda,district,The hottest day of the year,observed average a year,2016-2025,area,44.6,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jharsuguda,district,The hottest day of the year,observed average a year,2016-2025,people,44.61,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Jharsuguda,district,The hottest day of the year,observed change across the record,1981-2025,area,0.09,,,,,NOAA CPC Global Unified Temperature
+Odisha,Jharsuguda,district,The hottest day of the year,observed change across the record,1981-2025,people,0.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kalahandi,district,The hottest day of the year,observed average a year,1991-2020,area,41.42,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kalahandi,district,The hottest day of the year,observed average a year,1991-2020,people,41.74,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kalahandi,district,The hottest day of the year,observed average a year,2016-2025,area,41.81,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kalahandi,district,The hottest day of the year,observed average a year,2016-2025,people,42.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kalahandi,district,The hottest day of the year,observed change across the record,1981-2025,area,0.41,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kalahandi,district,The hottest day of the year,observed change across the record,1981-2025,people,0.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kandhamal,district,The hottest day of the year,observed average a year,1991-2020,area,39.77,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kandhamal,district,The hottest day of the year,observed average a year,1991-2020,people,39.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kandhamal,district,The hottest day of the year,observed average a year,2016-2025,area,39.78,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kandhamal,district,The hottest day of the year,observed average a year,2016-2025,people,39.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kandhamal,district,The hottest day of the year,observed change across the record,1981-2025,area,0.71,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kandhamal,district,The hottest day of the year,observed change across the record,1981-2025,people,0.62,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kendujhar,district,The hottest day of the year,observed average a year,1991-2020,area,42.55,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kendujhar,district,The hottest day of the year,observed average a year,1991-2020,people,42.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kendujhar,district,The hottest day of the year,observed average a year,2016-2025,area,42.39,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kendujhar,district,The hottest day of the year,observed average a year,2016-2025,people,42.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Kendujhar,district,The hottest day of the year,observed change across the record,1981-2025,area,1.1,,,,,NOAA CPC Global Unified Temperature
+Odisha,Kendujhar,district,The hottest day of the year,observed change across the record,1981-2025,people,1.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Khordha,district,The hottest day of the year,observed average a year,1991-2020,area,41.63,,,,,NOAA CPC Global Unified Temperature
+Odisha,Khordha,district,The hottest day of the year,observed average a year,1991-2020,people,42.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Khordha,district,The hottest day of the year,observed average a year,2016-2025,area,40.23,,,,,NOAA CPC Global Unified Temperature
+Odisha,Khordha,district,The hottest day of the year,observed average a year,2016-2025,people,40.94,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Khordha,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.43,,,,,NOAA CPC Global Unified Temperature
+Odisha,Khordha,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Koraput,district,The hottest day of the year,observed average a year,1991-2020,area,38.06,,,,,NOAA CPC Global Unified Temperature
+Odisha,Koraput,district,The hottest day of the year,observed average a year,1991-2020,people,38.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Koraput,district,The hottest day of the year,observed average a year,2016-2025,area,38.36,,,,,NOAA CPC Global Unified Temperature
+Odisha,Koraput,district,The hottest day of the year,observed average a year,2016-2025,people,38.49,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Koraput,district,The hottest day of the year,observed change across the record,1981-2025,area,0.05,,,,,NOAA CPC Global Unified Temperature
+Odisha,Koraput,district,The hottest day of the year,observed change across the record,1981-2025,people,0.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Malkangiri,district,The hottest day of the year,observed average a year,1991-2020,area,40.59,,,,,NOAA CPC Global Unified Temperature
+Odisha,Malkangiri,district,The hottest day of the year,observed average a year,1991-2020,people,40.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Malkangiri,district,The hottest day of the year,observed average a year,2016-2025,area,40.37,,,,,NOAA CPC Global Unified Temperature
+Odisha,Malkangiri,district,The hottest day of the year,observed average a year,2016-2025,people,40.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Malkangiri,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.26,,,,,NOAA CPC Global Unified Temperature
+Odisha,Malkangiri,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Mayurbhanj,district,The hottest day of the year,observed average a year,1991-2020,area,41.85,,,,,NOAA CPC Global Unified Temperature
+Odisha,Mayurbhanj,district,The hottest day of the year,observed average a year,1991-2020,people,42.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Mayurbhanj,district,The hottest day of the year,observed average a year,2016-2025,area,41.39,,,,,NOAA CPC Global Unified Temperature
+Odisha,Mayurbhanj,district,The hottest day of the year,observed average a year,2016-2025,people,41.66,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Mayurbhanj,district,The hottest day of the year,observed change across the record,1981-2025,area,0.44,,,,,NOAA CPC Global Unified Temperature
+Odisha,Mayurbhanj,district,The hottest day of the year,observed change across the record,1981-2025,people,0.26,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nabarangapur,district,The hottest day of the year,observed average a year,1991-2020,area,41.43,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nabarangapur,district,The hottest day of the year,observed average a year,1991-2020,people,41.26,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nabarangapur,district,The hottest day of the year,observed average a year,2016-2025,area,41.06,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nabarangapur,district,The hottest day of the year,observed average a year,2016-2025,people,40.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nabarangapur,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.29,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nabarangapur,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nayagarh,district,The hottest day of the year,observed average a year,1991-2020,area,41.5,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nayagarh,district,The hottest day of the year,observed average a year,1991-2020,people,41.71,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nayagarh,district,The hottest day of the year,observed average a year,2016-2025,area,39.92,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nayagarh,district,The hottest day of the year,observed average a year,2016-2025,people,40.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nayagarh,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.81,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nayagarh,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.68,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nuapada,district,The hottest day of the year,observed average a year,1991-2020,area,43.57,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nuapada,district,The hottest day of the year,observed average a year,1991-2020,people,43.63,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nuapada,district,The hottest day of the year,observed average a year,2016-2025,area,43.6,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nuapada,district,The hottest day of the year,observed average a year,2016-2025,people,43.74,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Nuapada,district,The hottest day of the year,observed change across the record,1981-2025,area,0.05,,,,,NOAA CPC Global Unified Temperature
+Odisha,Nuapada,district,The hottest day of the year,observed change across the record,1981-2025,people,0.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Rayagada,district,The hottest day of the year,observed average a year,1991-2020,area,37.82,,,,,NOAA CPC Global Unified Temperature
+Odisha,Rayagada,district,The hottest day of the year,observed average a year,1991-2020,people,37.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Rayagada,district,The hottest day of the year,observed average a year,2016-2025,area,38.78,,,,,NOAA CPC Global Unified Temperature
+Odisha,Rayagada,district,The hottest day of the year,observed average a year,2016-2025,people,38.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Rayagada,district,The hottest day of the year,observed change across the record,1981-2025,area,0.88,,,,,NOAA CPC Global Unified Temperature
+Odisha,Rayagada,district,The hottest day of the year,observed change across the record,1981-2025,people,0.81,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sambalpur,district,The hottest day of the year,observed average a year,1991-2020,area,44.57,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sambalpur,district,The hottest day of the year,observed average a year,1991-2020,people,44.72,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sambalpur,district,The hottest day of the year,observed average a year,2016-2025,area,44.19,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sambalpur,district,The hottest day of the year,observed average a year,2016-2025,people,44.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sambalpur,district,The hottest day of the year,observed change across the record,1981-2025,area,0.61,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sambalpur,district,The hottest day of the year,observed change across the record,1981-2025,people,0.54,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Subarnapur,district,The hottest day of the year,observed average a year,1991-2020,area,44.22,,,,,NOAA CPC Global Unified Temperature
+Odisha,Subarnapur,district,The hottest day of the year,observed average a year,1991-2020,people,44.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Subarnapur,district,The hottest day of the year,observed average a year,2016-2025,area,44.03,,,,,NOAA CPC Global Unified Temperature
+Odisha,Subarnapur,district,The hottest day of the year,observed average a year,2016-2025,people,44.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Subarnapur,district,The hottest day of the year,observed change across the record,1981-2025,area,0.82,,,,,NOAA CPC Global Unified Temperature
+Odisha,Subarnapur,district,The hottest day of the year,observed change across the record,1981-2025,people,0.81,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sundargarh,district,The hottest day of the year,observed average a year,1991-2020,area,44.14,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sundargarh,district,The hottest day of the year,observed average a year,1991-2020,people,44.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sundargarh,district,The hottest day of the year,observed average a year,2016-2025,area,43.67,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sundargarh,district,The hottest day of the year,observed average a year,2016-2025,people,43.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Odisha,Sundargarh,district,The hottest day of the year,observed change across the record,1981-2025,area,0.38,,,,,NOAA CPC Global Unified Temperature
+Odisha,Sundargarh,district,The hottest day of the year,observed change across the record,1981-2025,people,0.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020

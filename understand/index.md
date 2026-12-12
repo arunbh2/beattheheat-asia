@@ -1,7 +1,7 @@
 ---
 title: "Understand heat"
 url: https://beattheheat.asia/understand/
-updated: 2026-12-09
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -49,6 +49,7 @@ Defence ministries, treasuries, central banks and investors each read heat throu
 - [Heat futures: 2035–2050 New since the November 2026 editionProjected hot days and nights near 25 cities, beside who could be protected](https://beattheheat.asia/heat-futures/)
 - [Countries7 national snapshots: plans, rules and moneyOn the path for: National](https://beattheheat.asia/countries/)
 - [Atlas of Asia’s heatHeatwaves since 1998 and the plans that followed, on a map](https://beattheheat.asia/atlas/)
+- [India's heat, district by district New since the November 2026 editionHot days and nights since 1979, with who lives there](https://beattheheat.asia/atlas/india/)
 - [Heatwaves that shaped Asia10 heatwaves, 1998 to 2026, and what changed after](https://beattheheat.asia/heatwaves/)
 - [El Niño and heat in Asia New since the November 2026 editionHow a Pacific pattern can shift heat and rain across Asia, and how to read the outlook](https://beattheheat.asia/el-nino/)
 - [How heat became visibleWhen science, health, labour and the UN began to notice heat](https://beattheheat.asia/how-heat-became-visible/)

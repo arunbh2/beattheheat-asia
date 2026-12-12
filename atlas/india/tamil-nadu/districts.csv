@@ -1,0 +1,415 @@
+state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+Tamil Nadu,Ariyalur,district,Nights above 30 °C,observed average a year,1991-2020,area,0.26,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Ariyalur,district,Nights above 30 °C,observed average a year,1991-2020,people,0.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Ariyalur,district,Nights above 30 °C,observed average a year,2016-2025,area,0.32,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Ariyalur,district,Nights above 30 °C,observed average a year,2016-2025,people,0.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Ariyalur,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Ariyalur,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Chengalputtu,district,Nights above 30 °C,observed average a year,1991-2020,area,0.54,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Chengalputtu,district,Nights above 30 °C,observed average a year,1991-2020,people,1.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Chengalputtu,district,Nights above 30 °C,observed average a year,2016-2025,area,0.71,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Chengalputtu,district,Nights above 30 °C,observed average a year,2016-2025,people,1.66,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Chengalputtu,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Chengalputtu,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Chennai,district,Nights above 30 °C,observed average a year,1991-2020,area,2.35,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Chennai,district,Nights above 30 °C,observed average a year,1991-2020,people,2.41,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Chennai,district,Nights above 30 °C,observed average a year,2016-2025,area,4.38,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Chennai,district,Nights above 30 °C,observed average a year,2016-2025,people,4.5,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Chennai,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Chennai,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Coimbatore,district,Nights above 30 °C,observed average a year,1991-2020,area,0.02,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Coimbatore,district,Nights above 30 °C,observed average a year,1991-2020,people,0.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Coimbatore,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Coimbatore,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Coimbatore,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Coimbatore,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Cuddalore,district,Nights above 30 °C,observed average a year,1991-2020,area,0.23,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Cuddalore,district,Nights above 30 °C,observed average a year,1991-2020,people,0.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Cuddalore,district,Nights above 30 °C,observed average a year,2016-2025,area,0.1,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Cuddalore,district,Nights above 30 °C,observed average a year,2016-2025,people,0.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Cuddalore,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Cuddalore,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Dharmapuri,district,Nights above 30 °C,observed average a year,1991-2020,area,0.05,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Dharmapuri,district,Nights above 30 °C,observed average a year,1991-2020,people,0.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Dharmapuri,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Dharmapuri,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Dharmapuri,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Dharmapuri,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Dindigul,district,Nights above 30 °C,observed average a year,1991-2020,area,0.04,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Dindigul,district,Nights above 30 °C,observed average a year,1991-2020,people,0.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Dindigul,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Dindigul,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Dindigul,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Dindigul,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Erode,district,Nights above 30 °C,observed average a year,1991-2020,area,0.04,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Erode,district,Nights above 30 °C,observed average a year,1991-2020,people,0.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Erode,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Erode,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Erode,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Erode,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Kallakurichi,district,Nights above 30 °C,observed average a year,1991-2020,area,0.08,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Kallakurichi,district,Nights above 30 °C,observed average a year,1991-2020,people,0.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Kallakurichi,district,Nights above 30 °C,observed average a year,2016-2025,area,0.05,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Kallakurichi,district,Nights above 30 °C,observed average a year,2016-2025,people,0.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Kallakurichi,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Kallakurichi,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Kancheepuram,district,Nights above 30 °C,observed average a year,1991-2020,area,0.56,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Kancheepuram,district,Nights above 30 °C,observed average a year,1991-2020,people,0.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Kancheepuram,district,Nights above 30 °C,observed average a year,2016-2025,area,0.57,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Kancheepuram,district,Nights above 30 °C,observed average a year,2016-2025,people,0.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Kancheepuram,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Kancheepuram,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Kanniyakumari,district,Nights above 30 °C,observed average a year,1991-2020,area,0.03,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Kanniyakumari,district,Nights above 30 °C,observed average a year,1991-2020,people,0.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Kanniyakumari,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Kanniyakumari,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Kanniyakumari,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Kanniyakumari,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Karur,district,Nights above 30 °C,observed average a year,1991-2020,area,0.06,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Karur,district,Nights above 30 °C,observed average a year,1991-2020,people,0.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Karur,district,Nights above 30 °C,observed average a year,2016-2025,area,0.01,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Karur,district,Nights above 30 °C,observed average a year,2016-2025,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Karur,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Karur,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Krishnagiri,district,Nights above 30 °C,observed average a year,1991-2020,area,0.05,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Krishnagiri,district,Nights above 30 °C,observed average a year,1991-2020,people,0.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Krishnagiri,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Krishnagiri,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Krishnagiri,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Krishnagiri,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Madurai,district,Nights above 30 °C,observed average a year,1991-2020,area,0.06,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Madurai,district,Nights above 30 °C,observed average a year,1991-2020,people,0.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Madurai,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Madurai,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Madurai,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Madurai,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Mayiladuthurai,district,Nights above 30 °C,observed average a year,1991-2020,area,0.37,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Mayiladuthurai,district,Nights above 30 °C,observed average a year,1991-2020,people,0.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Mayiladuthurai,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Mayiladuthurai,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Mayiladuthurai,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Mayiladuthurai,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Namakkal,district,Nights above 30 °C,observed average a year,1991-2020,area,0.06,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Namakkal,district,Nights above 30 °C,observed average a year,1991-2020,people,0.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Namakkal,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Namakkal,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Namakkal,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Namakkal,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Perambalur,district,Nights above 30 °C,observed average a year,1991-2020,area,0.09,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Perambalur,district,Nights above 30 °C,observed average a year,1991-2020,people,0.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Perambalur,district,Nights above 30 °C,observed average a year,2016-2025,area,0.02,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Perambalur,district,Nights above 30 °C,observed average a year,2016-2025,people,0.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Perambalur,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Perambalur,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Pudukkottai,district,Nights above 30 °C,observed average a year,1991-2020,area,0.31,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Pudukkottai,district,Nights above 30 °C,observed average a year,1991-2020,people,0.31,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Pudukkottai,district,Nights above 30 °C,observed average a year,2016-2025,area,0.23,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Pudukkottai,district,Nights above 30 °C,observed average a year,2016-2025,people,0.21,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Pudukkottai,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Pudukkottai,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Ramanathapuram,district,Nights above 30 °C,observed average a year,1991-2020,area,0.73,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Ramanathapuram,district,Nights above 30 °C,observed average a year,2016-2025,area,0.12,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Ramanathapuram,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Ranipet,district,Nights above 30 °C,observed average a year,1991-2020,area,0.26,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Ranipet,district,Nights above 30 °C,observed average a year,1991-2020,people,0.26,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Ranipet,district,Nights above 30 °C,observed average a year,2016-2025,area,0.3,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Ranipet,district,Nights above 30 °C,observed average a year,2016-2025,people,0.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Ranipet,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Ranipet,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Salem,district,Nights above 30 °C,observed average a year,1991-2020,area,0.04,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Salem,district,Nights above 30 °C,observed average a year,1991-2020,people,0.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Salem,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Salem,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Salem,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Salem,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Sivaganga,district,Nights above 30 °C,observed average a year,1991-2020,area,0.17,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Sivaganga,district,Nights above 30 °C,observed average a year,1991-2020,people,0.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Sivaganga,district,Nights above 30 °C,observed average a year,2016-2025,area,0.13,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Sivaganga,district,Nights above 30 °C,observed average a year,2016-2025,people,0.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Sivaganga,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Sivaganga,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tenkasi,district,Nights above 30 °C,observed average a year,1991-2020,area,0.03,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tenkasi,district,Nights above 30 °C,observed average a year,1991-2020,people,0.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tenkasi,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tenkasi,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tenkasi,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tenkasi,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Thanjavur,district,Nights above 30 °C,observed average a year,1991-2020,area,0.67,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Thanjavur,district,Nights above 30 °C,observed average a year,1991-2020,people,0.71,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Thanjavur,district,Nights above 30 °C,observed average a year,2016-2025,area,1.08,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Thanjavur,district,Nights above 30 °C,observed average a year,2016-2025,people,1.26,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Thanjavur,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Thanjavur,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,The Nilgiris,district,Nights above 30 °C,observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,The Nilgiris,district,Nights above 30 °C,observed average a year,1991-2020,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,The Nilgiris,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,The Nilgiris,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,The Nilgiris,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,The Nilgiris,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Theni,district,Nights above 30 °C,observed average a year,1991-2020,area,0.03,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Theni,district,Nights above 30 °C,observed average a year,1991-2020,people,0.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Theni,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Theni,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Theni,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Theni,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Thiruvallur,district,Nights above 30 °C,observed average a year,1991-2020,area,1.53,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Thiruvallur,district,Nights above 30 °C,observed average a year,1991-2020,people,2.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Thiruvallur,district,Nights above 30 °C,observed average a year,2016-2025,area,2.79,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Thiruvallur,district,Nights above 30 °C,observed average a year,2016-2025,people,3.8,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Thiruvallur,district,Nights above 30 °C,observed change across the record,1981-2025,area,0.18,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Thiruvallur,district,Nights above 30 °C,observed change across the record,1981-2025,people,0.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tiruchirappalli,district,Nights above 30 °C,observed average a year,1991-2020,area,0.1,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tiruchirappalli,district,Nights above 30 °C,observed average a year,1991-2020,people,0.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tiruchirappalli,district,Nights above 30 °C,observed average a year,2016-2025,area,0.03,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tiruchirappalli,district,Nights above 30 °C,observed average a year,2016-2025,people,0.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tiruchirappalli,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tiruchirappalli,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tirunelveli,district,Nights above 30 °C,observed average a year,1991-2020,area,0.03,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tirunelveli,district,Nights above 30 °C,observed average a year,1991-2020,people,0.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tirunelveli,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tirunelveli,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tirunelveli,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tirunelveli,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tirupathur,district,Nights above 30 °C,observed average a year,1991-2020,area,0.07,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tirupathur,district,Nights above 30 °C,observed average a year,1991-2020,people,0.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tirupathur,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tirupathur,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tirupathur,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tirupathur,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tiruppur,district,Nights above 30 °C,observed average a year,1991-2020,area,0.03,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tiruppur,district,Nights above 30 °C,observed average a year,1991-2020,people,0.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tiruppur,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tiruppur,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tiruppur,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tiruppur,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tiruvannamalai,district,Nights above 30 °C,observed average a year,1991-2020,area,0.13,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tiruvannamalai,district,Nights above 30 °C,observed average a year,1991-2020,people,0.14,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tiruvannamalai,district,Nights above 30 °C,observed average a year,2016-2025,area,0.07,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tiruvannamalai,district,Nights above 30 °C,observed average a year,2016-2025,people,0.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tiruvannamalai,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tiruvannamalai,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Vellore,district,Nights above 30 °C,observed average a year,1991-2020,area,0.1,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Vellore,district,Nights above 30 °C,observed average a year,1991-2020,people,0.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Vellore,district,Nights above 30 °C,observed average a year,2016-2025,area,0.03,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Vellore,district,Nights above 30 °C,observed average a year,2016-2025,people,0.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Vellore,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Vellore,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Viluppuram,district,Nights above 30 °C,observed average a year,1991-2020,area,0.14,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Viluppuram,district,Nights above 30 °C,observed average a year,1991-2020,people,0.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Viluppuram,district,Nights above 30 °C,observed average a year,2016-2025,area,0.03,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Viluppuram,district,Nights above 30 °C,observed average a year,2016-2025,people,0.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Viluppuram,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Viluppuram,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Virudhunagar,district,Nights above 30 °C,observed average a year,1991-2020,area,0.06,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Virudhunagar,district,Nights above 30 °C,observed average a year,1991-2020,people,0.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Virudhunagar,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Virudhunagar,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Virudhunagar,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Virudhunagar,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Ariyalur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,1.54,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Ariyalur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,1.54,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Ariyalur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.79,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Ariyalur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.79,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Ariyalur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.23,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Ariyalur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.14,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Chengalputtu,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,4.2,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Chengalputtu,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,4.49,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Chengalputtu,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,3.09,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Chengalputtu,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,2.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Chengalputtu,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-2.09,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Chengalputtu,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-2.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Chennai,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,5.37,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Chennai,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,5.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Chennai,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,2.72,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Chennai,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,2.74,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Chennai,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-2.01,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Chennai,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-2.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Coimbatore,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.01,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Coimbatore,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Coimbatore,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.05,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Coimbatore,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Coimbatore,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Coimbatore,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Cuddalore,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,1.97,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Cuddalore,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,2.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Cuddalore,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.94,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Cuddalore,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Cuddalore,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.21,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Cuddalore,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Dharmapuri,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.48,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Dharmapuri,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Dharmapuri,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,1.89,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Dharmapuri,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,1.94,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Dharmapuri,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Dharmapuri,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Dindigul,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.12,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Dindigul,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Dindigul,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.67,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Dindigul,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Dindigul,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Dindigul,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Erode,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.72,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Erode,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,1.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Erode,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,2.82,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Erode,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,4.45,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Erode,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Erode,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Kallakurichi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,1.57,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Kallakurichi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,1.71,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Kallakurichi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,1.27,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Kallakurichi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,1.26,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Kallakurichi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.12,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Kallakurichi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Kancheepuram,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,3.58,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Kancheepuram,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,3.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Kancheepuram,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,2.14,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Kancheepuram,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,2.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Kancheepuram,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.62,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Kancheepuram,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Kanniyakumari,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Kanniyakumari,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Kanniyakumari,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Kanniyakumari,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Kanniyakumari,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Kanniyakumari,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Karur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.9,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Karur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,1.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Karur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,3.15,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Karur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,3.65,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Karur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.15,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Karur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Krishnagiri,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.17,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Krishnagiri,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.21,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Krishnagiri,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.57,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Krishnagiri,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Krishnagiri,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Krishnagiri,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Madurai,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.15,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Madurai,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Madurai,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.94,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Madurai,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,1.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Madurai,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Madurai,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Mayiladuthurai,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,1.24,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Mayiladuthurai,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,1.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Mayiladuthurai,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.39,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Mayiladuthurai,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Mayiladuthurai,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Mayiladuthurai,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Namakkal,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,1.57,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Namakkal,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,1.62,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Namakkal,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.72,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Namakkal,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Namakkal,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Namakkal,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Perambalur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,1.77,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Perambalur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,1.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Perambalur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,3.15,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Perambalur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,3.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Perambalur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.37,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Perambalur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Pudukkottai,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.84,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Pudukkottai,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.72,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Pudukkottai,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,1.58,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Pudukkottai,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,1.36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Pudukkottai,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Pudukkottai,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Ramanathapuram,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.07,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Ramanathapuram,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.25,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Ramanathapuram,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Ranipet,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,5.32,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Ranipet,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,5.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Ranipet,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,6,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Ranipet,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Ranipet,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.52,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Ranipet,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.62,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Salem,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.96,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Salem,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Salem,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,3.76,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Salem,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,3.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Salem,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.04,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Salem,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Sivaganga,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.18,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Sivaganga,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Sivaganga,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.79,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Sivaganga,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.86,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Sivaganga,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Sivaganga,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tenkasi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.05,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tenkasi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tenkasi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.14,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tenkasi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tenkasi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tenkasi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Thanjavur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.9,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Thanjavur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.94,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Thanjavur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,1.02,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Thanjavur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,1.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Thanjavur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.58,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Thanjavur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.66,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,The Nilgiris,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,The Nilgiris,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,The Nilgiris,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.03,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,The Nilgiris,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,The Nilgiris,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,The Nilgiris,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Theni,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Theni,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Theni,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.03,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Theni,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Theni,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Theni,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Thiruvallur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,5.71,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Thiruvallur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,5.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Thiruvallur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,4.93,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Thiruvallur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,3.86,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Thiruvallur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-2.09,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Thiruvallur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tiruchirappalli,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,1.73,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tiruchirappalli,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,2.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tiruchirappalli,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,4.08,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tiruchirappalli,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,4.46,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tiruchirappalli,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.44,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tiruchirappalli,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tirunelveli,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.04,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tirunelveli,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tirunelveli,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.12,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tirunelveli,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tirunelveli,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tirunelveli,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tirupathur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,1.12,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tirupathur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,1.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tirupathur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,1.53,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tirupathur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,1.5,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tirupathur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tirupathur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tiruppur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.15,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tiruppur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tiruppur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.71,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tiruppur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tiruppur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tiruppur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tiruvannamalai,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,3.09,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tiruvannamalai,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,3.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tiruvannamalai,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,2.74,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tiruvannamalai,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,2.85,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Tiruvannamalai,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.32,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Tiruvannamalai,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Vellore,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,2.55,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Vellore,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,3.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Vellore,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,2.95,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Vellore,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,3.58,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Vellore,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.55,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Vellore,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Viluppuram,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,2.84,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Viluppuram,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,2.77,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Viluppuram,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,1.48,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Viluppuram,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,1.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Viluppuram,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.91,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Viluppuram,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.83,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Virudhunagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.19,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Virudhunagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Virudhunagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.87,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Virudhunagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Tamil Nadu,Virudhunagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Tamil Nadu,Virudhunagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020

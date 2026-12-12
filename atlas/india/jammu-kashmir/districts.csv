@@ -1,0 +1,16 @@
+state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+Jammu & Kashmir,Jammu & Kashmir (state),state,"Days over 40 °C, March to May",observed average a year,1991-2020,area,0.63,,,,,NOAA CPC Global Unified Temperature
+Jammu & Kashmir,Jammu & Kashmir (state),state,"Days over 40 °C, March to May",observed average a year,2016-2025,area,0.77,,,,,NOAA CPC Global Unified Temperature
+Jammu & Kashmir,Jammu & Kashmir (state),state,"Days over 40 °C, March to May",observed average a year,2016-2025,people,1.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jammu & Kashmir,Jammu & Kashmir (state),state,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0.25,,,,,NOAA CPC Global Unified Temperature
+Jammu & Kashmir,Jammu & Kashmir (state),state,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0.4,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jammu & Kashmir,Jammu & Kashmir (state),state,Nights above 30 °C,observed average a year,1991-2020,area,0.13,,,,,NOAA CPC Global Unified Temperature
+Jammu & Kashmir,Jammu & Kashmir (state),state,Nights above 30 °C,observed average a year,2016-2025,area,0.12,,,,,NOAA CPC Global Unified Temperature
+Jammu & Kashmir,Jammu & Kashmir (state),state,Nights above 30 °C,observed average a year,2016-2025,people,0.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jammu & Kashmir,Jammu & Kashmir (state),state,Nights above 30 °C,observed change across the record,1981-2025,area,0.04,,,,,NOAA CPC Global Unified Temperature
+Jammu & Kashmir,Jammu & Kashmir (state),state,Nights above 30 °C,observed change across the record,1981-2025,people,0.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jammu & Kashmir,Jammu & Kashmir (state),state,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.33,,,,,NOAA CPC Global Unified Temperature
+Jammu & Kashmir,Jammu & Kashmir (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.47,,,,,NOAA CPC Global Unified Temperature
+Jammu & Kashmir,Jammu & Kashmir (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.85,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jammu & Kashmir,Jammu & Kashmir (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.2,,,,,NOAA CPC Global Unified Temperature
+Jammu & Kashmir,Jammu & Kashmir (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020

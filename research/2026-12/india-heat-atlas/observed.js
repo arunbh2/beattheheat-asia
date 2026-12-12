@@ -21,7 +21,8 @@
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..", "..", "..");
 const A = require(path.join(ROOT, "atlas/india/atlas-core.js"));
-const SER = path.join(ROOT, "data/atlas-india/series"), OUT = path.join(ROOT, "data/atlas-india/observed");
+const SER = path.join(ROOT, "data/atlas-india/series"), OUT = process.env.IHA_OUT ? path.join(process.env.IHA_OUT, "observed") : path.join(ROOT, "data/atlas-india/observed");  // IHA_OUT: reproduce.js writes elsewhere and compares
+const SIDE = process.env.IHA_OUT || __dirname;
 const spine = JSON.parse(fs.readFileSync(path.join(ROOT, "data/atlas-india/spine.json"), "utf8"));
 const W = JSON.parse(fs.readFileSync(path.join(ROOT, "data/atlas-india/weights/cpc050.json"), "utf8")).districts;
 const UNITS = require("./units.js")("cpc050");
@@ -70,7 +71,10 @@ function main() {
     });
     const districts = S.districts.map((d) => {
       const meta = st.districts.find((x) => x.id === d.id), o = { id: d.id, name: meta.name };
-      if (unit.unit !== "district" || d.noCells) return o;
+      if (unit.unit !== "district") return o;
+      if (d.noCells) return Object.assign(o, { noCells: true });
+      // the grid's land cells hold too little of the district (a coast the record's land mask left out): no figure, with the reason
+      if (d.inGrid != null && d.inGrid < A.RULES.conservation.areaShareOfDistricts) return Object.assign(o, { partGrid: true, inGrid: d.inGrid });
       A.IND.forEach((ind) => {
         if (!validation[ind].pass) return;
         const a = summary(years, d.area[ind]), p = d.people ? summary(years, d.people[ind]) : null;
@@ -87,7 +91,7 @@ function main() {
     };
     fs.writeFileSync(path.join(OUT, st.id + ".json"), JSON.stringify(rec) + "\n");
   });
-  fs.writeFileSync(path.join(ROOT, "research/2026-12/india-heat-atlas/validation.json"), JSON.stringify(report, null, 1) + "\n");
+  fs.writeFileSync(path.join(SIDE, "validation.json"), JSON.stringify(report, null, 1) + "\n");
   const pass = report.filter((r) => r.pass).length;
   console.log(`observed.js: ${report.length} state-indicator pairs judged, ${pass} pass`);
 }

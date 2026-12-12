@@ -1,15 +1,15 @@
 ---
 title: "Evidence map"
 url: https://beattheheat.asia/evidence-map/
-updated: 2026-12-11
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
-> How sure we are, cycle by cycle: 200 studies graded by kind, where evidence looks stronger than the funding we traced, and 62 questions nobody has answered yet.
+> How sure we are, cycle by cycle: 200 studies graded by kind, where evidence looks stronger than the funding we traced, and 63 questions nobody has answered yet.
 
 What is still unknown?
 
-62 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
+63 questions the evidence has not yet answered, each sized for one well-designed study, and where evidence looks stronger than the funding we traced.
 
 **Read first:** [Questions nobody has answered yet](#questions) · [Stronger evidence, little funding traced](#stronger)
 
@@ -19,7 +19,7 @@ What is still unknown?
 
 How sure are we, and what is still unknown?
 
-Every study graded by kind, cycle by cycle, and 62 questions nobody has answered yet.
+Every study graded by kind, cycle by cycle, and 63 questions nobody has answered yet.
 
 **Read first:** [Questions nobody has answered yet](#questions)
 
@@ -1633,6 +1633,18 @@ Opened 7 December 2026. [How the commons is growing](https://beattheheat.asia/gr
 **What could answer it (our suggestion)**: Set workplace injury records beside clinic records for the same workers in a hot season.
 
 **Scale**: A few workplaces in two sectors
+
+- The reactive-spending loop · Uncertain
+
+### Where a district's count of days over 40 °C has risen, do its heat action plan's triggers and budget lines move with it at the next revision?
+
+Opened 12 December 2026. [How the commons is growing](https://beattheheat.asia/growing/)
+
+**What we have**: District counts from a gridded record checked against India Meteorological Department's own; plans in the archive with their editions; few records of how a plan's triggers were set. [The studies](#ev-reactive)
+
+**What could answer it (our suggestion)**: Read two editions of the plans in districts with a clear rise and in districts without one, and note what changed and why.
+
+**Scale**: Two states, two plan editions each
 
 - The reactive-spending loop · Uncertain
 

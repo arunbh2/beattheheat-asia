@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Mumbai: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/mumbai/
-updated: 2026-12-11
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -244,8 +244,6 @@ Listing does not imply partnership, affiliation or endorsement.
 ## The national picture
 
 Plans and law, warnings, rules for heat at work, cooling, money and other cities in India: [the India country snapshot](https://beattheheat.asia/countries/india/).
-
-**Open heat opportunities connected to Mumbai:** [Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)](https://beattheheat.asia/opportunities/car-nrdcin-cehsc-analyst-2026/) (NRDC India; 11 December 2026); [Senior Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)](https://beattheheat.asia/opportunities/car-nrdcin-cehsc-senior-analyst-2026/) (NRDC India; 11 December 2026). [Heat Opportunities](https://beattheheat.asia/opportunities/?city=mumbai)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 

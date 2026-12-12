@@ -1,0 +1,16 @@
+state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+Mizoram,Mizoram (state),state,"Days over 40 °C, March to May",observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
+Mizoram,Mizoram (state),state,"Days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Mizoram,Mizoram (state),state,"Days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Mizoram,Mizoram (state),state,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Mizoram,Mizoram (state),state,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Mizoram,Mizoram (state),state,Nights above 30 °C,observed average a year,1991-2020,area,0.09,,,,,NOAA CPC Global Unified Temperature
+Mizoram,Mizoram (state),state,Nights above 30 °C,observed average a year,2016-2025,area,0.01,,,,,NOAA CPC Global Unified Temperature
+Mizoram,Mizoram (state),state,Nights above 30 °C,observed average a year,2016-2025,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Mizoram,Mizoram (state),state,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Mizoram,Mizoram (state),state,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Mizoram,Mizoram (state),state,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
+Mizoram,Mizoram (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Mizoram,Mizoram (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Mizoram,Mizoram (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Mizoram,Mizoram (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020

@@ -1,0 +1,235 @@
+state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+Uttarakhand,Almora,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,0.02,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Almora,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,0.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Almora,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Almora,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Almora,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Almora,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Bageshwar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,0.02,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Bageshwar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,0.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Bageshwar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Bageshwar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Bageshwar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Bageshwar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Chamoli,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,0.01,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Chamoli,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,0.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Chamoli,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Chamoli,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Chamoli,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Chamoli,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Champawat,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,0.25,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Champawat,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,0.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Champawat,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,0.07,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Champawat,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,0.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Champawat,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.18,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Champawat,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.47,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Dehradun,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,0.99,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Dehradun,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,0.94,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Dehradun,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,1.18,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Dehradun,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,1.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Dehradun,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0.42,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Dehradun,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Garhwal,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,0.88,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Garhwal,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,0.99,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Garhwal,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,0.76,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Garhwal,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,0.85,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Garhwal,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.16,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Garhwal,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Hardwar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,8.03,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Hardwar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,9.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Hardwar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,7.79,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Hardwar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,9.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Hardwar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,1.61,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Hardwar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,1.71,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Nainital,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,1.03,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Nainital,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,0.77,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Nainital,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,0.49,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Nainital,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,0.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Nainital,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.3,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Nainital,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.88,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Pithoragarh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,0.02,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Pithoragarh,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,0.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Pithoragarh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Pithoragarh,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Pithoragarh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Pithoragarh,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Rudraprayag,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,0.01,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Rudraprayag,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Rudraprayag,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Rudraprayag,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Rudraprayag,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Rudraprayag,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Tehri Garhwal,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,0.01,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Tehri Garhwal,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Tehri Garhwal,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,0.02,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Tehri Garhwal,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Tehri Garhwal,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Tehri Garhwal,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Udham Singh Nagar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,7.4,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Udham Singh Nagar,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,7.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Udham Singh Nagar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,4.14,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Udham Singh Nagar,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,4.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Udham Singh Nagar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,-7.22,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Udham Singh Nagar,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,-6.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Uttarkashi,district,"Days over 40 °C, March to May",observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Uttarkashi,district,"Days over 40 °C, March to May",observed average a year,1991-2020,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Uttarkashi,district,"Days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Uttarkashi,district,"Days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Uttarkashi,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Uttarkashi,district,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Almora,district,Nights above 30 °C,observed average a year,1991-2020,area,0.02,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Almora,district,Nights above 30 °C,observed average a year,1991-2020,people,0.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Almora,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Almora,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Almora,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Almora,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Bageshwar,district,Nights above 30 °C,observed average a year,1991-2020,area,0.02,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Bageshwar,district,Nights above 30 °C,observed average a year,1991-2020,people,0.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Bageshwar,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Bageshwar,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Bageshwar,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Bageshwar,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Chamoli,district,Nights above 30 °C,observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Chamoli,district,Nights above 30 °C,observed average a year,1991-2020,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Chamoli,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Chamoli,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Chamoli,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Chamoli,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Champawat,district,Nights above 30 °C,observed average a year,1991-2020,area,0.1,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Champawat,district,Nights above 30 °C,observed average a year,1991-2020,people,0.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Champawat,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Champawat,district,Nights above 30 °C,observed average a year,2016-2025,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Champawat,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.08,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Champawat,district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Dehradun,district,Nights above 30 °C,observed average a year,1991-2020,area,0.05,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Dehradun,district,Nights above 30 °C,observed average a year,1991-2020,people,0.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Dehradun,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Dehradun,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Dehradun,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Dehradun,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Garhwal,district,Nights above 30 °C,observed average a year,1991-2020,area,0.03,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Garhwal,district,Nights above 30 °C,observed average a year,1991-2020,people,0.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Garhwal,district,Nights above 30 °C,observed average a year,2016-2025,area,0.01,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Garhwal,district,Nights above 30 °C,observed average a year,2016-2025,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Garhwal,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Garhwal,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Hardwar,district,Nights above 30 °C,observed average a year,1991-2020,area,0.29,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Hardwar,district,Nights above 30 °C,observed average a year,1991-2020,people,0.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Hardwar,district,Nights above 30 °C,observed average a year,2016-2025,area,0.22,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Hardwar,district,Nights above 30 °C,observed average a year,2016-2025,people,0.31,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Hardwar,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Hardwar,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Nainital,district,Nights above 30 °C,observed average a year,1991-2020,area,0.12,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Nainital,district,Nights above 30 °C,observed average a year,1991-2020,people,0.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Nainital,district,Nights above 30 °C,observed average a year,2016-2025,area,0.01,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Nainital,district,Nights above 30 °C,observed average a year,2016-2025,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Nainital,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.07,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Nainital,district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Pithoragarh,district,Nights above 30 °C,observed average a year,1991-2020,area,0.01,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Pithoragarh,district,Nights above 30 °C,observed average a year,1991-2020,people,0.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Pithoragarh,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Pithoragarh,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Pithoragarh,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Pithoragarh,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Rudraprayag,district,Nights above 30 °C,observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Rudraprayag,district,Nights above 30 °C,observed average a year,1991-2020,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Rudraprayag,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Rudraprayag,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Rudraprayag,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Rudraprayag,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Tehri Garhwal,district,Nights above 30 °C,observed average a year,1991-2020,area,0.01,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Tehri Garhwal,district,Nights above 30 °C,observed average a year,1991-2020,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Tehri Garhwal,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Tehri Garhwal,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Tehri Garhwal,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Tehri Garhwal,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Udham Singh Nagar,district,Nights above 30 °C,observed average a year,1991-2020,area,1.31,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Udham Singh Nagar,district,Nights above 30 °C,observed average a year,1991-2020,people,1.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Udham Singh Nagar,district,Nights above 30 °C,observed average a year,2016-2025,area,0.2,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Udham Singh Nagar,district,Nights above 30 °C,observed average a year,2016-2025,people,0.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Udham Singh Nagar,district,Nights above 30 °C,observed change across the record,1981-2025,area,-2.74,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Udham Singh Nagar,district,Nights above 30 °C,observed change across the record,1981-2025,people,-2.46,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Uttarkashi,district,Nights above 30 °C,observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Uttarkashi,district,Nights above 30 °C,observed average a year,1991-2020,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Uttarkashi,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Uttarkashi,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Uttarkashi,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Uttarkashi,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Almora,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.02,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Almora,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Almora,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Almora,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Almora,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Almora,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Bageshwar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.02,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Bageshwar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Bageshwar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Bageshwar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Bageshwar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Bageshwar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Chamoli,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.01,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Chamoli,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Chamoli,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Chamoli,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Chamoli,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Chamoli,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Champawat,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.18,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Champawat,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.26,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Champawat,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.04,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Champawat,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Champawat,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.06,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Champawat,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Dehradun,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.65,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Dehradun,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.61,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Dehradun,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.82,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Dehradun,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Dehradun,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.24,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Dehradun,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Garhwal,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.55,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Garhwal,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.61,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Garhwal,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.48,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Garhwal,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Garhwal,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Garhwal,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Hardwar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,4.76,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Hardwar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,5.54,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Hardwar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,4.36,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Hardwar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,4.96,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Hardwar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.61,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Hardwar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Nainital,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.67,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Nainital,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Nainital,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.26,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Nainital,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Nainital,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.86,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Nainital,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Pithoragarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.01,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Pithoragarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Pithoragarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Pithoragarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Pithoragarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Pithoragarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Rudraprayag,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.01,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Rudraprayag,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Rudraprayag,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Rudraprayag,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Rudraprayag,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Rudraprayag,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Tehri Garhwal,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.01,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Tehri Garhwal,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Tehri Garhwal,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.01,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Tehri Garhwal,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Tehri Garhwal,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Tehri Garhwal,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Udham Singh Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,3.75,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Udham Singh Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,3.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Udham Singh Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,2.11,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Udham Singh Nagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,2.22,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Udham Singh Nagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-2.83,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Udham Singh Nagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-2.99,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Uttarkashi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Uttarkashi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Uttarkashi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Uttarkashi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Uttarakhand,Uttarkashi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Uttarakhand,Uttarkashi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020

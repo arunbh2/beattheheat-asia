@@ -1,7 +1,7 @@
 ---
 title: "Organisations working on extreme heat | Common Shade"
 url: https://beattheheat.asia/heat-network/
-updated: 2026-12-11
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -157,7 +157,6 @@ Works on: [Cool by design](https://beattheheat.asia/actions/#coolbydesign), [Gre
 - [UN Environment Programme](https://www.unep.org/interactives/beat-the-heat/) (Platform): Convenes heat-resilience and sustainable-cooling initiatives.
 UN or multilateral bodyGlobalBuildings, cities and cooling
 Works on: [Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool), [Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool), [Cool by design](https://beattheheat.asia/actions/#coolbydesign)
-[Open opportunities listed on Common Shade (1)](https://beattheheat.asia/opportunities/?org=unenvironmentprogramme&rel=all)
 - [Freetown City Council](https://fcc.gov.sl/freetown-joins-global-effort-to-tackle-deadly-extreme-heat/) (Demand): Participates in the C40 Cool Cities Accelerator for heat protection and urban adaptation.
 City or district governmentSierra LeoneBuildings, cities and cooling
 Works on: [Cool by design](https://beattheheat.asia/actions/#coolbydesign), [Green, cool cities](https://beattheheat.asia/actions/#greencity)
@@ -170,7 +169,7 @@ Works on: [Heat-safe work](https://beattheheat.asia/actions/#heatrules)
 - [Natural Resources Defense Council (NRDC), India programme](https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf) (Supply): Works with Indian cities and states on heat action plans. It developed Ahmedabad's 2013 heat action plan, the first in South Asia, with the Indian Institute of Public Health-Gandhinagar, and reviews heat policy in India.
 Non-profit organisationIndiaPublic healthPolicy and governance
 Works on: [Heat action plans](https://beattheheat.asia/actions/#hap), [Cool by design](https://beattheheat.asia/actions/#coolbydesign), [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres)
-[Open opportunities listed on Common Shade (3)](https://beattheheat.asia/opportunities/?org=nrdc-india&rel=all)
+[Open opportunities listed on Common Shade (1)](https://beattheheat.asia/opportunities/?org=nrdc-india&rel=all)
 - [Concern Worldwide](https://admin.concern.org.uk/sites/default/files/documents/2025-08/HEAT%20study%20v%2017072025%20FINAL%20with%20frontpage.pdf) (Supply): Commissioned a 2025 study of heat exposure, impacts and responses in Gaibandha and Lalmonirhat, Bangladesh, from a survey of 576 people, focus groups and interviews.
 Non-profit organisationBangladesh
 - [PATH](https://www.path.org/our-impact/media-center/join-the-climate-x-health-challenge/) (Supply): Runs the Climate x Health Challenge for climate solutions in public health settings in India; its winners include a low-power cooling system for health facilities and for emergency use during heat waves.
@@ -409,7 +408,6 @@ Works on: [Anticipatory action](https://beattheheat.asia/actions/#anticipatory)
 - [Council on Energy, Environment and Water (CEEW)](https://www.ceew.in/publications?field_focus_area_tid=All&field_pub_type_tid=All&field_authors_target_id_selective=All&title=heat) (Supply): Assessed heat risk in all 734 districts of India in 2025, finding 57% of districts, home to three in four Indians, at high or very high risk. Its 2026 heat-health reports for the GHHIN South Asia hub cover India, Nepal, Bangladesh and Bhutan, and it helped Thane build its heat action plan.
 Research bodyIndia, Bangladesh, Nepal, BhutanPublic healthBuildings, cities and coolingPolicy and governanceLink not confirmed: the site turned the check away
 Works on: [Heat action plans](https://beattheheat.asia/actions/#hap), [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics), [Anticipatory action](https://beattheheat.asia/actions/#anticipatory), [Smart irrigation and groundwater rules](https://beattheheat.asia/actions/#irrigate)
-[Open opportunities listed on Common Shade (1)](https://beattheheat.asia/opportunities/?org=ceew&rel=all)
 - [Lancet Countdown](https://doi.org/10.1016/S0140-6736(24)01822-1) (Supply): Tracks heat deaths, lost working hours and other health impacts of climate change every year.
 Research bodyPlace not stated in the listingClimate, weather and urban heatPublic health
 Works on: [Count every heat death](https://beattheheat.asia/actions/#countdeaths)

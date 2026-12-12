@@ -1,0 +1,523 @@
+state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+Karnataka,Bagalkot,district,Nights above 30 °C,observed average a year,1991-2020,area,0.08,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bagalkot,district,Nights above 30 °C,observed average a year,1991-2020,people,0.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bagalkot,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bagalkot,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bagalkot,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bagalkot,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bangalore,district,Nights above 30 °C,observed average a year,1991-2020,area,0.03,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bangalore,district,Nights above 30 °C,observed average a year,1991-2020,people,0.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bangalore,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bangalore,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bangalore,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bangalore,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bangalore Rural,district,Nights above 30 °C,observed average a year,1991-2020,area,0.03,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bangalore Rural,district,Nights above 30 °C,observed average a year,1991-2020,people,0.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bangalore Rural,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bangalore Rural,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bangalore Rural,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bangalore Rural,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Belgaum,district,Nights above 30 °C,observed average a year,1991-2020,area,0.04,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Belgaum,district,Nights above 30 °C,observed average a year,1991-2020,people,0.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Belgaum,district,Nights above 30 °C,observed average a year,2016-2025,area,0.01,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Belgaum,district,Nights above 30 °C,observed average a year,2016-2025,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Belgaum,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Belgaum,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bellary,district,Nights above 30 °C,observed average a year,1991-2020,area,0.17,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bellary,district,Nights above 30 °C,observed average a year,1991-2020,people,0.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bellary,district,Nights above 30 °C,observed average a year,2016-2025,area,0.18,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bellary,district,Nights above 30 °C,observed average a year,2016-2025,people,0.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bellary,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bellary,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bidar,district,Nights above 30 °C,observed average a year,1991-2020,area,0.26,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bidar,district,Nights above 30 °C,observed average a year,1991-2020,people,0.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bidar,district,Nights above 30 °C,observed average a year,2016-2025,area,0.13,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bidar,district,Nights above 30 °C,observed average a year,2016-2025,people,0.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bidar,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bidar,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bijapur,district,Nights above 30 °C,observed average a year,1991-2020,area,0.17,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bijapur,district,Nights above 30 °C,observed average a year,1991-2020,people,0.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bijapur,district,Nights above 30 °C,observed average a year,2016-2025,area,0.02,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bijapur,district,Nights above 30 °C,observed average a year,2016-2025,people,0.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bijapur,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bijapur,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chamarajanagar,district,Nights above 30 °C,observed average a year,1991-2020,area,0.02,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chamarajanagar,district,Nights above 30 °C,observed average a year,1991-2020,people,0.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chamarajanagar,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chamarajanagar,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chamarajanagar,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chamarajanagar,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chikkaballapura,district,Nights above 30 °C,observed average a year,1991-2020,area,0.06,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chikkaballapura,district,Nights above 30 °C,observed average a year,1991-2020,people,0.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chikkaballapura,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chikkaballapura,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chikkaballapura,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chikkaballapura,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chikmagalur,district,Nights above 30 °C,observed average a year,1991-2020,area,0.02,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chikmagalur,district,Nights above 30 °C,observed average a year,1991-2020,people,0.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chikmagalur,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chikmagalur,district,Nights above 30 °C,observed average a year,2016-2025,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chikmagalur,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chikmagalur,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chitradurga,district,Nights above 30 °C,observed average a year,1991-2020,area,0.08,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chitradurga,district,Nights above 30 °C,observed average a year,1991-2020,people,0.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chitradurga,district,Nights above 30 °C,observed average a year,2016-2025,area,0.01,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chitradurga,district,Nights above 30 °C,observed average a year,2016-2025,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chitradurga,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chitradurga,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Dakshina Kannada,district,Nights above 30 °C,observed average a year,1991-2020,area,0.05,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Dakshina Kannada,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Dakshina Kannada,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Davanagere,district,Nights above 30 °C,observed average a year,1991-2020,area,0.06,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Davanagere,district,Nights above 30 °C,observed average a year,1991-2020,people,0.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Davanagere,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Davanagere,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Davanagere,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Davanagere,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Dharwad,district,Nights above 30 °C,observed average a year,1991-2020,area,0.05,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Dharwad,district,Nights above 30 °C,observed average a year,1991-2020,people,0.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Dharwad,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Dharwad,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Dharwad,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Dharwad,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Gadag,district,Nights above 30 °C,observed average a year,1991-2020,area,0.12,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Gadag,district,Nights above 30 °C,observed average a year,1991-2020,people,0.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Gadag,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Gadag,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Gadag,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Gadag,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Gulbarga,district,Nights above 30 °C,observed average a year,1991-2020,area,0.46,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Gulbarga,district,Nights above 30 °C,observed average a year,1991-2020,people,0.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Gulbarga,district,Nights above 30 °C,observed average a year,2016-2025,area,0.76,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Gulbarga,district,Nights above 30 °C,observed average a year,2016-2025,people,0.89,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Gulbarga,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Gulbarga,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Hassan,district,Nights above 30 °C,observed average a year,1991-2020,area,0.02,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Hassan,district,Nights above 30 °C,observed average a year,1991-2020,people,0.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Hassan,district,Nights above 30 °C,observed average a year,2016-2025,area,0.06,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Hassan,district,Nights above 30 °C,observed average a year,2016-2025,people,0.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Hassan,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Hassan,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Haveri,district,Nights above 30 °C,observed average a year,1991-2020,area,0.05,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Haveri,district,Nights above 30 °C,observed average a year,1991-2020,people,0.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Haveri,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Haveri,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Haveri,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Haveri,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Kodagu,district,Nights above 30 °C,observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Kodagu,district,Nights above 30 °C,observed average a year,1991-2020,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Kodagu,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Kodagu,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Kodagu,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Kodagu,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Kolar,district,Nights above 30 °C,observed average a year,1991-2020,area,0.04,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Kolar,district,Nights above 30 °C,observed average a year,1991-2020,people,0.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Kolar,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Kolar,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Kolar,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Kolar,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Koppal,district,Nights above 30 °C,observed average a year,1991-2020,area,0.12,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Koppal,district,Nights above 30 °C,observed average a year,1991-2020,people,0.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Koppal,district,Nights above 30 °C,observed average a year,2016-2025,area,0.04,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Koppal,district,Nights above 30 °C,observed average a year,2016-2025,people,0.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Koppal,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Koppal,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Mandya,district,Nights above 30 °C,observed average a year,1991-2020,area,0.03,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Mandya,district,Nights above 30 °C,observed average a year,1991-2020,people,0.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Mandya,district,Nights above 30 °C,observed average a year,2016-2025,area,0.01,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Mandya,district,Nights above 30 °C,observed average a year,2016-2025,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Mandya,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Mandya,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Mysore,district,Nights above 30 °C,observed average a year,1991-2020,area,0.01,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Mysore,district,Nights above 30 °C,observed average a year,1991-2020,people,0.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Mysore,district,Nights above 30 °C,observed average a year,2016-2025,area,0.01,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Mysore,district,Nights above 30 °C,observed average a year,2016-2025,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Mysore,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Mysore,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Raichur,district,Nights above 30 °C,observed average a year,1991-2020,area,0.32,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Raichur,district,Nights above 30 °C,observed average a year,1991-2020,people,0.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Raichur,district,Nights above 30 °C,observed average a year,2016-2025,area,0.58,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Raichur,district,Nights above 30 °C,observed average a year,2016-2025,people,0.62,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Raichur,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.01,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Raichur,district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Ramanagara,district,Nights above 30 °C,observed average a year,1991-2020,area,0.03,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Ramanagara,district,Nights above 30 °C,observed average a year,1991-2020,people,0.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Ramanagara,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Ramanagara,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Ramanagara,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Ramanagara,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Shimoga,district,Nights above 30 °C,observed average a year,1991-2020,area,0.03,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Shimoga,district,Nights above 30 °C,observed average a year,1991-2020,people,0.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Shimoga,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Shimoga,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Shimoga,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Shimoga,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Tumkur,district,Nights above 30 °C,observed average a year,1991-2020,area,0.05,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Tumkur,district,Nights above 30 °C,observed average a year,1991-2020,people,0.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Tumkur,district,Nights above 30 °C,observed average a year,2016-2025,area,0.01,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Tumkur,district,Nights above 30 °C,observed average a year,2016-2025,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Tumkur,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Tumkur,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Udupi,district,Nights above 30 °C,observed average a year,1991-2020,area,0.07,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Udupi,district,Nights above 30 °C,observed average a year,1991-2020,people,0.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Udupi,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Udupi,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Udupi,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Udupi,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Uttara Kannada,district,Nights above 30 °C,observed average a year,1991-2020,area,0.04,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Uttara Kannada,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Uttara Kannada,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Yadgir,district,Nights above 30 °C,observed average a year,1991-2020,area,0.28,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Yadgir,district,Nights above 30 °C,observed average a year,1991-2020,people,0.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Yadgir,district,Nights above 30 °C,observed average a year,2016-2025,area,0.68,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Yadgir,district,Nights above 30 °C,observed average a year,2016-2025,people,0.68,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Yadgir,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Yadgir,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bagalkot,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,3.82,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bagalkot,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,3.74,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bagalkot,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.35,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bagalkot,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bagalkot,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.29,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bagalkot,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bangalore,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bangalore,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bangalore,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bangalore,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bangalore,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bangalore,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bangalore Rural,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bangalore Rural,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bangalore Rural,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bangalore Rural,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bangalore Rural,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bangalore Rural,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Belgaum,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.97,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Belgaum,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Belgaum,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,1.39,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Belgaum,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,1.22,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Belgaum,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.3,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Belgaum,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bellary,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,4.7,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bellary,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,5.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bellary,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,6.79,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bellary,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,7.75,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bellary,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.15,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bellary,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.41,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bidar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,11,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bidar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,10.69,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bidar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,9.81,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bidar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,9.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bidar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.85,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bidar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.85,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bijapur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,8.77,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bijapur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,8.58,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bijapur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,10.65,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bijapur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,10.5,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bijapur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.5,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bijapur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.5,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chamarajanagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.04,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chamarajanagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chamarajanagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.18,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chamarajanagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chamarajanagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chamarajanagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chikkaballapura,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.12,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chikkaballapura,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chikkaballapura,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.55,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chikkaballapura,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chikkaballapura,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chikkaballapura,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chikmagalur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chikmagalur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chikmagalur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chikmagalur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chikmagalur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chikmagalur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chitradurga,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.7,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chitradurga,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chitradurga,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,1.63,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chitradurga,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,1.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chitradurga,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chitradurga,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Dakshina Kannada,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Dakshina Kannada,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Dakshina Kannada,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Davanagere,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.22,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Davanagere,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Davanagere,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.55,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Davanagere,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Davanagere,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Davanagere,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Dharwad,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.16,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Dharwad,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Dharwad,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.21,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Dharwad,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Dharwad,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.01,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Dharwad,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Gadag,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,1.15,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Gadag,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,1.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Gadag,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,1.72,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Gadag,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,1.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Gadag,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.06,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Gadag,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Gulbarga,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,13.41,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Gulbarga,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,14.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Gulbarga,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,14.71,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Gulbarga,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,15.69,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Gulbarga,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.7,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Gulbarga,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Hassan,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Hassan,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Hassan,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Hassan,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Hassan,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Hassan,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Haveri,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.03,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Haveri,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Haveri,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.1,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Haveri,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Haveri,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Haveri,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Kodagu,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Kodagu,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Kodagu,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Kodagu,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Kodagu,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Kodagu,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Kolar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.07,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Kolar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Kolar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.21,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Kolar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Kolar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Kolar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Koppal,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,4.07,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Koppal,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,4.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Koppal,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,6.06,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Koppal,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,6.58,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Koppal,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.56,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Koppal,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.74,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Mandya,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.01,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Mandya,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Mandya,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.02,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Mandya,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Mandya,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Mandya,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Mysore,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Mysore,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Mysore,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Mysore,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Mysore,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Mysore,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Raichur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,11.25,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Raichur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,11.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Raichur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,11.89,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Raichur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,12.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Raichur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.87,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Raichur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-1.89,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Ramanagara,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.01,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Ramanagara,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Ramanagara,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.02,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Ramanagara,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Ramanagara,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Ramanagara,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Shimoga,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Shimoga,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Shimoga,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Shimoga,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Shimoga,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Shimoga,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Tumkur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.24,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Tumkur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Tumkur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.72,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Tumkur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Tumkur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Tumkur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Udupi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Udupi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Udupi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Udupi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Udupi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Udupi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Uttara Kannada,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Uttara Kannada,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Uttara Kannada,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Yadgir,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,11.51,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Yadgir,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,11.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Yadgir,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,11.43,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Yadgir,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,11.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Yadgir,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-3.52,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Yadgir,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-3.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bagalkot,district,The hottest day of the year,observed average a year,1991-2020,area,40.89,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bagalkot,district,The hottest day of the year,observed average a year,1991-2020,people,40.87,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bagalkot,district,The hottest day of the year,observed average a year,2016-2025,area,41.18,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bagalkot,district,The hottest day of the year,observed average a year,2016-2025,people,41.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bagalkot,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.44,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bagalkot,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bangalore,district,The hottest day of the year,observed average a year,1991-2020,area,37.08,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bangalore,district,The hottest day of the year,observed average a year,1991-2020,people,37.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bangalore,district,The hottest day of the year,observed average a year,2016-2025,area,37.18,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bangalore,district,The hottest day of the year,observed average a year,2016-2025,people,37.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bangalore,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.88,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bangalore,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bangalore Rural,district,The hottest day of the year,observed average a year,1991-2020,area,37.16,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bangalore Rural,district,The hottest day of the year,observed average a year,1991-2020,people,37.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bangalore Rural,district,The hottest day of the year,observed average a year,2016-2025,area,37.23,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bangalore Rural,district,The hottest day of the year,observed average a year,2016-2025,people,37.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bangalore Rural,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.69,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bangalore Rural,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Belgaum,district,The hottest day of the year,observed average a year,1991-2020,area,39.35,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Belgaum,district,The hottest day of the year,observed average a year,1991-2020,people,39.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Belgaum,district,The hottest day of the year,observed average a year,2016-2025,area,39.39,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Belgaum,district,The hottest day of the year,observed average a year,2016-2025,people,39.31,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Belgaum,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.12,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Belgaum,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.14,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bellary,district,The hottest day of the year,observed average a year,1991-2020,area,40.81,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bellary,district,The hottest day of the year,observed average a year,1991-2020,people,41.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bellary,district,The hottest day of the year,observed average a year,2016-2025,area,41.17,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bellary,district,The hottest day of the year,observed average a year,2016-2025,people,41.45,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bellary,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.58,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bellary,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bidar,district,The hottest day of the year,observed average a year,1991-2020,area,42.61,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bidar,district,The hottest day of the year,observed average a year,1991-2020,people,42.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bidar,district,The hottest day of the year,observed average a year,2016-2025,area,42.53,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bidar,district,The hottest day of the year,observed average a year,2016-2025,people,42.47,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bidar,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.11,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bidar,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bijapur,district,The hottest day of the year,observed average a year,1991-2020,area,42.15,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bijapur,district,The hottest day of the year,observed average a year,1991-2020,people,42.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bijapur,district,The hottest day of the year,observed average a year,2016-2025,area,42.55,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bijapur,district,The hottest day of the year,observed average a year,2016-2025,people,42.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Bijapur,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.09,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Bijapur,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chamarajanagar,district,The hottest day of the year,observed average a year,1991-2020,area,35.86,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chamarajanagar,district,The hottest day of the year,observed average a year,1991-2020,people,35.69,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chamarajanagar,district,The hottest day of the year,observed average a year,2016-2025,area,37.24,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chamarajanagar,district,The hottest day of the year,observed average a year,2016-2025,people,37.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chamarajanagar,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.07,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chamarajanagar,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chikkaballapura,district,The hottest day of the year,observed average a year,1991-2020,area,38.16,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chikkaballapura,district,The hottest day of the year,observed average a year,1991-2020,people,37.99,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chikkaballapura,district,The hottest day of the year,observed average a year,2016-2025,area,38.56,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chikkaballapura,district,The hottest day of the year,observed average a year,2016-2025,people,38.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chikkaballapura,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.48,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chikkaballapura,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.54,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chikmagalur,district,The hottest day of the year,observed average a year,1991-2020,area,35.57,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chikmagalur,district,The hottest day of the year,observed average a year,1991-2020,people,35.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chikmagalur,district,The hottest day of the year,observed average a year,2016-2025,area,35.79,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chikmagalur,district,The hottest day of the year,observed average a year,2016-2025,people,35.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chikmagalur,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.27,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chikmagalur,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chitradurga,district,The hottest day of the year,observed average a year,1991-2020,area,38.91,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chitradurga,district,The hottest day of the year,observed average a year,1991-2020,people,38.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chitradurga,district,The hottest day of the year,observed average a year,2016-2025,area,39.16,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chitradurga,district,The hottest day of the year,observed average a year,2016-2025,people,39.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Chitradurga,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.27,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Chitradurga,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Dakshina Kannada,district,The hottest day of the year,observed average a year,1991-2020,area,36,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Dakshina Kannada,district,The hottest day of the year,observed average a year,2016-2025,area,35.94,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Dakshina Kannada,district,The hottest day of the year,observed change across the record,1981-2025,area,-1.32,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Davanagere,district,The hottest day of the year,observed average a year,1991-2020,area,38.23,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Davanagere,district,The hottest day of the year,observed average a year,1991-2020,people,38.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Davanagere,district,The hottest day of the year,observed average a year,2016-2025,area,38.51,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Davanagere,district,The hottest day of the year,observed average a year,2016-2025,people,38.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Davanagere,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.42,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Davanagere,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Dharwad,district,The hottest day of the year,observed average a year,1991-2020,area,38.51,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Dharwad,district,The hottest day of the year,observed average a year,1991-2020,people,38.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Dharwad,district,The hottest day of the year,observed average a year,2016-2025,area,38.47,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Dharwad,district,The hottest day of the year,observed average a year,2016-2025,people,38.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Dharwad,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.74,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Dharwad,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Gadag,district,The hottest day of the year,observed average a year,1991-2020,area,39.82,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Gadag,district,The hottest day of the year,observed average a year,1991-2020,people,39.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Gadag,district,The hottest day of the year,observed average a year,2016-2025,area,39.96,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Gadag,district,The hottest day of the year,observed average a year,2016-2025,people,39.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Gadag,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.8,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Gadag,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.81,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Gulbarga,district,The hottest day of the year,observed average a year,1991-2020,area,42.94,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Gulbarga,district,The hottest day of the year,observed average a year,1991-2020,people,43.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Gulbarga,district,The hottest day of the year,observed average a year,2016-2025,area,43.27,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Gulbarga,district,The hottest day of the year,observed average a year,2016-2025,people,43.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Gulbarga,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.06,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Gulbarga,district,The hottest day of the year,observed change across the record,1981-2025,people,0.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Hassan,district,The hottest day of the year,observed average a year,1991-2020,area,35.32,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Hassan,district,The hottest day of the year,observed average a year,1991-2020,people,35.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Hassan,district,The hottest day of the year,observed average a year,2016-2025,area,35.84,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Hassan,district,The hottest day of the year,observed average a year,2016-2025,people,35.94,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Hassan,district,The hottest day of the year,observed change across the record,1981-2025,area,0.16,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Hassan,district,The hottest day of the year,observed change across the record,1981-2025,people,0.31,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Haveri,district,The hottest day of the year,observed average a year,1991-2020,area,37.64,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Haveri,district,The hottest day of the year,observed average a year,1991-2020,people,37.61,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Haveri,district,The hottest day of the year,observed average a year,2016-2025,area,37.77,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Haveri,district,The hottest day of the year,observed average a year,2016-2025,people,37.74,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Haveri,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.79,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Haveri,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.77,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Kodagu,district,The hottest day of the year,observed average a year,1991-2020,area,33.9,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Kodagu,district,The hottest day of the year,observed average a year,1991-2020,people,33.77,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Kodagu,district,The hottest day of the year,observed average a year,2016-2025,area,34.78,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Kodagu,district,The hottest day of the year,observed average a year,2016-2025,people,34.63,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Kodagu,district,The hottest day of the year,observed change across the record,1981-2025,area,0.41,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Kodagu,district,The hottest day of the year,observed change across the record,1981-2025,people,0.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Kolar,district,The hottest day of the year,observed average a year,1991-2020,area,37.58,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Kolar,district,The hottest day of the year,observed average a year,1991-2020,people,37.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Kolar,district,The hottest day of the year,observed average a year,2016-2025,area,38.18,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Kolar,district,The hottest day of the year,observed average a year,2016-2025,people,38.14,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Kolar,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.95,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Kolar,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Koppal,district,The hottest day of the year,observed average a year,1991-2020,area,40.83,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Koppal,district,The hottest day of the year,observed average a year,1991-2020,people,40.94,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Koppal,district,The hottest day of the year,observed average a year,2016-2025,area,41.16,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Koppal,district,The hottest day of the year,observed average a year,2016-2025,people,41.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Koppal,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.72,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Koppal,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.71,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Mandya,district,The hottest day of the year,observed average a year,1991-2020,area,36.37,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Mandya,district,The hottest day of the year,observed average a year,1991-2020,people,36.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Mandya,district,The hottest day of the year,observed average a year,2016-2025,area,37.23,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Mandya,district,The hottest day of the year,observed average a year,2016-2025,people,37.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Mandya,district,The hottest day of the year,observed change across the record,1981-2025,area,0.34,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Mandya,district,The hottest day of the year,observed change across the record,1981-2025,people,0.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Mysore,district,The hottest day of the year,observed average a year,1991-2020,area,34.86,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Mysore,district,The hottest day of the year,observed average a year,1991-2020,people,35.47,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Mysore,district,The hottest day of the year,observed average a year,2016-2025,area,36.1,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Mysore,district,The hottest day of the year,observed average a year,2016-2025,people,36.74,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Mysore,district,The hottest day of the year,observed change across the record,1981-2025,area,0.46,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Mysore,district,The hottest day of the year,observed change across the record,1981-2025,people,0.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Raichur,district,The hottest day of the year,observed average a year,1991-2020,area,42.3,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Raichur,district,The hottest day of the year,observed average a year,1991-2020,people,42.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Raichur,district,The hottest day of the year,observed average a year,2016-2025,area,42.71,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Raichur,district,The hottest day of the year,observed average a year,2016-2025,people,42.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Raichur,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.56,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Raichur,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Ramanagara,district,The hottest day of the year,observed average a year,1991-2020,area,37.18,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Ramanagara,district,The hottest day of the year,observed average a year,1991-2020,people,37.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Ramanagara,district,The hottest day of the year,observed average a year,2016-2025,area,37.67,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Ramanagara,district,The hottest day of the year,observed average a year,2016-2025,people,37.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Ramanagara,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.41,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Ramanagara,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Shimoga,district,The hottest day of the year,observed average a year,1991-2020,area,35.82,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Shimoga,district,The hottest day of the year,observed average a year,1991-2020,people,36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Shimoga,district,The hottest day of the year,observed average a year,2016-2025,area,36.07,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Shimoga,district,The hottest day of the year,observed average a year,2016-2025,people,36.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Shimoga,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.13,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Shimoga,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Tumkur,district,The hottest day of the year,observed average a year,1991-2020,area,37.88,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Tumkur,district,The hottest day of the year,observed average a year,1991-2020,people,37.73,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Tumkur,district,The hottest day of the year,observed average a year,2016-2025,area,38.2,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Tumkur,district,The hottest day of the year,observed average a year,2016-2025,people,38.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Tumkur,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.09,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Tumkur,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Udupi,district,The hottest day of the year,observed average a year,1991-2020,area,36.25,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Udupi,district,The hottest day of the year,observed average a year,1991-2020,people,36.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Udupi,district,The hottest day of the year,observed average a year,2016-2025,area,36.19,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Udupi,district,The hottest day of the year,observed average a year,2016-2025,people,36.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Udupi,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.78,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Udupi,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.94,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Uttara Kannada,district,The hottest day of the year,observed average a year,1991-2020,area,36.31,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Uttara Kannada,district,The hottest day of the year,observed average a year,2016-2025,area,36.13,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Uttara Kannada,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.47,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Yadgir,district,The hottest day of the year,observed average a year,1991-2020,area,42.53,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Yadgir,district,The hottest day of the year,observed average a year,1991-2020,people,42.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Yadgir,district,The hottest day of the year,observed average a year,2016-2025,area,42.96,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Yadgir,district,The hottest day of the year,observed average a year,2016-2025,people,42.96,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Karnataka,Yadgir,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.35,,,,,NOAA CPC Global Unified Temperature
+Karnataka,Yadgir,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020

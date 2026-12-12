@@ -1,0 +1,6 @@
+state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+Chandigarh,Chandigarh (state),state,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,4.97,,,,,NOAA CPC Global Unified Temperature
+Chandigarh,Chandigarh (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.8,,,,,NOAA CPC Global Unified Temperature
+Chandigarh,Chandigarh (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.8,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Chandigarh,Chandigarh (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.67,,,,,NOAA CPC Global Unified Temperature
+Chandigarh,Chandigarh (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020

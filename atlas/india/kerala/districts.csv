@@ -1,0 +1,16 @@
+state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+Kerala,Kerala (state),state,"Days over 40 °C, March to May",observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
+Kerala,Kerala (state),state,"Days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Kerala,Kerala (state),state,"Days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Kerala,Kerala (state),state,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Kerala,Kerala (state),state,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Kerala,Kerala (state),state,Nights above 30 °C,observed average a year,1991-2020,area,0.04,,,,,NOAA CPC Global Unified Temperature
+Kerala,Kerala (state),state,Nights above 30 °C,observed average a year,2016-2025,area,0.03,,,,,NOAA CPC Global Unified Temperature
+Kerala,Kerala (state),state,Nights above 30 °C,observed average a year,2016-2025,people,0.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Kerala,Kerala (state),state,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Kerala,Kerala (state),state,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Kerala,Kerala (state),state,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
+Kerala,Kerala (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Kerala,Kerala (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Kerala,Kerala (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Kerala,Kerala (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020

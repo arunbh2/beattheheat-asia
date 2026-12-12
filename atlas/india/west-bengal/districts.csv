@@ -1,0 +1,415 @@
+state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+West Bengal,Alipurduar,district,Nights above 30 °C,observed average a year,1991-2020,area,0.01,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Alipurduar,district,Nights above 30 °C,observed average a year,1991-2020,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Alipurduar,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Alipurduar,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Alipurduar,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Alipurduar,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Bankura,district,Nights above 30 °C,observed average a year,1991-2020,area,0.33,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Bankura,district,Nights above 30 °C,observed average a year,1991-2020,people,0.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Bankura,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Bankura,district,Nights above 30 °C,observed average a year,2016-2025,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Bankura,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Bankura,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Barddhaman,district,Nights above 30 °C,observed average a year,1991-2020,area,0.12,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Barddhaman,district,Nights above 30 °C,observed average a year,1991-2020,people,0.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Barddhaman,district,Nights above 30 °C,observed average a year,2016-2025,area,0.04,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Barddhaman,district,Nights above 30 °C,observed average a year,2016-2025,people,0.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Barddhaman,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Barddhaman,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Birbhum,district,Nights above 30 °C,observed average a year,1991-2020,area,0.42,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Birbhum,district,Nights above 30 °C,observed average a year,1991-2020,people,0.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Birbhum,district,Nights above 30 °C,observed average a year,2016-2025,area,0.04,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Birbhum,district,Nights above 30 °C,observed average a year,2016-2025,people,0.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Birbhum,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Birbhum,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Dakshin Dinajpur,district,Nights above 30 °C,observed average a year,1991-2020,area,0.77,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Dakshin Dinajpur,district,Nights above 30 °C,observed average a year,1991-2020,people,0.77,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Dakshin Dinajpur,district,Nights above 30 °C,observed average a year,2016-2025,area,0.37,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Dakshin Dinajpur,district,Nights above 30 °C,observed average a year,2016-2025,people,0.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Dakshin Dinajpur,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Dakshin Dinajpur,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Darjiling,district,Nights above 30 °C,observed average a year,1991-2020,area,0.03,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Darjiling,district,Nights above 30 °C,observed average a year,1991-2020,people,0.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Darjiling,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Darjiling,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Darjiling,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Darjiling,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Haora,district,Nights above 30 °C,observed average a year,1991-2020,area,0.63,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Haora,district,Nights above 30 °C,observed average a year,1991-2020,people,0.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Haora,district,Nights above 30 °C,observed average a year,2016-2025,area,0.89,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Haora,district,Nights above 30 °C,observed average a year,2016-2025,people,0.81,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Haora,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Haora,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Hugli,district,Nights above 30 °C,observed average a year,1991-2020,area,0.21,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Hugli,district,Nights above 30 °C,observed average a year,1991-2020,people,0.21,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Hugli,district,Nights above 30 °C,observed average a year,2016-2025,area,0.34,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Hugli,district,Nights above 30 °C,observed average a year,2016-2025,people,0.41,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Hugli,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Hugli,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Jalpaiguri,district,Nights above 30 °C,observed average a year,1991-2020,area,0.08,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Jalpaiguri,district,Nights above 30 °C,observed average a year,1991-2020,people,0.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Jalpaiguri,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Jalpaiguri,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Jalpaiguri,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Jalpaiguri,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Jhargram,district,Nights above 30 °C,observed average a year,1991-2020,area,0.26,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Jhargram,district,Nights above 30 °C,observed average a year,1991-2020,people,0.26,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Jhargram,district,Nights above 30 °C,observed average a year,2016-2025,area,0.01,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Jhargram,district,Nights above 30 °C,observed average a year,2016-2025,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Jhargram,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Jhargram,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Kalimpong,district,Nights above 30 °C,observed average a year,1991-2020,area,0.03,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Kalimpong,district,Nights above 30 °C,observed average a year,1991-2020,people,0.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Kalimpong,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Kalimpong,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Kalimpong,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Kalimpong,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Koch Bihar,district,Nights above 30 °C,observed average a year,1991-2020,area,0.07,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Koch Bihar,district,Nights above 30 °C,observed average a year,1991-2020,people,0.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Koch Bihar,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Koch Bihar,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Koch Bihar,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Koch Bihar,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Kolkata,district,Nights above 30 °C,observed average a year,1991-2020,area,0.24,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Kolkata,district,Nights above 30 °C,observed average a year,1991-2020,people,0.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Kolkata,district,Nights above 30 °C,observed average a year,2016-2025,area,0.6,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Kolkata,district,Nights above 30 °C,observed average a year,2016-2025,people,0.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Kolkata,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Kolkata,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Maldah,district,Nights above 30 °C,observed average a year,1991-2020,area,1.19,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Maldah,district,Nights above 30 °C,observed average a year,1991-2020,people,1.22,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Maldah,district,Nights above 30 °C,observed average a year,2016-2025,area,0.15,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Maldah,district,Nights above 30 °C,observed average a year,2016-2025,people,0.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Maldah,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Maldah,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Murshidabad,district,Nights above 30 °C,observed average a year,1991-2020,area,0.62,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Murshidabad,district,Nights above 30 °C,observed average a year,1991-2020,people,0.68,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Murshidabad,district,Nights above 30 °C,observed average a year,2016-2025,area,0.41,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Murshidabad,district,Nights above 30 °C,observed average a year,2016-2025,people,0.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Murshidabad,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Murshidabad,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Nadia,district,Nights above 30 °C,observed average a year,1991-2020,area,0.13,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Nadia,district,Nights above 30 °C,observed average a year,1991-2020,people,0.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Nadia,district,Nights above 30 °C,observed average a year,2016-2025,area,0.29,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Nadia,district,Nights above 30 °C,observed average a year,2016-2025,people,0.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Nadia,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Nadia,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,North Twenty Four Parganas,district,Nights above 30 °C,observed average a year,1991-2020,area,0.39,,,,,NOAA CPC Global Unified Temperature
+West Bengal,North Twenty Four Parganas,district,Nights above 30 °C,observed average a year,1991-2020,people,0.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,North Twenty Four Parganas,district,Nights above 30 °C,observed average a year,2016-2025,area,0.71,,,,,NOAA CPC Global Unified Temperature
+West Bengal,North Twenty Four Parganas,district,Nights above 30 °C,observed average a year,2016-2025,people,0.62,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,North Twenty Four Parganas,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,North Twenty Four Parganas,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Paschim Barddhaman,district,Nights above 30 °C,observed average a year,1991-2020,area,0.36,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Paschim Barddhaman,district,Nights above 30 °C,observed average a year,1991-2020,people,0.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Paschim Barddhaman,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Paschim Barddhaman,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Paschim Barddhaman,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Paschim Barddhaman,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Paschim Medinipur,district,Nights above 30 °C,observed average a year,1991-2020,area,0.29,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Paschim Medinipur,district,Nights above 30 °C,observed average a year,1991-2020,people,0.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Paschim Medinipur,district,Nights above 30 °C,observed average a year,2016-2025,area,0.06,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Paschim Medinipur,district,Nights above 30 °C,observed average a year,2016-2025,people,0.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Paschim Medinipur,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Paschim Medinipur,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Purba Medinipur,district,Nights above 30 °C,observed average a year,1991-2020,area,1.02,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Purba Medinipur,district,Nights above 30 °C,observed average a year,1991-2020,people,0.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Purba Medinipur,district,Nights above 30 °C,observed average a year,2016-2025,area,0.56,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Purba Medinipur,district,Nights above 30 °C,observed average a year,2016-2025,people,0.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Purba Medinipur,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Purba Medinipur,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Puruliya,district,Nights above 30 °C,observed average a year,1991-2020,area,0.45,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Puruliya,district,Nights above 30 °C,observed average a year,1991-2020,people,0.45,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Puruliya,district,Nights above 30 °C,observed average a year,2016-2025,area,0.01,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Puruliya,district,Nights above 30 °C,observed average a year,2016-2025,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Puruliya,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.44,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Puruliya,district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,South Twenty Four Parganas,district,Nights above 30 °C,observed average a year,1991-2020,area,2.09,,,,,NOAA CPC Global Unified Temperature
+West Bengal,South Twenty Four Parganas,district,Nights above 30 °C,observed average a year,1991-2020,people,1.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,South Twenty Four Parganas,district,Nights above 30 °C,observed average a year,2016-2025,area,2.31,,,,,NOAA CPC Global Unified Temperature
+West Bengal,South Twenty Four Parganas,district,Nights above 30 °C,observed average a year,2016-2025,people,2.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,South Twenty Four Parganas,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,South Twenty Four Parganas,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Uttar Dinajpur,district,Nights above 30 °C,observed average a year,1991-2020,area,0.49,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Uttar Dinajpur,district,Nights above 30 °C,observed average a year,1991-2020,people,0.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Uttar Dinajpur,district,Nights above 30 °C,observed average a year,2016-2025,area,0.11,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Uttar Dinajpur,district,Nights above 30 °C,observed average a year,2016-2025,people,0.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Uttar Dinajpur,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Uttar Dinajpur,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Alipurduar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Alipurduar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Alipurduar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Alipurduar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Alipurduar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Alipurduar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Bankura,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,5.78,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Bankura,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,5.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Bankura,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,6.45,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Bankura,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,6.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Bankura,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.4,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Bankura,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Barddhaman,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,4.04,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Barddhaman,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,3.94,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Barddhaman,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.19,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Barddhaman,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Barddhaman,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.57,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Barddhaman,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Birbhum,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,4.48,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Birbhum,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,4.36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Birbhum,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.57,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Birbhum,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.47,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Birbhum,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.98,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Birbhum,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Dakshin Dinajpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.18,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Dakshin Dinajpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Dakshin Dinajpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.63,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Dakshin Dinajpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.62,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Dakshin Dinajpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Dakshin Dinajpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Darjiling,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Darjiling,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Darjiling,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Darjiling,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Darjiling,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Darjiling,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Haora,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,1.46,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Haora,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,1.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Haora,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,2.12,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Haora,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,2.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Haora,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.65,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Haora,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Hugli,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,2.5,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Hugli,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,2.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Hugli,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,3.42,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Hugli,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,3.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Hugli,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.83,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Hugli,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.75,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Jalpaiguri,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Jalpaiguri,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Jalpaiguri,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Jalpaiguri,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Jalpaiguri,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Jalpaiguri,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Jhargram,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,4.23,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Jhargram,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,4.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Jhargram,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.12,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Jhargram,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Jhargram,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.23,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Jhargram,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.31,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Kalimpong,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Kalimpong,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Kalimpong,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Kalimpong,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Kalimpong,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Kalimpong,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Koch Bihar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Koch Bihar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Koch Bihar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Koch Bihar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Koch Bihar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Koch Bihar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Kolkata,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,1.63,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Kolkata,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,1.63,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Kolkata,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,2.4,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Kolkata,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,2.4,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Kolkata,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Kolkata,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Maldah,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.83,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Maldah,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Maldah,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,1.43,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Maldah,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,1.5,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Maldah,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.37,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Maldah,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Murshidabad,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,2.71,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Murshidabad,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,2.72,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Murshidabad,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,4.11,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Murshidabad,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,4.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Murshidabad,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.34,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Murshidabad,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Nadia,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,2.61,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Nadia,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,2.66,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Nadia,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,4.05,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Nadia,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,4.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Nadia,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.54,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Nadia,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,North Twenty Four Parganas,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.95,,,,,NOAA CPC Global Unified Temperature
+West Bengal,North Twenty Four Parganas,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,1.31,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,North Twenty Four Parganas,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,1.61,,,,,NOAA CPC Global Unified Temperature
+West Bengal,North Twenty Four Parganas,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,2.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,North Twenty Four Parganas,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,North Twenty Four Parganas,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Paschim Barddhaman,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,5.84,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Paschim Barddhaman,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,6.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Paschim Barddhaman,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,6.4,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Paschim Barddhaman,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,6.4,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Paschim Barddhaman,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.67,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Paschim Barddhaman,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Paschim Medinipur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,3.17,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Paschim Medinipur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,2.89,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Paschim Medinipur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,4.03,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Paschim Medinipur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,3.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Paschim Medinipur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.95,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Paschim Medinipur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.83,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Purba Medinipur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.42,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Purba Medinipur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.47,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Purba Medinipur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.52,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Purba Medinipur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Purba Medinipur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Purba Medinipur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Puruliya,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,7.08,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Puruliya,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,7.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Puruliya,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,6.87,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Puruliya,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,6.85,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Puruliya,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,3.72,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Puruliya,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,3.83,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,South Twenty Four Parganas,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.11,,,,,NOAA CPC Global Unified Temperature
+West Bengal,South Twenty Four Parganas,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,South Twenty Four Parganas,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.29,,,,,NOAA CPC Global Unified Temperature
+West Bengal,South Twenty Four Parganas,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.79,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,South Twenty Four Parganas,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,South Twenty Four Parganas,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Uttar Dinajpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,0.06,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Uttar Dinajpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,0.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Uttar Dinajpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,0.24,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Uttar Dinajpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,0.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Uttar Dinajpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Uttar Dinajpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Alipurduar,district,The hottest day of the year,observed average a year,1991-2020,area,33.41,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Alipurduar,district,The hottest day of the year,observed average a year,1991-2020,people,33.71,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Alipurduar,district,The hottest day of the year,observed average a year,2016-2025,area,34.28,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Alipurduar,district,The hottest day of the year,observed average a year,2016-2025,people,34.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Alipurduar,district,The hottest day of the year,observed change across the record,1981-2025,area,0.59,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Alipurduar,district,The hottest day of the year,observed change across the record,1981-2025,people,0.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Bankura,district,The hottest day of the year,observed average a year,1991-2020,area,42.89,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Bankura,district,The hottest day of the year,observed average a year,1991-2020,people,42.87,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Bankura,district,The hottest day of the year,observed average a year,2016-2025,area,42.67,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Bankura,district,The hottest day of the year,observed average a year,2016-2025,people,42.66,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Bankura,district,The hottest day of the year,observed change across the record,1981-2025,area,0.76,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Bankura,district,The hottest day of the year,observed change across the record,1981-2025,people,0.73,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Barddhaman,district,The hottest day of the year,observed average a year,1991-2020,area,41.91,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Barddhaman,district,The hottest day of the year,observed average a year,1991-2020,people,41.87,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Barddhaman,district,The hottest day of the year,observed average a year,2016-2025,area,41.7,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Barddhaman,district,The hottest day of the year,observed average a year,2016-2025,people,41.66,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Barddhaman,district,The hottest day of the year,observed change across the record,1981-2025,area,0.17,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Barddhaman,district,The hottest day of the year,observed change across the record,1981-2025,people,0.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Birbhum,district,The hottest day of the year,observed average a year,1991-2020,area,42.21,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Birbhum,district,The hottest day of the year,observed average a year,1991-2020,people,42.14,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Birbhum,district,The hottest day of the year,observed average a year,2016-2025,area,42,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Birbhum,district,The hottest day of the year,observed average a year,2016-2025,people,41.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Birbhum,district,The hottest day of the year,observed change across the record,1981-2025,area,0.33,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Birbhum,district,The hottest day of the year,observed change across the record,1981-2025,people,0.41,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Dakshin Dinajpur,district,The hottest day of the year,observed average a year,1991-2020,area,38.47,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Dakshin Dinajpur,district,The hottest day of the year,observed average a year,1991-2020,people,38.46,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Dakshin Dinajpur,district,The hottest day of the year,observed average a year,2016-2025,area,38.77,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Dakshin Dinajpur,district,The hottest day of the year,observed average a year,2016-2025,people,38.74,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Dakshin Dinajpur,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.55,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Dakshin Dinajpur,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Darjiling,district,The hottest day of the year,observed average a year,1991-2020,area,32.25,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Darjiling,district,The hottest day of the year,observed average a year,1991-2020,people,31.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Darjiling,district,The hottest day of the year,observed average a year,2016-2025,area,32.16,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Darjiling,district,The hottest day of the year,observed average a year,2016-2025,people,30.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Darjiling,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.18,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Darjiling,district,The hottest day of the year,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Haora,district,The hottest day of the year,observed average a year,1991-2020,area,40.27,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Haora,district,The hottest day of the year,observed average a year,1991-2020,people,40.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Haora,district,The hottest day of the year,observed average a year,2016-2025,area,40.09,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Haora,district,The hottest day of the year,observed average a year,2016-2025,people,40.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Haora,district,The hottest day of the year,observed change across the record,1981-2025,area,0.27,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Haora,district,The hottest day of the year,observed change across the record,1981-2025,people,0.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Hugli,district,The hottest day of the year,observed average a year,1991-2020,area,41.09,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Hugli,district,The hottest day of the year,observed average a year,1991-2020,people,40.96,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Hugli,district,The hottest day of the year,observed average a year,2016-2025,area,40.87,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Hugli,district,The hottest day of the year,observed average a year,2016-2025,people,40.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Hugli,district,The hottest day of the year,observed change across the record,1981-2025,area,0.24,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Hugli,district,The hottest day of the year,observed change across the record,1981-2025,people,0.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Jalpaiguri,district,The hottest day of the year,observed average a year,1991-2020,area,35.32,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Jalpaiguri,district,The hottest day of the year,observed average a year,1991-2020,people,35.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Jalpaiguri,district,The hottest day of the year,observed average a year,2016-2025,area,35.87,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Jalpaiguri,district,The hottest day of the year,observed average a year,2016-2025,people,35.89,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Jalpaiguri,district,The hottest day of the year,observed change across the record,1981-2025,area,0.21,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Jalpaiguri,district,The hottest day of the year,observed change across the record,1981-2025,people,0.22,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Jhargram,district,The hottest day of the year,observed average a year,1991-2020,area,42.41,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Jhargram,district,The hottest day of the year,observed average a year,1991-2020,people,42.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Jhargram,district,The hottest day of the year,observed average a year,2016-2025,area,41.84,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Jhargram,district,The hottest day of the year,observed average a year,2016-2025,people,41.88,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Jhargram,district,The hottest day of the year,observed change across the record,1981-2025,area,0.06,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Jhargram,district,The hottest day of the year,observed change across the record,1981-2025,people,0.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Kalimpong,district,The hottest day of the year,observed average a year,1991-2020,area,28.61,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Kalimpong,district,The hottest day of the year,observed average a year,1991-2020,people,28.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Kalimpong,district,The hottest day of the year,observed average a year,2016-2025,area,28.83,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Kalimpong,district,The hottest day of the year,observed average a year,2016-2025,people,28.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Kalimpong,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.44,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Kalimpong,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Koch Bihar,district,The hottest day of the year,observed average a year,1991-2020,area,36.29,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Koch Bihar,district,The hottest day of the year,observed average a year,1991-2020,people,36.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Koch Bihar,district,The hottest day of the year,observed average a year,2016-2025,area,37.18,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Koch Bihar,district,The hottest day of the year,observed average a year,2016-2025,people,37.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Koch Bihar,district,The hottest day of the year,observed change across the record,1981-2025,area,0.26,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Koch Bihar,district,The hottest day of the year,observed change across the record,1981-2025,people,0.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Kolkata,district,The hottest day of the year,observed average a year,1991-2020,area,40.61,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Kolkata,district,The hottest day of the year,observed average a year,1991-2020,people,40.61,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Kolkata,district,The hottest day of the year,observed average a year,2016-2025,area,40.52,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Kolkata,district,The hottest day of the year,observed average a year,2016-2025,people,40.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Kolkata,district,The hottest day of the year,observed change across the record,1981-2025,area,0.34,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Kolkata,district,The hottest day of the year,observed change across the record,1981-2025,people,0.36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Maldah,district,The hottest day of the year,observed average a year,1991-2020,area,39.65,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Maldah,district,The hottest day of the year,observed average a year,1991-2020,people,39.75,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Maldah,district,The hottest day of the year,observed average a year,2016-2025,area,39.89,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Maldah,district,The hottest day of the year,observed average a year,2016-2025,people,39.96,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Maldah,district,The hottest day of the year,observed change across the record,1981-2025,area,0.59,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Maldah,district,The hottest day of the year,observed change across the record,1981-2025,people,0.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Murshidabad,district,The hottest day of the year,observed average a year,1991-2020,area,41.23,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Murshidabad,district,The hottest day of the year,observed average a year,1991-2020,people,41.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Murshidabad,district,The hottest day of the year,observed average a year,2016-2025,area,41.25,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Murshidabad,district,The hottest day of the year,observed average a year,2016-2025,people,41.26,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Murshidabad,district,The hottest day of the year,observed change across the record,1981-2025,area,0.44,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Murshidabad,district,The hottest day of the year,observed change across the record,1981-2025,people,0.49,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Nadia,district,The hottest day of the year,observed average a year,1991-2020,area,41.19,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Nadia,district,The hottest day of the year,observed average a year,1991-2020,people,41.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Nadia,district,The hottest day of the year,observed average a year,2016-2025,area,41,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Nadia,district,The hottest day of the year,observed average a year,2016-2025,people,41.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Nadia,district,The hottest day of the year,observed change across the record,1981-2025,area,0.33,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Nadia,district,The hottest day of the year,observed change across the record,1981-2025,people,0.31,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,North Twenty Four Parganas,district,The hottest day of the year,observed average a year,1991-2020,area,39.89,,,,,NOAA CPC Global Unified Temperature
+West Bengal,North Twenty Four Parganas,district,The hottest day of the year,observed average a year,1991-2020,people,40.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,North Twenty Four Parganas,district,The hottest day of the year,observed average a year,2016-2025,area,39.9,,,,,NOAA CPC Global Unified Temperature
+West Bengal,North Twenty Four Parganas,district,The hottest day of the year,observed average a year,2016-2025,people,40.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,North Twenty Four Parganas,district,The hottest day of the year,observed change across the record,1981-2025,area,0.51,,,,,NOAA CPC Global Unified Temperature
+West Bengal,North Twenty Four Parganas,district,The hottest day of the year,observed change across the record,1981-2025,people,0.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Paschim Barddhaman,district,The hottest day of the year,observed average a year,1991-2020,area,42.89,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Paschim Barddhaman,district,The hottest day of the year,observed average a year,1991-2020,people,42.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Paschim Barddhaman,district,The hottest day of the year,observed average a year,2016-2025,area,42.71,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Paschim Barddhaman,district,The hottest day of the year,observed average a year,2016-2025,people,42.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Paschim Barddhaman,district,The hottest day of the year,observed change across the record,1981-2025,area,0.62,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Paschim Barddhaman,district,The hottest day of the year,observed change across the record,1981-2025,people,0.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Paschim Medinipur,district,The hottest day of the year,observed average a year,1991-2020,area,41.61,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Paschim Medinipur,district,The hottest day of the year,observed average a year,1991-2020,people,41.49,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Paschim Medinipur,district,The hottest day of the year,observed average a year,2016-2025,area,41.05,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Paschim Medinipur,district,The hottest day of the year,observed average a year,2016-2025,people,40.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Paschim Medinipur,district,The hottest day of the year,observed change across the record,1981-2025,area,0.14,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Paschim Medinipur,district,The hottest day of the year,observed change across the record,1981-2025,people,0.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Purba Medinipur,district,The hottest day of the year,observed average a year,1991-2020,area,39.3,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Purba Medinipur,district,The hottest day of the year,observed average a year,1991-2020,people,39.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Purba Medinipur,district,The hottest day of the year,observed average a year,2016-2025,area,39.02,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Purba Medinipur,district,The hottest day of the year,observed average a year,2016-2025,people,39.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Purba Medinipur,district,The hottest day of the year,observed change across the record,1981-2025,area,0.49,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Purba Medinipur,district,The hottest day of the year,observed change across the record,1981-2025,people,0.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Puruliya,district,The hottest day of the year,observed average a year,1991-2020,area,43.12,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Puruliya,district,The hottest day of the year,observed average a year,1991-2020,people,43.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Puruliya,district,The hottest day of the year,observed average a year,2016-2025,area,42.65,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Puruliya,district,The hottest day of the year,observed average a year,2016-2025,people,42.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Puruliya,district,The hottest day of the year,observed change across the record,1981-2025,area,0.85,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Puruliya,district,The hottest day of the year,observed change across the record,1981-2025,people,0.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,South Twenty Four Parganas,district,The hottest day of the year,observed average a year,1991-2020,area,37.88,,,,,NOAA CPC Global Unified Temperature
+West Bengal,South Twenty Four Parganas,district,The hottest day of the year,observed average a year,1991-2020,people,38.82,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,South Twenty Four Parganas,district,The hottest day of the year,observed average a year,2016-2025,area,38,,,,,NOAA CPC Global Unified Temperature
+West Bengal,South Twenty Four Parganas,district,The hottest day of the year,observed average a year,2016-2025,people,38.86,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,South Twenty Four Parganas,district,The hottest day of the year,observed change across the record,1981-2025,area,0.69,,,,,NOAA CPC Global Unified Temperature
+West Bengal,South Twenty Four Parganas,district,The hottest day of the year,observed change across the record,1981-2025,people,0.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Uttar Dinajpur,district,The hottest day of the year,observed average a year,1991-2020,area,37.81,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Uttar Dinajpur,district,The hottest day of the year,observed average a year,1991-2020,people,37.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Uttar Dinajpur,district,The hottest day of the year,observed average a year,2016-2025,area,38.49,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Uttar Dinajpur,district,The hottest day of the year,observed average a year,2016-2025,people,38.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+West Bengal,Uttar Dinajpur,district,The hottest day of the year,observed change across the record,1981-2025,area,0.83,,,,,NOAA CPC Global Unified Temperature
+West Bengal,Uttar Dinajpur,district,The hottest day of the year,observed change across the record,1981-2025,people,0.85,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020

@@ -152,6 +152,14 @@ const unit_costs = (country_scaffold ? country_scaffold.countries : []).map(c =>
 // ---- company giving and heat (tools/build-csr.js writes data/static/csr-rules.json) ----
 const csr_rules = fs.existsSync(path.join(ROOT, "data/static/csr-rules.json")) ? read("data/static/csr-rules.json") : null;
 
+// ---- India's heat, district by district (tools/build-atlas-india.js openData() writes data/static/atlas-india/) ----
+const AID = path.join(ROOT, "data/static/atlas-india");
+// The index (states and their districts by name) is bundled; of the state files only Maharashtra, the pilot, is, so the
+// bundle stays under the Worker's limit as the atlas grows. The Worker reads any other state from the site when asked.
+const ATLAS_HELD = ["maharashtra"];
+const atlas_india = fs.existsSync(path.join(AID, "index.json")) ? (I => ({ _meta: I._meta, base: "https://beattheheat.asia/data/static/atlas-india/", states: I.states,
+  full: Object.fromEntries(I.states.filter(s => ATLAS_HELD.includes(s.id)).map(s => [s.id, read(`data/static/atlas-india/${s.file}`)])) }))(read("data/static/atlas-india/index.json")) : null;
+
 const counts = read("data/site/counts.json");
 const git = (() => { try { return require("child_process").execSync("git log -1 --format=%cI", { cwd: ROOT }).toString().trim(); } catch { return new Date().toISOString(); } })();
 const bundle = {
@@ -159,10 +167,10 @@ const bundle = {
   counts: {
     cities: cities.length, solutions: solutions.length, cycles: cycles.length, consequences: consequences.length,
     break_points: levers.length, institutional_levers: institutions.length, haps: haps.length, signals: signals.length,
-    basis_risk_cities: basis_risk.length, action_settings: actions.length, aidmi_issues: aidmi.issues.length, finance_sources: finance_sources.length, lens_sources: lens_sources.length, water_pulse_cities: water_pulse ? water_pulse.cities.length : 0, scaffold_countries: country_scaffold ? country_scaffold.countries.length : 0, unit_cost_countries: unit_costs.length, csr_countries: csr_rules ? csr_rules.countries.length : 0,
+    basis_risk_cities: basis_risk.length, action_settings: actions.length, aidmi_issues: aidmi.issues.length, finance_sources: finance_sources.length, lens_sources: lens_sources.length, water_pulse_cities: water_pulse ? water_pulse.cities.length : 0, scaffold_countries: country_scaffold ? country_scaffold.countries.length : 0, unit_cost_countries: unit_costs.length, csr_countries: csr_rules ? csr_rules.countries.length : 0, atlas_india_states: atlas_india ? atlas_india.states.length : 0,
     site: { solutions: counts.solutions, loops: counts.loops, levers: counts.levers, hapVerified: counts.hapVerified, cities: counts.cities }
   },
-  cities, solutions, cycles, consequences, levers, institutions, links, haps, signals, signal_kinds: SG.kinds, basis_risk, basis_meta, actions, aidmi, finance_sources, lens_sources, water_pulse, country_scaffold, unit_costs, csr_rules
+  cities, solutions, cycles, consequences, levers, institutions, links, haps, signals, signal_kinds: SG.kinds, basis_risk, basis_meta, actions, aidmi, finance_sources, lens_sources, water_pulse, country_scaffold, unit_costs, csr_rules, atlas_india
 };
 const OUT = path.join(ROOT, "workers/api/src/data/bundle.json");
 fs.mkdirSync(path.dirname(OUT), { recursive: true });

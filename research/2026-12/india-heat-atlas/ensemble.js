@@ -17,7 +17,8 @@ const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..", "..", "..");
 const A = require(path.join(ROOT, "atlas/india/atlas-core.js"));
 const UNITS = require("./units.js")("nex025");
-const PREP = path.join(ROOT, "data/atlas-india/proj-prep"), OUT = path.join(ROOT, "data/atlas-india/projections");
+const PREP = path.join(ROOT, "data/atlas-india/proj-prep"), OUT = process.env.IHA_OUT ? path.join(process.env.IHA_OUT, "projections") : path.join(ROOT, "data/atlas-india/projections");  // IHA_OUT: reproduce.js writes elsewhere and compares
+const SIDE = process.env.IHA_OUT || __dirname;
 const OBS = path.join(ROOT, "data/atlas-india/observed");
 const spine = JSON.parse(fs.readFileSync(path.join(ROOT, "data/atlas-india/spine.json"), "utf8"));
 const subs = fs.existsSync(path.join(ROOT, "data/atlas-india/subdistricts.json")) ? JSON.parse(fs.readFileSync(path.join(ROOT, "data/atlas-india/subdistricts.json"), "utf8")).states : {};
@@ -69,6 +70,12 @@ function main() {
       SHOWN.forEach((ind) => { o[ind] = { area: judge(models, u.key, ind, "area"), people: judge(models, u.key, ind, "people") }; });
       rec.units.push(o);
     });
+    // where the finest unit is the sub-district, the districts too, so the national map and the district tables stay whole
+    if (unit.unit === "sub-district") rec.districts = st.districts.map((d) => {
+      const o = { id: d.id, name: d.name };
+      SHOWN.forEach((ind) => { o[ind] = { area: judge(models, `${st.id}/${d.id}`, ind, "area"), people: judge(models, `${st.id}/${d.id}`, ind, "people") }; });
+      return o;
+    });
     fs.writeFileSync(path.join(OUT, st.id + ".json"), JSON.stringify(rec) + "\n");
   });
 
@@ -85,7 +92,7 @@ function main() {
       cck.push({ indicator: ind, cckp: ck, period: ckey, ours: r1(ours), cckpMedian: theirs, diff: r1(c.diff), tolerance: r1(c.tolerance), pass: c.pass });
     });
   });
-  fs.writeFileSync(path.join(__dirname, "cckp-check.json"), JSON.stringify({ about: "India's average from this atlas's models against the World Bank CCKP figures in data/site/national-futures.json (ensemble_prep.py, ensemble.js). The two use different model sets and grids; the rule (atlas-core RULES.cckp) says how close is close enough.", models: modelList, rows: cck }, null, 1) + "\n");
+  fs.writeFileSync(path.join(SIDE, "cckp-check.json"), JSON.stringify({ about: "India's average from this atlas's models against the World Bank CCKP figures in data/site/national-futures.json (ensemble_prep.py, ensemble.js). The two use different model sets and grids; the rule (atlas-core RULES.cckp) says how close is close enough.", models: modelList, rows: cck }, null, 1) + "\n");
 
   // the Telangana benchmark, by this atlas's method on the benchmark's periods
   const tg = "state:telangana", bench = {};
@@ -93,7 +100,7 @@ function main() {
     const vals = (win) => models.map((m) => { const v = (m.units[tg] || {})[`${ind}|${w}`]; return v && isFinite(v[win]) ? v[win] : NaN; });
     bench[ind] = { tcaBase: summary(A.ensemble(vals("tcaBase"))), ssp245: summary(A.ensemble(vals("ssp245|tca:2027-2047"))), ssp585: summary(A.ensemble(vals("ssp585|tca:2027-2047"))) };
   });
-  fs.writeFileSync(path.join(__dirname, "telangana-benchmark.json"), JSON.stringify({ about: "Telangana, every model, area-weighted, on the Telangana atlas's periods (1985-2014 and 2027-2047). Compare with telangana-comparison.md.", models: models.length, figures: bench }, null, 1) + "\n");
+  fs.writeFileSync(path.join(SIDE, "telangana-benchmark.json"), JSON.stringify({ about: "Telangana, every model, area-weighted, on the Telangana atlas's periods (1985-2014 and 2027-2047). Compare with telangana-comparison.md.", models: models.length, figures: bench }, null, 1) + "\n");
   console.log(`ensemble.js: ${models.length} models, ${spine.states.length} states; CCKP rows ${cck.filter((r) => r.pass).length}/${cck.length} within the rule`);
 }
 main();

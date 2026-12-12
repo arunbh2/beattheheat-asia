@@ -1,7 +1,7 @@
 ---
 title: "Printable one-pagers | Common Shade"
 url: https://beattheheat.asia/print/
-updated: 2026-12-11
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -55,6 +55,45 @@ Single A4 pages from the map, for meetings, briefings and noticeboards. Each one
 - [Philippines: company giving (CSR) and heat](https://beattheheat.asia/print/csr-ph/)Two pages, for NGOs, city teams and CSR teams
 - [Sri Lanka: company giving (CSR) and heat](https://beattheheat.asia/print/csr-lk/)Two pages, for NGOs, city teams and CSR teams
 - [Thailand: company giving (CSR) and heat](https://beattheheat.asia/print/csr-th/)Two pages, for NGOs, city teams and CSR teams
+
+## India's heat, district by district, by state (two pages each)
+
+- [Andaman & Nicobar: the hot season on two pages](https://beattheheat.asia/print/atlas-india-andaman-nicobar/)Two pages, for state, district and city teams
+- [Andhra Pradesh: the hot season on two pages](https://beattheheat.asia/print/atlas-india-andhra-pradesh/)Two pages, for state, district and city teams
+- [Arunachal Pradesh: the hot season on two pages](https://beattheheat.asia/print/atlas-india-arunachal-pradesh/)Two pages, for state, district and city teams
+- [Assam: the hot season on two pages](https://beattheheat.asia/print/atlas-india-assam/)Two pages, for state, district and city teams
+- [Bihar: the hot season on two pages](https://beattheheat.asia/print/atlas-india-bihar/)Two pages, for state, district and city teams
+- [Chandigarh: the hot season on two pages](https://beattheheat.asia/print/atlas-india-chandigarh/)Two pages, for state, district and city teams
+- [Chhattisgarh: the hot season on two pages](https://beattheheat.asia/print/atlas-india-chhattisgarh/)Two pages, for state, district and city teams
+- [Dadra and Nagar Haveli and Daman and Diu: the hot season on two pages](https://beattheheat.asia/print/atlas-india-dadra-and-nagar-haveli-and-daman-and-diu/)Two pages, for state, district and city teams
+- [Delhi: the hot season on two pages](https://beattheheat.asia/print/atlas-india-delhi/)Two pages, for state, district and city teams
+- [Goa: the hot season on two pages](https://beattheheat.asia/print/atlas-india-goa/)Two pages, for state, district and city teams
+- [Gujarat: the hot season on two pages](https://beattheheat.asia/print/atlas-india-gujarat/)Two pages, for state, district and city teams
+- [Haryana: the hot season on two pages](https://beattheheat.asia/print/atlas-india-haryana/)Two pages, for state, district and city teams
+- [Himachal Pradesh: the hot season on two pages](https://beattheheat.asia/print/atlas-india-himachal-pradesh/)Two pages, for state, district and city teams
+- [Jammu & Kashmir: the hot season on two pages](https://beattheheat.asia/print/atlas-india-jammu-kashmir/)Two pages, for state, district and city teams
+- [Jharkhand: the hot season on two pages](https://beattheheat.asia/print/atlas-india-jharkhand/)Two pages, for state, district and city teams
+- [Karnataka: the hot season on two pages](https://beattheheat.asia/print/atlas-india-karnataka/)Two pages, for state, district and city teams
+- [Kerala: the hot season on two pages](https://beattheheat.asia/print/atlas-india-kerala/)Two pages, for state, district and city teams
+- [Ladakh: the hot season on two pages](https://beattheheat.asia/print/atlas-india-ladakh/)Two pages, for state, district and city teams
+- [Lakshadweep: the hot season on two pages](https://beattheheat.asia/print/atlas-india-lakshadweep/)Two pages, for state, district and city teams
+- [Madhya Pradesh: the hot season on two pages](https://beattheheat.asia/print/atlas-india-madhya-pradesh/)Two pages, for state, district and city teams
+- [Maharashtra: the hot season on two pages](https://beattheheat.asia/print/atlas-india-maharashtra/)Two pages, for state, district and city teams
+- [Manipur: the hot season on two pages](https://beattheheat.asia/print/atlas-india-manipur/)Two pages, for state, district and city teams
+- [Meghalaya: the hot season on two pages](https://beattheheat.asia/print/atlas-india-meghalaya/)Two pages, for state, district and city teams
+- [Mizoram: the hot season on two pages](https://beattheheat.asia/print/atlas-india-mizoram/)Two pages, for state, district and city teams
+- [Nagaland: the hot season on two pages](https://beattheheat.asia/print/atlas-india-nagaland/)Two pages, for state, district and city teams
+- [Odisha: the hot season on two pages](https://beattheheat.asia/print/atlas-india-odisha/)Two pages, for state, district and city teams
+- [Puducherry: the hot season on two pages](https://beattheheat.asia/print/atlas-india-puducherry/)Two pages, for state, district and city teams
+- [Punjab: the hot season on two pages](https://beattheheat.asia/print/atlas-india-punjab/)Two pages, for state, district and city teams
+- [Rajasthan: the hot season on two pages](https://beattheheat.asia/print/atlas-india-rajasthan/)Two pages, for state, district and city teams
+- [Sikkim: the hot season on two pages](https://beattheheat.asia/print/atlas-india-sikkim/)Two pages, for state, district and city teams
+- [Tamil Nadu: the hot season on two pages](https://beattheheat.asia/print/atlas-india-tamil-nadu/)Two pages, for state, district and city teams
+- [Telangana: the hot season on two pages](https://beattheheat.asia/print/atlas-india-telangana/)Two pages, for state, district and city teams
+- [Tripura: the hot season on two pages](https://beattheheat.asia/print/atlas-india-tripura/)Two pages, for state, district and city teams
+- [Uttar Pradesh: the hot season on two pages](https://beattheheat.asia/print/atlas-india-uttar-pradesh/)Two pages, for state, district and city teams
+- [Uttarakhand: the hot season on two pages](https://beattheheat.asia/print/atlas-india-uttarakhand/)Two pages, for state, district and city teams
+- [West Bengal: the hot season on two pages](https://beattheheat.asia/print/atlas-india-west-bengal/)Two pages, for state, district and city teams
 
 ## Practical actions, by setting
 
@@ -119,7 +158,7 @@ Single A4 pages from the map, for meetings, briefings and noticeboards. Each one
 
 Common Shade is in beta, currently at beattheheat.asia. A group of organisations is helping shape it as a shared endeavour for protection from extreme heat. It is an independent, work-in-progress project, not an official publication of any one organisation. Listing an organisation does not imply its partnership, affiliation or endorsement.
 
-© Common Shade contributors. Shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): copy, adapt, translate and share, with credit and a link to beattheheat.asia. Sources cited remain their owners’. Generated 2026-12-11.
+© Common Shade contributors. Shared under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): copy, adapt, translate and share, with credit and a link to beattheheat.asia. Sources cited remain their owners’. Generated 2026-12-12.
 
 ---
 Human edition: https://beattheheat.asia/print/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

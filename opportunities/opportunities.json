@@ -1,368 +1,7 @@
 {
  "about": "Heat Opportunities (Common Shade): every published listing, with its status as of the build. Statuses change with the clock; recompute from deadlines with opportunities/hub-core.js. Read the official listing before applying.",
- "built": "2026-12-11",
+ "built": "2026-12-12",
  "items": [
-  {
-   "id": "car-nrdcin-cehsc-analyst-2026",
-   "kind": "career",
-   "cat": "consultancy",
-   "cat_label": "Individual consultancy",
-   "who": "individual",
-   "title": "Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)",
-   "aliases": [
-    "Analyst Consultant CEHSC (careers page)",
-    "Junior Consultant - Climate Resilience (the listing's position summary)"
-   ],
-   "org": null,
-   "org_name": "NRDC India",
-   "network_id": "nrdc-india",
-   "rel": "direct",
-   "rel_why": "The role supports the Maharashtra Centre of Excellence for Heat Resilience and Sustainable Cooling, with research on heat action planning and sustainable cooling.",
-   "rel_evidence": {
-    "text": "support its work on extreme heat and access to cooling",
-    "confirmed": true
-   },
-   "summary": "Supports NRDC India's technical assistance to the Government of Maharashtra for its Centre of Excellence for Heat Resilience and Sustainable Cooling in Nagpur: research, knowledge products, communications and coordination of the Centre's working groups.",
-   "themes": [
-    "municipal",
-    "cooling",
-    "health"
-   ],
-   "countries": [
-    "IN"
-   ],
-   "cities": [
-    "mumbai"
-   ],
-   "location": "Nagpur, Maharashtra, India. The listing also asks for the ability to work based in Mumbai or Nagpur, prefers candidates based in Nagpur and in Maharashtra, and mentions about 30% travel.",
-   "mode": "not-stated",
-   "remote_text": "Not stated",
-   "eligibility_geo": "Not stated",
-   "experience": "2 - 3 years of relevant experience; the listing says candidates with greater experience are encouraged to apply.",
-   "level": "early",
-   "qualifications": "A bachelor's degree in public health, economics, public policy, development studies, engineering, urban planning or a related discipline; a master's is a plus. English and one more Indian language preferred.",
-   "contract": "Full-time consultant engagement for an initial one year, with a possible extension of a further year.",
-   "comp_disclosed": false,
-   "comp_text": "Not disclosed. The listing says competitive compensation aligned with qualifications, experience and scope.",
-   "comp_kind": "pay",
-   "deadline": {
-    "date": "2026-12-11",
-    "time": null,
-    "tz": null,
-    "wording": "Kindly send your application by December 11, 2026.",
-    "confirmed": true
-   },
-   "deadlines": [
-    {
-     "stage": "Application",
-     "date": "2026-12-11",
-     "time": null,
-     "tz": null,
-     "wording": "Kindly send your application by December 11, 2026."
-    }
-   ],
-   "deadline_history": [],
-   "stated_status": "open",
-   "rolling": false,
-   "until_filled": false,
-   "withdrawn": false,
-   "opens": null,
-   "published": null,
-   "first_seen": "2026-11-28",
-   "requisition": "",
-   "official_url": "https://www.nrdcindia.org/jobdetail/Analyst-Consultant-CEHSC",
-   "application_url": "",
-   "apply_text": "By email, with a CV and a cover letter and the subject line the listing gives; the addresses are on the official listing.",
-   "repost_of": null,
-   "duplicates": [],
-   "conflict": "",
-   "check": {
-    "checked": "2026-12-05",
-    "ok": true,
-    "confirmed": true,
-    "by_owner": false
-   },
-   "sources": [
-    {
-     "url": "https://www.nrdcindia.org/jobdetail/Analyst-Consultant-CEHSC",
-     "label": "NRDC India: Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)"
-    },
-    {
-     "url": "https://www.nrdcindia.org/careers",
-     "label": "NRDC India: Careers"
-    }
-   ],
-   "jobposting": null,
-   "network_name": "Natural Resources Defense Council (NRDC), India programme",
-   "lifecycle": "closing",
-   "verification": "verified",
-   "url": "https://beattheheat.asia/opportunities/car-nrdcin-cehsc-analyst-2026/"
-  },
-  {
-   "id": "opp-ceew-incris-heat-insurance-broker-2026",
-   "kind": "opportunity",
-   "cat": "rfp",
-   "cat_label": "Consulting RFP or tender",
-   "who": "organisation",
-   "title": "CEEW request for proposals: insurance broker for a heat insurance pilot in Delhi and Amravati",
-   "aliases": [],
-   "org": null,
-   "org_name": "Council on Energy, Environment and Water (CEEW)",
-   "network_id": "ceew",
-   "rel": "direct",
-   "rel_why": "The assignment places a heat insurance cover that pays informal workers when a heat threshold is crossed.",
-   "rel_evidence": {
-    "text": "Parametric heat income protection: an automatic cash payout when a heat threshold is crossed at the reference weather station.",
-    "confirmed": true
-   },
-   "summary": "An IRDAI-registered insurance broker to place and support a parametric heat income protection cover for the 2027 heat season, for at least 6,000 informal workers (at least 2,000 women) in Shalimar Bagh, North West Delhi, and Amravati district, Maharashtra, under the Indo-German InCRIS project.",
-   "themes": [
-    "insurance",
-    "work"
-   ],
-   "countries": [
-    "IN"
-   ],
-   "cities": [
-    "delhi"
-   ],
-   "location": "Shalimar Bagh, North West Delhi, and Amravati district, Maharashtra, India.",
-   "mode": "not-stated",
-   "remote_text": "",
-   "eligibility_geo": "Insurance brokers registered with IRDAI (direct broker, general, or composite broker), with the experience and declarations the terms of reference set out. An organisation may bid for only one of the two pilot roles.",
-   "experience": "Not stated",
-   "level": null,
-   "qualifications": "",
-   "contract": "Not stated",
-   "comp_disclosed": false,
-   "comp_text": "Not published",
-   "comp_kind": "funding",
-   "deadline": {
-    "date": "2026-12-11",
-    "time": "23:59",
-    "tz": "IST",
-    "wording": "Section 8 asks for proposals by 11 December 2026, 11:59 p.m. IST",
-    "confirmed": true
-   },
-   "deadlines": [
-    {
-     "stage": "Proposals",
-     "date": "2026-12-11",
-     "time": "23:59",
-     "tz": "IST",
-     "wording": "Section 8 asks for proposals by 11 December 2026, 11:59 p.m. IST"
-    }
-   ],
-   "deadline_history": [],
-   "stated_status": "open",
-   "rolling": false,
-   "until_filled": false,
-   "withdrawn": false,
-   "opens": null,
-   "published": "2026-11-30",
-   "first_seen": "2026-12-09",
-   "requisition": "",
-   "official_url": "https://www.ceew.in/careers/insurance-broker-parametric-heat-insurance-pilot",
-   "application_url": "",
-   "apply_text": "",
-   "repost_of": null,
-   "duplicates": [],
-   "conflict": "The terms of reference give two dates for proposals: 18 December 2026, 11:59 p.m. IST in the summary and the timeline, and 11 December 2026, 11:59 p.m. IST in section 8. The earlier date is shown here; check with CEEW.",
-   "check": {
-    "checked": "2026-12-09",
-    "ok": true,
-    "confirmed": true,
-    "by_owner": true
-   },
-   "sources": [
-    {
-     "url": "https://www.ceew.in/careers/insurance-broker-parametric-heat-insurance-pilot",
-     "label": "Council on Energy, Environment and Water (CEEW): Terms of reference: insurance broker for a parametric heat insurance pilot (InCRIS), Delhi and Amravati"
-    }
-   ],
-   "jobposting": null,
-   "network_name": "Council on Energy, Environment and Water (CEEW)",
-   "lifecycle": "open",
-   "verification": "conflicting",
-   "url": "https://beattheheat.asia/opportunities/opp-ceew-incris-heat-insurance-broker-2026/"
-  },
-  {
-   "id": "car-unep-u4e-ee-specialist-288890",
-   "kind": "career",
-   "cat": "consultancy",
-   "cat_label": "Individual consultancy",
-   "who": "individual",
-   "title": "Energy Efficiency Specialist: ASEAN Cooling Strategy (United for Efficiency)",
-   "aliases": [],
-   "org": "org-unep",
-   "org_name": "UN Environment Programme",
-   "network_id": "unenvironmentprogramme",
-   "rel": "direct",
-   "rel_why": "Supports the ASEAN Cooling Strategy project; experience on energy-efficient cooling is asked for.",
-   "rel_evidence": null,
-   "summary": "",
-   "themes": [],
-   "countries": [
-    "ASIA"
-   ],
-   "cities": [],
-   "location": "Listed under the Paris duty station, with the work location given as remote.",
-   "mode": "remote",
-   "remote_text": "Work location given as remote; where it can be done from is not stated",
-   "eligibility_geo": "Not stated",
-   "experience": "Experienced",
-   "level": null,
-   "qualifications": "",
-   "contract": "Consultancy, as the listing states.",
-   "comp_disclosed": false,
-   "comp_text": "Not disclosed",
-   "comp_kind": "pay",
-   "deadline": {
-    "date": "2026-12-11",
-    "time": "23:59",
-    "tz": "ET",
-    "wording": "Closes 12 December 2026, 04:59 UTC (11 December, 23:59 in New York)",
-    "confirmed": true
-   },
-   "deadlines": [
-    {
-     "stage": "Application",
-     "date": "2026-12-11",
-     "time": "23:59",
-     "tz": "ET",
-     "wording": "Closes 12 December 2026, 04:59 UTC (11 December, 23:59 in New York)"
-    }
-   ],
-   "deadline_history": [],
-   "stated_status": "open",
-   "rolling": false,
-   "until_filled": false,
-   "withdrawn": false,
-   "opens": null,
-   "published": null,
-   "first_seen": "2026-12-09",
-   "requisition": "288890",
-   "official_url": "https://careers.un.org/jobSearchDescription/288890?language=en",
-   "application_url": "",
-   "apply_text": "",
-   "repost_of": null,
-   "duplicates": [],
-   "conflict": "",
-   "check": {
-    "checked": "2026-12-09",
-    "ok": true,
-    "confirmed": true,
-    "by_owner": false
-   },
-   "sources": [
-    {
-     "url": "https://careers.un.org/api/public/opening/jo/288890/en",
-     "label": "United Nations Careers (UNEP): Energy Efficiency Specialist, job opening data"
-    }
-   ],
-   "jobposting": null,
-   "network_name": "UN Environment Programme",
-   "lifecycle": "open",
-   "verification": "verified",
-   "url": "https://beattheheat.asia/opportunities/car-unep-u4e-ee-specialist-288890/"
-  },
-  {
-   "id": "car-nrdcin-cehsc-senior-analyst-2026",
-   "kind": "career",
-   "cat": "consultancy",
-   "cat_label": "Individual consultancy",
-   "who": "individual",
-   "title": "Senior Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)",
-   "aliases": [
-    "Senior Analyst Consultant CEHSC (careers page)",
-    "Senior Consultant - Climate Resilience (the listing's position summary)"
-   ],
-   "org": null,
-   "org_name": "NRDC India",
-   "network_id": "nrdc-india",
-   "rel": "direct",
-   "rel_why": "The role leads research on extreme heat and health and reviews heat action plans for the Maharashtra Centre of Excellence for Heat Resilience and Sustainable Cooling.",
-   "rel_evidence": {
-    "text": "research on extreme heat",
-    "confirmed": true
-   },
-   "summary": "Leads research on extreme heat, including health impacts, occupational exposure and health-system preparedness, and manages NRDC India's technical support to the Government of Maharashtra for its Centre of Excellence for Heat Resilience and Sustainable Cooling.",
-   "themes": [
-    "health",
-    "municipal",
-    "work",
-    "cooling"
-   ],
-   "countries": [
-    "IN"
-   ],
-   "cities": [
-    "mumbai"
-   ],
-   "location": "Mumbai, Maharashtra, India. The listing also asks for the ability to work based in Mumbai or Nagpur, prefers candidates based in Maharashtra and in Mumbai, and mentions about 20-30% travel.",
-   "mode": "not-stated",
-   "remote_text": "Not stated",
-   "eligibility_geo": "Not stated",
-   "experience": "The header says 8 - 10 years of relevant experience; the requirements say a minimum of 8 years.",
-   "level": "senior",
-   "qualifications": "A postgraduate degree, preferably in disaster management, public health or epidemiology, environmental science, engineering, science, social science or humanities.",
-   "contract": "Full-time consultant engagement for an initial one year, with a possible extension of a further year.",
-   "comp_disclosed": false,
-   "comp_text": "Not disclosed. The listing says competitive compensation aligned with qualifications, experience and scope.",
-   "comp_kind": "pay",
-   "deadline": {
-    "date": "2026-12-11",
-    "time": null,
-    "tz": null,
-    "wording": "Kindly send your application by December 11, 2026.",
-    "confirmed": true
-   },
-   "deadlines": [
-    {
-     "stage": "Application",
-     "date": "2026-12-11",
-     "time": null,
-     "tz": null,
-     "wording": "Kindly send your application by December 11, 2026."
-    }
-   ],
-   "deadline_history": [],
-   "stated_status": "open",
-   "rolling": false,
-   "until_filled": false,
-   "withdrawn": false,
-   "opens": null,
-   "published": null,
-   "first_seen": "2026-11-28",
-   "requisition": "",
-   "official_url": "https://www.nrdcindia.org/jobdetail/Senior-Analyst-Consultant-CEHSC",
-   "application_url": "",
-   "apply_text": "By email, with a CV and a cover letter and the subject line the listing gives; the addresses are on the official listing.",
-   "repost_of": null,
-   "duplicates": [],
-   "conflict": "",
-   "check": {
-    "checked": "2026-12-05",
-    "ok": true,
-    "confirmed": true,
-    "by_owner": false
-   },
-   "sources": [
-    {
-     "url": "https://www.nrdcindia.org/jobdetail/Senior-Analyst-Consultant-CEHSC",
-     "label": "NRDC India: Senior Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)"
-    },
-    {
-     "url": "https://www.nrdcindia.org/careers",
-     "label": "NRDC India: Careers"
-    }
-   ],
-   "jobposting": null,
-   "network_name": "Natural Resources Defense Council (NRDC), India programme",
-   "lifecycle": "closing",
-   "verification": "verified",
-   "url": "https://beattheheat.asia/opportunities/car-nrdcin-cehsc-senior-analyst-2026/"
-  },
   {
    "id": "opp-apcrda-district-cooling-seed-road-2026",
    "kind": "opportunity",
@@ -1937,6 +1576,367 @@
    "lifecycle": "open",
    "verification": "verified",
    "url": "https://beattheheat.asia/opportunities/car-nus-microclimate-rf/"
+  },
+  {
+   "id": "car-nrdcin-cehsc-analyst-2026",
+   "kind": "career",
+   "cat": "consultancy",
+   "cat_label": "Individual consultancy",
+   "who": "individual",
+   "title": "Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)",
+   "aliases": [
+    "Analyst Consultant CEHSC (careers page)",
+    "Junior Consultant - Climate Resilience (the listing's position summary)"
+   ],
+   "org": null,
+   "org_name": "NRDC India",
+   "network_id": "nrdc-india",
+   "rel": "direct",
+   "rel_why": "The role supports the Maharashtra Centre of Excellence for Heat Resilience and Sustainable Cooling, with research on heat action planning and sustainable cooling.",
+   "rel_evidence": {
+    "text": "support its work on extreme heat and access to cooling",
+    "confirmed": true
+   },
+   "summary": "Supports NRDC India's technical assistance to the Government of Maharashtra for its Centre of Excellence for Heat Resilience and Sustainable Cooling in Nagpur: research, knowledge products, communications and coordination of the Centre's working groups.",
+   "themes": [
+    "municipal",
+    "cooling",
+    "health"
+   ],
+   "countries": [
+    "IN"
+   ],
+   "cities": [
+    "mumbai"
+   ],
+   "location": "Nagpur, Maharashtra, India. The listing also asks for the ability to work based in Mumbai or Nagpur, prefers candidates based in Nagpur and in Maharashtra, and mentions about 30% travel.",
+   "mode": "not-stated",
+   "remote_text": "Not stated",
+   "eligibility_geo": "Not stated",
+   "experience": "2 - 3 years of relevant experience; the listing says candidates with greater experience are encouraged to apply.",
+   "level": "early",
+   "qualifications": "A bachelor's degree in public health, economics, public policy, development studies, engineering, urban planning or a related discipline; a master's is a plus. English and one more Indian language preferred.",
+   "contract": "Full-time consultant engagement for an initial one year, with a possible extension of a further year.",
+   "comp_disclosed": false,
+   "comp_text": "Not disclosed. The listing says competitive compensation aligned with qualifications, experience and scope.",
+   "comp_kind": "pay",
+   "deadline": {
+    "date": "2026-12-11",
+    "time": null,
+    "tz": null,
+    "wording": "Kindly send your application by December 11, 2026.",
+    "confirmed": true
+   },
+   "deadlines": [
+    {
+     "stage": "Application",
+     "date": "2026-12-11",
+     "time": null,
+     "tz": null,
+     "wording": "Kindly send your application by December 11, 2026."
+    }
+   ],
+   "deadline_history": [],
+   "stated_status": "open",
+   "rolling": false,
+   "until_filled": false,
+   "withdrawn": false,
+   "opens": null,
+   "published": null,
+   "first_seen": "2026-11-28",
+   "requisition": "",
+   "official_url": "https://www.nrdcindia.org/jobdetail/Analyst-Consultant-CEHSC",
+   "application_url": "",
+   "apply_text": "By email, with a CV and a cover letter and the subject line the listing gives; the addresses are on the official listing.",
+   "repost_of": null,
+   "duplicates": [],
+   "conflict": "",
+   "check": {
+    "checked": "2026-12-05",
+    "ok": true,
+    "confirmed": true,
+    "by_owner": false
+   },
+   "sources": [
+    {
+     "url": "https://www.nrdcindia.org/jobdetail/Analyst-Consultant-CEHSC",
+     "label": "NRDC India: Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)"
+    },
+    {
+     "url": "https://www.nrdcindia.org/careers",
+     "label": "NRDC India: Careers"
+    }
+   ],
+   "jobposting": null,
+   "network_name": "Natural Resources Defense Council (NRDC), India programme",
+   "lifecycle": "closed",
+   "verification": "verified",
+   "url": "https://beattheheat.asia/opportunities/car-nrdcin-cehsc-analyst-2026/"
+  },
+  {
+   "id": "opp-ceew-incris-heat-insurance-broker-2026",
+   "kind": "opportunity",
+   "cat": "rfp",
+   "cat_label": "Consulting RFP or tender",
+   "who": "organisation",
+   "title": "CEEW request for proposals: insurance broker for a heat insurance pilot in Delhi and Amravati",
+   "aliases": [],
+   "org": null,
+   "org_name": "Council on Energy, Environment and Water (CEEW)",
+   "network_id": "ceew",
+   "rel": "direct",
+   "rel_why": "The assignment places a heat insurance cover that pays informal workers when a heat threshold is crossed.",
+   "rel_evidence": {
+    "text": "Parametric heat income protection: an automatic cash payout when a heat threshold is crossed at the reference weather station.",
+    "confirmed": true
+   },
+   "summary": "An IRDAI-registered insurance broker to place and support a parametric heat income protection cover for the 2027 heat season, for at least 6,000 informal workers (at least 2,000 women) in Shalimar Bagh, North West Delhi, and Amravati district, Maharashtra, under the Indo-German InCRIS project.",
+   "themes": [
+    "insurance",
+    "work"
+   ],
+   "countries": [
+    "IN"
+   ],
+   "cities": [
+    "delhi"
+   ],
+   "location": "Shalimar Bagh, North West Delhi, and Amravati district, Maharashtra, India.",
+   "mode": "not-stated",
+   "remote_text": "",
+   "eligibility_geo": "Insurance brokers registered with IRDAI (direct broker, general, or composite broker), with the experience and declarations the terms of reference set out. An organisation may bid for only one of the two pilot roles.",
+   "experience": "Not stated",
+   "level": null,
+   "qualifications": "",
+   "contract": "Not stated",
+   "comp_disclosed": false,
+   "comp_text": "Not published",
+   "comp_kind": "funding",
+   "deadline": {
+    "date": "2026-12-11",
+    "time": "23:59",
+    "tz": "IST",
+    "wording": "Section 8 asks for proposals by 11 December 2026, 11:59 p.m. IST",
+    "confirmed": true
+   },
+   "deadlines": [
+    {
+     "stage": "Proposals",
+     "date": "2026-12-11",
+     "time": "23:59",
+     "tz": "IST",
+     "wording": "Section 8 asks for proposals by 11 December 2026, 11:59 p.m. IST"
+    }
+   ],
+   "deadline_history": [],
+   "stated_status": "open",
+   "rolling": false,
+   "until_filled": false,
+   "withdrawn": false,
+   "opens": null,
+   "published": "2026-11-30",
+   "first_seen": "2026-12-09",
+   "requisition": "",
+   "official_url": "https://www.ceew.in/careers/insurance-broker-parametric-heat-insurance-pilot",
+   "application_url": "",
+   "apply_text": "",
+   "repost_of": null,
+   "duplicates": [],
+   "conflict": "The terms of reference give two dates for proposals: 18 December 2026, 11:59 p.m. IST in the summary and the timeline, and 11 December 2026, 11:59 p.m. IST in section 8. The earlier date is shown here; check with CEEW.",
+   "check": {
+    "checked": "2026-12-09",
+    "ok": true,
+    "confirmed": true,
+    "by_owner": true
+   },
+   "sources": [
+    {
+     "url": "https://www.ceew.in/careers/insurance-broker-parametric-heat-insurance-pilot",
+     "label": "Council on Energy, Environment and Water (CEEW): Terms of reference: insurance broker for a parametric heat insurance pilot (InCRIS), Delhi and Amravati"
+    }
+   ],
+   "jobposting": null,
+   "network_name": "Council on Energy, Environment and Water (CEEW)",
+   "lifecycle": "closed",
+   "verification": "conflicting",
+   "url": "https://beattheheat.asia/opportunities/opp-ceew-incris-heat-insurance-broker-2026/"
+  },
+  {
+   "id": "car-unep-u4e-ee-specialist-288890",
+   "kind": "career",
+   "cat": "consultancy",
+   "cat_label": "Individual consultancy",
+   "who": "individual",
+   "title": "Energy Efficiency Specialist: ASEAN Cooling Strategy (United for Efficiency)",
+   "aliases": [],
+   "org": "org-unep",
+   "org_name": "UN Environment Programme",
+   "network_id": "unenvironmentprogramme",
+   "rel": "direct",
+   "rel_why": "Supports the ASEAN Cooling Strategy project; experience on energy-efficient cooling is asked for.",
+   "rel_evidence": null,
+   "summary": "",
+   "themes": [],
+   "countries": [
+    "ASIA"
+   ],
+   "cities": [],
+   "location": "Listed under the Paris duty station, with the work location given as remote.",
+   "mode": "remote",
+   "remote_text": "Work location given as remote; where it can be done from is not stated",
+   "eligibility_geo": "Not stated",
+   "experience": "Experienced",
+   "level": null,
+   "qualifications": "",
+   "contract": "Consultancy, as the listing states.",
+   "comp_disclosed": false,
+   "comp_text": "Not disclosed",
+   "comp_kind": "pay",
+   "deadline": {
+    "date": "2026-12-11",
+    "time": "23:59",
+    "tz": "ET",
+    "wording": "Closes 12 December 2026, 04:59 UTC (11 December, 23:59 in New York)",
+    "confirmed": true
+   },
+   "deadlines": [
+    {
+     "stage": "Application",
+     "date": "2026-12-11",
+     "time": "23:59",
+     "tz": "ET",
+     "wording": "Closes 12 December 2026, 04:59 UTC (11 December, 23:59 in New York)"
+    }
+   ],
+   "deadline_history": [],
+   "stated_status": "open",
+   "rolling": false,
+   "until_filled": false,
+   "withdrawn": false,
+   "opens": null,
+   "published": null,
+   "first_seen": "2026-12-09",
+   "requisition": "288890",
+   "official_url": "https://careers.un.org/jobSearchDescription/288890?language=en",
+   "application_url": "",
+   "apply_text": "",
+   "repost_of": null,
+   "duplicates": [],
+   "conflict": "",
+   "check": {
+    "checked": "2026-12-09",
+    "ok": true,
+    "confirmed": true,
+    "by_owner": false
+   },
+   "sources": [
+    {
+     "url": "https://careers.un.org/api/public/opening/jo/288890/en",
+     "label": "United Nations Careers (UNEP): Energy Efficiency Specialist, job opening data"
+    }
+   ],
+   "jobposting": null,
+   "network_name": "UN Environment Programme",
+   "lifecycle": "closed",
+   "verification": "verified",
+   "url": "https://beattheheat.asia/opportunities/car-unep-u4e-ee-specialist-288890/"
+  },
+  {
+   "id": "car-nrdcin-cehsc-senior-analyst-2026",
+   "kind": "career",
+   "cat": "consultancy",
+   "cat_label": "Individual consultancy",
+   "who": "individual",
+   "title": "Senior Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)",
+   "aliases": [
+    "Senior Analyst Consultant CEHSC (careers page)",
+    "Senior Consultant - Climate Resilience (the listing's position summary)"
+   ],
+   "org": null,
+   "org_name": "NRDC India",
+   "network_id": "nrdc-india",
+   "rel": "direct",
+   "rel_why": "The role leads research on extreme heat and health and reviews heat action plans for the Maharashtra Centre of Excellence for Heat Resilience and Sustainable Cooling.",
+   "rel_evidence": {
+    "text": "research on extreme heat",
+    "confirmed": true
+   },
+   "summary": "Leads research on extreme heat, including health impacts, occupational exposure and health-system preparedness, and manages NRDC India's technical support to the Government of Maharashtra for its Centre of Excellence for Heat Resilience and Sustainable Cooling.",
+   "themes": [
+    "health",
+    "municipal",
+    "work",
+    "cooling"
+   ],
+   "countries": [
+    "IN"
+   ],
+   "cities": [
+    "mumbai"
+   ],
+   "location": "Mumbai, Maharashtra, India. The listing also asks for the ability to work based in Mumbai or Nagpur, prefers candidates based in Maharashtra and in Mumbai, and mentions about 20-30% travel.",
+   "mode": "not-stated",
+   "remote_text": "Not stated",
+   "eligibility_geo": "Not stated",
+   "experience": "The header says 8 - 10 years of relevant experience; the requirements say a minimum of 8 years.",
+   "level": "senior",
+   "qualifications": "A postgraduate degree, preferably in disaster management, public health or epidemiology, environmental science, engineering, science, social science or humanities.",
+   "contract": "Full-time consultant engagement for an initial one year, with a possible extension of a further year.",
+   "comp_disclosed": false,
+   "comp_text": "Not disclosed. The listing says competitive compensation aligned with qualifications, experience and scope.",
+   "comp_kind": "pay",
+   "deadline": {
+    "date": "2026-12-11",
+    "time": null,
+    "tz": null,
+    "wording": "Kindly send your application by December 11, 2026.",
+    "confirmed": true
+   },
+   "deadlines": [
+    {
+     "stage": "Application",
+     "date": "2026-12-11",
+     "time": null,
+     "tz": null,
+     "wording": "Kindly send your application by December 11, 2026."
+    }
+   ],
+   "deadline_history": [],
+   "stated_status": "open",
+   "rolling": false,
+   "until_filled": false,
+   "withdrawn": false,
+   "opens": null,
+   "published": null,
+   "first_seen": "2026-11-28",
+   "requisition": "",
+   "official_url": "https://www.nrdcindia.org/jobdetail/Senior-Analyst-Consultant-CEHSC",
+   "application_url": "",
+   "apply_text": "By email, with a CV and a cover letter and the subject line the listing gives; the addresses are on the official listing.",
+   "repost_of": null,
+   "duplicates": [],
+   "conflict": "",
+   "check": {
+    "checked": "2026-12-05",
+    "ok": true,
+    "confirmed": true,
+    "by_owner": false
+   },
+   "sources": [
+    {
+     "url": "https://www.nrdcindia.org/jobdetail/Senior-Analyst-Consultant-CEHSC",
+     "label": "NRDC India: Senior Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)"
+    },
+    {
+     "url": "https://www.nrdcindia.org/careers",
+     "label": "NRDC India: Careers"
+    }
+   ],
+   "jobposting": null,
+   "network_name": "Natural Resources Defense Council (NRDC), India programme",
+   "lifecycle": "closed",
+   "verification": "verified",
+   "url": "https://beattheheat.asia/opportunities/car-nrdcin-cehsc-senior-analyst-2026/"
   },
   {
    "id": "opp-gcc-nexa-lighthouse-2026",

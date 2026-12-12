@@ -1,7 +1,7 @@
 ---
 title: "Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC) (NRDC India)"
 url: https://beattheheat.asia/opportunities/car-nrdcin-cehsc-analyst-2026/
-updated: 2026-12-10
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -13,7 +13,7 @@ licence: CC BY 4.0
 
 [NRDC India](https://beattheheat.asia/heat-network/#org-nrdc-india) · Nagpur, Maharashtra, India. The listing also asks for the ability to work based in Mumbai or Nagpur, prefers candidates based in Nagpur and in Maharashtra, and mentions about 30% travel.
 
-Individual consultancyFor individualsDirect heat relevanceDeadline dayVerified
+Individual consultancyFor individualsDirect heat relevanceDeadline passedVerified
 
 Supports NRDC India's technical assistance to the Government of Maharashtra for its Centre of Excellence for Heat Resilience and Sustainable Cooling in Nagpur: research, knowledge products, communications and coordination of the Centre's working groups.
 
@@ -40,6 +40,8 @@ Supports NRDC India's technical assistance to the Government of Maharashtra for 
 From the listing: “support its work on extreme heat and access to cooling”
 
 Also titled: Analyst Consultant CEHSC (careers page); Junior Consultant - Climate Resilience (the listing's position summary)
+
+Not openThe deadline day has ended everywhere. This listing is kept in the archive for the record.
 
 [View official listing](https://www.nrdcindia.org/jobdetail/Analyst-Consultant-CEHSC)
 [Share on WhatsApp](https://wa.me/?text=Analyst%20(Consultant)%20-%20Centre%20of%20Excellence%20for%20Heat%20Resilience%20and%20Sustainable%20Cooling%20(CEHSC)%2C%20NRDC%20India%0ALocation%3A%20Nagpur%2C%20Maharashtra%2C%20India.%20The%20listing%20also%20asks%20for%20the%20ability%20to%20work%20based%20in%20Mumbai%20or%20Nagpur%2C%20prefers%20candidates%20based%20in%20Nagpur%20and%20in%20Maharashtra%2C%20and%20mentions%20about%2030%25%20travel.%0ADeadline%3A%2011%20December%202026%20(cut-off%20time%20not%20published)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nrdcin-cehsc-analyst-2026%2F)

@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Nanded: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/nanded/
-updated: 2026-12-11
+updated: 2026-12-12
 licence: CC BY 4.0
 ---
 
@@ -53,6 +53,21 @@ No checked estimate found yet for this city.
 Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
 
 **Over the next few years:** [Smart irrigation and groundwater rules](https://beattheheat.asia/actions/#irrigate) (watch for side effects)
+
+## Nanded district in the India heat atlas
+
+How the hot season has changed across Nanded district, Maharashtra, from a gridded daily record checked against India Meteorological Department's own. A district average, which describes the district, not a street or a household.
+
+Measure | Observed, 1991-2020, a year | Change across the record, 1981-2025 |
+Days over 40 °C, March to May | 43 days a year | +7 days (not clear) |
+Nights above 26 °C | Not shown: did not pass the check | |
+Nights above 30 °C | 3 nights a year | 0 nights (not clear) |
+Longest run of days over 40 °C, March to May | 21 days in a row | +1 day (not clear) |
+The hottest day of the year | 44.4 °C | -0.1 °C (not clear) |
+
+Boundaries are indicative. They are drawn to place the figures, not to settle any boundary. Not a forecast, a warning or advice.
+
+[Open Nanded on the state map, with every measure and its check](https://beattheheat.asia/atlas/india/maharashtra/?district=nanded#map) · [How it is made](https://beattheheat.asia/atlas/india/#method)
 
 El Niño, 2026 to 2027
 

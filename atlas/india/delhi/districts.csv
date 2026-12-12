@@ -1,0 +1,11 @@
+state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+Delhi,Delhi (state),state,"Days over 40 °C, March to May",observed average a year,1991-2020,area,22.68,,,,,NOAA CPC Global Unified Temperature
+Delhi,Delhi (state),state,"Days over 40 °C, March to May",observed average a year,2016-2025,area,23.61,,,,,NOAA CPC Global Unified Temperature
+Delhi,Delhi (state),state,"Days over 40 °C, March to May",observed average a year,2016-2025,people,23.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Delhi,Delhi (state),state,"Days over 40 °C, March to May",observed change across the record,1981-2025,area,6.08,,,,,NOAA CPC Global Unified Temperature
+Delhi,Delhi (state),state,"Days over 40 °C, March to May",observed change across the record,1981-2025,people,6.21,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Delhi,Delhi (state),state,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,11.36,,,,,NOAA CPC Global Unified Temperature
+Delhi,Delhi (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,11.4,,,,,NOAA CPC Global Unified Temperature
+Delhi,Delhi (state),state,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,11.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Delhi,Delhi (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.62,,,,,NOAA CPC Global Unified Temperature
+Delhi,Delhi (state),state,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020

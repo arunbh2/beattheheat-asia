@@ -1,13 +1,13 @@
 {
   "name": "Common Shade",
   "url": "https://beattheheat.asia/",
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "license": "CC BY 4.0",
   "pages": [
     {
       "url": "https://beattheheat.asia/",
       "markdown": "https://beattheheat.asia/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/a-city-under-strain/",
@@ -53,6 +53,191 @@
       "url": "https://beattheheat.asia/atlas/",
       "markdown": "https://beattheheat.asia/atlas/index.md",
       "updated": "2026-12-06"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/",
+      "markdown": "https://beattheheat.asia/atlas/india/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/andaman-nicobar/",
+      "markdown": "https://beattheheat.asia/atlas/india/andaman-nicobar/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/andhra-pradesh/",
+      "markdown": "https://beattheheat.asia/atlas/india/andhra-pradesh/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/arunachal-pradesh/",
+      "markdown": "https://beattheheat.asia/atlas/india/arunachal-pradesh/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/assam/",
+      "markdown": "https://beattheheat.asia/atlas/india/assam/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/bihar/",
+      "markdown": "https://beattheheat.asia/atlas/india/bihar/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/chandigarh/",
+      "markdown": "https://beattheheat.asia/atlas/india/chandigarh/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/chhattisgarh/",
+      "markdown": "https://beattheheat.asia/atlas/india/chhattisgarh/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/dadra-and-nagar-haveli-and-daman-and-diu/",
+      "markdown": "https://beattheheat.asia/atlas/india/dadra-and-nagar-haveli-and-daman-and-diu/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/delhi/",
+      "markdown": "https://beattheheat.asia/atlas/india/delhi/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/goa/",
+      "markdown": "https://beattheheat.asia/atlas/india/goa/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/gujarat/",
+      "markdown": "https://beattheheat.asia/atlas/india/gujarat/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/haryana/",
+      "markdown": "https://beattheheat.asia/atlas/india/haryana/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/himachal-pradesh/",
+      "markdown": "https://beattheheat.asia/atlas/india/himachal-pradesh/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/jammu-kashmir/",
+      "markdown": "https://beattheheat.asia/atlas/india/jammu-kashmir/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/jharkhand/",
+      "markdown": "https://beattheheat.asia/atlas/india/jharkhand/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/karnataka/",
+      "markdown": "https://beattheheat.asia/atlas/india/karnataka/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/kerala/",
+      "markdown": "https://beattheheat.asia/atlas/india/kerala/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/ladakh/",
+      "markdown": "https://beattheheat.asia/atlas/india/ladakh/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/lakshadweep/",
+      "markdown": "https://beattheheat.asia/atlas/india/lakshadweep/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/madhya-pradesh/",
+      "markdown": "https://beattheheat.asia/atlas/india/madhya-pradesh/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/maharashtra/",
+      "markdown": "https://beattheheat.asia/atlas/india/maharashtra/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/manipur/",
+      "markdown": "https://beattheheat.asia/atlas/india/manipur/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/meghalaya/",
+      "markdown": "https://beattheheat.asia/atlas/india/meghalaya/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/mizoram/",
+      "markdown": "https://beattheheat.asia/atlas/india/mizoram/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/nagaland/",
+      "markdown": "https://beattheheat.asia/atlas/india/nagaland/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/odisha/",
+      "markdown": "https://beattheheat.asia/atlas/india/odisha/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/puducherry/",
+      "markdown": "https://beattheheat.asia/atlas/india/puducherry/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/punjab/",
+      "markdown": "https://beattheheat.asia/atlas/india/punjab/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/rajasthan/",
+      "markdown": "https://beattheheat.asia/atlas/india/rajasthan/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/sikkim/",
+      "markdown": "https://beattheheat.asia/atlas/india/sikkim/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/tamil-nadu/",
+      "markdown": "https://beattheheat.asia/atlas/india/tamil-nadu/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/telangana/",
+      "markdown": "https://beattheheat.asia/atlas/india/telangana/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/tripura/",
+      "markdown": "https://beattheheat.asia/atlas/india/tripura/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/uttar-pradesh/",
+      "markdown": "https://beattheheat.asia/atlas/india/uttar-pradesh/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/uttarakhand/",
+      "markdown": "https://beattheheat.asia/atlas/india/uttarakhand/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/atlas/india/west-bengal/",
+      "markdown": "https://beattheheat.asia/atlas/india/west-bengal/index.md",
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/brand/",
@@ -107,7 +292,7 @@
     {
       "url": "https://beattheheat.asia/cities/akola/",
       "markdown": "https://beattheheat.asia/cities/akola/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/cities/bangkok/",
@@ -167,7 +352,7 @@
     {
       "url": "https://beattheheat.asia/cities/delhi/",
       "markdown": "https://beattheheat.asia/cities/delhi/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/cities/delhi/who-is-doing-what/",
@@ -217,7 +402,7 @@
     {
       "url": "https://beattheheat.asia/cities/jalgaon/",
       "markdown": "https://beattheheat.asia/cities/jalgaon/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/cities/kathmandu/",
@@ -247,7 +432,7 @@
     {
       "url": "https://beattheheat.asia/cities/mumbai/",
       "markdown": "https://beattheheat.asia/cities/mumbai/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/cities/mumbai/who-is-doing-what/",
@@ -257,7 +442,7 @@
     {
       "url": "https://beattheheat.asia/cities/nanded/",
       "markdown": "https://beattheheat.asia/cities/nanded/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/cities/phnompenh/",
@@ -332,7 +517,7 @@
     {
       "url": "https://beattheheat.asia/countries/india/",
       "markdown": "https://beattheheat.asia/countries/india/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/countries/indonesia/",
@@ -372,7 +557,7 @@
     {
       "url": "https://beattheheat.asia/evidence-map/",
       "markdown": "https://beattheheat.asia/evidence-map/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/evidence/",
@@ -397,7 +582,7 @@
     {
       "url": "https://beattheheat.asia/for-ai/",
       "markdown": "https://beattheheat.asia/for-ai/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/fund/",
@@ -427,7 +612,7 @@
     {
       "url": "https://beattheheat.asia/growing/",
       "markdown": "https://beattheheat.asia/growing/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/guide/",
@@ -1442,7 +1627,7 @@
     {
       "url": "https://beattheheat.asia/heat-economy/money/",
       "markdown": "https://beattheheat.asia/heat-economy/money/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/heat-economy/opportunities/",
@@ -1482,7 +1667,7 @@
     {
       "url": "https://beattheheat.asia/heat-network/",
       "markdown": "https://beattheheat.asia/heat-network/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/heat-risk-assessment/",
@@ -2327,12 +2512,12 @@
     {
       "url": "https://beattheheat.asia/news/",
       "markdown": "https://beattheheat.asia/news/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/opportunities/",
       "markdown": "https://beattheheat.asia/opportunities/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/opportunities/car-clasp-associate-india/",
@@ -2342,7 +2527,7 @@
     {
       "url": "https://beattheheat.asia/opportunities/car-hghi-burke-climate-2027/",
       "markdown": "https://beattheheat.asia/opportunities/car-hghi-burke-climate-2027/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/opportunities/car-nrdcin-admin-assistant-2026/",
@@ -2352,12 +2537,12 @@
     {
       "url": "https://beattheheat.asia/opportunities/car-nrdcin-cehsc-analyst-2026/",
       "markdown": "https://beattheheat.asia/opportunities/car-nrdcin-cehsc-analyst-2026/index.md",
-      "updated": "2026-12-10"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/opportunities/car-nrdcin-cehsc-senior-analyst-2026/",
       "markdown": "https://beattheheat.asia/opportunities/car-nrdcin-cehsc-senior-analyst-2026/index.md",
-      "updated": "2026-12-10"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/opportunities/car-nrdcin-climate-resilience-assoc-2026/",
@@ -2437,7 +2622,7 @@
     {
       "url": "https://beattheheat.asia/opportunities/car-unep-u4e-ee-specialist-288890/",
       "markdown": "https://beattheheat.asia/opportunities/car-unep-u4e-ee-specialist-288890/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/opportunities/car-unep-urban-heat-expert-287135/",
@@ -2467,7 +2652,7 @@
     {
       "url": "https://beattheheat.asia/opportunities/opp-ceew-incris-heat-insurance-broker-2026/",
       "markdown": "https://beattheheat.asia/opportunities/opp-ceew-incris-heat-insurance-broker-2026/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/opportunities/opp-cwf-2026/",
@@ -2567,7 +2752,7 @@
     {
       "url": "https://beattheheat.asia/paths/funder/",
       "markdown": "https://beattheheat.asia/paths/funder/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/paths/health/",
@@ -2582,7 +2767,7 @@
     {
       "url": "https://beattheheat.asia/paths/research/",
       "markdown": "https://beattheheat.asia/paths/research/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/paying-for-protection/",
@@ -2632,7 +2817,7 @@
     {
       "url": "https://beattheheat.asia/plan/",
       "markdown": "https://beattheheat.asia/plan/index.md",
-      "updated": "2026-12-09"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/plan/national/",
@@ -2652,7 +2837,7 @@
     {
       "url": "https://beattheheat.asia/print/",
       "markdown": "https://beattheheat.asia/print/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/a-livable-future/",
@@ -2662,37 +2847,217 @@
     {
       "url": "https://beattheheat.asia/print/actions-clinics/",
       "markdown": "https://beattheheat.asia/print/actions-clinics/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/actions-homes/",
       "markdown": "https://beattheheat.asia/print/actions-homes/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/actions-neighbourhoods/",
       "markdown": "https://beattheheat.asia/print/actions-neighbourhoods/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/actions-schools/",
       "markdown": "https://beattheheat.asia/print/actions-schools/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/actions-summer/",
       "markdown": "https://beattheheat.asia/print/actions-summer/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/actions-work-2/",
       "markdown": "https://beattheheat.asia/print/actions-work-2/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/actions-work/",
       "markdown": "https://beattheheat.asia/print/actions-work/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-andaman-nicobar/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-andaman-nicobar/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-andhra-pradesh/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-andhra-pradesh/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-arunachal-pradesh/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-arunachal-pradesh/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-assam/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-assam/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-bihar/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-bihar/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-chandigarh/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-chandigarh/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-chhattisgarh/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-chhattisgarh/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-dadra-and-nagar-haveli-and-daman-and-diu/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-dadra-and-nagar-haveli-and-daman-and-diu/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-delhi/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-delhi/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-goa/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-goa/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-gujarat/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-gujarat/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-haryana/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-haryana/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-himachal-pradesh/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-himachal-pradesh/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-jammu-kashmir/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-jammu-kashmir/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-jharkhand/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-jharkhand/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-karnataka/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-karnataka/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-kerala/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-kerala/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-ladakh/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-ladakh/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-lakshadweep/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-lakshadweep/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-madhya-pradesh/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-madhya-pradesh/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-maharashtra/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-maharashtra/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-manipur/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-manipur/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-meghalaya/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-meghalaya/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-mizoram/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-mizoram/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-nagaland/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-nagaland/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-odisha/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-odisha/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-puducherry/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-puducherry/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-punjab/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-punjab/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-rajasthan/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-rajasthan/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-sikkim/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-sikkim/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-tamil-nadu/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-tamil-nadu/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-telangana/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-telangana/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-tripura/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-tripura/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-uttar-pradesh/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-uttar-pradesh/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-uttarakhand/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-uttarakhand/index.md",
+      "updated": "2026-12-12"
+    },
+    {
+      "url": "https://beattheheat.asia/print/atlas-india-west-bengal/",
+      "markdown": "https://beattheheat.asia/print/atlas-india-west-bengal/index.md",
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/banks-regulators/",
@@ -2702,147 +3067,147 @@
     {
       "url": "https://beattheheat.asia/print/city-ahmedabad/",
       "markdown": "https://beattheheat.asia/print/city-ahmedabad/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/city-akola/",
       "markdown": "https://beattheheat.asia/print/city-akola/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/city-bangkok/",
       "markdown": "https://beattheheat.asia/print/city-bangkok/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/city-bengaluru/",
       "markdown": "https://beattheheat.asia/print/city-bengaluru/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/city-bhubaneswar/",
       "markdown": "https://beattheheat.asia/print/city-bhubaneswar/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/city-chattogram/",
       "markdown": "https://beattheheat.asia/print/city-chattogram/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/city-chennai/",
       "markdown": "https://beattheheat.asia/print/city-chennai/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/city-chiangmai/",
       "markdown": "https://beattheheat.asia/print/city-chiangmai/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/city-colombo/",
       "markdown": "https://beattheheat.asia/print/city-colombo/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/city-delhi/",
       "markdown": "https://beattheheat.asia/print/city-delhi/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/city-dhaka/",
       "markdown": "https://beattheheat.asia/print/city-dhaka/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/city-hanoi/",
       "markdown": "https://beattheheat.asia/print/city-hanoi/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/city-hochiminh/",
       "markdown": "https://beattheheat.asia/print/city-hochiminh/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/city-hyderabad/",
       "markdown": "https://beattheheat.asia/print/city-hyderabad/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/city-jakarta/",
       "markdown": "https://beattheheat.asia/print/city-jakarta/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/city-jalgaon/",
       "markdown": "https://beattheheat.asia/print/city-jalgaon/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/city-kathmandu/",
       "markdown": "https://beattheheat.asia/print/city-kathmandu/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/city-kolkata/",
       "markdown": "https://beattheheat.asia/print/city-kolkata/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/city-manila/",
       "markdown": "https://beattheheat.asia/print/city-manila/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/city-mumbai/",
       "markdown": "https://beattheheat.asia/print/city-mumbai/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/city-nanded/",
       "markdown": "https://beattheheat.asia/print/city-nanded/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/city-phnompenh/",
       "markdown": "https://beattheheat.asia/print/city-phnompenh/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/city-quezoncity/",
       "markdown": "https://beattheheat.asia/print/city-quezoncity/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/city-singapore/",
       "markdown": "https://beattheheat.asia/print/city-singapore/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/city-surabaya/",
       "markdown": "https://beattheheat.asia/print/city-surabaya/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/community-workshop-guide/",
       "markdown": "https://beattheheat.asia/print/community-workshop-guide/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/cooling-dry/",
       "markdown": "https://beattheheat.asia/print/cooling-dry/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/cooling-flood/",
       "markdown": "https://beattheheat.asia/print/cooling-flood/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/cooling-homes/",
       "markdown": "https://beattheheat.asia/print/cooling-homes/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/cooling-investment-india/",
@@ -2852,17 +3217,17 @@
     {
       "url": "https://beattheheat.asia/print/cooling-markets/",
       "markdown": "https://beattheheat.asia/print/cooling-markets/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/cooling-schools/",
       "markdown": "https://beattheheat.asia/print/cooling-schools/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/cooling-system/",
       "markdown": "https://beattheheat.asia/print/cooling-system/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/cooling-trap/",
@@ -2872,12 +3237,12 @@
     {
       "url": "https://beattheheat.asia/print/cooling-waiting/",
       "markdown": "https://beattheheat.asia/print/cooling-waiting/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/cooling-work/",
       "markdown": "https://beattheheat.asia/print/cooling-work/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/corporate-esg/",
@@ -2927,7 +3292,7 @@
     {
       "url": "https://beattheheat.asia/print/dry-and-humid-heat/",
       "markdown": "https://beattheheat.asia/print/dry-and-humid-heat/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/el-nino-briefing/",
@@ -2947,7 +3312,7 @@
     {
       "url": "https://beattheheat.asia/print/four-heats/",
       "markdown": "https://beattheheat.asia/print/four-heats/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/heat-and-security/",
@@ -3007,12 +3372,12 @@
     {
       "url": "https://beattheheat.asia/print/heatwaves/",
       "markdown": "https://beattheheat.asia/print/heatwaves/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/paying-for-protection/",
       "markdown": "https://beattheheat.asia/print/paying-for-protection/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/private-capital/",
@@ -3042,7 +3407,7 @@
     {
       "url": "https://beattheheat.asia/print/weather-work-person/",
       "markdown": "https://beattheheat.asia/print/weather-work-person/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/print/workplace-heat-law/",
@@ -3052,7 +3417,7 @@
     {
       "url": "https://beattheheat.asia/print/workshop-guide/",
       "markdown": "https://beattheheat.asia/print/workshop-guide/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/privacy/",
@@ -3092,7 +3457,7 @@
     {
       "url": "https://beattheheat.asia/signals/",
       "markdown": "https://beattheheat.asia/signals/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/signals/all/",
@@ -3112,7 +3477,7 @@
     {
       "url": "https://beattheheat.asia/sources/",
       "markdown": "https://beattheheat.asia/sources/index.md",
-      "updated": "2026-12-11"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/sources/open-data/",
@@ -3132,7 +3497,7 @@
     {
       "url": "https://beattheheat.asia/understand/",
       "markdown": "https://beattheheat.asia/understand/index.md",
-      "updated": "2026-12-09"
+      "updated": "2026-12-12"
     },
     {
       "url": "https://beattheheat.asia/understand/cooling-trap/",

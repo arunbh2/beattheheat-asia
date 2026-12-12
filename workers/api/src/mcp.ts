@@ -16,6 +16,12 @@ function wrap(fn: () => ReturnType<typeof reply>) {
     return { isError: true, content: [{ type: "text" as const, text: msg }] };
   }
 }
+async function wrapAsync(fn: () => Promise<ReturnType<typeof reply>>) {
+  try { return await fn(); } catch (e: any) {
+    const msg = e instanceof C.ApiError ? `${e.message}${e.hint ? `. ${e.hint}` : ""}` : "The request could not be answered.";
+    return { isError: true, content: [{ type: "text" as const, text: msg }] };
+  }
+}
 const take = <T>(rows: T[], n?: number) => ({ total: rows.length, shown: Math.min(rows.length, n ?? 10), results: rows.slice(0, n ?? 10) });
 
 export function createServer() {
@@ -183,6 +189,20 @@ export function createServer() {
     inputSchema: z.object({ country: z.string().min(2).max(40).optional().describe("Country code or name, for example 'in', 'India' or 'Sri Lanka'"), protection: z.string().max(20).optional().describe("A heat protection id, for example 'water' or 'cooling'") }).strict(),
     annotations: RO
   }, async ({ country, protection }) => wrap(() => { if (!country) return reply(C.listCsr(), C.CSR_URL, [C.CAVEATS.csr]); const r = C.csrRules(country, protection); return reply(r, r.url, [C.CAVEATS.csr]); }));
+
+  s.registerTool("get_district_heat", {
+    title: "How the hot season has changed in an Indian district",
+    description: "Common Shade's India heat atlas for one district: days over 40 °C from March to May, nights above 26 °C and 30 °C, the longest run over 40 °C and the hottest day, observed since 1979 (NOAA CPC, shown only where it passed a check against India Meteorological Department's gridded record; figures as [average 1991-2020, last ten years, change across the record, clear trend]) and projected to 2041-2060 and at 2 °C of warming (NEX-GDDP-CMIP6, as [median change, 10th percentile, 90th percentile, models agreeing, models]), with Census 2011 conditions (electricity, water within premises, clean cooking fuel, women's schooling, older persons) and whether the district meets two fixed lines (days over 40 °C rose by at least 5 and fewer than 50% of households had water on premises). A null means not shown or not read, never zero. Not a forecast, warning or advice; never a ranking.",
+    inputSchema: z.object({ district: z.string().min(2).max(60).describe("District name or id, for example 'Akola' or 'nanded'"), state: z.string().min(2).max(60).optional().describe("State or union territory, needed when a district name is used in more than one, for example 'maharashtra'") }).strict(),
+    annotations: RO
+  }, async ({ district, state }) => wrapAsync(async () => { const r = await C.districtHeat(district, state); return reply(r, r.url, [C.CAVEATS.atlas]); }));
+
+  s.registerTool("list_atlas_districts", {
+    title: "States and districts in the India heat atlas, alphabetical",
+    description: "Every state and union territory in Common Shade's India heat atlas, or one state's districts, in alphabetical order with ids for get_district_heat. Names only: never ordered by a value.",
+    inputSchema: z.object({ state: z.string().min(2).max(60).optional().describe("A state or union territory, for example 'maharashtra'; leave out for the list of states") }).strict(),
+    annotations: RO
+  }, async ({ state }) => wrap(() => { const l: any = C.listAtlas(state); return reply(l, l.url || C.ATLAS_URL, [C.CAVEATS.atlas]); }));
 
   return s;
 }

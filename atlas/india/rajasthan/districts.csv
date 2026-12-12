@@ -1,0 +1,397 @@
+state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+Rajasthan,Ajmer,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,14.84,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Ajmer,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,14.81,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Ajmer,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,12.47,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Ajmer,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,12.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Ajmer,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.94,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Ajmer,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Alwar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,12.43,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Alwar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,12.47,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Alwar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,11,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Alwar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,11.14,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Alwar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.72,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Alwar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.72,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Banswara,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,16.22,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Banswara,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,16.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Banswara,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,12.8,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Banswara,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,12.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Banswara,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.19,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Banswara,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Baran,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,20.95,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Baran,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,21.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Baran,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,17.41,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Baran,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,17.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Baran,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,5.68,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Baran,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,5.74,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Barmer,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,16.4,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Barmer,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,16.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Barmer,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,22.77,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Barmer,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,22.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Barmer,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,13.51,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Barmer,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,12.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bharatpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,12.85,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bharatpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,12.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bharatpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,11.56,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bharatpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,11.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bharatpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-2.1,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bharatpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-2.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bhilwara,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,13.44,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bhilwara,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,13.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bhilwara,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,9.99,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bhilwara,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,10.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bhilwara,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.03,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bhilwara,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bikaner,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,16.52,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bikaner,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,16.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bikaner,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,18.24,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bikaner,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,18.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bikaner,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,4.45,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bikaner,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,4.77,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bundi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,17.97,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bundi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,18.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bundi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,12.47,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bundi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,12.72,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bundi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.36,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bundi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Chittaurgarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,14.01,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Chittaurgarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,13.54,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Chittaurgarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,12.68,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Chittaurgarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,12.46,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Chittaurgarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,4.46,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Chittaurgarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,4.63,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Churu,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,16.22,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Churu,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,16.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Churu,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,17.46,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Churu,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,17.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Churu,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,4.68,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Churu,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,4.91,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Dausa,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,13.78,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Dausa,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,13.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Dausa,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,10.43,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Dausa,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,10.5,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Dausa,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-2.21,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Dausa,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-2.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Dhaulpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,13.93,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Dhaulpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,13.89,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Dhaulpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,13.49,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Dhaulpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,13.83,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Dhaulpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-1.76,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Dhaulpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Dungarpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,17.22,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Dungarpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,17.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Dungarpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,15.07,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Dungarpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,15.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Dungarpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.82,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Dungarpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Ganganagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,14.75,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Ganganagar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,14.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Ganganagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,15.68,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Ganganagar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,15.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Ganganagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,3.16,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Ganganagar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.4,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Hanumangarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,15.58,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Hanumangarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,15.14,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Hanumangarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,15.71,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Hanumangarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,15.21,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Hanumangarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.67,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Hanumangarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,3.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jaipur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,13.57,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jaipur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,13.94,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jaipur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,11.16,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jaipur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,11.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jaipur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.16,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jaipur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jaisalmer,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,17.87,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jaisalmer,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,17.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jaisalmer,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,22.23,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jaisalmer,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,20.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jaisalmer,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,13.3,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jaisalmer,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,12.94,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jalor,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,13.78,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jalor,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,13.68,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jalor,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,11.96,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jalor,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,11.69,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jalor,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,4.95,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jalor,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,4.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jhalawar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,20.17,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jhalawar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,20.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jhalawar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,19.16,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jhalawar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,19.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jhalawar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,7.77,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jhalawar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,7.77,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jhunjhunun,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,13.78,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jhunjhunun,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,13.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jhunjhunun,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,12.8,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jhunjhunun,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,12.74,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jhunjhunun,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.91,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jhunjhunun,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.87,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jodhpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,15.35,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jodhpur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,15.21,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jodhpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,16.17,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jodhpur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,16.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jodhpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,6.98,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jodhpur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,6.36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Karauli,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,13.8,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Karauli,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,13.58,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Karauli,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,10.37,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Karauli,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,10.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Karauli,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-4.4,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Karauli,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-4.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Kota,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,20.73,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Kota,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,19.99,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Kota,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,16.45,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Kota,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,15.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Kota,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.31,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Kota,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Nagaur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,15.13,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Nagaur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,14.99,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Nagaur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,15.25,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Nagaur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,15.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Nagaur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,4.18,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Nagaur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,4.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Pali,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,11.52,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Pali,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,11.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Pali,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,9.05,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Pali,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,8.71,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Pali,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.32,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Pali,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Pratapgarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,13.34,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Pratapgarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,13.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Pratapgarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,10.99,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Pratapgarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,11.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Pratapgarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,3.34,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Pratapgarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,3.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Rajsamand,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,7.13,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Rajsamand,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,7.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Rajsamand,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.6,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Rajsamand,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.8,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Rajsamand,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.6,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Rajsamand,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Sawai Madhopur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,15.39,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Sawai Madhopur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,15.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Sawai Madhopur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,10.91,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Sawai Madhopur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,10.72,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Sawai Madhopur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,-0.9,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Sawai Madhopur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,-0.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Sikar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,13.48,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Sikar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,13.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Sikar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,12.24,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Sikar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,12.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Sikar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.8,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Sikar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.73,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Sirohi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,7.78,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Sirohi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,7.36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Sirohi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,4.29,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Sirohi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,4.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Sirohi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.04,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Sirohi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Tonk,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,16.13,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Tonk,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,16.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Tonk,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,12.01,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Tonk,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,11.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Tonk,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.48,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Tonk,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Udaipur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,8.42,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Udaipur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,8.26,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Udaipur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,7.03,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Udaipur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,7.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Udaipur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,3.39,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Udaipur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,3.81,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Ajmer,district,The hottest day of the year,observed average a year,1991-2020,area,44.6,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Ajmer,district,The hottest day of the year,observed average a year,1991-2020,people,44.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Ajmer,district,The hottest day of the year,observed average a year,2016-2025,area,44.63,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Ajmer,district,The hottest day of the year,observed average a year,2016-2025,people,44.7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Ajmer,district,The hottest day of the year,observed change across the record,1981-2025,area,0.62,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Ajmer,district,The hottest day of the year,observed change across the record,1981-2025,people,0.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Alwar,district,The hottest day of the year,observed average a year,1991-2020,area,44.94,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Alwar,district,The hottest day of the year,observed average a year,1991-2020,people,45.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Alwar,district,The hottest day of the year,observed average a year,2016-2025,area,45.16,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Alwar,district,The hottest day of the year,observed average a year,2016-2025,people,45.26,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Alwar,district,The hottest day of the year,observed change across the record,1981-2025,area,1.03,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Alwar,district,The hottest day of the year,observed change across the record,1981-2025,people,1.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Banswara,district,The hottest day of the year,observed average a year,1991-2020,area,44.5,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Banswara,district,The hottest day of the year,observed average a year,1991-2020,people,44.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Banswara,district,The hottest day of the year,observed average a year,2016-2025,area,44.57,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Banswara,district,The hottest day of the year,observed average a year,2016-2025,people,44.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Banswara,district,The hottest day of the year,observed change across the record,1981-2025,area,0.6,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Banswara,district,The hottest day of the year,observed change across the record,1981-2025,people,0.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Baran,district,The hottest day of the year,observed average a year,1991-2020,area,45.81,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Baran,district,The hottest day of the year,observed average a year,1991-2020,people,45.86,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Baran,district,The hottest day of the year,observed average a year,2016-2025,area,45.57,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Baran,district,The hottest day of the year,observed average a year,2016-2025,people,45.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Baran,district,The hottest day of the year,observed change across the record,1981-2025,area,0.57,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Baran,district,The hottest day of the year,observed change across the record,1981-2025,people,0.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Barmer,district,The hottest day of the year,observed average a year,1991-2020,area,45.75,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Barmer,district,The hottest day of the year,observed average a year,1991-2020,people,45.69,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Barmer,district,The hottest day of the year,observed average a year,2016-2025,area,45.86,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Barmer,district,The hottest day of the year,observed average a year,2016-2025,people,45.75,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Barmer,district,The hottest day of the year,observed change across the record,1981-2025,area,0.44,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Barmer,district,The hottest day of the year,observed change across the record,1981-2025,people,0.4,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bharatpur,district,The hottest day of the year,observed average a year,1991-2020,area,45.45,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bharatpur,district,The hottest day of the year,observed average a year,1991-2020,people,45.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bharatpur,district,The hottest day of the year,observed average a year,2016-2025,area,45.42,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bharatpur,district,The hottest day of the year,observed average a year,2016-2025,people,45.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bharatpur,district,The hottest day of the year,observed change across the record,1981-2025,area,0.52,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bharatpur,district,The hottest day of the year,observed change across the record,1981-2025,people,0.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bhilwara,district,The hottest day of the year,observed average a year,1991-2020,area,44.32,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bhilwara,district,The hottest day of the year,observed average a year,1991-2020,people,44.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bhilwara,district,The hottest day of the year,observed average a year,2016-2025,area,44.23,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bhilwara,district,The hottest day of the year,observed average a year,2016-2025,people,44.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bhilwara,district,The hottest day of the year,observed change across the record,1981-2025,area,0.57,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bhilwara,district,The hottest day of the year,observed change across the record,1981-2025,people,0.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bikaner,district,The hottest day of the year,observed average a year,1991-2020,area,46.39,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bikaner,district,The hottest day of the year,observed average a year,1991-2020,people,46.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bikaner,district,The hottest day of the year,observed average a year,2016-2025,area,46.66,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bikaner,district,The hottest day of the year,observed average a year,2016-2025,people,46.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bikaner,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.04,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bikaner,district,The hottest day of the year,observed change across the record,1981-2025,people,0.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bundi,district,The hottest day of the year,observed average a year,1991-2020,area,45.54,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bundi,district,The hottest day of the year,observed average a year,1991-2020,people,45.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bundi,district,The hottest day of the year,observed average a year,2016-2025,area,44.58,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bundi,district,The hottest day of the year,observed average a year,2016-2025,people,44.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Bundi,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.15,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Bundi,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Chittaurgarh,district,The hottest day of the year,observed average a year,1991-2020,area,44.42,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Chittaurgarh,district,The hottest day of the year,observed average a year,1991-2020,people,44.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Chittaurgarh,district,The hottest day of the year,observed average a year,2016-2025,area,44.61,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Chittaurgarh,district,The hottest day of the year,observed average a year,2016-2025,people,44.61,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Chittaurgarh,district,The hottest day of the year,observed change across the record,1981-2025,area,1.38,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Chittaurgarh,district,The hottest day of the year,observed change across the record,1981-2025,people,1.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Churu,district,The hottest day of the year,observed average a year,1991-2020,area,46.2,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Churu,district,The hottest day of the year,observed average a year,1991-2020,people,46.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Churu,district,The hottest day of the year,observed average a year,2016-2025,area,46.84,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Churu,district,The hottest day of the year,observed average a year,2016-2025,people,46.8,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Churu,district,The hottest day of the year,observed change across the record,1981-2025,area,0.9,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Churu,district,The hottest day of the year,observed change across the record,1981-2025,people,1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Dausa,district,The hottest day of the year,observed average a year,1991-2020,area,45.02,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Dausa,district,The hottest day of the year,observed average a year,1991-2020,people,45.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Dausa,district,The hottest day of the year,observed average a year,2016-2025,area,44.69,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Dausa,district,The hottest day of the year,observed average a year,2016-2025,people,44.71,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Dausa,district,The hottest day of the year,observed change across the record,1981-2025,area,0.5,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Dausa,district,The hottest day of the year,observed change across the record,1981-2025,people,0.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Dhaulpur,district,The hottest day of the year,observed average a year,1991-2020,area,45.68,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Dhaulpur,district,The hottest day of the year,observed average a year,1991-2020,people,45.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Dhaulpur,district,The hottest day of the year,observed average a year,2016-2025,area,45.36,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Dhaulpur,district,The hottest day of the year,observed average a year,2016-2025,people,45.5,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Dhaulpur,district,The hottest day of the year,observed change across the record,1981-2025,area,0.19,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Dhaulpur,district,The hottest day of the year,observed change across the record,1981-2025,people,0.27,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Dungarpur,district,The hottest day of the year,observed average a year,1991-2020,area,44.53,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Dungarpur,district,The hottest day of the year,observed average a year,1991-2020,people,44.61,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Dungarpur,district,The hottest day of the year,observed average a year,2016-2025,area,44.67,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Dungarpur,district,The hottest day of the year,observed average a year,2016-2025,people,44.75,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Dungarpur,district,The hottest day of the year,observed change across the record,1981-2025,area,1.13,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Dungarpur,district,The hottest day of the year,observed change across the record,1981-2025,people,1.22,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Ganganagar,district,The hottest day of the year,observed average a year,1991-2020,area,46.93,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Ganganagar,district,The hottest day of the year,observed average a year,1991-2020,people,46.96,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Ganganagar,district,The hottest day of the year,observed average a year,2016-2025,area,47.09,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Ganganagar,district,The hottest day of the year,observed average a year,2016-2025,people,47.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Ganganagar,district,The hottest day of the year,observed change across the record,1981-2025,area,0.37,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Ganganagar,district,The hottest day of the year,observed change across the record,1981-2025,people,0.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Hanumangarh,district,The hottest day of the year,observed average a year,1991-2020,area,46.8,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Hanumangarh,district,The hottest day of the year,observed average a year,1991-2020,people,46.8,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Hanumangarh,district,The hottest day of the year,observed average a year,2016-2025,area,46.97,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Hanumangarh,district,The hottest day of the year,observed average a year,2016-2025,people,46.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Hanumangarh,district,The hottest day of the year,observed change across the record,1981-2025,area,0.37,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Hanumangarh,district,The hottest day of the year,observed change across the record,1981-2025,people,0.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jaipur,district,The hottest day of the year,observed average a year,1991-2020,area,44.76,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jaipur,district,The hottest day of the year,observed average a year,1991-2020,people,44.87,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jaipur,district,The hottest day of the year,observed average a year,2016-2025,area,44.65,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jaipur,district,The hottest day of the year,observed average a year,2016-2025,people,44.71,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jaipur,district,The hottest day of the year,observed change across the record,1981-2025,area,0.91,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jaipur,district,The hottest day of the year,observed change across the record,1981-2025,people,0.88,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jaisalmer,district,The hottest day of the year,observed average a year,1991-2020,area,46.48,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jaisalmer,district,The hottest day of the year,observed average a year,1991-2020,people,46.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jaisalmer,district,The hottest day of the year,observed average a year,2016-2025,area,46.67,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jaisalmer,district,The hottest day of the year,observed average a year,2016-2025,people,46.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jaisalmer,district,The hottest day of the year,observed change across the record,1981-2025,area,0.44,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jaisalmer,district,The hottest day of the year,observed change across the record,1981-2025,people,0.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jalor,district,The hottest day of the year,observed average a year,1991-2020,area,44.7,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jalor,district,The hottest day of the year,observed average a year,1991-2020,people,44.65,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jalor,district,The hottest day of the year,observed average a year,2016-2025,area,43.89,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jalor,district,The hottest day of the year,observed average a year,2016-2025,people,43.82,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jalor,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.64,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jalor,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.58,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jhalawar,district,The hottest day of the year,observed average a year,1991-2020,area,45.28,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jhalawar,district,The hottest day of the year,observed average a year,1991-2020,people,45.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jhalawar,district,The hottest day of the year,observed average a year,2016-2025,area,45.35,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jhalawar,district,The hottest day of the year,observed average a year,2016-2025,people,45.4,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jhalawar,district,The hottest day of the year,observed change across the record,1981-2025,area,0.98,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jhalawar,district,The hottest day of the year,observed change across the record,1981-2025,people,0.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jhunjhunun,district,The hottest day of the year,observed average a year,1991-2020,area,45.38,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jhunjhunun,district,The hottest day of the year,observed average a year,1991-2020,people,45.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jhunjhunun,district,The hottest day of the year,observed average a year,2016-2025,area,45.8,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jhunjhunun,district,The hottest day of the year,observed average a year,2016-2025,people,45.8,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jhunjhunun,district,The hottest day of the year,observed change across the record,1981-2025,area,0.98,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jhunjhunun,district,The hottest day of the year,observed change across the record,1981-2025,people,0.99,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jodhpur,district,The hottest day of the year,observed average a year,1991-2020,area,45.43,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jodhpur,district,The hottest day of the year,observed average a year,1991-2020,people,45.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jodhpur,district,The hottest day of the year,observed average a year,2016-2025,area,45.46,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jodhpur,district,The hottest day of the year,observed average a year,2016-2025,people,45.32,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Jodhpur,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.39,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Jodhpur,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Karauli,district,The hottest day of the year,observed average a year,1991-2020,area,45.16,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Karauli,district,The hottest day of the year,observed average a year,1991-2020,people,45.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Karauli,district,The hottest day of the year,observed average a year,2016-2025,area,44.5,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Karauli,district,The hottest day of the year,observed average a year,2016-2025,people,44.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Karauli,district,The hottest day of the year,observed change across the record,1981-2025,area,0.03,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Karauli,district,The hottest day of the year,observed change across the record,1981-2025,people,0.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Kota,district,The hottest day of the year,observed average a year,1991-2020,area,45.81,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Kota,district,The hottest day of the year,observed average a year,1991-2020,people,45.77,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Kota,district,The hottest day of the year,observed average a year,2016-2025,area,45.28,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Kota,district,The hottest day of the year,observed average a year,2016-2025,people,45.14,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Kota,district,The hottest day of the year,observed change across the record,1981-2025,area,0.18,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Kota,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Nagaur,district,The hottest day of the year,observed average a year,1991-2020,area,45.1,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Nagaur,district,The hottest day of the year,observed average a year,1991-2020,people,45.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Nagaur,district,The hottest day of the year,observed average a year,2016-2025,area,45.45,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Nagaur,district,The hottest day of the year,observed average a year,2016-2025,people,45.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Nagaur,district,The hottest day of the year,observed change across the record,1981-2025,area,0.54,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Nagaur,district,The hottest day of the year,observed change across the record,1981-2025,people,0.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Pali,district,The hottest day of the year,observed average a year,1991-2020,area,44.05,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Pali,district,The hottest day of the year,observed average a year,1991-2020,people,43.94,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Pali,district,The hottest day of the year,observed average a year,2016-2025,area,43.61,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Pali,district,The hottest day of the year,observed average a year,2016-2025,people,43.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Pali,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.53,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Pali,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.46,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Pratapgarh,district,The hottest day of the year,observed average a year,1991-2020,area,44.21,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Pratapgarh,district,The hottest day of the year,observed average a year,1991-2020,people,44.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Pratapgarh,district,The hottest day of the year,observed average a year,2016-2025,area,44.4,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Pratapgarh,district,The hottest day of the year,observed average a year,2016-2025,people,44.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Pratapgarh,district,The hottest day of the year,observed change across the record,1981-2025,area,1.26,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Pratapgarh,district,The hottest day of the year,observed change across the record,1981-2025,people,1.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Rajsamand,district,The hottest day of the year,observed average a year,1991-2020,area,42.73,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Rajsamand,district,The hottest day of the year,observed average a year,1991-2020,people,42.77,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Rajsamand,district,The hottest day of the year,observed average a year,2016-2025,area,42.55,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Rajsamand,district,The hottest day of the year,observed average a year,2016-2025,people,42.62,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Rajsamand,district,The hottest day of the year,observed change across the record,1981-2025,area,0.82,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Rajsamand,district,The hottest day of the year,observed change across the record,1981-2025,people,0.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Sawai Madhopur,district,The hottest day of the year,observed average a year,1991-2020,area,45.35,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Sawai Madhopur,district,The hottest day of the year,observed average a year,1991-2020,people,45.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Sawai Madhopur,district,The hottest day of the year,observed average a year,2016-2025,area,44.59,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Sawai Madhopur,district,The hottest day of the year,observed average a year,2016-2025,people,44.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Sawai Madhopur,district,The hottest day of the year,observed change across the record,1981-2025,area,0.18,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Sawai Madhopur,district,The hottest day of the year,observed change across the record,1981-2025,people,0.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Sikar,district,The hottest day of the year,observed average a year,1991-2020,area,44.84,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Sikar,district,The hottest day of the year,observed average a year,1991-2020,people,44.8,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Sikar,district,The hottest day of the year,observed average a year,2016-2025,area,45.26,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Sikar,district,The hottest day of the year,observed average a year,2016-2025,people,45.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Sikar,district,The hottest day of the year,observed change across the record,1981-2025,area,1.19,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Sikar,district,The hottest day of the year,observed change across the record,1981-2025,people,1.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Sirohi,district,The hottest day of the year,observed average a year,1991-2020,area,42.68,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Sirohi,district,The hottest day of the year,observed average a year,1991-2020,people,42.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Sirohi,district,The hottest day of the year,observed average a year,2016-2025,area,41.55,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Sirohi,district,The hottest day of the year,observed average a year,2016-2025,people,41.4,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Sirohi,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.68,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Sirohi,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Tonk,district,The hottest day of the year,observed average a year,1991-2020,area,45.23,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Tonk,district,The hottest day of the year,observed average a year,1991-2020,people,45.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Tonk,district,The hottest day of the year,observed average a year,2016-2025,area,44.34,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Tonk,district,The hottest day of the year,observed average a year,2016-2025,people,44.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Tonk,district,The hottest day of the year,observed change across the record,1981-2025,area,0.11,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Tonk,district,The hottest day of the year,observed change across the record,1981-2025,people,0.14,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Udaipur,district,The hottest day of the year,observed average a year,1991-2020,area,42.86,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Udaipur,district,The hottest day of the year,observed average a year,1991-2020,people,42.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Udaipur,district,The hottest day of the year,observed average a year,2016-2025,area,42.62,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Udaipur,district,The hottest day of the year,observed average a year,2016-2025,people,42.71,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Rajasthan,Udaipur,district,The hottest day of the year,observed change across the record,1981-2025,area,1.24,,,,,NOAA CPC Global Unified Temperature
+Rajasthan,Udaipur,district,The hottest day of the year,observed change across the record,1981-2025,people,1.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020

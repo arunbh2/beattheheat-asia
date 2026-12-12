@@ -1,0 +1,433 @@
+state,district,unit,indicator,figure,period,weighting,value,p10,p90,models_agreeing,models,source
+Jharkhand,Bokaro,district,Nights above 30 °C,observed average a year,1991-2020,area,0.27,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Bokaro,district,Nights above 30 °C,observed average a year,1991-2020,people,0.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Bokaro,district,Nights above 30 °C,observed average a year,2016-2025,area,0.06,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Bokaro,district,Nights above 30 °C,observed average a year,2016-2025,people,0.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Bokaro,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.02,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Bokaro,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Chatra,district,Nights above 30 °C,observed average a year,1991-2020,area,0.59,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Chatra,district,Nights above 30 °C,observed average a year,1991-2020,people,0.6,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Chatra,district,Nights above 30 °C,observed average a year,2016-2025,area,0.28,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Chatra,district,Nights above 30 °C,observed average a year,2016-2025,people,0.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Chatra,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.02,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Chatra,district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Deoghar,district,Nights above 30 °C,observed average a year,1991-2020,area,0.85,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Deoghar,district,Nights above 30 °C,observed average a year,1991-2020,people,0.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Deoghar,district,Nights above 30 °C,observed average a year,2016-2025,area,0.04,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Deoghar,district,Nights above 30 °C,observed average a year,2016-2025,people,0.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Deoghar,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Deoghar,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Dhanbad,district,Nights above 30 °C,observed average a year,1991-2020,area,0.27,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Dhanbad,district,Nights above 30 °C,observed average a year,1991-2020,people,0.26,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Dhanbad,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Dhanbad,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Dhanbad,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Dhanbad,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Dumka,district,Nights above 30 °C,observed average a year,1991-2020,area,1.08,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Dumka,district,Nights above 30 °C,observed average a year,1991-2020,people,1.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Dumka,district,Nights above 30 °C,observed average a year,2016-2025,area,0.02,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Dumka,district,Nights above 30 °C,observed average a year,2016-2025,people,0.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Dumka,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Dumka,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Garhwa,district,Nights above 30 °C,observed average a year,1991-2020,area,2.64,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Garhwa,district,Nights above 30 °C,observed average a year,1991-2020,people,3.18,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Garhwa,district,Nights above 30 °C,observed average a year,2016-2025,area,3.16,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Garhwa,district,Nights above 30 °C,observed average a year,2016-2025,people,4,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Garhwa,district,Nights above 30 °C,observed change across the record,1981-2025,area,2.64,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Garhwa,district,Nights above 30 °C,observed change across the record,1981-2025,people,3.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Giridih,district,Nights above 30 °C,observed average a year,1991-2020,area,0.27,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Giridih,district,Nights above 30 °C,observed average a year,1991-2020,people,0.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Giridih,district,Nights above 30 °C,observed average a year,2016-2025,area,0.05,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Giridih,district,Nights above 30 °C,observed average a year,2016-2025,people,0.03,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Giridih,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Giridih,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Godda,district,Nights above 30 °C,observed average a year,1991-2020,area,3.75,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Godda,district,Nights above 30 °C,observed average a year,1991-2020,people,3.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Godda,district,Nights above 30 °C,observed average a year,2016-2025,area,0.03,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Godda,district,Nights above 30 °C,observed average a year,2016-2025,people,0.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Godda,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Godda,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Gumla,district,Nights above 30 °C,observed average a year,1991-2020,area,0.14,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Gumla,district,Nights above 30 °C,observed average a year,1991-2020,people,0.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Gumla,district,Nights above 30 °C,observed average a year,2016-2025,area,0.02,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Gumla,district,Nights above 30 °C,observed average a year,2016-2025,people,0.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Gumla,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Gumla,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Hazaribagh,district,Nights above 30 °C,observed average a year,1991-2020,area,0.2,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Hazaribagh,district,Nights above 30 °C,observed average a year,1991-2020,people,0.21,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Hazaribagh,district,Nights above 30 °C,observed average a year,2016-2025,area,0.05,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Hazaribagh,district,Nights above 30 °C,observed average a year,2016-2025,people,0.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Hazaribagh,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Hazaribagh,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Jamtara,district,Nights above 30 °C,observed average a year,1991-2020,area,0.38,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Jamtara,district,Nights above 30 °C,observed average a year,1991-2020,people,0.37,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Jamtara,district,Nights above 30 °C,observed average a year,2016-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Jamtara,district,Nights above 30 °C,observed average a year,2016-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Jamtara,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Jamtara,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Khunti,district,Nights above 30 °C,observed average a year,1991-2020,area,0.33,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Khunti,district,Nights above 30 °C,observed average a year,1991-2020,people,0.31,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Khunti,district,Nights above 30 °C,observed average a year,2016-2025,area,0.1,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Khunti,district,Nights above 30 °C,observed average a year,2016-2025,people,0.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Khunti,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.48,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Khunti,district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.41,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Kodarma,district,Nights above 30 °C,observed average a year,1991-2020,area,0.4,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Kodarma,district,Nights above 30 °C,observed average a year,1991-2020,people,0.34,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Kodarma,district,Nights above 30 °C,observed average a year,2016-2025,area,0.14,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Kodarma,district,Nights above 30 °C,observed average a year,2016-2025,people,0.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Kodarma,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.15,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Kodarma,district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Latehar,district,Nights above 30 °C,observed average a year,1991-2020,area,0.54,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Latehar,district,Nights above 30 °C,observed average a year,1991-2020,people,0.5,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Latehar,district,Nights above 30 °C,observed average a year,2016-2025,area,0.41,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Latehar,district,Nights above 30 °C,observed average a year,2016-2025,people,0.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Latehar,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Latehar,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Lohardaga,district,Nights above 30 °C,observed average a year,1991-2020,area,0.19,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Lohardaga,district,Nights above 30 °C,observed average a year,1991-2020,people,0.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Lohardaga,district,Nights above 30 °C,observed average a year,2016-2025,area,0.1,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Lohardaga,district,Nights above 30 °C,observed average a year,2016-2025,people,0.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Lohardaga,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Lohardaga,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Pakur,district,Nights above 30 °C,observed average a year,1991-2020,area,1.62,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Pakur,district,Nights above 30 °C,observed average a year,1991-2020,people,1.53,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Pakur,district,Nights above 30 °C,observed average a year,2016-2025,area,0.09,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Pakur,district,Nights above 30 °C,observed average a year,2016-2025,people,0.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Pakur,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Pakur,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Palamu,district,Nights above 30 °C,observed average a year,1991-2020,area,2.41,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Palamu,district,Nights above 30 °C,observed average a year,1991-2020,people,2.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Palamu,district,Nights above 30 °C,observed average a year,2016-2025,area,3.05,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Palamu,district,Nights above 30 °C,observed average a year,2016-2025,people,3.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Palamu,district,Nights above 30 °C,observed change across the record,1981-2025,area,1.76,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Palamu,district,Nights above 30 °C,observed change across the record,1981-2025,people,1.87,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Pashchimi Singhbhum,district,Nights above 30 °C,observed average a year,1991-2020,area,0.28,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Pashchimi Singhbhum,district,Nights above 30 °C,observed average a year,1991-2020,people,0.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Pashchimi Singhbhum,district,Nights above 30 °C,observed average a year,2016-2025,area,0.04,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Pashchimi Singhbhum,district,Nights above 30 °C,observed average a year,2016-2025,people,0.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Pashchimi Singhbhum,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.28,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Pashchimi Singhbhum,district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Purbi Singhbhum,district,Nights above 30 °C,observed average a year,1991-2020,area,0.73,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Purbi Singhbhum,district,Nights above 30 °C,observed average a year,1991-2020,people,0.99,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Purbi Singhbhum,district,Nights above 30 °C,observed average a year,2016-2025,area,0.05,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Purbi Singhbhum,district,Nights above 30 °C,observed average a year,2016-2025,people,0.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Purbi Singhbhum,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.53,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Purbi Singhbhum,district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Ramgarh,district,Nights above 30 °C,observed average a year,1991-2020,area,0.27,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Ramgarh,district,Nights above 30 °C,observed average a year,1991-2020,people,0.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Ramgarh,district,Nights above 30 °C,observed average a year,2016-2025,area,0.1,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Ramgarh,district,Nights above 30 °C,observed average a year,2016-2025,people,0.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Ramgarh,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Ramgarh,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Ranchi,district,Nights above 30 °C,observed average a year,1991-2020,area,0.35,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Ranchi,district,Nights above 30 °C,observed average a year,1991-2020,people,0.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Ranchi,district,Nights above 30 °C,observed average a year,2016-2025,area,0.09,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Ranchi,district,Nights above 30 °C,observed average a year,2016-2025,people,0.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Ranchi,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.66,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Ranchi,district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Sahibganj,district,Nights above 30 °C,observed average a year,1991-2020,area,1.67,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Sahibganj,district,Nights above 30 °C,observed average a year,1991-2020,people,1.68,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Sahibganj,district,Nights above 30 °C,observed average a year,2016-2025,area,0.05,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Sahibganj,district,Nights above 30 °C,observed average a year,2016-2025,people,0.06,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Sahibganj,district,Nights above 30 °C,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Sahibganj,district,Nights above 30 °C,observed change across the record,1981-2025,people,0,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Saraikela-Kharsawan,district,Nights above 30 °C,observed average a year,1991-2020,area,0.86,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Saraikela-Kharsawan,district,Nights above 30 °C,observed average a year,1991-2020,people,0.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Saraikela-Kharsawan,district,Nights above 30 °C,observed average a year,2016-2025,area,0.09,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Saraikela-Kharsawan,district,Nights above 30 °C,observed average a year,2016-2025,people,0.09,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Saraikela-Kharsawan,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.96,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Saraikela-Kharsawan,district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.88,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Simdega,district,Nights above 30 °C,observed average a year,1991-2020,area,0.95,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Simdega,district,Nights above 30 °C,observed average a year,1991-2020,people,0.8,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Simdega,district,Nights above 30 °C,observed average a year,2016-2025,area,0.12,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Simdega,district,Nights above 30 °C,observed average a year,2016-2025,people,0.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Simdega,district,Nights above 30 °C,observed change across the record,1981-2025,area,-0.96,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Simdega,district,Nights above 30 °C,observed change across the record,1981-2025,people,-0.84,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Bokaro,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,6.7,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Bokaro,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,6.87,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Bokaro,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.68,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Bokaro,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Bokaro,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.74,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Bokaro,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,3.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Chatra,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,8.87,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Chatra,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,8.81,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Chatra,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,6.43,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Chatra,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,6.35,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Chatra,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.12,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Chatra,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.08,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Deoghar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,4.08,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Deoghar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,4.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Deoghar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,4.48,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Deoghar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,4.49,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Deoghar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,3.95,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Deoghar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,3.94,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Dhanbad,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,6.68,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Dhanbad,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,6.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Dhanbad,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,6.26,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Dhanbad,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,6.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Dhanbad,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,3.23,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Dhanbad,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,3.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Dumka,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,3.77,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Dumka,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,3.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Dumka,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,4.28,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Dumka,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,4.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Dumka,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.2,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Dumka,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.22,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Garhwa,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,13.17,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Garhwa,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,13.71,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Garhwa,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,11.79,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Garhwa,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,12.39,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Garhwa,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.71,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Garhwa,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,3.21,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Giridih,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,5.04,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Giridih,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,4.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Giridih,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,4.28,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Giridih,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,4.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Giridih,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.69,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Giridih,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Godda,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,2.7,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Godda,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,2.54,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Godda,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,2.71,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Godda,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,2.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Godda,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.69,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Godda,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Gumla,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,6.16,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Gumla,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,6.14,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Gumla,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,4.78,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Gumla,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,4.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Gumla,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.15,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Gumla,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.87,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Hazaribagh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,5.74,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Hazaribagh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,5.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Hazaribagh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,4.36,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Hazaribagh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,4.36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Hazaribagh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.46,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Hazaribagh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.42,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Jamtara,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,5.13,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Jamtara,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,4.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Jamtara,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.51,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Jamtara,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Jamtara,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.89,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Jamtara,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,3.12,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Khunti,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,7.03,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Khunti,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,6.74,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Khunti,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.94,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Khunti,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,5.73,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Khunti,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,3.16,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Khunti,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Kodarma,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,6,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Kodarma,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,5.78,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Kodarma,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,4.67,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Kodarma,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,4.51,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Kodarma,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.74,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Kodarma,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.83,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Latehar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,8.67,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Latehar,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,8.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Latehar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,7.12,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Latehar,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,7,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Latehar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.83,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Latehar,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.82,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Lohardaga,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,6.58,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Lohardaga,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,6.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Lohardaga,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.17,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Lohardaga,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,4.79,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Lohardaga,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.06,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Lohardaga,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.85,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Pakur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,2.92,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Pakur,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,2.9,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Pakur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,3.32,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Pakur,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,3.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Pakur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,1.36,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Pakur,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,1.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Palamu,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,12.81,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Palamu,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,12.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Palamu,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,11.23,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Palamu,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,11.29,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Palamu,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.34,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Palamu,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.33,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Pashchimi Singhbhum,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,7.74,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Pashchimi Singhbhum,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,7.61,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Pashchimi Singhbhum,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,7.09,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Pashchimi Singhbhum,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,6.97,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Pashchimi Singhbhum,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,4.69,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Pashchimi Singhbhum,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,4.68,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Purbi Singhbhum,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,6.6,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Purbi Singhbhum,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,7.48,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Purbi Singhbhum,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,6.66,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Purbi Singhbhum,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,7.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Purbi Singhbhum,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,3.63,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Purbi Singhbhum,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,3.83,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Ramgarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,6.33,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Ramgarh,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,6.23,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Ramgarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Ramgarh,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,4.93,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Ramgarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.06,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Ramgarh,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.11,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Ranchi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,6.39,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Ranchi,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,5.67,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Ranchi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,5.27,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Ranchi,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,4.81,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Ranchi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,2.87,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Ranchi,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,2.01,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Sahibganj,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,1.85,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Sahibganj,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,1.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Sahibganj,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,1.98,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Sahibganj,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,2.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Sahibganj,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,0.77,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Sahibganj,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,0.49,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Saraikela-Kharsawan,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,8.32,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Saraikela-Kharsawan,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,8.3,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Saraikela-Kharsawan,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,7.25,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Saraikela-Kharsawan,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,7.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Saraikela-Kharsawan,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,3.71,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Saraikela-Kharsawan,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,3.85,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Simdega,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,area,10.48,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Simdega,district,"Longest run of days over 40 °C, March to May",observed average a year,1991-2020,people,10.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Simdega,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,area,8.26,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Simdega,district,"Longest run of days over 40 °C, March to May",observed average a year,2016-2025,people,8.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Simdega,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,area,3.44,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Simdega,district,"Longest run of days over 40 °C, March to May",observed change across the record,1981-2025,people,3.68,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Bokaro,district,The hottest day of the year,observed average a year,1991-2020,area,42.47,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Bokaro,district,The hottest day of the year,observed average a year,1991-2020,people,42.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Bokaro,district,The hottest day of the year,observed average a year,2016-2025,area,42.06,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Bokaro,district,The hottest day of the year,observed average a year,2016-2025,people,42.13,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Bokaro,district,The hottest day of the year,observed change across the record,1981-2025,area,0.08,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Bokaro,district,The hottest day of the year,observed change across the record,1981-2025,people,0.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Chatra,district,The hottest day of the year,observed average a year,1991-2020,area,43.18,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Chatra,district,The hottest day of the year,observed average a year,1991-2020,people,43.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Chatra,district,The hottest day of the year,observed average a year,2016-2025,area,42.87,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Chatra,district,The hottest day of the year,observed average a year,2016-2025,people,42.86,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Chatra,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.38,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Chatra,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Deoghar,district,The hottest day of the year,observed average a year,1991-2020,area,42.04,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Deoghar,district,The hottest day of the year,observed average a year,1991-2020,people,42.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Deoghar,district,The hottest day of the year,observed average a year,2016-2025,area,41.63,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Deoghar,district,The hottest day of the year,observed average a year,2016-2025,people,41.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Deoghar,district,The hottest day of the year,observed change across the record,1981-2025,area,0.72,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Deoghar,district,The hottest day of the year,observed change across the record,1981-2025,people,0.72,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Dhanbad,district,The hottest day of the year,observed average a year,1991-2020,area,42.8,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Dhanbad,district,The hottest day of the year,observed average a year,1991-2020,people,42.76,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Dhanbad,district,The hottest day of the year,observed average a year,2016-2025,area,42.41,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Dhanbad,district,The hottest day of the year,observed average a year,2016-2025,people,42.36,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Dhanbad,district,The hottest day of the year,observed change across the record,1981-2025,area,0.44,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Dhanbad,district,The hottest day of the year,observed change across the record,1981-2025,people,0.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Dumka,district,The hottest day of the year,observed average a year,1991-2020,area,41.95,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Dumka,district,The hottest day of the year,observed average a year,1991-2020,people,41.95,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Dumka,district,The hottest day of the year,observed average a year,2016-2025,area,41.57,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Dumka,district,The hottest day of the year,observed average a year,2016-2025,people,41.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Dumka,district,The hottest day of the year,observed change across the record,1981-2025,area,0.59,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Dumka,district,The hottest day of the year,observed change across the record,1981-2025,people,0.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Garhwa,district,The hottest day of the year,observed average a year,1991-2020,area,44.53,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Garhwa,district,The hottest day of the year,observed average a year,1991-2020,people,44.8,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Garhwa,district,The hottest day of the year,observed average a year,2016-2025,area,44.08,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Garhwa,district,The hottest day of the year,observed average a year,2016-2025,people,44.38,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Garhwa,district,The hottest day of the year,observed change across the record,1981-2025,area,0.05,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Garhwa,district,The hottest day of the year,observed change across the record,1981-2025,people,0.1,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Giridih,district,The hottest day of the year,observed average a year,1991-2020,area,41.91,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Giridih,district,The hottest day of the year,observed average a year,1991-2020,people,41.85,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Giridih,district,The hottest day of the year,observed average a year,2016-2025,area,41.63,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Giridih,district,The hottest day of the year,observed average a year,2016-2025,people,41.54,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Giridih,district,The hottest day of the year,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Giridih,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Godda,district,The hottest day of the year,observed average a year,1991-2020,area,41.35,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Godda,district,The hottest day of the year,observed average a year,1991-2020,people,41.24,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Godda,district,The hottest day of the year,observed average a year,2016-2025,area,40.93,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Godda,district,The hottest day of the year,observed average a year,2016-2025,people,40.83,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Godda,district,The hottest day of the year,observed change across the record,1981-2025,area,1.54,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Godda,district,The hottest day of the year,observed change across the record,1981-2025,people,1.71,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Gumla,district,The hottest day of the year,observed average a year,1991-2020,area,42.06,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Gumla,district,The hottest day of the year,observed average a year,1991-2020,people,42.07,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Gumla,district,The hottest day of the year,observed average a year,2016-2025,area,41.5,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Gumla,district,The hottest day of the year,observed average a year,2016-2025,people,41.52,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Gumla,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.24,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Gumla,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Hazaribagh,district,The hottest day of the year,observed average a year,1991-2020,area,42.14,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Hazaribagh,district,The hottest day of the year,observed average a year,1991-2020,people,42.15,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Hazaribagh,district,The hottest day of the year,observed average a year,2016-2025,area,41.84,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Hazaribagh,district,The hottest day of the year,observed average a year,2016-2025,people,41.86,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Hazaribagh,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.26,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Hazaribagh,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Jamtara,district,The hottest day of the year,observed average a year,1991-2020,area,42.52,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Jamtara,district,The hottest day of the year,observed average a year,1991-2020,people,42.41,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Jamtara,district,The hottest day of the year,observed average a year,2016-2025,area,42.19,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Jamtara,district,The hottest day of the year,observed average a year,2016-2025,people,42.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Jamtara,district,The hottest day of the year,observed change across the record,1981-2025,area,0.56,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Jamtara,district,The hottest day of the year,observed change across the record,1981-2025,people,0.49,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Khunti,district,The hottest day of the year,observed average a year,1991-2020,area,42.51,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Khunti,district,The hottest day of the year,observed average a year,1991-2020,people,42.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Khunti,district,The hottest day of the year,observed average a year,2016-2025,area,42,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Khunti,district,The hottest day of the year,observed average a year,2016-2025,people,41.92,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Khunti,district,The hottest day of the year,observed change across the record,1981-2025,area,0,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Khunti,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.02,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Kodarma,district,The hottest day of the year,observed average a year,1991-2020,area,42.25,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Kodarma,district,The hottest day of the year,observed average a year,1991-2020,people,42.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Kodarma,district,The hottest day of the year,observed average a year,2016-2025,area,42.09,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Kodarma,district,The hottest day of the year,observed average a year,2016-2025,people,41.99,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Kodarma,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.17,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Kodarma,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Latehar,district,The hottest day of the year,observed average a year,1991-2020,area,42.89,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Latehar,district,The hottest day of the year,observed average a year,1991-2020,people,42.86,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Latehar,district,The hottest day of the year,observed average a year,2016-2025,area,42.46,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Latehar,district,The hottest day of the year,observed average a year,2016-2025,people,42.43,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Latehar,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.09,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Latehar,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Lohardaga,district,The hottest day of the year,observed average a year,1991-2020,area,42.26,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Lohardaga,district,The hottest day of the year,observed average a year,1991-2020,people,42.14,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Lohardaga,district,The hottest day of the year,observed average a year,2016-2025,area,41.79,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Lohardaga,district,The hottest day of the year,observed average a year,2016-2025,people,41.66,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Lohardaga,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.05,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Lohardaga,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Pakur,district,The hottest day of the year,observed average a year,1991-2020,area,41.3,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Pakur,district,The hottest day of the year,observed average a year,1991-2020,people,41.28,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Pakur,district,The hottest day of the year,observed average a year,2016-2025,area,41.06,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Pakur,district,The hottest day of the year,observed average a year,2016-2025,people,41.05,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Pakur,district,The hottest day of the year,observed change across the record,1981-2025,area,0.53,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Pakur,district,The hottest day of the year,observed change across the record,1981-2025,people,0.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Palamu,district,The hottest day of the year,observed average a year,1991-2020,area,44.5,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Palamu,district,The hottest day of the year,observed average a year,1991-2020,people,44.55,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Palamu,district,The hottest day of the year,observed average a year,2016-2025,area,44.15,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Palamu,district,The hottest day of the year,observed average a year,2016-2025,people,44.2,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Palamu,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.15,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Palamu,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Pashchimi Singhbhum,district,The hottest day of the year,observed average a year,1991-2020,area,42.91,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Pashchimi Singhbhum,district,The hottest day of the year,observed average a year,1991-2020,people,42.97,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Pashchimi Singhbhum,district,The hottest day of the year,observed average a year,2016-2025,area,42.47,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Pashchimi Singhbhum,district,The hottest day of the year,observed average a year,2016-2025,people,42.5,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Pashchimi Singhbhum,district,The hottest day of the year,observed change across the record,1981-2025,area,0.6,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Pashchimi Singhbhum,district,The hottest day of the year,observed change across the record,1981-2025,people,0.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Purbi Singhbhum,district,The hottest day of the year,observed average a year,1991-2020,area,43.29,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Purbi Singhbhum,district,The hottest day of the year,observed average a year,1991-2020,people,43.58,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Purbi Singhbhum,district,The hottest day of the year,observed average a year,2016-2025,area,42.75,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Purbi Singhbhum,district,The hottest day of the year,observed average a year,2016-2025,people,42.99,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Purbi Singhbhum,district,The hottest day of the year,observed change across the record,1981-2025,area,0.64,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Purbi Singhbhum,district,The hottest day of the year,observed change across the record,1981-2025,people,0.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Ramgarh,district,The hottest day of the year,observed average a year,1991-2020,area,42.3,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Ramgarh,district,The hottest day of the year,observed average a year,1991-2020,people,42.25,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Ramgarh,district,The hottest day of the year,observed average a year,2016-2025,area,41.89,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Ramgarh,district,The hottest day of the year,observed average a year,2016-2025,people,41.86,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Ramgarh,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.12,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Ramgarh,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.14,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Ranchi,district,The hottest day of the year,observed average a year,1991-2020,area,42.41,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Ranchi,district,The hottest day of the year,observed average a year,1991-2020,people,42.17,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Ranchi,district,The hottest day of the year,observed average a year,2016-2025,area,41.92,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Ranchi,district,The hottest day of the year,observed average a year,2016-2025,people,41.68,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Ranchi,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.03,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Ranchi,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.04,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Sahibganj,district,The hottest day of the year,observed average a year,1991-2020,area,40.46,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Sahibganj,district,The hottest day of the year,observed average a year,1991-2020,people,40.56,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Sahibganj,district,The hottest day of the year,observed average a year,2016-2025,area,40.36,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Sahibganj,district,The hottest day of the year,observed average a year,2016-2025,people,40.44,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Sahibganj,district,The hottest day of the year,observed change across the record,1981-2025,area,0.93,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Sahibganj,district,The hottest day of the year,observed change across the record,1981-2025,people,0.88,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Saraikela-Kharsawan,district,The hottest day of the year,observed average a year,1991-2020,area,43.52,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Saraikela-Kharsawan,district,The hottest day of the year,observed average a year,1991-2020,people,43.59,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Saraikela-Kharsawan,district,The hottest day of the year,observed average a year,2016-2025,area,42.91,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Saraikela-Kharsawan,district,The hottest day of the year,observed average a year,2016-2025,people,42.98,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Saraikela-Kharsawan,district,The hottest day of the year,observed change across the record,1981-2025,area,0.47,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Saraikela-Kharsawan,district,The hottest day of the year,observed change across the record,1981-2025,people,0.57,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Simdega,district,The hottest day of the year,observed average a year,1991-2020,area,43.29,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Simdega,district,The hottest day of the year,observed average a year,1991-2020,people,43.19,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Simdega,district,The hottest day of the year,observed average a year,2016-2025,area,42.73,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Simdega,district,The hottest day of the year,observed average a year,2016-2025,people,42.64,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
+Jharkhand,Simdega,district,The hottest day of the year,observed change across the record,1981-2025,area,-0.18,,,,,NOAA CPC Global Unified Temperature
+Jharkhand,Simdega,district,The hottest day of the year,observed change across the record,1981-2025,people,-0.16,,,,,NOAA CPC Global Unified Temperature; WorldPop 2020
