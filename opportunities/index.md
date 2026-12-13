@@ -1,7 +1,7 @@
 ---
 title: "Heat Opportunities"
 url: https://beattheheat.asia/opportunities/
-updated: 2026-12-12
+updated: 2026-12-13
 licence: CC BY 4.0
 ---
 
@@ -130,7 +130,7 @@ Harvard Global Health Institute
 
 **Why this is relevant to heat**: Climate and health research; heat-related health is within its scope, though the fellowship is not heat-specific.
 
-**Deadline**: 3 January 2027, 23:59 ET · 22 days leftAs published: “January 3, 2027”
+**Deadline**: 3 January 2027, 23:59 ET · 21 days leftAs published: “January 3, 2027”
 
 **Pay**: Not disclosed
 
@@ -149,7 +149,7 @@ Eligibility and source details
 **Sources**: [Harvard Global Health Institute: HGHI Burke Fellowship](https://globalhealth.harvard.edu/fellowships/hghi-burke-fellowship/)
 
 [View official listing](https://globalhealth.harvard.edu/fellowships/hghi-burke-fellowship/)
-[Share on WhatsApp](https://wa.me/?text=HGHI-Salata%20Burke%20Climate%20and%20Health%20Research%20Fellowship%2C%202027%20to%202028%20cohort%2C%20Harvard%20Global%20Health%20Institute%0ALocation%3A%20Harvard%20University%3B%20applicants%20need%20a%20Harvard%20faculty%20mentor%20whose%20department%20hosts%20the%20fellow.%0ADeadline%3A%203%20January%202027%2C%2023%3A59%20ET%20%C2%B7%2022%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-hghi-burke-climate-2027%2F)
+[Share on WhatsApp](https://wa.me/?text=HGHI-Salata%20Burke%20Climate%20and%20Health%20Research%20Fellowship%2C%202027%20to%202028%20cohort%2C%20Harvard%20Global%20Health%20Institute%0ALocation%3A%20Harvard%20University%3B%20applicants%20need%20a%20Harvard%20faculty%20mentor%20whose%20department%20hosts%20the%20fellow.%0ADeadline%3A%203%20January%202027%2C%2023%3A59%20ET%20%C2%B7%2021%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-hghi-burke-climate-2027%2F)
 
 Innovation challenge or prizeFor organisationsDirect heat relevanceOpenVerified
 

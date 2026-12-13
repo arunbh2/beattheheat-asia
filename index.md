@@ -1,7 +1,7 @@
 ---
 title: "Common Shade · Extreme heat in Asia, an open evidence platform"
 url: https://beattheheat.asia/
-updated: 2026-12-12
+updated: 2026-12-13
 licence: CC BY 4.0
 ---
 
@@ -29,7 +29,7 @@ Extreme heat at the centre, 10 systems around it, 92 consequences, 22 vicious cy
 - -
 - -
 
-Authority
+Explore the evidence base
 
 ## The scale of Common Shade
 
@@ -61,7 +61,7 @@ One open evidence base, built source by source. Every figure opens its collectio
 - [192businessesand 78 funders in the heat economy](https://beattheheat.asia/heat-economy/)
 - [387organisationsmapped, each with a profile](https://beattheheat.asia/heat-network/)
 
-Relevance
+Where heat enters your world
 
 ## Explore heat by sector
 
@@ -94,7 +94,7 @@ What investors price, where capital is moving, and what markets cannot yet see.]
 
 [Every lens, side by side](https://beattheheat.asia/understand/#lenses)
 
-Utility
+What you can do
 
 ## What can you do with it?
 
@@ -133,7 +133,7 @@ Short, sourced material to carry into a meeting, ready to print, share or cite.
 - [Evidence packs for your own AI](https://beattheheat.asia/use-with-ai/)
 - [How to cite Common Shade](https://beattheheat.asia/cite/)
 
-Honesty
+What we know and what we don't
 
 ## How far does the evidence go?
 
@@ -166,7 +166,7 @@ Lines resting on words not found stay off the pages until their source passes.
 - [Corrections, made in the open](https://beattheheat.asia/corrections/)
 - [Every source, listed](https://beattheheat.asia/sources/)
 
-Lived reality
+A day in the heat
 
 ## Spend a day in the heat
 

@@ -102,7 +102,7 @@ function header(pathname, title) {
       <li><a class="csn__hub" href="${g.hub}">Everything in ${esc(g.h)} <span class="csn__more-n">${allN(g)}<span class="csn-vh"> pages</span></span>${freshRest(g) ? ` <span class="csn__more-new">${freshRest(g)} new</span>` : ""} <span aria-hidden="true">→</span></a></li></ul></details>`).join("\n    ")}
   </div>
   <dialog class="csn-d" id="csn-search-d" aria-label="Search the site"><form method="dialog" class="csn-d__bar"><label class="csn-vh" for="csn-q">Search the site</label>${LENS}<input id="csn-q" type="search" role="combobox" aria-controls="csn-res" aria-expanded="false" aria-autocomplete="list" placeholder="Search: a city, a term, a solution, a funder…" autocomplete="off"><button class="csn-d__x" aria-label="Close search">Esc</button></form><p class="csn-d__hint" id="csn-hint">Guides, places, cycles, the glossary, tools, local practices and businesses. Use ↑ ↓ and Enter.</p><div class="csn-d__chips" id="csn-chips"><span>Try</span><button type="button">Ahmedabad</button><button type="button">Insurance</button><button type="button">Cool roofs</button><button type="button">Disability</button><button type="button">Signals</button></div><ul class="csn-d__res" id="csn-res" role="listbox" aria-label="Results"></ul></dialog>
-  <dialog class="csn-d csn-d--paths" id="csn-paths-d" aria-labelledby="csn-paths-h" aria-label="Start here: choose a path"><form method="dialog"><button class="csn-d__x csn-d__x--top" aria-label="Close">Close</button></form><div id="csn-paths-body"></div></dialog>
+  <dialog class="csn-d csn-d--paths" id="csn-paths-d" aria-labelledby="csn-paths-h"><form method="dialog"><button class="csn-d__x csn-d__x--top" aria-label="Close">Close</button></form><div id="csn-paths-body"></div></dialog>
 </header>${c.length > 1 ? "" : `<script>${NOTE_JS}</script>`}`;
 }
 
@@ -290,7 +290,7 @@ const CSS = `html:has(.csn){scroll-padding-top:calc(var(--csn-h,64px) + var(--tk
 .csn-d__p{margin:0 0 20px;color:var(--ink2);max-width:60ch}
 .csn-d__cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
 .csn-d__card{display:flex;flex-direction:column;gap:6px;text-align:left;padding:16px 18px;border:1.5px solid var(--line);border-radius:16px;background:#fff}
-.csn-d__card:hover{border-color:var(--ink)}.csn-d__card b{font-size:1rem}.csn-d__card span{font-size:.85rem;color:var(--grey)}
+.csn-d__card:hover{border-color:var(--ink)}a.csn-d__card{color:var(--ink);text-decoration:none}.csn-d__card--inv b{font-size:1.125rem}.csn-d__more{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:20px 0 0}.csn-d__card b{font-size:1rem}.csn-d__card span{font-size:.85rem;color:var(--grey)}
 .csn-d__stops{margin:0 0 20px;padding:0;list-style:none;display:grid;gap:8px;counter-reset:s}
 .csn-d__stops li{counter-increment:s;display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:baseline}
 .csn-d__stops li::before{content:counter(s);display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--sand);font-weight:800;font-size:.85rem}
@@ -430,7 +430,9 @@ nav.tools .cs-sh{background:#fff;color:#16202B;border:2px solid #16202B}
 
 // The behaviour: menu panels, phone menu, search, paths and the citation copy. Plain ES5, no libraries.
 function js() {
-  const P = { end: PATHS.end, paths: PATHS.paths.map(p => ({ id: p.id, label: p.label, short: p.short, card: p.card, join: p.join, stops: p.stops.map(s => ({ url: s.url, q: s.q })) })) };
+  // the three invitations: the systems count is read from the map's own data, never typed
+  const SYS = require("../data/core/SYSTEMS.json").length;
+  const P = { sys: SYS, end: PATHS.end, paths: PATHS.paths.map(p => ({ id: p.id, label: p.label, short: p.short, card: p.card, join: p.join, stops: p.stops.map(s => ({ url: s.url, q: s.q })) })) };
   const G = GROUPS.map(g => ({ id: g.id, urls: [g.hub, g.lead[0], ...g.items.map(i => i[0])].filter(u => !u.includes("#")) }));
   return `(function(){var P=${JSON.stringify(P)},G=${JSON.stringify(G)},KEY="cs-path",H=document.querySelector(".csn");if(!H)return;
 var $=function(s,r){return(r||document).querySelector(s)},$$=function(s,r){return[].slice.call((r||document).querySelectorAll(s))};
@@ -515,12 +517,14 @@ if(q){q.addEventListener("input",function(){full=false;run()});q.addEventListene
 /* paths by role */
 var pd=$("#csn-paths-d"),body=$("#csn-paths-body"),here=location.pathname;
 var byId=function(id){return P.paths.filter(function(p){return p.id===id})[0]};
-function chooser(){body.innerHTML='<h2 class="csn-d__h" id="csn-paths-h">Start here</h2><p class="csn-d__p">What best describes your work? Choose a path for a short, guided route through the site. You can leave it at any time, and nothing is shared: your choice stays in this browser.</p><div class="csn-d__cards">'+P.paths.map(function(p){return'<button type="button" class="csn-d__card" data-pick="'+p.id+'"><b>'+esc(p.label)+'</b><span>'+esc(p.card)+'</span></button>'}).join("")+'</div><p class="csn-d__p" style="margin:18px 0 0"><a class="csn-d__all" href="/paths/">See every path as a page</a></p>'}
+function chooser(){var inv=[["/story/#day","Feel it","Spend a minute inside someone else's hot day."],["/story/#explore","Understand it","Explore how heat travels through "+P.sys+" connected systems."],["/act/","Act on it","Find the evidence, tools and people relevant to your decision."]];
+ body.innerHTML='<h2 class="csn-d__h" id="csn-paths-h">Where would you like to begin?</h2><div class="csn-d__cards csn-d__cards--inv">'+inv.map(function(i){return'<a class="csn-d__card csn-d__card--inv" href="'+i[0]+'"><b>'+esc(i[1])+' <span aria-hidden="true">→</span></b><span>'+esc(i[2])+'</span></a>'}).join("")+'</div><p class="csn-d__p csn-d__more"><button type="button" class="csn__btn" data-csn-findq>Know what you are looking for? Search</button> <button type="button" class="csn-d__link" data-roles>Or follow a short route for your work</button></p>'}
+function roles(){body.innerHTML='<h2 class="csn-d__h" id="csn-paths-h">A short route for your work</h2><p class="csn-d__p">Choose a path for a short, guided route through the site. You can leave it at any time, and nothing is shared: your choice stays in this browser.</p><div class="csn-d__cards">'+P.paths.map(function(p){return'<button type="button" class="csn-d__card" data-pick="'+p.id+'"><b>'+esc(p.label)+'</b><span>'+esc(p.card)+'</span></button>'}).join("")+'</div><p class="csn-d__p csn-d__more"><button type="button" class="csn-d__link" data-back>Back to where to begin</button><a class="csn-d__all" href="/paths/">See every path as a page</a></p>'}
 function view(p){var at=-1;p.stops.forEach(function(s,i){if(s.url===here)at=i});
  body.innerHTML='<h2 class="csn-d__h" id="csn-paths-h">'+esc(p.label)+'</h2><p class="csn-d__p">'+esc(p.card)+'</p><ol class="csn-d__stops">'+p.stops.map(function(s,i){return'<li><span><a href="'+s.url+'">'+esc(s.q)+'</a>'+(i===at?'<small>You are here</small>':'')+'</span></li>'}).join("")+'<li><span><a href="'+P.end.url+'">'+esc(P.end.q)+'</a><small>'+esc(p.join)+'</small></span></li></ol><div class="csn-d__row"><a class="csp__go" href="'+p.stops[Math.max(0,at+1<p.stops.length?at+1:0)].url+'">'+(at<0?"Start at stop 1":at+1<p.stops.length?"Go to the next stop":"Start again")+' <span aria-hidden="true">→</span></a><button type="button" class="csn__btn" data-change>Change path</button><button type="button" class="csn-d__link" data-csn-leave>Leave the path: show everything</button></div>'}
 function openPaths(){if(!pd||!pd.showModal)return location.href="/paths/";sheetSet(false);close(false,true);var p=byId(get());p?view(p):chooser();pd.showModal()}
 $$("[data-csn-paths]").forEach(function(b){b.addEventListener("click",openPaths)});
-if(body)body.addEventListener("click",function(e){var k=e.target.closest("[data-pick]");if(k){set(k.getAttribute("data-pick"));apply();view(byId(get()));return}if(e.target.closest("[data-change]"))chooser()});
+if(body)body.addEventListener("click",function(e){var k=e.target.closest("[data-pick]");if(k){set(k.getAttribute("data-pick"));apply();view(byId(get()));return}if(e.target.closest("[data-change]")||e.target.closest("[data-roles]")){roles();return}if(e.target.closest("[data-back]")){chooser();return}if(e.target.closest("[data-csn-findq]")){pd.close();openSearch(false)}});
 document.addEventListener("click",function(e){if(e.target.closest("[data-csn-leave]")){set(null);apply();if(pd&&pd.open)pd.close()}});
 document.addEventListener("click",function(e){var k=e.target.closest("[data-csn-setpath]");if(k)set(k.getAttribute("data-csn-setpath"))});
 function groupOf(u){for(var i=0;i<G.length;i++)if(G[i].urls.indexOf(u)>-1)return G[i].id;return null}
@@ -530,7 +534,7 @@ function apply(){var p=byId(get());H.classList.toggle("csn--onpath",!!p);$$("[da
  $$(".csp").forEach(function(c){c.hidden=!p||c.getAttribute("data-csp")!==p.id});
  var bar=$("[data-csn-pathbar]"),card=$(".csp:not([hidden])");if(bar){if(!p||card){bar.hidden=true}else{var at=-1;p.stops.forEach(function(s,i){if(s.url===here)at=i});var nx=at>-1?p.stops[at+1]:p.stops[0];
   bar.innerHTML='<span>On the <b>'+esc(p.short)+'</b> path'+(at>-1?' · stop '+(at+1)+' of '+p.stops.length:'')+'</span>'+(nx?'<a href="'+nx.url+'">'+(at>-1?"Next":"Start")+': '+esc(nx.q)+' →</a>':'<a href="'+P.end.url+'">Last stop: '+esc(P.end.q)+' →</a>')+'<button type="button" data-csn-leave>Leave</button>';bar.hidden=false}}
- $$("[data-csn-foryou]").forEach(function(f){var g=f.getAttribute("data-csn-foryou");if(!p){f.innerHTML='<p>Choose a path by role, and your next stops appear here.</p><button type="button" class="csn__btn" data-csn-paths>Choose a path</button>';f.querySelector("[data-csn-paths]").addEventListener("click",openPaths);return}
+ $$("[data-csn-foryou]").forEach(function(f){var g=f.getAttribute("data-csn-foryou");if(!p){f.innerHTML='<p>Choose a path by role, and your next stops appear here.</p><button type="button" class="csn__btn" data-csn-paths>Choose a path</button>';f.querySelector("[data-csn-paths]").addEventListener("click",function(){openPaths();if(pd&&pd.open)roles()});return}
   var mine=p.stops.filter(function(s){return groupOf(s.url)===g});f.innerHTML='<p><b>'+esc(p.short)+' path</b></p>'+(mine.length?'<ol>'+mine.map(function(s){return'<li><a href="'+s.url+'">'+esc(s.q)+'</a></li>'}).join("")+'</ol>':'<p>No stops in this group. Your path continues elsewhere.</p>')})}
 apply();
 /* ---- remembering, gently: everything below stays in this browser only ---- */
