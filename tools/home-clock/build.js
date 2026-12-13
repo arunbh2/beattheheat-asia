@@ -10,6 +10,7 @@
 "use strict";
 const fs = require("fs"), path = require("path");
 const DRAW = require("./drawings.js");
+const NEAR = require("./nearest.js").SRC;   // the same choice of moment as the menu (tools/site-nav.js)
 
 module.exports = function clock({ D, K, esc, ROOT, V }) {
   const loopName = id => { const l = D.LOOPS.find(x => x.id === id); if (!l) throw new Error(`home-clock: HEATWAVE_DAY names cycle "${id}", which data/core has not got`); return l.name; };
@@ -40,13 +41,11 @@ module.exports = function clock({ D, K, esc, ROOT, V }) {
   // without a script the band reads as the plain list of hours (this keeps the homepage under its size limit)
   const m0 = M[0], film = id => `/story/#watch-day-${id}`, first = "";
 
-  // the strip: the same choice as the clock makes, in a few lines read in with the page (place clocks, nearest hour;
-  // every moment is on the hour). Its words are escaped here, at build time.
+  // the strip: the same choice as the clock makes, read in with the page (tools/home-clock/nearest.js, shared with the menu). Its words are escaped here, at build time.
   const S = M.map(m => [m.time, m.tz, esc(m.place), esc(m.q)]);
   const strip = `<div class="hk-strip"><div class="hp-in"><a href="#day" data-goatcounter-click="home-clock-strip"><span class="hk-strip__k">${esc(K.k)}</span> <span class="hk-strip__m" data-hk-strip><time>${esc(m0.time)}</time> · ${esc(m0.place)}</span> <span class="hk-strip__go">${esc(K.strip)} <span aria-hidden="true">→</span></span></a>
-<script>(function(){var S=${JSON.stringify(S)},e=document.querySelector("[data-hk-strip]"),b=0,B=1e9,d=new Date(),o=d.getHours()*60+d.getMinutes();if(!e)return;
-S.forEach(function(s,i){var a=o,g;try{a=new Intl.DateTimeFormat("en-GB",{timeZone:s[1],hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).format(d).split(":");a=a[0]%24*60+ +a[1]}catch(x){a=o}
-g=Math.abs(a-s[0].slice(0,2)*60);g=Math.min(g,1440-g);if(g<B){B=g;b=i}});window.HK_I=b;e.innerHTML="<time>"+S[b][0]+"</time> · "+S[b][2]+" · <q>"+S[b][3]+"</q>"})()</script></div></div>
+<script>(function(){var S=${JSON.stringify(S)},e=document.querySelector("[data-hk-strip]"),b;if(!e)return;
+b=(${NEAR})(S,new Date());window.HK_I=b;e.innerHTML="<time>"+S[b][0]+"</time> · "+S[b][2]+" · <q>"+S[b][3]+"</q>"})()</script></div></div>
 `;
 
   // fetched only as a reader nears the band (or once the page has loaded, where the browser cannot watch for that)

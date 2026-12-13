@@ -19,7 +19,9 @@ const TICKER = `<div class="ticker" id="cs-ticker" role="region" aria-label="Liv
 </div>
 <script>/* the ticker holds its line from the first paint when the page can fetch readings, so nothing below it moves when they arrive */if(window.fetch&&window.Promise)document.getElementById("cs-ticker").hidden=false</script>
 `;
-const NOSCRIPT = `<noscript><style>.csn__gb,.csn__tools{display:none!important}.csn__gl{display:inline-flex;align-items:center;height:40px;padding:0 14px;font-weight:700}@media (max-width:960px){.csn__main{display:block!important;flex:1 0 100%;height:auto}.csn__groups{flex-wrap:wrap;height:auto}.csn__groups>li{height:auto}}</style></noscript>`;
+// without a script: the section names become plain links to their hub pages, Search goes to the Sources page and Start here
+// to the paths page, and below 1024px the four sections sit on their own row under the brand
+const NOSCRIPT = `<noscript><style>.csn__gb,.csn__burger,.csn__search,.csn__start,.csn__panel,.csn__sheet,.csn__scrim{display:none!important}.csn__gl{display:inline-flex!important;align-items:center;min-height:44px;padding:0 12px;font-weight:650}.csn__nj{display:inline-flex!important;align-items:center;min-height:44px;padding:0 10px;font-weight:650}.csn__nj--start{background:#F26430;color:#16202B;border-radius:999px;padding:0 16px;text-decoration:none}@media (max-width:1023.98px){.csn__in{flex-wrap:wrap}.csn__tools{flex-wrap:wrap;flex-shrink:1;min-width:0;justify-content:flex-end}.csn__nj{white-space:normal}.csn__main{display:block!important;flex:1 0 100%;order:3;height:auto}.csn__groups{display:flex!important;flex-wrap:wrap;height:auto}.csn__groups>li{height:auto}.csn__map span,.csn__signals span{display:inline}}</style></noscript>`;
 const UPDATED = new Date().toLocaleDateString("en-GB", { month: "long", year: "numeric" });
 // pages that show no date of addition or update (the owner's decision for the El Niño guide, November 2026)
 const UNDATED = new Set(["/el-nino-and-cities/", "/print/el-nino-worksheet/", "/el-nino/", "/print/el-nino-briefing/"]);
@@ -158,7 +160,11 @@ module.exports = function buildNav() {
   applyHome();
   fs.writeFileSync(VERS_FILE, JSON.stringify(Object.fromEntries(Object.entries(VERS).sort()), null, 1) + "\n");
   console.log("Navigation on", list.length, "pages");
-  // the pages the menu marks "New" (first published after the latest State of the field edition's cut-off), also for machines
+  // the Fund spotlight's snapshot ("confirmed open", tools/site-nav.js openSnapshot): a small same-origin file the menu reads
+  // only when Fund opens, so the pages themselves never carry a dated claim; written only when it changes
+  const snap = JSON.stringify(NAV.openSnapshot(new Date().toISOString().slice(0, 10))) + "\n", SNAP = path.join(ROOT, "menu-spot.json");
+  if (!fs.existsSync(SNAP) || fs.readFileSync(SNAP, "utf8") !== snap) fs.writeFileSync(SNAP, snap);
+  // pages first published after the latest State of the field edition's cut-off, listed for machines (the menu no longer marks them) (first published after the latest State of the field edition's cut-off), also for machines
   const F = require("./page-firsts.js"), names = {}; NAV.GROUPS.forEach(g => g.items.forEach(([u, t, d]) => { names[u] = [t, d]; }));
   console.log(`Menu marks ${F.fresh.size} page(s) new since ${F.editionName || "no edition"}`);
   if (F.fresh.size && fs.existsSync(path.join(ROOT, "llms.txt"))) fs.appendFileSync(path.join(ROOT, "llms.txt"), `\n## New since ${F.editionName} of State of the field\n\n${[...F.fresh].map(u => `- [${names[u][0]}](https://beattheheat.asia${u}): ${names[u][1].replace(/\{[a-z_]+\}/g, "").trim()}; first published ${F.firsts[u]}`).join("\n")}\n`);
