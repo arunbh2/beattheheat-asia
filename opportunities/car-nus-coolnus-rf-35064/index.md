@@ -15,13 +15,13 @@ National University of Singapore · Singapore.
 
 Research positionFor individualsDirect heat relevanceOpenVerified
 
-**Location**: Singapore.
-
-**Why this is relevant to heat**: Simulation work for CoolNUS, a campus-scale living laboratory for urban heat.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: Singapore.
+
 **Pay**: Not disclosed
+
+**Why this is relevant to heat**: Simulation work for CoolNUS, a campus-scale living laboratory for urban heat.
 
 **Source checked**: 9 December 2026
 

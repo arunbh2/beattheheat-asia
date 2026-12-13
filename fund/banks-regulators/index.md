@@ -1,25 +1,29 @@
 ---
 title: "Banks, microfinance and regulators: how financial supervision sees extreme heat"
 url: https://beattheheat.asia/fund/banks-regulators/
-updated: 2026-12-12
+updated: 2026-12-13
 licence: CC BY 4.0
 ---
 
 > How central banks, banks, microfinance institutions and insurance regulators in South and Southeast Asia treat extreme heat, line by line in their own checked words, with instruments already working, Common Shade's reading of what supervision does not yet see, labelled proposals and every document with its check.
 
-[Understand Institutional and system lenses](https://beattheheat.asia/understand/#lenses)
-
-Fund · Banks, microfinance and regulators
+[Fund Institutional and system lenses](https://beattheheat.asia/understand/#lenses)
 
 # Banks, microfinance and regulators: how financial supervision sees extreme heat
 
 Heat reaches a loan before it reaches a balance sheet: a hot week cuts a borrower's earnings, and repayments follow. Read in their own words, the circulars, stress tests, insurance rules and industry reviews across South and Southeast Asia show where heat has entered financial supervision, where it sits beside floods and cyclones, and where the last mile of credit is still outside the frame.
+
+**What the documents state:** [What supervisors have written about heat](#supervisors). **Common Shade's reading, kept apart:** [What these documents do not yet see](#reading).
+
+Read from 28 documents in their own checked words; 23 checked so far. [The documents, one by one](#documents)
 
 In short
 
 How do central banks, lenders, microfinance institutions and insurance regulators see extreme heat? Their own checked words, the instruments already working, and a tool that walks a supervisor, lender, insurer or investor through where heat enters a loan or an investment. Nothing here is financial advice.
 
 [Open in WhatsApp](https://wa.me/?text=How%20do%20central%20banks%2C%20lenders%2C%20microfinance%20institutions%20and%20insurance%20regulators%20see%20extreme%20heat%3F%20Their%20own%20checked%20words%2C%20the%20instruments%20already%20working%2C%20and%20a%20tool%20that%20walks%20a%20supervisor%2C%20lender%2C%20insurer%20or%20investor%20through%20where%20heat%20enters%20a%20loan%20or%20an%20investment.%20Nothing%20here%20is%20financial%20advice.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Ffund%2Fbanks-regulators%2F)[Print a two-page sheet](https://beattheheat.asia/print/banks-regulators/)
+
+On this page
 
 How to read these pages
 

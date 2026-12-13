@@ -9,7 +9,7 @@ let bad = 0; const ok = (c, m) => { console.log(c ? "  ok  " : "  FAIL", m); if 
   const b = await chromium.launch(), errs = [];
   const ctx = await b.newContext({ viewport: { width: 360, height: 780 } });
   await ctx.addInitScript(() => { try { sessionStorage.setItem("cs-invite-seen", "1"); } catch (e) {} });
-  const open = async u => { const p = await ctx.newPage(); p.on("pageerror", e => errs.push(u + ": " + e.message)); await p.goto(B + u, { waitUntil: "load" }); return p; };
+  const open = async u => { const p = await ctx.newPage(); p.on("pageerror", e => errs.push(u + ": " + e.message)); await p.goto(B + u, { waitUntil: "load" }); await p.$$eval("details.cs-more", d => d.forEach(x => { x.open = true; })); return p; };   // filters past the first few sit in "More filters"
   const noScroll = async p => p.evaluate(() => document.documentElement.scrollWidth <= innerWidth);
 
   // Solutions: the equity filter

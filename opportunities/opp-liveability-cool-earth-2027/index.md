@@ -17,13 +17,13 @@ Innovation challenge or prizeFor organisationsDirect heat relevanceOpenVerified
 
 Solutions on the Cool Earth track, which the challenge describes as being about heat.
 
-**Location**: Southeast Asia.
-
-**Why this is relevant to heat**: The Cool Earth track is about heat.
-
 **Deadline**: 12 February 2027 (cut-off time not published)As published: “12 February 2027”
 
+**Location**: Southeast Asia.
+
 **Funding**: Not published
+
+**Why this is relevant to heat**: The Cool Earth track is about heat.
 
 **Source checked**: 9 December 2026
 

@@ -17,13 +17,13 @@ Grant or funding callFor organisationsDirect heat relevanceDeadline passedVerifi
 
 Equity-free funding for early-stage climate and health technology for children.
 
-**Location**: Programme countries, as the call defined.
-
-**Why this is relevant to heat**: The call cited children's exposure to extreme heat.
-
 **Deadline**: 17 May 2026 (cut-off time not published)As published: “17 May 2026”
 
+**Location**: Programme countries, as the call defined.
+
 **Funding**: Up to USD 100,000 per award
+
+**Why this is relevant to heat**: The call cited children's exposure to extreme heat.
 
 **Source checked**: 9 December 2026
 

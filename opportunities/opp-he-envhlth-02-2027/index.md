@@ -17,13 +17,13 @@ Grant or funding callFor organisationsRelated to heat resilienceUpcomingConflict
 
 Research on climate-related exposures and how the human exposome changes with climate change.
 
-**Location**: Not limited to Europe for participation; funding of non-European partners depends on the country list.
-
-**Why this is relevant to heat**: Heat is a climate-related exposure; the topic is about the exposome broadly.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: Not limited to Europe for participation; funding of non-European partners depends on the country list.
+
 **Funding**: Not published
+
+**Why this is relevant to heat**: Heat is a climate-related exposure; the topic is about the exposome broadly.
 
 **Source checked**: 5 December 2026
 

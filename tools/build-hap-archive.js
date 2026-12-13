@@ -97,29 +97,30 @@ module.exports = function hapArchive({ page, write, esc, V, ROOT }) {
   write(SLUG, page(SLUG, "India heat action plan archive", `A searchable archive of ${C.total} verified Indian heat action plans, heat-health plans and guidance documents, with links to each PDF. Verified ${verifiedOn}; a growing archive, not a complete collection.`,
     `<header class="pg-hero"><div class="container"><p class="eyebrow">Resources · Heat action plans</p><h1 class="pg-h1">India heat action plan archive</h1>
       <p class="pg-lede">${n(C.total)} verified documents from across India: plans written by cities, districts and states, the heat-health plans inside wider climate-and-health plans, and the national plan and guidance behind them. A growing archive, not a complete collection.</p>
-      ${require("./el-nino-text.js").promo(esc, "en-promo-hap")}
-      <nav class="rf-jump" aria-label="On this page"><a href="#archive">Search the archive</a><a href="#method">How it was checked</a><a href="#gaps">Research gaps</a><a href="#downloads">Download the data</a></nav></div></header>
-
-    <section class="container hap-sec" aria-labelledby="what-h">
-      <h2 class="visually-hidden" id="what-h">What the archive holds</h2>
-      <ul class="lv-sum hap-sum">${ORDER.map(typeStat).join("")}</ul>
-      <p class="hap-p">That is ${plural(C.total - (C.type.GUIDANCE || 0), "plan document", "plan documents")} and ${plural(C.type.GUIDANCE || 0, "guidance document", "guidance documents")}, not ${n(C.total)} standalone plans. ${withEmbedded.length === allStates.length ? `Every one of the ${allStates.length} states and union territories in the archive has a verified heat-health plan inside a climate-and-health plan` : `${withEmbedded.length} of the ${allStates.length} states and union territories in the archive have a verified heat-health plan inside a climate-and-health plan`}; ${plural(allStates.length - noStandalone.length, "has", "have")} at least one verified standalone heat action plan.</p>
-    </section>
+</div></header>
 
     <section class="hap-band" id="archive" aria-labelledby="archive-h"><div class="container hap-sec">
       <h2 class="hub-h" id="archive-h">Search the archive</h2>
       <div class="sol-bar hap-bar" data-hap-bar hidden>
         <label class="hap-bar__q">Search title, place or publisher<input type="search" data-hap-q autocomplete="off" placeholder="For example: Ahmedabad, NCDC, Odisha"></label>
         <label>State or UT<select data-hap-f="state"><option value="">All</option>${stateOpts}</select></label>
-        <label>Level<select data-hap-f="level"><option value="">All</option>${levelOpts}</select></label>
+        ${require("./more-filters.js").more(`<label>Level<select data-hap-f="level"><option value="">All</option>${levelOpts}</select></label>
         <label>Year or period<select data-hap-f="year"><option value="">All</option>${yearOpts}</select></label>
         <label>Language<select data-hap-f="lang"><option value="">All</option>${langOpts}</select></label>
-        <label>Document type<select data-hap-f="type"><option value="">All</option>${typeOpts}</select></label>
+        <label>Document type<select data-hap-f="type"><option value="">All</option>${typeOpts}</select></label>`)}
         <button type="button" class="hap-reset" data-hap-reset>Reset filters</button>
         <p class="sol-count hap-count" data-hap-count aria-live="polite">Showing all ${n(C.total)} documents</p>
       </div>
+      <nav class="rf-jump" aria-label="On this page"><a href="#archive-list">The documents</a><a href="#method">How it was checked</a><a href="#gaps">Research gaps</a><a href="#downloads">Download the data</a></nav>
+      <section class="hap-what" aria-labelledby="what-h">
+      <h2 class="visually-hidden" id="what-h">What the archive holds</h2>
+      <ul class="lv-sum hap-sum">${ORDER.map(typeStat).join("")}</ul>
+      <p class="hap-p">That is ${plural(C.total - (C.type.GUIDANCE || 0), "plan document", "plan documents")} and ${plural(C.type.GUIDANCE || 0, "guidance document", "guidance documents")}, not ${n(C.total)} standalone plans. ${withEmbedded.length === allStates.length ? `Every one of the ${allStates.length} states and union territories in the archive has a verified heat-health plan inside a climate-and-health plan` : `${withEmbedded.length} of the ${allStates.length} states and union territories in the archive have a verified heat-health plan inside a climate-and-health plan`}; ${plural(allStates.length - noStandalone.length, "has", "have")} at least one verified standalone heat action plan.</p>
+    </section>
+
+      ${require("./el-nino-text.js").promo(esc, "en-promo-hap")}
       <p class="hap-p hap-years">Years are as printed on each document. A period such as 2022-27 is a planning period, not a publication date, and “undated” means no printed year was found.</p>
-      <ol class="hap-list" data-hap-list>${sorted.map(card).join("")}</ol>
+      <ol class="hap-list" id="archive-list" data-hap-list>${sorted.map(card).join("")}</ol>
       <div class="hap-none" data-hap-none hidden><p>No documents match these filters.</p><button type="button" class="hap-reset" data-hap-reset>Reset filters</button></div>
     </div></section>
 

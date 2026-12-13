@@ -15,13 +15,13 @@ licence: CC BY 4.0
 
 JobFor individualsHeat-network organisationStatus unclearVerified
 
-**Location**: Bengaluru (SELCO Foundation headquarters), with regular travel to project areas in the Northeast, Maharashtra, Karnataka and Odisha.
-
-**Why this is relevant to heat**: SELCO Foundation works on heat (including design for work at high temperatures), but this disaster and climate resilience role lists no heat-specific duties.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: Bengaluru (SELCO Foundation headquarters), with regular travel to project areas in the Northeast, Maharashtra, Karnataka and Odisha.
+
 **Pay**: Not disclosed.
+
+**Why this is relevant to heat**: SELCO Foundation works on heat (including design for work at high temperatures), but this disaster and climate resilience role lists no heat-specific duties.
 
 **Source checked**: 5 December 2026
 

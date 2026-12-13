@@ -1,15 +1,17 @@
 ---
 title: "News and evidence"
 url: https://beattheheat.asia/evidence/
-updated: 2026-12-06
+updated: 2026-12-13
 licence: CC BY 4.0
 ---
 
 > News and evidence on Common Shade: What the evidence says, how sure we are, and where every claim comes from.
 
-News and evidence
+Section
 
 # News and evidence
+
+What do we know, how sure are we, and what is missing?
 
 What the evidence says, how sure we are, and where every claim comes from.
 

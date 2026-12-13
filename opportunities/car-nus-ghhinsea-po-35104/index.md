@@ -15,13 +15,13 @@ National University of Singapore · Singapore.
 
 JobFor individualsDirect heat relevanceOpenVerified
 
-**Location**: Singapore.
-
-**Why this is relevant to heat**: Turns heat-health research into practical policy recommendations with ASEAN partners.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: Singapore.
+
 **Pay**: Not disclosed
+
+**Why this is relevant to heat**: Turns heat-health research into practical policy recommendations with ASEAN partners.
 
 **Source checked**: 9 December 2026
 

@@ -17,13 +17,13 @@ Innovation challenge or prizeFor organisationsHeat-network organisationDeadline 
 
 Resilience innovations across the Global South.
 
-**Location**: The Global South.
-
-**Why this is relevant to heat**: Themes are set each year; heat was not confirmed as a 2026 theme.
-
 **Deadline**: 22 May 2026 (cut-off time not published)As published: “22 May 2026”
 
+**Location**: The Global South.
+
 **Funding**: Not published
+
+**Why this is relevant to heat**: Themes are set each year; heat was not confirmed as a 2026 theme.
 
 **Source checked**: 9 December 2026
 

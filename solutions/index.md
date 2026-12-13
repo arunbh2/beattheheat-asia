@@ -22,15 +22,11 @@ Solutions library
 # 131 ways to protect people
 from heat, and what each needs.
 
-**Watch: Not all cooling is equal** · 0:21 · narrated, with captions
-
 Passive cooling, active cooling, and the plans, rules and money that make protection last, gathered from around the world with a focus on South and Southeast Asia. Each one says how it works, whether it suits dry or humid heat, what it has done, what it costs, who acts and what could stop it.
 
-**How to read this.** It is a rapid evidence map, not a ranking. The label on each solution is the strongest kind of evidence we found for it, not a score. A label describes the evidence, not how good the solution is. Most solutions have not been independently evaluated for health or income effects; each one says what is known, what is inferred and what is uncertain.
-
-**At work.** What employers are required to do in heat, country by country: [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/).
-
 Search
+
+More filters
 
 Setting
 Heat
@@ -41,6 +37,12 @@ Shown as
 One provision at a time. Read from each record’s own wording. “Not yet assessed” lists records that do not mention the provision: silence is not a finding that it is missing. [What each provision means](https://beattheheat.asia/heat-health-and-equity/#taxonomy)
 
 131 solutions
+
+**How to read this.** It is a rapid evidence map, not a ranking. The label on each solution is the strongest kind of evidence we found for it, not a score. A label describes the evidence, not how good the solution is. Most solutions have not been independently evaluated for health or income effects; each one says what is known, what is inferred and what is uncertain.
+
+**At work.** What employers are required to do in heat, country by country: [Workplace heat law in Asia](https://beattheheat.asia/act/workplace-heat-law/).
+
+**Watch: Not all cooling is equal** · 0:21 · narrated, with captions
 
 **Watch: 131 ways to protect people** · 0:35 · narrated, captions in the picture
 

@@ -1,15 +1,17 @@
 ---
 title: "Act"
 url: https://beattheheat.asia/act/
-updated: 2026-12-09
+updated: 2026-12-13
 licence: CC BY 4.0
 ---
 
 > Act on Common Shade: What can be done, in which setting, by whom, and what keeps it working.
 
-Act
+Section
 
 # Act
+
+What would make protection possible here?
 
 What can be done, in which setting, by whom, and what keeps it working.
 

@@ -15,13 +15,13 @@ Harvard Global Health Institute · Harvard University; applicants need a Harvard
 
 FellowshipFor individualsRelated to heat resilienceStatus unclearVerified
 
-**Location**: Harvard University; applicants need a Harvard faculty mentor whose department hosts the fellow.
-
-**Why this is relevant to heat**: Climate and health research; heat-related health is within its scope, though the fellowship is not heat-specific.
-
 **Deadline**: 3 January 2027, 23:59 ET · 21 days leftAs published: “January 3, 2027”
 
+**Location**: Harvard University; applicants need a Harvard faculty mentor whose department hosts the fellow.
+
 **Pay**: Not disclosed
+
+**Why this is relevant to heat**: Climate and health research; heat-related health is within its scope, though the fellowship is not heat-specific.
 
 **Source checked**: 9 December 2026
 

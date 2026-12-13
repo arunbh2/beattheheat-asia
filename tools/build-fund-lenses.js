@@ -55,6 +55,10 @@ const CSS = `.fl-pill{display:inline-block;min-height:32px;max-width:100%;paddin
 @media (max-width:640px){.fl-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}.fl-table tr{display:block;padding:10px 0;border-bottom:1px solid var(--line)}.fl-table td{display:block;padding:2px 0;border:0}.fl-table td:last-child{min-width:0}.fl-table td[data-label]::before{content:attr(data-label) ": ";font-size:var(--fs-12);font-weight:700;letter-spacing:var(--label-track);text-transform:uppercase;color:var(--grey-700)}}
 `;
 
+// "On this page" (.cs-toc): one native disclosure, opened before first paint where the rail fits (1024px and wider) and
+// whenever a reader follows a link into the page; shared by every template that has a contents list
+const TOC_JS = require("./toc-js.js");
+
 // one lens page per record in T.PAGES, shared by the Fund lenses and the system lenses in Understand
 // (tools/build-system-lenses.js): o.section (the eyebrow's section), o.sibs (label for the sibling lenses), o.data (the
 // open data file a page's documents are in)
@@ -80,14 +84,20 @@ function lensPages(T, D, o, { page, write, esc, ROOT, HEAD }) {
         <tbody>${rows.map(r => `<tr>${r.cells.map((c, i) => `<td data-label="${esc(p.TABLE.cols[i])}">${i ? esc(c) : `<b>${esc(c)}</b>`}</td>`).join("")}<td data-label="${esc(p.TABLE.cols[2])}">${esc(r.text)} ${src(r)}</td></tr>`).join("")}</tbody></table></div>${go(p.TABLE)}</section>` : "";
     const sibs = T.PAGES.filter(x => x !== p);
     const nav = [...(rows.length ? [[p.TABLE.id, p.TABLE.h.split(",")[0]]] : []), ...secs.map(s => [s.id, s.h.split(/[,:]/)[0]]), ...(o.extraNav ? o.extraNav(p) : []), ["reading", "What these documents do not yet see"], ["proposals", "Proposals"], ...(p.QUESTIONS ? [["questions", "Open questions"]] : []), ["limits", "Limits"], ["documents", "The documents"]];
+    // the editorial template (docs/design-system.md): a subject label, the title, one Newsreader lead, the scope of the
+    // documents read, and one route into the argument; what the documents state is linked apart from Common Shade's reading
+    const route = [...(o.route ? [o.route(p)] : []), rows.length ? `<b>What the documents state:</b> <a href="#${p.TABLE.id}">${esc(p.TABLE.h.split(",")[0])}</a>. <b>Common Shade's reading, kept apart:</b> <a href="#reading">What these documents do not yet see</a>.` : ""].filter(Boolean);
     const html = `
-  <article class="container br wbh">
-    <header class="br-head"><p><a class="fl-pill" href="/understand/#lenses">Understand <span aria-hidden="true">·</span> Institutional and system lenses</a></p>
-      <p class="eyebrow">${esc(o.section)} · ${esc(p.short)}</p>
-      <h1 class="pg-h1">${esc(p.title)}</h1>
-      <p class="pg-lede">${esc(p.lede)}</p>
+  <article class="container br wbh cs-ed">
+    <header class="br-head cs-open cs-open--ed"><p class="cs-kicker"><a href="/understand/#lenses">${esc(o.section)} <span aria-hidden="true">·</span> Institutional and system lenses</a></p>
+      <h1 class="cs-title cs-title--ed">${esc(p.title)}</h1>
+      <p class="cs-lead">${esc(p.lede)}</p>
+      <div class="cs-open__side">${route.map(r => `<p class="cs-route">${r}</p>`).join("")}</div>
+      <p class="cs-src">Read from ${docs.length} documents in their own checked words; ${n("checked")} checked so far. <a href="#documents">The documents, one by one</a></p><!--cs-share-->
     </header>
-    <nav class="br-s" aria-label="On this page"><ul class="sol-bar">${nav.map(([i, t]) => `<li><a href="#${i}">${esc(t)}</a></li>`).join("")}</ul></nav>
+    <div class="cs-ed__body">
+    <details class="cs-toc" id="cs-toc"><summary>On this page</summary><nav aria-label="On this page"><ol class="cs-toc__l">${nav.map(([i, t]) => `<li><a href="#${i}">${esc(t)}</a></li>`).join("")}</ol></nav></details><script>${TOC_JS}</script>
+    <div class="cs-ed__col"><!--cs-film-->
     <aside class="cs-note cs-note--limit fl-read" aria-labelledby="read-${p.tag.replace(/\W+/g, "-").toLowerCase()}"><p class="cs-note__label" id="read-${p.tag.replace(/\W+/g, "-").toLowerCase()}">${esc(T.READ.h)}</p>
       <p>${esc(T.READ.body)}</p>
       <ul>${[1, 2, 3].map(k => `<li><span class="fl-tier">${esc(T.TIER_SHORT[k])}</span>: ${esc(T.TIERS[k])}</li>`).join("")}</ul>
@@ -107,6 +117,8 @@ function lensPages(T, D, o, { page, write, esc, ROOT, HEAD }) {
     <section class="br-s" id="documents"><h2>The documents, checked one by one</h2>
       <p class="br-lede">Every document behind this page, with its kind. A document is linked once it opened and its own words were found there. ${n("checked")} of ${docs.length} are checked so far; the list is also <a href="/data/static/${docs[0] ? docs[0].list : o.data}.json">open data</a>.</p>
       <ol class="refs__list">${docs.map(d => `<li>${d.status === "checked" ? ext(d.url, esc(d.title)) : `<q class="hr-t">${esc(d.title)}</q>`} <span class="sol-note">${esc(d.institution)} · ${d.year} · ${esc(T.TIER_SHORT[d.tier])} · ${esc(STATUS[d.status])}</span></li>`).join("")}</ol></section>
+    ${o.next ? o.next(p) : ""}
+    </div></div>
   </article>`;
     write(p.slug, page(p.slug, p.title, p.desc, html, HEAD));
     const held = T.heldBack(p);
@@ -123,7 +135,8 @@ module.exports = function build({ page, write, esc, ROOT }) {
   fs.writeFileSync(path.join(ROOT, "fund", "fund-lenses.css"), CSS);
   const HEAD = `<link rel="stylesheet" href="/a-livable-future/wb-heat.css?v=${V}"><link rel="stylesheet" href="/fund/fund-lenses.css?v=${V}">`;
   const D = documents(ROOT);
-  const out = lensPages(T, D, { section: "Fund", sibs: "The other lenses on money", data: "public-finance-sources", also: require("./system-lenses-text.js").PAGES }, { page, write, esc, ROOT, HEAD });
+  const next = () => `<nav class="cs-next" aria-label="Next"><p class="cs-next__k">Next</p><a class="cs-next__go" href="/opportunities/?view=funding">Open funding calls and tenders</a><a href="/heat-economy/where-costs-land/">Where heat's costs land</a><a href="/paying-when-heat-strikes/">Paying when heat strikes</a></nav>`;
+  const out = lensPages(T, D, { section: "Fund", sibs: "The other lenses on money", data: "public-finance-sources", also: require("./system-lenses-text.js").PAGES, next }, { page, write, esc, ROOT, HEAD });
 
   // the two source lists as open data: bibliographic fields and the check, not the shared summaries (unchecked claims)
   fs.mkdirSync(path.join(ROOT, "data", "static"), { recursive: true });
@@ -148,3 +161,4 @@ module.exports.lensPages = lensPages;
 module.exports.primaries = primaries;
 module.exports.withPrimaries = withPrimaries;
 module.exports.CSS = CSS;
+module.exports.TOC_JS = TOC_JS;

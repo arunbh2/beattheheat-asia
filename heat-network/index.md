@@ -19,8 +19,6 @@ Organisations already at work, by the part they play.
 
 # Organisations working on extreme heat
 
-**Watch: The heat network** · 0:32 · narrated, captions in the picture
-
 387 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
 
 [Open the interactive network](https://beattheheat.asia/story/#network)
@@ -36,6 +34,8 @@ Every link was opened by an automated check on 5 December 2026. A listing says s
 Focus is an editorial reading of each listing's own words, matched by keyword and not reviewed record by record. A listing can carry several focuses or none, and a focus says nothing about how much or how well an organisation works on it.
 
 [Download the whole list as a spreadsheet (CSV)](https://beattheheat.asia/heat-network/heat-network.csv). Something missing or out of date? [Tell us](https://beattheheat.asia/join/) or see [corrections](https://beattheheat.asia/corrections/).
+
+**Watch: The heat network** · 0:32 · narrated, captions in the picture
 
 ## Global networks and organisations
 

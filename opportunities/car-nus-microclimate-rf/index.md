@@ -15,13 +15,13 @@ National University of Singapore · Singapore.
 
 Research positionFor individualsRelated to heat resilienceOpenVerified
 
-**Location**: Singapore.
-
-**Why this is relevant to heat**: Urban microclimate modelling informs where and how cities cool streets and buildings.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: Singapore.
+
 **Pay**: Not disclosed
+
+**Why this is relevant to heat**: Urban microclimate modelling informs where and how cities cool streets and buildings.
 
 **Source checked**: 5 December 2026
 

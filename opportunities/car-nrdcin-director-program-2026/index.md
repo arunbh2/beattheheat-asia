@@ -15,13 +15,13 @@ licence: CC BY 4.0
 
 JobFor individualsHeat-network organisationDeadline passedVerified
 
-**Location**: New Delhi, India (hybrid; 30-40% domestic and international travel). Hybrid
-
-**Why this is relevant to heat**: NRDC India works on extreme heat and cooling, among other areas; this leadership post is not specific to heat.
-
 **Deadline**: 30 November 2026 (cut-off time not published)As published: “Kindly send your Application by November 30, 2026.”
 
+**Location**: New Delhi, India (hybrid; 30-40% domestic and international travel). Hybrid
+
 **Pay**: Not disclosed.
+
+**Why this is relevant to heat**: NRDC India works on extreme heat and cooling, among other areas; this leadership post is not specific to heat.
 
 **Source checked**: 5 December 2026
 

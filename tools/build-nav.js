@@ -55,9 +55,16 @@ function changedOn(pathname, html) {
   const m = html.match(/<main[\s\S]*<\/main>/); if (!m) return "";
   const body = m[0].replace(/<!--csn-->[\s\S]*?<!--\/csn-->/g, "").replace(/<script[\s\S]*?<\/script>/g, "").replace(/\s+/g, " ");
   const h = crypto.createHash("sha1").update(body).digest("hex").slice(0, 16), v = VERS[pathname];
-  if (!v || v.hash !== h) VERS[pathname] = { hash: h, changed: v ? TODAY : "2026-10-01" };
+  // t: the page's words alone, as a sorted set (no tags, attributes or order), so a change of layout only (a wrapper,
+  // a moved film, a template marker) keeps the date the page's own content last changed (Phase 2, December 2026)
+  const words = [...new Set(body.replace(/<style[\s\S]*?<\/style>/g, " ").replace(/<[^>]+>/g, " ").toLowerCase().match(/[\p{L}\p{N}][\p{L}\p{N}'’.-]*/gu) || [])].sort().join(" ");
+  const t = crypto.createHash("sha1").update(words).digest("hex").slice(0, 16);
+  if (!v) VERS[pathname] = { hash: h, changed: "2026-10-01", t };
+  else if (v.hash !== h) VERS[pathname] = { hash: h, changed: v.t && v.t === t ? v.changed : TODAY, t };
+  else if (v.t !== t) VERS[pathname] = { hash: h, changed: v.changed, t };
   return VERS[pathname].changed;
 }
+const TPL = require("./page-templates.js");
 const descOf = html => { const d = html.match(/<meta name="description" content="([^"]*)"/); if (!d) return ""; const t = decode(d[1]).replace(/&#x27;/g, "’");
   const first = t.split(/(?<=[.!?])\s+/)[0]; return first.length > 30 ? first : t; };
 const NO_END = /^\/(print\/|404\/|join\/)/;
@@ -91,7 +98,17 @@ function apply(file, pn) {
   // a printable sheet keeps the sheet itself clean: its button joins the page tools above the sheet
   const tools = /^\/print\/./.test(pathname) && /<nav class="tools"[^>]*>[\s\S]*?<\/nav>/.test(html);
   if (!noShare && tools) html = html.replace(/(<nav class="tools"[^>]*>[\s\S]*?)(<\/nav>)/, (m, a, b) => `${a}<!--csn-->${SHARE.BUTTON("top")}<!--/csn-->${b}`);
+  // a page that marks where its share button belongs (<!--cs-share-->, the template openings) gets it there, so the
+  // button never stands between a title and the search field or first decision; otherwise just under the title
+  else if (!noShare && /<!--cs-share-->/.test(html)) html = html.replace("<!--cs-share-->", () => `<!--cs-share--><!--csn--><p class="cs-sh-top">${SHARE.BUTTON("top")}</p><!--/csn-->`);
   else if (!noShare && pathname !== "/") html = html.replace(/(<main[\s\S]*?<h1\b[\s\S]*?<\/h1>)/, m => `${m}<!--csn--><p class="cs-sh-top">${SHARE.BUTTON("top")}</p><!--/csn-->`);
+  // the page template (tools/page-templates.js): data-cs-template and data-cs-variant on <main> of every migrated route,
+  // data-cs-hub on the four hubs; read from the registry at build time, never from the page or its address at run time
+  html = html.replace(/<main\b([^>]*)>/, (m, a) => {
+    a = a.replace(/\sdata-cs-(?:template|variant|hub)="[^"]*"/g, "");
+    const k = TPL.marker(pathname), r = TPL.ROUTES[pathname], hub = r && r.status === "hub";
+    return `<main${a}${k ? ` data-cs-template="${k.template}"${k.variant ? ` data-cs-variant="${k.variant}"` : ""}` : ""}${hub ? ` data-cs-hub="${pathname.slice(1, -1)}"` : ""}>`;
+  });
 
   // the header: replace the page's old site header if it has one, otherwise put it straight after <body> (or its skip link)
   const head = `<!--csn-->${TICKER}${NAV.header(pathname, title)}<!--/csn-->`;

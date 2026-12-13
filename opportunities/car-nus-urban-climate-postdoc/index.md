@@ -15,13 +15,13 @@ National University of Singapore · Kent Ridge Campus, Singapore.
 
 Research positionFor individualsDirect heat relevanceOpenVerified
 
-**Location**: Kent Ridge Campus, Singapore.
-
-**Why this is relevant to heat**: Urban and regional climate modelling; the listing names heat-health among its concerns.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: Kent Ridge Campus, Singapore.
+
 **Pay**: Not disclosed
+
+**Why this is relevant to heat**: Urban and regional climate modelling; the listing names heat-health among its concerns.
 
 **Source checked**: 5 December 2026
 

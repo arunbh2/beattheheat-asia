@@ -7,11 +7,11 @@ licence: CC BY 4.0
 
 > A Khandesh city whose new climate action plan proposes passing a heat action plan. Heat plan: parts in place, no full plan found.
 
-City dossier · India
+City dossier · Maharashtra, India
 
 # Jalgaon
 
-Parts in place, no full plan found
+[Parts in place, no full plan found](#plan)
 
 A Khandesh city whose new climate action plan proposes passing a heat action plan. The evidence read here ties 2 vicious cycles to Jalgaon: the overwhelmed-clinic loop, the farm-debt loop.
 
@@ -36,6 +36,8 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
 The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-jalgaon). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+
+On this page
 
 ## The heat action plan
 

@@ -17,7 +17,8 @@ const ratio = (x, y) => { const p = lum(x), q = lum(y); return (Math.max(p, q) +
 const unopened = [];   // pages that did not load: a stopped server must fail the check, never pass it with nothing measured
 (async () => {
   const b = await chromium.launch(), c = await b.newContext({ viewport: { width: 390, height: 844 }, reducedMotion: "reduce" });
-  await c.addInitScript(() => { try { sessionStorage.setItem("cs-invite-seen", "1"); sessionStorage.setItem("cs-exit-rest", "1"); } catch (e) {} });
+  // rest the pop-ups under the keys join.js ("bth-invite-v1") and everything.js ("cs-exit-rest") read
+  await c.addInitScript(() => { try { sessionStorage.setItem("bth-invite-v1", "1"); sessionStorage.setItem("cs-exit-rest", "1"); } catch (e) {} });
   const p = await c.newPage(), fails = []; let measured = 0, sampled = 0;
   for (const u of urls) {
     try { await p.goto(BASE + u, { waitUntil: "load", timeout: 30000 }); await p.waitForTimeout(150); } catch (e) { unopened.push(u); continue; }

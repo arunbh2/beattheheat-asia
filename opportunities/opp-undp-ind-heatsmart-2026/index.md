@@ -17,13 +17,13 @@ Consulting RFP or tenderFor organisationsDirect heat relevanceDeadline passedVer
 
 A firm to develop a workplan for a heat-smart city and an interactive digital heat-resilience toolkit.
 
-**Location**: India.
-
-**Why this is relevant to heat**: Heat resilience in a city is the subject of the procurement.
-
 **Deadline**: 19 June 2026, 08:00 ETAs published: “19-Jun-26 @ 08:00 AM (New York time)”
 
+**Location**: India.
+
 **Funding**: Not published
+
+**Why this is relevant to heat**: Heat resilience in a city is the subject of the procurement.
 
 **Source checked**: 5 December 2026
 

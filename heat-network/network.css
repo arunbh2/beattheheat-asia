@@ -31,3 +31,17 @@ main ul.hn-cards { list-style: none; padding: 0; margin: 10px 0 0; }
 .hn-acts { display: block; margin: 6px 0 0; font-size: var(--fs-14); }
 .hn-acts a { display: inline-block; padding: 3px 0; }
 @media print { .hn-form, #hn-note { display: none; } .hn-card { content-visibility: visible; break-inside: avoid; } }
+/* "More filters" (Phase 2 page templates): the secondary choices in one disclosure with a count of the ones set */
+.hn-form .cs-more { grid-column: 1 / -1; min-width: 0; }
+.cs-more > summary { min-height: 44px; display: inline-flex; align-items: center; gap: 8px; padding: 0 16px; border: 1px solid var(--ink, #16202B); border-radius: 999px; background: var(--white, #fff); font-weight: 700; font-size: var(--fs-14, .875rem); cursor: pointer; list-style: none; }
+.cs-more > summary::-webkit-details-marker { display: none; }
+.cs-more__n { display: inline-flex; min-width: 22px; height: 22px; padding: 0 6px; align-items: center; justify-content: center; border-radius: 999px; background: var(--ink, #16202B); color: var(--canvas, #FAF7F2); font-size: var(--fs-12, .75rem); font-variant-numeric: tabular-nums lining-nums; }
+.cs-more__n:empty { display: none; }
+.cs-more__b { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); gap: 12px 14px; padding-top: 12px; }
+.cs-more > summary:focus-visible { outline: 3px solid var(--ink, #16202B); outline-offset: 2px; }
+/* Database template (Phase 2, December 2026): the page lines up with the shared header (1400px, the same gutter),
+   and prose keeps a reading measure. */
+main { max-width: 1400px; box-sizing: border-box; }
+main > p, main > .lede, main > h1 { max-width: 70ch; }
+/* the database template's functional title (Hanken 800, sentence case), as styles.css sets it on other database pages */
+main[data-cs-template] h1 { font-family: "Hanken Grotesk", "Hanken fallback", "Segoe UI", Roboto, Arial, sans-serif; font-weight: 800; font-size: clamp(1.75rem, 1.5rem + 1.25vw, 2.5rem); line-height: 1.15; letter-spacing: -.01em; text-transform: none; text-wrap: balance; }

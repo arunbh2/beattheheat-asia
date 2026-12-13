@@ -1,25 +1,29 @@
 ---
 title: "Private capital and extreme heat: what investors price, and what they cannot yet see"
 url: https://beattheheat.asia/fund/private-capital/
-updated: 2026-12-10
+updated: 2026-12-13
 licence: CC BY 4.0
 ---
 
 > How asset owners, infrastructure and venture investors, development finance and reinsurers see extreme heat in South and Southeast Asia, line by line in their own checked words, with Common Shade's reading of what markets do not yet see, labelled proposals and every document with its check.
 
-[Understand Institutional and system lenses](https://beattheheat.asia/understand/#lenses)
-
-Fund · Private capital and markets
+[Fund Institutional and system lenses](https://beattheheat.asia/understand/#lenses)
 
 # Private capital and extreme heat: what investors price, and what they cannot yet see
 
 Private money already moves where heat threatens contracted cash flows: district cooling, cold chains, efficient buildings. Read in their own words, investors' studies, deal records and development finance documents show where capital is going, what it measures, and why the losses heat causes in homes and informal work remain hard to finance.
+
+**What the documents state:** [Where capital is moving](#deals). **Common Shade's reading, kept apart:** [What these documents do not yet see](#reading).
+
+Read from 11 documents in their own checked words; 11 checked so far. [The documents, one by one](#documents)
 
 In short
 
 What do investors price when it comes to extreme heat, and what do they miss? Asset owners, infrastructure and venture investors, development finance and reinsurers, in their own checked words, with a tool showing where heat enters an investment. Nothing here is financial advice.
 
 [Open in WhatsApp](https://wa.me/?text=What%20do%20investors%20price%20when%20it%20comes%20to%20extreme%20heat%2C%20and%20what%20do%20they%20miss%3F%20Asset%20owners%2C%20infrastructure%20and%20venture%20investors%2C%20development%20finance%20and%20reinsurers%2C%20in%20their%20own%20checked%20words%2C%20with%20a%20tool%20showing%20where%20heat%20enters%20an%20investment.%20Nothing%20here%20is%20financial%20advice.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Ffund%2Fprivate-capital%2F)[Print a two-page sheet](https://beattheheat.asia/print/private-capital/)
+
+On this page
 
 How to read these pages
 

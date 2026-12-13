@@ -81,7 +81,7 @@ function one(file) {
   const items = [];
   if (s.slice(0, a).includes('id="heat-today"')) items.push(["heat-today", "Today's heat"]);
   (r + srcs).replace(/<(section|h2)\b([^>]*)>/g, (m, tag, at) => { const id = (at.match(/\bid="([^"]+)"/) || [])[1], l = (at.match(/data-dz="([^"]*)"/) || [])[1]; if (id && l) items.push([id, l]); return m; });
-  const rail = `<!--dz-rail--><div class="dz-body"><nav class="dz-rail" aria-label="On this page"><p class="dz-rail__h" aria-hidden="true">On this page</p><ol>${items.map(([id, l]) => `<li><a href="#${id}">${l}</a></li>`).join("")}</ol></nav><div class="dz-col"><!--/dz-rail-->`;
+  const rail = `<!--dz-rail--><div class="dz-body"><details class="dz-toc" id="dz-toc"><summary class="dz-rail__h">On this page</summary><nav class="dz-rail" aria-label="On this page"><ol>${items.map(([id, l]) => `<li><a href="#${id}">${l}</a></li>`).join("")}</ol></nav></details><script>${require("./toc-js.js")}</script><div class="dz-col"><!--/dz-rail-->`;
   s = s.slice(0, a) + rail + r + "\n  " + srcs + "<!--dz-end--></div></div><!--/dz-end-->\n  " + s.slice(b);
   fs.writeFileSync(file, s);
   return true;

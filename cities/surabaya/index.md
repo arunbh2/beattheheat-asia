@@ -11,7 +11,7 @@ City dossier · Indonesia
 
 # Surabaya
 
-No published city heat plan found
+[No published city heat plan found](#plan)
 
 Indonesia’s second city, long known for its heat, which put in public parks where others put in buildings. The evidence read here ties 2 vicious cycles to Surabaya: the dying-green loop, the green-displacement loop.
 
@@ -36,6 +36,8 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
 The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-surabaya). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+
+On this page
 
 ## The heat action plan
 

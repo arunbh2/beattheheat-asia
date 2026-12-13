@@ -34,3 +34,7 @@ The owner's navigation brief, 13 December 2026. It replaces the November header 
 - **Continuation.** At most one row: a plan saved in this browser (`bth-plan-v1`) in Act and the drawer, else the next unseen stop on the reader's path; nothing when storage is blocked.
 - **Start here.** "Where would you like to begin?" with Feel it, Understand it and Act on it, then "Browse by role" and "Already know what you need? Search Common Shade."; a reader on a path gets "Continue the … path", and the path view offers a way back to the invitations without leaving the path.
 - **Without JavaScript.** The four sections are links to their hubs, Search goes to /sources/ and Start here to /paths/.
+
+## December 2026: page templates (Phase 2)
+
+The header is unchanged by Phase 2. What changed around it: the breadcrumbs, the path bar, the State of the field notice and the footer share the header's width and gutter (`--max` 1400px, `--gutter` clamp(16px, 3.5vw, 40px), in `tools/site-nav.js`), so every left edge lines up at about 16px on a phone and 60px at 1440px; `<main>` carries the page's template (`data-cs-template`, written by `tools/build-nav.js` from `tools/page-templates.js`); and the share button can sit in a template's own `<!--cs-share-->` slot. The homepage and the story are named exceptions in the registry and keep this document's rules. The templates themselves are described in `docs/design-system.md`.

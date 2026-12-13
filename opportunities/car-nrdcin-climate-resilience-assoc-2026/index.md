@@ -15,13 +15,13 @@ licence: CC BY 4.0
 
 JobFor individualsDirect heat relevanceDeadline passedVerified
 
-**Location**: New Delhi, India; about 30% travel.
-
-**Why this is relevant to heat**: The role works on NRDC India's climate resilience programme, whose listing describes work on extreme heat and heat action, with cooling and energy efficiency.
-
 **Deadline**: 20 November 2026 (cut-off time not published)As published: “Kindly send your application by November 20, 2026.”
 
+**Location**: New Delhi, India; about 30% travel.
+
 **Pay**: Not disclosed.
+
+**Why this is relevant to heat**: The role works on NRDC India's climate resilience programme, whose listing describes work on extreme heat and heat action, with cooling and energy efficiency.
 
 **Source checked**: 5 December 2026
 

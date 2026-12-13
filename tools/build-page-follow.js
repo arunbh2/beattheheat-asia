@@ -101,7 +101,7 @@ function pages({ V } = {}) {
     const file = path.join(ROOT, p.slug, "index.html");
     if (!fs.existsSync(file)) throw new Error(`page follow: /${p.slug}/ is not written yet`);
     let h = fs.readFileSync(file, "utf8").replace(BLOCK, "").replace(HEAD, "").replace(NAVL, "").replace(SHORTB, "");
-    const h1 = h.indexOf('<h1 class="pg-h1">'), hEnd = h1 > 0 ? h.indexOf("</header>", h1) : -1;
+    const h1m = h.match(/<h1 class="(?:pg-h1|cs-title[^"]*)">/), h1 = h1m ? h1m.index : -1, hEnd = h1 > 0 ? h.indexOf("</header>", h1) : -1;
     if (hEnd < 0) throw new Error(`page follow: /${p.slug}/ has no page header to hold "In short"`);
     h = h.slice(0, hEnd) + `<!--pfs-->${shortHtml(p)}<!--/pfs-->\n    ` + h.slice(hEnd);
     const rows = numbers(p.slug, regions, live), parts = [numbersHtml(p.slug, rows)], nav = [[T.NUMBERS.id, T.NUMBERS.h]];

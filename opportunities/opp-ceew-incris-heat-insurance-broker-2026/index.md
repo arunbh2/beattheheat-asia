@@ -17,13 +17,13 @@ Consulting RFP or tenderFor organisationsDirect heat relevanceDeadline passedCon
 
 An IRDAI-registered insurance broker to place and support a parametric heat income protection cover for the 2027 heat season, for at least 6,000 informal workers (at least 2,000 women) in Shalimar Bagh, North West Delhi, and Amravati district, Maharashtra, under the Indo-German InCRIS project.
 
-**Location**: Shalimar Bagh, North West Delhi, and Amravati district, Maharashtra, India.
-
-**Why this is relevant to heat**: The assignment places a heat insurance cover that pays informal workers when a heat threshold is crossed.
-
 **Deadline**: 11 December 2026, 23:59 ISTAs published: “Section 8 asks for proposals by 11 December 2026, 11:59 p.m. IST”
 
+**Location**: Shalimar Bagh, North West Delhi, and Amravati district, Maharashtra, India.
+
 **Funding**: Not published
+
+**Why this is relevant to heat**: The assignment places a heat insurance cover that pays informal workers when a heat threshold is crossed.
 
 **Source checked**: 9 December 2026, by the site owner: the source refuses automated readers
 

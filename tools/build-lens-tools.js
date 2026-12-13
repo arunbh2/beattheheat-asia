@@ -83,7 +83,8 @@ module.exports = function build({ V } = {}) {
     for (const [u] of t.more || []) if (!exists(u)) throw new Error(`lens tools: /${slug}/#${t.id} links to ${u}, which does not exist`);
     let h = fs.readFileSync(file, "utf8").replace(BLOCK, "").replace(LINK, "").replace(HEADB, "");
     const nav = h.indexOf('aria-label="On this page"');
-    if (nav > 0) { const ul = h.indexOf('<ul class="sol-bar">', nav); if (ul > 0) { const at = ul + '<ul class="sol-bar">'.length; h = h.slice(0, at) + `<!--ltl--><li><a href="#${t.id}">${esc(t.h)}</a></li><!--/ltl-->` + h.slice(at); } }
+    // the contents list: the shared pill row (<ul class="sol-bar">) or a template's "On this page" (<ol class="cs-toc__l">)
+    if (nav > 0) { const m = /<ul class="sol-bar">|<ol class="cs-toc__l">/.exec(h.slice(nav)); if (m) { const at = nav + m.index + m[0].length; h = h.slice(0, at) + `<!--ltl--><li><a href="#${t.id}">${esc(t.h)}</a></li><!--/ltl-->` + h.slice(at); } }
     const from = nav > 0 ? h.indexOf("</nav>", nav) : h.indexOf("</header>");
     const at = h.indexOf('<section class="br-s"', from);
     if (from < 0 || at < 0) throw new Error(`lens tools: no place for the tool on /${slug}/`);

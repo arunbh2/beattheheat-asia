@@ -217,22 +217,23 @@ const body = `
         <p class="eyebrow eyebrow--break">Solutions library</p>
         <h1 class="h2 tool-h1">${total} ways to protect people <br>from heat, and what each needs.</h1>
         <p class="tool-lede">Passive cooling, active cooling, and the plans, rules and money that make protection last, gathered from around the world with a focus on South and Southeast Asia. Each one says how it works, whether it suits dry or humid heat, what it has done, what it costs, who acts and what could stop it.</p>
-        <p class="sol-caveat"><b>How to read this.</b> It is a rapid evidence map, not a ranking. The label on each solution is the strongest kind of evidence we found for it, not a score. A label describes the evidence, not how good the solution is. Most solutions have not been independently evaluated for health or income effects; each one says what is known, what is inferred and what is uncertain.</p>
-        <p class="sol-caveat"><b>At work.</b> What employers are required to do in heat, country by country: <a href="/act/workplace-heat-law/">Workplace heat law in Asia</a>.</p>
         <div class="sol-bar" role="search">
           <label class="sol-search"><span>Search</span><input id="sol-q" type="search" autocomplete="off" placeholder="For example: roof, fan, insurance, school"></label>
           <div class="sol-types" role="group" aria-label="Kind of solution"><button type="button" data-type="" aria-pressed="true">All <span>${total}</span></button>${libs.map(l => `<button type="button" data-type="${l.type}" aria-pressed="false">${esc(l.label)} <span>${counts[l.type]}</span></button>`).join("")}</div>
-          <label><span>Setting</span><select id="sol-set"><option value="">Any setting</option>${settingOpts}</select></label>
+          ${require("./more-filters.js").more(`<label><span>Setting</span><select id="sol-set"><option value="">Any setting</option>${settingOpts}</select></label>
           <label><span>Heat</span><select id="sol-clim"><option value="">Dry or humid</option><option value="hot-dry">Suits dry heat</option><option value="hot-humid">Suits humid heat</option></select></label>
           <label><span>Evidence</span><select id="sol-ev"><option value="">Any evidence</option><option value="strong">Measured or independently evaluated</option></select></label>
           <fieldset class="sol-eqf"><legend>Equity and access</legend>
             <label><span>Provision</span><select id="sol-eq"><option value="">Any</option>${EQ.T.provisions.map(v => `<option value="${v.id}">${esc(v.label)}</option>`).join("")}</select></label>
             <label><span>Shown as</span><select id="sol-eqs"><option value="inc">Includes it</option><option value="any">Includes it, or names it as needed</option><option value="na">Not yet assessed for it</option></select></label>
             <p class="sol-note">One provision at a time. Read from each record’s own wording. “Not yet assessed” lists records that do not mention the provision: silence is not a finding that it is missing. <a href="/heat-health-and-equity/#taxonomy">What each provision means</a></p>
-          </fieldset>
+          </fieldset>`)}
           <button type="button" class="sol-reset" id="sol-reset">Clear all filters</button>
           <p class="sol-count" id="sol-count" role="status" aria-live="polite">${total} solutions</p>
         </div>
+        <p class="sol-caveat"><b>How to read this.</b> It is a rapid evidence map, not a ranking. The label on each solution is the strongest kind of evidence we found for it, not a score. A label describes the evidence, not how good the solution is. Most solutions have not been independently evaluated for health or income effects; each one says what is known, what is inferred and what is uncertain.</p>
+        <p class="sol-caveat"><b>At work.</b> What employers are required to do in heat, country by country: <a href="/act/workplace-heat-law/">Workplace heat law in Asia</a>.</p>
+        <!--cs-film-->
 ${libs.map(l => `        <section class="sol-group" id="${l.type}" aria-labelledby="${l.type}-h">
           <h2 id="${l.type}-h" class="sol-gh">${esc(l.h)} <span>${counts[l.type]}</span></h2>
           <p class="sol-gp">${esc(l.p)}</p>

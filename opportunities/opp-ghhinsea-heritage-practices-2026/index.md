@@ -17,13 +17,13 @@ Partnership or support callFor organisationsDirect heat relevanceOpenVerified
 
 Community members, practitioners and knowledge-holders are invited to contribute traditional and cultural heat management practices (traditional medicine, vernacular architecture, farming, clothing, oral history) to a public repository.
 
-**Location**: Southeast Asia.
-
-**Why this is relevant to heat**: Heat prevention and management practices are the subject of the call.
-
 **Deadline**: 18 December 2026 (cut-off time not published)As published: “by 18 December 2026”
 
+**Location**: Southeast Asia.
+
 **Funding**: No payment or funding: an unpaid contribution
+
+**Why this is relevant to heat**: Heat prevention and management practices are the subject of the call.
 
 **Source checked**: 5 December 2026
 

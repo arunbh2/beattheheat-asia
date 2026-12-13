@@ -1,15 +1,17 @@
 ---
 title: "Fund and build"
 url: https://beattheheat.asia/fund/
-updated: 2026-12-10
+updated: 2026-12-13
 licence: CC BY 4.0
 ---
 
 > Fund and build on Common Shade: Where money for protection comes from, where it reaches, and what to ask before funding.
 
-Fund and build
+Section
 
 # Fund and build
+
+Who pays for protection, and who pays when it fails?
 
 Where money for protection comes from, where it reaches, and what to ask before funding.
 

@@ -103,7 +103,7 @@
   function renderSignpost() {
     const el = document.getElementById("signpost");
     if (el) { const n = +el.dataset.step, t = G.toolkit.find(x => x.n === n), next = G.toolkit.find(x => x.n === n + 1);
-      if (t) el.innerHTML = `<div class="container signpost__in"><a href="/guide/">Your toolkit</a><span class="signpost__steps" aria-hidden="true">${G.toolkit.map(x => `<i class="${x.n <= n ? "on" : ""}"></i>`).join("")}</span>
+      if (t) el.innerHTML = `<div class="container signpost__in"><a href="/guide/">Toolkit</a><span class="signpost__steps" aria-hidden="true">${G.toolkit.map(x => `<i class="${x.n <= n ? "on" : ""}"></i>`).join("")}</span>
         <span>Step ${n} of ${G.toolkit.length}: <b>${esc(t.verb)}</b></span>${next ? `<span>Next: <a href="${esc(next.href)}"${next.tab ? ' target="_blank" rel="noopener"' : ""}>${esc(next.verb)}: ${esc(next.name)}${next.tab ? NEW_TAB : ""} <span aria-hidden="true">→</span></a></span>` : ""}</div>`; }
     const bx = document.getElementById("signpost-box");
     if (bx) { const t = G.toolkit.find(x => x.n === +bx.dataset.step);

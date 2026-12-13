@@ -15,6 +15,8 @@
 //   in a city search; opportunities filters, the empty state and clear.
 // Needs the local server on 8765 (check-all starts one).
 "use strict";
+// "More filters" (Phase 2 page templates) folds the secondary choices into a native disclosure; open it before choosing.
+const openMore = p => p.evaluate(() => document.querySelectorAll("details.cs-more").forEach(d => { d.open = true; }));
 const fs = require("fs"), path = require("path"), os = require("os");
 const { chromium } = require("playwright");
 const ROOT = path.join(__dirname, ".."), B = process.env.BASE || "http://localhost:8765";
@@ -137,7 +139,7 @@ const leaks = p => p.evaluate(() => [...document.querySelectorAll("main [hidden]
     const oracle = SOL.filter(r => W("cool").test(r.q) && W("roofs?").test(r.q)).map(r => r.id).sort();
     const proofOnly = SOL.filter(r => /proof/.test(r.q) && !W("roof").test(r.q)).map(r => r.id);
     const p = await page({ width: 1440, height: 900 });
-    await p.goto(B + "/solutions/?eq=v-water&keep=1#x", { waitUntil: "load" });
+    await p.goto(B + "/solutions/?eq=v-water&keep=1#x", { waitUntil: "load" }); await openMore(p);
     const got = {};
     for (const q of ["cool roof", "Cool roofs", "cool-roof", "  cool   roof  "]) {
       await p.fill("#sol-q", q); await p.selectOption("#sol-eq", ""); await p.waitForTimeout(250);
@@ -157,7 +159,7 @@ const leaks = p => p.evaluate(() => [...document.querySelectorAll("main [hidden]
   console.log("adjacent filters");
   {
     const p = await page({ width: 390, height: 844 });
-    await p.goto(B + "/resources/heat-action-plans/india/", { waitUntil: "load" });
+    await p.goto(B + "/resources/heat-action-plans/india/", { waitUntil: "load" }); await openMore(p);
     const HAP = [...read("resources/heat-action-plans/india/index.html").matchAll(/<li class="hap-doc" id="([^"]+)" data-state="([^"]*)" data-level="([^"]*)"[^>]*data-q="([^"]*)"/g)].map(m => ({ id: m[1], state: dec(m[2]), level: m[3], q: dec(m[4]).toLowerCase() }));
     const shown = () => p.evaluate(() => { const r = [...document.querySelectorAll(".hap-doc")]; return { ids: r.filter(e => !e.hidden && e.getClientRects().length && !e.closest("[hidden]")).map(e => e.id).sort(), leaked: r.filter(e => e.hidden && e.getClientRects().length).length, status: (document.querySelector("[data-hap-count]") || {}).textContent || "" }; });
     const same = (a, b) => JSON.stringify(a) === JSON.stringify([...b].sort());
@@ -185,7 +187,7 @@ const leaks = p => p.evaluate(() => [...document.querySelectorAll("main [hidden]
       ok(!bad, `${u}: ${n} search field(s), no hidden row drawn`);
     }
     // opportunities: organisations and India, a type, no matches, clear; the status counts what is drawn
-    await p.goto(B + "/opportunities/", { waitUntil: "load" }); await p.waitForTimeout(600);
+    await p.goto(B + "/opportunities/", { waitUntil: "load" }); await p.waitForTimeout(600); await openMore(p);
     const opp = () => p.evaluate(() => { const c = [...document.querySelectorAll(".op-card")]; const m = ((document.querySelector("[data-count]") || {}).textContent || "").match(/[\d,]+/); return { drawn: c.filter(e => e.getClientRects().length && !e.closest("[hidden]")).length, leaked: c.filter(e => e.hidden && e.getClientRects().length).length, said: m ? +m[0].replace(/,/g, "") : -1, text: (document.querySelector("[data-count]") || {}).textContent || "" }; });
     const o0 = await opp();
     await p.selectOption('[data-f="who"]', "organisation"); await p.selectOption('[data-f="country"]', "IN"); await p.waitForTimeout(400);

@@ -34,6 +34,18 @@ function onMap(p, esc, ROOT) {
   return `<section class="br-s" id="on-the-map"><h2>${esc(T.MAP_WORDS.h)}</h2><p class="br-lede">${esc(T.MAP_WORDS.lede)}</p>
       <h3>Cycles</h3><ul class="br-ex">${cyc}</ul><h3>Routes, not cycles</h3><ul class="br-ex">${rts}</ul><h3>Where it can break</h3><ul class="br-ex">${lev}</ul></section>`;
 }
+// the opening's route into the argument: the cycle the lens follows, named and drawn from data/core, with the map link
+function cycleRoute(p, esc, ROOT) {
+  const core = f => JSON.parse(fs.readFileSync(path.join(ROOT, "data", "core", f + ".json"), "utf8"));
+  const L = core("LOOPS"), C = core("CONSEQUENCES"), l = L.find(x => x.id === p.MAP.cycles[0]);
+  if (!l) throw new Error(`system lenses: ${p.slug} has no cycle on the map for its opening`);
+  const name = id => { const c = C.find(x => x.id === id); return c ? c.label.replace(/\n/g, " ") : id; };
+  return `<b>The cycle this page follows:</b> ${esc(l.name)}, where ${esc(l.path.map(name).join(" → "))}, and round again. <a href="/story/#loop-${esc(l.id)}">See it on the systems map</a> · <a href="#on-the-map">Every cycle and route this page touches</a>`;
+}
+// the end of the page: one next task (the cycle on the map), and two related places
+function next(p, esc) {
+  return `<nav class="cs-next" aria-label="Next"><p class="cs-next__k">Next</p><a class="cs-next__go" href="/story/#loop-${esc(p.MAP.cycles[0])}">Follow this cycle on the systems map</a><a href="/actions/">Where cycles can break</a><a href="/evidence-map/">How sure the evidence is</a></nav>`;
+}
 // "Moving now in this field": Signals records with the lens's topic, read at each build
 function moving(p, esc) {
   const topic = p.tag.toLowerCase(), t = SC.topicList(esc, topic);
@@ -46,7 +58,8 @@ module.exports = function build({ page, write, esc, ROOT }) {
   const HEAD = `<link rel="stylesheet" href="/a-livable-future/wb-heat.css?v=${V}"><link rel="stylesheet" href="/fund/fund-lenses.css?v=${V}">`;
   const D = documents(ROOT);
   const out = FL.lensPages(T, D, { section: "Understand", sibs: "The other system lenses", data: "cooling-trap-sources", also: require("./fund-lenses-text.js").PAGES,
-    extraNav: p => [["on-the-map", T.MAP_WORDS.h], ["moving", T.MAP_WORDS.moving]], extra: p => onMap(p, esc, ROOT) + moving(p, esc) }, { page, write, esc, ROOT, HEAD });
+    extraNav: p => [["on-the-map", T.MAP_WORDS.h], ["moving", T.MAP_WORDS.moving]], extra: p => onMap(p, esc, ROOT) + moving(p, esc),
+    route: p => cycleRoute(p, esc, ROOT), next: p => next(p, esc) }, { page, write, esc, ROOT, HEAD });
   fs.mkdirSync(path.join(ROOT, "data", "static"), { recursive: true });
   for (const [f, name] of LISTS) {
     const rows = D.filter(d => d.list === f).map(d => ({ id: d.id, title: d.title, institution: d.institution, place: d.place, year: d.year, date: d.date, kind: T.TIER_SHORT[d.tier], tier: d.tier, page: `${T.SITE}${d.page}`, url: d.url, check: d.status }));

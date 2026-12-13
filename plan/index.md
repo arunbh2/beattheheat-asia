@@ -28,14 +28,14 @@ Plan a response
 # Turn the map
 into a plan.
 
-**Watch: Plan a heat response in six steps** · 0:20 · narrated, with captions
+[Start your plan ](#plan-place)
+For a workshop or a team meeting. Free, no sign up, and what you type stays in this browser.
 
 Six steps take you from who you are protecting to a plan you can run: actions with owners and money, the alert levels that switch them on, how warnings reach people, what could stop it, and a check against WHO’s eight core elements of a heat-health action plan.
 
-[Start your plan ](#plan-step-1)
-For a workshop or a team meeting. Free, no sign up, and what you type stays in this browser.
-
 **Or start from a worked example.** Ahmedabad turned a deadly heatwave into South Asia’s first heat action plan. Thane built its plan ward by ward. Tamil Nadu gave heat an owner across a whole state. Singapore wrote heat into the rules for outdoor work, and Dhaka releases help on the forecast, before the peak.
+
+**Watch: Plan a heat response in six steps** · 0:20 · narrated, with captions
 
 What strong heat plans include with real examples
 

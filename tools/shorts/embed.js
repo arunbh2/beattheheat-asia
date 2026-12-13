@@ -23,6 +23,10 @@ for (const f of SHORTS) {
   // nothing until pressed, so its poster shows instead of a loading spinner
   const slot = s.indexOf("<!--dz-media-->");
   if (slot >= 0) { s = s.slice(0, slot) + block.replace('class="cs-short"', 'class="cs-short dz-media"').replace('preload="metadata"', 'preload="none"') + s.slice(slot); fs.writeFileSync(page, s); n++; continue; }
+  // a template page (docs/design-system.md) keeps the film as a secondary action after its opening, never between the
+  // title and the task: it marks the place with <!--cs-film-->, and the film loads nothing until pressed
+  const film = s.indexOf("<!--cs-film-->");
+  if (film >= 0) { const at = film + "<!--cs-film-->".length; s = s.slice(0, at) + block.replace('preload="metadata"', 'preload="none"') + s.slice(at); fs.writeFileSync(page, s); n++; continue; }
   const h = s.indexOf("</h1>"); if (h < 0) continue;
   const rest = s.slice(h + 5), lead = rest.match(/^\s*<p\b[\s\S]*?<\/p>/);
   const at = h + 5 + (lead ? lead[0].length : 0);

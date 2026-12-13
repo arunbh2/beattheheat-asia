@@ -15,13 +15,13 @@ National University of Singapore · Singapore.
 
 JobFor individualsDirect heat relevanceOpenVerified
 
-**Location**: Singapore.
-
-**Why this is relevant to heat**: Communications for coordinated action on extreme heat and public health.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: Singapore.
+
 **Pay**: Not disclosed
+
+**Why this is relevant to heat**: Communications for coordinated action on extreme heat and public health.
 
 **Source checked**: 9 December 2026
 

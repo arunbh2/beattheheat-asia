@@ -15,13 +15,13 @@ National University of Singapore · Singapore.
 
 Research positionFor individualsDirect heat relevanceOpenVerified
 
-**Location**: Singapore.
-
-**Why this is relevant to heat**: A research post at the Heat Resilience and Performance Centre, which studies extreme heat as a health and performance challenge.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: Singapore.
+
 **Pay**: Not disclosed
+
+**Why this is relevant to heat**: A research post at the Heat Resilience and Performance Centre, which studies extreme heat as a health and performance challenge.
 
 **Source checked**: 9 December 2026
 

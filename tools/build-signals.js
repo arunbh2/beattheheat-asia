@@ -189,7 +189,10 @@ module.exports = function signals({ page, write, esc, hero }) {
     ${g.synthesis ? "</details>" : ""}
   </div></section>`;
   function time2(d) { return `<time datetime="${e(d)}">${e(SM.date(d))}</time>`; }
-  const body = `${hero("News and evidence", T.TITLE, e(T.LEDE))}
+  const first = MV.past[0];
+  // the route into the feed: the newest dated step, and every record as a compact table (Phase 2 page templates)
+  const routeLine = `<p class="cs-route">${first ? `<b>Newest:</b> <a href="#${e(first.anchor)}">${e(first.item)}</a> (${e(SM.date(first.date))}). ` : ""}<a href="?layout=table#records">Every record as a compact table</a></p>`;
+  const body = `${hero("News and evidence", T.TITLE, e(T.LEDE)).replace("</div></header>", routeLine + "</div></header>")}
   ${movedHtml}
   <section class="sg-year" id="records" aria-labelledby="records-h"><div class="container">
     <p class="eyebrow eyebrow--break">Every record</p>

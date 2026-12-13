@@ -15,13 +15,13 @@ licence: CC BY 4.0
 
 Individual consultancyFor individualsDirect heat relevanceDeadline passedVerified
 
-**Location**: Listed under the Paris duty station, with the work location given as remote. Remote
-
-**Why this is relevant to heat**: Supports the ASEAN Cooling Strategy project; experience on energy-efficient cooling is asked for.
-
 **Deadline**: 11 December 2026, 23:59 ETAs published: “Closes 12 December 2026, 04:59 UTC (11 December, 23:59 in New York)”
 
+**Location**: Listed under the Paris duty station, with the work location given as remote. Remote
+
 **Pay**: Not disclosed
+
+**Why this is relevant to heat**: Supports the ASEAN Cooling Strategy project; experience on energy-efficient cooling is asked for.
 
 **Source checked**: 9 December 2026
 

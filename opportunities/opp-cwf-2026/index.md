@@ -17,13 +17,13 @@ Grant or funding callFor organisationsHeat-network organisationDeadline passedVe
 
 Grants to civil society organisations and collectives; climate and environmental justice is one of three priorities.
 
-**Location**: Eligible Commonwealth member countries (see the Foundation's eligible countries list); a project is implemented at least in the applicant's country of registration.
-
-**Why this is relevant to heat**: Civil society work on heat could fit the climate and environmental justice priority.
-
 **Deadline**: 26 October 2026, 13:00 GMTAs published: “1pm GMT on 26 October 2026”
 
+**Location**: Eligible Commonwealth member countries (see the Foundation's eligible countries list); a project is implemented at least in the applicant's country of registration.
+
 **Funding**: Not published
+
+**Why this is relevant to heat**: Civil society work on heat could fit the climate and environmental justice priority.
 
 **Source checked**: 5 December 2026
 

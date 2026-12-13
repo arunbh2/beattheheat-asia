@@ -17,13 +17,13 @@ Grant or funding callFor organisationsDirect heat relevanceDeadline passedVerifi
 
 Funds innovations ready to move to scale, as the call describes them, that help local health actors turn climate-risk signals into timely action, for hazards including extreme heat.
 
-**Location**: Projects implemented in eligible countries in Asia and the Pacific, listed in Appendix B of the funding opportunity.
-
-**Why this is relevant to heat**: Extreme heat is one of the hazards named in the call.
-
 **Deadline**: 8 December 2026, 14:00 ETAs published: “December 8, 2026, 2:00 p.m. ET (extended)”Extended: earlier deadline 17 November 2026
 
+**Location**: Projects implemented in eligible countries in Asia and the Pacific, listed in Appendix B of the funding opportunity.
+
 **Funding**: USD 250,000 to USD 2,000,000 per award
+
+**Why this is relevant to heat**: Extreme heat is one of the hazards named in the call.
 
 **Source checked**: 9 December 2026
 

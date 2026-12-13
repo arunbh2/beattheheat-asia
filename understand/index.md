@@ -1,15 +1,17 @@
 ---
 title: "Understand heat"
 url: https://beattheheat.asia/understand/
-updated: 2026-12-12
+updated: 2026-12-13
 licence: CC BY 4.0
 ---
 
 > Understand heat on Common Shade: What extreme heat does, where, to whom, and how one harm leads to the next.
 
-Understand heat
+Section
 
 # Understand heat
+
+How does one hot day change a life?
 
 What extreme heat does, where, to whom, and how one harm leads to the next.
 

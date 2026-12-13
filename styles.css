@@ -3472,7 +3472,7 @@ body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
 
 /* ---------- hub pages, paths, State of the field, approach and cite (tools/build-pages.js) ---------- */
 .cs-pg { background: var(--canvas); }
-.pg-hero { padding: clamp(40px, 7vw, 88px) 0 clamp(24px, 4vw, 40px); background: radial-gradient(ellipse 70% 90% at 85% 0%, rgba(242,100,48,.12), transparent 70%); }
+.pg-hero { padding: clamp(40px, 7vw, 88px) 0 clamp(24px, 4vw, 40px); }   /* no gradient behind a title (Phase 2) */
 .pg-h1 { font-family: var(--font-display); font-weight: 400; text-transform: uppercase; letter-spacing: .01em; line-height: .98; font-size: clamp(2.6rem, 6.4vw, 5rem); margin: 10px 0 16px; max-width: 16ch; }
 .pg-lede { font-size: clamp(1.05rem, 1.6vw, 1.25rem); line-height: 1.55; color: var(--grey-700, #39424D); max-width: 62ch; margin: 0; }
 .hub { padding-bottom: 32px; }
@@ -4912,3 +4912,107 @@ h1, h2, h3, h4, .pg-h1 { overflow-wrap: anywhere; }
 .eq-reach dt { font-size: var(--fs-12); font-weight: 700; letter-spacing: var(--label-track); text-transform: uppercase; color: var(--grey-700); }
 .eq-reach dd { margin: 0; font-size: var(--fs-14); line-height: 1.5; }
 .eq-sum-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--r-md); background: var(--white); }
+
+/* ---------- Page templates (Phase 2, December 2026) ----------
+   Five templates by the reader's task (tools/page-templates.js; docs/design-system.md): editorial, dashboard, database,
+   tool, directory. The marker is data-cs-template on <main>, written by tools/build-nav.js from the registry. The pieces
+   below are shared by all five; each template's own rules follow. Spacing uses --sp-1 to --sp-8 (the --s-* names above
+   are the same values, kept for the story's opening). */
+:root {
+  --fs-title-ed: clamp(2.25rem, 1.75rem + 2.5vw, 4rem);     /* editorial title: Anton 400, line-height 1.05 */
+  --fs-title-fn: clamp(1.75rem, 1.5rem + 1.25vw, 2.5rem);   /* functional title: Hanken 800, line-height 1.15 */
+  --fs-lead: clamp(1.125rem, 1.02rem + .45vw, 1.375rem);    /* Newsreader lead, 18-22px, line-height 1.4 */
+  --measure: 68ch; --measure-lead: 54ch;
+}
+/* the opening: kicker (where the page sits), one title, one line of orientation or a lead, then the task */
+.cs-open { padding: var(--sp-4) 0 var(--sp-5); }
+.cs-open--ed { padding: var(--sp-5) 0 var(--sp-6); }
+@media (min-width: 1024px) { .cs-open { padding-top: var(--sp-5); } .cs-open--ed { padding: var(--sp-7) 0 var(--sp-7); } }
+.cs-kicker { margin: 0 0 var(--sp-2); font-size: var(--fs-14); font-weight: 600; line-height: 1.4; color: var(--grey-700); }
+.cs-kicker a { color: inherit; }
+.cs-title { margin: 0; font-family: var(--font-body); font-weight: 800; font-size: var(--fs-title-fn); line-height: 1.15; letter-spacing: -.01em; text-transform: none; max-width: 34ch; text-wrap: balance; }
+.cs-title--ed { font-family: var(--font-display); font-weight: 400; font-size: var(--fs-title-ed); line-height: 1.05; letter-spacing: .01em; text-transform: uppercase; max-width: 24ch; }
+.cs-lead { margin: var(--sp-3) 0 0; font-family: var(--font-serif); font-weight: 400; font-size: var(--fs-lead); line-height: 1.4; color: var(--grey-700); max-width: var(--measure-lead); text-wrap: pretty; }
+.cs-scope { margin: var(--sp-2) 0 0; font-size: var(--fs-16); line-height: 1.55; color: var(--grey-700); max-width: var(--measure); }
+.cs-open .cs-sh-top { margin: var(--sp-3) 0 0 !important; }
+/* a route into the page or a source close to its claim: a short line, the link carries the meaning */
+.cs-route { margin: var(--sp-4) 0 0; padding-top: var(--sp-3); border-top: 1px solid var(--line); font-size: var(--fs-16); line-height: 1.55; max-width: var(--measure); }
+.cs-route b { font-weight: 700; }
+.cs-src { margin: var(--sp-2) 0 0; font-size: var(--fs-14); line-height: 1.5; color: var(--grey-700); }
+/* "On this page": a native disclosure on phones and tablets, an open rail beside the reading column from 1024px */
+.cs-toc { margin: 0 0 var(--sp-5); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.cs-toc > summary { min-height: 44px; display: flex; align-items: center; gap: var(--sp-2); font-weight: 700; font-size: var(--fs-16); cursor: pointer; list-style: none; }
+.cs-toc > summary::-webkit-details-marker { display: none; }
+.cs-toc > summary::after { content: ""; width: 8px; height: 8px; margin-left: auto; border-right: 2px solid var(--ink); border-bottom: 2px solid var(--ink); transform: rotate(45deg) translateY(-2px); }
+.cs-toc[open] > summary::after { transform: rotate(-135deg) translateX(-2px); }
+.cs-toc ol, .cs-toc ul { list-style: none; margin: 0; padding: 0 0 var(--sp-3); display: grid; gap: 0; }
+.cs-toc li a { display: block; padding: 10px 0; font-size: var(--fs-16); line-height: 1.4; color: var(--ink); text-decoration-color: var(--line-strong); }
+.cs-toc li a:hover { text-decoration-color: var(--orange); }
+/* "More filters": the secondary choices of a database or directory, with a count of the ones set */
+.cs-more { min-width: 0; }
+.cs-more > summary { min-height: 44px; display: inline-flex; align-items: center; gap: var(--sp-2); padding: 0 var(--sp-4); border: 1px solid var(--ink); border-radius: 999px; background: var(--white); font-weight: 700; font-size: var(--fs-14); cursor: pointer; list-style: none; }
+.cs-more > summary::-webkit-details-marker { display: none; }
+.cs-more__n { display: inline-flex; min-width: 22px; height: 22px; padding: 0 6px; align-items: center; justify-content: center; border-radius: 999px; background: var(--ink); color: var(--canvas); font-size: var(--fs-12); font-variant-numeric: tabular-nums lining-nums; }
+.cs-more__n:empty { display: none; }
+.cs-more[open] > summary { background: var(--sand-50); }
+/* the next task at the end of a page: one primary link, at most two beside it */
+.cs-next { margin: var(--sp-7) 0 0; padding-top: var(--sp-5); border-top: 1px solid var(--ink); display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--sp-3) var(--sp-5); }
+.cs-next__k { flex-basis: 100%; margin: 0; font-size: var(--fs-12); font-weight: 700; letter-spacing: var(--label-track); text-transform: uppercase; color: var(--grey-700); }
+.cs-next a { font-weight: 700; }
+.cs-next .cs-next__go { font-size: var(--fs-18); }
+/* figures that line up use tabular lining numerals; prose keeps proportional ones */
+.cs-num, [data-cs-template] .sol-count, [data-cs-template] [role=status] { font-variant-numeric: tabular-nums lining-nums; }
+/* one visible focus ring on every template: a 3px ink ring with a light gap, inverse on ink */
+[data-cs-template] :focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; box-shadow: 0 0 0 5px var(--canvas); }
+@media (prefers-reduced-motion: reduce) { [data-cs-template] * { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
+/* editorial: an argument to read and brief from (the lens pages). A contents rail on the left from 1024px, a reading
+   column at about 68 characters, tables and diagrams across the whole column; no card around each line */
+.cs-ed { max-width: var(--max); padding-top: 0; }
+.cs-ed .cs-open { max-width: 64rem; }
+.cs-ed__col { min-width: 0; }
+.cs-ed__col > .br-s > p, .cs-ed__col > .br-s > ul:not(.br-ex), .cs-ed__col > .br-s > ol:not(.refs__list), .cs-ed__col > .br-s > h3, .cs-ed__col .br-ex, .cs-ed__col > aside, .cs-ed__col > .cs-short { max-width: var(--measure); }
+.cs-ed .br-s { margin-top: var(--sp-6); }
+.cs-ed .br-s:first-child, .cs-ed__col > :first-child { margin-top: 0; }
+.cs-ed .br-ex { gap: 0; }
+.cs-ed .br-ex li { padding: var(--sp-3) 0; background: none; border: 0; border-top: 1px solid var(--line); border-radius: 0; }
+.cs-ed .br-ex li:last-child { border-bottom: 1px solid var(--line); }
+.cs-ed .cs-short { margin: 0 0 var(--sp-6); max-width: 32rem; }
+.cs-ed .cs-next { max-width: var(--measure); }
+@media (min-width: 1024px) {
+  .cs-ed .br-s { margin-top: var(--sp-7); }
+  .cs-ed__body { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 9fr); column-gap: var(--sp-6); align-items: start; }
+  .cs-ed .cs-toc { position: sticky; top: calc(var(--tk-h, 0px) + var(--csn-h, 72px) + var(--sp-4)); max-height: calc(100vh - var(--tk-h, 0px) - var(--csn-h, 72px) - var(--sp-6)); overflow: auto; margin: 0; border-bottom: 0; }
+  .cs-ed .cs-toc li a { padding: 6px 0; font-size: var(--fs-14); }
+}
+/* from 1024px the opening sets the lead beside the routes into the argument, so a first finding sits in the first screen */
+@media (min-width: 1024px) {
+  .cs-ed .cs-open--ed { max-width: none; display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); column-gap: var(--sp-7); align-items: start; padding: var(--sp-6) 0; }
+  .cs-ed .cs-open--ed > * { grid-column: 1; }
+  .cs-ed .cs-open--ed > .cs-kicker, .cs-ed .cs-open--ed > .cs-title { grid-column: 1 / -1; }
+  .cs-ed .cs-title--ed { max-width: 30ch; }
+  .cs-ed .cs-open__side { grid-column: 2; grid-row: 3 / span 4; }
+  .cs-ed .cs-open__side .cs-route:first-child { margin-top: var(--sp-3); }
+}
+@media print { .cs-toc, .cs-next { display: none !important; } .cs-ed__body { display: block; } .cs-title--ed { font-size: 2.4rem; } }
+/* database, tool, directory and the dashboard's feed and evidence variants: a functional title (Hanken 800, sentence
+   case) and a compact opening, so the search, the first choice or the first record reaches the first screen */
+:is([data-cs-template="database"], [data-cs-template="tool"], [data-cs-template="directory"], [data-cs-template="dashboard"]:not([data-cs-variant="city"])) .pg-hero { padding: var(--sp-5) 0 var(--sp-4); }
+:is([data-cs-template="database"], [data-cs-template="tool"], [data-cs-template="directory"], [data-cs-template="dashboard"]:not([data-cs-variant="city"])) h1:not(.cs-title--ed) { font-family: var(--font-body); font-weight: 800; font-size: var(--fs-title-fn); line-height: 1.15; letter-spacing: -.01em; text-transform: none; max-width: 34ch; margin: var(--sp-1) 0 var(--sp-3); text-wrap: balance; }
+:is([data-cs-template="database"], [data-cs-template="tool"], [data-cs-template="directory"], [data-cs-template="dashboard"]:not([data-cs-variant="city"])) .pg-lede { font-family: var(--font-serif); font-size: var(--fs-lead); line-height: 1.4; max-width: var(--measure-lead); }
+:is([data-cs-template="database"], [data-cs-template="tool"], [data-cs-template="directory"], [data-cs-template="dashboard"]:not([data-cs-variant="city"])) .pg-hero .eyebrow { margin: 0; }
+.pg-hero .cs-route { max-width: var(--measure); }
+.sol-bar .cs-more, .hap-bar .cs-more, .fo-filters .cs-more { flex-basis: 100%; grid-column: 1 / -1; }
+.cs-more__b { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); gap: var(--sp-3); padding-top: var(--sp-3); }
+.cs-more__b > label { display: flex; flex-direction: column; gap: var(--sp-1); min-width: 0; }
+/* tool: the first field sits below the sticky stack when the start action brings it into view */
+#plan-place, [data-cs-template="tool"] [id^="plan-step-"] { scroll-margin-top: calc(var(--tk-h, 0px) + var(--csn-h, 72px) + var(--sp-7)); }
+/* the toolkit strip on tool pages is secondary: a quiet hairline row, not a dark bar */
+.signpost { background: transparent; color: var(--grey-700); border-bottom: 1px solid var(--line); }
+.signpost a { color: var(--ink); text-decoration-color: var(--orange); }
+.signpost__steps i { background: var(--line-strong); }
+.signpost__steps i.on { background: var(--ink); }
+/* Tool, database and directory pages put the first control in the first phone screen: the small drawing beside the
+   title waits for wider screens (Phase 2 page templates). */
+@media (max-width: 1023px) { :is([data-cs-template="tool"], [data-cs-template="database"], [data-cs-template="directory"]) .has-spot > .spot { display: none; } }
+/* Hubs (directory treatment, Phase 2): the section name, then the chapter question the menu asks, then what is here. */
+.pg-hero .hub-q { margin: var(--sp-2) 0 0; max-width: var(--measure-lead); }

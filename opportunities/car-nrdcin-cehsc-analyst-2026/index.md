@@ -17,13 +17,13 @@ Individual consultancyFor individualsDirect heat relevanceDeadline passedVerifie
 
 Supports NRDC India's technical assistance to the Government of Maharashtra for its Centre of Excellence for Heat Resilience and Sustainable Cooling in Nagpur: research, knowledge products, communications and coordination of the Centre's working groups.
 
-**Location**: Nagpur, Maharashtra, India. The listing also asks for the ability to work based in Mumbai or Nagpur, prefers candidates based in Nagpur and in Maharashtra, and mentions about 30% travel.
-
-**Why this is relevant to heat**: The role supports the Maharashtra Centre of Excellence for Heat Resilience and Sustainable Cooling, with research on heat action planning and sustainable cooling.
-
 **Deadline**: 11 December 2026 (cut-off time not published)As published: “Kindly send your application by December 11, 2026.”
 
+**Location**: Nagpur, Maharashtra, India. The listing also asks for the ability to work based in Mumbai or Nagpur, prefers candidates based in Nagpur and in Maharashtra, and mentions about 30% travel.
+
 **Pay**: Not disclosed. The listing says competitive compensation aligned with qualifications, experience and scope.
+
+**Why this is relevant to heat**: The role supports the Maharashtra Centre of Excellence for Heat Resilience and Sustainable Cooling, with research on heat action planning and sustainable cooling.
 
 **Source checked**: 5 December 2026
 

@@ -17,13 +17,13 @@ Consulting RFP or tenderFor organisationsDirect heat relevanceDeadline passedVer
 
 Integrating heat actions into Mumbai's healthcare operations, including a cooling centre implementation guide.
 
-**Location**: Mumbai, India.
-
-**Why this is relevant to heat**: Heat actions in health care and cooling centres are the subject.
-
 **Deadline**: 17 August 2026 (cut-off time not published)As published: “Deadline for receiving Offers: 17 August 2026”
 
+**Location**: Mumbai, India.
+
 **Funding**: Not published
+
+**Why this is relevant to heat**: Heat actions in health care and cooling centres are the subject.
 
 **Source checked**: 5 December 2026
 

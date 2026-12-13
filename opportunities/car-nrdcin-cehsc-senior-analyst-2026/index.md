@@ -17,13 +17,13 @@ Individual consultancyFor individualsDirect heat relevanceDeadline passedVerifie
 
 Leads research on extreme heat, including health impacts, occupational exposure and health-system preparedness, and manages NRDC India's technical support to the Government of Maharashtra for its Centre of Excellence for Heat Resilience and Sustainable Cooling.
 
-**Location**: Mumbai, Maharashtra, India. The listing also asks for the ability to work based in Mumbai or Nagpur, prefers candidates based in Maharashtra and in Mumbai, and mentions about 20-30% travel.
-
-**Why this is relevant to heat**: The role leads research on extreme heat and health and reviews heat action plans for the Maharashtra Centre of Excellence for Heat Resilience and Sustainable Cooling.
-
 **Deadline**: 11 December 2026 (cut-off time not published)As published: “Kindly send your application by December 11, 2026.”
 
+**Location**: Mumbai, Maharashtra, India. The listing also asks for the ability to work based in Mumbai or Nagpur, prefers candidates based in Maharashtra and in Mumbai, and mentions about 20-30% travel.
+
 **Pay**: Not disclosed. The listing says competitive compensation aligned with qualifications, experience and scope.
+
+**Why this is relevant to heat**: The role leads research on extreme heat and health and reviews heat action plans for the Maharashtra Centre of Excellence for Heat Resilience and Sustainable Cooling.
 
 **Source checked**: 5 December 2026
 

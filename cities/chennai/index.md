@@ -7,11 +7,11 @@ licence: CC BY 4.0
 
 > One of India’s hottest and most humid big cities, where homes stay hot long after sunset. Heat plan: parts in place, no full plan found.
 
-City dossier · India
+City dossier · Tamil Nadu, India
 
 # Chennai
 
-Parts in place, no full plan found
+[Parts in place, no full plan found](#plan) 2 state-level plans for Tamil Nadu on file
 
 One of India’s hottest and most humid big cities, where homes stay hot long after sunset. The evidence read here ties 3 vicious cycles to Chennai: the sleepless-nights loop, the overwhelmed-clinic loop, the poverty–heat trap.
 
@@ -36,6 +36,8 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
 The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-chennai). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+
+On this page
 
 ## The heat action plan
 
