@@ -80,9 +80,41 @@
     }
    ],
    "jobposting": null,
+   "type": "tender",
+   "instrument": "contract",
+   "programme": null,
+   "round": "2026",
+   "access": [
+    "procurement"
+   ],
+   "applicants": [
+    "company",
+    "consultancy"
+   ],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "Bidders through APCRDA's procurement; eligibility is set in the tender document.",
+   "geo_codes": [
+    "IN"
+   ],
+   "geo_text": "Amaravati, Andhra Pradesh, India.",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "",
+   "programme_name": "",
+   "purpose": "procurement",
+   "purpose_label": "Tenders and consulting contracts",
    "lifecycle": "open",
    "verification": "verified",
+   "verified_open": true,
+   "terms": {
+    "kind": "contract",
+    "short": "Contract (procurement, not a grant)",
+    "label": "A contract for services or works (procurement, not a grant)",
+    "amount": "Contract value not published in the listing",
+    "disclosed": false
+   },
    "url": "https://beattheheat.asia/opportunities/opp-apcrda-district-cooling-seed-road-2026/"
   },
   {
@@ -165,9 +197,41 @@
     }
    ],
    "jobposting": null,
+   "type": "contribution-call",
+   "instrument": "none",
+   "programme": null,
+   "round": "2026",
+   "access": [
+    "open-call"
+   ],
+   "applicants": [
+    "community"
+   ],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "Community members, practitioners and knowledge-holders.",
+   "geo_codes": [
+    "ASIA"
+   ],
+   "geo_text": "Southeast Asia.",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "Global Heat Health Information Network, Southeast Asia Hub",
+   "programme_name": "",
+   "purpose": "unpaid",
+   "purpose_label": "Unpaid contributions",
    "lifecycle": "open",
    "verification": "verified",
+   "verified_open": true,
+   "terms": {
+    "kind": "unpaid",
+    "short": "No payment",
+    "label": "No payment: an unpaid contribution",
+    "amount": "No payment, as the listing states",
+    "disclosed": false,
+    "unpaid": true
+   },
    "url": "https://beattheheat.asia/opportunities/opp-ghhinsea-heritage-practices-2026/"
   },
   {
@@ -251,9 +315,27 @@
     }
    ],
    "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [
+    "IN"
+   ],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "Natural Resources Defense Council (NRDC), India programme",
+   "programme_name": "",
    "lifecycle": "open",
    "verification": "verified",
+   "verified_open": true,
    "url": "https://beattheheat.asia/opportunities/car-nrdcin-admin-assistant-2026/"
   },
   {
@@ -329,9 +411,25 @@
     }
    ],
    "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "",
+   "programme_name": "",
    "lifecycle": "unknown",
    "verification": "verified",
+   "verified_open": false,
    "url": "https://beattheheat.asia/opportunities/car-hghi-burke-climate-2027/"
   },
   {
@@ -416,9 +514,42 @@
     }
    ],
    "jobposting": null,
+   "type": "prize",
+   "instrument": "grant",
+   "programme": null,
+   "round": "2027",
+   "access": [
+    "periodic-call"
+   ],
+   "applicants": [
+    "company",
+    "ngo",
+    "research"
+   ],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "Projects that apply to Southeast Asia.",
+   "geo_codes": [
+    "ASIA"
+   ],
+   "geo_text": "Southeast Asia.",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "Temasek Trust (through Temasek Foundation)",
+   "programme_name": "",
+   "purpose": "prize",
+   "purpose_label": "Prizes and challenges",
    "lifecycle": "open",
    "verification": "verified",
+   "verified_open": true,
+   "terms": {
+    "kind": "prize",
+    "short": "Prize or challenge",
+    "label": "Prize or challenge (recorded instrument: grant)",
+    "amount": "Amount not published",
+    "disclosed": false
+   },
    "url": "https://beattheheat.asia/opportunities/opp-liveability-cool-earth-2027/"
   },
   {
@@ -498,9 +629,44 @@
     }
    ],
    "jobposting": null,
+   "type": "readiness-window",
+   "instrument": "grant",
+   "programme": "prog-gcf-readiness",
+   "round": "Readiness Strategy 2024 to 2027",
+   "access": [
+    "government",
+    "accredited"
+   ],
+   "applicants": [
+    "national-gov",
+    "accredited"
+   ],
+   "lead_countries": [],
+   "requires": [
+    "government-endorsement"
+   ],
+   "lead_text": "",
+   "elig_text": "National Designated Authorities, or entities they nominate; not open to other organisations directly.",
+   "geo_codes": [
+    "GLOBAL"
+   ],
+   "geo_text": "Developing countries that are Parties to the UNFCCC.",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "",
+   "programme_name": "GCF Readiness and Preparatory Support",
+   "purpose": "readiness",
+   "purpose_label": "Technical assistance and readiness",
    "lifecycle": "rolling",
    "verification": "verified",
+   "verified_open": true,
+   "terms": {
+    "kind": "readiness",
+    "short": "Readiness support",
+    "label": "Readiness support (recorded instrument: grant; who receives it depends on the route)",
+    "amount": "Amount not published",
+    "disclosed": false
+   },
    "url": "https://beattheheat.asia/opportunities/opp-gcf-readiness-2027/"
   },
   {
@@ -564,9 +730,27 @@
     }
    ],
    "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [
+    "SG"
+   ],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "",
+   "programme_name": "",
    "lifecycle": "open",
    "verification": "verified",
+   "verified_open": true,
    "url": "https://beattheheat.asia/opportunities/car-nus-ghhinsea-comms-35102/"
   },
   {
@@ -630,9 +814,27 @@
     }
    ],
    "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [
+    "SG"
+   ],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "",
+   "programme_name": "",
    "lifecycle": "open",
    "verification": "verified",
+   "verified_open": true,
    "url": "https://beattheheat.asia/opportunities/car-nus-ylls-assistant-professor/"
   },
   {
@@ -698,9 +900,27 @@
     }
    ],
    "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [
+    "IN"
+   ],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "CLASP",
+   "programme_name": "",
    "lifecycle": "until-filled",
    "verification": "verified",
+   "verified_open": true,
    "url": "https://beattheheat.asia/opportunities/car-clasp-associate-india/"
   },
   {
@@ -767,9 +987,41 @@
     }
    ],
    "jobposting": null,
+   "type": "contribution-call",
+   "instrument": "none",
+   "programme": null,
+   "round": "2026",
+   "access": [
+    "open-call"
+   ],
+   "applicants": [
+    "research"
+   ],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "Researchers submitting to the journal; the call notes fee support for authors in Research4Life countries.",
+   "geo_codes": [
+    "GLOBAL"
+   ],
+   "geo_text": "Open to research from anywhere.",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "Global Heat Health Information Network (WHO, WMO and NOAA)",
+   "programme_name": "",
+   "purpose": "unpaid",
+   "purpose_label": "Unpaid contributions",
    "lifecycle": "open",
    "verification": "verified",
+   "verified_open": true,
+   "terms": {
+    "kind": "unpaid",
+    "short": "No payment",
+    "label": "No payment: an unpaid contribution",
+    "amount": "No payment, as the listing states",
+    "disclosed": false,
+    "unpaid": true
+   },
    "url": "https://beattheheat.asia/opportunities/opp-plos-climate-heat-health-2026/"
   },
   {
@@ -839,9 +1091,27 @@
     }
    ],
    "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [
+    "IN"
+   ],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "SELCO Foundation",
+   "programme_name": "",
    "lifecycle": "unknown",
    "verification": "verified",
+   "verified_open": false,
    "url": "https://beattheheat.asia/opportunities/car-selco-architect-be-health/"
   },
   {
@@ -905,9 +1175,40 @@
     }
    ],
    "jobposting": null,
+   "type": "grant-call",
+   "instrument": "grant",
+   "programme": "prog-horizon-health",
+   "round": "Cluster 1 Health, 2027 call",
+   "access": [
+    "consortium"
+   ],
+   "applicants": [
+    "research"
+   ],
+   "lead_countries": [],
+   "requires": [
+    "consortium"
+   ],
+   "lead_text": "",
+   "elig_text": "Consortia; international cooperation is encouraged. Whether a partner from a given Asian country receives EU funding depends on Horizon Europe's country list.",
+   "geo_codes": [],
+   "geo_text": "Not limited to Europe for participation; funding of non-European partners depends on the country list.",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "",
+   "programme_name": "Horizon Europe Cluster 1: Health (environment and health topics)",
+   "purpose": "grant",
+   "purpose_label": "Grants and research calls",
    "lifecycle": "upcoming",
    "verification": "conflicting",
+   "verified_open": false,
+   "terms": {
+    "kind": "grant",
+    "short": "Grant",
+    "label": "Grant",
+    "amount": "Amount not published",
+    "disclosed": false
+   },
    "url": "https://beattheheat.asia/opportunities/opp-he-envhlth-02-2027/"
   },
   {
@@ -976,9 +1277,48 @@
     }
    ],
    "jobposting": null,
+   "type": "grant-call",
+   "instrument": "grant",
+   "programme": "prog-iki-small",
+   "round": "Eighth call (2026 to 2027)",
+   "access": [
+    "periodic-call"
+   ],
+   "applicants": [
+    "ngo",
+    "community"
+   ],
+   "lead_countries": [
+    "ANY"
+   ],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "Sub-national, national and regional non-profit organisations in ODA-eligible countries.",
+   "geo_codes": [
+    "GLOBAL"
+   ],
+   "geo_text": "ODA-eligible countries.",
+   "partnership_text": "",
+   "amount": {
+    "min": 60000,
+    "max": 200000,
+    "currency": "EUR",
+    "basis": "per-award"
+   },
    "network_name": "",
+   "programme_name": "IKI Small Grants",
+   "purpose": "grant",
+   "purpose_label": "Grants and research calls",
    "lifecycle": "open",
    "verification": "verified",
+   "verified_open": true,
+   "terms": {
+    "kind": "grant",
+    "short": "Grant",
+    "label": "Grant",
+    "amount": "EUR 60,000 to EUR 200,000, per award",
+    "disclosed": true
+   },
    "url": "https://beattheheat.asia/opportunities/opp-iki-small-2026/"
   },
   {
@@ -1042,9 +1382,27 @@
     }
    ],
    "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [
+    "SG"
+   ],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "",
+   "programme_name": "",
    "lifecycle": "open",
    "verification": "verified",
+   "verified_open": true,
    "url": "https://beattheheat.asia/opportunities/car-nus-urban-climate-postdoc/"
   },
   {
@@ -1110,9 +1468,27 @@
     }
    ],
    "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [
+    "IN"
+   ],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "SELCO Foundation",
+   "programme_name": "",
    "lifecycle": "unknown",
    "verification": "verified",
+   "verified_open": false,
    "url": "https://beattheheat.asia/opportunities/car-selco-pm-disaster-climate/"
   },
   {
@@ -1176,9 +1552,27 @@
     }
    ],
    "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [
+    "SG"
+   ],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "",
+   "programme_name": "",
    "lifecycle": "open",
    "verification": "verified",
+   "verified_open": true,
    "url": "https://beattheheat.asia/opportunities/car-nus-hrpc-programme-manager/"
   },
   {
@@ -1242,9 +1636,27 @@
     }
    ],
    "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [
+    "SG"
+   ],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "",
+   "programme_name": "",
    "lifecycle": "open",
    "verification": "verified",
+   "verified_open": true,
    "url": "https://beattheheat.asia/opportunities/car-nus-ghhinsea-po-35104/"
   },
   {
@@ -1308,9 +1720,27 @@
     }
    ],
    "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [
+    "SG"
+   ],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "",
+   "programme_name": "",
    "lifecycle": "open",
    "verification": "verified",
+   "verified_open": true,
    "url": "https://beattheheat.asia/opportunities/car-nus-hrpc-ra-33856/"
   },
   {
@@ -1374,9 +1804,27 @@
     }
    ],
    "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [
+    "SG"
+   ],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "",
+   "programme_name": "",
    "lifecycle": "open",
    "verification": "verified",
+   "verified_open": true,
    "url": "https://beattheheat.asia/opportunities/car-nus-microclimate-ra-33562/"
   },
   {
@@ -1440,9 +1888,27 @@
     }
    ],
    "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [
+    "SG"
+   ],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "",
+   "programme_name": "",
    "lifecycle": "open",
    "verification": "verified",
+   "verified_open": true,
    "url": "https://beattheheat.asia/opportunities/car-nus-thermal-sensing-engineer/"
   },
   {
@@ -1506,9 +1972,27 @@
     }
    ],
    "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [
+    "SG"
+   ],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "",
+   "programme_name": "",
    "lifecycle": "open",
    "verification": "verified",
+   "verified_open": true,
    "url": "https://beattheheat.asia/opportunities/car-nus-coolnus-rf-35064/"
   },
   {
@@ -1572,9 +2056,27 @@
     }
    ],
    "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [
+    "SG"
+   ],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "",
+   "programme_name": "",
    "lifecycle": "open",
    "verification": "verified",
+   "verified_open": true,
    "url": "https://beattheheat.asia/opportunities/car-nus-microclimate-rf/"
   },
   {
@@ -1668,9 +2170,27 @@
     }
    ],
    "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [
+    "IN"
+   ],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "Natural Resources Defense Council (NRDC), India programme",
+   "programme_name": "",
    "lifecycle": "closed",
    "verification": "verified",
+   "verified_open": false,
    "url": "https://beattheheat.asia/opportunities/car-nrdcin-cehsc-analyst-2026/"
   },
   {
@@ -1756,9 +2276,40 @@
     }
    ],
    "jobposting": null,
+   "type": "rfp",
+   "instrument": "contract",
+   "programme": null,
+   "round": "2026",
+   "access": [
+    "procurement"
+   ],
+   "applicants": [
+    "company"
+   ],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "Insurance brokers registered with IRDAI (direct broker, general, or composite broker), with the experience and declarations the terms of reference set out. An organisation may bid for only one of the two pilot roles.",
+   "geo_codes": [
+    "IN"
+   ],
+   "geo_text": "Shalimar Bagh, North West Delhi, and Amravati district, Maharashtra, India.",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "Council on Energy, Environment and Water (CEEW)",
+   "programme_name": "",
+   "purpose": "procurement",
+   "purpose_label": "Tenders and consulting contracts",
    "lifecycle": "closed",
    "verification": "conflicting",
+   "verified_open": false,
+   "terms": {
+    "kind": "contract",
+    "short": "Contract (procurement, not a grant)",
+    "label": "A contract for services or works (procurement, not a grant)",
+    "amount": "Contract value not published in the listing",
+    "disclosed": false
+   },
    "url": "https://beattheheat.asia/opportunities/opp-ceew-incris-heat-insurance-broker-2026/"
   },
   {
@@ -1836,9 +2387,27 @@
     }
    ],
    "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [
+    "ASIA"
+   ],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "UN Environment Programme",
+   "programme_name": "",
    "lifecycle": "closed",
    "verification": "verified",
+   "verified_open": false,
    "url": "https://beattheheat.asia/opportunities/car-unep-u4e-ee-specialist-288890/"
   },
   {
@@ -1933,9 +2502,27 @@
     }
    ],
    "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [
+    "IN"
+   ],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "Natural Resources Defense Council (NRDC), India programme",
+   "programme_name": "",
    "lifecycle": "closed",
    "verification": "verified",
+   "verified_open": false,
    "url": "https://beattheheat.asia/opportunities/car-nrdcin-cehsc-senior-analyst-2026/"
   },
   {
@@ -2019,9 +2606,45 @@
     }
    ],
    "jobposting": null,
+   "type": "grant-call",
+   "instrument": "mixed",
+   "programme": "prog-gcc-nexa-lighthouse",
+   "round": "2026 call",
+   "access": [
+    "periodic-call"
+   ],
+   "applicants": [],
+   "lead_countries": [
+    "ASIA"
+   ],
+   "requires": [],
+   "lead_text": "Incorporated in an eligible country in Asia or the Pacific.",
+   "elig_text": "Applicants incorporated and implementing in countries across Asia and the Pacific; the full list of eligible countries is in Appendix B of the funding opportunity.",
+   "geo_codes": [
+    "ASIA"
+   ],
+   "geo_text": "Projects implemented in eligible countries in Asia and the Pacific, listed in Appendix B of the funding opportunity.",
+   "partnership_text": "",
+   "amount": {
+    "min": 250000,
+    "max": 2000000,
+    "currency": "USD",
+    "basis": "per-award"
+   },
    "network_name": "",
+   "programme_name": "Nexa Lighthouse (climate and health innovation, Asia and the Pacific)",
+   "purpose": "grant",
+   "purpose_label": "Grants and research calls",
    "lifecycle": "closed",
    "verification": "verified",
+   "verified_open": false,
+   "terms": {
+    "kind": "mixed",
+    "short": "Grant, debt or equity, as published",
+    "label": "Grant, debt or equity, as published",
+    "amount": "USD 250,000 to USD 2,000,000, per award",
+    "disclosed": true
+   },
    "url": "https://beattheheat.asia/opportunities/opp-gcc-nexa-lighthouse-2026/"
   },
   {
@@ -2105,9 +2728,27 @@
     }
    ],
    "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [
+    "IN"
+   ],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "Natural Resources Defense Council (NRDC), India programme",
+   "programme_name": "",
    "lifecycle": "closed",
    "verification": "verified",
+   "verified_open": false,
    "url": "https://beattheheat.asia/opportunities/car-nrdcin-director-program-2026/"
   },
   {
@@ -2183,9 +2824,25 @@
     }
    ],
    "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "UN Environment Programme",
+   "programme_name": "",
    "lifecycle": "closed",
    "verification": "verified",
+   "verified_open": false,
    "url": "https://beattheheat.asia/opportunities/car-unep-scccs-mel-287469/"
   },
   {
@@ -2273,9 +2930,27 @@
     }
    ],
    "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [
+    "IN"
+   ],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "Natural Resources Defense Council (NRDC), India programme",
+   "programme_name": "",
    "lifecycle": "closed",
    "verification": "verified",
+   "verified_open": false,
    "url": "https://beattheheat.asia/opportunities/car-nrdcin-climate-resilience-assoc-2026/"
   },
   {
@@ -2353,9 +3028,27 @@
     }
    ],
    "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [
+    "IN"
+   ],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "UN Environment Programme",
+   "programme_name": "",
    "lifecycle": "closed",
    "verification": "verified",
+   "verified_open": false,
    "url": "https://beattheheat.asia/opportunities/car-unep-urban-heat-expert-287135/"
   },
   {
@@ -2435,9 +3128,42 @@
     }
    ],
    "jobposting": null,
+   "type": "rfq",
+   "instrument": "contract",
+   "programme": null,
+   "round": "2026",
+   "access": [
+    "procurement"
+   ],
+   "applicants": [
+    "consultancy",
+    "research",
+    "company"
+   ],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "Suppliers responding through the UN Global Marketplace.",
+   "geo_codes": [
+    "TH"
+   ],
+   "geo_text": "Thailand.",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "International Labour Organization",
+   "programme_name": "",
+   "purpose": "procurement",
+   "purpose_label": "Tenders and consulting contracts",
    "lifecycle": "closed",
    "verification": "verified",
+   "verified_open": false,
+   "terms": {
+    "kind": "contract",
+    "short": "Contract (procurement, not a grant)",
+    "label": "A contract for services or works (procurement, not a grant)",
+    "amount": "Contract value not published in the listing",
+    "disclosed": false
+   },
    "url": "https://beattheheat.asia/opportunities/opp-ilo-th-heat-review-2026/"
   },
   {
@@ -2516,9 +3242,40 @@
     }
    ],
    "jobposting": null,
+   "type": "grant-call",
+   "instrument": "grant",
+   "programme": "prog-cwf",
+   "round": "2026 to 2027 call",
+   "access": [
+    "periodic-call"
+   ],
+   "applicants": [
+    "ngo",
+    "community",
+    "worker-org"
+   ],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "Not-for-profit organisations and collectives registered in eligible Commonwealth member countries.",
+   "geo_codes": [],
+   "geo_text": "Eligible Commonwealth member countries (see the Foundation's eligible countries list); a project is implemented at least in the applicant's country of registration.",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "",
+   "programme_name": "Commonwealth Foundation grants",
+   "purpose": "grant",
+   "purpose_label": "Grants and research calls",
    "lifecycle": "closed",
    "verification": "verified",
+   "verified_open": false,
+   "terms": {
+    "kind": "grant",
+    "short": "Grant",
+    "label": "Grant",
+    "amount": "Amount not published",
+    "disclosed": false
+   },
    "url": "https://beattheheat.asia/opportunities/opp-cwf-2026/"
   },
   {
@@ -2596,9 +3353,47 @@
     }
    ],
    "jobposting": null,
+   "type": "grant-call",
+   "instrument": "grant",
+   "programme": "prog-global-eba",
+   "round": "Eighth small-size call",
+   "access": [
+    "periodic-call"
+   ],
+   "applicants": [
+    "ngo",
+    "community",
+    "research"
+   ],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "Organisations as the call defined, with a focus on the least developed countries and small island states.",
+   "geo_codes": [
+    "GLOBAL"
+   ],
+   "geo_text": "ODA-eligible countries, with priority for least developed countries and small island states.",
+   "partnership_text": "",
+   "amount": {
+    "min": null,
+    "max": 250000,
+    "currency": "USD",
+    "basis": "per-award"
+   },
    "network_name": "International Union for Conservation of Nature (IUCN)",
+   "programme_name": "Global EbA Fund",
+   "purpose": "grant",
+   "purpose_label": "Grants and research calls",
    "lifecycle": "closed",
    "verification": "verified",
+   "verified_open": false,
+   "terms": {
+    "kind": "grant",
+    "short": "Grant",
+    "label": "Grant",
+    "amount": "Up to USD 250,000, per award",
+    "disclosed": true
+   },
    "url": "https://beattheheat.asia/opportunities/opp-global-eba-small-2026/"
   },
   {
@@ -2674,9 +3469,25 @@
     }
    ],
    "jobposting": null,
+   "type": null,
+   "instrument": null,
+   "programme": null,
+   "round": "",
+   "access": [],
+   "applicants": [],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "",
+   "geo_codes": [],
+   "geo_text": "",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "World Health Organization",
+   "programme_name": "",
    "lifecycle": "closed",
    "verification": "verified",
+   "verified_open": false,
    "url": "https://beattheheat.asia/opportunities/car-who-heat-aq-consultant-2026/"
   },
   {
@@ -2759,9 +3570,43 @@
     }
    ],
    "jobposting": null,
+   "type": "rfp",
+   "instrument": "contract",
+   "programme": null,
+   "round": "2026",
+   "access": [
+    "procurement"
+   ],
+   "applicants": [
+    "consultancy",
+    "research",
+    "company"
+   ],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "Qualified bidders responding through the UN Global Marketplace.",
+   "geo_codes": [
+    "TH",
+    "VN"
+   ],
+   "geo_text": "Asia and the Pacific.",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "United Nations Development Programme (UNDP)",
+   "programme_name": "",
+   "purpose": "procurement",
+   "purpose_label": "Tenders and consulting contracts",
    "lifecycle": "closed",
    "verification": "verified",
+   "verified_open": false,
+   "terms": {
+    "kind": "contract",
+    "short": "Contract (procurement, not a grant)",
+    "label": "A contract for services or works (procurement, not a grant)",
+    "amount": "Contract value not published in the listing",
+    "disclosed": false
+   },
    "url": "https://beattheheat.asia/opportunities/opp-undp-brc-women-heat-2026/"
   },
   {
@@ -2842,9 +3687,41 @@
     }
    ],
    "jobposting": null,
+   "type": "rfp",
+   "instrument": "contract",
+   "programme": null,
+   "round": "2026",
+   "access": [
+    "procurement"
+   ],
+   "applicants": [
+    "consultancy",
+    "company"
+   ],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "Firms submitting offers to C40; a maximum budget of USD 65,000 including taxes.",
+   "geo_codes": [
+    "IN"
+   ],
+   "geo_text": "Mumbai, India.",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "C40 Cities",
+   "programme_name": "",
+   "purpose": "procurement",
+   "purpose_label": "Tenders and consulting contracts",
    "lifecycle": "closed",
    "verification": "verified",
+   "verified_open": false,
+   "terms": {
+    "kind": "contract",
+    "short": "Contract (procurement, not a grant)",
+    "label": "A contract for services or works (procurement, not a grant)",
+    "amount": "Contract value not published in the listing",
+    "disclosed": false
+   },
    "url": "https://beattheheat.asia/opportunities/opp-c40-mumbai-heat-health-2026/"
   },
   {
@@ -2924,9 +3801,41 @@
     }
    ],
    "jobposting": null,
+   "type": "rfp",
+   "instrument": "contract",
+   "programme": null,
+   "round": "2026",
+   "access": [
+    "procurement"
+   ],
+   "applicants": [
+    "consultancy",
+    "company"
+   ],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "Firms responding to the request for proposals (a procurement, not a grant).",
+   "geo_codes": [
+    "IN"
+   ],
+   "geo_text": "India.",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "United Nations Development Programme (UNDP)",
+   "programme_name": "",
+   "purpose": "procurement",
+   "purpose_label": "Tenders and consulting contracts",
    "lifecycle": "closed",
    "verification": "verified",
+   "verified_open": false,
+   "terms": {
+    "kind": "contract",
+    "short": "Contract (procurement, not a grant)",
+    "label": "A contract for services or works (procurement, not a grant)",
+    "amount": "Contract value not published in the listing",
+    "disclosed": false
+   },
    "url": "https://beattheheat.asia/opportunities/opp-undp-ind-heatsmart-2026/"
   },
   {
@@ -3004,9 +3913,42 @@
     }
    ],
    "jobposting": null,
+   "type": "prize",
+   "instrument": "grant",
+   "programme": "prog-grp-challenge",
+   "round": "2026 challenge",
+   "access": [
+    "periodic-call"
+   ],
+   "applicants": [
+    "ngo",
+    "company",
+    "community"
+   ],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "Innovators across the Global South.",
+   "geo_codes": [
+    "GLOBAL"
+   ],
+   "geo_text": "The Global South.",
+   "partnership_text": "",
+   "amount": null,
    "network_name": "Global Resilience Partnership",
+   "programme_name": "GRP Innovation Challenge",
+   "purpose": "prize",
+   "purpose_label": "Prizes and challenges",
    "lifecycle": "closed",
    "verification": "verified",
+   "verified_open": false,
+   "terms": {
+    "kind": "prize",
+    "short": "Prize or challenge",
+    "label": "Prize or challenge (recorded instrument: grant)",
+    "amount": "Amount not published",
+    "disclosed": false
+   },
    "url": "https://beattheheat.asia/opportunities/opp-grp-2026/"
   },
   {
@@ -3085,9 +4027,45 @@
     }
    ],
    "jobposting": null,
+   "type": "grant-call",
+   "instrument": "equity-free",
+   "programme": "prog-unicef-venture",
+   "round": "2026 call",
+   "access": [
+    "periodic-call"
+   ],
+   "applicants": [
+    "company"
+   ],
+   "lead_countries": [],
+   "requires": [],
+   "lead_text": "",
+   "elig_text": "Early-stage technology companies, as the call defined.",
+   "geo_codes": [
+    "GLOBAL"
+   ],
+   "geo_text": "Programme countries, as the call defined.",
+   "partnership_text": "",
+   "amount": {
+    "min": null,
+    "max": 100000,
+    "currency": "USD",
+    "basis": "per-award"
+   },
    "network_name": "UNICEF",
+   "programme_name": "UNICEF Venture Fund: climate and health",
+   "purpose": "grant",
+   "purpose_label": "Grants and research calls",
    "lifecycle": "closed",
    "verification": "verified",
+   "verified_open": false,
+   "terms": {
+    "kind": "equity-free",
+    "short": "Equity-free funding",
+    "label": "Equity-free funding",
+    "amount": "Up to USD 100,000, per award",
+    "disclosed": true
+   },
    "url": "https://beattheheat.asia/opportunities/opp-unicef-climate-health-2026/"
   },
   {
@@ -3152,9 +4130,51 @@
     }
    ],
    "jobposting": null,
+   "type": "grant-call",
+   "instrument": "grant",
+   "programme": "prog-iki-medium",
+   "round": "2026 call (seventh)",
+   "access": [
+    "periodic-call",
+    "consortium"
+   ],
+   "applicants": [
+    "ngo"
+   ],
+   "lead_countries": [
+    "DE"
+   ],
+   "requires": [
+    "germany-based-lead",
+    "local-partner"
+   ],
+   "lead_text": "",
+   "elig_text": "Organisations established in Germany, with one or two local implementing partners in the implementation country.",
+   "geo_codes": [
+    "ASIA"
+   ],
+   "geo_text": "One or two ODA-eligible countries in the Global South.",
+   "partnership_text": "",
+   "amount": {
+    "min": 300000,
+    "max": 800000,
+    "currency": "EUR",
+    "basis": "per-award"
+   },
    "network_name": "",
+   "programme_name": "IKI Medium Grants",
+   "purpose": "grant",
+   "purpose_label": "Grants and research calls",
    "lifecycle": "closed-provider",
    "verification": "conflicting",
+   "verified_open": false,
+   "terms": {
+    "kind": "grant",
+    "short": "Grant",
+    "label": "Grant",
+    "amount": "EUR 300,000 to EUR 800,000, per award",
+    "disclosed": true
+   },
    "url": "https://beattheheat.asia/opportunities/opp-iki-medium-2026/"
   }
  ]

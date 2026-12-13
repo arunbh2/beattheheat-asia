@@ -46,8 +46,8 @@ const progCards = cards(read("heat-economy/money/index.html"), /^<details class=
 let progSeen = 0;
 for (const rec of require(path.join(ROOT, "data/funding/programmes.json")).records) {
   const card = progCards[rec.id]; if (!card) continue;
-  progSeen++; compare("programme", rec.id, card, rec, [["remit", "What it funds"], ["recipients", "Who can receive money"], ["instruments", "Kind of money"], ["geography", "Where"],
-    ["activities", "What it could support"], ["past_support", "Past support (not money available now)"], ["limits_note", "Limits of what we know"]]);
+  progSeen++; compare("programme", rec.id, card, rec, [["remit", "What it supports"], ["recipients", "Who can receive money"], ["instruments", "Kind of money"], ["geography", "Where"],
+    ["activities", "What it could support"], ["past_support", "Past support (not money available now)"], ["limits_note", "Restrictions"]]);
 }
 if (!progSeen) bad.push("programmes: no cards found on heat-economy/money/index.html; the page or its card markup changed, update this check");
 // ---- fixtures: the comparison itself ----

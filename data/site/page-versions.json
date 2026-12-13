@@ -17010,7 +17010,7 @@
   "t": "e022dba20296cd54"
  },
  "/actions/": {
-  "hash": "0063a66fe945646e",
+  "hash": "085e508357990c20",
   "changed": "2026-12-13",
   "t": "bf2f6071234dcb9f"
  },
@@ -17570,9 +17570,9 @@
   "t": "a45d9497970fc8d6"
  },
  "/fund/": {
-  "hash": "5da231ee7e359877",
+  "hash": "64f980f3b771bac7",
   "changed": "2026-12-13",
-  "t": "2cca618b66d4b8a2"
+  "t": "e9b21c19b984baf2"
  },
  "/fund/banks-regulators/": {
   "hash": "6a63688aebfeb3f4",
@@ -17620,7 +17620,7 @@
   "t": "c00b7972f68c75a3"
  },
  "/heat-assembly/": {
-  "hash": "7120e49df9e9d44a",
+  "hash": "3984714657fdaaf8",
   "changed": "2026-12-13",
   "t": "bce5c774ef498f47"
  },
@@ -18610,9 +18610,9 @@
   "t": "e7bb70f4b639eef6"
  },
  "/heat-economy/money/": {
-  "hash": "1fc9920a66f7259e",
+  "hash": "bc4a8d77fe3c6ceb",
   "changed": "2026-12-13",
-  "t": "d7f04582053d6ec2"
+  "t": "6235dc653beded0d"
  },
  "/heat-economy/money/careers/": {
   "hash": "40f6cb4a7eab6edd",
@@ -18658,7 +18658,7 @@
   "t": "a11e352dc5da2317"
  },
  "/heat-network/": {
-  "hash": "e7f90e5c81e63a11",
+  "hash": "f9d0d8ae40739c1a",
   "changed": "2026-12-13",
   "t": "526adec552ef2855"
  },
@@ -18918,7 +18918,7 @@
   "t": "e23ab9ced124e33d"
  },
  "/live-through-a-heatwave/": {
-  "hash": "4c1e6f772b556454",
+  "hash": "64c2bef67a8e5cbd",
   "changed": "2026-12-13",
   "t": "3c93f17a0283637b"
  },
@@ -19508,9 +19508,9 @@
   "t": "999b8386809e7ec2"
  },
  "/opportunities/": {
-  "hash": "d2700cad1d1b2132",
+  "hash": "a4eb7a86f64480d9",
   "changed": "2026-12-13",
-  "t": "c841468b4de0fc18"
+  "t": "8370dcb276bb7fda"
  },
  "/opportunities/car-clasp-associate-india/": {
   "hash": "0d987d3d520cc873",
@@ -19633,98 +19633,98 @@
   "t": "4e94c5639ff2f16e"
  },
  "/opportunities/opp-apcrda-district-cooling-seed-road-2026/": {
-  "hash": "4ed8a46a72bd27bb",
-  "changed": "2026-10-01",
-  "t": "27af0c81a02a40a1"
+  "hash": "c87d0070395eaa0b",
+  "changed": "2026-12-13",
+  "t": "6da94d1343338926"
  },
  "/opportunities/opp-c40-mumbai-heat-health-2026/": {
-  "hash": "8fdd4f2993e50f24",
-  "changed": "2026-10-01",
-  "t": "423f7fb3922034bc"
+  "hash": "04f8b8956bc01089",
+  "changed": "2026-12-13",
+  "t": "43dac63e7f228f79"
  },
  "/opportunities/opp-ceew-incris-heat-insurance-broker-2026/": {
-  "hash": "0bfaab86fd4a2e35",
-  "changed": "2026-12-12",
-  "t": "7398a334a19bfbcd"
+  "hash": "8eb8cde0ce4175cd",
+  "changed": "2026-12-13",
+  "t": "82ea71f220ec628a"
  },
  "/opportunities/opp-cool-bth-eoi/": {
   "hash": "cb37764a9f457bd6",
   "changed": "2026-12-05"
  },
  "/opportunities/opp-cwf-2026/": {
-  "hash": "bc98de86f9ba1e11",
-  "changed": "2026-12-05",
-  "t": "052b78c5a7719b9e"
+  "hash": "ebb9f3d57dc2bfd5",
+  "changed": "2026-12-13",
+  "t": "e1beae11e6ce6ab0"
  },
  "/opportunities/opp-gcc-nexa-lighthouse-2026/": {
-  "hash": "7a742f35732c2d5f",
-  "changed": "2026-12-10",
-  "t": "57e46e81800dfa05"
+  "hash": "aad06893fb9a15c3",
+  "changed": "2026-12-13",
+  "t": "de0028148aa94d95"
  },
  "/opportunities/opp-gcf-readiness-2027/": {
-  "hash": "b05aed39b54609f1",
-  "changed": "2026-12-05",
-  "t": "2bfcd7740295a965"
+  "hash": "b61e204057c9402f",
+  "changed": "2026-12-13",
+  "t": "ef32bbf0b47c0bd7"
  },
  "/opportunities/opp-ghhinsea-heritage-practices-2026/": {
-  "hash": "98f6c5610cedd8bb",
-  "changed": "2026-12-05",
-  "t": "2ac0c71b1505ad3a"
+  "hash": "97757da0b2d372ee",
+  "changed": "2026-12-13",
+  "t": "a37a6b7a4037d059"
  },
  "/opportunities/opp-global-eba-small-2026/": {
-  "hash": "117f62413e1d06f0",
-  "changed": "2026-12-05",
-  "t": "6e3a0a559f1ae373"
+  "hash": "e244569071795218",
+  "changed": "2026-12-13",
+  "t": "9f9f051889724a99"
  },
  "/opportunities/opp-grp-2026/": {
-  "hash": "99cdaea21bd30351",
-  "changed": "2026-12-09",
-  "t": "de4a04397e97095f"
+  "hash": "6cc9fcf0b5f964ff",
+  "changed": "2026-12-13",
+  "t": "b512b9ace1529733"
  },
  "/opportunities/opp-he-envhlth-02-2027/": {
-  "hash": "754bd48db26f03b3",
-  "changed": "2026-12-05",
-  "t": "c109856e686cca0d"
+  "hash": "ab8951d98e9e4ba2",
+  "changed": "2026-12-13",
+  "t": "545d3914e370058a"
  },
  "/opportunities/opp-iki-medium-2026/": {
-  "hash": "bf4fbfbbfeb0f0e1",
-  "changed": "2026-12-09",
-  "t": "40dde93436dcadf9"
+  "hash": "246470956f08d2b5",
+  "changed": "2026-12-13",
+  "t": "60ebe9b9c5113524"
  },
  "/opportunities/opp-iki-small-2026/": {
-  "hash": "d7f6c3707e9aa487",
-  "changed": "2026-12-09",
-  "t": "86418120fcce3a0e"
+  "hash": "bfbfb1ba81800e91",
+  "changed": "2026-12-13",
+  "t": "602318800823b6b9"
  },
  "/opportunities/opp-ilo-th-heat-review-2026/": {
-  "hash": "c56a09d2825bafd1",
-  "changed": "2026-12-09",
-  "t": "cb1763bb5dd84ed0"
+  "hash": "a9c93555e8768e74",
+  "changed": "2026-12-13",
+  "t": "9b7dc41a20d8dac6"
  },
  "/opportunities/opp-liveability-cool-earth-2027/": {
-  "hash": "10dfeb34621cf160",
-  "changed": "2026-10-01",
-  "t": "8db40d188b0fcf7f"
+  "hash": "d4eb2d403d1ca420",
+  "changed": "2026-12-13",
+  "t": "c7adf4baa0d756cf"
  },
  "/opportunities/opp-plos-climate-heat-health-2026/": {
-  "hash": "2aa472f6abe8605d",
-  "changed": "2026-10-01",
-  "t": "b371ed6e97418ec1"
+  "hash": "54d86397f68ba94c",
+  "changed": "2026-12-13",
+  "t": "cb9ecaa13312ace4"
  },
  "/opportunities/opp-undp-brc-women-heat-2026/": {
-  "hash": "bc2b93a241919ad9",
-  "changed": "2026-12-05",
-  "t": "f808d7f48278e186"
+  "hash": "206c7e811b18685a",
+  "changed": "2026-12-13",
+  "t": "120f8d7768b0da1a"
  },
  "/opportunities/opp-undp-ind-heatsmart-2026/": {
-  "hash": "ddf18f8392eab468",
-  "changed": "2026-12-05",
-  "t": "8adc9ef3a895ba1b"
+  "hash": "d42dfa77a42eb660",
+  "changed": "2026-12-13",
+  "t": "bd22ab610a1169fb"
  },
  "/opportunities/opp-unicef-climate-health-2026/": {
-  "hash": "c0359fe14ae3b47b",
-  "changed": "2026-12-09",
-  "t": "c566b6e477b6a491"
+  "hash": "b2aeb841e6f0029e",
+  "changed": "2026-12-13",
+  "t": "62c2c76a599d8916"
  },
  "/paths/": {
   "hash": "df19ea438bbf729f",
@@ -19812,7 +19812,7 @@
   "t": "12d0be3c20948fe1"
  },
  "/plan/": {
-  "hash": "3229e2ea604526ec",
+  "hash": "ebb1c296534e2291",
   "changed": "2026-12-13",
   "t": "68cd060bf573dff5"
  },
@@ -20452,7 +20452,7 @@
   "t": "ab4ed29cddc4a4ab"
  },
  "/signals/": {
-  "hash": "fb265a8698bf8035",
+  "hash": "45f6855841716a88",
   "changed": "2026-12-13",
   "t": "8fd4d345b5a59042"
  },

@@ -23,35 +23,39 @@ Kind of funder
 
 Who funds work relevant to extreme heat in South and Southeast Asia, through which programmes, and how each can be reached. A funder is not an open call: most of these programmes are not accepting applications today, and several are reached only through an accredited entity, a government nomination, a consortium or an invitation.
 
-Adaptation Fund locally led adaptation (single-country grants)Related remit with a clear heat applicationThrough accredited entitiesGovernment nomination or endorsementAdaptation Fund
+Adaptation Fund locally led adaptation (single-country grants)Related remit with a clear heat applicationThrough accredited entitiesGovernment nomination or endorsementNo linked round in this collectionAdaptation Fund
 
-#### What it funds
+#### What it supports
 
 Grants for locally led adaptation projects, submitted through accredited implementing entities.
-
-#### How it connects to heat
-
-Common Shade's reading. Locally led adaptation can include heat measures chosen by communities; the window is not heat-specific.
-
-#### How to reach it
-
-Through accredited entities; Government nomination or endorsement. Proposals are submitted by implementing entities accredited to the Fund.
-
-#### Who can receive money
-
-Accredited implementing entities, working with local actors.
-
-#### Kind of money
-
-Grant
 
 #### What it could support
 
 Community organising and participation, Pilots and demonstrations, Recurring delivery and maintenance
 
-#### Calls and rounds
+#### How it connects to heat
 
-No current call recorded here.
+Common Shade's reading. Locally led adaptation can include heat measures chosen by communities; the window is not heat-specific.
+
+#### Who can receive money
+
+Accredited implementing entities, working with local actors.
+
+#### How to approach it
+
+Through accredited entities; Government nomination or endorsement. Proposals are submitted by implementing entities accredited to the Fund.
+
+#### Restrictions
+
+Not documented in the sources read.
+
+#### Kind of money
+
+Grant
+
+#### Linked rounds in this collection
+
+No linked round in this collection.
 
 #### Past support (not money available now)
 
@@ -79,39 +83,45 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Check institutional eligibility](https://www.adaptation-fund.org/apply-funding/locally-led-adaptation/lla-single-country-grants/)
+[Check institutional eligibility](https://www.adaptation-fund.org/apply-funding/locally-led-adaptation/lla-single-country-grants/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-af-lla)
 
 **Source checked:** 5 December 2026 · [Adaptation Fund: LLA Single Country Grants](https://www.adaptation-fund.org/apply-funding/locally-led-adaptation/lla-single-country-grants/)
 
-IKI Medium GrantsPotential connection requiring confirmationPeriodic competitive callsConsortium or institutional leadInternational Climate Initiative (IKI)
+IKI Medium GrantsPotential connection requiring confirmationPeriodic competitive callsConsortium or institutional leadLinked round closed; programme continuesInternational Climate Initiative (IKI)
 
-#### What it funds
+#### What it supports
 
 Grants for climate action and biodiversity projects in ODA-eligible countries, led by organisations based in Germany with local partners.
-
-#### How it connects to heat
-
-Common Shade's reading. Adaptation has been one of the call's themes; whether a heat project fits a given year's priorities needs confirming in that year's funding announcement.
-
-#### How to reach it
-
-Periodic competitive calls; Consortium or institutional lead. Annual call; the lead is an organisation established in Germany, working with local partner organisations.
-
-#### Who can receive money
-
-Non-profit organisations based in Germany, with one or two local implementing partners.
-
-#### Kind of money
-
-Grant
 
 #### What it could support
 
 Pilots and demonstrations, Policy and institutional capacity
 
-#### Calls and rounds
+#### How it connects to heat
+
+Common Shade's reading. Adaptation has been one of the call's themes; whether a heat project fits a given year's priorities needs confirming in that year's funding announcement.
+
+#### Who can receive money
+
+Non-profit organisations based in Germany, with one or two local implementing partners.
+
+#### How to approach it
+
+Periodic competitive calls; Consortium or institutional lead. Annual call; the lead is an organisation established in Germany, working with local partner organisations.
+
+#### Restrictions
+
+Not documented in the sources read.
+
+#### Kind of money
+
+Grant
+
+#### Linked rounds in this collection
 
 - [IKI Medium Grants 2026](https://beattheheat.asia/opportunities/opp-iki-medium-2026/) · Closed
+
+A round that closed does not close the programme.
 
 #### Past support (not money available now)
 
@@ -139,39 +149,43 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Check institutional eligibility](https://www.international-climate-initiative.com/en/find-funding/medium-grants/)
+[Check institutional eligibility](https://www.international-climate-initiative.com/en/find-funding/medium-grants/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-iki-medium)
 
 **Source checked:** 9 December 2026 · [International Climate Initiative (IKI): Medium Grants](https://www.international-climate-initiative.com/en/find-funding/medium-grants/)
 
-Climate Justice Resilience Fund grantsPotential connection requiring confirmationNo public application route foundClimate Justice Resilience Fund
+Climate Justice Resilience Fund grantsPotential connection requiring confirmationNo public application route foundNo linked round in this collectionClimate Justice Resilience Fund
 
-#### What it funds
+#### What it supports
 
 Grants for community-led, rights-based approaches to climate resilience.
-
-#### How it connects to heat
-
-Common Shade's reading. Community-led resilience work could address heat; the fund's priorities are set by its own process.
-
-#### How to reach it
-
-No public application route found. No open call was found on its site at the check (21 November 2026).
-
-#### Who can receive money
-
-Community-led organisations, as the fund selects.
-
-#### Kind of money
-
-Grant
 
 #### What it could support
 
 Community organising and participation
 
-#### Calls and rounds
+#### How it connects to heat
 
-No current call recorded here.
+Common Shade's reading. Community-led resilience work could address heat; the fund's priorities are set by its own process.
+
+#### Who can receive money
+
+Community-led organisations, as the fund selects.
+
+#### How to approach it
+
+No public application route found. No open call was found on its site at the check (21 November 2026).
+
+#### Restrictions
+
+Not documented in the sources read.
+
+#### Kind of money
+
+Grant
+
+#### Linked rounds in this collection
+
+No linked round in this collection.
 
 #### Past support (not money available now)
 
@@ -199,39 +213,45 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://www.cjrfund.org/)
+[Monitor future calls](https://www.cjrfund.org/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-cjrf)
 
 **Source checked:** 9 December 2026 · [Climate Justice Resilience Fund: Climate Justice Resilience Fund](https://www.cjrfund.org/)
 
-Commonwealth Foundation grantsPotential connection requiring confirmationPeriodic competitive callsCommonwealth Foundation
+Commonwealth Foundation grantsPotential connection requiring confirmationPeriodic competitive callsLinked round closed; programme continuesCommonwealth Foundation
 
-#### What it funds
+#### What it supports
 
 Grants to civil society organisations and collectives in Commonwealth member countries; climate and environmental justice is one priority.
-
-#### How it connects to heat
-
-Common Shade's reading. Civil society work on heat and climate justice could fit the climate and environmental justice priority.
-
-#### How to reach it
-
-Periodic competitive calls.
-
-#### Who can receive money
-
-Not-for-profit organisations and collectives in eligible Commonwealth countries.
-
-#### Kind of money
-
-Grant
 
 #### What it could support
 
 Community organising and participation, Policy and institutional capacity
 
-#### Calls and rounds
+#### How it connects to heat
+
+Common Shade's reading. Civil society work on heat and climate justice could fit the climate and environmental justice priority.
+
+#### Who can receive money
+
+Not-for-profit organisations and collectives in eligible Commonwealth countries.
+
+#### How to approach it
+
+Periodic competitive calls.
+
+#### Restrictions
+
+Not documented in the sources read.
+
+#### Kind of money
+
+Grant
+
+#### Linked rounds in this collection
 
 - [Commonwealth Foundation open grants call 2026 to 2027](https://beattheheat.asia/opportunities/opp-cwf-2026/) · Closed
+
+A round that closed does not close the programme.
 
 #### Past support (not money available now)
 
@@ -259,39 +279,43 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://commonwealthfoundation.com/grants/annual/)
+[Monitor future calls](https://commonwealthfoundation.com/grants/annual/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-cwf)
 
 **Source checked:** 5 December 2026 · [Commonwealth Foundation: Open grants call](https://commonwealthfoundation.com/grants/annual/)
 
-Advancing Research on Climate and HealthRelated remit with a clear heat applicationPeriodic competitive callsInternational Development Research Centre
+Advancing Research on Climate and HealthRelated remit with a clear heat applicationPeriodic competitive callsNo linked round in this collectionInternational Development Research Centre
 
-#### What it funds
+#### What it supports
 
 Research on climate and health with the UK's FCDO.
-
-#### How it connects to heat
-
-Common Shade's reading. Climate and health research includes heat-related illness and health systems.
-
-#### How to reach it
-
-Periodic competitive calls.
-
-#### Who can receive money
-
-Research institutions, through calls.
-
-#### Kind of money
-
-Grant
 
 #### What it could support
 
 Research and evidence
 
-#### Calls and rounds
+#### How it connects to heat
 
-No current call recorded here. Calls have been periodic; the next one is not announced.
+Common Shade's reading. Climate and health research includes heat-related illness and health systems.
+
+#### Who can receive money
+
+Research institutions, through calls.
+
+#### How to approach it
+
+Periodic competitive calls.
+
+#### Restrictions
+
+Not documented in the sources read.
+
+#### Kind of money
+
+Grant
+
+#### Linked rounds in this collection
+
+No linked round in this collection. Calls have been periodic; the next one is not announced.
 
 #### Past support (not money available now)
 
@@ -319,39 +343,43 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://idrc-crdi.ca/en/initiative/advancing-research-climate-and-health)
+[Monitor future calls](https://idrc-crdi.ca/en/initiative/advancing-research-climate-and-health) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-idrc-arch)
 
 **Source checked:** 9 December 2026 · [International Development Research Centre (IDRC): Advancing Research on Climate and Health](https://idrc-crdi.ca/en/initiative/advancing-research-climate-and-health)
 
-Climate Adaptation and Resilience (CLARE)Related remit with a clear heat applicationPeriodic competitive callsConsortium or institutional leadInternational Development Research Centre, with UK Foreign, Commonwealth and Development Office
+Climate Adaptation and Resilience (CLARE)Related remit with a clear heat applicationPeriodic competitive callsConsortium or institutional leadNo linked round in this collectionInternational Development Research Centre, with UK Foreign, Commonwealth and Development Office
 
-#### What it funds
+#### What it supports
 
 Research for climate adaptation and resilience, co-funded by IDRC and the UK.
-
-#### How it connects to heat
-
-Common Shade's reading. Adaptation research on heat risk fits the programme's adaptation and resilience remit.
-
-#### How to reach it
-
-Periodic competitive calls; Consortium or institutional lead.
-
-#### Who can receive money
-
-Research institutions, through competitive calls.
-
-#### Kind of money
-
-Grant
 
 #### What it could support
 
 Research and evidence, Policy and institutional capacity
 
-#### Calls and rounds
+#### How it connects to heat
 
-No current call recorded here. Calls have been periodic; the next one is not announced.
+Common Shade's reading. Adaptation research on heat risk fits the programme's adaptation and resilience remit.
+
+#### Who can receive money
+
+Research institutions, through competitive calls.
+
+#### How to approach it
+
+Periodic competitive calls; Consortium or institutional lead.
+
+#### Restrictions
+
+Not documented in the sources read.
+
+#### Kind of money
+
+Grant
+
+#### Linked rounds in this collection
+
+No linked round in this collection. Calls have been periodic; the next one is not announced.
 
 #### Past support (not money available now)
 
@@ -379,39 +407,45 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Check institutional eligibility](https://idrc-crdi.ca/en/initiative/climate-adaptation-and-resilience-clare)
+[Check institutional eligibility](https://idrc-crdi.ca/en/initiative/climate-adaptation-and-resilience-clare) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-idrc-clare)
 
 **Source checked:** 5 December 2026 · [International Development Research Centre (IDRC): Climate Adaptation and Resilience (CLARE)](https://idrc-crdi.ca/en/initiative/climate-adaptation-and-resilience-clare)
 
-Horizon Europe Cluster 1: Health (environment and health topics)Related remit with a clear heat applicationConsortium or institutional leadEuropean Commission
+Horizon Europe Cluster 1: Health (environment and health topics)Related remit with a clear heat applicationConsortium or institutional leadRound: UpcomingEuropean Commission
 
-#### What it funds
+#### What it supports
 
 Research and innovation actions on environment and health, including climate-related exposures.
-
-#### How it connects to heat
-
-Common Shade's reading. Climate-related exposures include heat; the topic encourages international cooperation.
-
-#### How to reach it
-
-Consortium or institutional lead. Consortia apply through the Funding and Tenders portal; whether a partner from a given Asian country receives EU funding depends on Horizon Europe's list of countries eligible for funding.
-
-#### Who can receive money
-
-Consortia; eligibility for funding of partners outside Europe depends on the programme's country list.
-
-#### Kind of money
-
-Grant
 
 #### What it could support
 
 Research and evidence
 
-#### Calls and rounds
+#### How it connects to heat
+
+Common Shade's reading. Climate-related exposures include heat; the topic encourages international cooperation.
+
+#### Who can receive money
+
+Consortia; eligibility for funding of partners outside Europe depends on the programme's country list.
+
+#### How to approach it
+
+Consortium or institutional lead. Consortia apply through the Funding and Tenders portal; whether a partner from a given Asian country receives EU funding depends on Horizon Europe's list of countries eligible for funding.
+
+#### Restrictions
+
+Not documented in the sources read.
+
+#### Kind of money
+
+Grant
+
+#### Linked rounds in this collection
 
 - [Horizon Europe: integrating climate-related exposures into the human exposome (HORIZON-HLTH-2027-01-ENVHLTH-02)](https://beattheheat.asia/opportunities/opp-he-envhlth-02-2027/) · Upcoming
+
+A round that closed does not close the programme.
 
 #### Past support (not money available now)
 
@@ -439,39 +473,43 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Check institutional eligibility](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-ENVHLTH-02)
+[Check institutional eligibility](https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/HORIZON-HLTH-2027-01-ENVHLTH-02) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-horizon-health)
 
 **Source checked:** 5 December 2026 · [European Commission (Funding and Tenders portal): HORIZON-HLTH-2027-01-ENVHLTH-02: Integrating climate-related exposures into the human exposome](https://ec.europa.eu/info/funding-tenders/opportunities/data/topicDetails/horizon-hlth-2027-01-envhlth-02.json)
 
-Nexa (climate and health, Africa, Latin America and the Caribbean)Explicit heat focusPeriodic competitive callsGrand Challenges Canada
+Nexa (climate and health, Africa, Latin America and the Caribbean)Explicit heat focusPeriodic competitive callsNo linked round in this collectionGrand Challenges Canada
 
-#### What it funds
+#### What it supports
 
 Climate and health innovation in Africa, Latin America and the Caribbean, including extreme heat.
-
-#### How it connects to heat
-
-Common Shade's reading. Heat is one of the hazards the programme covers; its 2026 call was for Africa, Latin America and the Caribbean, not Asia.
-
-#### How to reach it
-
-Periodic competitive calls.
-
-#### Who can receive money
-
-Organisations; implementation in eligible countries outside Asia.
-
-#### Kind of money
-
-Grant
 
 #### What it could support
 
 Pilots and demonstrations, Scaling and replication
 
-#### Calls and rounds
+#### How it connects to heat
 
-No current call recorded here. Calls have been periodic; the next one is not announced.
+Common Shade's reading. Heat is one of the hazards the programme covers; its 2026 call was for Africa, Latin America and the Caribbean, not Asia.
+
+#### Who can receive money
+
+Organisations; implementation in eligible countries outside Asia.
+
+#### How to approach it
+
+Periodic competitive calls.
+
+#### Restrictions
+
+Not documented in the sources read.
+
+#### Kind of money
+
+Grant
+
+#### Linked rounds in this collection
+
+No linked round in this collection. Calls have been periodic; the next one is not announced.
 
 #### Past support (not money available now)
 
@@ -499,43 +537,49 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://www.grandchallenges.ca/funding-opportunity-nexa/)
+[Monitor future calls](https://www.grandchallenges.ca/funding-opportunity-nexa/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-gcc-nexa)
 
 **Source checked:** 5 December 2026 · [Grand Challenges Canada: Funding Opportunity: Nexa](https://www.grandchallenges.ca/funding-opportunity-nexa/)
 
-Nexa Lighthouse (climate and health innovation, Asia and the Pacific)Explicit heat focusPeriodic competitive callsGrand Challenges Canada, with AVPN
+Nexa Lighthouse (climate and health innovation, Asia and the Pacific)Explicit heat focusPeriodic competitive callsLinked round closed; programme continuesGrand Challenges Canada, with AVPN
 
-#### What it funds
+#### What it supports
 
 Funds proven climate and health innovations in Asia and the Pacific that help health actors act on climate-risk signals, with extreme heat one of its hazards.
-
-#### How it connects to heat
-
-Common Shade's reading. Extreme heat is named as one of the hazards the call addresses.
-
-#### How to reach it
-
-Periodic competitive calls. Applications go through Grand Challenges Canada's Fluxx portal during an open call.
-
-#### Who can receive money
-
-Applicants incorporated and implementing in countries across Asia and the Pacific.
-
-#### Kind of money
-
-Grant
-
-#### Where
-
-Implementation in eligible countries in Asia and the Pacific listed in the call's Appendix B.
 
 #### What it could support
 
 Scaling and replication, Pilots and demonstrations
 
-#### Calls and rounds
+#### How it connects to heat
+
+Common Shade's reading. Extreme heat is named as one of the hazards the call addresses.
+
+#### Who can receive money
+
+Applicants incorporated and implementing in countries across Asia and the Pacific.
+
+#### Where
+
+Implementation in eligible countries in Asia and the Pacific listed in the call's Appendix B.
+
+#### How to approach it
+
+Periodic competitive calls. Applications go through Grand Challenges Canada's Fluxx portal during an open call.
+
+#### Restrictions
+
+Not documented in the sources read.
+
+#### Kind of money
+
+Grant
+
+#### Linked rounds in this collection
 
 - [Nexa Lighthouse: Transition to Scale funding for climate and health innovation in Asia and the Pacific](https://beattheheat.asia/opportunities/opp-gcc-nexa-lighthouse-2026/) · Closed
+
+A round that closed does not close the programme.
 
 #### Past support (not money available now)
 
@@ -563,39 +607,43 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://www.grandchallenges.ca/portfolio/nexa-lighthouse/)
+[Monitor future calls](https://www.grandchallenges.ca/portfolio/nexa-lighthouse/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-gcc-nexa-lighthouse)
 
 **Source checked:** 9 December 2026 · [Grand Challenges Canada: Funding Opportunity: Nexa Lighthouse](https://www.grandchallenges.ca/funding-opportunity-nexa-lighthouse/) · [Grand Challenges Canada: Nexa Lighthouse](https://www.grandchallenges.ca/portfolio/nexa-lighthouse/)
 
-Wellcome Climate Impacts AwardsRelated remit with a clear heat applicationPeriodic competitive callsConsortium or institutional leadWellcome
+Wellcome Climate Impacts AwardsRelated remit with a clear heat applicationPeriodic competitive callsConsortium or institutional leadNo linked round in this collectionWellcome
 
-#### What it funds
+#### What it supports
 
 Research awards that make the health effects of climate change visible, with stakeholders engaged.
-
-#### How it connects to heat
-
-Common Shade's reading. Heat-related health effects are within the scheme's scope of climate's effects on health.
-
-#### How to reach it
-
-Periodic competitive calls; Consortium or institutional lead.
-
-#### Who can receive money
-
-Research teams; see the scheme page for eligibility.
-
-#### Kind of money
-
-Grant
 
 #### What it could support
 
 Research and evidence
 
-#### Calls and rounds
+#### How it connects to heat
 
-No current call recorded here. Calls have been periodic; the next one is not announced.
+Common Shade's reading. Heat-related health effects are within the scheme's scope of climate's effects on health.
+
+#### Who can receive money
+
+Research teams; see the scheme page for eligibility.
+
+#### How to approach it
+
+Periodic competitive calls; Consortium or institutional lead.
+
+#### Restrictions
+
+Not documented in the sources read.
+
+#### Kind of money
+
+Grant
+
+#### Linked rounds in this collection
+
+No linked round in this collection. Calls have been periodic; the next one is not announced.
 
 #### Past support (not money available now)
 
@@ -628,39 +676,43 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Check institutional eligibility](https://wellcome.org/research-funding/schemes/climate-impacts-awards-unlocking-urgent-climate-action-making-health-2)
+[Check institutional eligibility](https://wellcome.org/research-funding/schemes/climate-impacts-awards-unlocking-urgent-climate-action-making-health-2) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-wellcome-cia)
 
 **Source checked:** 9 December 2026 · [Wellcome: Climate Impacts Awards](https://wellcome.org/research-funding/schemes/climate-impacts-awards-unlocking-urgent-climate-action-making-health-2)
 
-ClimateWorks Adaptation and Resilience FundExplicit heat focusPeriodic competitive callsInvitation onlyClimateWorks Foundation
+ClimateWorks Adaptation and Resilience FundExplicit heat focusPeriodic competitive callsInvitation onlyNo linked round in this collectionClimateWorks Foundation
 
-#### What it funds
+#### What it supports
 
 Pooled philanthropic fund for adaptation and resilience; it ran a global call for extreme heat solutions.
-
-#### How it connects to heat
-
-Common Shade's reading. Its global call funded extreme heat solutions, with grantees in South and Southeast Asia.
-
-#### How to reach it
-
-Periodic competitive calls; Invitation only.
-
-#### Who can receive money
-
-Organisations selected through calls.
-
-#### Kind of money
-
-Grant
 
 #### What it could support
 
 Pilots and demonstrations, Community organising and participation
 
-#### Calls and rounds
+#### How it connects to heat
 
-No current call recorded here. Calls have been periodic; the next one is not announced.
+Common Shade's reading. Its global call funded extreme heat solutions, with grantees in South and Southeast Asia.
+
+#### Who can receive money
+
+Organisations selected through calls.
+
+#### How to approach it
+
+Periodic competitive calls; Invitation only.
+
+#### Restrictions
+
+Not documented in the sources read.
+
+#### Kind of money
+
+Grant
+
+#### Linked rounds in this collection
+
+No linked round in this collection. Calls have been periodic; the next one is not announced.
 
 #### Past support (not money available now)
 
@@ -688,39 +740,43 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://www.climateworks.org/programs/adaptation-and-resilience/fund/)
+[Monitor future calls](https://www.climateworks.org/programs/adaptation-and-resilience/fund/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-cw-arf)
 
 **Source checked:** 5 December 2026 · [ClimateWorks Foundation: Adaptation and Resilience Fund](https://www.climateworks.org/programs/adaptation-and-resilience/fund/) · [ClimateWorks Foundation: Meet the grantees from our global call for extreme heat solutions](https://www.climateworks.org/blog/meet-the-grantees-from-our-global-call-for-extreme-heat-solutions/)
 
-Grand Challenges: climate change's impact on health, agriculture and genderExplicit heat focusPeriodic competitive callsGates Foundation
+Grand Challenges: climate change's impact on health, agriculture and genderExplicit heat focusPeriodic competitive callsNo linked round in this collectionGates Foundation
 
-#### What it funds
+#### What it supports
 
 A Grand Challenges call on solutions to climate change's impact on health, agriculture and gender, including heat stress in South Asia.
-
-#### How it connects to heat
-
-Common Shade's reading. Heat stress, including in South Asia, was named in the call.
-
-#### How to reach it
-
-Periodic competitive calls.
-
-#### Who can receive money
-
-Applicants as each Grand Challenges call defines.
-
-#### Kind of money
-
-Grant
 
 #### What it could support
 
 Research and evidence, Pilots and demonstrations
 
-#### Calls and rounds
+#### How it connects to heat
 
-No current call recorded here. Calls have been periodic; the next one is not announced.
+Common Shade's reading. Heat stress, including in South Asia, was named in the call.
+
+#### Who can receive money
+
+Applicants as each Grand Challenges call defines.
+
+#### How to approach it
+
+Periodic competitive calls.
+
+#### Restrictions
+
+Not documented in the sources read.
+
+#### Kind of money
+
+Grant
+
+#### Linked rounds in this collection
+
+No linked round in this collection. Calls have been periodic; the next one is not announced.
 
 #### Past support (not money available now)
 
@@ -748,39 +804,43 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://gcgh.grandchallenges.org/challenge/accelerating-catalyzing-solutions-climate-changes-impact-health-agriculture-and-gender)
+[Monitor future calls](https://gcgh.grandchallenges.org/challenge/accelerating-catalyzing-solutions-climate-changes-impact-health-agriculture-and-gender) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-gates-gc-climate)
 
 **Source checked:** 5 December 2026 · [Gates Foundation (Grand Challenges): Accelerating and catalyzing solutions to climate change's impact on health, agriculture and gender](https://gcgh.grandchallenges.org/challenge/accelerating-catalyzing-solutions-climate-changes-impact-health-agriculture-and-gender)
 
-Toyota Foundation International Grant ProgramPotential connection requiring confirmationPeriodic competitive callsToyota Foundation
+Toyota Foundation International Grant ProgramPotential connection requiring confirmationPeriodic competitive callsNo linked round in this collectionToyota Foundation
 
-#### What it funds
+#### What it supports
 
 Grants for practitioners' exchange on common issues in Asia.
-
-#### How it connects to heat
-
-Common Shade's reading. Cross-border exchange on heat among practitioners could fit where heat is the common issue.
-
-#### How to reach it
-
-Periodic competitive calls.
-
-#### Who can receive money
-
-Teams in East and Southeast Asia, as each call defines.
-
-#### Kind of money
-
-Grant
 
 #### What it could support
 
 Community organising and participation, Policy and institutional capacity
 
-#### Calls and rounds
+#### How it connects to heat
 
-No current call recorded here. Calls have been periodic; the next one is not announced.
+Common Shade's reading. Cross-border exchange on heat among practitioners could fit where heat is the common issue.
+
+#### Who can receive money
+
+Teams in East and Southeast Asia, as each call defines.
+
+#### How to approach it
+
+Periodic competitive calls.
+
+#### Restrictions
+
+Not documented in the sources read.
+
+#### Kind of money
+
+Grant
+
+#### Linked rounds in this collection
+
+No linked round in this collection. Calls have been periodic; the next one is not announced.
 
 #### Past support (not money available now)
 
@@ -808,39 +868,43 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://www.toyotafound.or.jp/english/grant/international/)
+[Monitor future calls](https://www.toyotafound.or.jp/english/grant/international/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-toyota-intl)
 
 **Source checked:** 5 December 2026 · [Toyota Foundation: International Grant Program](https://www.toyotafound.or.jp/english/grant/international/)
 
-IFRC Disaster Response Emergency Fund (DREF)Related remit with a clear heat applicationNo public application route foundIFRC
+IFRC Disaster Response Emergency Fund (DREF)Related remit with a clear heat applicationNo public application route foundNo linked round in this collectionIFRC
 
-#### What it funds
+#### What it supports
 
 Fast funding for National Red Cross and Red Crescent Societies, including anticipatory action.
-
-#### How it connects to heat
-
-Common Shade's reading. Anticipatory and response funding can be requested for heatwaves by National Societies.
-
-#### How to reach it
-
-No public application route found. Only National Red Cross and Red Crescent Societies can request it.
-
-#### Who can receive money
-
-National Red Cross and Red Crescent Societies.
-
-#### Kind of money
-
-Grant
 
 #### What it could support
 
 Recurring delivery and maintenance
 
-#### Calls and rounds
+#### How it connects to heat
 
-No current call recorded here.
+Common Shade's reading. Anticipatory and response funding can be requested for heatwaves by National Societies.
+
+#### Who can receive money
+
+National Red Cross and Red Crescent Societies.
+
+#### How to approach it
+
+No public application route found. Only National Red Cross and Red Crescent Societies can request it.
+
+#### Restrictions
+
+Not documented in the sources read.
+
+#### Kind of money
+
+Grant
+
+#### Linked rounds in this collection
+
+No linked round in this collection.
 
 #### Past support (not money available now)
 
@@ -868,39 +932,43 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://www.ifrc.org/happening-now/emergency-appeals/disaster-response-emergency-fund-dref)
+[Monitor future calls](https://www.ifrc.org/happening-now/emergency-appeals/disaster-response-emergency-fund-dref) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-ifrc-dref)
 
 **Source checked:** 5 December 2026 · [IFRC: Disaster Response Emergency Fund (DREF)](https://www.ifrc.org/happening-now/emergency-appeals/disaster-response-emergency-fund-dref)
 
-Z Zurich Foundation partnership with the IFRC Global Climate Resilience PlatformExplicit heat focusNo public application route foundZ Zurich Foundation
+Z Zurich Foundation partnership with the IFRC Global Climate Resilience PlatformExplicit heat focusNo public application route foundNo linked round in this collectionZ Zurich Foundation
 
-#### What it funds
+#### What it supports
 
 Partnership support for the IFRC's Global Climate Resilience Platform, which works on extreme heat.
-
-#### How it connects to heat
-
-Common Shade's reading. The platform's report names extreme heat among its work.
-
-#### How to reach it
-
-No public application route found. No public application route was found; support flows through the IFRC partnership.
-
-#### Who can receive money
-
-Through the IFRC and National Societies.
-
-#### Kind of money
-
-Grant
 
 #### What it could support
 
 Scaling and replication
 
-#### Calls and rounds
+#### How it connects to heat
 
-No current call recorded here.
+Common Shade's reading. The platform's report names extreme heat among its work.
+
+#### Who can receive money
+
+Through the IFRC and National Societies.
+
+#### How to approach it
+
+No public application route found. No public application route was found; support flows through the IFRC partnership.
+
+#### Restrictions
+
+Not documented in the sources read.
+
+#### Kind of money
+
+Grant
+
+#### Linked rounds in this collection
+
+No linked round in this collection.
 
 #### Past support (not money available now)
 
@@ -928,39 +996,43 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://www.ifrc.org/sites/default/files/2026-10/GCRP2026_Status-Update-Report_Issue-2.pdf)
+[Monitor future calls](https://www.ifrc.org/sites/default/files/2026-10/GCRP2026_Status-Update-Report_Issue-2.pdf) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-zurich-gcrp)
 
 **Source checked:** 5 December 2026 · [IFRC: Global Climate Resilience Platform: status update report, issue 2](https://www.ifrc.org/sites/default/files/2026-10/GCRP2026_Status-Update-Report_Issue-2.pdf)
 
-Asia Climate Solutions design grantPotential connection requiring confirmationPeriodic competitive callsConvergence
+Asia Climate Solutions design grantPotential connection requiring confirmationPeriodic competitive callsNo linked round in this collectionConvergence
 
-#### What it funds
+#### What it supports
 
 Design grants that move blended-finance concepts for Southeast Asia towards investment.
-
-#### How it connects to heat
-
-Common Shade's reading. Its 2026 themes were climate-resilient agriculture and nature-based solutions; a heat-related design could fit where it matches them.
-
-#### How to reach it
-
-Periodic competitive calls.
-
-#### Who can receive money
-
-Proponents of blended-finance designs for Southeast Asia.
-
-#### Kind of money
-
-Grant
 
 #### What it could support
 
 Pilots and demonstrations
 
-#### Calls and rounds
+#### How it connects to heat
 
-No current call recorded here. Calls have been periodic; the next one is not announced.
+Common Shade's reading. Its 2026 themes were climate-resilient agriculture and nature-based solutions; a heat-related design could fit where it matches them.
+
+#### Who can receive money
+
+Proponents of blended-finance designs for Southeast Asia.
+
+#### How to approach it
+
+Periodic competitive calls.
+
+#### Restrictions
+
+Not documented in the sources read.
+
+#### Kind of money
+
+Grant
+
+#### Linked rounds in this collection
+
+No linked round in this collection. Calls have been periodic; the next one is not announced.
 
 #### Past support (not money available now)
 
@@ -988,39 +1060,45 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://www.convergence.finance/accelerator/acs)
+[Monitor future calls](https://www.convergence.finance/accelerator/acs) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-acs)
 
 **Source checked:** 5 December 2026 · [Convergence: Asia Climate Solutions Design Grant](https://www.convergence.finance/accelerator/acs)
 
-GRP Innovation ChallengePotential connection requiring confirmationPeriodic competitive callsGlobal Resilience Partnership
+GRP Innovation ChallengePotential connection requiring confirmationPeriodic competitive callsLinked round closed; programme continuesGlobal Resilience Partnership
 
-#### What it funds
+#### What it supports
 
 Annual challenge for resilience innovations across the Global South.
-
-#### How it connects to heat
-
-Common Shade's reading. Themes change each year; heat was not confirmed as a 2026 theme.
-
-#### How to reach it
-
-Periodic competitive calls.
-
-#### Who can receive money
-
-Innovators across the Global South.
-
-#### Kind of money
-
-Grant
 
 #### What it could support
 
 Pilots and demonstrations, Scaling and replication
 
-#### Calls and rounds
+#### How it connects to heat
+
+Common Shade's reading. Themes change each year; heat was not confirmed as a 2026 theme.
+
+#### Who can receive money
+
+Innovators across the Global South.
+
+#### How to approach it
+
+Periodic competitive calls.
+
+#### Restrictions
+
+Not documented in the sources read.
+
+#### Kind of money
+
+Grant
+
+#### Linked rounds in this collection
 
 - [GRP Innovation Challenge 2026](https://beattheheat.asia/opportunities/opp-grp-2026/) · Closed
+
+A round that closed does not close the programme.
 
 #### Past support (not money available now)
 
@@ -1048,39 +1126,45 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://www.globalresiliencepartnership.org/call-for-proposals-for-innovations-across-the-global-south-now-open/)
+[Monitor future calls](https://www.globalresiliencepartnership.org/call-for-proposals-for-innovations-across-the-global-south-now-open/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-grp-challenge)
 
 **Source checked:** 9 December 2026 · [Global Resilience Partnership: Call for proposals for innovations across the Global South now open](https://www.globalresiliencepartnership.org/call-for-proposals-for-innovations-across-the-global-south-now-open/)
 
-UNICEF Venture Fund: climate and healthExplicit heat focusPeriodic competitive callsUNICEF Venture Fund
+UNICEF Venture Fund: climate and healthExplicit heat focusPeriodic competitive callsLinked round closed; programme continuesUNICEF Venture Fund
 
-#### What it funds
+#### What it supports
 
 Equity-free funding of up to US$100,000 for early-stage climate and health technology.
-
-#### How it connects to heat
-
-Common Shade's reading. The 2026 call cited children's exposure to extreme heat among its concerns.
-
-#### How to reach it
-
-Periodic competitive calls.
-
-#### Who can receive money
-
-Early-stage technology companies, as each call defines.
-
-#### Kind of money
-
-Equity-free funding
 
 #### What it could support
 
 Pilots and demonstrations
 
-#### Calls and rounds
+#### How it connects to heat
+
+Common Shade's reading. The 2026 call cited children's exposure to extreme heat among its concerns.
+
+#### Who can receive money
+
+Early-stage technology companies, as each call defines.
+
+#### How to approach it
+
+Periodic competitive calls.
+
+#### Restrictions
+
+Not documented in the sources read.
+
+#### Kind of money
+
+Equity-free funding
+
+#### Linked rounds in this collection
 
 - [UNICEF Venture Fund: funding frontier climate tech for children's health](https://beattheheat.asia/opportunities/opp-unicef-climate-health-2026/) · Closed
+
+A round that closed does not close the programme.
 
 #### Past support (not money available now)
 
@@ -1108,39 +1192,43 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://www.unicef.org/innovation/call-for-application-climate-and-health-2026)
+[Monitor future calls](https://www.unicef.org/innovation/call-for-application-climate-and-health-2026) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-unicef-venture)
 
 **Source checked:** 9 December 2026 · [UNICEF Venture Fund: Funding frontier climate tech for children's health](https://www.unicef.org/innovation/call-for-application-climate-and-health-2026)
 
-Community Resilience Partnership Program Trust FundRelated remit with a clear heat applicationGovernment nomination or endorsementAsian Development Bank
+Community Resilience Partnership Program Trust FundRelated remit with a clear heat applicationGovernment nomination or endorsementNo linked round in this collectionAsian Development Bank
 
-#### What it funds
+#### What it supports
 
 Technical assistance and grant resources to scale up community-level climate adaptation.
-
-#### How it connects to heat
-
-Common Shade's reading. Community adaptation investments in ADB member countries can include heat measures.
-
-#### How to reach it
-
-Government nomination or endorsement. Resources flow through ADB operations with member governments; there is no open call for organisations.
-
-#### Who can receive money
-
-ADB developing member countries, through ADB projects.
-
-#### Kind of money
-
-Grant, Technical assistance (in kind)
 
 #### What it could support
 
 Infrastructure and equipment, Community organising and participation
 
-#### Calls and rounds
+#### How it connects to heat
 
-No current call recorded here.
+Common Shade's reading. Community adaptation investments in ADB member countries can include heat measures.
+
+#### Who can receive money
+
+ADB developing member countries, through ADB projects.
+
+#### How to approach it
+
+Government nomination or endorsement. Resources flow through ADB operations with member governments; there is no open call for organisations.
+
+#### Restrictions
+
+Not documented in the sources read.
+
+#### Kind of money
+
+Grant, Technical assistance (in kind)
+
+#### Linked rounds in this collection
+
+No linked round in this collection.
 
 #### Past support (not money available now)
 
@@ -1168,39 +1256,43 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Check institutional eligibility](https://www.adb.org/what-we-do/funds/community-resilience-partnership-program-trust-fund)
+[Check institutional eligibility](https://www.adb.org/what-we-do/funds/community-resilience-partnership-program-trust-fund) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-adb-crpp)
 
 **Source checked:** 9 December 2026 · [Asian Development Bank: Community Resilience Partnership Program Trust Fund](https://www.adb.org/what-we-do/funds/community-resilience-partnership-program-trust-fund)
 
-GEF Small Grants ProgrammePotential connection requiring confirmationPeriodic competitive callsGEF Small Grants Programme
+GEF Small Grants ProgrammePotential connection requiring confirmationPeriodic competitive callsNo linked round in this collectionGEF Small Grants Programme
 
-#### What it funds
+#### What it supports
 
 Grants of up to US$50,000 a project, averaging about US$25,000, to national community-based organisations and NGOs, aligned with each country's programme strategy.
-
-#### How it connects to heat
-
-Common Shade's reading. Community projects on greening, water or energy can reduce heat exposure where they fit the country programme strategy; heat is not a named priority.
-
-#### How to reach it
-
-Periodic competitive calls. Applicants contact the National Coordinator in their country for guidelines and forms; the programme charges no fee.
-
-#### Who can receive money
-
-National community-based organisations and NGOs.
-
-#### Kind of money
-
-Grant
 
 #### What it could support
 
 Community organising and participation, Pilots and demonstrations
 
-#### Calls and rounds
+#### How it connects to heat
 
-No current call recorded here. Calls have been periodic; the next one is not announced.
+Common Shade's reading. Community projects on greening, water or energy can reduce heat exposure where they fit the country programme strategy; heat is not a named priority.
+
+#### Who can receive money
+
+National community-based organisations and NGOs.
+
+#### How to approach it
+
+Periodic competitive calls. Applicants contact the National Coordinator in their country for guidelines and forms; the programme charges no fee.
+
+#### Restrictions
+
+Not documented in the sources read.
+
+#### Kind of money
+
+Grant
+
+#### Linked rounds in this collection
+
+No linked round in this collection. Calls have been periodic; the next one is not announced.
 
 #### Past support (not money available now)
 
@@ -1228,39 +1320,45 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://sgp.undp.org/about-us-157/how-to-apply.html)
+[Monitor future calls](https://sgp.undp.org/about-us-157/how-to-apply.html) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-gef-sgp)
 
 **Source checked:** 5 December 2026 · [GEF Small Grants Programme (UNDP): How to Apply](https://sgp.undp.org/about-us-157/how-to-apply.html)
 
-IKI Small GrantsPotential connection requiring confirmationPeriodic competitive callsGIZ, with International Climate Initiative (IKI)
+IKI Small GrantsPotential connection requiring confirmationPeriodic competitive callsRound: OpenGIZ, with International Climate Initiative (IKI)
 
-#### What it funds
+#### What it supports
 
 Grants of 60,000 to 200,000 euros for local non-profit organisations in ODA-eligible countries working on climate and biodiversity.
-
-#### How it connects to heat
-
-Common Shade's reading. A local adaptation project could address heat; the call's themes are climate and biodiversity in general, so fit needs confirming.
-
-#### How to reach it
-
-Periodic competitive calls. Annual international calls for proposals; the 8th call was announced as open on 15 November 2026.
-
-#### Who can receive money
-
-Sub-national, national and regional non-profit organisations in ODA-eligible countries.
-
-#### Kind of money
-
-Grant
 
 #### What it could support
 
 Community organising and participation, Pilots and demonstrations
 
-#### Calls and rounds
+#### How it connects to heat
+
+Common Shade's reading. A local adaptation project could address heat; the call's themes are climate and biodiversity in general, so fit needs confirming.
+
+#### Who can receive money
+
+Sub-national, national and regional non-profit organisations in ODA-eligible countries.
+
+#### How to approach it
+
+Periodic competitive calls. Annual international calls for proposals; the 8th call was announced as open on 15 November 2026.
+
+#### Restrictions
+
+Not documented in the sources read.
+
+#### Kind of money
+
+Grant
+
+#### Linked rounds in this collection
 
 - [IKI Small Grants: eighth call](https://beattheheat.asia/opportunities/opp-iki-small-2026/) · Open
+
+A round that closed does not close the programme.
 
 #### Past support (not money available now)
 
@@ -1288,39 +1386,43 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://www.international-climate-initiative.com/en/find-funding/small-grants/)
+[Monitor future calls](https://www.international-climate-initiative.com/en/find-funding/small-grants/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-iki-small)
 
 **Source checked:** 9 December 2026 · [International Climate Initiative (IKI): Small Grants](https://www.international-climate-initiative.com/en/find-funding/small-grants/)
 
-ADB technical assistance: Investing in Resilience to Extreme Heat (59391-001)Explicit heat focusProcurement or vendor registrationGovernment nomination or endorsementAsian Development Bank
+ADB technical assistance: Investing in Resilience to Extreme Heat (59391-001)Explicit heat focusProcurement or vendor registrationGovernment nomination or endorsementNo linked round in this collectionAsian Development Bank
 
-#### What it funds
+#### What it supports
 
 Regional technical assistance to integrate gender-responsive extreme heat adaptation into investments.
-
-#### How it connects to heat
-
-Common Shade's reading. Extreme heat adaptation is the subject of the technical assistance.
-
-#### How to reach it
-
-Procurement or vendor registration; Government nomination or endorsement. Consultants are recruited through ADB's consulting system; governments take part through ADB operations.
-
-#### Who can receive money
-
-ADB member countries, with consultants recruited for the work.
-
-#### Kind of money
-
-Technical assistance (in kind), Contract (procurement, not a grant)
 
 #### What it could support
 
 Policy and institutional capacity, Research and evidence
 
-#### Calls and rounds
+#### How it connects to heat
 
-No current call recorded here.
+Common Shade's reading. Extreme heat adaptation is the subject of the technical assistance.
+
+#### Who can receive money
+
+ADB member countries, with consultants recruited for the work.
+
+#### How to approach it
+
+Procurement or vendor registration; Government nomination or endorsement. Consultants are recruited through ADB's consulting system; governments take part through ADB operations.
+
+#### Restrictions
+
+Not documented in the sources read.
+
+#### Kind of money
+
+Technical assistance (in kind), Contract (procurement, not a grant)
+
+#### Linked rounds in this collection
+
+No linked round in this collection.
 
 #### Past support (not money available now)
 
@@ -1348,39 +1450,43 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Check institutional eligibility](https://www.adb.org/projects/59391-001/main)
+[Check institutional eligibility](https://www.adb.org/projects/59391-001/main) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-adb-heat-ta)
 
 **Source checked:** 5 December 2026 · [Asian Development Bank: 59391-001: Investing in Resilience to Extreme Heat: Sector and Gender-Responsive Adaptation Solutions](https://www.adb.org/projects/59391-001/main)
 
-GCF funding through accredited entitiesRelated remit with a clear heat applicationThrough accredited entitiesGovernment nomination or endorsementGreen Climate Fund
+GCF funding through accredited entitiesRelated remit with a clear heat applicationThrough accredited entitiesGovernment nomination or endorsementNo linked round in this collectionGreen Climate Fund
 
-#### What it funds
+#### What it supports
 
 Projects and programmes proposed by accredited entities, national or international.
-
-#### How it connects to heat
-
-Common Shade's reading. Large adaptation programmes can include heat measures; heat is not a separate GCF window.
-
-#### How to reach it
-
-Through accredited entities; Government nomination or endorsement. Only accredited entities submit funding proposals; national entities seek accreditation with a nomination from their National Designated Authority.
-
-#### Who can receive money
-
-Accredited entities, national (direct access) or international.
-
-#### Kind of money
-
-Grant, Loan or debt (not a grant), Equity (not a grant)
 
 #### What it could support
 
 Infrastructure and equipment, Scaling and replication, Policy and institutional capacity
 
-#### Calls and rounds
+#### How it connects to heat
 
-No current call recorded here.
+Common Shade's reading. Large adaptation programmes can include heat measures; heat is not a separate GCF window.
+
+#### Who can receive money
+
+Accredited entities, national (direct access) or international.
+
+#### How to approach it
+
+Through accredited entities; Government nomination or endorsement. Only accredited entities submit funding proposals; national entities seek accreditation with a nomination from their National Designated Authority.
+
+#### Restrictions
+
+Not documented in the sources read.
+
+#### Kind of money
+
+Grant, Loan or debt (not a grant), Equity (not a grant)
+
+#### Linked rounds in this collection
+
+No linked round in this collection.
 
 #### Past support (not money available now)
 
@@ -1408,39 +1514,45 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Check institutional eligibility](https://www.greenclimate.fund/partners/accredited-entities)
+[Check institutional eligibility](https://www.greenclimate.fund/partners/accredited-entities) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-gcf-accredited)
 
 **Source checked:** 5 December 2026 · [Green Climate Fund: Accredited Entities](https://www.greenclimate.fund/partners/accredited-entities)
 
-GCF Readiness and Preparatory SupportRelated remit with a clear heat applicationGovernment nomination or endorsementThrough accredited entitiesGreen Climate Fund
+GCF Readiness and Preparatory SupportRelated remit with a clear heat applicationGovernment nomination or endorsementThrough accredited entitiesRound: RollingGreen Climate Fund
 
-#### What it funds
+#### What it supports
 
 Grants that strengthen national institutions, country programming and direct access entities, requested through the National Designated Authority.
-
-#### How it connects to heat
-
-Common Shade's reading. Countries can use readiness support to plan adaptation, including heat-health and early-warning measures, where national priorities include them.
-
-#### How to reach it
-
-Government nomination or endorsement; Through accredited entities. Requests come from the National Designated Authority, or an entity it nominates.
-
-#### Who can receive money
-
-National Designated Authorities and direct access entities.
-
-#### Kind of money
-
-Grant
 
 #### What it could support
 
 Policy and institutional capacity
 
-#### Calls and rounds
+#### How it connects to heat
+
+Common Shade's reading. Countries can use readiness support to plan adaptation, including heat-health and early-warning measures, where national priorities include them.
+
+#### Who can receive money
+
+National Designated Authorities and direct access entities.
+
+#### How to approach it
+
+Government nomination or endorsement; Through accredited entities. Requests come from the National Designated Authority, or an entity it nominates.
+
+#### Restrictions
+
+Not documented in the sources read.
+
+#### Kind of money
+
+Grant
+
+#### Linked rounds in this collection
 
 - [GCF Readiness support: proposals accepted at any time, recommended by 31 March 2027](https://beattheheat.asia/opportunities/opp-gcf-readiness-2027/) · Rolling
+
+A round that closed does not close the programme.
 
 #### Past support (not money available now)
 
@@ -1468,39 +1580,45 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Check institutional eligibility](https://www.greenclimate.fund/readiness)
+[Check institutional eligibility](https://www.greenclimate.fund/readiness) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-gcf-readiness)
 
 **Source checked:** 5 December 2026 · [Green Climate Fund: Readiness and Preparatory Support](https://www.greenclimate.fund/readiness)
 
-Global EbA FundPotential connection requiring confirmationPeriodic competitive callsIUCN
+Global EbA FundPotential connection requiring confirmationPeriodic competitive callsLinked round closed; programme continuesIUCN
 
-#### What it funds
+#### What it supports
 
 Grants for ecosystem-based adaptation, in small-size and medium-size calls.
-
-#### How it connects to heat
-
-Common Shade's reading. Ecosystem-based measures such as urban greening can lower heat; the fund's priority countries and themes decide fit.
-
-#### How to reach it
-
-Periodic competitive calls.
-
-#### Who can receive money
-
-Organisations as each call defines.
-
-#### Kind of money
-
-Grant
 
 #### What it could support
 
 Pilots and demonstrations
 
-#### Calls and rounds
+#### How it connects to heat
+
+Common Shade's reading. Ecosystem-based measures such as urban greening can lower heat; the fund's priority countries and themes decide fit.
+
+#### Who can receive money
+
+Organisations as each call defines.
+
+#### How to approach it
+
+Periodic competitive calls.
+
+#### Restrictions
+
+Not documented in the sources read.
+
+#### Kind of money
+
+Grant
+
+#### Linked rounds in this collection
 
 - [Global EbA Fund: small-size grants, eighth call](https://beattheheat.asia/opportunities/opp-global-eba-small-2026/) · Closed
+
+A round that closed does not close the programme.
 
 #### Past support (not money available now)
 
@@ -1528,39 +1646,43 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://iucn.org/news/202608/iucn-and-unep-offering-usd75-million-grants-ecosystem-based-adaptation-projects)
+[Monitor future calls](https://iucn.org/news/202608/iucn-and-unep-offering-usd75-million-grants-ecosystem-based-adaptation-projects) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-global-eba)
 
 **Source checked:** 5 December 2026 · [IUCN: IUCN and UNEP offering USD 75 million in grants for ecosystem-based adaptation projects](https://iucn.org/news/202608/iucn-and-unep-offering-usd75-million-grants-ecosystem-based-adaptation-projects)
 
-Clean Cooling CollaborativeExplicit heat focusNo public application route foundClimateWorks Foundation
+Clean Cooling CollaborativeExplicit heat focusNo public application route foundNo linked round in this collectionClimateWorks Foundation
 
-#### What it funds
+#### What it supports
 
 Philanthropic initiative on efficient, climate-friendly cooling.
-
-#### How it connects to heat
-
-Common Shade's reading. Sustainable cooling is its whole remit.
-
-#### How to reach it
-
-No public application route found. No open call or application route was found on its site at the check (21 November 2026).
-
-#### Who can receive money
-
-Partners it selects.
-
-#### Kind of money
-
-Grant
 
 #### What it could support
 
 Policy and institutional capacity, Scaling and replication
 
-#### Calls and rounds
+#### How it connects to heat
 
-No current call recorded here.
+Common Shade's reading. Sustainable cooling is its whole remit.
+
+#### Who can receive money
+
+Partners it selects.
+
+#### How to approach it
+
+No public application route found. No open call or application route was found on its site at the check (21 November 2026).
+
+#### Restrictions
+
+Not documented in the sources read.
+
+#### Kind of money
+
+Grant
+
+#### Linked rounds in this collection
+
+No linked round in this collection.
 
 #### Past support (not money available now)
 
@@ -1588,39 +1710,43 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://www.cleancoolingcollaborative.org/)
+[Monitor future calls](https://www.cleancoolingcollaborative.org/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-ccc)
 
 **Source checked:** 9 December 2026 · [Clean Cooling Collaborative (ClimateWorks Foundation): Clean Cooling Collaborative](https://www.cleancoolingcollaborative.org/)
 
-City Climate Finance Gap FundRelated remit with a clear heat applicationDirect open applicationsCity Climate Finance Gap Fund
+City Climate Finance Gap FundRelated remit with a clear heat applicationDirect open applicationsNo linked round in this collectionCity Climate Finance Gap Fund
 
-#### What it funds
+#### What it supports
 
 Helps cities in developing and emerging countries turn climate-resilient ideas into strategies and finance-ready projects.
-
-#### How it connects to heat
-
-Common Shade's reading. Cities can request help to prepare projects such as greening or heat-resilient infrastructure; heat is not a separate window.
-
-#### How to reach it
-
-Direct open applications. Cities and local governments apply for support through the Gap Fund's application page.
-
-#### Who can receive money
-
-Cities and local governments in developing and emerging countries.
-
-#### Kind of money
-
-Technical assistance (in kind)
 
 #### What it could support
 
 Policy and institutional capacity, Infrastructure and equipment
 
-#### Calls and rounds
+#### How it connects to heat
 
-No current call recorded here.
+Common Shade's reading. Cities can request help to prepare projects such as greening or heat-resilient infrastructure; heat is not a separate window.
+
+#### Who can receive money
+
+Cities and local governments in developing and emerging countries.
+
+#### How to approach it
+
+Direct open applications. Cities and local governments apply for support through the Gap Fund's application page.
+
+#### Restrictions
+
+Not documented in the sources read.
+
+#### Kind of money
+
+Technical assistance (in kind)
+
+#### Linked rounds in this collection
+
+No linked round in this collection.
 
 #### Past support (not money available now)
 
@@ -1648,7 +1774,7 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
-[Monitor future calls](https://www.citygapfund.org/)
+[Monitor future calls](https://www.citygapfund.org/) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-gapfund)
 
 **Source checked:** 9 December 2026 · [City Climate Finance Gap Fund: City Climate Finance Gap Fund](https://www.citygapfund.org/)
 

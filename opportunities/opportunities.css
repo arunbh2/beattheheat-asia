@@ -8,7 +8,6 @@
 .op-views a { display: inline-block; padding: 8px 12px; border: 1px solid var(--line); border-radius: 999px; color: var(--ink); text-decoration: none; font-size: var(--fs-14); line-height: 1.4; min-height: 24px; }
 .op-views a[aria-current="page"] { background: var(--ink); color: #fff; border-color: var(--ink); }
 .op-list { display: grid; gap: var(--s-4, 16px); grid-template-columns: minmax(0, 1fr); }
-@media (min-width: 900px) { .op-list { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .op-card { content-visibility: auto; contain-intrinsic-size: auto 420px; }
 .op-card--one { content-visibility: visible; }
 .op-card .fo-rec__h a { color: inherit; }
@@ -40,4 +39,57 @@
 }
 @media (min-width: 1024px) {
   .op-card > .op-dl > [data-k="money"], .op-card > .op-dl > [data-k="elig"], .op-card > .op-dl > [data-k="geo"], .op-card > .op-dl > [data-k="deadline"] { grid-template-columns: minmax(0, 1fr); gap: 0; align-content: start; }
+}
+/* Phase 4 (December 2026): organisational listings as rows. Phones read the title and issuer with the kind of support and
+   status, then the deadline, the place, the money and who may lead; from 1024px each row reads
+   Opportunity | Funding | Eligibility | Geography | Deadline, under one column header when every row shown is organisational. */
+.op-card--org { contain-intrinsic-size: auto 360px; }
+.op-row { display: flex; flex-direction: column; gap: var(--s-2, 8px); }
+.op-c > p { margin: 0 0 4px; }
+.op-c--opp { order: 0; } .op-c--deadline { order: 1; } .op-c--geo { order: 2; } .op-c--money { order: 3; } .op-c--elig { order: 4; }
+.op-k { font-size: var(--fs-12); font-weight: 700; letter-spacing: var(--label-track, .06em); text-transform: uppercase; color: var(--grey-700); line-height: 1.4; }
+.op-c--opp .op-k { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.op-c .fo-rec__h { margin: 0 0 4px; }
+.op-state { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.op-vo { display: inline-block; padding: 2px 8px; border: 1px solid var(--ink); border-radius: 999px; font-size: var(--fs-12); font-weight: 700; line-height: 1.4; }
+.op-vo[hidden] { display: none; }
+.op-req { margin: 4px 0 0; padding-left: 1.1em; font-size: var(--fs-14); line-height: 1.5; }
+.op-num { font-variant-numeric: tabular-nums; }
+.op-geo { margin-top: 4px; }
+.op-row2 { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--s-2, 8px) var(--s-4, 16px); margin-top: var(--s-3, 12px); padding-top: var(--s-3, 12px); border-top: 1px solid var(--line); }
+.op-row2 p { margin: 0; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.op-colhead { display: none; }
+@media (min-width: 1024px) {
+  .op-row { display: grid; grid-template-columns: minmax(0, 30fr) minmax(0, 17fr) minmax(0, 22fr) minmax(0, 16fr) minmax(0, 15fr); column-gap: var(--s-4, 16px); }
+  .op-c--opp { order: 0; } .op-c--money { order: 1; } .op-c--elig { order: 2; } .op-c--geo { order: 3; } .op-c--deadline { order: 4; }
+  .op-colhead:not([hidden]) { display: grid; grid-template-columns: minmax(0, 30fr) minmax(0, 17fr) minmax(0, 22fr) minmax(0, 16fr) minmax(0, 15fr); column-gap: var(--s-4, 16px);
+    padding: 0 19px var(--s-2, 8px); margin-top: var(--s-3, 12px); border-bottom: 1px solid var(--line-strong, var(--line)); font-size: var(--fs-12); font-weight: 700; letter-spacing: var(--label-track, .06em); text-transform: uppercase; color: var(--grey-700); line-height: 1.4; }
+  .op-list--rows .op-card--org .op-k { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
+.op-wideh { margin: var(--s-4, 16px) 0 0; font-size: var(--fs-18); }
+.op-widen, .op-clearone { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.op-covline--top { margin-top: 0; }
+.op-cmpbar { margin-block: var(--s-3, 12px); padding: var(--pad-compact, 12px); border: 1px solid var(--line); border-radius: var(--r-md, 8px); background: var(--sand-50); }
+.op-cmpbar p { margin: 0; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.op-savedl { margin-block: var(--s-3, 12px); }
+.op-savedl summary { cursor: pointer; font-weight: 700; min-height: 24px; }
+.op-savedl__list { padding-left: 1.2em; }
+.op-savedl__list li { margin-block: 6px; }
+.op-cmpv { margin-block: var(--s-4, 16px); padding: var(--pad-std, 16px); border: 1px solid var(--line); border-radius: var(--r-md, 8px); background: #fff; }
+.op-cmpv h2 { margin-top: 0; }
+.op-cmpv__wrap { overflow-x: auto; }
+.op-cmpv__t { width: 100%; border-collapse: collapse; font-size: var(--fs-14); line-height: 1.5; }
+.op-cmpv__t th, .op-cmpv__t td { text-align: left; vertical-align: top; padding: 8px; border-bottom: 1px solid var(--line); overflow-wrap: break-word; min-width: 9em; }
+.op-cmpv__t thead th .fo-sub { display: block; font-weight: 400; }
+.op-screen__q { display: grid; gap: var(--s-3, 12px); grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 720px) { .op-screen__q { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.op-screen__out { margin-top: var(--s-3, 12px); }
+@media (max-width: 599px) {
+  .op-views a { padding: 6px 10px; }
+  .op-filters { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-2, 8px) var(--s-3, 12px); }
+  .op-filters > .fo-f--q, .op-filters > .op-vof, .op-filters > details { grid-column: 1 / -1; }
+}
+@media print {
+  .op-cmpbar, .op-savedl, .op-row2__a, .op-widen, .op-cmpv .fo-actions { display: none !important; }
+  .op-cmpv:not([hidden]) ~ * { display: none !important; }
 }

@@ -61,3 +61,19 @@
   html.cp-printing #cp-print .cp-brief__note { font-size: 8.5pt; }
   @page { size: A4; margin: 15mm; }
 }
+/* funding routes under review and the funding decision note (Phase 4, /plan/funding-review.js) */
+.fr-box { margin-top: var(--sp-5, 24px); padding-top: var(--sp-4, 16px); border-top: 1px solid var(--line); }
+.fr-list { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--sp-3, 12px); }
+.fr-item { padding: var(--pad-compact); border: 1px solid var(--line); border-radius: var(--r-sm); background: #fff; }
+.fr-item__h { margin: 0 0 8px; }
+.fr-item__s { display: block; font-size: var(--fs-14); line-height: 1.5; color: var(--grey-700); }
+.fr-item__a { margin: 8px 0 0; }
+.fr-gone { font-style: normal; color: var(--grey-700); }
+.fr-grid { display: grid; gap: 8px var(--sp-3, 12px); grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 720px) { .fr-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .fr-grid .fr-wide { grid-column: 1 / -1; } }
+.fr-grid label { display: grid; gap: 4px; font-size: var(--fs-14); line-height: 1.4; font-weight: 700; }
+.fr-grid select, .fr-grid input { font: inherit; font-weight: 400; font-size: 16px; min-height: 40px; max-width: 100%; }
+.fr-own { margin-top: var(--sp-3, 12px); }
+.fr-own summary { cursor: pointer; font-weight: 700; min-height: 24px; }
+.fr-pick { margin: 0 0 var(--sp-4, 16px); border: 1px solid var(--line); border-radius: var(--r-sm); padding: var(--pad-compact); }
+.fr-opt .fr-grid { margin-block: 8px; }

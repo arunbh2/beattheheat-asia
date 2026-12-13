@@ -46,7 +46,7 @@
   var R = null, applied = null, busy = false;
   function review(route) {
     var b = box(); if (!b) return;
-    if (window.CS_PLAN_CONFLICT) {
+    if (window.CS_PLAN_CONFLICT === true || window.CS_PLAN_CONFLICT === "solutions") {
       b.innerHTML = '<h2 class="cp-h" id="cp-review-h">Review what will change</h2><p class="cs-note cs-note--watch" role="status"><span class="cs-note__label">Nothing was changed</span> This link asked to start a new plan and to add library options at the same time, so neither was done. Open the options again from the solutions library, or follow the other link on its own.</p><p><a href="/solutions/">Back to the solutions library</a></p>';
       b.hidden = false; b.focus(); return;
     }
@@ -271,7 +271,7 @@
         { h: "What do we know here", items: know.length ? know.concat([{ t: "These options relate to the issue described here. Local suitability still needs checking." }]) : [{ t: "No city evidence is attached to this plan yet." }] },
         { h: "What is proposed", items: proposed.length ? proposed : [{ t: "No actions chosen yet." }] },
         { h: "What has been agreed", items: agreed.length ? agreed : [{ t: "Nothing is recorded as agreed, with evidence, yet." }] },
-        { h: "What needs a decision", items: decisions().map(function (x) { return { t: x.t + "." }; }).concat(decisions().length ? [] : [{ t: "None recorded in the plan’s fields." }]) },
+        { h: "What needs a decision", items: (function () { var d = decisions().map(function (x) { return { t: x.t + "." }; }), f = typeof window.CS_FUND_OPEN === "function" ? (window.CS_FUND_OPEN() || []).slice(0, 1) : []; d = d.concat(f); return d.length ? d : [{ t: "None recorded in the plan’s fields." }]; }()) },
         { h: "Where did this come from", refs: true }
       ], refs: refs };
   }
@@ -321,7 +321,7 @@
   function start() {
     var p = P(); if (!p) return;
     var route = parseRoute(location.hash);
-    if (window.CS_PLAN_CONFLICT) review(null);
+    if (window.CS_PLAN_CONFLICT === true || window.CS_PLAN_CONFLICT === "solutions") review(null);
     else if (route) review(route);
     // with links saved, read the manifest once so retired options and city names show; the plan works without it
     if (links().length) manifest().then(function () { p.rows(); p.summary(); }, function () {});

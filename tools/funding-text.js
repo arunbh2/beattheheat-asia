@@ -2,6 +2,12 @@
 // never differ. Counts are never typed here: they come from the records (tools/funding-model.js).
 "use strict";
 module.exports = {
+  // /fund/ opens with three tasks (Phase 4, December 2026): one editorial line, then a compact ruled list
+  TASKS: { line: "Start with the cost you have to cover.", items: [
+    ["/plan/#plan-fin", "Work out who could pay", "List what the response costs to build and to keep running, and who could carry each part. Works in a blank plan, with nothing saved."],
+    ["/heat-economy/money/#landscape", "Find a programme or partner route", "Funding programmes and how each can be reached, with any linked rounds."],
+    ["/opportunities/?view=funding", "Find a call or tender", "Current calls, tenders, prizes and requests for contributions, with how each was checked."]],
+    also: ["/opportunities/?view=jobs", "Browse jobs and individual consultancies"] },
   LAND: {
     h: "The funding landscape",
     lede: "Who funds work relevant to extreme heat in South and Southeast Asia, through which programmes, and how each can be reached. A funder is not an open call: most of these programmes are not accepting applications today, and several are reached only through an accredited entity, a government nomination, a consortium or an invitation.",

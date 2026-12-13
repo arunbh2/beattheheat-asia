@@ -160,3 +160,11 @@ Commands: `node tools/opportunities-sweep.js` (everything not yet attempted in t
 1. Find the official listing (an aggregator, job board or social post is a lead only). Check the organisation's identity (NRDC India is nrdcindia.org; nrdcindia.com is the unrelated National Research Development Corporation).
 2. Add the source to `research/2026-11/funding-opportunities/sources.js` with the exact terms each fact rests on, write the record (fields above), run `stage.js`, then `verify-sources.yml` with `month: 2026-11-funding-opps`.
 3. Rebuild. The record appears only when its core terms were found. Contact details on a listing (email addresses) are never copied: readers are sent to the official listing.
+
+## Funding decisions (Phase 4, December 2026)
+
+- **Kind of support.** Every organisational listing resolves to one kind, read from `type` and `instrument` together (`purposeOf()` in `opportunities/hub-core.js`): `instrument: "none"` with a contribution call is an unpaid contribution; an RFP, RFQ, tender or firm consultancy (an EOI only with a contract basis) is procurement; a prize or accelerator is a prize or challenge; a readiness window or TA call is technical assistance and readiness; a grant call or research call is a grant; anything else is "Other organisational listings" and is named in the build output to be fixed in the record, never guessed. `tools/check-funding-review.js` keeps an independent oracle of this rule.
+- **Payment, scope and access stay apart.** Payment is what the listing publishes (`terms()`): unpublished is "not published", never zero, and "No payment" only where the source says so. A country code list with ASIA or GLOBAL, or lead countries ANY, is "Regional or unconfirmed scope · check terms", never a country named. Nothing adds amounts together.
+- **Verified open** is open and verified at the moment of reading; it is what the menu's "confirmed open" and the "Verified open only" filter count.
+- **Rounds and programmes.** A round names its programme in `programme`; the build lists the round under that programme and writes both to `opportunities/funding-refs.json`. A programme is never closed because a round closed.
+- **In the plan** a reader may record a route under review (`plan.fundingReviews`, see `docs/design-system.md`). It keeps ids only; it is not an application, an award or a change of payer.

@@ -103,12 +103,14 @@
   }
 
   // explainable matching: plain statements, never a score. P = profile { applicant, country, work, kind }
+  // A regional or global code (ASIA, GLOBAL) or "ANY" never gives a positive finding for one country: the narrower words of
+  // the terms may still exclude it, so the answer is "check" (Phase 4, December 2026).
   function matches(r, P) {
-    const out = [], E = r.eligibility || {}, G = r.geography || {};
+    const out = [], E = r.eligibility || {}, G = r.geography || {}, broad = c => c === "ASIA" || c === "GLOBAL" || c === "ANY";
     if (P.work) { const g = G.countries || [];
-      out.push(g.includes(P.work) || g.includes("ASIA") || g.includes("GLOBAL") ? ["yes", "Matches selected work country"] : g.length ? ["no", "Work country not in the published list"] : ["unknown", "Implementation countries not established"]); }
+      out.push(g.includes(P.work) ? ["yes", "The selected work country is named"] : g.some(broad) ? ["check", "Regional or global scope stated; whether the selected country is covered needs checking in the terms"] : g.length ? ["no", "Work country not in the published list"] : ["unknown", "Implementation countries not established"]); }
     if (P.country) { const l = E.lead_countries || [];
-      out.push(l.includes(P.country) || l.includes("ANY") ? ["yes", "Lead applicant may be based in the selected country"] : l.length ? ["no", `Only for lead applicants based in ${l.join(", ")}`] : ["unknown", "Lead applicant location not established"]); }
+      out.push(l.includes(P.country) ? ["yes", "Lead applicants based in the selected country are named"] : l.some(broad) ? ["check", "Lead location is not restricted by a country code; check the terms"] : l.length ? ["no", `Only for lead applicants based in ${l.join(", ")}`] : ["unknown", "Lead applicant location not established"]); }
     if (P.applicant) { const a = E.applicants || [];
       out.push(a.includes(P.applicant) ? ["yes", "Applicant type is listed as eligible"] : a.length ? ["no", "Applicant type is not listed as eligible"] : ["unknown", "Applicant eligibility not established"]); }
     (E.requires || []).forEach(req => out.push(["note", REQUIRES[req] || req]));
