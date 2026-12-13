@@ -21,7 +21,7 @@ module.exports = function buildHome() {
   // the map's own data and the counts every builder records
   const ctx = {}; vm.createContext(ctx);
   vm.runInContext(fs.readFileSync(path.join(ROOT, "data.js"), "utf8") +
-    ";Object.assign(this,{SYSTEMS,CONSEQUENCES,LOOPS,LEVERS,ORGANISATIONS,HEATWAVES,GUIDE,HEATWAVE_DAY,SITE_ANALYTICS})", ctx);
+    ";Object.assign(this,{SYSTEMS,CONSEQUENCES,LOOPS,LEVERS,ORGANISATIONS,HEATWAVES,GUIDE,HEATWAVE_DAY,SITE_ANALYTICS,LIVE_CITIES,CITY_HAP})", ctx);
   Object.assign(ctx, require("./data-blocks.js")());
   const D = ctx, C = require("./site-counts.js").all();
   const NEED = require("./collections.js").NEED;
@@ -72,8 +72,13 @@ module.exports = function buildHome() {
     return `<svg viewBox="0 0 56 56" aria-hidden="true" focusable="false">${SYS.map((s, i) => { const t0 = -Math.PI / 2 + i * seg + gap, t1 = t0 + seg - 2 * gap;
       return `<path d="M${pt(R, t0)}A${R} ${R} 0 0 1 ${pt(R, t1)}L${pt(r, t1)}A${r} ${r} 0 0 0 ${pt(r, t0)}Z" fill="${i === i0 ? s.color : "var(--line)"}"/>`; }).join("")}<circle cx="28" cy="28" r="5" fill="var(--orange)"/></svg>`;
   };
+  // the homepage made tactile (LIVELY in tools/home-text.js): switched off, every band below is exactly as it was
+  const LON = !!(T.LIVELY && T.LIVELY.on);
+  const LS = LON ? JSON.parse(fs.readFileSync(path.join(ROOT, "evidence-map", "studies.json"), "utf8")).studies : null;
+  const LIV = LON ? require("./home-lively/build.js")({ D, C, L: T.LIVELY, esc, ROOT, V, S: LS, G: require("./source-gate.js").all().filter(r => r && r.opened !== undefined), ORDER: ["peer", "model", "official", "other", "news"] }) : null;
+  const vis = u => LIV && LIV.visuals[u] ? `<span class="lv-vis">${LIV.visuals[u].svg}<span class="lv-cap">${esc(LIV.visuals[u].cap)}</span></span>` : null;
   const sectors = `<section class="hp-band" id="sectors" aria-labelledby="sectors-h"><div class="hp-in">${head("sectors", T.SECTORS)}
-<ul class="hp-lenses">${LENSES.cards.map(c => `<li class="hp-lens">${a(c.u, `${ring(T.SECTORS.sys[c.u])}<span>${c.tag ? `<span class="hp-lens__tag">${esc(c.tag)}</span>` : ""}<h3>${esc(c.t)}</h3><p>${esc(c.d)}</p></span>`, "", "sector")}</li>`).join("")}</ul>
+<ul class="hp-lenses">${LENSES.cards.map(c => vis(c.u) ? `<li class="hp-lens hp-lens--lv">${a(c.u, `${vis(c.u)}<span>${c.tag ? `<span class="hp-lens__tag">${esc(c.tag)}</span>` : ""}<h3>${esc(c.t)}</h3><p>${esc(c.d)}</p></span>`, "", "sector")}</li>` : `<li class="hp-lens">${a(c.u, `${ring(T.SECTORS.sys[c.u])}<span>${c.tag ? `<span class="hp-lens__tag">${esc(c.tag)}</span>` : ""}<h3>${esc(c.t)}</h3><p>${esc(c.d)}</p></span>`, "", "sector")}</li>`).join("")}</ul>
 <p class="hp-more">${a(T.SECTORS.all[0], esc(T.SECTORS.all[1]) + ' <span aria-hidden="true">→</span>', "", "sector-all")}</p>
 </div></section>`;
   LENSES.cards.forEach(c => { if (!T.SECTORS.sys[c.u]) throw new Error(`build-home: lens ${c.u} has no system in SECTORS.sys (tools/home-text.js)`); });
@@ -96,15 +101,17 @@ ${a(r.lead[0], esc(r.lead[1]), "btn", "do-" + r.id)}<ul>${r.more.map(([u, t]) =>
   const G = require("./source-gate.js").all().filter(r => r && r.opened !== undefined);
   const staged = G.length, ok = G.filter(r => r.ok).length;
   const E = T.EVIDENCE;
-  const bar = (parts) => `<ul class="hp-bar" aria-hidden="true">${parts.map(p => `<li style="--n:${p.count};--c:${p.c}"></li>`).join("")}</ul>
-<ul class="hp-keys">${parts.map(p => `<li><i style="--c:${p.c}"></i><span>${esc(p.label)}</span><b>${n(p.count)}</b></li>`).join("")}</ul>`;
+  const lv = p => LON && p.lv ? ` data-lv="${p.lv}"` : "";
+  const bar = (parts) => `<ul class="hp-bar" aria-hidden="true">${parts.map(p => `<li${lv(p)} style="--n:${p.count};--c:${p.c}"></li>`).join("")}</ul>
+<ul class="hp-keys">${parts.map(p => `<li${lv(p)}><i style="--c:${p.c}"></i><span>${esc(p.label)}</span><b>${n(p.count)}</b></li>`).join("")}</ul>`;
+  const fig = k => LON ? ` data-lv-chart="${k}"` : "";
   const evidence = `<section class="hp-band hp-ev" id="evidence" aria-labelledby="evidence-h"><div class="hp-in">${head("evidence", E)}
 <div class="hp-charts">
-<figure class="hp-chart"><h3>${esc(E.kinds.title(n(peer), n(S.length)))}</h3><p class="hp-chart__sub">${esc(E.kinds.sub)}</p>
-${bar(kinds.map((k, i) => ({ label: k.label, count: k.count, c: TINT[i] })))}
+<figure class="hp-chart"${fig("k")}><h3>${esc(E.kinds.title(n(peer), n(S.length)))}</h3><p class="hp-chart__sub">${esc(E.kinds.sub)}</p>
+${bar(kinds.map((k, i) => ({ label: k.label, count: k.count, c: TINT[i], lv: "k:" + k.g })))}
 <p class="hp-chart__src">Source: Common Shade evidence map. ${a(E.kinds.src[0], esc(E.kinds.src[1]), "", "ev-csv")} · ${a(E.kinds.go[0], esc(E.kinds.go[1]), "", "ev-map")}</p></figure>
-<figure class="hp-chart"><h3>${esc(E.checks.title(n(ok), n(staged)))}</h3><p class="hp-chart__sub">${esc(E.checks.sub(n(C.sources)))}</p>
-${bar([{ label: E.checks.parts[0], count: ok, c: TINT[0] }, { label: E.checks.parts[1], count: staged - ok, c: TINT[3] }])}
+<figure class="hp-chart"${fig("c")}><h3>${esc(E.checks.title(n(ok), n(staged)))}</h3><p class="hp-chart__sub">${esc(E.checks.sub(n(C.sources)))}</p>
+${bar([{ label: E.checks.parts[0], count: ok, c: TINT[0], lv: "c:ok" }, { label: E.checks.parts[1], count: staged - ok, c: TINT[3], lv: "c:no" }])}
 <p class="hp-chart__note">${esc(E.checks.note)}</p>
 <p class="hp-chart__src">${a(E.checks.go[0], esc(E.checks.go[1]), "", "ev-approach")}</p></figure>
 </div>
@@ -168,7 +175,7 @@ ${goRow}
 <link rel="preload" href="/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=1">
 <link rel="stylesheet" href="/styles.css?v=${V}">
-<link rel="stylesheet" href="/home.css?v=${V}">${clockHead}
+<link rel="stylesheet" href="/home.css?v=${V}">${clockHead}${LIV ? LIV.head : ""}
 ${ld.map(j => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join("\n")}
 </head>
 <body class="home">
@@ -187,7 +194,7 @@ function go(){var b=document.querySelector("[data-csn-search]"),q;if(!b)return f
 f.addEventListener("submit",function(e){if(go())e.preventDefault()});
 i.addEventListener("input",function(){if(i.value)go()});
 i.addEventListener("pointerdown",function(e){if(go())e.preventDefault()});
-})();</script>${clockLoad}
+})();</script>${clockLoad}${LIV ? LIV.loader : ""}
 ${GC ? `<script>addEventListener("load",function(){var s=document.createElement("script");s.async=true;s.src="https://gc.zgo.at/count.js";s.dataset.goatcounter="https://${GC}.goatcounter.com/count";document.head.appendChild(s)})</script>` : ""}
 </body>
 </html>

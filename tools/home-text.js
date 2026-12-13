@@ -131,4 +131,32 @@ const CLOCK = {
   strip: "Spend a minute",
 };
 
-module.exports = { META, OPEN, MAP, SCALE, SECTORS, DO, EVIDENCE, DAY, CLOCK };
+// The homepage made tactile (the owner's request, 13 December 2026, reversible like the clock): a small drawing of each
+// sector's own checked figure on its card, a sample record behind every part of the two evidence bars, and a snapshot of
+// any city in the live ticker. Set on to false and rebuild: the homepage is exactly as it was. Numbers are never typed
+// here; tools/home-lively/build.js reads each from the data or from the terms the source check found.
+const LIVELY = {
+  on: true,
+  cap: {
+    cooling: (a, b, y1, y2) => `Projected peak demand from air conditioners in India: ${a} GW by ${y1}, ${b} GW by ${y2}, without policy intervention`,
+    food: (n, y) => `Packhouses near farms: India recorded ${n} in ${y}`,
+    security: "Illustrative: how one failure in a heatwave can travel from the grid to water, clinics and supplies",
+    finance: (k, n, y) => `Of ${n} Indian heat action plans reviewed in ${y}, ${k} discussed funding`,
+    banks: (parts, ok) => `Documents read for this lens: ${parts}. ${ok} checked word for word`,
+    capital: (k, n) => `Heat risk-finance schemes on record: a payout traced for ${k} of ${n}`,
+  },
+  chain: ["Field", "Packhouse", "Cold store", "Market"],
+  flow: ["Grid", "Water", "Clinics", "Supplies"],
+  sample: { k: "A record from this part", another: "Show another", close: "Close", loading: "Loading a record…", fail: "The records could not be loaded just now.", empty: "No record to show here.", open: "Open the source", of: (i, n) => `${i} of ${n} shown here` },
+  why: {
+    kind: k => `Its kind, ${k}, comes from the study's own description.`,
+    limit: "Limit, in the evidence map's words:",
+    found: "Every word a claim rests on was found on the page, including:",
+    missing: "The page opened, but this was not found on it:",
+    closed: "The page could not be opened automatically, so no word could be confirmed.",
+  },
+  status: { found: "Every word found", missing: "Not every word found", closed: "Could not be opened" },
+  city: { open: n => `Open the ${n} dossier`, local: "Local time", t: "Temperature", feels: "Feels like", wbgt: "Measured WBGT", model: "Model estimate from Open-Meteo, not an official warning.", none: "No live reading just now.", close: "Close", plan: "Heat action plan" },
+};
+
+module.exports = { META, OPEN, MAP, SCALE, SECTORS, DO, EVIDENCE, DAY, CLOCK, LIVELY };

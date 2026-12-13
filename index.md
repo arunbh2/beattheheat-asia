@@ -45,11 +45,11 @@ One open evidence base, built source by source. Every figure opens its collectio
 
 ### The evidence
 
-- [2,789sourcescited, every one listed](https://beattheheat.asia/sources/)
+- [2,790sourcescited, every one listed](https://beattheheat.asia/sources/)
 - [200studies gradedcycle by cycle, on the evidence map](https://beattheheat.asia/evidence-map/)
 - [63learning questionsnobody has answered yet](https://beattheheat.asia/evidence-map/#questions)
 - [397report referencesthe Lancet Countdown 2026, in plain language](https://beattheheat.asia/lancet-countdown-2026/)
-- [206news headlinesand 71 articles studied for how heat is reported](https://beattheheat.asia/news/)
+- [207news headlinesand 71 articles studied for how heat is reported](https://beattheheat.asia/news/)
 
 ### What helps
 
@@ -69,26 +69,32 @@ Where heat enters your world
 
 Cooling markets, food systems, defence planners, treasuries, banks and investors each see heat through their own models. Each lens reads their documents in their own checked words, then asks what it does not yet see about the people who live with heat.
 
-- [### The cooling trap
+- [Projected peak demand from air conditioners in India: 120 GW by 2030, 180 GW by 2035, without policy intervention
+
+### The cooling trap
 
 How air conditioners, refrigerants, power grids and passive cooling work together, and who the market leaves out.](https://beattheheat.asia/understand/cooling-trap/)
-- [### Food, seeds and cold chains
+- [Packhouses near farms: India recorded 249 in 2015
+
+### Food, seeds and cold chains
 
 How heat moves from seed to farm to market to a household's budget, and where that chain has been broken.](https://beattheheat.asia/understand/food-and-agriculture/)
-- [### Heat and security
+- [Illustrative: how one failure in a heatwave can travel from the grid to water, clinics and supplies
+
+### Heat and security
 
 What defence and intelligence documents see about heat, and what they miss.](https://beattheheat.asia/heat-and-security/)
-- [Fund
+- [Of 37 Indian heat action plans reviewed in 2023, 11 discussed fundingFund
 
 ### Public finance and procurement
 
 What budgets, finance commissions and audits show about heat, and who they do not yet reach.](https://beattheheat.asia/fund/public-finance/)
-- [Fund
+- [Documents read for this lens: 19 official, 4 multilateral or industry, 5 independent. 23 checked word for wordFund
 
 ### Banks, microfinance and regulators
 
 How financial supervision and lenders see heat, and where the last mile is outside the frame.](https://beattheheat.asia/fund/banks-regulators/)
-- [Fund
+- [Heat risk-finance schemes on record: a payout traced for 18 of 98Fund
 
 ### Private capital and markets
 
@@ -155,7 +161,7 @@ Source: Common Shade evidence map. [Download the studies (CSV)](https://beattheh
 
 ### 1,819 of the 2,534 sources put through an automated word-for-word check passed it
 
-The automated check covers the sources staged for it, a part of all 2,789 sources cited. Each is read for the exact words a claim rests on; a page that only opened is not evidence.
+The automated check covers the sources staged for it, a part of all 2,790 sources cited. Each is read for the exact words a claim rests on; a page that only opened is not evidence.
 
 **1,819**
 - **Not every word found, or the page could not be opened automatically**715**

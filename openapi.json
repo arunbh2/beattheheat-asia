@@ -1252,21 +1252,8 @@
                   ]
                 },
                 "example": {
-                  "updated": "2026-12-12T09:47:02.667Z",
-                  "keepDays": 14,
-                  "sources": [
-                    {
-                      "name": "regional news outlets",
-                      "ok": true,
-                      "found": 522
-                    },
-                    {
-                      "name": "GDELT Project",
-                      "ok": false,
-                      "found": 0,
-                      "error": "GDELT replied: Your query was too short or too long. "
-                    }
-                  ]
+                  "updated": "2026-12-13T04:43:00.462Z",
+                  "keepDays": 14
                 }
               }
             }
