@@ -1,7 +1,7 @@
 ---
 title: "Watch Common Shade grow"
 url: https://beattheheat.asia/growing/
-updated: 2026-12-12
+updated: 2026-12-13
 licence: CC BY 4.0
 ---
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-177 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,166 works the commons draws on carry a publication date, and 808 are still being dated.
+177 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,167 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -5268,24 +5268,24 @@ Steps toward protection this year: [Nepal adopts a national plan of action on he
 
 - 2025
 
-220 works published, 126 of them with a known month; 907 in all by the end of the year. 24 of the verified Indian heat action plans carry this year.
+221 works published, 126 of them with a known month; 908 in all by the end of the year. 24 of the verified Indian heat action plans carry this year.
 
 Steps toward protection this year: [Delhi launches its 2025 Heat Action Plan](https://beattheheat.asia/atlas/); [Bangladesh’s first urban heatwave action plan, for Narayanganj](https://beattheheat.asia/atlas/).
 
 - Evidence349
-- Experience75
+- Experience76
 - Practical measures193
 - Institutions and plans117
 - Financing173
 
 - 2026 so far
 
-259 works published, 152 of them with a known month; 1,166 in all by the end of the year. 13 of the verified Indian heat action plans carry this year.
+259 works published, 152 of them with a known month; 1,167 in all by the end of the year. 13 of the verified Indian heat action plans carry this year.
 
 Steps toward protection this year: [Bangkok opens 304 cooling centres](https://beattheheat.asia/atlas/); [The first Global Heat Forum, in Bangkok](https://beattheheat.asia/atlas/).
 
 - Evidence431
-- Experience109
+- Experience110
 - Practical measures260
 - Institutions and plans136
 - Financing230

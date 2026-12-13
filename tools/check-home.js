@@ -55,7 +55,23 @@ if (!/rel="canonical" href="https:\/\/beattheheat\.asia\/story\/"/.test(story)) 
 if (/src="\/(data|script)\.js/.test(html)) bad.push("index.html loads data.js or script.js: the homepage is meant to arrive without them");
 if (!/data-goatcounter-click="home-/.test(html)) bad.push("the homepage's doors carry no data-goatcounter-click names");
 const kb = Buffer.byteLength(html) / 1024;
-if (kb > 200) bad.push(`index.html is ${Math.round(kb)} KB: keep it under 200 KB (the map is inlined; check tools/home-map/map.svg)`);
+// 220 KB since the Heat Clock (the owner's decision, 13 December 2026: the homepage may go over 200 KB)
+if (kb > 220) bad.push(`index.html is ${Math.round(kb)} KB: keep it under 220 KB (the map is inlined; check tools/home-map/map.svg)`);
+
+// 6. every hour of A day in the heat carries a fact, and each fact added on 13 December 2026 rests on terms the source
+//    check found in a staged source at the same address (tools/source-gate.js); the earlier facts predate staging
+const G = require("./source-gate.js");
+const DAYF = { "12:00": ["esc-report", ["around 33 million people affected", "many schools closing"]],
+  "15:00": ["esc-report", ["parts of northern India experienced brownouts", "hospital cooling failures and disrupted vaccine storage"]],
+  "18:00": ["src-ce-bk-wiego", ["surveys with 1,026 workers", "73% of street vendors and 80% of home-based workers reported heat-related illness", "Nearly 80% of all workers surveyed reduced their hours due to heat"]],
+  "22:00": ["esc-report", ["Many cases go unrecognized or untreated, especially among migrant and informal workers", "unrecognized or misclassified"]] };
+for (const r of require("../data/core/HEATWAVE_DAY.json")) {
+  if (!r.fact || !r.source || !r.source.url) { bad.push(`HEATWAVE_DAY ${r.time} has no fact and source: the Heat Clock's minute shows one for every hour`); continue; }
+  const g = DAYF[r.time]; if (!g) continue;
+  const s = G.get(g[0]);
+  if (!s || s.url !== r.source.url) bad.push(`HEATWAVE_DAY ${r.time}: its source is not the staged source ${g[0]} (address differs)`);
+  else if (!G.found(g[0], g[1])) bad.push(`HEATWAVE_DAY ${r.time}: the source check did not find every term its fact rests on in ${g[0]}`);
+}
 
 if (bad.length) { console.log(bad.map(b => "  FAIL " + b).join("\n")); console.log(`home check: ${bad.length} problem(s)`); process.exit(1); }
 console.log(`home check passed: map matches the data (${got.size} dots, ${gotL.size} break points), ${links.length} links reach pages, old addresses forward to /story/, ${Math.round(kb)} KB`);

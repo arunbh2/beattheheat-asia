@@ -51,6 +51,11 @@
     "title": "School closes",
     "who": "A girl in rural Bangladesh",
     "text": "Her school shuts for the heat again. At home she fetches water and looks after her younger brothers, and after weeks like this her family starts to wonder whether she should go back at all.",
+    "fact": "The heatwave in Bangladesh in April and May 2024 affected around 33 million people, and many schools closed.",
+    "source": {
+      "label": "ESCAP, Asia-Pacific Disaster Report 2025",
+      "url": "https://repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download"
+    },
     "loops": ["school"],
     "levers": ["keepinschool"]
   },
@@ -76,6 +81,11 @@
     "title": "The grid gives way",
     "who": "A city at its peak",
     "text": "Every air conditioner is running. The grid fails, water pumps stop and the district clinic loses its cooling just as heat cases arrive.",
+    "fact": "In 2024 parts of northern India had brownouts as peak demand overwhelmed the grid during heat alerts. In a 2023 heat event in the Pacific, some island communities reported hospital cooling failures and disrupted vaccine storage.",
+    "source": {
+      "label": "ESCAP, Asia-Pacific Disaster Report 2025",
+      "url": "https://repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download"
+    },
     "loops": ["cooling","energywater","clinic"],
     "levers": ["coolbydesign","greencity","pumpbackup","readyclinics","hap"]
   },
@@ -86,6 +96,11 @@
     "title": "The bill arrives",
     "who": "A street food vendor in Bangkok",
     "text": "Her stock spoiled in the heat, and her husband’s treatment for heat exhaustion last week was paid with a loan. Tomorrow she has to work longer.",
+    "fact": "A survey of 1,026 informal workers in Bangkok found that 73% of street vendors reported heat-related illness, and nearly 80% of all the workers surveyed cut their hours because of the heat.",
+    "source": {
+      "label": "WIEGO and HomeNet Thailand, Too Hot to Work, 2025",
+      "url": "https://www.wiego.org/wp-content/uploads/2025/11/Too-Hot-to-Work-Heat-Impacts-on-Home-Based-Workers-and-Street-Vendors-in-Bangkok.pdf"
+    },
     "loops": ["debt","poverty"],
     "levers": ["freecare","socialprotection","heatcash"]
   },
@@ -96,6 +111,11 @@
     "title": "A death no one counts",
     "who": "An older man living alone in Chennai",
     "text": "He dies at home in a room that stayed hot all day. His death certificate will say heart failure, so it never shows up as a heat death.",
+    "fact": "Across Asia and the Pacific, heat illness often goes unrecognised, and heat deaths may be misclassified, with only the immediate medical cause recorded.",
+    "source": {
+      "label": "ESCAP, Asia-Pacific Disaster Report 2025",
+      "url": "https://repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download"
+    },
     "loops": ["invisible"],
     "levers": ["coolingcentres","countdeaths"]
   }
