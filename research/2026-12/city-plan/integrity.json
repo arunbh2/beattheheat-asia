@@ -1,0 +1,13 @@
+{
+ "cities": 25,
+ "cities_with_options": 25,
+ "linked_cycles": 19,
+ "published_options": 131,
+ "reachable_from_cities": 51,
+ "duplicate_paths_collapsed": 7,
+ "single_lever": 6,
+ "several_levers": 125,
+ "no_valid_action": [],
+ "errors": [],
+ "gaps": []
+}

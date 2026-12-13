@@ -15,9 +15,9 @@ City dossier · Indonesia
 
 Indonesia’s second city, long known for its heat, which put in public parks where others put in buildings. The evidence read here ties 2 vicious cycles to Surabaya: the dying-green loop, the green-displacement loop.
 
-**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+[Explore options for Surabaya](https://beattheheat.asia/solutions/?city=surabaya)[Open on interactive map](https://beattheheat.asia/story/#city-surabaya)[Atlas view](https://beattheheat.asia/atlas/#city-surabaya)
 
-[Open on interactive map](https://beattheheat.asia/story/#city-surabaya)[Atlas view](https://beattheheat.asia/atlas/#city-surabaya)
+**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 ## Heat today and the next three days
 
@@ -47,11 +47,39 @@ Sources: [BMKG (Indonesia's meteorology agency), 2024](https://www.bmkg.go.id/si
 
 ## What heat costs here, and what could be done
 
-### What could be done
+### Broad actions that could help
 
-Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
 
 **Over the next few years:** [Keep city trees alive](https://beattheheat.asia/actions/#keepgreen) · [Green without pushing people out](https://beattheheat.asia/actions/#fairgreen)
+
+## Options linked to the evidence for Surabaya
+
+6 options in the solutions library are linked to the cycles documented here. Each is a record from the library, drawn from experience elsewhere, not a result measured in Surabaya.
+
+What needs checking here These options relate to the issue described here. Local suitability still needs checking.
+
+### [The dying-green loop](https://beattheheat.asia/loops/#deadgreen)
+
+The city added public parks where others added buildings, and has seen cooling, economic and creative benefits. Source: [360info.org](https://360info.org/surabayas-antidote-to-the-rise-of-concrete-jungles/)
+
+- [Street trees and retained mature canopy](https://beattheheat.asia/solutions/#passive_street_trees)
+- [Community maintenance arrangements backed by public/service support](https://beattheheat.asia/solutions/#nonphysical_community_maintenance)
+- [Blue-green river corridors and naturalised drainage landscapes](https://beattheheat.asia/solutions/#passive_bluegreen_corridors)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=surabaya&loop=deadgreen)
+
+### [The green-displacement loop](https://beattheheat.asia/loops/#greendisplace)
+
+A policy report on Surabaya’s kampungs notes that greening and other cooling measures tend to benefit wealthier groups first, and looks at small-scale cooling for dense kampungs. Source: [kyoto.cseas.kyoto-u.ac.jp](https://kyoto.cseas.kyoto-u.ac.jp/wp-content/uploads/2025/03/FINAL20250214_G5GR.pdf)
+
+- [Women-led co-design and worker governance](https://beattheheat.asia/solutions/#nonphysical_women_led_codesign)
+- [Heat-vulnerability mapping linked to beneficiary targeting](https://beattheheat.asia/solutions/#nonphysical_vulnerability_targeting)
+- [Community maintenance arrangements backed by public/service support](https://beattheheat.asia/solutions/#nonphysical_community_maintenance)
+
+[Explore 3 options](https://beattheheat.asia/solutions/?city=surabaya&loop=greendisplace)
+
+[See all 6 options linked to Surabaya](https://beattheheat.asia/solutions/?city=surabaya) · [Start a plan for Surabaya](https://beattheheat.asia/plan/#review-solutions?city=surabaya) · [Browse all solutions](https://beattheheat.asia/solutions/)
 
 ## Heat and El Niño in the news: Surabaya
 
@@ -241,6 +269,8 @@ Each source and data credit linked on this page, with its full title. Inline cit
 Show every source and credit
 
 - [BMKG (Indonesia's meteorology agency), 2024](https://www.bmkg.go.id/siaran-pers/cuaca-di-kota-semakin-panas-bmkg-ajak-generasi-muda-mitigasi-urban-heat-island) bmkg.go.id
+- [360info, 2022](https://360info.org/surabayas-antidote-to-the-rise-of-concrete-jungles/) 360info.org
+- [Center for Southeast Asian Studies, Kyoto University, 2025](https://kyoto.cseas.kyoto-u.ac.jp/wp-content/uploads/2025/03/FINAL20250214_G5GR.pdf) kyoto.cseas.kyoto-u.ac.jp
 - [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
 - [terms](https://open-meteo.com/en/license) open-meteo.com
 - [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
@@ -249,8 +279,6 @@ Show every source and credit
 - [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/-7.25/112.75) openstreetmap.org
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
-- [360info, 2022](https://360info.org/surabayas-antidote-to-the-rise-of-concrete-jungles/) 360info.org
-- [Center for Southeast Asian Studies, Kyoto University, 2025](https://kyoto.cseas.kyoto-u.ac.jp/wp-content/uploads/2025/03/FINAL20250214_G5GR.pdf) kyoto.cseas.kyoto-u.ac.jp
 - [Indonesia Investments, 2020](https://www.indonesia-investments.com/business/foreign-investment/company-law-indonesia/item8311) indonesia-investments.com
 - [Ministry of Finance, Indonesia (JDIH), 2012](https://jdih.kemenkeu.go.id/fulltext/2012/47tahun2012pp.htm) jdih.kemenkeu.go.id
 

@@ -15,9 +15,9 @@ City dossier · Vietnam
 
 A fast-growing northern capital whose power and water strain together in the heat. The evidence read here ties 2 vicious cycles to Hanoi: the energy–water loop, the global cooling loop.
 
-**Heat type:** Mostly humid heat, in a hot, wet summer. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+[Explore options for Hanoi](https://beattheheat.asia/solutions/?city=hanoi)[Open on interactive map](https://beattheheat.asia/story/#city-hanoi)[Atlas view](https://beattheheat.asia/atlas/#city-hanoi)
 
-[Open on interactive map](https://beattheheat.asia/story/#city-hanoi)[Atlas view](https://beattheheat.asia/atlas/#city-hanoi)
+**Heat type:** Mostly humid heat, in a hot, wet summer. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 **Watch: Heat in Hanoi, in 25 seconds** · 0:24 · narrated, with captions
 
@@ -118,13 +118,41 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 ## What heat costs here, and what could be done
 
-### What could be done
+### Broad actions that could help
 
-Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
 
 **Over the next few years:** [Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool) · [Backup power for water](https://beattheheat.asia/actions/#pumpbackup)
 
 **Over a decade:** [Power that doesn’t need water](https://beattheheat.asia/actions/#drypower)
+
+## Options linked to the evidence for Hanoi
+
+7 options in the solutions library are linked to the cycles documented here. Each is a record from the library, drawn from experience elsewhere, not a result measured in Hanoi.
+
+What needs checking here These options relate to the issue described here. Local suitability still needs checking.
+
+### [The energy–water loop](https://beattheheat.asia/loops/#energywater)
+
+In May and June 2023 heat drove demand up as hydropower reservoirs ran low; blackouts in the north cost about US$1.4 billion. Source: [manilatimes.net](https://manilatimes.net/2023/08/12/business/foreign-business/power-crisis-cost-vietnam-14b-wb/1904920/amp)
+
+- [Solar/hybrid pumping with water storage for resilient water service](https://beattheheat.asia/solutions/#system_water_power_resilience)
+- [Heatwave grid-readiness planning and emergency resource coordination](https://beattheheat.asia/solutions/#system_heatwave_grid_readiness)
+- [Demand response and scheduled flexible loads to relieve heat-period peaks](https://beattheheat.asia/solutions/#system_demand_flexibility)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=hanoi&loop=energywater)
+
+### [The global cooling loop](https://beattheheat.asia/loops/#global)
+
+Southeast Asia’s air conditioners could rise from 40 million to 300 million by 2040. Source: [iea.org](https://www.iea.org/reports/the-future-of-cooling-in-southeast-asia)
+
+- [Minimum energy performance standards for cooling appliances](https://beattheheat.asia/solutions/#system_minimum_energy_performance_standards)
+- [Transition to purpose-designed low-GWP room AC](https://beattheheat.asia/solutions/#system_low_gwp_room_ac_transition)
+- [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=hanoi&loop=global)
+
+[See all 7 options linked to Hanoi](https://beattheheat.asia/solutions/?city=hanoi) · [Start a plan for Hanoi](https://beattheheat.asia/plan/#review-solutions?city=hanoi) · [Browse all solutions](https://beattheheat.asia/solutions/)
 
 ## Heat and El Niño in the news: Hanoi
 
@@ -286,6 +314,8 @@ Show every source and credit
 - [Anticipation Hub](https://www.anticipation-hub.org/experience/anticipatory-action-in-the-world/vietnam/fbf-ready-reducing-heat-waves-impacts-on-the-vulnerable-populations-of-hanoi) anticipation-hub.org
 - [NOAA Global Surface Summary of the Day (GSOD), station gsod:48820099999](https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-summary-of-the-day&stations=48820099999&dataTypes=MAX,MIN&startDate=1991-01-01&endDate=2025-12-31&units=metric&format=json&includeStationName=true&includeStationLocation=1) ncei.noaa.gov
 - [Open-Meteo Historical Weather API, ERA5-Land reanalysis (Copernicus Climate Change Service)](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [World Bank estimate, reported by AFP via The Manila Times, 2023](https://manilatimes.net/2023/08/12/business/foreign-business/power-crisis-cost-vietnam-14b-wb/1904920/amp) manilatimes.net
+- [International Energy Agency, 2019](https://www.iea.org/reports/the-future-of-cooling-in-southeast-asia) iea.org
 - [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
 - [terms](https://open-meteo.com/en/license) open-meteo.com
 - [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
@@ -293,8 +323,6 @@ Show every source and credit
 - [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/21.03/105.85) openstreetmap.org
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
-- [World Bank estimate, reported by AFP via The Manila Times, 2023](https://manilatimes.net/2023/08/12/business/foreign-business/power-crisis-cost-vietnam-14b-wb/1904920/amp) manilatimes.net
-- [International Energy Agency, 2019](https://www.iea.org/reports/the-future-of-cooling-in-southeast-asia) iea.org
 - [State Bank of Vietnam](https://vietnamnews.vn/economy/1688781/banks-allowed-to-extend-debt-repayment-for-typhoon-yagi-affected-customers-to-2027.html) vietnamnews.vn
 
 Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)

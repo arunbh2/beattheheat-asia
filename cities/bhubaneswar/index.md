@@ -15,9 +15,9 @@ City dossier · Odisha, India
 
 An eastern state capital that has paired its heat plan with a plan for cooling demand. The evidence read here ties 2 vicious cycles to Bhubaneswar: the cooling trap, the poverty–heat trap.
 
-**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+[Explore options for Bhubaneswar](https://beattheheat.asia/solutions/?city=bhubaneswar)[Open on interactive map](https://beattheheat.asia/story/#city-bhubaneswar)[Atlas view](https://beattheheat.asia/atlas/#city-bhubaneswar)[City deep dive](https://beattheheat.asia/cities/bhubaneswar/who-is-doing-what/)
 
-[Open on interactive map](https://beattheheat.asia/story/#city-bhubaneswar)[Atlas view](https://beattheheat.asia/atlas/#city-bhubaneswar)[City deep dive](https://beattheheat.asia/cities/bhubaneswar/who-is-doing-what/)
+**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 ## Heat today and the next three days
 
@@ -115,15 +115,43 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 ## What heat costs here, and what could be done
 
-### What could be done
+### Broad actions that could help
 
-Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
 
 **This hot season:** [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (watch for side effects)
 
 **Over the next few years:** [Green, cool cities](https://beattheheat.asia/actions/#greencity) · [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) (watch for side effects) · [Social protection floors](https://beattheheat.asia/actions/#socialprotection) · [Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac) (watch for side effects)
 
 **Over a decade:** [Cool by design](https://beattheheat.asia/actions/#coolbydesign) (watch for side effects)
+
+## Options linked to the evidence for Bhubaneswar
+
+8 options in the solutions library are linked to the cycles documented here. Each is a record from the library, drawn from experience elsewhere, not a result measured in Bhubaneswar.
+
+What needs checking here These options relate to the issue described here. Local suitability still needs checking.
+
+### [The cooling trap](https://beattheheat.asia/loops/#cooling)
+
+The city’s heat and cooling plan expects demand for air conditioning to rise sevenfold by 2050. Source: [OdishaTV, 2025](https://odishatv.in/news/odisha/bhubaneswar-to-face-extreme-heat-sevenfold-rise-in-ac-demand-by-2050-bmc-unveils-action-plan-271303)
+
+- [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating)
+- [Street trees and retained mature canopy](https://beattheheat.asia/solutions/#passive_street_trees)
+- [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=bhubaneswar&loop=cooling)
+
+### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+
+The city’s heat plan found poor working women more vulnerable to heat stress, with dehydration among women who lack drinking water at work. Source: [Bhubaneswar Municipal Corporation and IRADe](https://heathealth.info/wp-content/uploads/Bhubaneswar-Heat-Action-Plan.pdf)
+
+- [Paid rest, shade and drinking-water protocols](https://beattheheat.asia/solutions/#nonphysical_paid_recovery)
+- [Reschedule work and reduce peak-heat task exposure](https://beattheheat.asia/solutions/#nonphysical_workhour_changes)
+- [Parametric heat insurance for income shocks](https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=bhubaneswar&loop=poverty)
+
+[See all 8 options linked to Bhubaneswar](https://beattheheat.asia/solutions/?city=bhubaneswar) · [Start a plan for Bhubaneswar](https://beattheheat.asia/plan/#review-solutions?city=bhubaneswar) · [Browse all solutions](https://beattheheat.asia/solutions/)
 
 ## Heat and El Niño in the news: Bhubaneswar
 

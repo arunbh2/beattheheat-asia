@@ -15,9 +15,9 @@ City dossier · Philippines
 
 A Metro Manila city that has set up its own heat action team and opened libraries as cooling centres. The evidence read here ties 2 vicious cycles to Quezon City: the energy-poverty trap, the energy–water loop.
 
-**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+[Explore options for Quezon City](https://beattheheat.asia/solutions/?city=quezoncity)[Open on interactive map](https://beattheheat.asia/story/#city-quezoncity)[Atlas view](https://beattheheat.asia/atlas/#city-quezoncity)
 
-[Open on interactive map](https://beattheheat.asia/story/#city-quezoncity)[Atlas view](https://beattheheat.asia/atlas/#city-quezoncity)
+**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 ## Heat today and the next three days
 
@@ -47,15 +47,43 @@ Sources: [Quezon City Government, 2026: QC beefs up action vs extreme heat](http
 
 ## What heat costs here, and what could be done
 
-### What could be done
+### Broad actions that could help
 
-Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
 
 **This hot season:** [Free care for heat illness](https://beattheheat.asia/actions/#freecare)
 
 **Over the next few years:** [Backup power for water](https://beattheheat.asia/actions/#pumpbackup) · [Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool) (watch for side effects)
 
 **Over a decade:** [Power that doesn’t need water](https://beattheheat.asia/actions/#drypower)
+
+## Options linked to the evidence for Quezon City
+
+8 options in the solutions library are linked to the cycles documented here. Each is a record from the library, drawn from experience elsewhere, not a result measured in Quezon City.
+
+What needs checking here These options relate to the issue described here. Local suitability still needs checking.
+
+### [The energy-poverty trap](https://beattheheat.asia/loops/#energypoverty)
+
+Heat indices averaged 42 to 44 °C in 2024 and 2025, and extreme heat drives up electricity use that strains family budgets. Source: [Quezon City Government, 2026](https://quezoncity.gov.ph/qc-beefs-up-action-vs-extreme-heat-designates-chief-heat-action-officers/)
+
+- [Prevent heat-period electricity/water disconnection for inability to pay](https://beattheheat.asia/solutions/#nonphysical_utility_heat_protection)
+- [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating)
+- [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=quezoncity&loop=energypoverty)
+
+### [The energy–water loop](https://beattheheat.asia/loops/#energywater)
+
+Prolonged dry periods strain water access and raise the cost of essential goods and services. Source: [Quezon City Government, 2026](https://quezoncity.gov.ph/qc-beefs-up-action-vs-extreme-heat-designates-chief-heat-action-officers/)
+
+- [Solar/hybrid pumping with water storage for resilient water service](https://beattheheat.asia/solutions/#system_water_power_resilience)
+- [Heatwave grid-readiness planning and emergency resource coordination](https://beattheheat.asia/solutions/#system_heatwave_grid_readiness)
+- [Demand response and scheduled flexible loads to relieve heat-period peaks](https://beattheheat.asia/solutions/#system_demand_flexibility)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=quezoncity&loop=energywater)
+
+[See all 8 options linked to Quezon City](https://beattheheat.asia/solutions/?city=quezoncity) · [Start a plan for Quezon City](https://beattheheat.asia/plan/#review-solutions?city=quezoncity) · [Browse all solutions](https://beattheheat.asia/solutions/)
 
 ## Heat and El Niño in the news: Quezon City
 

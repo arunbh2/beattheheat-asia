@@ -1456,17 +1456,38 @@
   const EXAMPLES = typeof WORKED_EXAMPLES !== "undefined" ? WORKED_EXAMPLES : [];
   const STALL_LIST = typeof STALLS !== "undefined" ? STALLS : [];
   const PLAN_KEY = "bth-plan-v1";
+  // /plan/city-plan.js adds its parts to the rows, the summary and the outputs through window.CS_PLAN_HOOKS; a hook that
+  // is missing or throws adds nothing, so the plan works as before without it
+  const hk = (n, ...a) => { const H = window.CS_PLAN_HOOKS; try { return H && typeof H[n] === "function" ? (H[n](...a) || "") : ""; } catch (e) { return ""; } };
+  const hkLines = (n, ...a) => { const x = hk(n, ...a); return Array.isArray(x) ? x : []; };
   // an action no longer in the data is set aside (its notes stay in storage, under plan.retired) rather than breaking the plan
   function retireUnknown() { const gone = plan.levers.filter(id => !leverById[id]); if (!gone.length) return;
     plan.retired = [...new Set([...(Array.isArray(plan.retired) ? plan.retired : []), ...gone])]; plan.levers = plan.levers.filter(id => leverById[id]); }
   const emptyPlan = () => ({ place: "", group: "", levers: [], rows: {}, example: null, stalls: [], triggers: {}, review: "", exposure: [], finance: {}, reviewLog: {}, origins: {}, equity: {} });
   // the same clean-up for a plan read from this browser or from a saved file
-  function normalisePlan(saved) { let plan = emptyPlan(); if (saved && Array.isArray(saved.levers)) plan = Object.assign(plan, saved); if (!Array.isArray(plan.stalls)) plan.stalls = []; if (!plan.triggers || typeof plan.triggers !== "object") plan.triggers = {}; if (!Array.isArray(plan.exposure)) plan.exposure = []; if (!plan.finance || typeof plan.finance !== "object") plan.finance = {}; if (!plan.origins || typeof plan.origins !== "object" || Array.isArray(plan.origins)) plan.origins = {}; plan.equity = cleanEquity(plan.equity); return plan; }
+  function normalisePlan(saved) { let plan = emptyPlan(); if (saved && Array.isArray(saved.levers)) plan = Object.assign(plan, saved); if (!Array.isArray(plan.stalls)) plan.stalls = []; if (!plan.triggers || typeof plan.triggers !== "object") plan.triggers = {}; if (!Array.isArray(plan.exposure)) plan.exposure = []; if (!plan.finance || typeof plan.finance !== "object") plan.finance = {}; if (!plan.origins || typeof plan.origins !== "object" || Array.isArray(plan.origins)) plan.origins = {}; plan.equity = cleanEquity(plan.equity); plan.cityId = cleanId(plan.cityId); plan.solutionLinks = cleanLinks(plan.solutionLinks); if (!plan.cityId) delete plan.cityId; if (!plan.solutionLinks.length) delete plan.solutionLinks; return plan; }
   // the equity check: only the four known questions, known answers and short text survive a load
   function cleanEquity(e) { const out = {}, ok = ["yes", "part", "no", "na", "nap"]; if (!e || typeof e !== "object" || Array.isArray(e)) return out; ["income", "access", "coverage", "reporting"].forEach(id => { const a = e[id]; if (!a || typeof a !== "object") return; const r = {}; if (ok.indexOf(a.st) >= 0) r.st = a.st; ["reason", "support", "change", "who", "when", "res"].forEach(k => { if (typeof a[k] === "string" && a[k].trim()) r[k] = a[k].slice(0, 300); }); out[id] = r; }); return out; }
+  /* links from the solutions library (Phase 3, /plan/city-plan.js): only their shape is kept here, so a saved file or
+     another tab can never carry anything else in. One primary action per solution; ids are plain slugs; text is short. */
+  const PID = /^[A-Za-z0-9_-]{1,80}$/, cleanId = x => typeof x === "string" && PID.test(x) ? x : "";
+  const cleanText = (x, n) => typeof x === "string" ? x.replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, "").slice(0, n) : "";
+  function cleanLinks(a) { const out = [], seen = new Set(); if (!Array.isArray(a)) return out;
+    a.slice(0, 60).forEach(l => { if (!l || typeof l !== "object") return; const sid = cleanId(l.solutionId), lv = cleanId(l.leverId); if (!sid || !lv || seen.has(sid)) return; seen.add(sid);
+      const r = { solutionId: sid, leverId: lv, origin: l.origin === "city" ? "city" : "library", originCityId: cleanId(l.originCityId), loopIds: (Array.isArray(l.loopIds) ? l.loopIds : []).map(cleanId).filter(Boolean).slice(0, 10),
+        question: cleanText(l.question, 400), localNote: cleanText(l.localNote, 400), title: cleanText(l.title, 200) };
+      if (r.origin !== "city") r.originCityId = ""; out.push(r); }); return out; }
   let plan = emptyPlan();
   try { plan = normalisePlan(JSON.parse(localStorage.getItem(PLAN_KEY) || "null")); retireUnknown(); } catch (e) {}
-  const savePlan = () => { try { localStorage.setItem(PLAN_KEY, JSON.stringify(plan)); } catch (e) {} if (!PLAN_PAGE) renderPlanLaunch(); };
+  // saving says whether it worked: when this browser refuses (private mode, storage full), the plan page says so and
+  // points to the editable file, rather than letting work disappear silently
+  const savePlan = () => { let ok = false; try { const j = JSON.stringify(plan); localStorage.setItem(PLAN_KEY, j); ok = localStorage.getItem(PLAN_KEY) === j; } catch (e) { ok = false; }
+    if (PLAN_PAGE) saveNote(ok); else renderPlanLaunch(); return ok; };
+  function saveNote(ok) { const sec = document.getElementById("plan"); if (!sec) return; let n = document.getElementById("plan-save-fail");
+    if (ok) { if (n) n.hidden = true; return; }
+    if (!n) { n = document.createElement("p"); n.id = "plan-save-fail"; n.className = "cs-note cs-note--watch plan-save-fail"; n.setAttribute("role", "alert");
+      const at = sec.querySelector(".plan__layout"); if (at) at.before(n); else sec.prepend(n); }
+    n.innerHTML = `<span class="cs-note__label">Not saved</span> This browser could not save the plan. Download the editable file before leaving. <button type="button" class="link" data-pl-act="save">Save editable plan (.json)</button>`; n.hidden = false; }
   const PHASES = typeof PLAN_PHASES !== "undefined" ? PLAN_PHASES : [], PHASE_DEF = typeof PLAN_PHASE_DEFAULT !== "undefined" ? PLAN_PHASE_DEFAULT : {};
   const phaseById = Object.fromEntries(PHASES.map(x => [x.id, x]));
   const BASES = typeof PLAN_TRIGGER_BASES !== "undefined" ? PLAN_TRIGGER_BASES : [], LEVELS = typeof PLAN_LEVELS !== "undefined" ? PLAN_LEVELS : [];
@@ -1533,8 +1554,8 @@
       const vs = LEVERS.filter(v => v.when === w).sort((a, b) => sugg.includes(b.id) - sugg.includes(a.id));
       return `<div class="plan-actions__group"><p class="plan-actions__h">${esc(label)}</p>
         ${vs.map(v => `<label class="plan-check${sugg.includes(v.id) ? " is-suggested" : ""}"><input type="checkbox" data-pl-lever="${v.id}"${plan.levers.includes(v.id) ? " checked" : ""}>
-          <span>${esc(v.title)}${sugg.includes(v.id) ? ' <em>Suggested</em>' : ""}</span></label>`).join("")}</div>`;
-    }).join("");
+          <span>${esc(v.title)}${sugg.includes(v.id) ? ' <em>Suggested</em>' : ""}${hk("actionTag", v.id)}</span></label>`).join("")}</div>`;
+    }).join("") + hk("actionsExtra");
   }
 
   function renderPlanRows() {
@@ -1557,6 +1578,7 @@
         ${isAsset(id) ? `<label class="plan-row__wide">Who keeps it working after year one, and from which budget? <input type="text" data-pl-field="upkeep" value="${esc(r.upkeep || "")}" placeholder="e.g. the ward office, from the parks maintenance budget"></label>` : ""}
         ${DELIVER.length ? `<details class="plan-row__deliver plan-row__wide"${deliverDone(id) ? " open" : ""}><summary>Can we deliver this? <span>${deliverDone(id)} of ${DELIVER.length} answered</span></summary>
           <div class="plan-row__deliver-f">${DELIVER.map(f => `<label>${esc(f.name)} <input type="text" data-pl-del="${f.id}" value="${esc(deliverOf(id)[f.id] || "")}" placeholder="${esc(f.placeholder)}"></label>`).join("")}</div></details>` : ""}
+        ${hk("rowExtra", id)}
       </div>`;
     }).join("");
   }
@@ -1748,6 +1770,7 @@
       <p class="plan-summary__note">Illustrative: real effect depends on reach, quality and how long each action lasts.</p>
       ${plan.levers.filter(id => leverById[id]).length ? `<details class="plan-summary__pay"><summary>Paying for these actions</summary><ul>${plan.levers.filter(id => leverById[id]).map(id => { const rf = PAY_RF.has(id);
         return `<li>${esc(leverById[id].title)}: <a href="${rf ? "/paying-when-heat-strikes/" : "/fund/"}">${rf ? "Paying when heat strikes" : "Fund and build"}<span class="visually-hidden">, for ${esc(leverById[id].title)}</span></a></li>`; }).join("")}</ul><p class="plan-summary__note">Programmes, calls and ways money reaches this kind of work: <a href="/fund/">Fund and build</a> · <a href="/paying-when-heat-strikes/">Paying when heat strikes</a> (money released before or during a heatwave).</p></details>` : ""}
+      ${hk("summaryExtra")}
       <div class="plan-summary__actions">
         <button type="button" class="btn btn--sm" data-pl-act="map"${plan.levers.length ? "" : " disabled"}>Show on the map</button>
         <button type="button" class="btn btn--sm btn--ghost" data-pl-act="print"${plan.levers.length ? "" : " disabled"}>Open a printable plan</button>
@@ -1900,7 +1923,8 @@
       L.push(`${i + 1}. ${v.title} [${WHEN[v.when] || ""}]`, ...(originText(id) ? [`   ${originText(id)}`] : []), `   Leads: ${instById[r.lead] ? instById[r.lead].name : "-"}`, `   Pays: ${r.payer}`, `   When: ${phaseById[r.phase] ? phaseById[r.phase].name : "-"}`, `   How we will know: ${r.measure || v.measure || "-"}`);
       if (LADDER.length) L.push(`   Where it stands: ${LADDER[lRank(rowCounts(r))].name}${r.ev ? ` (shown by: ${r.ev})` : ""}`);
       if (isAsset(id)) L.push(`   Kept working by: ${r.upkeep || "(not set)"}`);
-      DELIVER.forEach(f => L.push(`   ${f.name}: ${(r.deliver || {})[f.id] || "(not set)"}`)); });
+      DELIVER.forEach(f => L.push(`   ${f.name}: ${(r.deliver || {})[f.id] || "(not set)"}`)); hkLines("textExtra", id).forEach(x => L.push(x)); });
+    hkLines("textTail").forEach(x => L.push(x));
     if (typeof PLAN_CAPACITY !== "undefined" && plan.capacity) PLAN_CAPACITY.forEach(f => { if ((plan.capacity[f.id] || "").trim()) L.push("", f.name, `   ${plan.capacity[f.id]}`); });
     if (points().length) { L.push("", "WHERE PEOPLE CAN GO"); points().forEach(x => L.push(`- ${x.name || "(unnamed)"} (${x.kind || ""}): ${(PLAN_POINTS.statuses.find(z => z[0] === (x.status || "listed")) || [])[1]}`, ...PLAN_POINTS.fields.filter(f => x[f.id]).map(f => `   ${f.name}: ${x[f.id]}`)));
       if ((plan.reach || []).length) L.push(`May not be able to reach them: ${plan.reach.map(i => PLAN_POINTS.reach[i]).join(", ")}`); }
@@ -1954,6 +1978,7 @@
       <p class="sub">Protecting: <strong>${h(g ? g.name : "not set")}</strong> · made with the Common Shade systems map</p>
       ${ex ? `<p class="note">Based on the worked example: ${h(ex.title)}.</p>` : ""}
       <table><thead><tr><th>Action</th><th>When</th><th>Who leads</th><th>Who pays</th><th>How we will know</th></tr></thead><tbody>${rows}</tbody></table>
+      ${hk("printExtra", h)}
       ${(() => { const t = trig(), base = BASES.find(b => b.id === t.basis), chs = (t.channels || []).map(c => (CHANNELS.find(x => x.id === c) || {}).name).filter(Boolean);
         return `<h2>Triggers and warnings</h2><p>Alerts based on <strong>${h(base ? base.name : "not set yet")}</strong>, issued by <strong>${h(instById[t.issuer || "met"] ? instById[t.issuer || "met"].name : "")}</strong>.</p>
         <table><thead><tr><th>Level</th><th>Trigger</th><th>Switches on</th></tr></thead><tbody>${LEVELS.map(l => `<tr><td><span class="lv lv--${l.id}"></span><strong>${h(l.name)}</strong><br><span class="note">${h(l.meaning)}</span></td><td class="${t[l.id] ? "" : "gap"}">${h(t[l.id] || "Not set")}</td><td>${h(plan.levers.filter(id => planRow(id).phase === l.id).map(id => leverById[id].title).join(", ") || "-")}</td></tr>`).join("")}</tbody></table>
@@ -2073,6 +2098,7 @@
         const id = t.dataset.plLever;
         plan.levers = t.checked ? [...plan.levers.filter(x => x !== id), id] : plan.levers.filter(x => x !== id);
         if (!t.checked && plan.origins) delete plan.origins[id];
+        if (!t.checked && Array.isArray(plan.solutionLinks)) plan.solutionLinks = plan.solutionLinks.filter(l => l.leverId !== id);
         changed();
       } else if (t.dataset.plStall) {
         const id = t.dataset.plStall;
@@ -3035,7 +3061,7 @@
   // so they add nothing to the first view of the homepage
   let CITIES = [], cityById = {}, profilesPromise = null, cityDrawn = false, cityWanted = null;
   function loadProfiles() {
-    if (!profilesPromise) profilesPromise = fetch("/cities/profiles.json?v=283").then(r => { if (!r.ok) throw new Error("profiles " + r.status); return r.json(); })
+    if (!profilesPromise) profilesPromise = fetch("/cities/profiles.json?v=284").then(r => { if (!r.ok) throw new Error("profiles " + r.status); return r.json(); })
       .then(list => { CITIES = Array.isArray(list) ? list.filter(p => LIVE.some(c => c.id === p.id)) : []; cityById = Object.fromEntries(CITIES.map(p => [p.id, p])); if (!CITIES.length) throw new Error("no profiles"); return CITIES; })
       .catch(e => { profilesPromise = null; throw e; });
     return profilesPromise;
@@ -3444,8 +3470,7 @@
   const goToPlan = (hash, query) => { track("plan-open"); const w = window.open(PLAN_URL + (query || "") + (hash ? "#" + hash : ""), PLAN_TAB); if (w) try { w.focus(); } catch (e) {} };
   function readPlan(raw) {
     try { const saved = JSON.parse(raw || "null"); if (!saved || !Array.isArray(saved.levers)) return false;
-      plan = Object.assign({ place: "", group: "", levers: [], rows: {}, example: null, stalls: [], triggers: {}, review: "", exposure: [], finance: {}, reviewLog: {}, origins: {} }, saved);
-      if (!Array.isArray(plan.stalls)) plan.stalls = []; if (!plan.triggers || typeof plan.triggers !== "object") plan.triggers = {}; if (!plan.origins || typeof plan.origins !== "object" || Array.isArray(plan.origins)) plan.origins = {}; retireUnknown(); return true; } catch (e) { return false; }
+      plan = normalisePlan(saved); retireUnknown(); return true; } catch (e) { return false; }
   }
   // a link that starts a plan with this place, group and actions; never carries notes, owners or money
   function planStartLink(place = plan.place, group = plan.group, levers = plan.levers) {
@@ -3520,10 +3545,21 @@
     window.open((h.startsWith("#fin-") ? FINANCE_URL : PRACTICAL_URL) + h, "_blank", "noopener");
   }, true);
 
+  /* the plan, for /plan/city-plan.js: read it, replace it (normalised), save it (true when this browser kept it) and
+     redraw it; the lever and institution names it needs. Nothing here sends anything anywhere. */
+  if (PLAN_PAGE) window.CS_PLAN = { key: PLAN_KEY, get: () => plan, set: p => { plan = normalisePlan(p); retireUnknown(); return plan; }, empty: emptyPlan, normalise: normalisePlan,
+    save: savePlan, render: renderPlan, summary: renderPlanSummary, rows: renderPlanRows, actions: renderPlanActions, row: planRow, lever: id => leverById[id] || null, inst: id => instName(id), text: () => planText(), payers: PAYERS };
+
   /* ======================= BOOT ======================= */
   function bootPlanPage() {
     renderPlan();
     const q = new URLSearchParams(location.search), ex = q.get("example");
+    // a review of library options (#review-solutions, /plan/city-plan.js) never runs together with a link that changes
+    // the plan (?place, ?group, ?actions, ?example, ?cards): neither is applied, and the review explains why
+    if (/^#review-solutions(\?|$)/.test(location.hash) && ["place", "group", "actions", "example", "cards"].some(k => q.has(k))) {
+      window.CS_PLAN_CONFLICT = true; try { history.replaceState(null, "", location.pathname); } catch (e) {}
+      hk("boot"); window.CS_PLAN_BOOTED = true; return;
+    }
     // a prefilled link starts a plan: ?place=Dhaka, Bangladesh&group=workers&actions=heatrules,coolingcentres
     const qPlace = (q.get("place") || "").slice(0, 80).trim(), qGroup = PG.some(g => g.id === q.get("group")) ? q.get("group") : "";
     const qActs = (q.get("actions") || "").split(",").filter(id => leverById[id]).slice(0, 20);
@@ -3545,7 +3581,9 @@
       addCards([...new Set((q.get("cards") || "").split(",").slice(0, 40))].filter(id => /^[a-z]+:[a-z0-9-]+$/.test(id)));
       try { history.replaceState(null, "", location.pathname + location.hash); } catch (e) {}
     }
-    const h = decodeURIComponent(location.hash.slice(1)), t = h && document.getElementById(h); if (t) t.scrollIntoView({ block: "start" });
+    hk("boot"); window.CS_PLAN_BOOTED = true;
+    let h = ""; try { h = decodeURIComponent(location.hash.slice(1)); } catch (e) { h = ""; }
+    const t = h && /^[\w-]+$/.test(h) && document.getElementById(h); if (t) t.scrollIntoView({ block: "start" });
   }
   // the pages of their own for practical actions and for paying for protection
   function bootSectionPage() {

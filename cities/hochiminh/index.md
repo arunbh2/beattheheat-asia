@@ -15,9 +15,9 @@ City dossier · Vietnam
 
 Viet Nam’s largest city, where heat radiates from crowded streets onto people who work outdoors. The evidence read here ties 2 vicious cycles to Ho Chi Minh City: the poverty–heat trap, the dying-green loop.
 
-**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+[Explore options for Ho Chi Minh City](https://beattheheat.asia/solutions/?city=hochiminh)[Open on interactive map](https://beattheheat.asia/story/#city-hochiminh)[Atlas view](https://beattheheat.asia/atlas/#city-hochiminh)
 
-[Open on interactive map](https://beattheheat.asia/story/#city-hochiminh)[Atlas view](https://beattheheat.asia/atlas/#city-hochiminh)
+**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 ## Heat today and the next three days
 
@@ -117,13 +117,41 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 ## What heat costs here, and what could be done
 
-### What could be done
+### Broad actions that could help
 
-Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
 
 **This hot season:** [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (watch for side effects)
 
 **Over the next few years:** [Keep city trees alive](https://beattheheat.asia/actions/#keepgreen) · [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) (watch for side effects) · [Social protection floors](https://beattheheat.asia/actions/#socialprotection)
+
+## Options linked to the evidence for Ho Chi Minh City
+
+8 options in the solutions library are linked to the cycles documented here. Each is a record from the library, drawn from experience elsewhere, not a result measured in Ho Chi Minh City.
+
+What needs checking here These options relate to the issue described here. Local suitability still needs checking.
+
+### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+
+Of 734 outdoor workers surveyed in Hanoi and Ho Chi Minh City, 94% reported at least one heat-related health problem while working during heatwaves. Source: [en.mae.gov.vn](https://en.mae.gov.vn/94-of-outdoor-workers-report-heatrelated-health-problems-undp-report-9432.htm)
+
+- [Paid rest, shade and drinking-water protocols](https://beattheheat.asia/solutions/#nonphysical_paid_recovery)
+- [Reschedule work and reduce peak-heat task exposure](https://beattheheat.asia/solutions/#nonphysical_workhour_changes)
+- [Parametric heat insurance for income shocks](https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=hochiminh&loop=poverty)
+
+### [The dying-green loop](https://beattheheat.asia/loops/#deadgreen)
+
+Modelling found that more green and permeable surfaces in the most built-up areas could cut heatwave days in the city’s hotspots by up to 24 days. Source: [rmit.edu.vn](https://www.rmit.edu.vn/news/all-news/2026/oct/a-new-heat-map-helps-vietnam-prepare-cities-for-a-warmer-future)
+
+- [Street trees and retained mature canopy](https://beattheheat.asia/solutions/#passive_street_trees)
+- [Community maintenance arrangements backed by public/service support](https://beattheheat.asia/solutions/#nonphysical_community_maintenance)
+- [Blue-green river corridors and naturalised drainage landscapes](https://beattheheat.asia/solutions/#passive_bluegreen_corridors)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=hochiminh&loop=deadgreen)
+
+[See all 8 options linked to Ho Chi Minh City](https://beattheheat.asia/solutions/?city=hochiminh) · [Start a plan for Ho Chi Minh City](https://beattheheat.asia/plan/#review-solutions?city=hochiminh) · [Browse all solutions](https://beattheheat.asia/solutions/)
 
 ## Heat and El Niño in the news: Ho Chi Minh City
 
@@ -305,6 +333,8 @@ Show every source and credit
 - [VnEconomy, 2026: HCMC unveils climate change response plan to 2030](https://en.vneconomy.vn/hcmc-unveils-climate-change-response-plan-to-2030-vision-to-2050.htm) en.vneconomy.vn
 - [NOAA Global Surface Summary of the Day (GSOD), station gsod:48900099999](https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-summary-of-the-day&stations=48900099999&dataTypes=MAX,MIN&startDate=1991-01-01&endDate=2025-12-31&units=metric&format=json&includeStationName=true&includeStationLocation=1) ncei.noaa.gov
 - [Open-Meteo Historical Weather API, ERA5-Land reanalysis (Copernicus Climate Change Service)](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [Ministry of Agriculture and Environment, Viet Nam, 2026](https://en.mae.gov.vn/94-of-outdoor-workers-report-heatrelated-health-problems-undp-report-9432.htm) en.mae.gov.vn
+- [RMIT University Vietnam, 2026](https://www.rmit.edu.vn/news/all-news/2026/oct/a-new-heat-map-helps-vietnam-prepare-cities-for-a-warmer-future) rmit.edu.vn
 - [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
 - [terms](https://open-meteo.com/en/license) open-meteo.com
 - [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
@@ -315,8 +345,6 @@ Show every source and credit
 - [geoBoundaries district outlines (ADM2)](https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/VNM/ADM2/geoBoundaries-VNM-ADM2.geojson) github.com
 - [WorldPop, Global2 constrained age and sex structures, release R2025A, 100 m: Viet Nam - Age and Sex Structures](https://hub.worldpop.org/geodata/summary?id=83167) hub.worldpop.org
 - [ESA WorldCover 10 m 2021 v200 (built from Copernicus Sentinel-1 and Sentinel-2 data)](https://esa-worldcover.org/) esa-worldcover.org
-- [Ministry of Agriculture and Environment, Viet Nam, 2026](https://en.mae.gov.vn/94-of-outdoor-workers-report-heatrelated-health-problems-undp-report-9432.htm) en.mae.gov.vn
-- [RMIT University Vietnam, 2026](https://www.rmit.edu.vn/news/all-news/2026/oct/a-new-heat-map-helps-vietnam-prepare-cities-for-a-warmer-future) rmit.edu.vn
 - [Cornell Global Labor Institute](https://www.ilr.cornell.edu/global-labor-institute/higher-ground-fashions-climate-breakdown) ilr.cornell.edu
 
 Text and data © Common Shade contributors, CC BY 4.0; linked sources and data remain their owners'. [Every source Common Shade cites](https://beattheheat.asia/sources/) · [How to cite this page](https://beattheheat.asia/cite/)

@@ -15,9 +15,9 @@ City dossier · Cambodia
 
 A fast-growing capital of garment factories and metal roofs, where the hot season peaks before the rains. The evidence read here ties 3 vicious cycles to Phnom Penh: the cooling trap, the poverty–heat trap, the lost-schooling loop.
 
-**Heat type:** Humid heat, hottest from March to May. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+[Explore options for Phnom Penh](https://beattheheat.asia/solutions/?city=phnompenh)[Open on interactive map](https://beattheheat.asia/story/#city-phnompenh)[Atlas view](https://beattheheat.asia/atlas/#city-phnompenh)
 
-[Open on interactive map](https://beattheheat.asia/story/#city-phnompenh)[Atlas view](https://beattheheat.asia/atlas/#city-phnompenh)
+**Heat type:** Humid heat, hottest from March to May. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 **Watch: Heat in Phnom Penh, in 25 seconds** · 0:20 · narrated, with captions
 
@@ -49,15 +49,53 @@ Sources: [National Committee for Sub-National Democratic Development](https://li
 
 ## What heat costs here, and what could be done
 
-### What could be done
+### Broad actions that could help
 
-Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
 
 **This hot season:** [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (watch for side effects) · [Keep children in school](https://beattheheat.asia/actions/#keepinschool)
 
 **Over the next few years:** [Green, cool cities](https://beattheheat.asia/actions/#greencity) · [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) (watch for side effects) · [Social protection floors](https://beattheheat.asia/actions/#socialprotection) · [Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac) (watch for side effects)
 
 **Over a decade:** [Cool by design](https://beattheheat.asia/actions/#coolbydesign) (watch for side effects)
+
+## Options linked to the evidence for Phnom Penh
+
+12 options in the solutions library are linked to the cycles documented here. Each is a record from the library, drawn from experience elsewhere, not a result measured in Phnom Penh.
+
+What needs checking here These options relate to the issue described here. Local suitability still needs checking.
+
+### [The cooling trap](https://beattheheat.asia/loops/#cooling)
+
+UN ESCAP projects that the urban heat island could add 2 °C to 7 °C on top of global warming in Phnom Penh. Source: [asianews.network](https://asianews.network/?p=241501)
+
+- [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating)
+- [Street trees and retained mature canopy](https://beattheheat.asia/solutions/#passive_street_trees)
+- [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=phnompenh&loop=cooling)
+
+### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+
+At three garment factories, workers reporting heat symptoms rose from 68% in the cooler months to 88% in the hot months. Source: [bmcpublichealth.biomedcentral.com](https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-025-22787-0)
+
+- [Paid rest, shade and drinking-water protocols](https://beattheheat.asia/solutions/#nonphysical_paid_recovery)
+- [Reschedule work and reduce peak-heat task exposure](https://beattheheat.asia/solutions/#nonphysical_workhour_changes)
+- [Parametric heat insurance for income shocks](https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=phnompenh&loop=poverty)
+
+### [The lost-schooling loop](https://beattheheat.asia/loops/#school)
+
+In the April 2024 heatwave, Cambodia shortened public school days by two hours. Source: [nbcnews.com](https://www.nbcnews.com/news/world/schools-close-extreme-heat-philippines-bangladesh-asia-rcna149485)
+
+- [School heat operating plans, water access and escalation](https://beattheheat.asia/solutions/#nonphysical_school_heat_operations)
+- [Closure decisions with offline learning continuity](https://beattheheat.asia/solutions/#nonphysical_learning_continuity)
+- [Schoolyard greening, depaving and shade as a coordinated retrofit](https://beattheheat.asia/solutions/#passive_schoolyard_greening)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=phnompenh&loop=school)
+
+[See all 12 options linked to Phnom Penh](https://beattheheat.asia/solutions/?city=phnompenh) · [Start a plan for Phnom Penh](https://beattheheat.asia/plan/#review-solutions?city=phnompenh) · [Browse all solutions](https://beattheheat.asia/solutions/)
 
 ## Heat and El Niño in the news: Phnom Penh
 
@@ -235,6 +273,9 @@ Each source and data credit linked on this page, with its full title. Inline cit
 Show every source and credit
 
 - [National Committee for Sub-National Democratic Development](https://library.ncdd.gov.kh/detail/17224/download) library.ncdd.gov.kh
+- [UN ESCAP, Asia-Pacific Disaster Report 2025, reported by Asia News Network](https://asianews.network/?p=241501) asianews.network
+- [Chea et al., BMC Public Health, 2025](https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-025-22787-0) bmcpublichealth.biomedcentral.com
+- [NBC News, 2024](https://www.nbcnews.com/news/world/schools-close-extreme-heat-philippines-bangladesh-asia-rcna149485) nbcnews.com
 - [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
 - [terms](https://open-meteo.com/en/license) open-meteo.com
 - [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
@@ -246,9 +287,6 @@ Show every source and credit
 - [geoBoundaries district outlines (ADM2)](https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/KHM/ADM2/geoBoundaries-KHM-ADM2.geojson) github.com
 - [WorldPop, Global2 constrained age and sex structures, release R2025A, 100 m: Cambodia - Age and Sex Structures](https://hub.worldpop.org/geodata/summary?id=80543) hub.worldpop.org
 - [ESA WorldCover 10 m 2021 v200 (built from Copernicus Sentinel-1 and Sentinel-2 data)](https://esa-worldcover.org/) esa-worldcover.org
-- [UN ESCAP, Asia-Pacific Disaster Report 2025, reported by Asia News Network](https://asianews.network/?p=241501) asianews.network
-- [Chea et al., BMC Public Health, 2025](https://bmcpublichealth.biomedcentral.com/articles/10.1186/s12889-025-22787-0) bmcpublichealth.biomedcentral.com
-- [NBC News, 2024](https://www.nbcnews.com/news/world/schools-close-extreme-heat-philippines-bangladesh-asia-rcna149485) nbcnews.com
 - [UN ESCAP](https://unescap.org/our-work/environment-development/cities-for-a-sustainable-future/addressing-urban-extreme-heat) unescap.org
 - [Asian Development Bank](https://www.preventionweb.net/publication/beating-heat-investing-pro-poor-solutions-urban-resilience) preventionweb.net
 - [World Bank](https://www.worldbank.org/en/region/sar/publication/a-livable-future-protecting-jobs-and-growth-from-extreme-heat-in-south-asia-s-cities) worldbank.org

@@ -20,8 +20,8 @@ module.exports = {
   briefTitle: "What heat costs here, and what could be done",
   cost: "What a checked study says heat costs here",
   noCost: "No checked estimate found yet for this city.",
-  options: "What could be done",
-  optionsLede: "Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for.",
+  options: "Broad actions that could help",
+  optionsLede: "Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore.",
   when: { season: "This hot season", years: "Over the next few years", decade: "Over a decade" },
   watch: "Watch for side effects"
 };

@@ -13,6 +13,7 @@ module.exports = function privacy({ page, write, esc, hero }) {
   <div class="container">
     <h2 class="hub-h">What stays with you</h2>
     <p class="hub-p">There are no accounts and no sign-up. What you choose on the site, such as a map view, a workbook draft or an answer to a pop-up, stays in your own browser (local storage or the address bar) and is never sent to us. Clearing your browser data removes it. The site sets no cookies of its own.</p>
+    <p class="hub-p">A shortlist of solutions is kept for this browser tab only (session storage) and goes when the tab closes. When options move from the solutions library into a plan, the plan page reads the list of options from the site itself and sends nothing; the place, the options and any question or note you write stay in your browser until you save or share them yourself.</p>
     <h2 class="hub-h">What the site asks other services for</h2>
     <dl class="hub-p">
       ${row("Page counts", "A cookieless counter (GoatCounter) records that a page was opened and, in broad terms, the kind of screen and where the visit came from. On some pages it also counts presses on the site's own buttons and filters, each under a name the site gives it; on the homepage, it counts which of its doors are pressed (the map, a collection, a sector, a route, an hour of the day), so the page can be arranged around what readers use. It never records what you type, including in the search box. It uses no cookies, builds no profile and does not follow people between sites.")}

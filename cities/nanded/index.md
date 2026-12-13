@@ -15,9 +15,9 @@ City dossier · Maharashtra, India
 
 A Marathwada city where summer heat arrives as lakes and dams run low. The evidence read here ties one vicious cycle to Nanded: the groundwater loop.
 
-**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+[Explore options for Nanded](https://beattheheat.asia/solutions/?city=nanded)[Open on interactive map](https://beattheheat.asia/story/#city-nanded)[Atlas view](https://beattheheat.asia/atlas/#city-nanded)
 
-[Open on interactive map](https://beattheheat.asia/story/#city-nanded)[Atlas view](https://beattheheat.asia/atlas/#city-nanded)
+**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 ## Heat today and the next three days
 
@@ -47,11 +47,29 @@ Sources: [NRDC, 2016: Lessons from the heart of India: protecting local communit
 
 ## What heat costs here, and what could be done
 
-### What could be done
+### Broad actions that could help
 
-Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
 
 **Over the next few years:** [Smart irrigation and groundwater rules](https://beattheheat.asia/actions/#irrigate) (watch for side effects)
+
+## Options linked to the evidence for Nanded
+
+3 options in the solutions library are linked to the cycle documented here. Each is a record from the library, drawn from experience elsewhere, not a result measured in Nanded.
+
+What needs checking here These options relate to the issue described here. Local suitability still needs checking.
+
+### [The groundwater loop](https://beattheheat.asia/loops/#pumping)
+
+In May 2024 around 35 lakes in Nanded district had dried up completely and 114 villages faced water scarcity, after low rainfall the year before. Source: [Free Press Journal, 2024](https://www.freepressjournal.in/pune/water-crisis-deepens-in-nanded-district-as-lakes-dry-up-and-dams-reach-critical-levels)
+
+- [Organic residue mulch for cooler crop root zones](https://beattheheat.asia/solutions/#passive_organic_soil_mulch)
+- [Shade-net structures for crop microclimate protection](https://beattheheat.asia/solutions/#passive_crop_shade_nets)
+- [Shade-tree agroforestry for crops](https://beattheheat.asia/solutions/#passive_crop_agroforestry)
+
+[Explore 3 options](https://beattheheat.asia/solutions/?city=nanded&loop=pumping)
+
+[See all 3 options linked to Nanded](https://beattheheat.asia/solutions/?city=nanded) · [Start a plan for Nanded](https://beattheheat.asia/plan/#review-solutions?city=nanded) · [Browse all solutions](https://beattheheat.asia/solutions/)
 
 ## Nanded district in the India heat atlas
 
@@ -277,10 +295,10 @@ Show every source and credit
 - [India Environment Portal (from The Times of India), 2016: Maharashtra set for action plan to tackle heat wave impact](https://www.indiaenvironmentportal.org.in/news-clippings/maharashtra-set-for-action-plan-to-tackle-heat-wave-impact) indiaenvironmentportal.org.in
 - [Maharashtra State Disaster Management Authority, 2024: Heat wave action plan](https://sdma.maharashtra.gov.in/en/heat-wave-action-plan/) sdma.maharashtra.gov.in
 - [Government of Maharashtra, 2024: Maharashtra State Heat Action Plan 2024 (Marathi)](https://cdnbbsr.s3waas.gov.in/s36143cc48107351648de16d8367dc5db4/uploads/2025/03/20250313742462885.pdf) cdnbbsr.s3waas.gov.in
+- [Free Press Journal, 2024: Water crisis deepens in Nanded district as lakes dry up and dams reach critical levels](https://www.freepressjournal.in/pune/water-crisis-deepens-in-nanded-district-as-lakes-dry-up-and-dams-reach-critical-levels) freepressjournal.in
 - [World Meteorological Organization: El Niño set to become very strong, raising risks of extreme weather into 2027, 2026](https://wmo.int/news/media-centre/el-nino-set-become-very-strong-raising-risks-of-extreme-weather-2027) wmo.int
 - [Rohini, Rajeevan and Srivastava (open access, PMC): On the Variability and Increasing Trends of Heat Waves over India (Scientific Reports, 2016), 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4872222/) pmc.ncbi.nlm.nih.gov
 - [Press Information Bureau, Ministry of Earth Sciences, India: Earth Sciences Minister explains El Nino and its Monsoon impact in Lok Sabha reply, 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294888&lang=1&reg=3) pib.gov.in
-- [Free Press Journal, 2024: Water crisis deepens in Nanded district as lakes dry up and dams reach critical levels](https://www.freepressjournal.in/pune/water-crisis-deepens-in-nanded-district-as-lakes-dry-up-and-dams-reach-critical-levels) freepressjournal.in
 - [Free Press Journal, 2024: Water scarcity grips Nanded district: 114 villages affected](https://www.freepressjournal.in/pune/water-scarcity-grips-nanded-district-114-villages-affected) freepressjournal.in
 - [India Meteorological Department: Extended range forecast and observed features, 1 October 2026, 2026](https://mausam.imd.gov.in/Forecast/marquee_data/extended_1790851278.pdf) mausam.imd.gov.in
 - [India Meteorological Department: Press release, 30 September 2026, 2026](https://mausam.imd.gov.in/Forecast/marquee_data/Press%20Release%2030-09-2026.pdf) mausam.imd.gov.in

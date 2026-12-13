@@ -15,9 +15,9 @@ City dossier · Maharashtra, India
 
 A Khandesh city whose new climate action plan proposes passing a heat action plan. The evidence read here ties 2 vicious cycles to Jalgaon: the overwhelmed-clinic loop, the farm-debt loop.
 
-**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+[Explore options for Jalgaon](https://beattheheat.asia/solutions/?city=jalgaon)[Open on interactive map](https://beattheheat.asia/story/#city-jalgaon)[Atlas view](https://beattheheat.asia/atlas/#city-jalgaon)
 
-[Open on interactive map](https://beattheheat.asia/story/#city-jalgaon)[Atlas view](https://beattheheat.asia/atlas/#city-jalgaon)
+**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 ## Heat today and the next three days
 
@@ -47,13 +47,41 @@ Sources: [Jalgaon City Municipal Corporation and Mahila Housing Trust, 2026: Jal
 
 ## What heat costs here, and what could be done
 
-### What could be done
+### Broad actions that could help
 
-Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
 
 **This hot season:** [Heat action plans](https://beattheheat.asia/actions/#hap) (watch for side effects) · [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)
 
 **Over the next few years:** [Crop insurance and fair credit](https://beattheheat.asia/actions/#farmcredit) · [Heat-tolerant seed that farmers can get and want](https://beattheheat.asia/actions/#heatseed) (watch for side effects)
+
+## Options linked to the evidence for Jalgaon
+
+8 options in the solutions library are linked to the cycles documented here. Each is a record from the library, drawn from experience elsewhere, not a result measured in Jalgaon.
+
+What needs checking here These options relate to the issue described here. Local suitability still needs checking.
+
+### [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic)
+
+In May 2026, with temperatures at 46 °C, local reports described heat-related illnesses and deaths as rising in Jalgaon. Source: [Free Press Journal, 2026](https://www.freepressjournal.in/pune/jalgaon-rising-temperatures-trigger-increase-in-heatstroke-deaths-city-continues-to-reel-under-46c-heat)
+
+- [Heat-ready clinic protocols and staff capability](https://beattheheat.asia/solutions/#nonphysical_clinic_readiness)
+- [Heat surge staffing, triage and referral coordination](https://beattheheat.asia/solutions/#nonphysical_surge_referral)
+- [Resilient power for health-facility cooling and cold-chain loads](https://beattheheat.asia/solutions/#system_health_critical_power)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=jalgaon&loop=clinic)
+
+### [The farm-debt loop](https://beattheheat.asia/loops/#farmdebt)
+
+The same heat damaged banana crops around the city, local reports said. Source: [Free Press Journal, 2026](https://www.freepressjournal.in/pune/jalgaon-mercury-touches-46c-as-extreme-heat-empties-streets-across-city)
+
+- [Shade-net structures for crop microclimate protection](https://beattheheat.asia/solutions/#passive_crop_shade_nets)
+- [Organic residue mulch for cooler crop root zones](https://beattheheat.asia/solutions/#passive_organic_soil_mulch)
+- [Parametric heat insurance for income shocks](https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=jalgaon&loop=farmdebt)
+
+[See all 8 options linked to Jalgaon](https://beattheheat.asia/solutions/?city=jalgaon) · [Start a plan for Jalgaon](https://beattheheat.asia/plan/#review-solutions?city=jalgaon) · [Browse all solutions](https://beattheheat.asia/solutions/)
 
 ## Jalgaon district in the India heat atlas
 
@@ -297,11 +325,11 @@ Show every source and credit
 
 - [Jalgaon City Municipal Corporation and Mahila Housing Trust, 2026: Jalgaon Climate Action Plan](https://www.mahilahousingtrust.org/wp-content/uploads/2026/08/Jalgaon_CAP_14082026pdf.pdf) mahilahousingtrust.org
 - [NRDC, 2016: Lessons from the heart of India: protecting local communities from deadly heat waves](https://www.nrdc.org/experts/anjali-jaiswal/lessons-heart-india-protecting-local-communities-deadly-heat-waves) nrdc.org
+- [Free Press Journal, 2026: Jalgaon: rising temperatures trigger increase in heatstroke deaths](https://www.freepressjournal.in/pune/jalgaon-rising-temperatures-trigger-increase-in-heatstroke-deaths-city-continues-to-reel-under-46c-heat) freepressjournal.in
+- [Free Press Journal, 2026: Jalgaon: mercury touches 46°C as extreme heat empties streets across city](https://www.freepressjournal.in/pune/jalgaon-mercury-touches-46c-as-extreme-heat-empties-streets-across-city) freepressjournal.in
 - [World Meteorological Organization: El Niño set to become very strong, raising risks of extreme weather into 2027, 2026](https://wmo.int/news/media-centre/el-nino-set-become-very-strong-raising-risks-of-extreme-weather-2027) wmo.int
 - [Rohini, Rajeevan and Srivastava (open access, PMC): On the Variability and Increasing Trends of Heat Waves over India (Scientific Reports, 2016), 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4872222/) pmc.ncbi.nlm.nih.gov
 - [Press Information Bureau, Ministry of Earth Sciences, India: Earth Sciences Minister explains El Nino and its Monsoon impact in Lok Sabha reply, 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294888&lang=1&reg=3) pib.gov.in
-- [Free Press Journal, 2026: Jalgaon: mercury touches 46°C as extreme heat empties streets across city](https://www.freepressjournal.in/pune/jalgaon-mercury-touches-46c-as-extreme-heat-empties-streets-across-city) freepressjournal.in
-- [Free Press Journal, 2026: Jalgaon: rising temperatures trigger increase in heatstroke deaths](https://www.freepressjournal.in/pune/jalgaon-rising-temperatures-trigger-increase-in-heatstroke-deaths-city-continues-to-reel-under-46c-heat) freepressjournal.in
 - [Maharashtra State Disaster Management Authority: Heat Wave Action Plan, 2025](https://sdma.maharashtra.gov.in/en/heat-wave-action-plan/) sdma.maharashtra.gov.in
 - [National Institute of Urban Affairs, Climate Centre for Cities: Cities and Climate Fundamentals Primer: Learning Note 1, 2026](https://niua.in/intranet/sites/default/files/publications/Module%201_Cities%20and%20Climate%20Primer_Learning%20Note.pdf.pdf) niua.in
 - [National Disaster Management Authority, India (in the GHHIN library): Guidelines for Cooling Centers, 2025](https://heathealth.info/wp-content/uploads/NDMA-Cooling-centre-guidelines.pdf) heathealth.info

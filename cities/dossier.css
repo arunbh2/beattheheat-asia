@@ -126,6 +126,18 @@ a.dz-pill::after { content: ""; position: absolute; inset: -6px -4px; }
 .dz-break { margin: 0 0 var(--sp-2); font-size: var(--fs-14); line-height: 1.5; }
 .dz-break__k { display: inline-block; padding: 2px 8px; border-radius: 999px; background: #FDEDE6; color: var(--ember-deep); border: 1px solid var(--orange); font-size: var(--fs-12); font-weight: 700; letter-spacing: var(--label-track); text-transform: uppercase; }
 
+/* options linked to the evidence (Phase 3): one row per documented cycle, the city's own reason, at most three options */
+.dz-opts .cs-note { margin: var(--sp-3) 0; background: var(--sand-50); border: 1px solid var(--line); border-radius: var(--r-sm); padding: var(--pad-compact); font-size: var(--fs-14); line-height: 1.5; }
+.dz-opts__lede { max-width: 66ch; }
+.dz-opt { margin: var(--sp-3) 0; background: var(--white); border: 1px solid var(--line); border-radius: var(--r-sm); padding: var(--pad-std); }
+.dz-opt__h { font-size: var(--fs-18); line-height: 1.15; margin: 0 0 var(--sp-2); }
+.dz-opt__why { margin: 0 0 var(--sp-2); font-size: var(--fs-16); line-height: 1.55; }
+.dz-opt__list { margin: 0 0 var(--sp-2); padding-left: 20px; }
+.dz-opt__list li { margin: 6px 0; line-height: 1.4; }
+.dz-opt__go { margin: 0; }
+.dz-opt__go a, .dz-opts__more a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+.dz-opts__more { display: flex; flex-wrap: wrap; gap: 0 var(--sp-2); align-items: center; }
+
 /* what is still missing, and the sources */
 .dz-col .dz-gaps { background: var(--sand-50); border: 1px solid var(--line); border-radius: var(--r-lg); padding: var(--pad-roomy); }
 .dz-gaps ul { padding-left: 20px; }

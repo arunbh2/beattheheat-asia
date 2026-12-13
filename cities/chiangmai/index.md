@@ -15,9 +15,9 @@ City dossier · Thailand
 
 A northern Thai city where the hottest weeks of the year arrive with the haze season. The evidence read here ties one vicious cycle to Chiang Mai: the wildfire loop.
 
-**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+[Explore options for Chiang Mai](https://beattheheat.asia/solutions/?city=chiangmai)[Open on interactive map](https://beattheheat.asia/story/#city-chiangmai)[Atlas view](https://beattheheat.asia/atlas/#city-chiangmai)
 
-[Open on interactive map](https://beattheheat.asia/story/#city-chiangmai)[Atlas view](https://beattheheat.asia/atlas/#city-chiangmai)
+**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 ## Heat today and the next three days
 
@@ -118,13 +118,31 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 ## What heat costs here, and what could be done
 
-### What could be done
+### Broad actions that could help
 
-Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
 
 **Over the next few years:** [Fire-smart landscapes](https://beattheheat.asia/actions/#firesmart)
 
 **Over a decade:** [Deep emission cuts](https://beattheheat.asia/actions/#emissions)
+
+## Options linked to the evidence for Chiang Mai
+
+3 options in the solutions library are linked to the cycle documented here. Each is a record from the library, drawn from experience elsewhere, not a result measured in Chiang Mai.
+
+What needs checking here These options relate to the issue described here. Local suitability still needs checking.
+
+### [The wildfire loop](https://beattheheat.asia/loops/#fire)
+
+In April 2026 Chiang Mai moved towards a disaster declaration after four days of soaring PM2.5; health advice in the hottest weeks covers both heat and haze. Source: [thestar.com.my](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/01/chiang-mai-set-for-disaster-declaration-after-four-days-of-soaring-pm25-levels)
+
+- [Locally calibrated impact-based heat-warning triggers](https://beattheheat.asia/solutions/#nonphysical_impact_based_warning)
+- [Pre-agreed heat anticipatory action and forecast finance](https://beattheheat.asia/solutions/#nonphysical_forecast_based_finance)
+- [Pooled pre-arranged finance for heat action](https://beattheheat.asia/solutions/#nonphysical_pooled_risk_finance)
+
+[Explore 3 options](https://beattheheat.asia/solutions/?city=chiangmai&loop=fire)
+
+[See all 3 options linked to Chiang Mai](https://beattheheat.asia/solutions/?city=chiangmai) · [Start a plan for Chiang Mai](https://beattheheat.asia/plan/#review-solutions?city=chiangmai) · [Browse all solutions](https://beattheheat.asia/solutions/)
 
 ## Heat and El Niño in the news: Chiang Mai
 
@@ -298,6 +316,7 @@ Show every source and credit
 - [The Star, 2026: Chiangmai set for 40 deg C days](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/05/03/thailands-chiangmai-set-for-40-deg-c-days-while-heavy-rainfall-expected-in-phuket-krabi) thestar.com.my
 - [NOAA Global Surface Summary of the Day (GSOD), station gsod:48327099999](https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-summary-of-the-day&stations=48327099999&dataTypes=MAX,MIN&startDate=1991-01-01&endDate=2025-12-31&units=metric&format=json&includeStationName=true&includeStationLocation=1) ncei.noaa.gov
 - [Open-Meteo Historical Weather API, ERA5-Land reanalysis (Copernicus Climate Change Service)](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [The Star, 2026](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/01/chiang-mai-set-for-disaster-declaration-after-four-days-of-soaring-pm25-levels) thestar.com.my
 - [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
 - [terms](https://open-meteo.com/en/license) open-meteo.com
 - [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
@@ -305,7 +324,6 @@ Show every source and credit
 - [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/18.79/98.98) openstreetmap.org
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
-- [The Star, 2026](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/04/01/chiang-mai-set-for-disaster-declaration-after-four-days-of-soaring-pm25-levels) thestar.com.my
 - [Securities and Exchange Commission, Thailand, 2022](https://www.sec.or.th/TH/Documents/OneReport/OneReport-ESG.pdf) sec.or.th
 - [Tilleke &amp; Gibbins, 2021](https://www.tilleke.com/insights/thailands-sec-unifies-annual-report-listed-companies/35/) tilleke.com
 

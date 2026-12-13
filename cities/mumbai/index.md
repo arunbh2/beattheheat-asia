@@ -15,9 +15,9 @@ City dossier · Maharashtra, India
 
 A coastal megacity where the nights are heating faster than the days. The evidence read here ties 3 vicious cycles to Mumbai: the sleepless-nights loop, the energy-poverty trap, the invisible-deaths loop.
 
-**Heat type:** Mostly humid coastal heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+[Explore options for Mumbai](https://beattheheat.asia/solutions/?city=mumbai)[Open on interactive map](https://beattheheat.asia/story/#city-mumbai)[Atlas view](https://beattheheat.asia/atlas/#city-mumbai)[City deep dive](https://beattheheat.asia/cities/mumbai/who-is-doing-what/)
 
-[Open on interactive map](https://beattheheat.asia/story/#city-mumbai)[Atlas view](https://beattheheat.asia/atlas/#city-mumbai)[City deep dive](https://beattheheat.asia/cities/mumbai/who-is-doing-what/)
+**Heat type:** Mostly humid coastal heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 **Watch: Heat in Mumbai, in 25 seconds** · 0:19 · narrated, with captions
 
@@ -120,13 +120,51 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 ## What heat costs here, and what could be done
 
-### What could be done
+### Broad actions that could help
 
-Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
 
 **This hot season:** [Free care for heat illness](https://beattheheat.asia/actions/#freecare) · [Cool nights and support](https://beattheheat.asia/actions/#coolnights) · [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres) (watch for side effects)
 
 **Over the next few years:** [Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool) (watch for side effects) · [Count every heat death](https://beattheheat.asia/actions/#countdeaths)
+
+## Options linked to the evidence for Mumbai
+
+10 options in the solutions library are linked to the cycles documented here. Each is a record from the library, drawn from experience elsewhere, not a result measured in Mumbai.
+
+What needs checking here These options relate to the issue described here. Local suitability still needs checking.
+
+### [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep)
+
+Mumbai gained 15 very warm nights a summer over the last decade. Source: [ceew.in](https://www.ceew.in/sites/default/files/ceew-how-extreme-heat-is-impacting-india-final-web-file.pdf)
+
+- [Night flushing / night-purge ventilation](https://beattheheat.asia/solutions/#passive_night_flushing)
+- [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating)
+- [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=mumbai&loop=sleep)
+
+### [The energy-poverty trap](https://beattheheat.asia/loops/#energypoverty)
+
+Tin-roofed informal settlements trap heat for people who can’t afford to cool.
+
+- [Prevent heat-period electricity/water disconnection for inability to pay](https://beattheheat.asia/solutions/#nonphysical_utility_heat_protection)
+- [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating)
+- [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=mumbai&loop=energypoverty)
+
+### [The invisible-deaths loop](https://beattheheat.asia/loops/#invisible)
+
+Death certificates usually record the immediate cause, so heat as the trigger goes unrecorded. Source: [downtoearth.org.in](https://www.downtoearth.org.in/climate-change/lost-in-the-heat-the-critical-miscalculation-in-indias-heatwave-mortality-data)
+
+- [Timely heat-illness and death surveillance](https://beattheheat.asia/solutions/#nonphysical_heat_illness_surveillance)
+- [All-cause and excess-mortality analysis for heat attribution](https://beattheheat.asia/solutions/#nonphysical_excess_mortality)
+- [Heat-death investigation and consistent certification](https://beattheheat.asia/solutions/#nonphysical_heat_death_certification)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=mumbai&loop=invisible)
+
+[See all 10 options linked to Mumbai](https://beattheheat.asia/solutions/?city=mumbai) · [Start a plan for Mumbai](https://beattheheat.asia/plan/#review-solutions?city=mumbai) · [Browse all solutions](https://beattheheat.asia/solutions/)
 
 ## Heat and El Niño in the news: Mumbai
 
@@ -399,6 +437,8 @@ Show every source and credit
 - [C40 Cities, 2026](https://www.c40.org/wp-content/uploads/2026/07/RfP-Heat-Health-protocols-for-Mumbai.pdf) c40.org
 - [NOAA Global Surface Summary of the Day (GSOD), station gsod:43003099999](https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-summary-of-the-day&stations=43003099999&dataTypes=MAX,MIN&startDate=1991-01-01&endDate=2025-12-31&units=metric&format=json&includeStationName=true&includeStationLocation=1) ncei.noaa.gov
 - [Open-Meteo Historical Weather API, ERA5-Land reanalysis (Copernicus Climate Change Service)](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [Council on Energy, Environment and Water (CEEW), 2025](https://www.ceew.in/sites/default/files/ceew-how-extreme-heat-is-impacting-india-final-web-file.pdf) ceew.in
+- [Down To Earth, 2024](https://www.downtoearth.org.in/climate-change/lost-in-the-heat-the-critical-miscalculation-in-indias-heatwave-mortality-data) downtoearth.org.in
 - [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
 - [terms](https://open-meteo.com/en/license) open-meteo.com
 - [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
@@ -406,8 +446,6 @@ Show every source and credit
 - [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/19.08/72.88) openstreetmap.org
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
-- [Council on Energy, Environment and Water (CEEW), 2025](https://www.ceew.in/sites/default/files/ceew-how-extreme-heat-is-impacting-india-final-web-file.pdf) ceew.in
-- [Down To Earth, 2024](https://www.downtoearth.org.in/climate-change/lost-in-the-heat-the-critical-miscalculation-in-indias-heatwave-mortality-data) downtoearth.org.in
 - [WRI India](https://wri-india.org/initiatives/heat) wri-india.org
 - [C40 Cities](https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-joins-global-coalition-to-beat-extreme-heat-3786724) deccanherald.com
 - [HDFC Life (Swabhimaan CSR)](https://www.hdfclife.com/hdfc-careers/csr.html) hdfclife.com

@@ -15,9 +15,9 @@ City dossier · Indonesia
 
 A sinking, sprawling capital in the country where half of Southeast Asia’s air conditioners could be. The evidence read here ties 3 vicious cycles to Jakarta: the global cooling loop, the wildfire loop, the dying-green loop.
 
-**Heat type:** Humid heat, all year round. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+[Explore options for Jakarta](https://beattheheat.asia/solutions/?city=jakarta)[Open on interactive map](https://beattheheat.asia/story/#city-jakarta)[Atlas view](https://beattheheat.asia/atlas/#city-jakarta)[City deep dive](https://beattheheat.asia/cities/jakarta/who-is-doing-what/)
 
-[Open on interactive map](https://beattheheat.asia/story/#city-jakarta)[Atlas view](https://beattheheat.asia/atlas/#city-jakarta)[City deep dive](https://beattheheat.asia/cities/jakarta/who-is-doing-what/)
+**Heat type:** Humid heat, all year round. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 **Watch: Heat in Jakarta, in 25 seconds** · 0:22 · narrated, with captions
 
@@ -117,13 +117,51 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 ## What heat costs here, and what could be done
 
-### What could be done
+### Broad actions that could help
 
-Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
 
 **Over the next few years:** [Clean, efficient cooling](https://beattheheat.asia/actions/#cleancool) · [Fire-smart landscapes](https://beattheheat.asia/actions/#firesmart) · [Keep city trees alive](https://beattheheat.asia/actions/#keepgreen)
 
 **Over a decade:** [Deep emission cuts](https://beattheheat.asia/actions/#emissions)
+
+## Options linked to the evidence for Jakarta
+
+11 options in the solutions library are linked to the cycles documented here. Each is a record from the library, drawn from experience elsewhere, not a result measured in Jakarta.
+
+What needs checking here These options relate to the issue described here. Local suitability still needs checking.
+
+### [The global cooling loop](https://beattheheat.asia/loops/#global)
+
+Half of Southeast Asia’s projected 300 million air conditioners in 2040 could be in Indonesia. Source: [iea.org](https://www.iea.org/reports/the-future-of-cooling-in-southeast-asia)
+
+- [Minimum energy performance standards for cooling appliances](https://beattheheat.asia/solutions/#system_minimum_energy_performance_standards)
+- [Transition to purpose-designed low-GWP room AC](https://beattheheat.asia/solutions/#system_low_gwp_room_ac_transition)
+- [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=jakarta&loop=global)
+
+### [The wildfire loop](https://beattheheat.asia/loops/#fire)
+
+Indonesia’s 2015 forest and peat fires cost an estimated US$16.1 billion. Source: [documents1.worldbank.org](https://documents1.worldbank.org/curated/en/776101467990969768/pdf/103668-BRI-Cost-of-Fires-Knowledge-Note-PUBLIC-ADD-NEW-SERIES-Indonesia-Sustainable-Landscapes-Knowledge-Note.pdf)
+
+- [Locally calibrated impact-based heat-warning triggers](https://beattheheat.asia/solutions/#nonphysical_impact_based_warning)
+- [Pre-agreed heat anticipatory action and forecast finance](https://beattheheat.asia/solutions/#nonphysical_forecast_based_finance)
+- [Pooled pre-arranged finance for heat action](https://beattheheat.asia/solutions/#nonphysical_pooled_risk_finance)
+
+[Explore 3 options](https://beattheheat.asia/solutions/?city=jakarta&loop=fire)
+
+### [The dying-green loop](https://beattheheat.asia/loops/#deadgreen)
+
+Among the hot, fast-growing cities where urban trees are at risk. Source: [vibrantcitieslab.com](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf)
+
+- [Street trees and retained mature canopy](https://beattheheat.asia/solutions/#passive_street_trees)
+- [Community maintenance arrangements backed by public/service support](https://beattheheat.asia/solutions/#nonphysical_community_maintenance)
+- [Blue-green river corridors and naturalised drainage landscapes](https://beattheheat.asia/solutions/#passive_bluegreen_corridors)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=jakarta&loop=deadgreen)
+
+[See all 11 options linked to Jakarta](https://beattheheat.asia/solutions/?city=jakarta) · [Start a plan for Jakarta](https://beattheheat.asia/plan/#review-solutions?city=jakarta) · [Browse all solutions](https://beattheheat.asia/solutions/)
 
 ## Heat and El Niño in the news: Jakarta
 
@@ -353,6 +391,9 @@ Show every source and credit
 - [Antara, 2025](https://www.antaranews.com/berita/5178905/pramono-instruksikan-mitigasi-dampak-cuaca-panas-ekstrem-di-jakarta) antaranews.com
 - [NOAA Global Surface Summary of the Day (GSOD), station gsod:96749099999](https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-summary-of-the-day&stations=96749099999&dataTypes=MAX,MIN&startDate=1991-01-01&endDate=2025-12-31&units=metric&format=json&includeStationName=true&includeStationLocation=1) ncei.noaa.gov
 - [Open-Meteo Historical Weather API, ERA5-Land reanalysis (Copernicus Climate Change Service)](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [International Energy Agency, 2019](https://www.iea.org/reports/the-future-of-cooling-in-southeast-asia) iea.org
+- [World Bank, 2016](https://documents1.worldbank.org/curated/en/776101467990969768/pdf/103668-BRI-Cost-of-Fires-Knowledge-Note-PUBLIC-ADD-NEW-SERIES-Indonesia-Sustainable-Landscapes-Knowledge-Note.pdf) documents1.worldbank.org
+- [Esperon-Rodriguez et al., Nature Climate Change, 2022](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf) vibrantcitieslab.com
 - [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
 - [terms](https://open-meteo.com/en/license) open-meteo.com
 - [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
@@ -363,9 +404,6 @@ Show every source and credit
 - [geoBoundaries district outlines (ADM2)](https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/IDN/ADM2/geoBoundaries-IDN-ADM2.geojson) github.com
 - [WorldPop, Global2 constrained age and sex structures, release R2025A, 1 km, UN-adjusted: Indonesia - Age and Sex Structures](https://hub.worldpop.org/geodata/summary?id=97071) hub.worldpop.org
 - [ESA WorldCover 10 m 2021 v200 (built from Copernicus Sentinel-1 and Sentinel-2 data)](https://esa-worldcover.org/) esa-worldcover.org
-- [International Energy Agency, 2019](https://www.iea.org/reports/the-future-of-cooling-in-southeast-asia) iea.org
-- [World Bank, 2016](https://documents1.worldbank.org/curated/en/776101467990969768/pdf/103668-BRI-Cost-of-Fires-Knowledge-Note-PUBLIC-ADD-NEW-SERIES-Indonesia-Sustainable-Landscapes-Knowledge-Note.pdf) documents1.worldbank.org
-- [Esperon-Rodriguez et al., Nature Climate Change, 2022](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf) vibrantcitieslab.com
 - [Otoritas Jasa Keuangan (Financial Services Authority), Indonesia](https://ojk.go.id/en/Publikasi/Roadmap-dan-Pedoman/Perbankan/Pages/The-2026-Banking-Climate-Risk-Management-and-Scenario-Analysis-CRMS-Guideline.aspx) ojk.go.id
 - [KOMIDA, with Build Change (Indonesia)](https://www.globalinnovation.fund/investments/build-change-2) globalinnovation.fund
 - [Nusantara Fund (Dana Nusantara)](https://nusantarafund.org/en/program/mosintuwu-community/) nusantarafund.org

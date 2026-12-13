@@ -15,9 +15,9 @@ City dossier · Bangladesh
 
 Bangladesh’s port city, which had the country’s highest climate-driven heat exposure in a recent summer. The evidence read here ties 2 vicious cycles to Chattogram: the overwhelmed-clinic loop, the energy-poverty trap.
 
-**Heat type:** Mostly humid coastal heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+[Explore options for Chattogram](https://beattheheat.asia/solutions/?city=chattogram)[Open on interactive map](https://beattheheat.asia/story/#city-chattogram)[Atlas view](https://beattheheat.asia/atlas/#city-chattogram)
 
-[Open on interactive map](https://beattheheat.asia/story/#city-chattogram)[Atlas view](https://beattheheat.asia/atlas/#city-chattogram)
+**Heat type:** Mostly humid coastal heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 ## Heat today and the next three days
 
@@ -47,13 +47,41 @@ Sources: [The Daily Star, 2025](https://www.thedailystar.net/environment/news/ne
 
 ## What heat costs here, and what could be done
 
-### What could be done
+### Broad actions that could help
 
-Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
 
 **This hot season:** [Heat action plans](https://beattheheat.asia/actions/#hap) (watch for side effects) · [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics) · [Free care for heat illness](https://beattheheat.asia/actions/#freecare)
 
 **Over the next few years:** [Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool) (watch for side effects)
+
+## Options linked to the evidence for Chattogram
+
+8 options in the solutions library are linked to the cycles documented here. Each is a record from the library, drawn from experience elsewhere, not a result measured in Chattogram.
+
+What needs checking here These options relate to the issue described here. Local suitability still needs checking.
+
+### [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic)
+
+A mild heatwave in April 2024 brought a rise in fever, cough and diarrhoea, seen in private clinics and the medicine ward of Chittagong Medical College Hospital. Source: [thedailystar.net](https://www.thedailystar.net/node/3587946)
+
+- [Heat-ready clinic protocols and staff capability](https://beattheheat.asia/solutions/#nonphysical_clinic_readiness)
+- [Heat surge staffing, triage and referral coordination](https://beattheheat.asia/solutions/#nonphysical_surge_referral)
+- [Resilient power for health-facility cooling and cold-chain loads](https://beattheheat.asia/solutions/#system_health_critical_power)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=chattogram&loop=clinic)
+
+### [The energy-poverty trap](https://beattheheat.asia/loops/#energypoverty)
+
+Across Bangladesh, households facing heat spend large sums on fans, refrigerators and air conditioners, and more on cooler travel, straining their budgets. Source: [climatechangenews.com](https://www.climatechangenews.com/2025/08/29/bangladesh-heatwaves-hit-health-hard-making-life-a-costly-business/)
+
+- [Prevent heat-period electricity/water disconnection for inability to pay](https://beattheheat.asia/solutions/#nonphysical_utility_heat_protection)
+- [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating)
+- [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=chattogram&loop=energypoverty)
+
+[See all 8 options linked to Chattogram](https://beattheheat.asia/solutions/?city=chattogram) · [Start a plan for Chattogram](https://beattheheat.asia/plan/#review-solutions?city=chattogram) · [Browse all solutions](https://beattheheat.asia/solutions/)
 
 ## Heat and El Niño in the news: Chattogram
 
@@ -237,6 +265,8 @@ Show every source and credit
 
 - [The Daily Star, 2025](https://www.thedailystar.net/environment/news/nearly-6-crore-bangladeshis-endured-risky-heat-summer-3988886) thedailystar.net
 - [Red Cross Red Crescent Climate Centre: Bangladesh Red Crescent heat response](https://www.climatecentre.org/?p=13733) climatecentre.org
+- [The Daily Star, 2024](https://www.thedailystar.net/node/3587946) thedailystar.net
+- [Climate Home News, 2025](https://www.climatechangenews.com/2025/08/29/bangladesh-heatwaves-hit-health-hard-making-life-a-costly-business/) climatechangenews.com
 - [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
 - [terms](https://open-meteo.com/en/license) open-meteo.com
 - [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
@@ -245,8 +275,6 @@ Show every source and credit
 - [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/22.36/91.78) openstreetmap.org
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
-- [The Daily Star, 2024](https://www.thedailystar.net/node/3587946) thedailystar.net
-- [Climate Home News, 2025](https://www.climatechangenews.com/2025/08/29/bangladesh-heatwaves-hit-health-hard-making-life-a-costly-business/) climatechangenews.com
 - [The Daily Star, 2022](https://www.thedailystar.net/node/2936676) thedailystar.net
 - [United News of Bangladesh, 2025](https://unb.com.bd/category/Business/bangladesh-bank-mandates-annual-csr-budget-submission-for-banks-and-financial-institutions/167821) unb.com.bd
 

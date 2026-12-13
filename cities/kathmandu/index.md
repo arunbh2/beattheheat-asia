@@ -15,9 +15,9 @@ City dossier · Nepal
 
 A valley city warming fast, below the Himalayan ice that feeds South Asia’s rivers. The evidence read here ties 2 vicious cycles to Kathmandu: the melting-ice loop, the medical-debt trap.
 
-**Heat type:** Milder heat at altitude, hottest before the monsoon. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+[Explore options for Kathmandu](https://beattheheat.asia/solutions/?city=kathmandu)[Open on interactive map](https://beattheheat.asia/story/#city-kathmandu)[Atlas view](https://beattheheat.asia/atlas/#city-kathmandu)[City deep dive](https://beattheheat.asia/cities/kathmandu/who-is-doing-what/)
 
-[Open on interactive map](https://beattheheat.asia/story/#city-kathmandu)[Atlas view](https://beattheheat.asia/atlas/#city-kathmandu)[City deep dive](https://beattheheat.asia/cities/kathmandu/who-is-doing-what/)
+**Heat type:** Milder heat at altitude, hottest before the monsoon. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 **Watch: Heat in Kathmandu, in 25 seconds** · 0:21 · narrated, with captions
 
@@ -49,15 +49,43 @@ Sources: [Onlinekhabar, 2025](https://english.onlinekhabar.com/reassessing-nepal
 
 ## What heat costs here, and what could be done
 
-### What could be done
+### Broad actions that could help
 
-Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
 
 **This hot season:** [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (watch for side effects) · [Free care for heat illness](https://beattheheat.asia/actions/#freecare)
 
 **Over the next few years:** [Cut black carbon](https://beattheheat.asia/actions/#blackcarbon)
 
 **Over a decade:** [Deep emission cuts](https://beattheheat.asia/actions/#emissions)
+
+## Options linked to the evidence for Kathmandu
+
+7 options in the solutions library are linked to the cycles documented here. Each is a record from the library, drawn from experience elsewhere, not a result measured in Kathmandu.
+
+What needs checking here These options relate to the issue described here. Local suitability still needs checking.
+
+### [The melting-ice loop](https://beattheheat.asia/loops/#ice)
+
+The Hindu Kush Himalaya’s glaciers lost ice 65% faster in the 2010s, and could lose 30–50% of their volume by 2100. Source: [lib.icimod.org](https://lib.icimod.org/record/36322)
+
+- [Minimum energy performance standards for cooling appliances](https://beattheheat.asia/solutions/#system_minimum_energy_performance_standards)
+- [Transition to purpose-designed low-GWP room AC](https://beattheheat.asia/solutions/#system_low_gwp_room_ac_transition)
+- [National cooling action plans and cross-sector implementation roadmaps](https://beattheheat.asia/solutions/#system_national_cooling_action_plans)
+
+[Explore 3 options](https://beattheheat.asia/solutions/?city=kathmandu&loop=ice)
+
+### [The medical-debt trap](https://beattheheat.asia/loops/#debt)
+
+In five cities in Nepal and Bangladesh, heat cut incomes and pushed some households towards high-interest loans. Source: [climatecentre.org](https://www.climatecentre.org/publications/17312/the-lived-experiences-of-vulnerable-populations-in-the-context-of-extreme-heat-a-comprehensive-narrative-report-based-on-survey-data-from-five-cities-in-nepal-and-bangladesh/)
+
+- [Reduce financial barriers to heat-related care](https://beattheheat.asia/solutions/#nonphysical_financial_access_to_care)
+- [Heat-triggered cash outside an insurance contract](https://beattheheat.asia/solutions/#nonphysical_noninsurance_cash)
+- [Scale up existing social protection for heat risk](https://beattheheat.asia/solutions/#nonphysical_shock_responsive_social_protection)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=kathmandu&loop=debt)
+
+[See all 7 options linked to Kathmandu](https://beattheheat.asia/solutions/?city=kathmandu) · [Start a plan for Kathmandu](https://beattheheat.asia/plan/#review-solutions?city=kathmandu) · [Browse all solutions](https://beattheheat.asia/solutions/)
 
 ## Heat and El Niño in the news: Kathmandu
 
@@ -241,6 +269,8 @@ Show every source and credit
 
 - [Onlinekhabar, 2025](https://english.onlinekhabar.com/reassessing-nepals-heat-wave-response-lessons-from-2024-and-the-way-forward.html) english.onlinekhabar.com
 - [Nepalgunj Heat Action Plan, 2023](https://preparecenter.org/wp-content/uploads/2023/07/Nepalgunj-Heat-Action-Plan-2023.pdf) preparecenter.org
+- [ICIMOD, 2023](https://lib.icimod.org/record/36322) lib.icimod.org
+- [American Red Cross, Red Cross Red Crescent Climate Centre, Nepal Red Cross Society and Bangladesh Red Crescent Society, 2026](https://www.climatecentre.org/publications/17312/the-lived-experiences-of-vulnerable-populations-in-the-context-of-extreme-heat-a-comprehensive-narrative-report-based-on-survey-data-from-five-cities-in-nepal-and-bangladesh/) climatecentre.org
 - [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
 - [terms](https://open-meteo.com/en/license) open-meteo.com
 - [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
@@ -249,8 +279,6 @@ Show every source and credit
 - [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/27.72/85.32) openstreetmap.org
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
-- [ICIMOD, 2023](https://lib.icimod.org/record/36322) lib.icimod.org
-- [American Red Cross, Red Cross Red Crescent Climate Centre, Nepal Red Cross Society and Bangladesh Red Crescent Society, 2026](https://www.climatecentre.org/publications/17312/the-lived-experiences-of-vulnerable-populations-in-the-context-of-extreme-heat-a-comprehensive-narrative-report-based-on-survey-data-from-five-cities-in-nepal-and-bangladesh/) climatecentre.org
 - [Nepal Red Cross Society](https://www.climatecentre.org/publications/16234/dhangadhi-heat-action-plan-2025/) climatecentre.org
 - [Tewa, Nepal Women’s Fund](https://annualreport.bothends.org/nepalese-women-lead-local-advocacy-on-climate-change/) annualreport.bothends.org
 - [Nepal Rastra Bank](https://www.nrb.org.np/) nrb.org.np
