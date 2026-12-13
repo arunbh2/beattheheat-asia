@@ -15,9 +15,9 @@ City dossier · Tamil Nadu, India
 
 One of India’s hottest and most humid big cities, where homes stay hot long after sunset. The evidence read here ties 3 vicious cycles to Chennai: the sleepless-nights loop, the overwhelmed-clinic loop, the poverty–heat trap.
 
-**Heat type:** Mostly humid coastal heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+[Explore options for Chennai](https://beattheheat.asia/solutions/?city=chennai)[Open on interactive map](https://beattheheat.asia/story/#city-chennai)[Atlas view](https://beattheheat.asia/atlas/#city-chennai)[City deep dive](https://beattheheat.asia/cities/chennai/who-is-doing-what/)
 
-[Open on interactive map](https://beattheheat.asia/story/#city-chennai)[Atlas view](https://beattheheat.asia/atlas/#city-chennai)[City deep dive](https://beattheheat.asia/cities/chennai/who-is-doing-what/)
+**Heat type:** Mostly humid coastal heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 ## Heat today and the next three days
 
@@ -118,13 +118,51 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 ## What heat costs here, and what could be done
 
-### What could be done
+### Broad actions that could help
 
-Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
 
 **This hot season:** [Heat action plans](https://beattheheat.asia/actions/#hap) (watch for side effects) · [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics) · [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (watch for side effects) · [Cool nights and support](https://beattheheat.asia/actions/#coolnights)
 
 **Over the next few years:** [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) (watch for side effects) · [Social protection floors](https://beattheheat.asia/actions/#socialprotection)
+
+## Options linked to the evidence for Chennai
+
+12 options in the solutions library are linked to the cycles documented here. Each is a record from the library, drawn from experience elsewhere, not a result measured in Chennai.
+
+What needs checking here These options relate to the issue described here. Local suitability still needs checking.
+
+### [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep)
+
+In 50 low- and middle-income homes tracked from October 2025 to April 2026, indoor temperatures rarely fell below 31 °C and often stayed above 34 °C for hours after sunset. Source: [downtoearth.org.in](https://www.downtoearth.org.in/climate-change/new-study-sheds-light-on-indoor-nighttime-heat-retention-in-indian-homes)
+
+- [Night flushing / night-purge ventilation](https://beattheheat.asia/solutions/#passive_night_flushing)
+- [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating)
+- [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=chennai&loop=sleep)
+
+### [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic)
+
+For the 2026 hot season, government hospitals set up dedicated heatstroke wards with ICU beds, hydration counters and rapid cooling. Source: [thesouthfirst.com](https://thesouthfirst.com/health/how-chennai-is-racing-to-build-heatstroke-wards-as-temperature-soars/)
+
+- [Heat-ready clinic protocols and staff capability](https://beattheheat.asia/solutions/#nonphysical_clinic_readiness)
+- [Heat surge staffing, triage and referral coordination](https://beattheheat.asia/solutions/#nonphysical_surge_referral)
+- [Resilient power for health-facility cooling and cold-chain loads](https://beattheheat.asia/solutions/#system_health_critical_power)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=chennai&loop=clinic)
+
+### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+
+Across 11 districts of Tamil Nadu, 90.3% of the outdoor workers in a large study reported at least one symptom of heat illness. Source: [thesouthfirst.com](https://thesouthfirst.com/tamilnadu/work-slows-but-survival-cannot-extreme-heat-drives-tamil-nadus-outdoor-labourers-to-brink/)
+
+- [Paid rest, shade and drinking-water protocols](https://beattheheat.asia/solutions/#nonphysical_paid_recovery)
+- [Reschedule work and reduce peak-heat task exposure](https://beattheheat.asia/solutions/#nonphysical_workhour_changes)
+- [Parametric heat insurance for income shocks](https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=chennai&loop=poverty)
+
+[See all 12 options linked to Chennai](https://beattheheat.asia/solutions/?city=chennai) · [Start a plan for Chennai](https://beattheheat.asia/plan/#review-solutions?city=chennai) · [Browse all solutions](https://beattheheat.asia/solutions/)
 
 ## Heat and El Niño in the news: Chennai
 
@@ -393,6 +431,9 @@ Show every source and credit
 - [DT Next, 2026: GCC partners with CEEW to boost city's extreme heat resilience](https://www.dtnext.in/amp/story/news/chennai/gcc-partners-with-ceew-to-boost-citys-extreme-heat-resilience) dtnext.in
 - [NOAA Global Surface Summary of the Day (GSOD), station gsod:43279099999](https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-summary-of-the-day&stations=43279099999&dataTypes=MAX,MIN&startDate=1991-01-01&endDate=2025-12-31&units=metric&format=json&includeStationName=true&includeStationLocation=1) ncei.noaa.gov
 - [Open-Meteo Historical Weather API, ERA5-Land reanalysis (Copernicus Climate Change Service)](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [Down To Earth, 2026](https://www.downtoearth.org.in/climate-change/new-study-sheds-light-on-indoor-nighttime-heat-retention-in-indian-homes) downtoearth.org.in
+- [The South First, 2026](https://thesouthfirst.com/health/how-chennai-is-racing-to-build-heatstroke-wards-as-temperature-soars/) thesouthfirst.com
+- [The South First, 2026](https://thesouthfirst.com/tamilnadu/work-slows-but-survival-cannot-extreme-heat-drives-tamil-nadus-outdoor-labourers-to-brink/) thesouthfirst.com
 - [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
 - [terms](https://open-meteo.com/en/license) open-meteo.com
 - [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
@@ -400,9 +441,6 @@ Show every source and credit
 - [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/13.08/80.27) openstreetmap.org
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
-- [Down To Earth, 2026](https://www.downtoearth.org.in/climate-change/new-study-sheds-light-on-indoor-nighttime-heat-retention-in-indian-homes) downtoearth.org.in
-- [The South First, 2026](https://thesouthfirst.com/health/how-chennai-is-racing-to-build-heatstroke-wards-as-temperature-soars/) thesouthfirst.com
-- [The South First, 2026](https://thesouthfirst.com/tamilnadu/work-slows-but-survival-cannot-extreme-heat-drives-tamil-nadus-outdoor-labourers-to-brink/) thesouthfirst.com
 - [Greater Chennai Corporation](https://www.dtnext.in/news/chennai/gcc-partners-with-ceew-to-boost-citys-extreme-heat-resilience) dtnext.in
 - [TN Green Climate Company (Tamil Nadu)](https://www.dtnext.in/news/chennai/chennai-corporation-expands-cool-roof-initiative-to-55-schools-2) dtnext.in
 - [Council on Energy, Environment and Water (CEEW)](https://www.ceew.in/publications?field_focus_area_tid=All&field_pub_type_tid=All&field_authors_target_id_selective=All&title=heat) ceew.in

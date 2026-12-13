@@ -15,9 +15,9 @@ City dossier · West Bengal, India
 
 A humid delta megacity where the heat index runs far above the thermometer. The evidence read here ties 2 vicious cycles to Kolkata: the invisible-deaths loop, the poverty–heat trap.
 
-**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+[Explore options for Kolkata](https://beattheheat.asia/solutions/?city=kolkata)[Open on interactive map](https://beattheheat.asia/story/#city-kolkata)[Atlas view](https://beattheheat.asia/atlas/#city-kolkata)[City deep dive](https://beattheheat.asia/cities/kolkata/who-is-doing-what/)
 
-[Open on interactive map](https://beattheheat.asia/story/#city-kolkata)[Atlas view](https://beattheheat.asia/atlas/#city-kolkata)[City deep dive](https://beattheheat.asia/cities/kolkata/who-is-doing-what/)
+**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 ## Heat today and the next three days
 
@@ -117,13 +117,41 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 ## What heat costs here, and what could be done
 
-### What could be done
+### Broad actions that could help
 
-Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
 
 **This hot season:** [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (watch for side effects) · [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres) (watch for side effects)
 
 **Over the next few years:** [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) (watch for side effects) · [Social protection floors](https://beattheheat.asia/actions/#socialprotection) · [Count every heat death](https://beattheheat.asia/actions/#countdeaths)
+
+## Options linked to the evidence for Kolkata
+
+8 options in the solutions library are linked to the cycles documented here. Each is a record from the library, drawn from experience elsewhere, not a result measured in Kolkata.
+
+What needs checking here These options relate to the issue described here. Local suitability still needs checking.
+
+### [The invisible-deaths loop](https://beattheheat.asia/loops/#invisible)
+
+Kolkata’s daily average heat index usually runs 6 to 12 °C above the air temperature, but India’s heatwave criteria leave out humidity, so the danger of humid heat goes unreported. Source: [cseindia.org](https://www.cseindia.org/urban-heat-stress-Kolkata.pdf)
+
+- [Timely heat-illness and death surveillance](https://beattheheat.asia/solutions/#nonphysical_heat_illness_surveillance)
+- [All-cause and excess-mortality analysis for heat attribution](https://beattheheat.asia/solutions/#nonphysical_excess_mortality)
+- [Heat-death investigation and consistent certification](https://beattheheat.asia/solutions/#nonphysical_heat_death_certification)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=kolkata&loop=invisible)
+
+### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+
+Street vendors and other informal workers are caught between health risks and lost income as the city’s heat islands intensify. Source: [aidmi.org](https://aidmi.org/?p=5718)
+
+- [Paid rest, shade and drinking-water protocols](https://beattheheat.asia/solutions/#nonphysical_paid_recovery)
+- [Reschedule work and reduce peak-heat task exposure](https://beattheheat.asia/solutions/#nonphysical_workhour_changes)
+- [Parametric heat insurance for income shocks](https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=kolkata&loop=poverty)
+
+[See all 8 options linked to Kolkata](https://beattheheat.asia/solutions/?city=kolkata) · [Start a plan for Kolkata](https://beattheheat.asia/plan/#review-solutions?city=kolkata) · [Browse all solutions](https://beattheheat.asia/solutions/)
 
 ## Heat and El Niño in the news: Kolkata
 
@@ -379,6 +407,8 @@ Show every source and credit
 - [Climate Action Network South Asia, 2025: Kolkata Climate Action Plan released for stakeholder consultation](https://cansouthasia.net/kolkata-climate-action-plan-kcap-released-for-stakeholder-consultation/) cansouthasia.net
 - [NOAA Global Surface Summary of the Day (GSOD), station gsod:42809099999](https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-summary-of-the-day&stations=42809099999&dataTypes=MAX,MIN&startDate=1991-01-01&endDate=2025-12-31&units=metric&format=json&includeStationName=true&includeStationLocation=1) ncei.noaa.gov
 - [Open-Meteo Historical Weather API, ERA5-Land reanalysis (Copernicus Climate Change Service)](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [Centre for Science and Environment, 2022](https://www.cseindia.org/urban-heat-stress-Kolkata.pdf) cseindia.org
+- [All India Disaster Mitigation Institute, 2026](https://aidmi.org/?p=5718) aidmi.org
 - [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
 - [terms](https://open-meteo.com/en/license) open-meteo.com
 - [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
@@ -386,8 +416,6 @@ Show every source and credit
 - [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/22.57/88.36) openstreetmap.org
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
-- [Centre for Science and Environment, 2022](https://www.cseindia.org/urban-heat-stress-Kolkata.pdf) cseindia.org
-- [All India Disaster Mitigation Institute, 2026](https://aidmi.org/?p=5718) aidmi.org
 - [Research Council of Norway](https://www.cicero.oslo.no/en/articles/will-develop-advanced-early-warning-and-decision-support-systems-for-heat-and-air-pollution-delhi-and-kolkata) cicero.oslo.no
 - [Centre for Science and Environment (CSE)](https://www.downtoearth.org.in/climate-change/no-time-and-money-to-cool-delhis-vulnerable-seek-priority-relief-from-rising-heat) downtoearth.org.in
 - [Kolkata Municipal Corporation](https://cdn.cseindia.org/attachments/0.91719500_1772510583_kolkata-va.pdf) cdn.cseindia.org

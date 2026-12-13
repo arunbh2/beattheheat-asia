@@ -15,9 +15,9 @@ City dossier · Philippines
 
 A dense, humid metropolis where heat closes schools and pushes the heat index into danger. The evidence read here ties 3 vicious cycles to Manila: the lost-schooling loop, the cooling trap, the farm-debt loop.
 
-**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+[Explore options for Manila](https://beattheheat.asia/solutions/?city=manila)[Open on interactive map](https://beattheheat.asia/story/#city-manila)[Atlas view](https://beattheheat.asia/atlas/#city-manila)
 
-[Open on interactive map](https://beattheheat.asia/story/#city-manila)[Atlas view](https://beattheheat.asia/atlas/#city-manila)
+**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 **Watch: Heat in Manila, in 25 seconds** · 0:22 · narrated, with captions
 
@@ -120,15 +120,53 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 ## What heat costs here, and what could be done
 
-### What could be done
+### Broad actions that could help
 
-Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
 
 **This hot season:** [Keep children in school](https://beattheheat.asia/actions/#keepinschool)
 
 **Over the next few years:** [Green, cool cities](https://beattheheat.asia/actions/#greencity) · [Crop insurance and fair credit](https://beattheheat.asia/actions/#farmcredit) · [Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac) (watch for side effects) · [Heat-tolerant seed that farmers can get and want](https://beattheheat.asia/actions/#heatseed) (watch for side effects)
 
 **Over a decade:** [Cool by design](https://beattheheat.asia/actions/#coolbydesign) (watch for side effects)
+
+## Options linked to the evidence for Manila
+
+12 options in the solutions library are linked to the cycles documented here. Each is a record from the library, drawn from experience elsewhere, not a result measured in Manila.
+
+What needs checking here These options relate to the issue described here. Local suitability still needs checking.
+
+### [The lost-schooling loop](https://beattheheat.asia/loops/#school)
+
+In April 2024, 5,288 schools in the Philippines moved to remote learning, affecting more than 3.6 million students. Source: [malaymail.com](https://www.malaymail.com/news/world/2024/04/05/thousands-of-philippine-schools-suspend-in-person-classes-due-to-heat-says-education-dept/127511)
+
+- [School heat operating plans, water access and escalation](https://beattheheat.asia/solutions/#nonphysical_school_heat_operations)
+- [Closure decisions with offline learning continuity](https://beattheheat.asia/solutions/#nonphysical_learning_continuity)
+- [Schoolyard greening, depaving and shade as a coordinated retrofit](https://beattheheat.asia/solutions/#passive_schoolyard_greening)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=manila&loop=school)
+
+### [The cooling trap](https://beattheheat.asia/loops/#cooling)
+
+One of the dense, high-rise city cores where air-conditioner waste heat adds to the night. Source: [news.asu.edu](https://news.asu.edu/content/excess-heat-air-conditioners-causes-higher-nighttime-temperatures)
+
+- [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating)
+- [Street trees and retained mature canopy](https://beattheheat.asia/solutions/#passive_street_trees)
+- [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=manila&loop=cooling)
+
+### [The farm-debt loop](https://beattheheat.asia/loops/#farmdebt)
+
+Rice yields in the Philippines fell about 10% for each 1 °C rise in growing-season night temperature. Source: [doi.org](https://doi.org/10.1073/pnas.0403720101)
+
+- [Shade-net structures for crop microclimate protection](https://beattheheat.asia/solutions/#passive_crop_shade_nets)
+- [Organic residue mulch for cooler crop root zones](https://beattheheat.asia/solutions/#passive_organic_soil_mulch)
+- [Parametric heat insurance for income shocks](https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=manila&loop=farmdebt)
+
+[See all 12 options linked to Manila](https://beattheheat.asia/solutions/?city=manila) · [Start a plan for Manila](https://beattheheat.asia/plan/#review-solutions?city=manila) · [Browse all solutions](https://beattheheat.asia/solutions/)
 
 ## Heat and El Niño in the news: Manila
 
@@ -317,6 +355,9 @@ Show every source and credit
 - [Quezon City Government](https://quezoncity.gov.ph/qc-beefs-up-action-vs-extreme-heat-designates-chief-heat-action-officers/) quezoncity.gov.ph
 - [NOAA Global Surface Summary of the Day (GSOD), station gsod:98429099999](https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-summary-of-the-day&stations=98429099999&dataTypes=MAX,MIN&startDate=1991-01-01&endDate=2025-12-31&units=metric&format=json&includeStationName=true&includeStationLocation=1) ncei.noaa.gov
 - [Open-Meteo Historical Weather API, ERA5-Land reanalysis (Copernicus Climate Change Service)](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [AFP via Malay Mail, April 2024](https://www.malaymail.com/news/world/2024/04/05/thousands-of-philippine-schools-suspend-in-person-classes-due-to-heat-says-education-dept/127511) malaymail.com
+- [Salamanca et al., Journal of Geophysical Research, 2014 (summary by Arizona State University)](https://news.asu.edu/content/excess-heat-air-conditioners-causes-higher-nighttime-temperatures) news.asu.edu
+- [Peng et al., PNAS, 2004](https://doi.org/10.1073/pnas.0403720101) doi.org
 - [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
 - [terms](https://open-meteo.com/en/license) open-meteo.com
 - [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
@@ -324,9 +365,6 @@ Show every source and credit
 - [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/14.6/120.98) openstreetmap.org
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
-- [AFP via Malay Mail, April 2024](https://www.malaymail.com/news/world/2024/04/05/thousands-of-philippine-schools-suspend-in-person-classes-due-to-heat-says-education-dept/127511) malaymail.com
-- [Salamanca et al., Journal of Geophysical Research, 2014 (summary by Arizona State University)](https://news.asu.edu/content/excess-heat-air-conditioners-causes-higher-nighttime-temperatures) news.asu.edu
-- [Peng et al., PNAS, 2004](https://doi.org/10.1073/pnas.0403720101) doi.org
 - [PAGASA, Philippines](https://www.gmanetwork.com/regionaltv/news/115185/pagasa-urges-public-to-brace-for-more-intense-heat/story/) gmanetwork.com
 - [Department of Education, Philippines](https://newsinfo.inquirer.net/1940232/deped-all-set-for-june-school-opening-in-25) newsinfo.inquirer.net
 - [Philippine Daily Inquirer, 2025](https://newsinfo.inquirer.net/2035538/denr-to-miners-include-un-sustainability-goals-in-devt-plans) newsinfo.inquirer.net

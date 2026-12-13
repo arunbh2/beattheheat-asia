@@ -15,9 +15,9 @@ City dossier · Bangladesh
 
 One of the world’s densest cities, where heat costs workdays and fills tin-roofed homes. The evidence read here ties 4 vicious cycles to Dhaka: the poverty–heat trap, the energy-poverty trap, the displacement loop, the lost-schooling loop.
 
-**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+[Explore options for Dhaka](https://beattheheat.asia/solutions/?city=dhaka)[Open on interactive map](https://beattheheat.asia/story/#city-dhaka)[Atlas view](https://beattheheat.asia/atlas/#city-dhaka)[City deep dive](https://beattheheat.asia/cities/dhaka/who-is-doing-what/)
 
-[Open on interactive map](https://beattheheat.asia/story/#city-dhaka)[Atlas view](https://beattheheat.asia/atlas/#city-dhaka)[City deep dive](https://beattheheat.asia/cities/dhaka/who-is-doing-what/)
+**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 **Watch: Heat in Dhaka, in 25 seconds** · 0:21 · narrated, with captions
 
@@ -49,15 +49,63 @@ Sources: [Arsht-Rock Resilience Center, 2023](https://onebillionresilient.org/20
 
 ## What heat costs here, and what could be done
 
-### What could be done
+### Broad actions that could help
 
-Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
 
 **This hot season:** [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (watch for side effects) · [Free care for heat illness](https://beattheheat.asia/actions/#freecare) · [Keep children in school](https://beattheheat.asia/actions/#keepinschool)
 
 **Over the next few years:** [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) (watch for side effects) · [Social protection floors](https://beattheheat.asia/actions/#socialprotection) · [Affordable cooling for the poorest](https://beattheheat.asia/actions/#affordablecool) (watch for side effects)
 
 **Over a decade:** [Cool, affordable housing](https://beattheheat.asia/actions/#coolhousing) (watch for side effects)
+
+## Options linked to the evidence for Dhaka
+
+16 options in the solutions library are linked to the cycles documented here. Each is a record from the library, drawn from experience elsewhere, not a result measured in Dhaka.
+
+What needs checking here These options relate to the issue described here. Local suitability still needs checking.
+
+### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+
+Heat-related illness cost Bangladesh 250 million workdays in 2024, worth up to US$1.78 billion. Source: [worldbank.org](https://www.worldbank.org/en/news/press-release/2025/09/16/bangladesh-faces-health-and-economic-risks-from-rising-temperature-world-bank)
+
+- [Paid rest, shade and drinking-water protocols](https://beattheheat.asia/solutions/#nonphysical_paid_recovery)
+- [Reschedule work and reduce peak-heat task exposure](https://beattheheat.asia/solutions/#nonphysical_workhour_changes)
+- [Parametric heat insurance for income shocks](https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=dhaka&loop=poverty)
+
+### [The energy-poverty trap](https://beattheheat.asia/loops/#energypoverty)
+
+Tin-roofed informal settlements trap heat for people who can’t afford to cool.
+
+- [Prevent heat-period electricity/water disconnection for inability to pay](https://beattheheat.asia/solutions/#nonphysical_utility_heat_protection)
+- [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating)
+- [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=dhaka&loop=energypoverty)
+
+### [The displacement loop](https://beattheheat.asia/loops/#displacement)
+
+Migrants land in settlements on the edges of the city, often in heat-trapping housing.
+
+- [Independent over-roof shade, including ventilated PV shade](https://beattheheat.asia/solutions/#passive_independent_roof_shade)
+- [Public air-conditioned cooling centre or shared refuge](https://beattheheat.asia/solutions/#active_public_cooling_centre)
+- [Multilingual heat information and routes for migrant workers](https://beattheheat.asia/solutions/#nonphysical_multilingual_migrant_access)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=dhaka&loop=displacement)
+
+### [The lost-schooling loop](https://beattheheat.asia/loops/#school)
+
+Bangladesh closed schools for about 33 million children in its April 2024 heatwave. Source: [nbcnews.com](https://www.nbcnews.com/news/world/schools-close-extreme-heat-philippines-bangladesh-asia-rcna149485)
+
+- [School heat operating plans, water access and escalation](https://beattheheat.asia/solutions/#nonphysical_school_heat_operations)
+- [Closure decisions with offline learning continuity](https://beattheheat.asia/solutions/#nonphysical_learning_continuity)
+- [Schoolyard greening, depaving and shade as a coordinated retrofit](https://beattheheat.asia/solutions/#passive_schoolyard_greening)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=dhaka&loop=school)
+
+[See all 16 options linked to Dhaka](https://beattheheat.asia/solutions/?city=dhaka) · [Start a plan for Dhaka](https://beattheheat.asia/plan/#review-solutions?city=dhaka) · [Browse all solutions](https://beattheheat.asia/solutions/)
 
 ## Heat and El Niño in the news: Dhaka
 
@@ -286,6 +334,8 @@ Each source and data credit linked on this page, with its full title. Inline cit
 Show every source and credit
 
 - [Arsht-Rock Resilience Center, 2023](https://onebillionresilient.org/2023/05/03/bushra-afreen-dhaka-chief-heat-officer/) onebillionresilient.org
+- [World Bank, 2025](https://www.worldbank.org/en/news/press-release/2025/09/16/bangladesh-faces-health-and-economic-risks-from-rising-temperature-world-bank) worldbank.org
+- [NBC News, 2024](https://www.nbcnews.com/news/world/schools-close-extreme-heat-philippines-bangladesh-asia-rcna149485) nbcnews.com
 - [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
 - [terms](https://open-meteo.com/en/license) open-meteo.com
 - [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
@@ -294,8 +344,6 @@ Show every source and credit
 - [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/23.81/90.41) openstreetmap.org
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
-- [World Bank, 2025](https://www.worldbank.org/en/news/press-release/2025/09/16/bangladesh-faces-health-and-economic-risks-from-rising-temperature-world-bank) worldbank.org
-- [NBC News, 2024](https://www.nbcnews.com/news/world/schools-close-extreme-heat-philippines-bangladesh-asia-rcna149485) nbcnews.com
 - [Dhaka North City Corporation](https://www.dhakatribune.com/bangladesh/310693/arsht-rock-bangladesh%E2%80%99s-first-chief-heat-officer) dhakatribune.com
 - [Bangladesh Red Crescent Society](https://www.atachcommunity.com/our-impact/case-studies/bangladesh-early-action-protocol-for-heat-events/) atachcommunity.com
 - [icddr,b](https://www.rockefellerfoundation.org/perspective/who-owns-the-response-to-heat-in-bangladesh-everyone-does/) rockefellerfoundation.org

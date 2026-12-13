@@ -441,6 +441,25 @@ function cityBrief(cp) {
   const md = [`${CD.cost}: ${costLoop ? `${costLoop.why} (${costLoop.src.label}, ${costLoop.src.url})` : CD.noCost}`, `${CD.options}: ${groups.map(([k, vs]) => `${CD.when[k]}: ${vs.map(v => v.title).join("; ")}`).join(". ") || "Not found yet."}`];
   return { html, md };
 }
+// "Options linked to the evidence" (Phase 3, December 2026): for each cycle documented for the city, the curated options
+// the library publishes for it (tools/city-solutions.js), at most three named here, with a route to the city view of the
+// library and to a plan. A record reached by two cycles is counted once in the city's total. Works without a script.
+function cityOptions(cp, c) {
+  const C = CSM.cities[cp.id], S = CSM.solutions, n = C ? C.options.length : 0, word = k => k === 1 ? "option" : "options";
+  const plan = CSOL.reviewUrl(cp.id), Q = "These options relate to the issue described here. Local suitability still needs checking.";
+  if (!n) return { html: `<section class="dz-sec dz-opts" id="options" data-dz="Options to explore"><h2>Options linked to the evidence for ${esc(c.name)}</h2><p>No option in the solutions library is linked yet to the cycles documented here. This describes the links read so far, not the options open to ${esc(c.name)}.</p><p class="dz-opts__more"><a href="/solutions/">Browse all solutions</a> · <a href="${plan}">Start a plan for ${esc(c.name)}</a></p></section>`, md: [`Options linked to the evidence: none linked yet to the cycles documented here.`] };
+  const rows = C.loops.filter(l => l.options.length).map(l => { const k = l.options.length;
+    return `<div class="dz-opt cs-row"><h3 class="dz-opt__h"><a href="/loops/#${l.id}">${esc(l.name)}</a></h3>${l.why ? `<p class="dz-opt__why">${esc(l.why)}${l.src ? ` <span class="src">Source: ${ext(l.src.url, l.src.label)}</span>` : ""}</p>` : ""}
+      <ul class="dz-opt__list">${l.options.slice(0, 3).map(id => `<li><a href="/solutions/#${id}">${esc(S[id].name)}</a></li>`).join("")}</ul>
+      <p class="dz-opt__go"><a href="${CSOL.libraryUrl(cp.id, l.id)}">Explore ${k} ${word(k)}<span class="visually-hidden"> linked to ${esc(l.name.replace(/^The /, "the "))} in ${esc(c.name)}</span> <span aria-hidden="true">→</span></a></p></div>`; }).join("");
+  const html = `<section class="dz-sec dz-opts" id="options" data-dz="Options to explore"><h2>Options linked to the evidence for ${esc(c.name)}</h2>
+      <p class="dz-opts__lede">${n} ${word(n)} in the solutions library ${n === 1 ? "is" : "are"} linked to the ${C.loops.length === 1 ? "cycle" : "cycles"} documented here. Each is a record from the library, drawn from experience elsewhere, not a result measured in ${esc(c.name)}.</p>
+      <p class="cs-note cs-note--watch"><span class="cs-note__label">What needs checking here</span> ${esc(Q)}</p>
+      ${rows}
+      <p class="dz-opts__more"><a href="${CSOL.libraryUrl(cp.id)}">See all ${n} ${word(n)} linked to ${esc(c.name)}</a> · <a href="${plan}">Start a plan for ${esc(c.name)}</a> · <a href="/solutions/">Browse all solutions</a></p></section>`;
+  const md = [`Options linked to the evidence for ${c.name} (${n}; ${Q}): ${C.loops.filter(l => l.options.length).map(l => `${l.name}: ${l.options.map(id => `${S[id].name} (${SITE}/solutions/#${id})`).join("; ")}`).join(". ")}. All ${n} in the library: ${SITE}${CSOL.libraryUrl(cp.id)}`];
+  return { html, md };
+}
 // heat over time, where a city has data/city-history/<id>.json (written by .github/workflows/city-history.yml): three small
 // bar charts drawn here as SVG (no script), each with its trend in words, a table of years, and the caveats beneath
 const CHW = require("./city-history/words.js");
@@ -492,6 +511,8 @@ function cityDistricts(c) {
 
 // cities: an index page and one page per city
 const CITY_PAGES = [];
+// the bridge from each city's documented cycles to the solutions library and the planner (tools/city-solutions.js)
+const CSOL = require("./city-solutions.js"), CSM = CSOL.write();
 // cities whose country has a snapshot on /countries/ (tools/build-solutions.js) link to it
 const SNAP_SLUG = { Bangladesh: "bangladesh", India: "india", Indonesia: "indonesia", Nepal: "nepal", Philippines: "philippines", "Sri Lanka": "sri-lanka", Thailand: "thailand" };
 {
@@ -499,7 +520,14 @@ const SNAP_SLUG = { Bangladesh: "bangladesh", India: "india", Indonesia: "indone
   const intro = `What extreme heat is doing in ${D.CITY_PROFILES.length} Asian cities: whether each has a heat plan, the vicious cycles the evidence ties to it, who is hit hardest and who is already at work.`;
   // deep dives: city heat ecosystem profiles (tools/build-city-ecosystem.js), shown first
   const ECO = require("./build-city-ecosystem.js").entries(), ecoOf = id => ECO.find(x => x.id === id);
-  let h = ECO.map(x => `<section class="cs-panel" aria-labelledby="eco-${x.id}-h"><p class="eyebrow">City deep dive</p><h2 id="eco-${x.id}-h"><a href="${x.url}">${esc(x.title)}</a></h2><p>Who is working on heat in ${esc(x.name)}, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: ${x.n} activities and ${x.orgs} organisations, each line checked against its source.</p><p><a href="${x.url}">Open the ${esc(x.name)} profile <span aria-hidden="true">→</span></a></p></section>`).join(""), m = [`## ${p.title}`, intro, ...ECO.map(x => `City deep dive: ${x.title} (${SITE}${x.url}).`)];
+  // "Find a city" (Phase 3): a labelled field over the directory below, matching names, older and local names, states and
+  // countries without regard to case or accents; without a script it stays hidden and the full directory works as before
+  const CN = require("./city-names.js"), fold = t => String(t).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  const finder = `<div class="ct-find" id="find" role="search" aria-label="Find a city" hidden><label for="ct-q">Find a city</label><div class="ct-find__row"><input id="ct-q" type="search" autocomplete="off" spellcheck="false" placeholder="City, older name, state or country" aria-describedby="ct-count"><button type="button" id="ct-clear" hidden>Clear<span class="visually-hidden"> the city search</span></button></div><p class="ct-count" id="ct-count" role="status" aria-live="polite"></p><div class="ct-none" id="ct-none" hidden><p><b>No covered city matches that.</b> Common Shade has a dossier for ${D.CITY_PROFILES.length} cities so far and never makes one up.</p><p><a href="/solutions/">Browse all solutions</a> · <a href="/plan/#plan-step-1">Start a plan for another place</a></p></div></div>
+    <style>.ct-find{margin:8px 0 24px;padding:14px 16px;border:1px solid #E6DFD4;border-radius:14px;background:#fff}.ct-find label{display:block;font-weight:700;margin:0 0 6px}.ct-find__row{display:flex;gap:8px;flex-wrap:wrap}.ct-find input{flex:1 1 200px;min-width:0;min-height:44px;box-sizing:border-box;font:inherit;font-size:16px;padding:8px 12px;border:1px solid #8A8F96;border-radius:10px;background:#fff;color:#16202B}.ct-find button{min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid #16202B;background:#fff;color:#16202B;font:inherit;font-weight:700;cursor:pointer}.ct-count{margin:8px 0 0;font-size:.875rem;color:#39424D}.ct-none p{margin:8px 0 0}.ct-none a{display:inline-block;min-height:24px;font-weight:700}</style>`;
+  let h = `
+    <div class="ct-list" id="ct-list">`, m = [`## ${p.title}`, intro, ...ECO.map(x => `City deep dive: ${x.title} (${SITE}${x.url}).`)];
+  const deepDives = ECO.map(x => `<section class="cs-panel" aria-labelledby="eco-${x.id}-h"><p class="eyebrow">City deep dive</p><h3 id="eco-${x.id}-h"><a href="${x.url}">${esc(x.title)}</a></h3><p>Who is working on heat in ${esc(x.name)}, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: ${x.n} activities and ${x.orgs} organisations, each line checked against its source.</p><p><a href="${x.url}">Open the ${esc(x.name)} profile <span aria-hidden="true">→</span></a></p></section>`).join("");
   D.CITY_PROFILES.forEach(cp => {
     const c = live[cp.id], url = `${SITE}/cities/${cp.id}/`;
     const loops = cp.loops.map(x => ({ l: D.LOOPS.find(l => l.id === x.id), why: x.why, src: x.src })).filter(x => x.l);
@@ -507,7 +535,7 @@ const SNAP_SLUG = { Bangladesh: "bangladesh", India: "india", Indonesia: "indone
     const exs = cp.examples.map(id => D.WORKED_EXAMPLES.find(x => x.id === id)).filter(Boolean);
     const risks = cp.risk.map(id => D.AT_RISK.find(g => g.id === id)).filter(Boolean);
     const status = D.CITY_HAP[cp.hap.status];
-    h += `<h2 id="${cp.id}"><a href="/cities/${cp.id}/">${esc(c.name)}, ${esc(c.country)}</a></h2><p>${esc(cp.tagline)}</p><p class="meta">Heat plan: ${esc(status)}. Cycles tied to it: ${esc(loops.map(x => x.l.name).join(", "))}.</p>`;
+    h += `<div class="ct-city" data-q="${esc(fold([...CN.names(c), c.state || "", c.country].join(" ")))}"><h2 id="${cp.id}"><a href="/cities/${cp.id}/">${esc(c.name)}, ${esc(c.country)}</a></h2><p>${esc(cp.tagline)}</p><p class="meta">Heat plan: ${esc(status)}. Cycles tied to it: ${esc(loops.map(x => x.l.name).join(", "))}.</p></div>`;
     // the city dossier (December 2026, the owner's request): a hero with the live card beside it, sections the rail
     // (tools/city-dossier.js) lists, and every empty state gathered into one "What's still missing here" card
     const gaps = [], sec = (id, label, inner) => `<section class="dz-sec" id="${id}" data-dz="${esc(label)}">${inner}</section>`;
@@ -531,13 +559,13 @@ const SNAP_SLUG = { Bangladesh: "bangladesh", India: "india", Indonesia: "indone
       <h1>${esc(c.name)}</h1>
       <p class="dz-plan" data-cs-plan="${cover}"><a class="dz-pill dz-pill--${cp.hap.status === "plan" ? "ok" : "warn"}" href="#plan"><span aria-hidden="true">●</span> ${esc(status)}</a>${cover === "state" ? ` <span class="dz-plan__note">${stDocs.length} state-level ${stDocs.length === 1 ? "plan" : "plans"} for ${esc(c.state)} on file</span>` : ""}</p>
       <p class="dz-sum">${esc(cp.tagline)} ${esc(sum2)}</p>
+      <p class="dz-btns">${CSM.cities[cp.id] && CSM.cities[cp.id].options.length ? `<a class="dz-btn dz-btn--go" href="${CSOL.libraryUrl(cp.id)}" data-cs-explore>Explore options for ${esc(c.name)}</a>` : `<a class="dz-btn dz-btn--go" href="#options" data-cs-explore>Explore options for ${esc(c.name)}</a>`}<a class="dz-btn" href="/story/#city-${cp.id}">Open on interactive map</a><a class="dz-btn" href="/atlas/#city-${cp.id}">${PIN}Atlas view</a>${deep ? `<a class="dz-btn" href="${deep.url}">City deep dive</a>` : ""}</p>
       ${cp.heat ? `<p class="dz-fact"><strong>Heat type:</strong> ${esc(cp.heat)} <a href="/glossary/#dryhumid">Dry heat and humid heat, explained</a>.</p>` : ""}
-      <p class="dz-btns"><a class="dz-btn dz-btn--go" href="/story/#city-${cp.id}">Open on interactive map</a><a class="dz-btn" href="/atlas/#city-${cp.id}">${PIN}Atlas view</a>${deep ? `<a class="dz-btn" href="${deep.url}">City deep dive</a>` : ""}</p>
       <!--dz-media--></div>
       <div class="dz-hero__r">${cityHeat(c)}<p class="meta">The week’s forecast is on <a href="/story/#city-${cp.id}">the interactive map</a>. ${D.LIVE_FINGERPRINT ? `How much climate change shaped today’s heat: ${ext(D.LIVE_FINGERPRINT.map.url, D.LIVE_FINGERPRINT.map.label)}.` : ""}</p></div></div>
       <!--dz-start-->`;
     const body = sec("plan", "Heat plan", `<h2>The heat action plan</h2><p>${esc(cp.hap.text)}</p><p class="src">Sources: ${cp.hap.sources.map(s => ext(s.url, s.label)).join(" · ")}</p>`) + `
-      ${hist.html && /<svg/.test(hist.html) ? hist.html.replace('<h2 id="history">', '<h2 id="history" data-dz="Heat over time">') : ""}${brief.html.replace('<h2 id="brief">', '<h2 id="brief" data-dz="Costs and options">').replace(/<h3>[^<]*<\/h3><p>[^<]*<\/p>/, m => costLoop ? m : "")}${require("./el-nino-city-text.js").html(cp.id, esc, ext)}${require("./city-news-text.js").html(c, esc)}<script>window.CN_WORDS=${JSON.stringify(require("./city-news-text.js").words()).replace(/</g, "\\u003c")};</script><script src="/cities/city-news.js?v=${CHV}" defer></script>${require("./water-pulse-text.js").html(c, esc)}${require("./open-map-text.js").html(c, esc)}${cityDistricts(c).html.replace('<h2 id="districts">', '<h2 id="districts" data-dz="Districts">')}
+      ${hist.html && /<svg/.test(hist.html) ? hist.html.replace('<h2 id="history">', '<h2 id="history" data-dz="Heat over time">') : ""}${brief.html.replace('<h2 id="brief">', '<h2 id="brief" data-dz="Costs and options">').replace(/<h3>[^<]*<\/h3><p>[^<]*<\/p>/, m => costLoop ? m : "")}${cityOptions(cp, c).html}${require("./el-nino-city-text.js").html(cp.id, esc, ext)}${require("./city-news-text.js").html(c, esc)}<script>window.CN_WORDS=${JSON.stringify(require("./city-news-text.js").words()).replace(/</g, "\\u003c")};</script><script src="/cities/city-news.js?v=${CHV}" defer></script>${require("./water-pulse-text.js").html(c, esc)}${require("./open-map-text.js").html(c, esc)}${cityDistricts(c).html.replace('<h2 id="districts">', '<h2 id="districts" data-dz="Districts">')}
       ${sec("cycles", "Vicious cycles", `<h2>Vicious cycles the evidence ties to ${esc(c.name)}</h2><div class="dz-cycles">${loops.map(x => `<article class="dz-cycle"><h3><a href="/loops/#${x.l.id}">${esc(x.l.name)}</a></h3>${flow(x.l)}<p>${esc(x.why)}${x.src ? ` <span class="src">Source: ${ext(x.src.url, x.src.label)}</span>` : ""}</p><p class="meta">${esc(x.l.summary)} <a href="/story/#loop-${x.l.id}">Follow it on the map</a>.</p></article>`).join("")}</div>`)}
       ${(r => r ? sec("recent", "Recently updated", r) : "")(recentFor(["city-" + cp.id, "country-" + (SNAP_SLUG[c.country] || c.country.toLowerCase().replace(/\s+/g, "-"))]))}
       ${risks.length ? sec("who", "Who is hit hardest", `<h2>Who heat hits hardest here</h2><ul>${risks.map(g => `<li><a href="/who-is-at-risk/#${g.id}">${esc(g.name)}</a></li>`).join("")}</ul>`) : ""}
@@ -551,10 +579,17 @@ const SNAP_SLUG = { Bangladesh: "bangladesh", India: "india", Indonesia: "indone
     CITY_PAGES.push(cpPage);
     out[cpPage.slug] = page(cpPage, cIntro, body, [{ "@context": "https://schema.org", "@type": "City", name: c.name, containedInPlace: { "@type": "Country", name: c.country },
       geo: { "@type": "GeoCoordinates", latitude: c.lat, longitude: c.lon }, url }]);
-    m.push(`### ${c.name}, ${c.country}`, cp.tagline, `Heat action plan (${status}): ${cp.hap.text} Sources: ${cp.hap.sources.map(s => `${s.label} ${s.url}`).join("; ")}`, ...cityHistory(c).md, ...cityBrief(cp).md, ...require("./el-nino-city-text.js").md(cp.id), ...require("./city-news-text.js").md(c), ...require("./water-pulse-text.js").md(c), ...require("./open-map-text.js").md(c), ...cityDistricts(c).md, `${D.LIVE_WBGT.title}: the page shows ${D.LIVE_WBGT.name.toLowerCase()} now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: ${c.warn.label} ${c.warn.url}`,
+    m.push(`### ${c.name}, ${c.country}`, cp.tagline, `Heat action plan (${status}): ${cp.hap.text} Sources: ${cp.hap.sources.map(s => `${s.label} ${s.url}`).join("; ")}`, ...cityHistory(c).md, ...cityBrief(cp).md, ...cityOptions(cp, c).md, ...require("./el-nino-city-text.js").md(cp.id), ...require("./city-news-text.js").md(c), ...require("./water-pulse-text.js").md(c), ...require("./open-map-text.js").md(c), ...cityDistricts(c).md, `${D.LIVE_WBGT.title}: the page shows ${D.LIVE_WBGT.name.toLowerCase()} now and an estimated daily peak for today and the next three days, calculated in the browser from Open-Meteo. Official warnings: ${c.warn.label} ${c.warn.url}`,
       ...loops.map(x => `- ${x.l.name}: ${x.why}`), `Who heat hits hardest: ${risks.length ? risks.map(g => g.name).join("; ") : "Not found yet in the sources read for this city."}`, ...(ecoOf(cp.id) ? [`City deep dive: ${ecoOf(cp.id).title} (${SITE}${ecoOf(cp.id).url}).`] : []), `Already at work: ${orgs.length ? orgs.map(o => o.name).join("; ") : "Not found yet: the heat network lists no organisation whose work is in this city. This describes the list, not the city."}`, `Page: ${url}`);
   });
-  out[p.slug] = page(p, intro, h); md.push(m.join("\n\n"));
+  h += `</div>${ECO.length ? `<h2 id="deep-dives">City deep dives</h2>${deepDives}` : ""}
+    <script>(function(){"use strict";var f=document.getElementById("find"),q=document.getElementById("ct-q"),x=document.getElementById("ct-clear"),n=document.getElementById("ct-count"),no=document.getElementById("ct-none");if(!f||!q)return;f.hidden=false;
+var rows=[].slice.call(document.querySelectorAll(".ct-city")),fold=function(t){t=String(t||"").toLowerCase();return t.normalize?t.normalize("NFD").replace(/[\u0300-\u036f]/g,""):t;},timer=0;
+function run(){var ws=fold(q.value).split(/[^0-9a-z\u00c0-\uffff]+/).filter(Boolean),shown=0;rows.forEach(function(r){var hay=" "+r.dataset.q.replace(/[^0-9a-z\u00c0-\uffff]+/g," ")+" ",ok=ws.every(function(w){return hay.indexOf(" "+w)>=0;});r.hidden=!ok;if(ok)shown++;});
+x.hidden=!q.value;no.hidden=!ws.length||shown>0;clearTimeout(timer);timer=setTimeout(function(){n.textContent=!ws.length?"":shown?(shown===rows.length?"All "+rows.length+" cities":"Showing "+shown+" of "+rows.length+" cities"):"No city found";},250);}
+q.addEventListener("input",run);x.addEventListener("click",function(){q.value="";run();q.focus();});if(q.value)run();})();</script>`;
+  // the finder sits on the first screen, before the opening link and the film (the explainer takes the slot after it)
+  out[p.slug] = page(p, intro, h).replace(`<a class="cta" href="${INTERACTIVE[p.slug]}">`, m0 => `${finder}\n<!--explainer-slot-->\n    ${m0}`); md.push(m.join("\n\n"));
   // the homepage city view loads this only when a reader nears it (script.js, loadProfiles)
   fs.writeFileSync(path.join(ROOT, "cities", "profiles.json"), JSON.stringify(D.CITY_PROFILES));
 }

@@ -15,9 +15,9 @@ City dossier · Delhi, India
 
 A capital of extreme pre-monsoon heat, street trade and falling groundwater. The evidence read here ties 4 vicious cycles to Delhi: the heat credit squeeze, the dying-green loop, the groundwater loop, the invisible-deaths loop.
 
-**Heat type:** Dry heat before the monsoon, then humid heat during it. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+[Explore options for Delhi](https://beattheheat.asia/solutions/?city=delhi)[Open on interactive map](https://beattheheat.asia/story/#city-delhi)[Atlas view](https://beattheheat.asia/atlas/#city-delhi)[City deep dive](https://beattheheat.asia/cities/delhi/who-is-doing-what/)
 
-[Open on interactive map](https://beattheheat.asia/story/#city-delhi)[Atlas view](https://beattheheat.asia/atlas/#city-delhi)[City deep dive](https://beattheheat.asia/cities/delhi/who-is-doing-what/)
+**Heat type:** Dry heat before the monsoon, then humid heat during it. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 **Watch: Heat in Delhi, in 25 seconds** · 0:23 · narrated, with captions
 
@@ -116,13 +116,61 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 ## What heat costs here, and what could be done
 
-### What could be done
+### Broad actions that could help
 
-Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
 
 **This hot season:** [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres) (watch for side effects)
 
 **Over the next few years:** [Keep city trees alive](https://beattheheat.asia/actions/#keepgreen) · [Smart irrigation and groundwater rules](https://beattheheat.asia/actions/#irrigate) (watch for side effects) · [Count every heat death](https://beattheheat.asia/actions/#countdeaths) · [Heat-smart lending](https://beattheheat.asia/actions/#heatlending)
+
+## Options linked to the evidence for Delhi
+
+15 options in the solutions library are linked to the cycles documented here. Each is a record from the library, drawn from experience elsewhere, not a result measured in Delhi.
+
+What needs checking here These options relate to the issue described here. Local suitability still needs checking.
+
+### [The heat credit squeeze](https://beattheheat.asia/loops/#squeeze)
+
+Of 721 Delhi street vendors surveyed in 2024, 80% saw fewer customers in heatwaves and 49% lost income. Source: [greenpeace.org](https://www.greenpeace.org/india/en/press/16737/new-report-by-greenpeace-india-and-national-hawkers-federation-reveals-harsh-heatwave-toll-on-street-vendors/)
+
+- [Heat-relevant housing and cooling credit with technical appraisal](https://beattheheat.asia/solutions/#nonphysical_heat_smart_lending)
+- [Public shade structures, sails and market/queue canopies](https://beattheheat.asia/solutions/#passive_public_shade_structures)
+- [Parametric heat insurance for income shocks](https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=delhi&loop=squeeze)
+
+### [The dying-green loop](https://beattheheat.asia/loops/#deadgreen)
+
+New Delhi is among the cities where every urban tree species studied is at risk from rising heat. Source: [vibrantcitieslab.com](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf)
+
+- [Street trees and retained mature canopy](https://beattheheat.asia/solutions/#passive_street_trees)
+- [Community maintenance arrangements backed by public/service support](https://beattheheat.asia/solutions/#nonphysical_community_maintenance)
+- [Blue-green river corridors and naturalised drainage landscapes](https://beattheheat.asia/solutions/#passive_bluegreen_corridors)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=delhi&loop=deadgreen)
+
+### [The groundwater loop](https://beattheheat.asia/loops/#pumping)
+
+North-west India (Rajasthan, Punjab and Haryana) lost 109 km³ of groundwater in six years, mainly to irrigation. Source: [nature.com](https://www.nature.com/articles/nature08238)
+
+- [Organic residue mulch for cooler crop root zones](https://beattheheat.asia/solutions/#passive_organic_soil_mulch)
+- [Shade-net structures for crop microclimate protection](https://beattheheat.asia/solutions/#passive_crop_shade_nets)
+- [Shade-tree agroforestry for crops](https://beattheheat.asia/solutions/#passive_crop_agroforestry)
+
+[Explore 3 options](https://beattheheat.asia/solutions/?city=delhi&loop=pumping)
+
+### [The invisible-deaths loop](https://beattheheat.asia/loops/#invisible)
+
+India confirmed 185 heatstroke deaths against 48,385 suspected cases in 2024, up to 28 July. Source: [rsdebate.nic.in](https://rsdebate.nic.in/bitstream/123456789/750681/1/PQ_265_06082024_U1693_p358_p362.pdf)
+
+- [Timely heat-illness and death surveillance](https://beattheheat.asia/solutions/#nonphysical_heat_illness_surveillance)
+- [All-cause and excess-mortality analysis for heat attribution](https://beattheheat.asia/solutions/#nonphysical_excess_mortality)
+- [Heat-death investigation and consistent certification](https://beattheheat.asia/solutions/#nonphysical_heat_death_certification)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=delhi&loop=invisible)
+
+[See all 15 options linked to Delhi](https://beattheheat.asia/solutions/?city=delhi) · [Start a plan for Delhi](https://beattheheat.asia/plan/#review-solutions?city=delhi) · [Browse all solutions](https://beattheheat.asia/solutions/)
 
 ## Heat and El Niño in the news: Delhi
 
@@ -443,6 +491,10 @@ Show every source and credit
 - [Citizen Matters](https://citizenmatters.in/city-buzz-five-things-you-must-know-about-the-delhi-heat-action-plan) citizenmatters.in
 - [NOAA Global Surface Summary of the Day (GSOD), station gsod:42182099999](https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-summary-of-the-day&stations=42182099999&dataTypes=MAX,MIN&startDate=1991-01-01&endDate=2025-12-31&units=metric&format=json&includeStationName=true&includeStationLocation=1) ncei.noaa.gov
 - [Open-Meteo Historical Weather API, ERA5-Land reanalysis (Copernicus Climate Change Service)](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [Greenpeace India and National Hawkers Federation, 2024](https://www.greenpeace.org/india/en/press/16737/new-report-by-greenpeace-india-and-national-hawkers-federation-reveals-harsh-heatwave-toll-on-street-vendors/) greenpeace.org
+- [Esperon-Rodriguez et al., Nature Climate Change, 2022](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf) vibrantcitieslab.com
+- [Rodell, Velicogna and Famiglietti, Nature, 2009](https://www.nature.com/articles/nature08238) nature.com
+- [Ministry of Health and Family Welfare, reply in India’s Rajya Sabha, 6 August 2024](https://rsdebate.nic.in/bitstream/123456789/750681/1/PQ_265_06082024_U1693_p358_p362.pdf) rsdebate.nic.in
 - [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
 - [terms](https://open-meteo.com/en/license) open-meteo.com
 - [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
@@ -453,10 +505,6 @@ Show every source and credit
 - [geoBoundaries district outlines (ADM2)](https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/IND/ADM2/geoBoundaries-IND-ADM2.geojson) github.com
 - [WorldPop, Global2 constrained age and sex structures, release R2025A, 1 km, UN-adjusted: India - Age and Sex Structures](https://hub.worldpop.org/geodata/summary?id=97055) hub.worldpop.org
 - [ESA WorldCover 10 m 2021 v200 (built from Copernicus Sentinel-1 and Sentinel-2 data)](https://esa-worldcover.org/) esa-worldcover.org
-- [Greenpeace India and National Hawkers Federation, 2024](https://www.greenpeace.org/india/en/press/16737/new-report-by-greenpeace-india-and-national-hawkers-federation-reveals-harsh-heatwave-toll-on-street-vendors/) greenpeace.org
-- [Esperon-Rodriguez et al., Nature Climate Change, 2022](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf) vibrantcitieslab.com
-- [Rodell, Velicogna and Famiglietti, Nature, 2009](https://www.nature.com/articles/nature08238) nature.com
-- [Ministry of Health and Family Welfare, reply in India’s Rajya Sabha, 6 August 2024](https://rsdebate.nic.in/bitstream/123456789/750681/1/PQ_265_06082024_U1693_p358_p362.pdf) rsdebate.nic.in
 - [National Disaster Management Authority, India](https://ndma.gov.in) ndma.gov.in
 - [India Meteorological Department and IITM Pune](https://wmo.int/node/38332) wmo.int
 - [National Centre for Disease Control, India](https://ncdc.mohfw.gov.in/includes/About/CentresAndDivision/CEOH.php) ncdc.mohfw.gov.in

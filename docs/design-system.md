@@ -77,6 +77,31 @@ All in `styles.css` (the Phase 2 block at the end):
 - `node tools/check-design-ui.js` (browser, local): the first screens, edges, measure, focus, reduced motion, storage and the scan order on the reference routes. `BASE=https://beattheheat.asia` checks production.
 - `node tools/preview-design-system.js` writes a local review page (tokens, type, the five templates with screenshots of their references) to a temporary folder and prints its path. It is never published.
 
+## From a city's evidence to a plan (Phase 3, December 2026)
+
+Components, each built from the existing shapes (`.cs-row`, `.cs-note`, `.cs-panel`, the `btn` classes) and tokens:
+
+- **Find a city** (`.ct-find`, /cities/): a labelled search field on the first screen at 390px, a live count and a "No covered city matches that" state. Hidden until the script runs; without it the list is the page.
+- **Options linked to the evidence for {city}** (`.dz-opts`, `#options` on every city page, rail label "Options to explore"): one `.cs-row` per documented cycle with its own reason and source, the first three options and "Explore N options", then the note "What needs checking here". The hero's primary action is "Explore options for {city}".
+- **City view in the library** (`.sol-city`, `#city-view`, `solutions/city.js`): the place line ("Akola, India · Change city"), the issue as a select only when the city has more than one, the count "Showing {visible} of {cityTotal} options linked to {city}", "Why this appears" inside each card (`.sol-whyhere`), "Outside this view" with "Show this record", and a zero state that names the city.
+- **Shortlist and comparison** (`.sol-pick`, `.sol-tray`, `.sol-compare`): up to three, in the order chosen; the fourth is refused in words; eight criteria in each record's own words, a table from 761px and lists below; "Print shortlist" prints only the shortlist.
+- **Review what will change** (`.cp-review`, `#review-solutions` on /plan/): place decisions, an action per option with a blank first choice, "Already in your plan", "Leave this out"; Add to my plan, Back to comparison, Cancel; a result with "Review the action" and Undo.
+- **How we might do this** (step 3), **Decisions still open** (summary) and the **meeting brief** (`.cp-brief`, `#meeting-brief`): six parts, "Working draft for discussion", one A4 page at 15mm for Akola.
+
+Words never used: "best fit", "proven for this city", "AI recommended", "plan ready", a score of any kind.
+
+### Maintainer note
+
+- **Mapping.** `tools/city-solutions.js` projects `CITY_PROFILES[].loops` → `LOOP_SOLUTIONS[loop].items` (editorial order, each item's own reason) → records the library publishes → each record's `levers` that exist in `LEVERS`. A city's options are the union of its cycles' options, first seen first; a record reached twice appears once with every path and reason kept (`reasons[solution][loop]`). Nothing is inferred from climate, text or place.
+- **Gate.** `tools/solution-records.js` is the one publication rule (a live evidence line, example or effect), used by the library cards and the route; `tools/build-solutions.js` stops if the cards and the rule disagree.
+- **Integrity.** `CSOL.write()` (in build-static.js, before the city pages) writes `solutions/city-options.json` (`format: common-shade-city-options`, a 12-character content `version`) and `research/2026-12/city-plan/integrity.json`. A reference that does not resolve (unknown cycle, unpublished option, profile without a city) stops the build; gaps are listed.
+- **Provenance in a plan.** `plan.cityId` and `plan.solutionLinks[]` (`solutionId`, `leverId`, `origin` "city" or "library", `originCityId`, `loopIds`, `question`, `localNote`; at most 60, text capped at 400) are additive. `normalisePlan()` cleans them on every read (storage, file, URL); `plan.origins` is never written. An option no longer in the library shows under "No longer in the current library".
+- **The handoff fragment.** `/plan/#review-solutions?city=&loop=&ids=a,b&library=` (at most three ids, each `[A-Za-z0-9_-]{1,80}`; `library` names ids taken from outside the city view). It is read once and removed with `history.replaceState`; nothing changes until "Add to my plan". A fragment together with the older `?place`, `?group`, `?actions`, `?example` or `?cards` parameters applies neither.
+- **Storage.** The plan stays in `localStorage` (`bth-plan-v1`); the shortlist in `sessionStorage` (`cs-solution-shortlist-v1`, `{ids, scope}`). A failed save shows "This browser could not save the plan. Download the editable file before leaving." A save from another tab stops this tab from adding or undoing.
+- **Files.** A plan file from before this phase opens unchanged (no new keys needed); a file with links keeps them through `normalisePlan()`.
+- **Turning the handoff off.** Remove the two `plan/city-plan.*` references from `plan/index.html` and the "Review in plan" links stop at an unchanged /plan/ (the fragment is ignored by script.js). The library's city view goes with the `solutions/city.js` line in `tools/build-solutions.js`; the city pages keep their options block.
+- **Checks.** `tools/check-city-plan.js` (fast; its own oracle from the raw files, fixtures and negative controls) and `tools/check-city-plan-ui.js` (browser; the Akola journey and its failure states).
+
 ## Superseded
 
 - "Page titles (h1) keep Anton" (`tools/type-rules.js`, `tools/heading-voice.js`): now editorial titles only; functional templates use Hanken 800.

@@ -15,9 +15,9 @@ City dossier · Telangana, India
 
 A fast-growing Deccan city in a state that classes heatwaves as a disaster. The evidence read here ties 2 vicious cycles to Hyderabad: the poverty–heat trap, the lost-schooling loop.
 
-**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+[Explore options for Hyderabad](https://beattheheat.asia/solutions/?city=hyderabad)[Open on interactive map](https://beattheheat.asia/story/#city-hyderabad)[Atlas view](https://beattheheat.asia/atlas/#city-hyderabad)[City deep dive](https://beattheheat.asia/cities/hyderabad/who-is-doing-what/)
 
-[Open on interactive map](https://beattheheat.asia/story/#city-hyderabad)[Atlas view](https://beattheheat.asia/atlas/#city-hyderabad)[City deep dive](https://beattheheat.asia/cities/hyderabad/who-is-doing-what/)
+**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 ## Heat today and the next three days
 
@@ -118,13 +118,41 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 ## What heat costs here, and what could be done
 
-### What could be done
+### Broad actions that could help
 
-Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
 
 **This hot season:** [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (watch for side effects) · [Keep children in school](https://beattheheat.asia/actions/#keepinschool)
 
 **Over the next few years:** [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) (watch for side effects) · [Social protection floors](https://beattheheat.asia/actions/#socialprotection)
+
+## Options linked to the evidence for Hyderabad
+
+8 options in the solutions library are linked to the cycles documented here. Each is a record from the library, drawn from experience elsewhere, not a result measured in Hyderabad.
+
+What needs checking here These options relate to the issue described here. Local suitability still needs checking.
+
+### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+
+During heat alerts, Telangana’s plan moves outdoor work out of the hours from 12 noon to 3 pm. Source: [Telangana Today](https://telanganatoday.com/telangana-rolls-out-heatwave-action-plan-schools-to-implement-water-bells-cooling-centres-set-up)
+
+- [Paid rest, shade and drinking-water protocols](https://beattheheat.asia/solutions/#nonphysical_paid_recovery)
+- [Reschedule work and reduce peak-heat task exposure](https://beattheheat.asia/solutions/#nonphysical_workhour_changes)
+- [Parametric heat insurance for income shocks](https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=hyderabad&loop=poverty)
+
+### [The lost-schooling loop](https://beattheheat.asia/loops/#school)
+
+Telangana’s plan sets water bells in schools, avoids open-air classes and closes anganwadi centres by 11 am. Source: [Telangana Today](https://telanganatoday.com/telangana-rolls-out-heatwave-action-plan-schools-to-implement-water-bells-cooling-centres-set-up)
+
+- [School heat operating plans, water access and escalation](https://beattheheat.asia/solutions/#nonphysical_school_heat_operations)
+- [Closure decisions with offline learning continuity](https://beattheheat.asia/solutions/#nonphysical_learning_continuity)
+- [Schoolyard greening, depaving and shade as a coordinated retrofit](https://beattheheat.asia/solutions/#passive_schoolyard_greening)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=hyderabad&loop=school)
+
+[See all 8 options linked to Hyderabad](https://beattheheat.asia/solutions/?city=hyderabad) · [Start a plan for Hyderabad](https://beattheheat.asia/plan/#review-solutions?city=hyderabad) · [Browse all solutions](https://beattheheat.asia/solutions/)
 
 ## Heat and El Niño in the news: Hyderabad
 

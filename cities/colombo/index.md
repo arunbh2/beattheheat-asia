@@ -15,9 +15,9 @@ City dossier · Sri Lanka
 
 A coastal capital where humid heat meets crowded markets, harbours and fish landing sites. The evidence read here ties 2 vicious cycles to Colombo: the cooling trap, the poverty–heat trap.
 
-**Heat type:** Humid heat, all year round. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+[Explore options for Colombo](https://beattheheat.asia/solutions/?city=colombo)[Open on interactive map](https://beattheheat.asia/story/#city-colombo)[Atlas view](https://beattheheat.asia/atlas/#city-colombo)
 
-[Open on interactive map](https://beattheheat.asia/story/#city-colombo)[Atlas view](https://beattheheat.asia/atlas/#city-colombo)
+**Heat type:** Humid heat, all year round. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 **Watch: Heat in Colombo, in 25 seconds** · 0:21 · narrated, with captions
 
@@ -49,15 +49,43 @@ Sources: [APN and SLYCAN Trust, 2022](https://www.apn-gcr.org/publication/colomb
 
 ## What heat costs here, and what could be done
 
-### What could be done
+### Broad actions that could help
 
-Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
 
 **This hot season:** [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (watch for side effects)
 
 **Over the next few years:** [Green, cool cities](https://beattheheat.asia/actions/#greencity) · [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) (watch for side effects) · [Social protection floors](https://beattheheat.asia/actions/#socialprotection) · [Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac) (watch for side effects)
 
 **Over a decade:** [Cool by design](https://beattheheat.asia/actions/#coolbydesign) (watch for side effects)
+
+## Options linked to the evidence for Colombo
+
+8 options in the solutions library are linked to the cycles documented here. Each is a record from the library, drawn from experience elsewhere, not a result measured in Colombo.
+
+What needs checking here These options relate to the issue described here. Local suitability still needs checking.
+
+### [The cooling trap](https://beattheheat.asia/loops/#cooling)
+
+A University of Colombo study found a pronounced urban heat island, as green space gives way to concrete and asphalt. Source: [University of Colombo](https://archive.cmb.ac.lk/handle/70130/8937)
+
+- [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating)
+- [Street trees and retained mature canopy](https://beattheheat.asia/solutions/#passive_street_trees)
+- [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=colombo&loop=cooling)
+
+### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+
+Heat advisories ask people to work in the shade; market and fish workers who sell in the open often cannot. Source: [english.newsfirst.lk](https://english.newsfirst.lk/2024/03/04/heat-advisory-issued-by-sri-lanka-s-met-dept)
+
+- [Paid rest, shade and drinking-water protocols](https://beattheheat.asia/solutions/#nonphysical_paid_recovery)
+- [Reschedule work and reduce peak-heat task exposure](https://beattheheat.asia/solutions/#nonphysical_workhour_changes)
+- [Parametric heat insurance for income shocks](https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=colombo&loop=poverty)
+
+[See all 8 options linked to Colombo](https://beattheheat.asia/solutions/?city=colombo) · [Start a plan for Colombo](https://beattheheat.asia/plan/#review-solutions?city=colombo) · [Browse all solutions](https://beattheheat.asia/solutions/)
 
 ## Heat and El Niño in the news: Colombo
 
@@ -240,6 +268,7 @@ Show every source and credit
 
 - [APN and SLYCAN Trust, 2022](https://www.apn-gcr.org/publication/colombo-municipal-council-sri-lanka-integrating-heat-stress-management-into-climate-policies-and-guidelines-for-gender-sensitive-heat-action-plans-in-sri-lanka/) apn-gcr.org
 - [News 1st, 2024](https://english.newsfirst.lk/2024/03/04/heat-advisory-issued-by-sri-lanka-s-met-dept) english.newsfirst.lk
+- [University of Colombo: urban heat island and green space in Colombo District](https://archive.cmb.ac.lk/handle/70130/8937) archive.cmb.ac.lk
 - [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
 - [terms](https://open-meteo.com/en/license) open-meteo.com
 - [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
@@ -248,7 +277,6 @@ Show every source and credit
 - [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/6.93/79.86) openstreetmap.org
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
-- [University of Colombo: urban heat island and green space in Colombo District](https://archive.cmb.ac.lk/handle/70130/8937) archive.cmb.ac.lk
 - [Asia-Pacific Network for Global Change Research (APN)](https://www.apn-gcr.org/wp-content/uploads/2025/11/CBA2021-07SY-Magotra-Final-Report-_APN.docx-1.pdf) apn-gcr.org
 - [World Meteorological Organization](https://wmo.int/node/38332) wmo.int
 - [UN ESCAP](https://unescap.org/our-work/environment-development/cities-for-a-sustainable-future/addressing-urban-extreme-heat) unescap.org

@@ -15,9 +15,9 @@ City dossier · Maharashtra, India
 
 A town in Vidarbha's dry interior, where summer heat above 45 °C brings orange alerts and heat stroke cases. The evidence read here ties one vicious cycle to Akola: the overwhelmed-clinic loop.
 
-**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+[Explore options for Akola](https://beattheheat.asia/solutions/?city=akola)[Open on interactive map](https://beattheheat.asia/story/#city-akola)[Atlas view](https://beattheheat.asia/atlas/#city-akola)
 
-[Open on interactive map](https://beattheheat.asia/story/#city-akola)[Atlas view](https://beattheheat.asia/atlas/#city-akola)
+**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 ## Heat today and the next three days
 
@@ -47,11 +47,29 @@ Sources: [Maharashtra State Disaster Management Authority, 2024: Heat wave actio
 
 ## What heat costs here, and what could be done
 
-### What could be done
+### Broad actions that could help
 
-Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
 
 **This hot season:** [Heat action plans](https://beattheheat.asia/actions/#hap) (watch for side effects) · [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)
+
+## Options linked to the evidence for Akola
+
+4 options in the solutions library are linked to the cycle documented here. Each is a record from the library, drawn from experience elsewhere, not a result measured in Akola.
+
+What needs checking here These options relate to the issue described here. Local suitability still needs checking.
+
+### [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic)
+
+In May 2026 more than 350 cases of heatstroke and heat-related illness were reported across Akola and Amravati, with outdoor workers among the worst affected. Source: [NewsX, 2026](https://www.newsx.com/regionals/heatwave-horror-in-vidarbha-over-350-heatstroke-cases-in-akola-amravati-labourer-dies-as-temperatures-cross-45c-217292/)
+
+- [Heat-ready clinic protocols and staff capability](https://beattheheat.asia/solutions/#nonphysical_clinic_readiness)
+- [Heat surge staffing, triage and referral coordination](https://beattheheat.asia/solutions/#nonphysical_surge_referral)
+- [Resilient power for health-facility cooling and cold-chain loads](https://beattheheat.asia/solutions/#system_health_critical_power)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=akola&loop=clinic)
+
+[See all 4 options linked to Akola](https://beattheheat.asia/solutions/?city=akola) · [Start a plan for Akola](https://beattheheat.asia/plan/#review-solutions?city=akola) · [Browse all solutions](https://beattheheat.asia/solutions/)
 
 ## Akola district in the India heat atlas
 
@@ -281,11 +299,11 @@ Show every source and credit
 - [Government of Maharashtra, 2024: Maharashtra State Heat Action Plan 2024 (Marathi)](https://cdnbbsr.s3waas.gov.in/s36143cc48107351648de16d8367dc5db4/uploads/2025/03/20250313742462885.pdf) cdnbbsr.s3waas.gov.in
 - [Lokmat Times, 2026: Maharashtra heatwave alert: government issues advisory as Akola hits 44°C](https://www.lokmattimes.com/maharashtra/maharashtra-heatwave-alert-government-issues-advisory-as-akola-hits-44degc-amravati-438degc-solapur-432degc-a525/) lokmattimes.com
 - [Free Press Journal, 2024: Maharashtra heat wave: Section 144 imposed in Akola district amid heat stroke risk](https://www.freepressjournal.in/mumbai/maharashtra-heat-wave-section-144-imposed-in-akola-district-amid-heat-stroke-risk) freepressjournal.in
+- [NewsX, 2026: Heatwave in Vidarbha: heatstroke cases in Akola and Amravati as temperatures cross 45C](https://www.newsx.com/regionals/heatwave-horror-in-vidarbha-over-350-heatstroke-cases-in-akola-amravati-labourer-dies-as-temperatures-cross-45c-217292/) newsx.com
 - [World Meteorological Organization: El Niño set to become very strong, raising risks of extreme weather into 2027, 2026](https://wmo.int/news/media-centre/el-nino-set-become-very-strong-raising-risks-of-extreme-weather-2027) wmo.int
 - [Rohini, Rajeevan and Srivastava (open access, PMC): On the Variability and Increasing Trends of Heat Waves over India (Scientific Reports, 2016), 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC4872222/) pmc.ncbi.nlm.nih.gov
 - [Press Information Bureau, Ministry of Earth Sciences, India: Earth Sciences Minister explains El Nino and its Monsoon impact in Lok Sabha reply, 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294888&lang=1&reg=3) pib.gov.in
 - [News On AIR (All India Radio), 2026: Maharashtra: IMD issues orange alert for Akola, Amravati, Wardha amid rising temperatures](https://www.newsonair.gov.in/maharashtra-imd-issues-orange-alert-for-akola-amravati-wardha-amid-rising-temperatures/) newsonair.gov.in
-- [NewsX, 2026: Heatwave in Vidarbha: heatstroke cases in Akola and Amravati as temperatures cross 45C](https://www.newsx.com/regionals/heatwave-horror-in-vidarbha-over-350-heatstroke-cases-in-akola-amravati-labourer-dies-as-temperatures-cross-45c-217292/) newsx.com
 - [National Centre for Disease Control, Ministry of Health and Family Welfare: Advisory for State Health Departments for Summer 2026, 2026](https://ncdc.mohfw.gov.in/uploads/pdf/4.%20Heat%20wave%20advisory%20for%20State%20Health%20department_2026.pdf) ncdc.mohfw.gov.in
 - [National Disaster Management Authority, India (in the GHHIN library): Guidelines for Cooling Centers, 2025](https://heathealth.info/wp-content/uploads/NDMA-Cooling-centre-guidelines.pdf) heathealth.info
 - [Natural Resources Defense Council (NRDC): Extreme Heat in India: A Review of the Evolving Policy and Practice Landscape, 2026](https://nrdcindia.org/pdf/extreme-heat-India-report1.pdf) nrdcindia.org

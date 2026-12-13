@@ -87,14 +87,16 @@ function costHTML(c) {
     const uu = c.usd && c.usd.unit ? String(c.usd.unit).split(";")[0].replace(/^USD\s*/, "").trim() : "";
     const local = typeof c[k] === "object" ? String(c[k].unit || "") : "";
     const usd = c.usd && c.usd[k] != null && money(c.usd[k]) && !/^USD\b/.test(local) ? ` (about US$${money(c.usd[k])}${uu ? (uu.startsWith("/") ? uu : `, ${uu}`) : ""}${fxAt(c)})` : "";
-    return `<li><b>${k[0].toUpperCase() + k.slice(1)}:</b> ${esc(money(c[k]))}${esc(usd)}${c[k].basis ? `. <span class="sol-note">${esc(c[k].basis)}</span>` : ""}</li>`;
+    return `<li><b>${k[0].toUpperCase() + k.slice(1)}:</b> ${esc(money(c[k]))}${usd ? `<span class="sol-usd">${esc(usd)}</span>` : ""}${c[k].basis ? `. <span class="sol-note">${esc(c[k].basis)}</span>` : ""}</li>`;
   });
   const note = c.note || "";
   if (!parts.length) return note ? `<p class="sol-note">${esc(note)}</p>` : "";
   const src = c.source && c.source.url ? ext(c.source.url, c.source.label) : "";
   return `<ul class="sol-cost">${parts.join("")}</ul><p class="sol-note">${c.year ? `Prices from ${esc(c.year)}. ` : ""}${esc(note)} ${src}</p>`;
 }
-const field = (label, html) => html && String(html).trim() ? `<div class="sol-f"><h4>${esc(label)}</h4>${html}</div>` : "";
+// each field carries data-f, a slug of its label: the comparison on this page (solutions/city.js) reads the card's own words by it
+const fslug = label => String(label).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const field = (label, html) => html && String(html).trim() ? `<div class="sol-f" data-f="${fslug(label)}"><h4>${esc(label)}</h4>${html}</div>` : "";
 // a core field the sources read do not cover says so, rather than disappearing (tools/gap-words.js)
 const GAP = require("./gap-words.js").gap();
 const core = (label, html) => field(label, html && String(html).trim() ? html : GAP);
@@ -138,6 +140,11 @@ function activeBits(rec) {
 const BREAKS = {};
 Object.entries(ctx.LOOP_SOLUTIONS).forEach(([lid, x]) => x.items.forEach(i => (BREAKS[i.id] = BREAKS[i.id] || []).push(lid)));
 const loopName = id => (ctx.LOOPS.find(l => l.id === id) || {}).name || id;
+// a city's options (tools/city-solutions.js, the manifest written before this runs): each card names the city cycles
+// that link to it as "city:loop" tokens, so ?city= and ?loop= filter in the same loop as the other filters, with no fetch
+const CSM = require("./city-solutions.js").get().manifest, CL = {};
+Object.entries(CSM.cities).forEach(([cid, c]) => c.loops.forEach(l => l.options.forEach(o => { (CL[o] = CL[o] || []).push(cid + ":" + l.id); })));
+const CITY_JSON = JSON.stringify({ v: CSM.version, cities: Object.fromEntries(Object.entries(CSM.cities).filter(([, c]) => c.options.length).map(([cid, c]) => [cid, { n: c.name, c: c.country, l: Object.fromEntries(c.loops.filter(l => l.options.length).map(l => [l.id, l.name])) }])) }).replace(/</g, "\\u003c");
 function card(rec, lib) {
   const ev = evidence(rec), ex = examples(rec), ef = effects(rec);
   const statuses = [...(rec.evidence || []).filter(e => e.source && live(e.source.url)).map(e => e.status), ...(rec.examples || []).map(e => e.status)];
@@ -167,7 +174,7 @@ function card(rec, lib) {
   const eqList = EQ.T.provisions.filter(v => em[v.id].status !== "notassessed").map(v => { const x = em[v.id]; return `<li data-v="${v.id}"><b>${esc(v.label)}:</b> ${x.status === "includes" ? "Includes it" : "Names it as needed"}. “${esc(x.passage)}” <span class="sol-note">${esc(x.field)}</span></li>`; }).join("") + (na.length ? `<li><b>Not assessed</b> <span class="sol-note">(not mentioned in this record)</span>: ${esc(na.map(v => v.label.toLowerCase()).join(", "))}</li>` : "");
   const usePanel = `<details class="sol-use" id="${esc(rec.id)}-use"><summary>Can people actually use this?</summary><dl class="sol-usedl">${useRows.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>
         <h5>Equity and access, from this record’s own wording</h5><ul class="sol-eq">${eqList}</ul><p class="sol-note">Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.</p></details>`;
-  return { id: rec.id, best, html: `<details class="sol" id="${esc(rec.id)}" data-type="${lib.type}" data-eqi="${eqIds("includes")}" data-eqr="${eqIds("requires")}" data-settings="${esc(settings.join(" "))}" data-clim="${esc(cl.join(" "))}" data-best="${best}" data-q="${esc(q)}">
+  return { id: rec.id, best, html: `<details class="sol" id="${esc(rec.id)}"${CL[rec.id] ? ` data-cl="${esc(CL[rec.id].join(" "))}"` : ""} data-type="${lib.type}" data-eqi="${eqIds("includes")}" data-eqr="${eqIds("requires")}" data-settings="${esc(settings.join(" "))}" data-clim="${esc(cl.join(" "))}" data-best="${best}" data-q="${esc(q)}">
       <summary><span class="sol-h">${esc(rec.name)}</span><span class="sol-tags"><span class="sol-type sol-type--${lib.type}">${esc(lib.label)}</span>${climLabel(cl) ? `<span class="sol-clim">${esc(climLabel(cl))}</span>` : ""}${tag(best)}${(t => t ? `<span class="sol-clim" data-tier="${t.id}">${esc(t.label)}</span>` : "")(SL.tierOfSolution(rec))}</span><span class="sol-sum">${esc(mech.split(/(?<=\.)\s/)[0])}</span></summary>
       <div class="sol-body">
         ${field("How it works", para(rec, rec.mechanism))}
@@ -199,6 +206,10 @@ const libs = LIBS.map(l => ({ ...l, recs: J(l.file)[l.key].map(r => card(r, l)).
   const have = new Set(libs.flatMap(l => l.recs.map(r => r.id)));
   const lost = Object.keys(BREAKS).filter(id => !have.has(id));
   if (lost.length) throw new Error("LOOP_SOLUTIONS names solutions with no card: " + lost.join(", "));
+  // the city options manifest (tools/city-solutions.js) uses the same gate, tools/solution-records.js; the two must agree
+  const gate = new Set(require("./solution-records.js").published().map(r => r.id));
+  const odd = [...have].filter(id => !gate.has(id)).concat([...gate].filter(id => !have.has(id)));
+  if (odd.length) throw new Error("tools/solution-records.js and the cards disagree on what is published: " + odd.join(", "));
 }
 const counts = Object.fromEntries(libs.map(l => [l.type, l.recs.length])), total = libs.reduce((t, l) => t + l.recs.length, 0);
 const nameById = Object.fromEntries(LIBS.flatMap(l => J(l.file)[l.key].map(r => [r.id, r.name])));
@@ -259,7 +270,9 @@ ${libs.map(l => `        <section class="sol-group" id="${l.type}" aria-labelled
       </div>
     </section>`;
 function COUNTRIES_LINKS() { return SNAPS.map(s => `<a href="/countries/${s.slug}/">${esc(s.name)}</a>`).join(" · "); }
-const script = `  <script>
+const script = `  <script type="application/json" id="sol-cities">${CITY_JSON}</script>
+  <script src="/solutions/city.js?v=${V}"></script>
+  <script>
   (function () {
     var q = document.getElementById("sol-q"), set = document.getElementById("sol-set"), clim = document.getElementById("sol-clim"), ev = document.getElementById("sol-ev"), eq = document.getElementById("sol-eq"), eqs = document.getElementById("sol-eqs");
     var EQS = ["inc", "any", "na"], P = new URLSearchParams(location.search);
@@ -282,15 +295,19 @@ const script = `  <script>
       var ws = asked(q.value), shown = 0;
       cards.forEach(function (c, ci) { var d = c.dataset;
         var ok = (!type || d.type === type) && (!set.value || (" " + d.settings + " ").indexOf(" " + set.value + " ") >= 0) && (!clim.value || d.clim.indexOf(clim.value) >= 0) &&
-          (!ev.value || d.best === "measured" || d.best === "evaluated") && hasAll(toks[ci], ws);
+          (!ev.value || d.best === "measured" || d.best === "evaluated") && hasAll(toks[ci], ws) && (!X.filter || X.filter(c));
         var inc = (" " + d.eqi + " ").indexOf(" " + eq.value + " ") >= 0, req = (" " + d.eqr + " ").indexOf(" " + eq.value + " ") >= 0;
         if (eq.value) ok = ok && (eqs.value === "inc" ? inc : eqs.value === "any" ? inc || req : !inc && !req);
         var why = c.querySelector(".sol-why"); if (why) why.parentNode.removeChild(why);
         if (ok && eq.value) { var w = document.createElement("p"); w.className = "sol-why"; var li = c.querySelector('.sol-eq li[data-v="' + eq.value + '"]'); w.textContent = li ? "Why it is listed: " + li.textContent : "Not assessed: this record does not mention it."; c.querySelector("summary").insertAdjacentElement("afterend", w); }
-        c.hidden = !ok; if (ok) shown++; });
+        c.hidden = !ok; var nx = c.nextElementSibling; if (nx && nx.classList.contains("sol-pick")) nx.hidden = !ok; if (ok) shown++; });
       groups.forEach(function (g) { g.hidden = !g.querySelector(".sol:not([hidden])"); });
-      count.textContent = shown === total ? total + " solutions" : shown + " of " + total + " solutions"; none.hidden = shown > 0;
+      count.textContent = X.count ? X.count(shown) : shown === total ? total + " solutions" : shown + " of " + total + " solutions"; none.hidden = shown > 0;
+      if (X.after) X.after(shown);
     }
+    /* solutions/city.js (a city's options, the shortlist and the comparison) adds to this loop through window.CS_SOL:
+       filter(card) joins the predicate above, count(shown) words the count, after(shown) runs once the rows are set */
+    var X = window.CS_SOL = window.CS_SOL || {}; X.run = run;
     // the equity choice is linkable (?eq= and ?eqs=); other address data and the fragment are left as they are
     function keep() {
       if (!window.history || !history.replaceState) return;
@@ -302,8 +319,9 @@ const script = `  <script>
     types.forEach(function (b) { b.addEventListener("click", function () { type = b.dataset.type; types.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); }); run(); }); });
     [q, set, clim, ev, eq, eqs].forEach(function (el) { el.addEventListener("input", run); el.addEventListener("change", run); });
     document.getElementById("sol-reset").addEventListener("click", function () { q.value = ""; set.value = ""; clim.value = ""; ev.value = ""; eq.value = ""; eqs.value = "inc"; type = ""; types.forEach(function (x, i) { x.setAttribute("aria-pressed", String(i === 0)); }); keep(); run(); });
-    if (eq.value) run();
-    function openHash() { var id = decodeURIComponent(location.hash.slice(1)), el = id && document.getElementById(id); if (el && el.tagName === "DETAILS") { el.open = true; el.scrollIntoView({ block: "start" }); } }
+    if (eq.value || X.active) run();
+    function openHash() { var id; try { id = decodeURIComponent(location.hash.slice(1)); } catch (e) { return; } var el = id && /^[A-Za-z0-9_-]+$/.test(id) && document.getElementById(id); if (el && el.tagName === "DETAILS") { if (X.reveal) X.reveal(el); el.open = true; el.scrollIntoView({ block: "start" }); } }
+    X.openHash = openHash;
     document.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest("a[data-open]"); if (a) setTimeout(openHash, 0); });
     window.addEventListener("hashchange", openHash); openHash();
   })();

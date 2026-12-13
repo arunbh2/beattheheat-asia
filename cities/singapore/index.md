@@ -15,9 +15,9 @@ City dossier · Singapore
 
 A city-state with hot nights, dense towers and an early national heat stress advisory. The evidence read here ties 4 vicious cycles to Singapore: the sleepless-nights loop, the cooling trap, the dying-green loop, the invisible-deaths loop.
 
-**Heat type:** Humid heat, all year round. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+[Explore options for Singapore](https://beattheheat.asia/solutions/?city=singapore)[Open on interactive map](https://beattheheat.asia/story/#city-singapore)[Atlas view](https://beattheheat.asia/atlas/#city-singapore)[City deep dive](https://beattheheat.asia/cities/singapore/who-is-doing-what/)
 
-[Open on interactive map](https://beattheheat.asia/story/#city-singapore)[Atlas view](https://beattheheat.asia/atlas/#city-singapore)[City deep dive](https://beattheheat.asia/cities/singapore/who-is-doing-what/)
+**Heat type:** Humid heat, all year round. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 **Watch: Heat in Singapore, in 25 seconds** · 0:21 · narrated, with captions
 
@@ -120,15 +120,63 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 ## What heat costs here, and what could be done
 
-### What could be done
+### Broad actions that could help
 
-Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
 
 **This hot season:** [Cool nights and support](https://beattheheat.asia/actions/#coolnights) · [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres) (watch for side effects)
 
 **Over the next few years:** [Green, cool cities](https://beattheheat.asia/actions/#greencity) · [Keep city trees alive](https://beattheheat.asia/actions/#keepgreen) · [Count every heat death](https://beattheheat.asia/actions/#countdeaths) · [Efficient air conditioners within reach](https://beattheheat.asia/actions/#efficientac) (watch for side effects)
 
 **Over a decade:** [Cool by design](https://beattheheat.asia/actions/#coolbydesign) (watch for side effects)
+
+## Options linked to the evidence for Singapore
+
+13 options in the solutions library are linked to the cycles documented here. Each is a record from the library, drawn from experience elsewhere, not a result measured in Singapore.
+
+What needs checking here These options relate to the issue described here. Local suitability still needs checking.
+
+### [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep)
+
+Singapore has averaged 76 warm nights a year over four decades; by 2100 they could come on most nights. Source: [nea.gov.sg](https://www.nea.gov.sg/media/news/news/index/latest-climate-projections-for-singapore-show-intensifying-urban-heat-and-more-wet-dry-extremes)
+
+- [Night flushing / night-purge ventilation](https://beattheheat.asia/solutions/#passive_night_flushing)
+- [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating)
+- [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=singapore&loop=sleep)
+
+### [The cooling trap](https://beattheheat.asia/loops/#cooling)
+
+The commercial centre has measured up to about 7 °C warmer than the outskirts on calm, clear nights. Source: [thegpsc.org](https://www.thegpsc.org/sites/gpsc/files/cooling_singapore_-_digital_urban_climate_twin.pdf)
+
+- [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating)
+- [Street trees and retained mature canopy](https://beattheheat.asia/solutions/#passive_street_trees)
+- [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=singapore&loop=cooling)
+
+### [The dying-green loop](https://beattheheat.asia/loops/#deadgreen)
+
+Among the cities where the most urban tree species already face temperatures beyond their range. Source: [vibrantcitieslab.com](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf)
+
+- [Street trees and retained mature canopy](https://beattheheat.asia/solutions/#passive_street_trees)
+- [Community maintenance arrangements backed by public/service support](https://beattheheat.asia/solutions/#nonphysical_community_maintenance)
+- [Blue-green river corridors and naturalised drainage landscapes](https://beattheheat.asia/solutions/#passive_bluegreen_corridors)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=singapore&loop=deadgreen)
+
+### [The invisible-deaths loop](https://beattheheat.asia/loops/#invisible)
+
+Workplace monitors found more heat stress than nearby weather stations reported. Source: [medicine.nus.edu.sg](https://medicine.nus.edu.sg/wp-content/uploads/2024/03/PRESS-RELEASE_Project-HeatSafe-18MAR2024-FOR-IMMEDIATE-RELEASE.pdf)
+
+- [Timely heat-illness and death surveillance](https://beattheheat.asia/solutions/#nonphysical_heat_illness_surveillance)
+- [All-cause and excess-mortality analysis for heat attribution](https://beattheheat.asia/solutions/#nonphysical_excess_mortality)
+- [Heat-death investigation and consistent certification](https://beattheheat.asia/solutions/#nonphysical_heat_death_certification)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=singapore&loop=invisible)
+
+[See all 13 options linked to Singapore](https://beattheheat.asia/solutions/?city=singapore) · [Start a plan for Singapore](https://beattheheat.asia/plan/#review-solutions?city=singapore) · [Browse all solutions](https://beattheheat.asia/solutions/)
 
 ## Heat and El Niño in the news: Singapore
 
@@ -358,6 +406,10 @@ Show every source and credit
 - [Ministry of Sustainability and the Environment: Committee of Supply speech, 2026](https://www.mse.gov.sg/latest-news/speech-by-sms-janil-puthucheary-committee-of-supply-2026/) mse.gov.sg
 - [NOAA Global Surface Summary of the Day (GSOD), station gsod:48698099999](https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-summary-of-the-day&stations=48698099999&dataTypes=MAX,MIN&startDate=1991-01-01&endDate=2025-12-31&units=metric&format=json&includeStationName=true&includeStationLocation=1) ncei.noaa.gov
 - [Open-Meteo Historical Weather API, ERA5-Land reanalysis (Copernicus Climate Change Service)](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [National Environment Agency, Singapore, 2024](https://www.nea.gov.sg/media/news/news/index/latest-climate-projections-for-singapore-show-intensifying-urban-heat-and-more-wet-dry-extremes) nea.gov.sg
+- [Cooling Singapore, citing Chow and Roth, 2006](https://www.thegpsc.org/sites/gpsc/files/cooling_singapore_-_digital_urban_climate_twin.pdf) thegpsc.org
+- [Esperon-Rodriguez et al., Nature Climate Change, 2022](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf) vibrantcitieslab.com
+- [NUS Project HeatSafe, 2024](https://medicine.nus.edu.sg/wp-content/uploads/2024/03/PRESS-RELEASE_Project-HeatSafe-18MAR2024-FOR-IMMEDIATE-RELEASE.pdf) medicine.nus.edu.sg
 - [Singapore year - end winter unlikely to be affected by El Nino : Experts – Asia News Network](https://asianews.network/singapores-year-end-winter-unlikely-to-be-affected-by-el-nino-experts/) asianews.network
 - [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
 - [terms](https://open-meteo.com/en/license) open-meteo.com
@@ -366,10 +418,6 @@ Show every source and credit
 - [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/1.35/103.82) openstreetmap.org
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
-- [National Environment Agency, Singapore, 2024](https://www.nea.gov.sg/media/news/news/index/latest-climate-projections-for-singapore-show-intensifying-urban-heat-and-more-wet-dry-extremes) nea.gov.sg
-- [Cooling Singapore, citing Chow and Roth, 2006](https://www.thegpsc.org/sites/gpsc/files/cooling_singapore_-_digital_urban_climate_twin.pdf) thegpsc.org
-- [Esperon-Rodriguez et al., Nature Climate Change, 2022](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf) vibrantcitieslab.com
-- [NUS Project HeatSafe, 2024](https://medicine.nus.edu.sg/wp-content/uploads/2024/03/PRESS-RELEASE_Project-HeatSafe-18MAR2024-FOR-IMMEDIATE-RELEASE.pdf) medicine.nus.edu.sg
 - [National Environment Agency, Singapore](https://www.nea.gov.sg/media/news/news/index/new-heat-stress-advisory-launched-to-guide-public-on-minimising-risk-of-heat-related-illnesses) nea.gov.sg
 - [Ministry of Manpower, Singapore](https://www.mom.gov.sg/newsroom/press-releases/2023/1024-enhanced-measures-to-reduce-heat-stress-for-outdoor-workers) mom.gov.sg
 - [Global Heat Health Information Network, Southeast Asia Hub](https://heathealth.info/southeastasia/) heathealth.info

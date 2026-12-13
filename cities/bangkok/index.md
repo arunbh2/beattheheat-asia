@@ -15,9 +15,9 @@ City dossier · Thailand
 
 A tropical megacity where heat costs lives, livelihoods and a share of the city’s economy. The evidence read here ties 4 vicious cycles to Bangkok: the poverty–heat trap, the reactive-spending loop, the sleepless-nights loop, the green-displacement loop.
 
-**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+[Explore options for Bangkok](https://beattheheat.asia/solutions/?city=bangkok)[Open on interactive map](https://beattheheat.asia/story/#city-bangkok)[Atlas view](https://beattheheat.asia/atlas/#city-bangkok)[City deep dive](https://beattheheat.asia/cities/bangkok/who-is-doing-what/)
 
-[Open on interactive map](https://beattheheat.asia/story/#city-bangkok)[Atlas view](https://beattheheat.asia/atlas/#city-bangkok)[City deep dive](https://beattheheat.asia/cities/bangkok/who-is-doing-what/)
+**Heat type:** Mostly humid heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 **Watch: Heat in Bangkok, in 25 seconds** · 0:21 · narrated, with captions
 
@@ -120,13 +120,61 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 Heat deaths, about 593 a year, cost up to 0.7% of the city’s economy: more than its 2020 public health budget. Source: [openknowledge.worldbank.org](https://openknowledge.worldbank.org/entities/publication/d8ba6f53-d778-47d2-b4a6-37dff7db2466/full)
 
-### What could be done
+### Broad actions that could help
 
-Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
 
 **This hot season:** [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (watch for side effects) · [Cool nights and support](https://beattheheat.asia/actions/#coolnights)
 
 **Over the next few years:** [Green without pushing people out](https://beattheheat.asia/actions/#fairgreen) · [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) (watch for side effects) · [Social protection floors](https://beattheheat.asia/actions/#socialprotection) · [Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget) · [Anticipatory action](https://beattheheat.asia/actions/#anticipatory)
+
+## Options linked to the evidence for Bangkok
+
+15 options in the solutions library are linked to the cycles documented here. Each is a record from the library, drawn from experience elsewhere, not a result measured in Bangkok.
+
+What needs checking here These options relate to the issue described here. Local suitability still needs checking.
+
+### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+
+Nearly 80% of informal workers surveyed cut their hours in the heat; 75% of home-based workers lost a day’s work a month to heat illness. Source: [wiego.org](https://www.wiego.org/wp-content/uploads/2025/10/WIEGO-Policy-Brief-33-Climate-Change-and-Heat-Stress.pdf)
+
+- [Paid rest, shade and drinking-water protocols](https://beattheheat.asia/solutions/#nonphysical_paid_recovery)
+- [Reschedule work and reduce peak-heat task exposure](https://beattheheat.asia/solutions/#nonphysical_workhour_changes)
+- [Parametric heat insurance for income shocks](https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=bangkok&loop=poverty)
+
+### [The reactive-spending loop](https://beattheheat.asia/loops/#reactive)
+
+Heat deaths, about 593 a year, cost up to 0.7% of the city’s economy: more than its 2020 public health budget. Source: [openknowledge.worldbank.org](https://openknowledge.worldbank.org/entities/publication/d8ba6f53-d778-47d2-b4a6-37dff7db2466/full)
+
+- [Dedicated and traceable heat operating budgets](https://beattheheat.asia/solutions/#nonphysical_dedicated_heat_budgets)
+- [Pre-agreed heat anticipatory action and forecast finance](https://beattheheat.asia/solutions/#nonphysical_forecast_based_finance)
+- [Heat action plans with a seasonal responsibility matrix](https://beattheheat.asia/solutions/#nonphysical_heat_action_plan)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=bangkok&loop=reactive)
+
+### [The sleepless-nights loop](https://beattheheat.asia/loops/#sleep)
+
+One of the tropical cities whose nights stay hot.
+
+- [Night flushing / night-purge ventilation](https://beattheheat.asia/solutions/#passive_night_flushing)
+- [Solar-reflective roof coatings](https://beattheheat.asia/solutions/#passive_cool_roof_coating)
+- [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/#active_bldc_ceiling_fan)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=bangkok&loop=sleep)
+
+### [The green-displacement loop](https://beattheheat.asia/loops/#greendisplace)
+
+Fieldwork is tracing how green urban renewal affects the city’s lower-income residents. Source: [onlinelibrary.wiley.com](https://onlinelibrary.wiley.com/doi/10.1111/deve.70013)
+
+- [Women-led co-design and worker governance](https://beattheheat.asia/solutions/#nonphysical_women_led_codesign)
+- [Heat-vulnerability mapping linked to beneficiary targeting](https://beattheheat.asia/solutions/#nonphysical_vulnerability_targeting)
+- [Community maintenance arrangements backed by public/service support](https://beattheheat.asia/solutions/#nonphysical_community_maintenance)
+
+[Explore 3 options](https://beattheheat.asia/solutions/?city=bangkok&loop=greendisplace)
+
+[See all 15 options linked to Bangkok](https://beattheheat.asia/solutions/?city=bangkok) · [Start a plan for Bangkok](https://beattheheat.asia/plan/#review-solutions?city=bangkok) · [Browse all solutions](https://beattheheat.asia/solutions/)
 
 ## Heat and El Niño in the news: Bangkok
 
@@ -371,6 +419,8 @@ Show every source and credit
 - [NOAA Global Surface Summary of the Day (GSOD), station gsod:48455099999](https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-summary-of-the-day&stations=48455099999&dataTypes=MAX,MIN&startDate=1991-01-01&endDate=2025-12-31&units=metric&format=json&includeStationName=true&includeStationLocation=1) ncei.noaa.gov
 - [Open-Meteo Historical Weather API, ERA5-Land reanalysis (Copernicus Climate Change Service)](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
 - [Park and Rubinyi, World Bank working paper, 2026](https://openknowledge.worldbank.org/entities/publication/d8ba6f53-d778-47d2-b4a6-37dff7db2466/full) openknowledge.worldbank.org
+- [WIEGO and HomeNet Thailand, 2025](https://www.wiego.org/wp-content/uploads/2025/10/WIEGO-Policy-Brief-33-Climate-Change-and-Heat-Stress.pdf) wiego.org
+- [Endo, The Developing Economies, 2026](https://onlinelibrary.wiley.com/doi/10.1111/deve.70013) onlinelibrary.wiley.com
 - [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
 - [terms](https://open-meteo.com/en/license) open-meteo.com
 - [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
@@ -381,8 +431,6 @@ Show every source and credit
 - [geoBoundaries district outlines (ADM2)](https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/THA/ADM2/geoBoundaries-THA-ADM2.geojson) github.com
 - [WorldPop, Global2 constrained age and sex structures, release R2025A, 100 m: Thailand - Age and Sex Structures](https://hub.worldpop.org/geodata/summary?id=83423) hub.worldpop.org
 - [ESA WorldCover 10 m 2021 v200 (built from Copernicus Sentinel-1 and Sentinel-2 data)](https://esa-worldcover.org/) esa-worldcover.org
-- [WIEGO and HomeNet Thailand, 2025](https://www.wiego.org/wp-content/uploads/2025/10/WIEGO-Policy-Brief-33-Climate-Change-and-Heat-Stress.pdf) wiego.org
-- [Endo, The Developing Economies, 2026](https://onlinelibrary.wiley.com/doi/10.1111/deve.70013) onlinelibrary.wiley.com
 - [Bangkok Metropolitan Administration](https://www.bangkok.go.th) bangkok.go.th
 - [HomeNet Thailand](https://www.wiego.org/research-library-publications/climate-change-and-heat-stress-impacts-bangkok-thailand/) wiego.org
 - [Bank of Thailand](https://www.bot.or.th/en/financial-innovation/sustainable-finance/green/FIPCS-internalizing_environmental_and_climate_change.html) bot.or.th

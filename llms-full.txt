@@ -3834,7 +3834,9 @@ Caveat: A single station shows how one site has changed against its own past. Ea
 
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
-What could be done: This hot season: Cool nights and support; Cooling centres and check-ins. Over the next few years: Green, cool cities; Keep city trees alive; Count every heat death; Efficient air conditioners within reach. Over a decade: Cool by design
+Broad actions that could help: This hot season: Cool nights and support; Cooling centres and check-ins. Over the next few years: Green, cool cities; Keep city trees alive; Count every heat death; Efficient air conditioners within reach. Over a decade: Cool by design
+
+Options linked to the evidence for Singapore (13; These options relate to the issue described here. Local suitability still needs checking.): The sleepless-nights loop: Night flushing / night-purge ventilation (https://beattheheat.asia/solutions/#passive_night_flushing); Solar-reflective roof coatings (https://beattheheat.asia/solutions/#passive_cool_roof_coating); Efficient BLDC ceiling fans (https://beattheheat.asia/solutions/#active_bldc_ceiling_fan); Night-time and round-the-clock outreach with heat escalation (https://beattheheat.asia/solutions/#nonphysical_night_outreach). The cooling trap: Solar-reflective roof coatings (https://beattheheat.asia/solutions/#passive_cool_roof_coating); Street trees and retained mature canopy (https://beattheheat.asia/solutions/#passive_street_trees); Efficient BLDC ceiling fans (https://beattheheat.asia/solutions/#active_bldc_ceiling_fan); Coordinated fans and higher-setpoint air conditioning (https://beattheheat.asia/solutions/#active_fan_assisted_ac_control). The dying-green loop: Street trees and retained mature canopy (https://beattheheat.asia/solutions/#passive_street_trees); Community maintenance arrangements backed by public/service support (https://beattheheat.asia/solutions/#nonphysical_community_maintenance); Blue-green river corridors and naturalised drainage landscapes (https://beattheheat.asia/solutions/#passive_bluegreen_corridors); Permeable pavements retaining rainfall for evaporative surface cooling (https://beattheheat.asia/solutions/#passive_permeable_pavements). The invisible-deaths loop: Timely heat-illness and death surveillance (https://beattheheat.asia/solutions/#nonphysical_heat_illness_surveillance); All-cause and excess-mortality analysis for heat attribution (https://beattheheat.asia/solutions/#nonphysical_excess_mortality); Heat-death investigation and consistent certification (https://beattheheat.asia/solutions/#nonphysical_heat_death_certification); Dedicated and traceable heat operating budgets (https://beattheheat.asia/solutions/#nonphysical_dedicated_heat_budgets). All 13 in the library: https://beattheheat.asia/solutions/?city=singapore
 
 Heat and El Niño in the news: Singapore (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
 
@@ -3922,7 +3924,9 @@ Caveat: A single station shows how one site has changed against its own past. Ea
 
 What a checked study says heat costs here: Heat deaths, about 593 a year, cost up to 0.7% of the city’s economy: more than its 2020 public health budget. (Park and Rubinyi, World Bank working paper, 2026, https://openknowledge.worldbank.org/entities/publication/d8ba6f53-d778-47d2-b4a6-37dff7db2466/full)
 
-What could be done: This hot season: Heat-safe work; Cool nights and support. Over the next few years: Green without pushing people out; Income protection in heatwaves; Social protection floors; Dedicated heat budgets; Anticipatory action
+Broad actions that could help: This hot season: Heat-safe work; Cool nights and support. Over the next few years: Green without pushing people out; Income protection in heatwaves; Social protection floors; Dedicated heat budgets; Anticipatory action
+
+Options linked to the evidence for Bangkok (15; These options relate to the issue described here. Local suitability still needs checking.): The poverty–heat trap: Paid rest, shade and drinking-water protocols (https://beattheheat.asia/solutions/#nonphysical_paid_recovery); Reschedule work and reduce peak-heat task exposure (https://beattheheat.asia/solutions/#nonphysical_workhour_changes); Parametric heat insurance for income shocks (https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance); Scale up existing social protection for heat risk (https://beattheheat.asia/solutions/#nonphysical_shock_responsive_social_protection). The reactive-spending loop: Dedicated and traceable heat operating budgets (https://beattheheat.asia/solutions/#nonphysical_dedicated_heat_budgets); Pre-agreed heat anticipatory action and forecast finance (https://beattheheat.asia/solutions/#nonphysical_forecast_based_finance); Heat action plans with a seasonal responsibility matrix (https://beattheheat.asia/solutions/#nonphysical_heat_action_plan); Recognise heat in disaster-funding rules and eligibility (https://beattheheat.asia/solutions/#nonphysical_disaster_law_fund_access). The sleepless-nights loop: Night flushing / night-purge ventilation (https://beattheheat.asia/solutions/#passive_night_flushing); Solar-reflective roof coatings (https://beattheheat.asia/solutions/#passive_cool_roof_coating); Efficient BLDC ceiling fans (https://beattheheat.asia/solutions/#active_bldc_ceiling_fan); Night-time and round-the-clock outreach with heat escalation (https://beattheheat.asia/solutions/#nonphysical_night_outreach). The green-displacement loop: Women-led co-design and worker governance (https://beattheheat.asia/solutions/#nonphysical_women_led_codesign); Heat-vulnerability mapping linked to beneficiary targeting (https://beattheheat.asia/solutions/#nonphysical_vulnerability_targeting); Community maintenance arrangements backed by public/service support (https://beattheheat.asia/solutions/#nonphysical_community_maintenance). All 15 in the library: https://beattheheat.asia/solutions/?city=bangkok
 
 Heat and El Niño in the news: Bangkok (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
 
@@ -4012,7 +4016,9 @@ Caveat: A single station shows how one site has changed against its own past. Ea
 
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
-What could be done: Over the next few years: Clean, efficient cooling; Backup power for water. Over a decade: Power that doesn’t need water
+Broad actions that could help: Over the next few years: Clean, efficient cooling; Backup power for water. Over a decade: Power that doesn’t need water
+
+Options linked to the evidence for Hanoi (7; These options relate to the issue described here. Local suitability still needs checking.): The energy–water loop: Solar/hybrid pumping with water storage for resilient water service (https://beattheheat.asia/solutions/#system_water_power_resilience); Heatwave grid-readiness planning and emergency resource coordination (https://beattheheat.asia/solutions/#system_heatwave_grid_readiness); Demand response and scheduled flexible loads to relieve heat-period peaks (https://beattheheat.asia/solutions/#system_demand_flexibility); Minimum energy performance standards for cooling appliances (https://beattheheat.asia/solutions/#system_minimum_energy_performance_standards). The global cooling loop: Minimum energy performance standards for cooling appliances (https://beattheheat.asia/solutions/#system_minimum_energy_performance_standards); Transition to purpose-designed low-GWP room AC (https://beattheheat.asia/solutions/#system_low_gwp_room_ac_transition); Solar-reflective roof coatings (https://beattheheat.asia/solutions/#passive_cool_roof_coating); National cooling action plans and cross-sector implementation roadmaps (https://beattheheat.asia/solutions/#system_national_cooling_action_plans). All 7 in the library: https://beattheheat.asia/solutions/?city=hanoi
 
 Heat and El Niño in the news: Hanoi (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
 
@@ -4094,7 +4100,9 @@ Caveat: A single station shows how one site has changed against its own past. Ea
 
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
-What could be done: This hot season: Keep children in school. Over the next few years: Green, cool cities; Crop insurance and fair credit; Efficient air conditioners within reach; Heat-tolerant seed that farmers can get and want. Over a decade: Cool by design
+Broad actions that could help: This hot season: Keep children in school. Over the next few years: Green, cool cities; Crop insurance and fair credit; Efficient air conditioners within reach; Heat-tolerant seed that farmers can get and want. Over a decade: Cool by design
+
+Options linked to the evidence for Manila (12; These options relate to the issue described here. Local suitability still needs checking.): The lost-schooling loop: School heat operating plans, water access and escalation (https://beattheheat.asia/solutions/#nonphysical_school_heat_operations); Closure decisions with offline learning continuity (https://beattheheat.asia/solutions/#nonphysical_learning_continuity); Schoolyard greening, depaving and shade as a coordinated retrofit (https://beattheheat.asia/solutions/#passive_schoolyard_greening); Heat-responsive school timetables and activity changes (https://beattheheat.asia/solutions/#nonphysical_school_timetables). The cooling trap: Solar-reflective roof coatings (https://beattheheat.asia/solutions/#passive_cool_roof_coating); Street trees and retained mature canopy (https://beattheheat.asia/solutions/#passive_street_trees); Efficient BLDC ceiling fans (https://beattheheat.asia/solutions/#active_bldc_ceiling_fan); Coordinated fans and higher-setpoint air conditioning (https://beattheheat.asia/solutions/#active_fan_assisted_ac_control). The farm-debt loop: Shade-net structures for crop microclimate protection (https://beattheheat.asia/solutions/#passive_crop_shade_nets); Organic residue mulch for cooler crop root zones (https://beattheheat.asia/solutions/#passive_organic_soil_mulch); Parametric heat insurance for income shocks (https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance); Pre-agreed heat anticipatory action and forecast finance (https://beattheheat.asia/solutions/#nonphysical_forecast_based_finance). All 12 in the library: https://beattheheat.asia/solutions/?city=manila
 
 Heat and El Niño in the news: Manila (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
 
@@ -4178,7 +4186,9 @@ Caveat: A single station shows how one site has changed against its own past. Ea
 
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
-What could be done: Over the next few years: Clean, efficient cooling; Fire-smart landscapes; Keep city trees alive. Over a decade: Deep emission cuts
+Broad actions that could help: Over the next few years: Clean, efficient cooling; Fire-smart landscapes; Keep city trees alive. Over a decade: Deep emission cuts
+
+Options linked to the evidence for Jakarta (11; These options relate to the issue described here. Local suitability still needs checking.): The global cooling loop: Minimum energy performance standards for cooling appliances (https://beattheheat.asia/solutions/#system_minimum_energy_performance_standards); Transition to purpose-designed low-GWP room AC (https://beattheheat.asia/solutions/#system_low_gwp_room_ac_transition); Solar-reflective roof coatings (https://beattheheat.asia/solutions/#passive_cool_roof_coating); National cooling action plans and cross-sector implementation roadmaps (https://beattheheat.asia/solutions/#system_national_cooling_action_plans). The wildfire loop: Locally calibrated impact-based heat-warning triggers (https://beattheheat.asia/solutions/#nonphysical_impact_based_warning); Pre-agreed heat anticipatory action and forecast finance (https://beattheheat.asia/solutions/#nonphysical_forecast_based_finance); Pooled pre-arranged finance for heat action (https://beattheheat.asia/solutions/#nonphysical_pooled_risk_finance). The dying-green loop: Street trees and retained mature canopy (https://beattheheat.asia/solutions/#passive_street_trees); Community maintenance arrangements backed by public/service support (https://beattheheat.asia/solutions/#nonphysical_community_maintenance); Blue-green river corridors and naturalised drainage landscapes (https://beattheheat.asia/solutions/#passive_bluegreen_corridors); Permeable pavements retaining rainfall for evaporative surface cooling (https://beattheheat.asia/solutions/#passive_permeable_pavements). All 11 in the library: https://beattheheat.asia/solutions/?city=jakarta
 
 Heat and El Niño in the news: Jakarta (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
 
@@ -4266,7 +4276,9 @@ Caveat: A single station shows how one site has changed against its own past. Ea
 
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
-What could be done: This hot season: Cooling centres and check-ins. Over the next few years: Keep city trees alive; Smart irrigation and groundwater rules; Count every heat death; Heat-smart lending
+Broad actions that could help: This hot season: Cooling centres and check-ins. Over the next few years: Keep city trees alive; Smart irrigation and groundwater rules; Count every heat death; Heat-smart lending
+
+Options linked to the evidence for Delhi (15; These options relate to the issue described here. Local suitability still needs checking.): The heat credit squeeze: Heat-relevant housing and cooling credit with technical appraisal (https://beattheheat.asia/solutions/#nonphysical_heat_smart_lending); Public shade structures, sails and market/queue canopies (https://beattheheat.asia/solutions/#passive_public_shade_structures); Parametric heat insurance for income shocks (https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance); A fallback funding layer when an index misses real harm (https://beattheheat.asia/solutions/#nonphysical_basis_risk_fallback). The dying-green loop: Street trees and retained mature canopy (https://beattheheat.asia/solutions/#passive_street_trees); Community maintenance arrangements backed by public/service support (https://beattheheat.asia/solutions/#nonphysical_community_maintenance); Blue-green river corridors and naturalised drainage landscapes (https://beattheheat.asia/solutions/#passive_bluegreen_corridors); Permeable pavements retaining rainfall for evaporative surface cooling (https://beattheheat.asia/solutions/#passive_permeable_pavements). The groundwater loop: Organic residue mulch for cooler crop root zones (https://beattheheat.asia/solutions/#passive_organic_soil_mulch); Shade-net structures for crop microclimate protection (https://beattheheat.asia/solutions/#passive_crop_shade_nets); Shade-tree agroforestry for crops (https://beattheheat.asia/solutions/#passive_crop_agroforestry). The invisible-deaths loop: Timely heat-illness and death surveillance (https://beattheheat.asia/solutions/#nonphysical_heat_illness_surveillance); All-cause and excess-mortality analysis for heat attribution (https://beattheheat.asia/solutions/#nonphysical_excess_mortality); Heat-death investigation and consistent certification (https://beattheheat.asia/solutions/#nonphysical_heat_death_certification); Dedicated and traceable heat operating budgets (https://beattheheat.asia/solutions/#nonphysical_dedicated_heat_budgets). All 15 in the library: https://beattheheat.asia/solutions/?city=delhi
 
 Heat and El Niño in the news: Delhi (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
 
@@ -4348,7 +4360,9 @@ Heat over time, 1991 to 2025: No checked station record found yet for this city.
 
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
-What could be done: This hot season: Heat-safe work; Free care for heat illness; Keep children in school. Over the next few years: Income protection in heatwaves; Social protection floors; Affordable cooling for the poorest. Over a decade: Cool, affordable housing
+Broad actions that could help: This hot season: Heat-safe work; Free care for heat illness; Keep children in school. Over the next few years: Income protection in heatwaves; Social protection floors; Affordable cooling for the poorest. Over a decade: Cool, affordable housing
+
+Options linked to the evidence for Dhaka (16; These options relate to the issue described here. Local suitability still needs checking.): The poverty–heat trap: Paid rest, shade and drinking-water protocols (https://beattheheat.asia/solutions/#nonphysical_paid_recovery); Reschedule work and reduce peak-heat task exposure (https://beattheheat.asia/solutions/#nonphysical_workhour_changes); Parametric heat insurance for income shocks (https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance); Scale up existing social protection for heat risk (https://beattheheat.asia/solutions/#nonphysical_shock_responsive_social_protection). The energy-poverty trap: Prevent heat-period electricity/water disconnection for inability to pay (https://beattheheat.asia/solutions/#nonphysical_utility_heat_protection); Solar-reflective roof coatings (https://beattheheat.asia/solutions/#passive_cool_roof_coating); Efficient BLDC ceiling fans (https://beattheheat.asia/solutions/#active_bldc_ceiling_fan); On-bill financing and tariff-based cost recovery for efficient cooling (https://beattheheat.asia/solutions/#system_on_bill_finance). The displacement loop: Independent over-roof shade, including ventilated PV shade (https://beattheheat.asia/solutions/#passive_independent_roof_shade); Public air-conditioned cooling centre or shared refuge (https://beattheheat.asia/solutions/#active_public_cooling_centre); Multilingual heat information and routes for migrant workers (https://beattheheat.asia/solutions/#nonphysical_multilingual_migrant_access); Heat-vulnerability mapping linked to beneficiary targeting (https://beattheheat.asia/solutions/#nonphysical_vulnerability_targeting). The lost-schooling loop: School heat operating plans, water access and escalation (https://beattheheat.asia/solutions/#nonphysical_school_heat_operations); Closure decisions with offline learning continuity (https://beattheheat.asia/solutions/#nonphysical_learning_continuity); Schoolyard greening, depaving and shade as a coordinated retrofit (https://beattheheat.asia/solutions/#passive_schoolyard_greening); Heat-responsive school timetables and activity changes (https://beattheheat.asia/solutions/#nonphysical_school_timetables). All 16 in the library: https://beattheheat.asia/solutions/?city=dhaka
 
 Heat and El Niño in the news: Dhaka (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
 
@@ -4428,7 +4442,9 @@ Heat over time, 1991 to 2025: No checked station record found yet for this city.
 
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
-What could be done: This hot season: Heat-safe work; Free care for heat illness. Over the next few years: Cut black carbon. Over a decade: Deep emission cuts
+Broad actions that could help: This hot season: Heat-safe work; Free care for heat illness. Over the next few years: Cut black carbon. Over a decade: Deep emission cuts
+
+Options linked to the evidence for Kathmandu (7; These options relate to the issue described here. Local suitability still needs checking.): The melting-ice loop: Minimum energy performance standards for cooling appliances (https://beattheheat.asia/solutions/#system_minimum_energy_performance_standards); Transition to purpose-designed low-GWP room AC (https://beattheheat.asia/solutions/#system_low_gwp_room_ac_transition); National cooling action plans and cross-sector implementation roadmaps (https://beattheheat.asia/solutions/#system_national_cooling_action_plans). The medical-debt trap: Reduce financial barriers to heat-related care (https://beattheheat.asia/solutions/#nonphysical_financial_access_to_care); Heat-triggered cash outside an insurance contract (https://beattheheat.asia/solutions/#nonphysical_noninsurance_cash); Scale up existing social protection for heat risk (https://beattheheat.asia/solutions/#nonphysical_shock_responsive_social_protection); Community-health-worker heat education and referral (https://beattheheat.asia/solutions/#nonphysical_community_heat_education). All 7 in the library: https://beattheheat.asia/solutions/?city=kathmandu
 
 Heat and El Niño in the news: Kathmandu (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
 
@@ -4512,7 +4528,9 @@ Caveat: A single station shows how one site has changed against its own past. Ea
 
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
-What could be done: This hot season: Free care for heat illness; Cool nights and support; Cooling centres and check-ins. Over the next few years: Affordable cooling for the poorest; Count every heat death
+Broad actions that could help: This hot season: Free care for heat illness; Cool nights and support; Cooling centres and check-ins. Over the next few years: Affordable cooling for the poorest; Count every heat death
+
+Options linked to the evidence for Mumbai (10; These options relate to the issue described here. Local suitability still needs checking.): The sleepless-nights loop: Night flushing / night-purge ventilation (https://beattheheat.asia/solutions/#passive_night_flushing); Solar-reflective roof coatings (https://beattheheat.asia/solutions/#passive_cool_roof_coating); Efficient BLDC ceiling fans (https://beattheheat.asia/solutions/#active_bldc_ceiling_fan); Night-time and round-the-clock outreach with heat escalation (https://beattheheat.asia/solutions/#nonphysical_night_outreach). The energy-poverty trap: Prevent heat-period electricity/water disconnection for inability to pay (https://beattheheat.asia/solutions/#nonphysical_utility_heat_protection); Solar-reflective roof coatings (https://beattheheat.asia/solutions/#passive_cool_roof_coating); Efficient BLDC ceiling fans (https://beattheheat.asia/solutions/#active_bldc_ceiling_fan); On-bill financing and tariff-based cost recovery for efficient cooling (https://beattheheat.asia/solutions/#system_on_bill_finance). The invisible-deaths loop: Timely heat-illness and death surveillance (https://beattheheat.asia/solutions/#nonphysical_heat_illness_surveillance); All-cause and excess-mortality analysis for heat attribution (https://beattheheat.asia/solutions/#nonphysical_excess_mortality); Heat-death investigation and consistent certification (https://beattheheat.asia/solutions/#nonphysical_heat_death_certification); Dedicated and traceable heat operating budgets (https://beattheheat.asia/solutions/#nonphysical_dedicated_heat_budgets). All 10 in the library: https://beattheheat.asia/solutions/?city=mumbai
 
 Heat and El Niño in the news: Mumbai (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
 
@@ -4590,7 +4608,9 @@ Heat over time, 1991 to 2025: No checked station record found yet for this city.
 
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
-What could be done: This hot season: Heat action plans; Heat-ready health services; Heat-safe work; Cooling centres and check-ins. Over the next few years: Income protection in heatwaves; Social protection floors; Count every heat death
+Broad actions that could help: This hot season: Heat action plans; Heat-ready health services; Heat-safe work; Cooling centres and check-ins. Over the next few years: Income protection in heatwaves; Social protection floors; Count every heat death
+
+Options linked to the evidence for Ahmedabad (12; These options relate to the issue described here. Local suitability still needs checking.): The overwhelmed-clinic loop: Heat-ready clinic protocols and staff capability (https://beattheheat.asia/solutions/#nonphysical_clinic_readiness); Heat surge staffing, triage and referral coordination (https://beattheheat.asia/solutions/#nonphysical_surge_referral); Resilient power for health-facility cooling and cold-chain loads (https://beattheheat.asia/solutions/#system_health_critical_power); Locally calibrated impact-based heat-warning triggers (https://beattheheat.asia/solutions/#nonphysical_impact_based_warning). The poverty–heat trap: Paid rest, shade and drinking-water protocols (https://beattheheat.asia/solutions/#nonphysical_paid_recovery); Reschedule work and reduce peak-heat task exposure (https://beattheheat.asia/solutions/#nonphysical_workhour_changes); Parametric heat insurance for income shocks (https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance); Scale up existing social protection for heat risk (https://beattheheat.asia/solutions/#nonphysical_shock_responsive_social_protection). The invisible-deaths loop: Timely heat-illness and death surveillance (https://beattheheat.asia/solutions/#nonphysical_heat_illness_surveillance); All-cause and excess-mortality analysis for heat attribution (https://beattheheat.asia/solutions/#nonphysical_excess_mortality); Heat-death investigation and consistent certification (https://beattheheat.asia/solutions/#nonphysical_heat_death_certification); Dedicated and traceable heat operating budgets (https://beattheheat.asia/solutions/#nonphysical_dedicated_heat_budgets). All 12 in the library: https://beattheheat.asia/solutions/?city=ahmedabad
 
 Heat and El Niño in the news: Ahmedabad (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
 
@@ -4668,7 +4688,9 @@ Heat over time, 1991 to 2025: No checked station record found yet for this city.
 
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
-What could be done: This hot season: Heat-safe work. Over the next few years: Green, cool cities; Income protection in heatwaves; Social protection floors; Efficient air conditioners within reach. Over a decade: Cool by design
+Broad actions that could help: This hot season: Heat-safe work. Over the next few years: Green, cool cities; Income protection in heatwaves; Social protection floors; Efficient air conditioners within reach. Over a decade: Cool by design
+
+Options linked to the evidence for Colombo (8; These options relate to the issue described here. Local suitability still needs checking.): The cooling trap: Solar-reflective roof coatings (https://beattheheat.asia/solutions/#passive_cool_roof_coating); Street trees and retained mature canopy (https://beattheheat.asia/solutions/#passive_street_trees); Efficient BLDC ceiling fans (https://beattheheat.asia/solutions/#active_bldc_ceiling_fan); Coordinated fans and higher-setpoint air conditioning (https://beattheheat.asia/solutions/#active_fan_assisted_ac_control). The poverty–heat trap: Paid rest, shade and drinking-water protocols (https://beattheheat.asia/solutions/#nonphysical_paid_recovery); Reschedule work and reduce peak-heat task exposure (https://beattheheat.asia/solutions/#nonphysical_workhour_changes); Parametric heat insurance for income shocks (https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance); Scale up existing social protection for heat risk (https://beattheheat.asia/solutions/#nonphysical_shock_responsive_social_protection). All 8 in the library: https://beattheheat.asia/solutions/?city=colombo
 
 Heat and El Niño in the news: Colombo (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
 
@@ -4742,7 +4764,9 @@ Heat over time, 1991 to 2025: No checked station record found yet for this city.
 
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
-What could be done: This hot season: Heat-safe work; Keep children in school. Over the next few years: Green, cool cities; Income protection in heatwaves; Social protection floors; Efficient air conditioners within reach. Over a decade: Cool by design
+Broad actions that could help: This hot season: Heat-safe work; Keep children in school. Over the next few years: Green, cool cities; Income protection in heatwaves; Social protection floors; Efficient air conditioners within reach. Over a decade: Cool by design
+
+Options linked to the evidence for Phnom Penh (12; These options relate to the issue described here. Local suitability still needs checking.): The cooling trap: Solar-reflective roof coatings (https://beattheheat.asia/solutions/#passive_cool_roof_coating); Street trees and retained mature canopy (https://beattheheat.asia/solutions/#passive_street_trees); Efficient BLDC ceiling fans (https://beattheheat.asia/solutions/#active_bldc_ceiling_fan); Coordinated fans and higher-setpoint air conditioning (https://beattheheat.asia/solutions/#active_fan_assisted_ac_control). The poverty–heat trap: Paid rest, shade and drinking-water protocols (https://beattheheat.asia/solutions/#nonphysical_paid_recovery); Reschedule work and reduce peak-heat task exposure (https://beattheheat.asia/solutions/#nonphysical_workhour_changes); Parametric heat insurance for income shocks (https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance); Scale up existing social protection for heat risk (https://beattheheat.asia/solutions/#nonphysical_shock_responsive_social_protection). The lost-schooling loop: School heat operating plans, water access and escalation (https://beattheheat.asia/solutions/#nonphysical_school_heat_operations); Closure decisions with offline learning continuity (https://beattheheat.asia/solutions/#nonphysical_learning_continuity); Schoolyard greening, depaving and shade as a coordinated retrofit (https://beattheheat.asia/solutions/#passive_schoolyard_greening); Heat-responsive school timetables and activity changes (https://beattheheat.asia/solutions/#nonphysical_school_timetables). All 12 in the library: https://beattheheat.asia/solutions/?city=phnompenh
 
 Heat and El Niño in the news: Phnom Penh (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
 
@@ -4828,7 +4852,9 @@ Caveat: A single station shows how one site has changed against its own past. Ea
 
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
-What could be done: This hot season: Heat-safe work; Cooling centres and check-ins. Over the next few years: Income protection in heatwaves; Social protection floors; Count every heat death
+Broad actions that could help: This hot season: Heat-safe work; Cooling centres and check-ins. Over the next few years: Income protection in heatwaves; Social protection floors; Count every heat death
+
+Options linked to the evidence for Kolkata (8; These options relate to the issue described here. Local suitability still needs checking.): The invisible-deaths loop: Timely heat-illness and death surveillance (https://beattheheat.asia/solutions/#nonphysical_heat_illness_surveillance); All-cause and excess-mortality analysis for heat attribution (https://beattheheat.asia/solutions/#nonphysical_excess_mortality); Heat-death investigation and consistent certification (https://beattheheat.asia/solutions/#nonphysical_heat_death_certification); Dedicated and traceable heat operating budgets (https://beattheheat.asia/solutions/#nonphysical_dedicated_heat_budgets). The poverty–heat trap: Paid rest, shade and drinking-water protocols (https://beattheheat.asia/solutions/#nonphysical_paid_recovery); Reschedule work and reduce peak-heat task exposure (https://beattheheat.asia/solutions/#nonphysical_workhour_changes); Parametric heat insurance for income shocks (https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance); Scale up existing social protection for heat risk (https://beattheheat.asia/solutions/#nonphysical_shock_responsive_social_protection). All 8 in the library: https://beattheheat.asia/solutions/?city=kolkata
 
 Heat and El Niño in the news: Kolkata (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
 
@@ -4912,7 +4938,9 @@ Caveat: A single station shows how one site has changed against its own past. Ea
 
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
-What could be done: This hot season: Heat action plans; Heat-ready health services; Heat-safe work; Cool nights and support. Over the next few years: Income protection in heatwaves; Social protection floors
+Broad actions that could help: This hot season: Heat action plans; Heat-ready health services; Heat-safe work; Cool nights and support. Over the next few years: Income protection in heatwaves; Social protection floors
+
+Options linked to the evidence for Chennai (12; These options relate to the issue described here. Local suitability still needs checking.): The sleepless-nights loop: Night flushing / night-purge ventilation (https://beattheheat.asia/solutions/#passive_night_flushing); Solar-reflective roof coatings (https://beattheheat.asia/solutions/#passive_cool_roof_coating); Efficient BLDC ceiling fans (https://beattheheat.asia/solutions/#active_bldc_ceiling_fan); Night-time and round-the-clock outreach with heat escalation (https://beattheheat.asia/solutions/#nonphysical_night_outreach). The overwhelmed-clinic loop: Heat-ready clinic protocols and staff capability (https://beattheheat.asia/solutions/#nonphysical_clinic_readiness); Heat surge staffing, triage and referral coordination (https://beattheheat.asia/solutions/#nonphysical_surge_referral); Resilient power for health-facility cooling and cold-chain loads (https://beattheheat.asia/solutions/#system_health_critical_power); Locally calibrated impact-based heat-warning triggers (https://beattheheat.asia/solutions/#nonphysical_impact_based_warning). The poverty–heat trap: Paid rest, shade and drinking-water protocols (https://beattheheat.asia/solutions/#nonphysical_paid_recovery); Reschedule work and reduce peak-heat task exposure (https://beattheheat.asia/solutions/#nonphysical_workhour_changes); Parametric heat insurance for income shocks (https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance); Scale up existing social protection for heat risk (https://beattheheat.asia/solutions/#nonphysical_shock_responsive_social_protection). All 12 in the library: https://beattheheat.asia/solutions/?city=chennai
 
 Heat and El Niño in the news: Chennai (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
 
@@ -4998,7 +5026,9 @@ Caveat: A single station shows how one site has changed against its own past. Ea
 
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
-What could be done: This hot season: Heat-safe work; Keep children in school. Over the next few years: Income protection in heatwaves; Social protection floors
+Broad actions that could help: This hot season: Heat-safe work; Keep children in school. Over the next few years: Income protection in heatwaves; Social protection floors
+
+Options linked to the evidence for Hyderabad (8; These options relate to the issue described here. Local suitability still needs checking.): The poverty–heat trap: Paid rest, shade and drinking-water protocols (https://beattheheat.asia/solutions/#nonphysical_paid_recovery); Reschedule work and reduce peak-heat task exposure (https://beattheheat.asia/solutions/#nonphysical_workhour_changes); Parametric heat insurance for income shocks (https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance); Scale up existing social protection for heat risk (https://beattheheat.asia/solutions/#nonphysical_shock_responsive_social_protection). The lost-schooling loop: School heat operating plans, water access and escalation (https://beattheheat.asia/solutions/#nonphysical_school_heat_operations); Closure decisions with offline learning continuity (https://beattheheat.asia/solutions/#nonphysical_learning_continuity); Schoolyard greening, depaving and shade as a coordinated retrofit (https://beattheheat.asia/solutions/#passive_schoolyard_greening); Heat-responsive school timetables and activity changes (https://beattheheat.asia/solutions/#nonphysical_school_timetables). All 8 in the library: https://beattheheat.asia/solutions/?city=hyderabad
 
 Heat and El Niño in the news: Hyderabad (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
 
@@ -5082,7 +5112,9 @@ Caveat: A single station shows how one site has changed against its own past. Ea
 
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
-What could be done: This hot season: Heat action plans; Heat-ready health services. Over the next few years: Keep city trees alive
+Broad actions that could help: This hot season: Heat action plans; Heat-ready health services. Over the next few years: Keep city trees alive
+
+Options linked to the evidence for Bengaluru (8; These options relate to the issue described here. Local suitability still needs checking.): The dying-green loop: Street trees and retained mature canopy (https://beattheheat.asia/solutions/#passive_street_trees); Community maintenance arrangements backed by public/service support (https://beattheheat.asia/solutions/#nonphysical_community_maintenance); Blue-green river corridors and naturalised drainage landscapes (https://beattheheat.asia/solutions/#passive_bluegreen_corridors); Permeable pavements retaining rainfall for evaporative surface cooling (https://beattheheat.asia/solutions/#passive_permeable_pavements). The overwhelmed-clinic loop: Heat-ready clinic protocols and staff capability (https://beattheheat.asia/solutions/#nonphysical_clinic_readiness); Heat surge staffing, triage and referral coordination (https://beattheheat.asia/solutions/#nonphysical_surge_referral); Resilient power for health-facility cooling and cold-chain loads (https://beattheheat.asia/solutions/#system_health_critical_power); Locally calibrated impact-based heat-warning triggers (https://beattheheat.asia/solutions/#nonphysical_impact_based_warning). All 8 in the library: https://beattheheat.asia/solutions/?city=bengaluru
 
 Heat and El Niño in the news: Bengaluru (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
 
@@ -5166,7 +5198,9 @@ Caveat: A single station shows how one site has changed against its own past. Ea
 
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
-What could be done: This hot season: Heat-safe work. Over the next few years: Green, cool cities; Income protection in heatwaves; Social protection floors; Efficient air conditioners within reach. Over a decade: Cool by design
+Broad actions that could help: This hot season: Heat-safe work. Over the next few years: Green, cool cities; Income protection in heatwaves; Social protection floors; Efficient air conditioners within reach. Over a decade: Cool by design
+
+Options linked to the evidence for Bhubaneswar (8; These options relate to the issue described here. Local suitability still needs checking.): The cooling trap: Solar-reflective roof coatings (https://beattheheat.asia/solutions/#passive_cool_roof_coating); Street trees and retained mature canopy (https://beattheheat.asia/solutions/#passive_street_trees); Efficient BLDC ceiling fans (https://beattheheat.asia/solutions/#active_bldc_ceiling_fan); Coordinated fans and higher-setpoint air conditioning (https://beattheheat.asia/solutions/#active_fan_assisted_ac_control). The poverty–heat trap: Paid rest, shade and drinking-water protocols (https://beattheheat.asia/solutions/#nonphysical_paid_recovery); Reschedule work and reduce peak-heat task exposure (https://beattheheat.asia/solutions/#nonphysical_workhour_changes); Parametric heat insurance for income shocks (https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance); Scale up existing social protection for heat risk (https://beattheheat.asia/solutions/#nonphysical_shock_responsive_social_protection). All 8 in the library: https://beattheheat.asia/solutions/?city=bhubaneswar
 
 Heat and El Niño in the news: Bhubaneswar (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
 
@@ -5250,7 +5284,9 @@ Caveat: A single station shows how one site has changed against its own past. Ea
 
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
-What could be done: This hot season: Heat-safe work. Over the next few years: Keep city trees alive; Income protection in heatwaves; Social protection floors
+Broad actions that could help: This hot season: Heat-safe work. Over the next few years: Keep city trees alive; Income protection in heatwaves; Social protection floors
+
+Options linked to the evidence for Ho Chi Minh City (8; These options relate to the issue described here. Local suitability still needs checking.): The poverty–heat trap: Paid rest, shade and drinking-water protocols (https://beattheheat.asia/solutions/#nonphysical_paid_recovery); Reschedule work and reduce peak-heat task exposure (https://beattheheat.asia/solutions/#nonphysical_workhour_changes); Parametric heat insurance for income shocks (https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance); Scale up existing social protection for heat risk (https://beattheheat.asia/solutions/#nonphysical_shock_responsive_social_protection). The dying-green loop: Street trees and retained mature canopy (https://beattheheat.asia/solutions/#passive_street_trees); Community maintenance arrangements backed by public/service support (https://beattheheat.asia/solutions/#nonphysical_community_maintenance); Blue-green river corridors and naturalised drainage landscapes (https://beattheheat.asia/solutions/#passive_bluegreen_corridors); Permeable pavements retaining rainfall for evaporative surface cooling (https://beattheheat.asia/solutions/#passive_permeable_pavements). All 8 in the library: https://beattheheat.asia/solutions/?city=hochiminh
 
 Heat and El Niño in the news: Ho Chi Minh City (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
 
@@ -5326,7 +5362,9 @@ Heat over time, 1991 to 2025: No checked station record found yet for this city.
 
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
-What could be done: This hot season: Heat action plans; Heat-ready health services; Free care for heat illness. Over the next few years: Affordable cooling for the poorest
+Broad actions that could help: This hot season: Heat action plans; Heat-ready health services; Free care for heat illness. Over the next few years: Affordable cooling for the poorest
+
+Options linked to the evidence for Chattogram (8; These options relate to the issue described here. Local suitability still needs checking.): The overwhelmed-clinic loop: Heat-ready clinic protocols and staff capability (https://beattheheat.asia/solutions/#nonphysical_clinic_readiness); Heat surge staffing, triage and referral coordination (https://beattheheat.asia/solutions/#nonphysical_surge_referral); Resilient power for health-facility cooling and cold-chain loads (https://beattheheat.asia/solutions/#system_health_critical_power); Locally calibrated impact-based heat-warning triggers (https://beattheheat.asia/solutions/#nonphysical_impact_based_warning). The energy-poverty trap: Prevent heat-period electricity/water disconnection for inability to pay (https://beattheheat.asia/solutions/#nonphysical_utility_heat_protection); Solar-reflective roof coatings (https://beattheheat.asia/solutions/#passive_cool_roof_coating); Efficient BLDC ceiling fans (https://beattheheat.asia/solutions/#active_bldc_ceiling_fan); On-bill financing and tariff-based cost recovery for efficient cooling (https://beattheheat.asia/solutions/#system_on_bill_finance). All 8 in the library: https://beattheheat.asia/solutions/?city=chattogram
 
 Heat and El Niño in the news: Chattogram (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
 
@@ -5400,7 +5438,9 @@ Heat over time, 1991 to 2025: No checked station record found yet for this city.
 
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
-What could be done: Over the next few years: Keep city trees alive; Green without pushing people out
+Broad actions that could help: Over the next few years: Keep city trees alive; Green without pushing people out
+
+Options linked to the evidence for Surabaya (6; These options relate to the issue described here. Local suitability still needs checking.): The dying-green loop: Street trees and retained mature canopy (https://beattheheat.asia/solutions/#passive_street_trees); Community maintenance arrangements backed by public/service support (https://beattheheat.asia/solutions/#nonphysical_community_maintenance); Blue-green river corridors and naturalised drainage landscapes (https://beattheheat.asia/solutions/#passive_bluegreen_corridors); Permeable pavements retaining rainfall for evaporative surface cooling (https://beattheheat.asia/solutions/#passive_permeable_pavements). The green-displacement loop: Women-led co-design and worker governance (https://beattheheat.asia/solutions/#nonphysical_women_led_codesign); Heat-vulnerability mapping linked to beneficiary targeting (https://beattheheat.asia/solutions/#nonphysical_vulnerability_targeting); Community maintenance arrangements backed by public/service support (https://beattheheat.asia/solutions/#nonphysical_community_maintenance). All 6 in the library: https://beattheheat.asia/solutions/?city=surabaya
 
 Heat and El Niño in the news: Surabaya (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
 
@@ -5474,7 +5514,9 @@ Heat over time, 1991 to 2025: No checked station record found yet for this city.
 
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
-What could be done: This hot season: Free care for heat illness. Over the next few years: Backup power for water; Affordable cooling for the poorest. Over a decade: Power that doesn’t need water
+Broad actions that could help: This hot season: Free care for heat illness. Over the next few years: Backup power for water; Affordable cooling for the poorest. Over a decade: Power that doesn’t need water
+
+Options linked to the evidence for Quezon City (8; These options relate to the issue described here. Local suitability still needs checking.): The energy-poverty trap: Prevent heat-period electricity/water disconnection for inability to pay (https://beattheheat.asia/solutions/#nonphysical_utility_heat_protection); Solar-reflective roof coatings (https://beattheheat.asia/solutions/#passive_cool_roof_coating); Efficient BLDC ceiling fans (https://beattheheat.asia/solutions/#active_bldc_ceiling_fan); On-bill financing and tariff-based cost recovery for efficient cooling (https://beattheheat.asia/solutions/#system_on_bill_finance). The energy–water loop: Solar/hybrid pumping with water storage for resilient water service (https://beattheheat.asia/solutions/#system_water_power_resilience); Heatwave grid-readiness planning and emergency resource coordination (https://beattheheat.asia/solutions/#system_heatwave_grid_readiness); Demand response and scheduled flexible loads to relieve heat-period peaks (https://beattheheat.asia/solutions/#system_demand_flexibility); Minimum energy performance standards for cooling appliances (https://beattheheat.asia/solutions/#system_minimum_energy_performance_standards). All 8 in the library: https://beattheheat.asia/solutions/?city=quezoncity
 
 Heat and El Niño in the news: Quezon City (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
 
@@ -5556,7 +5598,9 @@ Caveat: A single station shows how one site has changed against its own past. Ea
 
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
-What could be done: Over the next few years: Fire-smart landscapes. Over a decade: Deep emission cuts
+Broad actions that could help: Over the next few years: Fire-smart landscapes. Over a decade: Deep emission cuts
+
+Options linked to the evidence for Chiang Mai (3; These options relate to the issue described here. Local suitability still needs checking.): The wildfire loop: Locally calibrated impact-based heat-warning triggers (https://beattheheat.asia/solutions/#nonphysical_impact_based_warning); Pre-agreed heat anticipatory action and forecast finance (https://beattheheat.asia/solutions/#nonphysical_forecast_based_finance); Pooled pre-arranged finance for heat action (https://beattheheat.asia/solutions/#nonphysical_pooled_risk_finance). All 3 in the library: https://beattheheat.asia/solutions/?city=chiangmai
 
 Heat and El Niño in the news: Chiang Mai (list last changed 2026-12-06; Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.):
 
@@ -5628,7 +5672,9 @@ Heat over time, 1991 to 2025: No checked station record found yet for this city.
 
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
-What could be done: This hot season: Heat action plans; Heat-ready health services
+Broad actions that could help: This hot season: Heat action plans; Heat-ready health services
+
+Options linked to the evidence for Akola (4; These options relate to the issue described here. Local suitability still needs checking.): The overwhelmed-clinic loop: Heat-ready clinic protocols and staff capability (https://beattheheat.asia/solutions/#nonphysical_clinic_readiness); Heat surge staffing, triage and referral coordination (https://beattheheat.asia/solutions/#nonphysical_surge_referral); Resilient power for health-facility cooling and cold-chain loads (https://beattheheat.asia/solutions/#system_health_critical_power); Locally calibrated impact-based heat-warning triggers (https://beattheheat.asia/solutions/#nonphysical_impact_based_warning). All 4 in the library: https://beattheheat.asia/solutions/?city=akola
 
 #### Preparing for El Niño in Akola
 
@@ -5740,7 +5786,9 @@ Heat over time, 1991 to 2025: No checked station record found yet for this city.
 
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
-What could be done: Over the next few years: Smart irrigation and groundwater rules
+Broad actions that could help: Over the next few years: Smart irrigation and groundwater rules
+
+Options linked to the evidence for Nanded (3; These options relate to the issue described here. Local suitability still needs checking.): The groundwater loop: Organic residue mulch for cooler crop root zones (https://beattheheat.asia/solutions/#passive_organic_soil_mulch); Shade-net structures for crop microclimate protection (https://beattheheat.asia/solutions/#passive_crop_shade_nets); Shade-tree agroforestry for crops (https://beattheheat.asia/solutions/#passive_crop_agroforestry). All 3 in the library: https://beattheheat.asia/solutions/?city=nanded
 
 #### Preparing for El Niño in Nanded
 
@@ -5850,7 +5898,9 @@ Heat over time, 1991 to 2025: No checked station record found yet for this city.
 
 What a checked study says heat costs here: No checked estimate found yet for this city.
 
-What could be done: This hot season: Heat action plans; Heat-ready health services. Over the next few years: Crop insurance and fair credit; Heat-tolerant seed that farmers can get and want
+Broad actions that could help: This hot season: Heat action plans; Heat-ready health services. Over the next few years: Crop insurance and fair credit; Heat-tolerant seed that farmers can get and want
+
+Options linked to the evidence for Jalgaon (8; These options relate to the issue described here. Local suitability still needs checking.): The overwhelmed-clinic loop: Heat-ready clinic protocols and staff capability (https://beattheheat.asia/solutions/#nonphysical_clinic_readiness); Heat surge staffing, triage and referral coordination (https://beattheheat.asia/solutions/#nonphysical_surge_referral); Resilient power for health-facility cooling and cold-chain loads (https://beattheheat.asia/solutions/#system_health_critical_power); Locally calibrated impact-based heat-warning triggers (https://beattheheat.asia/solutions/#nonphysical_impact_based_warning). The farm-debt loop: Shade-net structures for crop microclimate protection (https://beattheheat.asia/solutions/#passive_crop_shade_nets); Organic residue mulch for cooler crop root zones (https://beattheheat.asia/solutions/#passive_organic_soil_mulch); Parametric heat insurance for income shocks (https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance); Pre-agreed heat anticipatory action and forecast finance (https://beattheheat.asia/solutions/#nonphysical_forecast_based_finance). All 8 in the library: https://beattheheat.asia/solutions/?city=jalgaon
 
 #### Preparing for El Niño in Jalgaon
 

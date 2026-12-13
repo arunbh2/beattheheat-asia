@@ -15,9 +15,9 @@ City dossier · Gujarat, India
 
 Where South Asia’s first heat action plan began, and where its results were measured. The evidence read here ties 3 vicious cycles to Ahmedabad: the overwhelmed-clinic loop, the poverty–heat trap, the invisible-deaths loop.
 
-**Heat type:** Dry heat before the monsoon, then humid heat during it. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+[Explore options for Ahmedabad](https://beattheheat.asia/solutions/?city=ahmedabad)[Open on interactive map](https://beattheheat.asia/story/#city-ahmedabad)[Atlas view](https://beattheheat.asia/atlas/#city-ahmedabad)[City deep dive](https://beattheheat.asia/cities/ahmedabad/who-is-doing-what/)
 
-[Open on interactive map](https://beattheheat.asia/story/#city-ahmedabad)[Atlas view](https://beattheheat.asia/atlas/#city-ahmedabad)[City deep dive](https://beattheheat.asia/cities/ahmedabad/who-is-doing-what/)
+**Heat type:** Dry heat before the monsoon, then humid heat during it. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 **Watch: Heat in Ahmedabad, in 25 seconds** · 0:23 · narrated, with captions
 
@@ -49,13 +49,51 @@ Sources: [Hess et al., Journal of Environmental and Public Health, 2018](https:/
 
 ## What heat costs here, and what could be done
 
-### What could be done
+### Broad actions that could help
 
-Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
 
 **This hot season:** [Heat action plans](https://beattheheat.asia/actions/#hap) (watch for side effects) · [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics) · [Heat-safe work](https://beattheheat.asia/actions/#heatrules) (watch for side effects) · [Cooling centres and check-ins](https://beattheheat.asia/actions/#coolingcentres) (watch for side effects)
 
 **Over the next few years:** [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash) (watch for side effects) · [Social protection floors](https://beattheheat.asia/actions/#socialprotection) · [Count every heat death](https://beattheheat.asia/actions/#countdeaths)
+
+## Options linked to the evidence for Ahmedabad
+
+12 options in the solutions library are linked to the cycles documented here. Each is a record from the library, drawn from experience elsewhere, not a result measured in Ahmedabad.
+
+What needs checking here These options relate to the issue described here. Local suitability still needs checking.
+
+### [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic)
+
+The plan prepared hospitals and warned the public before heat peaked. Source: [ncbi.nlm.nih.gov](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/)
+
+- [Heat-ready clinic protocols and staff capability](https://beattheheat.asia/solutions/#nonphysical_clinic_readiness)
+- [Heat surge staffing, triage and referral coordination](https://beattheheat.asia/solutions/#nonphysical_surge_referral)
+- [Resilient power for health-facility cooling and cold-chain loads](https://beattheheat.asia/solutions/#system_health_critical_power)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=ahmedabad&loop=clinic)
+
+### [The poverty–heat trap](https://beattheheat.asia/loops/#poverty)
+
+Up to three-quarters of India’s workforce depends on heat-exposed work. Source: [downtoearth.org.in](https://www.downtoearth.org.in/climate-change/heatwaves-in-india-could-soon-break-human-survivability-limit-says-world-bank-analysis-86431)
+
+- [Paid rest, shade and drinking-water protocols](https://beattheheat.asia/solutions/#nonphysical_paid_recovery)
+- [Reschedule work and reduce peak-heat task exposure](https://beattheheat.asia/solutions/#nonphysical_workhour_changes)
+- [Parametric heat insurance for income shocks](https://beattheheat.asia/solutions/#nonphysical_parametric_heat_insurance)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=ahmedabad&loop=poverty)
+
+### [The invisible-deaths loop](https://beattheheat.asia/loops/#invisible)
+
+As in most countries, heat deaths are hard to count, which makes the case for prevention harder to see.
+
+- [Timely heat-illness and death surveillance](https://beattheheat.asia/solutions/#nonphysical_heat_illness_surveillance)
+- [All-cause and excess-mortality analysis for heat attribution](https://beattheheat.asia/solutions/#nonphysical_excess_mortality)
+- [Heat-death investigation and consistent certification](https://beattheheat.asia/solutions/#nonphysical_heat_death_certification)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=ahmedabad&loop=invisible)
+
+[See all 12 options linked to Ahmedabad](https://beattheheat.asia/solutions/?city=ahmedabad) · [Start a plan for Ahmedabad](https://beattheheat.asia/plan/#review-solutions?city=ahmedabad) · [Browse all solutions](https://beattheheat.asia/solutions/)
 
 ## Heat and El Niño in the news: Ahmedabad
 
@@ -349,6 +387,7 @@ Each source and data credit linked on this page, with its full title. Inline cit
 Show every source and credit
 
 - [Hess et al., Journal of Environmental and Public Health, 2018](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6236972/) ncbi.nlm.nih.gov
+- [World Bank, 2022, reported by Down To Earth](https://www.downtoearth.org.in/climate-change/heatwaves-in-india-could-soon-break-human-survivability-limit-says-world-bank-analysis-86431) downtoearth.org.in
 - [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
 - [terms](https://open-meteo.com/en/license) open-meteo.com
 - [Soil moisture: ERA5-Land reanalysis, Copernicus Climate Change Service, read through Open-Meteo](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
@@ -357,7 +396,6 @@ Show every source and credit
 - [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/23.02/72.57) openstreetmap.org
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
-- [World Bank, 2022, reported by Down To Earth](https://www.downtoearth.org.in/climate-change/heatwaves-in-india-could-soon-break-human-survivability-limit-says-world-bank-analysis-86431) downtoearth.org.in
 - [Ahmedabad Municipal Corporation, with IIPH Gandhinagar and NRDC](https://www.nrdc.org/press-releases/new-evidence-shows-pioneering-heat-action-plan-helps-millions-avoid-killer-heat) nrdc.org
 - [All India Disaster Mitigation Institute (AIDMI)](https://aidmi.org/key-resources-on-extreme-heat-cooling/) aidmi.org
 - [IBISA](https://www.icmif.org/news_story/ibisa-launches-a-new-parametric-heat-index-product-in-india-to-protect-women-workers-from-heat-induced-wage-losses/) icmif.org

@@ -27,114 +27,13 @@ What is heat doing in our city?
 
 # Extreme heat in 25 Asian cities
 
-**Watch: The first twelve cities** · 0:33 · narrated, captions in the picture
-
 What extreme heat is doing in 25 Asian cities: whether each has a heat plan, the vicious cycles the evidence ties to it, who is hit hardest and who is already at work.
 
+[Browse all solutions](https://beattheheat.asia/solutions/) · [Start a plan for another place](https://beattheheat.asia/plan/#plan-step-1)
+
+**Watch: The first twelve cities** · 0:33 · narrated, captions in the picture
+
 [Open the interactive city view](https://beattheheat.asia/story/#city)
-City deep dive
-
-## [Ahmedabad: who is doing what about heat?](https://beattheheat.asia/cities/ahmedabad/who-is-doing-what/)
-
-Who is working on heat in Ahmedabad, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: 5 activities and 3 organisations, each line checked against its source.
-
-[Open the Ahmedabad profile](https://beattheheat.asia/cities/ahmedabad/who-is-doing-what/)
-
-City deep dive
-
-## [Bangkok: who is doing what about heat?](https://beattheheat.asia/cities/bangkok/who-is-doing-what/)
-
-Who is working on heat in Bangkok, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: 7 activities and 7 organisations, each line checked against its source.
-
-[Open the Bangkok profile](https://beattheheat.asia/cities/bangkok/who-is-doing-what/)
-
-City deep dive
-
-## [Bengaluru: who is doing what about heat?](https://beattheheat.asia/cities/bengaluru/who-is-doing-what/)
-
-Who is working on heat in Bengaluru, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: 13 activities and 14 organisations, each line checked against its source.
-
-[Open the Bengaluru profile](https://beattheheat.asia/cities/bengaluru/who-is-doing-what/)
-
-City deep dive
-
-## [Bhubaneswar: who is doing what about heat?](https://beattheheat.asia/cities/bhubaneswar/who-is-doing-what/)
-
-Who is working on heat in Bhubaneswar, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: 2 activities and 3 organisations, each line checked against its source.
-
-[Open the Bhubaneswar profile](https://beattheheat.asia/cities/bhubaneswar/who-is-doing-what/)
-
-City deep dive
-
-## [Chennai: who is doing what about heat?](https://beattheheat.asia/cities/chennai/who-is-doing-what/)
-
-Who is working on heat in Chennai, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: 3 activities and 3 organisations, each line checked against its source.
-
-[Open the Chennai profile](https://beattheheat.asia/cities/chennai/who-is-doing-what/)
-
-City deep dive
-
-## [Delhi: who is doing what about heat?](https://beattheheat.asia/cities/delhi/who-is-doing-what/)
-
-Who is working on heat in Delhi, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: 10 activities and 7 organisations, each line checked against its source.
-
-[Open the Delhi profile](https://beattheheat.asia/cities/delhi/who-is-doing-what/)
-
-City deep dive
-
-## [Dhaka: who is doing what about heat?](https://beattheheat.asia/cities/dhaka/who-is-doing-what/)
-
-Who is working on heat in Dhaka, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: 5 activities and 6 organisations, each line checked against its source.
-
-[Open the Dhaka profile](https://beattheheat.asia/cities/dhaka/who-is-doing-what/)
-
-City deep dive
-
-## [Hyderabad: who is doing what about heat?](https://beattheheat.asia/cities/hyderabad/who-is-doing-what/)
-
-Who is working on heat in Hyderabad, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: 5 activities and 4 organisations, each line checked against its source.
-
-[Open the Hyderabad profile](https://beattheheat.asia/cities/hyderabad/who-is-doing-what/)
-
-City deep dive
-
-## [Jakarta: who is doing what about heat?](https://beattheheat.asia/cities/jakarta/who-is-doing-what/)
-
-Who is working on heat in Jakarta, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: 9 activities and 4 organisations, each line checked against its source.
-
-[Open the Jakarta profile](https://beattheheat.asia/cities/jakarta/who-is-doing-what/)
-
-City deep dive
-
-## [Kathmandu: who is doing what about heat?](https://beattheheat.asia/cities/kathmandu/who-is-doing-what/)
-
-Who is working on heat in Kathmandu, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: 4 activities and 3 organisations, each line checked against its source.
-
-[Open the Kathmandu profile](https://beattheheat.asia/cities/kathmandu/who-is-doing-what/)
-
-City deep dive
-
-## [Kolkata: who is doing what about heat?](https://beattheheat.asia/cities/kolkata/who-is-doing-what/)
-
-Who is working on heat in Kolkata, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: 2 activities and 1 organisations, each line checked against its source.
-
-[Open the Kolkata profile](https://beattheheat.asia/cities/kolkata/who-is-doing-what/)
-
-City deep dive
-
-## [Mumbai: who is doing what about heat?](https://beattheheat.asia/cities/mumbai/who-is-doing-what/)
-
-Who is working on heat in Mumbai, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: 6 activities and 6 organisations, each line checked against its source.
-
-[Open the Mumbai profile](https://beattheheat.asia/cities/mumbai/who-is-doing-what/)
-
-City deep dive
-
-## [Singapore: who is doing what about heat?](https://beattheheat.asia/cities/singapore/who-is-doing-what/)
-
-Who is working on heat in Singapore, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: 7 activities and 4 organisations, each line checked against its source.
-
-[Open the Singapore profile](https://beattheheat.asia/cities/singapore/who-is-doing-what/)
 
 ## [Singapore, Singapore](https://beattheheat.asia/cities/singapore/)
 
@@ -285,6 +184,112 @@ Heat plan: No published city heat plan found. Cycles tied to it: The groundwater
 A Khandesh city whose new climate action plan proposes passing a heat action plan.
 
 Heat plan: Parts in place, no full plan found. Cycles tied to it: The overwhelmed-clinic loop, The farm-debt loop.
+
+## City deep dives
+
+City deep dive
+
+### [Ahmedabad: who is doing what about heat?](https://beattheheat.asia/cities/ahmedabad/who-is-doing-what/)
+
+Who is working on heat in Ahmedabad, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: 5 activities and 3 organisations, each line checked against its source.
+
+[Open the Ahmedabad profile](https://beattheheat.asia/cities/ahmedabad/who-is-doing-what/)
+
+City deep dive
+
+### [Bangkok: who is doing what about heat?](https://beattheheat.asia/cities/bangkok/who-is-doing-what/)
+
+Who is working on heat in Bangkok, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: 7 activities and 7 organisations, each line checked against its source.
+
+[Open the Bangkok profile](https://beattheheat.asia/cities/bangkok/who-is-doing-what/)
+
+City deep dive
+
+### [Bengaluru: who is doing what about heat?](https://beattheheat.asia/cities/bengaluru/who-is-doing-what/)
+
+Who is working on heat in Bengaluru, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: 13 activities and 14 organisations, each line checked against its source.
+
+[Open the Bengaluru profile](https://beattheheat.asia/cities/bengaluru/who-is-doing-what/)
+
+City deep dive
+
+### [Bhubaneswar: who is doing what about heat?](https://beattheheat.asia/cities/bhubaneswar/who-is-doing-what/)
+
+Who is working on heat in Bhubaneswar, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: 2 activities and 3 organisations, each line checked against its source.
+
+[Open the Bhubaneswar profile](https://beattheheat.asia/cities/bhubaneswar/who-is-doing-what/)
+
+City deep dive
+
+### [Chennai: who is doing what about heat?](https://beattheheat.asia/cities/chennai/who-is-doing-what/)
+
+Who is working on heat in Chennai, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: 3 activities and 3 organisations, each line checked against its source.
+
+[Open the Chennai profile](https://beattheheat.asia/cities/chennai/who-is-doing-what/)
+
+City deep dive
+
+### [Delhi: who is doing what about heat?](https://beattheheat.asia/cities/delhi/who-is-doing-what/)
+
+Who is working on heat in Delhi, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: 10 activities and 7 organisations, each line checked against its source.
+
+[Open the Delhi profile](https://beattheheat.asia/cities/delhi/who-is-doing-what/)
+
+City deep dive
+
+### [Dhaka: who is doing what about heat?](https://beattheheat.asia/cities/dhaka/who-is-doing-what/)
+
+Who is working on heat in Dhaka, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: 5 activities and 6 organisations, each line checked against its source.
+
+[Open the Dhaka profile](https://beattheheat.asia/cities/dhaka/who-is-doing-what/)
+
+City deep dive
+
+### [Hyderabad: who is doing what about heat?](https://beattheheat.asia/cities/hyderabad/who-is-doing-what/)
+
+Who is working on heat in Hyderabad, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: 5 activities and 4 organisations, each line checked against its source.
+
+[Open the Hyderabad profile](https://beattheheat.asia/cities/hyderabad/who-is-doing-what/)
+
+City deep dive
+
+### [Jakarta: who is doing what about heat?](https://beattheheat.asia/cities/jakarta/who-is-doing-what/)
+
+Who is working on heat in Jakarta, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: 9 activities and 4 organisations, each line checked against its source.
+
+[Open the Jakarta profile](https://beattheheat.asia/cities/jakarta/who-is-doing-what/)
+
+City deep dive
+
+### [Kathmandu: who is doing what about heat?](https://beattheheat.asia/cities/kathmandu/who-is-doing-what/)
+
+Who is working on heat in Kathmandu, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: 4 activities and 3 organisations, each line checked against its source.
+
+[Open the Kathmandu profile](https://beattheheat.asia/cities/kathmandu/who-is-doing-what/)
+
+City deep dive
+
+### [Kolkata: who is doing what about heat?](https://beattheheat.asia/cities/kolkata/who-is-doing-what/)
+
+Who is working on heat in Kolkata, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: 2 activities and 1 organisations, each line checked against its source.
+
+[Open the Kolkata profile](https://beattheheat.asia/cities/kolkata/who-is-doing-what/)
+
+City deep dive
+
+### [Mumbai: who is doing what about heat?](https://beattheheat.asia/cities/mumbai/who-is-doing-what/)
+
+Who is working on heat in Mumbai, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: 6 activities and 6 organisations, each line checked against its source.
+
+[Open the Mumbai profile](https://beattheheat.asia/cities/mumbai/who-is-doing-what/)
+
+City deep dive
+
+### [Singapore: who is doing what about heat?](https://beattheheat.asia/cities/singapore/who-is-doing-what/)
+
+Who is working on heat in Singapore, what exactly they are doing, which tools anyone can use, what money has been announced and what is still only planned: 7 activities and 4 organisations, each line checked against its source.
+
+[Open the Singapore profile](https://beattheheat.asia/cities/singapore/who-is-doing-what/)
 
 ## Funding and opportunities
 

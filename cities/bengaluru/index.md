@@ -15,9 +15,9 @@ City dossier · Karnataka, India
 
 A plateau city that has lost most of its tree cover and lakes as it has grown and warmed. The evidence read here ties 2 vicious cycles to Bengaluru: the dying-green loop, the overwhelmed-clinic loop.
 
-**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
+[Explore options for Bengaluru](https://beattheheat.asia/solutions/?city=bengaluru)[Open on interactive map](https://beattheheat.asia/story/#city-bengaluru)[Atlas view](https://beattheheat.asia/atlas/#city-bengaluru)[City deep dive](https://beattheheat.asia/cities/bengaluru/who-is-doing-what/)
 
-[Open on interactive map](https://beattheheat.asia/story/#city-bengaluru)[Atlas view](https://beattheheat.asia/atlas/#city-bengaluru)[City deep dive](https://beattheheat.asia/cities/bengaluru/who-is-doing-what/)
+**Heat type:** Mostly dry heat. [Dry heat and humid heat, explained](https://beattheheat.asia/glossary/#dryhumid).
 
 ## Heat today and the next three days
 
@@ -114,13 +114,41 @@ Trend: Sen's slope with its 95% range, and a Mann-Kendall test: "a clear rise" w
 
 ## What heat costs here, and what could be done
 
-### What could be done
+### Broad actions that could help
 
-Actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
+Broad planning actions that break the vicious cycles tied to this city, grouped by how soon they could act. Options, not instructions; each links to its evidence and to any side effects to watch for. Specific interventions from the solutions library are listed separately, under Options to explore. What shade, parks and reflective roofs have been measured to do in Asian cities: [what has been measured, and where](https://beattheheat.asia/cooling-options/#measured).
 
 **This hot season:** [Heat action plans](https://beattheheat.asia/actions/#hap) (watch for side effects) · [Heat-ready health services](https://beattheheat.asia/actions/#readyclinics)
 
 **Over the next few years:** [Keep city trees alive](https://beattheheat.asia/actions/#keepgreen)
+
+## Options linked to the evidence for Bengaluru
+
+8 options in the solutions library are linked to the cycles documented here. Each is a record from the library, drawn from experience elsewhere, not a result measured in Bengaluru.
+
+What needs checking here These options relate to the issue described here. Local suitability still needs checking.
+
+### [The dying-green loop](https://beattheheat.asia/loops/#deadgreen)
+
+Bengaluru’s green cover fell from 68% in 1973 to about 6%, and more than 79% of its waterbodies have vanished or been encroached upon. Source: [downtoearth.org.in](https://www.downtoearth.org.in/climate-change/beyond-the-thermometer-bengalurus-race-to-modernise-ignored-climate-now-its-residents-are-paying-the-price)
+
+- [Street trees and retained mature canopy](https://beattheheat.asia/solutions/#passive_street_trees)
+- [Community maintenance arrangements backed by public/service support](https://beattheheat.asia/solutions/#nonphysical_community_maintenance)
+- [Blue-green river corridors and naturalised drainage landscapes](https://beattheheat.asia/solutions/#passive_bluegreen_corridors)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=bengaluru&loop=deadgreen)
+
+### [The overwhelmed-clinic loop](https://beattheheat.asia/loops/#clinic)
+
+160 urban primary health centres serve 198 municipal wards: fewer than one per ward. Source: [Citizen Matters, 2025](https://citizenmatters.in/bengaluru-failed-to-beat-the-heat-how-localised-approach-could-help-in-the-future/)
+
+- [Heat-ready clinic protocols and staff capability](https://beattheheat.asia/solutions/#nonphysical_clinic_readiness)
+- [Heat surge staffing, triage and referral coordination](https://beattheheat.asia/solutions/#nonphysical_surge_referral)
+- [Resilient power for health-facility cooling and cold-chain loads](https://beattheheat.asia/solutions/#system_health_critical_power)
+
+[Explore 4 options](https://beattheheat.asia/solutions/?city=bengaluru&loop=clinic)
+
+[See all 8 options linked to Bengaluru](https://beattheheat.asia/solutions/?city=bengaluru) · [Start a plan for Bengaluru](https://beattheheat.asia/plan/#review-solutions?city=bengaluru) · [Browse all solutions](https://beattheheat.asia/solutions/)
 
 ## Heat and El Niño in the news: Bengaluru
 
@@ -391,6 +419,7 @@ Show every source and credit
 - [Citizen Matters, 2025: Bengaluru failed to beat the heat](https://citizenmatters.in/bengaluru-failed-to-beat-the-heat-how-localised-approach-could-help-in-the-future/) citizenmatters.in
 - [NOAA Global Surface Summary of the Day (GSOD), station gsod:43295099999](https://www.ncei.noaa.gov/access/services/data/v1?dataset=global-summary-of-the-day&stations=43295099999&dataTypes=MAX,MIN&startDate=1991-01-01&endDate=2025-12-31&units=metric&format=json&includeStationName=true&includeStationLocation=1) ncei.noaa.gov
 - [Open-Meteo Historical Weather API, ERA5-Land reanalysis (Copernicus Climate Change Service)](https://open-meteo.com/en/docs/historical-weather-api) open-meteo.com
+- [Down To Earth, 2025](https://www.downtoearth.org.in/climate-change/beyond-the-thermometer-bengalurus-race-to-modernise-ignored-climate-now-its-residents-are-paying-the-price) downtoearth.org.in
 - [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
 - [terms](https://open-meteo.com/en/license) open-meteo.com
 - [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
@@ -398,7 +427,6 @@ Show every source and credit
 - [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/12.97/77.59) openstreetmap.org
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
-- [Down To Earth, 2025](https://www.downtoearth.org.in/climate-change/beyond-the-thermometer-bengalurus-race-to-modernise-ignored-climate-now-its-residents-are-paying-the-price) downtoearth.org.in
 - [Bengaluru Heat Collective](https://wri-india.org/media/eleven-organisations-launch-bengaluru-heat-collective-city-records-its-highest-july) wri-india.org
 - [Hasiru Dala](https://hasirudala.in/wp-content/uploads/2025/08/HW-HD-report_final.pdf) hasirudala.in
 - [Bengaluru Sustainability Forum](https://www.bengalurusustainabilityforum.org/addressing-heat-stress-among-domestic-workers-in-bangalore/) bengalurusustainabilityforum.org
