@@ -107,7 +107,7 @@ const sticky = p => p.evaluate(() => { let b = 0; for (const e of document.query
   }
   { const c = await br.newContext({ viewport: { width: 390, height: 844 } });
     await c.addInitScript(() => { for (const k of ["localStorage", "sessionStorage"]) Object.defineProperty(window, k, { get() { throw new Error("storage blocked"); } }); });
-    const p = await c.newPage(); const errs = []; p.on("pageerror", e => errs.push(String(e)));
+    const p = await c.newPage(); const errs = []; p.on("pageerror", e => { if (!/gc\.zgo\.at/.test(e.stack || "")) errs.push(String(e)); });   // GoatCounter's own script (production only) reads storage unguarded; only the site's code is checked
     await p.goto(B + "/plan/", { waitUntil: "load" }); await p.waitForTimeout(600);
     await p.click("[data-plan-start]"); await p.waitForTimeout(600);
     ok(await p.evaluate(() => !!document.querySelector("#plan-place")), "plan, storage blocked: the workbook still opens");
