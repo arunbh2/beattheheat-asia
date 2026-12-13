@@ -167,7 +167,7 @@
   "url": "https://www.apn-gcr.org/opportunities/calls-for-proposals/",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-09",
+  "checked": "2026-12-13",
   "archive": "https://web.archive.org/web/20261209181008/https://www.apn-gcr.org/opportunities/calls-for-proposals/",
   "title": "",
   "found": {
@@ -203,7 +203,7 @@
   "url": "https://www.greenclimate.fund/sites/default/files/documents/2026-06/guide-accessing-readiness-support-country-support-modality.pdf",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-05",
+  "checked": "2026-12-13",
   "archive": "https://web.archive.org/web/20261128124910/https://www.greenclimate.fund/sites/default/files/documents/2026-06/guide-accessing-readiness-support-country-support-modality.pdf",
   "title": "",
   "found": {
@@ -316,7 +316,7 @@
   "url": "https://www.ctc-n.org/whats-happening/news/call-proposals-climate-adaptation-innovation-asia-pacific",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-09",
+  "checked": "2026-12-13",
   "archive": "https://web.archive.org/web/20260713190249/https://www.ctc-n.org/whats-happening/news/call-proposals-climate-adaptation-innovation-asia-pacific",
   "title": "",
   "found": {
@@ -333,8 +333,8 @@
   "url": "https://wellcome.org/research-funding/schemes/climate-impacts-awards-unlocking-urgent-climate-action-making-health-2",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-09",
-  "archive": "",
+  "checked": "2026-12-13",
+  "archive": "https://web.archive.org/web/20261209181140/https://wellcome.org/research-funding/schemes/climate-impacts-awards-unlocking-urgent-climate-action-making-health-2",
   "title": "Climate Impacts Awards - Grant Funding | Wellcome",
   "found": {
    "Climate Impacts Awards": true,
@@ -472,28 +472,25 @@
  },
  "src-fo-cjrf": {
   "url": "https://www.cjrfund.org/",
-  "status": "REDIRECT",
-  "http": 200,
-  "checked": "2026-12-09",
-  "archive": "",
-  "title": "Climate Justice Resilience Fund | We build voice and power in the communities hit first by climate change.",
+  "status": "OK",
+  "http": 202,
+  "checked": "2026-12-13",
+  "archive": "https://web.archive.org/web/20261110131510/https://cjrfund.org/",
+  "title": "",
   "found": {
-   "Climate Justice Resilience Fund": true,
+   "Climate Justice Resilience Fund": false,
    "invitation": false,
    "unsolicited": false
   },
-  "around": [
-   "ing CJRF’s First-Ever Global Open Call Grant Recipients! By CJRF Admin | November 26, 2024 | News Read More 1 2 3 4 5 6 7 8 9 No results found. Subscribe to Our Newsletter Stay connected to the work happening at CJRF. Join our mailing list to receive program updates, grant stories, research highlights, and ways to support community-led justice initiatives. We send meaningful updates, never spam. Thank you for joining our community. You’re now subscribed to CJRF updates — we look forward to sharing our work and impact with you. First Name Last Name Email Organization Join Our Newsletter © 2026 Climate Justice Resilience Fund . All Rights Reserved. Website Designed by: NOYA | Login Sitemap Home About Us Our Evolution What We Fund Our Grants Stories Learnings News Contact Us Privacy Policy Mailing Address 1828 L Street NW Suite 400 – A Washington, DC 20036 Follow Us on Social Media Follow Follow",
-   "Climate Justice Resilience Fund | We build voice and power in the communities hit first by climate change. Home About Us About Us Our Team Our Evolution Contact Us What We Fund What We Fund People Places Loss and Damage Our Grants Stories Learnings News We fund communities responding to the climate crisis Our Evolution Our Grants Building a Climate Just World We fund community-led climate justice work that is rooted in lived experience, responsive to local contexts, and accountable to women, youth, and Indigenous Peoples. Our grants address climate impacts and create alternative ways of living that shift the unjust social, political, and economic systems that have generated the climate crisis. Our Evolution See Our Grants  Bay of Bengal  East Africa  The Arctic View All Grants Our Latest Learnings and Insights Who Decides Where Climate Funding Goes? by CJRF | November 19, 2026 | Lesso"
-  ],
-  "opening": "Climate Justice Resilience Fund | We build voice and power in the communities hit first by climate change. Home About Us About Us Our Team Our Evolution Contact Us What We Fund What We Fund People Places Loss and Damage Our Grants Stories Learnings News We fund communities responding to the climate crisis Our Evolution Our Grants Building a Climate Just World We fund community-led climate justice work that is rooted in lived experience, responsive to local contexts, and accountable to women, youth, and Indigenous Peoples. Our grants address climate impacts and create alternative ways of living that shift the unjust social, political, and economic systems that have generated the climate crisis. Our Evolution See Our Grants  Bay of Bengal  East Africa  The Arctic View All Grants Our Latest Learnings and Insights Who Decides Where Climate Funding Goes? by CJRF | November 19, 2026 | Lessons Learned | 0 Comments CJRF’s Governing Board, composed of activists and practitioners from around the globe, has recently approved our new 2026–2030 Strategic Framework. We’ve shared how this strategy helps us meet the moment and explored our bridging approach to bringing community... Read More Building Bridges: Shifting the Currents of Climate Funding by CJRF | October 19, 2026 | Lessons Learned | 0 Comments CJRF’s bridging approach, part of our new strategic framework, focuses on bringing community knowledge into the broader climate funding ecosystem to help shift resources toward communit"
+  "around": [],
+  "opening": ""
  },
  "src-fo-adb-crpp": {
   "url": "https://www.adb.org/what-we-do/funds/community-resilience-partnership-program-trust-fund",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-09",
-  "archive": "",
+  "checked": "2026-12-13",
+  "archive": "https://web.archive.org/web/20260411110342/https://www.adb.org/what-we-do/funds/community-resilience-partnership-program-trust-fund",
   "title": "Community Resilience Partnership Program Trust Fund | Asian Development Bank",
   "found": {
    "Community Resilience Partnership": true,
@@ -530,7 +527,7 @@
   "url": "https://www.adb.org/work-with-us/consultants",
   "status": "FAIL",
   "http": 404,
-  "checked": "2026-12-09",
+  "checked": "2026-12-13",
   "archive": "",
   "title": "",
   "found": {
@@ -578,8 +575,8 @@
  "src-fo-cerf-aa": {
   "url": "https://cerf.un.org/what-we-do/anticipatory-action",
   "status": "FAIL",
-  "http": 404,
-  "checked": "2026-12-09",
+  "http": 406,
+  "checked": "2026-12-13",
   "archive": "",
   "title": "",
   "found": {
@@ -594,7 +591,7 @@
   "url": "https://startnetwork.org/funds/start-fund",
   "status": "FAIL",
   "http": 404,
-  "checked": "2026-12-09",
+  "checked": "2026-12-13",
   "archive": "https://web.archive.org/web/20261205080207/https://startnetwork.org/funds/start-fund",
   "title": "",
   "found": {
@@ -948,7 +945,7 @@
   "url": "https://careers.nus.edu.sg/job/Research-Fellow-%28Urban-Microclimate-Modeling-and-Graph-Neural-Networks%29/33563-en_GB",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-05",
+  "checked": "2026-12-13",
   "archive": "https://web.archive.org/web/20261201195935/https://careers.nus.edu.sg/job/Research-Fellow-(Urban-Microclimate-Modeling-and-Graph-Neural-Networks)/33563-en_GB",
   "title": "Research Fellow (Urban Microclimate Modeling and Graph Neural Networks) Job Details | National University of Singapore",
   "found": {
@@ -967,7 +964,7 @@
   "url": "https://careers.nus.edu.sg/job/Research-Fellow-%28Data-Science-HRPC%29/30161-en_GB",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-09",
+  "checked": "2026-12-13",
   "archive": "https://web.archive.org/web/20261201195955/https://careers.nus.edu.sg/job/Research-Fellow-(Data-Science-HRPC)/30161-en_GB",
   "title": "Job Details | National University of Singapore",
   "found": {
@@ -999,7 +996,7 @@
   "url": "https://www.ifrc.org/jobs",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-09",
+  "checked": "2026-12-13",
   "archive": "https://web.archive.org/web/20250608061818/https://www.ifrc.org/jobs",
   "title": "",
   "found": {
@@ -1071,8 +1068,8 @@
   "url": "https://www.wri.org/initiatives/keep-cool-innovation-challenge-cool-solutions-warming-world",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-09",
-  "archive": "",
+  "checked": "2026-12-13",
+  "archive": "https://web.archive.org/web/20261209182118/https://www.wri.org/initiatives/keep-cool-innovation-challenge-cool-solutions-warming-world",
   "title": "Keep Cool Innovation Challenge: Cool Solutions for a Warming World | World Resources Institute",
   "found": {
    "2026": true,
@@ -1109,8 +1106,8 @@
   "url": "https://www.socialalpha.org/techtonic-innovations-in-clean-energy-2026/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-09",
-  "archive": "",
+  "checked": "2026-12-13",
+  "archive": "https://web.archive.org/web/20261128130406/https://www.socialalpha.org/techtonic-innovations-in-clean-energy-2026/",
   "title": "Techtonic Innovations in Clean Energy 2026 - SocialAlpha",
   "found": {
    "2026": true,
@@ -1151,8 +1148,8 @@
   "url": "https://villgro.org/programs/powering-livelihoods/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-09",
-  "archive": "",
+  "checked": "2026-12-13",
+  "archive": "https://web.archive.org/web/20261121134017/https://villgro.org/programs/powering-livelihoods/",
   "title": "Powering Livelihoods - Villgro | Making Innovative, Impactful Social Enterprises Succeed",
   "found": {
    "2026": false,
@@ -1171,8 +1168,8 @@
   "url": "https://efficiencyforaccess.org/rd-fund/about-the-rd-fund/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-09",
-  "archive": "",
+  "checked": "2026-12-13",
+  "archive": "https://web.archive.org/web/20261008213307/https://efficiencyforaccess.org/rd-fund/about-the-rd-fund/",
   "title": "Efficiency for Access Research and Development Fund - Efficiency for Access",
   "found": {
    "2026": true,
@@ -1231,8 +1228,8 @@
   "url": "https://climatepitch.org/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-09",
-  "archive": "",
+  "checked": "2026-12-13",
+  "archive": "https://web.archive.org/web/20260606043543/https://climatepitch.org/",
   "title": "Climate Pitch",
   "found": {
    "2026": true,
@@ -1250,7 +1247,7 @@
   "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-09",
+  "checked": "2026-12-13",
   "archive": "https://web.archive.org/web/20261202003745/https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma-innovation-fund/",
   "title": "",
   "found": {
@@ -1386,7 +1383,7 @@
   "url": "https://coolcoalition.org/projects/nature-cooling-challenge",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-09",
+  "checked": "2026-12-13",
   "archive": "https://web.archive.org/web/20261121123436/https://coolcoalition.org/projects/nature-cooling-challenge",
   "title": "",
   "found": {
@@ -1466,8 +1463,8 @@
   "url": "https://coolcoalition.org/pilot-projects/beat-the-heat-in-cities",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-09",
-  "archive": "",
+  "checked": "2026-12-13",
+  "archive": "https://web.archive.org/web/20251215012715/https://coolcoalition.org/pilot-projects/beat-the-heat-in-cities/",
   "title": "",
   "found": {
    "Beat the Heat": false,
@@ -1484,7 +1481,7 @@
   "url": "https://careers.un.org/jobSearchDescription/287135?language=en",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-09",
+  "checked": "2026-12-13",
   "archive": "https://web.archive.org/web/20261128125408/https://careers.un.org/jobSearchDescription/287135?language=en",
   "title": "UN Careers",
   "found": {
@@ -1518,7 +1515,7 @@
   "url": "https://careers.nus.edu.sg/job/Research-Assistant-%28Urban-Microclimate-Modeling-and-Graph-Neural-Networks%29/33562-en_GB/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-05",
+  "checked": "2026-12-13",
   "archive": "https://web.archive.org/web/20261128125610/https://careers.nus.edu.sg/job/Research-Assistant-(Urban-Microclimate-Modeling-and-Graph-Neural-Networks)/33562-en_GB/",
   "title": "Research Assistant (Urban Microclimate Modeling and Graph Neural Networks) Job Details | National University of Singapore",
   "found": {
@@ -1555,7 +1552,7 @@
   "url": "https://unhabitat.org/join-us",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-09",
+  "checked": "2026-12-13",
   "archive": "https://web.archive.org/web/20261003045525/https://unhabitat.org/join-us",
   "title": "Junior professional officers | UN-Habitat",
   "found": {
@@ -1570,8 +1567,8 @@
   "url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Programme-Manager%2C-Heat-Resilience-&-Performance-Centre-%282-year-contract%29-Kent/58818644/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-05",
-  "archive": "",
+  "checked": "2026-12-13",
+  "archive": "https://web.archive.org/web/20261213164348/https://careers.nus.edu.sg/job/Programme-Manager%2C-Heat-Resilience-&-Performance-Centre-%282-year-contract%29/30485-en_GB/",
   "title": "Programme Manager, Heat Resilience &amp; Performance Centre (2-year contract) Job Details | National University of Singapore",
   "found": {
    "Programme Manager": true,
@@ -1590,8 +1587,8 @@
   "url": "https://careers.nus.edu.sg/NUS/job/ARTS-&-SOC-SC-Postdoctoral-Fellow-in-Urban-and-Regional-Climate-Modeling-Kent/61477544/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-05",
-  "archive": "",
+  "checked": "2026-12-13",
+  "archive": "https://web.archive.org/web/20261213164414/https://careers.nus.edu.sg/job/Postdoctoral-Fellow-in-Urban-and-Regional-Climate-Modeling/34983-en_GB/",
   "title": "Postdoctoral Fellow in Urban and Regional Climate Modeling Job Details | National University of Singapore",
   "found": {
    "Postdoctoral Fellow": true,
@@ -1610,8 +1607,8 @@
   "url": "https://careers.nus.edu.sg/NUS/job/COLLEGE-OF-DESIGN-&-ENG-Research-EngineerAssistant-%28Environmental-and-Thermal-Sensing%29-Kent/57408144/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-05",
-  "archive": "",
+  "checked": "2026-12-13",
+  "archive": "https://web.archive.org/web/20261213164435/https://careers.nus.edu.sg/job/Research-EngineerAssistant-%28Environmental-and-Thermal-Sensing%29/33561-en_GB/",
   "title": "Research Engineer/Assistant (Environmental and Thermal Sensing) Job Details | National University of Singapore",
   "found": {
    "Research Engineer": true,
@@ -1631,8 +1628,8 @@
   "url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Assistant-Professor-NUS/59328944/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-05",
-  "archive": "",
+  "checked": "2026-12-13",
+  "archive": "https://web.archive.org/web/20261213164456/https://careers.nus.edu.sg/job/Assistant-Professor/34266-en_GB/",
   "title": "Assistant Professor Job Details | National University of Singapore",
   "found": {
    "Assistant Professor": true,
@@ -1753,7 +1750,7 @@
   "url": "https://www.nrdcindia.org/jobdetail/Administrative-assistant",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-05",
+  "checked": "2026-12-13",
   "archive": "https://web.archive.org/web/20260814152516/https://www.nrdcindia.org/jobdetail/administrative-assistant",
   "title": "NRDC",
   "found": {
@@ -1820,7 +1817,7 @@
   "url": "https://selcofoundation.org/careers/consultant-project-architect-be-for-health/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-05",
+  "checked": "2026-12-13",
   "archive": "https://web.archive.org/web/20260813182022/https://selcofoundation.org/careers/consultant-project-architect-be-for-health/",
   "title": "Selco Foundation - Home",
   "found": {
@@ -1840,7 +1837,7 @@
   "url": "https://selcofoundation.org/careers/program-manager-disaster-climate-resilience/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-05",
+  "checked": "2026-12-13",
   "archive": "https://web.archive.org/web/20261129110510/https://selcofoundation.org/careers/program-manager-disaster-climate-resilience/",
   "title": "Selco Foundation - Home",
   "found": {
@@ -1860,7 +1857,7 @@
   "url": "https://www.clasp.ngo/associate-india-program/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-05",
+  "checked": "2026-12-13",
   "archive": "https://web.archive.org/web/20260815043247/https://www.clasp.ngo/associate-india-program/",
   "title": "Associates (2 Positions), India Program - CLASP",
   "found": {
@@ -1880,7 +1877,7 @@
   "url": "https://heathealth.info/news/new-regional-initiative-documenting-traditional-cultural-practices-of-heat-management-in-southeast-asia/",
   "status": "OK",
   "http": 200,
-  "checked": "2026-12-05",
+  "checked": "2026-12-13",
   "archive": "https://web.archive.org/web/20261129110549/https://heathealth.info/news/new-regional-initiative-documenting-traditional-cultural-practices-of-heat-management-in-southeast-asia/",
   "title": "New Regional Initiative Documenting Traditional &amp; Cultural Practices of Heat Management in Southeast Asia | Global Heat Health Information Network",
   "found": {
@@ -1892,27 +1889,25 @@
    "Share your community": true
   },
   "around": [
-   "New Regional Initiative Documenting Traditional & Cultural Practices of Heat Management in Southeast Asia | Global Heat Health Information Network Search Site Search Go Press esc to exit About Us Contribute Site Search Go --> Understand Understanding Heat Heat Health Impact Areas Heat in the Body Heat in the City Heat at Work Heat at Home Heat in the Environment Heat in Sports Heat COVID-19 Glossary Act Advocate Public Health Advice Heat Policy Planning Communicating Heat Risk Reporting on Extreme Heat Our Network About Us Management Committee Partners Regional Hubs South Asia Southeast Asia Key Activities Heat Governance Global evidence for action Indoor heat risks Tracking impacts Extreme Heat Photo Contest Resources Resource Library Tools, Products Services Expert Directory E-Learning Courses Masterclasses Dialogues Projects Studies Events News Global Heat Forum Events News Subscribe Page Search About Us Contribute Understand Understanding Heat Heat Health Impact Areas Heat in the Body Heat in the City Heat at Work Heat at Home Heat in the Environment Heat in Sports Heat COVID-19 Glossary Act Advocate Public Health Advice Heat Policy Planning Communicating Heat Risk Reporting on Extreme Heat Our Network About Us Management Committee Partners Regional Hubs South Asia Southeast Asia Key Activities Heat Governance Global evidence for action Indoor heat risks Tracking impacts Extreme Heat Photo Contest Resources Resource Library Tools, Products Services Expert Directory E-Learning Courses Masterclasses Dialogues Projects Studies Events News Global Heat Forum Events News Subscribe All News New Regional Initiative Documenting Traditional Cultural Practices of Heat Management in Southeast Asia Published: July 1, 2026 Open call for communities to share heat management practices by 18 December 2026 The Global Heat Health Information Network (GHHIN) Southeast Asia Hub, together with its partners – the Southeast Asia Cultural Heritage Alliance (SEACHA), Sunway Centre for Planetary Health (SCPH), and ASEAN Youth Organization (AYO) invites community members, practitioners and knowledge-holders to come together and co-create a first-of-its-kind public repository of traditional and cultural heat management practices. We are seeking contributions on traditional medicine, vernacular architecture, agricultural practices, clothing traditions, oral history, and other community-based knowledge related to heat prevention and management. This initiative seeks to create a platform where such heritage can be shared and mapped on the communities’ own terms. It will explore how traditional wisdom, scientific evidence, and modern technologies can co-exist and complement one another. In doing so, the project seeks to broaden the range of heat management strategies available today and support more community-driven approaches to heat resilience and governance. Share your community’s practices here --> Legal Contact Contribute Glossary Subscribe 2026 Global Heat Health Information Network Developed and maintained by ACW Legal Contact Contribute Glossary Subscribe 2026 Global Heat Health Information Network Developed and maintained by ACW"
+   "New Regional Initiative Documenting Traditional & Cultural Practices of Heat Management in Southeast Asia | Global Heat Health Information Network Search Site Search Go Press esc to exit About Us Contribute Site Search Go --> Understand Global evidence for action Understanding Heat Heat Health Impact Areas Heat in the Body Heat in the City Heat at Work Heat at Home Heat in the Environment Heat in Sports Heat COVID-19 Glossary Act Advocate Public Health Advice Heat Policy Planning Communicating Heat Risk Reporting on Extreme Heat Our Network About Us Management Committee Partners Regional Hubs South Asia Southeast Asia Key Activities Heat Governance Evidence Synthesis Indoor heat risks Tracking impacts Extreme Heat Photo Contest Resources Resource Library Tools, Products Services Expert Directory E-Learning Courses Masterclasses Dialogues Projects Studies Events News Global Heat Forum Events News Subscribe Page Search About Us Contribute Understand Global evidence for action Understanding Heat Heat Health Impact Areas Heat in the Body Heat in the City Heat at Work Heat at Home Heat in the Environment Heat in Sports Heat COVID-19 Glossary Act Advocate Public Health Advice Heat Policy Planning Communicating Heat Risk Reporting on Extreme Heat Our Network About Us Management Committee Partners Regional Hubs South Asia Southeast Asia Key Activities Heat Governance Evidence Synthesis Indoor heat risks Tracking impacts Extreme Heat Photo Contest Resources Resource Library Tools, Products Services Expert Directory E-Learning Courses Masterclasses Dialogues Projects Studies Events News Global Heat Forum Events News Subscribe All News New Regional Initiative Documenting Traditional Cultural Practices of Heat Management in Southeast Asia Published: July 1, 2026 Open call for communities to share heat management practices by 18 December 2026 The Global Heat Health Information Network (GHHIN) Southeast Asia Hub, together with its partners – the Southeast Asia Cultural Heritage Alliance (SEACHA), Sunway Centre for Planetary Health (SCPH), and ASEAN Youth Organization (AYO) invites community members, practitioners and knowledge-holders to come together and co-create a first-of-its-kind public repository of traditional and cultural heat management practices. We are seeking contributions on traditional medicine, vernacular architecture, agricultural practices, clothing traditions, oral history, and other community-based knowledge related to heat prevention and management. This initiative seeks to create a platform where such heritage can be shared and mapped on the communities’ own terms. It will explore how traditional wisdom, scientific evidence, and modern technologies can co-exist and complement one another. In doing so, the project seeks to broaden the range of heat management strategies available today and support more community-driven approaches to heat resilience and governance. Share your community’s practices here --> Legal Contact Contribute Glossary Subscribe 2026 Global Heat Health Information Network Developed and maintained by ACW Legal Contact Contribute Glossary Subscribe 2026 Global Heat Health Information Network Developed and maintained by ACW"
   ],
-  "opening": "New Regional Initiative Documenting Traditional & Cultural Practices of Heat Management in Southeast Asia | Global Heat Health Information Network Search Site Search Go Press esc to exit About Us Contribute Site Search Go --> Understand Understanding Heat Heat Health Impact Areas Heat in the Body Heat in the City Heat at Work Heat at Home Heat in the Environment Heat in Sports Heat COVID-19 Glossary Act Advocate Public Health Advice Heat Policy Planning Communicating Heat Risk Reporting on Extreme Heat Our Network About Us Management Committee Partners Regional Hubs South Asia Southeast Asia Key Activities Heat Governance Global evidence for action Indoor heat risks Tracking impacts Extreme Heat Photo Contest Resources Resource Library Tools, Products Services Expert Directory E-Learning Courses Masterclasses Dialogues Projects Studies Events News Global Heat Forum Events News Subscribe Page Search About Us Contribute Understand Understanding Heat Heat Health Impact Areas Heat in the Body Heat in the City Heat at Work Heat at Home Heat in the Environment Heat in Sports Heat COVID-19 Glossary Act Advocate Public Health Advice Heat Policy Planning Communicating Heat Risk Reporting on Extreme Heat Our Network About Us Management Committee Partners Regional Hubs South Asia Southeast Asia Key Activities Heat Governance Global evidence for action Indoor heat risks Tracking impacts Extreme Heat Photo Contest Resources Resource Library Tools, Products Services Expert Directory E-Lear"
+  "opening": "New Regional Initiative Documenting Traditional & Cultural Practices of Heat Management in Southeast Asia | Global Heat Health Information Network Search Site Search Go Press esc to exit About Us Contribute Site Search Go --> Understand Global evidence for action Understanding Heat Heat Health Impact Areas Heat in the Body Heat in the City Heat at Work Heat at Home Heat in the Environment Heat in Sports Heat COVID-19 Glossary Act Advocate Public Health Advice Heat Policy Planning Communicating Heat Risk Reporting on Extreme Heat Our Network About Us Management Committee Partners Regional Hubs South Asia Southeast Asia Key Activities Heat Governance Evidence Synthesis Indoor heat risks Tracking impacts Extreme Heat Photo Contest Resources Resource Library Tools, Products Services Expert Directory E-Learning Courses Masterclasses Dialogues Projects Studies Events News Global Heat Forum Events News Subscribe Page Search About Us Contribute Understand Global evidence for action Understanding Heat Heat Health Impact Areas Heat in the Body Heat in the City Heat at Work Heat at Home Heat in the Environment Heat in Sports Heat COVID-19 Glossary Act Advocate Public Health Advice Heat Policy Planning Communicating Heat Risk Reporting on Extreme Heat Our Network About Us Management Committee Partners Regional Hubs South Asia Southeast Asia Key Activities Heat Governance Evidence Synthesis Indoor heat risks Tracking impacts Extreme Heat Photo Contest Resources Resource Library Tools, Pro"
  },
  "src-fo-apcrda-dcs-seed-road": {
   "url": "https://crda.ap.gov.in/apcrdav2/views/NotificationsView.aspx",
-  "status": "OK",
-  "http": 200,
-  "checked": "2026-12-05",
+  "status": "FAIL",
+  "http": "ENOTFOUND",
+  "checked": "2026-12-13",
   "archive": "https://web.archive.org/web/20261024151213/https://crda.ap.gov.in/apcrdav2/views/NotificationsView.aspx",
-  "title": "Tenders/Auctions",
+  "title": "",
   "found": {
-   "Seed Access Road": true,
-   "District Cooling System for Business Entities": true,
-   "Public Private Partnership": true,
-   "15/12/2026": true
+   "Seed Access Road": false,
+   "District Cooling System for Business Entities": false,
+   "Public Private Partnership": false,
+   "15/12/2026": false
   },
-  "around": [
-   "ucture-I & T & T Infrastructure-II and Social Development S.No. Department Name Notification Number Tender/Auction Initiated on Tender/Auction Valid up to Notification Description Download 1 Procurement 66/MAU61-ADMN0STG(OTH)/11/2026-STG 14/10/2026 30/12/2026 Request for Proposal (RfP) Programme Management Consultant (PgMC) for the Amaravati Capital City Development Programme Click Here 2 Procurement 37/MAU61-USI0HB(OTH)/69/2026-IFR 28/08/2026 29/12/2026 District Cooling Plant – RFP for “Development of District Cooling System for Amaravati Government Complex in Amaravati, Andhra Pradesh under Public Private Partnership (PPP) Basis” Click Here 3 Housing & Buildings (Maintenance) 30/MAU61-USI0HB(OTH)/283/2026-HB 03/12/2026 18/12/2026 Providing Housekeeping and Sanitation, Pest Control Services including consumables and engaging Skilled Technicians for AP High Court Buildings (Main, Annex, HCDC & PEB) at Nelapadu, Amaravati, Andhra Pradesh, for a period of 15 months i.e., from 01.01.2027 to 31.03.2028 – Estimate Cost Rs.4,77,00,000/- Click Here 4 Housing & Buildings (Maintenance) 31/MAU61-USI0HB(OTH)/283/2026-HB 03/12/2026 18/12/2026 Providing Un-skilled workers for attending the services of cleaning and dusting of case records, arranging them serially, making them available to the Posting Section and attending other related works in the High Court of Andhra Pradesh, Nelapadu, Amaravati, for a period of 15 months i.e., from 01.01.2027 to 31.03.2028” – Estimate Cost Rs.4,46,50,000/- Click Here 5 Procurement 70/MAU61-ADMN0IS(INCS)/1/2026-IS 03/12/2026 17/12/2026 RFP for Selection of a Managed Service Provider for Consumption-based Cloud, GPU Compute and AI Model Services for APCRDA for a period of 3 years Click Here 6 Procurement 38/MAU61-USI0HB(OTH)/206/2026-CEAG 16/10/2026 15/12/2026 Development of District Cooling System for Business Entities along Seed Access Road in Amaravati, Andhra Pradesh under Public Private Partnership (PPP) Basis Click Here 7 Procurement 69/MAU61-ADMN0IS(APSW)/10/2026-IS 26/11/2026 11/12/2026 Expression of Interest for supply of Autodesk and STAAD Pro softwares subscription for the period of 3 years for O/o APCRDA, Rayapudi, Amaravati Click Here 8 Housing & Buildings (Maintenance) MAU61-ADMN0SD(VI)/14/2026-USI2-APCRDA 23/11/2026 09/12/2026 Operations and Maintenance of 10.00 MLD Water Treatment Plant at Rayapudi (V), Amaravati Capital City and Pumping of Portable (Chlorinated) drinking water to AGC and other parts of Amaravati Capital City for a period of one year - Estimate for Rs.99.00 lakhs Click Here 9 Procurement 39/MAU61-EE0ED(OTH)/55/2026-JDED 20/08/2026 09/12/2026 “RFP for onboarding Oil Marketing Companies (OMCs) for Development, Operation & Maintenance of Multi-Utility “Energy Stations” at Amaravati Capital City (7 locations)”. Click Here 10 Procur"
-  ],
-  "opening": "Tenders/Auctions Tenders / Auctions Awarded Works Department : ALL Procurement Housing & Buildings (Housing) Housing & Buildings (Offices) and CITIIS Housing & Buildings (Maintenance) Infrastructure-I & T & T Infrastructure-II and Social Development S.No. Department Name Notification Number Tender/Auction Initiated on Tender/Auction Valid up to Notification Description Download 1 Procurement 66/MAU61-ADMN0STG(OTH)/11/2026-STG 14/10/2026 30/12/2026 Request for Proposal (RfP) Programme Management Consultant (PgMC) for the Amaravati Capital City Development Programme Click Here 2 Procurement 37/MAU61-USI0HB(OTH)/69/2026-IFR 28/08/2026 29/12/2026 District Cooling Plant – RFP for “Development of District Cooling System for Amaravati Government Complex in Amaravati, Andhra Pradesh under Public Private Partnership (PPP) Basis” Click Here 3 Housing & Buildings (Maintenance) 30/MAU61-USI0HB(OTH)/283/2026-HB 03/12/2026 18/12/2026 Providing Housekeeping and Sanitation, Pest Control Services including consumables and engaging Skilled Technicians for AP High Court Buildings (Main, Annex, HCDC & PEB) at Nelapadu, Amaravati, Andhra Pradesh, for a period of 15 months i.e., from 01.01.2027 to 31.03.2028 – Estimate Cost Rs.4,77,00,000/- Click Here 4 Housing & Buildings (Maintenance) 31/MAU61-USI0HB(OTH)/283/2026-HB 03/12/2026 18/12/2026 Providing Un-skilled workers for attending the services of cleaning and dusting of case records, arranging them serially, making them available to the Posting "
+  "around": [],
+  "opening": ""
  },
  "src-fo-ungm-undp-brc-women-heat": {
   "url": "https://www.ungm.org/Public/Notice/313737",
@@ -1959,8 +1954,8 @@
   "url": "https://www.ceew.in/careers/insurance-broker-parametric-heat-insurance-pilot",
   "status": "BLOCKED",
   "http": 403,
-  "checked": "2026-12-09",
-  "archive": "",
+  "checked": "2026-12-13",
+  "archive": "https://web.archive.org/web/20261209080304/https://www.ceew.in/careers/insurance-broker-parametric-heat-insurance-pilot",
   "title": "",
   "found": {
    "parametric heat income protection": false,

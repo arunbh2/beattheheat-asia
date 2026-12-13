@@ -1,0 +1,265 @@
+{
+ "about": "Leads from the heat network sweep (tools/opportunities-sweep.js). Leads for review, never published records; fetched text is untrusted data.",
+ "cycle": "2026-12-07",
+ "orgs": {
+  "startnetwork": [
+   {
+    "url": "https://startnetwork.org/about/jobs/senior-innovation-learning-manager-0",
+    "title": "Senior Innovation & Learning Manager",
+    "link_text": "Senior Innovation & Learning Manager",
+    "from": "https://startnetwork.org/about/jobs",
+    "heat": [],
+    "related": [
+     "anticipatory action",
+     "disaster risk"
+    ],
+    "deadline_text": null,
+    "evidence": "upport grants ARC replica FOREWARN Past programmes Focus areas Overview Locally-led action Systems innovation Early and rapid financing Disaster risk financing Anticipatory action Climate Impact Overview Evaluation and learning Start Fund impact Alerts dashboards Performance dashboard Community impact monitoring Crisis response summaries"
+   },
+   {
+    "url": "https://startnetwork.org/about/jobs/grant-and-finance-advisor",
+    "title": "Grant and Finance Advisor",
+    "link_text": "Grant and Finance Advisor",
+    "from": "https://startnetwork.org/about/jobs",
+    "heat": [],
+    "related": [
+     "anticipatory action",
+     "disaster risk"
+    ],
+    "deadline_text": null,
+    "evidence": "upport grants ARC replica FOREWARN Past programmes Focus areas Overview Locally-led action Systems innovation Early and rapid financing Disaster risk financing Anticipatory action Climate Impact Overview Evaluation and learning Start Fund impact Alerts dashboards Performance dashboard Community impact monitoring Crisis response summaries"
+   },
+   {
+    "url": "https://startnetwork.org/about/jobs/network-impact-and-learning-advisor",
+    "title": "Network Impact and Learning Advisor",
+    "link_text": "Network Impact and Learning Advisor",
+    "from": "https://startnetwork.org/about/jobs",
+    "heat": [],
+    "related": [
+     "anticipatory action",
+     "disaster risk"
+    ],
+    "deadline_text": null,
+    "evidence": "upport grants ARC replica FOREWARN Past programmes Focus areas Overview Locally-led action Systems innovation Early and rapid financing Disaster risk financing Anticipatory action Climate Impact Overview Evaluation and learning Start Fund impact Alerts dashboards Performance dashboard Community impact monitoring Crisis response summaries"
+   },
+   {
+    "url": "https://startnetwork.org/about/jobs/rfp-ai-enabled-rapid-humanitarian-analysis-platform",
+    "title": "RFP | AI-Enabled Rapid Humanitarian Analysis Platform",
+    "link_text": "RFP | AI-Enabled Rapid Humanitarian Analysis Platform",
+    "from": "https://startnetwork.org/about/jobs",
+    "heat": [],
+    "related": [
+     "anticipatory action",
+     "disaster risk"
+    ],
+    "deadline_text": "deadline: 11 December 2026",
+    "evidence": "upport grants ARC replica FOREWARN Past programmes Focus areas Overview Locally-led action Systems innovation Early and rapid financing Disaster risk financing Anticipatory action Climate Impact Overview Evaluation and learning Start Fund impact Alerts dashboards Performance dashboard Community impact monitoring Crisis response summaries"
+   },
+   {
+    "url": "https://startnetwork.org/about/jobs/rfp-tiered-due-diligence-assessments-new-members-afghanistan",
+    "title": "RFP | Tiered Due Diligence Assessments for New Members in Afghanistan",
+    "link_text": "RFP | Tiered Due Diligence Assessments for New Members in Afghanistan",
+    "from": "https://startnetwork.org/about/jobs",
+    "heat": [],
+    "related": [
+     "anticipatory action",
+     "disaster risk"
+    ],
+    "deadline_text": null,
+    "evidence": "upport grants ARC replica FOREWARN Past programmes Focus areas Overview Locally-led action Systems innovation Early and rapid financing Disaster risk financing Anticipatory action Climate Impact Overview Evaluation and learning Start Fund impact Alerts dashboards Performance dashboard Community impact monitoring Crisis response summaries"
+   },
+   {
+    "url": "https://startnetwork.org/about/jobs/rfp-tiered-due-diligence-assessments-new-and-existing-members-philippines",
+    "title": "RFP | Tiered Due Diligence Assessments for New and Existing Members in the Philippines",
+    "link_text": "RFP | Tiered Due Diligence Assessments for New and Existing Members in the Philippines",
+    "from": "https://startnetwork.org/about/jobs",
+    "heat": [],
+    "related": [
+     "anticipatory action",
+     "disaster risk"
+    ],
+    "deadline_text": null,
+    "evidence": "upport grants ARC replica FOREWARN Past programmes Focus areas Overview Locally-led action Systems innovation Early and rapid financing Disaster risk financing Anticipatory action Climate Impact Overview Evaluation and learning Start Fund impact Alerts dashboards Performance dashboard Community impact monitoring Crisis response summaries"
+   }
+  ],
+  "wrms": [
+   {
+    "url": "https://wrmsglobal.com/jobs/business-development-manager/",
+    "title": "Business Development Manager",
+    "link_text": "Business Development Manager Business Developement Manager Gurgaon More Details",
+    "from": "https://wrmsglobal.com/careers/",
+    "heat": [],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "e, PowerPoint, and project management tools. Preferred Attributes Prior experience in working with development agencies and government bodies. Understanding of climate risk, agriculture, insurance, or rural livelihoods sectors. Ability to work in a fast-paced, entrepreneurial environment with minimal supervision. Job Category: Bus"
+   }
+  ],
+  "ukmetoffice": [
+   {
+    "url": "https://weather.metoffice.gov.uk/specialist-forecasts",
+    "title": "Specialist forecasts",
+    "link_text": "Specialist forecasts",
+    "from": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy",
+    "heat": [],
+    "related": [
+     "air quality"
+    ],
+    "deadline_text": null,
+    "evidence": "ist How Met Office science is reviewed Collaboration Modelling systems Monitoring Our research staff Weather science Weather science Atmospheric dispersion and air quality Space Applications and Nowcasting Ensemble forecasting Observations research and development Ocean forecasting Research to operations Satellite and Surface Ass"
+   },
+   {
+    "url": "https://weather.metoffice.gov.uk/specialist-forecasts/coast-and-sea",
+    "title": "Coast and Sea",
+    "link_text": "Coast and Sea",
+    "from": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy",
+    "heat": [],
+    "related": [
+     "air quality"
+    ],
+    "deadline_text": null,
+    "evidence": "ist How Met Office science is reviewed Collaboration Modelling systems Monitoring Our research staff Weather science Weather science Atmospheric dispersion and air quality Space Applications and Nowcasting Ensemble forecasting Observations research and development Ocean forecasting Research to operations Satellite and Surface Ass"
+   },
+   {
+    "url": "https://weather.metoffice.gov.uk/specialist-forecasts/mountain",
+    "title": "Mountain weather",
+    "link_text": "Mountain",
+    "from": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy",
+    "heat": [],
+    "related": [
+     "air quality"
+    ],
+    "deadline_text": null,
+    "evidence": "ist How Met Office science is reviewed Collaboration Modelling systems Monitoring Our research staff Weather science Weather science Atmospheric dispersion and air quality Space Applications and Nowcasting Ensemble forecasting Observations research and development Ocean forecasting Research to operations Satellite and Surface Ass"
+   },
+   {
+    "url": "https://weather.metoffice.gov.uk/specialist-forecasts/space-weather",
+    "title": "Space Weather",
+    "link_text": "Space Weather",
+    "from": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy",
+    "heat": [],
+    "related": [
+     "air quality"
+    ],
+    "deadline_text": null,
+    "evidence": "ist How Met Office science is reviewed Collaboration Modelling systems Monitoring Our research staff Weather science Weather science Atmospheric dispersion and air quality Space Applications and Nowcasting Ensemble forecasting Observations research and development Ocean forecasting Research to operations Satellite and Surface Ass"
+   },
+   {
+    "url": "https://www.metoffice.gov.uk/research/approach/overview",
+    "title": "Overview by our Chief Scientist",
+    "link_text": "Overview by our Chief Scientist",
+    "from": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy",
+    "heat": [],
+    "related": [
+     "air quality"
+    ],
+    "deadline_text": null,
+    "evidence": "ist How Met Office science is reviewed Collaboration Modelling systems Monitoring Our research staff Weather science Weather science Atmospheric dispersion and air quality Space Applications and Nowcasting Ensemble forecasting Observations research and development Ocean forecasting Research to operations Satellite and Surface Ass"
+   },
+   {
+    "url": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy/contact-industry-scientists",
+    "title": "Contact our industry scientists",
+    "link_text": "scientists",
+    "from": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy",
+    "heat": [],
+    "related": [
+     "air quality"
+    ],
+    "deadline_text": null,
+    "evidence": "ist How Met Office science is reviewed Collaboration Modelling systems Monitoring Our research staff Weather science Weather science Atmospheric dispersion and air quality Space Applications and Nowcasting Ensemble forecasting Observations research and development Ocean forecasting Research to operations Satellite and Surface Ass"
+   },
+   {
+    "url": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy/weather-sensitivity-analysis-for-business",
+    "title": "Weather Sensitivity Analysis for business",
+    "link_text": "Weather analytics",
+    "from": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy",
+    "heat": [],
+    "related": [
+     "air quality"
+    ],
+    "deadline_text": null,
+    "evidence": "ist How Met Office science is reviewed Collaboration Modelling systems Monitoring Our research staff Weather science Weather science Atmospheric dispersion and air quality Space Applications and Nowcasting Ensemble forecasting Observations research and development Ocean forecasting Research to operations Satellite and Surface Ass"
+   },
+   {
+    "url": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy/infrastructure",
+    "title": "Infrastructure – weather and climate insights",
+    "link_text": "Resilient and efficient infrastructure",
+    "from": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy",
+    "heat": [
+     "high temperatures"
+    ],
+    "related": [
+     "air quality",
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "ncrease efficiencies across the infrastructure asset’s lifecycle. UK infrastructure can be vulnerable to a range of natural hazards including flooding, ice and high temperatures. These potential threats need to be considered at all stages of the infrastructure lifecycle; from investment and planning decisions, through design and operat"
+   },
+   {
+    "url": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy/climate-change-data-training",
+    "title": "Assessing your climate risk training course",
+    "link_text": "Climate data for reporting and decision making course",
+    "from": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy",
+    "heat": [],
+    "related": [
+     "air quality",
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "ist How Met Office science is reviewed Collaboration Modelling systems Monitoring Our research staff Weather science Weather science Atmospheric dispersion and air quality Space Applications and Nowcasting Ensemble forecasting Observations research and development Ocean forecasting Research to operations Satellite and Surface Ass"
+   },
+   {
+    "url": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy/the-good-business-festival",
+    "title": "The Good Business Festival",
+    "link_text": "RESEARCH CONSULTING The Good Business Festival Read",
+    "from": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy",
+    "heat": [
+     "rising temperatures"
+    ],
+    "related": [
+     "air quality"
+    ],
+    "deadline_text": null,
+    "evidence": "e forecast for the year 2050 . The video is a stark illustration of what we can expect to experience by summer 2050 under a high emissions scenario. As well as rising temperatures, the video outlines some of the other physical changes in the climate we can expect by 2050 and how these would impact business and industry. Met Office Chief"
+   },
+   {
+    "url": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy/goal-13-impacts-platform",
+    "title": "Goal 13 Impact Platform",
+    "link_text": "RESEARCH CONSULTING Goal 13 Impact Platform Read",
+    "from": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy",
+    "heat": [],
+    "related": [
+     "climate adaptation",
+     "air quality"
+    ],
+    "deadline_text": null,
+    "evidence": "prioritise resilience. Tom Butcher, Met Office Head of Research and Consultancy Propositions, explores this in more detail in the study included in the report ‘Climate adaptation and resilience: the poor cousin to the race to net zero?’ You can download the Goal 13 Impact Platform Report on the Deloitte website. “Reducing CO2 emissions"
+   },
+   {
+    "url": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy/wabi",
+    "title": "Weather Analytics for Business Insights",
+    "link_text": "RESEARCH CONSULTING Weather Analytics for Business Insights Read",
+    "from": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy",
+    "heat": [],
+    "related": [
+     "air quality"
+    ],
+    "deadline_text": null,
+    "evidence": "ist How Met Office science is reviewed Collaboration Modelling systems Monitoring Our research staff Weather science Weather science Atmospheric dispersion and air quality Space Applications and Nowcasting Ensemble forecasting Observations research and development Ocean forecasting Research to operations Satellite and Surface Ass"
+   },
+   {
+    "url": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy/extreme-value-analysis",
+    "title": "Extreme Value Analysis",
+    "link_text": "RESEARCH CONSULTING Extreme Value Analysis Read",
+    "from": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy",
+    "heat": [],
+    "related": [
+     "air quality"
+    ],
+    "deadline_text": null,
+    "evidence": "ist How Met Office science is reviewed Collaboration Modelling systems Monitoring Our research staff Weather science Weather science Atmospheric dispersion and air quality Space Applications and Nowcasting Ensemble forecasting Observations research and development Ocean forecasting Research to operations Satellite and Surface Ass"
+   }
+  ]
+ }
+}
