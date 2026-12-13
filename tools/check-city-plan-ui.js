@@ -36,7 +36,7 @@ const quiet = ctx => ctx.addInitScript(() => { try { sessionStorage.setItem("bth
   const page = async (opt = {}) => {
     const ctx = await b.newContext(Object.assign({ viewport: { width: 390, height: 844 } }, opt)); await quiet(ctx);
     // the live weather and analytics are other features; this check keeps them out so it runs offline and quietly
-    await ctx.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, r => { reqs.push(r.request().url() + " " + (r.request().postData() || "")); r.abort(); });
+    await ctx.route(BASE.includes("localhost") ? /^https?:\/\/(?!localhost|127\.0\.0\.1)/ : /^https?:\/\/(?!beattheheat\.asia)/, r => { reqs.push(r.request().url() + " " + (r.request().postData() || "")); r.abort(); });
     const p = await ctx.newPage(); LAST = p;
     p.on("pageerror", e => errs.push(`${p.url()}: ${e.message}`));
     p.on("request", r => reqs.push(r.url() + " " + (r.postData() || "")));
