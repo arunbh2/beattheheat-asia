@@ -119,7 +119,7 @@ function apply(file, pn) {
   const end = NO_END.test(pathname) ? "" : NAV.ending(pathname, title, descOf(html));
   // every page: the invitation (join.js, unless the page loads it itself) and the exit card (everything.js)
   const pops = later([...(/<script[^>]+src="\/join\.js/.test(html) ? [] : [`/join.js?v=${V}`]), `/everything.js?v=${V}`]);
-  const foot = `<!--csn-->${end}${NAV.footer(pathname, title, UNDATED.has(pathname) ? "" : UPDATED)}<script>${NAV.JS}</script><script src="/ticker.js?v=${V}" defer></script>${pops}<!--/csn-->\n`;
+  const foot = `<!--csn-->${end}${NAV.footer(pathname, title, UNDATED.has(pathname) ? "" : UPDATED)}<script>${NAV.JS}</script>${/class="(?:sol-bar|refs__bar)[ "]/.test(html) ? `<script>${NAV.PIN_JS}</script>` : ""}<script src="/ticker.js?v=${V}" defer></script>${pops}<!--/csn-->\n`;
   // a printable sheet carries its own footer inside the A4 sheet; the site footer goes after the sheet, never inside it
   const fAt = /^\/print\//.test(pathname) ? -1 : html.lastIndexOf("<footer");
   // (inserted with a function, never a replacement string: "$$" in the menu script would otherwise collapse to "$")
@@ -136,7 +136,7 @@ const later = srcs => `<script>addEventListener("load",function(){setTimeout(fun
 function applyHome() {
   const file = path.join(STORY, "index.html");
   // keep the header's place: the old header the first time, the marker of our own header after that
-  let html = fs.readFileSync(file, "utf8").replace(/<!--csn--><header class="csn"[\s\S]*?<\/header>(?:<script>[\s\S]*?<\/script>)?<!--\/csn-->/, "<!--csn-header-->")
+  let html = fs.readFileSync(file, "utf8").replace(/<!--csn--><header class="csn"[\s\S]*?<!--\/csn-->/, "<!--csn-header-->")
     ;
   const share = SHARE.resolve("/story/", html); SHARED.push(share);
   html = SHARE.stripSocial(html.replace(/<!--csn-->[\s\S]*?<!--\/csn-->\n?/g, ""));

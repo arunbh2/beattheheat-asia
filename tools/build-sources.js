@@ -54,6 +54,17 @@ function walk(v, top, seen = new Set()) {
 }
 names.forEach(n => { const v = ctx[n]; if (typeof v === "string") add(v, n === "NBS_BOOK" ? "Nature-Based Solutions for Cities (Edward Elgar, 2023)" : "", KIND(n), whereOf(n)); else walk(v, n); });
 
+// HTML read from the built pages is decoded once, here, at the boundary: an href's "&amp;" becomes "&" (so a link keeps
+// "level", never "amp;level"), a label's "&nbsp;" a plain space, "&lt;" a literal "<". Tags are stripped before decoding,
+// so text that reads "<b>" in the page stays text. Everything is escaped once again on output (esc). Percent-encoded
+// values are left as they are, and data from the JSON records is never decoded.
+const ENT = { amp: "&", lt: "<", gt: ">", quot: '"', apos: "'", nbsp: " ", ndash: "\u2013", mdash: "\u2014", hellip: "\u2026", lsquo: "\u2018", rsquo: "\u2019", ldquo: "\u201c", rdquo: "\u201d", middot: "\u00b7", rarr: "\u2192" };
+function decodeHtml(s) {
+  return String(s).replace(/&(#x[0-9a-f]+|#[0-9]+|[a-z]+);/gi, (m, e) => {
+    if (e[0] === "#") { const n = e[1] === "x" || e[1] === "X" ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10); return n > 0 && n <= 0x10ffff ? String.fromCodePoint(n) : m; }
+    return Object.prototype.hasOwnProperty.call(ENT, e.toLowerCase()) ? ENT[e.toLowerCase()] : m;
+  }).replace(/\u00a0/g, " ");
+}
 // links written straight into the interactive pages and scripts
 const PAGES_HTML = { "index.html": "Home page", "news/index.html": "Heat in the news", "join/index.html": "Help build Common Shade", "plan/index.html": "Plan a response",
   "together/index.html": "Make it work together", "a-week-in-the-heat/index.html": "A week in the heat", "guide/index.html": "How to use this site",
@@ -66,7 +77,7 @@ const PAGES_HTML = { "index.html": "Home page", "news/index.html": "Heat in the 
 for (const [f, where] of Object.entries(PAGES_HTML)) {
   if (!fs.existsSync(path.join(ROOT, f))) continue;
   const t = fs.readFileSync(path.join(ROOT, f), "utf8").replace(/<!--csn-->[\s\S]*?<!--\/csn-->/g, "");   // the shared header and footer (official channels) are not citations
-  for (const m of t.matchAll(/<a [^>]*href="(https?:\/\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/g)) add(m[1], m[2].replace(/<[^>]+>/g, "").replace(/\(opens in a new tab\)|↗/g, ""), "ref", where);
+  for (const m of t.matchAll(/<a [^>]*href="(https?:\/\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/g)) add(decodeHtml(m[1]), decodeHtml(m[2].replace(/<[^>]+>/g, "")).replace(/\(opens in a new tab\)|↗/g, ""), "ref", where);
 }
 const DATA_TOOLS = [
   ["https://open-meteo.com/", "Open-Meteo: weather forecast API (live readings)", "Heat right now"],
@@ -140,7 +151,10 @@ const GROUPS = [
 ];
 const counts = Object.fromEntries(GROUPS.map(g => [g.kind, all.filter(x => x.kind === g.kind).length]));
 GROUPS.splice(0, GROUPS.length, ...GROUPS.filter(g => counts[g.kind]));
-const li = x => `<li data-q="${esc((x.label + " " + (x.meta || "") + " " + x.domain + " " + [...x.where].join(" ")).toLowerCase())}">${x.no ? `<span class="refs__no">${x.no}</span>` : ""}<a class="refs__t" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label)}<span class="visually-hidden"> (opens in a new tab)</span></a><span class="refs__m">${[x.meta && esc(x.meta), x.scholar ? "search on Google Scholar" : esc(x.domain)].filter(Boolean).join(" · ")}</span>${x.where.size ? `<span class="refs__where">Used on: ${[...x.where].sort().map(esc).join(" · ")}</span>` : ""}</li>`;
+// a title stored HTML-escaped (some Europe PMC titles carry &lt;i&gt; for italics) is decoded once and its inline
+// formatting tags dropped, so it reads as words and is escaped exactly once; any other angle bracket stays as text
+const title = l => decodeHtml(l).replace(/<\/?(?:i|b|em|strong|sub|sup)>/gi, "");
+const li = x => `<li data-q="${esc((title(x.label) + " " + (x.meta || "") + " " + x.domain + " " + [...x.where].join(" ")).normalize("NFC").toLowerCase())}">${x.no ? `<span class="refs__no">${x.no}</span>` : ""}<a class="refs__t" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(title(x.label))}<span class="visually-hidden"> (opens in a new tab)</span></a><span class="refs__m">${[x.meta && esc(x.meta), x.scholar ? "search on Google Scholar" : esc(x.domain)].filter(Boolean).join(" · ")}</span>${x.where.size ? `<span class="refs__where">Used on: ${[...x.where].sort().map(esc).join(" · ")}</span>` : ""}</li>`;
 const ICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2316202B'/%3E%3Cpath d='M5 14 Q16 4 27 14' fill='none' stroke='%23F26430' stroke-width='4.5' stroke-linecap='round'/%3E%3Cpath d='M9 13 V27 M23 13 V27' stroke='%23F6E7D7' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E";
 const V = (fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/styles\.css\?v=(\d+)/) || [, "1"])[1];
 const total = all.length;
@@ -180,20 +194,25 @@ const html = `<!DOCTYPE html>
       <p class="eyebrow">Sources and references</p>
       <h1 class="h2 refs__h">Everything we cite, <br>in one place.</h1>
       <p class="refs__intro">Every claim on Common Shade links to its source. Each entry below shows who published it and where on the site it is used.</p>
-      <nav class="refs__index" aria-label="The ${total} sources, by kind">${GROUPS.map(g => `<a href="#${g.id}"><b>${counts[g.kind].toLocaleString("en")}</b><span>${esc(g.short)}</span></a>`).join("")}</nav>
-      <div class="refs__bar">
-        <label for="refs-search" class="visually-hidden">Search the sources</label>
-        <input id="refs-search" type="search" autocomplete="off" placeholder="Search ${total.toLocaleString("en")} sources: WHO, wet-bulb, India, insurance">
+      <div class="refs__bar" role="search" aria-label="Sources">
+        <label for="refs-search" class="refs__label">Search sources</label>
+        <div class="refs__row">
+          <input id="refs-search" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search" aria-describedby="refs-count" placeholder="WHO, wet-bulb, Akola, insurance">
+          <button type="button" class="refs__clear" id="refs-clear" hidden>Clear search</button>
+        </div>
         <p class="refs__count" id="refs-count" role="status" aria-live="polite">${total.toLocaleString("en")} sources</p>
       </div>
+      <details class="refs__more" id="refs-browse"><summary>Browse by source type</summary>
+        <nav class="refs__index" aria-label="The ${total} sources, by kind">${GROUPS.map(g => `<a href="#${g.id}" data-g="${g.id}"><b data-n="${counts[g.kind]}">${counts[g.kind].toLocaleString("en")}</b><span>${esc(g.short)}</span></a>`).join("")}</nav>
+      </details>
+      <details class="refs__more" id="refs-watch"><summary>Watch the introduction</summary><!--explainer-slot--><!--/explainer-slot--></details>
 ${GROUPS.map(g => `      <section class="refs__group" id="${g.id}" aria-labelledby="${g.id}-h">
-        <h2 id="${g.id}-h">${esc(g.h)} <span class="refs__n">${counts[g.kind]}</span></h2>
+        <h2 id="${g.id}-h">${esc(g.h)} <span class="refs__n" data-n="${counts[g.kind]}">${counts[g.kind].toLocaleString("en")}</span></h2>
         <p class="refs__note">${esc(g.p)}</p>
         <ul class="refs__list refs__list--${g.kind}">
 ${all.filter(x => x.kind === g.kind).map(x => "          " + (x.aidmi ? AIDMI.sourcesLi(x.aidmi, esc) : li(x))).join("\n")}
         </ul>
       </section>`).join("\n")}
-      <p class="refs__none" id="refs-none" hidden>No source matches that search.</p>
     </div>
   </main>
   <footer class="wkp-foot">
@@ -202,15 +221,44 @@ ${all.filter(x => x.kind === g.kind).map(x => "          " + (x.aidmi ? AIDMI.so
     </div>
   </footer>
   <script>
+  /* search the list: case-insensitive, every word must appear (multiword AND), repeated spaces ignored, no pattern
+     syntax, so punctuation is safe. Rows are only shown or hidden (never rebuilt); the overall count, each group's
+     count, the links by kind and the group headings follow the same match, and one polite status says the result.
+     Nothing typed is stored or sent. */
   (function () {
-    var q = document.getElementById("refs-search"), items = [].slice.call(document.querySelectorAll(".refs__list li")),
-        groups = [].slice.call(document.querySelectorAll(".refs__group")), count = document.getElementById("refs-count"), none = document.getElementById("refs-none");
-    q.addEventListener("input", function () {
-      var words = q.value.toLowerCase().split(/\\s+/).filter(Boolean), shown = 0;
-      items.forEach(function (li) { var ok = words.every(function (w) { return li.dataset.q.indexOf(w) >= 0; }); li.hidden = !ok; if (ok) shown++; });
-      groups.forEach(function (g) { g.hidden = !g.querySelector("li:not([hidden])"); });
-      count.textContent = words.length ? shown + " of ${total.toLocaleString("en")} sources" : "${total.toLocaleString("en")} sources"; none.hidden = shown > 0;
+    "use strict";
+    var q = document.getElementById("refs-search"), clear = document.getElementById("refs-clear"), count = document.getElementById("refs-count"),
+        watch = document.getElementById("refs-watch"), TOTAL = ${total}, fmt = function (n) { return n.toLocaleString("en"); };
+    if (!q || !count) return;
+    var groups = [].slice.call(document.querySelectorAll(".refs__group")).map(function (g) {
+      return { el: g, n: g.querySelector(".refs__n"), link: document.querySelector('.refs__index a[data-g="' + g.id + '"]'),
+        items: [].slice.call(g.querySelectorAll(".refs__list > li")).map(function (li) { return { li: li, q: li.getAttribute("data-q") || "" }; }) };
     });
+    var last = null, t = 0;
+    function words() { return (q.value.normalize ? q.value.normalize("NFC") : q.value).replace(/[\\s\\u00a0]+/g, " ").trim().toLowerCase().split(" ").filter(Boolean); }
+    function say(n, w) {
+      count.textContent = !w.length ? fmt(TOTAL) + " sources" : n ? fmt(n) + " of " + fmt(TOTAL) + " sources match" : "No sources match your search. Try a shorter name or fewer words.";
+    }
+    function run() {
+      var w = words(), key = w.join(" "); if (key === last) return; last = key;
+      var shown = 0;
+      groups.forEach(function (g) {
+        var k = 0;
+        g.items.forEach(function (it) {
+          var ok = true; for (var i = 0; i < w.length && ok; i++) ok = it.q.indexOf(w[i]) >= 0;
+          if (it.li.hidden === ok) it.li.hidden = !ok; if (ok) k++;
+        });
+        shown += k; g.el.hidden = !k;
+        var all = +g.n.getAttribute("data-n");
+        g.n.textContent = w.length ? fmt(k) + " of " + fmt(all) : fmt(all);
+        if (g.link) { g.link.hidden = !k; g.link.querySelector("b").textContent = fmt(w.length ? k : all); }
+      });
+      clear.hidden = !q.value.length; if (watch) watch.hidden = !!w.length;
+      clearTimeout(t); t = setTimeout(function () { say(shown, w); }, w.length ? 250 : 0);
+    }
+    q.addEventListener("input", run);
+    clear.addEventListener("click", function () { q.value = ""; run(); q.focus(); });
+    if (q.value) run();   // a value the browser kept on going back
   })();
   </script>
 </body>

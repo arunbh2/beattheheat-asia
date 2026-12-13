@@ -1,5 +1,6 @@
 // Places each site explainer (site.js) on its page: below the heading and opening paragraph, or, where a page
-// already has a short film, before its first section heading. Captions are part of the picture. Safe to run again.
+// already has a short film, before its first section heading, or inside the page's own <!--explainer-slot-->. Captions
+// are part of the picture. Safe to run again.
 "use strict";
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..", ".."), SITE = require("./site");
@@ -14,6 +15,9 @@ for (const f of SITE) {
   const block = `<!--explainer-->${CSS}<figure class="cs-ex"><video controls playsinline preload="none" width="1920" height="1080" poster="/media/explainers/${f.id}.jpg" aria-label="${esc(f.watch || f.term)}: an explainer film with captions in the picture">` +
     `<source src="/media/explainers/${f.id}.mp4" type="video/mp4"></video><figcaption><b>Watch: ${esc(f.watch || f.term)}</b> · ${len(T.total)} · narrated, captions in the picture</figcaption></figure><!--/explainer-->`;
   let s = fs.readFileSync(page, "utf8").replace(/\n*<!--explainer-->[\s\S]*?<!--\/explainer-->\n*/g, "");
+  // a page can give its film a place of its own (/sources/ puts it in "Watch the introduction", below the search)
+  const slot = s.indexOf("<!--explainer-slot-->");
+  if (slot >= 0) { const at = slot + 21; s = s.slice(0, at) + block + s.slice(at); fs.writeFileSync(page, s); n++; continue; }
   const h = s.indexOf("</h1>"); if (h < 0) continue;
   let at;
   if (f.place === "h2") { at = s.indexOf("<h2", h); if (at < 0) continue; }
