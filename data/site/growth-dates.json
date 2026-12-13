@@ -8541,6 +8541,15 @@
    "org": true
   },
   {
+   "url": "https://repository.unescap.org/bitstreams/e55f8a9e-2e7a-414e-8e2e-4eb004248335/download",
+   "label": "ESCAP, Asia-Pacific Disaster Report 2025",
+   "root": "experience",
+   "org": false,
+   "date": "2025",
+   "precision": "year",
+   "how": "label"
+  },
+  {
    "url": "https://reproducibility.worldbank.org/index.php/catalog/278/study-description",
    "label": "measured",
    "root": "financing",
@@ -18241,7 +18250,7 @@
   },
   {
    "url": "https://www.wiego.org/wp-content/uploads/2025/11/Too-Hot-to-Work-Heat-Impacts-on-Home-Based-Workers-and-Street-Vendors-in-Bangkok.pdf",
-   "label": "WIEGO and HomeNet Thailand, 2025",
+   "label": "WIEGO and HomeNet Thailand, Too Hot to Work, 2025",
    "root": "experience",
    "org": false,
    "date": "2025-11",
