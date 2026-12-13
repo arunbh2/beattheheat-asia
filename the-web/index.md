@@ -1,7 +1,7 @@
 ---
 title: "The web of extreme heat: every consequence, system by system | Common Shade"
 url: https://beattheheat.asia/the-web/
-updated: 2026-12-12
+updated: 2026-12-13
 licence: CC BY 4.0
 ---
 

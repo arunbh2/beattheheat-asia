@@ -1,7 +1,7 @@
 ---
 title: "Nepal: heat country snapshot"
 url: https://beattheheat.asia/countries/nepal/
-updated: 2026-12-12
+updated: 2026-12-13
 licence: CC BY 4.0
 ---
 

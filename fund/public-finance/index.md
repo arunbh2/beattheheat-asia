@@ -1,7 +1,7 @@
 ---
 title: "Public finance and extreme heat: what budgets show, and what they do not yet see"
 url: https://beattheheat.asia/fund/public-finance/
-updated: 2026-12-12
+updated: 2026-12-13
 licence: CC BY 4.0
 ---
 

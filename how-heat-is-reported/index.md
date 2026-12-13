@@ -1,7 +1,7 @@
 ---
 title: "How extreme heat is reported in South and Southeast Asia"
 url: https://beattheheat.asia/how-heat-is-reported/
-updated: 2026-12-12
+updated: 2026-12-13
 licence: CC BY 4.0
 ---
 

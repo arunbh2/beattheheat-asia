@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Ho Chi Minh City: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/hochiminh/
-updated: 2026-12-12
+updated: 2026-12-13
 licence: CC BY 4.0
 ---
 

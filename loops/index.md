@@ -1,7 +1,7 @@
 ---
 title: "Vicious cycles of extreme heat, and where they can be broken | Common Shade"
 url: https://beattheheat.asia/loops/
-updated: 2026-12-12
+updated: 2026-12-13
 licence: CC BY 4.0
 ---
 

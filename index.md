@@ -29,6 +29,8 @@ Extreme heat at the centre, 10 systems around it, 92 consequences, 22 vicious cy
 - -
 - -
 
+[The Heat Clock 02:00 · Dhaka Spend a minute](#day)
+
 Explore the evidence base
 
 ## The scale of Common Shade
@@ -171,6 +173,10 @@ A day in the heat
 ## Spend a day in the heat
 
 One hot day across the region, hour by hour. The people here are illustrative composites, not real individuals; the cycles they are caught in are on the map.
+
+The Heat Clock
+
+Choose an hour
 
 - [02:00The night that never coolsA garment worker in Dhaka](https://beattheheat.asia/story/#watch-day-0200)
 - [06:00Salt in the canalA rice farmer in Viet Nam’s Mekong Delta](https://beattheheat.asia/story/#watch-day-0600)

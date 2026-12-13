@@ -1,7 +1,7 @@
 ---
 title: "Paying for heat protection | Common Shade"
 url: https://beattheheat.asia/finance/
-updated: 2026-12-12
+updated: 2026-12-13
 licence: CC BY 4.0
 ---
 

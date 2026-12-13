@@ -111,12 +111,31 @@ ${bar([{ label: E.checks.parts[0], count: ok, c: TINT[0] }, { label: E.checks.pa
 <ul class="hp-open-q">${E.open(n(C.learningQuestions)).map(([u, t]) => `<li>${a(u, esc(t), "", "ev-open")}</li>`).join("")}</ul>
 </div></section>`;
 
-  // 6. spend a day in the heat
-  const Y = T.DAY;
-  const day = `<section class="hp-band hp-day" id="day" aria-labelledby="day-h" data-invite-after><div class="hp-in">${head("day", Y)}
-<ol class="hp-hours">${D.HEATWAVE_DAY.map(h => `<li>${a(`/story/#watch-day-${h.time.replace(":", "")}`, `<time>${esc(h.time)}</time><b>${esc(h.title)}</b><span>${esc(h.who)}</span>`, "", "day")}</li>`).join("")}</ol>
-<p class="hp-day__go">${a(Y.go[0], esc(Y.go[1]), "btn btn--cta", "day-go")} ${a(Y.story[0], esc(Y.story[1]), "btn btn--ghost", "story")} <small>${esc(Y.storyNote)}</small></p>
+  // 6. spend a day in the heat: the hours as a list, or, with the Heat Clock on (CLOCK.on in tools/home-text.js),
+  // the same list as the clock's stops beside one scene. Switching the clock off gives back exactly the band below.
+  const Y = T.DAY, K = T.CLOCK, CLOCK_ON = !!(K && K.on);
+  const hours = `<ol class="hp-hours">${D.HEATWAVE_DAY.map(h => `<li>${a(`/story/#watch-day-${h.time.replace(":", "")}`, `<time>${esc(h.time)}</time><b>${esc(h.title)}</b><span>${esc(h.who)}</span>`, "", "day")}</li>`).join("")}</ol>`;
+  const goRow = `<p class="hp-day__go">${a(Y.go[0], esc(Y.go[1]), "btn btn--cta", "day-go")} ${a(Y.story[0], esc(Y.story[1]), "btn btn--ghost", "story")} <small>${esc(Y.storyNote)}</small></p>`;
+  let day, strip = "", clockHead = "", clockLoad = "";
+  if (!CLOCK_ON) {
+    day = `<section class="hp-band hp-day" id="day" aria-labelledby="day-h" data-invite-after><div class="hp-in">${head("day", Y)}
+${hours}
+${goRow}
 </div></section>`;
+  } else {
+    const clock = require("./home-clock/build.js")({ D, K, esc, ROOT, V });
+    links.push(...clock.links);
+    day = `<section class="hp-band hp-day" id="day" aria-labelledby="day-h" data-invite-after><div class="hp-in">${head("day", Y)}
+<div class="hk" data-hk><p class="hk-ctl"><span class="hk-ctl__k">${esc(K.k)}</span><button type="button" class="hk-ctl__b" data-hk-motion hidden>${esc(K.motionOn)}</button></p>
+<div class="hk-scene" data-hk-scene>${clock.first}</div>
+<p class="hk-k" id="hk-stops">${esc(K.stops)}</p>
+<div class="hk-bar" aria-labelledby="hk-stops">${hours}</div></div>
+${goRow}
+</div></section>`;
+    strip = clock.strip;
+    clockHead = `\n<link rel="stylesheet" href="/home-clock.css?v=${V}">`;
+    clockLoad = clock.loader;
+  }
 
   const bad = [...new Set(links)].filter(u => !exists(u));
   if (bad.length) throw new Error(`build-home: links to pages that do not exist: ${bad.join(", ")}`);
@@ -149,13 +168,13 @@ ${bar([{ label: E.checks.parts[0], count: ok, c: TINT[0] }, { label: E.checks.pa
 <link rel="preload" href="/fonts/anton-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/fonts/fonts.css?v=1">
 <link rel="stylesheet" href="/styles.css?v=${V}">
-<link rel="stylesheet" href="/home.css?v=${V}">
+<link rel="stylesheet" href="/home.css?v=${V}">${clockHead}
 ${ld.map(j => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join("\n")}
 </head>
 <body class="home">
 <main id="main" class="hp">
 ${open}
-${scale}
+${strip}${scale}
 ${sectors}
 ${doBand}
 ${evidence}
@@ -168,7 +187,7 @@ function go(){var b=document.querySelector("[data-csn-search]"),q;if(!b)return f
 f.addEventListener("submit",function(e){if(go())e.preventDefault()});
 i.addEventListener("input",function(){if(i.value)go()});
 i.addEventListener("pointerdown",function(e){if(go())e.preventDefault()});
-})();</script>
+})();</script>${clockLoad}
 ${GC ? `<script>addEventListener("load",function(){var s=document.createElement("script");s.async=true;s.src="https://gc.zgo.at/count.js";s.dataset.goatcounter="https://${GC}.goatcounter.com/count";document.head.appendChild(s)})</script>` : ""}
 </body>
 </html>
