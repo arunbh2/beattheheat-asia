@@ -33,13 +33,13 @@ const MAP = {
 };
 
 const SCALE = {
-  k: "Authority",
+  k: "Explore the evidence base",
   h: "The scale of Common Shade",
   lede: "One open evidence base, built source by source. Every figure opens its collection.",
 };
 
 const SECTORS = {
-  k: "Relevance",
+  k: "Where heat enters your world",
   h: "Explore heat by sector",
   lede: "Cooling markets, food systems, defence planners, treasuries, banks and investors each see heat through their own models. Each lens reads their documents in their own checked words, then asks what it does not yet see about the people who live with heat.",
   all: ["/understand/#lenses", "Every lens, side by side"],
@@ -48,7 +48,7 @@ const SECTORS = {
 };
 
 const DO = {
-  k: "Utility",
+  k: "What you can do",
   h: "What can you do with it?",
   lede: "Three routes from the evidence to a decision.",
   routes: (n) => [
@@ -64,7 +64,7 @@ const DO = {
 };
 
 const EVIDENCE = {
-  k: "Honesty",
+  k: "What we know and what we don't",
   h: "How far does the evidence go?",
   lede: "Every claim names its source. Where the evidence is thin, the pages say so, and missing public evidence is never read as missing action.",
   kinds: {
@@ -84,7 +84,7 @@ const EVIDENCE = {
 };
 
 const DAY = {
-  k: "Lived reality",
+  k: "A day in the heat",
   h: "Spend a day in the heat",
   lede: "One hot day across the region, hour by hour. The people here are illustrative composites, not real individuals; the cycles they are caught in are on the map.",
   watch: "Watch",
