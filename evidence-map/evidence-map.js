@@ -29,8 +29,17 @@
     rows.forEach(function (r) {
       var k = 0;
       [].forEach.call(r.querySelectorAll(".evm-studies li"), function (li) { var ok = fits(li, s); li.hidden = !ok; if (ok) k++; });
-      [].forEach.call(r.querySelectorAll(".evm-sqs i"), function (i) { i.hidden = !fits(i, s); });
+      [].forEach.call(r.querySelectorAll(".evm-sqs .evm-sq"), function (i) { i.hidden = !fits(i, s); });
       r.hidden = !k; n += k; if (k) cyc++;
+      // the cycle's line counts what is shown: "N of M studies" and the peer-reviewed and regional studies among them
+      var meta = r.querySelector(".evm-meta"), m = meta ? +meta.getAttribute("data-n") : 0;
+      if (meta) {
+        var shownLi = [].filter.call(r.querySelectorAll(".evm-studies li"), function (li) { return !li.hidden; });
+        var peer = shownLi.filter(function (li) { return li.getAttribute("data-g") === "peer"; }).length,
+            reg = shownLi.filter(function (li) { return li.getAttribute("data-asia") === "1"; }).length;
+        meta.textContent = ((s.asia || s.g) ? k + " of " + m + " " + (m === 1 ? "study" : "studies") : m + " " + (m === 1 ? "study" : "studies")) +
+          " · " + peer + " peer-reviewed · " + reg + " from the region";
+      }
     });
     var g = 0; fly.forEach(function (f) { var ok = !s.gap || f.hasAttribute("data-gap"); f.hidden = !ok; if (ok && f.hasAttribute("data-gap")) g++; });
     var filtered = s.asia || s.g;

@@ -264,13 +264,24 @@ const script = `  <script>
     var EQS = ["inc", "any", "na"], P = new URLSearchParams(location.search);
     if (P.get("eq") && [].some.call(eq.options, function (o) { return o.value === P.get("eq"); })) eq.value = P.get("eq");
     if (EQS.indexOf(P.get("eqs")) >= 0) eqs.value = P.get("eqs");
+    /* search matches from the start of a word: "cool" finds "cooling", "roof" finds "roofs" but never "proof" or
+       "waterproofing". Words are runs of Unicode letters, numbers and combining marks; punctuation, hyphens and spaces
+       separate them. A short list of plurals is read as the singular (never every trailing s), and every word typed
+       must be in the same record. Each card is split into words once. */
+    var SEP; try { SEP = new RegExp("[^\\\\p{L}\\\\p{N}\\\\p{M}]+", "u"); } catch (e) { SEP = /[^0-9a-z\u00c0-\uffff]+/; }
+    var SAME = { roofs: "roof", fans: "fan", schools: "school", trees: "tree", workers: "worker", markets: "market" };
+    var nf = function (t) { t = String(t || "").toLowerCase(); return t.normalize ? t.normalize("NFC") : t; };
+    var words = function (t) { return nf(t).split(SEP).filter(Boolean); };
+    var asked = function (t) { return words(t).map(function (w) { return SAME[w] || w; }); };
+    var hasAll = function (toks, ws) { return ws.every(function (w) { for (var i = 0; i < toks.length; i++) if (toks[i].lastIndexOf(w, 0) === 0) return true; return false; }); };
     var cards = [].slice.call(document.querySelectorAll(".sol")), groups = [].slice.call(document.querySelectorAll(".sol-group[id='passive'],.sol-group[id='active'],.sol-group[id='policy']"));
     var types = [].slice.call(document.querySelectorAll(".sol-types button")), type = "", count = document.getElementById("sol-count"), none = document.getElementById("sol-none"), total = cards.length;
+    var toks = cards.map(function (c) { return words(c.dataset.q); });
     function run() {
-      var words = q.value.toLowerCase().split(/\\s+/).filter(Boolean), shown = 0;
-      cards.forEach(function (c) { var d = c.dataset;
+      var ws = asked(q.value), shown = 0;
+      cards.forEach(function (c, ci) { var d = c.dataset;
         var ok = (!type || d.type === type) && (!set.value || (" " + d.settings + " ").indexOf(" " + set.value + " ") >= 0) && (!clim.value || d.clim.indexOf(clim.value) >= 0) &&
-          (!ev.value || d.best === "measured" || d.best === "evaluated") && words.every(function (w) { return d.q.indexOf(w) >= 0; });
+          (!ev.value || d.best === "measured" || d.best === "evaluated") && hasAll(toks[ci], ws);
         var inc = (" " + d.eqi + " ").indexOf(" " + eq.value + " ") >= 0, req = (" " + d.eqr + " ").indexOf(" " + eq.value + " ") >= 0;
         if (eq.value) ok = ok && (eqs.value === "inc" ? inc : eqs.value === "any" ? inc || req : !inc && !req);
         var why = c.querySelector(".sol-why"); if (why) why.parentNode.removeChild(why);
@@ -279,9 +290,17 @@ const script = `  <script>
       groups.forEach(function (g) { g.hidden = !g.querySelector(".sol:not([hidden])"); });
       count.textContent = shown === total ? total + " solutions" : shown + " of " + total + " solutions"; none.hidden = shown > 0;
     }
+    // the equity choice is linkable (?eq= and ?eqs=); other address data and the fragment are left as they are
+    function keep() {
+      if (!window.history || !history.replaceState) return;
+      var p = new URLSearchParams(location.search);
+      if (eq.value) { p.set("eq", eq.value); if (eqs.value !== "inc") p.set("eqs", eqs.value); else p.delete("eqs"); } else { p.delete("eq"); p.delete("eqs"); }
+      var s = p.toString(); history.replaceState(history.state, "", location.pathname + (s ? "?" + s : "") + location.hash);
+    }
+    [eq, eqs].forEach(function (el) { el.addEventListener("change", keep); });
     types.forEach(function (b) { b.addEventListener("click", function () { type = b.dataset.type; types.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); }); run(); }); });
     [q, set, clim, ev, eq, eqs].forEach(function (el) { el.addEventListener("input", run); el.addEventListener("change", run); });
-    document.getElementById("sol-reset").addEventListener("click", function () { q.value = ""; set.value = ""; clim.value = ""; ev.value = ""; eq.value = ""; eqs.value = "inc"; type = ""; types.forEach(function (x, i) { x.setAttribute("aria-pressed", String(i === 0)); }); run(); });
+    document.getElementById("sol-reset").addEventListener("click", function () { q.value = ""; set.value = ""; clim.value = ""; ev.value = ""; eq.value = ""; eqs.value = "inc"; type = ""; types.forEach(function (x, i) { x.setAttribute("aria-pressed", String(i === 0)); }); keep(); run(); });
     if (eq.value) run();
     function openHash() { var id = decodeURIComponent(location.hash.slice(1)), el = id && document.getElementById(id); if (el && el.tagName === "DETAILS") { el.open = true; el.scrollIntoView({ block: "start" }); } }
     document.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest("a[data-open]"); if (a) setTimeout(openHash, 0); });

@@ -120,7 +120,7 @@ function header(pathname, title) {
         ${panel(g, pathname)}</li>`).join("")}</ul>
     </nav>
     <div class="csn__tools">
-      <a class="csn__map" href="/story/#explore" aria-label="${esc(W.map_name)}">${MAPI}<span>${esc(W.map)}</span></a>
+      <a class="csn__nj csn__map" href="/story/#explore">${esc(W.map)}</a>
       <a class="csn__signals" href="/signals/"${here("/signals/")} aria-label="${esc(W.signals_name)}"><span class="csn__sdot" aria-hidden="true"></span><span>${esc(W.signals)}</span></a>
       <button type="button" class="csn__search" data-csn-search aria-label="${esc(W.search_name)}">${LENS}<span>${esc(W.search)}</span><kbd aria-hidden="true">/</kbd></button><a class="csn__nj" href="/sources/">${esc(W.nojs_search)}</a>
       <button type="button" class="csn__start" data-csn-paths><span data-csn-pathlabel>${esc(W.start)}</span></button><a class="csn__nj csn__nj--start" href="/paths/">${esc(W.nojs_start)}</a>
@@ -128,8 +128,6 @@ function header(pathname, title) {
     </div>
   </div>
   <div class="csn__scrim" aria-hidden="true" hidden></div>
-  ${c.length > 1 ? `<nav class="csn__crumbs" aria-label="You are here"><ol>${c.map(([u, t], i) => i === c.length - 1 ? `<li aria-current="page">${esc(t)}</li>` : `<li><a href="${u}">${esc(t)}</a></li>`).join("")}</ol></nav><script>${NOTE_JS}</script>` : ""}
-  <div class="csn__pathbar" data-csn-pathbar hidden></div>
   <div class="csn__sheet" id="csn-sheet" role="dialog" aria-modal="true" aria-label="${esc(W.menu)}" hidden>
     <div class="csn__dtop"><form class="csn__dq" role="search" data-csn-dq><label for="csn-dq">${esc(W.drawer_search)}</label><span class="csn__dqrow"><input id="csn-dq" type="search" enterkeyhint="search" autocomplete="off"><button type="submit">${LENS}<span>${esc(W.drawer_search_go)}</span></button></span></form><button type="button" class="csn__dx" data-csn-close>${esc(W.close)}</button></div>
     <a class="csn__dmap" href="/story/#explore">${MAPI}<span>${esc(W.map)}</span></a>
@@ -139,7 +137,8 @@ function header(pathname, title) {
   </div>
   <dialog class="csn-d" id="csn-search-d" aria-label="Search the site"><form method="dialog" class="csn-d__bar"><label class="csn-vh" for="csn-q">Search the site</label>${LENS}<input id="csn-q" type="search" role="combobox" aria-controls="csn-res" aria-expanded="false" aria-autocomplete="list" placeholder="Search: a city, a term, a solution, a funder…" autocomplete="off"><button class="csn-d__x" aria-label="Close search">Esc</button></form><p class="csn-d__hint" id="csn-hint">Guides, places, cycles, the glossary, tools, local practices and businesses. Use ↑ ↓ and Enter.</p><div class="csn-d__chips" id="csn-chips"><span>Try</span><button type="button">Ahmedabad</button><button type="button">Insurance</button><button type="button">Cool roofs</button><button type="button">Disability</button><button type="button">Signals</button></div><ul class="csn-d__res" id="csn-res" role="listbox" aria-label="Results"></ul></dialog>
   <dialog class="csn-d csn-d--paths" id="csn-paths-d" aria-labelledby="csn-paths-h"><form method="dialog"><button class="csn-d__x csn-d__x--top" aria-label="Close">Close</button></form><div id="csn-paths-body"></div></dialog>
-</header>${c.length > 1 ? "" : `<script>${NOTE_JS}</script>`}`;
+</header>
+<div class="csn-sub">${c.length > 1 ? `<nav class="csn__crumbs" aria-label="You are here"><ol>${c.map(([u, t], i) => i === c.length - 1 ? `<li aria-current="page">${esc(t)}</li>` : `<li><a href="${u}">${esc(t)}</a></li>`).join("")}</ol></nav>` : ""}<script>${NOTE_JS}</script><div class="csn__pathbar" data-csn-pathbar hidden></div></div>`;
 }
 
 // what the menu's spotlights may say at a given moment, worked out at build time (tools/build-nav.js writes it to
@@ -239,15 +238,22 @@ function footer(pathname, title, updated) {
 // the drawer's rules, written once and used twice: below 1024px by media query (so the first paint is right before any script
 // runs), and at any width when the row cannot fit (csn--d, set by the fitting script)
 const DRAWER = s => `${s} .csn__main{display:none}${s} .csn__burger{display:inline-flex}${s} .csn__in{min-height:60px;gap:8px 12px}${s}.csn--slim .csn__in{min-height:56px}${s} .csn__tools{gap:2px 4px}${s} .csn__tools>.csn__signals{display:none}${s} .csn__map,${s} .csn__search{min-width:44px;justify-content:center;padding:0 10px}${s} .csn__map span,${s} .csn__search span,${s} .csn__search kbd{display:none}${s} .csn__start{padding:0 16px}`;
+// Phase 1 (13 December 2026): crumbs, the State of the field notice and path progress sit in .csn-sub, in normal flow
+// under the sticky row, so they scroll away; the map is Understand's first row ("Explore the systems map"), in the
+// drawer and on the homepage, so the desktop row keeps no second copy (NOSCRIPT in build-nav.js shows it again).
+// PIN_JS: sticky filter bars (.sol-bar, .refs__bar) sit under the real sticky stack; one that would leave less than half
+// the screen for results scrolls with the page instead (is-unpinned), and a pinned one adds its height to anchor
+// scrolling (--pin-h). build-nav.js adds it only to pages that have such a bar, so other pages carry none of it.
+const PIN_JS = "(function(){var bars=[].slice.call(document.querySelectorAll(\".sol-bar,.refs__bar\"));if(!bars.length)return;function pin(){var st=parseFloat(getComputedStyle(document.documentElement).getPropertyValue(\"--tk-h\"))||0,hh=(document.querySelector(\"header.csn\")||{getBoundingClientRect:function(){return{height:0}}}).getBoundingClientRect().height,vh=innerHeight,ph=0;bars.forEach(function(b){var cs=getComputedStyle(b);if(b.offsetParent===null&&cs.position!==\"fixed\"){return}b.classList.remove(\"is-unpinned\");var stuck=getComputedStyle(b).position===\"sticky\",h=b.getBoundingClientRect().height;if(stuck&&vh-st-hh-h<vh/2)b.classList.add(\"is-unpinned\");else if(stuck&&h>ph)ph=h});document.documentElement.style.setProperty(\"--pin-h\",ph+\"px\")}pin();addEventListener(\"resize\",pin);if(window.ResizeObserver){var ro=new ResizeObserver(pin);bars.forEach(function(b){ro.observe(b)})}})();";
 const CSS = `
 /* the header sizes its boxes the same on every page, including pages that do not load styles.css (city dossiers) */
-.csn,.csn *,.csn *::before,.csn *::after{box-sizing:border-box}html:has(.csn){scroll-padding-top:calc(var(--csn-h,72px) + var(--tk-h,0px) + 16px)}
-.csn,.csf,.csn-d,.csp{--ink:#16202B;--ink2:#39424D;--grey:#5E6570;--canvas:#FAF7F2;--sand:#F2E7D9;--spot:#F6EFE6;--line:#E6DFD4;--stroke:#7A7368;--orange:#F26430;--ember:#B8401A;--teal:#1D6E64;--green:#17703A;font-family:"Hanken Grotesk","Hanken fallback","Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);line-height:1.4}
+.csn,.csn *,.csn *::before,.csn *::after,.csn-sub,.csn-sub *{box-sizing:border-box}html:has(.csn){scroll-padding-top:calc(var(--csn-h,72px) + var(--tk-h,0px) + var(--pin-h,0px) + 16px)}
+.csn,.csn-sub,.csf,.csn-d,.csp{--ink:#16202B;--ink2:#39424D;--grey:#5E6570;--canvas:#FAF7F2;--sand:#F2E7D9;--spot:#F6EFE6;--line:#E6DFD4;--stroke:#7A7368;--orange:#F26430;--ember:#B8401A;--teal:#1D6E64;--green:#17703A;font-family:"Hanken Grotesk","Hanken fallback","Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);line-height:1.4}
 .csn[tabindex="-1"]:focus{outline:none}
 /* the shared header (the owner's navigation brief, 13 December 2026): brand, four sections, then the map, Signals, Search and
    Start here, the one filled control. 72px tall, 56px once scrolled; a full-width panel opens under it on wide screens and a
    drawer below 1024px or when the row cannot fit (the fit steps are csn--f1 to f4, then the drawer, csn--d, with csn--m1 to m5) */
-.csn{position:sticky;top:var(--tk-h,0px);z-index:60;margin:0!important;padding:0!important;max-width:none!important;display:block!important;background:var(--canvas);border-bottom:1px solid var(--line)}
+.csn{position:sticky;top:var(--tk-h,0px);z-index:60;margin:0!important;padding:0!important;max-width:none!important;display:block!important;background:var(--canvas);border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
 .csn a,.csf a,.csn-d a,.csp a{color:var(--ink);margin:0}
 :where(.csn,.csn-d,.csf,.csp) button{font:inherit;color:inherit;cursor:pointer}
 .csn__in{max-width:1400px;margin:0 auto;padding:0 clamp(16px,3.5vw,40px);min-height:72px;display:flex;align-items:center;gap:8px 24px;transition:min-height .2s var(--csn-ease,ease)}
@@ -259,7 +265,7 @@ const CSS = `
 .csn__gb{position:relative;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;border:0;background:none;font-size:1rem!important;font-weight:650!important;line-height:1.2;color:var(--ink);white-space:nowrap}
 .csn__gb::after{content:"";position:absolute;left:12px;right:12px;bottom:5px;height:2px;background:transparent}
 .csn__gb.is-here::after{height:1px;background:var(--ink)}
-.csn__gb[aria-expanded="true"]::after{height:2px;background:var(--orange)}
+.csn__gb[aria-expanded="true"]::after{height:2px;background:var(--ink)}
 .csn__chev{width:11px;height:8px;flex:none;transition:transform .15s var(--csn-ease,ease)}
 .csn__gb[aria-expanded="true"] .csn__chev,.csn__chb[aria-expanded="true"] .csn__chev{transform:rotate(180deg)}
 .csn__gl{display:none}
@@ -310,7 +316,10 @@ const CSS = `
 .csn__btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 16px;border:1.5px solid var(--ink);border-radius:999px;background:#fff;font-weight:700;font-size:.88rem}
 @media (hover:hover) and (pointer:fine){.csn__btn:hover{background:var(--ink);color:var(--canvas)}}
 .csn__btn--wide{width:100%;min-height:48px}
-.csn__crumbs{max-width:1280px;margin:0 auto;padding:0 clamp(16px,3vw,32px) 8px;font-size:.8rem;color:var(--grey)}
+.csn-sub{font-family:"Hanken Grotesk","Hanken fallback","Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+.csn-sub a{color:var(--ink)}
+.csn__pathbar:not([hidden]){padding-top:8px}
+.csn__crumbs{max-width:1280px;margin:0 auto;padding:8px clamp(16px,3vw,32px) 0;font-size:.8rem;color:var(--grey)}
 .csn__crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 0}
 .csn__crumbs li{display:inline}.csn__crumbs li+li::before{content:"›";margin:0 8px;color:var(--orange)}
 .csn__crumbs a{color:var(--grey);text-decoration-line:underline;text-decoration-thickness:2px;text-decoration-color:var(--line);text-underline-offset:3px}
@@ -340,7 +349,7 @@ const CSS = `
 .csn__dend{display:grid;gap:2px;margin-top:12px!important}
 .csn__dend a{display:flex;align-items:center;gap:8px;min-height:48px;font-weight:700;text-decoration:none}
 .csn__start--d{display:flex;width:100%;min-height:48px;margin-top:12px}
-.csn a:focus-visible,.csn button:focus-visible,.csn summary:focus-visible,.csn-d :focus-visible,.csp a:focus-visible,.csp button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.csn a:focus-visible,.csn button:focus-visible,.csn-sub a:focus-visible,.csn-sub button:focus-visible,.csn summary:focus-visible,.csn-d :focus-visible,.csp a:focus-visible,.csp button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .csf a:focus-visible,.csf button:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
 .csn-vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .csn-skip{position:absolute;left:12px;top:0;transform:translateY(-110%);z-index:70;padding:10px 16px;background:#16202B;color:#FAF7F2!important;font-weight:700;border-radius:0 0 8px 8px}.csn-skip:focus{transform:none}
@@ -738,4 +747,4 @@ $$("[data-csn-copy]").forEach(function(b){b.addEventListener("click",function(){
 })();`;
 }
 
-module.exports = { SHARE_BUTTON, GROUPS, PATHS, NAMES, TEXT, MENU, header, footer, ending, pathCards, CSS, JS: js(), esc, groupOf, openSnapshot, spotValid, browse, allN, countOf };
+module.exports = { PIN_JS, SHARE_BUTTON, GROUPS, PATHS, NAMES, TEXT, MENU, header, footer, ending, pathCards, CSS, JS: js(), esc, groupOf, openSnapshot, spotValid, browse, allN, countOf };

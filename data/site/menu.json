@@ -7,7 +7,7 @@
       "primary": ["Read the five-act story", "/story/"],
       "cols": [
         { "h": "Systems and places", "rows": [
-          ["Systems map", "/story/#explore", "Trace how one harm spreads"],
+          ["Explore the systems map", "/story/#explore", "Trace how one harm spreads"],
           ["Vicious cycles", "/story/#loops", "Find where cycles can break"],
           ["City profiles", "/cities/", "Explore heat in your city", "cities"],
           ["The wet-bulb wall", "/wet-bulb-wall/", "See how humidity changes risk"],
@@ -22,7 +22,7 @@
         ] }
       ],
       "spot": "clock",
-      "mobile": ["Systems map", "Vicious cycles", "City profiles", "Read the five-act story"]
+      "mobile": ["Explore the systems map", "Vicious cycles", "City profiles", "Read the five-act story"]
     },
     "act": {
       "short": "Act",
