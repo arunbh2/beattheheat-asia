@@ -7,11 +7,11 @@ licence: CC BY 4.0
 
 > A plateau city that has lost most of its tree cover and lakes as it has grown and warmed. Heat plan: no published city heat plan found.
 
-City dossier · India
+City dossier · Karnataka, India
 
 # Bengaluru
 
-No published city heat plan found
+[No published city heat plan found](#plan) 3 state-level plans for Karnataka on file
 
 A plateau city that has lost most of its tree cover and lakes as it has grown and warmed. The evidence read here ties 2 vicious cycles to Bengaluru: the dying-green loop, the overwhelmed-clinic loop.
 
@@ -36,6 +36,8 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
 The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-bengaluru). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+
+On this page
 
 ## The heat action plan
 

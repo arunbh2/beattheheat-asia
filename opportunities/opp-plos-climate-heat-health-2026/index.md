@@ -17,13 +17,13 @@ Partnership or support callFor organisationsDirect heat relevanceOpenVerified
 
 Research articles on heat and health, including the impacts of extreme heat events, heat resilience in healthcare systems, and heat-health alerts and early warning systems.
 
-**Location**: Open to research from anywhere.
-
-**Why this is relevant to heat**: Heat and health is the subject of the call.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: Open to research from anywhere.
+
 **Funding**: No payment or funding: an unpaid contribution
+
+**Why this is relevant to heat**: Heat and health is the subject of the call.
 
 **Source checked**: 9 December 2026
 

@@ -17,13 +17,13 @@ Consulting RFP or tenderFor organisationsDirect heat relevanceDeadline passedVer
 
 Desk review and evidence mapping of occupational exposure to excessive heat and its impacts on workers' safety and health in Thailand.
 
-**Location**: Thailand.
-
-**Why this is relevant to heat**: Occupational heat exposure is the subject.
-
 **Deadline**: 2 November 2026, 17:00 GMT+1As published: “02-Nov-2026 17:00 (GMT 1.00)”
 
+**Location**: Thailand.
+
 **Funding**: Not published
+
+**Why this is relevant to heat**: Occupational heat exposure is the subject.
 
 **Source checked**: 9 December 2026
 

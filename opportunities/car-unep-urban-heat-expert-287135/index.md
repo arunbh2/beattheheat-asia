@@ -15,13 +15,13 @@ licence: CC BY 4.0
 
 Individual consultancyFor individualsDirect heat relevanceDeadline passedVerified
 
-**Location**: Listed under the Paris duty station; the work covers 50 cities in India.
-
-**Why this is relevant to heat**: Carries out urban heat island assessments and adaptation strategies for 50 Indian cities, following the UNEP-CEPT methodology.
-
 **Deadline**: 15 November 2026, 23:59 ETAs published: “Closes 16 November 2026, 04:59 UTC (15 November, 23:59 in New York)”
 
+**Location**: Listed under the Paris duty station; the work covers 50 cities in India.
+
 **Pay**: Not disclosed
+
+**Why this is relevant to heat**: Carries out urban heat island assessments and adaptation strategies for 50 Indian cities, following the UNEP-CEPT methodology.
 
 **Source checked**: 5 December 2026
 

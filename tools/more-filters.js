@@ -1,0 +1,7 @@
+// "More filters": the secondary choices of a database or directory page in one native disclosure, with a count of the
+// ones set (Phase 2 page templates, December 2026). more(inner) wraps the controls; the script after it keeps the count
+// right when a reader changes a choice, resets the page, or arrives with choices in the address.
+"use strict";
+const MORE_JS = `(function(){var d=document.currentScript.previousElementSibling;if(!d||d.tagName!=="DETAILS")return;var n=d.querySelector(".cs-more__n");function c(){var k=0;d.querySelectorAll("select,input").forEach(function(e){if(e.type==="checkbox"||e.type==="radio"){if(e.checked!==e.defaultChecked)k++}else if(e.tagName==="SELECT"){var o=e.querySelector("option[selected]")||e.options[0];if(o&&e.value!==o.value)k++}else if(e.value!==e.defaultValue)k++});n.textContent=k?String(k):"";n.setAttribute("aria-label",k?k+(k===1?" filter set":" filters set"):"");if(k&&!d.dataset.seen){d.open=true}d.dataset.seen=1}d.addEventListener("change",c);d.addEventListener("input",c);document.addEventListener("click",function(e){if(e.target.closest("[type=reset],[data-hap-reset],[data-reset],.sol-reset"))setTimeout(c,0)});addEventListener("load",function(){setTimeout(c,0)});addEventListener("popstate",function(){setTimeout(c,0)})})()`;
+const more = (inner, label = "More filters") => `<details class="cs-more"><summary>${label} <span class="cs-more__n"></span></summary><div class="cs-more__b">${inner}</div></details><script>${MORE_JS}</script>`;
+module.exports = { MORE_JS, more };

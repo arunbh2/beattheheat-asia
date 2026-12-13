@@ -17,13 +17,13 @@ Grant or funding callFor organisationsHeat-network organisationDeadline passedVe
 
 Ecosystem-based adaptation projects.
 
-**Location**: ODA-eligible countries, with priority for least developed countries and small island states.
-
-**Why this is relevant to heat**: Ecosystem-based measures such as urban greening can lower heat; fit depends on the call's priorities.
-
 **Deadline**: 26 October 2026 (cut-off time not published)As published: “26 October 2026”
 
+**Location**: ODA-eligible countries, with priority for least developed countries and small island states.
+
 **Funding**: Up to USD 250,000 per award
+
+**Why this is relevant to heat**: Ecosystem-based measures such as urban greening can lower heat; fit depends on the call's priorities.
 
 **Source checked**: 5 December 2026
 

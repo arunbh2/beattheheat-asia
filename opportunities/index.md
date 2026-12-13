@@ -13,27 +13,21 @@ Opportunities
 
 Find work, research and funding opportunities to help protect people from extreme heat.
 
-Jobs, individual consultancies, fellowships and research posts for people; grants, research calls, tenders and challenges for organisations. Each links to the official listing, says why it matters for heat, and shows when its source was last checked.
-
-[Jobs and consultancies5 open now · Paid roles and individual consultancies, each linked to the employer's own listing.](?view=jobs)[Funding and RFPs6 open now · Grants, research calls, tenders and challenges for organisations.](?view=funding)[Fellowships and research7 open now · Fellowships, studentships, internships, research posts and research funding calls.](?view=research)
-
-Checked 9 of 387 network organisations in the latest review cycle (5 December 2026 to 10 December 2026). [How complete is this?](https://beattheheat.asia/opportunities/coverage/)
-
-18 open opportunities with direct or related heat relevance; 4 more at heat-network organisations; 19 in the archive.
-
 Consulting RFP or tenderFor organisationsRelated to heat resilienceOpenVerified
 
 ### [APCRDA tender: district cooling system for business entities along Seed Access Road, Amaravati (PPP)](https://beattheheat.asia/opportunities/opp-apcrda-district-cooling-seed-road-2026/)
 
 Amaravati Capital Region Development Authority (APCRDA)
 
-**Location**: Amaravati, Andhra Pradesh, India.
-
-**Why this is relevant to heat**: District cooling supplies chilled water to cool buildings; the notice names cooling, not heat or health.
-
 **Deadline**: 15 December 2026 (cut-off time not published)As published: “Tender/Auction Valid up to 15/12/2026”
 
+**Location**: Amaravati, Andhra Pradesh, India.
+
 **Funding**: Not published
+
+**Who can apply and from where**: Bidders through APCRDA's procurement; eligibility is set in the tender document.
+
+**Why this is relevant to heat**: District cooling supplies chilled water to cool buildings; the notice names cooling, not heat or health.
 
 **Source checked**: 5 December 2026
 
@@ -42,8 +36,6 @@ Eligibility and source details
 **Experience**: Not stated
 
 **Contract or duration**: Not stated
-
-**Who can apply and from where**: Bidders through APCRDA's procurement; eligibility is set in the tender document.
 
 **How to apply**: As described on the official listing.
 
@@ -60,13 +52,15 @@ Partnership or support callFor organisationsDirect heat relevanceOpenVerified
 
 [Global Heat Health Information Network (GHHIN) Southeast Asia Hub](https://beattheheat.asia/heat-network/#org-ghhinsea)
 
-**Location**: Southeast Asia.
-
-**Why this is relevant to heat**: Heat prevention and management practices are the subject of the call.
-
 **Deadline**: 18 December 2026 (cut-off time not published)As published: “by 18 December 2026”
 
+**Location**: Southeast Asia.
+
 **Funding**: No payment or funding: an unpaid contribution
+
+**Who can apply and from where**: Community members, practitioners and knowledge-holders.
+
+**Why this is relevant to heat**: Heat prevention and management practices are the subject of the call.
 
 **Source checked**: 5 December 2026
 
@@ -75,8 +69,6 @@ Eligibility and source details
 **Experience**: Not stated
 
 **Contract or duration**: Not stated
-
-**Who can apply and from where**: Community members, practitioners and knowledge-holders.
 
 **How to apply**: As described on the official listing.
 
@@ -93,13 +85,15 @@ JobFor individualsHeat-network organisationOpenVerified
 
 [NRDC India](https://beattheheat.asia/heat-network/#org-nrdc-india)
 
-**Location**: New Delhi, India (hybrid; about 10% travel). Hybrid
-
-**Why this is relevant to heat**: NRDC India works on extreme heat and cooling, but this administrative post lists no heat-specific duties; the listing says interest in climate, energy or the environment is a plus, not required.
-
 **Deadline**: 26 December 2026 (cut-off time not published)As published: “Kindly send your application by December 26, 2026.”
 
+**Location**: New Delhi, India (hybrid; about 10% travel). Hybrid
+
 **Pay**: Not disclosed.
+
+**Who can apply and from where**: Not stated
+
+**Why this is relevant to heat**: NRDC India works on extreme heat and cooling, but this administrative post lists no heat-specific duties; the listing says interest in climate, energy or the environment is a plus, not required.
 
 **Source checked**: 5 December 2026
 
@@ -110,8 +104,6 @@ Eligibility and source details
 **Qualifications**: A bachelor's degree or higher.
 
 **Contract or duration**: Full-time; the contract length is not stated.
-
-**Who can apply and from where**: Not stated
 
 **How to apply**: By email, with a CV and a cover letter and the subject line the listing gives; the addresses are on the official listing.
 
@@ -126,13 +118,15 @@ FellowshipFor individualsRelated to heat resilienceStatus unclearVerified
 
 Harvard Global Health Institute
 
-**Location**: Harvard University; applicants need a Harvard faculty mentor whose department hosts the fellow.
-
-**Why this is relevant to heat**: Climate and health research; heat-related health is within its scope, though the fellowship is not heat-specific.
-
 **Deadline**: 3 January 2027, 23:59 ET · 21 days leftAs published: “January 3, 2027”
 
+**Location**: Harvard University; applicants need a Harvard faculty mentor whose department hosts the fellow.
+
 **Pay**: Not disclosed
+
+**Who can apply and from where**: Not stated
+
+**Why this is relevant to heat**: Climate and health research; heat-related health is within its scope, though the fellowship is not heat-specific.
 
 **Source checked**: 9 December 2026
 
@@ -141,8 +135,6 @@ Eligibility and source details
 **Experience**: Postdoctoral
 
 **Contract or duration**: Two-year fellowship.
-
-**Who can apply and from where**: Not stated
 
 **How to apply**: As described on the official listing.
 
@@ -157,13 +149,15 @@ Innovation challenge or prizeFor organisationsDirect heat relevanceOpenVerified
 
 [The Liveability Challenge (Temasek Foundation)](https://beattheheat.asia/heat-network/#org-temasektrust)
 
-**Location**: Southeast Asia.
-
-**Why this is relevant to heat**: The Cool Earth track is about heat.
-
 **Deadline**: 12 February 2027 (cut-off time not published)As published: “12 February 2027”
 
+**Location**: Southeast Asia.
+
 **Funding**: Not published
+
+**Who can apply and from where**: Projects that apply to Southeast Asia.
+
+**Why this is relevant to heat**: The Cool Earth track is about heat.
 
 **Source checked**: 9 December 2026
 
@@ -172,8 +166,6 @@ Eligibility and source details
 **Experience**: Not stated
 
 **Contract or duration**: Not stated
-
-**Who can apply and from where**: Projects that apply to Southeast Asia.
 
 **How to apply**: As described on the official listing.
 
@@ -190,13 +182,15 @@ Partnership or support callFor organisationsRelated to heat resilienceRolling (a
 
 Green Climate Fund
 
-**Location**: Developing countries that are Parties to the UNFCCC.
-
-**Why this is relevant to heat**: Readiness can support adaptation planning that covers heat, where national priorities include it.
-
 **Deadline**: 31 March 2027 (cut-off time not published)As published: “recommended proposal submission date of no later than 31 March 2027”
 
+**Location**: Developing countries that are Parties to the UNFCCC.
+
 **Funding**: Not published
+
+**Who can apply and from where**: National Designated Authorities, or entities they nominate; not open to other organisations directly.
+
+**Why this is relevant to heat**: Readiness can support adaptation planning that covers heat, where national priorities include it.
 
 **Source checked**: 5 December 2026
 
@@ -205,8 +199,6 @@ Eligibility and source details
 **Experience**: Not stated
 
 **Contract or duration**: Not stated
-
-**Who can apply and from where**: National Designated Authorities, or entities they nominate; not open to other organisations directly.
 
 **How to apply**: As described on the official listing.
 
@@ -221,13 +213,15 @@ JobFor individualsDirect heat relevanceOpenVerified
 
 National University of Singapore
 
-**Location**: Singapore.
-
-**Why this is relevant to heat**: Communications for coordinated action on extreme heat and public health.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: Singapore.
+
 **Pay**: Not disclosed
+
+**Who can apply and from where**: Not stated
+
+**Why this is relevant to heat**: Communications for coordinated action on extreme heat and public health.
 
 **Source checked**: 9 December 2026
 
@@ -236,8 +230,6 @@ Eligibility and source details
 **Experience**: Mid-level
 
 **Contract or duration**: A one-year contract, as the listing states.
-
-**Who can apply and from where**: Not stated
 
 **How to apply**: As described on the official listing.
 
@@ -254,13 +246,15 @@ JobFor individualsDirect heat relevanceOpenVerified
 
 National University of Singapore
 
-**Location**: Kent Ridge Campus, Singapore.
-
-**Why this is relevant to heat**: Faculty post whose listing names heat resilience among its areas.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: Kent Ridge Campus, Singapore.
+
 **Pay**: Not disclosed
+
+**Who can apply and from where**: Not stated
+
+**Why this is relevant to heat**: Faculty post whose listing names heat resilience among its areas.
 
 **Source checked**: 5 December 2026
 
@@ -269,8 +263,6 @@ Eligibility and source details
 **Experience**: Faculty
 
 **Contract or duration**: As stated in the listing.
-
-**Who can apply and from where**: Not stated
 
 **How to apply**: As described on the official listing.
 
@@ -285,13 +277,15 @@ JobFor individualsHeat-network organisationUntil filled (as stated)Verified
 
 [CLASP](https://beattheheat.asia/heat-network/#org-clasp)
 
-**Location**: New Delhi office, with time at government and private sector partners' offices. On site
-
-**Why this is relevant to heat**: CLASP works on the efficiency of appliances including air conditioners and fans, but this role covers India's energy efficiency programmes broadly and lists no cooling- or heat-specific duties.
-
 **Deadline**: Until filled, as the source states
 
+**Location**: New Delhi office, with time at government and private sector partners' offices. On site
+
 **Pay**: Not disclosed. The listing says competitive compensation commensurate with experience.
+
+**Who can apply and from where**: Not stated
+
+**Why this is relevant to heat**: CLASP works on the efficiency of appliances including air conditioners and fans, but this role covers India's energy efficiency programmes broadly and lists no cooling- or heat-specific duties.
 
 **Source checked**: 5 December 2026
 
@@ -300,8 +294,6 @@ Eligibility and source details
 **Experience**: Three to four years of professional experience in energy efficiency, clean energy or energy in India.
 
 **Contract or duration**: Not stated.
-
-**Who can apply and from where**: Not stated
 
 **How to apply**: Through the link on the official listing; applications are considered on a rolling basis until the position is closed.
 
@@ -316,13 +308,15 @@ Partnership or support callFor organisationsDirect heat relevanceOpenVerified
 
 [PLOS Climate (call shared by the Global Heat Health Information Network)](https://beattheheat.asia/heat-network/#org-ghhin)
 
-**Location**: Open to research from anywhere.
-
-**Why this is relevant to heat**: Heat and health is the subject of the call.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: Open to research from anywhere.
+
 **Funding**: No payment or funding: an unpaid contribution
+
+**Who can apply and from where**: Researchers submitting to the journal; the call notes fee support for authors in Research4Life countries.
+
+**Why this is relevant to heat**: Heat and health is the subject of the call.
 
 **Source checked**: 9 December 2026
 
@@ -331,8 +325,6 @@ Eligibility and source details
 **Experience**: Not stated
 
 **Contract or duration**: Not stated
-
-**Who can apply and from where**: Researchers submitting to the journal; the call notes fee support for authors in Research4Life countries.
 
 **How to apply**: As described on the official listing.
 
@@ -349,13 +341,15 @@ Individual consultancyFor individualsRelated to heat resilienceStatus unclearVer
 
 [SELCO Foundation](https://beattheheat.asia/heat-network/#org-selco)
 
-**Location**: Not stated on the listing; it asks for regular field travel to rural and semi-urban project sites across states in India.
-
-**Why this is relevant to heat**: Designs healthcare buildings for underserved communities; the listing asks for assessments of thermal comfort in existing facilities, one of several building needs it names.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: Not stated on the listing; it asks for regular field travel to rural and semi-urban project sites across states in India.
+
 **Pay**: Not disclosed.
+
+**Who can apply and from where**: Not stated
+
+**Why this is relevant to heat**: Designs healthcare buildings for underserved communities; the listing asks for assessments of thermal comfort in existing facilities, one of several building needs it names.
 
 **Source checked**: 5 December 2026
 
@@ -366,8 +360,6 @@ Eligibility and source details
 **Qualifications**: A bachelor's degree in architecture (B.Arch) is essential; English and Hindi.
 
 **Contract or duration**: A consultancy; its length is not stated.
-
-**Who can apply and from where**: Not stated
 
 **How to apply**: Through the application form linked from the official listing.
 
@@ -384,13 +376,15 @@ Grant or funding callFor organisationsRelated to heat resilienceUpcomingConflict
 
 European Commission
 
-**Location**: Not limited to Europe for participation; funding of non-European partners depends on the country list.
-
-**Why this is relevant to heat**: Heat is a climate-related exposure; the topic is about the exposome broadly.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: Not limited to Europe for participation; funding of non-European partners depends on the country list.
+
 **Funding**: Not published
+
+**Who can apply and from where**: Consortia; international cooperation is encouraged. Whether a partner from a given Asian country receives EU funding depends on Horizon Europe's country list.
+
+**Why this is relevant to heat**: Heat is a climate-related exposure; the topic is about the exposome broadly.
 
 **Source checked**: 5 December 2026
 
@@ -399,8 +393,6 @@ Eligibility and source details
 **Experience**: Not stated
 
 **Contract or duration**: Not stated
-
-**Who can apply and from where**: Consortia; international cooperation is encouraged. Whether a partner from a given Asian country receives EU funding depends on Horizon Europe's country list.
 
 **How to apply**: As described on the official listing.
 
@@ -419,13 +411,15 @@ Grant or funding callFor organisationsHeat-network organisationOpenVerified
 
 GIZ
 
-**Location**: ODA-eligible countries.
-
-**Why this is relevant to heat**: A local adaptation project could address heat; fit with the call's themes needs confirming.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: ODA-eligible countries.
+
 **Funding**: EUR 60,000 to EUR 200,000 per award
+
+**Who can apply and from where**: Sub-national, national and regional non-profit organisations in ODA-eligible countries.
+
+**Why this is relevant to heat**: A local adaptation project could address heat; fit with the call's themes needs confirming.
 
 **Source checked**: 9 December 2026
 
@@ -434,8 +428,6 @@ Eligibility and source details
 **Experience**: Not stated
 
 **Contract or duration**: Not stated
-
-**Who can apply and from where**: Sub-national, national and regional non-profit organisations in ODA-eligible countries.
 
 **How to apply**: As described on the official listing.
 
@@ -450,13 +442,15 @@ Research positionFor individualsDirect heat relevanceOpenVerified
 
 National University of Singapore
 
-**Location**: Kent Ridge Campus, Singapore.
-
-**Why this is relevant to heat**: Urban and regional climate modelling; the listing names heat-health among its concerns.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: Kent Ridge Campus, Singapore.
+
 **Pay**: Not disclosed
+
+**Who can apply and from where**: Not stated
+
+**Why this is relevant to heat**: Urban and regional climate modelling; the listing names heat-health among its concerns.
 
 **Source checked**: 5 December 2026
 
@@ -465,8 +459,6 @@ Eligibility and source details
 **Experience**: Postdoctoral
 
 **Contract or duration**: As stated in the listing.
-
-**Who can apply and from where**: Not stated
 
 **How to apply**: As described on the official listing.
 
@@ -481,13 +473,15 @@ JobFor individualsHeat-network organisationStatus unclearVerified
 
 [SELCO Foundation](https://beattheheat.asia/heat-network/#org-selco)
 
-**Location**: Bengaluru (SELCO Foundation headquarters), with regular travel to project areas in the Northeast, Maharashtra, Karnataka and Odisha.
-
-**Why this is relevant to heat**: SELCO Foundation works on heat (including design for work at high temperatures), but this disaster and climate resilience role lists no heat-specific duties.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: Bengaluru (SELCO Foundation headquarters), with regular travel to project areas in the Northeast, Maharashtra, Karnataka and Odisha.
+
 **Pay**: Not disclosed.
+
+**Who can apply and from where**: Not stated
+
+**Why this is relevant to heat**: SELCO Foundation works on heat (including design for work at high temperatures), but this disaster and climate resilience role lists no heat-specific duties.
 
 **Source checked**: 5 December 2026
 
@@ -496,8 +490,6 @@ Eligibility and source details
 **Experience**: 6 to 7 years of relevant professional experience in disaster risk reduction, climate adaptation or livelihoods.
 
 **Contract or duration**: Full-time.
-
-**Who can apply and from where**: Not stated
 
 **How to apply**: Through the application form linked from the official listing.
 
@@ -512,13 +504,15 @@ JobFor individualsDirect heat relevanceOpenVerified
 
 National University of Singapore
 
-**Location**: Kent Ridge Campus, Singapore.
-
-**Why this is relevant to heat**: Manages programmes at a research centre on heat resilience and human performance.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: Kent Ridge Campus, Singapore.
+
 **Pay**: Not disclosed
+
+**Who can apply and from where**: Not stated
+
+**Why this is relevant to heat**: Manages programmes at a research centre on heat resilience and human performance.
 
 **Source checked**: 5 December 2026
 
@@ -527,8 +521,6 @@ Eligibility and source details
 **Experience**: Experienced
 
 **Contract or duration**: Two-year contract.
-
-**Who can apply and from where**: Not stated
 
 **How to apply**: As described on the official listing.
 
@@ -543,13 +535,15 @@ JobFor individualsDirect heat relevanceOpenVerified
 
 National University of Singapore
 
-**Location**: Singapore.
-
-**Why this is relevant to heat**: Turns heat-health research into practical policy recommendations with ASEAN partners.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: Singapore.
+
 **Pay**: Not disclosed
+
+**Who can apply and from where**: Not stated
+
+**Why this is relevant to heat**: Turns heat-health research into practical policy recommendations with ASEAN partners.
 
 **Source checked**: 9 December 2026
 
@@ -558,8 +552,6 @@ Eligibility and source details
 **Experience**: Mid-level
 
 **Contract or duration**: A one-year contract, as the listing states.
-
-**Who can apply and from where**: Not stated
 
 **How to apply**: As described on the official listing.
 
@@ -576,13 +568,15 @@ Research positionFor individualsDirect heat relevanceOpenVerified
 
 National University of Singapore
 
-**Location**: Singapore.
-
-**Why this is relevant to heat**: A research post at the Heat Resilience and Performance Centre, which studies extreme heat as a health and performance challenge.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: Singapore.
+
 **Pay**: Not disclosed
+
+**Who can apply and from where**: Not stated
+
+**Why this is relevant to heat**: A research post at the Heat Resilience and Performance Centre, which studies extreme heat as a health and performance challenge.
 
 **Source checked**: 9 December 2026
 
@@ -591,8 +585,6 @@ Eligibility and source details
 **Experience**: Entry
 
 **Contract or duration**: As stated in the listing.
-
-**Who can apply and from where**: Not stated
 
 **How to apply**: As described on the official listing.
 
@@ -609,13 +601,15 @@ Research positionFor individualsDirect heat relevanceOpenVerified
 
 National University of Singapore
 
-**Location**: Kent Ridge Campus, Singapore; field work in HDB precincts and test-bed sites.
-
-**Why this is relevant to heat**: Supports the UrbanHeatMap project: outdoor microclimate measurement and high-resolution temperature mapping for urban heat research in Singapore.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: Kent Ridge Campus, Singapore; field work in HDB precincts and test-bed sites.
+
 **Pay**: Not disclosed
+
+**Who can apply and from where**: Not stated
+
+**Why this is relevant to heat**: Supports the UrbanHeatMap project: outdoor microclimate measurement and high-resolution temperature mapping for urban heat research in Singapore.
 
 **Source checked**: 5 December 2026
 
@@ -624,8 +618,6 @@ Eligibility and source details
 **Experience**: Early career
 
 **Contract or duration**: Research staff post; duration as stated in the listing.
-
-**Who can apply and from where**: Not stated
 
 **How to apply**: As described on the official listing.
 
@@ -642,13 +634,15 @@ Research positionFor individualsDirect heat relevanceOpenVerified
 
 National University of Singapore
 
-**Location**: Kent Ridge Campus, Singapore.
-
-**Why this is relevant to heat**: Builds high-resolution urban thermal monitoring and early warning.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: Kent Ridge Campus, Singapore.
+
 **Pay**: Not disclosed
+
+**Who can apply and from where**: Not stated
+
+**Why this is relevant to heat**: Builds high-resolution urban thermal monitoring and early warning.
 
 **Source checked**: 5 December 2026
 
@@ -657,8 +651,6 @@ Eligibility and source details
 **Experience**: Early career
 
 **Contract or duration**: As stated in the listing.
-
-**Who can apply and from where**: Not stated
 
 **How to apply**: As described on the official listing.
 
@@ -673,13 +665,15 @@ Research positionFor individualsDirect heat relevanceOpenVerified
 
 National University of Singapore
 
-**Location**: Singapore.
-
-**Why this is relevant to heat**: Simulation work for CoolNUS, a campus-scale living laboratory for urban heat.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: Singapore.
+
 **Pay**: Not disclosed
+
+**Who can apply and from where**: Not stated
+
+**Why this is relevant to heat**: Simulation work for CoolNUS, a campus-scale living laboratory for urban heat.
 
 **Source checked**: 9 December 2026
 
@@ -688,8 +682,6 @@ Eligibility and source details
 **Experience**: Postdoctoral
 
 **Contract or duration**: As stated in the listing.
-
-**Who can apply and from where**: Not stated
 
 **How to apply**: As described on the official listing.
 
@@ -706,13 +698,15 @@ Research positionFor individualsRelated to heat resilienceOpenVerified
 
 National University of Singapore
 
-**Location**: Singapore.
-
-**Why this is relevant to heat**: Urban microclimate modelling informs where and how cities cool streets and buildings.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: Singapore.
+
 **Pay**: Not disclosed
+
+**Who can apply and from where**: Not stated
+
+**Why this is relevant to heat**: Urban microclimate modelling informs where and how cities cool streets and buildings.
 
 **Source checked**: 5 December 2026
 
@@ -722,14 +716,20 @@ Eligibility and source details
 
 **Contract or duration**: As stated in the listing.
 
-**Who can apply and from where**: Not stated
-
 **How to apply**: As described on the official listing.
 
 **Sources**: [National University of Singapore: Research Fellow (Urban Microclimate Modeling and Graph Neural Networks)](https://careers.nus.edu.sg/job/Research-Fellow-%28Urban-Microclimate-Modeling-and-Graph-Neural-Networks%29/33563-en_GB)
 
 [View official listing](https://careers.nus.edu.sg/job/Research-Fellow-%28Urban-Microclimate-Modeling-and-Graph-Neural-Networks%29/33563-en_GB)
 [Share on WhatsApp](https://wa.me/?text=Research%20Fellow%20(Urban%20Microclimate%20Modeling%20and%20Graph%20Neural%20Networks)%2C%20National%20University%20of%20Singapore%0ALocation%3A%20Singapore.%0ADeadline%3A%20No%20deadline%20published%20(not%20the%20same%20as%20rolling)%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-nus-microclimate-rf%2F)
+
+## Ways in
+
+Jobs, individual consultancies, fellowships and research posts for people; grants, research calls, tenders and challenges for organisations. Each links to the official listing, says why it matters for heat, and shows when its source was last checked.
+
+[Jobs and consultancies5 open now · Paid roles and individual consultancies, each linked to the employer's own listing.](?view=jobs)[Funding and RFPs6 open now · Grants, research calls, tenders and challenges for organisations.](?view=funding)[Fellowships and research7 open now · Fellowships, studentships, internships, research posts and research funding calls.](?view=research)
+
+Checked 9 of 387 network organisations in the latest review cycle (5 December 2026 to 10 December 2026). [How complete is this?](https://beattheheat.asia/opportunities/coverage/)
 
 ## Archive
 
@@ -741,13 +741,15 @@ Individual consultancyFor individualsDirect heat relevanceDeadline passedVerifie
 
 [NRDC India](https://beattheheat.asia/heat-network/#org-nrdc-india)
 
-**Location**: Nagpur, Maharashtra, India. The listing also asks for the ability to work based in Mumbai or Nagpur, prefers candidates based in Nagpur and in Maharashtra, and mentions about 30% travel.
-
-**Why this is relevant to heat**: The role supports the Maharashtra Centre of Excellence for Heat Resilience and Sustainable Cooling, with research on heat action planning and sustainable cooling.
-
 **Deadline**: 11 December 2026 (cut-off time not published)As published: “Kindly send your application by December 11, 2026.”
 
+**Location**: Nagpur, Maharashtra, India. The listing also asks for the ability to work based in Mumbai or Nagpur, prefers candidates based in Nagpur and in Maharashtra, and mentions about 30% travel.
+
 **Pay**: Not disclosed. The listing says competitive compensation aligned with qualifications, experience and scope.
+
+**Who can apply and from where**: Not stated
+
+**Why this is relevant to heat**: The role supports the Maharashtra Centre of Excellence for Heat Resilience and Sustainable Cooling, with research on heat action planning and sustainable cooling.
 
 **Source checked**: 5 December 2026
 
@@ -758,8 +760,6 @@ Eligibility and source details
 **Qualifications**: A bachelor's degree in public health, economics, public policy, development studies, engineering, urban planning or a related discipline; a master's is a plus. English and one more Indian language preferred.
 
 **Contract or duration**: Full-time consultant engagement for an initial one year, with a possible extension of a further year.
-
-**Who can apply and from where**: Not stated
 
 **How to apply**: By email, with a CV and a cover letter and the subject line the listing gives; the addresses are on the official listing.
 
@@ -778,13 +778,15 @@ Consulting RFP or tenderFor organisationsDirect heat relevanceDeadline passedCon
 
 [Council on Energy, Environment and Water (CEEW)](https://beattheheat.asia/heat-network/#org-ceew)
 
-**Location**: Shalimar Bagh, North West Delhi, and Amravati district, Maharashtra, India.
-
-**Why this is relevant to heat**: The assignment places a heat insurance cover that pays informal workers when a heat threshold is crossed.
-
 **Deadline**: 11 December 2026, 23:59 ISTAs published: “Section 8 asks for proposals by 11 December 2026, 11:59 p.m. IST”
 
+**Location**: Shalimar Bagh, North West Delhi, and Amravati district, Maharashtra, India.
+
 **Funding**: Not published
+
+**Who can apply and from where**: Insurance brokers registered with IRDAI (direct broker, general, or composite broker), with the experience and declarations the terms of reference set out. An organisation may bid for only one of the two pilot roles.
+
+**Why this is relevant to heat**: The assignment places a heat insurance cover that pays informal workers when a heat threshold is crossed.
 
 **Source checked**: 9 December 2026, by the site owner: the source refuses automated readers
 
@@ -793,8 +795,6 @@ Eligibility and source details
 **Experience**: Not stated
 
 **Contract or duration**: Not stated
-
-**Who can apply and from where**: Insurance brokers registered with IRDAI (direct broker, general, or composite broker), with the experience and declarations the terms of reference set out. An organisation may bid for only one of the two pilot roles.
 
 **How to apply**: As described on the official listing.
 
@@ -813,13 +813,15 @@ Individual consultancyFor individualsDirect heat relevanceDeadline passedVerifie
 
 [UN Environment Programme](https://beattheheat.asia/heat-network/#org-unenvironmentprogramme)
 
-**Location**: Listed under the Paris duty station, with the work location given as remote. Remote
-
-**Why this is relevant to heat**: Supports the ASEAN Cooling Strategy project; experience on energy-efficient cooling is asked for.
-
 **Deadline**: 11 December 2026, 23:59 ETAs published: “Closes 12 December 2026, 04:59 UTC (11 December, 23:59 in New York)”
 
+**Location**: Listed under the Paris duty station, with the work location given as remote. Remote
+
 **Pay**: Not disclosed
+
+**Who can apply and from where**: Not stated
+
+**Why this is relevant to heat**: Supports the ASEAN Cooling Strategy project; experience on energy-efficient cooling is asked for.
 
 **Source checked**: 9 December 2026
 
@@ -828,8 +830,6 @@ Eligibility and source details
 **Experience**: Experienced
 
 **Contract or duration**: Consultancy, as the listing states.
-
-**Who can apply and from where**: Not stated
 
 **How to apply**: As described on the official listing.
 
@@ -846,13 +846,15 @@ Individual consultancyFor individualsDirect heat relevanceDeadline passedVerifie
 
 [NRDC India](https://beattheheat.asia/heat-network/#org-nrdc-india)
 
-**Location**: Mumbai, Maharashtra, India. The listing also asks for the ability to work based in Mumbai or Nagpur, prefers candidates based in Maharashtra and in Mumbai, and mentions about 20-30% travel.
-
-**Why this is relevant to heat**: The role leads research on extreme heat and health and reviews heat action plans for the Maharashtra Centre of Excellence for Heat Resilience and Sustainable Cooling.
-
 **Deadline**: 11 December 2026 (cut-off time not published)As published: “Kindly send your application by December 11, 2026.”
 
+**Location**: Mumbai, Maharashtra, India. The listing also asks for the ability to work based in Mumbai or Nagpur, prefers candidates based in Maharashtra and in Mumbai, and mentions about 20-30% travel.
+
 **Pay**: Not disclosed. The listing says competitive compensation aligned with qualifications, experience and scope.
+
+**Who can apply and from where**: Not stated
+
+**Why this is relevant to heat**: The role leads research on extreme heat and health and reviews heat action plans for the Maharashtra Centre of Excellence for Heat Resilience and Sustainable Cooling.
 
 **Source checked**: 5 December 2026
 
@@ -863,8 +865,6 @@ Eligibility and source details
 **Qualifications**: A postgraduate degree, preferably in disaster management, public health or epidemiology, environmental science, engineering, science, social science or humanities.
 
 **Contract or duration**: Full-time consultant engagement for an initial one year, with a possible extension of a further year.
-
-**Who can apply and from where**: Not stated
 
 **How to apply**: By email, with a CV and a cover letter and the subject line the listing gives; the addresses are on the official listing.
 
@@ -883,13 +883,15 @@ Grant or funding callFor organisationsDirect heat relevanceDeadline passedVerifi
 
 Grand Challenges Canada
 
-**Location**: Projects implemented in eligible countries in Asia and the Pacific, listed in Appendix B of the funding opportunity.
-
-**Why this is relevant to heat**: Extreme heat is one of the hazards named in the call.
-
 **Deadline**: 8 December 2026, 14:00 ETAs published: “December 8, 2026, 2:00 p.m. ET (extended)”Extended: earlier deadline 17 November 2026
 
+**Location**: Projects implemented in eligible countries in Asia and the Pacific, listed in Appendix B of the funding opportunity.
+
 **Funding**: USD 250,000 to USD 2,000,000 per award
+
+**Who can apply and from where**: Applicants incorporated and implementing in countries across Asia and the Pacific; the full list of eligible countries is in Appendix B of the funding opportunity.
+
+**Why this is relevant to heat**: Extreme heat is one of the hazards named in the call.
 
 **Source checked**: 9 December 2026
 
@@ -898,8 +900,6 @@ Eligibility and source details
 **Experience**: Not stated
 
 **Contract or duration**: Not stated
-
-**Who can apply and from where**: Applicants incorporated and implementing in countries across Asia and the Pacific; the full list of eligible countries is in Appendix B of the funding opportunity.
 
 **How to apply**: As described on the official listing.
 
@@ -914,13 +914,15 @@ JobFor individualsHeat-network organisationDeadline passedVerified
 
 [NRDC India](https://beattheheat.asia/heat-network/#org-nrdc-india)
 
-**Location**: New Delhi, India (hybrid; 30-40% domestic and international travel). Hybrid
-
-**Why this is relevant to heat**: NRDC India works on extreme heat and cooling, among other areas; this leadership post is not specific to heat.
-
 **Deadline**: 30 November 2026 (cut-off time not published)As published: “Kindly send your Application by November 30, 2026.”
 
+**Location**: New Delhi, India (hybrid; 30-40% domestic and international travel). Hybrid
+
 **Pay**: Not disclosed.
+
+**Who can apply and from where**: Not stated
+
+**Why this is relevant to heat**: NRDC India works on extreme heat and cooling, among other areas; this leadership post is not specific to heat.
 
 **Source checked**: 5 December 2026
 
@@ -929,8 +931,6 @@ Eligibility and source details
 **Experience**: Senior
 
 **Contract or duration**: Not stated.
-
-**Who can apply and from where**: Not stated
 
 **How to apply**: As described on the official listing.
 
@@ -945,13 +945,15 @@ Individual consultancyFor individualsRelated to heat resilienceDeadline passedVe
 
 [UN Environment Programme](https://beattheheat.asia/heat-network/#org-unenvironmentprogramme)
 
-**Location**: Listed under the Paris duty station; the posting names ACES, the programme's first Regional Centre of Excellence, among delivery partners, and does not name a country in Asia.
-
-**Why this is relevant to heat**: Sustainable cooling and cold chains are part of how people and supply chains are protected from heat, but this role builds monitoring and learning for the programme as a whole and the posting does not mention extreme heat or Asia.
-
 **Deadline**: 22 November 2026, 23:59 ETAs published: “Closes 23 November 2026, 04:59 UTC (22 November, 23:59 in New York)”
 
+**Location**: Listed under the Paris duty station; the posting names ACES, the programme's first Regional Centre of Excellence, among delivery partners, and does not name a country in Asia.
+
 **Pay**: Not disclosed
+
+**Who can apply and from where**: Not stated
+
+**Why this is relevant to heat**: Sustainable cooling and cold chains are part of how people and supply chains are protected from heat, but this role builds monitoring and learning for the programme as a whole and the posting does not mention extreme heat or Asia.
 
 **Source checked**: 9 December 2026
 
@@ -960,8 +962,6 @@ Eligibility and source details
 **Experience**: Experienced
 
 **Contract or duration**: Individual consultancy: strengthening and maintaining the programme-wide Monitoring, Evaluation and Learning system of the Sustainable Cooling and Cold Chain Solutions (SCCCS) programme.
-
-**Who can apply and from where**: Not stated
 
 **How to apply**: As described on the official listing.
 
@@ -978,13 +978,15 @@ JobFor individualsDirect heat relevanceDeadline passedVerified
 
 [NRDC India](https://beattheheat.asia/heat-network/#org-nrdc-india)
 
-**Location**: New Delhi, India; about 30% travel.
-
-**Why this is relevant to heat**: The role works on NRDC India's climate resilience programme, whose listing describes work on extreme heat and heat action, with cooling and energy efficiency.
-
 **Deadline**: 20 November 2026 (cut-off time not published)As published: “Kindly send your application by November 20, 2026.”
 
+**Location**: New Delhi, India; about 30% travel.
+
 **Pay**: Not disclosed.
+
+**Who can apply and from where**: Not stated
+
+**Why this is relevant to heat**: The role works on NRDC India's climate resilience programme, whose listing describes work on extreme heat and heat action, with cooling and energy efficiency.
 
 **Source checked**: 5 December 2026
 
@@ -993,8 +995,6 @@ Eligibility and source details
 **Experience**: 1-3 years related experience.
 
 **Contract or duration**: Not stated.
-
-**Who can apply and from where**: Not stated
 
 **How to apply**: As described on the official listing.
 
@@ -1013,13 +1013,15 @@ Individual consultancyFor individualsDirect heat relevanceDeadline passedVerifie
 
 [UN Environment Programme](https://beattheheat.asia/heat-network/#org-unenvironmentprogramme)
 
-**Location**: Listed under the Paris duty station; the work covers 50 cities in India.
-
-**Why this is relevant to heat**: Carries out urban heat island assessments and adaptation strategies for 50 Indian cities, following the UNEP-CEPT methodology.
-
 **Deadline**: 15 November 2026, 23:59 ETAs published: “Closes 16 November 2026, 04:59 UTC (15 November, 23:59 in New York)”
 
+**Location**: Listed under the Paris duty station; the work covers 50 cities in India.
+
 **Pay**: Not disclosed
+
+**Who can apply and from where**: Not stated
+
+**Why this is relevant to heat**: Carries out urban heat island assessments and adaptation strategies for 50 Indian cities, following the UNEP-CEPT methodology.
 
 **Source checked**: 5 December 2026
 
@@ -1028,8 +1030,6 @@ Eligibility and source details
 **Experience**: Experienced
 
 **Contract or duration**: Consultancy, expected duration 12 months.
-
-**Who can apply and from where**: Not stated
 
 **How to apply**: As described on the official listing.
 
@@ -1046,13 +1046,15 @@ Consulting RFP or tenderFor organisationsDirect heat relevanceDeadline passedVer
 
 [International Labour Organization](https://beattheheat.asia/heat-network/#org-ilo)
 
-**Location**: Thailand.
-
-**Why this is relevant to heat**: Occupational heat exposure is the subject.
-
 **Deadline**: 2 November 2026, 17:00 GMT+1As published: “02-Nov-2026 17:00 (GMT 1.00)”
 
+**Location**: Thailand.
+
 **Funding**: Not published
+
+**Who can apply and from where**: Suppliers responding through the UN Global Marketplace.
+
+**Why this is relevant to heat**: Occupational heat exposure is the subject.
 
 **Source checked**: 9 December 2026
 
@@ -1061,8 +1063,6 @@ Eligibility and source details
 **Experience**: Not stated
 
 **Contract or duration**: Not stated
-
-**Who can apply and from where**: Suppliers responding through the UN Global Marketplace.
 
 **How to apply**: As described on the official listing.
 
@@ -1079,13 +1079,15 @@ Grant or funding callFor organisationsHeat-network organisationDeadline passedVe
 
 Commonwealth Foundation
 
-**Location**: Eligible Commonwealth member countries (see the Foundation's eligible countries list); a project is implemented at least in the applicant's country of registration.
-
-**Why this is relevant to heat**: Civil society work on heat could fit the climate and environmental justice priority.
-
 **Deadline**: 26 October 2026, 13:00 GMTAs published: “1pm GMT on 26 October 2026”
 
+**Location**: Eligible Commonwealth member countries (see the Foundation's eligible countries list); a project is implemented at least in the applicant's country of registration.
+
 **Funding**: Not published
+
+**Who can apply and from where**: Not-for-profit organisations and collectives registered in eligible Commonwealth member countries.
+
+**Why this is relevant to heat**: Civil society work on heat could fit the climate and environmental justice priority.
 
 **Source checked**: 5 December 2026
 
@@ -1094,8 +1096,6 @@ Eligibility and source details
 **Experience**: Not stated
 
 **Contract or duration**: Not stated
-
-**Who can apply and from where**: Not-for-profit organisations and collectives registered in eligible Commonwealth member countries.
 
 **How to apply**: As described on the official listing.
 
@@ -1110,13 +1110,15 @@ Grant or funding callFor organisationsHeat-network organisationDeadline passedVe
 
 [IUCN](https://beattheheat.asia/heat-network/#org-iucn)
 
-**Location**: ODA-eligible countries, with priority for least developed countries and small island states.
-
-**Why this is relevant to heat**: Ecosystem-based measures such as urban greening can lower heat; fit depends on the call's priorities.
-
 **Deadline**: 26 October 2026 (cut-off time not published)As published: “26 October 2026”
 
+**Location**: ODA-eligible countries, with priority for least developed countries and small island states.
+
 **Funding**: Up to USD 250,000 per award
+
+**Who can apply and from where**: Organisations as the call defined, with a focus on the least developed countries and small island states.
+
+**Why this is relevant to heat**: Ecosystem-based measures such as urban greening can lower heat; fit depends on the call's priorities.
 
 **Source checked**: 5 December 2026
 
@@ -1125,8 +1127,6 @@ Eligibility and source details
 **Experience**: Not stated
 
 **Contract or duration**: Not stated
-
-**Who can apply and from where**: Organisations as the call defined, with a focus on the least developed countries and small island states.
 
 **How to apply**: As described on the official listing.
 
@@ -1141,13 +1141,15 @@ Individual consultancyFor individualsDirect heat relevanceDeadline passedVerifie
 
 [World Health Organization](https://beattheheat.asia/heat-network/#org-worldhealthorganization)
 
-**Location**: As stated in the call.
-
-**Why this is relevant to heat**: Builds health sector capacity on heat and health.
-
 **Deadline**: 2 October 2026 (cut-off time not published)As published: “2 October 2026”
 
+**Location**: As stated in the call.
+
 **Pay**: Not disclosed
+
+**Who can apply and from where**: Not stated
+
+**Why this is relevant to heat**: Builds health sector capacity on heat and health.
 
 **Source checked**: 5 December 2026
 
@@ -1156,8 +1158,6 @@ Eligibility and source details
 **Experience**: Experienced
 
 **Contract or duration**: Consultancy, as described in the call.
-
-**Who can apply and from where**: Not stated
 
 **How to apply**: As described on the official listing.
 
@@ -1172,13 +1172,15 @@ Consulting RFP or tenderFor organisationsDirect heat relevanceDeadline passedVer
 
 [UNDP](https://beattheheat.asia/heat-network/#org-undp)
 
-**Location**: Asia and the Pacific.
-
-**Why this is relevant to heat**: Heat stress among women informal workers is the subject.
-
 **Deadline**: 23 September 2026, 06:00 EDTAs published: “23-Sep-2026 06:00 (GMT -4.00)”
 
+**Location**: Asia and the Pacific.
+
 **Funding**: Not published
+
+**Who can apply and from where**: Qualified bidders responding through the UN Global Marketplace.
+
+**Why this is relevant to heat**: Heat stress among women informal workers is the subject.
 
 **Source checked**: 5 December 2026
 
@@ -1187,8 +1189,6 @@ Eligibility and source details
 **Experience**: Not stated
 
 **Contract or duration**: Not stated
-
-**Who can apply and from where**: Qualified bidders responding through the UN Global Marketplace.
 
 **How to apply**: As described on the official listing.
 
@@ -1205,13 +1205,15 @@ Consulting RFP or tenderFor organisationsDirect heat relevanceDeadline passedVer
 
 [C40 Cities](https://beattheheat.asia/heat-network/#org-c40)
 
-**Location**: Mumbai, India.
-
-**Why this is relevant to heat**: Heat actions in health care and cooling centres are the subject.
-
 **Deadline**: 17 August 2026 (cut-off time not published)As published: “Deadline for receiving Offers: 17 August 2026”
 
+**Location**: Mumbai, India.
+
 **Funding**: Not published
+
+**Who can apply and from where**: Firms submitting offers to C40; a maximum budget of USD 65,000 including taxes.
+
+**Why this is relevant to heat**: Heat actions in health care and cooling centres are the subject.
 
 **Source checked**: 5 December 2026
 
@@ -1220,8 +1222,6 @@ Eligibility and source details
 **Experience**: Not stated
 
 **Contract or duration**: Not stated
-
-**Who can apply and from where**: Firms submitting offers to C40; a maximum budget of USD 65,000 including taxes.
 
 **How to apply**: As described on the official listing.
 
@@ -1236,13 +1236,15 @@ Consulting RFP or tenderFor organisationsDirect heat relevanceDeadline passedVer
 
 [UNDP](https://beattheheat.asia/heat-network/#org-undp)
 
-**Location**: India.
-
-**Why this is relevant to heat**: Heat resilience in a city is the subject of the procurement.
-
 **Deadline**: 19 June 2026, 08:00 ETAs published: “19-Jun-26 @ 08:00 AM (New York time)”
 
+**Location**: India.
+
 **Funding**: Not published
+
+**Who can apply and from where**: Firms responding to the request for proposals (a procurement, not a grant).
+
+**Why this is relevant to heat**: Heat resilience in a city is the subject of the procurement.
 
 **Source checked**: 5 December 2026
 
@@ -1251,8 +1253,6 @@ Eligibility and source details
 **Experience**: Not stated
 
 **Contract or duration**: Not stated
-
-**Who can apply and from where**: Firms responding to the request for proposals (a procurement, not a grant).
 
 **How to apply**: As described on the official listing.
 
@@ -1269,13 +1269,15 @@ Innovation challenge or prizeFor organisationsHeat-network organisationDeadline 
 
 [Global Resilience Partnership](https://beattheheat.asia/heat-network/#org-globalresiliencepartners)
 
-**Location**: The Global South.
-
-**Why this is relevant to heat**: Themes are set each year; heat was not confirmed as a 2026 theme.
-
 **Deadline**: 22 May 2026 (cut-off time not published)As published: “22 May 2026”
 
+**Location**: The Global South.
+
 **Funding**: Not published
+
+**Who can apply and from where**: Innovators across the Global South.
+
+**Why this is relevant to heat**: Themes are set each year; heat was not confirmed as a 2026 theme.
 
 **Source checked**: 9 December 2026
 
@@ -1284,8 +1286,6 @@ Eligibility and source details
 **Experience**: Not stated
 
 **Contract or duration**: Not stated
-
-**Who can apply and from where**: Innovators across the Global South.
 
 **How to apply**: As described on the official listing.
 
@@ -1300,13 +1300,15 @@ Grant or funding callFor organisationsDirect heat relevanceDeadline passedVerifi
 
 [UNICEF Venture Fund](https://beattheheat.asia/heat-network/#org-unicef)
 
-**Location**: Programme countries, as the call defined.
-
-**Why this is relevant to heat**: The call cited children's exposure to extreme heat.
-
 **Deadline**: 17 May 2026 (cut-off time not published)As published: “17 May 2026”
 
+**Location**: Programme countries, as the call defined.
+
 **Funding**: Up to USD 100,000 per award
+
+**Who can apply and from where**: Early-stage technology companies, as the call defined.
+
+**Why this is relevant to heat**: The call cited children's exposure to extreme heat.
 
 **Source checked**: 9 December 2026
 
@@ -1315,8 +1317,6 @@ Eligibility and source details
 **Experience**: Not stated
 
 **Contract or duration**: Not stated
-
-**Who can apply and from where**: Early-stage technology companies, as the call defined.
 
 **How to apply**: As described on the official listing.
 
@@ -1331,13 +1331,15 @@ Grant or funding callFor organisationsHeat-network organisationClosed by provide
 
 International Climate Initiative (IKI)
 
-**Location**: One or two ODA-eligible countries in the Global South.
-
-**Why this is relevant to heat**: Adaptation has been a theme in past rounds; a heat project's fit depends on the 2026 funding announcement's priorities.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: One or two ODA-eligible countries in the Global South.
+
 **Funding**: EUR 300,000 to EUR 800,000 per award
+
+**Who can apply and from where**: Organisations established in Germany, with one or two local implementing partners in the implementation country.
+
+**Why this is relevant to heat**: Adaptation has been a theme in past rounds; a heat project's fit depends on the 2026 funding announcement's priorities.
 
 **Source checked**: 9 December 2026
 
@@ -1346,8 +1348,6 @@ Eligibility and source details
 **Experience**: Not stated
 
 **Contract or duration**: Not stated
-
-**Who can apply and from where**: Organisations established in Germany, with one or two local implementing partners in the implementation country.
 
 **How to apply**: As described on the official listing.
 

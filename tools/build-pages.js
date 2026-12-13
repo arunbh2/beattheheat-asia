@@ -229,7 +229,6 @@ const PEOPLE = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "peopl
   write("evidence-map", page("evidence-map", "Evidence map", `How sure we are, cycle by cycle: ${nStudies} studies graded by kind, where evidence looks stronger than the funding we traced, and ${LQ.length} questions nobody has answered yet.`,
     `${hero("News and evidence", "How sure are we?", "A map of what the evidence shows firmly, what it suggests, and what nobody has measured yet. It ranks our knowledge, never any country, city or organisation.")}
     <section class="container hub">
-      <nav class="sol-jump" aria-label="On this page"><a href="#cycles">Cycle by cycle</a> · <a href="#stronger">Stronger evidence, little funding traced</a> · <a href="#questions">Questions nobody has answered yet</a> · <a href="#living">The weekly evidence review</a> · <a href="#aidmi">AIDMI's heat issues</a> · <a href="#method">How we graded</a></nav>
       <h2 class="hub-h" id="cycles">Cycle by cycle</h2>
       <p class="hub-p">${D.LOOPS.length} vicious cycles, ${nStudies} studies. ${nEmerging} cycles rest on evidence that is still emerging; they come first. Each square is one study, coloured by its kind; select a cycle to see every study and the limits it states.</p>
       <ul class="evm-key" aria-label="Kinds of evidence">${GRADES.map(([g, n]) => `<li><i class="evm-sq evm-sq--${g}"></i>${esc(n)}</li>`).join("")}<li><i class="evm-asia">A</i>From South or Southeast Asia</li></ul>
@@ -241,6 +240,7 @@ const PEOPLE = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "peopl
         <p class="evm-dl"><button type="button" class="sof-btn" data-dl="csv">Download these studies (CSV)</button><button type="button" class="sof-btn" data-dl="bib">Download these studies (BibTeX)</button></p>
       </form>
       <p class="sol-note">Every study on this map as data: <a href="/evidence-map/studies.csv" download>studies.csv</a> · <a href="/evidence-map/studies.bib" download>studies.bib</a> (BibTeX) · <a href="/evidence-map/studies.json">studies.json</a>.</p>
+      <nav class="sol-jump" aria-label="On this page"><a href="#cycles">Cycle by cycle</a> · <a href="#stronger">Stronger evidence, little funding traced</a> · <a href="#questions">Questions nobody has answered yet</a> · <a href="#living">The weekly evidence review</a> · <a href="#aidmi">AIDMI's heat issues</a> · <a href="#method">How we graded</a></nav>
       <div class="evm-rows">${cyc.map(c => `<details class="evm-row" id="ev-${c.l.id}"><summary>
           <span class="evm-name">${esc(c.l.name)}</span><span class="evm-chip evm-chip--${c.l.evidence}">${c.l.evidence === "established" ? "Well established" : "Evidence emerging"}</span>
           <span class="evm-sqs">${c.st.map(s => `<i class="evm-sq evm-sq--${s.g}" data-g="${s.g}" data-asia="${s.asia ? 1 : 0}">${s.asia ? "A" : ""}</i>`).join("")}</span>

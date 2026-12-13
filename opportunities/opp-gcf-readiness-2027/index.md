@@ -17,13 +17,13 @@ Partnership or support callFor organisationsRelated to heat resilienceRolling (a
 
 Readiness support for national institutions, country programming and direct access entities; submissions may be made at any time during the Readiness Strategy 2024 to 2027.
 
-**Location**: Developing countries that are Parties to the UNFCCC.
-
-**Why this is relevant to heat**: Readiness can support adaptation planning that covers heat, where national priorities include it.
-
 **Deadline**: 31 March 2027 (cut-off time not published)As published: “recommended proposal submission date of no later than 31 March 2027”
 
+**Location**: Developing countries that are Parties to the UNFCCC.
+
 **Funding**: Not published
+
+**Why this is relevant to heat**: Readiness can support adaptation planning that covers heat, where national priorities include it.
 
 **Source checked**: 5 December 2026
 

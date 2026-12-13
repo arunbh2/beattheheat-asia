@@ -13,6 +13,8 @@ Heat Tool Finder
 
 Find tools for warnings, risk assessment, cooling and protection planning. Compare what they need, what they produce, and where their limits matter.
 
+34 outside resources and 5 Common Shade pages, in groups by how they apply.
+
 A navigation and comparison service. Inclusion is not endorsement or certification. Check local applicability, current source information and professional requirements before relying on a tool. It is not a weather feed, a risk score or a complete list, and Common Shade has not run any of these tools itself.
 
 **New interactives:** [The wet-bulb wall](https://beattheheat.asia/wet-bulb-wall/): how heat and humidity together limit cooling, with the latest weather in every city Common Shade covers. [Heat futures: 2035–2050](https://beattheheat.asia/heat-futures/): projected hot days and nights near every covered city, beside who could be protected.
@@ -20,8 +22,6 @@ A navigation and comparison service. Inclusion is not endorsement or certificati
 [I need to prepare for El Niño-related seasonal risk](#el-nino): tools from Pacific monitoring to local warnings, by decision horizon.
 
 Reading a seasonal El Niño signal? A probability for the Pacific is not a heatwave forecast for a city: [El Niño and India's smaller cities](https://beattheheat.asia/el-nino-and-cities/#outlook) explains what it can and cannot tell a municipality, with the latest dated outlooks and a route to your own district's warning. How El Niño reaches Asia, region by region: [El Niño and heat in Asia](https://beattheheat.asia/el-nino/).
-
-34 outside resources and 5 Common Shade pages, in groups by how they apply.
 
 ### Country services and assessments 15
 

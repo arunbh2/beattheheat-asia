@@ -57,7 +57,7 @@ const CSS = `.fl-pill{display:inline-block;min-height:32px;max-width:100%;paddin
 
 // "On this page" (.cs-toc): one native disclosure, opened before first paint where the rail fits (1024px and wider) and
 // whenever a reader follows a link into the page; shared by every template that has a contents list
-const TOC_JS = `(function(){var d=document.currentScript.previousElementSibling,m=matchMedia("(min-width:1024px)");if(!d||d.tagName!=="DETAILS")return;function f(){d.open=m.matches}f();if(m.addEventListener)m.addEventListener("change",f)})()`;
+const TOC_JS = require("./toc-js.js");
 
 // one lens page per record in T.PAGES, shared by the Fund lenses and the system lenses in Understand
 // (tools/build-system-lenses.js): o.section (the eyebrow's section), o.sibs (label for the sibling lenses), o.data (the

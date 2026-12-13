@@ -17,13 +17,13 @@ Grant or funding callFor organisationsHeat-network organisationClosed by provide
 
 Climate action and biodiversity projects in ODA-eligible countries, led by organisations based in Germany with local partners.
 
-**Location**: One or two ODA-eligible countries in the Global South.
-
-**Why this is relevant to heat**: Adaptation has been a theme in past rounds; a heat project's fit depends on the 2026 funding announcement's priorities.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: One or two ODA-eligible countries in the Global South.
+
 **Funding**: EUR 300,000 to EUR 800,000 per award
+
+**Why this is relevant to heat**: Adaptation has been a theme in past rounds; a heat project's fit depends on the 2026 funding announcement's priorities.
 
 **Source checked**: 9 December 2026
 

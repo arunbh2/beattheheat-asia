@@ -15,13 +15,13 @@ National University of Singapore · Kent Ridge Campus, Singapore; field work in 
 
 Research positionFor individualsDirect heat relevanceOpenVerified
 
-**Location**: Kent Ridge Campus, Singapore; field work in HDB precincts and test-bed sites.
-
-**Why this is relevant to heat**: Supports the UrbanHeatMap project: outdoor microclimate measurement and high-resolution temperature mapping for urban heat research in Singapore.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: Kent Ridge Campus, Singapore; field work in HDB precincts and test-bed sites.
+
 **Pay**: Not disclosed
+
+**Why this is relevant to heat**: Supports the UrbanHeatMap project: outdoor microclimate measurement and high-resolution temperature mapping for urban heat research in Singapore.
 
 **Source checked**: 5 December 2026
 

@@ -272,6 +272,7 @@ const money = shell("money", "The heat economy · Funding and support", "Who fun
   `The funding landscape and how each programme can be reached, open calls and careers, and the record of funding we could trace: ${N.inv} funders and investors, ${N.traced} pieces of funding and ${N.prog} accelerators, prizes and challenges.`,
   `<nav class="sol-jump" aria-label="On this page"><a href="#landscape">The funding landscape</a> · <a href="#needs">What needs funding?</a> · <a href="/opportunities/?view=funding">Open calls and tenders</a> · <a href="/opportunities/?view=jobs">Careers</a> · <a href="#where">Funding we traced</a> · <a href="#investors">Funders and investors</a> · <a href="#programmes">Accelerators, prizes and challenges</a> · <a href="#deals">Every piece of funding</a></nav>
         ${FUND.landscape()}
+        ${ABOUT}
         <section class="cty-s" id="where"><h2>Funding we traced</h2>
           <div class="he-askbox he-askbox--wide"><b>How to read funding news</b><ul><li><b>Announced</b> is not the same as <b>paid</b>. Money often arrives in stages, or later.</li><li>A company’s funding may pay for more than its heat work.</li><li>Shares, loans, grants and guarantees are different things, so we never add them together.</li></ul></div>
           ${flowTable}
@@ -288,7 +289,7 @@ const money = shell("money", "The heat economy · Funding and support", "Who fun
         <section class="cty-s" id="deals"><h2>Every piece of funding we traced <span class="he-n">${N.traced}</span></h2>${KBF.length ? `<p class="he-n-note">${N.deals} are listed here with their funders; ${KBF.length === 1 ? "one more, published in a monthly update, is" : `${KBF.length} more, published in monthly updates, are`} in <a href="/heat-economy/flows/">Follow the money</a>.</p>` : ""}
           <p class="he-intro">Newest first. Amounts are converted to US dollars; the original currency is shown where different. “Not published” means the amount was not made public.</p>
           <div class="he-tablewrap" role="region" aria-label="Every piece of funding we traced" tabindex="0"><table class="he-table he-table--deals"><caption class="visually-hidden">Funding for heat and cooling</caption><thead><tr><th scope="col">Date</th><th scope="col">Who received it</th><th scope="col">From</th><th scope="col">Amount</th><th scope="col">Type</th><th scope="col">Status</th><th scope="col">Kind of protection</th><th scope="col">Where</th><th scope="col">Source</th></tr></thead>
-          <tbody>${DEALS.map(dealRow).join("")}</tbody></table></div></section>`);
+          <tbody>${DEALS.map(dealRow).join("")}</tbody></table></div></section>`, "");
 
 // ================= 4. IDEAS =================
 // "G3:gef / G4:nature-for-cooling - text": link the funders (G3) and programmes (G4) it names

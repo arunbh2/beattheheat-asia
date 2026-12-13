@@ -62,13 +62,15 @@ function chips(it, now) {
 const orgLink = it => it.network_id ? `<a href="/heat-network/#org-${escH(it.network_id)}">${escH(it.org_name)}</a>` : escH(it.org_name);
 const ext = (u, l) => `<a href="${escH(u)}" target="_blank" rel="noopener">${escH(l)}<span class="visually-hidden"> (opens in a new tab)</span></a>`;
 const waLink = (it, now) => `https://wa.me/?text=${encodeURIComponent(H.shareText(it, now, `${SITE}/opportunities/${it.id}/`))}`;
+const KEY = { "Deadline": "deadline", "Location": "geo", "Pay": "money", "Funding": "money", "Why this is relevant to heat": "why", "Who can apply and from where": "elig" };
 function facts(it, now, full) {
-  const d = it.deadline, row = (k, v) => v ? `<div><dt>${escH(k)}</dt><dd>${v}</dd></div>` : "";
+  const d = it.deadline, row = (k, v) => v ? `<div data-k="${KEY[k] || "x"}"><dt>${escH(k)}</dt><dd>${v}</dd></div>` : "";
   return `<dl class="fo-dl op-dl">
-    ${row("Location", `${escH(it.location)}${it.mode !== "not-stated" ? ` <span class="fo-sub">${escH(H.MODE[it.mode])}</span>` : ""}`)}
-    ${row("Why this is relevant to heat", `${escH(it.rel_why)}`)}
     ${row("Deadline", `<span data-dl>${escH(H.deadlineLabel(it, now))}</span>${d && d.wording ? `<span class="fo-sub">As published: “${escH(d.wording)}”</span>` : ""}${it.deadline_history.length ? `<span class="fo-sub">Extended: earlier deadline ${escH(it.deadline_history.map(h => fmt(h.date)).join(", "))}</span>` : ""}`)}
+    ${row("Location", `${escH(it.location)}${it.mode !== "not-stated" ? ` <span class="fo-sub">${escH(H.MODE[it.mode])}</span>` : ""}`)}
     ${row(it.comp_kind === "pay" ? "Pay" : "Funding", escH(it.comp_text || "Not disclosed"))}
+    ${full ? "" : row("Who can apply and from where", escH(it.eligibility_geo))}
+    ${row("Why this is relevant to heat", `${escH(it.rel_why)}`)}
     ${row("Source checked", escH((it.check.checked ? fmt(it.check.checked) : "Not yet") + (it.check.by_owner ? ", by the site owner: the source refuses automated readers" : "")))}
     ${full ? row("Experience", escH(it.experience)) + row("Qualifications", escH(it.qualifications)) + row("Contract or duration", escH(it.contract)) + row("Who can apply and from where", escH(it.eligibility_geo)) + row("How to apply", escH(it.apply_text || "As described on the official listing.")) : ""}
   </dl>`;
@@ -77,7 +79,7 @@ function details(it) {
   const row = (k, v) => v ? `<div><dt>${escH(k)}</dt><dd>${v}</dd></div>` : "";
   return `<details class="op-more"><summary>Eligibility and source details</summary><dl class="fo-dl op-dl">
     ${row("Experience", escH(it.experience))}${row("Qualifications", escH(it.qualifications))}${row("Contract or duration", escH(it.contract))}
-    ${row("Who can apply and from where", escH(it.eligibility_geo))}${row("How to apply", escH(it.apply_text || "As described on the official listing."))}
+    ${row("How to apply", escH(it.apply_text || "As described on the official listing."))}
     ${it.rel_evidence ? row("From the listing", `“${escH(it.rel_evidence.text)}”${it.rel_evidence.confirmed === false ? " (not confirmed by the source check)" : ""}`) : ""}
     ${it.aliases.length ? row("Also titled", escH(it.aliases.join("; "))) : ""}${it.requisition ? row("Reference", escH(it.requisition)) : ""}
     ${row("Sources", it.sources.map(s => ext(s.url, s.label)).join(" · "))}
@@ -113,18 +115,9 @@ module.exports = function buildOpportunities({ page, write, V }) {
   const filters = `<form class="fo-filters op-filters" role="search" onsubmit="return false" aria-label="Filter opportunities" data-js hidden>
       <label class="fo-f fo-f--q"><span>Search</span><input type="search" data-f="q" placeholder="Title, organisation, topic or place"></label>
       <label class="fo-f"><span>For</span><select data-f="who">${opts(Object.entries(H.WHO), "Individuals and organisations")}</select></label>
-      <label class="fo-f"><span>Type</span><select data-f="cat">${opts(H.CATS.filter(([k]) => all.some(i => i.cat === k)).map(([k, l]) => [k, l]), "Any type")}</select></label>
       <label class="fo-f"><span>Country</span><select data-f="country">${opts(C.COUNTRIES.filter(([c]) => all.some(i => i.countries.includes(c))), "Any country")}</select></label>
-      <label class="fo-f"><span>City</span><select data-f="city">${opts(used(i => i.cities).map(c => [c, (cities[c] || {}).name || c]), "Any city")}</select></label>
-      <label class="fo-f"><span>Work arrangement</span><select data-f="mode">${opts(Object.entries(H.MODE).filter(([k]) => all.some(i => i.mode === k)), "Any")}</select></label>
-      <label class="fo-f"><span>Heat relevance</span><select data-f="rel"><option value="">Direct and related</option><option value="direct">${escH(H.REL.direct)}</option><option value="related">${escH(H.REL.related)}</option></select></label>
-      <label class="fo-f"><span>Theme</span><select data-f="theme">${opts(C.TOPICS.filter(([k]) => all.some(i => i.themes.includes(k))), "Any theme")}</select></label>
-      <label class="fo-f"><span>Experience</span><select data-f="level">${opts([["early", "Early career"], ["mid", "Mid career"], ["senior", "Senior"]].filter(([k]) => all.some(i => i.level === k)), "Any level")}</select></label>
-      <label class="fo-f"><span>Status</span><select data-f="status">${opts(SL.filter(([k]) => all.some(i => H.lifecycle(i, now).status === k)), "Any status in this view")}</select></label>
-      <label class="fo-f"><span>Organisation</span><select data-f="org">${opts([...new Map(all.map(i => [i.network_id || i.org, i.org_name])).entries()].filter(([k]) => k).sort((a, b) => a[1].localeCompare(b[1])), "Any organisation")}</select></label>
-      <label class="fo-f"><span>Verification</span><select data-f="ver">${opts(Object.entries(C.VER), "Any")}</select></label>
-      <label class="fo-f fo-f--check"><input type="checkbox" data-f="paid" value="1"> Pay or funding disclosed</label>
-      <label class="fo-f fo-f--check"><input type="checkbox" data-f="relall" value="all"> ${escH(T.network)}</label>
+      <label class="fo-f"><span>Type</span><select data-f="cat">${opts(H.CATS.filter(([k]) => all.some(i => i.cat === k)).map(([k, l]) => [k, l]), "Any type")}</select></label>
+      ${require("./more-filters.js").more(`<label class="fo-f"><span>City</span><select data-f="city">${opts(used(i => i.cities).map(c => [c, (cities[c] || {}).name || c]), "Any city")}</select></label><label class="fo-f"><span>Work arrangement</span><select data-f="mode">${opts(Object.entries(H.MODE).filter(([k]) => all.some(i => i.mode === k)), "Any")}</select></label><label class="fo-f"><span>Heat relevance</span><select data-f="rel"><option value="">Direct and related</option><option value="direct">${escH(H.REL.direct)}</option><option value="related">${escH(H.REL.related)}</option></select></label><label class="fo-f"><span>Theme</span><select data-f="theme">${opts(C.TOPICS.filter(([k]) => all.some(i => i.themes.includes(k))), "Any theme")}</select></label><label class="fo-f"><span>Experience</span><select data-f="level">${opts([["early", "Early career"], ["mid", "Mid career"], ["senior", "Senior"]].filter(([k]) => all.some(i => i.level === k)), "Any level")}</select></label><label class="fo-f"><span>Status</span><select data-f="status">${opts(SL.filter(([k]) => all.some(i => H.lifecycle(i, now).status === k)), "Any status in this view")}</select></label><label class="fo-f"><span>Organisation</span><select data-f="org">${opts([...new Map(all.map(i => [i.network_id || i.org, i.org_name])).entries()].filter(([k]) => k).sort((a, b) => a[1].localeCompare(b[1])), "Any organisation")}</select></label><label class="fo-f"><span>Verification</span><select data-f="ver">${opts(Object.entries(C.VER), "Any")}</select></label><label class="fo-f fo-f--check"><input type="checkbox" data-f="paid" value="1"> Pay or funding disclosed</label><label class="fo-f fo-f--check"><input type="checkbox" data-f="relall" value="all"> ${escH(T.network)}</label>`)}
     </form>`;
   const views = `<nav class="op-views" aria-label="Views" data-js hidden>${H.VIEWS.map(([k, l]) => `<a href="?view=${k}" data-view="${k}">${escH(l)}</a>`).join("")}</nav>`;
   const tools = `<div class="fo-tools" data-js hidden><button type="button" class="fo-btn" data-reset>Clear filters</button><button type="button" class="fo-btn" data-copyview>Copy link to this view</button><button type="button" class="fo-btn" data-savesearch>Save this search</button><button type="button" class="fo-btn" data-print>Print</button><a class="fo-btn" href="/opportunities/feed.xml">Feed (Atom)</a><a class="fo-btn" href="/opportunities/opportunities.json">Data (JSON)</a></div>
@@ -134,16 +127,18 @@ module.exports = function buildOpportunities({ page, write, V }) {
   const sweep = require("./opportunities-sweep.js");
   const body = `<header class="pg-hero"><div class="container"><p class="eyebrow">Opportunities</p><h1 class="pg-h1">${escH(T.h)}</h1><p class="pg-lede">${escH(T.lede)}</p></div></header>
   <div class="container op">
-    <p class="op-sub">${escH(T.sub)}</p>
-    <div class="fo-paths op-paths">${T.paths.map(([k, l, d]) => `<a class="fo-path" href="?view=${k}"><b>${escH(l)}</b><span>${count(k)} open now · ${escH(d)}</span></a>`).join("")}</div>
-    <p class="op-covline">${covLine}</p>
     ${views}
     <section id="find" aria-labelledby="find-h"><h2 id="find-h" class="visually-hidden">Find an opportunity</h2>
-      ${filters}${tools}
+      ${filters}
       <p class="sol-count" data-count role="status" aria-live="polite">${main.length} open opportunities with direct or related heat relevance; ${open.length - main.length} more at heat-network organisations; ${arch.length} in the archive.</p>
       <div class="op-list" data-list>${open.map(it => card(it, now)).join("\n")}</div>
       <p class="sol-none" data-none hidden>${escH(T.none)}</p>
+      ${tools}
     </section>
+    <section class="cty-s" id="ways-in" aria-labelledby="ways-h"><h2 id="ways-h">Ways in</h2>
+    <p class="op-sub">${escH(T.sub)}</p>
+    <div class="fo-paths op-paths">${T.paths.map(([k, l, d]) => `<a class="fo-path" href="?view=${k}"><b>${escH(l)}</b><span>${count(k)} open now · ${escH(d)}</span></a>`).join("")}</div>
+    <p class="op-covline">${covLine}</p></section>
     <section class="cty-s" id="archive" aria-labelledby="arch-h"><h2 id="arch-h">Archive</h2><p class="fo-sub">Listings whose deadline has passed, or that the provider closed or withdrew. Kept for the record; not open.</p>
       <div class="op-list" data-list data-archive>${arch.map(it => card(it, now)).join("\n") || "<p>Nothing in the archive yet.</p>"}</div></section>
     <section class="cty-s" id="read" aria-labelledby="read-h"><h2 id="read-h">How to read these</h2>

@@ -17,13 +17,13 @@ Individual consultancyFor individualsRelated to heat resilienceStatus unclearVer
 
 Research, design and implementation support for healthcare buildings in underserved areas, including assessments of thermal comfort, daylight, ventilation and energy access in existing facilities.
 
-**Location**: Not stated on the listing; it asks for regular field travel to rural and semi-urban project sites across states in India.
-
-**Why this is relevant to heat**: Designs healthcare buildings for underserved communities; the listing asks for assessments of thermal comfort in existing facilities, one of several building needs it names.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: Not stated on the listing; it asks for regular field travel to rural and semi-urban project sites across states in India.
+
 **Pay**: Not disclosed.
+
+**Why this is relevant to heat**: Designs healthcare buildings for underserved communities; the listing asks for assessments of thermal comfort in existing facilities, one of several building needs it names.
 
 **Source checked**: 5 December 2026
 

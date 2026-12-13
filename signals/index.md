@@ -13,6 +13,8 @@ News and evidence
 
 Which way heat policy, finance, research and practice are moving in South and Southeast Asia: what was announced, found or agreed, what the evidence confirms for each promise, and what would show the next step.
 
+**Newest:** [Mandatory heat stress measures for outdoor work, including drinking water](#sig-singapore-mandatory-heat-measures-2026--d-rule--m-effective) (1 December 2026). [Every record as a compact table](?layout=table#records)
+
 ## What moved
 
 Steps dated in the last 45 days, newest first: when each happened, not when Common Shade added it. Each links to its record, with the evidence behind it.

@@ -15,13 +15,13 @@ licence: CC BY 4.0
 
 Individual consultancyFor individualsRelated to heat resilienceDeadline passedVerified
 
-**Location**: Listed under the Paris duty station; the posting names ACES, the programme's first Regional Centre of Excellence, among delivery partners, and does not name a country in Asia.
-
-**Why this is relevant to heat**: Sustainable cooling and cold chains are part of how people and supply chains are protected from heat, but this role builds monitoring and learning for the programme as a whole and the posting does not mention extreme heat or Asia.
-
 **Deadline**: 22 November 2026, 23:59 ETAs published: “Closes 23 November 2026, 04:59 UTC (22 November, 23:59 in New York)”
 
+**Location**: Listed under the Paris duty station; the posting names ACES, the programme's first Regional Centre of Excellence, among delivery partners, and does not name a country in Asia.
+
 **Pay**: Not disclosed
+
+**Why this is relevant to heat**: Sustainable cooling and cold chains are part of how people and supply chains are protected from heat, but this role builds monitoring and learning for the programme as a whole and the posting does not mention extreme heat or Asia.
 
 **Source checked**: 9 December 2026
 

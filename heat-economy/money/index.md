@@ -12,21 +12,16 @@ The heat economy · Funding and support
 # Who funds protection from heat,
 how to reach them, and who is hiring.
 
-**Watch: Money for heat protection** · 0:31 · narrated, captions in the picture
-
 The funding landscape and how each programme can be reached, open calls and careers, and the record of funding we could trace: 78 funders and investors, 52 pieces of funding and 24 accelerators, prizes and challenges.
-
-**About this section.** This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://beattheheat.asia/join/).
 
 ## The funding landscape 27
 
+More filters
+
+Heat relevance
+Kind of funder
+
 Who funds work relevant to extreme heat in South and Southeast Asia, through which programmes, and how each can be reached. A funder is not an open call: most of these programmes are not accepting applications today, and several are reached only through an accredited entity, a government nomination, a consortium or an invitation.
-
-[Open calls and tenders6 verified open now, with the archive of earlier rounds](https://beattheheat.asia/opportunities/?view=funding)
-[Careers23 listings, 12 verified open](https://beattheheat.asia/opportunities/?view=jobs)
-[What needs funding?Where this dataset has verified support, and where it has little](#needs)
-
-Each programme shows its access route, who can receive money, what kind of money it is, and how its remit connects to heat. The connection is labelled by how direct it is.
 
 Adaptation Fund locally led adaptation (single-country grants)Related remit with a clear heat applicationThrough accredited entitiesGovernment nomination or endorsementAdaptation Fund
 
@@ -1659,6 +1654,14 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 **The three relevance labels.** Explicit heat focus; Related remit with a clear heat application; Potential connection requiring confirmation. The third is never presented as confirmed eligibility.
 
+Each programme shows its access route, who can receive money, what kind of money it is, and how its remit connects to heat. The connection is labelled by how direct it is.
+
+[Open calls and tenders6 verified open now, with the archive of earlier rounds](https://beattheheat.asia/opportunities/?view=funding)
+[Careers23 listings, 12 verified open](https://beattheheat.asia/opportunities/?view=jobs)
+[What needs funding?Where this dataset has verified support, and where it has little](#needs)
+
+**Watch: Money for heat protection** · 0:31 · narrated, captions in the picture
+
 ## What needs funding?
 
 The kinds of work heat protection needs, and how many records in this curated dataset explicitly support each. A low number is a gap in the dataset, not proof that no funding exists: the absence of a published call is not the absence of funding.
@@ -1703,6 +1706,8 @@ Warning and response systems | 5 | 18 |
 Workplace heat protection | 4 | 9 |
 
 What remains unknown across these records: who actually benefits, how money is split between components, and evidence of reach. Each card's "Health and equity reach" panel says which of these it documents. Little funding identified, an undisclosed amount, funding not yet researched and an evidenced financing gap are different things; these records establish none of the last.
+
+**About this section.** This draws on public websites and reports. Being listed does not mean we recommend, partner with or rank anyone, and none of it is financial advice. Companies describe their own products; we have not tested them, so please check details with them directly. If something is missing or out of date, [tell us](https://beattheheat.asia/join/).
 
 ## Funding we traced
 

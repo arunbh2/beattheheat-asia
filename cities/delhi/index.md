@@ -7,11 +7,11 @@ licence: CC BY 4.0
 
 > A capital of extreme pre-monsoon heat, street trade and falling groundwater. Heat plan: heat plan in force.
 
-City dossier · India
+City dossier · Delhi, India
 
 # Delhi
 
-Heat plan in force
+[Heat plan in force](#plan)
 
 A capital of extreme pre-monsoon heat, street trade and falling groundwater. The evidence read here ties 4 vicious cycles to Delhi: the heat credit squeeze, the dying-green loop, the groundwater loop, the invisible-deaths loop.
 
@@ -38,6 +38,8 @@ Researchers comparing methods recommend a fuller calculation for outdoor work, w
 Sources: [Australian Bureau of Meteorology: Thermal comfort observations, about the approximation to the WBGT](http://www.bom.gov.au/info/thermal_stress/) · [Lemke and Kjellstrom, 2012: Calculating workplace WBGT from meteorological data, Industrial Health](https://www.jstage.jst.go.jp/article/indhealth/50/4/50_MS1352/_pdf) · [Weather data by Open-Meteo.com](https://open-meteo.com/)
 
 The week’s forecast is on [the interactive map](https://beattheheat.asia/story/#city-delhi). How much climate change shaped today’s heat: [Climate Shift Index map, Climate Central](https://csi.climatecentral.org/).
+
+On this page
 
 ## The heat action plan
 

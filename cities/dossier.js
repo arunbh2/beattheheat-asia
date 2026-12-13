@@ -1,5 +1,5 @@
 /* The city dossier's rail: marks the section being read (IntersectionObserver) and, on the phone bar of pills, keeps
-   the marked pill in view. Without JavaScript the rail is a plain list of links. */
+   the marked link in view. Without JavaScript the rail is a plain list of links. */
 (function () {
   "use strict";
   var rail = document.querySelector(".dz-rail");
@@ -7,6 +7,9 @@
   // the rail sits just under the site's sticky header, whatever its height on this screen
   function top() { var h = document.querySelector(".csn"); if (h) document.documentElement.style.setProperty("--dz-top", Math.round(h.getBoundingClientRect().height + (parseFloat(getComputedStyle(h).top) || 0)) + "px"); }
   top(); addEventListener("resize", top); addEventListener("load", top);
+  // on a phone the list is a disclosure: choosing a section closes it so the section is in view
+  var box = rail.parentNode && rail.parentNode.tagName === "DETAILS" ? rail.parentNode : null;
+  if (box) rail.addEventListener("click", function (e) { if (e.target.closest("a") && !matchMedia("(min-width:1024px)").matches) box.open = false; });
   if (!("IntersectionObserver" in window)) return;
   var links = Array.prototype.slice.call(rail.querySelectorAll("a[href^='#']")), map = {}, seen = {};
   links.forEach(function (a) { var t = document.getElementById(a.getAttribute("href").slice(1)); if (t) map[t.id] = a; });

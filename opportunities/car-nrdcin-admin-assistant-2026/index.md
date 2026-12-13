@@ -17,13 +17,13 @@ JobFor individualsHeat-network organisationOpenVerified
 
 A full-time administrative post supporting NRDC India's New Delhi team: scheduling, events, document preparation, budget tracking support and travel logistics.
 
-**Location**: New Delhi, India (hybrid; about 10% travel). Hybrid
-
-**Why this is relevant to heat**: NRDC India works on extreme heat and cooling, but this administrative post lists no heat-specific duties; the listing says interest in climate, energy or the environment is a plus, not required.
-
 **Deadline**: 26 December 2026 (cut-off time not published)As published: “Kindly send your application by December 26, 2026.”
 
+**Location**: New Delhi, India (hybrid; about 10% travel). Hybrid
+
 **Pay**: Not disclosed.
+
+**Why this is relevant to heat**: NRDC India works on extreme heat and cooling, but this administrative post lists no heat-specific duties; the listing says interest in climate, energy or the environment is a plus, not required.
 
 **Source checked**: 5 December 2026
 

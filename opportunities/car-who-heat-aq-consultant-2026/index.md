@@ -15,13 +15,13 @@ licence: CC BY 4.0
 
 Individual consultancyFor individualsDirect heat relevanceDeadline passedVerified
 
-**Location**: As stated in the call.
-
-**Why this is relevant to heat**: Builds health sector capacity on heat and health.
-
 **Deadline**: 2 October 2026 (cut-off time not published)As published: “2 October 2026”
 
+**Location**: As stated in the call.
+
 **Pay**: Not disclosed
+
+**Why this is relevant to heat**: Builds health sector capacity on heat and health.
 
 **Source checked**: 5 December 2026
 

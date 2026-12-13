@@ -15,13 +15,13 @@ National University of Singapore · Kent Ridge Campus, Singapore.
 
 JobFor individualsDirect heat relevanceOpenVerified
 
-**Location**: Kent Ridge Campus, Singapore.
-
-**Why this is relevant to heat**: Faculty post whose listing names heat resilience among its areas.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: Kent Ridge Campus, Singapore.
+
 **Pay**: Not disclosed
+
+**Why this is relevant to heat**: Faculty post whose listing names heat resilience among its areas.
 
 **Source checked**: 5 December 2026
 

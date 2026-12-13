@@ -17,13 +17,13 @@ Grant or funding callFor organisationsHeat-network organisationOpenVerified
 
 Local climate and biodiversity projects by non-profit organisations in ODA-eligible countries.
 
-**Location**: ODA-eligible countries.
-
-**Why this is relevant to heat**: A local adaptation project could address heat; fit with the call's themes needs confirming.
-
 **Deadline**: No deadline published (not the same as rolling)
 
+**Location**: ODA-eligible countries.
+
 **Funding**: EUR 60,000 to EUR 200,000 per award
+
+**Why this is relevant to heat**: A local adaptation project could address heat; fit with the call's themes needs confirming.
 
 **Source checked**: 9 December 2026
 

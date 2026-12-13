@@ -551,7 +551,7 @@ if(l&&c&&c>l)n.push('<span>Updated since your last visit</span><a href="/whats-n
 try{r=sessionStorage.getItem("cs-brief-rest")}catch(e){}
 if(b&&!r&&h!=="/whats-new/")n.push('<span>New: the November 2026 State of the field</span><a href="/whats-new/" data-csn-briefread>Read it</a><button type="button" data-csn-dismiss>Not now</button>');
 if(!n.length)return;var d=document.createElement("div");d.className="csn-new";d.setAttribute("role","status");d.innerHTML=n.join(" ");var s=document.currentScript;s.parentNode.insertBefore(d,s)}catch(e){}})()</script><div class="csn__pathbar" data-csn-pathbar hidden></div></div><!--/csn-->
-<nav class="signpost" id="signpost" data-step="3" aria-label="Your toolkit"></nav>
+<nav class="signpost" id="signpost" data-step="3" aria-label="Toolkit"></nav>
   <main data-cs-template="tool" data-cs-variant="workbook">
 <!--csn--><aside class="csp" data-csp="city" aria-label="Your path: City and local government" hidden>
   <p class="csp__k">City teams path · Stop 6 of 7</p>
@@ -573,15 +573,14 @@ if(!n.length)return;var d=document.createElement("div");d.className="csn-new";d.
       <div class="container has-spot">
         <svg class="spot spot--plan" viewBox="0 0 260 160" aria-hidden="true" focusable="false"><g fill="none" stroke="#16202B" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 150 H250" opacity=".4"/><path d="M50 108 H210 M64 108 V150 M196 108 V150"/><path d="M90 108 L100 92 H160 L170 108" /><circle cx="140" cy="98" r="4" fill="#F26430" stroke="#F26430"/><path d="M110 100 l12 -4 l10 6" opacity=".6"/><circle cx="40" cy="88" r="8"/><path d="M40 96 V122 M40 122 L32 150 M40 122 L48 150 M40 102.0 L70 120.0"/><circle cx="222" cy="88" r="8"/><path d="M222 96 V122 M222 122 L214 150 M222 122 L230 150 M222 102.0 L192 120.0"/><circle cx="130" cy="51" r="6"/><path d="M130 56 V75 M130 60.8 L144 70.8"/></g></svg>
         <p class="eyebrow eyebrow--break">Plan a response</p>
-        <h1 id="plan-title" class="h2 tool-h1">Turn the map <br>into a plan.</h1>
-<!--short--><style>.cs-short{margin:22px 0 26px;max-width:760px}.cs-short video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#16202B;border-radius:14px}.cs-short figcaption{margin-top:8px;font-size:.88rem;line-height:1.45;color:#5E6570}.cs-short figcaption b{color:#16202B}</style><figure class="cs-short"><video controls playsinline preload="metadata" width="1280" height="720" poster="/media/shorts/plan.jpg" aria-label="Plan a heat response in six steps: a short drawn film"><source src="/media/shorts/plan.mp4" type="video/mp4"><track kind="captions" srclang="en" label="English" src="/media/shorts/plan.en.vtt" default></video><figcaption><b>Watch: Plan a heat response in six steps</b> · 0:20 · narrated, with captions</figcaption></figure><!--/short--><!--csn--><p class="cs-sh-top"><button type="button" class="cs-sh cs-sh--top" data-cs-share hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m0 0L7.5 7.5M12 3l4.5 4.5M5 11v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Share this page</button></p><!--/csn-->        <p class="loops__intro tool-lede">Six steps take you from who you are protecting to a plan you can run: actions with owners and money, the alert levels that switch them on, how warnings reach people, what could stop it, and a check against WHO’s eight core elements of a heat-health action plan.</p>
+        <h1 id="plan-title" class="h2 tool-h1">Turn the map <br>into a plan.</h1><!--csn--><p class="cs-sh-top"><button type="button" class="cs-sh cs-sh--top" data-cs-share hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m0 0L7.5 7.5M12 3l4.5 4.5M5 11v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Share this page</button></p><!--/csn-->        <p class="loops__intro tool-lede">Six steps take you from who you are protecting to a plan you can run: actions with owners and money, the alert levels that switch them on, how warnings reach people, what could stop it, and a check against WHO’s eight core elements of a heat-health action plan.</p>
 
 
 
         <div class="tool-cta">
-          <a class="btn btn--hero" href="#plan-step-1">Start your plan&nbsp;<span aria-hidden="true">↓</span></a>
+          <a class="btn btn--hero" href="#plan-place" data-plan-start>Start your plan&nbsp;<span aria-hidden="true">↓</span></a>
           <p class="tool-cta__trust">For a workshop or a team meeting. Free, no sign&nbsp;up, and what you type stays in this browser.</p>
-        </div>
+        </div><script>(function(){var a=document.querySelector("[data-plan-start]");if(!a)return;a.addEventListener("click",function(e){var f=document.getElementById("plan-place");if(!f)return;e.preventDefault();f.scrollIntoView({block:"start",behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});f.focus({preventScroll:true});if(history.replaceState)history.replaceState(null,"","#plan-place")})})()</script>
         <div class="signpost__box" id="signpost-box" data-step="3"></div>
 
         <div class="plan__example">
@@ -594,6 +593,7 @@ if(!n.length)return;var d=document.createElement("div");d.className="csn-new";d.
             <button type="button" class="btn btn--sm btn--ghost" data-plan-example="dhaka">Load the Dhaka example</button>
           </div>
         </div>
+        <!--cs-film--><!--short--><style>.cs-short{margin:22px 0 26px;max-width:760px}.cs-short video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#16202B;border-radius:14px}.cs-short figcaption{margin-top:8px;font-size:.88rem;line-height:1.45;color:#5E6570}.cs-short figcaption b{color:#16202B}</style><figure class="cs-short"><video controls playsinline preload="none" width="1280" height="720" poster="/media/shorts/plan.jpg" aria-label="Plan a heat response in six steps: a short drawn film"><source src="/media/shorts/plan.mp4" type="video/mp4"><track kind="captions" srclang="en" label="English" src="/media/shorts/plan.en.vtt" default></video><figcaption><b>Watch: Plan a heat response in six steps</b> · 0:20 · narrated, with captions</figcaption></figure><!--/short-->
         <details class="plan-checklist" id="plan-checklist">
           <summary>What strong heat plans include <span id="plan-checklist-count">with real examples</span></summary>
           <ol id="plan-checklist-list"></ol>

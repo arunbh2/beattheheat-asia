@@ -123,7 +123,7 @@ function page(p, intro, body, extraLd) {
   <style>
     body{margin:0;font-family:"Hanken Grotesk","Segoe UI",Roboto,Arial,sans-serif;color:#16202B;background:#FAF7F2;line-height:1.55}
     a{color:#16202B;text-decoration-color:#F26430;text-decoration-thickness:2px;text-underline-offset:3px}
-    header,main,footer{max-width:900px;margin:0 auto;padding:0 20px}
+    header,main,footer{max-width:900px;margin:0 auto;padding:0 clamp(16px,3.5vw,40px)}
     header{padding-top:22px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:.9rem}
     header .home{font-weight:800;letter-spacing:.04em;text-decoration:none}
     nav a{margin-right:12px}
@@ -521,12 +521,15 @@ const SNAP_SLUG = { Bangladesh: "bangladesh", India: "india", Indonesia: "indone
     if (!orgs.length) gaps.push(["Already at work here", "Not found yet: the heat network lists no organisation whose work is in this city. This describes the list, not the city.", "orgs"]);
     const hapN = c.country === "India" ? hapFor(c.name).length : -1;
     if (hapN === 0) gaps.push(["Heat action plans on file", hapState(c).replace(/^<h2>[^<]*<\/h2>/, "").replace(/<\/?p>/g, "").trim()]);
+    // plan coverage, read from the data: a plan for the city itself, a state-level plan that covers it, or neither found
+    const stDocs = c.country === "India" && c.state ? HAPA.docs.filter(d => d.state === c.state && d.level === "state") : [];
+    const cover = cp.hap.status === "plan" || hapN > 0 ? "city" : stDocs.length ? "state" : "none";
     const deep = ecoOf(cp.id), sum2 = `The evidence read here ties ${loops.length === 1 ? "one vicious cycle" : `${loops.length} vicious cycles`} to ${c.name}: ${loops.map(x => x.l.name.replace(/^The /, "the ")).join(", ")}.`;
     const hero = `<div class="dz-hero"><div class="dz-hero__l">
       <nav class="dz-crumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/cities/">Cities</a></li><li aria-current="page">${esc(c.name)}</li></ol></nav>
-      <p class="dz-eyebrow">City dossier · ${esc(c.country)}</p>
+      <p class="dz-eyebrow">City dossier · ${c.state ? `${esc(c.state)}, ` : ""}${esc(c.country)}</p>
       <h1>${esc(c.name)}</h1>
-      <p class="dz-pill dz-pill--${cp.hap.status === "plan" ? "ok" : "warn"}"><span aria-hidden="true">●</span> ${esc(status)}</p>
+      <p class="dz-plan" data-cs-plan="${cover}"><a class="dz-pill dz-pill--${cp.hap.status === "plan" ? "ok" : "warn"}" href="#plan"><span aria-hidden="true">●</span> ${esc(status)}</a>${cover === "state" ? ` <span class="dz-plan__note">${stDocs.length} state-level ${stDocs.length === 1 ? "plan" : "plans"} for ${esc(c.state)} on file</span>` : ""}</p>
       <p class="dz-sum">${esc(cp.tagline)} ${esc(sum2)}</p>
       ${cp.heat ? `<p class="dz-fact"><strong>Heat type:</strong> ${esc(cp.heat)} <a href="/glossary/#dryhumid">Dry heat and humid heat, explained</a>.</p>` : ""}
       <p class="dz-btns"><a class="dz-btn dz-btn--go" href="/story/#city-${cp.id}">Open on interactive map</a><a class="dz-btn" href="/atlas/#city-${cp.id}">${PIN}Atlas view</a>${deep ? `<a class="dz-btn" href="${deep.url}">City deep dive</a>` : ""}</p>

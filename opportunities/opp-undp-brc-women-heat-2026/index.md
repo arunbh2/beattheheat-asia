@@ -17,13 +17,13 @@ Consulting RFP or tenderFor organisationsDirect heat relevanceDeadline passedVer
 
 A regional study of how heat stress affects women informal workers, with urban governance and gendered livelihood risks.
 
-**Location**: Asia and the Pacific.
-
-**Why this is relevant to heat**: Heat stress among women informal workers is the subject.
-
 **Deadline**: 23 September 2026, 06:00 EDTAs published: “23-Sep-2026 06:00 (GMT -4.00)”
 
+**Location**: Asia and the Pacific.
+
 **Funding**: Not published
+
+**Why this is relevant to heat**: Heat stress among women informal workers is the subject.
 
 **Source checked**: 5 December 2026
 

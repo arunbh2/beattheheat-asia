@@ -35,24 +35,25 @@ function body({ D, esc, ext, V }) {
   const usedTypes = N.TYPES.filter(([k]) => Object.values(F).some(f => f.type === k));
   const opt = (v, w) => `<option value="${esc(v)}">${esc(w)}</option>`;
   const form = `<form id="hn-form" class="hn-form" role="search" aria-label="Narrow the list of organisations" hidden>
-    <label class="hn-field">Place <select name="country"><option value="">Any place</option><optgroup label="South and Southeast Asia">${N.REGION.map(c => opt(c[0], c[1])).join("")}</optgroup><optgroup label="Wider">${N.PLACE_EXTRA.map(c => opt(c[0], c[1])).join("")}</optgroup></select></label>
-    <label class="hn-field">Action <select name="action"><option value="">Any action</option>${usedLevers.map(v => opt(v.id, v.title)).join("")}</select></label>
-    <label class="hn-field">Part played <select name="part"><option value="">Any part</option>${D.ORG_SIDES.map(x => opt(x.id, x.name)).join("")}</select></label>
-    <label class="hn-field">Kind of organisation <select name="type"><option value="">Any kind</option>${usedTypes.map(t => opt(t[0], t[1])).join("")}</select></label>
-    <label class="hn-field">Focus of the work <select name="focus" aria-describedby="hn-focus-note"><option value="">Any focus</option>${N.FOCUS.map(f => opt(f[0], f[1])).join("")}</select></label>
     <label class="hn-field hn-field--q">Search names and descriptions <input type="search" name="q" maxlength="80" autocomplete="off" enterkeyhint="search"></label>
-    <button type="button" class="hn-btn" id="hn-clear">Clear filters</button>
+    <label class="hn-field">Place <select name="country"><option value="">Any place</option><optgroup label="South and Southeast Asia">${N.REGION.map(c => opt(c[0], c[1])).join("")}</optgroup><optgroup label="Wider">${N.PLACE_EXTRA.map(c => opt(c[0], c[1])).join("")}</optgroup></select></label>
+    ${require("./more-filters.js").more(`<label class="hn-field">Action <select name="action"><option value="">Any action</option>${usedLevers.map(v => opt(v.id, v.title)).join("")}</select></label>
+<label class="hn-field">Part played <select name="part"><option value="">Any part</option>${D.ORG_SIDES.map(x => opt(x.id, x.name)).join("")}</select></label>
+<label class="hn-field">Kind of organisation <select name="type"><option value="">Any kind</option>${usedTypes.map(t => opt(t[0], t[1])).join("")}</select></label>
+<label class="hn-field">Focus of the work <select name="focus" aria-describedby="hn-focus-note"><option value="">Any focus</option>${N.FOCUS.map(f => opt(f[0], f[1])).join("")}</select></label>`)}
+    <button type="button" class="hn-btn" id="hn-clear" data-reset>Clear filters</button>
   </form>
   <p id="hn-count" class="hn-count" role="status" aria-live="polite"></p>
   <div id="hn-note"></div>`;
   let h = `<link rel="stylesheet" href="/heat-network/network.css?v=${V}">
-  <p>${esc(TEXT.how)}</p>
   ${form}
+  <p>${esc(TEXT.how)}</p>
   <details class="hn-read"><summary>How to read a listing</summary>
     <p>${esc(sidesIntro)}</p>
     <p>${esc(TEXT.linkNote(lastCheck(F)))}</p>
     <p id="hn-focus-note">${esc(N.FOCUS_NOTE)}</p></details>
   <p class="meta"><a href="/heat-network/heat-network.csv" download>Download the whole list as a spreadsheet (CSV)</a>. Something missing or out of date? <a href="/join/">Tell us</a> or see <a href="/corrections/">corrections</a>.</p>
+  <!--explainer-slot-->
   <div id="hn-list">`;
   const m = [sidesIntro, TEXT.how, TEXT.linkNote(lastCheck(F)), N.FOCUS_NOTE];
   const fo = o => N.focusOf(o.name + " " + o.does);

@@ -17,13 +17,13 @@ Consulting RFP or tenderFor organisationsRelated to heat resilienceOpenVerified
 
 Development of a district cooling system for business entities along Seed Access Road in Amaravati, Andhra Pradesh, on a public-private partnership basis.
 
-**Location**: Amaravati, Andhra Pradesh, India.
-
-**Why this is relevant to heat**: District cooling supplies chilled water to cool buildings; the notice names cooling, not heat or health.
-
 **Deadline**: 15 December 2026 (cut-off time not published)As published: “Tender/Auction Valid up to 15/12/2026”
 
+**Location**: Amaravati, Andhra Pradesh, India.
+
 **Funding**: Not published
+
+**Why this is relevant to heat**: District cooling supplies chilled water to cool buildings; the notice names cooling, not heat or health.
 
 **Source checked**: 5 December 2026
 

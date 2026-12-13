@@ -28,3 +28,16 @@
 }
 /* tap areas: organisation links on cards and in the coverage table */
 .op-card .fo-sub a, .op-covtable th a { display: inline-block; min-height: 24px; line-height: 24px; }
+/* Directory template (Phase 2, December 2026): phones read deadline, place, money, then who can apply, in source order;
+   from 1024px each card scans as a row: the opportunity, then funding, eligibility, geography and deadline. */
+@media (min-width: 1024px) {
+  .op-card > .op-dl { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: var(--sp-5, 24px); row-gap: var(--sp-2, 8px); }
+  .op-card > .op-dl > [data-k="money"] { order: 1; }
+  .op-card > .op-dl > [data-k="elig"] { order: 2; }
+  .op-card > .op-dl > [data-k="geo"] { order: 3; }
+  .op-card > .op-dl > [data-k="deadline"] { order: 4; }
+  .op-card > .op-dl > [data-k="why"], .op-card > .op-dl > [data-k="x"] { order: 5; grid-column: 1 / -1; }
+}
+@media (min-width: 1024px) {
+  .op-card > .op-dl > [data-k="money"], .op-card > .op-dl > [data-k="elig"], .op-card > .op-dl > [data-k="geo"], .op-card > .op-dl > [data-k="deadline"] { grid-template-columns: minmax(0, 1fr); gap: 0; align-content: start; }
+}

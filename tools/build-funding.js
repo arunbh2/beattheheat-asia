@@ -80,21 +80,22 @@ function landscape() {
   const vopen = m.OPP.filter(o => C.isVerifiedOpen(o, today(), "opportunity")).length, cars = m.CAR.filter(c => C.isVerifiedOpen(c, today(), "career")).length;
   const html = `
         <section class="cty-s fo-land" id="landscape" aria-labelledby="landscape-h"><h2 id="landscape-h">${esc(T.LAND.h)} <span class="he-n">${P.length}</span></h2>
+          <div class="sol-bar" role="search"><label class="sol-search"><span class="visually-hidden">Search the funding landscape</span><input type="search" data-lf="q" placeholder="For example: cooling, community, research, Bangladesh"></label>
+            <label><span class="visually-hidden">Access route</span><select data-lf="access">${opts(usedAccess, "Any access route")}</select></label>
+            ${require("./more-filters.js").more(`<label><span>Heat relevance</span><select data-lf="rel">${opts(Object.entries(C.RELEVANCE), "Any heat relevance")}</select></label>
+            <label><span>Kind of funder</span><select data-lf="cat">${opts(usedCat, "Any kind of programme")}</select></label>`)}
+            <p class="sol-count" id="fo-land-count" role="status" aria-live="polite"></p></div>
           <p class="he-intro">${esc(T.LAND.lede)}</p>
+          <div class="he-group" data-landlist>${P.map(card).join("\n")}</div>
+          <p class="sol-none" id="fo-land-none" hidden>No programme matches. Try fewer filters.</p>
+          <p class="he-note"><b>The three relevance labels.</b> ${Object.values(C.RELEVANCE).map(esc).join("; ")}. The third is never presented as confirmed eligibility.</p>
+          <p class="he-note">${esc(T.LAND.how)}</p>
           <div class="fo-paths">
             <a class="fo-path" href="/opportunities/?view=funding"><b>Open calls and tenders</b><span>${vopen} verified open now, with the archive of earlier rounds</span></a>
             <a class="fo-path" href="/opportunities/?view=jobs"><b>Careers</b><span>${m.CAR.length} listings, ${cars} verified open</span></a>
             <a class="fo-path" href="#needs"><b>What needs funding?</b><span>Where this dataset has verified support, and where it has little</span></a>
           </div>
-          <p class="he-note">${esc(T.LAND.how)}</p>
-          <div class="sol-bar" role="search"><label class="sol-search"><span class="visually-hidden">Search the funding landscape</span><input type="search" data-lf="q" placeholder="For example: cooling, community, research, Bangladesh"></label>
-            <label><span class="visually-hidden">Access route</span><select data-lf="access">${opts(usedAccess, "Any access route")}</select></label>
-            <label><span class="visually-hidden">Heat relevance</span><select data-lf="rel">${opts(Object.entries(C.RELEVANCE), "Any heat relevance")}</select></label>
-            <label><span class="visually-hidden">Kind of funder</span><select data-lf="cat">${opts(usedCat, "Any kind of programme")}</select></label>
-            <p class="sol-count" id="fo-land-count" role="status" aria-live="polite"></p></div>
-          <div class="he-group" data-landlist>${P.map(card).join("\n")}</div>
-          <p class="sol-none" id="fo-land-none" hidden>No programme matches. Try fewer filters.</p>
-          <p class="he-note"><b>The three relevance labels.</b> ${Object.values(C.RELEVANCE).map(esc).join("; ")}. The third is never presented as confirmed eligibility.</p>
+          <!--explainer-slot-->
         </section>
         ${needs()}
         ${require("./equity-reach.js").summary(M.load().PROG, require("./signals-text.js").load().signals, esc)}`;

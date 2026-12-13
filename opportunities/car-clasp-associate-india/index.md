@@ -15,13 +15,13 @@ licence: CC BY 4.0
 
 JobFor individualsHeat-network organisationUntil filled (as stated)Verified
 
-**Location**: New Delhi office, with time at government and private sector partners' offices. On site
-
-**Why this is relevant to heat**: CLASP works on the efficiency of appliances including air conditioners and fans, but this role covers India's energy efficiency programmes broadly and lists no cooling- or heat-specific duties.
-
 **Deadline**: Until filled, as the source states
 
+**Location**: New Delhi office, with time at government and private sector partners' offices. On site
+
 **Pay**: Not disclosed. The listing says competitive compensation commensurate with experience.
+
+**Why this is relevant to heat**: CLASP works on the efficiency of appliances including air conditioners and fans, but this role covers India's energy efficiency programmes broadly and lists no cooling- or heat-specific duties.
 
 **Source checked**: 5 December 2026
 

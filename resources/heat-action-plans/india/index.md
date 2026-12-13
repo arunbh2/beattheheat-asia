@@ -13,13 +13,14 @@ Resources · Heat action plans
 
 147 verified documents from across India: plans written by cities, districts and states, the heat-health plans inside wider climate-and-health plans, and the national plan and guidance behind them. A growing archive, not a complete collection.
 
-Before summer 2027
+## Search the archive
 
-## El Niño and India's smaller cities
+Level
+Year or period
+Language
+Document type
 
-A practical guide for municipal teams and community organisations in Tier 2 and Tier 3 cities: choose where people already have to be in the hottest hours (a school, a market, a clinic or a waiting space), agree who keeps it working, and decide what changes when a local warning arrives.
-
-[Open the guide](https://beattheheat.asia/el-nino-and-cities/)
+Showing all 147 documents
 
 - **38**heat-health plans inside wider climate-and-health plans
 - **1**national heat-illness action plan
@@ -27,7 +28,13 @@ A practical guide for municipal teams and community organisations in Tier 2 and 
 
 That is 124 plan documents and 23 guidance documents, not 147 standalone plans. Every one of the 36 states and union territories in the archive has a verified heat-health plan inside a climate-and-health plan; 16 have at least one verified standalone heat action plan.
 
-## Search the archive
+Before summer 2027
+
+## El Niño and India's smaller cities
+
+A practical guide for municipal teams and community organisations in Tier 2 and Tier 3 cities: choose where people already have to be in the hottest hours (a school, a market, a clinic or a waiting space), agree who keeps it working, and decide what changes when a local warning arrives.
+
+[Open the guide](https://beattheheat.asia/el-nino-and-cities/)
 
 Years are as printed on each document. A period such as 2022-27 is a planning period, not a publication date, and “undated” means no printed year was found.
 
