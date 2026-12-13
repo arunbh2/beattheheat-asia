@@ -51,7 +51,7 @@ for (const p of T.PAGES) {
   ok(H.includes("Proposals, not findings") && p.PROPOSALS.every(t => txt.includes(t.slice(0, 60))), `/${p.slug}/ labels its proposals`, BUILD);
   ok((p.QUESTIONS || []).every(q => H.includes(`id="${q.id}"`)) && H.includes('href="/evidence-map/#learning"'), `/${p.slug}/ shows its open questions and links the learning agenda`, BUILD);
   ok([1, 2, 3].every(k => txt.includes(T.TIERS[k].slice(0, 50))) && txt.includes(T.READ.advice.slice(0, 60)), `/${p.slug}/ carries the three kinds of document and the not-advice line`, BUILD);
-  ok(H.includes('href="/understand/#lenses"') && /class="fl-pill"/.test(H) && H.includes("Understand ·"), `/${p.slug}/ sits in Understand, with the pill back to the lenses grid`, BUILD);
+  ok(H.includes('href="/understand/#lenses"') && /class="cs-kicker"><a href="\/understand\/#lenses">Understand <span aria-hidden="true">·<\/span>/.test(H), `/${p.slug}/ sits in Understand, with the kicker back to the lenses grid`, BUILD);
   ok(T.PAGES.filter(x => x !== p).every(x => H.includes(`href="/${x.slug}/"`)) && T.LINKS.every(([u]) => H.includes(`href="${u}"`)), `/${p.slug}/ links the other system lens, Heat and security, and the Fund lenses`, BUILD);
   const tables = [...H.matchAll(/<table[\s\S]*?<\/table>/g)].map(m => m[0]), wraps = (H.match(/<div class="br-tablewrap" role="region" aria-label="[^"]+" tabindex="0">/g) || []).length;
   ok(tables.length > 0 && tables.every(t => /<th scope="col">/.test(t) && !/<th(?! scope="col")[ >]/.test(t)) && wraps === tables.length, `/${p.slug}/ tables have column headers with scope and a labelled, focusable scrolling region (${tables.length})`, BUILD);

@@ -1,7 +1,7 @@
 ---
 title: "From seed to plate: extreme heat across South and Southeast Asia's food system"
 url: https://beattheheat.asia/understand/food-and-agriculture/
-updated: 2026-12-12
+updated: 2026-12-13
 licence: CC BY 4.0
 ---
 
@@ -9,17 +9,23 @@ licence: CC BY 4.0
 
 [Understand Institutional and system lenses](https://beattheheat.asia/understand/#lenses)
 
-Understand · Food, seeds and cold chains
-
 # From seed to plate: extreme heat across South and Southeast Asia's food system
 
 Heat reaches a city's plate long before the city's own heatwave: in a wheat field in March, a dairy shed at night, a fish pond short of oxygen, a packhouse that was never built. Read in their own checked words, agricultural research, central bank studies, market records and field evaluations show how heat moves from seed to farm to market to a household's budget, and where that chain has been broken.
+
+**The cycle this page follows:** The storage gap, where Farmers fall into debt → Harvests sold in distress, and round again. [See it on the systems map](https://beattheheat.asia/story/#loop-coldgap) · [Every cycle and route this page touches](#on-the-map)
+
+**What the documents state:** [The food system](#parts). **Common Shade's reading, kept apart:** [What these documents do not yet see](#reading).
+
+Read from 34 documents in their own checked words; 30 checked so far. [The documents, one by one](#documents)
 
 In short
 
 Heat reaches the plate long before the market. This page follows extreme heat from seeds, crops, livestock and fish ponds through cold chains, farm debt and food prices to city households, in the documents' own checked words, with a tool to follow one food stage by stage.
 
 [Open in WhatsApp](https://wa.me/?text=Heat%20reaches%20the%20plate%20long%20before%20the%20market.%20This%20page%20follows%20extreme%20heat%20from%20seeds%2C%20crops%2C%20livestock%20and%20fish%20ponds%20through%20cold%20chains%2C%20farm%20debt%20and%20food%20prices%20to%20city%20households%2C%20in%20the%20documents'%20own%20checked%20words%2C%20with%20a%20tool%20to%20follow%20one%20food%20stage%20by%20stage.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Funderstand%2Ffood-and-agriculture%2F)[Print a two-page sheet](https://beattheheat.asia/print/food-and-agriculture/)
+
+On this page
 
 How to read these pages
 

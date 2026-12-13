@@ -7,8 +7,8 @@ const KEEP = [
   // section rules: the thin dark line above a section, part of the site's editorial style (the owner's decision)
   ["rule", [".stats", ".hp-group h3", ".toolbar", ".panel__h", ".lgroup__h", ".web-list", "=.site-footer", ".refs__group h2", ".fin-table", ".fa-when", ".sg-h3", ".cool-trap", ".atrisk__barriers li", ".traits li", ".method__grid", ".sg-step__l"]],
   ["heading rule", ["h2"]],
-  // drawings: legend samples, timeline and step connectors, progress tracks, icons
-  ["legend or drawing", [".key__line", ".wk-key", ".conn__type", ".gw-ico", ".gw-key", ".wayin__stop", ".jn-steps", ".rf-rib", ".sg-track", ".hv-list", ".iha-swatch--ours", ".iha-swatch--imd"]],
+  // drawings: legend samples, timeline and step connectors, progress tracks, icons (a disclosure chevron drawn with two borders)
+  ["legend or drawing", [".key__line", ".wk-key", ".conn__type", ".gw-ico", ".gw-key", ".wayin__stop", ".jn-steps", ".rf-rib", ".sg-track", ".hv-list", ".iha-swatch--ours", ".iha-swatch--imd", "summary::after"]],
   // states that tell a reader where they are or what is chosen
   ["state", [".header-nav", ".is-also", ".site-menu", ".csn__gb", ".bp-card.is-on", ".csn-d__res", ".csn__links", ":focus", "[aria-current", ":target"]],
   // the pop-ups are not touched (the owner's standing rule)

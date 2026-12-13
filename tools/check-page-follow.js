@@ -60,7 +60,8 @@ for (const p of T.PAGES) {
   const u = `/${p.slug}/`, h = read(`${p.slug}/index.html`), text = T.SHORT[p.slug] || "", sh = B.sheetSlug(p.slug);
   const s = (h.match(/<!--pfs-->([\s\S]*?)<!--\/pfs-->/) || [])[1] || "";
   ok(text && text.split(/\s+/).length <= 50, `${u}: its In short text has fifty words or fewer`, "edit SHORT in tools/page-follow-text.js");
-  ok(s && h.indexOf("<!--pfs-->") > h.indexOf('<h1 class="pg-h1">') && h.indexOf("<!--pfs-->") < h.indexOf("</header>", h.indexOf('<h1 class="pg-h1">')), `${u}: In short stands at the page's opening`, "node tools/build-static.js");
+  const h1At = h.search(/<h1 class="(?:pg-h1|cs-title[^"]*)">/);
+  ok(s && h1At > 0 && h.indexOf("<!--pfs-->") > h1At && h.indexOf("<!--pfs-->") < h.indexOf("</header>", h1At), `${u}: In short stands at the page's opening`, "node tools/build-static.js");
   ok(unesc((s.match(/<p data-pf-text>([^<]*)<\/p>/) || [])[1] || "") === text, `${u}: In short is the shared text, word for word`);
   ok(s.includes(`href="https://wa.me/?text=${encodeURIComponent(T.IN_SHORT.chat(text, `${T.SITE}${u}`))}"`) && /data-pf-copy="[^"]+"/.test(s) && !/<button/.test(s), `${u}: Open in WhatsApp carries the text and the page's address, and Copy shows only with JavaScript`);
   ok(s.includes(`href="/print/${sh}/"`), `${u}: links its two-page sheet`);

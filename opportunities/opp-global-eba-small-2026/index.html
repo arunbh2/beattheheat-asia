@@ -86,12 +86,12 @@
 .csn-sub{font-family:"Hanken Grotesk","Hanken fallback","Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
 .csn-sub a{color:var(--ink)}
 .csn__pathbar:not([hidden]){padding-top:8px}
-.csn__crumbs{max-width:1280px;margin:0 auto;padding:8px clamp(16px,3vw,32px) 0;font-size:.8rem;color:var(--grey)}
+.csn__crumbs{max-width:1400px;margin:0 auto;padding:8px clamp(16px,3.5vw,40px) 0;font-size:.875rem;line-height:1.4;color:var(--grey)}
 .csn__crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 0}
 .csn__crumbs li{display:inline}.csn__crumbs li+li::before{content:"›";margin:0 8px;color:var(--orange)}
 .csn__crumbs a{color:var(--grey);text-decoration-line:underline;text-decoration-thickness:2px;text-decoration-color:var(--line);text-underline-offset:3px}
 .csn__crumbs [aria-current]{color:var(--ink);font-weight:700}
-.csn__pathbar{max-width:1280px;margin:0 auto;padding:0 clamp(16px,3vw,32px) 10px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-size:.84rem;color:var(--ink2)}
+.csn__pathbar{max-width:1400px;margin:0 auto;padding:0 clamp(16px,3.5vw,40px) 10px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-size:.875rem;color:var(--ink2)}
 .csn__pathbar b{color:var(--ink)}.csn__pathbar a{font-weight:700;text-decoration-line:underline;text-decoration-thickness:2px;text-decoration-color:var(--orange);text-underline-offset:3px}
 .csn__pathbar button{border:0;background:none;padding:0;color:var(--grey);text-decoration:underline;font-size:.84rem}
 /* the drawer: one modal sheet under the header row, search on top, four chapters, one open at a time */
@@ -167,7 +167,7 @@
 .csf h2 a,.csf li a{display:block;position:relative}.csf h2 a::after,.csf li a::after{content:"";position:absolute;inset:-4px 0}
 .csf__up,.csf__ai a,.csf__extra a{position:relative}.csf__up::after,.csf__ai a::after,.csf__extra a::after{content:"";position:absolute;inset:-12px -4px}
 .csf ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
-.csf__in{max-width:1280px;margin:0 auto;padding:36px clamp(16px,3vw,32px) 32px}
+.csf__in{max-width:1400px;margin:0 auto;padding:36px clamp(16px,3.5vw,40px) 32px}
 .csf__top{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;padding-bottom:20px;margin-bottom:22px;border-bottom:1px solid rgba(250,247,242,.18);font-size:.9rem;color:#C9C2B6}
 .csf__home{font-family:Anton,"Anton fallback",Impact,"Arial Narrow",sans-serif;font-size:1.25rem;letter-spacing:.06em}
 .csf__up{margin-left:auto;font-weight:700}
@@ -226,7 +226,7 @@ nav.tools .cs-sh{background:#fff;color:#16202B;border:2px solid #16202B}
 .cs-sh-home{display:flex;justify-content:center;padding:32px 16px;background:#FAF7F2;color:#16202B;font-family:"Hanken Grotesk","Hanken fallback","Segoe UI",Roboto,Arial,sans-serif}
 .cse__next{font-weight:700;color:#16202B;text-decoration-line:underline;text-decoration-thickness:2px;text-decoration-color:#F26430;text-underline-offset:4px}
 .cse__rest{font-size:.88rem;color:#5E6570;margin:12px 0 0}
-.csn-new{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;max-width:1240px;margin:8px auto 0;padding:0 clamp(16px,3.5vw,40px);font-family:"Hanken Grotesk","Hanken fallback","Segoe UI",Roboto,Arial,sans-serif;font-size:.86rem}
+.csn-new{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;max-width:1400px;margin:8px auto 0;padding:0 clamp(16px,3.5vw,40px);font-family:"Hanken Grotesk","Hanken fallback","Segoe UI",Roboto,Arial,sans-serif;font-size:.86rem}
 .csn-new span{display:inline-flex;align-items:center;gap:6px;background:#E8F3EC;color:#174d34;border-radius:999px;padding:4px 12px;font-weight:600}
 .csn-new span::before{content:"";width:7px;height:7px;border-radius:50%;background:#1f6f4a}
 .csn-new a{color:#16202B;text-underline-offset:3px;text-decoration-color:#F26430}
@@ -388,7 +388,7 @@ if(l&&c&&c>l)n.push('<span>Updated since your last visit</span><a href="/whats-n
 try{r=sessionStorage.getItem("cs-brief-rest")}catch(e){}
 if(b&&!r&&h!=="/whats-new/")n.push('<span>New: the November 2026 State of the field</span><a href="/whats-new/" data-csn-briefread>Read it</a><button type="button" data-csn-dismiss>Not now</button>');
 if(!n.length)return;var d=document.createElement("div");d.className="csn-new";d.setAttribute("role","status");d.innerHTML=n.join(" ");var s=document.currentScript;s.parentNode.insertBefore(d,s)}catch(e){}})()</script><div class="csn__pathbar" data-csn-pathbar hidden></div></div><!--/csn-->
-<main id="main" tabindex="-1">
+<main id="main" tabindex="-1" data-cs-template="directory" data-cs-variant="detail">
 <header class="pg-hero"><div class="container"><p class="eyebrow"><a href="/opportunities/">Heat Opportunities</a> · Grant or funding call</p><h1 class="pg-h1 op-h1">Global EbA Fund: small-size grants, eighth call</h1><!--csn--><p class="cs-sh-top"><button type="button" class="cs-sh cs-sh--top" data-cs-share hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m0 0L7.5 7.5M12 3l4.5 4.5M5 11v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Share this page</button></p><!--/csn--><p class="pg-lede"><a href="/heat-network/#org-iucn">IUCN</a> · ODA-eligible countries, with priority for least developed countries and small island states.</p></div></header>
   <div class="container op op--one" data-one="opp-global-eba-small-2026">
     <article class="cs-card op-card op-card--one" id="opp-global-eba-small-2026" data-id="opp-global-eba-small-2026">

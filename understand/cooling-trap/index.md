@@ -9,19 +9,25 @@ licence: CC BY 4.0
 
 [Understand Institutional and system lenses](https://beattheheat.asia/understand/#lenses)
 
-Understand · The cooling trap
-
 # The cooling trap: air conditioners, refrigerants and passive cooling across South and Southeast Asia
 
-**Watch: Heat through cooling and food** · 0:46 · narrated, with captions
-
 An air conditioner cools one room and pushes its heat into the street outside, while most households in the region have none. Read in their own checked words, efficiency standards, utility orders, market audits and field trials show how cooling markets, refrigerants, power grids and building materials work together, and why passive and low-energy cooling reach the many people an air conditioner does not.
+
+**The cycle this page follows:** The cooling trap, where Cooling demand peaks → Cheap, inefficient air conditioners → Urban heat islands, and round again. [See it on the systems map](https://beattheheat.asia/story/#loop-cooling) · [Every cycle and route this page touches](#on-the-map)
+
+**What the documents state:** [Three tiers of cooling](#tiers). **Common Shade's reading, kept apart:** [What these documents do not yet see](#reading).
+
+Read from 31 documents in their own checked words; 25 checked so far. [The documents, one by one](#documents)
 
 In short
 
 Heat sells air conditioners, and air conditioners heat the street. This page reads what markets, efficiency standards, refrigerant rules and power grids say about cooling, in their own checked words, with three tiers of cooling, passive first, and a tool to choose a tier for a place.
 
 [Open in WhatsApp](https://wa.me/?text=Heat%20sells%20air%20conditioners%2C%20and%20air%20conditioners%20heat%20the%20street.%20This%20page%20reads%20what%20markets%2C%20efficiency%20standards%2C%20refrigerant%20rules%20and%20power%20grids%20say%20about%20cooling%2C%20in%20their%20own%20checked%20words%2C%20with%20three%20tiers%20of%20cooling%2C%20passive%20first%2C%20and%20a%20tool%20to%20choose%20a%20tier%20for%20a%20place.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Funderstand%2Fcooling-trap%2F)[Print a two-page sheet](https://beattheheat.asia/print/cooling-trap/)
+
+On this page
+
+**Watch: Heat through cooling and food** · 0:46 · narrated, with captions
 
 How to read these pages
 

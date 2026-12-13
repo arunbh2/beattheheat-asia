@@ -7,21 +7,25 @@ licence: CC BY 4.0
 
 > How ministries of finance, finance commissions, cities and audits in South and Southeast Asia budget and buy for extreme heat, line by line in their own checked words, with Common Shade's reading of who public budgets do not yet reach, labelled proposals and every document with its check.
 
-[Understand Institutional and system lenses](https://beattheheat.asia/understand/#lenses)
-
-Fund · Public finance and procurement
+[Fund Institutional and system lenses](https://beattheheat.asia/understand/#lenses)
 
 # Public finance and extreme heat: what budgets show, and what they do not yet see
 
-**Watch: Heat and money: follow it through** · 0:49 · narrated, with captions
-
 Heat reaches treasuries in two ways: through relief and power bills when it strikes, and through the money that could prepare for it. Read in their own words, budgets, finance commissions and audits across South and Southeast Asia show where heat has entered public finance, where it sits inside wider disaster and climate lines, and how money moves, or waits, between a fund and a ward.
+
+**What the documents state:** [Where heat sits in public finance](#snapshot). **Common Shade's reading, kept apart:** [What these documents do not yet see](#reading).
+
+Read from 30 documents in their own checked words; 22 checked so far. [The documents, one by one](#documents)
 
 In short
 
 Where does heat sit in a public budget? This page reads what finance ministries, finance commissions, cities and audits say about heat, in their own checked words, with a tool to find heat in a national, state or city budget and to tell a budget line from money spent.
 
 [Open in WhatsApp](https://wa.me/?text=Where%20does%20heat%20sit%20in%20a%20public%20budget%3F%20This%20page%20reads%20what%20finance%20ministries%2C%20finance%20commissions%2C%20cities%20and%20audits%20say%20about%20heat%2C%20in%20their%20own%20checked%20words%2C%20with%20a%20tool%20to%20find%20heat%20in%20a%20national%2C%20state%20or%20city%20budget%20and%20to%20tell%20a%20budget%20line%20from%20money%20spent.%0A%0Ahttps%3A%2F%2Fbeattheheat.asia%2Ffund%2Fpublic-finance%2F)[Print a two-page sheet](https://beattheheat.asia/print/public-finance/)
+
+On this page
+
+**Watch: Heat and money: follow it through** · 0:49 · narrated, with captions
 
 How to read these pages
 
