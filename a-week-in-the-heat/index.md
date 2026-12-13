@@ -1,7 +1,7 @@
 ---
 title: "A week in the heat: a worker protection exercise | Common Shade"
 url: https://beattheheat.asia/a-week-in-the-heat/
-updated: 2026-12-12
+updated: 2026-12-13
 licence: CC BY 4.0
 ---
 

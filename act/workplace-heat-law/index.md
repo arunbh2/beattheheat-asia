@@ -1,7 +1,7 @@
 ---
 title: "Workplace heat law in Asia: a practical guide"
 url: https://beattheheat.asia/act/workplace-heat-law/
-updated: 2026-12-12
+updated: 2026-12-13
 licence: CC BY 4.0
 ---
 

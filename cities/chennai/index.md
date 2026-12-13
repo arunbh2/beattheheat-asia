@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Chennai: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/chennai/
-updated: 2026-12-12
+updated: 2026-12-13
 licence: CC BY 4.0
 ---
 

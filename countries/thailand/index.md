@@ -1,7 +1,7 @@
 ---
 title: "Thailand: heat country snapshot"
 url: https://beattheheat.asia/countries/thailand/
-updated: 2026-12-12
+updated: 2026-12-13
 licence: CC BY 4.0
 ---
 

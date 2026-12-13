@@ -1,7 +1,7 @@
 ---
 title: "Worked heat action plans from Asia | Common Shade"
 url: https://beattheheat.asia/worked-plans/
-updated: 2026-12-12
+updated: 2026-12-13
 licence: CC BY 4.0
 ---
 

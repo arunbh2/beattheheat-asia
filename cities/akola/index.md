@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Akola: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/akola/
-updated: 2026-12-12
+updated: 2026-12-13
 licence: CC BY 4.0
 ---
 

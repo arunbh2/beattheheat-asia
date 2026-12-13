@@ -1,0 +1,114 @@
+/* Common Shade: the Heat Clock on the homepage's day band (tools/home-clock/, switched by CLOCK.on in tools/home-text.js).
+   The band's own ink and canvas, the orange accent for the hour and the drawings, the house type roles. Motion plays
+   once per scene, only while the scene carries is-play, and never under reduced motion or with motion off. */
+
+/* the strip under the opening */
+.hk-strip { background: var(--canvas); border-top: 1px solid var(--line); }
+.hk-strip a { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--s-1) var(--s-3); padding: var(--s-3) 0; color: var(--ink); text-decoration: none; font-size: var(--fs-14); line-height: 1.4; }
+.hk-strip__k { font-size: var(--fs-12); font-weight: 700; letter-spacing: var(--label-track); text-transform: uppercase; }
+.hk-strip__k::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: var(--s-2); border-radius: 50%; background: var(--orange); vertical-align: 1px; }
+.hk-strip__m time { font-weight: 700; font-variant-numeric: tabular-nums; }
+.hk-strip__m q { font-family: var(--font-serif); font-style: italic; quotes: "\201C" "\201D"; }
+.hk-strip__go { font-weight: 700; text-decoration: underline; text-decoration-color: var(--orange); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.hk-strip a:hover .hk-strip__go { color: var(--ink); text-decoration-thickness: 3px; }
+
+/* the clock */
+.hk { margin: var(--s-6) 0 0; }
+/* without a script the band is the plain list of hours; the loader marks it hk--wait and the scene's space is kept */
+.hk:not(.hk--wait):not(.hk--on) .hk-ctl, .hk:not(.hk--wait):not(.hk--on) .hk-scene, .hk:not(.hk--wait):not(.hk--on) .hk-k { display: none; }
+.hk--wait:not(.hk--on) .hk-scene { min-height: 560px; }
+.hk-ctl { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-2) var(--s-4); margin: 0 0 var(--s-4); }
+.hk-ctl__k, .hk-k { font-size: var(--fs-12); font-weight: 700; letter-spacing: var(--label-track); text-transform: uppercase; color: color-mix(in srgb, var(--canvas) 78%, var(--ink)); }
+.hk-k { margin: var(--s-6) 0 var(--s-3); }
+@media (min-width: 768px) { .hk--wait:not(.hk--on) .hk-scene { min-height: 300px; } }
+.hk-ctl__b { min-height: 36px; padding: 0 var(--s-4); border: 1px solid color-mix(in srgb, var(--canvas) 40%, var(--ink)); border-radius: 999px; background: transparent; color: var(--canvas); font: inherit; font-size: var(--fs-14); cursor: pointer; }
+.hk-ctl__b:hover { border-color: var(--canvas); }
+.hk-ctl__b[hidden] { display: none; }
+
+.hk-scene { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--s-5); align-items: center; }
+.hk-art { color: var(--canvas); }
+.hk-art svg { display: block; width: 100%; max-width: 240px; height: auto; margin: 0 auto; }
+@media (min-width: 768px) { .hk-art svg { max-width: 360px; } }
+.hk-a { stroke: var(--orange); }
+.hk-words > * { margin: 0; }
+.hk-stamp { display: flex; flex-wrap: wrap; align-items: baseline; gap: var(--s-1) var(--s-3); }
+.hk-stamp time { font-family: var(--font-display); font-size: var(--fs-28); line-height: 1.15; color: var(--orange); font-variant-numeric: tabular-nums; }
+.hk-stamp span { font-size: var(--fs-12); font-weight: 700; letter-spacing: var(--label-track); text-transform: uppercase; }
+.hk-now { min-height: 1.5em; margin-top: var(--s-1) !important; font-size: var(--fs-14); line-height: 1.5; color: color-mix(in srgb, var(--canvas) 78%, var(--ink)); }
+.hk-q { margin-top: var(--s-4) !important; font-family: var(--font-serif); font-size: var(--fs-22); line-height: 1.4; }
+.hk-who { margin-top: var(--s-3) !important; font-size: var(--fs-16); line-height: 1.55; }
+.hk-note { margin-top: var(--s-2) !important; font-size: var(--fs-14); line-height: 1.5; color: color-mix(in srgb, var(--canvas) 78%, var(--ink)); }
+.hk-go { display: flex; flex-wrap: wrap; gap: var(--s-3); margin-top: var(--s-5) !important; }
+.hk-go .btn--ghost { border-color: var(--canvas); color: var(--canvas); }
+.hk-go .btn--ghost:hover { border-color: var(--orange); background: var(--orange); color: var(--ink); }
+
+/* the hours as the clock's stops: the one being read is marked */
+.hk--on .hk-bar .hp-hours a[aria-current] { box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--canvas) 45%, var(--ink)); }
+.hk--on .hk-bar .hp-hours a[aria-current] b { text-decoration: underline; text-decoration-color: var(--orange); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.hk--on .hk-bar .hp-hours a { padding-left: var(--s-2); padding-right: var(--s-2); border-radius: var(--r-sm); }
+
+@media (min-width: 768px) {
+  .hk-scene { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--s-6); }
+  .hk-q { font-size: var(--fs-28); line-height: 1.15; }
+}
+
+/* the minute-long reader */
+.hk-lock { overflow: hidden; }
+.hk-d { width: min(720px, calc(100% - 32px)); max-height: 90dvh; padding: 0; border: 1px solid color-mix(in srgb, var(--canvas) 22%, var(--ink)); border-radius: var(--r-lg); background: var(--ink); color: var(--canvas); overflow: hidden; }
+.hk-d[open] { display: flex; flex-direction: column; }
+.hk-d::backdrop { background: color-mix(in srgb, var(--ink) 80%, transparent); }
+.hk-d__bar { display: flex; justify-content: flex-end; padding: var(--s-3) var(--s-3) 0; }
+.hk-d__x { min-height: 40px; padding: 0 var(--s-4); border: 1px solid color-mix(in srgb, var(--canvas) 40%, var(--ink)); border-radius: 999px; background: transparent; color: var(--canvas); font: inherit; font-size: var(--fs-14); font-weight: 700; cursor: pointer; }
+.hk-d__x:hover { border-color: var(--canvas); }
+.hk-d__body { overflow-y: auto; overscroll-behavior: contain; padding: var(--pad-roomy); }
+.hk-d__body > * { margin: 0; }
+.hk-d__h { margin-top: var(--s-2) !important; font-size: var(--fs-22); font-weight: 700; line-height: 1.15; }
+.hk-d__who { margin-top: var(--s-1) !important; font-size: var(--fs-14); line-height: 1.5; color: color-mix(in srgb, var(--canvas) 78%, var(--ink)); }
+.hk-d__film { display: block; width: 100%; aspect-ratio: 16 / 9; margin-top: var(--s-4); border-radius: var(--r-sm); background: var(--ink); }
+.hk-d__text { margin-top: var(--s-4) !important; font-family: var(--font-serif); font-size: var(--fs-18); line-height: 1.55; }
+.hk-d__fact { margin-top: var(--s-5) !important; padding: var(--pad-std); border: 1px solid color-mix(in srgb, var(--canvas) 22%, var(--ink)); border-radius: var(--r-md); }
+.hk-d__fact p { margin: 0; font-size: var(--fs-16); line-height: 1.55; }
+.hk-d__fact .hk-d__src { margin-top: var(--s-2); font-size: var(--fs-14); }
+.hk-d__k { margin: 0 0 var(--s-2); font-size: var(--fs-12); font-weight: 700; letter-spacing: var(--label-track); text-transform: uppercase; color: color-mix(in srgb, var(--canvas) 78%, var(--ink)); }
+.hk-d__ev { margin-top: var(--s-5) !important; }
+.hk-d__ev h3 { margin: 0 0 var(--s-3); font-size: var(--fs-18); font-weight: 700; line-height: 1.15; }
+.hk-d__ev ul { margin: 0 0 var(--s-4); padding: 0; list-style: none; }
+.hk-d__ev li { margin: 0 0 var(--s-2); font-size: var(--fs-16); line-height: 1.4; }
+.hk-d a { color: var(--canvas); text-decoration-color: var(--orange); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.hk-d__end { display: flex; flex-wrap: wrap; gap: var(--s-3); margin: 0; padding: var(--s-4) var(--s-5) var(--s-5); border-top: 1px solid color-mix(in srgb, var(--canvas) 22%, var(--ink)); }
+.hk-d__end .btn--ghost { border-color: var(--canvas); color: var(--canvas); }
+
+/* motion: once, into each drawing's final pose */
+.hk-m-shrink { transform: scaleX(.2); }
+.hk-m-needle { transform: rotate(62deg); }
+.hk-m-fade { opacity: .15; }
+.hk-m-ring, .hk-m-ring2 { opacity: .2; }
+.is-play .hk-m-spin { animation: hk-spin 4.5s cubic-bezier(.2, .6, .3, 1) backwards; }
+.is-play .hk-m-fall { animation: hk-fall 3.5s ease-out backwards; }
+.is-play .hk-m-rise { animation: hk-rise 3.5s ease-out .4s backwards; }
+.is-play .hk-m-climb { animation: hk-climb 3.5s ease-out backwards; }
+.is-play .hk-m-walk { animation: hk-walk 3.5s ease-in-out backwards; }
+.is-play .hk-m-hand { animation: hk-hand 2.5s ease-out backwards; }
+.is-play .hk-m-swing { animation: hk-swing 2.4s ease-out 2.2s; }
+.is-play .hk-m-drop { animation: hk-drop .6s ease-out .4s backwards; }
+.is-play .hk-m-shrink { animation: hk-shrink 4s linear 1s backwards; }
+.is-play .hk-m-needle { animation: hk-needle 4s cubic-bezier(.3, .1, .2, 1) backwards; }
+.is-play .hk-m-lower { animation: hk-lower 3s ease-in-out backwards; }
+.is-play .hk-m-fade { animation: hk-fade 3s ease-in 1.5s backwards; }
+.is-play .hk-m-ring { animation: hk-ring 1.2s ease-out 3; }
+.is-play .hk-m-ring2 { animation: hk-ring 1.2s ease-out .15s 3; }
+@keyframes hk-spin { from { transform: rotate(-300deg); } }
+@keyframes hk-fall { from { transform: translateY(-14px); } }
+@keyframes hk-rise { from { transform: translateY(14px); opacity: .2; } }
+@keyframes hk-climb { from { transform: translate(-100px, 38px); } }
+@keyframes hk-walk { from { transform: translateX(-110px); } }
+@keyframes hk-hand { from { transform: rotate(-150deg); } }
+@keyframes hk-swing { 0%, 100% { transform: rotate(0); } 20% { transform: rotate(14deg); } 45% { transform: rotate(-9deg); } 70% { transform: rotate(4deg); } }
+@keyframes hk-drop { from { transform: translateY(-28px); opacity: 0; } }
+@keyframes hk-shrink { from { transform: scaleX(1); } }
+@keyframes hk-needle { from { transform: rotate(-62deg); } }
+@keyframes hk-lower { from { transform: scaleY(.08); } }
+@keyframes hk-fade { from { opacity: 1; } }
+@keyframes hk-ring { 0% { opacity: .2; } 30% { opacity: 1; } 100% { opacity: .2; } }
+.hk--still .hk-scene * { animation: none !important; }
+@media (prefers-reduced-motion: reduce) { .hk-scene * { animation: none !important; } }

@@ -93,4 +93,42 @@ const DAY = {
   storyNote: "About fifteen minutes",
 };
 
-module.exports = { META, OPEN, MAP, SCALE, SECTORS, DO, EVIDENCE, DAY };
+// The Heat Clock (the owner's request, 13 December 2026): the day band read as a clock. It opens on the moment whose
+// place is nearest that hour now, by the place's own time. Everything it tells comes from data/core/HEATWAVE_DAY.json
+// (story, film, fact and source, cycles and actions); only the questions and place names are new words.
+// To switch it off, set on: false and rebuild: the day band returns exactly as it was, with no strip and no script.
+const CLOCK = {
+  on: true,
+  k: "The Heat Clock",
+  // by the record's time; tz is the place's own clock. The unnamed city has no clock of its own, so it is found by
+  // Dhaka's, in the middle of the region's time zones, and shows no "now" line.
+  moments: {
+    "02:00": { place: "Dhaka", tz: "Asia/Dhaka", inPlace: "in Dhaka", q: "How do you start work at seven when your room never cooled down?", draw: "fan" },
+    "06:00": { place: "Mekong Delta", tz: "Asia/Ho_Chi_Minh", inPlace: "in the Mekong Delta", q: "What happens when the water you need for your crop becomes unusable?", draw: "water" },
+    "09:00": { place: "Madhesh", tz: "Asia/Kathmandu", inPlace: "in Madhesh", q: "Can a farmer afford to wait for a cooler day?", draw: "field" },
+    "12:00": { place: "Rural Bangladesh", tz: "Asia/Dhaka", inPlace: "in Bangladesh", q: "When the school closes, who takes care of the children?", draw: "bell" },
+    "13:00": { place: "Jakarta", tz: "Asia/Jakarta", inPlace: "in Jakarta", q: "What does a delivery rider lose by declining the next order?", draw: "phone" },
+    "15:00": { place: "A city under strain", tz: "Asia/Dhaka", inPlace: "", q: "What happens when everyone needs electricity at the same time?", draw: "meter" },
+    "18:00": { place: "Bangkok", tz: "Asia/Bangkok", inPlace: "in Bangkok", q: "Who absorbs the cost of a day of unsold food?", draw: "shutter" },
+    "22:00": { place: "Chennai", tz: "Asia/Kolkata", inPlace: "in Chennai", q: "Who notices when someone living alone stops answering the phone?", draw: "ring" },
+  },
+  now: (time, inPlace) => `It is ${time} ${inPlace} now.`,
+  anyCity: "The hottest hour, in any city of the region.",
+  composite: "Composite scene, built from documented conditions, not one named person.",
+  stops: "Choose an hour",
+  minute: "Spend a minute here",
+  next: "Next hour",
+  motionOn: "Motion: on",
+  motionOff: "Motion: off",
+  leave: "Leave",
+  watch: "Watch the scene",
+  fact: "What the evidence shows",
+  source: "Source",
+  evidence: "Read the evidence",
+  loops: "The cycles it belongs to",
+  levers: "What could break them",
+  story: ["/story/", "Read the five-act story"],
+  strip: "Spend a minute",
+};
+
+module.exports = { META, OPEN, MAP, SCALE, SECTORS, DO, EVIDENCE, DAY, CLOCK };
