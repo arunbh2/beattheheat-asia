@@ -23,7 +23,7 @@ The four hubs (`/understand/`, `/act/`, `/fund/`, `/evidence/`) are navigation i
 | Role | Font | Size | Line height | Where |
 |---|---|---|---|---|
 | Editorial title | Anton, capitals | `--fs-title-ed` clamp(2.25rem, 1.75rem + 2.5vw, 4rem) | 1.05 | editorial page titles (`.cs-title--ed`) |
-| Functional title | Hanken 800, sentence case | `--fs-title-fn` clamp(1.75rem, 1.5rem + 1.25vw, 2.5rem) | 1.15 | database, tool, directory and dashboard titles (`.cs-title`, and `.pg-h1`, `h1.tool-h1` under those templates) |
+| Functional title | Hanken 800, sentence case | `--fs-title-fn` clamp(1.75rem, 1.5rem + 1.25vw, 2.5rem) | 1.15 | database, tool, directory and dashboard titles (`.cs-title`, and any other `h1` under those templates except the city dossier; `heat-network/network.css` repeats the rule, since that page does not load styles.css) |
 | Section heading | Hanken bold | `--fs-22` | 1.15 | |
 | Subheading | Hanken bold | `--fs-18` | 1.25 | |
 | Body and inputs | Hanken | 16px | 1.55 | inputs never below 16px, so phones do not zoom |

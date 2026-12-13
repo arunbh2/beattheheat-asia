@@ -11,7 +11,7 @@ let bad = 0; const ok = (c, m) => { console.log(c ? "  ok  " : "  FAIL", m); if 
   for (const width of [360, 1280]) {
     const ctx = await b.newContext({ viewport: { width, height: 800 } });
     await ctx.addInitScript(() => { try { sessionStorage.setItem("cs-invite-seen", "1"); } catch (e) {} });
-    const open = async u => { const p = await ctx.newPage(); p.on("pageerror", e => errs.push(u + ": " + e.message)); await p.goto(B + u, { waitUntil: "load" }); return p; };
+    const open = async u => { const p = await ctx.newPage(); p.on("pageerror", e => errs.push(u + ": " + e.message)); await p.goto(B + u, { waitUntil: "load" }); await p.$$eval("details.cs-more", d => d.forEach(x => { x.open = true; })); return p; };   // filters past the first few sit in "More filters"
     const shown = p => p.$$eval(".op-list [data-id]", e => e.filter(x => !x.hidden && x.offsetParent !== null).map(x => x.getAttribute("data-id")));
     const p = await open("/opportunities/");
     const data = await p.evaluate(() => window.OPPDATA.items.map(i => ({ id: i.id, rel: i.rel, countries: i.countries })));

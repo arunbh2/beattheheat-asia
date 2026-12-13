@@ -134,6 +134,15 @@ const sticky = p => p.evaluate(() => { let b = 0; for (const e of document.query
     ok(both === "independent", `money: the landscape search and the listing filters stay independent (${both})`);
     await p.close(); }
 
+  // ---- title roles: Anton for editorial titles and the city dossier, Hanken 800 in sentence case for every functional page ----
+  { const p = await page(390, 844);
+    const FN = ["/sources/", "/resources/heat-action-plans/india/", "/solutions/", "/heat-network/", "/heat-tools/", "/plan/", "/opportunities/", "/heat-economy/money/", "/signals/", "/evidence-map/"];
+    for (const u of FN) { await go(p, u); const t = await p.evaluate(() => { const s = getComputedStyle(document.querySelector("main h1")); return [s.fontFamily, s.fontWeight, s.textTransform]; });
+      ok(/Hanken/.test(t[0]) && +t[1] >= 800 && t[2] === "none", `${u}: functional title in Hanken 800, sentence case (${t.join(", ")})`); }
+    for (const u of ["/understand/cooling-trap/", "/cities/akola/"]) { await go(p, u); const f = await p.evaluate(() => getComputedStyle(document.querySelector("main h1")).fontFamily);
+      ok(/Anton/.test(f), `${u}: display title in Anton (${f.split(",")[0]})`); }
+    await p.close(); }
+
   // ---- every reference route ----
   for (const u of REF) {
     for (const [w, h] of [[390, 844], [1440, 900]]) {
