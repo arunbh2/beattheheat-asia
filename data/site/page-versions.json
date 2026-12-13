@@ -17000,9 +17000,9 @@
   "t": "009a5ec334f3abe6"
  },
  "/act/": {
-  "hash": "1887d60e98b62411",
-  "changed": "2026-12-09",
-  "t": "620d02de01188ac1"
+  "hash": "042dd6c9ce3c6110",
+  "changed": "2026-12-13",
+  "t": "b5f6ab91aad4be37"
  },
  "/act/workplace-heat-law/": {
   "hash": "90b16815aa3f41c6",
@@ -17010,7 +17010,7 @@
   "t": "e022dba20296cd54"
  },
  "/actions/": {
-  "hash": "78045be872f787ae",
+  "hash": "4d665c2cbd35f55e",
   "changed": "2026-12-13",
   "t": "bf2f6071234dcb9f"
  },
@@ -17545,9 +17545,9 @@
   "t": "9545508ed215d365"
  },
  "/evidence/": {
-  "hash": "34752222b4e33c08",
-  "changed": "2026-12-06",
-  "t": "4dc4e32f5536022f"
+  "hash": "03c12cd77e2bc3aa",
+  "changed": "2026-12-13",
+  "t": "7a229bfb5e4615bf"
  },
  "/factory-heat/": {
   "hash": "97c27620d5156421",
@@ -17570,9 +17570,9 @@
   "t": "a45d9497970fc8d6"
  },
  "/fund/": {
-  "hash": "3e3ba7f986b733e7",
-  "changed": "2026-12-10",
-  "t": "a0b29c21565b61f9"
+  "hash": "5da231ee7e359877",
+  "changed": "2026-12-13",
+  "t": "2cca618b66d4b8a2"
  },
  "/fund/banks-regulators/": {
   "hash": "6a63688aebfeb3f4",
@@ -17620,7 +17620,7 @@
   "t": "c00b7972f68c75a3"
  },
  "/heat-assembly/": {
-  "hash": "4cf06180bf189a6b",
+  "hash": "283151b4b16373a0",
   "changed": "2026-12-13",
   "t": "bce5c774ef498f47"
  },
@@ -18658,7 +18658,7 @@
   "t": "a11e352dc5da2317"
  },
  "/heat-network/": {
-  "hash": "b64cfbbe6d5cb20c",
+  "hash": "1373711bc6d042f6",
   "changed": "2026-12-13",
   "t": "526adec552ef2855"
  },
@@ -18918,7 +18918,7 @@
   "t": "e23ab9ced124e33d"
  },
  "/live-through-a-heatwave/": {
-  "hash": "3c1e57bae6977e0c",
+  "hash": "1fb8c5134e59d96b",
   "changed": "2026-12-13",
   "t": "3c93f17a0283637b"
  },
@@ -19812,7 +19812,7 @@
   "t": "12d0be3c20948fe1"
  },
  "/plan/": {
-  "hash": "60a5d7604a4a8c54",
+  "hash": "dea5085f1505d1b5",
   "changed": "2026-12-13",
   "t": "68cd060bf573dff5"
  },
@@ -20452,7 +20452,7 @@
   "t": "ab4ed29cddc4a4ab"
  },
  "/signals/": {
-  "hash": "6f0dfdc1055626c8",
+  "hash": "0a704d067f46cfa4",
   "changed": "2026-12-13",
   "t": "8fd4d345b5a59042"
  },
@@ -20492,9 +20492,9 @@
   "t": "1b74ee5327e135b9"
  },
  "/understand/": {
-  "hash": "1707865ff512da64",
-  "changed": "2026-12-12",
-  "t": "f8fb08bc86737663"
+  "hash": "8e8ed85af8833595",
+  "changed": "2026-12-13",
+  "t": "4f25760c8b2674e9"
  },
  "/understand/cooling-trap/": {
   "hash": "13a0462922028637",

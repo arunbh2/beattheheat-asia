@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Common Shade: one voice for section headings and subheadings (the owner's decision, November 2026). Section headings
-// (h2) and subheadings and card titles (h3) are Hanken bold, 22px and 18px. Anton capitals stay for page titles and the
+// (h2) and subheadings and card titles (h3) are Hanken bold, 22px and 18px. Anton capitals stay for editorial page titles (since the
+// Phase 2 page templates, database, tool, directory and dashboard titles are Hanken 800, TITLES in type-rules.js) and the
 // homepage's story heads; Newsreader stays the reading voice for ledes and quotes. Rewrites, in place, the rules listed
 // in tools/type-rules.js HEADINGS. Safe to run again.
 //   node tools/heading-voice.js [--dry]

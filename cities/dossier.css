@@ -140,3 +140,5 @@ a.dz-pill::after { content: ""; position: absolute; inset: -6px -4px; }
 
 /* the table's hidden reasons stay inside its scrolling box */
 .dz-main .br-tablewrap { position: relative; }
+/* Phase 2 page templates: the same 3px ink focus ring as the other template pages. */
+.dz-main :focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }

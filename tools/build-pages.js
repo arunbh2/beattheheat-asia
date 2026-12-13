@@ -63,7 +63,9 @@ for (const g of NAVJ.groups) {
   const onPaths = PATHS.paths.filter(p => p.stops.some(s => all.some(i => i[0] === s.url)));
   // guides by setting get their own row (tools/setting-guides.js), and leave "Also in" so no card shows twice
   const guides = g.items.filter(i => SG.URLS.includes(i[0])), also = g.items.filter(i => i[3] === 2 && !SG.URLS.includes(i[0]));
-  const body = `${hero(g.h, esc(g.h), esc(g.intro))}
+  // the chapter question is the menu's own (data/site/menu.json), so the hub and its menu panel ask the same thing
+  const q = (require("../data/site/menu.json").groups[g.id] || {}).q;
+  const body = `${hero("Section", esc(g.h), esc(g.intro)).replace('</h1>', `</h1>${q ? `<p class="cs-lead hub-q">${esc(q)}</p>` : ""}`)}
     <section class="container hub">
       <a class="hub-lead" href="${g.lead[0]}"><span class="eyebrow">Start with</span><b>${esc(g.lead[1])}</b><span>${esc(fillCounts(g.lead[2]))}</span><span class="hub-go">Open <span aria-hidden="true">→</span></span></a>
       <h2 class="hub-h">The core pages</h2>

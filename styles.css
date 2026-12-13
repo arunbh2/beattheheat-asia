@@ -4997,7 +4997,7 @@ h1, h2, h3, h4, .pg-h1 { overflow-wrap: anywhere; }
 /* database, tool, directory and the dashboard's feed and evidence variants: a functional title (Hanken 800, sentence
    case) and a compact opening, so the search, the first choice or the first record reaches the first screen */
 :is([data-cs-template="database"], [data-cs-template="tool"], [data-cs-template="directory"], [data-cs-template="dashboard"]:not([data-cs-variant="city"])) .pg-hero { padding: var(--sp-5) 0 var(--sp-4); }
-:is([data-cs-template="database"], [data-cs-template="tool"], [data-cs-template="directory"], [data-cs-template="dashboard"]:not([data-cs-variant="city"])) .pg-h1 { font-family: var(--font-body); font-weight: 800; font-size: var(--fs-title-fn); line-height: 1.15; letter-spacing: -.01em; text-transform: none; max-width: 34ch; margin: var(--sp-1) 0 var(--sp-3); text-wrap: balance; }
+:is([data-cs-template="database"], [data-cs-template="tool"], [data-cs-template="directory"], [data-cs-template="dashboard"]:not([data-cs-variant="city"])) :is(.pg-h1, h1.tool-h1) { font-family: var(--font-body); font-weight: 800; font-size: var(--fs-title-fn); line-height: 1.15; letter-spacing: -.01em; text-transform: none; max-width: 34ch; margin: var(--sp-1) 0 var(--sp-3); text-wrap: balance; }
 :is([data-cs-template="database"], [data-cs-template="tool"], [data-cs-template="directory"], [data-cs-template="dashboard"]:not([data-cs-variant="city"])) .pg-lede { font-family: var(--font-serif); font-size: var(--fs-lead); line-height: 1.4; max-width: var(--measure-lead); }
 :is([data-cs-template="database"], [data-cs-template="tool"], [data-cs-template="directory"], [data-cs-template="dashboard"]:not([data-cs-variant="city"])) .pg-hero .eyebrow { margin: 0; }
 .pg-hero .cs-route { max-width: var(--measure); }
@@ -5014,3 +5014,5 @@ h1, h2, h3, h4, .pg-h1 { overflow-wrap: anywhere; }
 /* Tool, database and directory pages put the first control in the first phone screen: the small drawing beside the
    title waits for wider screens (Phase 2 page templates). */
 @media (max-width: 1023px) { :is([data-cs-template="tool"], [data-cs-template="database"], [data-cs-template="directory"]) .has-spot > .spot { display: none; } }
+/* Hubs (directory treatment, Phase 2): the section name, then the chapter question the menu asks, then what is here. */
+.pg-hero .hub-q { margin: var(--sp-2) 0 0; max-width: var(--measure-lead); }
