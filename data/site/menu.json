@@ -1,0 +1,132 @@
+{
+  "about": "How the shared menu presents each section (the owner's navigation brief, 13 December 2026). Keyed by the four group ids in data/site/nav.json, which still owns group membership, names, hub totals, breadcrumbs, search, footer and hub coverage. This file only chooses, for the desktop panels: the short name, the question, the primary link, two ordered columns of up to five rows ([title, href, cue] and, for a few rows, a count key from data/site/counts.json), Act's 'Try a situation' row, and the spotlight; for the phone drawer: exactly four titles per chapter, each naming a row or the primary link above, and the links below the chapters. Every href must be a page that exists (tools/check-nav-coverage.js checks this, the order, the counts and the built header). No count is typed here: write its key. Read by tools/site-nav.js.",
+  "groups": {
+    "understand": {
+      "short": "Understand",
+      "q": "How does one hot day change a life?",
+      "primary": ["Read the five-act story", "/story/"],
+      "cols": [
+        { "h": "Systems and places", "rows": [
+          ["Systems map", "/story/#explore", "Trace how one harm spreads"],
+          ["Vicious cycles", "/story/#loops", "Find where cycles can break"],
+          ["City profiles", "/cities/", "Explore heat in your city", "cities"],
+          ["The wet-bulb wall", "/wet-bulb-wall/", "See how humidity changes risk"],
+          ["Heat futures", "/heat-futures/", "Explore possible futures for Asia"]
+        ] },
+        { "h": "Who and what is affected", "rows": [
+          ["Who heat hits hardest", "/who-is-at-risk/", "See who has fewer choices"],
+          ["The cooling trap", "/understand/cooling-trap/", "Connect cooling, electricity and inequality"],
+          ["Food, seeds and cold chains", "/understand/food-and-agriculture/", "Follow food from farm to market"],
+          ["Heat and security", "/heat-and-security/", "Examine risks security planners consider"],
+          ["Companies and supply chains", "/understand/corporate-esg/", "Examine company commitments and risks"]
+        ] }
+      ],
+      "spot": "clock",
+      "mobile": ["Systems map", "Vicious cycles", "City profiles", "Read the five-act story"]
+    },
+    "act": {
+      "short": "Act",
+      "q": "What would make protection possible here?",
+      "primary": ["Explore the solutions library", "/solutions/", "solutions"],
+      "cols": [
+        { "h": "Tools and plans", "rows": [
+          ["Practical actions", "/practical/", "Choose protection for your setting"],
+          ["Find a heat tool", "/heat-tools/", "Compare tools for your decision"],
+          ["Plan a response", "/plan/", "Agree who acts and when"],
+          ["India’s heat action plans", "/resources/heat-action-plans/india/", "Search plans and official guidance", "hapVerified"],
+          ["Worked plans", "/worked-plans/", "Learn from other teams’ plans"]
+        ] },
+        { "h": "People and workplaces", "rows": [
+          ["Factories", "/factory-heat/", "Explore heat inside production spaces"],
+          ["Markets and street vendors", "/market-heat/", "Protect workers without losing earnings"],
+          ["Construction sites", "/construction-heat/", "Examine exposure on building sites"],
+          ["Brick kilns", "/kiln-heat/", "Understand heat around kiln work"],
+          ["Workplace heat law", "/act/workplace-heat-law/", "Compare worker protections across Asia"]
+        ] }
+      ],
+      "situations": { "h": "Try a situation", "rows": [
+        ["A night at home", "/a-night-in-the-heat/"],
+        ["A worker’s week", "/a-week-in-the-heat/"],
+        ["A city under strain", "/a-city-under-strain/"],
+        ["The Heat Assembly", "/heat-assembly/"]
+      ] },
+      "spot": "season",
+      "mobile": ["Solutions library", "Plan a response", "India’s heat action plans", "Practical actions"],
+      "mobile_titles": { "Solutions library": "Explore the solutions library" }
+    },
+    "fund": {
+      "short": "Fund",
+      "q": "Who pays for protection, and who pays when it fails?",
+      "primary": ["Paying when heat strikes", "/paying-when-heat-strikes/"],
+      "cols": [
+        { "h": "Money and institutions", "rows": [
+          ["Public finance and procurement", "/fund/public-finance/", "Trace spending through public budgets"],
+          ["Banks and regulators", "/fund/banks-regulators/", "Explore credit and financial supervision"],
+          ["Private capital", "/fund/private-capital/", "See what investors can price"],
+          ["Follow the money", "/heat-economy/flows/", "Trace where funding actually reaches"],
+          ["Paying for protection", "/finance/", "Identify costs and possible payers"]
+        ] },
+        { "h": "Funding and partnerships", "rows": [
+          ["Open opportunities", "/opportunities/", "Find grants, tenders and jobs"],
+          ["Funders and funding", "/heat-economy/money/", "Explore funding programmes and gaps"],
+          ["Organisations", "/heat-network/", "Find partners working on heat", "organisations"],
+          ["Businesses", "/heat-economy/businesses/", "Explore businesses providing protection", "businesses"],
+          ["Company giving", "/understand/csr/", "Explore corporate support for heat"]
+        ] }
+      ],
+      "spot": "open",
+      "mobile": ["Paying when heat strikes", "Open opportunities", "Funders and funding", "Public finance and procurement"]
+    },
+    "evidence": {
+      "short": "Evidence",
+      "q": "What do we know, how sure are we, and what is missing?",
+      "primary": ["Explore the evidence map", "/evidence-map/"],
+      "cols": [
+        { "h": "Research and intelligence", "rows": [
+          ["Unanswered questions", "/evidence-map/#questions", "Find gaps worth investigating"],
+          ["State of the field", "/whats-new/", "Read the latest monthly briefing"],
+          ["Signals", "/signals/", "Track commitments and implementation"],
+          ["Heat in the news", "/news/", "Read recent reporting and research"],
+          ["How heat is reported", "/how-heat-is-reported/", "Compare coverage across languages"]
+        ] },
+        { "h": "Sources and open data", "rows": [
+          ["Sources and references", "/sources/", "Find the original supporting material"],
+          ["Cite and download data", "/cite/", "Check licences and reuse datasets"],
+          ["Glossary", "/glossary/", "Understand terms in plain language", "glossaryTerms"],
+          ["How we work", "/approach/", "Understand how evidence is assessed"],
+          ["Corrections", "/corrections/", "See what changed and why"]
+        ] }
+      ],
+      "spot": "changed",
+      "mobile": ["Evidence map", "Sources and references", "State of the field", "Cite and download data"],
+      "mobile_titles": { "Evidence map": "Explore the evidence map" }
+    }
+  },
+  "drawer_end": [["Try a situation", "/live-through-a-heatwave/"], ["The Heat Assembly", "/heat-assembly/"]],
+  "spots": {
+    "clock": { "k": "A moment in the heat", "label": "Illustrative story", "go": "Spend a minute", "fallback": { "h": "A day in the heat", "d": "Follow one hot day, hour by hour, through the people living it.", "href": "/story/#day", "go": "Spend a minute" } },
+    "season": { "k": "Before the next heatwave", "elnino": { "href": "/el-nino-and-cities/", "go": "Read the guide" }, "fallback": { "h": "Walk the market together", "d": "Can workers take a break without losing their turn?", "href": "/market-heat/worksheet/", "go": "Open the worksheet" } },
+    "open": { "k": "Open for applications", "n": "{n} confirmed open as of {date}", "go": "See this listing", "all": "See every open listing", "fallback": { "h": "Check current opportunities", "d": "Grants, tenders, fellowships and jobs on heat, each with its deadline and when it was last checked.", "href": "/opportunities/", "go": "Open the listings" } },
+    "changed": { "k": "What changed", "sources": "{n} cited sources across Common Shade", "go": "Read the briefing", "fallback": { "h": "How we check evidence", "d": "How sources are found, checked and corrected.", "href": "/approach/", "go": "Read how we work" } }
+  },
+  "words": {
+    "browse": "Browse all {n} pages in {hub}",
+    "browse_plain": "Browse {hub}",
+    "map": "The map",
+    "map_name": "The map: every consequence of heat and how one leads to the next",
+    "signals": "Signals",
+    "signals_name": "Signals: which way heat policy is moving",
+    "search": "Search",
+    "search_name": "Search the site",
+    "start": "Start here",
+    "menu": "Menu",
+    "close": "Close",
+    "drawer_search": "Search Common Shade",
+    "drawer_search_go": "Search",
+    "continue": "Continue",
+    "plan": "Continue your plan",
+    "path": "Next on your path",
+    "nojs_search": "Search the sources",
+    "nojs_start": "Start here: paths by role"
+  }
+}

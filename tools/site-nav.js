@@ -10,13 +10,9 @@ const GROUPS = NAV.groups;
 
 const fill = require("./nav-counts.js");   // {key} in nav.json becomes the count the page itself records
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-const FIRSTS = require("./page-firsts.js");   // pages new since the latest State of the field edition are marked "New"
-const items = g => g.items.map(([u, t, d, tier]) => ({ u, t, d: fill(d), tier, n: FIRSTS.isNew(u) }));
-const NEWTAG = `<span class="csn__new">New<span class="csn-vh"> since ${FIRSTS.editionName}</span></span>`;
-const fresh = g => items(g).filter(i => i.n && i.tier === 1).length;   // the section's dot counts new pages in its five menu links
-const freshRest = g => items(g).filter(i => i.n && i.tier !== 1).length;   // new pages listed on the hub page
-const GDOT = g => fresh(g) ? `<span class="csn__gdot" aria-hidden="true"></span><span class="csn-vh">, ${fresh(g)} new</span>` : "";
-const li = (i, cur) => `<li><a href="${i.u}"${i.u === cur ? ' aria-current="page"' : ""}><b>${esc(i.t)}${i.n ? " " + NEWTAG : ""}</b><small>${esc(i.d)}</small></a></li>`;
+// the menu itself carries no "New" badges, dots or counts of new pages (the owner's navigation brief, 13 December 2026):
+// freshness shows on the hub pages (tools/build-pages.js), in llms.txt and in the State of the field notice
+const items = g => g.items.map(([u, t, d, tier]) => ({ u, t, d: fill(d), tier }));
 const NAMES = { ...NAV.names };
 GROUPS.forEach(g => { NAMES[g.hub] = NAMES[g.hub] || g.h; [g.lead, ...g.items].forEach(([u, t]) => { if (u.endsWith("/") && !NAMES[u]) NAMES[u] = t; }); });
 const TEXT = GROUPS.flatMap(g => items(g).filter(i => i.tier === 2 && /\btext\b/i.test(i.d + i.t)).map(i => [i.u, i.t.replace(/, as text$/, "")]));
@@ -61,49 +57,114 @@ const MAPI = `<svg class="csn__ico" viewBox="0 0 20 20" aria-hidden="true"><path
 const SIGI = `<svg class="csn__ico" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="2.2" fill="currentColor"/><path d="M6.2 13.8a5.4 5.4 0 0 1 0-7.6M13.8 6.2a5.4 5.4 0 0 1 0 7.6M3.6 16.4a9 9 0 0 1 0-12.8M16.4 3.6a9 9 0 0 1 0 12.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>`;
 const LENS = `<svg class="csn__ico" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 13 L18 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>`;
 
-// the menu holds five links per section: the lead and four core pages (the owner's decision, 6 December 2026).
-// Every other page is on the section's hub page, linked as "Everything in ..." with the number of pages there.
-const allN = g => items(g).length + 1;
+// The menu's presentation (the owner's navigation brief, 13 December 2026): data/site/menu.json chooses, for each of the four
+// sections, the short name, its question, the primary link, two ordered columns, Act's "Try a situation" row, the spotlight and
+// the four phone links. nav.json still owns membership, names, hub totals, breadcrumbs, search and the footer.
+const MENU = JSON.parse(fs.readFileSync(path.join(SITE_DIR, "menu.json"), "utf8"));
+const W = MENU.words;
+const COUNTS = () => { try { return require("./site-counts.js").all(); } catch (e) { return {}; } };
+// a count only where the manifest names its key and the build recorded it; a recorded zero shows, a missing one hides
+const countOf = k => { if (!k) return null; const v = COUNTS()[k]; return Number.isInteger(v) ? v.toLocaleString("en") : null; };
+// the hub's own count: its lead and every page it lists (the same total as the hub page, tools/build-pages.js)
+const allN = g => (Array.isArray(g.items) && g.lead ? g.items.length + 1 : null);
+const browse = g => { const n = allN(g), s = MENU.groups[g.id].short; return Number.isInteger(n) ? W.browse.replace("{n}", n).replace("{hub}", s) : W.browse_plain.replace("{hub}", s); };
+const ARROW = ` <span aria-hidden="true">→</span>`;
+const cnt = k => { const n = countOf(k); return n != null ? `<span class="csn__n" aria-hidden="true">${n}</span>` : ""; };
+const row = ([t, u, c, k], cur) => `<li><a class="csn__r" href="${u}"${u === cur ? ' aria-current="page"' : ""}><span class="csn__rt"><span class="csn__ti">${esc(t)}</span>${cnt(k)}</span><span class="csn__rc">${esc(c)}</span></a></li>`;
+// a fine canopy, the logo's own arc, drawn once more as the panel's one motif
+const MOTIF = `<svg class="csn__motif" viewBox="0 0 120 28" aria-hidden="true"><path d="M4 22 Q60 -6 116 22" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><path d="M30 13 V27 M90 13 V27" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>`;
 
-function panel(g, cur) {
-  const ac = u => (u === cur ? ' aria-current="page"' : "");
-  return `<div class="csn__panel" id="csn-p-${g.id}" role="region" aria-label="${esc(g.h)}" hidden><div class="csn__pin">
-      <a class="csn__lead" href="${g.lead[0]}"${ac(g.lead[0])}><span class="csn__k">Start with</span><b>${esc(g.lead[1])}</b><span>${esc(fill(g.lead[2]))}</span><span class="csn__go">Open <span aria-hidden="true">→</span></span></a>
-      <ul class="csn__links">${items(g).filter(i => i.tier === 1).map(i => li(i, cur)).join("")}</ul>
-      <div class="csn__side"><p class="csn__k">For you</p><div class="csn__foryou" data-csn-foryou="${g.id}"><p>Choose a path by role, and your next stops appear here.</p><button type="button" class="csn__btn" data-csn-paths>Choose a path</button></div>
-        <a class="csn__hub" href="${g.hub}">Everything in ${esc(g.h)} <span class="csn__more-n">${allN(g)}<span class="csn-vh"> pages</span></span>${freshRest(g) ? ` <span class="csn__more-new">${freshRest(g)} new</span>` : ""} <span aria-hidden="true">→</span></a></div>
+// the latest published State of the field edition (BRIEF, below) for Evidence's "What changed"
+function briefSpot() {
+  const S = MENU.spots.changed;
+  if (!BRIEF) return { k: S.k, m: "", h: S.fallback.h, d: S.fallback.d, href: S.fallback.href, go: S.fallback.go };
+  const e = JSON.parse(fs.readFileSync(path.join(BRIEFS_DIR, BRIEF + ".json"), "utf8")), n = countOf("sources");
+  const page = fs.existsSync(path.join(__dirname, "..", "whats-new", BRIEF, "index.html")) ? `/whats-new/${BRIEF}/` : "/whats-new/";
+  return { k: S.k, m: BRIEF_LABEL, h: (e.argument && e.argument.headline) || `State of the field: ${BRIEF_LABEL}`, d: n != null ? S.sources.replace("{n}", n) : "", href: page, go: S.go };
+}
+// the evergreen first state of every spotlight: what a reader without a script sees, and what stays when a live choice is not valid
+function spotFirst(kind) {
+  if (kind === "changed") return briefSpot();
+  const S = MENU.spots[kind];
+  return { k: S.k, m: "", h: S.fallback.h, d: S.fallback.d, href: S.fallback.href, go: S.fallback.go };
+}
+function spot(kind) {
+  const s = spotFirst(kind);
+  return `<div class="csn__spot" data-csn-spot="${kind}"><p class="csn__k">${esc(s.k)}</p><p class="csn__sm" data-s="m"${s.m ? "" : " hidden"}>${esc(s.m)}</p><p class="csn__sh" data-s="h">${esc(s.h)}</p><p class="csn__sd" data-s="d"${s.d ? "" : " hidden"}>${esc(s.d)}</p><a class="csn__go" data-s="a" href="${s.href}"><span data-s="g">${esc(s.go)}</span>${ARROW}</a></div>`;
+}
+
+function panel(g, pathname) {
+  const M = MENU.groups[g.id], [pt, pu, pk] = M.primary, cur = pathname;
+  const sit = M.situations ? `<div class="csn__sit"><p class="csn__k" id="csn-s-${g.id}">${esc(M.situations.h)}</p><ul aria-labelledby="csn-s-${g.id}">${M.situations.rows.map(([t, u]) => `<li><a href="${u}"${u === cur ? ' aria-current="page"' : ""}>${esc(t)}</a></li>`).join("")}</ul></div>` : "";
+  return `<div class="csn__panel" id="csn-p-${g.id}" role="region" aria-label="${esc(M.short)}" hidden><div class="csn__pin">
+      <div class="csn__intro"><p class="csn__hn">${esc(M.short)}</p><p class="csn__q">${esc(M.q)}</p>${MOTIF}<a class="csn__primary" href="${pu}"${pu === cur ? ' aria-current="page"' : ""}>${esc(pt)}${cnt(pk)}${ARROW}</a></div>
+      <div class="csn__cols">${M.cols.map((c, i) => `<div class="csn__col"><p class="csn__k" id="csn-c-${g.id}-${i}">${esc(c.h)}</p><ul aria-labelledby="csn-c-${g.id}-${i}">${c.rows.map(r => row(r, cur)).join("")}</ul></div>`).join("")}</div>
+      ${spot(M.spot)}
+      ${sit}<div class="csn__rail"><p class="csn__cont" data-csn-cont="${g.id}" hidden></p><a class="csn__browse" href="${g.hub}"${g.hub === cur ? ' aria-current="page"' : ""}>${esc(browse(g))}${ARROW}</a></div>
     </div></div>`;
+}
+// the phone and tablet drawer: four chapters, each the four links the manifest names, then the hub
+function chapter(g, pathname) {
+  const M = MENU.groups[g.id], all = [[M.primary[0], M.primary[1]], ...M.cols.flatMap(c => c.rows)], names = M.mobile_titles || {};
+  const links = M.mobile.map(t => { const r = all.find(x => x[0] === (names[t] || t)); if (!r) throw new Error(`data/site/menu.json: ${g.id}.mobile names "${t}", which is not a row or the primary link of that section`); return [t, r[1]]; });
+  return `<div class="csn__ch"><button type="button" class="csn__chb" aria-expanded="false" aria-controls="csn-ch-${g.id}"><span><b>${esc(M.short)}</b><i>${esc(M.q)}</i></span>${CHEV}</button><div class="csn__chp" id="csn-ch-${g.id}" hidden><ul>${links.map(([t, u]) => `<li><a href="${u}"${u === pathname ? ' aria-current="page"' : ""}>${esc(t)}</a></li>`).join("")}</ul><a class="csn__browse" href="${g.hub}">${esc(browse(g))}${ARROW}</a></div></div>`;
 }
 
 function header(pathname, title) {
-  const cur = currentOf(pathname), g0 = groupOf(pathname), c = crumbs(pathname, title);
+  const g0 = groupOf(pathname), c = crumbs(pathname, title), here = u => (u === pathname ? ' aria-current="page"' : "");
   return `<header class="csn" id="top">
   <div class="csn__in">
     <a class="csn__home" href="/">${MARK}<span>COMMON SHADE</span><span class="csn-vh">: home, the map of extreme heat</span></a>
     <nav class="csn__main" aria-label="Main">
-      <ul class="csn__groups">${GROUPS.map(g => `<li><button type="button" class="csn__gb${g === g0 ? " is-here" : ""}" aria-expanded="false" aria-controls="csn-p-${g.id}" data-g="${g.id}">${esc(g.label)}${GDOT(g)}${CHEV}</button><a class="csn__gl" href="${g.hub}">${esc(g.label)}</a>
-        ${panel(g, cur)}</li>`).join("")}</ul>
+      <ul class="csn__groups">${GROUPS.map(g => `<li><button type="button" class="csn__gb${g === g0 ? " is-here" : ""}" aria-expanded="false" aria-controls="csn-p-${g.id}" data-g="${g.id}">${esc(MENU.groups[g.id].short)}${g === g0 ? `<span class="csn-vh"> (this section)</span>` : ""}${CHEV}</button><a class="csn__gl" href="${g.hub}"${here(g.hub)}>${esc(MENU.groups[g.id].short)}</a>
+        ${panel(g, pathname)}</li>`).join("")}</ul>
     </nav>
     <div class="csn__tools">
-      <a class="csn__signals" href="/signals/"${pathname.startsWith("/signals/") ? ' aria-current="page"' : ""} aria-label="Signals: which way heat policy is moving">${SIGI}<span>Signals</span></a>
-      <a class="csn__map" href="/story/#explore" aria-label="The map: every consequence of heat and how one leads to the next">${MAPI}<span>The map</span></a>
-      <button type="button" class="csn__search" data-csn-search aria-label="Search the site">${LENS}<span>Search</span><kbd aria-hidden="true">/</kbd></button>
-      <button type="button" class="csn__start" data-csn-paths><span class="csn__dot" aria-hidden="true"></span><span data-csn-pathlabel>Start here</span></button>
-      <button type="button" class="csn__burger" aria-expanded="false" aria-controls="csn-sheet"><span class="csn__bars" aria-hidden="true"><i></i><i></i><i></i></span>Menu</button>
+      <a class="csn__map" href="/story/#explore" aria-label="${esc(W.map_name)}">${MAPI}<span>${esc(W.map)}</span></a>
+      <a class="csn__signals" href="/signals/"${here("/signals/")} aria-label="${esc(W.signals_name)}"><span class="csn__sdot" aria-hidden="true"></span><span>${esc(W.signals)}</span></a>
+      <button type="button" class="csn__search" data-csn-search aria-label="${esc(W.search_name)}">${LENS}<span>${esc(W.search)}</span><kbd aria-hidden="true">/</kbd></button><a class="csn__nj" href="/sources/">${esc(W.nojs_search)}</a>
+      <button type="button" class="csn__start" data-csn-paths><span data-csn-pathlabel>${esc(W.start)}</span></button><a class="csn__nj csn__nj--start" href="/paths/">${esc(W.nojs_start)}</a>
+      <button type="button" class="csn__burger" aria-expanded="false" aria-controls="csn-sheet"><span class="csn__bars" aria-hidden="true"><i></i><i></i><i></i></span><span class="csn__bl">${esc(W.menu)}</span></button>
     </div>
   </div>
+  <div class="csn__scrim" aria-hidden="true" hidden></div>
   ${c.length > 1 ? `<nav class="csn__crumbs" aria-label="You are here"><ol>${c.map(([u, t], i) => i === c.length - 1 ? `<li aria-current="page">${esc(t)}</li>` : `<li><a href="${u}">${esc(t)}</a></li>`).join("")}</ol></nav><script>${NOTE_JS}</script>` : ""}
   <div class="csn__pathbar" data-csn-pathbar hidden></div>
-  <div class="csn__sheet" id="csn-sheet" role="region" aria-label="Menu" hidden>
-    <div class="csn__sheet-tools"><a class="csn__btn csn__btn--wide csn__btn--signals" href="/signals/">${SIGI} Signals: which way heat policy is moving</a><a class="csn__btn csn__btn--wide csn__btn--map" href="/story/#explore">${MAPI} Open the map</a><button type="button" class="csn__btn csn__btn--wide" data-csn-search>${LENS} Search the site</button><button type="button" class="csn__btn csn__btn--wide csn__btn--warm" data-csn-paths>Start here: choose a path by role</button></div>
-    ${GROUPS.map(g => `<details class="csn__acc"${g === g0 ? " open" : ""}><summary>${esc(g.h)}${GDOT(g)}${CHEV}</summary><ul>
-      <li><a class="csn__acc-lead" href="${g.lead[0]}"><b>${esc(g.lead[1])}</b><small>${esc(fill(g.lead[2]))}</small></a></li>
-      ${items(g).filter(i => i.tier === 1).map(i => li(i, cur)).join("")}
-      <li><a class="csn__hub" href="${g.hub}">Everything in ${esc(g.h)} <span class="csn__more-n">${allN(g)}<span class="csn-vh"> pages</span></span>${freshRest(g) ? ` <span class="csn__more-new">${freshRest(g)} new</span>` : ""} <span aria-hidden="true">→</span></a></li></ul></details>`).join("\n    ")}
+  <div class="csn__sheet" id="csn-sheet" role="dialog" aria-modal="true" aria-label="${esc(W.menu)}" hidden>
+    <div class="csn__dtop"><form class="csn__dq" role="search" data-csn-dq><label for="csn-dq">${esc(W.drawer_search)}</label><span class="csn__dqrow"><input id="csn-dq" type="search" enterkeyhint="search" autocomplete="off"><button type="submit">${LENS}<span>${esc(W.drawer_search_go)}</span></button></span></form><button type="button" class="csn__dx" data-csn-close>${esc(W.close)}</button></div>
+    <a class="csn__dmap" href="/story/#explore">${MAPI}<span>${esc(W.map)}</span></a>
+    ${GROUPS.map(g => chapter(g, pathname)).join("\n    ")}
+    <p class="csn__cont csn__cont--d" data-csn-cont="drawer" hidden></p>
+    <ul class="csn__dend">${MENU.drawer_end.map(([t, u]) => `<li><a href="${u}"${here(u)}>${esc(t)}${ARROW}</a></li>`).join("")}<li><a href="/signals/"${here("/signals/")}><span class="csn__sdot" aria-hidden="true"></span>${esc(W.signals)}${ARROW}</a></li><li><button type="button" class="csn__start csn__start--d" data-csn-paths>${esc(W.start)}</button></li></ul>
   </div>
   <dialog class="csn-d" id="csn-search-d" aria-label="Search the site"><form method="dialog" class="csn-d__bar"><label class="csn-vh" for="csn-q">Search the site</label>${LENS}<input id="csn-q" type="search" role="combobox" aria-controls="csn-res" aria-expanded="false" aria-autocomplete="list" placeholder="Search: a city, a term, a solution, a funder…" autocomplete="off"><button class="csn-d__x" aria-label="Close search">Esc</button></form><p class="csn-d__hint" id="csn-hint">Guides, places, cycles, the glossary, tools, local practices and businesses. Use ↑ ↓ and Enter.</p><div class="csn-d__chips" id="csn-chips"><span>Try</span><button type="button">Ahmedabad</button><button type="button">Insurance</button><button type="button">Cool roofs</button><button type="button">Disability</button><button type="button">Signals</button></div><ul class="csn-d__res" id="csn-res" role="listbox" aria-label="Results"></ul></dialog>
   <dialog class="csn-d csn-d--paths" id="csn-paths-d" aria-labelledby="csn-paths-h"><form method="dialog"><button class="csn-d__x csn-d__x--top" aria-label="Close">Close</button></form><div id="csn-paths-body"></div></dialog>
 </header>${c.length > 1 ? "" : `<script>${NOTE_JS}</script>`}`;
+}
+
+// what the menu's spotlights may say at a given moment, worked out at build time (tools/build-nav.js writes it to
+// /menu-spot.json, read only when Fund opens, so the pages themselves never carry a dated claim). "Confirmed open" uses the
+// opportunity hub's own rules: open, verified, and not a heat-network listing. The snapshot stops being valid at the first
+// deadline, opening or re-check boundary of any listing it counts, or 24 hours after its date, whichever comes first.
+const SPOT_VALID = `function(s,t){return!!(s&&s.n>0&&s.feat&&s.feat.id&&/^\\d{4}-\\d{2}-\\d{2}$/.test(s.asof)&&t>=Date.parse(s.asof+"T00:00:00Z")&&t<s.until)}`;
+const spotValid = new Function(`return ${SPOT_VALID}`)();
+function openSnapshot(asof, list) {
+  const H = require("../opportunities/hub-core.js"), C = require("../heat-economy/funding-core.js");
+  const isD = d => /^\d{4}-\d{2}-\d{2}$/.test(d || ""), DAY = 864e5, t0 = Date.parse(asof + "T00:00:00Z");
+  const all = list || require("./build-opportunities.js").items();
+  const heat = all.filter(it => it.rel !== "network");
+  const ok = heat.filter(it => H.isOpen(it, asof) && H.verification(it, asof).status === "verified");
+  let until = t0 + DAY;
+  const end = it => { const c = it.deadline && isD(it.deadline.date) ? C.cutoff(it.deadline) : null; return c ? (c.exact ? c.at : c.dayEnd) : null; };
+  ok.forEach(it => { const e = end(it); if (e !== null) until = Math.min(until, e);
+    const ch = (it.check || {}).checked; if (isD(ch)) until = Math.min(until, Date.parse(ch + "T00:00:00Z") + ((C.FRESH[it.kind] || 30) + 1) * DAY); });
+  // a listing that opens, or becomes verified, inside the window would change the count too
+  heat.filter(it => !ok.includes(it) && H.verification(it, asof).status === "verified" && it.opens && isD(it.opens.date)).forEach(it => { const o = Date.parse(it.opens.date + "T00:00:00Z") - 14 * 3600e3; if (o > t0) until = Math.min(until, o); });
+  if (!ok.length) return { asof, n: 0, until, feat: null };
+  const dated = ok.filter(it => isD(it.published)).sort((a, b) => b.published.localeCompare(a.published) || a.id.localeCompare(b.id));
+  const byDeadline = ok.filter(it => end(it) !== null).sort((a, b) => end(a) - end(b) || a.id.localeCompare(b.id));
+  const f = dated[0] || byDeadline[0] || null;
+  return { asof, n: ok.length, until, feat: f && { id: f.id, title: f.title, org: f.org_name || "", deadline: H.deadlineLabel(f, null), basis: dated[0] ? "published" : "deadline" } };
 }
 
 // the full card on a page that is a stop on a path, shown only to readers on that path
@@ -140,7 +201,7 @@ if(!n.length)return;var d=document.createElement("div");d.className="csn-new";d.
 function nextOf(pathname) {
   const g = groupOf(pathname); if (!g) return ["/paths/", "Find a short path for your role"];
   const list = [g.lead, ...g.items.filter(i => (i[3] || 1) === 1)], cur = currentOf(pathname), i = list.findIndex(x => x[0] === cur);
-  const n = i > -1 && i + 1 < list.length ? list[i + 1] : i === list.length - 1 ? [g.hub, "Everything in " + g.h] : [g.hub, "Everything in " + g.h];
+  const n = i > -1 && i + 1 < list.length ? list[i + 1] : [g.hub, browse(g)];
   return [n[0], n[1]];
 }
 // "Share this page": the same button near the title and at the end of every page; hidden until the menu script runs,
@@ -175,76 +236,80 @@ function footer(pathname, title, updated) {
 </nav>`;
 }
 
-const CSS = `html:has(.csn){scroll-padding-top:calc(var(--csn-h,64px) + var(--tk-h,0px) + 16px)}
-.csn,.csf,.csn-d,.csp{--ink:#16202B;--ink2:#39424D;--grey:#5E6570;--canvas:#FAF7F2;--sand:#F2E7D9;--line:#E6DFD4;--orange:#F26430;--ember:#B8401A;--green:#17703A;font-family:"Hanken Grotesk","Hanken fallback","Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);line-height:1.4}
+// the drawer's rules, written once and used twice: below 1024px by media query (so the first paint is right before any script
+// runs), and at any width when the row cannot fit (csn--d, set by the fitting script)
+const DRAWER = s => `${s} .csn__main{display:none}${s} .csn__burger{display:inline-flex}${s} .csn__in{min-height:60px;gap:8px 12px}${s}.csn--slim .csn__in{min-height:56px}${s} .csn__tools{gap:2px 4px}${s} .csn__tools>.csn__signals{display:none}${s} .csn__map,${s} .csn__search{min-width:44px;justify-content:center;padding:0 10px}${s} .csn__map span,${s} .csn__search span,${s} .csn__search kbd{display:none}${s} .csn__start{padding:0 16px}`;
+const CSS = `
+/* the header sizes its boxes the same on every page, including pages that do not load styles.css (city dossiers) */
+.csn,.csn *,.csn *::before,.csn *::after{box-sizing:border-box}html:has(.csn){scroll-padding-top:calc(var(--csn-h,72px) + var(--tk-h,0px) + 16px)}
+.csn,.csf,.csn-d,.csp{--ink:#16202B;--ink2:#39424D;--grey:#5E6570;--canvas:#FAF7F2;--sand:#F2E7D9;--spot:#F6EFE6;--line:#E6DFD4;--stroke:#7A7368;--orange:#F26430;--ember:#B8401A;--teal:#1D6E64;--green:#17703A;font-family:"Hanken Grotesk","Hanken fallback","Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);line-height:1.4}
 .csn[tabindex="-1"]:focus{outline:none}
-.csn{position:sticky;top:var(--tk-h,0px);z-index:60;margin:0!important;padding:0!important;max-width:none!important;display:block!important;background:rgba(250,247,242,.96);border-bottom:1px solid var(--line);-webkit-backdrop-filter:saturate(1.2) blur(10px);backdrop-filter:saturate(1.2) blur(10px)}
+/* the shared header (the owner's navigation brief, 13 December 2026): brand, four sections, then the map, Signals, Search and
+   Start here, the one filled control. 72px tall, 56px once scrolled; a full-width panel opens under it on wide screens and a
+   drawer below 1024px or when the row cannot fit (the fit steps are csn--f1 to f4, then the drawer, csn--d, with csn--m1 to m5) */
+.csn{position:sticky;top:var(--tk-h,0px);z-index:60;margin:0!important;padding:0!important;max-width:none!important;display:block!important;background:var(--canvas);border-bottom:1px solid var(--line)}
 .csn a,.csf a,.csn-d a,.csp a{color:var(--ink);margin:0}
 :where(.csn,.csn-d,.csf,.csp) button{font:inherit;color:inherit;cursor:pointer}
-.csn__in{max-width:1280px;margin:0 auto;padding:0 clamp(16px,3vw,32px);min-height:64px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;transition:min-height .2s ease}
+.csn__in{max-width:1400px;margin:0 auto;padding:0 clamp(16px,3.5vw,40px);min-height:72px;display:flex;align-items:center;gap:8px 24px;transition:min-height .2s var(--csn-ease,ease)}
 .csn--slim .csn__in{min-height:56px}
-.csn--wrap .csn__in{padding-top:8px;padding-bottom:8px}
-.csn__home{display:inline-flex;align-items:center;gap:10px;min-height:44px;flex-shrink:0;font-family:Anton,"Anton fallback",Impact,"Arial Narrow",sans-serif;font-size:1.18rem;letter-spacing:.06em;text-decoration:none;white-space:nowrap;margin-right:clamp(8px,2vw,28px)!important}
+.csn__home{display:inline-flex;align-items:center;gap:10px;min-height:44px;flex-shrink:0;font-family:Anton,"Anton fallback",Impact,"Arial Narrow",sans-serif;font-size:1.18rem;letter-spacing:.06em;text-decoration:none;white-space:nowrap}
 .csn__mark{width:30px;height:23px;color:var(--ink);flex:none}
-.csn__main{flex:1;min-width:0;height:100%}
-.csn__groups{list-style:none;margin:0;padding:0;display:flex;align-items:center;gap:2px;height:100%}
-.csn__groups>li{height:100%;display:flex;align-items:center}
-.csn__gb{position:relative;display:inline-flex;align-items:center;gap:7px;height:40px;padding:0 14px;border:0;border-radius:999px;background:none;font-weight:700!important;font-size:.95rem!important}
-.csn__gb:hover{background:#fff}
-.csn__gb[aria-expanded="true"]{background:var(--ink);color:var(--canvas)}
-.csn__gb.is-here::after{content:"";position:absolute;left:14px;right:28px;bottom:3px;height:3px;border-radius:3px;background:var(--orange)}
-.csn__gb[aria-expanded="true"]::after{display:none}
-.csn__chev{width:11px;height:8px;transition:transform .2s ease}
-.csn__gb[aria-expanded="true"] .csn__chev{transform:rotate(180deg)}
+.csn__main{flex:1 1 auto;min-width:0;display:flex;justify-content:center}
+.csn__groups{list-style:none;margin:0;padding:0;display:flex;align-items:center;gap:4px}
+.csn__gb{position:relative;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 12px;border:0;background:none;font-size:1rem!important;font-weight:650!important;line-height:1.2;color:var(--ink);white-space:nowrap}
+.csn__gb::after{content:"";position:absolute;left:12px;right:12px;bottom:5px;height:2px;background:transparent}
+.csn__gb.is-here::after{height:1px;background:var(--ink)}
+.csn__gb[aria-expanded="true"]::after{height:2px;background:var(--orange)}
+.csn__chev{width:11px;height:8px;flex:none;transition:transform .15s var(--csn-ease,ease)}
+.csn__gb[aria-expanded="true"] .csn__chev,.csn__chb[aria-expanded="true"] .csn__chev{transform:rotate(180deg)}
 .csn__gl{display:none}
-.csn__tools{display:flex;align-items:center;gap:8px;margin-left:auto;flex-shrink:0}
+.csn__tools{display:flex;align-items:center;gap:4px 18px;margin-left:auto;flex-shrink:0}
 .csn__tools>*{flex-shrink:0}
-.csn__search,.csn__start,.csn__burger{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:999px;font-weight:700;font-size:.9rem;white-space:nowrap}
-.csn__search{border:1px solid var(--line);background:#fff;color:var(--ink2)}
-.csn__search:hover{border-color:var(--ink)}
-.csn__search kbd{font:600 .72rem/1 inherit;padding:3px 6px;border:1px solid var(--line);border-radius:6px;color:var(--grey);background:var(--canvas)}
-.csn__ico{width:16px;height:16px;flex:none}
-.csn__start{border:1.5px solid #F26430;background:#F26430;color:#16202B;transition:background .2s,box-shadow .2s,transform .2s}
-.csn__start:hover{background:#FF7A45;border-color:#FF7A45;transform:translateY(-1px);box-shadow:0 12px 24px -12px rgba(242,100,48,.9)}.csn__start:focus-visible{outline:3px solid #16202B;outline-offset:2px}
-.csn__start--glow{animation:csn-glow 2.6s ease-in-out 1.2s 3}
-.csn__signals{display:inline-flex;align-items:center;gap:7px;height:40px;padding:0 14px;border-radius:999px;font-weight:700;font-size:.9rem;white-space:nowrap;text-decoration:none;background:#3DBE78;border:1.5px solid #3DBE78;color:#0C1B12;transition:background .2s,transform .2s}
-.csn a.csn__signals{color:#0C1B12}.csn a.csn__signals:hover{background:#55CF8C;border-color:#55CF8C;transform:translateY(-1px)}.csn__signals:focus-visible{outline:3px solid #16202B;outline-offset:2px}.csn__signals[aria-current]{box-shadow:inset 0 0 0 2px #0C1B12}
-.csn__btn--signals{background:#3DBE78!important;border-color:#3DBE78!important;color:#0C1B12!important;font-weight:700}
-@keyframes csn-glow{0%,100%{box-shadow:0 8px 20px -10px rgba(242,100,48,.85),0 0 0 0 rgba(242,100,48,.45)}50%{box-shadow:0 8px 20px -10px rgba(242,100,48,.85),0 0 0 9px rgba(242,100,48,0)}}
-@media (prefers-reduced-motion:reduce){.csn__start--glow{animation:none}}
-.csn__dot{display:none;width:8px;height:8px;border-radius:50%;background:var(--orange)}
-.csn__map{display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:999px;font-weight:700;font-size:.9rem;white-space:nowrap;text-decoration:none;color:#16202B;background:transparent;border:1.5px solid #16202B;transition:background .2s,color .2s,transform .2s}
-.csn a.csn__map:hover{background:#16202B;color:#FAF7F2;transform:translateY(-1px)}@media (hover:none),(pointer:coarse){.csn__start:hover,.csn a.csn__signals:hover,.csn a.csn__map:hover{transform:none}}.csn__map:focus-visible{outline:3px solid #16202B;outline-offset:2px}
-.csn__btn--map{color:#1F7A70;border-color:#1F7A70;background:#E7F2F0}
-.csn--onpath .csn__dot{background:#16202B}
-.csn--onpath .csn__dot{display:inline-block}
-.csn__burger{display:none;border:1.5px solid var(--ink);background:#fff}
-.csn__bars{display:inline-grid;gap:3px}.csn__bars i{display:block;width:15px;height:2px;border-radius:2px;background:currentColor}
-.csn__panel{position:absolute;left:0;right:0;top:100%;background:var(--canvas);border-top:1px solid var(--line);border-bottom:1px solid var(--line);box-shadow:0 30px 60px -30px rgba(22,32,43,.45)}
-.csn__panel:not([hidden]){animation:csn-in .2s ease-out}
-@keyframes csn-in{from{opacity:0;transform:translateY(-6px)}}
-.csn__pin{max-width:1280px;margin:0 auto;padding:28px clamp(16px,3vw,32px) 32px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.8fr) minmax(0,.95fr);gap:28px;align-items:stretch}
-.csn__k{margin:0 0 10px!important;font-size:.7rem!important;font-weight:800!important;letter-spacing:.16em;text-transform:uppercase;color:var(--ember)}
-.csn__lead{display:flex;flex-direction:column;gap:10px;padding:24px;border-radius:18px;background:var(--ink);color:var(--canvas)!important;text-decoration:none;min-height:200px;position:relative;overflow:hidden}
-.csn__lead::before{content:"";position:absolute;right:-40px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(242,100,48,.35),transparent 70%)}
-.csn__lead .csn__k{color:#F6A27C}
-.csn__lead b{font-family:Anton,"Anton fallback",Impact,"Arial Narrow",sans-serif;font-weight:400;font-size:1.7rem;letter-spacing:.02em;line-height:1.05;text-transform:uppercase}
-.csn__lead span{color:rgba(250,247,242,.85);font-size:.95rem}
-.csn__go{margin-top:auto;color:#F6A27C!important;font-weight:700}
-.csn__lead:hover .csn__go{text-decoration:underline}
-.csn__links{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:4px 12px;align-content:start}
-.csn__links a{display:flex;flex-direction:column;gap:3px;padding:12px 14px;border-radius:12px;border-left:3px solid transparent;text-decoration:none}
-.csn__links a:hover{background:#fff;border-left-color:var(--orange)}
-.csn__links a[aria-current]{background:#fff;border-left-color:var(--ink)}
-.csn__links b{font-size:.98rem}.csn__links small{font-size:.82rem;color:var(--grey);line-height:1.35}
-.csn__side{display:flex;flex-direction:column;gap:10px;padding:20px 22px;border-radius:18px;background:#fff;border:1px solid var(--line)}
-.csn__foryou{font-size:.9rem;color:var(--ink2)}.csn__foryou p{margin:0 0 10px}
-.csn__foryou ol{margin:0 0 6px;padding-left:1.2em;display:grid;gap:6px}
-.csn__btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;padding:0 16px;border:1.5px solid var(--ink);border-radius:999px;background:#fff;font-weight:700;font-size:.88rem}
-.csn__btn:hover{background:var(--ink);color:var(--canvas)}
+.csn__map,.csn__signals,.csn__search{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 2px;border:0;background:none;font-weight:650;font-size:1rem;line-height:1.2;white-space:nowrap;text-decoration:none;color:var(--ink)}
+.csn__sdot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--teal);flex:none}
+.csn__signals[aria-current] span:last-child{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
+.csn__search kbd{font:600 .75rem/1 "Hanken Grotesk","Hanken fallback",Arial,sans-serif;min-width:20px;padding:3px 6px;border:1px solid var(--stroke);border-radius:4px;color:var(--ink2);text-align:center;background:transparent}
+.csn__ico{width:18px;height:18px;flex:none}
+.csn__start{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border:0;border-radius:999px;background:var(--orange);color:var(--ink);font-weight:700;font-size:1rem;line-height:1.2;white-space:nowrap}
+.csn__burger{display:none;align-items:center;justify-content:center;gap:8px;min-height:44px;min-width:44px;padding:0 14px;border:1px solid var(--stroke);border-radius:999px;background:transparent;font-weight:700;font-size:1rem}
+.csn__bars{display:inline-grid;gap:3px}.csn__bars i{display:block;width:16px;height:2px;border-radius:2px;background:currentColor}
+.csn__nj{display:none}
+@media (hover:hover) and (pointer:fine){.csn__gb:not([aria-expanded="true"]):hover::after{height:1px;background:var(--ink)}.csn__map:hover span,.csn__signals:hover span:last-child,.csn__search:hover span{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}.csn__start:hover{background:#E4572A}.csn__burger:hover{border-color:var(--ink)}}
+/* the panel: one full-width canvas sheet under the header's top row, its height kept within the screen, the page dimmed beneath */
+.csn__scrim{position:fixed;left:0;right:0;bottom:0;top:calc(var(--tk-h,0px) + var(--csn-bar,72px));z-index:-1;background:rgba(22,32,43,.12)}
+.csn__panel{position:absolute;left:0;right:0;top:var(--csn-bar,72px);background:var(--canvas);border-top:1px solid var(--line);border-bottom:1px solid var(--line);max-height:calc(100vh - var(--csn-bar,72px) - var(--tk-h,0px));max-height:calc(100dvh - var(--csn-bar,72px) - var(--tk-h,0px));overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain}
+.csn__pin{max-width:1400px;margin:0 auto;padding:32px clamp(16px,3.5vw,40px) 28px;display:grid;grid-template-columns:minmax(0,28fr) minmax(0,46fr) minmax(0,26fr);grid-template-areas:"intro cols spot" "sit sit sit" "rail rail rail";gap:24px 32px;align-items:start}
+.csn__intro{grid-area:intro}.csn__cols{grid-area:cols;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 24px}.csn__spot{grid-area:spot}.csn__sit{grid-area:sit}.csn__rail{grid-area:rail}
+.csn__k,.csn__hn{margin:0 0 8px!important;padding:0!important;font-size:.75rem!important;font-weight:700!important;letter-spacing:.08em;text-transform:uppercase;line-height:1.4;color:var(--grey)}
+.csn__q{margin:0 0 14px!important;padding:0!important;font-family:Newsreader,Georgia,serif!important;font-style:italic;font-weight:400!important;font-size:1.625rem!important;line-height:1.15!important;color:var(--ink);max-width:16em}
+.csn__motif{display:block;width:84px;height:20px;margin:0 0 14px;color:var(--grey)}
+.csn__primary,.csn__go,.csn__browse,.csn__cont a{font-weight:700;text-decoration-line:underline;text-decoration-thickness:2px;text-decoration-color:var(--orange);text-underline-offset:5px}
+.csn__primary{font-size:1rem}.csn__primary .csn__n{margin-left:.45em}
+.csn__cols ul,.csn__sit ul,.csn__chp ul,.csn__dend{list-style:none;margin:0;padding:0}
+.csn__r{display:block;padding:8px 0;text-decoration:none}
+.csn__rt{display:flex;align-items:baseline;gap:12px;font-weight:700;font-size:1rem;line-height:1.3}
+.csn__n{margin-left:auto;font-weight:500;font-size:.875rem;color:var(--grey);font-variant-numeric:tabular-nums}
+.csn__rc{display:block;margin-top:2px;font-size:.875rem;line-height:1.35;color:var(--ink2)}
+.csn__r[aria-current] .csn__ti,.csn__sit a[aria-current],.csn__primary[aria-current]{text-decoration-line:underline;text-decoration-thickness:1px;text-decoration-color:var(--ink);text-underline-offset:5px}
+@media (hover:hover) and (pointer:fine){.csn__r:hover .csn__ti{text-decoration-line:underline;text-decoration-thickness:2px;text-decoration-color:var(--orange);text-underline-offset:5px}.csn__sit a:hover{text-decoration-color:var(--orange)}}
+.csn__spot{padding:20px;border-radius:8px;background:var(--spot)}
+.csn__spot p{margin:0!important;padding:0!important}
+.csn__sm{font-size:.875rem;line-height:1.35;color:var(--ink2);font-variant-numeric:tabular-nums;margin-bottom:4px!important}
+.csn__sh{font-weight:700;font-size:1.125rem;line-height:1.3;margin-bottom:6px!important}
+.csn__sd{font-size:.875rem;line-height:1.35;color:var(--ink2);margin-bottom:12px!important}
+.csn__sit{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 20px;padding-top:16px;border-top:1px solid var(--line)}
+.csn__sit .csn__k{margin:0!important}
+.csn__sit ul{display:flex;flex-wrap:wrap;gap:4px 20px}
+.csn__sit a{display:inline-flex;align-items:center;min-height:32px;font-weight:650;text-decoration-line:underline;text-decoration-thickness:1px;text-decoration-color:var(--stroke);text-underline-offset:4px}
+.csn__rail{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding-top:16px;border-top:1px solid var(--line);font-size:.9375rem;font-weight:650}
+.csn__sit+.csn__rail{padding-top:0;border-top:0}
+.csn__rail .csn__browse{margin-left:auto}
+.csn__cont{margin:0!important;color:var(--ink2);font-weight:650}
+.csn__panel--swap:not([hidden]){animation:none!important}
+@media (max-width:1279.98px){.csn__pin{gap:20px 20px;padding-top:28px}.csn__q{font-size:1.375rem!important}.csn__cols{gap:0 20px}}
+.csn__btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 16px;border:1.5px solid var(--ink);border-radius:999px;background:#fff;font-weight:700;font-size:.88rem}
+@media (hover:hover) and (pointer:fine){.csn__btn:hover{background:var(--ink);color:var(--canvas)}}
 .csn__btn--wide{width:100%;min-height:48px}
-.csn__btn--warm{background:#F26430;border-color:#F26430;color:#16202B}
-.csn__hub{margin-top:auto!important;font-weight:700;font-size:.9rem;text-decoration-line:underline;text-decoration-thickness:2px;text-decoration-color:var(--orange);text-underline-offset:4px}
 .csn__crumbs{max-width:1280px;margin:0 auto;padding:0 clamp(16px,3vw,32px) 8px;font-size:.8rem;color:var(--grey)}
 .csn__crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 0}
 .csn__crumbs li{display:inline}.csn__crumbs li+li::before{content:"›";margin:0 8px;color:var(--orange)}
@@ -253,19 +318,30 @@ const CSS = `html:has(.csn){scroll-padding-top:calc(var(--csn-h,64px) + var(--tk
 .csn__pathbar{max-width:1280px;margin:0 auto;padding:0 clamp(16px,3vw,32px) 10px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-size:.84rem;color:var(--ink2)}
 .csn__pathbar b{color:var(--ink)}.csn__pathbar a{font-weight:700;text-decoration-line:underline;text-decoration-thickness:2px;text-decoration-color:var(--orange);text-underline-offset:3px}
 .csn__pathbar button{border:0;background:none;padding:0;color:var(--grey);text-decoration:underline;font-size:.84rem}
-.csn__sheet{position:absolute;left:0;right:0;top:100%;height:calc(100vh - var(--csn-h,64px) - var(--tk-h,0px));height:calc(100dvh - var(--csn-h,64px) - var(--tk-h,0px));overflow-y:auto;overscroll-behavior:contain;background:var(--canvas);padding:16px clamp(16px,4vw,32px) 40px;border-top:1px solid var(--line)}
-.csn__sheet:not([hidden]){animation:csn-in .2s ease-out}
-.csn__sheet-tools{display:grid;gap:10px;margin-bottom:14px}
-.csn__acc{border-bottom:1px solid var(--line)}
-.csn__acc summary{list-style:none;display:flex;align-items:center;justify-content:space-between;min-height:58px;font-family:Anton,"Anton fallback",Impact,"Arial Narrow",sans-serif;font-size:1.35rem;letter-spacing:.03em;text-transform:uppercase;cursor:pointer}
-.csn__acc summary::-webkit-details-marker{display:none}
-.csn__acc[open] summary .csn__chev{transform:rotate(180deg)}
-.csn__acc ul{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:2px}
-.csn__acc a{display:flex;flex-direction:column;gap:2px;padding:12px;border-radius:12px;text-decoration:none}
-.csn__acc a:hover,.csn__acc a[aria-current]{background:#fff}
-.csn__acc b{font-size:1rem}.csn__acc small{font-size:.84rem;color:var(--grey)}
-.csn__acc-lead{background:var(--ink)!important;color:var(--canvas)!important}.csn__acc-lead small{color:rgba(250,247,242,.8)}
-.csn a:focus-visible,.csn button:focus-visible,.csn summary:focus-visible,.csf a:focus-visible,.csf button:focus-visible,.csn-d :focus-visible,.csp a:focus-visible,.csp button:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+/* the drawer: one modal sheet under the header row, search on top, four chapters, one open at a time */
+.csn__sheet{box-sizing:border-box;position:absolute;left:0;right:0;top:var(--csn-bar,60px);height:calc(100vh - var(--csn-bar,60px) - var(--tk-h,0px));height:calc(100dvh - var(--csn-bar,60px) - var(--tk-h,0px));overflow-y:auto;overscroll-behavior:contain;background:var(--canvas);border-top:1px solid var(--line);padding:0 max(16px,env(safe-area-inset-right,0px)) calc(32px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.csn__dtop{position:sticky;top:0;z-index:1;display:flex;align-items:flex-end;gap:10px;padding:12px 0;background:var(--canvas);border-bottom:1px solid var(--line)}
+.csn__dq{flex:1;min-width:0;margin:0}
+.csn__dq label{display:block;margin:0 0 6px;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--grey)}
+.csn__dqrow{display:flex;align-items:center;border:1px solid var(--stroke);border-radius:999px;background:#fff}
+.csn__dqrow:focus-within{outline:3px solid var(--ink);outline-offset:2px}
+.csn__dqrow input{flex:1;min-width:0;min-height:44px;border:0;padding:0 16px;font:inherit;font-size:16px;background:none;color:var(--ink);outline:0!important;-webkit-appearance:none;appearance:none}
+.csn__dqrow button{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px;border:0;border-radius:999px;background:none;font-weight:700}
+.csn__dx{min-height:44px;min-width:44px;padding:0 16px;border:1px solid var(--stroke);border-radius:999px;background:transparent;font-weight:700}
+.csn__dmap{display:flex;align-items:center;gap:10px;min-height:52px;font-weight:700;text-decoration:none;border-bottom:1px solid var(--line)}
+.csn__ch{border-bottom:1px solid var(--line)}
+.csn__chb{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;min-height:56px;padding:16px 0;border:0;background:none;text-align:left}
+.csn__chb b{display:block;font-size:1.125rem;font-weight:700;line-height:1.2}
+.csn__chb i{display:block;margin-top:4px;font-family:Newsreader,Georgia,serif;font-style:italic;font-weight:400;font-size:1.1875rem;line-height:1.2;color:var(--ink2)}
+.csn__chp li a{display:flex;align-items:center;min-height:48px;font-weight:700;font-size:1rem;text-decoration:none}
+.csn__chp li a[aria-current]{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.csn__chp .csn__browse{display:inline-flex;align-items:center;min-height:44px;margin:4px 0 18px}
+.csn__cont--d{padding:14px 0;border-bottom:1px solid var(--line)}
+.csn__dend{display:grid;gap:2px;margin-top:12px!important}
+.csn__dend a{display:flex;align-items:center;gap:8px;min-height:48px;font-weight:700;text-decoration:none}
+.csn__start--d{display:flex;width:100%;min-height:48px;margin-top:12px}
+.csn a:focus-visible,.csn button:focus-visible,.csn summary:focus-visible,.csn-d :focus-visible,.csp a:focus-visible,.csp button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.csf a:focus-visible,.csf button:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
 .csn-vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .csn-skip{position:absolute;left:12px;top:0;transform:translateY(-110%);z-index:70;padding:10px 16px;background:#16202B;color:#FAF7F2!important;font-weight:700;border-radius:0 0 8px 8px}.csn-skip:focus{transform:none}
 .csn-d{width:min(760px,calc(100vw - 32px));max-height:min(80vh,720px);margin:10vh auto auto;padding:0;border:0;border-radius:20px;background:var(--canvas);box-shadow:0 40px 90px -30px rgba(0,0,0,.6);overflow:hidden}
@@ -327,23 +403,30 @@ const CSS = `html:has(.csn){scroll-padding-top:calc(var(--csn-h,64px) + var(--tk
 .csf__cite{margin:16px 0 0;font-size:.82rem;color:#C9C2B6;line-height:1.5}.csf__cite b{color:#FAF7F2}
 .csf__copy{margin-left:6px;border:1px solid rgba(250,247,242,.35);background:none;color:#FAF7F2!important;border-radius:6px;padding:2px 8px;font-size:.78rem!important}
 .csf__text{margin:12px 0 0;font-size:.8rem;color:#C9C2B6}.csf__text a,.csf__cite a{text-decoration-line:underline;text-decoration-thickness:2px;text-decoration-color:var(--orange);text-underline-offset:3px}
-@media (max-width:1180px){.csn__search span,.csn__search kbd{display:none}.csn__search{width:40px;padding:0;justify-content:center}.csn__links{grid-template-columns:1fr}.csn__pin{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) minmax(0,.9fr)}}
-@media (max-width:960px){.csn__main{display:none}.csn__burger{display:inline-flex}.csn__in{min-height:58px}.csn--slim .csn__in{min-height:54px}}
-@media (max-width:49em){.csn:not([data-fit]) .csn__map{display:none}}
-@media (max-width:41em){.csn:not([data-fit]) .csn__signals{width:40px;padding:0;justify-content:center}.csn:not([data-fit]) .csn__signals span{display:none}}
-@media (max-width:35em){.csn:not([data-fit]) .csn__signals,.csn:not([data-fit]) .csn__search{display:none}.csn:not([data-fit]) .csn__burger{width:40px;padding:0;justify-content:center;font-size:0;gap:0}}
-@media (max-width:560px){.csn__tools{gap:8px}.csn__start{padding:0 12px}.csn__start .csn__dot{display:none}.csn__home{font-size:1.05rem}.csn__mark{width:26px}.csn-d{margin-top:4vh;max-height:88vh}.csn-d__h{font-size:1.6rem}.csp{margin:14px 12px 18px;padding:16px 18px}}
-/* fitting the header to the space it has: each step applies in order until the brand and the controls share one row; the brand,
-   Start here and Menu are never hidden, and anything moved out stays in the menu sheet (Signals, the map, Search) */
-.csn--f1 .csn__map{width:40px;padding:0;justify-content:center}.csn--f1 .csn__map span{display:none}
-.csn--f2 .csn__map{display:none}
-.csn--f3 .csn__main{display:none}.csn--f3 .csn__burger{display:inline-flex}
-.csn--f4 .csn__search{width:40px;padding:0;justify-content:center}.csn--f4 .csn__search span,.csn--f4 .csn__search kbd{display:none}
-.csn--f5 .csn__signals{width:40px;padding:0;justify-content:center}.csn--f5 .csn__signals span{display:none}
-.csn--f6 .csn__burger{width:40px;padding:0;justify-content:center;font-size:0;gap:0}
-.csn--f7 .csn__signals{display:none}
-.csn--f8 .csn__search{display:none}
-.csn--f9 .csn__home{white-space:normal;line-height:1;max-width:100%;font-size:min(1.05rem,8vw)}
+/* fitting the row to its space, in order, at 1024px and wider: tighter gaps, no "/" hint, Search as an icon, Signals left to the
+   Evidence panel; then the drawer. Below 1024px the drawer always (the same rules, before any script runs); then tighter
+   spacing, Search and the map move into the drawer, Menu shows its icon, and at very large text a second row. The brand,
+   Start here and Menu are never hidden. */
+.csn--f1 .csn__in{gap:8px 14px}.csn--f1 .csn__groups{gap:0}.csn--f1 .csn__gb{padding:0 8px}.csn--f1 .csn__gb::after{left:8px;right:8px}.csn--f1 .csn__tools{gap:4px 12px}
+.csn--f2 .csn__search kbd{display:none}
+.csn--f3 .csn__search{min-width:44px;justify-content:center}.csn--f3 .csn__search span{display:none}
+.csn--f4 .csn__tools>.csn__signals{display:none}
+${DRAWER(".csn.csn--d")}
+@media (max-width:1023.98px){${DRAWER(".csn")}}
+.csn.csn--m1 .csn__in{gap:6px 6px}
+.csn.csn--m1 .csn__tools{gap:2px}
+.csn.csn--m1 .csn__home{gap:6px;font-size:.9rem}
+.csn.csn--m1 .csn__mark{width:24px}
+.csn.csn--m1 .csn__start{padding:0 10px;font-size:.875rem}
+.csn.csn--m1 .csn__burger{padding:0 10px}
+.csn.csn--m2 .csn__bl{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.csn.csn--m2 .csn__burger{padding:0;min-width:44px;justify-content:center}
+.csn.csn--m3 .csn__tools>.csn__search{display:none}
+.csn.csn--m4 .csn__tools>.csn__map{display:none}
+.csn.csn--d .csn__in{flex-wrap:wrap}
+.csn.csn--m5 .csn__in{flex-wrap:wrap;padding-top:6px;padding-bottom:6px}
+.csn.csn--m5 .csn__home{white-space:normal;max-width:100%}
+@media (max-width:560px){.csn-d{margin-top:4vh;max-height:88vh}.csn-d__h{font-size:1.6rem}.csp{margin:14px 12px 18px;padding:16px 18px}}
 .csf__cite [data-csn-cite]{overflow-wrap:anywhere}
 /* reflow at large text, on every page: a single long word (a title in the display face, a web address, a figure with its unit)
    wraps only when it does not fit a line, so nothing changes at normal sizes */
@@ -395,17 +478,15 @@ nav.tools .cs-sh{background:#fff;color:#16202B;border:2px solid #16202B}
 @keyframes csn-pop{from{opacity:0;transform:translateY(6px) scale(.98)}}
 @keyframes csn-out{to{opacity:0;transform:translateY(-4px)}}
 @keyframes csn-fade{from{opacity:0}}
-.csn__panel:not([hidden]){animation:csn-drop .16s var(--csn-ease)}
+.csn__panel:not([hidden]){animation:csn-drop .15s var(--csn-ease)}
 .csn__sheet:not([hidden]){animation:csn-sheet .18s var(--csn-ease)}
-.csn__panel.is-out,.csn__sheet.is-out{animation:csn-out .12s ease-in forwards;pointer-events:none}
+.csn__panel.is-out,.csn__sheet.is-out{animation:csn-out .1s ease-in forwards;pointer-events:none}
 .csn-d[open]{animation:csn-pop .18s var(--csn-ease)}
 .csn-d.csn-d--instant[open]{animation:none}
 .csn__chev{transition:transform .18s var(--csn-ease)}
 .csn__gb[aria-expanded="true"] .csn__chev{transform:rotate(180deg)}
-.csn__gb,.csn__burger,.csn__start,.csn__search,.csn__signals,.csn__map,.csn__btn,.csn-d__x,.csn-d__card,.csn__acc>summary,.csn__more>summary,.csf__social a,.csf__copy{transition:transform .1s var(--csn-ease),background-color .15s var(--csn-ease),box-shadow .15s var(--csn-ease);-webkit-tap-highlight-color:transparent;touch-action:manipulation}
-.csn__gb:active,.csn__burger:active,.csn__start:active,.csn__search:active,.csn__signals:active,.csn__map:active,.csn__btn:active,.csn-d__x:active,.csn-d__card:active,.csf__social a:active,.csf__copy:active{transform:scale(.97)}
-.csn__links a,.csn__sheet li a,.csn__more li a{transition:background-color .15s var(--csn-ease)}
-.csn__links a:active,.csn__sheet li a:active,.csn__more li a:active{background:var(--sand)}
+.csn__gb,.csn__burger,.csn__start,.csn__search,.csn__signals,.csn__map,.csn__btn,.csn__chb,.csn__dx,.csn-d__x,.csn-d__card,.csf__social a,.csf__copy{transition:transform .1s var(--csn-ease),background-color .15s var(--csn-ease),box-shadow .15s var(--csn-ease);-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.csn__burger:active,.csn__start:active,.csn__btn:active,.csn__dx:active,.csn-d__x:active,.csn-d__card:active,.csf__social a:active,.csf__copy:active{transform:scale(.97)}
 .csn__more{margin-top:10px;border-top:1px solid var(--line)}
 .csn__more>summary{list-style:none;display:flex;align-items:center;gap:8px;min-height:44px;padding:4px 2px;font-weight:700;font-size:.92rem;cursor:pointer;color:var(--ink)}
 .csn__more>summary::-webkit-details-marker{display:none}
@@ -422,78 +503,143 @@ nav.tools .cs-sh{background:#fff;color:#16202B;border:2px solid #16202B}
 .csn-d__x--top{min-height:44px;min-width:44px;padding:0 14px!important}
 .csn-d__all{position:relative;display:inline-block}.csn-d__all::after{content:"";position:absolute;inset:-12px -4px}
 @media (hover:hover) and (pointer:fine){.csn__more li a:hover{background:var(--canvas)}.csn__more>summary:hover{color:var(--ember)}}
-@media (prefers-reduced-motion:reduce){.csn__panel:not([hidden]),.csn__sheet:not([hidden]),.csn-d[open],.csn__more[open]>ul{animation:none}.csn__panel.is-out,.csn__sheet.is-out{animation:none}.csn__chev,.csn__gb,.csn__burger,.csn__start,.csn__search,.csn__signals,.csn__map,.csn__btn,.csn-d__x,.csn-d__card,.csf__social a,.csf__copy{transition:none}.csn__gb:active,.csn__burger:active,.csn__start:active,.csn__search:active,.csn__signals:active,.csn__map:active,.csn__btn:active,.csn-d__x:active,.csn-d__card:active,.csf__social a:active,.csf__copy:active{transform:none}}
+@media (prefers-reduced-motion:reduce){.csn__panel:not([hidden]),.csn__sheet:not([hidden]),.csn-d[open],.csn__more[open]>ul{animation:none}.csn__panel.is-out,.csn__sheet.is-out{animation:none}.csn__chev,.csn__gb,.csn__burger,.csn__start,.csn__search,.csn__signals,.csn__map,.csn__btn,.csn__chb,.csn__dx,.csn-d__x,.csn-d__card,.csf__social a,.csf__copy{transition:none}.csn__burger:active,.csn__start:active,.csn__btn:active,.csn__dx:active,.csn-d__x:active,.csn-d__card:active,.csf__social a:active,.csf__copy:active{transform:none}}
+/* "New" on the hub pages (tools/build-pages.js); the menu itself carries no badges */
 .csn__new{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:999px;border:1px solid var(--line);background:var(--sand-50,#FBF7F1);color:var(--ink);font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;line-height:1.4;vertical-align:2px}
-.csn__more-new{font-size:.75rem;font-weight:700;color:var(--grey-700,#39424D)}
-.csn__gdot{display:inline-block;width:7px;height:7px;margin-left:5px;border-radius:50%;background:var(--orange);vertical-align:3px}
 @media print{.csn,.csf,.csn-skip,.ticker,.csp,.csn-d,.cse,.csn-new,.cs-check,.cs-sh,.cs-sh-top,.cs-sh-home{display:none!important}}`;
 
 // The behaviour: menu panels, phone menu, search, paths and the citation copy. Plain ES5, no libraries.
+// what the spotlights carry into the browser: the Heat Clock's moments (the same choice of moment as the homepage strip,
+// tools/home-clock/nearest.js), the El Niño guide while the outlook it rests on is current, and where the Fund snapshot is
+const NEAR = require("./home-clock/nearest.js").SRC;
+function spotData() {
+  const S = MENU.spots, out = { clock: null, season: null, open: { url: "/menu-spot.json", n: S.open.n, go: S.open.go, dl: "Deadline" } };
+  const K = require("./home-text.js").CLOCK;
+  if (K && K.on) {
+    const day = require("../data/core/HEATWAVE_DAY.json").map(h => h.time);
+    out.clock = { S: day.filter(t => K.moments[t]).map(t => { const k = K.moments[t]; return [t, k.tz, k.place, k.q, t.replace(":", "")]; }), lab: S.clock.label, go: S.clock.go };
+  }
+  try {
+    const st = JSON.parse(fs.readFileSync(path.join(SITE_DIR, "enso-outlook.json"), "utf8")).status || {}, E = require("./el-nino-text.js");
+    const until = Date.parse(st.next + "T00:00:00Z"), today = Date.parse(new Date().toISOString().slice(0, 10) + "T00:00:00Z");
+    if (/El Niño (Watch|Advisory)/.test(st.label || "") && until > today && fs.existsSync(path.join(__dirname, "..", S.season.elnino.href.replace(/^\//, ""), "index.html")))
+      out.season = { until, m: st.label, h: E.TITLE, d: String(E.DESC).split(/(?<=\.)\s/)[0], href: S.season.elnino.href, go: S.season.elnino.go };
+  } catch (e) { out.season = null; }
+  return out;
+}
 function js() {
   // the three invitations: the systems count is read from the map's own data, never typed
   const SYS = require("../data/core/SYSTEMS.json").length;
   const P = { sys: SYS, end: PATHS.end, paths: PATHS.paths.map(p => ({ id: p.id, label: p.label, short: p.short, card: p.card, join: p.join, stops: p.stops.map(s => ({ url: s.url, q: s.q })) })) };
   const G = GROUPS.map(g => ({ id: g.id, urls: [g.hub, g.lead[0], ...g.items.map(i => i[0])].filter(u => !u.includes("#")) }));
+  // what the spotlights may say, decided at build time and checked again in the browser when a panel opens
+  P.spot = spotData();
+  // the continuation row: a saved plan (the plan page's own resume key) and the titles of path stops, never a guess
+  P.plan = { key: "bth-plan-v1", url: "/plan/", t: W.plan, title: NAMES["/plan/"] || "Plan a response" };
+  P.names = Object.fromEntries(PATHS.paths.flatMap(p => p.stops.map(s => [s.url, NAMES[s.url] || s.q])));
+  P.w = { cont: W.continue, path: W.path };
   return `(function(){var P=${JSON.stringify(P)},G=${JSON.stringify(G)},KEY="cs-path",H=document.querySelector(".csn");if(!H)return;
 var $=function(s,r){return(r||document).querySelector(s)},$$=function(s,r){return[].slice.call((r||document).querySelectorAll(s))};
 var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
 var get=function(){try{return localStorage.getItem(KEY)}catch(e){return null}},set=function(v){try{v?localStorage.setItem(KEY,v):localStorage.removeItem(KEY)}catch(e){}};
-document.documentElement.style.setProperty("--csn-h",H.getBoundingClientRect().height+"px");
-/* fit the header to the space it has (see the csn--f steps in the styles) */
-(function(){var IN=$(".csn__in"),HM=$(".csn__home"),TL=$(".csn__tools"),ST=$(".csn__start");if(!IN||!HM||!TL)return;var N=9,MN=$(".csn__main"),lastW=-1,lastL=null,raf=0;
+var IN=$(".csn__in"),open=null,pinned=false,sheet=$("#csn-sheet"),bur=$(".csn__burger"),scrim=$(".csn__scrim");
+/* the header's measured heights: the whole header for scroll padding (--csn-h), its top row for the panel and drawer (--csn-bar) */
+function setBar(){document.documentElement.style.setProperty("--csn-h",H.getBoundingClientRect().height+"px");if(IN)H.style.setProperty("--csn-bar",IN.getBoundingClientRect().height+"px")}
+setBar();
+/* fit the header to the space it has (the csn--f and csn--m steps in the styles); re-checked when fonts load, the window
+   turns or resizes, and the text is zoomed */
+(function(){var HM=$(".csn__home"),TL=$(".csn__tools"),MN=$(".csn__main");if(!IN||!HM||!TL)return;var WIDE=window.matchMedia?matchMedia("(min-width: 1024px)"):{matches:true},F=["csn--f1","csn--f2","csn--f3","csn--f4"],M=["csn--m1","csn--m2","csn--m3","csn--m4","csn--m5"],lastW=-1,raf=0;
 var over=function(){return TL.offsetTop>HM.offsetTop+4||IN.scrollWidth>IN.clientWidth+1||(MN&&MN.offsetParent&&MN.scrollWidth>MN.clientWidth+1)};
-var fit=function(){raf=0;var w=IN.clientWidth,l=ST?ST.textContent:"";if(w===lastW&&l===lastL)return;lastW=w;lastL=l;
- for(var i=1;i<=N;i++)H.classList.remove("csn--f"+i);H.setAttribute("data-fit","0");H.classList.remove("csn--wrap");
- var k=0;while(k<N&&over()){k++;H.classList.add("csn--f"+k)}H.setAttribute("data-fit",String(k));H.classList.toggle("csn--wrap",TL.offsetTop>HM.offsetTop+4);
- document.documentElement.style.setProperty("--csn-h",H.getBoundingClientRect().height+"px")};
+var fit=function(){raf=0;var w=IN.clientWidth;if(w===lastW)return;lastW=w;F.concat(M,["csn--d"]).forEach(function(c){H.classList.remove(c)});
+ var k=0,d=!WIDE.matches;if(!d){while(k<F.length&&over())H.classList.add(F[k++]);if(over()){d=true;F.forEach(function(c){H.classList.remove(c)})}}
+ if(d){H.classList.add("csn--d");k=0;while(k<M.length&&over())H.classList.add(M[k++])}
+ H.setAttribute("data-fit",(d?"d":"f")+k);if(d&&open)close(false,true);if(!d&&sheet&&!sheet.hidden)sheetSet(false,true);setBar()};
 var ask=function(force){if(force)lastW=-1;if(!raf)raf=requestAnimationFrame(fit)};
-H.setAttribute("data-fit","0");fit();
+fit();
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){ask(true)});
-if(window.ResizeObserver){new ResizeObserver(function(){if(IN.clientWidth!==lastW)ask()}).observe(IN)}else addEventListener("resize",function(){ask()});
-if(ST&&window.MutationObserver)new MutationObserver(function(){ask(true)}).observe(ST,{childList:true,subtree:true,characterData:true});
+if(WIDE.addEventListener)WIDE.addEventListener("change",function(){ask(true)});else if(WIDE.addListener)WIDE.addListener(function(){ask(true)});
+if(window.ResizeObserver){new ResizeObserver(function(){if(IN.clientWidth!==lastW)ask();setBar()}).observe(IN);var hw=-1;new ResizeObserver(function(){var x=Math.round(HM.getBoundingClientRect().height*100+TL.scrollWidth);if(hw>=0&&x!==hw)ask(true);hw=x}).observe(HM)}else addEventListener("resize",function(){ask();setBar()});
 })();
 /* back to top: #top is the sticky header, which the browser counts as already on screen, so the link would not move.
    Scroll to the very top instead, and put keyboard focus on the header so the next Tab continues from there */
 document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href="#top"]');if(!a||e.defaultPrevented||e.button||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();
  var rm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;try{scrollTo({top:0,behavior:rm?"auto":"smooth"})}catch(x){scrollTo(0,0)}
  if(!H.hasAttribute("tabindex"))H.setAttribute("tabindex","-1");try{H.focus({preventScroll:true})}catch(x){H.focus()}});
-/* slimmer header once the reader scrolls */
-var slim=function(){H.classList.toggle("csn--slim",scrollY>40)};addEventListener("scroll",slim,{passive:true});slim();
-/* menu panels: one open at a time; Escape, a click outside or leaving the panel closes it */
-var btns=$$(".csn__gb"),open=null,RM=window.matchMedia?matchMedia("(prefers-reduced-motion: reduce)"):{matches:true};
-// closing gets a short exit (120ms) so a panel never vanishes mid-glance; switching panels and reduced motion are instant
-function hideLater(el,now){clearTimeout(el._csnT);if(now||RM.matches){el.hidden=true;el.classList.toggle("is-out",false);return}el.classList.add("is-out");el._csnT=setTimeout(function(){el.hidden=true;el.classList.toggle("is-out",false)},120)}
+/* slimmer header once the reader scrolls (held while a panel is open, then set again for where the page is) */
+var slim=function(){if(open)return;H.classList.toggle("csn--slim",scrollY>40)};addEventListener("scroll",slim,{passive:true});slim();
+/* menu panels: disclosure buttons, one panel open at a time. A click, Enter or Space pins a panel open, and a second one
+   closes it; a mouse resting 120ms on a section opens it, and leaving both for 250ms closes it, unless it was pinned. While the
+   pointer travels down towards an open panel, passing over another section does not switch to it. */
+var btns=$$(".csn__gb"),RM=window.matchMedia?matchMedia("(prefers-reduced-motion: reduce)"):{matches:true},FINE=window.matchMedia?matchMedia("(hover: hover) and (pointer: fine)"):{matches:false},tIn=0,tOut=0,noHover=null,lastY=0,dy=0;
+// closing gets a short exit so a panel never vanishes mid-glance; switching panels and reduced motion are instant
+function hideLater(el,now){clearTimeout(el._csnT);if(now||RM.matches){el.hidden=true;el.classList.toggle("is-out",false);return}el.classList.add("is-out");el._csnT=setTimeout(function(){el.hidden=true;el.classList.toggle("is-out",false)},100)}
 function showNow(el){clearTimeout(el._csnT);el.classList.toggle("is-out",false);el.hidden=false}
-function close(refocus,now){if(!open)return;var b=open;b.setAttribute("aria-expanded","false");hideLater($("#"+b.getAttribute("aria-controls")),now);open=null;if(refocus)b.focus()}
-function show(b){if(open===b)return close();close(false,true);b.setAttribute("aria-expanded","true");showNow($("#"+b.getAttribute("aria-controls")));open=b}
-btns.forEach(function(b,i){b.addEventListener("click",function(){show(b)});
- b.addEventListener("mouseenter",function(){if(open&&open!==b)show(b)});
- b.addEventListener("keydown",function(e){var k=e.key;if(k==="ArrowRight"||k==="ArrowLeft"){e.preventDefault();var n=btns[(i+(k==="ArrowRight"?1:btns.length-1))%btns.length];n.focus();if(open)show(n)}
-  else if(k==="ArrowDown"){e.preventDefault();if(open!==b)show(b);var a=$("#"+b.getAttribute("aria-controls")+" a");if(a)a.focus()}})});
-document.addEventListener("keydown",function(e){if(e.key==="Escape"&&open){e.preventDefault();close(true)}});
+function panelOf(b){return $("#"+b.getAttribute("aria-controls"))}
+function clearT(){clearTimeout(tIn);clearTimeout(tOut);tIn=tOut=0}
+function close(refocus,now){clearT();if(!open)return;var b=open;b.setAttribute("aria-expanded","false");hideLater(panelOf(b),now);open=null;pinned=false;if(scrim)scrim.hidden=true;slim();if(refocus){noHover=b;b.focus()}}
+function show(b,pin){clearT();if(open===b){if(pin)pinned=true;return}var was=open,p=panelOf(b);if(was){was.setAttribute("aria-expanded","false");hideLater(panelOf(was),true)}
+ b.setAttribute("aria-expanded","true");p.classList.toggle("csn__panel--swap",!!was);showNow(p);open=b;pinned=!!pin;if(scrim)scrim.hidden=false;setBar();spots(p);cont(b.getAttribute("data-g"),p)}
+function later(b){clearTimeout(tIn);tIn=setTimeout(function(){if(b.matches(":hover")&&!(open&&pinned))show(b,false)},120)}
+function leave(){clearTimeout(tOut);tOut=setTimeout(function(){if(open&&!pinned&&!open.parentNode.matches(":hover"))close()},250)}
+document.addEventListener("pointermove",function(e){dy=e.clientY-lastY;lastY=e.clientY},{passive:true});
+btns.forEach(function(b,i){var li=b.parentNode;
+ b.addEventListener("click",function(){if(open===b&&pinned)close();else show(b,true)});
+ b.addEventListener("pointerenter",function(e){if(e.pointerType!=="mouse"||!FINE.matches||noHover===b)return;clearTimeout(tOut);if(open===b||(open&&pinned))return;later(b)});
+ b.addEventListener("pointermove",function(e){if(e.pointerType==="mouse"&&open&&open!==b&&!pinned&&dy>0)later(b)});
+ b.addEventListener("pointerleave",function(){if(noHover===b)noHover=null;clearTimeout(tIn)});
+ li.addEventListener("pointerleave",function(e){if(e.pointerType==="mouse"&&open&&!pinned)leave()});
+ li.addEventListener("pointerenter",function(e){if(e.pointerType==="mouse"&&open===b)clearTimeout(tOut)});
+ b.addEventListener("keydown",function(e){var k=e.key;if(k==="ArrowRight"||k==="ArrowLeft"){e.preventDefault();var n=btns[(i+(k==="ArrowRight"?1:btns.length-1))%btns.length];n.focus();if(open)show(n,true)}
+  else if(k==="ArrowDown"){e.preventDefault();if(open!==b)show(b,true);var a=$("a",panelOf(b));if(a)a.focus()}});
+ li.addEventListener("focusout",function(e){var t=e.relatedTarget;if(open===b&&t&&!li.contains(t))close()});
+ panelOf(b).addEventListener("click",function(e){if(e.target.closest("a"))close(false,true)})});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&open&&!document.querySelector("dialog[open]")){e.preventDefault();close(true)}});
 document.addEventListener("click",function(e){if(open&&!e.target.closest(".csn__groups"))close()});
-$$(".csn__panel").forEach(function(p){p.addEventListener("focusout",function(e){if(open&&e.relatedTarget&&!e.relatedTarget.closest(".csn__groups"))close()})});
-/* phone menu */
-var bur=$(".csn__burger"),sheet=$("#csn-sheet");
-// the phone menu covers the page, so while it is open the page behind is inert (no Tab, tap or screen-reader swipe
-// reaches it), focus moves to the menu's first item, and Tab from its last item comes back to the Menu button
-function sheetSet(v){if(v)showNow(sheet);else if(!sheet.hidden)hideLater(sheet);bur.setAttribute("aria-expanded",String(v));document.documentElement.style.overflow=v?"hidden":"";document.documentElement.style.setProperty("--csn-h",H.getBoundingClientRect().height+"px");
+addEventListener("scroll",function(){clearTimeout(tIn)},{passive:true});addEventListener("resize",function(){clearTimeout(tIn);clearTimeout(tOut)});
+/* the spotlights: each panel opens on its evergreen first state, and a live choice replaces it only while it is valid */
+var nearT=${NEAR},valid=${SPOT_VALID},snap=null,snapAsk=null;
+function fill(s,v){var t=function(k,x){var e=$('[data-s="'+k+'"]',s);if(!e)return;e.textContent=x||"";e.hidden=!x};t("m",v.m);t("h",v.h);t("d",v.d);var a=$('[data-s="a"]',s);if(a){a.setAttribute("href",v.href);$('[data-s="g"]',a).textContent=v.go}}
+function spots(p){var s=$("[data-csn-spot]",p),D=P.spot;if(!s)return;if(s._first==null)s._first=s.innerHTML;var k=s.getAttribute("data-csn-spot"),back=function(){s.innerHTML=s._first};
+ if(k==="clock"&&D.clock){var m=D.clock.S[nearT(D.clock.S,new Date())];fill(s,{m:m[0]+" · "+m[2],h:m[3],d:D.clock.lab,href:"/story/#watch-day-"+m[4],go:D.clock.go})}
+ else if(k==="season"){if(D.season&&Date.now()<D.season.until)fill(s,D.season);else back()}
+ else if(k==="open"&&D.open){var use=function(j){if(!valid(j,Date.now()))return back();var f=j.feat;fill(s,{m:D.open.n.replace("{n}",j.n.toLocaleString("en")).replace("{date}",new Date(j.asof+"T00:00:00Z").toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric",timeZone:"UTC"})),h:f.title,d:[f.org,f.deadline?(/^No /.test(f.deadline)?f.deadline:D.open.dl+": "+f.deadline):""].filter(Boolean).join(" · "),href:"/opportunities/"+f.id+"/",go:D.open.go})};
+  if(snap)use(snap);else{if(!snapAsk&&window.fetch)snapAsk=fetch(D.open.url,{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){snap=j;return j},function(){snapAsk=null;return null});if(snapAsk)snapAsk.then(function(j){if(j&&!p.hidden)use(j)})}}}
+/* one continuation at most: a plan saved in this browser (Act and the drawer), else the next stop not yet seen on the
+   reader's chosen path; nothing when neither is there, when storage is blocked, or when the link is already in view */
+function cont(where,root){var c=$('[data-csn-cont="'+where+'"]',root||document);if(!c)return;var row=null;
+ if(where==="act"||where==="drawer"){var pl=load(P.plan.key,null);if(pl&&Array.isArray(pl.levers)&&pl.levers.length)row=[P.plan.url,P.plan.t,P.plan.title]}
+ if(!row){var p=byId(get());if(p){var seen=load("cs-path-seen",{}),done=(seen&&seen[p.id])||[],stop=p.stops.filter(function(s){return s.url!==here&&done.indexOf(s.url)<0&&(where==="drawer"||groupOf(s.url)===where)})[0];
+  if(stop&&!$$("a",root).some(function(a){return a.getAttribute("href")===stop.url}))row=[stop.url,P.w.path,P.names[stop.url]||stop.q]}}
+ if(!row){c.hidden=true;c.innerHTML="";return}c.innerHTML=esc(row[1])+': <a href="'+esc(row[0])+'">'+esc(row[2])+' <span aria-hidden="true">→</span></a>';c.hidden=false}
+/* the drawer: a modal sheet under the header row. While it is open the page behind is inert and stays where it was, Tab stays
+   inside, and Escape or Close returns focus to Menu. Focus goes to Close, not the search field, so no keyboard springs up. */
+var sy=0;
+// the drawer fills the window below where it starts (the ticker above the bar differs from page to page), re-measured on resize
+function fitSheet(){if(!sheet||sheet.hidden)return;var vh=window.visualViewport?visualViewport.height:innerHeight,t=Math.max(0,Math.round(IN.getBoundingClientRect().bottom));sheet.style.position="fixed";sheet.style.top=t+"px";var an=sheet.style.animation;sheet.style.animation="none";var r=sheet.getBoundingClientRect().top;sheet.style.animation=an;if(Math.abs(r-t)>1)sheet.style.top=Math.round(2*t-r)+"px";sheet.style.height=Math.max(160,Math.round(vh-t))+"px"}
+addEventListener("resize",function(){if(sheetOpen())fitSheet()});
+function sheetOpen(){return sheet&&!sheet.hidden&&!sheet.classList.contains("is-out")}
+function sheetSet(v,quiet){if(!sheet||v===sheetOpen())return;if(v){sy=scrollY;close(false,true);setBar();showNow(sheet);fitSheet();cont("drawer",sheet)}else hideLater(sheet);
+ if(bur)bur.setAttribute("aria-expanded",String(v));document.documentElement.style.overflow=v?"hidden":"";
  [].forEach.call(document.body.children,function(k){if(k===H||k.contains(H)||k.tagName==="SCRIPT")return;if(v){if(!k.inert){k.inert=true;k.setAttribute("data-csn-inert","")}}else if(k.hasAttribute("data-csn-inert")){k.inert=false;k.removeAttribute("data-csn-inert")}});
- if(v){var f=sheet.querySelector("a[href],button,summary");if(f)f.focus()}}
-if(bur)bur.addEventListener("click",function(){sheetSet(sheet.hidden||sheet.classList.contains("is-out"))});
-// never leave the page locked: close the phone menu when the screen widens past it (a tablet turning, a window resizing),
-// and when a page comes back from the browser's history
-if(sheet&&window.matchMedia){var wide=matchMedia("(min-width: 961px)");var fit=function(){if(wide.matches&&!sheet.hidden)sheetSet(false)};if(wide.addEventListener)wide.addEventListener("change",fit);else if(wide.addListener)wide.addListener(fit)}
-window.addEventListener("pageshow",function(){if(sheet&&!sheet.hidden)sheetSet(false);else document.documentElement.style.overflow=""});
-document.addEventListener("keydown",function(e){if(e.key==="Escape"&&sheet&&!sheet.hidden&&!sheet.classList.contains("is-out")){e.preventDefault();sheetSet(false);bur.focus()}});
-if(sheet)sheet.addEventListener("click",function(e){if(e.target.closest("a"))sheetSet(false)});
-if(sheet)sheet.addEventListener("keydown",function(e){if(e.key!=="Tab"||e.shiftKey)return;var f=[].filter.call(sheet.querySelectorAll("a[href],button,summary"),function(x){var d=x.closest("details:not([open])");return x.offsetParent&&(!d||x.parentNode===d)});if(f.length&&document.activeElement===f[f.length-1]){e.preventDefault();bur.focus()}});
+ var pf=function(e){try{e.focus({preventScroll:true})}catch(x){e.focus()}};if(v){var x=$("[data-csn-close]",sheet);if(x)pf(x)}else{if(!quiet&&bur)pf(bur);if(Math.abs(scrollY-sy)>1)scrollTo(0,sy)}}
+if(bur)bur.addEventListener("click",function(){sheetSet(!sheetOpen())});
+if(sheet){$$("[data-csn-close]",sheet).forEach(function(x){x.addEventListener("click",function(){sheetSet(false)})});
+ sheet.addEventListener("click",function(e){if(e.target.closest("a"))sheetSet(false,true)});
+ $$(".csn__chb",sheet).forEach(function(b){b.addEventListener("click",function(){var on=b.getAttribute("aria-expanded")!=="true";$$(".csn__chb",sheet).forEach(function(o){o.setAttribute("aria-expanded","false");$("#"+o.getAttribute("aria-controls")).hidden=true});if(on){b.setAttribute("aria-expanded","true");$("#"+b.getAttribute("aria-controls")).hidden=false}})});
+ sheet.addEventListener("keydown",function(e){if(e.key!=="Tab")return;var f=$$("a[href],button,input",sheet).filter(function(x){return x.offsetParent&&!x.closest("[hidden]")});if(!f.length)return;var a=f[0],z=f[f.length-1];
+  if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus()}});
+ var dq=$("[data-csn-dq]",sheet);if(dq)dq.addEventListener("submit",function(e){e.preventDefault();var v=$("input",dq).value.trim();sheetSet(false,true);openSearch(false,v,bur)})}
+window.addEventListener("pageshow",function(){if(sheetOpen())sheetSet(false,true);else document.documentElement.style.overflow=""});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&sheetOpen()&&!document.querySelector("dialog[open]")){e.preventDefault();sheetSet(false)}});
 /* search: the index loads the first time it is opened, checked with the server each time (no-cache), so a reader never searches yesterday's list */
 var sd=$("#csn-search-d"),q=$("#csn-q"),res=$("#csn-res"),idx=null,sel=-1;
-function openSearch(fast){if(!sd||!sd.showModal)return location.href="/sources/";sheetSet(false);close(false,true);sd.classList.toggle("csn-d--instant",fast===true);sd.showModal();q.value="";q.focus();res.innerHTML="";sel=-1;q.removeAttribute("aria-activedescendant");q.setAttribute("aria-expanded","false");if(chips)chips.hidden=false;
- if(!idx)fetch("/search-index.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(j){idx=j;run()}).catch(function(){$("#csn-hint").textContent="Search could not load. Try the menu."})}
+var sret=null;
+// value: the exact words a reader typed in the drawer's field; ret: where focus goes back to when search closes
+function openSearch(fast,value,ret){if(!sd||!sd.showModal)return location.href="/sources/";sheetSet(false,true);close(false,true);sret=ret||null;sd.classList.toggle("csn-d--instant",fast===true);var y0=scrollY;sd.showModal();q.value=value||"";full=false;try{q.focus({preventScroll:true})}catch(x){q.focus()}if(Math.abs(scrollY-y0)>1)scrollTo(0,y0);res.innerHTML="";sel=-1;q.removeAttribute("aria-activedescendant");q.setAttribute("aria-expanded","false");if(chips)chips.hidden=false;
+ if(!idx)fetch("/search-index.json",{cache:"no-cache"}).then(function(r){return r.json()}).then(function(j){idx=j;run()}).catch(function(){$("#csn-hint").textContent="Search could not load. Try the menu."});else if(q.value)run()}
+if(sd)sd.addEventListener("close",function(){if(sret&&document.contains(sret)&&sret.offsetParent){var r=sret,y=scrollY;sret=null;setTimeout(function(){try{r.focus({preventScroll:true})}catch(x){r.focus()}if(Math.abs(scrollY-y)>1)scrollTo(0,y)},0)}sret=null});
 $$("[data-csn-search]").forEach(function(b){b.addEventListener("click",function(){openSearch(false)})});
-document.addEventListener("keydown",function(e){var t=e.target;if(e.key==="/"&&!e.metaKey&&!e.ctrlKey&&!(t.isContentEditable||/INPUT|TEXTAREA|SELECT/.test(t.tagName))){e.preventDefault();openSearch(true)}});
+document.addEventListener("keydown",function(e){var t=e.target;if(e.key==="/"&&!e.metaKey&&!e.ctrlKey&&!e.altKey&&!e.isComposing&&!document.querySelector("dialog[open]")&&!sheetOpen()&&!(t.isContentEditable||/INPUT|TEXTAREA|SELECT/.test(t.tagName))){e.preventDefault();openSearch(true)}});
 var norm=function(s){return s.toLowerCase().normalize("NFD").replace(/[\\u0300-\\u036f]/g,"")};
 function lev(a,b,m){if(Math.abs(a.length-b.length)>m)return m+1;var p=[],i,j;for(j=0;j<=b.length;j++)p[j]=j;for(i=1;i<=a.length;i++){var c=[i],lo=i;for(j=1;j<=b.length;j++){c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]===b[j-1]?0:1));if(c[j]<lo)lo=c[j]}if(lo>m)return m+1;p=c}return p[b.length]}
 function near(v,h){var m=v.length>=8?2:v.length>=5?1:0;if(!m)return false;var t=h.split(/[^a-z0-9]+/);for(var i=0;i<t.length;i++)if(t[i].length>=v.length-m&&lev(v,t[i],m)<=m)return true;return false}
@@ -517,25 +663,22 @@ if(q){q.addEventListener("input",function(){full=false;run()});q.addEventListene
 /* paths by role */
 var pd=$("#csn-paths-d"),body=$("#csn-paths-body"),here=location.pathname;
 var byId=function(id){return P.paths.filter(function(p){return p.id===id})[0]};
-function chooser(){var inv=[["/story/#day","Feel it","Spend a minute inside someone else's hot day."],["/story/#explore","Understand it","Explore how heat travels through "+P.sys+" connected systems."],["/act/","Act on it","Find the evidence, tools and people relevant to your decision."]];
- body.innerHTML='<h2 class="csn-d__h" id="csn-paths-h">Where would you like to begin?</h2><div class="csn-d__cards csn-d__cards--inv">'+inv.map(function(i){return'<a class="csn-d__card csn-d__card--inv" href="'+i[0]+'"><b>'+esc(i[1])+' <span aria-hidden="true">→</span></b><span>'+esc(i[2])+'</span></a>'}).join("")+'</div><p class="csn-d__p csn-d__more"><button type="button" class="csn__btn" data-csn-findq>Know what you are looking for? Search</button> <button type="button" class="csn-d__link" data-roles>Or follow a short route for your work</button></p>'}
+function chooser(){var inv=[["/story/#day","Feel it","Spend a minute inside someone’s hot day."],["/story/#explore","Understand it","Explore how heat travels through "+P.sys+" connected systems."],["/act/","Act on it","Find tools and protection for your work."]],cur=byId(get());
+ body.innerHTML='<h2 class="csn-d__h" id="csn-paths-h">Where would you like to begin?</h2><div class="csn-d__cards csn-d__cards--inv">'+inv.map(function(i){return'<a class="csn-d__card csn-d__card--inv" href="'+i[0]+'"><b>'+esc(i[1])+' <span aria-hidden="true">→</span></b><span>'+esc(i[2])+'</span></a>'}).join("")+'</div><p class="csn-d__p csn-d__more">'+(cur?'<button type="button" class="csn__btn" data-resume>Continue the '+esc(cur.short)+' path</button> ':'')+'<button type="button" class="csn__btn" data-roles>Browse by role</button> <button type="button" class="csn-d__link" data-csn-findq>Already know what you need? Search Common Shade.</button></p>'}
 function roles(){body.innerHTML='<h2 class="csn-d__h" id="csn-paths-h">A short route for your work</h2><p class="csn-d__p">Choose a path for a short, guided route through the site. You can leave it at any time, and nothing is shared: your choice stays in this browser.</p><div class="csn-d__cards">'+P.paths.map(function(p){return'<button type="button" class="csn-d__card" data-pick="'+p.id+'"><b>'+esc(p.label)+'</b><span>'+esc(p.card)+'</span></button>'}).join("")+'</div><p class="csn-d__p csn-d__more"><button type="button" class="csn-d__link" data-back>Back to where to begin</button><a class="csn-d__all" href="/paths/">See every path as a page</a></p>'}
 function view(p){var at=-1;p.stops.forEach(function(s,i){if(s.url===here)at=i});
- body.innerHTML='<h2 class="csn-d__h" id="csn-paths-h">'+esc(p.label)+'</h2><p class="csn-d__p">'+esc(p.card)+'</p><ol class="csn-d__stops">'+p.stops.map(function(s,i){return'<li><span><a href="'+s.url+'">'+esc(s.q)+'</a>'+(i===at?'<small>You are here</small>':'')+'</span></li>'}).join("")+'<li><span><a href="'+P.end.url+'">'+esc(P.end.q)+'</a><small>'+esc(p.join)+'</small></span></li></ol><div class="csn-d__row"><a class="csp__go" href="'+p.stops[Math.max(0,at+1<p.stops.length?at+1:0)].url+'">'+(at<0?"Start at stop 1":at+1<p.stops.length?"Go to the next stop":"Start again")+' <span aria-hidden="true">→</span></a><button type="button" class="csn__btn" data-change>Change path</button><button type="button" class="csn-d__link" data-csn-leave>Leave the path: show everything</button></div>'}
-function openPaths(){if(!pd||!pd.showModal)return location.href="/paths/";sheetSet(false);close(false,true);var p=byId(get());p?view(p):chooser();pd.showModal()}
+ body.innerHTML='<h2 class="csn-d__h" id="csn-paths-h">'+esc(p.label)+'</h2><p class="csn-d__p">'+esc(p.card)+'</p><ol class="csn-d__stops">'+p.stops.map(function(s,i){return'<li><span><a href="'+s.url+'">'+esc(s.q)+'</a>'+(i===at?'<small>You are here</small>':'')+'</span></li>'}).join("")+'<li><span><a href="'+P.end.url+'">'+esc(P.end.q)+'</a><small>'+esc(p.join)+'</small></span></li></ol><div class="csn-d__row"><a class="csp__go" href="'+p.stops[Math.max(0,at+1<p.stops.length?at+1:0)].url+'">'+(at<0?"Start at stop 1":at+1<p.stops.length?"Go to the next stop":"Start again")+' <span aria-hidden="true">→</span></a><button type="button" class="csn__btn" data-change>Change path</button><button type="button" class="csn-d__link" data-csn-leave>Leave the path: show everything</button></div><p class="csn-d__p csn-d__more"><button type="button" class="csn-d__link" data-back>Where would you like to begin?</button></p>'}
+function openPaths(){if(!pd||!pd.showModal)return location.href="/paths/";sheetSet(false,true);close(false,true);var p=byId(get());p?view(p):chooser();pd.showModal()}
 $$("[data-csn-paths]").forEach(function(b){b.addEventListener("click",openPaths)});
-if(body)body.addEventListener("click",function(e){var k=e.target.closest("[data-pick]");if(k){set(k.getAttribute("data-pick"));apply();view(byId(get()));return}if(e.target.closest("[data-change]")||e.target.closest("[data-roles]")){roles();return}if(e.target.closest("[data-back]")){chooser();return}if(e.target.closest("[data-csn-findq]")){pd.close();openSearch(false)}});
+if(body)body.addEventListener("click",function(e){var k=e.target.closest("[data-pick]");if(k){set(k.getAttribute("data-pick"));apply();view(byId(get()));return}if(e.target.closest("[data-change]")||e.target.closest("[data-roles]")){roles();return}if(e.target.closest("[data-back]")){chooser();return}if(e.target.closest("[data-resume]")){view(byId(get()));return}if(e.target.closest("[data-csn-findq]")){pd.close();openSearch(false)}});
 document.addEventListener("click",function(e){if(e.target.closest("[data-csn-leave]")){set(null);apply();if(pd&&pd.open)pd.close()}});
 document.addEventListener("click",function(e){var k=e.target.closest("[data-csn-setpath]");if(k)set(k.getAttribute("data-csn-setpath"))});
 function groupOf(u){for(var i=0;i<G.length;i++)if(G[i].urls.indexOf(u)>-1)return G[i].id;return null}
-(function(){var st=$(".csn__start");if(!st)return;var seen;try{seen=localStorage.getItem("cs-start-seen")}catch(e){}if(!seen&&!get())st.classList.add("csn__start--glow");
- $$("[data-csn-paths]").forEach(function(b){b.addEventListener("click",function(){try{localStorage.setItem("cs-start-seen","1")}catch(e){}st.classList.remove("csn__start--glow")})})})();
 function apply(){var p=byId(get());H.classList.toggle("csn--onpath",!!p);$$("[data-csn-pathlabel]").forEach(function(x){x.textContent="Start here"});
  $$(".csp").forEach(function(c){c.hidden=!p||c.getAttribute("data-csp")!==p.id});
  var bar=$("[data-csn-pathbar]"),card=$(".csp:not([hidden])");if(bar){if(!p||card){bar.hidden=true}else{var at=-1;p.stops.forEach(function(s,i){if(s.url===here)at=i});var nx=at>-1?p.stops[at+1]:p.stops[0];
   bar.innerHTML='<span>On the <b>'+esc(p.short)+'</b> path'+(at>-1?' · stop '+(at+1)+' of '+p.stops.length:'')+'</span>'+(nx?'<a href="'+nx.url+'">'+(at>-1?"Next":"Start")+': '+esc(nx.q)+' →</a>':'<a href="'+P.end.url+'">Last stop: '+esc(P.end.q)+' →</a>')+'<button type="button" data-csn-leave>Leave</button>';bar.hidden=false}}
- $$("[data-csn-foryou]").forEach(function(f){var g=f.getAttribute("data-csn-foryou");if(!p){f.innerHTML='<p>Choose a path by role, and your next stops appear here.</p><button type="button" class="csn__btn" data-csn-paths>Choose a path</button>';f.querySelector("[data-csn-paths]").addEventListener("click",function(){openPaths();if(pd&&pd.open)roles()});return}
-  var mine=p.stops.filter(function(s){return groupOf(s.url)===g});f.innerHTML='<p><b>'+esc(p.short)+' path</b></p>'+(mine.length?'<ol>'+mine.map(function(s){return'<li><a href="'+s.url+'">'+esc(s.q)+'</a></li>'}).join("")+'</ol>':'<p>No stops in this group. Your path continues elsewhere.</p>')})}
+}
 apply();
 /* ---- remembering, gently: everything below stays in this browser only ---- */
 function load(k,d){try{var v=JSON.parse(localStorage.getItem(k)||"null");return v==null?d:v}catch(e){return d}}
@@ -595,4 +738,4 @@ $$("[data-csn-copy]").forEach(function(b){b.addEventListener("click",function(){
 })();`;
 }
 
-module.exports = { SHARE_BUTTON, GROUPS, PATHS, NAMES, TEXT, header, footer, ending, pathCards, CSS, JS: js(), esc, groupOf };
+module.exports = { SHARE_BUTTON, GROUPS, PATHS, NAMES, TEXT, MENU, header, footer, ending, pathCards, CSS, JS: js(), esc, groupOf, openSnapshot, spotValid, browse, allN, countOf };
