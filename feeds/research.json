@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:47:35.771Z",
+ "updated": "2026-12-13T04:43:19.776Z",
  "days": 120,
  "source": "Europe PMC",
  "items": [
@@ -72,6 +72,16 @@
    "preprint": false,
    "url": "https://doi.org/10.1155/anu/7738136",
    "firstAuthor": "Hoseini SM"
+  },
+  {
+   "title": "Unequal exposure to sustained extreme heat amplifies life-related urban CO&lt;sub&gt;2&lt;/sub&gt; emissions worldwide.",
+   "journal": "Environmental science and ecotechnology",
+   "date": "2026-11-28",
+   "doi": "10.1016/j.ese.2026.100791",
+   "pmid": "43169259",
+   "preprint": false,
+   "url": "https://doi.org/10.1016/j.ese.2026.100791",
+   "firstAuthor": "Wu T"
   },
   {
    "title": "Techno-Economic Assessment of Ambient-Temperature Hydrometallurgical Processing of Spent Lithium-Ion Batteries as a Secondary Resource in Bangladesh and Australia",
@@ -592,16 +602,6 @@
    "preprint": false,
    "url": "https://doi.org/10.3389/fpubh.2026.1960954",
    "firstAuthor": "Hu J"
-  },
-  {
-   "title": "Heat stress promotes GTBP-1 association with perinuclear P-bodies in the C. elegans germline.",
-   "journal": "PLoS genetics",
-   "date": "2026-10-07",
-   "doi": "10.1371/journal.pgen.1012336",
-   "pmid": "42842631",
-   "preprint": false,
-   "url": "https://doi.org/10.1371/journal.pgen.1012336",
-   "firstAuthor": "Zang D"
   }
  ]
 }
