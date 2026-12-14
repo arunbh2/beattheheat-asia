@@ -9,7 +9,9 @@
   "title": "ADB business opportunities listing of TA 59391-001",
   "year": 2025,
   "url": "",
-  "relationship": "procedural note, no separate work"
+  "relationship": "procedural note, no separate work",
+  "reuse": "",
+  "staged": ""
  },
  {
   "n": 2,
@@ -20,7 +22,9 @@
   "title": "Climate Change Action Plan, 2023-2030",
   "year": 2023,
   "url": "",
-  "term": "Climate Change Action Plan"
+  "term": "Climate Change Action Plan",
+  "reuse": "",
+  "staged": "ihr-ta-2"
  },
  {
   "n": 3,
@@ -32,7 +36,9 @@
   "year": 2021,
   "url": "",
   "term": "National Adaptation Plan of Bangladesh",
-  "flag": "The body (para. 2) names the plan as 2023-2030; the footnote as 2023-2050. Recorded as printed."
+  "flag": "The body (para. 2) names the plan as 2023-2030; the footnote as 2023-2050. Recorded as printed.",
+  "reuse": "",
+  "staged": "ihr-ta-3"
  },
  {
   "n": 4,
@@ -43,7 +49,9 @@
   "title": "Bangladesh National Cooling Plan for the Implementation of the Montreal Protocol",
   "year": 2021,
   "url": "",
-  "term": "National Cooling Plan"
+  "term": "National Cooling Plan",
+  "reuse": "nhs-bd-ncp",
+  "staged": ""
  },
  {
   "n": 5,
@@ -54,7 +62,9 @@
   "title": "Thailand's National Adaptation Plan (NAP)",
   "year": 2023,
   "url": "",
-  "term": "National Adaptation Plan"
+  "term": "National Adaptation Plan",
+  "reuse": "",
+  "staged": "ihr-ta-5"
  },
  {
   "n": 6,
@@ -65,7 +75,9 @@
   "title": "Timor-Leste's National Adaptation Plan: Addressing climate risks and building climate resilience",
   "year": 2021,
   "url": "",
-  "term": "National Adaptation Plan"
+  "term": "National Adaptation Plan",
+  "reuse": "",
+  "staged": "ihr-ta-6"
  },
  {
   "n": 7,
@@ -77,7 +89,9 @@
   "year": 2021,
   "url": "",
   "term": "non-optimal ambient temperatures",
-  "flag": "Printed without a link; linked only where Crossref or Europe PMC holds the same title and year."
+  "flag": "Printed without a link; linked only where Crossref or Europe PMC holds the same title and year.",
+  "reuse": "hr-wef-15",
+  "staged": ""
  },
  {
   "n": 8,
@@ -88,7 +102,9 @@
   "title": "Annex II: Glossary. In: Climate Change 2022: Impacts, Adaptation and Vulnerability",
   "year": 2022,
   "url": "",
-  "term": "Glossary"
+  "term": "Glossary",
+  "reuse": "",
+  "staged": "ihr-ta-8"
  },
  {
   "n": 9,
@@ -100,7 +116,9 @@
   "year": 2025,
   "url": "",
   "term": "Global Climate Highlights 2024",
-  "flag": "Printed without a link."
+  "flag": "Printed without a link.",
+  "reuse": "",
+  "staged": "ihr-ta-9"
  },
  {
   "n": 10,
@@ -113,7 +131,9 @@
   "doi": "10.4060/cc9680en",
   "url": "https://doi.org/10.4060/cc9680en",
   "term": "The unjust climate",
-  "flag": "The TA prints no link; the same work is printed with this DOI in SDWP 114 (refs-wp.json)."
+  "flag": "The TA prints no link; the same work is printed with this DOI in SDWP 114 (refs-wp.json).",
+  "reuse": "",
+  "staged": "ihr-ta-10"
  },
  {
   "n": 11,
@@ -125,7 +145,9 @@
   "title": "ADB analysis of developing member countries' exposure to extreme heat (June 2025)",
   "year": 2025,
   "url": "",
-  "relationship": "unpublished internal analysis; not locatable"
+  "relationship": "unpublished internal analysis; not locatable",
+  "reuse": "",
+  "staged": ""
  },
  {
   "n": 12,
@@ -136,7 +158,8 @@
   "title": "Regional: Strengthening Women's Resilience to Heat Stress in Asia and the Pacific (project 57051-001)",
   "year": "",
   "url": "https://www.adb.org/projects/57051-001/main",
-  "term": "Women's Resilience to Heat Stress"
+  "term": "Women's Resilience to Heat Stress",
+  "reuse": "ihr-57051-page"
  },
  {
   "n": 13,
@@ -148,7 +171,9 @@
   "title": "Analysis of DMC climate policies and plans prepared for TA 59391-001",
   "year": 2025,
   "url": "",
-  "relationship": "unpublished; population and method not stated in the TA report"
+  "relationship": "unpublished; population and method not stated in the TA report",
+  "reuse": "",
+  "staged": ""
  },
  {
   "n": 14,
@@ -160,7 +185,9 @@
   "title": "Linked documents of TA 59391-001 (Annex 1 cost estimates; Annex 2 terms of reference)",
   "year": 2025,
   "url": "https://www.adb.org/projects/59391-001/main",
-  "relationship": "linked annexes; to be read from the project page"
+  "relationship": "linked annexes; to be read from the project page",
+  "reuse": "",
+  "staged": ""
  },
  {
   "n": 15,
@@ -172,6 +199,8 @@
   "title": "ADB Heat and Gender Taskforce (internal, May 2024)",
   "year": 2024,
   "url": "",
-  "relationship": "internal body, no public document cited"
+  "relationship": "internal body, no public document cited",
+  "reuse": "",
+  "staged": ""
  }
 ]
