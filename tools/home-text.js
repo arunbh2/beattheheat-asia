@@ -72,7 +72,8 @@ const SECTORS = {
 const DO = {
   k: "What you can do",
   h: "What can you do with it?",
-  lede: "Three routes from the evidence to a decision.",
+  // the number is read from routes() at build time, so a route added there needs no change here
+  lede: (n) => `${["No", "One", "Two", "Three", "Four", "Five", "Six"][n] || n} route${n === 1 ? "" : "s"} from the evidence to a decision.`,
   routes: (n) => [
     { id: "plan", k: "Plan", h: "Plan a response", p: "Turn the evidence into a heat plan for a city, a district or a country, step by step. What you enter stays in your browser.",
       lead: ["/plan/", "Open the planning workbook"],

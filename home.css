@@ -50,7 +50,7 @@
 .hp-fig__go .btn { min-height: 44px; }
 
 /* four measures in one ruled line, each a door */
-.hp-counts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line-strong); border-bottom: 1px solid var(--line-strong); }
+.hp-counts { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line-strong); border-bottom: 1px solid var(--line-strong); }
 .hp-counts li + li a { padding-left: var(--s-3); border-left: 1px solid var(--line); }
 .hp-counts a { display: flex; flex-direction: column; justify-content: center; height: 100%; box-sizing: border-box; min-height: 44px; padding: var(--s-2) 0; text-decoration: none; }
 .hp-counts b { font-size: var(--fs-22); font-weight: 800; line-height: 1.15; font-variant-numeric: tabular-nums; }

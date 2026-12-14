@@ -49,7 +49,7 @@ const quiet = ctx => ctx.addInitScript(() => { try { sessionStorage.setItem("bth
   // 1 and 2: the first screen at each size
   const FIRST = ["[data-hp-my]", "#hp-h", ".hp-q", "#hp-q", ".hp-search button", ".hp-fig__map", ".hp-fig__go .btn"];
   const COUNTS = [1, 2, 3, 4].map(i => `.hp-counts li:nth-child(${i}) b`).concat([1, 2, 3, 4].map(i => `.hp-counts li:nth-child(${i}) span`));
-  const SIZES = [[390, 844, FIRST.concat(COUNTS)], [1440, 900, FIRST.concat(COUNTS, [".hp-tasks li:nth-child(6) a", ".hp-eg li:nth-child(3) a"])],
+  const SIZES = [[390, 844, FIRST.concat(COUNTS)], [1440, 900, FIRST.concat(COUNTS, [".hp-tasks li:last-child a", ".hp-eg li:last-child a"])],
     [1280, 800, [".hp-fig__go .btn"].concat(COUNTS)], [1024, 768, ["#hp-q", ".hp-fig__go .btn"].concat(COUNTS)], [360, 800, ["#hp-q", ".hp-fig__go .btn"]],
     [320, 640, ["#hp-q"]], [430, 932, FIRST.concat(COUNTS)], [768, 1024, FIRST], [959, 900, []], [960, 900, []], [844, 390, []], [2560, 1440, []]];
   for (const [w, h, must] of SIZES) {
@@ -143,7 +143,8 @@ const quiet = ctx => ctx.addInitScript(() => { try { sessionStorage.setItem("bth
     ok(inv[0] > 0 && inv[0] < inv[1], `Assess a heat investment is not in view after the #do jump (${Math.round(inv[0])})`);
     await p.focus(".hp-inv__tasks summary"); await p.keyboard.press("Enter");
     const n = await p.evaluate(() => [...document.querySelectorAll(".hp-inv__tasks a")].filter(a => a.getBoundingClientRect().height > 0).length);
-    ok(n === 5, `the investment disclosure opens ${n} tasks by keyboard, not five`);
+    const want = require("../plan/investment/capabilities.json").capabilities.length;
+    ok(n === want, `the investment disclosure opens ${n} tasks by keyboard, not the ${want} in plan/investment/capabilities.json`);
     await ctx.close(); }
   { const { ctx, p } = await page(1440, 900); await open(p);
     ok(await p.evaluate(() => document.querySelector("[data-hp-open]").open), "the five investment tasks are not open on a wide screen");

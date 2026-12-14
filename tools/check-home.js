@@ -96,10 +96,10 @@ function contract(page) {
   if ((op.match(/class="btn btn--cta"/g) || []).length !== 1) out.push("the opening needs exactly one orange action");
   const counts = [...((op.match(/<ul class="hp-counts">([\s\S]*?)<\/ul>/) || [, ""])[1]).matchAll(/<a href="([^"]*)"[^>]*aria-label="([^"]*)"><b>([^<]*)<\/b><span>([^<]*)<\/span><\/a>/g)];
   const wantC = T.OPEN.counts.map(([t, u, k]) => [u, n(WANT[k]), t]);
-  if (counts.length !== 4) out.push(`the opening shows ${counts.length} linked measures, not four (each a number and its visible label)`);
+  if (counts.length !== wantC.length || counts.length < 3) out.push(`the opening shows ${counts.length} linked measures; OPEN.counts in tools/home-text.js lists ${wantC.length} (each a number and its visible label, at least three)`);
   else wantC.forEach(([u, v, t], i) => { const c = counts[i]; if (c[1] !== u || c[3] !== v || c[4] !== t || !c[2].startsWith(`${v} ${t.toLowerCase()}`)) out.push(`measure ${i + 1} reads ${c[3]} ${c[4]} -> ${c[1]}; the build says ${v} ${t} -> ${u}`); });
   const tasks = [...((op.match(/<ul class="hp-tasks">([\s\S]*?)<\/ul>/) || [, ""])[1]).matchAll(/<a href="([^"]*)"[^>]*><span>([^<]*)<\/span>/g)].map(x => x[1] + " " + x[2]);
-  if (tasks.join("|") !== T.OPEN.tasks.map(([u, t]) => u + " " + t).join("|")) out.push("the six task links are not OPEN.tasks, in order");
+  if (tasks.join("|") !== T.OPEN.tasks.map(([u, t]) => u + " " + t).join("|")) out.push(`the task links are not OPEN.tasks (${T.OPEN.tasks.length}), in order`);
   const eg = [...op.matchAll(/<a href="\/story\/#([a-z]+)"[^>]*data-eg="([a-z]+)">/g)].map(x => x[1] === x[2] ? x[1] : "?");
   if (eg.join() !== T.MAP.eg.map(e => e[1]).join()) out.push(`the named consequences under the map are ${eg.join(", ") || "missing"}, not ${T.MAP.eg.map(e => e[1]).join(", ")}`);
   if (!op.includes(`<summary>${T.MAP.key(ctx.SYSTEMS.length)}</summary>`)) out.push(`the key's summary does not read "${T.MAP.key(ctx.SYSTEMS.length)}"`);
@@ -114,7 +114,7 @@ function contract(page) {
   // the decision that opens #do: its five tasks are the capabilities' own routes, in their order
   const dob = (m.match(/<section class="hp-band" id="do"[\s\S]*?<\/section>/) || [""])[0];
   const inv = [...((dob.match(/<details class="hp-inv__tasks"[\s\S]*?<\/details>/) || [""])[0]).matchAll(/href="([^"]*)"/g)].map(x => x[1]);
-  if (inv.join() !== CAPS.map(c => c.route).join()) out.push(`the five investment tasks are ${inv.join(", ") || "missing"}, not the routes in plan/investment/capabilities.json`);
+  if (inv.join() !== CAPS.map(c => c.route).join()) out.push(`the investment tasks are ${inv.join(", ") || "missing"}, not the ${CAPS.length} routes in plan/investment/capabilities.json`);
   if (!dob.includes('href="/plan/investment/"') || dob.indexOf('href="/plan/investment/"') > dob.indexOf('class="hp-routes"')) out.push("#do does not open on Assess a heat investment");
   if (!dob.includes(T.DO.lead.note)) out.push("the investment route lost its note that testing with practitioners is pending");
   const sch = dob.includes(`href="${T.DO.school.href}"`);
@@ -122,6 +122,11 @@ function contract(page) {
   if (sch && !dob.includes(T.DO.school.note)) out.push("the school question lost its note that the grouping does not establish a combined effect");
   // nothing heavy is fetched on a normal visit
   ["solutions/index.json", "solutions/equity.json", "city-options.json", "capabilities.json", "projection.json", "data.js", "script.js"].forEach(f => { if (page.includes(`"/${f}`) || page.includes(`'/${f}`) || page.includes(`/${f}"`)) out.push(`the homepage names /${f}, which it is not meant to load`); });
+  // nothing announced before it exists (Phase 5A, for Phase 5.3 and after): no placeholder, disabled or empty link in the
+  // page's own markup (scripts are left out: the shared search builds its own "Show all" option)
+  const own = page.replace(/<script[\s\S]*?<\/script>/g, "");
+  const ph = own.match(/coming soon|launching soon|under construction|aria-disabled="true"|<a(?![^>]*\bdata-csn-all)[^>]*href="#?"/i);
+  if (ph) out.push(`the homepage announces or links to something that is not there: ${ph[0]}`);
   if (Buffer.byteLength(page) > 220 * 1024) out.push(`index.html is ${Buffer.byteLength(page)} bytes, over 225,280`);
   return out;
 }
@@ -138,6 +143,10 @@ const FIX = [
   ["a saved place in the workspace link", h => h.replace('href="/my/" data-goatcounter-click="home-my"', 'href="/my/?city=akola" data-goatcounter-click="home-my"'), /My Common Shade link|saved work/],
   ["the school group missing", h => h.replace(`href="${T.DO.school.href}"`, 'href="/solutions/together/"'), /school/],
   ["an investment task pointing at a placeholder", h => h.replace('href="/plan/investment/compare/"', 'href="/plan/"'), /investment tasks/],
+  ["a count dropped from the opening", h => h.replace(/(<ul class="hp-counts">[\s\S]*?)<li><a [^>]*><b>[\d,]+<\/b><span>Sources<\/span><\/a><\/li>/, "$1"), /linked measures/],
+  ["an investment task missing", h => h.replace(/<li><a href="\/plan\/investment\/indicators\/"[^>]*><span>[^<]*<\/span><\/a><\/li>/, ""), /investment tasks/],
+  ["a coming-soon card", h => h.replace('<div class="hp-routes">', '<div class="hp-routes"><p>Resilience finance: coming soon</p>'), /announces or links/],
+  ["a disabled link", h => h.replace('<div class="hp-routes">', '<div class="hp-routes"><a href="#" aria-disabled="true">Appraise</a>'), /announces or links/],
   ["the full library index requested", h => h.replace("</body>", '<script>fetch("/solutions/index.json")</script></body>'), /solutions\/index\.json/],
 ];
 FIX.forEach(([what, f, re]) => { const broken = f(html); if (broken === html) { bad.push(`fixture "${what}" changed nothing: the contract or the page moved`); return; }
