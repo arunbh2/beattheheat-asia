@@ -8034,6 +8034,51 @@
    "/"
   ],
   "links": []
+ },
+ {
+  "id": "g-institutional-heat",
+  "kind": "evidence",
+  "root": "financing",
+  "added": "2026-12-14",
+  "pr": 519,
+  "title": "Three ADB documents on extreme heat, five institutions, and Check a heat investment on the plan",
+  "why": "ADB's technical assistance on extreme heat, its working paper on heat in Asia and the Pacific and Beating the Heat (2022) are read into the money page, the sources and the plan, beside the heat work of AFD, the UK's FCDO, British International Investment and DFAT. Each action in a plan can now carry an optional check: what needs to keep working in extreme heat, whether people can act on a warning, who can change the design and whether the service will hold up, with a printable note naming the documents behind each question.",
+  "places": [
+   "region",
+   "bangladesh",
+   "thailand"
+  ],
+  "people": [],
+  "topics": [],
+  "event": {
+   "what": "Documents read and institutions searched",
+   "date": "2026-12-14"
+  },
+  "review": "A target in a project document is shown as a target, never a result; projections keep their vintage and are never alerts; a modelled labour potential is not wages lost; money is never added up, converted or ranked across institutions.",
+  "effort": {
+   "asked": "Can someone trace a proposed heat investment back to the original evidence, see whose input changed it, and tell who will keep the service working on the hottest day?",
+   "inbox": "data/inbox/2026-12-institutional-heat",
+   "open": "Pages from AFD and DFAT, and one ADB project page, did not open in the source check, so their records are held; references the check has not yet reached are listed as not reached."
+  },
+  "pages": [
+   [
+    "/plan/",
+    "Plan a response"
+   ],
+   [
+    "/heat-economy/money/",
+    "Heat money"
+   ],
+   [
+    "/sources/#institutional-heat",
+    "Sources"
+   ]
+  ],
+  "action": [
+   "Open the plan",
+   "/plan/"
+  ],
+  "links": []
  }
  ]
 }
