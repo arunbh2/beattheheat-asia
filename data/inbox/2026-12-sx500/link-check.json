@@ -70,10 +70,10 @@
    "increased during mHIPP, to 7.6 per 1,000 workers": true
   },
   "https://doi.org/10.1016/j.psj.2026.107791": {
-   "Cyclic HS was applied from day 25 to 41 at 32 ± 1°C for 6 h daily": false,
-   "improved BWG and feed conversion ratio": false,
-   "mortality did not differ significantly among dietary treatments": false,
-   "higher betaine supplementation provided no additional benefit": false
+   "Cyclic HS was applied from day 25 to 41 at 32 ± 1°C for 6 h daily": true,
+   "improved BWG and feed conversion ratio": true,
+   "mortality did not differ significantly among dietary treatments": true,
+   "higher betaine supplementation provided no additional benefit": true
   },
   "https://doi.org/10.5455/javar.2026.m1091": {
    "128 Novogen Brown laying hens": true,
@@ -81,10 +81,10 @@
    "reared under heat stress conditions": true
   },
   "https://doi.org/10.1038/s41598-022-16839-3": {
-   "sprinkler-based canopy cooling method that uses the existing pressurized irrigation system": true,
-   "reduced leaf temperatures by approximately 10 °C": true,
-   "increasing yields by 8–12%": false,
-   "requires adjustments to avoid salt damage to the leaves": true
+   "sprinkler-based canopy cooling method that uses the existing pressurized irrigation system": false,
+   "reduced leaf temperatures by approximately 10 °C": false,
+   "drought stress and increasing yields": false,
+   "requires adjustments to avoid salt damage to the leaves": false
   },
   "https://doi.org/10.3390/plants15101516": {
    "over three consecutive seasons": true,
@@ -123,10 +123,60 @@
    "Whole-body heat exchange was unaffected by beverage temperature": true
   },
   "https://doi.org/10.1016/j.jtherbio.2022.103236": {
-   "14 firefighters": false,
-   "Recovery involved removal of protective clothing": false,
-   "cool-forearm immersion/ice packs, misting-fan": false,
-   "need to be extended to field conditions": false
+   "14 firefighters": true,
+   "Recovery involved removal of protective clothing": true,
+   "cool-forearm immersion/ice packs, misting-fan": true,
+   "need to be extended to field conditions": true
+  },
+  "https://doi.org/10.3390/ijerph23081034": {
+   "three purposively selected kitchens in Kampala, Uganda": true,
+   "Institutional and commercial cooks may experience sustained heat exposure from combustion-based cooking": true,
+   "mean hourly near-stove HI fell from 33.26": true,
+   "prevent causal interpretation as reduced occupational heat strain": true
+  },
+  "https://doi.org/10.3389/fpls.2025.1539207": {
+   "four distinct sowing dates": true,
+   "advancing sowing dates from mid-June to late May is recommended": true,
+   "early sowing could effectively prolong the active grain filling duration": true,
+   "8.7% reduction in yield": true
+  },
+  "https://doi.org/10.1038/s41598-025-09820-3": {
+   "northwestern Bangladesh": true,
+   "prediction of optimum sowing windows for wheat and maize": true,
+   "optimal planting windows November 1": true
+  },
+  "https://doi.org/10.3390/foods14081305": {
+   "Foam container + ice pack": true,
+   "the terminal pre-cooling temperature has a significant impact on the daily average temperature of the fruit layer": true,
+   "Increasing the number of ice packs could significantly reduce the decline rate of fruit soluble solids": true
+  },
+  "https://doi.org/10.3390/foods11213440": {
+   "Smartphone-based infrared (SBIR) cameras": true,
+   "SBIR cameras accurately acquired temperature profiles of fresh produce during simulated hydrocooling and cold storage": true,
+   "practical, easy-to-use, and cost-effective devices": true
+  },
+  "https://doi.org/10.3390/ani16162516": {
+   "Intraruminal bolus sensors": true,
+   "continuous, lifetime access to reticuloruminal temperature": true,
+   "Individual baseline calibration-rather than fixed population thresholds-is identified as a prerequisite for reliable detection": false,
+   "enabling targeted cooling interventions": true,
+   "the absence of standardized crossbreed validation protocols": true
+  },
+  "https://doi.org/10.3389/fpubh.2026.1811173": {
+   "148 participants) were included": true,
+   "where cold-water immersion (the gold standard) is not feasible": true,
+   "external refrigerant-based cooling (type A) are more effective than passive cooling": true,
+   "Wearable pre-cooling systems (type B) do not demonstrate superior efficacy": true
+  },
+  "https://doi.org/10.1016/j.lanplh.2025.101317": {
+   "ready-made garment": true,
+   "randomised cross over trial": true,
+   "modified rooftop": true
+  },
+  "https://doi.org/10.1080/1059924x.2026.2750264": {
+   "12 sawmill workers in southern Thailand": true,
+   "combined cooling oasis": true,
+   "most workers preferred VEST": true
   }
  },
  "https://doi.org/10.1371/journal.pone.0350503": "REDIRECT",
@@ -153,5 +203,14 @@
  "https://doi.org/10.3389/fpls.2025.1661147": "REDIRECT",
  "https://doi.org/10.1080/03014460.2026.2705279": "BLOCKED",
  "https://doi.org/10.1002/ajim.70002": "BLOCKED",
- "https://doi.org/10.1016/j.jtherbio.2022.103236": "REDIRECT"
+ "https://doi.org/10.1016/j.jtherbio.2022.103236": "REDIRECT",
+ "https://doi.org/10.3390/ijerph23081034": "REDIRECT",
+ "https://doi.org/10.3389/fpls.2025.1539207": "REDIRECT",
+ "https://doi.org/10.1038/s41598-025-09820-3": "REDIRECT",
+ "https://doi.org/10.3390/foods14081305": "REDIRECT",
+ "https://doi.org/10.3390/foods11213440": "REDIRECT",
+ "https://doi.org/10.3390/ani16162516": "REDIRECT",
+ "https://doi.org/10.3389/fpubh.2026.1811173": "REDIRECT",
+ "https://doi.org/10.1016/j.lanplh.2025.101317": "REDIRECT",
+ "https://doi.org/10.1080/1059924x.2026.2750264": "BLOCKED"
 }
