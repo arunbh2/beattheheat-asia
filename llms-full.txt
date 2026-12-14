@@ -13997,6 +13997,30 @@ Read on: [Banks, microfinance and regulators: how financial supervision sees ext
 - [Vietnam National Cooling Action Plan (NCAP) Summary](https://www.energytransitionpartnership.org/wp-content/uploads/2025/08/NCAP_Final_National-Cooling-Action-Plan-Summary_EN.pdf): Policy, plan or guidance, Government of Viet Nam & Energy Transition Partnership, 2025; Followed on Signals: https://beattheheat.asia/signals/#sig-vn-cooling-plan-2025
 
 
+## Three ADB documents on extreme heat, and five institutions' heat work
+
+Read into Plan a response (the optional "Check a heat investment" on an action), the money page and Sources and references. A target in a project document is not a result. Money stays in its own currency and is never added up, converted or ranked.
+
+### Check a heat investment (Plan a response)
+
+What needs to keep working during extreme heat? An optional check on one action: whether people can act on a warning, who can change the design, and who keeps the service working on the hottest day. Common Shade's prompts, drawn from the documents listed with each check. Nothing here scores the action or says it qualifies for money.
+
+1. Can people act on a warning? A warning protects people only when every step happens. A step shown by a record is different from a step assumed. Steps: A warning is issued; People receive it; People understand it; People are able to act on it; The service they turn to is there.
+2. Who can change the design? Being consulted is not the same as being able to change the design. Write down what changed, and who decides next time.
+3. Will the service hold up? Name who keeps it working, from which budget, and what happens when power, water or staff run short.
+
+One question for this sector:
+- Agriculture: When do field and market work pause in the hottest hours, and what replaces the income lost?
+- Urban development: Who maintains it after the first year, and what does upkeep cost?
+- Water: Could it raise prices or cut supply for the people who can least afford it?
+- Energy: What happens to it during a power cut on the hottest day?
+- Transport: Do people waiting or walking on the route have shade and water?
+- Health: Will the clinic, its equipment and its medicines stay cool and powered enough to keep working?
+- Education: Do classes, exams and school meals have a plan for the hottest weeks?
+
+Open in the plan: https://beattheheat.asia/plan/
+
+
 ## Institutional and system lenses: how power sees extreme heat
 https://beattheheat.asia/understand/#lenses
 Defence ministries, treasuries, central banks and investors each read heat through their own models, and cooling markets and food systems carry heat in their own ways. These pages read the documents in their own checked words, then ask what each lens does not yet see about the people who live with heat.

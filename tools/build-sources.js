@@ -134,10 +134,18 @@ SYSL.forEach((d, order) => {
   where.add(SYST.PAGES.find(p => `/${p.slug}/` === d.page).short);
   items.set(k, had ? Object.assign(had, { where }) : { url: d.url, label: d.title, kinds: new Set(["sys"]), where, order, meta: [d.institution, d.year, SYST.TIER_SHORT[d.tier]].join(" · ") });
 });
+// three ADB documents on extreme heat, the references they print whose sources passed (each naming the document that
+// prints it), and five institutions' heat records (tools/build-institutional-heat.js): their own group, one entry per address;
+// a source already listed in another group stays there
+require("./build-institutional-heat.js").documents().forEach((d, order) => {
+  const k = norm(d.url), had = items.get(k), where = had ? had.where : new Set();
+  if (d.where) where.add(d.where);
+  items.set(k, had ? Object.assign(had, { where }) : { url: d.url, label: d.title, kinds: new Set(["ihr"]), where, order, meta: d.meta });
+});
 const all = [...items.values()].map(it => ({ ...it, label: it.label || domainOf(it.url), domain: domainOf(it.url),
-  kind: ["aidmi", "lancet", "media", "news", "fund", "sys", "ref", "data"].find(k => it.kinds.has(k)) || "org" }));
+  kind: ["aidmi", "lancet", "media", "news", "fund", "sys", "ihr", "ref", "data"].find(k => it.kinds.has(k)) || "org" }));
 const sortKey = s => s.toLowerCase().replace(/^(the|a|an)\s+/, "").replace(/[^a-z0-9]/g, "");
-all.sort((a, b) => (a.kind === b.kind && (a.kind === "lancet" || a.kind === "news" || a.kind === "media" || a.kind === "aidmi" || a.kind === "fund" || a.kind === "sys") ? (a.order ?? 0) - (b.order ?? 0) : sortKey(a.label).localeCompare(sortKey(b.label))));
+all.sort((a, b) => (a.kind === b.kind && (a.kind === "lancet" || a.kind === "news" || a.kind === "media" || a.kind === "aidmi" || a.kind === "fund" || a.kind === "sys" || a.kind === "ihr") ? (a.order ?? 0) - (b.order ?? 0) : sortKey(a.label).localeCompare(sortKey(b.label))));
 const GROUPS = [
   { id: "news", short: "from Heat in the news", kind: "news", h: "Heat in the news", p: "Every headline and new paper that has appeared on Heat in the news, newest first. The live page shows the latest two weeks of news and four months of research; this list keeps them all. Headlines are the outlets’ own; listing one is not an endorsement of its framing." },
   { id: "media", short: "news articles on heat, 2018–2026", kind: "media", h: "How heat is reported: a bibliography", p: "News articles on extreme heat in South and Southeast Asia, read on How heat is reported: 71 from a curated bibliography (2018 to 2026, newest first), then 32 from a pilot review in ten languages, each opened and checked in October 2026. Several are syndicated columns or wire stories. Headlines are the outlets’ own; listing one is not an endorsement of its framing." },
@@ -145,6 +153,7 @@ const GROUPS = [
   { id: "research", short: "research, reports and guidance", kind: "ref", h: "Research, reports and guidance", p: "Papers, reports, guidance, news and datasets cited as evidence anywhere on the site." },
   { id: "fund-lenses", short: "on public finance, banks and private capital", kind: "fund", h: "Public finance, banks, regulators and private capital", p: "Budgets, finance commission reports, regulators' circulars, development finance records and investors' studies read on the three Fund lenses: Public finance and procurement, Banks, microfinance and regulators, and Private capital and markets. Listed here once each document opened and its own words were found; each lens page lists every document, checked or not, with the full list as open data." },
   { id: "system-lenses", short: "on cooling markets and the food system", kind: "sys", h: "Cooling markets, refrigerants and the food system", p: "Standards, market studies, energy outlooks, crop and livestock research, cold-chain briefs and food-price studies read on the two system lenses in Understand: The cooling trap, and Food, seeds and cold chains. Listed here once each document opened and its own words were found; a document already listed in another group stays there. Each lens page lists every document, checked or not, with the full list as open data." },
+  { id: "institutional-heat", short: "from three ADB documents and five institutions", kind: "ihr", h: "Three ADB documents on extreme heat, and five institutions' heat work", p: "ADB's technical assistance reports 59391-001 and 57051-001, its Working Paper 114 and Beating the Heat, then the references these documents print, listed once each source opened and the words it was checked for were found, each naming the document that prints it. Then records of heat work from ADB, AFD, the UK's Foreign, Commonwealth and Development Office, British International Investment and Australia's Department of Foreign Affairs and Trade, each with its class: heat as the principal objective, a documented heat-specific part, or heat named as context. Targets in a project document are not results; money is never added up across institutions." },
   { id: "aidmi", short: AIDMI.SHORT, kind: "aidmi", h: AIDMI.TITLE, p: `${AIDMI.INTRO} ${AIDMI.LIMITS} ${AIDMI.RIGHTS}` },
   { id: "organisations", short: "organisations", kind: "org", h: "Organisations in the heat network", p: "Organisations working on extreme heat, as listed in The heat network. Listing one does not imply its partnership, affiliation or endorsement." },
   { id: "data", short: "live data services", kind: "data", h: "Live data and tools behind the site", p: "Services the site reads from as you use it." }

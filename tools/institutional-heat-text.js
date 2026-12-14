@@ -103,4 +103,46 @@ const termsOf = id => [...new Set(LINES.filter(l => l.s === id).flatMap(l => l.t
 const STAGE = ["ta", "wp", "bh", "t57"].map(d => { const x = DOCS[d]; return { id: x.id, title: x.title, publisher: x.publisher, year: x.year, url: x.url, kind: x.kind, expect: termsOf(x.id) }; })
   .concat(PROBES.map(p => Object.assign({}, p, { expect: [...new Set(p.expect.concat(termsOf(p.id)))] })));
 
-module.exports = { DOCS, LINES, CLASS, INSTITUTIONS, PROBES, STAGE };
+
+// "Check a heat investment": an optional section on an action in Plan a response (plan/invest-check.js).
+// Common Shade's prompts, labelled so; each check names the checked lines it draws on by key (LINES above, or a line
+// from an earlier batch in EXTRA), and a line held by the gate is left out of the section and the note.
+const INVEST = {
+  h: "Check a heat investment",
+  open: "What needs to keep working during extreme heat?",
+  lede: "An optional check on one action: whether people can act on a warning, who can change the design, and who keeps the service working on the hottest day. Common Shade's prompts, drawn from the documents listed with each check. Nothing here scores the action or says it qualifies for money.",
+  keepHint: "For example: the vegetable market stays open with shade and water between noon and 4 pm.",
+  chain: { h: "Can people act on a warning?", hint: "A warning protects people only when every step happens. A step shown by a record is different from a step assumed.",
+    steps: [["alert", "A warning is issued"], ["received", "People receive it"], ["understood", "People understand it"], ["able", "People are able to act on it"], ["service", "The service they turn to is there"]],
+    states: [["record", "Shown by a record"], ["assumed", "Assumed"], ["unknown", "Not known"]],
+    note: "Where could this chain break?", lines: ["wp-forecast", "wp-workers"] },
+  design: { h: "Who can change the design?", hint: "Being consulted is not the same as being able to change the design. Write down what changed, and who decides next time.",
+    fields: [["whose", "Whose input changed the design?", "For example: women traders' association, at two meetings in March"], ["changed", "What changed because of it?", "For example: the shade now covers the fish stalls too"], ["decides", "Who decides if it changes again?", "For example: the market committee, which now includes two traders"]],
+    lines: ["wp-engage", "ta-codesign", "t57-consult", "bh-people"] },
+  hold: { h: "Will the service hold up?", hint: "Name who keeps it working, from which budget, and what happens when power, water or staff run short.",
+    fields: [["who", "Who keeps it working on the hottest day?", "For example: the ward office's maintenance team"], ["budget", "From which budget, after the first year?", "For example: the market's fee income, line 4"], ["fail", "What happens if power, water or staff fail?", "For example: a water tanker on call; shade needs no power"]],
+    lines: ["bh-maint", "bh-maladapt"] },
+  sectorH: "One question for this sector",
+  sectors: [
+    ["agriculture", "Agriculture", "When do field and market work pause in the hottest hours, and what replaces the income lost?", []],
+    ["urban", "Urban development", "Who maintains it after the first year, and what does upkeep cost?", ["bh-maint"]],
+    ["water", "Water", "Could it raise prices or cut supply for the people who can least afford it?", ["bh-maladapt"]],
+    ["energy", "Energy", "What happens to it during a power cut on the hottest day?", []],
+    ["transport", "Transport", "Do people waiting or walking on the route have shade and water?", []],
+    ["health", "Health", "Will the clinic, its equipment and its medicines stay cool and powered enough to keep working?", ["adraPowerBackup", "adraAsha"]],
+    ["education", "Education", "Do classes, exams and school meals have a plan for the hottest weeks?", ["wp-sectors"]],
+  ],
+  preview: "Review what will be added",
+  add: "Add to my plan",
+  noteH: "Heat investment note",
+  noteLede: "What this action needs to keep working in extreme heat, whose input changed it, and who keeps it working. The documents listed are where each question comes from; they do not assess this action.",
+  targets: "A target in a project document is not a result.",
+  priv: "This note stays in your browser until you print or copy it. It asks nothing about any person.",
+};
+// Lines from earlier checked batches that a check draws on, with what limits them.
+const EXTRA = [
+  { k: "adraPowerBackup", from: "research/2026-12/adra-heat/claims.js", qual: "An assessment in Delhi and Amravati district, from focus groups and interviews; not an official publication of the National Disaster Management Authority." },
+  { k: "adraAsha", from: "research/2026-12/adra-heat/claims.js", qual: "An assessment in Delhi and Amravati district, from focus groups and interviews; not an official publication of the National Disaster Management Authority." },
+];
+
+module.exports = { DOCS, LINES, CLASS, INSTITUTIONS, PROBES, STAGE, INVEST, EXTRA };

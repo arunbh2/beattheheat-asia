@@ -1,0 +1,87 @@
+{
+ "_meta": {
+  "name": "Common Shade: three ADB documents on extreme heat and five institutions' heat work, read for action",
+  "licence": "CC BY 4.0 for this index; each document remains with its publisher",
+  "source": "https://beattheheat.asia/sources/#institutional-heat",
+  "check": "A line or record is included only when the source opened and every term it rests on was found by Common Shade's source check. Targets are labelled as targets; money stays in its own currency and is never added up, converted or ranked.",
+  "classes": {
+   "A": "Heat is the principal objective",
+   "B": "A documented heat-specific part",
+   "C": "Heat named as context, outside heat work",
+   "D": "Not counted as this institution's heat work"
+  }
+ },
+ "documents": [
+  {
+   "id": "ihr-ta",
+   "title": "Investing in Resilience to Extreme Heat: Sector and Gender-Responsive Adaptation Solutions (technical assistance report, 59391-001)",
+   "publisher": "Asian Development Bank",
+   "year": 2025,
+   "url": "https://www.adb.org/sites/default/files/project-documents/59391/59391-001-tar-en.pdf",
+   "page": "https://www.adb.org/projects/59391-001/main",
+   "kind": "Technical assistance report",
+   "licence": "ADB terms of use",
+   "what": "A proposal approved for technical assistance. Its indicators are targets and expectations, not results.",
+   "opened": false
+  },
+  {
+   "id": "ihr-57051",
+   "title": "Strengthening Women's Resilience to Heat Stress in Asia and the Pacific (technical assistance report, 57051-001)",
+   "publisher": "Asian Development Bank",
+   "year": 2023,
+   "url": "https://www.adb.org/sites/default/files/project-documents/57051/57051-001-tar-en.pdf",
+   "page": "https://www.adb.org/projects/57051-001/main",
+   "kind": "Technical assistance report",
+   "licence": "ADB terms of use",
+   "what": "An earlier, separate technical assistance. Its indicators are targets, not results.",
+   "opened": false
+  },
+  {
+   "id": "ihr-wp",
+   "title": "Extreme Heat in Asia and the Pacific (ADB Sustainable Development Working Paper 114)",
+   "publisher": "Asian Development Bank",
+   "year": 2025,
+   "url": "https://www.adb.org/sites/default/files/publication/1103016/sdwp-114-extreme-heat-asia-pacific.pdf",
+   "page": "https://www.adb.org/publications/extreme-heat-asia-pacific",
+   "kind": "Working paper",
+   "licence": "CC BY 3.0 IGO",
+   "what": "A review of the science and practice of extreme heat. The views are the authors', not necessarily ADB's.",
+   "opened": false
+  },
+  {
+   "id": "ihr-bh",
+   "title": "Beating the Heat: Investing in Pro-Poor Solutions for Urban Resilience",
+   "publisher": "Asian Development Bank",
+   "year": 2022,
+   "url": "https://www.adb.org/sites/default/files/publication/815696/beating-heat-pro-poor-solutions-urban-resilience.pdf",
+   "page": "https://www.adb.org/publications/beating-heat-investing-pro-poor-solutions-urban-resilience",
+   "kind": "Report",
+   "licence": "CC BY 3.0 IGO",
+   "what": "Projections made in 2022 for secondary cities in eight countries. They keep their 2022 models and scenario.",
+   "opened": false
+  }
+ ],
+ "lines": [],
+ "institutions": [],
+ "references": {
+  "totals": {
+   "entries": {
+    "ta": 15,
+    "wp": 197,
+    "bh": 212
+   },
+   "works": 419,
+   "in_two_or_more_lists": 4,
+   "in_all_three": 0,
+   "already_on_site_before_this_batch": 25,
+   "status": {
+    "passed": 19,
+    "opened": 4,
+    "not reached": 391,
+    "not staged": 5
+   },
+   "printed_twice_in_one_list": 1
+  },
+  "about": "Canonical works across the three printed reference lists; research/2026-12/institutional-heat/works.json holds every row."
+ }
+}
