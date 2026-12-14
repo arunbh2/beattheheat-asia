@@ -128,12 +128,14 @@
   "archive": "https://web.archive.org/web/20261214122404/https://www.cureus.com/articles/467209-heat-related-illness-and-heatstroke-a-narrative-and-clinical-review-for-emergency-clinicians",
   "title": "",
   "found": {
-   "Cold-water immersion remains the gold standard for rapid cooling": false,
-   "ice sheets, tepid water misting with fanning": false,
-   "Continuous core temperature monitoring is essential to avoid overcooling": false
+   "Cold-water immersion remains the gold standard for rapid cooling": true,
+   "ice sheets, tepid water misting with fanning": true,
+   "Continuous core temperature monitoring is essential to avoid overcooling": true
   },
-  "around": [],
-  "opening": ""
+  "around": [
+   "ted illness, particularly heatstroke, including presentation, diagnosis, and management in the emergency department based on current evidence. Heatstroke represents the most severe form of heat-related illness and is characterized by core temperature above 40°C with central nervous system dysfunction. Both classic and exertional forms share similar pathophysiology driven by thermoregulatory failure, systemic inflammation, and multiorgan injury. Emergency department management centers on rapid recognition and immediate cooling, as outcomes correlate with duration and magnitude of hyperthermia. Cold-water immersion remains the gold standard for rapid cooling; however, evaporative and conductive methods such as ice sheets, tepid water misting with fanning, and administration of chilled IV fluids are effective alternatives when immersion is impractical. Continuous core temperature monitoring is essential to avoid overcooling, with a target of 39°C. Sedation should be achieved chemically rather than through physical restraint to prevent further heat generation, and vasopressors should be avoided unless hypotension persists despite aggressive cooling and volume resuscitation. Diagnostic testing should not delay cooling, though evaluation for multiorgan dysfunction and mimics such as sepsis or toxicologic causes is critical. In conclusion, an understanding of heat-related illness and heatstroke can assist emergency clinicians in diagnosing and managing this potentially deadly disease."
+  ],
+  "opening": " Heat-Related Illness and Heatstroke: A Narrative and Clinical Review for Emergency Clinicians. Bridwell RE, Long B, Koyfman A, Lacy AJ. Cureus 2026 2026-04-18 2026-04-18 Heat-related illness is a spectrum of conditions that can have a high rate of morbidity and mortality. This review highlights the pearls and pitfalls of heat-related illness, particularly heatstroke, including presentation, diagnosis, and management in the emergency department based on current evidence. Heatstroke represents the most severe form of heat-related illness and is characterized by core temperature above 40°C with central nervous system dysfunction. Both classic and exertional forms share similar pathophysiology driven by thermoregulatory failure, systemic inflammation, and multiorgan injury. Emergency department management centers on rapid recognition and immediate cooling, as outcomes correlate with duration and magnitude of hyperthermia. Cold-water immersion remains the gold standard for rapid cooling; however, evaporative and conductive methods such as ice sheets, tepid water misting with fanning, and administration of chilled IV fluids are effective alternatives when immersion is impractical. Continuous core temperature monitoring is essential to avoid overcooling, with a target of 39°C. Sedation should be achieved chemically rather than through physical restraint to prevent further heat generation, and vasopressors should be avoided unless hypotension persists despite aggressive cooling and "
  },
  "sx-wheat-priming-late": {
   "url": "https://doi.org/10.21203/rs.3.rs-10932236/v1",
@@ -177,12 +179,14 @@
   "archive": "https://web.archive.org/web/20261214121235/https://www.sciencedirect.com/science/article/pii/S0308814626014688?via%3Dihub",
   "title": "Redirecting",
   "found": {
-   "combining hydrocooling and forced-air cooling": false,
-   "removing field heat from freshly harvested cherry tomatoes": false,
-   "accelerated cooling by 50-70%, reduced weight loss and decay": false
+   "combining hydrocooling and forced-air cooling": true,
+   "removing field heat from freshly harvested cherry tomatoes": true,
+   "accelerated cooling by 50-70%, reduced weight loss and decay": true
   },
-  "around": [],
-  "opening": "Redirecting"
+  "around": [
+   "Redirecting Stepwise precooling preserves the physicochemical quality and volatile flavor profile of cherry tomatoes by reducing membrane damage and oxidative stress. Bian C, Wu X, Xu X, Chen C, Yuan S, Yue X, Zhang X, Wang Q. Food chemistry 2026 2026-04-21 2026-04-21 Cherry tomato fruit are highly perishable, and conventional precooling is often slow and non-uniform, exacerbating water loss, membrane injury and flavor deterioration. This study evaluated a stepwise precooling protocol combining hydrocooling and forced-air cooling for rapidly and uniformly removing field heat from freshly harvested cherry tomatoes prior to storage at 10 °C. Compared with single forced-air cooling, stepwise precooling accelerated cooling by 50-70%, reduced weight loss and decay, and alleviated membrane damage, as reflected by lower electrolyte leakage and malondialdehyde content. It maintained higher levels of antioxidant enzyme activity and key nutritional attributes, including ascorbic acid, total soluble solids, total phenolics, and lycopene. Gas chromatography-mass spectrometry profiling revealed greater retention of key aldehydes and esters associated with characteristic tomato aroma. Therefore, stepwise precooling represents an effective and practical strategy to preserve postharvest quality and flavor in cherry tomatoes, providing an optimized method for cold-chain management."
+  ],
+  "opening": "Redirecting Stepwise precooling preserves the physicochemical quality and volatile flavor profile of cherry tomatoes by reducing membrane damage and oxidative stress. Bian C, Wu X, Xu X, Chen C, Yuan S, Yue X, Zhang X, Wang Q. Food chemistry 2026 2026-04-21 2026-04-21 Cherry tomato fruit are highly perishable, and conventional precooling is often slow and non-uniform, exacerbating water loss, membrane injury and flavor deterioration. This study evaluated a stepwise precooling protocol combining hydrocooling and forced-air cooling for rapidly and uniformly removing field heat from freshly harvested cherry tomatoes prior to storage at 10 °C. Compared with single forced-air cooling, stepwise precooling accelerated cooling by 50-70%, reduced weight loss and decay, and alleviated membrane damage, as reflected by lower electrolyte leakage and malondialdehyde content. It maintained higher levels of antioxidant enzyme activity and key nutritional attributes, including ascorbic acid, total soluble solids, total phenolics, and lycopene. Gas chromatography-mass spectrometry profiling revealed greater retention of key aldehydes and esters associated with characteristic tomato aroma. Therefore, stepwise precooling represents an effective and practical strategy to preserve postharvest quality and flavor in cherry tomatoes, providing an optimized method for cold-chain management."
  },
  "sx-bokchoi-precool": {
   "url": "https://doi.org/10.1016/j.fochx.2024.101599",

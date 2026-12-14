@@ -38,9 +38,9 @@
    "International consensus from sports medicine organisations supports treating EHS with early rapid cooling": true
   },
   "https://doi.org/10.7759/cureus.107294": {
-   "Cold-water immersion remains the gold standard for rapid cooling": false,
-   "ice sheets, tepid water misting with fanning": false,
-   "Continuous core temperature monitoring is essential to avoid overcooling": false
+   "Cold-water immersion remains the gold standard for rapid cooling": true,
+   "ice sheets, tepid water misting with fanning": true,
+   "Continuous core temperature monitoring is essential to avoid overcooling": true
   },
   "https://doi.org/10.21203/rs.3.rs-10932236/v1": {
    "exposes late-sown wheat to low and high temperature stresses": true,
@@ -53,9 +53,9 @@
    "Seed priming plus foliar spray of MLE and kinetin significantly improved stand establishment": true
   },
   "https://doi.org/10.1016/j.foodchem.2026.149310": {
-   "combining hydrocooling and forced-air cooling": false,
-   "removing field heat from freshly harvested cherry tomatoes": false,
-   "accelerated cooling by 50-70%, reduced weight loss and decay": false
+   "combining hydrocooling and forced-air cooling": true,
+   "removing field heat from freshly harvested cherry tomatoes": true,
+   "accelerated cooling by 50-70%, reduced weight loss and decay": true
   },
   "https://doi.org/10.1016/j.fochx.2024.101599": {
    "vacuum pre-cooling (VPC), cold water pre-cooling (CWPC)": true,
