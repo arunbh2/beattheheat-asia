@@ -1,8 +1,8 @@
 {
  "/": {
-  "hash": "0da8bd587d4c6878",
+  "hash": "7173c1e0fbf3a98c",
   "changed": "2026-12-14",
-  "t": "07d14f1a6339408f"
+  "t": "5069df9808a890eb"
  },
  "/.agents/skills/stick-scene/site/": {
   "hash": "8f7caeca0429bc3f",
@@ -17565,9 +17565,9 @@
   "t": "b1b969395a8fe073"
  },
  "/for-ai/": {
-  "hash": "dc05866ce3156251",
+  "hash": "16296f19fea08efe",
   "changed": "2026-12-14",
-  "t": "19d4b0fccd03b94c"
+  "t": "ccc0d5505ed477ac"
  },
  "/fund/": {
   "hash": "64f980f3b771bac7",
@@ -20477,9 +20477,9 @@
   "t": "e1e9674356c13d7e"
  },
  "/sources/": {
-  "hash": "a2513a6af1210583",
+  "hash": "c781d3fa849862bc",
   "changed": "2026-12-14",
-  "t": "7f20c79eae32ca95"
+  "t": "b96834756aa05734"
  },
  "/sources/open-data/": {
   "hash": "eaba56a52124bd5b",

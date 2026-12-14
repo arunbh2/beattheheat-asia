@@ -469,9 +469,9 @@
    "in_all_three": 0,
    "already_on_site_before_this_batch": 25,
    "status": {
-    "passed": 61,
-    "opened": 62,
-    "not reached": 291,
+    "passed": 69,
+    "opened": 80,
+    "not reached": 265,
     "not staged": 5
    },
    "printed_twice_in_one_list": 1
