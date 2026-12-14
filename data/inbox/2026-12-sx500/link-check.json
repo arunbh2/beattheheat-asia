@@ -2,7 +2,8 @@
  "_terms": {
   "https://doi.org/10.1371/journal.pone.0350503": {
    "sprinkler-based cooling system was installed in 2016": true,
-   "averted milk yield losses equivalent to approximately 0.31 (95% CI: 0.15-0.48) tonnes per lactation cycle": false,
+   "averted milk yield losses equivalent to approximately 0.31": true,
+   "tonnes per lactation cycle": true,
    "conditional on the specific climatic and management conditions": true
   },
   "https://doi.org/10.3168/jdsc.2025-0827": {
@@ -27,9 +28,9 @@
    "1.9 ± 0.7°C in the fan trial": true
   },
   "https://doi.org/10.1186/s13104-026-07820-8": {
-   "130 older adults": false,
-   "dampened clothing (64 [56–72]%)": false,
-   "several widely promoted water-based cooling strategies were reported as unacceptable despite high accessibility": false
+   "130 older adults": true,
+   "dampened clothing (64 [56–72]%)": true,
+   "several widely promoted water-based cooling strategies were reported as unacceptable despite high accessibility": true
   },
   "https://doi.org/10.1136/military-2022-002133": {
    "on-site ice cold water immersion (ICWI)": true,
@@ -61,12 +62,12 @@
    "the most suitable pre-cooling method for bok choi": true
   },
   "https://doi.org/10.1097/jom.0000000000003144": {
-   "rest break ordinance, implemented for construction workers in Dallas, Texas in 2016": false,
-   "0.89, 95% confidence interval: 0.72-1.11": false
+   "rest break ordinance, implemented for construction workers in Dallas, Texas in 2016": true,
+   "0.89, 95% confidence interval: 0.72-1.11": true
   },
   "https://doi.org/10.1097/jom.0000000000003051": {
-   "removing the medical surveillance component": false,
-   "increased during mHIPP, to 7.6 per 1,000 workers": false
+   "removing the medical surveillance component": true,
+   "increased during mHIPP, to 7.6 per 1,000 workers": true
   }
  },
  "https://doi.org/10.1371/journal.pone.0350503": "REDIRECT",
