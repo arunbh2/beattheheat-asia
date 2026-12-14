@@ -162,74 +162,91 @@
  },
  "ihr-afd-pd73": {
   "url": "https://afriquedusud.afd.fr/sites/default/files/2025-07/pd_review_extreme_heat_formated_v4.pdf",
-  "status": "BLOCKED",
-  "http": 403,
+  "status": "OK",
+  "http": 200,
   "checked": "2026-12-14",
   "archive": "https://web.archive.org/web/20261214065128/https://afriquedusud.afd.fr/sites/default/files/2025-07/pd_review_extreme_heat_formated_v4.pdf",
   "title": "",
   "found": {
-   "Extreme heat events in Vietnam must be studied more extensively": false,
-   "GEMMES": false
+   "Extreme heat events in Vietnam must be studied more extensively": true,
+   "GEMMES": true
   },
-  "around": [],
-  "opening": ""
+  "around": [
+   " Vietnam. However, the annual number of publications remains small and the two main topics are the urban heat island (UHI) effect and current health impacts of high temperatures, while climatological studies remain rare. Hanoi stands out as the most studied location, while only few studies cover the whole Vietnam. Strikingly, only 11 documents include some climate change projections. Author Marie-Noëlle WOILLEZ Key words climate change, extreme heat, urban heat island effect, health Geography Vietnam, Southeast Asia Themes Climate Change Find out more about this project: https://www.afd.fr/fr/gemmes-vietnam-analyser-les-impacts-socio-economiques-duchangement-climatique-et-les-strategies-dadaptation Number of documents by year and by main topic causes and increased mortality during heat waves. However, the statistical relationship depends on the region or city considered, highlighting the need for further research to better inform local strategies adapted to the local demographic and socio-economic context. Historical trends and Conclusions. Our review1 should be completed with documents in climate projections. Despite the relatively limited number of documents, temperatures in Vietnamese urban areas beyond 2030. This is an increasing trends in various extreme heat indices appear well recorded in important knowledge gap for future planning strategies. Indeed, it seems Vietnam. However, only a handful of studies take into account not only air that no greening strategies has a p",
+   "POLICY DIALOGUES Extreme heat events in Vietnam must be studied more extensively to develop efficient adaptation policies. June 2025 – No. 73 | AFD GEMMES Vietnam 2 project ABSTRACT METHODS Climate change drives increased extreme heat events worldwide and Current policies on greenhouse gas emissions at the global scale would We conducted a web search using Google Scholar in order to retrieve Vietnam is no exception to this. Exposure to very high temperatures increase the global average temperature by ~2°C above pre- literature related to extreme heat in Vietnam. We collected the references can have serious consequences on health and work capacity, which industrial values by mid-century and potentially by more than 3°C in 2100. based on keywords occurrence in the title, using heat/temperature-related could negatively impact the prosperity of the country in future This drives growing concerns on future heat-related impacts, keywords combined with Vietnamrelated geographical keywords. The decades. We performed a literature review to id"
+  ],
+  "opening": "POLICY DIALOGUES Extreme heat events in Vietnam must be studied more extensively to develop efficient adaptation policies. June 2025 – No. 73 | AFD GEMMES Vietnam 2 project ABSTRACT METHODS Climate change drives increased extreme heat events worldwide and Current policies on greenhouse gas emissions at the global scale would We conducted a web search using Google Scholar in order to retrieve Vietnam is no exception to this. Exposure to very high temperatures increase the global average temperature by ~2°C above pre- literature related to extreme heat in Vietnam. We collected the references can have serious consequences on health and work capacity, which industrial values by mid-century and potentially by more than 3°C in 2100. based on keywords occurrence in the title, using heat/temperature-related could negatively impact the prosperity of the country in future This drives growing concerns on future heat-related impacts, keywords combined with Vietnamrelated geographical keywords. The decades. We performed a literature review to identify the main knowledge especially in tropical countries. Heat hazards are further amplified in urban search was restricted to documents published in English between 2005 gaps on this issue and provide some recommendations. Findings suggest areas, where the urban heat island effect can increase air temperature and September 2024. We selected 61 relevant documents for a detailed that the subject remains understudied and that more research is by se"
  },
  "ihr-afd-pd93": {
   "url": "https://www.afd.fr/sites/default/files/2026-11/policy-dialogue-93_hanoi_hcmc_vf_revised_vf.pdf",
-  "status": "BLOCKED",
-  "http": 403,
+  "status": "OK",
+  "http": 200,
   "checked": "2026-12-14",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261214073259/https://www.afd.fr/sites/default/files/2026-11/policy-dialogue-93_hanoi_hcmc_vf_revised_vf.pdf",
   "title": "",
   "found": {
-   "Hotter Cities, Hotter Nights": false,
-   "GEMMES Viet Nam 2": false
+   "Hotter Cities, Hotter Nights": true,
+   "GEMMES Viet Nam 2": true
   },
-  "around": [],
-  "opening": ""
+  "around": [
+   "POLICY DIALOGUES Hotter Cities, Hotter Nights: How Urban Growth Amplifies Global Warming in Hanoi and Ho Chi Minh City November 2026 – No. 93 | AFD GEMMES Viet Nam 2 project INTRODUCTION Vietnam’s two largest cities, Hanoi and Ho Chi Minh City (HCMC), are growing faster than almost anywhere in Southeast Asia. At the same time, global warming is pushing background temperatures steadily upward. When these two forces meet in a dense, concrete-covered megacity, their effects do not simply add up: they reinforce one another, producing heat events more intense, more frequent, and more dangerous. To capture this combined effect, we ran very high-resolution climate simulations that explicitly represent both future warming and expansion of urban areas for both cities. The results clearly show that the way cities grow, e.g., how dense, how green, how built-up, will partly shape how hot and how livable they become. Managing the physical urban footprint is therefore a frontline adaptation strategy in coping with climate change. risk. extremely "
+  ],
+  "opening": "POLICY DIALOGUES Hotter Cities, Hotter Nights: How Urban Growth Amplifies Global Warming in Hanoi and Ho Chi Minh City November 2026 – No. 93 | AFD GEMMES Viet Nam 2 project INTRODUCTION Vietnam’s two largest cities, Hanoi and Ho Chi Minh City (HCMC), are growing faster than almost anywhere in Southeast Asia. At the same time, global warming is pushing background temperatures steadily upward. When these two forces meet in a dense, concrete-covered megacity, their effects do not simply add up: they reinforce one another, producing heat events more intense, more frequent, and more dangerous. To capture this combined effect, we ran very high-resolution climate simulations that explicitly represent both future warming and expansion of urban areas for both cities. The results clearly show that the way cities grow, e.g., how dense, how green, how built-up, will partly shape how hot and how livable they become. Managing the physical urban footprint is therefore a frontline adaptation strategy in coping with climate change. risk. extremely high density of impervious surfaces, a prevalence of high-rise analyzed: a Reference period (1985– 2014), the Near Future (2025–2054), “tube houses”, and a marked lack of urban greenery, which are ideal and the Far Future (2070–2099). conditions for an intense urban heat island (UHI). Yet their climates differ. Hanoi has a humid subtropical climate with hot, monsoon-driven summers, while HCMC is tropical and hot year-round, allowing us to compare h"
  },
  "ihr-afd-pr335": {
   "url": "https://afd.fr/sites/default/files/2025-04-03-22-27/PR335_version%20corrig%C3%A9e.pdf",
-  "status": "BLOCKED",
-  "http": 403,
+  "status": "OK",
+  "http": 200,
   "checked": "2026-12-14",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261214073307/https://afd.fr/sites/default/files/2025-04-03-22-27/PR335_version%20corrig%C3%A9e.pdf",
   "title": "",
   "found": {
-   "GEMMES": false,
-   "Facility 2050": false,
-   "heat stress": false
+   "GEMMES": true,
+   "Facility 2050": true,
+   "heat stress": true
   },
-  "around": [],
-  "opening": ""
+  "around": [
+   "Noëlle Woillez Agence Française de Développement (AFD) COORDINATION Marie-Noëlle Woillez (AFD) Abstract Some of the greatest impacts of climate change worldwide arise from increasing extreme weather events, including hot temperature extremes. As global warming is projected to further intensify in future decades, Vietnam will face increasing extreme heat events. In order to contribute to identify potential knowledge gaps on this issue and better inform adaptation policies, we performed a literature review of 61 documents published between 2005 and 2024 and dealing with extreme temperatures and heat stress in Vietnam. We found that actually the two main topics of these documents are the urban heat island effect and the negative health impacts of high temperatures, but without taking climate change into account. Climatological studies focusing on hot extremes in Vietnam appear rather rare. The few studies identified all report increasing trends over the past decades, and the rare studies providing climate projections for Vietnam specifically or for vietnamese cities all point out to further increases. Hence, dangerous hot weather could occur up to several months per year. Overall, our review highlights the need for further research on this issue in Vietnam in order to better anticipate potential heat-related damages and build relevant adaptation policies. 4 Keywords Climate change, Vietnam, extreme events, heat stress, high temperature Acknowledgements This research has been conducted within the framework of the GEMMES Viet Nam 2 project, funded by AFD through Facility 2050. Special thanks to Assoc. Prof. Thanh Ngo-Duc, from University of Science and Technology of Hanoi, for his careful review and suggestions to improve this manuscript. Original version English Accepted November 2024 Résumé L’augmentation des événements climatiques extrêmes, dont les extrêmes de température, font partie des facteurs d’impact majeurs du changement climatique à l’échelle mondiale. Avec l’intensification du niveau de réchauffement global au cours des prochaines décennies, le Vietnam sera de plus en plus confronté à des épisodes de chaleur extrêmes. Afin de contribuer à l'identification des potentielles lacunes dans les connaissances sur cette question et de mieux informer les politiques d'adaptation, nous avons effectué une revue de littérature sur 61 documents publiés entre 2005 et 2024 et traitant des températures extrêmes et du stress thermique au Vietnam. Nou",
+   "ietnam ou une ville vietnamienne soulignent toutes la poursuite de cette hausse. A l’avenir, des niveaux de chaleur dangereux pourraient ainsi perdurer jusqu’à plusieurs mois par an. Dans l'ensemble, notre revue souligne la nécessité de poursuivre les recherches sur cette question au Vietnam afin de mieux anticiper les dommages potentiels liés aux chaleurs intenses et élaborer des politiques d'adaptation pertinentes. Mots-clés Changement climatique, Vietnam, événements extrêmes, stress thermique, température élevée Remerciements Ce travail a été réalisé dans le cadre du programme de recherche GEMMES Viet Nam 2, financé par l’AFD via la Facilité 2050. Remerciements à Ngo-Duc Thanh, professeur associé à l’Université des Sciences et Technologies de Hanoï pour sa relecture attentive et ses suggestions pour améliorer ce manuscrit. Version originale Anglais Acceptée Novembre 2024 5 Introduction a dramatic increase in wildfires (White et Climate change and hot extremes al., 2023). In 2015, a wet-bulb temperature of 34.6°C was recorded in Iran (Schär, Increasing trends in hot extremes 2016), i.e. a value very close to the critical One of the most striking consequences of threshold for human survivability of 35°C anthropogenic global warming is the proposed by Sherwood & Huber (2010) (see increased frequency and/or intensity of below). Southern Europe was hit by an some extreme weather events in many exceptional summer heat wave in 2017, regions of the world. IPCC (2021) assessed with",
+   "sed as “high” in most IPCC AR6 experienced reference regions. Over the past few years, wave with temperatures reaching up to several severe hot extreme events have 50.8 °C in Rajasthan (Dube et al., 2021), been observed worldwide, such as the while extraordinary heatwave on the Pacific experienced unprecedented and long- coast of the United States and Canada in lasting heatwaves in July and August 2022 June 2021, with temperatures far above (Wang et al., 2023). its central second-longest and eastern heat China 40°C for a few days and records broken in multiple cities, including a new all-time Heat stress impacts Canadian temperature record of 49.6°C in the village of Lytton (Philip et al., 2021). Increased heatwave frequency, duration, Recorded temperatures laid far outside and magnitude worldwide already result the range of historical temperatures, and in significant damages on work capacity, the event was estimated to be virtually human impossible structures and ecosystems. The different without anthropogenic health and impact trophic, including hundreds of deaths, on human performances and occu- mass-mortality pational health have been reviewed by marine life and 6 of heat infra- climate change. Impacts were catasin channels mortality, stress Kjellstrom et al. (2016) (see references This well-documented effect can increase therein; see also Mora et al. (2017b)). These air temperatures in cities by several include Celsius direct health impacts, and/or psychological surround",
+   "admissions. Psychological and cities, settlements, and infrastructures physiological changes can both drive from heatwaves will worsen in future diminished decades. Future urbanization will further physiological capacity, human leading with performance to the amplify projected local air temperature capacity and increased accident risk. increase, particularly by strong influence Elderly people, those with impaired health, on minimum temperatures. Cities in mid- and workers performing heavy labor latitudes would potentially be subject to appear as the most vulnerable. Beyond twice the levels of heat stress compared impacts at the individual level, heat stress with their rural surroundings under all may implications, climate scenarios by 2050. A dispro- through negative impacts on population portionate level of exposure exists in health status and/or on the community subtropical cities subject to year-round economy, through loss of income for warm temperatures and higher humidity. instance. In addition to direct impacts on For instance, in the cities of Gorakhpur health (India), Islamabad, Lahore, and Multan and wider reduced compared work have to degrees social work capacities, high temperatures also accelerate pollutant (Pakistan), formation reactions and may modify air- temperature could reach 2-3°C by 2050 pollution-related for compared to the late 20th century under instance through increased effects of the RCP8.5 scenario, while the heat index ozone-mortality (e.g. Shi et al., 2020). could rise by 4 to 7°C over the same time ",
+   "ing exposure to heat future. A global warming of 3-4°C would in stress in a humid environment. Indeed, some locations halve the “safety margin”, under high humid conditions, heat loss i.e. the difference between maximum Tw through become and 35°C, leaving not much room for body additional burdens to cooling such as temperature can rise to a dangerous level sustained physical activity. In a worst- (Kjellstrom et al., 2016). In their seminal case scenario of 7°C global warming, publication Sherwood & Huber (2010) some raised the issue of an adaptability limit to conditions climate change due to heat stress. As they dissipation would become impossible, argued, net conductive and evaporative calling their habitability into question. Heat dissipation sweating insufficient and can may the core areas would where face climate metabolic heat cooling can occur only if the body remains warmer than the environment’s wet-bulb Reaching a global warming level as high temperature (Tw). It is thermodynamically as 7°C currently appears unlikely, at least impossible for an object to lose heat to an for environment the greenhouse gas (GHG) emission scenario object’s temperature. Which means that (SSP5-8.5) considered in the 6th IPCC Tw allows to establish a limit on heat report (2021) would lead to a warming of transfer from a human’s body, no matter 4.4°C in 2081-2100 (very likely range: 3.3- how well hydrated and ventilated it is. 5.7°C). Given body (Hansen et al., 2023; Schneider et al., 2019"
+  ],
+  "opening": "Research papers Author Marie-Noëlle Woillez (AFD) Coordination Marie-Noëlle Woillez (AFD) DECEMBER 2024 No. 335 Vietnam in the face of extreme heat events A literature review INTRODUCTION 6 Climate change and hot extremes 6 Increasing trends in hot extremes 6 Heat stress impacts 6 Increased heat hazards in urban area 7 Heat indices 8 A limit to adaptation? 9 Southeast Asia in the face of increased extreme heat conditions 11 Objectives of the study 13 1. METHODOLOGY 15 2. RESULTS 16 2.1. Overview of topics and geographical scope 16 2.2. Historical climate and projections 17 Historical trends 17 Climate projections 21 2.3. Health or work capacity 22 Whole Vietnam 22 Hanoi 24 Ho Chi Minh City 25 Mekong delta and other cities or regions 26 2.4. Urban heat island effect 29 Hanoi 29 Ho Chi Minh City 31 Other cities 32 2.5. Other topics 33 3. DISCUSSION 36 CONCLUSIONS 39 BIBLIOGRAPHY 41 LIST OF ACRONYMS AND ABBREVIATIONS 47 Agence française de développement Papiers de recherche Research Papers Les Papiers de Recherche de l’AFD ont pour but de AFD diffuser rapidement les résultats de travaux en cours. disseminate findings of ongoing work and mainly Ils s’adressent principalement aux chercheurs, aux target researchers, students and the wider academic étudiants et au monde académique. Ils couvrent community. They cover the full range of AFD work, l’ensemble des sujets de travail de l’AFD : analyse including: economic analysis, economic theory, policy économique, des analysis, engineeri"
  },
  "ihr-afd-bkk": {
   "url": "https://www.afd.fr/en/projects/supporting-bangkok-toward-more-breathable-and-resilient-city",
-  "status": "BLOCKED",
-  "http": 403,
+  "status": "OK",
+  "http": 200,
   "checked": "2026-12-14",
-  "archive": "",
-  "title": "",
+  "archive": "https://web.archive.org/web/20261214073317/https://www.afd.fr/en/projects/supporting-bangkok-toward-becoming-more-breathable-and-resilient-city",
+  "title": "Supporting Bangkok toward becoming a more breathable and resilient city | AFD - Agence Française de Développement",
   "found": {
-   "Bangkok Metropolitan Administration": false,
-   "intensifying urban heat": false
+   "Bangkok Metropolitan Administration": true,
+   "intensifying urban heat": true
   },
-  "around": [],
-  "opening": ""
+  "around": [
+   "Opendata Brandcenter Close View breadcrumb Home Find a project Supporting Bangkok toward becoming a more breathable and resilient city Summary Context Description Impact Share the page Share this page Supporting Bangkok toward becoming a more breathable and resilient city Project Sustainable Cities Climate © AFD © AFD Project start date November 1, 2026 Status Ongoing Project end date November 1, 2029 Project duration 3 years AFD financing amount € 450 000 Country and region Thailand Location Bangkok Type of financing Fund for Technical Expertise and Experience Transfers (FEXTE) Beneficiaries Bangkok Metropolitan Administration (BMA) Type of beneficiary State Download the report Through a technical cooperation programme, AFD supports the Bangkok Metropolitan Administration (BMA) in strengthening air quality management, developing green urban infrastructure, and preparing green finance instruments, alongside French companies. Context Bangkok faces recurrent pollution episodes, intensifying urban heat, and rising flood risk. The Bangkok Metropolitan Administration (BMA) has committed to an ambitious environmental agenda through a Master Plan on Climate Change and the Green Bangkok 2030 initiative. Since 2023, a policy dialogue has developed with AFD, marked by the Governor’s visit to Paris in April 2025. These exchanges brought together more than 300 participants and led to the signature of an agreement between AFD and BMA. Description The project brings together BMA, French public institutions (Airparif, Apur), and French companies. The involvement of the private sector is part of BMA’s capacity building: it feeds technical dialogue and gives BMA teams access to industrial expertise from the design stage. The programme is built around three complementary components: Air quality . BMA is setting up an integrated system covering monitoring, modelling, forecasting, and decision support. The cooperation relies on e"
+  ],
+  "opening": "Supporting Bangkok toward becoming a more breathable and resilient city | AFD - Agence Française de Développement To main content Go to menu Go to footer République Française Search Menu Investors Call for projects Public procurement Press EN - English FR - Français EN - English Close Apply filters Close About us Our mission Solidarity- and Sustainability-driven Investments Our history Our strategy Three priorities for greater impact Focusing resources where they matter most Investing in shared interests A lean, efficient model Our organization Governance Our agencies AFD Group Our partners Nos partenaires français Nos partenaires internationaux CSOs Banks and development agencies Europe The United Nations Foundations Think Tanks Our commitments Our commitments Transparency and dialogue Fight against corruption Raising awareness and training employees Join us Why choose AFD? Our business lines Our diversity commitments Recruitment procedures Close What we do Our impact Our evaluation method AADD scheme Our approach by geographic area Africa Latin America Eastern Europe, the Middle East, and Asia Three Oceans French Overseas Terrritories Our expertise by sector Funded projects Discover projects The project cycle at AFD Close Our offers Our financial and extra-financial offerings Loans Grants Guarantees Funds and financing facilities Macroeconomic modeling tools Training Our offers Local authorities States CSOs / NGOs Companies Financial institutions & banks Call for projects L"
  },
  "ihr-afd-cool": {
   "url": "https://www.afd.fr/en/actualites/how-cool-cities-hot-weather",
-  "status": "BLOCKED",
-  "http": 403,
+  "status": "OK",
+  "http": 200,
   "checked": "2026-12-14",
   "archive": "https://web.archive.org/web/20260513010037/https://www.afd.fr/en/actualites/how-cool-cities-hot-weather",
-  "title": "",
+  "title": "How to Cool Cities in Hot Weather | AFD - Agence Française de Développement",
   "found": {
-   "How to Cool Cities in Hot Weather": false,
-   "extreme heat": false
+   "How to Cool Cities in Hot Weather": true,
+   "extreme heat": true
   },
-  "around": [],
-  "opening": ""
+  "around": [
+   "se Our research Understanding research at AFD Our priority research areas Development finance and geopolitics Macroeconomic Diagnostics and Foresight Just transition and adaptation pathways Economic Inclusion and Inequality Commons Our research projects Research news & events Our collections Our research publications Our podcast Our researchers Close News & events Headlines All the news All the videos Our events All events Our event cycles Newsletters Close Resources Resources in the spotlight All resources Research publications All studies Opendata Brandcenter Close View breadcrumb Home News How to Cool Cities in Hot Weather Share the page Share this page How to Cool Cities in Hot Weather Analysis Published on June 28, 2022 Climate Paris, lors de la canicule d août 2012 © Gwenael Piaser / Flickr As a result of climate change, heatwaves are increasing all over the world. This presents a challenge for cities, which must adapt to these periods of intense heat. Measures for dealing with the climate crisis in urban areas were presented at COP26 earlier this month. High temperatures are typically deadlier in cities. During the 2003 heatwave in France, the rate of excess mortality was 40% in small and medium-sized towns . In large cities such as Paris, that rate jumped to 141%. And with climate change, the gap has widened. That same summer, Paris was 10°C higher than in rural areas, compared to a difference of just one degree in 1868. Uninhabitable cities Among the cities are on the verge of becoming uninhabitable for humans are Jacobabad in Pakistan, and Ras Al Khaimah in the Persian Gulf. Temperatures can exceed 35°C for several consecutive days, with a humidity level of close to 90%. Under such conditions, the human body struggles to cope. Last March, the Arabian Peninsula reached temperatures of over 40 degrees, usually a level of heat not seen before June . Abu Dhabi in the UAE and Shanghai, China, are among the most vulnerable to extreme heat, and Jakarta, Indonesia is reported to be the fastest-sinking city in the world . No continent is spared by climate change: summer temperatures in Buenos Aires are rising faster than the global average. In an effort to cope with the increasing threat of overheating and submerged cities, cooling measures being implemented worldwide were presented at COP26 earlier this month, with the support of AFD. “We have produced a guide, the result of a collaboration between AFD and ADEME, the French Agency for Ecological Transition,” says Samuel Lefèvre, AFD’s city and climate expert . “This publication is a compilation of feedback: in recent years, to increase their resilience to heat, certain cities around the world have been trialling various types of urban development.” View the guide “ Urban cooling solutions ” Several projects, some of which have been financed by AFD, propose diff",
+   "tion to the formation of heat islands, there is also a risk of flooding. To help prevent this, many green spaces have been created in Zenata to absorb water. These vegetated areas cover 470 hectares of the city, i.e. one third of the land area. Many adaptations have been made with the financial support of AFD and the city hopes to be recognized as an “eco-city” by 2030. In the commune of La Possession, in the north-west of Reunion Island, the aim is to make the “Cœur de ville” Urban Development Zone (ZAC) a “garden city” to provide natural cooling. Faced with the risks of cyclones, floods and extreme heatwaves, the district’s surface land has been designed to maximize soil permeability. Outside of the vegetated areas, 50% of the soil is permeable. Landscaped channels have also been created to store rainwater and direct it naturally to drains. The goal is to avoid the use of pipes and to encourage what is called \" evapotranspiration \" - a process of evaporation from the land surface plus transpiration from plants. To limit the use of air conditioning, the layout of the streets and buildings has been very carefully thought out, with the installation of innovations such as sunshade devices, to reduce exposure to solar radiation. In 2013, AFD granted a €14 million loan to finance two development concessions in La Réunion, including the “Cœur de Ville” ZAC. In Brazil, the Barigüi riverbank development project aims to manage flood risks and create green public spaces, in line with ",
+   "How to Cool Cities in Hot Weather | AFD - Agence Française de Développement To main content Go to menu Go to footer République Française Search Menu Investors Call for projects Public procurement Press EN - English FR - Français EN - English Close Apply filters Close About us Our mission Solidarity- and Sustainability-driven Investments Our history Our strategy Three priorities for greater impact Focusing resources where they matter most Investing in shared interests A lean, efficient model Our organization Governance Our agencies AFD Group Our partners Nos partenaires français Nos partenaires internationaux CSOs Banks and development agencies Europe The United Nations Foundations Think Tanks Our commitments Our commitments Transparency and dialogue Fight against corruption Raising awareness and training employees Join us Why choose AFD? Our business lines Our diversity commitments Recru"
+  ],
+  "opening": "How to Cool Cities in Hot Weather | AFD - Agence Française de Développement To main content Go to menu Go to footer République Française Search Menu Investors Call for projects Public procurement Press EN - English FR - Français EN - English Close Apply filters Close About us Our mission Solidarity- and Sustainability-driven Investments Our history Our strategy Three priorities for greater impact Focusing resources where they matter most Investing in shared interests A lean, efficient model Our organization Governance Our agencies AFD Group Our partners Nos partenaires français Nos partenaires internationaux CSOs Banks and development agencies Europe The United Nations Foundations Think Tanks Our commitments Our commitments Transparency and dialogue Fight against corruption Raising awareness and training employees Join us Why choose AFD? Our business lines Our diversity commitments Recruitment procedures Close What we do Our impact Our evaluation method AADD scheme Our approach by geographic area Africa Latin America Eastern Europe, the Middle East, and Asia Three Oceans French Overseas Terrritories Our expertise by sector Funded projects Discover projects The project cycle at AFD Close Our offers Our financial and extra-financial offerings Loans Grants Guarantees Funds and financing facilities Macroeconomic modeling tools Training Our offers Local authorities States CSOs / NGOs Companies Financial institutions & banks Call for projects List of calls for projects Close Our re"
  },
  "ihr-fcdo-iloilo": {
   "url": "https://www.unescap.org/blog/regional-learning-urban-heat-action-iloilo-city",
@@ -349,8 +366,8 @@
  },
  "ihr-dfat-ccas": {
   "url": "https://www.dfat.gov.au/sites/default/files/climate-change-action-strategy.pdf",
-  "status": "BLOCKED",
-  "http": 403,
+  "status": "FAIL",
+  "http": "timeout",
   "checked": "2026-12-14",
   "archive": "https://web.archive.org/web/20261115030038/https://www.dfat.gov.au/sites/default/files/climate-change-action-strategy.pdf",
   "title": "",
@@ -485,7 +502,7 @@
    "Heat Related Mortality in Europe During": false
   },
   "around": [],
-  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. Heat-related mortality in Europe during the summer of 2022. Ballester J, Quijal-Zamorano M, Méndez Turrubiates RF, Pegenaute F, Herrmann FR, Robine JM, Basagaña X, Tonne C, Antó JM, Achebak H. Nature medicine 2023 2023-07-10 2023-07-10 Over 70,000 excess deaths occurred in Europe during the summer of 2003. The resulting societal awareness led to the design and implementation of adaptation strategies to protect at-risk populations. We aimed to quantify heat-related mortality burden during the summer of 2022, the hottest season on record in Europe. We analyzed the Eurostat mortality database, which includes 45,184,044 counts of death from 823 contiguous regions in 35 European countries, representing the whole population of over 543 million people. We estimated 61,672 (95% confidence interval (CI) = 37,643-86,807) heat-related deaths in Europe between 30 May and 4 September 2022. Italy (18,010 deaths; 95% CI = 13,793-22,225), Spain (11,324; 95% CI = 7,908-14,880) and Germany (8,173; 95% CI = 5,374-11,018) had the highest summer heat-related mortality numbers, while Italy (295 deaths per million, 95% CI = 226-364), Greece (280, 95% CI = 201-355), Spain (237, 95% CI = 166-312) and Portugal (211, 95% CI = 162-255) had the highest heat-related mortality rates."
+  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser."
  },
  "ihr-wp-11": {
   "url": "https://doi.org/10.1029/2022rg000780",
@@ -548,13 +565,15 @@
   "status": "BLOCKED",
   "http": 403,
   "checked": "2026-12-14",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261214065624/https://doi.org/10.1136/bmjph-2023-000308",
   "title": "",
   "found": {
-   "A Scoping Review on Heat Indices": false
+   "A Scoping Review on Heat Indices": true
   },
-  "around": [],
-  "opening": ""
+  "around": [
+   " A scoping review on heat indices used to measure the effects of heat on maternal and perinatal health. Brimicombe C, Conway F, Portela A, Lakhoo D, Roos N, Gao C, Solarin I, Jackson D, Jackson D. BMJ public health 2024 2024-02-07 2024-02-07 A previous systematic review has shown associations between exposure to high temperatures and negative birth outcomes. To date, a scoping review for heat indices and their use to measure effects of heat on maternal and perinatal health has not been considered. Objectives To provide a scoping review on heat stress and indices for those interested in the epidemiology and working in extreme heat and maternal perinatal health. Methods This study is a scoping review based on a previous review guided by the Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for scoping reviews. It identifies the main ways heat stress through differ"
+  ],
+  "opening": " A scoping review on heat indices used to measure the effects of heat on maternal and perinatal health. Brimicombe C, Conway F, Portela A, Lakhoo D, Roos N, Gao C, Solarin I, Jackson D, Jackson D. BMJ public health 2024 2024-02-07 2024-02-07 A previous systematic review has shown associations between exposure to high temperatures and negative birth outcomes. To date, a scoping review for heat indices and their use to measure effects of heat on maternal and perinatal health has not been considered. Objectives To provide a scoping review on heat stress and indices for those interested in the epidemiology and working in extreme heat and maternal perinatal health. Methods This study is a scoping review based on a previous review guided by the Preferred Reporting Items for Systematic Reviews and Meta-Analyses extension for scoping reviews. It identifies the main ways heat stress through different heat indices impacts maternal and perinatal health in available literature. For documents that met the inclusion criteria, we extracted 23 publications. Results We find four heat indices: heat index, apparent temperature, wet bulb globe temperature and universal thermal climate index. Exposure to elevated levels of heat stress can be associated with preterm birth. In addition, the more intense and prolonged duration of exposure to heat stress, the greater the risk of stillbirth. Negative birth outcomes can occur from change in hormonal levels (ie, cortisol), dehydration and blood flow div"
  },
  "ihr-wp-16": {
   "url": "https://doi.org/10.4172/2161-0525.1000424",
@@ -675,7 +694,7 @@
   "status": "FAIL",
   "http": 405,
   "checked": "2026-12-14",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261214070235/https://doi.org/10.1175/bams-d-17-0071.1",
   "title": "",
   "found": {
    "The Hot and Dry April of": false
@@ -719,10 +738,12 @@
   "archive": "https://web.archive.org/web/20261214070406/https://www.nature.com/articles/s41612-023-00361-y",
   "title": "Client Challenge",
   "found": {
-   "Potential for Surprising Heat and Drought": false
+   "Potential for Surprising Heat and Drought": true
   },
-  "around": [],
-  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser."
+  "around": [
+   "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. Potential for surprising heat and drought events in wheat-producing regions of USA and China. Coughlan de Perez E, Ganapathi H, Masukwedza GIT, Griffin T, Kelder T. NPJ climate and atmospheric science 2023 2023-06-02 2023-06-02 Previous analyses of the possibility of global breadbasket failures have extrapolated risks based on historical relationships between climate and yields. However, climate change is causing unprecedented events globally, which could exceed critical thresholds and reduce yields, even if there is no historical precedent. This means that we are likely underestimating climate risks to our food system. In the case of wheat, parts of the USA and China show little historical relationship between yields and temperature, but extreme temperatures are now possible that exceed critical physiological thresholds in wheat plants. UNprecedented Simulated Extreme ENsemble (UNSEEN) "
+  ],
+  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. Potential for surprising heat and drought events in wheat-producing regions of USA and China. Coughlan de Perez E, Ganapathi H, Masukwedza GIT, Griffin T, Kelder T. NPJ climate and atmospheric science 2023 2023-06-02 2023-06-02 Previous analyses of the possibility of global breadbasket failures have extrapolated risks based on historical relationships between climate and yields. However, climate change is causing unprecedented events globally, which could exceed critical thresholds and reduce yields, even if there is no historical precedent. This means that we are likely underestimating climate risks to our food system. In the case of wheat, parts of the USA and China show little historical relationship between yields and temperature, but extreme temperatures are now possible that exceed critical physiological thresholds in wheat plants. UNprecedented Simulated Extreme ENsemble (UNSEEN) approaches use large ensembles to generate plausible unprecedented events, which can inform our assessment of the risk to crops. We use the UNSEEN approach with a large ensemble of archived seasonal forecasts to generate thousands of plausible events over the last 40 years and compare the results with historically observed extreme temperature and precipitation. In the US"
  },
  "ihr-wp-30": {
   "url": "https://doi.org/10.1016/j.ebiom.2023.104582",
@@ -787,12 +808,12 @@
   "http": 200,
   "checked": "2026-12-14",
   "archive": "https://web.archive.org/web/20261214070728/https://www.scidev.net/global/opinions/climate-change-widening-asias-education-gap/",
-  "title": "One moment, please...",
+  "title": "Climate change widening Asia’s education gap",
   "found": {
    "Climate Change Widening Asia s Education": false
   },
   "around": [],
-  "opening": "One moment, please... Loader Please wait while your request is being verified..."
+  "opening": "Climate change widening Asia’s education gap Skip to content Bringing science & development together through news & analysis Menu Close 𝕏 --> Search for: Agriculture Farming Fisheries Food security Forestry GM Livestock Environment Biodiversity Biofuels Bioprospecting Climate change Conservation Desert science Disasters Earth science Energy Nuclear Pollution Water Health Children Coronavirus Disease Ebola Genomics HIV/AIDS Malaria Medicine Nutrition Systems TB Governance Aid Cities Conflict Cooperation Ethics Gender Human rights Indigenous MDGs Migration Policy Science diplomacy SDGs Sustainability Vulnerability Enterprise Biotechnology Data Design Digital divide Engineering Funding Innovation Intellectual property Knowledge economy R D Technology Trade Transport Communication Capacity building Education Evaluation AI ICTs Influencing Journalism Networks Publishing More Work with us Work with us Support our work Weekly news alert Donate to us Use our content Pitch to us See our content News Explainer Features SciDev.Net in-depth Podcasts Role models Spotlights Series SciDev.Net at large Columns Data visualisation Editorials Multimedia Opinion Supported content Training by SciDev.Net Script Practical guides Learning series About us About us What we do Who we are Stories of impact Our policies Contact us Editions Global Afrique Sub-Saharienne América Latina y el Caribe Asia Pacific Sub-Saharan Africa الشرق الأوسط وشمال أفريقيا Search Sign up 𝕏 --> Search for: Agriculture Farm"
  },
  "ihr-wp-36": {
   "url": "https://doi.org/10.1088/2752-5295/ad519f",
@@ -949,10 +970,12 @@
   "archive": "https://web.archive.org/web/20261214071457/https://link.springer.com/article/10.1007/s00484-021-02105-0",
   "title": "Client Challenge",
   "found": {
-   "An Advanced Empirical Model for Quantifying": false
+   "An Advanced Empirical Model for Quantifying": true
   },
-  "around": [],
-  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser."
+  "around": [
+   "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. An advanced empirical model for quantifying the impact of heat and climate change on human physical work capacity. Foster J, Smallcombe JW, Hodder S, Jay O, Flouris AD, Nybo L, Havenith G. International journal of biometeorology 2021 2021-03-05 2021-03-05 Occupational heat stress directly hampers physical work capacity (PWC), with large economic consequences for industries and regions vulnerable to global warming. Accurately quantifying PWC is essential for forecasting impacts of different climate change scenarios, but the current state of knowledge is limited, leading to potential underestimations in mild heat, and overestimations in extreme heat. We therefore developed advanced empirical equations for PWC based on 338 work sessions in climatic chambers (low air movement, no solar radiation) spanning mild to extreme heat stress. Equations for PWC are available based on air temperature a"
+  ],
+  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. An advanced empirical model for quantifying the impact of heat and climate change on human physical work capacity. Foster J, Smallcombe JW, Hodder S, Jay O, Flouris AD, Nybo L, Havenith G. International journal of biometeorology 2021 2021-03-05 2021-03-05 Occupational heat stress directly hampers physical work capacity (PWC), with large economic consequences for industries and regions vulnerable to global warming. Accurately quantifying PWC is essential for forecasting impacts of different climate change scenarios, but the current state of knowledge is limited, leading to potential underestimations in mild heat, and overestimations in extreme heat. We therefore developed advanced empirical equations for PWC based on 338 work sessions in climatic chambers (low air movement, no solar radiation) spanning mild to extreme heat stress. Equations for PWC are available based on air temperature and humidity, for a suite of heat stress assessment metrics, and mean skin temperature. Our models are highly sensitive to mild heat and to our knowledge are the first to include empirical data across the full range of warm and hot environments possible with future climate change across the world. Using wet bulb globe temperature (WBGT) as an example, we noted 10% reducti"
  },
  "ihr-wp-52": {
   "url": "https://doi.org/10.1016/j.agsy.2019.05.010",
@@ -1013,8 +1036,8 @@
  },
  "ihr-wp-56": {
   "url": "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-economy/wp-content/uploads/2024/07/240724-Mobile-Economy-AsiaPacific-2024-FINAL.pdf",
-  "status": "FAIL",
-  "http": 404,
+  "status": "BLOCKED",
+  "http": 403,
   "checked": "2026-12-14",
   "archive": "",
   "title": "",
@@ -1249,7 +1272,7 @@
   "status": "BLOCKED",
   "http": 403,
   "checked": "2026-12-14",
-  "archive": "",
+  "archive": "https://web.archive.org/web/20261214072300/https://www.hopkinsmedicine.org/health/conditionsand-diseases/exerciserelated-heat-exhaustion",
   "title": "",
   "found": {
    "John Hopkins Medicine": false
@@ -1429,5 +1452,853 @@
   },
   "around": [],
   "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser."
+ },
+ "ihr-wp-93": {
+  "url": "https://doi.org/10.1126/science.adi2336",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-14",
+  "archive": "https://web.archive.org/web/20261214073146/https://doi.org/10.1126/science.adi2336",
+  "title": "",
+  "found": {
+   "Learning Skillful Medium Range Global Weather": false
+  },
+  "around": [],
+  "opening": " Learning skillful medium-range global weather forecasting. Lam R, Sanchez-Gonzalez A, Willson M, Wirnsberger P, Fortunato M, Alet F, Ravuri S, Ewalds T, Eaton-Rosen Z, Hu W, Merose A, Hoyer S, Holland G, Vinyals O, Stott J, Pritzel A, Mohamed S, Battaglia P. Science (New York, N.Y.) 2023 2023-11-14 2023-11-14 Global medium-range weather forecasting is critical to decision-making across many social and economic domains. Traditional numerical weather prediction uses increased compute resources to improve forecast accuracy but does not directly use historical weather data to improve the underlying model. Here, we introduce GraphCast, a machine learning-based method trained directly from reanalysis data. It predicts hundreds of weather variables for the next 10 days at 0.25° resolution globally in under 1 minute. GraphCast significantly outperforms the most accurate operational deterministic systems on 90% of 1380 verification targets, and its forecasts support better severe event prediction, including tropical cyclone tracking, atmospheric rivers, and extreme temperatures. GraphCast is a key advance in accurate and efficient weather forecasting and helps realize the promise of machine learning for modeling complex dynamical systems."
+ },
+ "ihr-wp-94": {
+  "url": "https://doi.org/10.1038/s41467-024-48280-7",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "https://web.archive.org/web/20261214075608/https://www.nature.com/articles/s41467-024-48280-7",
+  "title": "Client Challenge",
+  "found": {
+   "Heatwave Attribution Based on Reliable Operational": true
+  },
+  "around": [
+   "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. Heatwave attribution based on reliable operational weather forecasts. Leach NJ, Roberts CD, Aengenheyster M, Heathcote D, Mitchell DM, Thompson V, Palmer T, Weisheimer A, Allen MR. Nature communications 2024 2024-05-30 2024-05-30 The 2021 Pacific Northwest heatwave was so extreme as to challenge conventional statistical and climate-model-based approaches to extreme weather attribution. However, state-of-the-art operational weather prediction systems are demonstrably able to simulate the detailed physics of the heatwave. Here, we leverage these systems to show that human influence on the climate made this event at least 8 [2-50] times more likely. At the current rate of global warming, the likelihood of such an event is doubling every 20 [10-50] years. Given the multi-decade lower-bound return-time implied by the length of the historical record, this rate of change in likelihood is highly"
+  ],
+  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. Heatwave attribution based on reliable operational weather forecasts. Leach NJ, Roberts CD, Aengenheyster M, Heathcote D, Mitchell DM, Thompson V, Palmer T, Weisheimer A, Allen MR. Nature communications 2024 2024-05-30 2024-05-30 The 2021 Pacific Northwest heatwave was so extreme as to challenge conventional statistical and climate-model-based approaches to extreme weather attribution. However, state-of-the-art operational weather prediction systems are demonstrably able to simulate the detailed physics of the heatwave. Here, we leverage these systems to show that human influence on the climate made this event at least 8 [2-50] times more likely. At the current rate of global warming, the likelihood of such an event is doubling every 20 [10-50] years. Given the multi-decade lower-bound return-time implied by the length of the historical record, this rate of change in likelihood is highly relevant for decision makers. Further, forecast-based attribution can synthesise the conditional event-specific storyline and unconditional event-class probabilistic approaches to attribution. If developed as a routine service in forecasting centres, it could provide reliable estimates of human influence on extreme weather risk, which is critical to supporting effective"
+ },
+ "ihr-wp-96": {
+  "url": "https://doi.org/10.1017/9781009157896.006",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "Future Global Climate: Scenario-based Projections and Near-term Information (Chapter 4) - Climate Change 2021 – The Physical Science Basis",
+  "found": {
+   "Future Global Climate Scenario Based Projections": false
+  },
+  "around": [],
+  "opening": "Future Global Climate: Scenario-based Projections and Near-term Information (Chapter 4) - Climate Change 2021 – The Physical Science Basis Skip to main content Accessibility help Login Alert Cancel Log in × Discover Content Products and Services Register Log In (0) Cart Logo for Cambridge Core from Cambridge University Press. Click to return to homepage. Search Logo for Cambridge Core from Cambridge University Press. Click to return to homepage. Browse Services Open research Institution Login Search Hostname: page-component-7b7567c8c-7znsv Total loading time: 0 Render date: 2026-12-13T17:11:03.009Z Has data issue: false hasContentIssue false Home Books Climate Change 2021 – The Physical Science Basis Future Global Climate: Scenario-based Projections and Near-term Information Climate Change 2021 – The Physical Science Basis Working Group I Contribution to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change Buy print or eBook [Opens in a new window] Read book online Book contents Frontmatter Contents Foreword, Preface and Dedication Summary for Policymakers Technical Summary Chapters 1 Framing, Context, and Methods 2 Changing State of the Climate System 3 Human Influence on the Climate System 4 Future Global Climate: Scenario-based Projections and Near-term Information 5 Global Carbon and Other Biogeochemical Cycles and Feedbacks 6 Short-lived Climate Forcers 7 The Earth’s Energy Budget, Climate Feedbacks and Climate Sensitivity 8 Water Cycle Changes 9 "
+ },
+ "ihr-wp-97": {
+  "url": "https://doi.org/10.1029/2023jc019761",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Rapidly Changing East Asian Marine Heatwaves": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "ihr-wp-98": {
+  "url": "https://doi.org/10.1038/s41612-024-00722-1",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "Client Challenge",
+  "found": {
+   "Unveiling Teleconnection Drivers for Heatwave Prediction": false
+  },
+  "around": [],
+  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser."
+ },
+ "ihr-wp-99": {
+  "url": "https://doi.org/10.1002/joc.8125",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Insights on the Climate of Bhutan": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "ihr-wp-100": {
+  "url": "https://doi.org/10.1038/s43017-022-00368-8",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "https://web.archive.org/web/20261214075940/https://www.nature.com/articles/s43017-022-00368-8",
+  "title": "Client Challenge",
+  "found": {
+   "Compound Heat and Moisture Extreme Impacts": false
+  },
+  "around": [],
+  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser."
+ },
+ "ihr-wp-101": {
+  "url": "https://doi.org/10.1126/sciadv.adk4489",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Generative Emulation of Weather Forecast Ensembles": true
+  },
+  "around": [
+   " Generative emulation of weather forecast ensembles with diffusion models. Li L, Carver R, Lopez-Gomez I, Sha F, Anderson J. Science advances 2024 2024-03-29 2024-03-29 Uncertainty quantification is crucial to decision-making. A prominent example is probabilistic forecasting in numerical weather prediction. The dominant approach to representing uncertainty in weather forecasting is to generate an ensemble of forecasts by running physics-based simulations under different conditions, which is a computationally costly process. We propose to amortize the computational cost by emulating these forecasts with deep generative diffusion models learned from historical data. The learned models are highly scalable with respect to high-performance computing accelerators and can sample thousands of realistic weather forecasts at low cost. When designed to emulate operational ensemble forecasts, the gen"
+  ],
+  "opening": " Generative emulation of weather forecast ensembles with diffusion models. Li L, Carver R, Lopez-Gomez I, Sha F, Anderson J. Science advances 2024 2024-03-29 2024-03-29 Uncertainty quantification is crucial to decision-making. A prominent example is probabilistic forecasting in numerical weather prediction. The dominant approach to representing uncertainty in weather forecasting is to generate an ensemble of forecasts by running physics-based simulations under different conditions, which is a computationally costly process. We propose to amortize the computational cost by emulating these forecasts with deep generative diffusion models learned from historical data. The learned models are highly scalable with respect to high-performance computing accelerators and can sample thousands of realistic weather forecasts at low cost. When designed to emulate operational ensemble forecasts, the generated ones are similar to physics-based ensembles in statistical properties and predictive skill. When designed to correct biases present in the operational forecasting system, the generated ensembles show improved probabilistic forecast metrics. They are more reliable and forecast probabilities of extreme weather events more accurately. While we focus on weather forecasting, this methodology may enable creating large climate projection ensembles for climate risk assessment."
+ },
+ "ihr-wp-102": {
+  "url": "https://doi.org/10.3389/fsufs.2022.1030540",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "Frontiers | Mitigating the repercussions of climate change on diseases affecting important crop commodities in Southeast Asia, for food security and environmental sustainability—A review",
+  "found": {
+   "Mitigating the Repercussions of Climate Change": true
+  },
+  "around": [
+   "Statements References Figures and Tables Figure 1 View in article Figure 2 View in article Figure 3 View in article Table 1 A summary of major diseases affecting rice cultivation. View in article Table 2 A summary of major diseases affecting rubber plantation. View in article Table 3 A summary of major diseases affecting banana plantation. View in article Table 4 A summary of major diseases affecting pineapple production. View in article REVIEW article Front. Sustain. Food Syst. , 16 January 2023 Sec. Crop Biology and Sustainability Volume 6 - 2022 | https://doi.org/10.3389/fsufs.2022.1030540 Mitigating the repercussions of climate change on diseases affecting important crop commodities in Southeast Asia, for food security and environmental sustainability—A review J A Jie Ann Lim 1 J S Jamilah Syafawati Yaacob 1,2 * S R Siti Rasila Ainaa Mohd Rasli 3 * J E Jennifer Edwina Eyahmalay 3 H A Hesham Ali El Enshasy 4,5 M R Mohd Rezuwan Shah Zakaria 3 1. Institute of Biological Sciences, Faculty of Science, Universiti Malaya, Kuala Lumpur, Malaysia 2. Centre for Research in Biotechnology for Agriculture (CEBAR), Faculty of Science, Universiti Malaya, Kuala Lumpur, Malaysia 3. Nutrition Technologies, Johor, Malaysia 4. Institute of Bioproduct Development (IBD), Universiti Teknologi Malaysia (UTM), Skudai, Malaysia 5. City of Scientific Research and Technology Application, New Borg El Arab, Egypt See more Article metrics View details Abstract Southeast Asia is a fertile land with a wa",
+   "na Sea in Southeast Asia from 1988 to 2018 . Land 9 , 30 . 10.3390/land9010030 CrossRef Google Scholar 153 Zhou Y. Xu S. Jiang N. Zhao X. Bai Z. Liu J. et al . ( 2022 ). Engineering of rice varieties with enhanced resistances to both blast and bacterial blight diseases via CRISPR/Cas9 . Plant Biotechnol. J. 20 , 876 – 885 . 10.1111/pbi.13766 Pubmed Abstract CrossRef Google Scholar Summary Keywords plant diseases , yield losses , biological control , plant management strategies , Southeast Asia (SEA) Citation Lim JA, Yaacob JS, Mohd Rasli SRA, Eyahmalay JE, El Enshasy HA and Zakaria MRS (2023) Mitigating the repercussions of climate change on diseases affecting important crop commodities in Southeast Asia, for food security and environmental sustainability—A review . Front. Sustain. Food Syst. 6:1030540. doi: 10.3389/fsufs.2022.1030540 Received 29 August 2022 Accepted 21 November 2022 Published 16 January 2023 Volume 6 - 2022 Edited by Beixin Mo, Shenzhen University, China Reviewed by Phetole Mangena, University of Limpopo, South Africa; Rasappa Viswanathan, Indian Council of Agricultural Research (ICAR), India Updates Check for updates Copyright © 2023 Lim, Yaacob, Mohd Rasli, Eyahmalay, El Enshasy and Zakaria. This is an open-access article distributed under the terms of the Creative Commons Attribution License (CC BY) . The use, distribution or reproduction in other forums is permitted, provided the original author(s) and the copyright owner(s) are credited and that the ori",
+   "Frontiers | Mitigating the repercussions of climate change on diseases affecting important crop commodities in Southeast Asia, for food security and environmental sustainability—A review Frontiers in Sustainable Food Systems About us About us Who we are Mission and values History Leadership Awards Impact and progress Frontiers impact Our annual reports Thought leadership Researcher perspectives Publishing model How we publish Open access Quality and research integrity Peer review Technology and platforms Research Topics Publish your data with FAIR² Fee policy Services Societies National consortia Institutional partnerships Collaboration and indexation More from Frontiers Frontiers Forum Frontiers Planet Prize Press office Sustainability Career opportunities Contact us All journals All articles Submit data Submit manuscript Search Frontiers in Sustainable Food Systems Sections Sections Agricultural a"
+  ],
+  "opening": "Frontiers | Mitigating the repercussions of climate change on diseases affecting important crop commodities in Southeast Asia, for food security and environmental sustainability—A review Frontiers in Sustainable Food Systems About us About us Who we are Mission and values History Leadership Awards Impact and progress Frontiers impact Our annual reports Thought leadership Researcher perspectives Publishing model How we publish Open access Quality and research integrity Peer review Technology and platforms Research Topics Publish your data with FAIR² Fee policy Services Societies National consortia Institutional partnerships Collaboration and indexation More from Frontiers Frontiers Forum Frontiers Planet Prize Press office Sustainability Career opportunities Contact us All journals All articles Submit data Submit manuscript Search Frontiers in Sustainable Food Systems Sections Sections Agricultural and Food Economics Agro-Food Safety Agroecology and Ecosystem Services Aquatic Foods Climate-Smart Food Systems Crop Biology and Sustainability Land, Livelihoods and Food Security Nutrition and Sustainable Diets Social Movements, Institutions and Governance Sustainable Food Processing Urban Agriculture Waste Management in Agroecosystems Water-Smart Food Production Articles Research Topics Editorial board About journal About journal Scope Field chief editors Mission and scope Facts Journal sections Open access statement Copyright statement Quality For authors Why submit? Article type"
+ },
+ "ihr-wp-103": {
+  "url": "https://doi.org/10.1002/joc.8160",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Optimal Heat Stress Metric for Modelling": true
+  },
+  "around": [
+   " Optimal heat stress metric for modelling heat-related mortality varies from country to country. Eunice Lo YT, Mitchell DM, Buzan JR, Zscheischler J, Schneider R, Mistry MN, Kyselý J, Lavigne É, da Silva SP, Royé D, Urban A, Armstrong B, Multi-Country Multi-City (MCC) Collaborative Research Network, Gasparrini A, Vicedo-Cabrera AM. International journal of climatology : a journal of the Royal Meteorological Society 2023 2023-07-12 2023-07-12 Combined heat and humidity is frequently described as the main driver of human heat-related mortality, more so than dry-bulb temperature alone. While based on physiological thinking, this assumption has not been robustly supported by epidemiological evidence. By performing the first systematic comparison of eight heat stress metrics (i.e., temperature combined with humidity and other climate variables) with warm-season mortality, in 604 locations over"
+  ],
+  "opening": " Optimal heat stress metric for modelling heat-related mortality varies from country to country. Eunice Lo YT, Mitchell DM, Buzan JR, Zscheischler J, Schneider R, Mistry MN, Kyselý J, Lavigne É, da Silva SP, Royé D, Urban A, Armstrong B, Multi-Country Multi-City (MCC) Collaborative Research Network, Gasparrini A, Vicedo-Cabrera AM. International journal of climatology : a journal of the Royal Meteorological Society 2023 2023-07-12 2023-07-12 Combined heat and humidity is frequently described as the main driver of human heat-related mortality, more so than dry-bulb temperature alone. While based on physiological thinking, this assumption has not been robustly supported by epidemiological evidence. By performing the first systematic comparison of eight heat stress metrics (i.e., temperature combined with humidity and other climate variables) with warm-season mortality, in 604 locations over 39 countries, we find that the optimal metric for modelling mortality varies from country to country. Temperature metrics with no or little humidity modification associates best with mortality in ~40% of the studied countries. Apparent temperature (combined temperature, humidity and wind speed) dominates in another 40% of countries. There is no obvious climate grouping in these results. We recommend, where possible, that researchers use the optimal metric for each country. However, dry-bulb temperature performs similarly to humidity-based heat stress metrics in estimating heat-related mortal"
+ },
+ "ihr-wp-105": {
+  "url": "https://doi.org/10.1152/japplphysiol.00417.2022",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Predicting Fatal Heat and Humidity Using": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "ihr-wp-106": {
+  "url": "https://doi.org/10.1038/s41558-024-02172-2",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "Client Challenge",
+  "found": {
+   "Extreme Heat Disproportionately Exacerbates Health Issues": false
+  },
+  "around": [],
+  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser."
+ },
+ "ihr-wp-107": {
+  "url": "https://doi.org/10.1088/1748-9326/ad4b46",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Compound and Consecutive Drought Flood Events": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "ihr-wp-108": {
+  "url": "https://doi.org/10.1002/wcc.914",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Artificial Intelligence for Climate Prediction of": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "ihr-wp-110": {
+  "url": "https://doi.org/10.1038/s43017-024-00635-w",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "Client Challenge",
+  "found": {
+   "Mortality Impacts of the Most Extreme": false
+  },
+  "around": [],
+  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser."
+ },
+ "ihr-wp-111": {
+  "url": "https://doi.org/10.1073/pnas.1617526114",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Communicating the Deadly Consequences of Global": true
+  },
+  "around": [
+   " Communicating the deadly consequences of global warming for human heat stress. Matthews TK, Wilby RL, Murphy C. Proceedings of the National Academy of Sciences of the United States of America 2017 2017-03-27 2017-03-27 In December of 2015, the international community pledged to limit global warming to below 2 °C above preindustrial (PI) to prevent dangerous climate change. However, to what extent, and for whom, is danger avoided if this ambitious target is realized? We address these questions by scrutinizing heat stress, because the frequency of extremely hot weather is expected to continue to rise in the approach to the 2 °C limit. We use analogs and the extreme South Asian heat of 2015 as a focusing event to help interpret the increasing frequency of deadly heat under specified amounts of global warming. Using a large ensemble of climate models, our results confirm that global mean air"
+  ],
+  "opening": " Communicating the deadly consequences of global warming for human heat stress. Matthews TK, Wilby RL, Murphy C. Proceedings of the National Academy of Sciences of the United States of America 2017 2017-03-27 2017-03-27 In December of 2015, the international community pledged to limit global warming to below 2 °C above preindustrial (PI) to prevent dangerous climate change. However, to what extent, and for whom, is danger avoided if this ambitious target is realized? We address these questions by scrutinizing heat stress, because the frequency of extremely hot weather is expected to continue to rise in the approach to the 2 °C limit. We use analogs and the extreme South Asian heat of 2015 as a focusing event to help interpret the increasing frequency of deadly heat under specified amounts of global warming. Using a large ensemble of climate models, our results confirm that global mean air temperature is nonlinearly related to heat stress, meaning that the same future warming as realized to date could trigger larger increases in societal impacts than historically experienced. This nonlinearity is higher for heat stress metrics that integrate the effect of rising humidity. We show that, even in a climate held to 2 °C above PI, Karachi (Pakistan) and Kolkata (India) could expect conditions equivalent to their deadly 2015 heatwaves every year. With only 1.5 °C of global warming, twice as many megacities (such as Lagos, Nigeria, and Shanghai, China) could become heat stressed, exp"
+ },
+ "ihr-wp-112": {
+  "url": "https://doi.org/10.1038/s41558-019-0525-6",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "Client Challenge",
+  "found": {
+   "An Emerging Tropical Cyclone Deadly Heat": false
+  },
+  "around": [],
+  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser."
+ },
+ "ihr-wp-113": {
+  "url": "https://doi.org/10.1038/s41558-019-0643-1",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "Client Challenge",
+  "found": {
+   "Food System Collapse": false
+  },
+  "around": [],
+  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser."
+ },
+ "ihr-wp-114": {
+  "url": "https://doi.org/10.1029/2020rg000704",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Impact Forecasting to Support Emergency Management": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "ihr-wp-115": {
+  "url": "https://doi.org/10.1016/j.oneear.2022.10.013",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "Redirecting",
+  "found": {
+   "Warming Climate and ENSO Variability Enhance": false
+  },
+  "around": [],
+  "opening": "Redirecting"
+ },
+ "ihr-wp-116": {
+  "url": "https://doi.org/10.1007/978-981-16-5493-0_12",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "Client Challenge",
+  "found": {
+   "The Great Glacier and Snow Dependent": false
+  },
+  "around": [],
+  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser."
+ },
+ "ihr-wp-118": {
+  "url": "https://doi.org/10.1016/j.aaf.2021.12.005",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "Redirecting",
+  "found": {
+   "Anthropogenic Temperature Fluctuations and Their Effect": false
+  },
+  "around": [],
+  "opening": "Redirecting"
+ },
+ "ihr-wp-119": {
+  "url": "https://doi.org/10.1002/essoar.10512560.1",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "The Pakistan Flood of August 2022": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "ihr-wp-120": {
+  "url": "https://doi.org/10.1007/s00484-015-1019-5",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "Client Challenge",
+  "found": {
+   "Daily Indoor to Outdoor Temperature and": false
+  },
+  "around": [],
+  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser."
+ },
+ "ihr-wp-121": {
+  "url": "https://doi.org/10.1007/s00382-018-4525-4",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "Client Challenge",
+  "found": {
+   "Impact of Future Land Use and": false
+  },
+  "around": [],
+  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser."
+ },
+ "ihr-wp-122": {
+  "url": "https://doi.org/10.1038/s41586-023-06092-7",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "Client Challenge",
+  "found": {
+   "Warming Induced Reduction in Snow Fraction": false
+  },
+  "around": [],
+  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser."
+ },
+ "ihr-wp-123": {
+  "url": "https://doi.org/10.1002/wcc.728",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Implications of Climate Change for Railway": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "ihr-wp-124": {
+  "url": "https://doi.org/10.1016/j.atmosres.2024.107448",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "https://web.archive.org/web/20261214081222/https://www.sciencedirect.com/science/article/pii/S0169809524002308?via%3Dihub",
+  "title": "Redirecting",
+  "found": {
+   "Future Projections of Temperature Extremes Over": false
+  },
+  "around": [],
+  "opening": "Redirecting"
+ },
+ "ihr-wp-127": {
+  "url": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1847841",
+  "status": "OK",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "https://web.archive.org/web/20250812100541/https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1847841",
+  "title": "Number of employees in IT",
+  "found": {
+   "Number of Employees in IT": true
+  },
+  "around": [
+   "Number of employees in IT Print X Close Press Information Bureau Government of India Ministry of Electronics & IT 03 AUG 2022 3:25PM by PIB Delhi Number of employees in IT As per National Association of Software and Services Companies (NASSCOM), Indian Information Technology (IT) Industry directly employs around 51 lakh persons in FY 2021-22, most of which are IT skilled. In addition, with increasing digitalization under the Digital India program in the last 7 years, other economic sectors have created large opportunities for digitally enabled jobs. The total revenue of Indian IT sector for the last three years is as under: Financial Year Revenue (USD in billion) FY 2019-20 190 FY 2020-21 196 FY 2021-22 E 227 E: estimated, Source: NASSCOM As per report by Ministry of Electronics & IT on \"India’s trillion-dollar digital opportunity\", India is poised to be a trillion dollar digital economy and could support 60 to 65 million digitally enabled jobs by 2025-26. Also, as per NASSCOM, the projected requirement of manpower by Indian IT in"
+  ],
+  "opening": "Number of employees in IT Print X Close Press Information Bureau Government of India Ministry of Electronics & IT 03 AUG 2022 3:25PM by PIB Delhi Number of employees in IT As per National Association of Software and Services Companies (NASSCOM), Indian Information Technology (IT) Industry directly employs around 51 lakh persons in FY 2021-22, most of which are IT skilled. In addition, with increasing digitalization under the Digital India program in the last 7 years, other economic sectors have created large opportunities for digitally enabled jobs. The total revenue of Indian IT sector for the last three years is as under: Financial Year Revenue (USD in billion) FY 2019-20 190 FY 2020-21 196 FY 2021-22 E 227 E: estimated, Source: NASSCOM As per report by Ministry of Electronics & IT on \"India’s trillion-dollar digital opportunity\", India is poised to be a trillion dollar digital economy and could support 60 to 65 million digitally enabled jobs by 2025-26. Also, as per NASSCOM, the projected requirement of manpower by Indian IT industry itself by the year 2026 would be around 95 lakh, for India to maintain the growth momentum in IT sector and also of which 55 lakh will be digitally skilled across key digital technologies such as cloud computing, AI, big data analytics and IoT etc. Some of the steps taken by industry include increased fresher hiring, expanding operations to tier-II/III cities. To develop the future work force in emerging digital skills, Ministry of Electronics"
+ },
+ "ihr-wp-130": {
+  "url": "https://doi.org/10.1016/j.envint.2023.107825",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "https://web.archive.org/web/20261214081425/https://www.sciencedirect.com/science/article/pii/S0160412023000983?via%3Dihub",
+  "title": "Redirecting",
+  "found": {
+   "Heat Related Cardiorespiratory Mortality Effect Modification": false
+  },
+  "around": [],
+  "opening": "Redirecting Heat-related cardiorespiratory mortality: Effect modification by air pollution across 482 cities from 24 countries. Rai M, Stafoggia M, de'Donato F, Scortichini M, Zafeiratou S, Vazquez Fernandez L, Zhang S, Katsouyanni K, Samoli E, Rao S, Lavigne E, Guo Y, Kan H, Osorio S, Kyselý J, Urban A, Orru H, Maasikmets M, Jaakkola JJK, Ryti N, Pascal M, Hashizume M, Fook Sheng Ng C, Alahmad B, Hurtado Diaz M, De la Cruz Valencia C, Nunes B, Madureira J, Scovronick N, Garland RM, Kim H, Lee W, Tobias A, Íñiguez C, Forsberg B, Åström C, Maria Vicedo-Cabrera A, Ragettli MS, Leon Guo YL, Pan SC, Li S, Gasparrini A, Sera F, Masselot P, Schwartz J, Zanobetti A, Bell ML, Schneider A, Breitner S. Environment international 2023 2023-02-13 2023-02-13  Background Evidence on the potential interactive effects of heat and ambient air pollution on cause-specific mortality is inconclusive and limited to selected locations. Objectives We investigated the effects of heat on cardiovascular and respiratory mortality and its modification by air pollution during summer months (six consecutive hottest months) in 482 locations across 24 countries. Methods Location-specific daily death counts and exposure data (e.g., particulate matter with diameters ≤ 2.5 µm [PM 2.5 ]) were obtained from 2000 to 2018. We used location-specific confounder-adjusted Quasi-Poisson regression with a tensor product between air temperature and the air pollutant. We extracted heat effects at low, medium, and high level"
+ },
+ "ihr-wp-131": {
+  "url": "https://doi.org/10.1038/s41598-022-12996-7",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "Client Challenge",
+  "found": {
+   "Impact of Climate Change on River": false
+  },
+  "around": [],
+  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser."
+ },
+ "ihr-wp-133": {
+  "url": "https://doi.org/10.1038/s41598-023-44286-1",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "Client Challenge",
+  "found": {
+   "Predicting Maximum Temperatures Over India 10": true
+  },
+  "around": [
+   "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. Predicting maximum temperatures over India 10-days ahead using machine learning models. Ratnam JV, Behera SK, Nonaka M, Martineau P, Patil KR. Scientific reports 2023 2023-10-11 2023-10-11 In the months of March-June, India experiences high daytime temperatures (Tmax), which sometimes lead to heatwave-like conditions over India. In this study, 10 different machine learning models are evaluated for their ability to predict the daily Tmax anomalies 10 days ahead in the months of March-June. Several model experiments were carried out to identify an optimal model to predict daily Tmax anomalies over India. The results indicate that the AdaBoost regressor with Multi-layer Perceptron as the base estimator is an optimal model to predict the Tmax anomalies over India in the months of March-June. The optimal model predictions are benchmarked against 10-day persistence predictions and the predicti"
+  ],
+  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. Predicting maximum temperatures over India 10-days ahead using machine learning models. Ratnam JV, Behera SK, Nonaka M, Martineau P, Patil KR. Scientific reports 2023 2023-10-11 2023-10-11 In the months of March-June, India experiences high daytime temperatures (Tmax), which sometimes lead to heatwave-like conditions over India. In this study, 10 different machine learning models are evaluated for their ability to predict the daily Tmax anomalies 10 days ahead in the months of March-June. Several model experiments were carried out to identify an optimal model to predict daily Tmax anomalies over India. The results indicate that the AdaBoost regressor with Multi-layer Perceptron as the base estimator is an optimal model to predict the Tmax anomalies over India in the months of March-June. The optimal model predictions are benchmarked against 10-day persistence predictions and the predictions from the Climate Forecast System (CFS) reforecast. The results indicate that the machine learning model skill is higher than persistence and comparable to CFS reforecast 10-day predictions in April and May. In March and June, the machine learning models have low skill scores and perform no better than persistence. These results indicate that the machine learning mode"
+ },
+ "ihr-wp-135": {
+  "url": "https://doi.org/10.1029/2021gl096082",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "On the Controlling Factors for Globally": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "ihr-wp-137": {
+  "url": "https://doi.org/10.1029/2021gl094183",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Recent Increases in Exposure to Extreme": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "ihr-wp-139": {
+  "url": "https://doi.org/10.1007/s10661-024-12418-3",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "Client Challenge",
+  "found": {
+   "Probabilistic Post Processing of Short to": false
+  },
+  "around": [],
+  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser."
+ },
+ "ihr-wp-140": {
+  "url": "https://www.savethechildren.net/news/more-half-pakistan-s-school-agechildren-will-be-out-school-due-extreme-heat",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "More Than Half of Pakistan s": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "ihr-wp-142": {
+  "url": "https://doi.org/10.1175/1520-0450-37.3.325",
+  "status": "FAIL",
+  "http": 405,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "On the Potential Impact of Irrigated": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "ihr-wp-143": {
+  "url": "https://doi.org/10.1080/09640568.2024.2320257",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "IoT Sensors as a Tool for": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "ihr-wp-145": {
+  "url": "https://doi.org/10.1017/9781009325844.012",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "Asia (Chapter 10) - Climate Change 2022 – Impacts, Adaptation and Vulnerability",
+  "found": {
+   "Asia": true
+  },
+  "around": [
+   "nal Document E-mail List under your Personal Document Settings on the Manage Your Content and Devices page of your Amazon account. Then enter the ‘name’ part of your Kindle email address below. Find out more about saving to your Kindle . Note you can select to save to either the @free.kindle.com or @kindle.com variations. ‘@free.kindle.com’ emails are free but can only be saved to your device when it is connected to wi-fi. ‘@kindle.com’ emails can be delivered even when you are not connected to wi-fi, but note that service fees apply. Find out more about the Kindle Personal Document Service . Asia Intergovernmental Panel on Climate Change (IPCC) Book: Climate Change 2022 – Impacts, Adaptation and Vulnerability Online publication: 29 June 2023 Chapter DOI: https://doi.org/10.1017/9781009325844.012 Your Kindle email address Please provide your Kindle email. @free.kindle.com @kindle.com ( service fees apply ) Available formats PDF Please select a format to save. By using this service, you agree that you will only keep content for personal use, and will not openly distribute them via Dropbox, Google Drive or other file sharing services Please confirm that you accept the terms of use. Cancel Save × Save book to Dropbox To save content items to your account, please confirm that you agree to abide by our usage policies. If this is the first time you use this feature, you will be asked to authorise Cambridge Core to connect with your account. Find out more about saving content to Dropbox . Asia Intergovernmental Panel on Climate Change (IPCC) Book: Climate Change 2022 – Impacts, Adaptation and Vulnerability Online publication: 29 June 2023 Chapter DOI: https://doi.org/10.1017/9781009325844.012 Available formats PDF Please select a format to save. By using this service, you agree that you will only keep content for personal use, and will not openly distribute them via Dropbox, Google Drive or other file sharing services Please confirm that you accept the terms of use. Cancel Save × Save book to Google Drive To save content items to your account, please confirm that you agree to abide by our usage policies. If this is the first time you use this feature, you will be asked to authorise Cambridge Core to connect with your account. Find out more about saving content to Google Drive . Asia Intergovernmental Panel on Climate Change (IPCC) Book: Climate Change 2022 – Impacts, Adaptation and Vulnerability Online publication: 29 June 2023 Chapter DOI: https://doi.org/10.1017/9781009325844.012 Available formats PDF Please select a format to save. By using this service, you agree that you will only keep content for personal use, and will not openly distribute them via Dropbox, Google Drive or other file sharing services Please confirm that you accept the terms of use. Cancel Save × Our Site Accessibility Contact & Help Legal Notices Cookie Settings Cancel your order Quick Links Cambridge Core Cambridge Open Engage Cambridge Aspire website Our Products Journals Books Elements Textbooks Courseware Join us online Location Please choose a valid location. Update Legal Information Rights & Permissions Copyright Privacy Notice Terms of Use Cookies Policy Cambridge University Press",
+   "Asia (Chapter 10) - Climate Change 2022 – Impacts, Adaptation and Vulnerability Skip to main content Accessibility help Login Alert Cancel Log in × Discover Content Products and Services Register Log In (0) Cart Logo for Cambridge Core from Cambridge University Press. Click to return to homepage. Search Logo for Cambridge Core from Cambridge University Press. Click to return to homepage. Browse Services Open research Institution Login Search Hostname: page-component-7b7567c8c-n9wd8 Total loading time: 0 Render date: 2026-12-13T23:31:55.536Z Has data issue: false hasContentIssue false Home Books Climate Change 2022 – Impacts, Adaptation and Vulnerability Asia Climate Change 2022 – Impacts, Adaptation and Vulnerability Working Group II Contribution to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change Buy print or eBook [Opens in a new window] Read book online Book contents Frontmatter Contents Foreword, Preface and Dedication Summary for Policymakers Technical Summary Chapters and Cross-Chapter Papers 1 Point of Departure and Key Concepts 2 Terrestrial and Freshwater Ecosystems and Their Services 3 Oceans and Coastal Ecosystems and Their Services 4 Water 5 Food, Fibre and Other Ecosystem Products 6 Cities, Settlements and Key Infrastructure 7 Health, Wellbeing and the Changing Structure of Communities 8 Poverty, Livelihoods and Sustainable Development 9 Africa 10 Asia 11 Australasia 12 Central and South America 13 Europe 14 North America 15 Small Islands CCP1 Biodiversity Hotspots CCP2 Cities and Settlements by the Sea CCP3 Deserts, Semiarid Areas and Desertification CCP4 Mediterranean Region CCP5 Mountains CCP6 Polar Regions CCP7 Tropical Forests 16 Key Risks across Sectors and Regions 17 Decision-Making Options for Managing Risk 18 Climate Resilient Development Pathways Annexes Index 10 - Asia from Chapters and Cross-Chapter Papers Published online by Cambridge University Press: 29 June 2023 Intergovernmental Panel on Climate Change (IPCC) Chapter Accessibility Book contents Frontmatter Contents Foreword, Preface and Dedication Summary for Policymakers Technical Summary Chapters and Cross-Chapter Papers 1 Point of Departure and Key Concepts 2 Terrestrial and Freshwater Ecosystems and Their Services 3 Oceans and Coastal Ecosystems and Their Services 4 Water 5 Food, Fibre and Other Ecosystem Products 6 Cities, Settlements and Key Infrastructure 7 Health, Wellbeing and the Changing Structure of Communities 8 Poverty, Livelihoods and Sustainable Development 9 Africa 10 Asia 11 Australasia 12 Central and South America 13 Europe 14 North America 15 Small Islands CCP1 Biodiversity Hotspots CCP2 Cities and Settlements by the Sea CCP3 Deserts, Semiarid Areas and Desertification CCP4 Mediterranean Region CCP5 Mountains CCP6 Polar Regions CCP7 Tropical Forests 16 Key Risks across Sectors and Regions 17 Decision-Making Options for Managing Risk 18 Climate Resilient Development Pathways Annexes Index Save PDF Save PDF (11 mb) View PDF [Opens in a new window] Save to Dropbox Save to Google Drive Save to Kindle Share Cite HTML view is not available for this content. However, as you have access to this content, a full PDF is available via the Save PDF action button. Summary A summary is not available for this content so a preview has been provided. As you have access to this content, a full PDF is available via the ‘Save PDF’ action button. Information Type Chapter Information C"
+  ],
+  "opening": "Asia (Chapter 10) - Climate Change 2022 – Impacts, Adaptation and Vulnerability Skip to main content Accessibility help Login Alert Cancel Log in × Discover Content Products and Services Register Log In (0) Cart Logo for Cambridge Core from Cambridge University Press. Click to return to homepage. Search Logo for Cambridge Core from Cambridge University Press. Click to return to homepage. Browse Services Open research Institution Login Search Hostname: page-component-7b7567c8c-n9wd8 Total loading time: 0 Render date: 2026-12-13T23:31:55.536Z Has data issue: false hasContentIssue false Home Books Climate Change 2022 – Impacts, Adaptation and Vulnerability Asia Climate Change 2022 – Impacts, Adaptation and Vulnerability Working Group II Contribution to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change Buy print or eBook [Opens in a new window] Read book online Book contents Frontmatter Contents Foreword, Preface and Dedication Summary for Policymakers Technical Summary Chapters and Cross-Chapter Papers 1 Point of Departure and Key Concepts 2 Terrestrial and Freshwater Ecosystems and Their Services 3 Oceans and Coastal Ecosystems and Their Services 4 Water 5 Food, Fibre and Other Ecosystem Products 6 Cities, Settlements and Key Infrastructure 7 Health, Wellbeing and the Changing Structure of Communities 8 Poverty, Livelihoods and Sustainable Development 9 Africa 10 Asia 11 Australasia 12 Central and South America 13 Europe 14 North America 15 Small Isla"
+ },
+ "ihr-wp-146": {
+  "url": "https://doi.org/10.2151/sola.15a-003",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "Primary Factors behind the Heavy Rain Event of July 2018 and the Subsequent Heat Wave in Japan",
+  "found": {
+   "Primary Factors Behind the Heavy Rain": true
+  },
+  "around": [
+   "Primary Factors behind the Heavy Rain Event of July 2018 and the Subsequent Heat Wave in Japan Toggle navigation J-STAGE home Browse All titles All subject areas All publishers Search articles Search J-STAGE Data About J-STAGE Overview Services and features Public data Terms and Policy News and PR News Maintenance information Special contents Media resources Support User manuals Browser compatibility FAQ Contact Sitemap Sign in Cart EN English 日本語 Browse All titles All subject areas All publishers Search articles Search J-STAGE Data About J-STAGE Overview Services and features Public data Terms and Policy News and PR News Maintenance information Special contents Media resources Support User manuals Browser compatibility FAQ Contact Sitemap Sign in Cart EN English 日本語 Advanced search SOLA Online ISSN : 1349-6476 ISSN-L : 1349-6476 Publisher's Home Journal home All issues About the journal J-STAGE home / SOLA / Volume 15A (2019) / Article overview Article Primary Factors behind the Heavy Rain Event of July 2018 and the Subsequent Heat Wave in Japan Akihiko Shimpo , Kazuto Takemura , Shunya Wakamatsu , Hiroki Togawa , Yasushi Mochizuki , Motoaki Takekawa , Shotaro Tanaka , Kazuya Yamashita , Shuhei Maeda , Ryuta Kurora , Hirokazu Murai , Naoko Kitabatake , Hiroshige Tsuguti , Hitoshi Mukougawa , Toshiki Iwasaki , Ryuichi Kawamura , Masahide Kimoto , Izuru Takayabu , Yukari N. Takayabu , Youichi Tanimoto , Toshihiko Hirooka , Yukio Masumoto , Masahiro Watanabe , Kazuhisa Tsuboki , Hisashi Nakamura Author information Akihiko Shimpo Japan Meteorological Agency (JMA) Kazuto Takemura Japan Meteorological Agency (JMA) Shunya Wakamatsu Japan Meteorological Agency (JMA) Hiroki Togawa Japan Meteorological Agency (JMA) Yasushi Mochizuki Japan Meteorological Agency (JMA) Motoaki Takekawa Japan Meteorological Agency (JMA) Shotaro Tanaka Japan Meteorol"
+  ],
+  "opening": "Primary Factors behind the Heavy Rain Event of July 2018 and the Subsequent Heat Wave in Japan Toggle navigation J-STAGE home Browse All titles All subject areas All publishers Search articles Search J-STAGE Data About J-STAGE Overview Services and features Public data Terms and Policy News and PR News Maintenance information Special contents Media resources Support User manuals Browser compatibility FAQ Contact Sitemap Sign in Cart EN English 日本語 Browse All titles All subject areas All publishers Search articles Search J-STAGE Data About J-STAGE Overview Services and features Public data Terms and Policy News and PR News Maintenance information Special contents Media resources Support User manuals Browser compatibility FAQ Contact Sitemap Sign in Cart EN English 日本語 Advanced search SOLA Online ISSN : 1349-6476 ISSN-L : 1349-6476 Publisher's Home Journal home All issues About the journal J-STAGE home / SOLA / Volume 15A (2019) / Article overview Article Primary Factors behind the Heavy Rain Event of July 2018 and the Subsequent Heat Wave in Japan Akihiko Shimpo , Kazuto Takemura , Shunya Wakamatsu , Hiroki Togawa , Yasushi Mochizuki , Motoaki Takekawa , Shotaro Tanaka , Kazuya Yamashita , Shuhei Maeda , Ryuta Kurora , Hirokazu Murai , Naoko Kitabatake , Hiroshige Tsuguti , Hitoshi Mukougawa , Toshiki Iwasaki , Ryuichi Kawamura , Masahide Kimoto , Izuru Takayabu , Yukari N. Takayabu , Youichi Tanimoto , Toshihiko Hirooka , Yukio Masumoto , Masahiro Watanabe , Kazuhisa Tsuboki "
+ },
+ "ihr-wp-148": {
+  "url": "https://doi.org/10.5194/egusphere-egu2020-5192",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "CO Meeting Organizer EGU2020",
+  "found": {
+   "Hotspots of Extreme Heat Under Global": true
+  },
+  "around": [
+   "ange of maximum temperature variability increases by 10-50% at 2 C of warming, and by 50-100% at 4 C. Beyond 2 C, heat stress is aggravated substantially over non-adapted areas by sustained tropical night and hot and humid conditions that occur rarely in a pre-industrial climate. At 4 C of warming, tropical night hotspots spread polewards globally, and prevail for at least 95% of the summer months; whilst extreme monthly mean wet bulb temperatures beyond 26 C spread over large tropical as well as mid-latitude regions. How to cite: Suarez-Gutierrez, L., Müller, W. A., Li, C., and Marotzke, J.: Hotspots of Extreme Heat under Global Warming, EGU General Assembly 2020, Online, 4–8 May 2020, EGU2020-5192, https://doi.org/10.5194/egusphere-egu2020-5192, 2020 Share Displays Display file Close Follow us #EGU20 © 2019 Copernicus GmbH Imprint | Data protection | EGU.eu © 2019 Copernicus GmbH",
+   "ogramme committee composition EGU General Assembly rules of conduct Vienna cancelled EGU2019 survey results Programme Browse by session Licence and copyright Sharing Geoscience Online Sharing Geoscience Online Scientific sessions Information blogs and videos by EGU on Sharing Geoscience Online Sharing Geoscience Online hashtags Media Press conferences 1){window.history.go(-1);}return false;\">[Back] [Session NH1.32] EGU2020-5192 https://doi.org/10.5194/egusphere-egu2020-5192 EGU General Assembly 2020 © Author(s) 2020. This work is distributed under the Creative Commons Attribution 4.0 License. Hotspots of Extreme Heat under Global Warming Laura Suarez-Gutierrez , Wolfgang A. Müller, Chao Li , and Jochem Marotzke Laura Suarez-Gutierrez et al. Laura Suarez-Gutierrez , Wolfgang A. Müller, Chao Li , and Jochem Marotzke Max Planck Institute für Meteorologie, The Ocean in the Earth System, Hamburg, Germany (laura.suarez@mpimet.mpg.de) Max Planck Institute für Meteorologie, The Ocean in the Earth System, Hamburg, Germany (laura.suarez@mpimet.mpg.de) Hide We evaluate how hotspots of different types of the most extreme summer heat change under global warming increase of up to 4 C, to determine the level of global warming that allows us to avert the risk of these hotspots considering the irreducible range of possibilities defined by well-sampled internal variability. We use large samples of low-probability extremes simulated by the 100-member Max Planck Institute Grand Ensemble (MPI-GE)"
+  ],
+  "opening": "CO Meeting Organizer EGU2020 Online | 4–8 May 2020 Online | 4–8 May 2020 Online | 4–8 May 2020 About Programme committee composition EGU General Assembly rules of conduct Vienna cancelled EGU2019 survey results Programme Browse by session Licence and copyright Sharing Geoscience Online Sharing Geoscience Online Scientific sessions Information blogs and videos by EGU on Sharing Geoscience Online Sharing Geoscience Online hashtags Media Press conferences 1){window.history.go(-1);}return false;\">[Back] [Session NH1.32] EGU2020-5192 https://doi.org/10.5194/egusphere-egu2020-5192 EGU General Assembly 2020 © Author(s) 2020. This work is distributed under the Creative Commons Attribution 4.0 License. Hotspots of Extreme Heat under Global Warming Laura Suarez-Gutierrez , Wolfgang A. Müller, Chao Li , and Jochem Marotzke Laura Suarez-Gutierrez et al. Laura Suarez-Gutierrez , Wolfgang A. Müller, Chao Li , and Jochem Marotzke Max Planck Institute für Meteorologie, The Ocean in the Earth System, Hamburg, Germany (laura.suarez@mpimet.mpg.de) Max Planck Institute für Meteorologie, The Ocean in the Earth System, Hamburg, Germany (laura.suarez@mpimet.mpg.de) Hide We evaluate how hotspots of different types of the most extreme summer heat change under global warming increase of up to 4 C, to determine the level of global warming that allows us to avert the risk of these hotspots considering the irreducible range of possibilities defined by well-sampled internal variability. We use large sampl"
+ },
+ "ihr-wp-149": {
+  "url": "https://doi.org/10.1080/01431161.2018.1466072",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Urban Heat Island Intensity during Winter": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "ihr-wp-151": {
+  "url": "https://doi.org/10.1016/j.wace.2024.100694",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "Redirecting",
+  "found": {
+   "Probabilistic Medium Range Forecasts of Extreme": false
+  },
+  "around": [],
+  "opening": "Redirecting"
+ },
+ "ihr-wp-152": {
+  "url": "https://doi.org/10.1016/j.uclim.2023.101484",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "Redirecting",
+  "found": {
+   "Climate Change Induced Urban Heat Island": false
+  },
+  "around": [],
+  "opening": "Redirecting"
+ },
+ "ihr-wp-153": {
+  "url": "https://doi.org/10.1038/s41467-023-37554-1",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "Client Challenge",
+  "found": {
+   "The Most At Risk Regions in": false
+  },
+  "around": [],
+  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser."
+ },
+ "ihr-wp-155": {
+  "url": "https://doi.org/10.1038/ncomms15531",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "Client Challenge",
+  "found": {
+   "Extreme Temperatures in Southeast Asia Caused": true
+  },
+  "around": [
+   "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. Extreme temperatures in Southeast Asia caused by El Niño and worsened by global warming. Thirumalai K, DiNezio PN, Okumura Y, Deser C. Nature communications 2017 2017-06-06 2017-06-06 In April 2016, southeast Asia experienced surface air temperatures (SATs) that surpassed national records, exacerbated energy consumption, disrupted agriculture and caused severe human discomfort. Here we show using observations and an ensemble of global warming simulations the combined impact of the El Niño/Southern Oscillation (ENSO) phenomenon and long-term warming on regional SAT extremes. We find a robust relationship between ENSO and southeast Asian SATs wherein virtually all April extremes occur during El Niño years. We then quantify the relative contributions of long-term warming and the 2015-16 El Niño to the extreme April 2016 SATs. The results indicate that global warming increases the likelihood"
+  ],
+  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. Extreme temperatures in Southeast Asia caused by El Niño and worsened by global warming. Thirumalai K, DiNezio PN, Okumura Y, Deser C. Nature communications 2017 2017-06-06 2017-06-06 In April 2016, southeast Asia experienced surface air temperatures (SATs) that surpassed national records, exacerbated energy consumption, disrupted agriculture and caused severe human discomfort. Here we show using observations and an ensemble of global warming simulations the combined impact of the El Niño/Southern Oscillation (ENSO) phenomenon and long-term warming on regional SAT extremes. We find a robust relationship between ENSO and southeast Asian SATs wherein virtually all April extremes occur during El Niño years. We then quantify the relative contributions of long-term warming and the 2015-16 El Niño to the extreme April 2016 SATs. The results indicate that global warming increases the likelihood of record-breaking April extremes where we estimate that 29% of the 2016 anomaly was caused by warming and 49% by El Niño. These post-Niño Aprils can potentially be anticipated a few months in advance, and thus, help societies prepare for the projected continued increases in extremes."
+ },
+ "ihr-wp-156": {
+  "url": "https://doi.org/10.1111/gcb.15825",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Increases in Extreme Heat Stress in": true
+  },
+  "around": [
+   " Increases in extreme heat stress in domesticated livestock species during the twenty-first century. Thornton P, Nelson G, Mayberry D, Herrero M. Global change biology 2021 2021-08-19 2021-08-19 Anthropogenic climate change is expected to have major impacts on domesticated livestock, including increased heat stress in animals in both intensive and extensive livestock systems. We estimate the changes in the number of extreme heat stress days per year for animals raised outdoors that can be expected in the major domesticated animal species (cattle, sheep, goats, poultry, and pigs) across the globe during this century. We used the temperature humidity index as a proxy for heat stress, calculated using temperature and relative humidity data collated from an ensemble of CMIP6 climate model output for mid and end century. We estimate changes in the proportions of different livestock species tha"
+  ],
+  "opening": " Increases in extreme heat stress in domesticated livestock species during the twenty-first century. Thornton P, Nelson G, Mayberry D, Herrero M. Global change biology 2021 2021-08-19 2021-08-19 Anthropogenic climate change is expected to have major impacts on domesticated livestock, including increased heat stress in animals in both intensive and extensive livestock systems. We estimate the changes in the number of extreme heat stress days per year for animals raised outdoors that can be expected in the major domesticated animal species (cattle, sheep, goats, poultry, and pigs) across the globe during this century. We used the temperature humidity index as a proxy for heat stress, calculated using temperature and relative humidity data collated from an ensemble of CMIP6 climate model output for mid and end century. We estimate changes in the proportions of different livestock species that may be at increased risk of extreme heat stress under two contrasting greenhouse gas emission scenarios. Results are discussed in relation to changes in the suitability of different climate conditions for domesticated livestock during the current century. We find that by end century, extreme heat stress risk is projected to increase for all livestock species in many parts of the tropics and some of the temperate zones, and to become climatically more widespread, compared to 2000. Although adaptation options exist for both intensive and extensive livestock production systems, the increasing "
+ },
+ "ihr-wp-157": {
+  "url": "https://doi.org/10.1016/j.earscirev.2019.102881",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "Redirecting",
+  "found": {
+   "A Review of Quantification Methodologies for": false
+  },
+  "around": [],
+  "opening": "Redirecting"
+ },
+ "ihr-wp-159": {
+  "url": "https://www.adb.org/sites/default/files/publication/948751/climate-change-poverty-hungerasia-pacific-sdgs.pdf",
+  "status": "FAIL",
+  "http": 404,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "People and Planet Addressing the Interlinked": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "ihr-wp-162": {
+  "url": "https://journal",
+  "status": "FAIL",
+  "http": "EAI_AGAIN",
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Extreme Heat Stress Tests European Data": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "ihr-wp-163": {
+  "url": "https://doi.org/10.1038/s43017-023-00472-3",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "https://web.archive.org/web/20261214082521/https://www.nature.com/articles/s43017-023-00472-3",
+  "title": "Client Challenge",
+  "found": {
+   "Global River Water Quality Under Climate": false
+  },
+  "around": [],
+  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser."
+ },
+ "ihr-wp-164": {
+  "url": "https://doi.org/10.5194/gmd-17-7629-2024",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "GMD - At-scale Model Output Statistics in mountain environments (AtsMOS v1.0)",
+  "found": {
+   "At Scale Model Output Statistics in": false
+  },
+  "around": [],
+  "opening": "GMD - At-scale Model Output Statistics in mountain environments (AtsMOS v1.0) Geoscientific Model Development Geoscientific Model Development GMD --> Articles & preprints Browse Recent By topics Preprints Journal volumes Highlights Editor's choice Review and perspective papers Articles Model description papers Methods for assessment of models Development and technical papers Model experiment description papers Model evaluation papers Special issues Published SIs Scheduled SIs How to apply for an SI Collections Published collections How to add an article to a collection EGU Compilations Encyclopedia of Geosciences EGUsphere Popular Most downloaded Most commented Alerts Subscribe to alerts Submission Policies Licence & copyright General terms GMD editorial policy Publication policy AI policy Code and data policy Publication ethics Inclusivity in global research Competing interests policy Appeals & complaints Proofreading guidelines Obligations for authors Obligations for editors Obligations for referees Inclusive author name-change policy Peer-review process Interactive review process Finding an editor Review criteria Manuscript tracking Reviewer recognition Editorial board About Aims & scope Subject areas Manuscript types Article processing charges Financial support News & press RIME-X v1.0: combining simple climate models, Earth system models, and climate impact models into a unified statistical emulator for regional climate indicators EGU resources Promote your work Journal "
+ },
+ "ihr-wp-165": {
+  "url": "https://doi.org/10.1038/s41467-023-43121-5",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "Client Challenge",
+  "found": {
+   "A Physiological Approach for Assessing Human": false
+  },
+  "around": [],
+  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser."
+ },
+ "ihr-wp-167": {
+  "url": "https://doi.org/10.1596/41935",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Impacts of Extreme Weather Events on": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "ihr-wp-169": {
+  "url": "https://www.walchem.com/managing-wastewater-temperature-in-the-water-treatment-process/",
+  "status": "OK",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "https://web.archive.org/web/20261028181622/https://www.walchem.com/managing-wastewater-temperature-in-the-water-treatment-process/",
+  "title": "Wastewater Temperature in the Water Treatment Process",
+  "found": {
+   "Walchem": true
+  },
+  "around": [
+   "uent water, reducing the energy required to reach the desired treatment temperature. This approach not only conserves energy but also ensures efficient use of resources within the treatment facility. Proactive wastewater temperature management is pivotal for efficient treatment, influencing biological and chemical processes. As we move forward with advancing technology and environmental awareness, recognizing temperature’s role is crucial. This journey highlights the need for sustainable wastewater practices, including renewable energy integration and reduced environmental impact. Brands like Walchem are leading providers in water treatment controllers , offering innovative solutions for sustainable water management, ensuring a cleaner and more responsible future. Amelia Votta 2026-02-17T14:22:39-06:00 Recent Posts Advanced Oxidation Technology for PFAS Removal: Choosing the Right Sensors Pumps Sensor Failure Costing You Compliance? How to Select and Maintain Industrial Wastewater Sensors Optimizing Polymer Dosing to Prevent Overdose in Sludge Dewatering Controller Guide for pH Neutralization in Chrome Conversion Metal Finishing Vapor Lock in Chemical Metering: What It Is and How to Fix It Our Products Water Treatment Controllers Walchem Chemical Metering Pumps Water Treatment Sensors Water Treatment Accessories Follow Us On Manual and Support Documents Download Walchem, Iwaki America Inc. 5 Boynton Road Hopping Brook Park Holliston, MA 01746 USA 508.429.1110 cs@walchem.com Connect with Walchem Quick Links Distributor Login Distributor Locator Walchem Fluent® Walchem Blog Careers at Walchem, Iwaki America Inc. Make a Payment SEARCH WALCHEM.COM Search for: © Walchem, Iwaki America Inc. | All Rights Reserved | 508.429.1110 Page load link GDPR Cookie Banner We are using cookies to give you the best experience on our website. Privacy Policy + Cookie Settings . Accept Reject Settings English Español Português Close GDPR Cookie Settings Privacy Overview Strictly Necessary Cookies Powered by GDPR Cookie Compliance (opens in a new tab) Privacy Overview This website uses cookies so that we can provide you with the best user experience possible. Cookie information is stored in your browser and performs functions such as recognizing you when you return to our website and helping our team to understand which sections of the website you find most interesting and useful. Privacy Policy and Legal Info Iwaki Brasil and Iwaki America are committed to protecting any personal information that you may provide to us. Information Collected Our web servers collec",
+   " is submitted (such as technical downloads) it is never sold to 3 rd parties. Personal information shared with Iwaki America may be shared with our channel partners to provide better support and service to our customers. Security of Collected Information Your shared information is safeguarded to protect your personal information from unauthorized or inappropriate access. We restrict access to all information collected. Access to Collected Information You may request to review, confirm, correct, revise, or remove the information that you provide to us through this Web site by contacting us at: Walchem, Iwaki America Inc. 5 Boynton Road Holliston MA 01746 info@iwakiamerica.com US 508-429-1440 Strictly Necessary Cookies Strictly Necessary Cookie should be enabled at all times so that we can save your preferences for cookie settings. Enabled Disabled Enable All Save Changes Go to Top",
+   "Wastewater Temperature in the Water Treatment Process Skip to content Walchem Fluent® Login Distributor Login Español Português Call Us Today! 508.429.1110 | s c m.com Search for: COMPANY About Walchem Key Contacts Iwaki America Iwaki Air Iwaki Aquatic Iwaki Japan PRODUCTS Water Treatment Controllers Controller Configurator Intuition-9 Water Treatment Controller Intuition-6 Intuition-6 Copper/Nickel WPD Intuition-6 W100W Discontinued Products Chemical Injection Metering Pumps Metering Pump Configurator IX Series E-Series Metering Pumps EWP Series NEW! EWN Series EHE Series LK and LKN Series LK LKN High Viscosity HRP (for OEM) Chemical Compatibility Guide Sensors Fluorometers Fluorometers Handheld Fluorometers Handheld Little Dipper Little Dipper 2 pH and ORP Electrodes WDS Differential pH and ORP Sensors WEL pH and ORP Electrodes High Temperature pH/ORP Electrodes Disinfection Sensors Conductivity Electrode Contacting Conductivity Sensors Electrodeless Conductivity Sensors Copper/Nickel Sensors LPR Corrosion Sensor Turbidity Pyxis Disinfection Dissolved Oxygen Corrosion Transmitters Pyxis Refractometer Accessories Controller Accessories Valves/Orifices Flowmeters Level Control Pre-Amps Pump Accessories Valves Flow Sensors Flow Meters Level Switches Calibration Columns Walchem Fluent® Pumps By Chemical Acetic Acid Pumps Alum Pumps Calcium Carbonate Pump Citric Acid Pumps Chlorine Pumps Ethylene Glycol Pump Ferric Chloride Pump Hydrochloric Acid Pumps Hydrogen Peroxide Pumps Liquid Ammonia Pump Methanol Pump Nitric Acid Pumps Phosphoric Acid Pumps Potassium Hydroxide Pumps Sulfuric Acid Pumps Sodium Chloride Pumps Innovative Sodium Hypochlorite Pump Solutions Sodium Hydroxide Pumps TECH SUPPORT Tech Central Software/Firmware Upgrades Intuition-9 Upgrades Intuition-6 Upgrades W100 Upgrades Software/Firmware Upgrades – Discontinued W900 Upgrades W600 Upgrades P100 Upgrades WebMasterONE Upgrades WIND Upgrades WebAlert Upgrades W400 Upgrades Controller Support Intuition-9 Intuition-6 W100 Discontinued with Support W900 W600 W100P WebMaster/WIND/WebAlert W400 Metering Pump Support Walchem Fluent® Support DOWNLOADS WHERE TO BUY CONTACT COMPANY About Walchem Key Contacts Iwaki America Iwaki Air Iwaki Aquatic Iwaki Japan PRODUCTS Water Treatment Controllers Controller Configurator Intuition-9 Water Treatment Controller Intuition-6 Intuition-6 Copper/Nickel WPD Intuition-6 W100W Discontinued Products Chemical Injection Metering Pumps Metering Pump Configurator IX Series E-Series Metering Pumps EWP Series NEW! EWN Series EHE Series LK and LKN Series LK LKN High Viscosity HRP (for OEM) Chemical Compatibility Guide Sensors Fluorometers Fluorometers Handheld Fluorometers Handheld Little Dipper Little Dipper 2 pH and ORP Electrodes WDS Differential pH and ORP Sensors WEL pH and ORP Electrodes High Temperature pH/ORP Electrodes Disinfection Sensors Conductivity Electrode Contacting Conductivity Sensors Electrodeless Conductivity Sensors Copper/Nickel Sensors LPR Corrosion Sensor Turbidity Pyxis Disinfection Dissolved Oxygen Corrosion Transmitters Pyxis Refractometer Accessories Controller Accessories Valves/Orifices Flowmeters Level Control Pre-Amps Pump Accessories Valves Flow Sensors Flow Meters Level Switches Calibration Columns Walchem Fluent® Pumps By Chemical Acetic Acid Pumps Alum Pumps Calcium Carbonate Pump Citric Acid Pumps Chlorine Pumps Ethylene Glycol Pump Ferric Chloride Pump Hydrochloric Acid Pumps Hydrogen Peroxide Pumps Liquid Ammonia Pump Methanol Pump Nitric Acid Pumps Phosphoric Acid Pumps Potassium Hydroxide Pumps Sulfuric Acid Pumps Sodium Chloride Pumps Innovative Sodium Hypochlorite Pump Solutions Sodium Hydroxide Pumps TECH SUPPORT Tech Central Software/Firmware Upgrades Intuition-9 Upgrades Intuition-6 Upgrades W100 Upgrades Software/Firmware Upgrades – Discontinued W900 Upgrades W600 Upgrades P100 Upgrades WebMasterONE Upgrades WIND Upgrades WebAlert Upgrades W400 Upgrades Controller Support Intuition-9 Intuition-6 W100 Discontinued with Support W900 W600 W100P WebMaster/WIND/WebAlert W400 Metering Pump Support Walchem Fluent® Support DOWNLOADS WHERE TO BUY CONTACT Managing Wastewater Temperature in the Water Treatment Process Managing Wastewater Temperature in the Water Treatment Process Wastewater treatment is an essential facet of modern civilization, safeguarding public health, preserving the environment and ensuring the sustainable use of our water resources. As communities and industries generate vast volumes of wastewater daily, the need for effective treatment becomes increasingly imperative. Amidst the detailed processes of wastewater treatment, one often underestimated and overlooked factor plays a pivotal role: temperature. Temperature holds significant sway over the efficiency and success of wastewater treatment processes, impacting chemical reactions, microbial activity and the overall treatment efficacy. Impact of Temperature on Chemical Reactions Temperature has a profound influe"
+  ],
+  "opening": "Wastewater Temperature in the Water Treatment Process Skip to content Walchem Fluent® Login Distributor Login Español Português Call Us Today! 508.429.1110 | s c m.com Search for: COMPANY About Walchem Key Contacts Iwaki America Iwaki Air Iwaki Aquatic Iwaki Japan PRODUCTS Water Treatment Controllers Controller Configurator Intuition-9 Water Treatment Controller Intuition-6 Intuition-6 Copper/Nickel WPD Intuition-6 W100W Discontinued Products Chemical Injection Metering Pumps Metering Pump Configurator IX Series E-Series Metering Pumps EWP Series NEW! EWN Series EHE Series LK and LKN Series LK LKN High Viscosity HRP (for OEM) Chemical Compatibility Guide Sensors Fluorometers Fluorometers Handheld Fluorometers Handheld Little Dipper Little Dipper 2 pH and ORP Electrodes WDS Differential pH and ORP Sensors WEL pH and ORP Electrodes High Temperature pH/ORP Electrodes Disinfection Sensors Conductivity Electrode Contacting Conductivity Sensors Electrodeless Conductivity Sensors Copper/Nickel Sensors LPR Corrosion Sensor Turbidity Pyxis Disinfection Dissolved Oxygen Corrosion Transmitters Pyxis Refractometer Accessories Controller Accessories Valves/Orifices Flowmeters Level Control Pre-Amps Pump Accessories Valves Flow Sensors Flow Meters Level Switches Calibration Columns Walchem Fluent® Pumps By Chemical Acetic Acid Pumps Alum Pumps Calcium Carbonate Pump Citric Acid Pumps Chlorine Pumps Ethylene Glycol Pump Ferric Chloride Pump Hydrochloric Acid Pumps Hydrogen Peroxide Pumps Li"
+ },
+ "ihr-wp-170": {
+  "url": "https://doi.org/10.1175/jcli-d-22-0279.1",
+  "status": "FAIL",
+  "http": 405,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Increasing Compound Hazards of Tropical Cyclones": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "ihr-wp-171": {
+  "url": "https://doi.org/10.1029/2023ef003632",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Exposure of Global Rail and Road": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "ihr-wp-172": {
+  "url": "https://doi.org/10.1016/j.idm.2023.05.008",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "https://web.archive.org/web/20261214082940/https://www.sciencedirect.com/science/article/pii/S2468042723000428?via%3Dihub",
+  "title": "Redirecting",
+  "found": {
+   "Impact of Climate Change on Dengue": true
+  },
+  "around": [
+   "Redirecting Impact of climate change on dengue fever epidemics in South and Southeast Asian settings: A modelling study. Wang Y, Zhao S, Wei Y, Li K, Jiang X, Li C, Ren C, Yin S, Ho J, Ran J, Han L, Zee BC, Chong KC. Infectious Disease Modelling 2023 2023-06-04 2023-06-04 The potential for dengue fever epidemic due to climate change remains uncertain in tropical areas. This study aims to assess the impact of climate change on dengue fever transmission in four South and Southeast Asian settings. We collected weekly data of dengue fever incidence, daily mean temperature and rainfall from 2012 to 2020 in Singapore, Colombo, Selangor, and Chiang Mai. Projections for temperature and rainfall were drawn for three Shared Socioeconomic Pathways (SSP126, SSP245, and SSP585) scenarios. Using a disease transmission model, we projected the dengue fever epidemics until 2090s and determined the changes in annual peak incidence, peak time, epidemic size, and outbreak duration. A total of 684,639 dengue fever cases were reported in the four locations between 2012 and 2020. The projected change in dengue fever transmission would be most significant under the SSP585 scenario. In comparison to the 2030s, the peak incidence would rise by 1.29 times in Singapore, 2.25 times in Colombo, 1.36 times in Se"
+  ],
+  "opening": "Redirecting Impact of climate change on dengue fever epidemics in South and Southeast Asian settings: A modelling study. Wang Y, Zhao S, Wei Y, Li K, Jiang X, Li C, Ren C, Yin S, Ho J, Ran J, Han L, Zee BC, Chong KC. Infectious Disease Modelling 2023 2023-06-04 2023-06-04 The potential for dengue fever epidemic due to climate change remains uncertain in tropical areas. This study aims to assess the impact of climate change on dengue fever transmission in four South and Southeast Asian settings. We collected weekly data of dengue fever incidence, daily mean temperature and rainfall from 2012 to 2020 in Singapore, Colombo, Selangor, and Chiang Mai. Projections for temperature and rainfall were drawn for three Shared Socioeconomic Pathways (SSP126, SSP245, and SSP585) scenarios. Using a disease transmission model, we projected the dengue fever epidemics until 2090s and determined the changes in annual peak incidence, peak time, epidemic size, and outbreak duration. A total of 684,639 dengue fever cases were reported in the four locations between 2012 and 2020. The projected change in dengue fever transmission would be most significant under the SSP585 scenario. In comparison to the 2030s, the peak incidence would rise by 1.29 times in Singapore, 2.25 times in Colombo, 1.36 times in Selangor, and >10 times in Chiang Mai in the 2090s under SSP585. Additionally, the peak time was projected to be earlier in Singapore, Colombo, and Selangor, but be later in Chiang Mai under the SSP58"
+ },
+ "ihr-wp-173": {
+  "url": "https://doi.org/10.5194/acp-17-12827-2017",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "ACP - Adverse effects of increasing drought on air quality via natural processes",
+  "found": {
+   "Adverse Effects of Increasing Drought on": true
+  },
+  "around": [
+   "too many parallel search requests. Please try again later. Searching Articles | Volume 17, issue 20 Article Assets Peer review Metrics Related articles Articles | Volume 17, issue 20 https://doi.org/10.5194/acp-17-12827-2017 Author(s) 2017. This work is distributed under the Creative Commons Attribution 3.0 License. https://doi.org/10.5194/acp-17-12827-2017 Author(s) 2017. This work is distributed under the Creative Commons Attribution 3.0 License. Articles | Volume 17, issue 20 Article Assets Peer review Metrics Related articles Research article | 27 Oct 2017 Research article | | 27 Oct 2017 Adverse effects of increasing drought on air quality via natural processes Yuxuan Wang , Yuanyu Xie , Wenhao Dong , Yi Ming , Jun Wang , and Lu Shen Yuxuan Wang CORRESPONDING AUTHOR [email protected] https://orcid.org/0000-0002-1649-6974 Department of Earth System Sciences, Tsinghua University, Beijing, China Department of Earth and Atmospheric Sciences, University of Houston, Houston, TX, USA Yuanyu Xie CORRESPONDING AUTHOR [email protected] Department of Earth System Sciences, Tsinghua University, Beijing, China Wenhao Dong Department of Earth System Sciences, Tsinghua University, Beijing, China Yi Ming NOAA/Geophysical Fluid Dynamics Laboratory, Princeton, NJ, USA Jun Wang https://orcid.org/0000-0002-7334-0490 Center for Global and Regional Environmental Research & Dept. of Chemical and Biochemical Engineering & Interdisciplinary Graduate Program in GeoInformatics, University of Iowa,",
+   "utants to climate model projected drought occurrences, we estimate an increase of 1–6 % for ground-level O 3 and 1–16 % for PM 2.5 in the US by 2100 compared to the 2000s due to increasing drought alone. Drought thus poses an important aspect of climate change penalty on air quality, and a better prediction of such effects would require improvements in model processes. Download & links Article (PDF, 5120 KB) Supplement (1995 KB) Download & links Article (5120 KB) Full-text XML Supplement (1995 KB) BibTeX EndNote Share How to cite. Wang, Y., Xie, Y., Dong, W., Ming, Y., Wang, J., and Shen, L.: Adverse effects of increasing drought on air quality via natural processes, Atmos. Chem. Phys., 17, 12827 12843, https://doi.org/10.5194/acp-17-12827-2017, 2017. Received: 13 Mar 2017 Discussion started: 28 Apr 2017 Revised: 05 Aug 2017 Accepted: 25 Sep 2017 Published: 27 Oct 2017 Download Article (5120 KB) Full-text XML Supplement (1995 KB) BibTeX EndNote Short summary Besides the well-known large impact on agriculture and water resources, drought is associated with significant adverse effects on air quality. Drought-induced degradation of air quality is largely due to natural processes, offsetting the effort of anthropogenic emission reduction during the past decades. Such adverse impacts should be included in modeling processes under current and future climate for mitigation policy. Besides the well-known large impact on agriculture and water resources, drought is associated... Read m",
+   "ACP - Adverse effects of increasing drought on air quality via natural processes Atmospheric Chemistry and Physics Atmospheric Chemistry and Physics ACP --> Articles & preprints Browse Recent By topics Preprints Journal volumes Highlights ACP Letters Editor's choice Opinions Articles Research articles Review articles Measurement reports Technical notes Special issues SI overview articles Published SIs Scheduled SIs How to apply for an SI Collections How to add an article to a collection EGU Compilations EGU Letters Encyclopedia of Geosciences EGUsphere Popular Most downloaded Most commented Alerts Subscribe to alerts Submission Policies Licence & copyright General terms Guidelines for authors Guidelines for editors Publication policy AI policy Data policy Publication ethics Inclusivity in global research Competing interests policy Appeals & complaints Proofreading guidelines Obligations for au"
+  ],
+  "opening": "ACP - Adverse effects of increasing drought on air quality via natural processes Atmospheric Chemistry and Physics Atmospheric Chemistry and Physics ACP --> Articles & preprints Browse Recent By topics Preprints Journal volumes Highlights ACP Letters Editor's choice Opinions Articles Research articles Review articles Measurement reports Technical notes Special issues SI overview articles Published SIs Scheduled SIs How to apply for an SI Collections How to add an article to a collection EGU Compilations EGU Letters Encyclopedia of Geosciences EGUsphere Popular Most downloaded Most commented Alerts Subscribe to alerts Submission Policies Licence & copyright General terms Guidelines for authors Guidelines for editors Publication policy AI policy Data policy Publication ethics Inclusivity in global research Competing interests policy Appeals & complaints Proofreading guidelines Obligations for authors Obligations for editors Obligations for referees Inclusive author name-change policy Peer review Interactive review process Finding an editor Review criteria Become a referee Manuscript tracking Reviewer recognition Editorial board Awards Outstanding referee awards Outstanding editor award Paul Crutzen Publication award About Aims & scope Manuscript types Article processing charges Financial support Promote your work News & press Many thanks to Cristina Facchini and Rolf Sander and welcome to Barbara Ervens as executive editor of ACP First ACP Letter: The value of remote marine aer"
+ },
+ "ihr-wp-174": {
+  "url": "https://doi.org/10.1038/493017a",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "Client Challenge",
+  "found": {
+   "Improve Weather Forecasts for the Developing": true
+  },
+  "around": [
+   "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. Meteorology: Improve weather forecasts for the developing world. Webster PJ. Nature 2013 2013-01-01"
+  ],
+  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser. Meteorology: Improve weather forecasts for the developing world. Webster PJ. Nature 2013 2013-01-01"
+ },
+ "ihr-wp-175": {
+  "url": "https://doi.org/10.1175/bams-d-16-0145.1",
+  "status": "FAIL",
+  "http": 405,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "The Deadly Combination of Heat and": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "ihr-wp-176": {
+  "url": "https://doi.org/10.1126/science.adj4036",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Heatwaves Hasten Polymer Degradation and Failure": true
+  },
+  "around": [
+   " Heatwaves hasten polymer degradation and failure. Wei XF, Hedenqvist MS. Science (New York, N.Y.) 2023 2023-09-07 2023-09-07"
+  ],
+  "opening": " Heatwaves hasten polymer degradation and failure. Wei XF, Hedenqvist MS. Science (New York, N.Y.) 2023 2023-09-07 2023-09-07"
  }
 }

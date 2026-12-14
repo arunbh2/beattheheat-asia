@@ -66,25 +66,25 @@
    "heat stress": true
   },
   "https://afriquedusud.afd.fr/sites/default/files/2025-07/pd_review_extreme_heat_formated_v4.pdf": {
-   "Extreme heat events in Vietnam must be studied more extensively": false,
-   "GEMMES": false
+   "Extreme heat events in Vietnam must be studied more extensively": true,
+   "GEMMES": true
   },
   "https://www.afd.fr/sites/default/files/2026-11/policy-dialogue-93_hanoi_hcmc_vf_revised_vf.pdf": {
-   "Hotter Cities, Hotter Nights": false,
-   "GEMMES Viet Nam 2": false
+   "Hotter Cities, Hotter Nights": true,
+   "GEMMES Viet Nam 2": true
   },
   "https://afd.fr/sites/default/files/2025-04-03-22-27/PR335_version%20corrig%C3%A9e.pdf": {
-   "GEMMES": false,
-   "Facility 2050": false,
-   "heat stress": false
+   "GEMMES": true,
+   "Facility 2050": true,
+   "heat stress": true
   },
   "https://www.afd.fr/en/projects/supporting-bangkok-toward-more-breathable-and-resilient-city": {
-   "Bangkok Metropolitan Administration": false,
-   "intensifying urban heat": false
+   "Bangkok Metropolitan Administration": true,
+   "intensifying urban heat": true
   },
   "https://www.afd.fr/en/actualites/how-cool-cities-hot-weather": {
-   "How to Cool Cities in Hot Weather": false,
-   "extreme heat": false
+   "How to Cool Cities in Hot Weather": true,
+   "extreme heat": true
   },
   "https://www.unescap.org/blog/regional-learning-urban-heat-action-iloilo-city": {
    "Climate Action for a Resilient Asia (CARA) programme": true,
@@ -161,7 +161,7 @@
    "Seasonal Soil Moisture and Crop Yield": true
   },
   "https://doi.org/10.1136/bmjph-2023-000308": {
-   "A Scoping Review on Heat Indices": false
+   "A Scoping Review on Heat Indices": true
   },
   "https://doi.org/10.4172/2161-0525.1000424": {
    "Impact of 2010 Floods on Pakistan": true
@@ -197,7 +197,7 @@
    "Global Predictability of Temperature Extremes": false
   },
   "https://doi.org/10.1038/s41612-023-00361-y": {
-   "Potential for Surprising Heat and Drought": false
+   "Potential for Surprising Heat and Drought": true
   },
   "https://doi.org/10.1016/j.ebiom.2023.104582": {
    "Effects of High Temperatures and Heatwaves": true
@@ -248,7 +248,7 @@
    "Storylines for Unprecedented Heatwaves Based on": true
   },
   "https://doi.org/10.1007/s00484-021-02105-0": {
-   "An Advanced Empirical Model for Quantifying": false
+   "An Advanced Empirical Model for Quantifying": true
   },
   "https://doi.org/10.1016/j.agsy.2019.05.010": {
    "Increasing Risks of Multiple Breadbasket Failure": false
@@ -354,6 +354,192 @@
   },
   "https://doi.org/10.1007/s13593-018-0552-0": {
    "The Physiological Responses of Cacao to": false
+  },
+  "https://doi.org/10.1126/science.adi2336": {
+   "Learning Skillful Medium Range Global Weather": false
+  },
+  "https://doi.org/10.1038/s41467-024-48280-7": {
+   "Heatwave Attribution Based on Reliable Operational": true
+  },
+  "https://doi.org/10.1017/9781009157896.006": {
+   "Future Global Climate Scenario Based Projections": false
+  },
+  "https://doi.org/10.1029/2023jc019761": {
+   "Rapidly Changing East Asian Marine Heatwaves": false
+  },
+  "https://doi.org/10.1038/s41612-024-00722-1": {
+   "Unveiling Teleconnection Drivers for Heatwave Prediction": false
+  },
+  "https://doi.org/10.1002/joc.8125": {
+   "Insights on the Climate of Bhutan": false
+  },
+  "https://doi.org/10.1038/s43017-022-00368-8": {
+   "Compound Heat and Moisture Extreme Impacts": false
+  },
+  "https://doi.org/10.1126/sciadv.adk4489": {
+   "Generative Emulation of Weather Forecast Ensembles": true
+  },
+  "https://doi.org/10.3389/fsufs.2022.1030540": {
+   "Mitigating the Repercussions of Climate Change": true
+  },
+  "https://doi.org/10.1002/joc.8160": {
+   "Optimal Heat Stress Metric for Modelling": true
+  },
+  "https://doi.org/10.1152/japplphysiol.00417.2022": {
+   "Predicting Fatal Heat and Humidity Using": false
+  },
+  "https://doi.org/10.1038/s41558-024-02172-2": {
+   "Extreme Heat Disproportionately Exacerbates Health Issues": false
+  },
+  "https://doi.org/10.1088/1748-9326/ad4b46": {
+   "Compound and Consecutive Drought Flood Events": false
+  },
+  "https://doi.org/10.1002/wcc.914": {
+   "Artificial Intelligence for Climate Prediction of": false
+  },
+  "https://doi.org/10.1038/s43017-024-00635-w": {
+   "Mortality Impacts of the Most Extreme": false
+  },
+  "https://doi.org/10.1073/pnas.1617526114": {
+   "Communicating the Deadly Consequences of Global": true
+  },
+  "https://doi.org/10.1038/s41558-019-0525-6": {
+   "An Emerging Tropical Cyclone Deadly Heat": false
+  },
+  "https://doi.org/10.1038/s41558-019-0643-1": {
+   "Food System Collapse": false
+  },
+  "https://doi.org/10.1029/2020rg000704": {
+   "Impact Forecasting to Support Emergency Management": false
+  },
+  "https://doi.org/10.1016/j.oneear.2022.10.013": {
+   "Warming Climate and ENSO Variability Enhance": false
+  },
+  "https://doi.org/10.1007/978-981-16-5493-0_12": {
+   "The Great Glacier and Snow Dependent": false
+  },
+  "https://doi.org/10.1016/j.aaf.2021.12.005": {
+   "Anthropogenic Temperature Fluctuations and Their Effect": false
+  },
+  "https://doi.org/10.1002/essoar.10512560.1": {
+   "The Pakistan Flood of August 2022": false
+  },
+  "https://doi.org/10.1007/s00484-015-1019-5": {
+   "Daily Indoor to Outdoor Temperature and": false
+  },
+  "https://doi.org/10.1007/s00382-018-4525-4": {
+   "Impact of Future Land Use and": false
+  },
+  "https://doi.org/10.1038/s41586-023-06092-7": {
+   "Warming Induced Reduction in Snow Fraction": false
+  },
+  "https://doi.org/10.1002/wcc.728": {
+   "Implications of Climate Change for Railway": false
+  },
+  "https://doi.org/10.1016/j.atmosres.2024.107448": {
+   "Future Projections of Temperature Extremes Over": false
+  },
+  "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1847841": {
+   "Number of Employees in IT": true
+  },
+  "https://doi.org/10.1016/j.envint.2023.107825": {
+   "Heat Related Cardiorespiratory Mortality Effect Modification": false
+  },
+  "https://doi.org/10.1038/s41598-022-12996-7": {
+   "Impact of Climate Change on River": false
+  },
+  "https://doi.org/10.1038/s41598-023-44286-1": {
+   "Predicting Maximum Temperatures Over India 10": true
+  },
+  "https://doi.org/10.1029/2021gl096082": {
+   "On the Controlling Factors for Globally": false
+  },
+  "https://doi.org/10.1029/2021gl094183": {
+   "Recent Increases in Exposure to Extreme": false
+  },
+  "https://doi.org/10.1007/s10661-024-12418-3": {
+   "Probabilistic Post Processing of Short to": false
+  },
+  "https://www.savethechildren.net/news/more-half-pakistan-s-school-agechildren-will-be-out-school-due-extreme-heat": {
+   "More Than Half of Pakistan s": false
+  },
+  "https://doi.org/10.1175/1520-0450-37.3.325": {
+   "On the Potential Impact of Irrigated": false
+  },
+  "https://doi.org/10.1080/09640568.2024.2320257": {
+   "IoT Sensors as a Tool for": false
+  },
+  "https://doi.org/10.1017/9781009325844.012": {
+   "Asia": true
+  },
+  "https://doi.org/10.2151/sola.15a-003": {
+   "Primary Factors Behind the Heavy Rain": true
+  },
+  "https://doi.org/10.5194/egusphere-egu2020-5192": {
+   "Hotspots of Extreme Heat Under Global": true
+  },
+  "https://doi.org/10.1080/01431161.2018.1466072": {
+   "Urban Heat Island Intensity during Winter": false
+  },
+  "https://doi.org/10.1016/j.wace.2024.100694": {
+   "Probabilistic Medium Range Forecasts of Extreme": false
+  },
+  "https://doi.org/10.1016/j.uclim.2023.101484": {
+   "Climate Change Induced Urban Heat Island": false
+  },
+  "https://doi.org/10.1038/s41467-023-37554-1": {
+   "The Most At Risk Regions in": false
+  },
+  "https://doi.org/10.1038/ncomms15531": {
+   "Extreme Temperatures in Southeast Asia Caused": true
+  },
+  "https://doi.org/10.1111/gcb.15825": {
+   "Increases in Extreme Heat Stress in": true
+  },
+  "https://doi.org/10.1016/j.earscirev.2019.102881": {
+   "A Review of Quantification Methodologies for": false
+  },
+  "https://www.adb.org/sites/default/files/publication/948751/climate-change-poverty-hungerasia-pacific-sdgs.pdf": {
+   "People and Planet Addressing the Interlinked": false
+  },
+  "https://journal": {
+   "Extreme Heat Stress Tests European Data": false
+  },
+  "https://doi.org/10.1038/s43017-023-00472-3": {
+   "Global River Water Quality Under Climate": false
+  },
+  "https://doi.org/10.5194/gmd-17-7629-2024": {
+   "At Scale Model Output Statistics in": false
+  },
+  "https://doi.org/10.1038/s41467-023-43121-5": {
+   "A Physiological Approach for Assessing Human": false
+  },
+  "https://doi.org/10.1596/41935": {
+   "Impacts of Extreme Weather Events on": false
+  },
+  "https://www.walchem.com/managing-wastewater-temperature-in-the-water-treatment-process/": {
+   "Walchem": true
+  },
+  "https://doi.org/10.1175/jcli-d-22-0279.1": {
+   "Increasing Compound Hazards of Tropical Cyclones": false
+  },
+  "https://doi.org/10.1029/2023ef003632": {
+   "Exposure of Global Rail and Road": false
+  },
+  "https://doi.org/10.1016/j.idm.2023.05.008": {
+   "Impact of Climate Change on Dengue": true
+  },
+  "https://doi.org/10.5194/acp-17-12827-2017": {
+   "Adverse Effects of Increasing Drought on": true
+  },
+  "https://doi.org/10.1038/493017a": {
+   "Improve Weather Forecasts for the Developing": true
+  },
+  "https://doi.org/10.1175/bams-d-16-0145.1": {
+   "The Deadly Combination of Heat and": false
+  },
+  "https://doi.org/10.1126/science.adj4036": {
+   "Heatwaves Hasten Polymer Degradation and Failure": true
   }
  },
  "https://www.adb.org/sites/default/files/project-documents/59391/59391-001-tar-en.pdf": "OK",
@@ -363,11 +549,11 @@
  "https://www.adb.org/projects/59391-001/main": "BLOCKED",
  "https://www.adb.org/projects/57051-001/main": "BLOCKED",
  "https://www.adb.org/sites/default/files/project-documents/58085/58085-001-tar-en.pdf": "OK",
- "https://afriquedusud.afd.fr/sites/default/files/2025-07/pd_review_extreme_heat_formated_v4.pdf": "BLOCKED",
- "https://www.afd.fr/sites/default/files/2026-11/policy-dialogue-93_hanoi_hcmc_vf_revised_vf.pdf": "BLOCKED",
- "https://afd.fr/sites/default/files/2025-04-03-22-27/PR335_version%20corrig%C3%A9e.pdf": "BLOCKED",
- "https://www.afd.fr/en/projects/supporting-bangkok-toward-more-breathable-and-resilient-city": "BLOCKED",
- "https://www.afd.fr/en/actualites/how-cool-cities-hot-weather": "BLOCKED",
+ "https://afriquedusud.afd.fr/sites/default/files/2025-07/pd_review_extreme_heat_formated_v4.pdf": "OK",
+ "https://www.afd.fr/sites/default/files/2026-11/policy-dialogue-93_hanoi_hcmc_vf_revised_vf.pdf": "OK",
+ "https://afd.fr/sites/default/files/2025-04-03-22-27/PR335_version%20corrig%C3%A9e.pdf": "OK",
+ "https://www.afd.fr/en/projects/supporting-bangkok-toward-more-breathable-and-resilient-city": "OK",
+ "https://www.afd.fr/en/actualites/how-cool-cities-hot-weather": "OK",
  "https://www.unescap.org/blog/regional-learning-urban-heat-action-iloilo-city": "OK",
  "https://www.unescap.org/sites/default/d8files/event-documents/Concept%20Note%20%26%20Programme%2C%20%20Cox%27s%20Bazar%20Urban%20Heat%20Action%20Planning%20Workshop%2C%2022-23%20July%202026.pdf": "OK",
  "https://www.metoffice.gov.uk/services/government/international-development/weather-and-climate-information-services-wiser/wiser-asia-pacific/wiser-asia-pacific": "OK",
@@ -375,7 +561,7 @@
  "https://ar2025.bii.co.uk/the-planet-in-action/strengthening-adaptation-and-resilience/": "OK",
  "https://www.bii.co.uk/en/news-insight/insight/articles/adaptation-and-resilience-a-2-trillion-market-opportunity-the-private-sector-cannot-ignore/": "BLOCKED",
  "https://ministers.dfat.gov.au/minister/pat-conroy/media-release/supporting-action-climate-change-and-health-pacific-and-southeast-asia": "FAIL",
- "https://www.dfat.gov.au/sites/default/files/climate-change-action-strategy.pdf": "BLOCKED",
+ "https://www.dfat.gov.au/sites/default/files/climate-change-action-strategy.pdf": "FAIL",
  "https://doi.org/10.22617/spr230536-2": "REDIRECT",
  "https://doi.org/10.4060/cc9680en": "REDIRECT",
  "https://doi.org/10.1088/1748-9326/acf778": "BLOCKED",
@@ -423,7 +609,7 @@
  "https://doi.org/10.1017/s1049023x16000273": "REDIRECT",
  "https://ghhin.org/": "REDIRECT",
  "https://doi.org/10.1371/journal.pone.0261976": "REDIRECT",
- "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-economy/wp-content/uploads/2024/07/240724-Mobile-Economy-AsiaPacific-2024-FINAL.pdf": "FAIL",
+ "https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-economy/wp-content/uploads/2024/07/240724-Mobile-Economy-AsiaPacific-2024-FINAL.pdf": "BLOCKED",
  "https://doi.org/10.1093/pnasnexus/pgae290": "BLOCKED",
  "https://doi.org/10.1016/j.apenergy.2019.114485": "REDIRECT",
  "https://doi.org/10.1016/j.jhydrol.2018.10.022": "REDIRECT",
@@ -453,5 +639,67 @@
  "https://doi.org/10.1016/j.scs.2023.105099": "REDIRECT",
  "https://doi.org/10.1016/j.buildenv.2023.110044": "REDIRECT",
  "https://doi.org/10.1088/1748-9326/ab9ecf": "BLOCKED",
- "https://doi.org/10.1007/s13593-018-0552-0": "REDIRECT"
+ "https://doi.org/10.1007/s13593-018-0552-0": "REDIRECT",
+ "https://doi.org/10.1126/science.adi2336": "BLOCKED",
+ "https://doi.org/10.1038/s41467-024-48280-7": "REDIRECT",
+ "https://doi.org/10.1017/9781009157896.006": "REDIRECT",
+ "https://doi.org/10.1029/2023jc019761": "BLOCKED",
+ "https://doi.org/10.1038/s41612-024-00722-1": "REDIRECT",
+ "https://doi.org/10.1002/joc.8125": "BLOCKED",
+ "https://doi.org/10.1038/s43017-022-00368-8": "REDIRECT",
+ "https://doi.org/10.1126/sciadv.adk4489": "BLOCKED",
+ "https://doi.org/10.3389/fsufs.2022.1030540": "REDIRECT",
+ "https://doi.org/10.1002/joc.8160": "BLOCKED",
+ "https://doi.org/10.1152/japplphysiol.00417.2022": "BLOCKED",
+ "https://doi.org/10.1038/s41558-024-02172-2": "REDIRECT",
+ "https://doi.org/10.1088/1748-9326/ad4b46": "BLOCKED",
+ "https://doi.org/10.1002/wcc.914": "BLOCKED",
+ "https://doi.org/10.1038/s43017-024-00635-w": "REDIRECT",
+ "https://doi.org/10.1073/pnas.1617526114": "BLOCKED",
+ "https://doi.org/10.1038/s41558-019-0525-6": "REDIRECT",
+ "https://doi.org/10.1038/s41558-019-0643-1": "REDIRECT",
+ "https://doi.org/10.1029/2020rg000704": "BLOCKED",
+ "https://doi.org/10.1016/j.oneear.2022.10.013": "REDIRECT",
+ "https://doi.org/10.1007/978-981-16-5493-0_12": "REDIRECT",
+ "https://doi.org/10.1016/j.aaf.2021.12.005": "REDIRECT",
+ "https://doi.org/10.1002/essoar.10512560.1": "BLOCKED",
+ "https://doi.org/10.1007/s00484-015-1019-5": "REDIRECT",
+ "https://doi.org/10.1007/s00382-018-4525-4": "REDIRECT",
+ "https://doi.org/10.1038/s41586-023-06092-7": "REDIRECT",
+ "https://doi.org/10.1002/wcc.728": "BLOCKED",
+ "https://doi.org/10.1016/j.atmosres.2024.107448": "REDIRECT",
+ "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1847841": "OK",
+ "https://doi.org/10.1016/j.envint.2023.107825": "REDIRECT",
+ "https://doi.org/10.1038/s41598-022-12996-7": "REDIRECT",
+ "https://doi.org/10.1038/s41598-023-44286-1": "REDIRECT",
+ "https://doi.org/10.1029/2021gl096082": "BLOCKED",
+ "https://doi.org/10.1029/2021gl094183": "BLOCKED",
+ "https://doi.org/10.1007/s10661-024-12418-3": "REDIRECT",
+ "https://www.savethechildren.net/news/more-half-pakistan-s-school-agechildren-will-be-out-school-due-extreme-heat": "BLOCKED",
+ "https://doi.org/10.1175/1520-0450-37.3.325": "FAIL",
+ "https://doi.org/10.1080/09640568.2024.2320257": "BLOCKED",
+ "https://doi.org/10.1017/9781009325844.012": "REDIRECT",
+ "https://doi.org/10.2151/sola.15a-003": "REDIRECT",
+ "https://doi.org/10.5194/egusphere-egu2020-5192": "REDIRECT",
+ "https://doi.org/10.1080/01431161.2018.1466072": "BLOCKED",
+ "https://doi.org/10.1016/j.wace.2024.100694": "REDIRECT",
+ "https://doi.org/10.1016/j.uclim.2023.101484": "REDIRECT",
+ "https://doi.org/10.1038/s41467-023-37554-1": "REDIRECT",
+ "https://doi.org/10.1038/ncomms15531": "REDIRECT",
+ "https://doi.org/10.1111/gcb.15825": "BLOCKED",
+ "https://doi.org/10.1016/j.earscirev.2019.102881": "REDIRECT",
+ "https://www.adb.org/sites/default/files/publication/948751/climate-change-poverty-hungerasia-pacific-sdgs.pdf": "FAIL",
+ "https://journal": "FAIL",
+ "https://doi.org/10.1038/s43017-023-00472-3": "REDIRECT",
+ "https://doi.org/10.5194/gmd-17-7629-2024": "REDIRECT",
+ "https://doi.org/10.1038/s41467-023-43121-5": "REDIRECT",
+ "https://doi.org/10.1596/41935": "BLOCKED",
+ "https://www.walchem.com/managing-wastewater-temperature-in-the-water-treatment-process/": "OK",
+ "https://doi.org/10.1175/jcli-d-22-0279.1": "FAIL",
+ "https://doi.org/10.1029/2023ef003632": "BLOCKED",
+ "https://doi.org/10.1016/j.idm.2023.05.008": "REDIRECT",
+ "https://doi.org/10.5194/acp-17-12827-2017": "REDIRECT",
+ "https://doi.org/10.1038/493017a": "REDIRECT",
+ "https://doi.org/10.1175/bams-d-16-0145.1": "FAIL",
+ "https://doi.org/10.1126/science.adj4036": "BLOCKED"
 }
