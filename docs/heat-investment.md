@@ -10,7 +10,7 @@
 | `plan/investment/core.js` | The engine (UMD, `window.CS_HIA` and `require`): record, store and import; gender items; the comparison (values, weights, gates, evaluation, sensitivity, switch points, readings); the warning chain (stages, times, margin, reach); indicators (calculations, search); the note and the plan diff |
 | `plan/investment/investment.js` | The page script (an IIFE): binds `data-f` fields and `data-l` lists to the current assessment, saves only on an explicit action, renders each capability from the engine |
 | `plan/investment/investment.css` | The pages' own styles, including A4 print |
-| `tools/build-heat-investment.js` | Writes the 14 pages, `capabilities.json`, the llms-full.txt section; called by `tools/build-pages.js` |
+| `tools/build-heat-investment.js` | Writes the 15 pages, `capabilities.json`, the llms-full.txt section; called by `tools/build-pages.js` |
 | `tools/check-heat-investment.js` | The oracle, invariance and edge cases, the store and import, the definitions, and the built pages (fast) |
 | `tools/check-heat-investment-ui.js` | Browser check: widths, print, no JavaScript, save, temporary mode, import, delete, a failed save |
 
@@ -34,6 +34,26 @@
 - Saved only on Save, after the scope note; temporary mode never writes; a save is read back before "Saved" is shown; a write from another tab is detected by `rev`. Import shows what the file holds before anything changes; delete asks first.
 - The address carries only the site's own ids (`?action=`, `?sector=`, `?solutions=`). No network request carries answers. No names, contact details, health records or exact addresses are asked for; a field that looks like contact details gets a warning.
 - The plan (`bth-plan-v1`) is read, never written, except from the note's "Add to my plan", which shows the change first and never adds an action twice.
+
+## The funding case review (Phase 5.3)
+
+`/plan/investment/review/` ("What will this money change?") is one optional part of the same assessment, stored as `assessment.review`. It is not a sixth capability: `CAPS` stays A to E and `capabilities.json` is unchanged. Entry points are "Review the funding case" on the note (`#funding-case`) and on the comparison's result.
+
+| Part | Where | Engine |
+|---|---|---|
+| Three questions and decision kind (04) | `#quick` | `quickNext` |
+| The heat case and five questions (05) | `#case` | `chainLinks`, `synthesis` (only entered clauses, each with its state) |
+| Will it keep working through the heat? (05A) | `#risk`, detail in a `details` | `riskQuick`, `routeRisk` (depth, verify, monitor, open), `pathwaySteps`, `riskStates`, `boundaryFlags` |
+| Check the impact claim (05B) | `#claim` | `claimRead`, `claimChange` (like with like: unit, measure, place, season, hours, group) |
+| Which costs can we trace? (06) | `#costs` | `traceCosts` (cents, one view and one kind at a time; withheld with every reason), `linkedCost` (a shared line counted once) |
+| Prepare for the budget meeting (06B) | `#budget` | `fundingTalks` (at most two shown), `timingFlags` |
+| Harms, stage, actions, events, agreement (07 to 07B) | `#harms`, `#actions`, `#agree` | `openHarms`, `actionStatus` (a status needs its records), `agenda` |
+| The one-page Funding case (08) | the note, `#funding-case` | `fundingCase` (derived on each render, never stored) |
+
+- Shapes: `SHAPE` in `core.js` cleans every field and list; `clean()` keeps `review` whichever page writes the assessment, and an assessment saved before 5.3 reads with `review: null`.
+- Words: `REVIEW` and `REVIEW_TRACE` in `tools/heat-investment-text.js`. Sources: the four playbooks, batch `data/inbox/2026-12-investment-review/` (`research/2026-12/investment-review/terms.js` and `stage.js`); a row names a playbook only when `found()` confirms its terms, otherwise it reads as a design choice. Crosswalk: `research/2026-12/investment-review/CROSSWALK.md`.
+- Never: a score, a rating band, an eligibility or compliance finding, a conversion, a discount rate, a loss estimate, or a change to the comparison's weights. Amounts stay in the browser.
+- Tests: the 09, 09A and 09B fixtures in `tools/check-heat-investment.js` (synthetic, isolated) and the review journey in `tools/check-heat-investment-ui.js`.
 
 ## Scope
 

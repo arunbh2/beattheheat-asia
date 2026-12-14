@@ -1,7 +1,7 @@
 ---
 title: "Review the investment note"
 url: https://beattheheat.asia/plan/investment/note/
-updated: 2026-10-01
+updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
@@ -40,6 +40,12 @@ Institution responsible
 ### Add to my plan
 
 Accepted actions can be added to Plan a response. You see exactly what would change first; nothing is added twice.
+
+## Funding case
+
+[Review the funding case](https://beattheheat.asia/plan/investment/review/) Optional. Trace the proposed spending to the protection people could use. Record what still needs checking and who will take it forward.
+
+No funding case yet. It appears here, on one page with its annexes, once the optional review is started.
 
 [How this assessment works](https://beattheheat.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
 

@@ -145,6 +145,92 @@ ok(T.TRACE.every(t => t.basis || t.kind === "design"), "method: every row names 
 ok(T.QUICK.length === 3 && T.OPEN.first === "What needs to keep working during extreme heat?", "opening: the first question and three quick questions");
 ok(T.CAPS.map(c => c.id).join("") === "ABCDE", "capability manifest A to E");
 
+// ---------- the funding case review (Phase 5.3), isolated synthetic fixtures only ----------
+{
+  const L = (id, o) => Object.assign({ id, view: "budget", recur: "one-off", currency: "XXX", year: "2026" }, o);
+  const base = () => [L("k1", { desc: "direct", amount: "100", alloc: "direct", reason: "r", ref: "doc" }), L("k2", { desc: "shared", amount: "200", alloc: "shared", share: "25", reason: "r", ref: "d", restUnrelated: true }), L("k3", { amount: "100", alloc: "unresolved" }), L("k4", { amount: "100", alloc: "unrelated", reason: "known other use" })];
+  let c = H.traceCosts(base(), "budget", "one-off");
+  ok(c.state === "ok" && c.total === 500 && c.documented === 150 && c.unresolved === 100 && c.unrelated === 250 && c.share === 30, "09.2: 500 total, 150 documented, 100 unresolved, 250 unrelated, share 30%");
+  let x = base(); x[1].ref = ""; c = H.traceCosts(x, "budget", "one-off");
+  ok(c.state === "ok" && c.documented === 100 && c.unresolved === 300 && c.share === 20, "09.2: without split evidence the shared 200 is unresolved");
+  x = base(); x[0].amount = ""; ok(H.traceCosts(x, "budget", "one-off").state === "withheld", "09.2: a missing amount withholds the share");
+  ok(H.traceCosts([L("z", { amount: "0", alloc: "direct", reason: "r", ref: "d" })], "budget", "one-off").state === "withheld", "09.2: a zero total withholds the share");
+  x = base(); x[2].year = "2025"; ok(H.traceCosts(x, "budget", "one-off").state === "withheld", "09.2: different price years withheld");
+  x = base(); x[2].currency = "YYY"; ok(H.traceCosts(x, "budget", "one-off").state === "withheld", "09.2: different currencies withheld, never converted");
+  x = base(); x[1].share = "150"; ok(H.traceCosts(x, "budget", "one-off").state === "withheld", "09.2: an invalid split withheld");
+  x = base(); x[2].parent = "k1"; ok(H.traceCosts(x, "budget", "one-off").state === "withheld", "09.2: an overlapping line withheld");
+  x = base(); x[3].amount = "-50"; ok(H.traceCosts(x, "budget", "one-off").state === "withheld", "09.2: an unreconciled refund withheld");
+  x = base().concat([L("k5", { view: "actual", amount: "999", alloc: "direct", reason: "r", ref: "d" }), L("k6", { recur: "recurrent", amount: "50", alloc: "direct", reason: "r", ref: "d" })]);
+  ok(H.traceCosts(x, "budget", "one-off").total === 500 && H.traceCosts(x, "actual", "one-off").total === 999 && H.traceCosts(x, "budget", "recurrent").total === 50, "06: views and one-off or recurrent are never added together");
+  // 09.3: a revenue share alone tags nothing; a projection never reads as observed
+  const rv = H.cleanReview({ turnover: { answer: "most revenue from the cooling line", state: "reported" }, costs: base() });
+  ok(H.traceCosts(rv.costs, "budget", "one-off").share === 30, "09.3: turnover leaves the documented share unchanged");
+  const proj = H.claimRead({ path: "plan", projected: "fewer hot hours", target: "", observed: "" });
+  ok(!proj.observed && proj.change.state === "missing", "09.3: a projection with no observed value stays a hypothesis");
+  // 09B.1 to 09B.3: outputs, outcomes and like with like
+  ok(H.claimRead({ provided: "roofs installed", could: "area covered" }).outputOnly, "09B.1: delivery only, comfort left unmeasured");
+  const cls = H.cleanReview({ claims: [{ id: "m1", path: "after", target: "28", oValue: "29", oUnit: "C", bValue: "31", bUnit: "C", bMeasure: "indoor air", oMeasure: "indoor air", bPlace: "classroom", oPlace: "classroom", bSeason: "May", oSeason: "May", bHours: "13-15", oHours: "13-15", bGroup: "pupils", oGroup: "pupils", changed: "cooler room" }] }).claims[0];
+  const rc = H.claimRead(cls); ok(rc.change.state === "ok" && rc.change.value === -2 && rc.expected === "28", "09B.2: a like-with-like change computed; target and observed kept apart");
+  const back = H.cleanReview(JSON.parse(JSON.stringify(H.cleanReview({ claims: [cls] })))).claims[0];
+  ok(back.target === "28" && back.oValue === "29", "09B.2: target and observed survive export and reimport");
+  const mix = Object.assign({}, cls, { bMeasure: "roof surface", oMeasure: "indoor air" });
+  ok(H.claimChange(mix).state === "not-comparable" && /differs/.test(H.claimChange(mix).why.join(" ")), "09B.3: roof surface against indoor air is blocked, with the reason");
+  // 09A: risk pathways
+  const hz = { level: "regional" };
+  const rr = H.cleanReview({ risk: { hazard: hz, boundary: { life: "30", financing: "3" }, sites: { mode: "network", assessed: "1", unassessed: "11 sites", outlier: "the site with the only backup" } } });
+  const fl = H.boundaryFlags(rr).join(" ");
+  ok(/regional/i.test(fl) && /no indoor temperature, local loss or low-risk label/.test(fl), "09A.1: only regional evidence, no indoor or low-risk reading");
+  ok(/useful life/.test(fl) && /funding ends/.test(fl), "09A.6: a short grant on a long-lived asset stays open");
+  ok(/11 sites/.test(fl) && /only backup/.test(fl), "09A.8: unassessed sites and the critical exception stay visible");
+  const same = H.cleanReview({ pathways: [{ id: "w1", func: "cooling", exposed: "users", evidence: "x", state: "reported", control: "generator on the same grid", controlState: "proposed", sameInput: true, critical: true }] }).pathways[0];
+  const rs = H.routeRisk(same, {}); ok(rs.route === "depth" && rs.triggers.some(t => /same supply/.test(t)) && rs.triggers.some(t => /critical dependency/.test(t)), "09A.2 and 09A.4: same supply and untested critical fallback go to review in depth");
+  const staff = H.cleanReview(JSON.parse(JSON.stringify({ pathways: [{ id: "w2", exposed: "workforce", disruption: "staff cannot reach the site", consequence: "service stops" }] }))).pathways[0];
+  ok(staff.exposed === "workforce" && staff.disruption && staff.consequence, "09A.3: an indirect disruption is kept");
+  ok(H.routeRisk(H.cleanReview({ pathways: [{ id: "w3", func: "f", exposed: "users", evidence: "e", state: "supported", monitorBasis: "b", monitorRole: "r" }] }).pathways[0], {}).route === "open", "05A: Monitor needs a basis, a role and a date");
+  ok(H.routeRisk(H.cleanReview({ pathways: [{ id: "w3", func: "f", exposed: "users", evidence: "e", state: "supported", monitorBasis: "b", monitorRole: "r", monitorDate: "2027-03-01" }] }).pathways[0], {}).route === "monitor", "05A: Monitor with basis, role and date");
+  // 09A.4: the comparison never changes with the review
+  const fx = fixture([80, 40], [50, 90], [60, 40]), before = JSON.stringify(H.evaluate(H.clean(fx), "s1", []));
+  fx.review = { pathways: [same] }; ok(JSON.stringify(H.evaluate(H.clean(fx), "s1", [])) === before, "09A.4 and 09B.4: the comparison result is unchanged by the review");
+  // 09A.5 and 09B.6: one expense shared by pathways or sites is counted once
+  const lc = H.linkedCost([{ cost: "k1" }, { cost: "k1" }, { cost: "k1" }], base()); ok(lc.lines === 1 && lc.total === 100, "09A.5: a shared expense is counted once");
+  // 09A.7: a drill and a real event both kept
+  const ev = H.cleanReview({ events: [{ id: "e1", kind: "drill", date: "2026-04-01" }, { id: "e2", kind: "event", date: "2026-05-10", failed: "fallback", corrective: "move the pump" }] }).events;
+  ok(ev.length === 2 && ev[0].kind === "drill" && ev[1].kind === "event" && ev[1].corrective, "09A.7: drill and event kept apart with the corrective action");
+  // 09B.5: a closing repair window
+  const tf = H.timingFlags(H.cleanReview({ budget: { next: "2027-04", timing: { choice: "next", close: "2027-01" } } })).join(" ");
+  ok(/closes before the next budget decision/.test(tf) && !/saving/i.test(tf), "09B.5: the missed sequencing is shown, with no savings invented");
+  // 09B.6 and 09B.7: who controls it, a limit without its document
+  const tk = H.fundingTalks(H.cleanReview({ budget: { reason: "limit", standard: "yes", f: { control: { a: "no" } } } }));
+  ok(tk.shown.some(t => t.k === "limit" && /document/.test(t.missing)) && tk.shown.some(t => t.k === "shared"), "09B.6 and 09B.7: an unsupported limit stays unverified; a supplier-held asset leads to a shared conversation");
+  ok(tk.shown.length <= 2, "06B: at most two conversations shown");
+  // 09B.8: a funding route never marks an action financed
+  const af = H.cleanReview({ funding: { copied: "2026-12-14", items: [{ id: "f1", ref: "x", title: "route", status: "budget" }] }, actions: [{ id: "a1", status: "financed", agreed: "service head" }] });
+  ok(H.actionStatus(af.actions[0]).status === "agreed" && /payer/.test(H.actionStatus(af.actions[0]).notes.join(" ")), "09B.8: financed needs a payer and a linked cost, never a route under review");
+  ok(H.actionStatus({ status: "shown", agreed: "a", payer: "p", cost: "k1", proof: "test record" }).status === "tested", "07A: shown to work needs its indicator");
+  // 09.1 and 09.5: old records, other modules, stale selection, no default judgement
+  const old = H.blankAssessment("hia-old", "2026-11-01"); delete old.review;
+  const co = H.clean(old); ok(co.review === null && !H.fundingCase(co).blank === false, "09.1: an assessment with no review opens intact");
+  const full = H.blankAssessment("hia-r", "2026-12-14"); full.decision = "d"; full.options = [{ id: "o1", label: "A", gates: { access: { status: "unmet" } }, cells: {}, costs: {} }, { id: "o2", label: "B", gates: {}, cells: {}, costs: {} }];
+  full.review = { option: "o1", costs: base(), pathways: [same], harms: [{ id: "h1", kind: "maintenance", group: "vendors", residual: "unpaid upkeep moves to vendors" }], agree: [{ id: "p1", asset: "roof", status: "requested" }] };
+  full.note.selected = "o2";
+  let fc = H.fundingCase(H.clean(full));
+  ok(fc.selectionChanged, "09.1: a changed selection is flagged");
+  ok(fc.stage.outcome === "" && fc.harms.length === 1 && fc.gates.length === 1, "09.5: no default positive judgement; open harm and unmet condition survive");
+  ok(fc.priority && fc.priority.route.route === "depth" && fc.costs[0][0].share === 30, "09A.4: the funding case keeps the unresolved risk beside the traced costs");
+  const viaOther = H.clean(Object.assign(JSON.parse(JSON.stringify(full)), { domains: { d1: { answer: "edited elsewhere" } } }));
+  ok(viaOther.review.costs.length === 4 && viaOther.review.pathways.length === 1, "09.1: editing another module keeps the review");
+  const imp = H.readImport(JSON.stringify({ format: H.FORMAT, version: H.SCHEMA, assessments: [H.clean(full)] }));
+  ok(imp.ok && imp.list[0].review && imp.list[0].review.pathways[0].sameInput === true, "09A.2: the common failure survives export and import");
+  ok(H.ROUTE.test("/plan/investment/review/"), "09.1: the review resumes through /my/");
+  // the brief's fixed words
+  ok(T.REVIEW.h1 === "What will this money change?" && T.REVIEW.intro === "Trace the proposed spending to the protection people could use. Record what still needs checking and who will take it forward.", "05: opening words");
+  ok(T.REVIEW.shareLabel === "Share of the entered budget traced to heat protection", "06: the share's label");
+  ok(Object.entries(T.REVIEW.outcomes).filter(([k]) => k).map(([, v]) => v).join("|") === "Seek more evidence|Revise the proposal|Take forward for review|Set aside", "07: the four outcomes");
+  ok(T.REVIEW_TRACE.every(t => t.basis || t.kind === "design"), "method: every review row names a playbook or is a design choice");
+  ok(T.CAPS.length === 5 && !T.CAPS.some(cp => cp.key === "review"), "08: five capabilities, no sixth pillar");
+  ok(H.SECTORS.every(s => T.REVIEW.sector[s]) && T.REVIEW.school, "08A: a review prompt for each sector, and the school question");
+}
+
 // ---------- the built pages ----------
 const read = p => { try { return fs.readFileSync(path.join(ROOT, p), "utf8"); } catch (e) { return null; } };
 const pages = T.ROUTES.map(r => r.path).concat(T.SECTOR_LIST.map(s => T.BASE + "sectors/" + s.slug + "/"));
@@ -163,7 +249,16 @@ if (home) {
   ok(/<ol[^>]*class="[^"]*hia-tasks/.test(home), "the five tasks as an ordered list");
 }
 const note = read("plan/investment/note/index.html");
-if (note) ok(note.includes("hia-note-blank"), "the note page has a blank state");
+if (note) { ok(note.includes("hia-note-blank"), "the note page has a blank state"); ok(note.includes('id="funding-case"') && note.includes('href="/plan/investment/review/"'), "08: the note offers Review the funding case"); }
+const cmp = read("plan/investment/compare/index.html"); if (cmp) ok(cmp.includes('href="/plan/investment/review/"'), "08: the comparison links back to the review");
+const rvp = read("plan/investment/review/index.html");
+if (rvp) {
+  ok(rvp.includes(T.REVIEW.intro) && rvp.includes('data-hia-page="review"'), "08: the review page and its opening");
+  ok(/<noscript>[\s\S]*?hia-blank/.test(rvp) && /hia-print-only/.test(rvp), "08: blank worksheets without JavaScript and in print");
+  const meth = read("plan/investment/method/index.html") || "", G = require("./source-gate.js");
+  T.REVIEW_TRACE.filter(t => t.basis).forEach(t => { const src = G.get(t.basis), alt = t.alt && G.get(t.alt), shown = G.found(t.basis, t.terms) || (t.alt && G.found(t.alt, t.terms));
+    if (!shown) ok(!(src && meth.includes(src.url)) && !(alt && meth.includes(alt.url)), "09.6: an unconfirmed playbook is not cited: " + t.basis); });
+}
 // nothing the user enters can reach a public file: the store key appears only in scripts and the method text
 const pub = ["llms-full.txt", "llms.txt", "sitemap.xml"].map(read).filter(Boolean).join("\n");
 ok(!/"assessments"\s*:\s*\[\s*\{/.test(pub), "no assessment in public files");

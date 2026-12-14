@@ -59,3 +59,14 @@ Notes for a homepage entry:
 - Old addresses keep working: `/solutions/#<id>` has a real anchor in the A to Z list and the script sends it on to `/solutions/<id>/`, keeping `?city=` and `?loop=`; `#<id>-use` anchors remain for the October records.
 - The landing loads `/solutions/index.json` only when a reader searches or filters, and `/solutions/equity.json` only for the equity filter. Budgets and the 650 and 1,000 record fixtures are in `tools/check-solutions-scale.js`.
 - Pathways live in `tools/solution-pathways.js`. Schools come first; a new setting is one entry there, and the check fails if it names a record the library does not publish.
+
+## Phase 5.3: the funding case review
+
+Phase 5.3 did not change the homepage and added no sixth capability. The review is an optional part of the existing assessment:
+
+| Question | Route | What the reader gets | Works without JavaScript |
+|---|---|---|---|
+| What will this money change? | `/plan/investment/review/` | Three questions, the heat case, whether the service keeps working through the heat, the impact claim, the costs traced to heat protection, a budget meeting, harms, actions and who needs to agree | The questions and blank worksheets print; entering answers needs the script |
+| The funding case, on one page | `/plan/investment/note/#funding-case` | Built from the review, with annexes | The blank state only |
+
+For a later homepage entry (Phase 5A.1), see `docs/phase-5a1-recommendations.md`. The capability registry (`capabilities.json`, five entries) is unchanged, so the homepage's routes lede and task count do not move.

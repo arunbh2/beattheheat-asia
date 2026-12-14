@@ -808,7 +808,7 @@ Listed for the decisions they support; none is a Common Shade partner, and none 
 
 For a practitioner, the useful answer is often a combination: regional context, an official warning or local measurement, then institutional action. These are illustrative workflows, not validated protocols, automated recommendations or endorsed procedures, and no partnership with any provider is implied.
 
-Once a tool has informed a choice, [Assess a heat investment](https://beattheheat.asia/plan/investment/) helps check who can benefit, compare options, follow a warning through to action and choose indicators, in this browser only.
+Once a tool has informed a choice, [Assess a heat investment](https://beattheheat.asia/plan/investment/) helps check who can benefit, compare options, follow a warning through to action and choose indicators, in this browser only. Its optional [funding case review](https://beattheheat.asia/plan/investment/review/) traces the spending to the protection people could use.
 
 Illustrative workflow, not an official recommendation
 

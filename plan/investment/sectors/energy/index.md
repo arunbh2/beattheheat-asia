@@ -106,6 +106,8 @@ How sure is this?
 
 The ten questions in [Who can use the investment?](https://beattheheat.asia/plan/investment/gender/) go further, for any sector.
 
+For the funding case: Which critical load loses cooling first, and does the fallback depend on the same supply? [Will it keep working through the heat?](https://beattheheat.asia/plan/investment/review/#risk)
+
 ## Delivery, running and upkeep
 
 Who pays the running cost and replacement?

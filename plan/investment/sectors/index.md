@@ -1,7 +1,7 @@
 ---
 title: "Choose a sector"
 url: https://beattheheat.asia/plan/investment/sectors/
-updated: 2026-10-01
+updated: 2026-12-14
 licence: CC BY 4.0
 ---
 

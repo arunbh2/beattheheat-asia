@@ -1,7 +1,7 @@
 ---
 title: "How the assessment works"
 url: https://beattheheat.asia/plan/investment/method/
-updated: 2026-10-01
+updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
@@ -93,6 +93,35 @@ Weights are normalised so they add to one, and shown in whole points that add to
 The six stages are Common Shade's diagnostic. They sit beside the four parts of established early warning frameworks (risk knowledge; monitoring and forecasting; dissemination and communication; preparedness and response) and add two steps people often skip: the ability to act, and checking what happened.
 
 This review does not issue warnings, set thresholds or predict local heat. Where an official protocol exists, name it; where the trigger is not known, it stays open and planning can continue.
+
+## Reviewing the funding case
+
+This review is optional. The five parts of the assessment work without it, and nothing here changes the comparison of options. This review records what the team knows and what it still needs. It is not climate due diligence, a transition risk analysis, a regulated financial assessment, an impact rating, investment advice or a compliance finding, and it does not use any playbook's rating bands.
+
+Four playbooks written for investors and finance teams inform the questions. Applying them to public budgets, grants, company giving, schools and community organisations is Common Shade's adaptation; the questions are written for this site and no checklist, figure, graphic or rating band is reproduced. Reading a playbook is not an endorsement by its publisher.
+
+Part | Rests on | How it is used here |
+Scope of the first playbook | Common Shade's reading, beside a playbook the source check has not yet confirmed | Written for private equity and venture capital investors in companies offering climate solutions, and said to apply to debt. Using it for public budgets, grants, CSR and NGOs is Common Shade's adaptation. |
+Five dimensions of impact | Common Shade's reading, beside a playbook the source check has not yet confirmed | The five questions (what changes, who, how much, what this support adds, what could undermine it) are written for this site as an interview; the playbook's checklist is not reproduced. |
+Enabling others to adapt | Common Shade's reading, beside a playbook the source check has not yet confirmed | The review keeps a provider's own resilience apart from what it enables people and services to do. |
+The share of an investment and turnover | Common Shade's reading, beside a playbook the source check has not yet confirmed | The cost worksheet shows a share of the entered budget from the team's own allocation records. The turnover question stays separate. Neither is a climate finance classification. |
+Gender and inclusion | Common Shade's reading, beside a playbook the source check has not yet confirmed | The 'who experiences it' question reuses the assessment's own review of who can use the investment. |
+Physical risk as hazard, exposure and vulnerability | Common Shade's reading, beside a playbook the source check has not yet confirmed | The review asks about exposure, sensitivity and the capacity to respond separately. It never multiplies ordinal scores: the relationship is a framework, not a loss model. |
+Scope of the second playbook | Common Shade's reading, beside a playbook the source check has not yet confirmed | A corporate finance guide limited to physical risk. This review is a bounded screen for heat and what interacts with it, not complete climate due diligence; public services, schools and community governance are Common Shade's application. |
+Screening, materiality and management in stages | Common Shade's reading, beside a playbook the source check has not yet confirmed | A quick check first, detail only when useful. The routing (Verify locally, Review in depth, Monitor) is Common Shade's design; the playbook's rating bands are not used. |
+An adaptation action plan | Common Shade's reading, beside a playbook the source check has not yet confirmed | Each material pathway can carry an action, physical or operational, with its status kept apart: proposed, agreed, financed, implemented, tested, shown to work. |
+Many sites | Common Shade's reading, beside a playbook the source check has not yet confirmed | For a network, the review asks how sites were chosen and which were not assessed, and keeps a high-consequence exception visible. |
+Impact objectives and harm | Common Shade's reading, beside a playbook the source check has not yet confirmed | A result can come with co-benefits and possible harm; the review records them on one claim without counting them as separate outcomes. |
+Estimates and observations | Common Shade's reading, beside a playbook the source check has not yet confirmed | Much of that discussion is about greenhouse gases. Only the discipline of keeping a forecast apart from an observation is used; no avoided-emissions formula is applied to heat harm. |
+Enabling or adapted, outputs or outcomes | Common Shade's reading, beside a playbook the source check has not yet confirmed | A claim says whether the organisation helps others adapt, strengthens its own operations, or both, and whether the evidence is an output or an outcome. |
+From mandate to funding | Common Shade's reading, beside a playbook the source check has not yet confirmed | 'Prepare for the budget meeting' asks who can decide, what evidence they have, the main reason to spend and how it could be paid for. The ladder is a corporate framework; its use by schools, public bodies and NGOs is Common Shade's adaptation. |
+When losses start | Common Shade's reading, beside a playbook the source check has not yet confirmed | The timing questions ask when the first credible disruption could occur. No loss, discount rate or return is calculated. |
+Characteristics that narrow the conversation | Common Shade's reading, beside a playbook the source check has not yet confirmed | Five plain questions, answered yes, no, uncertain or not applicable, point to at most two conversations. Nothing is summed or charted. |
+Where the cost lands | Common Shade's reading, beside a playbook the source check has not yet confirmed | Accounting treatment, budget authority and the source of funds stay separate, and treatment is left to the finance team. Dependencies outside direct control lead to the 'Who needs to agree?' table. |
+The share of a budget, and when it is withheld | Common Shade design choice | Common Shade's choice: documented share = documented amount / complete entered budget x 100, within one view, one kind of cost, one currency and one price year. It is withheld when an amount is missing, a currency or year differs, a refund is unreconciled, a line overlaps its parent, or the total is zero. |
+Routing a risk pathway | Common Shade design choice | Common Shade's choice: a serious interruption, harm to an excluded group, an untested critical dependency, a fallback on the same supply or conflicting evidence leads to 'Review in depth'; missing exposure or evidence to 'Verify locally'; 'Monitor' only with a basis, a role and a date. A reviewer can record a different judgement with a reason; the flags stay. |
+
+The documented share is withheld, with every reason, when an amount is missing or not a number, a currency or price year differs, a refund is not reconciled, a line overlaps its parent, or the total is zero. Proposed budget, financing and actual spending are three views that are never added together, nor are one-off and recurrent costs. A cost line linked to several actions or risks is counted once.
 
 ## Approaches left out, and why
 

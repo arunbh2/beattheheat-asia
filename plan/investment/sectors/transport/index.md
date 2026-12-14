@@ -1,7 +1,7 @@
 ---
 title: "Transport: heat investment workbook"
 url: https://beattheheat.asia/plan/investment/sectors/transport/
-updated: 2026-10-01
+updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
@@ -105,6 +105,8 @@ The critical issue in this sector: Whether staff can take agreed breaks, and whe
 How sure is this?
 
 The ten questions in [Who can use the investment?](https://beattheheat.asia/plan/investment/gender/) go further, for any sector.
+
+For the funding case: What happens to passenger and staff exposure when the wait becomes longer? [Will it keep working through the heat?](https://beattheheat.asia/plan/investment/review/#risk)
 
 ## Delivery, running and upkeep
 

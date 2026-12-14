@@ -1,8 +1,8 @@
 {
  "/": {
-  "hash": "65e6e274884bc5fa",
+  "hash": "09ea4cb6651448b3",
   "changed": "2026-12-14",
-  "t": "c152253449c0d003"
+  "t": "c4e6ee2311e135e6"
  },
  "/.agents/skills/stick-scene/site/": {
   "hash": "8f7caeca0429bc3f",
@@ -17010,7 +17010,7 @@
   "t": "e022dba20296cd54"
  },
  "/actions/": {
-  "hash": "d4accc31f2b2d7b1",
+  "hash": "caa32eebb4b462f1",
   "changed": "2026-12-13",
   "t": "bf2f6071234dcb9f"
  },
@@ -17570,24 +17570,24 @@
   "t": "a684103c92077263"
  },
  "/fund/": {
-  "hash": "60367581644d8bc2",
+  "hash": "229938782fc6e82b",
   "changed": "2026-12-14",
-  "t": "387329fccc773504"
+  "t": "a7a7eb49cdc56664"
  },
  "/fund/banks-regulators/": {
-  "hash": "6a63688aebfeb3f4",
-  "changed": "2026-12-13",
-  "t": "957b6a9123797893"
+  "hash": "a4d7f3b62830400d",
+  "changed": "2026-12-14",
+  "t": "4992af0c1a37f37c"
  },
  "/fund/private-capital/": {
-  "hash": "ecf64607c08a764f",
-  "changed": "2026-12-13",
-  "t": "c04037010e685223"
+  "hash": "3c4952b6dbaf6116",
+  "changed": "2026-12-14",
+  "t": "b5b500cee61b66b2"
  },
  "/fund/public-finance/": {
-  "hash": "81ac3c59160e9c15",
-  "changed": "2026-12-13",
-  "t": "e66701e62ab42eed"
+  "hash": "590528bb6565ee2c",
+  "changed": "2026-12-14",
+  "t": "7b585bb121f1c01a"
  },
  "/glossary/": {
   "hash": "a263fcda621b24d8",
@@ -17620,7 +17620,7 @@
   "t": "c00b7972f68c75a3"
  },
  "/heat-assembly/": {
-  "hash": "e24d9278c3c06254",
+  "hash": "ed49b4290a7785e4",
   "changed": "2026-12-13",
   "t": "bce5c774ef498f47"
  },
@@ -18658,7 +18658,7 @@
   "t": "a11e352dc5da2317"
  },
  "/heat-network/": {
-  "hash": "58c004fae9359fa7",
+  "hash": "6e19b4c930771d89",
   "changed": "2026-12-13",
   "t": "526adec552ef2855"
  },
@@ -18668,9 +18668,9 @@
   "t": "c705919c6e3424e1"
  },
  "/heat-tools/": {
-  "hash": "0aa618b9339936bf",
+  "hash": "ae17296312dc2bec",
   "changed": "2026-12-14",
-  "t": "7123c9d98cad48f0"
+  "t": "0046eea4c97bf351"
  },
  "/heat-tools/artpark_heat_forecast/": {
   "hash": "015faea2095aa447",
@@ -18918,7 +18918,7 @@
   "t": "e23ab9ced124e33d"
  },
  "/live-through-a-heatwave/": {
-  "hash": "19087c12b18a3761",
+  "hash": "7b5aa3b3f2216159",
   "changed": "2026-12-13",
   "t": "3c93f17a0283637b"
  },
@@ -19822,74 +19822,79 @@
   "t": "68cd060bf573dff5"
  },
  "/plan/investment/": {
-  "hash": "6b98dccd2134ab13",
+  "hash": "950cd3d5db922786",
   "changed": "2026-12-14",
-  "t": "046b41a40c430ca0"
+  "t": "9d72372f24b56181"
  },
  "/plan/investment/compare/": {
-  "hash": "5baa3fdbff230a2d",
-  "changed": "2026-10-01",
-  "t": "c01c4aa781844dc8"
+  "hash": "a94e2a19ef1f1db1",
+  "changed": "2026-12-14",
+  "t": "996beef5f7d3cf7b"
  },
  "/plan/investment/gender/": {
-  "hash": "10aa5889f9afa52c",
-  "changed": "2026-10-01",
-  "t": "ec8088118db1d869"
+  "hash": "31de515d64c1083f",
+  "changed": "2026-12-14",
+  "t": "e1668e394af21bd5"
  },
  "/plan/investment/indicators/": {
-  "hash": "76630f0b313e6e2e",
-  "changed": "2026-10-01",
-  "t": "9fb28b0bc494166c"
+  "hash": "38fc6d27b2732449",
+  "changed": "2026-12-14",
+  "t": "dc51290beaf591ae"
  },
  "/plan/investment/method/": {
-  "hash": "34f93a27c0861b80",
-  "changed": "2026-10-01",
-  "t": "63c848834238aa7e"
+  "hash": "ae27d7ddd75c7a59",
+  "changed": "2026-12-14",
+  "t": "976641f21470af60"
  },
  "/plan/investment/note/": {
-  "hash": "6afb7703e8a28a65",
+  "hash": "012c30188d06f9c8",
+  "changed": "2026-12-14",
+  "t": "98ced2c838a01467"
+ },
+ "/plan/investment/review/": {
+  "hash": "45b67560fac0df0c",
   "changed": "2026-10-01",
-  "t": "3a310a848e303d48"
+  "t": "e51520336e47b6ec"
  },
  "/plan/investment/sectors/": {
-  "hash": "f061c76c9c745c41",
-  "changed": "2026-10-01",
-  "t": "68441fe69ebffdd3"
+  "hash": "942ec7e068b2e3c5",
+  "changed": "2026-12-14",
+  "t": "578048f2bd6b4cca"
  },
  "/plan/investment/sectors/agriculture/": {
-  "hash": "e6251dd72e8950bf",
-  "changed": "2026-10-01",
-  "t": "1cdc7dc8b6a80d4d"
+  "hash": "98b14997f9d0aa73",
+  "changed": "2026-12-14",
+  "t": "71e9de3250fbf3ab"
  },
  "/plan/investment/sectors/energy/": {
-  "hash": "b2b28dcee49087b6",
+  "hash": "3c27374498a62d24",
   "changed": "2026-12-14",
-  "t": "2c9f5af9c6e5a14b"
+  "t": "da90b1f2721df5d5"
  },
  "/plan/investment/sectors/health/": {
-  "hash": "fe339f5bccfcbed0",
-  "changed": "2026-10-01",
-  "t": "db400672b811143f"
+  "hash": "b9efa50d7ef3bbf9",
+  "changed": "2026-12-14",
+  "t": "dacb24d513bd488a"
  },
  "/plan/investment/sectors/transport/": {
-  "hash": "c014f86b95f383e8",
-  "changed": "2026-10-01",
-  "t": "67574dde4d3d8937"
+  "hash": "de74eef12dafb36d",
+  "changed": "2026-12-14",
+  "t": "0588044c51e00817"
  },
  "/plan/investment/sectors/urban-development/": {
-  "hash": "e061c3e867ee7e68",
-  "changed": "2026-10-01",
-  "t": "9a504e70a6955b3f"
+  "hash": "85011d23252fb21f",
+  "changed": "2026-12-14",
+  "t": "35a40c8649fc650d"
  },
  "/plan/investment/sectors/water/": {
-  "hash": "8261dea11b22c415",
-  "changed": "2026-10-01",
-  "t": "68a036b383f02897"
+  "hash": "d35d24d878829047",
+  "changed": "2026-12-14",
+  "t": "91f2669ec81d41f8"
  },
  "/plan/investment/warnings/": {
-  "hash": "02dd78d20f385593",
+  "hash": "0b10ac9ad975b170",
   "changed": "2026-12-14",
-  "t": "c45447b6391f9492"
+  "t": "a270d9f9e5116b45"
  },
  "/plan/national/": {
   "hash": "2c026a95dd3f5bcd",
@@ -20527,7 +20532,7 @@
   "t": "ab4ed29cddc4a4ab"
  },
  "/signals/": {
-  "hash": "23d93f216b4c8bc8",
+  "hash": "12a3991cb246db45",
   "changed": "2026-12-13",
   "t": "8fd4d345b5a59042"
  },

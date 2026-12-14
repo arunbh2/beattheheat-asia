@@ -1,7 +1,7 @@
 ---
 title: "Urban development: heat investment workbook"
 url: https://beattheheat.asia/plan/investment/sectors/urban-development/
-updated: 2026-10-01
+updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
@@ -105,6 +105,8 @@ The critical issue in this sector: Whether improvements raise rents or move vend
 How sure is this?
 
 The ten questions in [Who can use the investment?](https://beattheheat.asia/plan/investment/gender/) go further, for any sector.
+
+For the funding case: Will the shaded space be accessible during peak use, and who maintains it when water is scarce? [Will it keep working through the heat?](https://beattheheat.asia/plan/investment/review/#risk)
 
 ## Delivery, running and upkeep
 
