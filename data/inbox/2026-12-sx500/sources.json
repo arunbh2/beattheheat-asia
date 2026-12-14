@@ -572,5 +572,122 @@
    "combined cooling oasis",
    "most workers preferred VEST"
   ]
+ },
+ {
+  "type": "source",
+  "id": "sx-delhi-anganwadi-closure-it",
+  "title": "Delhi government announces closure of Anganwadis centres till June 30 due to heatwave",
+  "publisher": "India Today",
+  "year": 2024,
+  "url": "https://www.indiatoday.in/cities/delhi/story/delhi-anganwadi-centre-closed-essential-services-government-2548649-2024-06-04",
+  "kind": "news report",
+  "where": "sx500 b03",
+  "expect": [
+   "All anganwadi centres in Delhi to be closed till June 30 in view of the heatwave",
+   "delivering these essential supplies directly to the beneficiaries",
+   "children in the age group of three to six years, who typically receive hot cooked meals at the centres"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-delhi-anganwadi-closure-ie",
+  "title": "Anganwadis closed for a month due to heatwave, Delhi govt to provide ration at doorstep of beneficiaries",
+  "publisher": "The Indian Express",
+  "year": 2024,
+  "url": "https://indianexpress.com/article/cities/delhi/anganwadis-closed-for-a-month-due-to-heatwave-delhi-govt-to-provide-ration-at-doorstep-of-beneficiaries-9370413/",
+  "kind": "news report",
+  "where": "sx500 b03",
+  "expect": [
+   "Anganwadis closed for a month due to heatwave",
+   "Delhi has 10,897 anganwadi centres and 6.43 lakh beneficiaries"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-kilifi-heat-pregnancy-pilot",
+  "title": "Reducing extreme heat impacts on health in pregnant women and infants: a community based intervention in Kilifi, Kenya",
+  "publisher": "Health Policy and Planning",
+  "year": 2025,
+  "url": "https://doi.org/10.1093/heapol/czaf028",
+  "doi": "10.1093/heapol/czaf028",
+  "kind": "study",
+  "where": "sx500 b03",
+  "expect": [
+   "male spouses assisting with household chores",
+   "Researchers and local community health volunteers supported pregnant and postpartum women and their household networks weekly for 4 months",
+   "male spouses who supported them with chores sometimes reported being stigmatized by their peers",
+   "Additional research is needed to examine whether repeated training is required"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-kilifi-coping-formative",
+  "title": "Left to cope alone: how pregnant and postpartum women and their newborns manage extreme heat in coastal Kilifi, Kenya",
+  "publisher": "Frontiers in Global Women's Health",
+  "year": 2026,
+  "url": "https://doi.org/10.3389/fgwh.2026.1825348",
+  "doi": "10.3389/fgwh.2026.1825348",
+  "kind": "study",
+  "where": "sx500 b03",
+  "expect": [
+   "Expectations concerning modesty",
+   "domestic workloads, and appropriate newborn care further constrained coping"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-dhaka-heatwave-water-ds",
+  "title": "First heatwave, now water crisis",
+  "publisher": "The Daily Star",
+  "year": 2024,
+  "url": "https://www.thedailystar.net/news/bangladesh/news/first-heatwave-now-water-crisis-3599481",
+  "kind": "news report",
+  "where": "sx500 b03",
+  "expect": [
+   "Dhaka Wasa has set up water tanks in different parts of the city to quench the thirst of people amid the heatwave",
+   "distributes fresh water to pedestrians using three mobile vans",
+   "We coped by collecting water from Wasa via their trucks"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-bhubaneswar-hap-2025",
+  "title": "Heat Wave Action Plan, Bhubaneswar Municipal Corporation",
+  "publisher": "Bhubaneswar Municipal Corporation",
+  "year": 2025,
+  "url": "https://cms.bhubaneswarone.in/uploadDocuments/content/HEAT_WA_VE_ACTION_PLAN_BMC_19.3.25.pdf",
+  "kind": "city heat action plan",
+  "where": "sx500 b03",
+  "expect": [
+   "Arrangement of temporary water kiosks",
+   "Make provision for shed and drinking water on traffic posts"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-dhangadhi-hap-2025",
+  "title": "Dhangadhi Heat Action Plan 2025",
+  "publisher": "Red Cross Red Crescent Climate Centre",
+  "year": 2025,
+  "url": "https://www.climatecentre.org/wp-content/uploads/Dhangadhi-Heat-Action-Plan-2025.pdf",
+  "kind": "city heat action plan",
+  "where": "sx500 b03",
+  "expect": [
+   "will lead the installation of water ATMs in busy areas such as bus parks and auto stands"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-delhi-water-audit-gp",
+  "title": "Water audit of informal settlements in Delhi",
+  "publisher": "Greenpeace India",
+  "year": 2025,
+  "url": "https://www.greenpeace.org/static/planet4-india-stateless/2025/08/18d5d2dd-water-audit-report-1.pdf",
+  "kind": "survey report (civil society)",
+  "where": "sx500 b03",
+  "expect": [
+   "fail to provide the promised 20 litres of free water",
+   "no new water ATMs have been set up in the surveyed informal settlements"
+  ]
  }
 ]
