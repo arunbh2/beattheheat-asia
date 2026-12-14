@@ -233,7 +233,7 @@
    "Moist Heatwaves Intensified by Entrainment of": false
   },
   "https://doi.org/10.1038/s41598-024-58288-0": {
-   "Spatiotemporal Link Between El Niño Southern": false
+   "Spatiotemporal Link Between El Niño Southern": true
   },
   "https://doi.org/10.1016/j.scitotenv.2016.10.195": {
    "Effects of Landscape Composition and Pattern": true
@@ -512,7 +512,7 @@
    "At Scale Model Output Statistics in": false
   },
   "https://doi.org/10.1038/s41467-023-43121-5": {
-   "A Physiological Approach for Assessing Human": false
+   "A Physiological Approach for Assessing Human": true
   },
   "https://doi.org/10.1596/41935": {
    "Impacts of Extreme Weather Events on": false
@@ -540,6 +540,123 @@
   },
   "https://doi.org/10.1126/science.adj4036": {
    "Heatwaves Hasten Polymer Degradation and Failure": true
+  },
+  "https://doi.org/10.1038/s41467-023-36289-3": {
+   "The Unprecedented Pacific Northwest Heatwave of": true
+  },
+  "https://doi.org/10.1007/s10584-022-03452-6": {
+   "Tailoring Climate Information and Services for": false
+  },
+  "https://doi.org/10.1029/2022gl100011": {
+   "Systematic Climate Model Biases in the": false
+  },
+  "https://blogs.adb.org/blog/how-address-impact-climate-change-drivenextreme-heat-women-s-lives": {
+   "How to Address the Impact of": false
+  },
+  "https://edition.cnn": {
+   "Japan Floods Heat Wave Adds to": false
+  },
+  "https://doi.org/10.1109/access.2021.3116809": {
+   "Using Long Short Term Memory LSTM": false
+  },
+  "https://doi.org/10.36334/modsim.2023.zhang49": {
+   "Assessing the Impact of Bias Correction": true
+  },
+  "https://doi.org/10.1016/s2468-2667(23)00245-1": {
+   "The 2023 China Report of the": true
+  },
+  "https://doi.org/10.1016/j.eneco.2022.105890": {
+   "Extreme Temperatures and Residential Electricity Consumption": false
+  },
+  "https://doi.org/10.2139/ssrn.4502252": {
+   "Predictability of Northwest Pacific Marine Heatwaves": false
+  },
+  "https://doi.org/10.1038/s43247-024-01369-9": {
+   "Large Spread in Marine Heatwave Assessments": false
+  },
+  "https://doi": {
+   "Forecasting Tropical Annual Maximum Wet Bulb": false
+  },
+  "https://doi.org/10.1371/journal.pmed.1004364": {
+   "Global Regional and National Burden of": false
+  },
+  "https://doi.org/10.1007/s00382-024-07211-4": {
+   "Impact of Upwind Flash Drought on": false
+  },
+  "https://doi.org/10.1126/sciadv.1700263": {
+   "Dependence of Drivers Affects Risks Associated": false
+  },
+  "https://doi.org/10.1038/s41558-018-0156-3": {
+   "Future Climate Risk from Compound Events": false
+  },
+  "https://doi.org/10.1016/j.enbuild.2020.110201": {
+   "The Vulnerability of Homes to Overheating": false
+  },
+  "https://doi.org/10.1016/j.jastp.2020.105419": {
+   "Long Term Variation in Aerosol Optical": false
+  },
+  "https://doi.org/10.1007/s10584-018-2348-2": {
+   "Mortality Risk from Heat Stress Expected": false
+  },
+  "https://doi.org/10.1016/j.tra.2007.06.004": {
+   "Urban Transportation and Equity A Case": false
+  },
+  "https://doi.org/10.1016/j.enbuild.2016.09.067": {
+   "Three Decades of Urban Heat Islands": false
+  },
+  "https://www.researchgate.net/publication/226722602_Global_Cooling_Increasing_World-Wide_Urban_Albedos_": {
+   "Global Cooling Increasing World Wide Urban": false
+  },
+  "https://doi.org/10.1016/j.foar.2014.06.002": {
+   "Passive Cooling Techniques through Reflective and": false
+  },
+  "https://doi.org/10.1289/ehp.1206273": {
+   "Methods to Calculate the Heat Index": false
+  },
+  "https://doi.org/10.1016/j.sbspro.2015.06.484": {
+   "The Characteristics of Urban Heat Island": false
+  },
+  "https://doi.org/10.1016/j.jobe.2015.04.004": {
+   "Optimizing Roof Insulation for Roofs with": false
+  },
+  "https://www.adb.org/publications/water-sensitive-settlement-upgrading": {
+   "Water Sensitive Informal Settlement Upgrading Overall": false
+  },
+  "https://www.adb.org/news/adb-launches-strategy-2030-respond-changing-needs-asia-and-pacific": {
+   "ADB Launches Strategy 2030 to Respond": true
+  },
+  "https://doi.org/10.1371/journal.pone.0109457": {
+   "Heat Related Mortality in India Excess": false
+  },
+  "https://doi.org/10.1016/j.scs.2018.05.021": {
+   "Adaptation Strategies for Minimizing Heat Wave": false
+  },
+  "https://doi.org/10.3390/ijerph15040793": {
+   "Towards Improved Linkage of Disaster Risk": true
+  },
+  "https://doi.org/10.1111/sjtg.12328": {
+   "Swelter in the City Urban Greenery": false
+  },
+  "https://doi.org/10.4103/2224-3151.213789": {
+   "Health Risks of Climate Change in": false
+  },
+  "https://www.c40knowledgehub.org/s/article/How-to-adapt-yourcity-to-extreme-heat?language=en_US": {
+   "How to Adapt Your City to": false
+  },
+  "https://www.cdp.net/en/research/global-reports/cities-onthe-route-to-2030": {
+   "Cities on the Route to 2030": false
+  },
+  "https://doi.org/10.5430/jha.v2n1p1": {
+   "Overheating and Hospitals What Do We": false
+  },
+  "https://doi.org/10.3390/ijerph16050762": {
+   "Mining Social Media to Identify Heat": true
+  },
+  "https://doi.org/10.1001/jama.300.9.1017": {
+   "Heat Related Deaths among Crop Workers": false
+  },
+  "https://doi.org/10.1177/0956247816662405": {
+   "Editorial Urban Livelihoods Reframing Theory and": false
   }
  },
  "https://www.adb.org/sites/default/files/project-documents/59391/59391-001-tar-en.pdf": "OK",
@@ -593,7 +710,7 @@
  "https://doi.org/10.3390/su14148864": "REDIRECT",
  "https://doi.org/10.1088/1748-9326/abeb9f": "BLOCKED",
  "https://www.scidev.net/asiapacific/opinions/climate-change-widening-asias-education-gap/": "OK",
- "https://doi.org/10.1088/2752-5295/ad519f": "REDIRECT",
+ "https://doi.org/10.1088/2752-5295/ad519f": "BLOCKED",
  "https://doi.org/10.1038/s41612-021-00211-9": "REDIRECT",
  "https://doi.org/10.1038/s43017-022-00371-z": "REDIRECT",
  "https://doi.org/10.2139/ssrn.4596888": "BLOCKED",
@@ -701,5 +818,44 @@
  "https://doi.org/10.5194/acp-17-12827-2017": "REDIRECT",
  "https://doi.org/10.1038/493017a": "REDIRECT",
  "https://doi.org/10.1175/bams-d-16-0145.1": "FAIL",
- "https://doi.org/10.1126/science.adj4036": "BLOCKED"
+ "https://doi.org/10.1126/science.adj4036": "BLOCKED",
+ "https://doi.org/10.1038/s41467-023-36289-3": "REDIRECT",
+ "https://doi.org/10.1007/s10584-022-03452-6": "REDIRECT",
+ "https://doi.org/10.1029/2022gl100011": "BLOCKED",
+ "https://blogs.adb.org/blog/how-address-impact-climate-change-drivenextreme-heat-women-s-lives": "FAIL",
+ "https://edition.cnn": "FAIL",
+ "https://doi.org/10.1109/access.2021.3116809": "REDIRECT",
+ "https://doi.org/10.36334/modsim.2023.zhang49": "REDIRECT",
+ "https://doi.org/10.1016/s2468-2667(23)00245-1": "REDIRECT",
+ "https://doi.org/10.1016/j.eneco.2022.105890": "REDIRECT",
+ "https://doi.org/10.2139/ssrn.4502252": "BLOCKED",
+ "https://doi.org/10.1038/s43247-024-01369-9": "REDIRECT",
+ "https://doi": "FAIL",
+ "https://doi.org/10.1371/journal.pmed.1004364": "REDIRECT",
+ "https://doi.org/10.1007/s00382-024-07211-4": "REDIRECT",
+ "https://doi.org/10.1126/sciadv.1700263": "BLOCKED",
+ "https://doi.org/10.1038/s41558-018-0156-3": "REDIRECT",
+ "https://doi.org/10.1016/j.enbuild.2020.110201": "REDIRECT",
+ "https://doi.org/10.1016/j.jastp.2020.105419": "REDIRECT",
+ "https://doi.org/10.1007/s10584-018-2348-2": "REDIRECT",
+ "https://doi.org/10.1016/j.tra.2007.06.004": "REDIRECT",
+ "https://doi.org/10.1016/j.enbuild.2016.09.067": "REDIRECT",
+ "https://www.researchgate.net/publication/226722602_Global_Cooling_Increasing_World-Wide_Urban_Albedos_": "BLOCKED",
+ "https://doi.org/10.1016/j.foar.2014.06.002": "REDIRECT",
+ "https://doi.org/10.1289/ehp.1206273": "BLOCKED",
+ "https://doi.org/10.1016/j.sbspro.2015.06.484": "REDIRECT",
+ "https://doi.org/10.1016/j.jobe.2015.04.004": "REDIRECT",
+ "https://www.adb.org/publications/water-sensitive-settlement-upgrading": "OK",
+ "https://www.adb.org/news/adb-launches-strategy-2030-respond-changing-needs-asia-and-pacific": "OK",
+ "https://doi.org/10.1371/journal.pone.0109457": "REDIRECT",
+ "https://doi.org/10.1016/j.scs.2018.05.021": "REDIRECT",
+ "https://doi.org/10.3390/ijerph15040793": "REDIRECT",
+ "https://doi.org/10.1111/sjtg.12328": "BLOCKED",
+ "https://doi.org/10.4103/2224-3151.213789": "REDIRECT",
+ "https://www.c40knowledgehub.org/s/article/How-to-adapt-yourcity-to-extreme-heat?language=en_US": "FAIL",
+ "https://www.cdp.net/en/research/global-reports/cities-onthe-route-to-2030": "FAIL",
+ "https://doi.org/10.5430/jha.v2n1p1": "REDIRECT",
+ "https://doi.org/10.3390/ijerph16050762": "REDIRECT",
+ "https://doi.org/10.1001/jama.300.9.1017": "BLOCKED",
+ "https://doi.org/10.1177/0956247816662405": "BLOCKED"
 }
