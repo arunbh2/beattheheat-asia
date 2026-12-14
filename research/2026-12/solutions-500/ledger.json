@@ -18,14 +18,14 @@
   "net_new_concepts": 500
  },
  "now": {
-  "eligible_published_ids": 148,
+  "eligible_published_ids": 151,
   "legacy_published": 131,
   "baseline_retired_or_unpublished": [],
-  "sx_published": 17
+  "sx_published": 20
  },
  "deficit": {
-  "eligible_ids": 483,
-  "net_new_concepts": 483
+  "eligible_ids": 480,
+  "net_new_concepts": 480
  },
  "complete": false,
  "counts": {
@@ -39,8 +39,8 @@
   "pending": 26,
   "withdrawn": 0,
   "accepted": 20,
-  "awaiting_verification": 3,
-  "published": 17,
+  "awaiting_verification": 0,
+  "published": 20,
   "live": null
  },
  "live": null,
@@ -119,24 +119,21 @@
     "sx_public_drinking_water_points"
    ],
    "decisions": 64,
-   "published": []
+   "published": [
+    "sx_doorstep_rations_heat_closure",
+    "sx_household_task_sharing_pregnancy",
+    "sx_public_drinking_water_points"
+   ]
   }
  ],
  "verification": {
   "batch": "2026-12-sx500",
   "sources_staged": 42,
-  "sources_checked": 34,
+  "sources_checked": 42,
   "claims_waiting_on": [
    "sx-avocado-canopy-2022",
    "sx-dairy-bolus-review",
-   "sx-delhi-anganwadi-closure-it",
-   "sx-delhi-anganwadi-closure-ie",
-   "sx-kilifi-heat-pregnancy-pilot",
-   "sx-kilifi-coping-formative",
-   "sx-dhaka-heatwave-water-ds",
-   "sx-bhubaneswar-hap-2025",
-   "sx-dhangadhi-hap-2025",
-   "sx-delhi-water-audit-gp"
+   "sx-delhi-anganwadi-closure-ie"
   ]
  },
  "searches": 38,
@@ -492,7 +489,9 @@
   "sx_crop_particle_film",
   "sx_dairy_rumen_bolus_monitoring",
   "sx_dairy_sprinkler_fan_cooling",
+  "sx_doorstep_rations_heat_closure",
   "sx_field_refrigerant_cooling_device",
+  "sx_household_task_sharing_pregnancy",
   "sx_kitchen_electric_cooking",
   "sx_livestock_feeding_time",
   "sx_onsite_cold_water_immersion",
@@ -502,6 +501,7 @@
   "sx_produce_ice_pack_shipping",
   "sx_produce_precooling",
   "sx_produce_thermal_camera_check",
+  "sx_public_drinking_water_points",
   "sx_seed_priming_heat_stage",
   "sx_skin_wetting_dry_heat",
   "sx_sowing_date_shift",
@@ -539,9 +539,9 @@
    "batch": "b03",
    "of": 3,
    "sampled": 3,
-   "claims_agree": 0,
-   "claims_differ": 0,
-   "claims_not_reread": 10,
+   "claims_agree": 8,
+   "claims_differ": 1,
+   "claims_not_reread": 1,
    "human_review": "pending"
   }
  ],

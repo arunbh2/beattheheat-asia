@@ -5,11 +5,11 @@ updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
-> 148 ways to protect people from extreme heat: passive cooling, active cooling, and the plans, rules and money that make it last, with evidence, costs and what each depends on.
+> 151 ways to protect people from extreme heat: passive cooling, active cooling, and the plans, rules and money that make it last, with evidence, costs and what each depends on.
 
 What works, and how sure are we?
 
-148 ways to protect people, each with its evidence, cost and limits.
+151 ways to protect people, each with its evidence, cost and limits.
 
 **Read first:** [Combinations that work together](#packages) · [Blind spots](#blind-spots)
 
@@ -19,7 +19,7 @@ What works, and how sure are we?
 
 Solutions library
 
-# 148 ways to protect people
+# 151 ways to protect people
 from heat, and what each needs.
 
 Passive cooling, active cooling, and the plans, rules and money that make protection last, gathered from around the world with a focus on South and Southeast Asia. Each one says how it works, whether it suits dry or humid heat, what it has done, what it costs, who acts and what could stop it.
@@ -37,7 +37,7 @@ Provision
 Shown as
 One provision at a time. Read from each record’s own wording. “Not yet assessed” lists records that do not mention the provision: silence is not a finding that it is missing. [What each provision means](https://beattheheat.asia/heat-health-and-equity/#taxonomy)
 
-148 solutions
+151 solutions
 
 **How to read this.** It is a rapid evidence map, not a ranking. The label on each solution is the strongest kind of evidence we found for it, not a score. A label describes the evidence, not how good the solution is. Most solutions have not been independently evaluated for health or income effects; each one says what is known, what is inferred and what is uncertain.
 
@@ -47,7 +47,7 @@ One provision at a time. Read from each record’s own wording. “Not yet asses
 
 **Watch: 131 ways to protect people** · 0:35 · narrated, captions in the picture
 
-## Solutions 1 to 24 of 148
+## Solutions 1 to 24 of 151
 
 - [Solar-reflective roof coatings](https://beattheheat.asia/solutions/passive_cool_roof_coating/)
 
@@ -333,7 +333,7 @@ New ideas, labelled honestly by how far they have got.
 - Design concept **Cooling finance for informal food vendors** (2026 announcement). Funded project design; deployment and results not verified in announcement. Watch for: Worker agency, demand, food safety, maintenance, trigger failure and repayment affordability. [ClimateWorks extreme-heat grantee announcement ](https://www.climateworks.org/blog/meet-the-grantees-from-our-global-call-for-extreme-heat-solutions/)
 - Design concept **Participatory structural heat adaptation trial** (Listed ongoing at October 2026 check; start date not verified). Trial design officially listed; recruitment or installed intervention status not established here. Watch for: Confirm registration, dates, protocol, measured outcomes and adverse-event reporting before changing label. [SHAPES structural adaptation trial ](https://www.aku.edu/mrtc-pk/research/Pages/Projects/Structural-Heat-Adaptation.aspx)
 
-## Every solution, A to Z 148
+## Every solution, A to Z 151
 
 Each name opens the solution’s own page. [Browse them page by page](https://beattheheat.asia/solutions/all/), with a short description of each. To see how measures can sit side by side in one setting, [explore measures that work together](https://beattheheat.asia/solutions/together/), starting with schools.
 
@@ -369,6 +369,7 @@ Each name opens the solution’s own page. [Browse them page by page](https://be
 - [Demand response and scheduled flexible loads to relieve heat-period peaks](https://beattheheat.asia/solutions/system_demand_flexibility/)
 - [Disability-inclusive outreach, communication and referral](https://beattheheat.asia/solutions/nonphysical_disability_access/)
 - [District cooling networks](https://beattheheat.asia/solutions/system_district_cooling/)
+- [Doorstep rations when early-childhood centres close for heat](https://beattheheat.asia/solutions/sx_doorstep_rations_heat_closure/)
 - [Earth–air tunnels / buried-air heat exchangers](https://beattheheat.asia/solutions/passive_earth_air_tunnel/)
 - [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/active_bldc_ceiling_fan/)
 - [Efficient DC table/pedestal fans, including solar-home-system operation](https://beattheheat.asia/solutions/active_dc_table_pedestal_fan/)
@@ -381,6 +382,7 @@ Each name opens the solution’s own page. [Browse them page by page](https://be
 - [External jaali/perforated screens](https://beattheheat.asia/solutions/passive_jaali_perforated_screens/)
 - [External louvers, including manually adjustable systems](https://beattheheat.asia/solutions/passive_external_louvers/)
 - [Fixed window overhangs/chajjas and side fins](https://beattheheat.asia/solutions/passive_fixed_window_overhangs/)
+- [Free public drinking-water points at busy places during heatwaves](https://beattheheat.asia/solutions/sx_public_drinking_water_points/)
 - [Gradual heat acclimatisation with protected work organisation](https://beattheheat.asia/solutions/nonphysical_acclimatisation/)
 - [Heat action plans with a seasonal responsibility matrix](https://beattheheat.asia/solutions/nonphysical_heat_action_plan/)
 - [Heat surge staffing, triage and referral coordination](https://beattheheat.asia/solutions/nonphysical_surge_referral/)
@@ -454,6 +456,7 @@ Each name opens the solution’s own page. [Browse them page by page](https://be
 - [Shade-tree agroforestry for crops](https://beattheheat.asia/solutions/passive_crop_agroforestry/)
 - [Shaded thermal mass with a heat-rejection strategy](https://beattheheat.asia/solutions/passive_thermal_mass/)
 - [Shared solar-powered food cold rooms](https://beattheheat.asia/solutions/active_solar_community_cold_room/)
+- [Sharing heavy household work in hot weather during pregnancy and after birth](https://beattheheat.asia/solutions/sx_household_task_sharing_pregnancy/)
 - [Shift sowing dates so the crop's sensitive stage avoids the hottest weeks](https://beattheheat.asia/solutions/sx_sowing_date_shift/)
 - [Silvopasture: trees integrated with grazing livestock](https://beattheheat.asia/solutions/passive_silvopasture/)
 - [Skin wetting instead of electric fans in very hot, dry heat](https://beattheheat.asia/solutions/sx_skin_wetting_dry_heat/)

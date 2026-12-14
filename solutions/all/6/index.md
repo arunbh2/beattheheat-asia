@@ -109,6 +109,18 @@ Plans, work and moneyDry and humid heatOfficial guidance or data
 
 Contract for service hours, staffing, maintenance and performance reporting, not just asset delivery.
 
+- [Doorstep rations when early-childhood centres close for heat](https://beattheheat.asia/solutions/sx_doorstep_rations_heat_closure/)
+
+Plans, work and moneyDry heatReported, not evaluated
+
+When early-childhood and nutrition centres close for a heatwave, deliver the rations children and mothers would have received there to their homes for the…
+
+- [Free public drinking-water points at busy places during heatwaves](https://beattheheat.asia/solutions/sx_public_drinking_water_points/)
+
+Plans, work and moneyDry and humid heatOfficial guidance or data
+
+For the heat season, a water utility, city corporation or police service sets up free drinking-water points (tanks, mobile vans, kiosks or dispensers) at…
+
 - [Move livestock feeding to the cool hours](https://beattheheat.asia/solutions/sx_livestock_feeding_time/)
 
 Practices and operationsHumid heatMeasured in a study
@@ -144,18 +156,6 @@ Cool vegetables and fruit quickly after harvest (with cold water, forced air or 
 Practices and operationsDry and humid heatMeasured in a study
 
 Add betaine to poultry feed during hot periods, at the levels tested in trials, as part of feeding under heat stress.
-
-- [Ice slurry or cold drinks for workers in the heat](https://beattheheat.asia/solutions/sx_worker_cold_drink_ice_slurry/)
-
-Practices and operationsDry and humid heatMeasured in a study
-
-Provide ice slurry or cold drinks to workers before and between bouts of work in hot conditions.
-
-- [Recovery cooling between tasks for workers in heavy protective clothing](https://beattheheat.asia/solutions/sx_ppe_recovery_cooling/)
-
-Practices and operationsDry and humid heatMeasured in a study
-
-Between tasks, have workers in heavy protective clothing take it off and cool down with forearm immersion or towels, cool drinks and a fan or mist.
 
 ---
 Human edition: https://beattheheat.asia/solutions/all/6/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

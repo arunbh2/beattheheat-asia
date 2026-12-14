@@ -1,8 +1,8 @@
 {
  "/": {
-  "hash": "7fd3ced61290b4d0",
+  "hash": "d6c3323888f6d642",
   "changed": "2026-12-14",
-  "t": "bb167c1e023c99ec"
+  "t": "2cbbcaac70420af6"
  },
  "/.agents/skills/stick-scene/site/": {
   "hash": "8f7caeca0429bc3f",
@@ -17000,9 +17000,9 @@
   "t": "009a5ec334f3abe6"
  },
  "/act/": {
-  "hash": "e0c01a205ad783f9",
+  "hash": "ac1333465c51afb5",
   "changed": "2026-12-14",
-  "t": "5bebde1e8320cfeb"
+  "t": "0cde0d492119f072"
  },
  "/act/workplace-heat-law/": {
   "hash": "90b16815aa3f41c6",
@@ -17565,9 +17565,9 @@
   "t": "b1b969395a8fe073"
  },
  "/for-ai/": {
-  "hash": "cbb69fd58ed5ac24",
+  "hash": "d0124bc157b1a2c3",
   "changed": "2026-12-14",
-  "t": "fb8730c423e57781"
+  "t": "a684103c92077263"
  },
  "/fund/": {
   "hash": "60367581644d8bc2",
@@ -19752,9 +19752,9 @@
   "t": "a53b52868e57ec20"
  },
  "/paths/funder/": {
-  "hash": "3afb42a68185d570",
+  "hash": "dfe8193216b394e8",
   "changed": "2026-12-14",
-  "t": "ce75d5823fbebe82"
+  "t": "80cc695beba30bb2"
  },
  "/paths/health/": {
   "hash": "7515e4902dde7982",
@@ -20542,9 +20542,9 @@
   "t": "74927764ed1f5879"
  },
  "/solutions/": {
-  "hash": "117718e4dffab1a9",
+  "hash": "f0a82778114df36b",
   "changed": "2026-12-14",
-  "t": "51123f5db7445beb"
+  "t": "f4552d8ad40a59ef"
  },
  "/solutions/active_bldc_ceiling_fan/": {
   "hash": "75c6d731f24d6cc2",
@@ -20652,14 +20652,14 @@
   "t": "da57fc93ece30cb1"
  },
  "/solutions/all/6/": {
-  "hash": "ff4ea25711433f16",
+  "hash": "8e81c915a2c61258",
   "changed": "2026-12-14",
-  "t": "8be02e928c894a12"
+  "t": "cbad4c6d107ee667"
  },
  "/solutions/all/7/": {
-  "hash": "53b5ea5c60192d73",
-  "changed": "2026-10-01",
-  "t": "4da7958a431e1e3f"
+  "hash": "b796fb3553e61f1c",
+  "changed": "2026-12-14",
+  "t": "d2b64a2b9a292bf1"
  },
  "/solutions/nonphysical_acclimatisation/": {
   "hash": "d6f819e3d4f5b20c",
@@ -21146,10 +21146,20 @@
   "changed": "2026-12-14",
   "t": "e0bde950dea15fc4"
  },
+ "/solutions/sx_doorstep_rations_heat_closure/": {
+  "hash": "251251334fc69d02",
+  "changed": "2026-10-01",
+  "t": "40cfbfcb1b4449cf"
+ },
  "/solutions/sx_field_refrigerant_cooling_device/": {
   "hash": "9b78cbba2a18da16",
   "changed": "2026-10-01",
   "t": "fc926829ae84066d"
+ },
+ "/solutions/sx_household_task_sharing_pregnancy/": {
+  "hash": "99388969c282b62f",
+  "changed": "2026-12-14",
+  "t": "00801fbfd0297c64"
  },
  "/solutions/sx_kitchen_electric_cooking/": {
   "hash": "61d6d27c175bbad3",
@@ -21195,6 +21205,11 @@
   "hash": "eadbecd7c2b93d2c",
   "changed": "2026-10-01",
   "t": "2cd028fbed16dd26"
+ },
+ "/solutions/sx_public_drinking_water_points/": {
+  "hash": "6dc4cf490ef143d8",
+  "changed": "2026-10-01",
+  "t": "77fa7216dbbcfa10"
  },
  "/solutions/sx_seed_priming_heat_stage/": {
   "hash": "74ef898ab5cb74bf",

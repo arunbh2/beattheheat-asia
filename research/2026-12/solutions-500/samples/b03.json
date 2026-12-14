@@ -11,22 +11,36 @@
     {
      "k": "implemented",
      "source": "sx-dhaka-heatwave-water-ds",
-     "reread": "not re-read: the source check captured no passage"
+     "shown": true,
+     "reread": "differs: check by hand",
+     "quotes_missing": [],
+     "numbers_missing": [
+      "2024"
+     ]
     },
     {
      "k": "guidance",
      "source": "sx-bhubaneswar-hap-2025",
-     "reread": "not re-read: the source check captured no passage"
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
     },
     {
      "k": "guidance",
      "source": "sx-dhangadhi-hap-2025",
-     "reread": "not re-read: the source check captured no passage"
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
     },
     {
      "k": "contrary",
      "source": "sx-delhi-water-audit-gp",
-     "reread": "not re-read: the source check captured no passage"
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
     }
    ]
   },
@@ -37,22 +51,34 @@
     {
      "k": "implemented",
      "source": "sx-kilifi-heat-pregnancy-pilot",
-     "reread": "not re-read: the source check captured no passage"
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
     },
     {
      "k": "outcome",
      "source": "sx-kilifi-heat-pregnancy-pilot",
-     "reread": "not re-read: the source check captured no passage"
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
     },
     {
      "k": "contrary",
      "source": "sx-kilifi-heat-pregnancy-pilot",
-     "reread": "not re-read: the source check captured no passage"
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
     },
     {
      "k": "contrary",
      "source": "sx-kilifi-coping-formative",
-     "reread": "not re-read: the source check captured no passage"
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
     }
    ]
   },
@@ -63,7 +89,10 @@
     {
      "k": "does",
      "source": "sx-delhi-anganwadi-closure-it",
-     "reread": "not re-read: the source check captured no passage"
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
     },
     {
      "k": "does",
