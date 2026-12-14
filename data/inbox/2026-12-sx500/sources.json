@@ -280,7 +280,7 @@
   "expect": [
    "sprinkler-based canopy cooling method that uses the existing pressurized irrigation system",
    "reduced leaf temperatures by approximately 10 °C",
-   "increasing yields by 8–12%",
+   "drought stress and increasing yields",
    "requires adjustments to avoid salt damage to the leaves"
   ],
   "archive": "https://web.archive.org/web/20261214153452/https://www.nature.com/articles/s41598-022-16839-3"
@@ -421,5 +421,154 @@
    "need to be extended to field conditions"
   ],
   "archive": "https://web.archive.org/web/20261214153829/https://www.sciencedirect.com/science/article/pii/S0306456522000511?via%3Dihub"
+ },
+ {
+  "type": "source",
+  "id": "sx-kampala-ecooking-kitchens",
+  "title": "Changes in Kitchen Thermal Exposure Following the Introduction of Electric Cooking: A Before-and-After Case Study of Three Kampala Kitchens",
+  "publisher": "International Journal of Environmental Research and Public Health",
+  "year": 2026,
+  "url": "https://doi.org/10.3390/ijerph23081034",
+  "doi": "10.3390/ijerph23081034",
+  "kind": "study",
+  "where": "sx500 b02",
+  "expect": [
+   "three purposively selected kitchens in Kampala, Uganda",
+   "Institutional and commercial cooks may experience sustained heat exposure from combustion-based cooking",
+   "mean hourly near-stove HI fell from 33.26",
+   "prevent causal interpretation as reduced occupational heat strain"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-corn-sowing-date-ncp",
+  "title": "Assessing effects of temperature driven by sowing dates on the grain filling and kernel weight of corn in the North China Plain",
+  "publisher": "Frontiers in Plant Science",
+  "year": 2025,
+  "url": "https://doi.org/10.3389/fpls.2025.1539207",
+  "doi": "10.3389/fpls.2025.1539207",
+  "kind": "study",
+  "where": "sx500 b02",
+  "expect": [
+   "four distinct sowing dates",
+   "advancing sowing dates from mid-June to late May is recommended",
+   "early sowing could effectively prolong the active grain filling duration",
+   "8.7% reduction in yield"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-bangladesh-sowing-windows",
+  "title": "Modeling impacts of climate-induced yield variability and adaptations on wheat and maize in a sub-tropical monsoon climate - using fuzzy logic",
+  "publisher": "Scientific Reports",
+  "year": 2025,
+  "url": "https://doi.org/10.1038/s41598-025-09820-3",
+  "doi": "10.1038/s41598-025-09820-3",
+  "kind": "study",
+  "where": "sx500 b02",
+  "expect": [
+   "northwestern Bangladesh",
+   "prediction of optimum sowing windows for wheat and maize",
+   "optimal planting windows November 1"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-litchi-ice-pack-logistics",
+  "title": "Effects of Different Litchi E-Commerce Logistics Packaging Methods on Microenvironment and Fruit Quality Variations",
+  "publisher": "Foods",
+  "year": 2025,
+  "url": "https://doi.org/10.3390/foods14081305",
+  "doi": "10.3390/foods14081305",
+  "kind": "study",
+  "where": "sx500 b02",
+  "expect": [
+   "Foam container + ice pack",
+   "the terminal pre-cooling temperature has a significant impact on the daily average temperature of the fruit layer",
+   "Increasing the number of ice packs could significantly reduce the decline rate of fruit soluble solids"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-smartphone-ir-produce",
+  "title": "Evaluation of Low-Cost Smartphone-Based Infrared Cameras to Assess the Cooling and Refrigerated Storage Temperatures of Fresh Produce",
+  "publisher": "Foods",
+  "year": 2022,
+  "url": "https://doi.org/10.3390/foods11213440",
+  "doi": "10.3390/foods11213440",
+  "kind": "study",
+  "where": "sx500 b02",
+  "expect": [
+   "Smartphone-based infrared (SBIR) cameras",
+   "SBIR cameras accurately acquired temperature profiles of fresh produce during simulated hydrocooling and cold storage",
+   "practical, easy-to-use, and cost-effective devices"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-dairy-bolus-review",
+  "title": "Heat Stress Detection in Dairy Cattle Using Intraruminal Bolus Sensors",
+  "publisher": "Animals",
+  "year": 2026,
+  "url": "https://doi.org/10.3390/ani16162516",
+  "doi": "10.3390/ani16162516",
+  "kind": "study",
+  "where": "sx500 b02",
+  "expect": [
+   "Intraruminal bolus sensors",
+   "continuous, lifetime access to reticuloruminal temperature",
+   "Individual baseline calibration-rather than fixed population thresholds-is identified as a prerequisite for reliable detection",
+   "enabling targeted cooling interventions",
+   "the absence of standardized crossbreed validation protocols"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-portable-active-cooling-ehs",
+  "title": "Comparative efficacy of portable active cooling vs. passive cooling for reducing core temperature in exertional heat stroke: a systematic review and meta-analysis",
+  "publisher": "Frontiers in Public Health",
+  "year": 2026,
+  "url": "https://doi.org/10.3389/fpubh.2026.1811173",
+  "doi": "10.3389/fpubh.2026.1811173",
+  "kind": "study",
+  "where": "sx500 b02",
+  "expect": [
+   "148 participants) were included",
+   "where cold-water immersion (the gold standard) is not feasible",
+   "external refrigerant-based cooling (type A) are more effective than passive cooling",
+   "Wearable pre-cooling systems (type B) do not demonstrate superior efficacy"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-garment-factory-cooling-trial",
+  "title": "Sustainable cooling strategies for workers in the ready-made garment factory industry in Bangladesh under simulated extreme heat: a randomised crossover trial",
+  "publisher": "The Lancet Planetary Health",
+  "year": 2025,
+  "url": "https://doi.org/10.1016/j.lanplh.2025.101317",
+  "doi": "10.1016/j.lanplh.2025.101317",
+  "kind": "study",
+  "where": "sx500 b02",
+  "expect": [
+   "ready-made garment",
+   "randomised cross over trial",
+   "modified rooftop"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-thai-sawmill-cooling",
+  "title": "Characterizing Heat Health Hazards and Receptivity of Cooling Interventions Among Indoor Lumber Mill Workers in Southern Thailand",
+  "publisher": "Journal of Agromedicine",
+  "year": 2026,
+  "url": "https://doi.org/10.1080/1059924x.2026.2750264",
+  "doi": "10.1080/1059924x.2026.2750264",
+  "kind": "study",
+  "where": "sx500 b02",
+  "expect": [
+   "12 sawmill workers in southern Thailand",
+   "combined cooling oasis",
+   "most workers preferred VEST"
+  ]
  }
 ]

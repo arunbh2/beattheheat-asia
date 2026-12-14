@@ -18,27 +18,27 @@
   "net_new_concepts": 500
  },
  "now": {
-  "eligible_published_ids": 137,
+  "eligible_published_ids": 141,
   "legacy_published": 131,
   "baseline_retired_or_unpublished": [],
-  "sx_published": 6
+  "sx_published": 10
  },
  "deficit": {
-  "eligible_ids": 494,
-  "net_new_concepts": 494
+  "eligible_ids": 490,
+  "net_new_concepts": 490
  },
  "complete": false,
  "counts": {
-  "candidates_raw_leads": 264,
-  "screened": 14,
-  "duplicate": 2,
-  "merged": 2,
+  "candidates_raw_leads": 276,
+  "screened": 25,
+  "duplicate": 3,
+  "merged": 3,
   "rejected": 0,
-  "held": 1,
-  "pending": 3,
-  "accepted": 6,
-  "awaiting_verification": 0,
-  "published": 6,
+  "held": 2,
+  "pending": 6,
+  "accepted": 11,
+  "awaiting_verification": 1,
+  "published": 10,
   "live": null
  },
  "live": null,
@@ -64,15 +64,38 @@
     "sx_seed_priming_heat_stage",
     "sx_produce_precooling"
    ]
+  },
+  {
+   "batch": "b01",
+   "date": "2026-12-14",
+   "note": "Feed additives for poultry, orchard canopy cooling, particle films on crops, cold drinks for workers (including a null field result), recovery cooling for firefighters",
+   "records": [
+    "sx_poultry_betaine_feed",
+    "sx_orchard_canopy_cooling",
+    "sx_crop_particle_film",
+    "sx_worker_cold_drink_ice_slurry",
+    "sx_ppe_recovery_cooling"
+   ],
+   "decisions": 6,
+   "published": [
+    "sx_poultry_betaine_feed",
+    "sx_orchard_canopy_cooling",
+    "sx_crop_particle_film",
+    "sx_worker_cold_drink_ice_slurry"
+   ]
   }
  ],
  "verification": {
   "batch": "2026-12-sx500",
-  "sources_staged": 14,
-  "sources_checked": 14,
-  "claims_waiting_on": []
+  "sources_staged": 25,
+  "sources_checked": 25,
+  "claims_waiting_on": [
+   "sx-broiler-betaine-cyclic",
+   "sx-avocado-canopy-2022",
+   "sx-firefighter-recovery"
+  ]
  },
- "searches": 31,
+ "searches": 38,
  "duplicate_links": [
   {
    "cand": "Automated soaker control to save water in dairy cooling",
@@ -97,23 +120,44 @@
    "decision": "duplicate",
    "into": "nonphysical_multilingual_migrant_access",
    "batch": "b00"
+  },
+  {
+   "cand": "Drinking-water additive with betaine, vitamin C and herbal extracts for broilers",
+   "decision": "merged",
+   "into": "sx_poultry_betaine_feed",
+   "batch": "b01"
+  },
+  {
+   "cand": "Tailored heat risk communication for older adults",
+   "decision": "duplicate",
+   "into": "nonphysical_community_heat_education",
+   "batch": "b01"
   }
  ],
  "ids_ever": [
+  "sx_crop_particle_film",
   "sx_dairy_sprinkler_fan_cooling",
   "sx_livestock_feeding_time",
   "sx_onsite_cold_water_immersion",
+  "sx_orchard_canopy_cooling",
+  "sx_poultry_betaine_feed",
+  "sx_ppe_recovery_cooling",
   "sx_produce_precooling",
   "sx_seed_priming_heat_stage",
-  "sx_skin_wetting_dry_heat"
+  "sx_skin_wetting_dry_heat",
+  "sx_worker_cold_drink_ice_slurry"
  ],
  "published_ever": [
+  "sx_crop_particle_film",
   "sx_dairy_sprinkler_fan_cooling",
   "sx_livestock_feeding_time",
   "sx_onsite_cold_water_immersion",
+  "sx_orchard_canopy_cooling",
+  "sx_poultry_betaine_feed",
   "sx_produce_precooling",
   "sx_seed_priming_heat_stage",
-  "sx_skin_wetting_dry_heat"
+  "sx_skin_wetting_dry_heat",
+  "sx_worker_cold_drink_ice_slurry"
  ],
  "reextraction": [
   {
@@ -124,8 +168,17 @@
    "claims_differ": 1,
    "claims_not_reread": 0,
    "human_review": "pending"
+  },
+  {
+   "batch": "b01",
+   "of": 5,
+   "sampled": 5,
+   "claims_agree": 11,
+   "claims_differ": 4,
+   "claims_not_reread": 0,
+   "human_review": "pending"
   }
  ],
  "failures": [],
- "next": "Write batches/b01.js (about 25 records from the leads), then node stage.js, node assemble.js and verify-sources.yml"
+ "next": "Write batches/b02.js (about 25 records from the leads), then node stage.js, node assemble.js and verify-sources.yml"
 }
