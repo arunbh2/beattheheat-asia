@@ -1,7 +1,7 @@
 ---
 title: "Can people act on a warning?"
 url: https://beattheheat.asia/plan/investment/warnings/
-updated: 2026-10-01
+updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
@@ -21,7 +21,7 @@ Import a JSON file
 
 Saving keeps this assessment in this browser on this device, and nowhere else. Anyone using this browser can open it. Describe groups by their role or work, never by name, and leave out contact details, health histories and exact addresses. You can download it as a file, and delete it at any time.
 
-## What should happen when the warning arrives?
+## What is meant to happen when the warning arrives?
 
 Limits
 

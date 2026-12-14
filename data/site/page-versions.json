@@ -19822,9 +19822,9 @@
   "t": "68cd060bf573dff5"
  },
  "/plan/investment/": {
-  "hash": "50b6e9acf7b53508",
-  "changed": "2026-10-01",
-  "t": "7d9af8362a03b058"
+  "hash": "6b98dccd2134ab13",
+  "changed": "2026-12-14",
+  "t": "046b41a40c430ca0"
  },
  "/plan/investment/compare/": {
   "hash": "5baa3fdbff230a2d",
@@ -19862,9 +19862,9 @@
   "t": "1cdc7dc8b6a80d4d"
  },
  "/plan/investment/sectors/energy/": {
-  "hash": "d489e6281d166756",
-  "changed": "2026-10-01",
-  "t": "23f58bda81aae037"
+  "hash": "b2b28dcee49087b6",
+  "changed": "2026-12-14",
+  "t": "2c9f5af9c6e5a14b"
  },
  "/plan/investment/sectors/health/": {
   "hash": "fe339f5bccfcbed0",
@@ -19887,9 +19887,9 @@
   "t": "68a036b383f02897"
  },
  "/plan/investment/warnings/": {
-  "hash": "973a0bd8692fce3b",
-  "changed": "2026-10-01",
-  "t": "49afe8e5971f337b"
+  "hash": "02dd78d20f385593",
+  "changed": "2026-12-14",
+  "t": "c45447b6391f9492"
  },
  "/plan/national/": {
   "hash": "2c026a95dd3f5bcd",

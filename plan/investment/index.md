@@ -1,7 +1,7 @@
 ---
 title: "Assess a heat investment"
 url: https://beattheheat.asia/plan/investment/
-updated: 2026-10-01
+updated: 2026-12-14
 licence: CC BY 4.0
 ---
 

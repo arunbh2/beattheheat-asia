@@ -1,7 +1,7 @@
 ---
 title: "Energy: heat investment workbook"
 url: https://beattheheat.asia/plan/investment/sectors/energy/
-updated: 2026-10-01
+updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
@@ -61,7 +61,7 @@ Compound failures to test in this sector: Extreme heat with a grid failure; High
 
 ## Sector assessment
 
-What must keep running, and when does demand peak?
+What needs to keep running, and when does demand peak?
 
 How sure is this?
 
