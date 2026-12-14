@@ -250,6 +250,8 @@
   var lastUndo = null;
   function removeKey(key) {
     var i = key.indexOf(":"), type = key.slice(0, i), id = key.slice(i + 1), name = title(type, id) || id;
+    // the row goes at once, so nothing removed lingers while the lists are read again
+    [].forEach.call(document.querySelectorAll("[data-my-saved] li[data-key]"), function (li) { if (li.getAttribute("data-key") === key) li.parentNode.removeChild(li); });
     if (M.OWN.indexOf(type) > -1) { var r = M.readStore(get(M.KEY)).store, at = -1; r.refs.forEach(function (x, n) { if (x.type === type && x.id === id) at = n; }); var base = r.reviewed[key]; M.remove(r, type, id); my = r; saveMy();
       status("Removed " + name + ".", function () { var s = M.readStore(get(M.KEY)).store; if (!M.has(s, type, id)) { s.refs.splice(Math.max(0, at), 0, { type: type, id: id }); if (base) s.reviewed[key] = base; my = s; saveMy(); } }); }
     else { var k = type === "opportunity" ? "cs-opp-saved" : type === "signal" ? "cs-signals-saved" : "cs-opp-searches", a = list(k), pos = a.indexOf(id); if (pos > -1) a.splice(pos, 1); setList(k, a);
