@@ -73,5 +73,95 @@ for (const r of require("../data/core/HEATWAVE_DAY.json")) {
   else if (!G.found(g[0], g[1])) bad.push(`HEATWAVE_DAY ${r.time}: the source check did not find every term its fact rests on in ${g[0]}`);
 }
 
+// 7. the opening's contract (Phase 5A, docs/homepage-opening.md): read from the built page, so a check of a mutated copy
+//    (the fixtures below) fails the same way. Returns the problems found in one page's text.
+const T = require("./home-text.js"), D2 = Object.assign({}, require("./data-blocks.js")());
+const HI = require("./heat-investment-text.js"), CAPS = JSON.parse(fs.readFileSync(path.join(ROOT, "plan", "investment", "capabilities.json"), "utf8")).capabilities;
+const SCHOOL = require("./solution-pathways.js").pathways.some(p => p.id === T.DO.school.group);
+const WANT = { cities: D2.CITY_PROFILES.length, solutions: C.solutions, studies: C.studies, sources: C.sources };
+function contract(page) {
+  const out = [], m = (page.match(/<main[\s\S]*<\/main>/) || [""])[0];
+  const op = (m.match(/<section class="hp-open"[\s\S]*?<\/section>/) || [""])[0];
+  if (!op) return ["the opening section (.hp-open) is missing: rebuild"];
+  const h1 = [...page.matchAll(/<h1[^>]*>([^<]*)<\/h1>/g)];
+  if (h1.length !== 1 || h1[0][1] !== T.OPEN.h) out.push(`the page needs exactly one h1, "${T.OPEN.h}"`);
+  const my = op.match(/<a class="hp-id__my" href="([^"]*)"[^>]*data-hp-my>/);
+  if (!my || my[1] !== "/my/") out.push("the opening has no My Common Shade link to /my/ beside the regional label (a footer or menu link does not count)");
+  if (!op.includes(`<p class="hp-q">${T.OPEN.q.replace(/&/g, "&amp;")}</p>`)) out.push("the opening's question is not the words in tools/home-text.js OPEN.q");
+  if (!/<form class="hp-search" role="search" action="\/sources\/" data-hp-search>/.test(op) || !/<input id="hp-q"[^>]*placeholder="City, topic or question"/.test(op) || !op.includes(`for="hp-q">${T.OPEN.searchLabel}<`)) out.push("the search form lost [data-hp-search], #hp-q, its placeholder or its label");
+  const cta = op.match(/<p class="hp-fig__go"><a class="btn btn--cta" href="([^"]*)"/);
+  if (!cta || cta[1] !== "/story/#map-stage") out.push(`the orange map action goes to ${cta ? cta[1] : "nowhere"}, not /story/#map-stage (the stage, not the chapter heading)`);
+  const heat = [...op.matchAll(/<a href="([^"]*)" tabindex="-1" data-id="heat">/g)];
+  if (heat.length !== 1 || heat[0][1] !== "/story/#map-stage") out.push("the map's centre does not open /story/#map-stage");
+  if ((op.match(/class="btn btn--cta"/g) || []).length !== 1) out.push("the opening needs exactly one orange action");
+  const counts = [...((op.match(/<ul class="hp-counts">([\s\S]*?)<\/ul>/) || [, ""])[1]).matchAll(/<a href="([^"]*)"[^>]*aria-label="([^"]*)"><b>([^<]*)<\/b><span>([^<]*)<\/span><\/a>/g)];
+  const wantC = T.OPEN.counts.map(([t, u, k]) => [u, n(WANT[k]), t]);
+  if (counts.length !== 4) out.push(`the opening shows ${counts.length} linked measures, not four (each a number and its visible label)`);
+  else wantC.forEach(([u, v, t], i) => { const c = counts[i]; if (c[1] !== u || c[3] !== v || c[4] !== t || !c[2].startsWith(`${v} ${t.toLowerCase()}`)) out.push(`measure ${i + 1} reads ${c[3]} ${c[4]} -> ${c[1]}; the build says ${v} ${t} -> ${u}`); });
+  const tasks = [...((op.match(/<ul class="hp-tasks">([\s\S]*?)<\/ul>/) || [, ""])[1]).matchAll(/<a href="([^"]*)"[^>]*><span>([^<]*)<\/span>/g)].map(x => x[1] + " " + x[2]);
+  if (tasks.join("|") !== T.OPEN.tasks.map(([u, t]) => u + " " + t).join("|")) out.push("the six task links are not OPEN.tasks, in order");
+  const eg = [...op.matchAll(/<a href="\/story\/#([a-z]+)"[^>]*data-eg="([a-z]+)">/g)].map(x => x[1] === x[2] ? x[1] : "?");
+  if (eg.join() !== T.MAP.eg.map(e => e[1]).join()) out.push(`the named consequences under the map are ${eg.join(", ") || "missing"}, not ${T.MAP.eg.map(e => e[1]).join(", ")}`);
+  if (!op.includes(`<summary>${T.MAP.key(ctx.SYSTEMS.length)}</summary>`)) out.push(`the key's summary does not read "${T.MAP.key(ctx.SYSTEMS.length)}"`);
+  // what a returning reader saved never reaches the page's addresses
+  if (/href="[^"]*[?&#](?:city|plan|q|place|title|role)=/i.test(op) || /data-hp-my[^>]*href="[^"]*\?/.test(op)) out.push("a link in the opening carries a query that could hold a reader's saved work");
+  // the bands in reading order, after the jump links
+  const at = id => m.indexOf(`id="${id}"`), order = ["do", "sectors", "scale", "evidence", "day"];
+  if (order.some(id => at(id) < 0) || order.some((id, i) => i && at(id) < at(order[i - 1])) || m.indexOf('class="hp-jump"') > at("do")) out.push(`the bands are not in the order jump links, ${order.join(", ")}`);
+  const jumps = [...((m.match(/<nav class="hp-jump"[\s\S]*?<\/ul>/) || [""])[0]).matchAll(/href="#([a-z]+)"/g)].map(x => x[1]);
+  if (!jumps.length || jumps.some(id => at(id) < 0)) out.push("a jump link under the opening points at no band");
+  if (!jumps.includes("sectors")) out.push("the jump links do not reach the sector lenses in one action");
+  // the decision that opens #do: its five tasks are the capabilities' own routes, in their order
+  const dob = (m.match(/<section class="hp-band" id="do"[\s\S]*?<\/section>/) || [""])[0];
+  const inv = [...((dob.match(/<details class="hp-inv__tasks"[\s\S]*?<\/details>/) || [""])[0]).matchAll(/href="([^"]*)"/g)].map(x => x[1]);
+  if (inv.join() !== CAPS.map(c => c.route).join()) out.push(`the five investment tasks are ${inv.join(", ") || "missing"}, not the routes in plan/investment/capabilities.json`);
+  if (!dob.includes('href="/plan/investment/"') || dob.indexOf('href="/plan/investment/"') > dob.indexOf('class="hp-routes"')) out.push("#do does not open on Assess a heat investment");
+  if (!dob.includes(T.DO.lead.note)) out.push("the investment route lost its note that testing with practitioners is pending");
+  const sch = dob.includes(`href="${T.DO.school.href}"`);
+  if (sch !== SCHOOL) out.push(SCHOOL ? "the school question is missing from #do" : `#do links ${T.DO.school.href}, but no schools group is published`);
+  if (sch && !dob.includes(T.DO.school.note)) out.push("the school question lost its note that the grouping does not establish a combined effect");
+  // nothing heavy is fetched on a normal visit
+  ["solutions/index.json", "solutions/equity.json", "city-options.json", "capabilities.json", "projection.json", "data.js", "script.js"].forEach(f => { if (page.includes(`"/${f}`) || page.includes(`'/${f}`) || page.includes(`/${f}"`)) out.push(`the homepage names /${f}, which it is not meant to load`); });
+  if (Buffer.byteLength(page) > 220 * 1024) out.push(`index.html is ${Buffer.byteLength(page)} bytes, over 225,280`);
+  return out;
+}
+contract(html).forEach(p => bad.push(p));
+// the plan's own words for the five tasks reach the page as the capabilities define them
+HI.CAPS.forEach(c => { const r = HI.ROUTES.find(x => x.key === c.key); if (!CAPS.some(k => k.route === r.path)) bad.push(`capability ${c.key} is not in plan/investment/capabilities.json: rebuild`); });
+
+// 8. the fixtures: each broken copy must fail, naming the fault, so the contract above can catch a regression
+const FIX = [
+  ["the map action back to the chapter heading", h => h.replace('<p class="hp-fig__go"><a class="btn btn--cta" href="/story/#map-stage"', '<p class="hp-fig__go"><a class="btn btn--cta" href="/story/#explore"'), /orange map action/],
+  ["a wrong count", h => h.replace(/(<ul class="hp-counts"><li><a [^>]*><b>)[\d,]+/, "$1999999"), /measure 1/],
+  ["a count label hidden", h => h.replace(/(<ul class="hp-counts">[\s\S]*?)<span>Studies<\/span>/, "$1<span></span>"), /linked measures|measure 3/],
+  ["My Common Shade only in the footer", h => h.replace(/ data-hp-my>/, ">"), /My Common Shade link/],
+  ["a saved place in the workspace link", h => h.replace('href="/my/" data-goatcounter-click="home-my"', 'href="/my/?city=akola" data-goatcounter-click="home-my"'), /My Common Shade link|saved work/],
+  ["the school group missing", h => h.replace(`href="${T.DO.school.href}"`, 'href="/solutions/together/"'), /school/],
+  ["an investment task pointing at a placeholder", h => h.replace('href="/plan/investment/compare/"', 'href="/plan/"'), /investment tasks/],
+  ["the full library index requested", h => h.replace("</body>", '<script>fetch("/solutions/index.json")</script></body>'), /solutions\/index\.json/],
+];
+FIX.forEach(([what, f, re]) => { const broken = f(html); if (broken === html) { bad.push(`fixture "${what}" changed nothing: the contract or the page moved`); return; }
+  if (!contract(broken).some(p => re.test(p))) bad.push(`the opening contract does not catch: ${what}`); });
+
+// 9. the saved-work question (tools/home-my.js) agrees with the assessment's own reading (plan/investment/core.js) and
+//    the plan's (plan-state.js), and never counts a visit, a preference or a blank
+const W = require("./home-my.js").work, HIA = require("../plan/investment/core.js"), PS = require("../plan-state.js");
+const ask = st => { let r; W(k => (k in st ? st[k] : null), y => { r = y; }, cb => cb(PS)); return r; };
+const A = list => JSON.stringify({ format: "common-shade-heat-assessment", version: 1, rev: 1, assessments: list });
+[[{}, false], [{ "cs-visits": "9", "cs-path": "city" }, false], [{ "cs-my-v1": JSON.stringify({ version: 1, refs: [], preferences: { compare: false } }) }, false],
+ [{ "cs-my-v1": JSON.stringify({ version: 1, refs: [{ type: "city", id: "akola" }] }) }, true], [{ "cs-my-v1": "{broken" }, false],
+ [{ "cs-my-v1": JSON.stringify({ version: 9, refs: [{ type: "city", id: "akola" }] }) }, false], [{ "cs-opp-saved": '["a-listing"]' }, true], [{ "cs-opp-saved": "[]" }, false],
+ [{ "cs-signals-saved": '["sig-x"]' }, true], [{ "cs-opp-searches": '["?view=funding"]' }, true], [{ "cs-opp-searches": '["not a search"]' }, false],
+ [{ "bth-plan-v1": JSON.stringify({ levers: [] }) }, false], [{ "bth-plan-v1": JSON.stringify({ levers: ["hap"] }) }, true], [{ "bth-plan-v1": JSON.stringify({ levers: [], place: "Akola" }) }, true],
+ [{ "bth-plan-v1": JSON.stringify({ levers: [], finance: { needs: { a: { route: "budget" } } } }) }, true], [{ "bth-plan-v1": "{" }, false], [{ "bth-plan-v1": JSON.stringify({ version: 2, levers: ["hap"] }) }, false],
+ [{ "cs-national-workbook": JSON.stringify({ country: "", actions: [{}] }) }, false]].forEach(([st, want], i) => { if (ask(st) !== want) bad.push(`saved-work fixture ${i + 1} reads ${!want}, expected ${want}`); });
+[[], [{ id: "a1" }], [{ id: "a1", title: "x" }], [{ id: "a1", title: "  " }], [{ id: "a1", groups: [{ id: "g", name: "x" }] }], [{ id: "a1", indicators: { selected: ["i1"] } }],
+ [{ id: "a1", domains: { d1: { state: "unanswered" } } }], [{ id: "a1", domains: { d1: { state: "barrier" } } }], [{ id: "a1", warning: { action: "x" } }],
+ [{ id: "a1", indicators: { selected: ["ind-reach"] } }], [{ id: "a1", domains: { d1: { state: "reported" } } }], [{ id: "a1", domains: { d11: { state: "reported" } } }],
+ [{ id: "a1", domains: { d2: { answer: "  " } } }], [{ id: "a1", sector: "water" }], [{ id: "a1", sector: "space" }], [{ id: "A 1", title: "x" }]].forEach((list, i) => {
+  const t = A(list), core = HIA.readStore(t).state === "work", home = ask({ "cs-heat-assessment-v1": t });
+  if (core !== home) bad.push(`assessment fixture ${i + 1}: the homepage reads ${home}, the assessment's own reading is ${core}`); });
+if (ask({ "cs-heat-assessment-v1": A([{ id: "a1", title: "x" }]).replace("common-shade-heat-assessment", "other") })) bad.push("an assessment store of another format counts as saved work");
+
 if (bad.length) { console.log(bad.map(b => "  FAIL " + b).join("\n")); console.log(`home check: ${bad.length} problem(s)`); process.exit(1); }
 console.log(`home check passed: map matches the data (${got.size} dots, ${gotL.size} break points), ${links.length} links reach pages, old addresses forward to /story/, ${Math.round(kb)} KB`);

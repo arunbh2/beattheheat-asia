@@ -12,24 +12,46 @@ const META = {
 };
 
 const OPEN = {
-  k: "Common Shade · South and Southeast Asia",
+  // the identity row: the region on the left, the reader's own work on the right (both states go to /my/, tools/home-my.js)
+  k: "South & Southeast Asia",
+  my: { href: "/my/", t: "My Common Shade", back: "Continue my work" },
   h: "Extreme heat in Asia",
+  // the human question: each of its three examples is a consequence on the map, named under the picture (MAP.eg)
+  q: "How can one hot day lead to lost wages, power cuts or crowded clinics?",
   lede: "How heat breaks the systems people rely on, who it reaches first, and what helps.",
   sub: "An open evidence platform for city officials, health workers, unions, funders and researchers. Every claim names its source; where the evidence is thin, the pages say so.",
+  // one plain line under the opening, after the jump links
+  line: "Follow a connection on the map, then check the evidence or find a response.",
   searchLabel: "Search Common Shade",
-  searchHint: "A city, a country, a topic or a question",
+  searchHint: "City, topic or question",
   searchGo: "Search",
   tryK: "Try",
   // [label, page]: the build stops when a page does not exist
   tries: [["Dhaka", "/cities/dhaka/"], ["India", "/countries/india/"], ["Heat action plans", "/resources/heat-action-plans/india/"], ["Heat insurance", "/paying-when-heat-strikes/insurance/"], ["Workplace heat law", "/act/workplace-heat-law/"]],
-  ways: [["/story/", "Read it as a story, in five acts"], ["/paths/", "Short paths for your role"]],
+  ways: [["/paths/", "Short paths for your role"]],
+  // four linked measures, in this order; each number is read at build time (tools/build-home.js), never typed here.
+  // [label, page, key, accessible name from the figure]: cities are the published city profiles (CITY_PROFILES), the
+  // rest come from data/site/counts.json
+  counts: [["Cities", "/cities/", "cities", (n) => `${n} cities with a profile`], ["Solutions", "/solutions/", "solutions", (n) => `${n} solutions in the library`],
+    ["Studies", "/evidence-map/", "studies", (n) => `${n} studies on the evidence map`], ["Sources", "/sources/", "sources", (n) => `${n} sources cited`]],
+  // six tasks, row by row
+  tasks: [["/cities/", "Find my city"], ["/solutions/", "Compare solutions"], ["/plan/", "Plan a response"], ["/fund/", "Find funding"], ["/evidence-map/", "Check the evidence"], ["/story/", "Read the story"]],
+  // jump links to the bands below; the day band is the Heat Clock while CLOCK.on, otherwise A day in the heat
+  jumpK: "On this page",
+  jump: (clock) => [["do", "Assessment & planning"], ["sectors", "Sectors"], ["scale", "Collections"], ["evidence", "Evidence checks"], ["day", clock ? "Heat Clock" : "A day in the heat"]],
 };
 
 const MAP = {
-  label: "The map of extreme heat",
+  label: "The map of extreme heat: heat at the centre, the systems around it and their consequences in the outer rings",
   caption: (n) => `Extreme heat at the centre, ${n.systems} systems around it, ${n.consequences} consequences, ${n.loops} vicious cycles and ${n.levers} places where a cycle can be broken. Every link is sourced; where the evidence is thin, the map says so.`,
   go: "Open the interactive map",
+  // three consequences named in the question, each a dot on the map ([label, consequence id]); the build stops if an id
+  // is no longer on the map, and the dot beside each takes its system's colour
+  egK: "Follow one consequence",
+  eg: [["Lost wages", "lost"], ["Power cuts", "power"], ["Crowded clinics", "hsys"]],
+  key: (n) => `All ${n} systems and how to read the map`,
   sysK: "Start from a system",
+  text: ["/the-web/", "The same map as text, one consequence at a time"],
 };
 
 const SCALE = {
@@ -63,6 +85,15 @@ const DO = {
       more: [["/print/", "Printable sheets"], ["/use-with-ai/", "Evidence packs for your own AI"], ["/cite/", "How to cite Common Shade"]] }],
   // one quiet text link back to what a reader kept in this browser (Phase 5)
   my: { href: "/my/", t: "My Common Shade", p: "Return to the places, evidence and decisions you saved in this browser." },
+  // the band opens on a decision (Phase 5A): the investment check, its five tasks and one school question. The five
+  // routes and their order come from tools/heat-investment-text.js (CAPS and ROUTES, which also write
+  // plan/investment/capabilities.json); each label here names which of their own words to show ("action" or "h1")
+  lead: { q: "What needs to keep working during extreme heat?", p: "Check who can use a proposed investment, compare options and decide what to measure.",
+    go: ["/plan/investment/", "Assess a heat investment"], note: "Testing with practitioners is still pending.", more: "Choose a specific task",
+    label: { gender: "action", sectors: "action", compare: "h1", warnings: "h1", indicators: "action" } },
+  // shown only while /solutions/together/ publishes a schools group (tools/solution-pathways.js)
+  school: { q: "Which measures could work together at a school?", href: "/solutions/together/#schools", group: "schools",
+    note: "The library groups these measures for comparison. It does not establish their combined effect." },
 };
 
 const EVIDENCE = {

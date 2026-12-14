@@ -43,10 +43,13 @@ const OUT = path.join(__dirname, "map.svg");
       if (tag !== "g" && tag !== "svg") attrs.push(`class="${cls(PROPS.map(pr => pr + ":" + cs.getPropertyValue(pr)).join(";"))}${kind}"`);
       const inner = tag === "text" ? [...el.childNodes].map(c => c.nodeType === 3 ? c.textContent.replace(/&/g, "&amp;").replace(/</g, "&lt;") : walk(c, depth + 1)).join("") : [...el.children].map(c => walk(c, depth + 1)).join("");
       if (tag === "g" && !attrs.length && !(el.classList.contains("node") && el.getAttribute("data-id")) && !el.classList.contains("lever")) return inner;
-      const node = `<${tag}${attrs.length ? " " + attrs.join(" ") : ""}>${inner}</${tag}>`;
-      // every dot and break point is a link into the interactive map (pointer users; keyboard users have the legend)
-      if (el.classList.contains("node") && el.getAttribute("data-id")) { const id = el.getAttribute("data-id"); const t = label(el).replace(/&/g, "&amp;").replace(/</g, "&lt;"); return `<a href="/story/#${id === "heat" ? "explore" : id}" tabindex="-1" aria-label="${t.replace(/"/g, "&quot;")}" data-id="${id}"><title>${t}</title>${node}</a>`; }
-      if (el.classList.contains("lever")) { const id = el.getAttribute("data-lever"); const t = label(el).replace(/&/g, "&amp;").replace(/</g, "&lt;"); return `<a href="/story/#break-${id}" tabindex="-1" aria-label="${t.replace(/"/g, "&quot;")}" data-lever="${id}"><title>${t}</title>${node}</a>`; }
+      // a shape with nothing inside closes itself (the HTML parser reads SVG this way), which keeps the homepage under its limit
+      const open = `<${tag}${attrs.length ? " " + attrs.join(" ") : ""}`, node = inner === "" && tag !== "text" && tag !== "g" ? open + "/>" : `${open}>${inner}</${tag}>`;
+      // every dot and break point is a link into the interactive map (pointer users; keyboard users have the named links and
+      // the key beside it); its <title> names it, so no aria-label repeats the words. The centre opens the whole map at its
+      // stage (#map-stage), the same place as the labelled button under the picture; #explore stays the chapter's own address
+      if (el.classList.contains("node") && el.getAttribute("data-id")) { const id = el.getAttribute("data-id"); const t = label(el).replace(/&/g, "&amp;").replace(/</g, "&lt;"); return `<a href="/story/#${id === "heat" ? "map-stage" : id}" tabindex="-1" data-id="${id}"><title>${t}</title>${node}</a>`; }
+      if (el.classList.contains("lever")) { const id = el.getAttribute("data-lever"); const t = label(el).replace(/&/g, "&amp;").replace(/</g, "&lt;"); return `<a href="/story/#break-${id}" tabindex="-1" data-lever="${id}"><title>${t}</title>${node}</a>`; }
       return node;
     };
     const body = [...src.children].map(c => walk(c, 1)).join("");
