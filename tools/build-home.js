@@ -109,17 +109,18 @@ module.exports = function buildHome() {
   // the band opens on a decision: the heat investment check, its five tasks (one native disclosure, open on wide screens
   // by a small script that respects the reader's own choice), and one school question while the schools group is published
   const HI = require("./heat-investment-text.js"), L = T.DO.lead;
-  const caps = HI.CAPS.map(c => { const r = HI.ROUTES.find(x => x.key === c.key); const w = L.label[c.key];
-    if (!r || !w) throw new Error(`build-home: capability ${c.key} has no route or no label choice in DO.lead.label`); return [r.path, w === "h1" ? r.h1 : c.action]; });
+  const caps = HI.CAPS.map(c => { const r = HI.ROUTES.find(x => x.key === c.key); const w = L.label[c.key] || "action";
+    if (!r) throw new Error(`build-home: capability ${c.key} has no route in tools/heat-investment-text.js ROUTES`); return [r.path, w === "h1" ? r.h1 : c.action]; });
   if (!HI.ROUTES.some(r => r.path === L.go[0])) throw new Error(`build-home: ${L.go[0]} is not an investment route`);
   const SCH = T.DO.school, schoolOn = require("./solution-pathways.js").pathways.some(p => p.id === SCH.group);
   const school = schoolOn ? `<p class="hp-school">${a(SCH.href, esc(SCH.q) + arrow, "hp-arrow", "do-school")}<small>${esc(SCH.note)}</small></p>` : "";
   const lead = `<div class="hp-inv"><div class="hp-inv__q"><p class="hp-inv__h">${esc(L.q)}</p><p>${esc(L.p)}</p>
 <p class="hp-inv__go">${a(L.go[0], esc(L.go[1]) + arrow, "hp-arrow", "do-invest")} <small>${esc(L.note)}</small></p>${school}</div>
 <details class="hp-inv__tasks" data-hp-open><summary>${esc(L.more)}</summary><ul>${caps.map(([u, t]) => `<li>${a(u, `<span>${esc(t)}</span>`, "", "do-invest-task")}</li>`).join("")}</ul></details></div>`;
-  const doBand = `<section class="hp-band" id="do" aria-labelledby="do-h"><div class="hp-in">${head("do", T.DO)}
+  const routes = T.DO.routes({ solutions: n(C.solutions), heatTools: n(C.heatTools) });
+  const doBand = `<section class="hp-band" id="do" aria-labelledby="do-h"><div class="hp-in">${head("do", { ...T.DO, lede: T.DO.lede(routes.length) })}
 ${lead}
-<div class="hp-routes">${T.DO.routes({ solutions: n(C.solutions), heatTools: n(C.heatTools) }).map(r => `<section class="hp-route" aria-labelledby="hp-r-${r.id}"><p class="hp-k">${esc(r.k)}</p><h3 id="hp-r-${r.id}">${esc(r.h)}</h3><p>${esc(r.p)}</p>
+<div class="hp-routes">${routes.map(r => `<section class="hp-route" aria-labelledby="hp-r-${r.id}"><p class="hp-k">${esc(r.k)}</p><h3 id="hp-r-${r.id}">${esc(r.h)}</h3><p>${esc(r.p)}</p>
 ${a(r.lead[0], esc(r.lead[1]), "btn", "do-" + r.id)}<ul>${r.more.map(([u, t]) => `<li>${a(u, esc(t), "", "do-" + r.id)}</li>`).join("")}</ul></section>`).join("")}</div>
 <p class="hp-my">${a(T.DO.my.href, esc(T.DO.my.t), "", "do-my")}: ${esc(T.DO.my.p)}</p>
 </div></section>`;

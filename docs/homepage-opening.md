@@ -58,6 +58,30 @@ The bands as first published (12 December 2026):
 
 Every number is read from data at build time. Presses on the homepage's doors are counted by GoatCounter under `home-…` names (`/privacy/` says so). `tools/check-home.js` fails when the map snapshot no longer matches the map's data (rerun the render script), a link has no page, or old addresses stop forwarding. The map's look is the brand: the same wedges, colours and dots everywhere it appears.
 
+### Extending the homepage for Phase 5.3 (heat investment assessment and resilience finance)
+
+The homepage is built so that later capabilities join existing components through content and configuration, with no new band, card type or menu section. Nothing for Phase 5.3 is shown until it is live and checked: `tools/check-home.js` fails on "coming soon" wording, a disabled link or an empty link in the page's own markup, with fixtures that prove it.
+
+What each component answers, and where it is configured:
+
+| Component | Answers | Configured in | Shape |
+|---|---|---|---|
+| Four linked counts in the opening | Authority | `OPEN.counts` in `tools/home-text.js`, figures from `data/site/counts.json` | Any number of measures, one row (`grid-auto-flow: column` in `home.css`); the check compares the page with the list, at least three |
+| Search, examples, six tasks | Relevance | `OPEN.tries`, `MAP.eg`, `OPEN.tasks` | The check compares each with its list, in order |
+| #do lead, "Assess a heat investment" | Utility | `DO.lead` in `tools/home-text.js`; its task list is every capability in `CAPS` and `ROUTES` of `tools/heat-investment-text.js` (also written to `plan/investment/capabilities.json`) | A new capability appears in "Choose a specific task" with its own action words; `DO.lead.label` only chooses the page title instead |
+| #do routes (Plan, Fund, Brief) | Utility | `DO.routes()`; the lede's number is read from the routes | A route or a link in `more` is one entry |
+| Fund hub opening | Utility for money | `TASKS` in `tools/funding-text.js` (`items`, `also`) | A numbered list of any length |
+
+When Phase 5.3 ships, update these, in this order, once each capability is live and its own checks pass:
+
+1. **The capability registry**: add each new part (physical climate risk, additionality and contribution, impact measurement, financial justification, capital allocation, shared financing and responsibilities, the decision note) to `CAPS` and `ROUTES` in `tools/heat-investment-text.js`, with its route and its rules in `TRACE`. The homepage's task list, `plan/investment/capabilities.json` and /my/ follow from that; add a label choice to `DO.lead.label` only to show the page title.
+2. **The #do lead's words**: `DO.lead.p` describes what the assessment does today; widen it only to what is live. Remove `DO.lead.note` once testing with practitioners has taken place.
+3. **The Fund hub**: add an appraisal or resilience finance task to `TASKS.items` (or `also`) in `tools/funding-text.js`, and the Fund route's `more` in `DO.routes()` if it is one of the three links a reader most needs there.
+4. **The menu**: place new pages in Act or Fund through `data/site/nav.json` (tier 2 on the hub page unless it replaces a tier 1 page) and `data/site/menu.json`; no new top-level section. `tools/check-nav-coverage.js` fails on a page in neither.
+5. **A new count**: only if a new collection has a figure the build records in `counts.json`; add it to `OPEN.counts`.
+6. **Checks**: extend `tools/check-heat-investment.js` and its UI check for the new parts. `tools/check-home.js` and `tools/check-home-opening-ui.js` read the registries, so they need no change unless the opening's shape changes.
+7. **Weight**: the homepage limit is 225,280 bytes (about 200 bytes to spare in December 2026), so new homepage words cost bytes. Prefer linking a capability through the existing task list to adding sentences.
+
 ## November 2026: the opening (now the story's opening)
 
 The owner's request, November 2026. Moved here from CLAUDE.md word for word; CLAUDE.md keeps a short pointer. The styles are the last two blocks of `styles.css`, and the header fitting is in `tools/site-nav.js`.
