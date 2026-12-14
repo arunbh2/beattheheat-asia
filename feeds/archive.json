@@ -235,6 +235,14 @@
  ],
  "research": [
   {
+   "title": "Road traffic deaths in relation to ambient temperature and urban heat: an exploratory longitudinal ecological study in Kolkata, India.",
+   "url": "https://europepmc.org/article/MED/43182658",
+   "journal": "Journal of injury & violence research",
+   "date": "2026-12-14",
+   "firstAuthor": "Roy S.",
+   "preprint": false
+  },
+  {
    "title": "Beetroot ameliorates heat-stress-induced brain dysfunction through an eNOS/NO-dependent mechanism.",
    "url": "https://doi.org/10.1007/s00484-026-03395-y",
    "journal": "International journal of biometeorology",
@@ -1628,5 +1636,5 @@
    "issue": "2027-07-28"
   }
  ],
- "updated": "2026-12-13T04:43:19.860Z"
+ "updated": "2026-12-14T14:34:09.614Z"
 }
