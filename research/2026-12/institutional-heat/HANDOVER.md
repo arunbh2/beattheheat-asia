@@ -14,7 +14,15 @@ Can someone trace a proposed heat investment back to the original evidence, see 
 
 Classes: A heat is the principal objective; B a documented heat-specific part; C heat named as context, kept outside any heat total; D not counted as this institution's heat work. Money stays in its own currency, never added up, converted or ranked. A record shows on the site only once its source passed the check (`found()`).
 
-INSTITUTION_TABLE
+| Institution | Records (class) | Shown on the site | Held, and why |
+|---|---|---|---|
+| ADB | 59391-001 (A), 57051-001 (A), 58085 (C, context only) | all three: the two technical assistance records rest on the reports themselves; 58085 on its technical assistance report | the line that 57051-001's project page now lists six countries: the page refuses GitHub's runners, so the later revision is not shown |
+| AFD | GEMMES Viet Nam policy dialogue (A), Hotter Cities, Hotter Nights (A), Bangkok breathable city project (C) | none yet | all three pages refused GitHub's runners and no archived copy could be read |
+| FCDO | CARA with ESCAP, Iloilo (B), WISER (C), ESRC heat research (D, not counted) | all three, with their classes | none |
+| BII | Kashf annual report line (B), adaptation market article (C) | the Kashf record | the article refused GitHub's runners |
+| DFAT | Pacific and Southeast Asia climate and health package (C) | none yet | the ministerial release did not open |
+
+The table counts records, not money, and ranks no institution.
 
 ## Three attachments, reconciled
 
@@ -54,7 +62,10 @@ INSTITUTION_TABLE
 
 ## Next run
 
-NEXT_QUEUE
+- **Recheck the held institutional pages** (AFD's three, BII's article, DFAT's release, ADB's 57051-001 project page) with `verify-sources.yml` and `recheck`, or stage a current address or an archived copy where the publisher offers one. Until then they stay off the site.
+- **Finish the reference check.** Each run is cut at 60 minutes; a plain run resumes. `works.json` counts what has been reached; works still "not reached" are listed there and are never shown as checked.
+- **Leads searched and not found** (`search-log.json`, 17 searches): no terms of reference or consultant notice for 59391-001; no ADB loan that names a heat component yet; no completion report for 57051-001; no AFD project page in Asia with heat as its objective; no FCDO programme on devtracker with "extreme heat" in its title; no BII cooling or heat investment in India; no DFAT programme named for heat, and no heat-specific DFAT investment in Southeast Asia. Repeat these searches at the next run; a find becomes a record only through the stage and the check.
+- **When 59391-001 reports progress**, record it as a dated step (a Signals record), never by editing the targets into results.
 
 ## Five-minute usability script
 

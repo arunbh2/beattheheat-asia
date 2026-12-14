@@ -31,3 +31,7 @@ Each reference list was extracted twice by different methods (entry starts by au
 | References no body citation matched | 22 | 44 (some are cited in figures, tables or annexes) |
 
 These counts are read from the ledgers; rerun `reconcile.js` to reproduce them.
+
+## Canonical works
+
+`works.js` joins the three reference lists into one row per work and reads each work's status from the source check, never typed. `works.json` holds the totals and every row; rerun `works.js` after each check, since a run is cut at 60 minutes and the next one resumes. A work "not reached" has not been checked yet and is never shown as checked; a work "not staged" carries no address to check (an unpublished analysis, for example).

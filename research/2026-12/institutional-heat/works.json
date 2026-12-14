@@ -11,9 +11,9 @@
   "in_all_three": 0,
   "already_on_site_before_this_batch": 25,
   "status": {
-   "passed": 19,
-   "opened": 4,
-   "not reached": 391,
+   "passed": 61,
+   "opened": 62,
+   "not reached": 291,
    "not staged": 5
   },
   "printed_twice_in_one_list": 1
@@ -536,7 +536,7 @@
     "bh": 2
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-bh-122",
@@ -551,7 +551,7 @@
     "bh": 2
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-bh-123",
@@ -1444,7 +1444,7 @@
     "bh": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-bh-181",
@@ -2314,7 +2314,7 @@
     "bh": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-bh-47",
@@ -3020,7 +3020,7 @@
     "bh": 5
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-bh-98",
@@ -3066,7 +3066,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-ta-2",
@@ -3079,7 +3079,7 @@
    },
    "body_citations": {},
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-ta-3",
@@ -3189,7 +3189,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-101",
@@ -3204,7 +3204,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-102",
@@ -3217,7 +3217,7 @@
    },
    "body_citations": {},
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-103",
@@ -3232,7 +3232,7 @@
     "wp": 2
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-105",
@@ -3262,7 +3262,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-107",
@@ -3337,7 +3337,7 @@
     "wp": 4
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-111",
@@ -3352,7 +3352,7 @@
     "wp": 2
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-112",
@@ -3367,7 +3367,7 @@
     "wp": 3
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-113",
@@ -3382,7 +3382,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-114",
@@ -3412,7 +3412,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-116",
@@ -3427,7 +3427,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-118",
@@ -3442,7 +3442,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-119",
@@ -3472,7 +3472,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-120",
@@ -3487,7 +3487,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-121",
@@ -3502,7 +3502,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-122",
@@ -3517,7 +3517,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-123",
@@ -3547,7 +3547,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-125",
@@ -3592,7 +3592,7 @@
     "wp": 2
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-128",
@@ -3652,7 +3652,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-131",
@@ -3667,7 +3667,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-132",
@@ -3697,7 +3697,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-135",
@@ -3757,7 +3757,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-14",
@@ -3772,7 +3772,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-140",
@@ -3847,7 +3847,7 @@
     "wp": 3
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-146",
@@ -3862,7 +3862,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-148",
@@ -3877,7 +3877,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-149",
@@ -3907,7 +3907,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-151",
@@ -3922,7 +3922,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-152",
@@ -3937,7 +3937,7 @@
     "wp": 2
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-153",
@@ -3952,7 +3952,7 @@
     "wp": 3
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-154",
@@ -3982,7 +3982,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-156",
@@ -3995,7 +3995,7 @@
    },
    "body_citations": {},
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-157",
@@ -4010,7 +4010,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-159",
@@ -4040,7 +4040,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-160",
@@ -4100,7 +4100,7 @@
     "wp": 2
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-164",
@@ -4113,7 +4113,7 @@
    },
    "body_citations": {},
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-165",
@@ -4128,7 +4128,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-167",
@@ -4171,7 +4171,7 @@
    },
    "body_citations": {},
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-17",
@@ -4186,7 +4186,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-170",
@@ -4227,7 +4227,7 @@
    },
    "body_citations": {},
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-173",
@@ -4242,7 +4242,7 @@
     "wp": 3
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-174",
@@ -4257,7 +4257,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-175",
@@ -4287,7 +4287,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-177",
@@ -4506,7 +4506,7 @@
    },
    "body_citations": {},
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-190",
@@ -4655,7 +4655,7 @@
     "wp": 3
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-21",
@@ -4670,7 +4670,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-22",
@@ -4760,7 +4760,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-28",
@@ -4790,7 +4790,7 @@
     "wp": 6
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-3",
@@ -4820,7 +4820,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-31",
@@ -4835,7 +4835,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-32",
@@ -4850,7 +4850,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-33",
@@ -4893,7 +4893,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-36",
@@ -4908,7 +4908,7 @@
     "wp": 2
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-37",
@@ -4923,7 +4923,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-38",
@@ -4938,7 +4938,7 @@
     "wp": 5
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-39",
@@ -4968,7 +4968,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-40",
@@ -4998,7 +4998,7 @@
     "wp": 2
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-42",
@@ -5011,7 +5011,7 @@
    },
    "body_citations": {},
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-43",
@@ -5026,7 +5026,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-44",
@@ -5056,7 +5056,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-47",
@@ -5084,7 +5084,7 @@
    },
    "body_citations": {},
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-49",
@@ -5114,7 +5114,7 @@
     "wp": 2
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-51",
@@ -5129,7 +5129,7 @@
     "wp": 2
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-52",
@@ -5144,7 +5144,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-53",
@@ -5159,7 +5159,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-54",
@@ -5172,7 +5172,7 @@
    },
    "body_citations": {},
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-55",
@@ -5185,7 +5185,7 @@
    },
    "body_citations": {},
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-56",
@@ -5215,7 +5215,7 @@
     "wp": 3
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-58",
@@ -5230,7 +5230,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-59",
@@ -5245,7 +5245,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-6",
@@ -5275,7 +5275,7 @@
     "wp": 3
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-62",
@@ -5290,7 +5290,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-63",
@@ -5318,7 +5318,7 @@
     "wp": 2
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-65",
@@ -5333,7 +5333,7 @@
     "wp": 7
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-66",
@@ -5363,7 +5363,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-68",
@@ -5393,7 +5393,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-7",
@@ -5468,7 +5468,7 @@
     "wp": 4
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-75",
@@ -5496,7 +5496,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-78",
@@ -5524,7 +5524,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-8",
@@ -5539,7 +5539,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-80",
@@ -5569,7 +5569,7 @@
     "wp": 4
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-82",
@@ -5597,7 +5597,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-84",
@@ -5627,7 +5627,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-86",
@@ -5642,7 +5642,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-87",
@@ -5657,7 +5657,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-88",
@@ -5672,7 +5672,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-89",
@@ -5687,7 +5687,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-9",
@@ -5702,7 +5702,7 @@
     "wp": 2
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-90",
@@ -5717,7 +5717,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-91",
@@ -5747,7 +5747,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-93",
@@ -5777,7 +5777,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "passed"
   },
   {
    "work": "ihr-wp-95",
@@ -5807,7 +5807,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-97",
@@ -5837,7 +5837,7 @@
     "wp": 1
    },
    "earlier_batch": "",
-   "status": "not reached"
+   "status": "opened"
   },
   {
    "work": "ihr-wp-99",

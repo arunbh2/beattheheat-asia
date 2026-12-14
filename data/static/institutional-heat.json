@@ -359,6 +359,48 @@
    "stage": null
   },
   {
+   "institution": "AFD",
+   "key": "afd-gemmes",
+   "class": "A",
+   "class_label": "Heat is the principal objective",
+   "text": "AFD's GEMMES Viet Nam 2 research includes a policy dialogue arguing that extreme heat events in Vietnam need more study to shape adaptation policy.",
+   "source": {
+    "title": "Extreme heat events in Vietnam must be studied more extensively to develop efficient adaptation policies (Policy Dialogue 73)",
+    "publisher": "Agence française de développement (AFD)",
+    "year": 2025,
+    "url": "https://afriquedusud.afd.fr/sites/default/files/2025-07/pd_review_extreme_heat_formated_v4.pdf"
+   },
+   "stage": null
+  },
+  {
+   "institution": "AFD",
+   "key": "afd-hotnights",
+   "class": "A",
+   "class_label": "Heat is the principal objective",
+   "text": "A November 2026 policy dialogue in the same research, Hotter Cities, Hotter Nights, models how urban growth adds to warming in Hanoi and Ho Chi Minh City.",
+   "source": {
+    "title": "Hotter Cities, Hotter Nights: How Urban Growth Amplifies Global Warming in Hanoi and Ho Chi Minh City (Policy Dialogue 93)",
+    "publisher": "Agence française de développement (AFD)",
+    "year": 2026,
+    "url": "https://www.afd.fr/sites/default/files/2026-11/policy-dialogue-93_hanoi_hcmc_vf_revised_vf.pdf"
+   },
+   "stage": null
+  },
+  {
+   "institution": "AFD",
+   "key": "afd-bkk",
+   "class": "C",
+   "class_label": "Heat named as context, outside heat work",
+   "text": "A project with the Bangkok Metropolitan Administration names intensifying urban heat as context, beside pollution and flood risk.",
+   "source": {
+    "title": "Supporting Bangkok toward a more breathable and resilient city (project page)",
+    "publisher": "Agence française de développement (AFD)",
+    "year": 2025,
+    "url": "https://www.afd.fr/en/projects/supporting-bangkok-toward-more-breathable-and-resilient-city"
+   },
+   "stage": null
+  },
+  {
    "institution": "FCDO",
    "key": "fcdo-cara-escap",
    "class": "B",
@@ -427,9 +469,9 @@
    "in_all_three": 0,
    "already_on_site_before_this_batch": 25,
    "status": {
-    "passed": 19,
-    "opened": 4,
-    "not reached": 391,
+    "passed": 61,
+    "opened": 62,
+    "not reached": 291,
     "not staged": 5
    },
    "printed_twice_in_one_list": 1
