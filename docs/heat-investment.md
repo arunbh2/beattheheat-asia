@@ -8,6 +8,7 @@
 |---|---|
 | `tools/heat-investment-text.js` | Every word, definition and rule the pages, llms-full.txt and the check share: `METHOD` (version, review date, schema), `ROUTES`, `CAPS`, `OPEN`, `QUICK`, `DOMAINS`, `CLIMATE`, `SECTOR_LIST`, `CRITERIA`, `GATES`, `MCDA`, `STAGE_LIST`, `WARN`, `INDICATORS`, `IND_DOMAINS`, `IND_FIELDS`, `TRACE`, `METHOD_TEXT` |
 | `plan/investment/core.js` | The engine (UMD, `window.CS_HIA` and `require`): record, store and import; gender items; the comparison (values, weights, gates, evaluation, sensitivity, switch points, readings); the warning chain (stages, times, margin, reach); indicators (calculations, search); the note and the plan diff |
+| `plan/investment/review-core.js`, `plan/investment/review-ui.js` | The funding case review's reading (adds to `window.CS_HIA`; in Node, `require` it for the whole engine) and its screen plus the note's one-page funding case (`window.CS_HIA_REVIEW_UI`, called by the page script). Loaded by the review page; the note page fetches them from this site only once the open assessment has a review, with a loading and a failure line; no other page carries them or the review's definitions |
 | `plan/investment/investment.js` | The page script (an IIFE): binds `data-f` fields and `data-l` lists to the current assessment, saves only on an explicit action, renders each capability from the engine |
 | `plan/investment/investment.css` | The pages' own styles, including A4 print |
 | `tools/build-heat-investment.js` | Writes the 15 pages, `capabilities.json`, the llms-full.txt section; called by `tools/build-pages.js` |
@@ -50,7 +51,7 @@
 | Harms, stage, actions, events, agreement (07 to 07B) | `#harms`, `#actions`, `#agree` | `openHarms`, `actionStatus` (a status needs its records), `agenda` |
 | The one-page Funding case (08) | the note, `#funding-case` | `fundingCase` (derived on each render, never stored) |
 
-- Shapes: `SHAPE` in `core.js` cleans every field and list; `clean()` keeps `review` whichever page writes the assessment, and an assessment saved before 5.3 reads with `review: null`.
+- Shapes: `SHAPE` in `core.js` (kept there, not in `review-core.js`, so every page saves a review whole) cleans every field and list; `clean()` keeps `review` whichever page writes the assessment, and an assessment saved before 5.3 reads with `review: null`.
 - Words: `REVIEW` and `REVIEW_TRACE` in `tools/heat-investment-text.js`. Sources: the four playbooks, batch `data/inbox/2026-12-investment-review/` (`research/2026-12/investment-review/terms.js` and `stage.js`); a row names a playbook only when `found()` confirms its terms, otherwise it reads as a design choice. Crosswalk: `research/2026-12/investment-review/CROSSWALK.md`.
 - Never: a score, a rating band, an eligibility or compliance finding, a conversion, a discount rate, a loss estimate, or a change to the comparison's weights. Amounts stay in the browser.
 - Tests: the 09, 09A and 09B fixtures in `tools/check-heat-investment.js` (synthetic, isolated) and the review journey in `tools/check-heat-investment-ui.js`.

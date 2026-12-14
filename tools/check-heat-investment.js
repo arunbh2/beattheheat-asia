@@ -5,7 +5,7 @@
 "use strict";
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
-const H = require("../plan/investment/core.js");
+const H = require("../plan/investment/review-core.js");
 const T = require("./heat-investment-text.js");
 let fails = 0, passes = 0;
 const ok = (c, m) => { if (c) passes++; else { fails++; console.log("FAIL " + m); } };
@@ -262,9 +262,18 @@ if (rvp) {
 // nothing the user enters can reach a public file: the store key appears only in scripts and the method text
 const pub = ["llms-full.txt", "llms.txt", "sitemap.xml"].map(read).filter(Boolean).join("\n");
 ok(!/"assessments"\s*:\s*\[\s*\{/.test(pub), "no assessment in public files");
-const js = read("plan/investment/investment.js");
+// the review's screen and reading load only where it is shown (review, note); every other page stays without them
+for (const r of T.ROUTES.map(r => r.path).concat(T.SECTOR_LIST.map(x => T.BASE + "sectors/" + x.slug + "/"))) {
+  const h = read(r.replace(/^\//, "") + "index.html"); if (!h) continue;
+  const isRv = /\/review\/$/.test(r), isNote = /\/note\/$/.test(r), has = /review-(core|ui)\.js/.test(h), def = /"review":\{/.test(h), full = /"definition":/.test(h);
+  ok(isRv ? /review-core\.js/.test(h) && /review-ui\.js/.test(h) && def && h.indexOf("review-ui.js") < h.indexOf("/investment.js") : isNote ? !has && def : !has && !def,
+    "08: " + r + (isRv ? " loads the review's scripts before the page script, with its definitions" : isNote ? " carries the review's definitions and loads its scripts only on demand" : " carries no review scripts or definitions"));
+  ok(/\/indicators\/$/.test(r) ? full : !full, "08: " + r + (/\/indicators\/$/.test(r) ? " carries the full indicator definitions" : " carries indicator ids and names only"));
+}
+const js = ["plan/investment/investment.js", "plan/investment/review-ui.js", "plan/investment/review-core.js"].map(read).join("\n");
 if (js) {
   ok(!/fetch\(|XMLHttpRequest|sendBeacon|navigator\.sendBeacon|new Image\(/.test(js), "the page script makes no network call");
+  ok(/rvLoad/.test(js) && /"\/plan\/investment\/" \+ n \+ "\.js"/.test(js) && /could not be loaded/.test(js), "08: the note loads the review's scripts from this site only, with a stated failure");
   ok(!/location\.(search|hash)\s*=|history\.(push|replace)State\([^)]*(answer|value|text)/.test(js), "the page script writes no answer into the address");
 }
 console.log((fails ? "FAIL" : "ok") + " check-heat-investment: " + passes + " passed, " + fails + " failed");

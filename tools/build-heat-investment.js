@@ -11,7 +11,7 @@
 "use strict";
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
-const T = require("./heat-investment-text.js"), H = require("../plan/investment/core.js"), G = require("./source-gate.js");
+const T = require("./heat-investment-text.js"), H = require("../plan/investment/review-core.js"), G = require("./source-gate.js");
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const V = () => (fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/styles\.css\?v=(\d+)/) || [, "1"])[1];
 const SITE = "https://beattheheat.asia";
@@ -460,7 +460,12 @@ function page({ page: pg, write }) {
     indicators: T.INDICATORS.map(d => ({ id: d.id, name: d.name, domain: d.domain, role: d.role, level: d.level, burden: d.burden, sourceKind: d.sourceKind, sectors: d.sectors, definition: d.definition, calc: d.calc, unit: d.unit })),
     quick: T.QUICK.map(q => ({ id: q.id, q: q.q })), warn: { plan: T.WARN.plan, event: T.WARN.event, modes: T.WARN.modes }, readings: T.MCDA.readings, states: T.METHOD_TEXT.states, levers,
     review: { states: RV.states, kinds: RV.kinds, targets: RV.targets, chain: RV.chain.map(([k, l]) => [k, l]), synthesis: RV.synthesis, steps: RV.steps, routes: RV.routes, exposed: RV.exposed, control: RV.control, implication: RV.implication, claimKinds: RV.claimKinds, claimPaths: RV.claimPaths, claimLinks: RV.claimLinks, reporter: RV.reporter, influence: RV.influence, nextDecision: RV.nextDecision, noteHeads: RV.noteHeads, views: RV.views, alloc: RV.alloc, shareLabel: RV.shareLabel, after: RV.after, reasons: RV.reasons, timing: RV.timing, fq: RV.fq, harms: RV.harms, harmSource: RV.harmSource, stages: RV.stages, outcomes: RV.outcomes, actStatus: RV.actStatus, marks: RV.marks, agreeStatus: RV.agreeStatus, start: RV.start, cont: RV.cont, limits: RV.limits } };
-  const HEAD = `<link rel="stylesheet" href="/a-livable-future/wb-heat.css?v=${v}"><link rel="stylesheet" href="/plan/investment/investment.css?v=${v}"><script>window.HIA_DEF=${JSON.stringify(data).replace(/</g, "\\u003c")}</script><script src="/plan/investment/core.js?v=${v}" defer></script><script src="/plan/investment/investment.js?v=${v}" defer></script>`;
+  // the funding case review's definitions and scripts travel only to the two pages that show it (review, note)
+  // (the note page carries the definitions and loads the two scripts itself, only once an assessment has a review);
+  // full indicator definitions go only to the indicators page, every other page needs their ids and names
+  const WITH_REVIEW = new Set(["review", "note"]);
+  const headFor = key => { const rv = WITH_REVIEW.has(key), d = Object.assign({}, data, { review: rv ? data.review : undefined, indicators: key === "indicators" ? data.indicators : data.indicators.map(i => ({ id: i.id, name: i.name })) });
+    return `<link rel="stylesheet" href="/a-livable-future/wb-heat.css?v=${v}"><link rel="stylesheet" href="/plan/investment/investment.css?v=${v}"><script>window.HIA_DEF=${JSON.stringify(d).replace(/</g, "\\u003c")}</script><script src="/plan/investment/core.js?v=${v}" defer></script>${key === "review" ? `<script src="/plan/investment/review-core.js?v=${v}" defer></script><script src="/plan/investment/review-ui.js?v=${v}" defer></script>` : ""}<script src="/plan/investment/investment.js?v=${v}" defer></script>`; };
   const desc = { home: "Check who can benefit from a heat investment, compare options and decide what still needs evidence. Five tasks, blank worksheets, answers kept in your browser only.",
     gender: "Ten questions on who can use a heat investment, with design changes the team can accept or decline. No scores, no names.",
     sectors: "Six sector workbooks for heat investments (agriculture, urban development, water, energy, transport, health), each with a climate, sector and gender assessment.",
@@ -471,8 +476,8 @@ function page({ page: pg, write }) {
     note: "A draft note for local review, built only from the team's own assessment in this browser.",
     review: "An optional review of a heat investment's funding case: trace the spending to the protection people could use, check what could stop it working, and record who takes it forward." };
   const build = { home, gender, sectors: sectorsIndex, compare, warnings, indicators, method: x => method(x, tr), note, review };
-  for (const r of T.ROUTES) write(r.path.replace(/^\/|\/$/g, ""), pg(r.path.replace(/^\/|\/$/g, ""), r.title, desc[r.key], build[r.key](r), HEAD));
-  for (const s of T.SECTOR_LIST) write(`plan/investment/sectors/${s.slug}`, pg(`plan/investment/sectors/${s.slug}`, `${s.name}: heat investment workbook`, `${s.decision} A climate, sector and gender assessment for ${s.name.toLowerCase()}, with blank worksheets and answers kept in your browser only.`, sector(s), HEAD));
+  for (const r of T.ROUTES) write(r.path.replace(/^\/|\/$/g, ""), pg(r.path.replace(/^\/|\/$/g, ""), r.title, desc[r.key], build[r.key](r), headFor(r.key)));
+  for (const s of T.SECTOR_LIST) write(`plan/investment/sectors/${s.slug}`, pg(`plan/investment/sectors/${s.slug}`, `${s.name}: heat investment workbook`, `${s.decision} A climate, sector and gender assessment for ${s.name.toLowerCase()}, with blank worksheets and answers kept in your browser only.`, sector(s), headFor("sectors")));
   // the capability manifest (public: what each capability is, never what anyone entered)
   fs.writeFileSync(path.join(ROOT, "plan", "investment", "capabilities.json"), JSON.stringify({ about: "Common Shade: Assess a heat investment. What each capability does and where it lives. It holds no assessment and no answer.", method: T.METHOD, capabilities: capabilities() }, null, 1) + "\n");
   const held = tr.concat(rtrace()).filter(t => t.held).map(t => t.basis).filter((x, i, a) => a.indexOf(x) === i);

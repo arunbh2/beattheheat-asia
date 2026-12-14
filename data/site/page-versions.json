@@ -17010,7 +17010,7 @@
   "t": "e022dba20296cd54"
  },
  "/actions/": {
-  "hash": "caa32eebb4b462f1",
+  "hash": "1604840d5188d21e",
   "changed": "2026-12-13",
   "t": "bf2f6071234dcb9f"
  },
@@ -17620,7 +17620,7 @@
   "t": "c00b7972f68c75a3"
  },
  "/heat-assembly/": {
-  "hash": "ed49b4290a7785e4",
+  "hash": "bd3b3353fe34d317",
   "changed": "2026-12-13",
   "t": "bce5c774ef498f47"
  },
@@ -18658,7 +18658,7 @@
   "t": "a11e352dc5da2317"
  },
  "/heat-network/": {
-  "hash": "6e19b4c930771d89",
+  "hash": "65767099b2b38ebb",
   "changed": "2026-12-13",
   "t": "526adec552ef2855"
  },
@@ -18918,7 +18918,7 @@
   "t": "e23ab9ced124e33d"
  },
  "/live-through-a-heatwave/": {
-  "hash": "7b5aa3b3f2216159",
+  "hash": "872752bdfa1d66d4",
   "changed": "2026-12-13",
   "t": "3c93f17a0283637b"
  },
@@ -20532,7 +20532,7 @@
   "t": "ab4ed29cddc4a4ab"
  },
  "/signals/": {
-  "hash": "12a3991cb246db45",
+  "hash": "23e10ecf94d78768",
   "changed": "2026-12-13",
   "t": "8fd4d345b5a59042"
  },
