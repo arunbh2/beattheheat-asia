@@ -1,0 +1,119 @@
+---
+title: "Public shade structures, sails and market/queue canopies"
+url: https://beattheheat.asia/solutions/passive_public_shade_structures/
+updated: 2026-10-01
+licence: CC BY 4.0
+---
+
+> An overhead or lateral opaque cover blocks direct solar radiation; material, height and sun angle determine how much of the occupied space remains shaded.
+
+[Solutions library](https://beattheheat.asia/solutions/) · Passive cooling
+
+# Public shade structures, sails and market/queue canopies
+
+An overhead or lateral opaque cover blocks direct solar radiation; material, height and sun angle determine how much of the occupied space remains shaded.
+
+Public shade structures, sails and market/queue canopiesPassive coolingDry and humid heatMeasured in a studyAn overhead or lateral opaque cover blocks direct solar radiation; material, height and sun angle determine how much of the occupied space remains shaded.
+
+#### How it works
+
+An overhead or lateral opaque cover blocks direct solar radiation; material, height and sun angle determine how much of the occupied space remains shaded.
+
+#### Dry or humid heat
+
+**Dry and humid heat**. Radiation interception works without evaporation in both; designs would ideally preserve airflow and protect users at the actual hours of use.
+
+#### What it has done
+
+- measured Artificial market-canopy settings reduced air temperature by 1.6–2.3°C; this was not a health or all-day comfort guarantee. Pathum Thani, Thailand, Winter2019/summer2020; publication 2022. Three roofing materials;2m×2m trial canopies at2–2.5m height; sampling details in paper. Limits: Small experimental parking-lot setup imitating market shelters, not a deployed market programme. [Jareemit and Srivanit, market shade and tree canopy field trial ](https://www.mdpi.com/2071-1050/14/8/4653)
+- measured Across multiple shade types, average MRT decreased10°C while air temperature decreased0.8°C. High-density Singapore district, Publishedonline2024/issue2025; field date absent from abstract. 20 shaded–sunlit site pairs on one extremely hot afternoon. Limits: Aggregate across shade types; cannot attribute the full10°C to a particular sail/material. [Xu et al., street shade in Singapore ](https://scholars.cityu.edu.hk/en/publications/harnessing-street-shade-to-mitigate-heat-stress-an-in-situ-parall/)
+
+#### What makes it work
+
+Shade the user rather than only a roof plan; verify sun angles, wind loads, drainage and clear circulation.
+
+#### What could stop it
+
+Check permissions, storm anchorage, fire behaviour, maintenance ownership and obstruction of vendor operations.
+
+#### Rough cost
+
+No comparable item-level priced bill with price year and separated capex/opex/upkeep was verified. No price or FX inferred.
+
+#### Upkeep
+
+Named asset owner would ideally inspect fabric/fixings after damage and according to local structural guidance; interval and life not verified.
+
+#### Who acts
+
+City and local governments, Employers and businesses, Worker organisations and unions, Schools and education authorities, Community and civil society groups. Suggested, not commitments.
+
+#### Who pays
+
+Proposed route: responsible local authority, site owner or employer funds capital and recurring maintenance; grants can support equitable access. No named financing commitment inferred.
+
+#### Fairness and risks
+
+Provide usable wheelchair space and seating; ask who can rest or retain a stall. Physical shade does not replace rest rights or income protection.
+
+Can people actually use this?
+
+**Access requirements**: Shade the user rather than only a roof plan; More under “What makes it work”.
+
+**Costs in time, money or lost earnings**: See “Rough cost”.
+
+On earnings: “Physical shade does not replace rest rights or income protection.”
+
+**Who does the additional work**: “Check permissions, storm anchorage, fire behaviour, maintenance ownership and obstruction of vendor operations.” Whether that work is paid is not recorded here.
+
+**Who may be left out**: Provide usable wheelchair space and seating; More under “Fairness and risks”.
+
+**Who decides**: See “Who acts” (suggested, not commitments).
+
+**Who pays and maintains it**: Proposed route: responsible local authority, site owner or employer funds capital and recurring maintenance; More under “Who pays”.
+
+Named asset owner would ideally inspect fabric/fixings after damage and according to local structural guidance; More under “Upkeep”.
+
+**Evidence and uncertainties**: See “Known, inferred, uncertain”.
+
+##### Equity and access, from this record’s own wording
+
+- **Earnings protection:** Names it as needed. “Physical shade does not replace rest rights or income protection.” Fairness and risks
+- **Accessible services and cooling:** Names it as needed. “Provide usable wheelchair space and seating;” Fairness and risks
+- **Not assessed** (not mentioned in this record): work-rest coverage, water, sanitation and privacy, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
+
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+
+#### Where it has been tried
+
+- Simulation or test **Pathum Thani university test site, Thailand, 2019–2020.** Market-style shade tested experimentally. Three2m×2m canopy-material configurations [Jareemit and Srivanit, market shade and tree canopy field trial ](https://www.mdpi.com/2071-1050/14/8/4653)
+- Measured in a study **South Mountain Village bus stops, Phoenix, USA, June–July 2018; publication2021/issue2022.** Existing shelter and advertising-shade arrangements measured and rider perceptions studied. Six study bus stops [Dzyuban et al., Public transit infrastructure and heat perceptions ](https://pmc.ncbi.nlm.nih.gov/articles/PMC8807448/)
+
+#### Evidence
+
+- Measured in a study See the mechanism, effect or implementation example for the specific finding; this evidence label describes kind, not effectiveness. [Jareemit and Srivanit, market shade and tree canopy field trial ](https://www.mdpi.com/2071-1050/14/8/4653)
+- Measured in a study See the mechanism, effect or implementation example for the specific finding; this evidence label describes kind, not effectiveness. [Xu et al., street shade in Singapore ](https://scholars.cityu.edu.hk/en/publications/harnessing-street-shade-to-mitigate-heat-stress-an-in-situ-parall/)
+- Measured in a study See the mechanism, effect or implementation example for the specific finding; this evidence label describes kind, not effectiveness. [Dzyuban et al., Public transit infrastructure and heat perceptions ](https://pmc.ncbi.nlm.nih.gov/articles/PMC8807448/)
+
+#### Moving it elsewhere
+
+Transfer mechanism rather than a numerical cooling promise. Check solar geometry, wind, humidity, water budget, access rights and maintenance capacity locally. High-income examples supply design or measurement lessons, not transferable prices.
+
+#### Known, inferred, uncertain
+
+**Known:** Shade lowers radiant exposure; not every canopy gives comfort at midday.
+
+**Inferred:** A demountable shelter could support space-constrained settings subject to structural and tenure checks.
+
+**Uncertain:** Local price, wind design, lifespan and population health effect are not established.
+
+On the map, it can help break: [The heat credit squeeze](https://beattheheat.asia/story/#loop-squeeze)
+
+Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+
+**How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
+
+[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+
+---
+Human edition: https://beattheheat.asia/solutions/passive_public_shade_structures/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

@@ -38,6 +38,11 @@ function parentOf(p) {
 // families: one sentence pattern each, filled from the page's own record
 function family(p, title) {
   let m;
+  if ((m = p.match(/^\/solutions\/all\/(?:(\d+)\/)?$/))) return `Page ${m[1] || 1} of every solution in the Common Shade library: each with its kind, the heat it suits, its evidence label and what it does, linking to its full record with sources and limits.`;
+  if ((m = p.match(/^\/solutions\/([a-z0-9_]+)\/$/))) {
+    const name = String(title || "").replace(/ · Common Shade$/, ""); if (!name) return null;
+    return `${name}: how it protects people from heat, what the evidence shows it has done, what it needs, who acts and what could stop it. One record in the Common Shade solutions library, with its sources.`;
+  }
   if ((m = p.match(/^\/cities\/([a-z]+)\/$/))) {
     const city = (title.match(/^Extreme heat in (.+?):/) || [])[1]; if (!city) return null;
     return `How extreme heat shows up in ${city}: the state of its heat action plan, the vicious cycles the evidence ties to the city, who is hit hardest, and who is already working on protection there.`;

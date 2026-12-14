@@ -29,4 +29,29 @@ function all() {
   return cache;
 }
 const published = () => all().filter(x => x.published);
-module.exports = { LIBS, STATUS, live, T, srcMap, publishable, all, published };
+
+// ---- solutions added by the sx500 programme (data/solutions/sx500.json, written by research/2026-12/solutions-500/
+// assemble.js). One rule, read by the library, the reconciliation test and the API: a claim is shown only when the
+// source check found every term it rests on (tools/source-gate.js found()); a record is published only when at least
+// one claim of what it does, where it was done or what changed is shown. Nothing typed in the data decides this.
+const SX_FILE = path.join(ROOT, "data", "solutions", "sx500.json");
+const SX_MODES = { passive: "Passive cooling", active: "Active cooling", practice: "Practices and operations", policy: "Plans, work and money" };
+const CORE = ["does", "implemented", "outcome"];
+let sxCache = null;
+function sxAll() {
+  if (sxCache) return sxCache;
+  const G = require("./source-gate.js");
+  const X = fs.existsSync(SX_FILE) ? JSON.parse(fs.readFileSync(SX_FILE, "utf8")) : { records: [], sources: [], decisions: [] };
+  const src = Object.fromEntries((X.sources || []).map(s => [s.id, s]));
+  sxCache = (X.records || []).map(rec => {
+    const claims = (rec.claims || []).map(c => ({ ...c, shown: G.found(c.s, c.q), source: src[c.s] || null }));
+    const shown = claims.filter(c => c.shown);
+    const published = shown.some(c => CORE.includes(c.k));
+    return { id: rec.id, name: rec.name, type: rec.mode, label: SX_MODES[rec.mode], rec, claims, shown, published, sx: true,
+      pending: claims.filter(c => !c.shown).map(c => c.s) };
+  });
+  return sxCache;
+}
+const sxPublished = () => sxAll().filter(x => x.published);
+const sxData = () => fs.existsSync(SX_FILE) ? JSON.parse(fs.readFileSync(SX_FILE, "utf8")) : { records: [], sources: [], decisions: [] };
+module.exports = { LIBS, STATUS, live, T, srcMap, publishable, all, published, SX_MODES, sxAll, sxPublished, sxData };

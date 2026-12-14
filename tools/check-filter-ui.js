@@ -27,7 +27,7 @@ const dec = s => s.replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g
 // independent oracles, read from the built files rather than the page scripts
 const SRC = [...read("sources/index.html").matchAll(/<li data-q="([^"]*)"/g)].map(m => dec(m[1]));
 const srcMatch = q => { const w = q.normalize("NFC").toLowerCase().split(/\s+/).filter(Boolean); return SRC.filter(s => w.every(x => s.includes(x))).length; };
-const SOL = [...read("solutions/index.html").matchAll(/<details class="sol" id="([^"]+)"[^>]*data-q="([^"]*)"/g)].map(m => ({ id: m[1], q: dec(m[2]).toLowerCase() }));
+const SOL = [...require("./solution-pages.js").cardsHtml().matchAll(/<details class="sol" id="([^"]+)"[^>]*data-q="([^"]*)"/g)].map(m => ({ id: m[1], q: dec(m[2]).toLowerCase() }));
 const W = t => new RegExp("(^|[^\\p{L}\\p{N}\\p{M}])" + t, "u");
 const STUDIES = JSON.parse(read("evidence-map/studies.json")).studies;
 const EVM = read("evidence-map/index.html");

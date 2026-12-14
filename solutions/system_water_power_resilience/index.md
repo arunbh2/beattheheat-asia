@@ -1,0 +1,136 @@
+---
+title: "Solar/hybrid pumping with water storage for resilient water service"
+url: https://beattheheat.asia/solutions/system_water_power_resilience/
+updated: 2026-10-01
+licence: CC BY 4.0
+---
+
+> PV or hybrid supply powers pumping/treatment and water storage can decouple delivery from immediate electricity availability.
+
+[Solutions library](https://beattheheat.asia/solutions/) · Active cooling
+
+# Solar/hybrid pumping with water storage for resilient water service
+
+PV or hybrid supply powers pumping/treatment and water storage can decouple delivery from immediate electricity availability.
+
+Solar/hybrid pumping with water storage for resilient water serviceActive coolingDry and humid heatOfficial guidance or dataPV or hybrid supply powers pumping/treatment and water storage can decouple delivery from immediate electricity availability.
+
+#### How it works
+
+PV or hybrid supply powers pumping/treatment and water storage can decouple delivery from immediate electricity availability. It supports water access rather than directly lowering air temperature.
+
+#### Dry or humid heat
+
+**Dry and humid heat**. Both, subject to site-specific design. System measures have no intrinsic temperature reduction; equipment would ideally be rated for actual ambient heat/humidity and the service it supports.
+
+#### What it has done
+
+- reported The described system configuration uses a 1.2 kWsolar pump and 10,000 litrestorage tank; this is infrastructure capacity, not measured cooling or guaranteed daily output. Chhattisgarh rural-water programme; Darba vignette, ReportedJune 2026. Programme model; not an evaluated sample. Limits: Nameplate pump rating is not daily kWh, solar array capacity, total programme capacity or guaranteed water yield. [UNICEF community-led off-grid solar water supply Chhattisgarh ](https://www.unicef.org/india/stories/powered-solar-energy-led-communities)
+
+#### Energy
+
+UNICEF describes a 1.2 kW pump in the Chhattisgarh programme model. Operating hours and total system daily energy not given; rating is not a universal pump requirement.
+
+#### Refrigerant and emissions
+
+Pumping/treatment has no inherent refrigeration circuit. PV/grid/backup mix and equipment lifecycle determine emissions; no zero-footprint claim.
+
+#### In a power cut
+
+Chhattisgarh account specifies off-grid operation; Teknaf uses solar plus grid. Water-storage endurance depends on usable tank volume, demand and refill, not a generic autonomy claim.
+
+#### The cooling-trap risk
+
+Energy-intensive water service can be strained as heat increases demand; cheap pumping can also enable excessive abstraction. What helps: Match energy planning with water-source sustainability, demand and equitable distribution.
+
+#### For the poorest
+
+Not established. Procurement, subsidy or a service fee does not demonstrate affordability for the poorest.
+
+#### What makes it work
+
+Design matches actual service loads, users and local conditions.
+
+#### What could stop it
+
+Screen capital, operating finance, maintenance skills, spares, land/roof permissions, procurement and responsible operation.
+
+#### Rough cost
+
+Not verified as separable local installed, operating and upkeep costs in reviewed sources. No global price inferred.
+
+#### Upkeep
+
+Assign commissioning, monitoring, maintenance, spares and replacement responsibilities; no universal lifespan or inspection interval verified.
+
+#### Who acts
+
+Water authorities, Utilities and energy regulators, City and local governments, Community and civil society groups, Development banks, donors and climate funds. Suggested, not commitments.
+
+#### Who pays
+
+Proposed responsibility: service owner, public budget or grant-supported capital plus an identified operating payer. No named commitment implied.
+
+#### Fairness and risks
+
+Programme accounts describe women’s water-collection burdens; do not turn individual testimony into a measured average. Screen water tariffs, source sustainability, disabled access and responsibility for upkeep.
+
+Can people actually use this?
+
+**Access requirements**: Design matches actual service loads, users and local conditions. More under “What makes it work”.
+
+**Costs in time, money or lost earnings**: See “Rough cost”.
+
+Not established.
+
+**Who does the additional work**: “Screen water tariffs, source sustainability, disabled access and responsibility for upkeep.” Whether that work is paid is not recorded here.
+
+**Who may be left out**: Programme accounts describe women’s water-collection burdens; More under “Fairness and risks”.
+
+**Who decides**: See “Who acts” (suggested, not commitments).
+
+**Who pays and maintains it**: Proposed responsibility: service owner, public budget or grant-supported capital plus an identified operating payer. More under “Who pays”.
+
+Assign commissioning, monitoring, maintenance, spares and replacement responsibilities; More under “Upkeep”.
+
+**Evidence and uncertainties**: See “Known, inferred, uncertain”.
+
+##### Equity and access, from this record’s own wording
+
+- **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
+
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+
+#### Where it has been tried
+
+- Reported, not evaluated **Darba/Dhamtari, Chhattisgarh, India, ReportedJune 2026.** Off-grid community water supply with household taps. Named community vignette; model pump/tank configuration [UNICEF community-led off-grid solar water supply Chhattisgarh ](https://www.unicef.org/india/stories/powered-solar-energy-led-communities)
+- Reported, not evaluated **Jaliyapara/Teknaf, Bangladesh, ReportedJuly 2025.** Hybrid solar/grid treatment with community water delivery; not a verified independent outage trial. Four surface-water treatment plants across Teknaf described [UNICEF hybrid solar/grid treatment plants Teknaf ](https://www.unicef.org/bangladesh/en/stories/gift-water-delivered-and-within-reach)
+
+#### Evidence
+
+- Reported, not evaluated UNICEF describes off-grid solar pump/tank service in Chhattisgarh. [UNICEF community-led off-grid solar water supply Chhattisgarh ](https://www.unicef.org/india/stories/powered-solar-energy-led-communities)
+- Reported, not evaluated UNICEF describes hybrid solar/grid surface-water treatment in Teknaf. [UNICEF hybrid solar/grid treatment plants Teknaf ](https://www.unicef.org/bangladesh/en/stories/gift-water-delivered-and-within-reach)
+- Official guidance or data UNICEF describes solar pumping, water storage and operating support. [UNICEF solar-powered water systems ](https://www.unicef.org/wash/solar-powered-water-systems)
+
+#### Moving it elsewhere
+
+Transfer mechanisms rather than copying equipment sizes, tariffs or reported outcomes.
+
+#### Known, inferred, uncertain
+
+**Known:** Off-grid and hybrid water-service examples are documented in South Asia.
+
+**Inferred:** Maintaining accessible water supports heat preparedness and essential services.
+
+**Uncertain:** Heat-specific health effects, sustainable abstraction, actual outage performance, local installed/operating costs and poorest-user affordability remain unverified.
+
+On the map, it can help break: [The energy–water loop](https://beattheheat.asia/story/#loop-energywater)
+
+Related practical actions: [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+
+**How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
+
+[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+
+---
+Human edition: https://beattheheat.asia/solutions/system_water_power_resilience/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

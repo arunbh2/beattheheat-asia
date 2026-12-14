@@ -34,13 +34,13 @@ const BY_TYPE = {
   passive: [],
   policy: [["institutional_owner", "Who owns it"], ["legal_basis", "Legal basis"], ["money_source", "Where the money comes from"], ["trigger", "What sets it off"], ["reach", "Who it reaches"]]
 };
-const solCards = cards(read("solutions/index.html"), /^<details class="sol" id="([^"]+)"/);
+const solCards = cards(require("./solution-pages.js").cardsHtml(), /^<details class="sol" id="([^"]+)"/);
 let solSeen = 0;
 for (const [f, k, type] of SOL) for (const rec of JSON.parse(read(`research/2026-10/${f}_solutions.json`))[k]) {
   const card = solCards[rec.id]; if (!card) continue;                 // a card with nothing verifiable is left out by design
   solSeen++; compare("solution", rec.id, card, rec, [...COMMON, ...BY_TYPE[type]]);
 }
-if (!solSeen) bad.push("solutions: no cards found on solutions/index.html; the page or its card markup changed, update this check");
+if (!solSeen) bad.push("solutions: no cards found on the record pages (solutions/<id>/index.html); the page or its card markup changed, update this check");
 // ---- funding programmes ----
 const progCards = cards(read("heat-economy/money/index.html"), /^<details class="sol he-card fo-prog" id="fund-([^"]+)"/);
 let progSeen = 0;

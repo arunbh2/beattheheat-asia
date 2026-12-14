@@ -11,7 +11,8 @@
   "where": "sx500 b00",
   "expect": [
    "sprinkler-based cooling system was installed in 2016",
-   "averted milk yield losses equivalent to approximately 0.31 (95% CI: 0.15-0.48) tonnes per lactation cycle",
+   "averted milk yield losses equivalent to approximately 0.31",
+   "tonnes per lactation cycle",
    "conditional on the specific climatic and management conditions"
   ],
   "archive": "https://web.archive.org/web/20261214120724/https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0350503"

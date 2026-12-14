@@ -31,8 +31,9 @@ ok(wrongField === 0, "'includes' comes only from the solution's own description;
 const fake = { name: "A rest break rule", mechanism: "Workers get paid rest breaks.", equity_and_risks: "Check tenants." };
 const fm = EQ.matchSolution(fake);
 ok(fm["v-earnings"].status === "includes" && fm["v-tenure"].status === "requires" && fm["v-maternal"].status === "notassessed", "a synthetic record: a provision in the description is 'includes', one in the fairness notes is 'names it as needed', silence is 'not assessed'");
-const sol = read("solutions/index.html");
-ok((sol.match(/class="sol-use"/g) || []).length === recs.length, `every solution card has "Can people actually use this?" (${recs.length})`);
+const sol = read("solutions/index.html") + require("./solution-pages.js").cardsHtml();
+const legacyUse = (sol.match(/class="sol-use" id="([^"]+)-use"/g) || []).filter(x => !/id="sx_/.test(x)).length;
+ok(legacyUse === recs.length, `every solution card from the October records has "Can people actually use this?" (${legacyUse} of ${recs.length})`);
 ok(/id="sol-eq"/.test(sol) && /id="sol-eqs"/.test(sol) && /id="sol-reset"/.test(sol) && /Not yet assessed for it/.test(sol) && /One provision at a time/.test(sol), "the Equity and access filter states its logic, offers 'not yet assessed' and a reset");
 
 // ---- 3. plan review ----

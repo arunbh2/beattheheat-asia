@@ -1,0 +1,24 @@
+/* Solutions library at scale (Phase 5.25): summaries, the directory pager, the A to Z list and the shortcuts.
+   Shared tokens only (styles.css); boxes follow tools/card-rules.js (a row, hairline, no stripe). */
+.sol-short { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0 4px; }
+.sol-short a { display: inline-flex; align-items: center; min-height: 36px; padding: 4px 12px; border: 1px solid var(--line-strong); border-radius: 999px; background: #fff; color: var(--ink); text-decoration: none; font-size: var(--fs-14); line-height: 1.4; }
+.sol-short a:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
+@media (hover: hover) and (pointer: fine) { .sol-short a:hover { border-color: var(--orange); } }
+.sol-results { margin: var(--sp-4, 24px) 0; }
+.sol-sl { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.sol-s { padding: var(--pad-std); background: #fff; border: 1px solid var(--line); border-radius: var(--r-md); content-visibility: auto; contain-intrinsic-size: auto 168px; }
+.sol-s__h { margin: 0 0 6px; font-size: var(--fs-18); line-height: 1.15; font-weight: 700; overflow-wrap: anywhere; }
+.sol-s__h a { color: var(--ink); text-decoration-color: var(--orange); text-underline-offset: 3px; }
+.sol-s__p { margin: 6px 0 0; font-size: var(--fs-14); line-height: 1.5; color: var(--grey-700); }
+.sol-s .sol-pick { margin: 10px 0 0; }
+.sol-s .sol-whyhere { margin-top: 10px; }
+.sol-pager { margin: var(--sp-4, 24px) 0; font-size: var(--fs-14); line-height: 1.4; }
+.sol-pager[hidden] { display: none; }
+.sol-pager ul { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.sol-pager a, .sol-pager span[aria-current] { display: inline-flex; align-items: center; justify-content: center; min-width: 40px; min-height: 40px; padding: 0 10px; border: 1px solid var(--line-strong); border-radius: var(--r-sm); background: #fff; color: var(--ink); text-decoration: none; }
+.sol-pager span[aria-current] { background: var(--ink); color: #fff; border-color: var(--ink); font-weight: 700; }
+.sol-az { columns: 2 18rem; column-gap: 32px; margin: 0; padding: 0 0 0 1.4em; font-size: var(--fs-14); line-height: 1.5; }
+.sol-az li { break-inside: avoid; margin: 0 0 6px; scroll-margin-top: calc(var(--tk-h, 0px) + var(--csn-h, 72px) + 16px); }
+.sol-az li:target { background: var(--sand-50); outline: 1px solid var(--line); }
+.sol-rec details.sol { margin-top: var(--sp-4, 24px); }
+.sol-rec .tool-alt a, .sol-rec .eyebrow a { position: relative; }

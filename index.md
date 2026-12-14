@@ -45,7 +45,7 @@ One open evidence base, built source by source. Every figure opens its collectio
 
 ### The evidence
 
-- [2,799sourcescited, every one listed](https://beattheheat.asia/sources/)
+- [2,573sourcescited, every one listed](https://beattheheat.asia/sources/)
 - [200studies gradedcycle by cycle, on the evidence map](https://beattheheat.asia/evidence-map/)
 - [63learning questionsnobody has answered yet](https://beattheheat.asia/evidence-map/#questions)
 - [397report referencesthe Lancet Countdown 2026, in plain language](https://beattheheat.asia/lancet-countdown-2026/)
@@ -53,7 +53,7 @@ One open evidence base, built source by source. Every figure opens its collectio
 
 ### What helps
 
-- [131solutionseach with an evidence label](https://beattheheat.asia/solutions/)
+- [137solutionseach with an evidence label](https://beattheheat.asia/solutions/)
 - [147heat action plansverified, from India](https://beattheheat.asia/resources/heat-action-plans/india/)
 - [5planning toolsfrom a week in the heat to a plan of your own](https://beattheheat.asia/guide/)
 
@@ -116,7 +116,7 @@ Turn the evidence into a heat plan for a city, a district or a country, step by 
 
 [Open the planning workbook](https://beattheheat.asia/plan/)
 - [National heat plan workbook](https://beattheheat.asia/plan/national/)
-- [131 solutions, each with its evidence and limits](https://beattheheat.asia/solutions/)
+- [137 solutions, each with its evidence and limits](https://beattheheat.asia/solutions/)
 - [35 tools in the Heat Tool Finder](https://beattheheat.asia/heat-tools/)
 
 Fund
@@ -161,12 +161,12 @@ Studies on the evidence map, by kind, from each study's own description. It grad
 
 Source: Common Shade evidence map. [Download the studies (CSV)](https://beattheheat.asia/evidence-map/studies.csv) · [Open the evidence map](https://beattheheat.asia/evidence-map/)
 
-### 1,889 of the 2,954 sources put through an automated word-for-word check passed it
+### 1,897 of the 2,968 sources put through an automated word-for-word check passed it
 
-The automated check covers the sources staged for it, a part of all 2,799 sources cited. Each is read for the exact words a claim rests on; a page that only opened is not evidence.
+The automated check covers the sources staged for it, a part of all 2,573 sources cited. Each is read for the exact words a claim rests on; a page that only opened is not evidence.
 
-**1,889**
-- **Not every word found, or the page could not be opened automatically**1,065**
+**1,897**
+- **Not every word found, or the page could not be opened automatically**1,071**
 
 Lines resting on words not found stay off the pages until their source passes.
 

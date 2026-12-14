@@ -1,0 +1,125 @@
+{
+ "programme": "sx500",
+ "method_version": "1.0",
+ "taxonomy_version": "domains-24 v1",
+ "baseline": {
+  "commit": "cd11d434882ef7a1a473487ce7c0dc7556f87b56",
+  "date": "2026-12-14",
+  "B": 131,
+  "sha256": "d7be7ec67b549e8889ede54376acfb596c63ac32c083669a9bf046efc751be93",
+  "by_type": {
+   "passive": 52,
+   "active": 37,
+   "policy": 42
+  }
+ },
+ "target": {
+  "eligible_ids": 631,
+  "net_new_concepts": 500
+ },
+ "now": {
+  "eligible_published_ids": 137,
+  "legacy_published": 131,
+  "baseline_retired_or_unpublished": [],
+  "sx_published": 6
+ },
+ "deficit": {
+  "eligible_ids": 494,
+  "net_new_concepts": 494
+ },
+ "complete": false,
+ "counts": {
+  "candidates_raw_leads": 103,
+  "screened": 14,
+  "duplicate": 2,
+  "merged": 2,
+  "rejected": 0,
+  "held": 1,
+  "pending": 3,
+  "accepted": 6,
+  "awaiting_verification": 0,
+  "published": 6,
+  "live": null
+ },
+ "live": null,
+ "batches": [
+  {
+   "batch": "b00",
+   "date": "2026-12-14",
+   "note": "Calibration pilot: livestock, crops, health, food chains, a multilingual source, conflicting evidence, a null result, near-duplicates",
+   "records": [
+    "sx_dairy_sprinkler_fan_cooling",
+    "sx_livestock_feeding_time",
+    "sx_skin_wetting_dry_heat",
+    "sx_onsite_cold_water_immersion",
+    "sx_seed_priming_heat_stage",
+    "sx_produce_precooling"
+   ],
+   "decisions": 8,
+   "published": [
+    "sx_dairy_sprinkler_fan_cooling",
+    "sx_livestock_feeding_time",
+    "sx_skin_wetting_dry_heat",
+    "sx_onsite_cold_water_immersion",
+    "sx_seed_priming_heat_stage",
+    "sx_produce_precooling"
+   ]
+  }
+ ],
+ "verification": {
+  "batch": "2026-12-sx500",
+  "sources_staged": 14,
+  "sources_checked": 14,
+  "claims_waiting_on": [
+   "sx-dairy-cyprus-bayes",
+   "sx-older-acceptability",
+   "sx-hri-ed-review",
+   "sx-tomato-stepwise-precool"
+  ]
+ },
+ "searches": 14,
+ "duplicate_links": [
+  {
+   "cand": "Automated soaker control to save water in dairy cooling",
+   "decision": "merged",
+   "into": "sx_dairy_sprinkler_fan_cooling",
+   "batch": "b00"
+  },
+  {
+   "cand": "Municipal ordinance mandating rest breaks for construction workers",
+   "decision": "merged",
+   "into": "nonphysical_occupational_standard",
+   "batch": "b00"
+  },
+  {
+   "cand": "Cool roof coating on government schools",
+   "decision": "duplicate",
+   "into": "passive_cool_roof_coating",
+   "batch": "b00"
+  },
+  {
+   "cand": "Heat alert SMS in several languages",
+   "decision": "duplicate",
+   "into": "nonphysical_multilingual_migrant_access",
+   "batch": "b00"
+  }
+ ],
+ "ids_ever": [
+  "sx_dairy_sprinkler_fan_cooling",
+  "sx_livestock_feeding_time",
+  "sx_onsite_cold_water_immersion",
+  "sx_produce_precooling",
+  "sx_seed_priming_heat_stage",
+  "sx_skin_wetting_dry_heat"
+ ],
+ "published_ever": [
+  "sx_dairy_sprinkler_fan_cooling",
+  "sx_livestock_feeding_time",
+  "sx_onsite_cold_water_immersion",
+  "sx_produce_precooling",
+  "sx_seed_priming_heat_stage",
+  "sx_skin_wetting_dry_heat"
+ ],
+ "failures": [],
+ "next": "Write batches/b01.js (about 25 records from the leads), then node stage.js, node assemble.js and verify-sources.yml"
+}

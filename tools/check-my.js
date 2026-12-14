@@ -99,7 +99,7 @@ const proj = JSON.parse(R("my/projection.json"));
 eq(JSON.stringify(proj), JSON.stringify(require("./build-my.js").projection()), "my/projection.json is what the builder writes (rebuild)");
 const has = (file, re) => re.test(R(file));
 Object.keys(proj.cities).forEach(id => ok(fs.existsSync(path.join(ROOT, "cities", id, "index.html")), `city ${id} has a page`));
-const sol = R("solutions/index.html"), net = R("heat-network/index.html"), evm = R("evidence-map/index.html"), money = R("heat-economy/money/index.html");
+const sol = R("solutions/index.html") + require("./solution-pages.js").cardsHtml(), net = R("heat-network/index.html"), evm = R("evidence-map/index.html"), money = R("heat-economy/money/index.html");
 Object.keys(proj.solutions).forEach(id => ok(sol.includes(`id="${id}"`), `solution ${id} has a card on /solutions/`));
 Object.keys(proj.orgs).forEach(id => ok(net.includes(`id="org-${id}"`), `organisation ${id} has a row on /heat-network/`));
 Object.keys(proj.cycles).forEach(id => ok(evm.includes(`id="ev-${id}"`), `cycle ${id} has a section on /evidence-map/`));

@@ -96,7 +96,7 @@ const SRC = read("sources/index.html"); ok(SRC.includes('id="system-lenses"'), "
 // woven in: city pages, loops, solutions, Signals, learning agenda
 for (const c of T.FOODSHED.cities) { const f = `cities/${c}/index.html`; ok(has(f) && (read(f).match(/<!--fs-ctx-->/g) || []).length === 1, `/cities/${c}/ carries one foodshed line`, BUILD); }
 const LO = read("loops/index.html"); ok(Object.values(T.LOOP_READ).flat().every(([u]) => LO.includes(`href="${u}"`)), "the loops page links each lens from its cycle", BUILD);
-const SOL = read("solutions/index.html"), tiers = (SOL.match(/data-tier="(passive|low|high)"/g) || []);
+const SOL = read("solutions/index.html") + require("./solution-pages.js").cardsHtml(), tiers = (SOL.match(/data-tier="(passive|low|high)"/g) || []);
 ok(["passive", "low", "high"].every(t => SOL.includes(`data-tier="${t}"`)) && SOL.includes(T.TIER_NOTE.slice(0, 60).replace(/'/g, "&#39;")) || SOL.includes(T.TIER_NOTE.slice(0, 60)), `the solutions library labels cooling solutions by tier, with the caveat (${tiers.length} labels)`, BUILD);
 ok(SOL.includes('href="/understand/cooling-trap/#tiers"'), "each tier label links the three tiers on the cooling trap", BUILD);
 const SG = JSON.parse(read("data/site/signals.json")).signals, topical = SG.filter(s => (s.topics || []).length);

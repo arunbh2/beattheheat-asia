@@ -22,10 +22,10 @@ function solution(id, fields, rec) {
     const miss = PF.lost(f.text, held); if (miss.length) say(`solution ${id}`, `"${f.label}"`, miss);
   }
 }
-const cards = PF.solutionCards(fs.readFileSync(path.join(ROOT, "solutions/index.html"), "utf8"));
+const cards = PF.solutionCards(require("./solution-pages.js").cardsHtml());
 const solById = Object.fromEntries(B.solutions.map(s => [s.id, s]));
 const ids = Object.keys(cards);
-if (!ids.length) bad.push("solutions: no cards found on solutions/index.html; the card markup changed, update tools/api-page-fields.js");
+if (!ids.length) bad.push("solutions: no cards found on the record pages (solutions/<id>/index.html); the card markup changed, update tools/api-page-fields.js");
 ids.forEach(id => solution(id, cards[id], solById[id]));
 
 // actions: each break point's section on /actions/, from its h2 to the next

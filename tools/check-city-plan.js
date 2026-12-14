@@ -84,14 +84,14 @@ ok(IR.published_options === published.size, "integrity report: published options
 ok(IR.reachable_from_cities === new Set(Object.values(oracle).flatMap(o => o.options)).size, "integrity report: reachable options differ from the oracle");
 
 /* ---------------- 2. the pages carry the same chain ---------------- */
-const lib = rd("solutions/index.html"), tokens = {};
-for (const m of lib.matchAll(/<details class="sol" id="([^"]+)"([^>]*)>/g)) { const t = /data-cl="([^"]*)"/.exec(m[2]); tokens[m[1]] = t ? t[1].split(" ").filter(Boolean).sort() : []; }
-ok(Object.keys(tokens).length === published.size, `the library shows ${Object.keys(tokens).length} cards; the oracle publishes ${published.size}`);
+const lib = rd("solutions/index.html"), libCards = require("./solution-pages.js").cardsHtml(), tokens = {};
+for (const m of libCards.matchAll(/<details class="sol" id="([^"]+)"([^>]*)>/g)) { if (m[1].startsWith("sx_")) continue; /* sx records are not city options */ const t = /data-cl="([^"]*)"/.exec(m[2]); tokens[m[1]] = t ? t[1].split(" ").filter(Boolean).sort() : []; }
+ok(Object.keys(tokens).length === published.size, `the library shows ${Object.keys(tokens).length} cards from the October records; the oracle publishes ${published.size}`);
 const wantTok = {};
 Object.entries(oracle).forEach(([cid, o]) => o.loops.forEach(l => l.options.forEach(id => (wantTok[id] = wantTok[id] || new Set()).add(`${cid}:${l.id}`))));
 published.forEach((r, id) => { const w = [...(wantTok[id] || [])].sort();
   ok(JSON.stringify(tokens[id] || []) === JSON.stringify(w), `library card ${id}: city tokens ${(tokens[id] || []).join(" ")} differ from the oracle's ${w.join(" ")}`); });
-ok(/<script type="application\/json" id="sol-cities">/.test(lib) && /\/solutions\/city\.js\?v=\d+/.test(lib), "library: the city names or solutions/city.js are missing");
+ok(/<script type="application\/json" id="sol-cities">/.test(lib) && /\/solutions\/library\.js\?v=\d+/.test(lib), "library: the city names or solutions/library.js are missing");
 Object.entries(oracle).forEach(([cid, o]) => {
   const f = `cities/${cid}/index.html`; if (!fs.existsSync(path.join(ROOT, f))) return fails.push(`${f} is missing`);
   const h = rd(f), name = CITIES.find(c => c.id === cid).name, n = o.options.length;
@@ -171,11 +171,11 @@ if (p0 > 0 && p1 > p0) {
 
 /* ---------------- 5. words the brief rules out ---------------- */
 const BAN = /best fit|proven for this city|AI[- ]recommended|plan ready/i;   // a score is checked on the data itself, above
-["solutions/city.js", "plan/city-plan.js", "tools/city-solutions.js", "solutions/city-options.json"].forEach(f => { const m = BAN.exec(rd(f)); ok(!m, `${f}: uses "${m && m[0]}"`); });
+["solutions/library.js", "plan/city-plan.js", "tools/city-solutions.js", "solutions/city-options.json"].forEach(f => { const m = BAN.exec(rd(f)); ok(!m, `${f}: uses "${m && m[0]}"`); });
 ["cities/akola/index.html", "plan/index.html"].forEach(f => { const m = /best fit|proven for this city|AI[- ]recommended|plan ready/i.exec(rd(f)); ok(!m, `${f}: uses "${m && m[0]}"`); });
 ["Options to explore", "Why this appears", "What needs checking here", "Review in plan", "Decisions still open"].forEach(w =>
-  ok(rd("solutions/city.js").includes(w) || rd("plan/city-plan.js").includes(w) || rd("cities/akola/index.html").includes(w), `the required words "${w}" are missing`));
-ok(rd("solutions/city.js").includes("You can compare three options at a time. Remove one to add another."), "solutions/city.js: the fourth-option message changed");
+  ok(rd("solutions/library.js").includes(w) || rd("plan/city-plan.js").includes(w) || rd("cities/akola/index.html").includes(w), `the required words "${w}" are missing`));
+ok(rd("solutions/library.js").includes("You can compare three options at a time. Remove one to add another."), "solutions/library.js: the fourth-option message changed");
 ok(rd("script.js").includes("This browser could not save the plan. Download the editable file before leaving."), "script.js: the storage-failure message changed");
 
 const reached = new Set(Object.values(oracle).flatMap(o => o.options)).size;
