@@ -1,7 +1,7 @@
 ---
 title: "Administrative Assistant (NRDC India)"
 url: https://beattheheat.asia/opportunities/car-nrdcin-admin-assistant-2026/
-updated: 2026-12-05
+updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
@@ -25,7 +25,7 @@ A full-time administrative post supporting NRDC India's New Delhi team: scheduli
 
 **Why this is relevant to heat**: NRDC India works on extreme heat and cooling, but this administrative post lists no heat-specific duties; the listing says interest in climate, energy or the environment is a plus, not required.
 
-**Source checked**: 5 December 2026
+**Source checked**: 13 December 2026
 
 **Experience**: The header says 0 - 3 years of relevant experience; the requirements say 2-3 years, with more experience preferred.
 
@@ -42,7 +42,7 @@ A full-time administrative post supporting NRDC India's New Delhi team: scheduli
 
 Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 
-**Source checked:** 5 December 2026 · [NRDC India: Administrative Assistant](https://www.nrdcindia.org/jobdetail/Administrative-assistant) · [NRDC India: Careers](https://www.nrdcindia.org/careers)
+**Source checked:** 13 December 2026 · [NRDC India: Administrative Assistant](https://www.nrdcindia.org/jobdetail/Administrative-assistant) · [NRDC India: Careers](https://www.nrdcindia.org/careers)
 
 ## Related on Common Shade
 

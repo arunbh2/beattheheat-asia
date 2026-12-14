@@ -1,7 +1,7 @@
 ---
 title: "Consultant Project Architect - BE for Health (SELCO Foundation)"
 url: https://beattheheat.asia/opportunities/car-selco-architect-be-health/
-updated: 2026-12-05
+updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
@@ -25,7 +25,7 @@ Research, design and implementation support for healthcare buildings in underser
 
 **Why this is relevant to heat**: Designs healthcare buildings for underserved communities; the listing asks for assessments of thermal comfort in existing facilities, one of several building needs it names.
 
-**Source checked**: 5 December 2026
+**Source checked**: 13 December 2026
 
 **Experience**: 2–4 years of experience in architectural design and project coordination.
 
@@ -44,7 +44,7 @@ From the listing: “thermal comfort”
 
 Read the official listing before applying: the employer or funder's own words decide eligibility, deadlines and how to apply.
 
-**Source checked:** 5 December 2026 · [SELCO Foundation: Consultant Project Architect - BE for Health](https://selcofoundation.org/careers/consultant-project-architect-be-for-health/)
+**Source checked:** 13 December 2026 · [SELCO Foundation: Consultant Project Architect - BE for Health](https://selcofoundation.org/careers/consultant-project-architect-be-for-health/)
 
 ## Related on Common Shade
 

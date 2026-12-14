@@ -1,0 +1,17 @@
+{
+ "about": "A person's review of the sweep's leads for cycle 2026-11-30 (data/funding/candidates/sweep-2026-11-30.json), read from the daily sweeps of 29 November to 6 December 2026 combined into one ledger (the latest read of each organisation kept). 'found' means a listing from this organisation was written up and passed, or was sent to, the source check; 'none' means the leads were read and none was a current opportunity with direct or related heat relevance (or a reviewed network-tier role). Applied to data/funding/coverage.json by review.js.",
+ "cycle": "2026-11-30",
+ "orgs": {
+  "wiego": ["none", "A call for comments on guidelines for informal workers in Africa; not a heat opportunity."],
+  "aidmi": ["none", "A general internship programme; no heat-specific listing."],
+  "swissre": ["none", "General corporate posts; the matching words came from site-wide text."],
+  "aon": ["none", "Articles, not listings."],
+  "paa": ["none", "A blog article, not a listing; its date is the article's own."],
+  "wellcome": ["none", "Funding guidance pages, not a current heat call."],
+  "gfcf": ["none", "A news item on a past fellowship cohort."],
+  "yayasanpetronas": ["none", "A procurement exercise that closed in April 2026."],
+  "seadrifinsurancecompany": ["none", "Posts with no heat-specific duties."],
+  "indianinstituteofpublich": ["none", "A profile page and a listing whose deadline passed in 2023."],
+  "workplacesafetyandhealth": ["none", "A staff profile page, not a listing."]
+ }
+}

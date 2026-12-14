@@ -1,0 +1,21 @@
+{
+ "about": "A person's review of the sweep's leads for cycle 2026-12-07 (data/funding/candidates/sweep-2026-12-07.json), read from the daily sweeps of 7 to 13 December 2026 combined into one ledger (the latest read of each organisation kept). 'found' means a listing from this organisation was written up and passed, or was sent to, the source check; 'none' means the leads were read and none was a current opportunity with direct or related heat relevance (or a reviewed network-tier role). Applied to data/funding/coverage.json by review.js.",
+ "cycle": "2026-12-07",
+ "orgs": {
+  "nrdc-india": ["found", "The two CEHSC consultancies on heat resilience and sustainable cooling are already listed; their stated deadline was 11 December 2026. The other posts (programme director, renewable energy and power sector) have no heat-specific duties and their deadlines have passed."],
+  "selco": ["found", "The healthcare buildings architect role (thermal comfort) and the disaster and climate resilience manager role are already listed. Tenders 14 and 15 (distributed renewable energy for primary health centres in Maharashtra and Karnataka), earlier tenders and the partner call were read and not listed: power supply with no heat focus, as in the last cycle."],
+  "clasp": ["found", "The India programme associate role is already listed (now two positions; no heat-specific duties)."],
+  "ghhinsea": ["found", "The call to share traditional heat management practices stays listed. The Senior Heat Policy Fellow page is the US fellowship read in the last cycle (undated, outside the region), and the PLOS Climate call on heat and health is already listed."],
+  "ghhin": ["none", "The same two pages as the last cycle: a US heat policy fellowship (undated, outside the region) and the PLOS Climate call, which is already listed."],
+  "escap": ["none", "Careers and procurement pages with no heat-specific listing; the deadline found belongs to the general careers page."],
+  "adb": ["none", "Open posts are general (procurement, risk, human resources, planning, operations); the matching words came from the site's menus."],
+  "startnetwork": ["none", "Advisor and manager posts and RFPs (a humanitarian analysis platform that closed on 11 December 2026, due diligence assessments in Afghanistan and the Philippines); none is heat-specific."],
+  "descartes": ["none", "Internships and corporate posts with no heat-specific duties."],
+  "wrms": ["none", "A business development post with no heat-specific duties."],
+  "acre": ["none", "Posts in Africa with no heat-specific duties."],
+  "idrc": ["none", "A fellowship on nature-based work and calls whose deadlines have passed; none heat-specific."],
+  "indianinstituteoftropica": ["none", "Staff pages, not listings."],
+  "ukmetoffice": ["none", "Service, product and event pages, not listings."],
+  "bureauofenergyefficiency": ["none", "A staff post with no heat-specific duties and a notice about compliance filing."]
+ }
+}

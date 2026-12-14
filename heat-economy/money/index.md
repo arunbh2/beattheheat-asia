@@ -1,7 +1,7 @@
 ---
 title: "Funding and support for protection from heat"
 url: https://beattheheat.asia/heat-economy/money/
-updated: 2026-12-13
+updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
@@ -678,7 +678,7 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 [Check institutional eligibility](https://wellcome.org/research-funding/schemes/climate-impacts-awards-unlocking-urgent-climate-action-making-health-2) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-wellcome-cia)
 
-**Source checked:** 9 December 2026 · [Wellcome: Climate Impacts Awards](https://wellcome.org/research-funding/schemes/climate-impacts-awards-unlocking-urgent-climate-action-making-health-2)
+**Source checked:** 13 December 2026 · [Wellcome: Climate Impacts Awards](https://wellcome.org/research-funding/schemes/climate-impacts-awards-unlocking-urgent-climate-action-making-health-2)
 
 ClimateWorks Adaptation and Resilience FundExplicit heat focusPeriodic competitive callsInvitation onlyNo linked round in this collectionClimateWorks Foundation
 
@@ -1258,7 +1258,7 @@ Read by script from this record's checked remit, recipients and geography. A pro
 
 [Check institutional eligibility](https://www.adb.org/what-we-do/funds/community-resilience-partnership-program-trust-fund) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-adb-crpp)
 
-**Source checked:** 9 December 2026 · [Asian Development Bank: Community Resilience Partnership Program Trust Fund](https://www.adb.org/what-we-do/funds/community-resilience-partnership-program-trust-fund)
+**Source checked:** 13 December 2026 · [Asian Development Bank: Community Resilience Partnership Program Trust Fund](https://www.adb.org/what-we-do/funds/community-resilience-partnership-program-trust-fund)
 
 GEF Small Grants ProgrammePotential connection requiring confirmationPeriodic competitive callsNo linked round in this collectionGEF Small Grants Programme
 

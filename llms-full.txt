@@ -12151,7 +12151,7 @@ Find work, research and funding opportunities to help protect people from extrem
 
 https://beattheheat.asia/opportunities/ · feed https://beattheheat.asia/opportunities/feed.xml · data https://beattheheat.asia/opportunities/opportunities.json · coverage https://beattheheat.asia/opportunities/coverage.json
 
-Coverage: checked 9 of 387 heat network organisations in review cycle 2026-12-04 to 2026-12-10. "None found" means none in the pages reviewed, not that the organisation has no opportunities anywhere.
+Coverage: checked 121 of 387 heat network organisations in review cycle 2026-12-07 to 2026-12-13. "None found" means none in the pages reviewed, not that the organisation has no opportunities anywhere.
 
 Open (direct or related heat relevance):
 - APCRDA tender: district cooling system for business entities along Seed Access Road, Amaravati (PPP), Amaravati Capital Region Development Authority (APCRDA) (Tenders and consulting contracts: Contract (procurement, not a grant); Related to heat resilience). Amaravati, Andhra Pradesh, India.. Deadline day; deadline: 15 December 2026 (cut-off time not published). https://beattheheat.asia/opportunities/opp-apcrda-district-cooling-seed-road-2026/

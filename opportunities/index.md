@@ -13,7 +13,7 @@ Opportunities
 
 Find work, research and funding opportunities to help protect people from extreme heat.
 
-Checked 9 of 387 network organisations in the latest review cycle (5 December 2026 to 10 December 2026). [How complete is this?](https://beattheheat.asia/opportunities/coverage/)
+Checked 121 of 387 network organisations in the latest review cycle (7 December 2026 to 13 December 2026). [How complete is this?](https://beattheheat.asia/opportunities/coverage/)
 
 FundingEligibilityGeographyDeadline
 
@@ -73,7 +73,7 @@ Deadline
 
 18 December 2026 (cut-off time not published)
 
-Direct heat relevance Source checked 5 December 2026
+Direct heat relevance Source checked 13 December 2026
 
 [Review details](https://beattheheat.asia/opportunities/opp-ghhinsea-heritage-practices-2026/)
 
@@ -93,7 +93,7 @@ JobFor individualsHeat-network organisationOpenVerified
 
 **Why this is relevant to heat**: NRDC India works on extreme heat and cooling, but this administrative post lists no heat-specific duties; the listing says interest in climate, energy or the environment is a plus, not required.
 
-**Source checked**: 5 December 2026
+**Source checked**: 13 December 2026
 
 Eligibility and source details
 
@@ -199,7 +199,7 @@ Deadline
 
 31 March 2027 (cut-off time not published)
 
-Related to heat resilience Source checked 5 December 2026
+Related to heat resilience Source checked 13 December 2026
 
 [Review details](https://beattheheat.asia/opportunities/opp-gcf-readiness-2027/)
 
@@ -252,7 +252,7 @@ National University of Singapore
 
 **Why this is relevant to heat**: Faculty post whose listing names heat resilience among its areas.
 
-**Source checked**: 5 December 2026
+**Source checked**: 13 December 2026
 
 Eligibility and source details
 
@@ -283,7 +283,7 @@ JobFor individualsHeat-network organisationUntil filled (as stated)Verified
 
 **Why this is relevant to heat**: CLASP works on the efficiency of appliances including air conditioners and fans, but this role covers India's energy efficiency programmes broadly and lists no cooling- or heat-specific duties.
 
-**Source checked**: 5 December 2026
+**Source checked**: 13 December 2026
 
 Eligibility and source details
 
@@ -344,7 +344,7 @@ Individual consultancyFor individualsRelated to heat resilienceStatus unclearVer
 
 **Why this is relevant to heat**: Designs healthcare buildings for underserved communities; the listing asks for assessments of thermal comfort in existing facilities, one of several building needs it names.
 
-**Source checked**: 5 December 2026
+**Source checked**: 13 December 2026
 
 Eligibility and source details
 
@@ -441,7 +441,7 @@ National University of Singapore
 
 **Why this is relevant to heat**: Urban and regional climate modelling; the listing names heat-health among its concerns.
 
-**Source checked**: 5 December 2026
+**Source checked**: 13 December 2026
 
 Eligibility and source details
 
@@ -472,7 +472,7 @@ JobFor individualsHeat-network organisationStatus unclearVerified
 
 **Why this is relevant to heat**: SELCO Foundation works on heat (including design for work at high temperatures), but this disaster and climate resilience role lists no heat-specific duties.
 
-**Source checked**: 5 December 2026
+**Source checked**: 13 December 2026
 
 Eligibility and source details
 
@@ -503,7 +503,7 @@ National University of Singapore
 
 **Why this is relevant to heat**: Manages programmes at a research centre on heat resilience and human performance.
 
-**Source checked**: 5 December 2026
+**Source checked**: 13 December 2026
 
 Eligibility and source details
 
@@ -600,7 +600,7 @@ National University of Singapore
 
 **Why this is relevant to heat**: Supports the UrbanHeatMap project: outdoor microclimate measurement and high-resolution temperature mapping for urban heat research in Singapore.
 
-**Source checked**: 5 December 2026
+**Source checked**: 13 December 2026
 
 Eligibility and source details
 
@@ -633,7 +633,7 @@ National University of Singapore
 
 **Why this is relevant to heat**: Builds high-resolution urban thermal monitoring and early warning.
 
-**Source checked**: 5 December 2026
+**Source checked**: 13 December 2026
 
 Eligibility and source details
 
@@ -697,7 +697,7 @@ National University of Singapore
 
 **Why this is relevant to heat**: Urban microclimate modelling informs where and how cities cool streets and buildings.
 
-**Source checked**: 5 December 2026
+**Source checked**: 13 December 2026
 
 Eligibility and source details
 
@@ -718,7 +718,7 @@ Jobs, individual consultancies, fellowships and research posts for people; grant
 
 [Jobs and consultancies5 current · Paid roles and individual consultancies, each linked to the employer's own listing.](?view=jobs)[For organisations6 current · Grants, research calls, tenders, readiness support, challenges and unpaid calls for contributions, each with what kind of support it offers.](?view=funding)[Fellowships and research7 current · Fellowships, studentships, internships, research posts and research funding calls.](?view=research)
 
-Checked 9 of 387 network organisations in the latest review cycle (5 December 2026 to 10 December 2026). [How complete is this?](https://beattheheat.asia/opportunities/coverage/)
+Checked 121 of 387 network organisations in the latest review cycle (7 December 2026 to 13 December 2026). [How complete is this?](https://beattheheat.asia/opportunities/coverage/)
 
 ## Archive
 
