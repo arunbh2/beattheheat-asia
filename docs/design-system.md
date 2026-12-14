@@ -128,6 +128,19 @@ Words never used: "eligible", "apply now", "secured", "awarded", a fit score or 
 - **Turning it off.** Remove the `plan/funding-review.js` line from `plan/index.html`: the fragment is ignored and the plan keeps any saved routes untouched in its file.
 - **Checks.** `tools/check-funding-review.js` (fast; an oracle from the raw records, a frozen clock, hostile input and negative controls) and `tools/check-funding-review-ui.js` (browser, `--base`; the five acceptance cases).
 
+## My Common Shade (Phase 5, December 2026)
+
+A workspace at `/my/` (tool template, `variant: "workspace"`, `noindex`, no share button or page ending) for returning to saved work in this browser. Components, built from `.cs-row`, `.cs-note`, `.cs-card` and the `btn` classes:
+
+- **Opening**: H1 "My Common Shade", the line "Keep the places, evidence and decisions you want to come back to." and the privacy line "Saved in this browser on this device. Anyone using this browser profile may be able to see it." First use adds three routes (Find a city, Open the Solutions Library, Find a call or tender) and a quiet plan link.
+- **The next step** (`[data-my-next]`): one primary action, in this order: a due or overdue funding follow-up, a saved listing near its deadline or a correction boundary, the active plan, the chosen path, a saved record needing review or the most recent save, first use.
+- **Sections**: My work, Changes, Saved, My week (`#week`, on demand), Manage, Transfer. Each section has its own failure line with Retry; none says "Nothing has changed" when a file could not be read or every item is newly tracked.
+- **Change labels**: Your follow-up, Deadline approaching, Deadline passed, Terms changed (naming the field), New on Common Shade, Evidence updated, Check due. Each change has "Mark reviewed".
+- **Save buttons** (`.my-save`, `aria-pressed`) on city pages, solution cards, heat network rows, evidence map cycles and funding programmes; after a save, an inline "Saved. View My Common Shade". The pages' own save buttons (opportunities, Signals) get the same line.
+- **Entry points**: Start here (chooser and path view, "Return to saved work"), the drawer's utility area, the footer, one quiet homepage line (`.hp-my`) and search (my work, saved items, saved searches).
+
+Words never used: a score, "recommended", "you should", a count of items typed into the page.
+
 ## Superseded
 
 - "Page titles (h1) keep Anton" (`tools/type-rules.js`, `tools/heading-voice.js`): now editorial titles only; functional templates use Hanken 800.

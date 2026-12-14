@@ -39,6 +39,7 @@ const ROUTES = {
   "/solutions/": { template: "database", variant: "intervention", status: "migrated", builder: "tools/build-solutions.js", first: "#sol-q" },
   "/heat-network/": { template: "database", variant: "organisation", status: "migrated", builder: "tools/build-heat-network.js", first: "[name=q]" },
   "/heat-tools/": { template: "tool", variant: "finder", status: "migrated", builder: "tools/build-heat-tools.js", first: "input[name=decision]", ref: true },
+  "/my/": { template: "tool", variant: "workspace", status: "migrated", builder: "tools/build-my.js", first: "main h1" },
   "/plan/": { template: "tool", variant: "workbook", status: "migrated", builder: "plan/index.html (hand-written)", first: "[data-plan-start]" },
   "/opportunities/": { template: "directory", variant: "opportunities", status: "migrated", builder: "tools/build-opportunities.js", first: "[data-f=q]", ref: true },
   "/heat-economy/money/": { template: "directory", variant: "funding", status: "migrated", builder: "tools/build-economy.js", first: "[data-lf]" },

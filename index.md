@@ -1,7 +1,7 @@
 ---
 title: "Common Shade · Extreme heat in Asia, an open evidence platform"
 url: https://beattheheat.asia/
-updated: 2026-12-13
+updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
@@ -140,6 +140,8 @@ Short, sourced material to carry into a meeting, ready to print, share or cite.
 - [Printable sheets](https://beattheheat.asia/print/)
 - [Evidence packs for your own AI](https://beattheheat.asia/use-with-ai/)
 - [How to cite Common Shade](https://beattheheat.asia/cite/)
+
+[My Common Shade](https://beattheheat.asia/my/): Return to the places, evidence and decisions you saved in this browser.
 
 What we know and what we don't
 

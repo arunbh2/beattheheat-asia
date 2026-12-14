@@ -75,6 +75,8 @@
 
 /* 4. what do you need to do: three routes */
 .hp-routes { display: grid; gap: var(--s-4); grid-template-columns: minmax(0, 1fr); }
+.hp-my { margin: var(--s-5) 0 0; line-height: 1.55; }
+.hp-my a { display: inline-block; min-height: 24px; font-weight: 700; }
 .hp-route { display: flex; flex-direction: column; padding: var(--pad-roomy); border: 1px solid var(--line); border-radius: var(--r-md); background: var(--white); }
 .hp-route .hp-k { margin-bottom: var(--s-2); color: var(--ember); }
 .hp-route h3 { margin: 0; font-size: var(--fs-22); font-weight: 700; line-height: 1.15; }

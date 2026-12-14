@@ -29,7 +29,7 @@ const UNDATED = new Set(["/el-nino-and-cities/", "/print/el-nino-worksheet/", "/
 const SHARED = [];
 const SHARE_JS = `/share.js?v=${V}`;
 // pages with no share panel: the error page (its tags stay, so a pasted broken link still previews calmly)
-const NO_SHARE = /^\/404\//;
+const NO_SHARE = /^\/(404|my)\//;   // /my/ is a reader's own workspace: nothing on it is for sharing
 const SKIP = new Set(["node_modules", ".git", "research", "tools", "docs", "images", "media", "feeds"]);
 
 // the homepage (/) takes the shared header like any page; the five-act story (/story/) keeps its own opening (applyHome)
@@ -67,7 +67,7 @@ function changedOn(pathname, html) {
 const TPL = require("./page-templates.js");
 const descOf = html => { const d = html.match(/<meta name="description" content="([^"]*)"/); if (!d) return ""; const t = decode(d[1]).replace(/&#x27;/g, "’");
   const first = t.split(/(?<=[.!?])\s+/)[0]; return first.length > 30 ? first : t; };
-const NO_END = /^\/(print\/|404\/|join\/)/;
+const NO_END = /^\/(print\/|404\/|join\/|my\/)/;
 
 function titleOf(html) {
   const h1 = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/);

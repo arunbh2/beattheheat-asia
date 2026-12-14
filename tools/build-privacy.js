@@ -2,7 +2,7 @@
 // and the terms of reuse. Facts here restate what the code does: choices stay in the browser (localStorage, the URL),
 // cookieless counts (GoatCounter), live temperature from Open-Meteo and data.gov.sg, fonts served from the site itself (/fonts/), recent papers
 // from Europe PMC on /news/ (news.js, a fixed search), city headlines from raw.githubusercontent.com (cities/city-news.js), the Microsoft Forms embed on /join/, and the partner API and MCP
-// server on Cloudflare Workers (workers/api/, status in data/site/api.json). If any of those change,
+// server on Cloudflare Workers (workers/api/, status in data/site/api.json). My Common Shade (/my/, tools/build-my.js) keeps saves in local storage only. If any of those change,
 // change this page in the same pull request.
 // The same terms are written as /terms-of-use.md by tools/build-agent-files.js. Called by build-pages.js.
 "use strict";
@@ -14,6 +14,7 @@ module.exports = function privacy({ page, write, esc, hero }) {
     <h2 class="hub-h">What stays with you</h2>
     <p class="hub-p">There are no accounts and no sign-up. What you choose on the site, such as a map view, a workbook draft or an answer to a pop-up, stays in your own browser (local storage or the address bar) and is never sent to us. Clearing your browser data removes it. The site sets no cookies of its own.</p>
     <p class="hub-p">A shortlist of solutions is kept for this browser tab only (session storage) and goes when the tab closes. When options move from the solutions library into a plan, the plan page reads the list of options from the site itself and sends nothing; the place, the options and any question or note you write stay in your browser until you save or share them yourself.</p>
+    <p class="hub-p">My Common Shade (<a href="/my/">/my/</a>) shows what you saved in this browser: the places, solutions, organisations, evidence, funding programmes, listings, Signals records and searches you pressed Save on, and your plan. It keeps them, with the date you last marked each one reviewed, in this browser's local storage. To see what changed, it reads the site's own public files, the same ones the pages use, and compares them in your browser; it never sends what you saved anywhere. The weekly note is prepared only when you ask for it, and leaves your plan's words out unless you tick the option for that visit. "Download saved references" gives you a file of references only, with no plan, notes or change history. Anyone using the same browser profile may be able to see what is saved; Manage what is saved removes each kind separately.</p>
     <h2 class="hub-h">What the site asks other services for</h2>
     <dl class="hub-p">
       ${row("Page counts", "A cookieless counter (GoatCounter) records that a page was opened and, in broad terms, the kind of screen and where the visit came from. On some pages it also counts presses on the site's own buttons and filters, each under a name the site gives it; on the homepage, it counts which of its doors are pressed (the map, a collection, a sector, a route, an hour of the day), so the page can be arranged around what readers use. It never records what you type, including in the search box. It uses no cookies, builds no profile and does not follow people between sites.")}

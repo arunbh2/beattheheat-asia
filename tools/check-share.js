@@ -75,7 +75,8 @@ for (const f of list) {
   // the tags sit only in the one block the navigation build writes
   const outside = html.replace(/<!--csn-->[\s\S]*?<!--\/csn-->/g, "");
   if (/<meta (property="og:|name="twitter:)/.test(outside)) probs.push("social tags outside the build's block (a page builder still writes its own)");
-  if (p !== "/404/") {
+  // /my/ is a private workspace in the reader's own browser, so it offers nothing to share (NO_SHARE in tools/build-nav.js)
+  if (p !== "/404/" && p !== "/my/") {
     let d = null; try { d = JSON.parse(get(/<script type="application\/json" id="cs-share-data">([\s\S]*?)<\/script>/)); } catch (e) {}
     if (!d) probs.push("no share data for the panel");
     else {
