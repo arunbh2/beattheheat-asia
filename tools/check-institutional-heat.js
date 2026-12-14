@@ -95,7 +95,7 @@ ok((P.match(/<!--ihr-->/g) || []).length === 1 && P.includes('id="cs-invest"') &
 ok(!/id="plan-step-7"/.test(P), "the check is optional on an action, not a seventh step");
 const DJ = JSON.parse(P.match(/<script type="application\/json" id="cs-invest">([\s\S]*?)<\/script>/)[1]);
 ok(Object.keys(DJ.lines).every(k => lines.find(l => l.k === k && l.shown)), "the page holds only lines whose terms were found");
-const M = read("heat-economy/money/index.html"), card = (M.match(/id="fund-prog-adb-heat-ta"[\s\S]*?<\/details>/) || [""])[0];
+const M = read("heat-economy/money/index.html"), card = (M.match(/id="fund-prog-adb-heat-ta"[\s\S]*?class="fo-src"[\s\S]*?<\/details>/) || [""])[0];   // to the card's own close, past its inner equity fold
 const taShown = lines.some(l => l.doc === "ta" && l.shown);
 ok(!taShown || card.includes("<!--ihr-card-->") && /Target for 2027/.test(card) && /not an open call/.test(card) && card.includes(T.INVEST.targets), "fixture C: the money card shows the 59391-001 targets labelled as targets, and says it is not an open call");
 ok((M.match(/<!--ihr-card-->/g) || []).length <= 1, "the card note is written once");

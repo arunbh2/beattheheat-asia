@@ -22,7 +22,7 @@
    "kind": "Technical assistance report",
    "licence": "ADB terms of use",
    "what": "A proposal approved for technical assistance. Its indicators are targets and expectations, not results.",
-   "opened": false
+   "opened": true
   },
   {
    "id": "ihr-57051",
@@ -34,7 +34,7 @@
    "kind": "Technical assistance report",
    "licence": "ADB terms of use",
    "what": "An earlier, separate technical assistance. Its indicators are targets, not results.",
-   "opened": false
+   "opened": true
   },
   {
    "id": "ihr-wp",
@@ -46,7 +46,7 @@
    "kind": "Working paper",
    "licence": "CC BY 3.0 IGO",
    "what": "A review of the science and practice of extreme heat. The views are the authors', not necessarily ADB's.",
-   "opened": false
+   "opened": true
   },
   {
    "id": "ihr-bh",
@@ -58,11 +58,363 @@
    "kind": "Report",
    "licence": "CC BY 3.0 IGO",
    "what": "Projections made in 2022 for secondary cities in eight countries. They keep their 2022 models and scenario.",
-   "opened": false
+   "opened": true
   }
  ],
- "lines": [],
- "institutions": [],
+ "lines": [
+  {
+   "key": "ta-what",
+   "document": "ihr-ta",
+   "label": null,
+   "text": "A technical assistance of US$1 million, from ADB's Technical Assistance Special Fund, supports Bangladesh, Thailand and Timor-Leste on extreme heat.",
+   "terms_found": [
+    "Technical Assistance Special Fund",
+    "Bangladesh, Thailand, and Timor-Leste"
+   ]
+  },
+  {
+   "key": "ta-routes",
+   "document": "ihr-ta",
+   "label": null,
+   "text": "It works on two routes: impact assessments of extreme heat adaptation solutions for sector investment projects, and knowledge and tools. It expects at least two sector investment projects and four knowledge tools to result.",
+   "terms_found": [
+    "at least two sector investment projects",
+    "four knowledge tools"
+   ]
+  },
+  {
+   "key": "ta-sectors",
+   "document": "ihr-ta",
+   "label": null,
+   "text": "The sectors it names are agriculture, urban development, water, energy, transport and health.",
+   "terms_found": [
+    "agriculture, urban, water, energy, transport, and health"
+   ]
+  },
+  {
+   "key": "ta-targets",
+   "document": "ihr-ta",
+   "label": "Target for 2027",
+   "text": "Its output targets for 2027 include assessments covering climate, sector and gender, investments validated by governments at workshops, and training where at least 60% of 80 participants, including 40% women, report improved understanding.",
+   "terms_found": [
+    "60% of 80 training participants",
+    "including 40% women",
+    "validation workshop"
+   ]
+  },
+  {
+   "key": "ta-outcome",
+   "document": "ihr-ta",
+   "label": "Expected by 2028",
+   "text": "Its expected outcome by 2028 is at least two ADB sector investment projects, in at least two countries, that integrate extreme heat adaptation and gender-responsive solutions, and at least one draft national strategy, policy or guidance document.",
+   "terms_found": [
+    "at least two sector investment projects",
+    "draft national strategy"
+   ]
+  },
+  {
+   "key": "ta-indirect",
+   "document": "ihr-ta",
+   "label": null,
+   "text": "An ADB analysis prepared for this assistance, which is not published, reports that the investments national plans recommend often address extreme heat only indirectly. Its method could not be read.",
+   "terms_found": [
+    "only indirectly address extreme heat"
+   ]
+  },
+  {
+   "key": "ta-codesign",
+   "document": "ihr-ta",
+   "label": null,
+   "text": "It records a lesson from the earlier technical assistance 57051-001: the value of women's participation in codesign and feedback.",
+   "terms_found": [
+    "codesign"
+   ]
+  },
+  {
+   "key": "ta-tl",
+   "document": "ihr-ta",
+   "label": null,
+   "text": "Timor-Leste receives special attention as a small island developing state, with locally based consultants supporting national authorities.",
+   "terms_found": [
+    "small island developing state"
+   ]
+  },
+  {
+   "key": "ta-period",
+   "document": "ihr-ta",
+   "label": null,
+   "text": "Implementation runs from November 2025 to November 2027.",
+   "terms_found": [
+    "November 2027"
+   ]
+  },
+  {
+   "key": "t57-what",
+   "document": "ihr-57051",
+   "label": null,
+   "text": "An earlier technical assistance, 57051-001 (August 2023, US$1 million), set out to help selected countries, including Cambodia and Pakistan, understand how heat stress affects women and men differently.",
+   "terms_found": [
+    "Resilience to Heat Stress in Asia and the Pacific",
+    "Cambodia and Pakistan"
+   ]
+  },
+  {
+   "key": "t57-bh",
+   "document": "ihr-57051",
+   "label": null,
+   "text": "It builds on three recommendations of Beating the Heat, starting with improving preparedness through heat action plans.",
+   "terms_found": [
+    "Beating the Heat: Investing in Pro-Poor Solutions for Urban Resilience",
+    "improve preparedness through heat action plans"
+   ]
+  },
+  {
+   "key": "t57-targets",
+   "document": "ihr-57051",
+   "label": "Targets for 2026 and 2027",
+   "text": "Its targets include gender-responsive heat action plans or new sections of existing plans, at least 200 women taking part in demonstration activities, and, by 2027, at least two ADB projects with women-led heat stress solutions conceptualized.",
+   "terms_found": [
+    "Gender-responsive heat action plans developed",
+    "At least 200 women",
+    "women-led heat stress solutions"
+   ]
+  },
+  {
+   "key": "t57-consult",
+   "document": "ihr-57051",
+   "label": null,
+   "text": "Its heat action plan work includes consultations with women in climate and heat risk assessments.",
+   "terms_found": [
+    "consultations with women"
+   ]
+  },
+  {
+   "key": "wp-what",
+   "document": "ihr-wp",
+   "label": null,
+   "text": "Working Paper 114 (December 2025) reviews the emerging science of extreme heat for Asia and the Pacific. It was prepared under a different technical assistance, Supporting Adaptation Decision Making for Climate Resilient Investments.",
+   "terms_found": [
+    "Supporting Adaptation Decision Making for Climate Resilient Investments"
+   ]
+  },
+  {
+   "key": "wp-micro",
+   "document": "ihr-wp",
+   "label": null,
+   "text": "It notes that low-cost microclimate monitoring shows heat indoors and outdoors can differ strongly from the nearest weather station.",
+   "terms_found": [
+    "Low-cost digital technologies for microclimate monitoring"
+   ]
+  },
+  {
+   "key": "wp-forecast",
+   "document": "ihr-wp",
+   "label": null,
+   "text": "Among five recommendations, it proposes upgraded heat forecasting within early warning systems, covering dry and humid heat, with impact-based warnings.",
+   "terms_found": [
+    "dry and humid heat",
+    "impact-based"
+   ]
+  },
+  {
+   "key": "wp-engage",
+   "document": "ihr-wp",
+   "label": null,
+   "text": "For public services and infrastructure, it proposes engaging affected communities at the outset to co-develop heat-aware measures.",
+   "terms_found": [
+    "Engaging with affected communities",
+    "co-develop"
+   ]
+  },
+  {
+   "key": "wp-workers",
+   "document": "ihr-wp",
+   "label": null,
+   "text": "It proposes that safeguards and investments assess worker exposure, including parametric heat insurance for informal workers.",
+   "terms_found": [
+    "parametric heat insurance",
+    "informal workers"
+   ]
+  },
+  {
+   "key": "wp-sectors",
+   "document": "ihr-wp",
+   "label": null,
+   "text": "Its authors read national adaptation plans in the region as giving attention to health, agriculture and water, with education, labour and transport less often covered.",
+   "terms_found": [
+    "education, labor, and transport"
+   ]
+  },
+  {
+   "key": "bh-what",
+   "document": "ihr-bh",
+   "label": null,
+   "text": "Beating the Heat (August 2022) projects heat stress for secondary cities in eight countries. It was financed by the Urban Climate Change Resilience Trust Fund.",
+   "terms_found": [
+    "secondary cities",
+    "Urban Climate Change Resilience Trust Fund"
+   ]
+  },
+  {
+   "key": "bh-proj",
+   "document": "ihr-bh",
+   "label": "Projection, 2022",
+   "text": "Its projections of wet-bulb globe temperature use ISIMIP models at the grid cell nearest each city under SSP370. They leave out city growth, change in the urban heat island and adaptation: projections made in 2022, not observations.",
+   "terms_found": [
+    "ISIMIP",
+    "SSP370"
+   ]
+  },
+  {
+   "key": "bh-work",
+   "document": "ihr-bh",
+   "label": "Modelled potential",
+   "text": "Its labour figures are losses of work capacity estimated with a risk function, a potential loss, not wages observed to be lost.",
+   "terms_found": [
+    "work capacity"
+   ]
+  },
+  {
+   "key": "bh-people",
+   "document": "ihr-bh",
+   "label": null,
+   "text": "Among its principles, it says the urban poor are not homogenous and names women's voice in decision-making.",
+   "terms_found": [
+    "the urban poor are not homogenous",
+    "voice in decision-making"
+   ]
+  },
+  {
+   "key": "bh-maint",
+   "document": "ihr-bh",
+   "label": null,
+   "text": "It notes that long-term maintenance costs may deter some adaptations, such as re-whitening cool roofs and pavements.",
+   "terms_found": [
+    "Long-term maintenance costs may deter some adaptations",
+    "re-whitening"
+   ]
+  },
+  {
+   "key": "bh-maladapt",
+   "document": "ihr-bh",
+   "label": null,
+   "text": "It lists ways adaptation can go wrong, including investments in water and energy reliability that raise prices and lower the adaptive capacity of the most vulnerable groups.",
+   "terms_found": [
+    "maladaptation",
+    "decreasing adaptive capacity among most vulnerable groups"
+   ]
+  },
+  {
+   "key": "bh-recs",
+   "document": "ihr-bh",
+   "label": null,
+   "text": "Its eight measures include heat action plans and large-scale cool roof programmes.",
+   "terms_found": [
+    "heat action plans",
+    "cool roof"
+   ]
+  }
+ ],
+ "institutions": [
+  {
+   "institution": "ADB",
+   "key": "adb-59391",
+   "class": "A",
+   "class_label": "Heat is the principal objective",
+   "text": "Technical assistance 59391-001, Investing in Resilience to Extreme Heat (Bangladesh, Thailand, Timor-Leste).",
+   "source": {
+    "title": "Investing in Resilience to Extreme Heat: Sector and Gender-Responsive Adaptation Solutions (technical assistance report, 59391-001)",
+    "publisher": "Asian Development Bank",
+    "year": 2025,
+    "url": "https://www.adb.org/sites/default/files/project-documents/59391/59391-001-tar-en.pdf"
+   },
+   "stage": "Approved; targets for 2027"
+  },
+  {
+   "institution": "ADB",
+   "key": "adb-57051",
+   "class": "A",
+   "class_label": "Heat is the principal objective",
+   "text": "Technical assistance 57051-001, Strengthening Women's Resilience to Heat Stress in Asia and the Pacific.",
+   "source": {
+    "title": "Strengthening Women's Resilience to Heat Stress in Asia and the Pacific (technical assistance report, 57051-001)",
+    "publisher": "Asian Development Bank",
+    "year": 2023,
+    "url": "https://www.adb.org/sites/default/files/project-documents/57051/57051-001-tar-en.pdf"
+   },
+   "stage": "Approved 2023; targets for 2026 and 2027"
+  },
+  {
+   "institution": "ADB",
+   "key": "adb-58085",
+   "class": "C",
+   "class_label": "Heat named as context, outside heat work",
+   "text": "A cluster technical assistance on climate-resilient and low-carbon health systems names heat stress among the health effects of climate change; heat is one hazard among several.",
+   "source": {
+    "title": "Supporting Climate-Resilient and Low-Carbon Health Systems through the Climate and Health Initiative (technical assistance report, 58085-001)",
+    "publisher": "Asian Development Bank",
+    "year": 2024,
+    "url": "https://www.adb.org/sites/default/files/project-documents/58085/58085-001-tar-en.pdf"
+   },
+   "stage": null
+  },
+  {
+   "institution": "FCDO",
+   "key": "fcdo-cara-escap",
+   "class": "B",
+   "class_label": "A documented heat-specific part",
+   "text": "Through its Climate Action for a Resilient Asia (CARA) programme, the UK's Foreign, Commonwealth and Development Office supports ESCAP's work with cities on urban heat action plans, including Iloilo City.",
+   "source": {
+    "title": "Regional learning for urban heat action: Iloilo City",
+    "publisher": "United Nations Economic and Social Commission for Asia and the Pacific (ESCAP)",
+    "year": 2026,
+    "url": "https://www.unescap.org/blog/regional-learning-urban-heat-action-iloilo-city"
+   },
+   "stage": null
+  },
+  {
+   "institution": "FCDO",
+   "key": "fcdo-wiser",
+   "class": "C",
+   "class_label": "Heat named as context, outside heat work",
+   "text": "The Met Office's WISER Asia Pacific, funded through CARA, covers weather and climate services and early warning; the programme page read names no heat-specific work.",
+   "source": {
+    "title": "WISER Asia Pacific",
+    "publisher": "Met Office",
+    "year": 2025,
+    "url": "https://www.metoffice.gov.uk/services/government/international-development/weather-and-climate-information-services-wiser/wiser-asia-pacific/wiser-asia-pacific"
+   },
+   "stage": null
+  },
+  {
+   "institution": "FCDO",
+   "key": "uk-esrc-heat",
+   "class": "D",
+   "class_label": "Not counted as this institution's heat work",
+   "text": "A UK research grant on adapting to extreme heat in developing countries is listed under another government department, so it is not counted as FCDO's work.",
+   "source": {
+    "title": "Adaptation and mitigation strategies to cope with the effects of extreme heat in developing countries (DevTracker)",
+    "publisher": "UK Government, DevTracker",
+    "year": 2025,
+    "url": "https://devtracker.fcdo.gov.uk/projects/GB-GOV-13-OODA-ESRC-BK3MFHS-U7CVUPX-268HG25/summary"
+   },
+   "stage": null
+  },
+  {
+   "institution": "BII",
+   "key": "bii-kashf",
+   "class": "B",
+   "class_label": "A documented heat-specific part",
+   "text": "British International Investment's 2025 annual report describes support to Kashf in Pakistan for climate-resilient financial products for low-income women, including finance for housing designed to withstand floods and extreme heat, as BII describes it.",
+   "source": {
+    "title": "Strengthening adaptation and resilience (Annual Review 2025)",
+    "publisher": "British International Investment",
+    "year": 2025,
+    "url": "https://ar2025.bii.co.uk/the-planet-in-action/strengthening-adaptation-and-resilience/"
+   },
+   "stage": null
+  }
+ ],
  "references": {
   "totals": {
    "entries": {

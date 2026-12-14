@@ -1,8 +1,8 @@
 {
  "/": {
-  "hash": "e109101548a31805",
+  "hash": "bd38b37a04cc78b9",
   "changed": "2026-12-14",
-  "t": "620a8ee19c54fae5"
+  "t": "a975fce20ddeef09"
  },
  "/.agents/skills/stick-scene/site/": {
   "hash": "8f7caeca0429bc3f",
@@ -17010,7 +17010,7 @@
   "t": "e022dba20296cd54"
  },
  "/actions/": {
-  "hash": "ef34ff52720e4dba",
+  "hash": "fe9b3eb9e7482fc2",
   "changed": "2026-12-13",
   "t": "bf2f6071234dcb9f"
  },
@@ -17565,9 +17565,9 @@
   "t": "b1b969395a8fe073"
  },
  "/for-ai/": {
-  "hash": "7982c323d5a26113",
+  "hash": "40df38ed848417bd",
   "changed": "2026-12-14",
-  "t": "53d4bbbee0d7683f"
+  "t": "1da5f880f06583b4"
  },
  "/fund/": {
   "hash": "64f980f3b771bac7",
@@ -17620,7 +17620,7 @@
   "t": "c00b7972f68c75a3"
  },
  "/heat-assembly/": {
-  "hash": "5103d507a10e056b",
+  "hash": "1aaf41f92dd0a6e4",
   "changed": "2026-12-13",
   "t": "bce5c774ef498f47"
  },
@@ -18658,7 +18658,7 @@
   "t": "a11e352dc5da2317"
  },
  "/heat-network/": {
-  "hash": "031d60e9579a77fb",
+  "hash": "35c3946f9c2ea085",
   "changed": "2026-12-13",
   "t": "526adec552ef2855"
  },
@@ -18918,7 +18918,7 @@
   "t": "e23ab9ced124e33d"
  },
  "/live-through-a-heatwave/": {
-  "hash": "26266f9675b35d51",
+  "hash": "8372f8b9204631a5",
   "changed": "2026-12-13",
   "t": "3c93f17a0283637b"
  },
@@ -20457,7 +20457,7 @@
   "t": "ab4ed29cddc4a4ab"
  },
  "/signals/": {
-  "hash": "a3b1d91147ef044b",
+  "hash": "7f7f279741328576",
   "changed": "2026-12-13",
   "t": "8fd4d345b5a59042"
  },
@@ -20477,9 +20477,9 @@
   "t": "e1e9674356c13d7e"
  },
  "/sources/": {
-  "hash": "3e3a44b240ff1b2d",
+  "hash": "f01ca2ac636e07ff",
   "changed": "2026-12-14",
-  "t": "79fe72675cf38545"
+  "t": "2983bbb18ee39b8d"
  },
  "/sources/open-data/": {
   "hash": "eaba56a52124bd5b",

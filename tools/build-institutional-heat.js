@@ -78,7 +78,7 @@ function card() {
   const L = lines().filter(l => l.shown && l.doc === "ta"), pick = ["ta-what", "ta-period", "ta-targets", "ta-outcome"].map(k => L.find(l => l.k === k)).filter(Boolean);
   const t57 = lines().find(l => l.k === "t57-what" && l.shown);
   const inner = pick.length ? `<div class="sol-f"><h4>What the project document sets out</h4><ul class="sol-ul">${pick.map(l => `<li>${l.label ? `<strong>${esc(l.label)}.</strong> ` : ""}${esc(l.text)}</li>`).join("")}${t57 ? `<li>${esc(t57.text)} It is a separate project, not part of this one.</li>` : ""}</ul><p class="fo-sub">${esc(T.INVEST.targets)} This is technical assistance carried out through ADB's own operations, not an open call. Source: <a href="${esc(T.DOCS.ta.url)}" target="_blank" rel="noopener">${esc(T.DOCS.ta.short)}<span class="visually-hidden"> (opens in a new tab)</span></a>.</p></div>` : "";
-  const end = h.indexOf("</details>", at), seg = h.slice(at, end);
+  const src = h.indexOf('class="fo-src"', at), end = h.indexOf("</details>", src > at ? src : at), seg = h.slice(at, end);   // the card's own close: inner folds (equity reach) close earlier
   let next;
   if (seg.includes("<!--ihr-card-->")) next = seg.replace(/<!--ihr-card-->[\s\S]*?<!--\/ihr-card-->/, `<!--ihr-card-->${inner}<!--/ihr-card-->`);
   else next = seg.replace('<p class="sol-go">', `<!--ihr-card-->${inner}<!--/ihr-card-->\n        <p class="sol-go">`);

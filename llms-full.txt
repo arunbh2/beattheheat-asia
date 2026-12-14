@@ -14001,6 +14001,75 @@ Read on: [Banks, microfinance and regulators: how financial supervision sees ext
 
 Read into Plan a response (the optional "Check a heat investment" on an action), the money page and Sources and references. A target in a project document is not a result. Money stays in its own currency and is never added up, converted or ranked.
 
+### Investing in Resilience to Extreme Heat: Sector and Gender-Responsive Adaptation Solutions (technical assistance report, 59391-001) (Asian Development Bank, 2025)
+
+A proposal approved for technical assistance. Its indicators are targets and expectations, not results.
+
+- A technical assistance of US$1 million, from ADB's Technical Assistance Special Fund, supports Bangladesh, Thailand and Timor-Leste on extreme heat.
+- It works on two routes: impact assessments of extreme heat adaptation solutions for sector investment projects, and knowledge and tools. It expects at least two sector investment projects and four knowledge tools to result.
+- The sectors it names are agriculture, urban development, water, energy, transport and health.
+- Target for 2027: Its output targets for 2027 include assessments covering climate, sector and gender, investments validated by governments at workshops, and training where at least 60% of 80 participants, including 40% women, report improved understanding.
+- Expected by 2028: Its expected outcome by 2028 is at least two ADB sector investment projects, in at least two countries, that integrate extreme heat adaptation and gender-responsive solutions, and at least one draft national strategy, policy or guidance document.
+- An ADB analysis prepared for this assistance, which is not published, reports that the investments national plans recommend often address extreme heat only indirectly. Its method could not be read.
+- It records a lesson from the earlier technical assistance 57051-001: the value of women's participation in codesign and feedback.
+- Timor-Leste receives special attention as a small island developing state, with locally based consultants supporting national authorities.
+- Implementation runs from November 2025 to November 2027.
+
+Source: https://www.adb.org/sites/default/files/project-documents/59391/59391-001-tar-en.pdf
+
+### Strengthening Women's Resilience to Heat Stress in Asia and the Pacific (technical assistance report, 57051-001) (Asian Development Bank, 2023)
+
+An earlier, separate technical assistance. Its indicators are targets, not results.
+
+- An earlier technical assistance, 57051-001 (August 2023, US$1 million), set out to help selected countries, including Cambodia and Pakistan, understand how heat stress affects women and men differently.
+- It builds on three recommendations of Beating the Heat, starting with improving preparedness through heat action plans.
+- Targets for 2026 and 2027: Its targets include gender-responsive heat action plans or new sections of existing plans, at least 200 women taking part in demonstration activities, and, by 2027, at least two ADB projects with women-led heat stress solutions conceptualized.
+- Its heat action plan work includes consultations with women in climate and heat risk assessments.
+
+Source: https://www.adb.org/sites/default/files/project-documents/57051/57051-001-tar-en.pdf
+
+### Extreme Heat in Asia and the Pacific (ADB Sustainable Development Working Paper 114) (Asian Development Bank, 2025)
+
+A review of the science and practice of extreme heat. The views are the authors', not necessarily ADB's.
+
+- Working Paper 114 (December 2025) reviews the emerging science of extreme heat for Asia and the Pacific. It was prepared under a different technical assistance, Supporting Adaptation Decision Making for Climate Resilient Investments.
+- It notes that low-cost microclimate monitoring shows heat indoors and outdoors can differ strongly from the nearest weather station.
+- Among five recommendations, it proposes upgraded heat forecasting within early warning systems, covering dry and humid heat, with impact-based warnings.
+- For public services and infrastructure, it proposes engaging affected communities at the outset to co-develop heat-aware measures.
+- It proposes that safeguards and investments assess worker exposure, including parametric heat insurance for informal workers.
+- Its authors read national adaptation plans in the region as giving attention to health, agriculture and water, with education, labour and transport less often covered.
+
+Source: https://www.adb.org/sites/default/files/publication/1103016/sdwp-114-extreme-heat-asia-pacific.pdf
+
+### Beating the Heat: Investing in Pro-Poor Solutions for Urban Resilience (Asian Development Bank, 2022)
+
+Projections made in 2022 for secondary cities in eight countries. They keep their 2022 models and scenario.
+
+- Beating the Heat (August 2022) projects heat stress for secondary cities in eight countries. It was financed by the Urban Climate Change Resilience Trust Fund.
+- Projection, 2022: Its projections of wet-bulb globe temperature use ISIMIP models at the grid cell nearest each city under SSP370. They leave out city growth, change in the urban heat island and adaptation: projections made in 2022, not observations.
+- Modelled potential: Its labour figures are losses of work capacity estimated with a risk function, a potential loss, not wages observed to be lost.
+- Among its principles, it says the urban poor are not homogenous and names women's voice in decision-making.
+- It notes that long-term maintenance costs may deter some adaptations, such as re-whitening cool roofs and pavements.
+- It lists ways adaptation can go wrong, including investments in water and energy reliability that raise prices and lower the adaptive capacity of the most vulnerable groups.
+- Its eight measures include heat action plans and large-scale cool roof programmes.
+
+Source: https://www.adb.org/sites/default/files/publication/815696/beating-heat-pro-poor-solutions-urban-resilience.pdf
+
+### Institutions' heat work, by class
+
+- A: Heat is the principal objective
+- B: A documented heat-specific part
+- C: Heat named as context, outside heat work
+- D: Not counted as this institution's heat work
+
+- ADB (class A): Technical assistance 59391-001, Investing in Resilience to Extreme Heat (Bangladesh, Thailand, Timor-Leste). Source: Investing in Resilience to Extreme Heat: Sector and Gender-Responsive Adaptation Solutions (technical assistance report, 59391-001), https://www.adb.org/sites/default/files/project-documents/59391/59391-001-tar-en.pdf
+- ADB (class A): Technical assistance 57051-001, Strengthening Women's Resilience to Heat Stress in Asia and the Pacific. Source: Strengthening Women's Resilience to Heat Stress in Asia and the Pacific (technical assistance report, 57051-001), https://www.adb.org/sites/default/files/project-documents/57051/57051-001-tar-en.pdf
+- ADB (class C): A cluster technical assistance on climate-resilient and low-carbon health systems names heat stress among the health effects of climate change; heat is one hazard among several. Source: Supporting Climate-Resilient and Low-Carbon Health Systems through the Climate and Health Initiative (technical assistance report, 58085-001), https://www.adb.org/sites/default/files/project-documents/58085/58085-001-tar-en.pdf
+- FCDO (class B): Through its Climate Action for a Resilient Asia (CARA) programme, the UK's Foreign, Commonwealth and Development Office supports ESCAP's work with cities on urban heat action plans, including Iloilo City. Source: Regional learning for urban heat action: Iloilo City, https://www.unescap.org/blog/regional-learning-urban-heat-action-iloilo-city
+- FCDO (class C): The Met Office's WISER Asia Pacific, funded through CARA, covers weather and climate services and early warning; the programme page read names no heat-specific work. Source: WISER Asia Pacific, https://www.metoffice.gov.uk/services/government/international-development/weather-and-climate-information-services-wiser/wiser-asia-pacific/wiser-asia-pacific
+- FCDO (class D): A UK research grant on adapting to extreme heat in developing countries is listed under another government department, so it is not counted as FCDO's work. Source: Adaptation and mitigation strategies to cope with the effects of extreme heat in developing countries (DevTracker), https://devtracker.fcdo.gov.uk/projects/GB-GOV-13-OODA-ESRC-BK3MFHS-U7CVUPX-268HG25/summary
+- BII (class B): British International Investment's 2025 annual report describes support to Kashf in Pakistan for climate-resilient financial products for low-income women, including finance for housing designed to withstand floods and extreme heat, as BII describes it. Source: Strengthening adaptation and resilience (Annual Review 2025), https://ar2025.bii.co.uk/the-planet-in-action/strengthening-adaptation-and-resilience/
+
 ### Check a heat investment (Plan a response)
 
 What needs to keep working during extreme heat? An optional check on one action: whether people can act on a warning, who can change the design, and who keeps the service working on the hottest day. Common Shade's prompts, drawn from the documents listed with each check. Nothing here scores the action or says it qualifies for money.
