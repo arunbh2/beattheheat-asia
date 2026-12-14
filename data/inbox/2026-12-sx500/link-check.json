@@ -177,6 +177,41 @@
    "12 sawmill workers in southern Thailand": true,
    "combined cooling oasis": true,
    "most workers preferred VEST": true
+  },
+  "https://www.indiatoday.in/cities/delhi/story/delhi-anganwadi-centre-closed-essential-services-government-2548649-2024-06-04": {
+   "All anganwadi centres in Delhi to be closed till June 30 in view of the heatwave": true,
+   "delivering these essential supplies directly to the beneficiaries": true,
+   "children in the age group of three to six years, who typically receive hot cooked meals at the centres": true
+  },
+  "https://indianexpress.com/article/cities/delhi/anganwadis-closed-for-a-month-due-to-heatwave-delhi-govt-to-provide-ration-at-doorstep-of-beneficiaries-9370413/": {
+   "Anganwadis closed for a month due to heatwave": false,
+   "Delhi has 10,897 anganwadi centres and 6.43 lakh beneficiaries": false
+  },
+  "https://doi.org/10.1093/heapol/czaf028": {
+   "male spouses assisting with household chores": true,
+   "Researchers and local community health volunteers supported pregnant and postpartum women and their household networks weekly for 4 months": true,
+   "male spouses who supported them with chores sometimes reported being stigmatized by their peers": true,
+   "Additional research is needed to examine whether repeated training is required": true
+  },
+  "https://doi.org/10.3389/fgwh.2026.1825348": {
+   "Expectations concerning modesty": true,
+   "domestic workloads, and appropriate newborn care further constrained coping": true
+  },
+  "https://www.thedailystar.net/news/bangladesh/news/first-heatwave-now-water-crisis-3599481": {
+   "Dhaka Wasa has set up water tanks in different parts of the city to quench the thirst of people amid the heatwave": true,
+   "distributes fresh water to pedestrians using three mobile vans": true,
+   "We coped by collecting water from Wasa via their trucks": true
+  },
+  "https://cms.bhubaneswarone.in/uploadDocuments/content/HEAT_WA_VE_ACTION_PLAN_BMC_19.3.25.pdf": {
+   "Arrangement of temporary water kiosks": true,
+   "Make provision for shed and drinking water on traffic posts": true
+  },
+  "https://www.climatecentre.org/wp-content/uploads/Dhangadhi-Heat-Action-Plan-2025.pdf": {
+   "will lead the installation of water ATMs in busy areas such as bus parks and auto stands": true
+  },
+  "https://www.greenpeace.org/static/planet4-india-stateless/2025/08/18d5d2dd-water-audit-report-1.pdf": {
+   "fail to provide the promised 20 litres of free water": true,
+   "no new water ATMs have been set up in the surveyed informal settlements": true
   }
  },
  "https://doi.org/10.1371/journal.pone.0350503": "REDIRECT",
@@ -212,5 +247,13 @@
  "https://doi.org/10.3390/ani16162516": "REDIRECT",
  "https://doi.org/10.3389/fpubh.2026.1811173": "REDIRECT",
  "https://doi.org/10.1016/j.lanplh.2025.101317": "REDIRECT",
- "https://doi.org/10.1080/1059924x.2026.2750264": "BLOCKED"
+ "https://doi.org/10.1080/1059924x.2026.2750264": "BLOCKED",
+ "https://www.indiatoday.in/cities/delhi/story/delhi-anganwadi-centre-closed-essential-services-government-2548649-2024-06-04": "OK",
+ "https://indianexpress.com/article/cities/delhi/anganwadis-closed-for-a-month-due-to-heatwave-delhi-govt-to-provide-ration-at-doorstep-of-beneficiaries-9370413/": "BLOCKED",
+ "https://doi.org/10.1093/heapol/czaf028": "BLOCKED",
+ "https://doi.org/10.3389/fgwh.2026.1825348": "REDIRECT",
+ "https://www.thedailystar.net/news/bangladesh/news/first-heatwave-now-water-crisis-3599481": "OK",
+ "https://cms.bhubaneswarone.in/uploadDocuments/content/HEAT_WA_VE_ACTION_PLAN_BMC_19.3.25.pdf": "OK",
+ "https://www.climatecentre.org/wp-content/uploads/Dhangadhi-Heat-Action-Plan-2025.pdf": "OK",
+ "https://www.greenpeace.org/static/planet4-india-stateless/2025/08/18d5d2dd-water-audit-report-1.pdf": "OK"
 }
