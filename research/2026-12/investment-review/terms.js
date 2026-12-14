@@ -23,7 +23,7 @@ module.exports = {
     kind: "Investor guidance", rights: "Cite as the playbook's suggested citation; not reproduced",
     terms: {
       scope: ["in the context of corporate finance", "The coverage of climate-related risks is limited to physical climate risk"],
-      equation: ["Climate hazards * Exposure * Vulnerability"],
+      equation: ["hazards, exposure, and vulnerability"],
       steps: ["Screening for physical climate risks", "Determining physical climate risk materiality", "Managing physical climate risks"],
       proportion: ["a material and proportional manner"],
       plan: ["Adaptation Action Plan"],
