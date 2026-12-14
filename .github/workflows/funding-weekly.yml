@@ -21,6 +21,9 @@ on:
       probe:
         description: Test the candidate job boards in registry.probe and print which exist (true or false); writes nothing
         default: "false"
+      channels:
+        description: Test the candidate procurement channels in research/2026-12/procurement-channels/channels.json (true or false); writes nothing
+        default: "false"
 permissions:
   contents: write
   pull-requests: write
@@ -42,14 +45,16 @@ jobs:
         run: |
           [[ "$DAYS" =~ ^[0-9]{1,2}$ ]] || { echo "::error::days must be a whole number of days"; exit 1; }
           if [ "$PROBE" = "true" ]; then node tools/funding-harvest.js --probe; exit 0; fi
+          if [ "$CHANNELS" = "true" ]; then node research/2026-12/procurement-channels/probe.js; exit 0; fi
           if [ "$DRY" = "true" ]; then node tools/funding-harvest.js --days "$DAYS" --dry-run; else node tools/funding-harvest.js --days "$DAYS"; fi
         env:
           DAYS: ${{ inputs.days || '21' }}
           DRY: ${{ inputs.dry_run || 'false' }}
           PROBE: ${{ inputs.probe || 'false' }}
+          CHANNELS: ${{ inputs.channels || 'false' }}
           RELIEFWEB_APPNAME: ${{ secrets.RELIEFWEB_APPNAME }}
       - name: Open the review pull request
-        if: ${{ inputs.dry_run != 'true' && inputs.probe != 'true' }}
+        if: ${{ inputs.dry_run != 'true' && inputs.probe != 'true' && inputs.channels != 'true' }}
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           DAY: ${{ steps.h.outputs.date }}
