@@ -1,0 +1,156 @@
+[
+ {
+  "n": 0,
+  "date": "2026-12-14",
+  "domain": "13-crops",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "(wheat OR rice OR maize) AND (\"heat stress\" OR \"high temperature\" OR \"terminal heat\") AND (\"sowing date\" OR \"planting date\" OR \"early sowing\") AND (India OR Pakistan OR Bangladesh OR Nepal) AND HAS_ABSTRACT:y",
+  "hits": 342,
+  "screened": 20,
+  "new_leads": 20
+ },
+ {
+  "n": 1,
+  "date": "2026-12-14",
+  "domain": "14-livestock",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "(\"heat stress\") AND (dairy OR cows) AND (sprinkler OR soaking) AND (fan OR fans) AND HAS_ABSTRACT:y",
+  "hits": 101,
+  "screened": 8,
+  "new_leads": 8
+ },
+ {
+  "n": 2,
+  "date": "2026-12-14",
+  "domain": "14-livestock",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "(\"heat stress\") AND (broiler OR poultry OR layer) AND (\"evaporative cooling pad\" OR \"cooling pad\" OR \"tunnel ventilation\") AND HAS_ABSTRACT:y",
+  "hits": 77,
+  "screened": 8,
+  "new_leads": 8
+ },
+ {
+  "n": 3,
+  "date": "2026-12-14",
+  "domain": "13-crops",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "\"late sown wheat\" AND (\"seed priming\" OR \"osmopriming\" OR \"hydropriming\") AND HAS_ABSTRACT:y",
+  "hits": 12,
+  "screened": 8,
+  "new_leads": 7
+ },
+ {
+  "n": 4,
+  "date": "2026-12-14",
+  "domain": "11-health",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "\"exertional heat stroke\" AND (\"cold water immersion\" OR \"cold-water immersion\") AND (consensus OR guideline OR recommendation) AND HAS_ABSTRACT:y",
+  "hits": 87,
+  "screened": 8,
+  "new_leads": 8
+ },
+ {
+  "n": 5,
+  "date": "2026-12-14",
+  "domain": "16-food",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "(hydrocooling OR \"forced-air cooling\" OR precooling) AND (\"field heat\") AND (vegetables OR fruit OR mango) AND HAS_ABSTRACT:y",
+  "hits": 30,
+  "screened": 8,
+  "new_leads": 8
+ },
+ {
+  "n": 6,
+  "date": "2026-12-14",
+  "domain": "15-aquaculture",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "(aquaculture OR fish OR shrimp) AND (\"heat wave\" OR \"high temperature\" OR heatwave) AND (aeration OR \"pond depth\" OR shading) AND (survival OR mortality) AND HAS_ABSTRACT:y",
+  "hits": 892,
+  "screened": 8,
+  "new_leads": 8
+ },
+ {
+  "n": 7,
+  "date": "2026-12-14",
+  "domain": "13-crops",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "\"terminal heat\" AND wheat AND (\"sowing date\" OR \"timely sowing\" OR \"sowing time\") AND (India OR Pakistan OR Bangladesh) AND HAS_ABSTRACT:y",
+  "hits": 62,
+  "screened": 6,
+  "new_leads": 1
+ },
+ {
+  "n": 8,
+  "date": "2026-12-14",
+  "domain": "11-health",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "(\"skin wetting\" OR \"water spray\") AND (fan OR fans) AND (heatwave OR \"heat wave\" OR \"extreme heat\") AND (older OR elderly) AND HAS_ABSTRACT:y",
+  "hits": 26,
+  "screened": 6,
+  "new_leads": 6
+ },
+ {
+  "n": 9,
+  "date": "2026-12-14",
+  "domain": "14-livestock",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "(broiler OR poultry) AND \"heat stress\" AND (\"evaporative cooling\" OR \"cooling pad\" OR fogging OR misting) AND (mortality OR \"body weight\") AND HAS_ABSTRACT:y NOT review",
+  "hits": 58,
+  "screened": 6,
+  "new_leads": 6
+ },
+ {
+  "n": 10,
+  "date": "2026-12-14",
+  "domain": "15-aquaculture",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "(pond OR aquaculture) AND (\"high temperature\" OR \"heat stress\") AND (\"dissolved oxygen\" OR aeration OR aerator) AND (fish OR shrimp OR prawn) AND (farm OR farmers) AND HAS_ABSTRACT:y",
+  "hits": 464,
+  "screened": 6,
+  "new_leads": 6
+ },
+ {
+  "n": 11,
+  "date": "2026-12-14",
+  "domain": "14-livestock",
+  "repository": "OpenAlex",
+  "language": "id",
+  "query": "cekaman panas sapi perah",
+  "hits": 251,
+  "screened": 6,
+  "new_leads": 6
+ },
+ {
+  "n": 12,
+  "date": "2026-12-14",
+  "domain": "07-occupational",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "(\"workers compensation\" OR \"workers' compensation\") AND (\"heat illness\" OR \"heat-related illness\") AND HAS_ABSTRACT:y",
+  "hits": 98,
+  "screened": 6,
+  "new_leads": 6
+ },
+ {
+  "n": 13,
+  "date": "2026-12-14",
+  "domain": "15-aquaculture",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "(shrimp OR tilapia OR catfish OR carp) AND (pond) AND (\"water temperature\") AND (shade OR shading OR \"deeper\") AND HAS_ABSTRACT:y",
+  "hits": 249,
+  "screened": 5,
+  "new_leads": 5
+ }
+]

@@ -1,0 +1,224 @@
+[
+ {
+  "type": "source",
+  "id": "sx-dairy-cyprus-bayes",
+  "title": "Estimating the economic impact of cooling systems on milk yield via bayesian hierarchical modeling of observational farm data",
+  "publisher": "PLOS ONE",
+  "year": 2026,
+  "url": "https://doi.org/10.1371/journal.pone.0350503",
+  "doi": "10.1371/journal.pone.0350503",
+  "kind": "study",
+  "where": "sx500 b00",
+  "expect": [
+   "sprinkler-based cooling system was installed in 2016",
+   "averted milk yield losses equivalent to approximately 0.31 (95% CI: 0.15-0.48) tonnes per lactation cycle",
+   "conditional on the specific climatic and management conditions"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-dairy-smart-soakers",
+  "title": "Reducing water usage to cool cows by applying smart technologies",
+  "publisher": "JDS Communications",
+  "year": 2026,
+  "url": "https://doi.org/10.3168/jdsc.2025-0827",
+  "doi": "10.3168/jdsc.2025-0827",
+  "kind": "study",
+  "where": "sx500 b00",
+  "expect": [
+   "shade, natural ventilation, and active cooling",
+   "cooling periods with shade, fans, and soakers",
+   "pen water usage from soakers"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-heifer-feeding-time",
+  "title": "Efek Waktu Pemberian Pakan dan Level Energi terhadap Cekaman Panas Berdasarkan Suhu Rektal dan Kulit Sapi Dara Fries Holland",
+  "publisher": "Jurnal Sain Peternakan Indonesia",
+  "year": 2014,
+  "url": "https://doi.org/10.31186/jspi.id.9.2.117-129",
+  "doi": "10.31186/jspi.id.9.2.117-129",
+  "kind": "study",
+  "where": "sx500 b00",
+  "expect": [
+   "waktu pemberian pakan pukul 5.00 & 18.00",
+   "suhu rektal dan suhu kulit lebih rendah saat ada cekaman panas siang hari",
+   "pengaturan waktu pemberian pakan"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-older-spray-fan",
+  "title": "Evaluating low-energy cooling strategies on thermal and cardiac strain in older adults exposed to very hot and dry heat with accompanying activities of daily living",
+  "publisher": "Journal of Applied Physiology",
+  "year": 2025,
+  "url": "https://doi.org/10.1152/japplphysiol.00390.2025",
+  "doi": "10.1152/japplphysiol.00390.2025",
+  "kind": "study",
+  "where": "sx500 b00",
+  "expect": [
+   "Twenty-three older adults (66-84 yr)",
+   "47°C and 15% relative humidity",
+   "Water spray attenuates, whereas fans increase, thermal and cardiac strain",
+   "electric fans are not advised as a cooling intervention under the assessed conditions"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-older-spray-kidney",
+  "title": "Low-energy cooling strategies modulate biomarkers of kidney injury risk in older adults exposed to very hot and dry heat",
+  "publisher": "Journal of Applied Physiology",
+  "year": 2026,
+  "url": "https://doi.org/10.1152/japplphysiol.01195.2025",
+  "doi": "10.1152/japplphysiol.01195.2025",
+  "kind": "study",
+  "where": "sx500 b00",
+  "expect": [
+   "water spray and fan use would modulate biomarkers of AKI risk",
+   "1.0 ± 0.2°C in water spray",
+   "1.9 ± 0.7°C in the fan trial"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-older-acceptability",
+  "title": "Are 'evidence-based' cooling strategies fit-for-purpose? Investigating the gap between guidance and behaviour",
+  "publisher": "BMC Research Notes",
+  "year": 2026,
+  "url": "https://doi.org/10.1186/s13104-026-07820-8",
+  "doi": "10.1186/s13104-026-07820-8",
+  "kind": "study",
+  "where": "sx500 b00",
+  "expect": [
+   "130 older adults",
+   "dampened clothing (64 [56–72]%)",
+   "several widely promoted water-based cooling strategies were reported as unacceptable despite high accessibility"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-ehs-icwi-military",
+  "title": "Outcomes of UK military personnel treated with ice cold water immersion for exertional heat stroke",
+  "publisher": "BMJ Military Health",
+  "year": 2024,
+  "url": "https://doi.org/10.1136/military-2022-002133",
+  "doi": "10.1136/military-2022-002133",
+  "kind": "study",
+  "where": "sx500 b00",
+  "expect": [
+   "on-site ice cold water immersion (ICWI)",
+   "35 patients treated with ICWI over a 3-year period",
+   "International consensus from sports medicine organisations supports treating EHS with early rapid cooling"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-hri-ed-review",
+  "title": "Heat-Related Illness and Heatstroke: A Narrative and Clinical Review for Emergency Clinicians",
+  "publisher": "Cureus",
+  "year": 2026,
+  "url": "https://doi.org/10.7759/cureus.107294",
+  "doi": "10.7759/cureus.107294",
+  "kind": "study",
+  "where": "sx500 b00",
+  "expect": [
+   "Cold-water immersion remains the gold standard for rapid cooling",
+   "ice sheets, tepid water misting with fanning",
+   "Continuous core temperature monitoring is essential to avoid overcooling"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-wheat-priming-late",
+  "title": "Seed priming and thermal seed treatments alleviate yield losses in late-sown wheat across two field locations",
+  "publisher": "Research Square (preprint, not peer reviewed)",
+  "year": 2026,
+  "url": "https://doi.org/10.21203/rs.3.rs-10932236/v1",
+  "doi": "10.21203/rs.3.rs-10932236/v1",
+  "kind": "study",
+  "where": "sx500 b00",
+  "expect": [
+   "exposes late-sown wheat to low and high temperature stresses",
+   "heat treatment, cold treatment, zinc priming, proline priming",
+   "Late sowing reduced grain yield of untreated plants by 38.6% at Bahawalpur and 67.5% at Multan"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-maize-priming-mle",
+  "title": "Physiological Strategies to Improve the Performance of Spring Maize (Zea mays L.) Planted under Early and Optimum Sowing Conditions",
+  "publisher": "PLOS ONE",
+  "year": 2015,
+  "url": "https://doi.org/10.1371/journal.pone.0124441",
+  "doi": "10.1371/journal.pone.0124441",
+  "kind": "study",
+  "where": "sx500 b00",
+  "expect": [
+   "high temperature at reproductive stage",
+   "Seed priming and foliar spray with 3% moringa leaf extract",
+   "Seed priming plus foliar spray of MLE and kinetin significantly improved stand establishment"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-tomato-stepwise-precool",
+  "title": "Stepwise precooling preserves the physicochemical quality and volatile flavor profile of cherry tomatoes",
+  "publisher": "Food Chemistry",
+  "year": 2026,
+  "url": "https://doi.org/10.1016/j.foodchem.2026.149310",
+  "doi": "10.1016/j.foodchem.2026.149310",
+  "kind": "study",
+  "where": "sx500 b00",
+  "expect": [
+   "combining hydrocooling and forced-air cooling",
+   "removing field heat from freshly harvested cherry tomatoes",
+   "accelerated cooling by 50-70%, reduced weight loss and decay"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-bokchoi-precool",
+  "title": "Influence of different pre-cooling methods on the freshness preservation of bok choi",
+  "publisher": "Food Chemistry: X",
+  "year": 2024,
+  "url": "https://doi.org/10.1016/j.fochx.2024.101599",
+  "doi": "10.1016/j.fochx.2024.101599",
+  "kind": "study",
+  "where": "sx500 b00",
+  "expect": [
+   "vacuum pre-cooling (VPC), cold water pre-cooling (CWPC)",
+   "the most suitable pre-cooling method for bok choi"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-dallas-rest-break",
+  "title": "Mandated Rest Breaks and Occupational Injuries and Illnesses in Dallas County, Texas Construction Workers",
+  "publisher": "Journal of Occupational and Environmental Medicine",
+  "year": 2024,
+  "url": "https://doi.org/10.1097/jom.0000000000003144",
+  "doi": "10.1097/jom.0000000000003144",
+  "kind": "study",
+  "where": "sx500 b00",
+  "expect": [
+   "rest break ordinance, implemented for construction workers in Dallas, Texas in 2016",
+   "0.89, 95% confidence interval: 0.72-1.11"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-texas-hipp",
+  "title": "Outcomes for a Heat Illness Prevention Program in Outdoor Workers: A 9-Year Overview",
+  "publisher": "Journal of Occupational and Environmental Medicine",
+  "year": 2024,
+  "url": "https://doi.org/10.1097/jom.0000000000003051",
+  "doi": "10.1097/jom.0000000000003051",
+  "kind": "study",
+  "where": "sx500 b00",
+  "expect": [
+   "removing the medical surveillance component",
+   "increased during mHIPP, to 7.6 per 1,000 workers"
+  ]
+ }
+]
