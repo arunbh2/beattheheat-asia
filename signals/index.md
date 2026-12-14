@@ -26,7 +26,7 @@ Steps dated in the last 45 days, newest first: when each happened, not when Comm
 - 16 November 2026Funding announced[More than US$20 million in new support for the Cool Coalition's work on the Global Cooling Pledge](#sig-cop31-cooling-ministerial-2026--d-support--m-pledged)Governments back a heat resilience and sustainable cooling roadmap at the Cooling Ministerial
 - 16 November 2026Announced[A country-led, voluntary roadmap on heat resilience and sustainable cooling](#sig-cop31-cooling-ministerial-2026--d-roadmap--m-backed)Governments back a heat resilience and sustainable cooling roadmap at the Cooling Ministerial
 
-7 more dated in the same 45 days are in the records below.
+6 more dated in the same 45 days are in the records below.
 
 ### Coming up
 
