@@ -12,7 +12,8 @@
    "13-crops"
   ],
   "queries": [
-   0
+   0,
+   26
   ]
  },
  "doi:10.3389/fpls.2025.1568461": {
@@ -62,7 +63,9 @@
    "13-crops"
   ],
   "queries": [
-   0
+   0,
+   24,
+   26
   ]
  },
  "doi:10.3389/fpls.2026.1826562": {
@@ -223,7 +226,8 @@
    "13-crops"
   ],
   "queries": [
-   0
+   0,
+   24
   ]
  },
  "doi:10.3390/plants15172709": {
@@ -2087,7 +2091,9 @@
    "08-work"
   ],
   "queries": [
-   15
+   15,
+   27,
+   28
   ]
  },
  "doi:10.1002/ajim.70105": {
@@ -3884,6 +3890,358 @@
   ],
   "queries": [
    23
+  ]
+ },
+ "doi:10.1093/jxb/erag226": {
+  "title": "Harnessing genomics approaches for heat stress resilience in wheat: from discovery to deployment.",
+  "year": 2026,
+  "journal": "Journal of experimental botany",
+  "doi": "10.1093/jxb/erag226",
+  "pmid": "42150811",
+  "pmcid": "PMC13529342",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "13-crops"
+  ],
+  "queries": [
+   24
+  ]
+ },
+ "doi:10.1371/journal.pone.0363049": {
+  "title": "Untangling genotype × environment interaction for yield superiority, stability, and grain quality in newly developed wheat lines.",
+  "year": 2026,
+  "journal": "PloS one",
+  "doi": "10.1371/journal.pone.0363049",
+  "pmid": "43123885",
+  "pmcid": "PMC13827469",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "13-crops"
+  ],
+  "queries": [
+   24
+  ]
+ },
+ "doi:10.3390/plants15213310": {
+  "title": "Apple Sunburn: Physiological Mechanisms, Influencing Factors, and Advances in Sustainable Management Strategies.",
+  "year": 2026,
+  "journal": "Plants (Basel, Switzerland)",
+  "doi": "10.3390/plants15213310",
+  "pmid": "43028921",
+  "pmcid": "PMC13766113",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "13-crops"
+  ],
+  "queries": [
+   25
+  ]
+ },
+ "doi:10.3390/plants15152346": {
+  "title": "Mineral Particle Films as Climate-Change Adaptation Tools: Impacts on Growth, Yield, and Stress Mitigation in Grapevines.",
+  "year": 2026,
+  "journal": "Plants (Basel, Switzerland)",
+  "doi": "10.3390/plants15152346",
+  "pmid": "42588849",
+  "pmcid": "PMC13467994",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "13-crops"
+  ],
+  "queries": [
+   25
+  ]
+ },
+ "doi:10.3389/fpls.2025.1661147": {
+  "title": "Sunburn mitigation in dragon fruit (&lt;i&gt;Hylocereus&lt;/i&gt; spp.): unravelling genotype-specific physiological and biochemical responses.",
+  "year": 2025,
+  "journal": "Frontiers in plant science",
+  "doi": "10.3389/fpls.2025.1661147",
+  "pmid": "41019725",
+  "pmcid": "PMC12461260",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "13-crops"
+  ],
+  "queries": [
+   25
+  ]
+ },
+ "doi:10.3390/plants15091294": {
+  "title": "Summer Stress Mitigation in Rainfed Olive Trees Across Multiple Sites: Comparative Effects on Yield and Oil Quality of Glycine Betaine, Kaolin, and Calcium Carbonate in \"Koroneiki\" and \"Lianolia Kerkyras\" Cultivars.",
+  "year": 2026,
+  "journal": "Plants (Basel, Switzerland)",
+  "doi": "10.3390/plants15091294",
+  "pmid": "42122787",
+  "pmcid": "PMC13165102",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "13-crops"
+  ],
+  "queries": [
+   25
+  ]
+ },
+ "doi:10.1155/sci5/6729630": {
+  "title": "Assessing the Yield Potential and Ratooning Capacity of High-Yielding Bangladeshi Rice Cultivars.",
+  "year": 2026,
+  "journal": "Scientifica",
+  "doi": "10.1155/sci5/6729630",
+  "pmid": "43034582",
+  "pmcid": "PMC13768854",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "13-crops"
+  ],
+  "queries": [
+   26
+  ]
+ },
+ "doi:10.1007/s11032-026-01671-8": {
+  "title": "'Fuhui 631', a novel hybrid rice restorer line with multiple resistance genes, high combining ability, and superior grain quality developed with marker‑assisted breeding.",
+  "year": 2026,
+  "journal": "Molecular breeding : new strategies in plant improvement",
+  "doi": "10.1007/s11032-026-01671-8",
+  "pmid": "42181504",
+  "pmcid": "PMC13197526",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "13-crops"
+  ],
+  "queries": [
+   26
+  ]
+ },
+ "doi:10.1080/03014460.2026.2705279": {
+  "title": "Limited efficacy of low-volume ice slurry ingestion on physiological heat strain in Japanese outdoor workers during summer.",
+  "year": 2026,
+  "journal": "Annals of human biology",
+  "doi": "10.1080/03014460.2026.2705279",
+  "pmid": "42530119",
+  "pmcid": "",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   27
+  ]
+ },
+ "doi:10.3390/nu18040592": {
+  "title": "Taurine Supplementation and Human Heat Tolerance: Mechanisms, Evidence, and Integration with Heat Acclimation, Cooling, and Hydration.",
+  "year": 2026,
+  "journal": "Nutrients",
+  "doi": "10.3390/nu18040592",
+  "pmid": "41754109",
+  "pmcid": "PMC12943169",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   27
+  ]
+ },
+ "doi:10.1002/ajim.70002": {
+  "title": "Influence of Sex on Whole-Body Heat Exchange Following Cold Beverage Ingestion During Work-Rest Cycles in the Heat.",
+  "year": 2025,
+  "journal": "American journal of industrial medicine",
+  "doi": "10.1002/ajim.70002",
+  "pmid": "40878879",
+  "pmcid": "PMC12337623",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   27
+  ]
+ },
+ "doi:10.1016/j.jtherbio.2022.103236": {
+  "title": "Cooling strategies for firefighters: Effects on physiological, physical, and visuo-motor outcomes following fire-fighting tasks in the heat.",
+  "year": 2022,
+  "journal": "Journal of thermal biology",
+  "doi": "10.1016/j.jtherbio.2022.103236",
+  "pmid": "35636886",
+  "pmcid": "",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   28
+  ]
+ },
+ "doi:10.1093/joccuh/uiag050": {
+  "title": "Applicability of infrared thermography in occupational health for multidisciplinary clinical decision-making: a systematic review with narrative synthesis.",
+  "year": 2026,
+  "journal": "Journal of occupational health",
+  "doi": "10.1093/joccuh/uiag050",
+  "pmid": "42691116",
+  "pmcid": "PMC13636911",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   28
+  ]
+ },
+ "doi:10.1002/ajim.23175": {
+  "title": "Cooling intervention studies among outdoor occupational groups: A review of the literature.",
+  "year": 2020,
+  "journal": "American journal of industrial medicine",
+  "doi": "10.1002/ajim.23175",
+  "pmid": "32886396",
+  "pmcid": "PMC7745167",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   28
+  ]
+ },
+ "doi:10.1007/s00421-026-06228-3": {
+  "title": "Perspective: thermo-sensation to thermoregulation: advancing the anticipation debate via transient receptor potential (TRP) channels.",
+  "year": 2026,
+  "journal": "European journal of applied physiology",
+  "doi": "10.1007/s00421-026-06228-3",
+  "pmid": "41940945",
+  "pmcid": "PMC13236728",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   29
+  ]
+ },
+ "doi:10.3389/frhs.2026.1778164": {
+  "title": "Healthcare workers hydration status and performance: a scoping review.",
+  "year": 2026,
+  "journal": "Frontiers in health services",
+  "doi": "10.3389/frhs.2026.1778164",
+  "pmid": "42713185",
+  "pmcid": "PMC13551440",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   29
+  ]
+ },
+ "doi:10.3390/healthcare13233145": {
+  "title": "Occupational Heat Exposure and Chronic Venous Disease: Barriers, Adaptations, and Implications for Sustainable Workplaces.",
+  "year": 2025,
+  "journal": "Healthcare (Basel, Switzerland)",
+  "doi": "10.3390/healthcare13233145",
+  "pmid": "41373362",
+  "pmcid": "PMC12691965",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   29
+  ]
+ },
+ "doi:10.1136/bmjopen-2025-115295": {
+  "title": "Experiences of heat stress and adapting practices among farmworkers in northwest Nicaragua: a qualitative study.",
+  "year": 2026,
+  "journal": "BMJ open",
+  "doi": "10.1136/bmjopen-2025-115295",
+  "pmid": "41856596",
+  "pmcid": "PMC13007072",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   29
+  ]
+ },
+ "doi:10.1038/s41598-026-58340-1": {
+  "title": "Impact of sky view factor on multimodal physiological responses: integrating EEG, heart rate, and thermal sensation in urban landscapes.",
+  "year": 2026,
+  "journal": "Scientific reports",
+  "doi": "10.1038/s41598-026-58340-1",
+  "pmid": "42297886",
+  "pmcid": "PMC13534623",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "04-urban-form"
+  ],
+  "queries": [
+   30
+  ]
+ },
+ "doi:10.3390/ani15050700": {
+  "title": "Thermal Mitigation Behaviors of Captive Blue Peafowls and Visitors' Outdoor Thermal Comfort: A Case Study at Jinan Zoo, China.",
+  "year": 2025,
+  "journal": "Animals : an open access journal from MDPI",
+  "doi": "10.3390/ani15050700",
+  "pmid": "40075983",
+  "pmcid": "PMC11898745",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "04-urban-form"
+  ],
+  "queries": [
+   30
+  ]
+ },
+ "doi:10.1038/s41598-024-65794-8": {
+  "title": "Optimizing human thermal comfort and mitigating the urban heat island effect on public open spaces in Rome, Italy through sustainable design strategies.",
+  "year": 2024,
+  "journal": "Scientific reports",
+  "doi": "10.1038/s41598-024-65794-8",
+  "pmid": "39198510",
+  "pmcid": "PMC11358444",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "04-urban-form"
+  ],
+  "queries": [
+   30
+  ]
+ },
+ "doi:10.1016/j.jth.2025.102159": {
+  "title": "Cool routes: Assessing how green space and paved paths modify heat's effects on urban bicycling.",
+  "year": 2025,
+  "journal": "Journal of transport & health",
+  "doi": "10.1016/j.jth.2025.102159",
+  "pmid": "42713470",
+  "pmcid": "PMC13552348",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "04-urban-form"
+  ],
+  "queries": [
+   30
   ]
  }
 }

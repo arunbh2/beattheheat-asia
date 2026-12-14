@@ -262,5 +262,82 @@
   "hits": 3,
   "screened": 3,
   "new_leads": 2
+ },
+ {
+  "n": 24,
+  "date": "2026-12-14",
+  "domain": "13-crops",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "sowing date terminal heat stress wheat yield India",
+  "hits": 202,
+  "screened": 4,
+  "new_leads": 2
+ },
+ {
+  "n": 25,
+  "date": "2026-12-14",
+  "domain": "13-crops",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "kaolin particle film sunburn fruit heat",
+  "hits": 20,
+  "screened": 4,
+  "new_leads": 4
+ },
+ {
+  "n": 26,
+  "date": "2026-12-14",
+  "domain": "13-crops",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "heat tolerant rice variety field yield high temperature",
+  "hits": 3499,
+  "screened": 4,
+  "new_leads": 2
+ },
+ {
+  "n": 27,
+  "date": "2026-12-14",
+  "domain": "08-work",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "ice slurry ingestion workers core temperature heat",
+  "hits": 92,
+  "screened": 4,
+  "new_leads": 3
+ },
+ {
+  "n": 28,
+  "date": "2026-12-14",
+  "domain": "08-work",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "forearm immersion cooling firefighters rehabilitation",
+  "hits": 22,
+  "screened": 4,
+  "new_leads": 3
+ },
+ {
+  "n": 29,
+  "date": "2026-12-14",
+  "domain": "08-work",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "self-paced work heat strain workers",
+  "hits": 395,
+  "screened": 4,
+  "new_leads": 4
+ },
+ {
+  "n": 30,
+  "date": "2026-12-14",
+  "domain": "04-urban-form",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "outdoor misting system thermal comfort pedestrians",
+  "hits": 6,
+  "screened": 4,
+  "new_leads": 4
  }
 ]
