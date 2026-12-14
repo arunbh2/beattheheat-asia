@@ -288,8 +288,10 @@ const DIR_PAGES = LC.pages(ENTRIES.length);
 const dirUrl = n => n === 1 ? "/solutions/all/" : `/solutions/all/${n}/`;
 const pager = (n, base) => `<nav class="sol-pager" aria-label="Pages of solutions"><p>Page ${n} of ${DIR_PAGES}</p><ul>${n > 1 ? `<li><a href="${base(n - 1)}" rel="prev">Previous page</a></li>` : ""}${Array.from({ length: DIR_PAGES }, (_, i) => i + 1).map(i => `<li>${i === n ? `<span aria-current="page">${i}</span>` : `<a href="${base(i)}">${i}</a>`}</li>`).join("")}${n < DIR_PAGES ? `<li><a href="${base(n + 1)}" rel="next">Next page</a></li>` : ""}</ul></nav>`;
 const AZ = [...ENTRIES].sort((a, b) => a.n.localeCompare(b.n, "en"));
-const azList = `<ol class="sol-az">${AZ.map(e => `<li id="${esc(e.id)}"><a href="/solutions/${esc(e.id)}/">${esc(e.n)}</a></li>`).join("")}</ol>`;
-const useAnchors = ENTRIES.filter(e => e.html.includes(`id="${e.id}-use"`)).map(e => `<a id="${esc(e.id)}-use" href="/solutions/${esc(e.id)}/#${esc(e.id)}-use" class="sol-az__use">Can people use ${esc(e.n)}?</a>`).join("");
+// each row keeps the record's old card anchor (#id) and, where the card has one, its use-panel anchor (#id-use), so
+// an old /solutions/#id link lands on the right row without a script and on the record's page with one
+const HASUSE = new Set(ENTRIES.filter(e => e.html.includes(`id="${e.id}-use"`)).map(e => e.id));
+const azList = `<ol class="sol-az">${AZ.map(e => `<li id="${esc(e.id)}">${HASUSE.has(e.id) ? `<span id="${esc(e.id)}-use"></span>` : ""}<a href="/solutions/${esc(e.id)}/">${esc(e.n)}</a></li>`).join("")}</ol>`;
 const nameById = Object.fromEntries(LIBS.flatMap(l => J(l.file)[l.key].map(r => [r.id, r.name])));
 const pkgs = (E.packages || []).map(p => `<article class="sol-pkg"><p class="sol-tags">${tag(p.package_status)}${(p.settings || []).map(s => `<span class="sol-clim">${esc(setting(s))}</span>`).join("")}</p>
       <h3>${esc(p.name)}</h3>
@@ -350,7 +352,6 @@ const body = `
           <h2 id="az-h" class="sol-gh">Every solution, A to Z <span>${total}</span></h2>
           <p class="sol-gp">Each name opens the solution’s own page. <a href="/solutions/all/">Browse them page by page</a>, with a short description of each.</p>
           ${azList}
-          <p class="visually-hidden">${useAnchors}</p>
         </section>
         <p class="tool-alt">Country snapshots: ${COUNTRIES_LINKS()} · <a href="/heat-economy/">The heat economy</a> · <a href="/sources/">All sources</a> · <a href="/practical/">Practical actions</a></p>
       </div>

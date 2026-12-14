@@ -55,7 +55,7 @@ async function serving() { if (arg > -1) return true; return new Promise(r => ht
   const ctxB = await fresh(), pg = await ctxB.newPage(); watch(pg);
   const saveOn = async (url, sel) => { await pg.goto(BASE + url); await pg.waitForSelector(".my-save", { state: "attached", timeout: 10000 });
     return pg.evaluate(s => { const b = document.querySelector(s); const d = b.closest("details"); if (d) d.open = true; b.click(); const m = b.parentNode.querySelector(".my-save-msg"); return [b.getAttribute("data-my-type") + ":" + b.getAttribute("data-my-id"), m ? m.textContent : ""]; }, sel); };
-  const saved = [await saveOn("/cities/akola/", ".dz-btns .my-save"), await saveOn("/solutions/", "details.sol .my-save"), await saveOn("/heat-network/", "li[id^='org-'] .my-save"),
+  const saved = [await saveOn("/cities/akola/", ".dz-btns .my-save"), await saveOn("/solutions/active_bldc_ceiling_fan/", "details.sol .my-save"), await saveOn("/heat-network/", "li[id^='org-'] .my-save"),
     await saveOn("/evidence-map/", "details[id^='ev-'] .my-save"), await saveOn("/heat-economy/money/", "details[id^='fund-prog-'] .my-save")];
   saved.forEach(([k, m]) => ok(/View My Common Shade/.test(m), `B: ${k} saved with "View My Common Shade"`));
   const cycleKey = saved[3][0];
@@ -96,7 +96,7 @@ async function serving() { if (arg > -1) return true; return new Promise(r => ht
   // ---- D ----
   { const plan = JSON.stringify({ place: "", levers: [], finance: {}, fundingReviews: [{ id: "fr-synthetic-1", reviewOn: NOW, decision: SECRET, reference: { kind: "programme", id: "x" } }] });
     await pg.evaluate(p => localStorage.setItem("bth-plan-v1", p), plan);
-    const noWrite = async (page, label) => { for (const u of ["/my/", "/", "/plan/national/", "/solutions/"]) { await page.goto(BASE + u); await page.waitForTimeout(700); }
+    const noWrite = async (page, label) => { for (const u of ["/my/", "/", "/plan/national/", "/solutions/", "/solutions/active_bldc_ceiling_fan/"]) { await page.goto(BASE + u); await page.waitForTimeout(700); }
       return (await page.evaluate(() => localStorage.getItem("bth-plan-v1"))) === plan; };
     ok(await noWrite(pg), "D: reading /my/ and other pages never writes the plan");
     { const c2 = await fresh(), p2 = await c2.newPage(); await c2.addInitScript(() => { addEventListener("DOMContentLoaded", () => { const t = localStorage.getItem("bth-plan-v1"); if (t) localStorage.setItem("bth-plan-v1", t.replace("}", ',"touched":1}')); }); });

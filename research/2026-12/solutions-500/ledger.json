@@ -120,6 +120,17 @@
   "sx_seed_priming_heat_stage",
   "sx_skin_wetting_dry_heat"
  ],
+ "reextraction": [
+  {
+   "batch": "b00",
+   "of": 6,
+   "sampled": 5,
+   "claims_agree": 11,
+   "claims_differ": 2,
+   "claims_not_reread": 1,
+   "human_review": "pending"
+  }
+ ],
  "failures": [],
  "next": "Write batches/b01.js (about 25 records from the leads), then node stage.js, node assemble.js and verify-sources.yml"
 }

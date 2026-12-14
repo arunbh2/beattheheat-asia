@@ -152,5 +152,115 @@
   "hits": 249,
   "screened": 5,
   "new_leads": 5
+ },
+ {
+  "n": 14,
+  "date": "2026-12-14",
+  "domain": "09-schools",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "\"school\" AND (heat OR \"high temperature\") AND (intervention OR shading OR ventilation OR \"cool roof\") AND (classroom OR students)",
+  "hits": 12005,
+  "screened": 25,
+  "new_leads": 25
+ },
+ {
+  "n": 15,
+  "date": "2026-12-14",
+  "domain": "08-work",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "(worker OR workers) AND heat AND (\"water rest shade\" OR \"rest breaks\" OR \"cooling vest\" OR \"work-rest\") AND (trial OR intervention)",
+  "hits": 395,
+  "screened": 25,
+  "new_leads": 25
+ },
+ {
+  "n": 16,
+  "date": "2026-12-14",
+  "domain": "18-housing",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "(\"cool roof\" OR \"roof insulation\" OR \"reflective roof\") AND (slum OR \"informal settlement\" OR \"low-income\") AND indoor temperature",
+  "hits": 46,
+  "screened": 25,
+  "new_leads": 25
+ },
+ {
+  "n": 17,
+  "date": "2026-12-14",
+  "domain": "05-green-blue",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "(\"street trees\" OR \"urban greening\" OR \"green roof\") AND heat AND (measured OR \"air temperature\") AND (Asia OR India OR China)",
+  "hits": 565,
+  "screened": 25,
+  "new_leads": 24
+ },
+ {
+  "n": 18,
+  "date": "2026-12-14",
+  "domain": "12-warning",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "(\"heat action plan\" OR \"heat warning\" OR \"heat-health warning\") AND (mortality OR evaluation) AND (effect OR reduction)",
+  "hits": 623,
+  "screened": 25,
+  "new_leads": 23
+ },
+ {
+  "n": 19,
+  "date": "2026-12-14",
+  "domain": "14-livestock",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "broiler heat stress betaine dietary supplementation trial",
+  "hits": 116,
+  "screened": 4,
+  "new_leads": 4
+ },
+ {
+  "n": 20,
+  "date": "2026-12-14",
+  "domain": "14-livestock",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "broiler stocking density hot season heat stress performance",
+  "hits": 82,
+  "screened": 4,
+  "new_leads": 3
+ },
+ {
+  "n": 21,
+  "date": "2026-12-14",
+  "domain": "14-livestock",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "chilled drinking water cattle heat stress",
+  "hits": 136,
+  "screened": 4,
+  "new_leads": 4
+ },
+ {
+  "n": 22,
+  "date": "2026-12-14",
+  "domain": "14-livestock",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "slick hair gene heat tolerance cattle body temperature",
+  "hits": 70,
+  "screened": 4,
+  "new_leads": 4
+ },
+ {
+  "n": 23,
+  "date": "2026-12-14",
+  "domain": "15-fisheries",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "aquaculture pond aeration heatwave dissolved oxygen fish mortality",
+  "hits": 3,
+  "screened": 3,
+  "new_leads": 2
  }
 ]

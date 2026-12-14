@@ -51,7 +51,7 @@
   if (city && document.querySelector(".dz-hero")) {
     var acts = document.querySelector(".dz-btns"), h1 = document.querySelector("main h1");
     if (acts) acts.appendChild(button("city", city[1], text(h1), "dz-btn"));
-  } else if (p === "/solutions/") {
+  } else if (/^\/solutions\/[a-z0-9_]+\/$/.test(p) && p !== "/solutions/all/") {
     each("details.sol[id]", function (d) { if (!M.validId("solution", d.id)) return; var body = d.querySelector(".sol-body") || d; body.appendChild(row(button("solution", d.id, text(d.querySelector(".sol-h") || d.querySelector("summary"))))); });
   } else if (p === "/heat-network/") {
     each("li[id^='org-']", function (li) { var id = li.id.slice(4); if (!M.validId("org", id)) return; li.appendChild(row(button("org", id, text(li.querySelector("h3, h4, strong, a"))))); });

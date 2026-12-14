@@ -513,7 +513,8 @@
    "14-livestock"
   ],
   "queries": [
-   2
+   2,
+   20
   ]
  },
  "doi:10.1016/j.psj.2026.107314": {
@@ -638,11 +639,13 @@
   "src": "AGR",
   "lang": "eng",
   "domains": [
-   "13-crops"
+   "13-crops",
+   "05-green-blue"
   ],
   "queries": [
    3,
-   7
+   7,
+   17
   ]
  },
  "doi:10.3389/fpls.2021.625541": {
@@ -1055,10 +1058,12 @@
   "src": "MED",
   "lang": "eng",
   "domains": [
-   "15-aquaculture"
+   "15-aquaculture",
+   "15-fisheries"
   ],
   "queries": [
-   6
+   6,
+   23
   ]
  },
  "doi:10.3389/fmicb.2026.1911288": {
@@ -1651,6 +1656,2234 @@
   ],
   "queries": [
    13
+  ]
+ },
+ "doi:10.11604/pamj.2026.53.98.49674": {
+  "title": "Classroom temperatures in urban and rural classrooms: disparities that hinder a just energy transition and opportunities for interventions.",
+  "year": 2026,
+  "journal": "The Pan African medical journal",
+  "doi": "10.11604/pamj.2026.53.98.49674",
+  "pmid": "42404610",
+  "pmcid": "PMC13331762",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "09-schools"
+  ],
+  "queries": [
+   14
+  ]
+ },
+ "doi:10.1111/josh.70197": {
+  "title": "Climate, Classrooms, and Children: A Systematic Review of Temperature-Related Impacts on Academic Performance.",
+  "year": 2026,
+  "journal": "The Journal of school health",
+  "doi": "10.1111/josh.70197",
+  "pmid": "42444582",
+  "pmcid": "PMC13366450",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "09-schools"
+  ],
+  "queries": [
+   14
+  ]
+ },
+ "doi:10.1029/2026gh001927": {
+  "title": "Low-Income, Minority-Serving Public Schools in Southern California Have Disproportionately High Surface Temperatures.",
+  "year": 2026,
+  "journal": "GeoHealth",
+  "doi": "10.1029/2026gh001927",
+  "pmid": "42746250",
+  "pmcid": "PMC13576633",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "09-schools"
+  ],
+  "queries": [
+   14
+  ]
+ },
+ "doi:10.2196/104387": {
+  "title": "Climate Change Resilience Training for Adolescent Mental Health in India: Protocol for a Sequential, Explanatory Mixed Methods Cluster Randomized Controlled Trial Within the Ayushman Bharat School Health and Wellness Program.",
+  "year": 2026,
+  "journal": "JMIR research protocols",
+  "doi": "10.2196/104387",
+  "pmid": "43024867",
+  "pmcid": "PMC13815753",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "09-schools"
+  ],
+  "queries": [
+   14
+  ]
+ },
+ "doi:10.3389/fpubh.2026.1953882": {
+  "title": "Indoor radon monitoring through citizen science in Catalan schools: environmental assessment and educational outcomes.",
+  "year": 2026,
+  "journal": "Frontiers in public health",
+  "doi": "10.3389/fpubh.2026.1953882",
+  "pmid": "43017459",
+  "pmcid": "PMC13752855",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "09-schools"
+  ],
+  "queries": [
+   14
+  ]
+ },
+ "doi:10.1136/bmjopen-2025-107367": {
+  "title": "Developing a framework to guide intervention planning to reduce heat exposure and poor air quality in school classrooms: a scoping review protocol.",
+  "year": 2025,
+  "journal": "BMJ open",
+  "doi": "10.1136/bmjopen-2025-107367",
+  "pmid": "41213703",
+  "pmcid": "PMC12598995",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "09-schools"
+  ],
+  "queries": [
+   14
+  ]
+ },
+ "doi:10.20944/preprints202611.0674.v1": {
+  "title": "Orientation-Driven Natural Ventilation and Thermal Comfort in a Standardized Egyptian School Prototype: A Validated CFD and Multi-Metric Comfort Assessment",
+  "year": 2026,
+  "journal": "Preprints.org",
+  "doi": "10.20944/preprints202611.0674.v1",
+  "pmid": "",
+  "pmcid": "",
+  "src": "PPR",
+  "lang": "",
+  "domains": [
+   "09-schools"
+  ],
+  "queries": [
+   14
+  ]
+ },
+ "doi:10.1007/s40201-026-00984-2": {
+  "title": "Mitigating indoor risk of airborne infections using CO&lt;sub&gt;2&lt;/sub&gt; and PM measurements in university classroom: the MIRAI project.",
+  "year": 2026,
+  "journal": "Journal of environmental health science & engineering",
+  "doi": "10.1007/s40201-026-00984-2",
+  "pmid": "42226807",
+  "pmcid": "PMC13222144",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "09-schools"
+  ],
+  "queries": [
+   14
+  ]
+ },
+ "doi:10.1038/s41598-026-54143-6": {
+  "title": "Enhancing educational environments: A sustainable approach through creative design and upcycling applications.",
+  "year": 2026,
+  "journal": "Scientific reports",
+  "doi": "10.1038/s41598-026-54143-6",
+  "pmid": "42236768",
+  "pmcid": "PMC13234294",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "09-schools"
+  ],
+  "queries": [
+   14
+  ]
+ },
+ "doi:10.3389/fpubh.2026.1838168": {
+  "title": "Environmental, biological and cognitive monitoring of children in European primary schools: LEARN crossover study protocol.",
+  "year": 2026,
+  "journal": "Frontiers in public health",
+  "doi": "10.3389/fpubh.2026.1838168",
+  "pmid": "42465630",
+  "pmcid": "PMC13373876",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "09-schools"
+  ],
+  "queries": [
+   14
+  ]
+ },
+ "doi:10.1007/s00484-026-03218-0": {
+  "title": "Youth-led spatio-temporal heatwave co-adaptation mapping through data-driven participatory dotmocracy approach.",
+  "year": 2026,
+  "journal": "International journal of biometeorology",
+  "doi": "10.1007/s00484-026-03218-0",
+  "pmid": "42101717",
+  "pmcid": "PMC13156233",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "09-schools"
+  ],
+  "queries": [
+   14
+  ]
+ },
+ "doi:10.1007/s40670-026-02889-z": {
+  "title": "Staying Alive; Addressing the Educational Gaps Between the See One, Do One Bag Mask Ventilation Teaching with Simulation.",
+  "year": 2026,
+  "journal": "Medical science educator",
+  "doi": "10.1007/s40670-026-02889-z",
+  "pmid": "43031825",
+  "pmcid": "PMC13759907",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "09-schools"
+  ],
+  "queries": [
+   14
+  ]
+ },
+ "doi:10.3389/phrs.2026.1608923": {
+  "title": "Ventilation and filtration strategies to reduce respiratory infections in schools: a scoping review.",
+  "year": 2026,
+  "journal": "Public health reviews",
+  "doi": "10.3389/phrs.2026.1608923",
+  "pmid": "42577757",
+  "pmcid": "PMC13454833",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "09-schools"
+  ],
+  "queries": [
+   14
+  ]
+ },
+ "doi:10.1038/s41597-026-06545-4": {
+  "title": "A dataset on occupant satisfaction with the indoor environmental quality in Belgian classrooms.",
+  "year": 2026,
+  "journal": "Scientific data",
+  "doi": "10.1038/s41597-026-06545-4",
+  "pmid": "41507180",
+  "pmcid": "PMC12901976",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "09-schools"
+  ],
+  "queries": [
+   14
+  ]
+ },
+ "doi:10.1088/2752-5309/ae5fc3": {
+  "title": "Lessons from the first U.S. school districts with real-time indoor environmental quality (IEQ) sensors in classrooms: benefits, barriers and opportunities.",
+  "year": 2026,
+  "journal": "Environmental research, health : ERH",
+  "doi": "10.1088/2752-5309/ae5fc3",
+  "pmid": "42211251",
+  "pmcid": "PMC13214563",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "09-schools"
+  ],
+  "queries": [
+   14
+  ]
+ },
+ "doi:10.3389/fnut.2026.1914723": {
+  "title": "Strengthening the U.S. School meal programs.",
+  "year": 2026,
+  "journal": "Frontiers in nutrition",
+  "doi": "10.3389/fnut.2026.1914723",
+  "pmid": "43141065",
+  "pmcid": "PMC13835131",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "09-schools"
+  ],
+  "queries": [
+   14
+  ]
+ },
+ "doi:10.3390/bs16112110": {
+  "title": "The Future of Moral Education? Using Virtual Reality Experiences.",
+  "year": 2026,
+  "journal": "Behavioral sciences (Basel, Switzerland)",
+  "doi": "10.3390/bs16112110",
+  "pmid": "43087408",
+  "pmcid": "PMC13799880",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "09-schools"
+  ],
+  "queries": [
+   14
+  ]
+ },
+ "doi:10.3389/fpubh.2026.2000168": {
+  "title": "Physical activity, psychological capital, and mental health equity in children and adolescents: a narrative review and framework development.",
+  "year": 2026,
+  "journal": "Frontiers in public health",
+  "doi": "10.3389/fpubh.2026.2000168",
+  "pmid": "43042274",
+  "pmcid": "PMC13772675",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "09-schools"
+  ],
+  "queries": [
+   14
+  ]
+ },
+ "doi:10.1002/2211-5463.70352": {
+  "title": "Determinants of undergraduate bioscience engagement: Validating attendance barriers and classroom spatial behaviour across institutions.",
+  "year": 2026,
+  "journal": "FEBS open bio",
+  "doi": "10.1002/2211-5463.70352",
+  "pmid": "42827380",
+  "pmcid": "PMC13633484",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "09-schools"
+  ],
+  "queries": [
+   14
+  ]
+ },
+ "doi:10.3390/ijerph23081034": {
+  "title": "Changes in Kitchen Thermal Exposure Following the Introduction of Electric Cooking: A Before-and-After Case Study of Three Kampala Kitchens.",
+  "year": 2026,
+  "journal": "International journal of environmental research and public health",
+  "doi": "10.3390/ijerph23081034",
+  "pmid": "42652349",
+  "pmcid": "PMC13536464",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "09-schools"
+  ],
+  "queries": [
+   14
+  ]
+ },
+ "doi:10.3389/fpsyg.2026.1981333": {
+  "title": "Self-regulated transfer effects of metacognitive strategies across disciplinary contexts among primary and secondary school students: a microanalytic experimental study.",
+  "year": 2026,
+  "journal": "Frontiers in psychology",
+  "doi": "10.3389/fpsyg.2026.1981333",
+  "pmid": "43075139",
+  "pmcid": "PMC13791394",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "09-schools"
+  ],
+  "queries": [
+   14
+  ]
+ },
+ "doi:10.1186/s12889-026-29107-0": {
+  "title": "Co-creation and prototyping of a COMprehensive health and nutrition Program for AdolescentS in Schools in Tanzania - the COMPASS study.",
+  "year": 2026,
+  "journal": "BMC public health",
+  "doi": "10.1186/s12889-026-29107-0",
+  "pmid": "43040493",
+  "pmcid": "PMC13776330",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "09-schools"
+  ],
+  "queries": [
+   14
+  ]
+ },
+ "doi:10.1093/immhor/vlag043": {
+  "title": "Increasing learning, confidence, and retention in the immunology classroom with LEGO.",
+  "year": 2026,
+  "journal": "ImmunoHorizons",
+  "doi": "10.1093/immhor/vlag043",
+  "pmid": "42594224",
+  "pmcid": "PMC13471997",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "09-schools"
+  ],
+  "queries": [
+   14
+  ]
+ },
+ "doi:10.1038/s41598-025-01362-y": {
+  "title": "Exploring the impact of window design and ventilation strategies on air quality and thermal comfort in arid educational buildings.",
+  "year": 2025,
+  "journal": "Scientific reports",
+  "doi": "10.1038/s41598-025-01362-y",
+  "pmid": "40467632",
+  "pmcid": "PMC12137873",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "09-schools"
+  ],
+  "queries": [
+   14
+  ]
+ },
+ "doi:10.1038/s41598-026-47155-9": {
+  "title": "Fine-grained classroom behavior monitoring for students with special education needs: an audiovisual fusion approach to posture analysis.",
+  "year": 2026,
+  "journal": "Scientific reports",
+  "doi": "10.1038/s41598-026-47155-9",
+  "pmid": "42277109",
+  "pmcid": "PMC13503926",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "09-schools"
+  ],
+  "queries": [
+   14
+  ]
+ },
+ "doi:10.1080/1059924x.2026.2750264": {
+  "title": "Characterizing Heat Health Hazards and Receptivity of Cooling Interventions Among Indoor Lumber Mill Workers in Southern Thailand.",
+  "year": 2026,
+  "journal": "Journal of agromedicine",
+  "doi": "10.1080/1059924x.2026.2750264",
+  "pmid": "42897938",
+  "pmcid": "",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   15
+  ]
+ },
+ "doi:10.1093/joccuh/uiag057": {
+  "title": "Occupational heat stress prevention interventions: a scoping review of evidence and gaps.",
+  "year": 2026,
+  "journal": "Journal of occupational health",
+  "doi": "10.1093/joccuh/uiag057",
+  "pmid": "42799657",
+  "pmcid": "PMC13817862",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   15
+  ]
+ },
+ "doi:10.1002/ajim.70105": {
+  "title": "Beyond Water, Rest, and Shade: Advancing Farmworker Heat Protection Through Partnership.",
+  "year": 2026,
+  "journal": "American journal of industrial medicine",
+  "doi": "10.1002/ajim.70105",
+  "pmid": "42304140",
+  "pmcid": "PMC13456438",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   15
+  ]
+ },
+ "doi:10.1016/j.jtherbio.2026.104642": {
+  "title": "Comparative effectiveness of personal cooling vest technologies for reducing physiological heat strain during agricultural work shift: A field-based crossover study.",
+  "year": 2026,
+  "journal": "Journal of thermal biology",
+  "doi": "10.1016/j.jtherbio.2026.104642",
+  "pmid": "43171997",
+  "pmcid": "",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   15
+  ]
+ },
+ "doi:10.1136/bmjph-2025-003288": {
+  "title": "Perfect storm: a scoping review of interventions and preparedness strategies at the intersections of climate change, migrant worker health and health systems.",
+  "year": 2026,
+  "journal": "BMJ public health",
+  "doi": "10.1136/bmjph-2025-003288",
+  "pmid": "42344057",
+  "pmcid": "PMC13289409",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   15
+  ]
+ },
+ "doi:10.3389/fpubh.2026.1986823": {
+  "title": "Occupational heat stress in nurses working in hot environments and wearing personal protective equipment: mechanisms, health and safety implications, and prevention.",
+  "year": 2026,
+  "journal": "Frontiers in public health",
+  "doi": "10.3389/fpubh.2026.1986823",
+  "pmid": "43042310",
+  "pmcid": "PMC13772791",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   15
+  ]
+ },
+ "doi:10.3389/fpubh.2026.1925435": {
+  "title": "Heat-health warning systems for outdoor workers: recent advances, implementation gaps, and future priorities.",
+  "year": 2026,
+  "journal": "Frontiers in public health",
+  "doi": "10.3389/fpubh.2026.1925435",
+  "pmid": "42683104",
+  "pmcid": "PMC13532046",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work",
+   "12-warning"
+  ],
+  "queries": [
+   15,
+   18
+  ]
+ },
+ "doi:10.3390/healthcare14223973": {
+  "title": "Meta-Analytic Study of Occupational Heat Stress in Healthcare Workers: Scientific Evidence to Guide the Design of Mitigation Strategies.",
+  "year": 2026,
+  "journal": "Healthcare (Basel, Switzerland)",
+  "doi": "10.3390/healthcare14223973",
+  "pmid": "43089279",
+  "pmcid": "PMC13803999",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   15
+  ]
+ },
+ "doi:10.1371/journal.pone.0361296": {
+  "title": "Occupational health risks from climate-related and infectious-disease stressors: A scoping review of worker safety and resilience.",
+  "year": 2026,
+  "journal": "PloS one",
+  "doi": "10.1371/journal.pone.0361296",
+  "pmid": "42905761",
+  "pmcid": "PMC13686495",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   15
+  ]
+ },
+ "doi:10.1016/j.shaw.2025.03.005": {
+  "title": "Exploring Intervention Strategies to Prevent Occupational Heat Stress. A Scoping Review.",
+  "year": 2025,
+  "journal": "Safety and health at work",
+  "doi": "10.1016/j.shaw.2025.03.005",
+  "pmid": "40575693",
+  "pmcid": "PMC12191002",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   15
+  ]
+ },
+ "doi:10.1007/s40572-026-00567-1": {
+  "title": "Trends in Occupational Heat-Health Research in Low-and Middle-Income Countries: A Mapping Review.",
+  "year": 2026,
+  "journal": "Current environmental health reports",
+  "doi": "10.1007/s40572-026-00567-1",
+  "pmid": "42905195",
+  "pmcid": "PMC13687249",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   15
+  ]
+ },
+ "doi:10.3389/fpubh.2026.1867796": {
+  "title": "Leveraging wearables to safeguard workers in a hotter climate.",
+  "year": 2026,
+  "journal": "Frontiers in public health",
+  "doi": "10.3389/fpubh.2026.1867796",
+  "pmid": "42745801",
+  "pmcid": "PMC13574579",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   15
+  ]
+ },
+ "doi:10.3390/epidemiologia7030060": {
+  "title": "Predicting Ambulance Transport for Heat-Related Illness in Working Populations Under Climate Change and Evaluating Preventive Behaviors as Adaptation Policies in Japan.",
+  "year": 2026,
+  "journal": "Epidemiologia (Basel, Switzerland)",
+  "doi": "10.3390/epidemiologia7030060",
+  "pmid": "42201204",
+  "pmcid": "PMC13214739",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   15
+  ]
+ },
+ "doi:10.3389/fpubh.2026.2002896": {
+  "title": "Participatory action research for a comprehensive multi-level assessment of heat-related illness among Florida's farmworkers.",
+  "year": 2026,
+  "journal": "Frontiers in public health",
+  "doi": "10.3389/fpubh.2026.2002896",
+  "pmid": "43163004",
+  "pmcid": "PMC13848610",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   15
+  ]
+ },
+ "doi:10.7759/cureus.108607": {
+  "title": "Heat Stress and Non-Traditional Chronic Kidney Disease (CKDnt) Among Nepali Migrant Workers: A Climate-Sensitive Global Health Perspective.",
+  "year": 2026,
+  "journal": "Cureus",
+  "doi": "10.7759/cureus.108607",
+  "pmid": "42281717",
+  "pmcid": "PMC13249586",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   15
+  ]
+ },
+ "doi:10.5334/aogh.4833": {
+  "title": "Heat Stress Prevention and Management in the Construction Industry: A Gap Analysis.",
+  "year": 2025,
+  "journal": "Annals of global health",
+  "doi": "10.5334/aogh.4833",
+  "pmid": "41179855",
+  "pmcid": "PMC12577542",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   15
+  ]
+ },
+ "pmc:PMC13846693": {
+  "title": "Adapting occupational risk assessment to a changing climate: from static exposure metrics to dynamic and anticipatory prevention",
+  "year": null,
+  "journal": "Frontiers in public health",
+  "doi": "",
+  "pmid": "",
+  "pmcid": "PMC13846693",
+  "src": "PMC",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   15
+  ]
+ },
+ "doi:10.1016/j.ekir.2026.106379": {
+  "title": "Scoping Review of Interventions to Prevent CKD of Unknown Origin in Working Populations.",
+  "year": 2026,
+  "journal": "Kidney international reports",
+  "doi": "10.1016/j.ekir.2026.106379",
+  "pmid": "41907817",
+  "pmcid": "PMC13022669",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   15
+  ]
+ },
+ "doi:10.3389/fpubh.2026.1979936": {
+  "title": "Managing safety, functionality, and sustainability of fire-protective clothing: balancing burn prevention, physiological burden, and lifecycle safety.",
+  "year": 2026,
+  "journal": "Frontiers in public health",
+  "doi": "10.3389/fpubh.2026.1979936",
+  "pmid": "43115840",
+  "pmcid": "PMC13818910",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   15
+  ]
+ },
+ "doi:10.1038/s41598-026-54618-6": {
+  "title": "Design and evaluation of novel microtube-based and fan-assisted evaporative cooling vests in climatic chamber under hot and dry conditions.",
+  "year": 2026,
+  "journal": "Scientific reports",
+  "doi": "10.1038/s41598-026-54618-6",
+  "pmid": "42225683",
+  "pmcid": "PMC13463066",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   15
+  ]
+ },
+ "doi:10.3390/ijerph21121681": {
+  "title": "Heat Stress Prevention in Construction: A Systematic Review and Meta-Analysis of Risk Factors and Control Strategies.",
+  "year": 2024,
+  "journal": "International journal of environmental research and public health",
+  "doi": "10.3390/ijerph21121681",
+  "pmid": "39767520",
+  "pmcid": "PMC11675740",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   15
+  ]
+ },
+ "doi:10.3390/healthcare13111232": {
+  "title": "Health Interventions for the Prevention of Dehydration in Agricultural Workers Exposed to Heat Stress: A Systematic Review.",
+  "year": 2025,
+  "journal": "Healthcare (Basel, Switzerland)",
+  "doi": "10.3390/healthcare13111232",
+  "pmid": "40508846",
+  "pmcid": "PMC12155329",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   15
+  ]
+ },
+ "doi:10.1186/s12913-025-13671-z": {
+  "title": "The effect of cooling vest along with hospital full-body protection equipment on physiological and cognitive indicators among hospital nurses: an interventional study.",
+  "year": 2025,
+  "journal": "BMC health services research",
+  "doi": "10.1186/s12913-025-13671-z",
+  "pmid": "41254607",
+  "pmcid": "PMC12625050",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   15
+  ]
+ },
+ "doi:10.3390/ijerph23050549": {
+  "title": "Heat-Related Illnesses Among U.S. Agricultural Workers from 2016 to 2024: Content Analysis of News Media Reports.",
+  "year": 2026,
+  "journal": "International journal of environmental research and public health",
+  "doi": "10.3390/ijerph23050549",
+  "pmid": "42196642",
+  "pmcid": "PMC13205723",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   15
+  ]
+ },
+ "doi:10.3389/fpubh.2024.1477186": {
+  "title": "Effectiveness of heat stress interventions among outdoor workers: a protocol paper.",
+  "year": 2024,
+  "journal": "Frontiers in public health",
+  "doi": "10.3389/fpubh.2024.1477186",
+  "pmid": "39525465",
+  "pmcid": "PMC11543468",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "08-work"
+  ],
+  "queries": [
+   15
+  ]
+ },
+ "doi:10.3389/fclim.2026.1873846": {
+  "title": "\"The heat really troubles us\": community perspectives on a cool roof intervention, Umlazi, KwaZulu-Natal, South Africa.",
+  "year": 2026,
+  "journal": "Frontiers in climate",
+  "doi": "10.3389/fclim.2026.1873846",
+  "pmid": "42614977",
+  "pmcid": "PMC13484278",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "18-housing"
+  ],
+  "queries": [
+   16
+  ]
+ },
+ "doi:10.1007/s40572-026-00558-2": {
+  "title": "Assessing the Impact of Cool Roofs on Health and Wellbeing: A Scoping Review.",
+  "year": 2026,
+  "journal": "Current environmental health reports",
+  "doi": "10.1007/s40572-026-00558-2",
+  "pmid": "42690478",
+  "pmcid": "PMC13541873",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "18-housing"
+  ],
+  "queries": [
+   16
+  ]
+ },
+ "doi:10.1016/j.lansea.2026.100799": {
+  "title": "No escape: crisis of extreme heat indoors.",
+  "year": 2026,
+  "journal": "The Lancet regional health. Southeast Asia",
+  "doi": "10.1016/j.lansea.2026.100799",
+  "pmid": "42327619",
+  "pmcid": "PMC13282783",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "18-housing"
+  ],
+  "queries": [
+   16
+  ]
+ },
+ "doi:10.1088/2752-5309/ae87bf": {
+  "title": "Effectiveness and feasibility of residential passive heat adaptation interventions on reducing indoor temperature in low-income communities in Africa: a systematic review.",
+  "year": 2026,
+  "journal": "Environmental research, health : ERH",
+  "doi": "10.1088/2752-5309/ae87bf",
+  "pmid": "42487916",
+  "pmcid": "PMC13389746",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "18-housing"
+  ],
+  "queries": [
+   16
+  ]
+ },
+ "doi:10.1186/s12889-025-22757-6": {
+  "title": "Heat Adaptation Benefits for Vulnerable groups In Africa (HABVIA): a study protocol for a controlled clinical heat adaptation trial.",
+  "year": 2025,
+  "journal": "BMC public health",
+  "doi": "10.1186/s12889-025-22757-6",
+  "pmid": "40346474",
+  "pmcid": "PMC12063451",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "18-housing"
+  ],
+  "queries": [
+   16
+  ]
+ },
+ "doi:10.1186/s12889-025-23806-w": {
+  "title": "Acceptability of cool roofs: a qualitative study in Nouna, Burkina Faso.",
+  "year": 2025,
+  "journal": "BMC public health",
+  "doi": "10.1186/s12889-025-23806-w",
+  "pmid": "40866869",
+  "pmcid": "PMC12382116",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "18-housing"
+  ],
+  "queries": [
+   16
+  ]
+ },
+ "doi:10.1016/j.joclim.2026.100692": {
+  "title": "Emerging mechanistic pathways linking heat, sleep and mental health in low-resource urban settings: Insights from Kampala and Beyond.",
+  "year": 2026,
+  "journal": "The journal of climate change and health",
+  "doi": "10.1016/j.joclim.2026.100692",
+  "pmid": "42221739",
+  "pmcid": "PMC13217496",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "18-housing"
+  ],
+  "queries": [
+   16
+  ]
+ },
+ "doi:10.1136/bmjph-2024-002537": {
+  "title": "Integrating gender in health interventions for adapting to extreme heat in low- and middle-income countries: a scoping review.",
+  "year": 2025,
+  "journal": "BMJ public health",
+  "doi": "10.1136/bmjph-2024-002537",
+  "pmid": "41278250",
+  "pmcid": "PMC12636985",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "18-housing"
+  ],
+  "queries": [
+   16
+  ]
+ },
+ "doi:10.21203/rs.3.rs-4788466/v1": {
+  "title": "Heat Adaptation Benefits for Vulnerable groups In Africa (HABVIA): A study protocol for a controlled clinical heat adaptation trial",
+  "year": 2024,
+  "journal": "Research Square",
+  "doi": "10.21203/rs.3.rs-4788466/v1",
+  "pmid": "",
+  "pmcid": "",
+  "src": "PPR",
+  "lang": "",
+  "domains": [
+   "18-housing"
+  ],
+  "queries": [
+   16
+  ]
+ },
+ "doi:10.2471/blt.25.294493": {
+  "title": "A healthy cities agenda for extreme heat adaptation in urban settings.",
+  "year": 2026,
+  "journal": "Bulletin of the World Health Organization",
+  "doi": "10.2471/blt.25.294493",
+  "pmid": "41773229",
+  "pmcid": "PMC12950271",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "18-housing"
+  ],
+  "queries": [
+   16
+  ]
+ },
+ "doi:10.1016/j.joclim.2025.100420": {
+  "title": "Early insight on how climate action can benefit health in rural India.",
+  "year": 2025,
+  "journal": "The journal of climate change and health",
+  "doi": "10.1016/j.joclim.2025.100420",
+  "pmid": "41647376",
+  "pmcid": "PMC12851242",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "18-housing"
+  ],
+  "queries": [
+   16
+  ]
+ },
+ "doi:10.1016/j.xinn.2025.100999": {
+  "title": "Radiative cooling applications toward enhanced energy efficiency: System designs, achievements, and perspectives.",
+  "year": 2025,
+  "journal": "Innovation (Cambridge (Mass.))",
+  "doi": "10.1016/j.xinn.2025.100999",
+  "pmid": "41113909",
+  "pmcid": "PMC12529690",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "18-housing"
+  ],
+  "queries": [
+   16
+  ]
+ },
+ "doi:10.1038/s41598-026-64729-9": {
+  "title": "Evaluating waste based retrofit strategies for thermal performance improvement in North Sinai social housing.",
+  "year": 2026,
+  "journal": "Scientific reports",
+  "doi": "10.1038/s41598-026-64729-9",
+  "pmid": "42587078",
+  "pmcid": "PMC13469632",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "18-housing"
+  ],
+  "queries": [
+   16
+  ]
+ },
+ "doi:10.1016/j.buildenv.2025.114125": {
+  "title": "Indoor temperature and humidity prediction in residential buildings: A review of the white box and black box modeling techniques.",
+  "year": 2026,
+  "journal": "Building and environment",
+  "doi": "10.1016/j.buildenv.2025.114125",
+  "pmid": "42078969",
+  "pmcid": "PMC13132144",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "18-housing"
+  ],
+  "queries": [
+   16
+  ]
+ },
+ "doi:10.1186/s13063-023-07804-0": {
+  "title": "The effects of cool roofs on health, environmental, and economic outcomes in rural Africa: study protocol for a community-based cluster randomized controlled trial.",
+  "year": 2024,
+  "journal": "Trials",
+  "doi": "10.1186/s13063-023-07804-0",
+  "pmid": "38229177",
+  "pmcid": "PMC10792891",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "18-housing"
+  ],
+  "queries": [
+   16
+  ]
+ },
+ "doi:10.1021/envhealth.4c00272": {
+  "title": "Energy Burden and Chronic Kidney Disease: A National Study in the United States.",
+  "year": 2025,
+  "journal": "Environment & health (Washington, D.C.)",
+  "doi": "10.1021/envhealth.4c00272",
+  "pmid": "40995482",
+  "pmcid": "PMC12455336",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "18-housing"
+  ],
+  "queries": [
+   16
+  ]
+ },
+ "doi:10.1007/s11027-022-10019-4": {
+  "title": "Climate change and 2030 cooling demand in Ahmedabad, India: opportunities for expansion of renewable energy and cool roofs.",
+  "year": 2022,
+  "journal": "Mitigation and adaptation strategies for global change",
+  "doi": "10.1007/s11027-022-10019-4",
+  "pmid": "35967931",
+  "pmcid": "PMC9360156",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "18-housing"
+  ],
+  "queries": [
+   16
+  ]
+ },
+ "doi:10.1016/j.lanplh.2025.101317": {
+  "title": "Sustainable cooling strategies for workers in the ready-made garment factory industry in Bangladesh under simulated extreme heat: a randomised crossover trial.",
+  "year": 2025,
+  "journal": "The Lancet. Planetary health",
+  "doi": "10.1016/j.lanplh.2025.101317",
+  "pmid": "41130225",
+  "pmcid": "PMC7618560",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "18-housing"
+  ],
+  "queries": [
+   16
+  ]
+ },
+ "doi:10.1080/16549716.2021.1908064": {
+  "title": "Climate change and health in urban informal settlements in low- and middle-income countries - a scoping review of health impacts and adaptation strategies.",
+  "year": 2021,
+  "journal": "Global health action",
+  "doi": "10.1080/16549716.2021.1908064",
+  "pmid": "33847256",
+  "pmcid": "PMC8049459",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "18-housing"
+  ],
+  "queries": [
+   16
+  ]
+ },
+ "doi:10.1016/j.heliyon.2024.e25801": {
+  "title": "Surviving indoor heat stress in United States: A comprehensive review exploring the impact of overheating on the thermal comfort, health, and social economic factors of occupants.",
+  "year": 2024,
+  "journal": "Heliyon",
+  "doi": "10.1016/j.heliyon.2024.e25801",
+  "pmid": "38371979",
+  "pmcid": "PMC10873744",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "18-housing"
+  ],
+  "queries": [
+   16
+  ]
+ },
+ "doi:10.4103/ijoem.ijoem_120_19": {
+  "title": "Combating Climate Change-induced Heat Stress: Assessing Cool Roofs and Its Impact on the Indoor Ambient Temperature of the Households in the Urban Slums of Ahmedabad.",
+  "year": 2020,
+  "journal": "Indian journal of occupational and environmental medicine",
+  "doi": "10.4103/ijoem.ijoem_120_19",
+  "pmid": "32435111",
+  "pmcid": "PMC7227734",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "18-housing"
+  ],
+  "queries": [
+   16
+  ]
+ },
+ "doi:10.1016/j.envres.2023.117576": {
+  "title": "A multi-city study of indoor air quality in green vs non-green low-income housing.",
+  "year": 2024,
+  "journal": "Environmental research",
+  "doi": "10.1016/j.envres.2023.117576",
+  "pmid": "37923110",
+  "pmcid": "PMC11321257",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "18-housing"
+  ],
+  "queries": [
+   16
+  ]
+ },
+ "doi:10.1186/s41018-022-00123-0": {
+  "title": "A review of the impact of shelter design on the health of displaced populations.",
+  "year": 2022,
+  "journal": "Journal of international humanitarian action",
+  "doi": "10.1186/s41018-022-00123-0",
+  "pmid": "37519834",
+  "pmcid": "PMC9425791",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "18-housing"
+  ],
+  "queries": [
+   16
+  ]
+ },
+ "doi:10.1016/j.buildenv.2023.111126": {
+  "title": "Examining the Role of Passive Design Indicators in Energy Burden Reduction: Insights from a Machine Learning and Deep Learning Approach.",
+  "year": 2024,
+  "journal": "Building and environment",
+  "doi": "10.1016/j.buildenv.2023.111126",
+  "pmid": "39155966",
+  "pmcid": "PMC11326486",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "18-housing"
+  ],
+  "queries": [
+   16
+  ]
+ },
+ "doi:10.3390/ijerph19127393": {
+  "title": "A Systematic Review of Associations between Energy Use, Fuel Poverty, Energy Efficiency Improvements and Health.",
+  "year": 2022,
+  "journal": "International journal of environmental research and public health",
+  "doi": "10.3390/ijerph19127393",
+  "pmid": "35742650",
+  "pmcid": "PMC9223700",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "18-housing"
+  ],
+  "queries": [
+   16
+  ]
+ },
+ "doi:10.1175/bams-d-25-0197.1": {
+  "title": "A Proof of Concept for Rapid Evaluation of Urban Climate Adaptations Using Simplified Simulations over an Indian City.",
+  "year": 2026,
+  "journal": "Bulletin of the American Meteorological Society",
+  "doi": "10.1175/bams-d-25-0197.1",
+  "pmid": "43012085",
+  "pmcid": "PMC7619717",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "05-green-blue"
+  ],
+  "queries": [
+   17
+  ]
+ },
+ "doi:10.1038/s41467-026-77596-9": {
+  "title": "Urban greening strategies for mitigating heat exposure and enhancing bird diversity.",
+  "year": 2026,
+  "journal": "Nature communications",
+  "doi": "10.1038/s41467-026-77596-9",
+  "pmid": "42850254",
+  "pmcid": "PMC13649705",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "05-green-blue"
+  ],
+  "queries": [
+   17
+  ]
+ },
+ "doi:10.1186/s13561-026-00840-x": {
+  "title": "Economic evaluation of adaptation interventions to reduce the adverse health effects of temperature extremes: a systematic review.",
+  "year": 2026,
+  "journal": "Health economics review",
+  "doi": "10.1186/s13561-026-00840-x",
+  "pmid": "43153154",
+  "pmcid": "PMC13846328",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "05-green-blue",
+   "12-warning"
+  ],
+  "queries": [
+   17,
+   18
+  ]
+ },
+ "doi:10.1111/ppl.71010": {
+  "title": "Physiological Tolerance to Heat and Drought Are Decoupled Across Common Woody Urban Greening Species in North China.",
+  "year": 2026,
+  "journal": "Physiologia plantarum",
+  "doi": "10.1111/ppl.71010",
+  "pmid": "42425526",
+  "pmcid": "PMC13349652",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "05-green-blue"
+  ],
+  "queries": [
+   17
+  ]
+ },
+ "doi:10.1093/nsr/nwag494": {
+  "title": "Unraveling the potential of urban greenery for extreme heat and ozone mitigation in Northern Hemisphere cities.",
+  "year": 2026,
+  "journal": "National science review",
+  "doi": "10.1093/nsr/nwag494",
+  "pmid": "42840464",
+  "pmcid": "PMC13639184",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "05-green-blue"
+  ],
+  "queries": [
+   17
+  ]
+ },
+ "doi:10.1073/pnas.2606669123": {
+  "title": "Urban tree canopy fragmentation and child mortality in low- and middle-income countries.",
+  "year": 2026,
+  "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+  "doi": "10.1073/pnas.2606669123",
+  "pmid": "42627830",
+  "pmcid": "PMC13506054",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "05-green-blue"
+  ],
+  "queries": [
+   17
+  ]
+ },
+ "doi:10.1007/s00484-026-03309-y": {
+  "title": "Effects of street trees on pedestrian thermal comfort in hot-humid urban streets: Geometry-resolved CFD and Field validation.",
+  "year": 2026,
+  "journal": "International journal of biometeorology",
+  "doi": "10.1007/s00484-026-03309-y",
+  "pmid": "43018767",
+  "pmcid": "",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "05-green-blue"
+  ],
+  "queries": [
+   17
+  ]
+ },
+ "doi:10.1126/sciadv.aee5583": {
+  "title": "Tree selection in urban greening shapes air quality for global cities.",
+  "year": 2026,
+  "journal": "Science advances",
+  "doi": "10.1126/sciadv.aee5583",
+  "pmid": "42616860",
+  "pmcid": "PMC13488892",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "05-green-blue"
+  ],
+  "queries": [
+   17
+  ]
+ },
+ "doi:10.1038/s41467-026-72636-w": {
+  "title": "Dense canopies reverse the cooling effect of urban greening in humid cities.",
+  "year": 2026,
+  "journal": "Nature communications",
+  "doi": "10.1038/s41467-026-72636-w",
+  "pmid": "42082493",
+  "pmcid": "PMC13346674",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "05-green-blue"
+  ],
+  "queries": [
+   17
+  ]
+ },
+ "doi:10.1073/pnas.2417179122": {
+  "title": "Global urban greening and its implication for urban heat mitigation.",
+  "year": 2025,
+  "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+  "doi": "10.1073/pnas.2417179122",
+  "pmid": "39835896",
+  "pmcid": "PMC11789156",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "05-green-blue"
+  ],
+  "queries": [
+   17
+  ]
+ },
+ "doi:10.1371/journal.pone.0360918": {
+  "title": "Urban greening resources and visibility-soil-moisture coordination in Dubai: Spatiotemporal patterns, spatially varying drivers, and planning implications.",
+  "year": 2026,
+  "journal": "PloS one",
+  "doi": "10.1371/journal.pone.0360918",
+  "pmid": "42912762",
+  "pmcid": "PMC13693882",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "05-green-blue"
+  ],
+  "queries": [
+   17
+  ]
+ },
+ "doi:10.1038/s41467-026-70723-6": {
+  "title": "Urban forestry for cooler cities faces three critical hurdles.",
+  "year": 2026,
+  "journal": "Nature communications",
+  "doi": "10.1038/s41467-026-70723-6",
+  "pmid": "41820361",
+  "pmcid": "PMC12982672",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "05-green-blue"
+  ],
+  "queries": [
+   17
+  ]
+ },
+ "doi:10.3390/plants15131952": {
+  "title": "Leaf Functional Trait Responses of Urban Street Trees to Point-Source Heat Stress: A Shift Toward Resource-Conservative Strategies Driven by Air-Conditioner Exhausts.",
+  "year": 2026,
+  "journal": "Plants (Basel, Switzerland)",
+  "doi": "10.3390/plants15131952",
+  "pmid": "42452161",
+  "pmcid": "PMC13364412",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "05-green-blue"
+  ],
+  "queries": [
+   17
+  ]
+ },
+ "doi:10.3390/plants15213380": {
+  "title": "Strong Tree-Size but Weak Shade-Temperature Associations: Fruit-Ball Load and Paired Thermal Contrasts in Shanghai &lt;i&gt;Platanus&lt;/i&gt; × &lt;i&gt;acerifolia&lt;/i&gt; Street Trees.",
+  "year": 2026,
+  "journal": "Plants (Basel, Switzerland)",
+  "doi": "10.3390/plants15213380",
+  "pmid": "43028993",
+  "pmcid": "PMC13765945",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "05-green-blue"
+  ],
+  "queries": [
+   17
+  ]
+ },
+ "doi:10.1016/j.heliyon.2024.e38446": {
+  "title": "Evaluating the benefits of urban green infrastructure: Methods, indicators, and gaps.",
+  "year": 2024,
+  "journal": "Heliyon",
+  "doi": "10.1016/j.heliyon.2024.e38446",
+  "pmid": "39430535",
+  "pmcid": "PMC11489314",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "05-green-blue"
+  ],
+  "queries": [
+   17
+  ]
+ },
+ "doi:10.1093/pnasnexus/pgag070": {
+  "title": "Will cities keep getting hotter? The interplay of urban expansion and greening reshapes future urban heat trajectories.",
+  "year": 2026,
+  "journal": "PNAS nexus",
+  "doi": "10.1093/pnasnexus/pgag070",
+  "pmid": "41908721",
+  "pmcid": "PMC13023365",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "05-green-blue"
+  ],
+  "queries": [
+   17
+  ]
+ },
+ "doi:10.1371/journal.pone.0362099": {
+  "title": "Microclimatic regulation effects of landscape elements on university campus in a temperate monsoon climate zone: A case study during extreme summer heat.",
+  "year": 2026,
+  "journal": "PloS one",
+  "doi": "10.1371/journal.pone.0362099",
+  "pmid": "42986844",
+  "pmcid": "PMC13739154",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "05-green-blue"
+  ],
+  "queries": [
+   17
+  ]
+ },
+ "doi:10.3389/fpubh.2026.1991406": {
+  "title": "Spatial matching between urban green-space services and older adults' potential health-support needs: a community-scale assessment.",
+  "year": 2026,
+  "journal": "Frontiers in public health",
+  "doi": "10.3389/fpubh.2026.1991406",
+  "pmid": "43169547",
+  "pmcid": "PMC13854281",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "05-green-blue"
+  ],
+  "queries": [
+   17
+  ]
+ },
+ "doi:10.1016/j.joclim.2026.100728": {
+  "title": "Mental health impacts of climate mitigation and adaptation interventions in high income countries: A scoping review&lt;sup&gt;✰,✰✰&lt;/sup&gt;.",
+  "year": 2026,
+  "journal": "The journal of climate change and health",
+  "doi": "10.1016/j.joclim.2026.100728",
+  "pmid": "42990579",
+  "pmcid": "PMC13734810",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "05-green-blue"
+  ],
+  "queries": [
+   17
+  ]
+ },
+ "doi:10.1038/s41597-026-06877-1": {
+  "title": "Global dataset on heat wave exposure due to the urban heat island effect.",
+  "year": 2026,
+  "journal": "Scientific data",
+  "doi": "10.1038/s41597-026-06877-1",
+  "pmid": "41690943",
+  "pmcid": "PMC13018194",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "05-green-blue"
+  ],
+  "queries": [
+   17
+  ]
+ },
+ "doi:10.3389/fpubh.2025.1680591": {
+  "title": "Nonlinear health benefits of public green space: evidence from a nationwide machine learning study in China.",
+  "year": 2025,
+  "journal": "Frontiers in public health",
+  "doi": "10.3389/fpubh.2025.1680591",
+  "pmid": "41229475",
+  "pmcid": "PMC12602450",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "05-green-blue"
+  ],
+  "queries": [
+   17
+  ]
+ },
+ "doi:10.1038/s41467-026-71825-x": {
+  "title": "Trees halve urban heat island effect globally but unequal benefits only modestly mitigate climate-change warming.",
+  "year": 2026,
+  "journal": "Nature communications",
+  "doi": "10.1038/s41467-026-71825-x",
+  "pmid": "42091588",
+  "pmcid": "PMC13149526",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "05-green-blue"
+  ],
+  "queries": [
+   17
+  ]
+ },
+ "doi:10.1038/s41598-026-46985-x": {
+  "title": "Urban forests baseline and ecosystem benefits of a tropical metropolis: case of Dhaka, Bangladesh.",
+  "year": 2026,
+  "journal": "Scientific reports",
+  "doi": "10.1038/s41598-026-46985-x",
+  "pmid": "41935122",
+  "pmcid": "PMC13230699",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "05-green-blue"
+  ],
+  "queries": [
+   17
+  ]
+ },
+ "doi:10.3390/biology15181575": {
+  "title": "Greening and Land Surface Temperature in Newly Expanded and Old Built-Up Areas Across Urban Development Stages in the Yangtze River Delta.",
+  "year": 2026,
+  "journal": "Biology",
+  "doi": "10.3390/biology15181575",
+  "pmid": "42792521",
+  "pmcid": "PMC13603347",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "05-green-blue"
+  ],
+  "queries": [
+   17
+  ]
+ },
+ "doi:10.1016/j.joclim.2025.100617": {
+  "title": "Heat risk communication for older adults living in the community: A scoping review.",
+  "year": 2026,
+  "journal": "The journal of climate change and health",
+  "doi": "10.1016/j.joclim.2025.100617",
+  "pmid": "42164943",
+  "pmcid": "PMC13184485",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "12-warning"
+  ],
+  "queries": [
+   18
+  ]
+ },
+ "doi:10.5334/aogh.5016": {
+  "title": "Temperature-Related Health Impacts: A Scoping Review and Benchmarking Exercise to Inform a Heat Action Plan.",
+  "year": 2026,
+  "journal": "Annals of global health",
+  "doi": "10.5334/aogh.5016",
+  "pmid": "41585940",
+  "pmcid": "PMC12829453",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "12-warning"
+  ],
+  "queries": [
+   18
+  ]
+ },
+ "doi:10.1038/s41598-025-31832-2": {
+  "title": "Evaluation of heat warning thresholds with multiple lagged and cumulative health impacts based on a 20-year population database.",
+  "year": 2026,
+  "journal": "Scientific reports",
+  "doi": "10.1038/s41598-025-31832-2",
+  "pmid": "41622278",
+  "pmcid": "PMC12865177",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "12-warning"
+  ],
+  "queries": [
+   18
+  ]
+ },
+ "doi:10.1007/s40572-025-00496-5": {
+  "title": "A Systematic Review of Heat Health Warning Systems: Enhancing the Framework Towards Effective Health Outcomes.",
+  "year": 2025,
+  "journal": "Current environmental health reports",
+  "doi": "10.1007/s40572-025-00496-5",
+  "pmid": "40836170",
+  "pmcid": "PMC12367936",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "12-warning"
+  ],
+  "queries": [
+   18
+  ]
+ },
+ "doi:10.1093/eurpub/ckae203": {
+  "title": "Evaluating the socioeconomic benefits of heat-health warning systems.",
+  "year": 2025,
+  "journal": "European journal of public health",
+  "doi": "10.1093/eurpub/ckae203",
+  "pmid": "39923124",
+  "pmcid": "PMC11832133",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "12-warning"
+  ],
+  "queries": [
+   18
+  ]
+ },
+ "doi:10.1186/s12940-026-01325-4": {
+  "title": "Heat alerts and emergency department utilization: evidence from San Diego County, California.",
+  "year": 2026,
+  "journal": "Environmental health : a global access science source",
+  "doi": "10.1186/s12940-026-01325-4",
+  "pmid": "42934648",
+  "pmcid": "PMC13711694",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "12-warning"
+  ],
+  "queries": [
+   18
+  ]
+ },
+ "doi:10.1007/s40572-026-00571-5": {
+  "title": "Heat Exposure Definitions in Temperature-Mortality Studies: Towards a Harmonisation Framework.",
+  "year": 2026,
+  "journal": "Current environmental health reports",
+  "doi": "10.1007/s40572-026-00571-5",
+  "pmid": "42909738",
+  "pmcid": "PMC13694548",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "12-warning"
+  ],
+  "queries": [
+   18
+  ]
+ },
+ "doi:10.1186/s12889-025-24012-4": {
+  "title": "Heat-related illnesses: a scoping review of health system strategies, emergency responses and interventions in heat-prone areas.",
+  "year": 2025,
+  "journal": "BMC public health",
+  "doi": "10.1186/s12889-025-24012-4",
+  "pmid": "40770301",
+  "pmcid": "PMC12326802",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "12-warning"
+  ],
+  "queries": [
+   18
+  ]
+ },
+ "doi:10.1021/ehp.6c00166": {
+  "title": "Uncovering the Health Benefits of Behavioral Heat Adaptation Using Mobility Data: Effect Modifications and Avoidable Burden of Heat-Associated Mortality.",
+  "year": 2026,
+  "journal": "Environmental health perspectives",
+  "doi": "10.1021/ehp.6c00166",
+  "pmid": "43135176",
+  "pmcid": "PMC13832351",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "12-warning"
+  ],
+  "queries": [
+   18
+  ]
+ },
+ "doi:10.3389/fpubh.2026.1808985": {
+  "title": "Vulnerability of older adults to heatwaves: the Barcelona case.",
+  "year": 2026,
+  "journal": "Frontiers in public health",
+  "doi": "10.3389/fpubh.2026.1808985",
+  "pmid": "42666960",
+  "pmcid": "PMC13523878",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "12-warning"
+  ],
+  "queries": [
+   18
+  ]
+ },
+ "doi:10.3389/fpubh.2026.1871828": {
+  "title": "Climate-sensitive fall risk in ageing populations: a public health perspective.",
+  "year": 2026,
+  "journal": "Frontiers in public health",
+  "doi": "10.3389/fpubh.2026.1871828",
+  "pmid": "43094740",
+  "pmcid": "PMC13796488",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "12-warning"
+  ],
+  "queries": [
+   18
+  ]
+ },
+ "doi:10.1186/s12877-026-07580-x": {
+  "title": "Community-dwelling older persons' level of functional ability and heat-related vulnerability: results from the Heat-Health Action Plan study in Cologne, Germany.",
+  "year": 2026,
+  "journal": "BMC geriatrics",
+  "doi": "10.1186/s12877-026-07580-x",
+  "pmid": "42121088",
+  "pmcid": "PMC13169722",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "12-warning"
+  ],
+  "queries": [
+   18
+  ]
+ },
+ "doi:10.14745/ccdr.v52i78a05": {
+  "title": "Mixed-methods evaluation and enhancement of Peel Public Health's heat-related illness emergency department visit surveillance system, 2018-2024.",
+  "year": 2026,
+  "journal": "Canada communicable disease report = Releve des maladies transmissibles au Canada",
+  "doi": "10.14745/ccdr.v52i78a05",
+  "pmid": "42775355",
+  "pmcid": "PMC13597009",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "12-warning"
+  ],
+  "queries": [
+   18
+  ]
+ },
+ "doi:10.1016/j.envint.2025.110007": {
+  "title": "Climate resilience adaptation and psychiatric emergency services utilization during extreme heat in Boston, MA: a difference-in-differences analysis.",
+  "year": 2026,
+  "journal": "Environment international",
+  "doi": "10.1016/j.envint.2025.110007",
+  "pmid": "41418637",
+  "pmcid": "PMC12908974",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "12-warning"
+  ],
+  "queries": [
+   18
+  ]
+ },
+ "doi:10.1021/ehp.6c00307": {
+  "title": "Temporal Changes in the Association between Wet-Bulb Globe Temperature and Heat-Related Emergency Ambulance Dispatches across Japan: A Multi-Prefecture Time-Series Analysis Spanning the COVID-19 Pandemic and National Heatstroke Alert Implementation (2015-2023).",
+  "year": 2026,
+  "journal": "Environmental health perspectives",
+  "doi": "10.1021/ehp.6c00307",
+  "pmid": "43135700",
+  "pmcid": "PMC13832342",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "12-warning"
+  ],
+  "queries": [
+   18
+  ]
+ },
+ "pmc:PMC13697989": {
+  "title": "Systematic review of the effectiveness of heat-health protection interventions",
+  "year": 2026,
+  "journal": "European journal of public health",
+  "doi": "",
+  "pmid": "",
+  "pmcid": "PMC13697989",
+  "src": "PMC",
+  "lang": "eng",
+  "domains": [
+   "12-warning"
+  ],
+  "queries": [
+   18
+  ]
+ },
+ "doi:10.1186/s12940-026-01320-9": {
+  "title": "Attributing heatwave mortality to human-induced climate change in Greece: a case-crossover and attribution analysis for 2000-2019.",
+  "year": 2026,
+  "journal": "Environmental health : a global access science source",
+  "doi": "10.1186/s12940-026-01320-9",
+  "pmid": "42436540",
+  "pmcid": "PMC13640306",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "12-warning"
+  ],
+  "queries": [
+   18
+  ]
+ },
+ "doi:10.3389/phrs.2026.1609625": {
+  "title": "Public health action on extreme heat in three Canadian provinces: a scoping review.",
+  "year": 2026,
+  "journal": "Public health reviews",
+  "doi": "10.3389/phrs.2026.1609625",
+  "pmid": "42602186",
+  "pmcid": "PMC13473856",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "12-warning"
+  ],
+  "queries": [
+   18
+  ]
+ },
+ "doi:10.1073/pnas.2426516122": {
+  "title": "Skillful heat-related mortality forecasting during recent deadly European summers.",
+  "year": 2025,
+  "journal": "Proceedings of the National Academy of Sciences of the United States of America",
+  "doi": "10.1073/pnas.2426516122",
+  "pmid": "41052341",
+  "pmcid": "PMC12541309",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "12-warning"
+  ],
+  "queries": [
+   18
+  ]
+ },
+ "doi:10.3389/fpubh.2026.1986768": {
+  "title": "Coordinating extreme-heat adaptation at mega-sporting events: early warning and cost sharing in a multi-actor differential game.",
+  "year": 2026,
+  "journal": "Frontiers in public health",
+  "doi": "10.3389/fpubh.2026.1986768",
+  "pmid": "42877216",
+  "pmcid": "PMC13662186",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "12-warning"
+  ],
+  "queries": [
+   18
+  ]
+ },
+ "doi:10.1186/s12889-026-28452-4": {
+  "title": "Occupational heat stress in hospital settings: a combined assessment of staff perceptions and indoor climate to support heat action planning.",
+  "year": 2026,
+  "journal": "BMC public health",
+  "doi": "10.1186/s12889-026-28452-4",
+  "pmid": "42420931",
+  "pmcid": "PMC13344022",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "12-warning"
+  ],
+  "queries": [
+   18
+  ]
+ },
+ "doi:10.1016/j.eclinm.2026.104168": {
+  "title": "Heatwaves and health system resilience in Europe.",
+  "year": 2026,
+  "journal": "EClinicalMedicine",
+  "doi": "10.1016/j.eclinm.2026.104168",
+  "pmid": "42666956",
+  "pmcid": "PMC13523829",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "12-warning"
+  ],
+  "queries": [
+   18
+  ]
+ },
+ "doi:10.1007/s00484-026-03155-y": {
+  "title": "Assessing health risks of extremely hot weather and the need for enhanced heat alerts in a City with a subtropical climate.",
+  "year": 2026,
+  "journal": "International journal of biometeorology",
+  "doi": "10.1007/s00484-026-03155-y",
+  "pmid": "41915104",
+  "pmcid": "PMC13038650",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "12-warning"
+  ],
+  "queries": [
+   18
+  ]
+ },
+ "doi:10.1016/j.psj.2026.107791": {
+  "title": "Effects of dietary betaine as a potential choline substitute on growth performance, intestinal histomorphology, tissue malondialdehyde concentrations, and hepatic heat shock protein 70 expression in heat-stressed broilers.",
+  "year": 2026,
+  "journal": "Poultry science",
+  "doi": "10.1016/j.psj.2026.107791",
+  "pmid": "42815048",
+  "pmcid": "PMC13653977",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "14-livestock"
+  ],
+  "queries": [
+   19
+  ]
+ },
+ "doi:10.1371/journal.pone.0357659": {
+  "title": "A multivariate PCA-based evaluation of betaine, vitamin C, and phytogenic (STRESS-BIOMax) - supplemented drinking water in broilers?",
+  "year": 2026,
+  "journal": "PloS one",
+  "doi": "10.1371/journal.pone.0357659",
+  "pmid": "42970600",
+  "pmcid": "PMC13727042",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "14-livestock"
+  ],
+  "queries": [
+   19
+  ]
+ },
+ "doi:10.5455/javar.2026.m1091": {
+  "title": "Effects of dietary betaine supplementation on the performance, egg quality, hematological parameters, and serum electrolyte concentrations of older laying hens under heat stress conditions.",
+  "year": 2026,
+  "journal": "Journal of advanced veterinary and animal research",
+  "doi": "10.5455/javar.2026.m1091",
+  "pmid": "43116270",
+  "pmcid": "PMC13819257",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "14-livestock"
+  ],
+  "queries": [
+   19
+  ]
+ },
+ "doi:10.1016/j.psj.2026.107994": {
+  "title": "Dietary dimethylglycine sodium salt attenuates lipopolysaccharide-associated hepatic alterations and modulates redox responses in broiler chickens.",
+  "year": 2026,
+  "journal": "Poultry science",
+  "doi": "10.1016/j.psj.2026.107994",
+  "pmid": "42906441",
+  "pmcid": "PMC13718808",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "14-livestock"
+  ],
+  "queries": [
+   19
+  ]
+ },
+ "doi:10.1016/j.psj.2026.107179": {
+  "title": "Transportation welfare under commercial conditions: A multifactorial assessment of stress physiology, meat quality, and microbial load in broiler chickens.",
+  "year": 2026,
+  "journal": "Poultry science",
+  "doi": "10.1016/j.psj.2026.107179",
+  "pmid": "42330766",
+  "pmcid": "PMC13314909",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "14-livestock"
+  ],
+  "queries": [
+   20
+  ]
+ },
+ "doi:10.1016/j.psj.2026.107691": {
+  "title": "Growth curve responses of two ECC-approved genotypes to locomotor, thermal, and nutritional challenges.",
+  "year": 2026,
+  "journal": "Poultry science",
+  "doi": "10.1016/j.psj.2026.107691",
+  "pmid": "42736229",
+  "pmcid": "PMC13594876",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "14-livestock"
+  ],
+  "queries": [
+   20
+  ]
+ },
+ "doi:10.3390/ani16020328": {
+  "title": "Effects of Water-Delivered Probiotics on Performance, Carcass Traits, Immunity, Blood Biochemistry, and Ileal Morphology of Broilers Reared at High Stocking Density Under Warm Ambient Temperature.",
+  "year": 2026,
+  "journal": "Animals : an open access journal from MDPI",
+  "doi": "10.3390/ani16020328",
+  "pmid": "41594518",
+  "pmcid": "PMC12837389",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "14-livestock"
+  ],
+  "queries": [
+   20
+  ]
+ },
+ "doi:10.1093/jas/skag114": {
+  "title": "The supplementation of lubabegron or ractopamine hydrochloride in the summer improved growth performance but did not impact rumination, mobility scores, and behaviors in feedlot cattle in the United States†.",
+  "year": 2026,
+  "journal": "Journal of animal science",
+  "doi": "10.1093/jas/skag114",
+  "pmid": "41968098",
+  "pmcid": "PMC13094938",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "14-livestock"
+  ],
+  "queries": [
+   21
+  ]
+ },
+ "doi:10.3390/pathogens15101024": {
+  "title": "Current Status and Future Trends in &lt;i&gt;Campylobacter&lt;/i&gt; Detection and Quantification Across the Food Production Continuum.",
+  "year": 2026,
+  "journal": "Pathogens (Basel, Switzerland)",
+  "doi": "10.3390/pathogens15101024",
+  "pmid": "42931176",
+  "pmcid": "PMC13708052",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "14-livestock"
+  ],
+  "queries": [
+   21
+  ]
+ },
+ "doi:10.3390/ani16162572": {
+  "title": "A Blend of Essential Oils Plus Vitamin D3 Combined with &lt;i&gt;Bacillus subtilis&lt;/i&gt; or with Virginiamycin on Performance, Dietary Energetics, and Carcass Traits of Lambs Finishing Under High Ambient Temperature.",
+  "year": 2026,
+  "journal": "Animals : an open access journal from MDPI",
+  "doi": "10.3390/ani16162572",
+  "pmid": "42651977",
+  "pmcid": "PMC13508943",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "14-livestock"
+  ],
+  "queries": [
+   21
+  ]
+ },
+ "doi:10.1186/s12917-026-05779-z": {
+  "title": "Review and analysis of knowledge, tools, and implementation gaps for the control of cryptosporidiosis in livestock.",
+  "year": 2026,
+  "journal": "BMC veterinary research",
+  "doi": "10.1186/s12917-026-05779-z",
+  "pmid": "43021245",
+  "pmcid": "PMC13756870",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "14-livestock"
+  ],
+  "queries": [
+   21
+  ]
+ },
+ "doi:10.1038/s41598-026-52553-0": {
+  "title": "Relationship between hair cortisol and plasma heat shock proteins in response to heat stress in tolerant and sensitive cattle breeds.",
+  "year": 2026,
+  "journal": "Scientific reports",
+  "doi": "10.1038/s41598-026-52553-0",
+  "pmid": "42106566",
+  "pmcid": "PMC13346502",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "14-livestock"
+  ],
+  "queries": [
+   22
+  ]
+ },
+ "doi:10.1007/s00335-026-10303-7": {
+  "title": "Evaluation of runs of homozygosity and heterozygosity-rich regions in a locally adapted Caracu cattle herd.",
+  "year": 2026,
+  "journal": "Mammalian genome : official journal of the International Mammalian Genome Society",
+  "doi": "10.1007/s00335-026-10303-7",
+  "pmid": "43155298",
+  "pmcid": "PMC13848337",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "14-livestock"
+  ],
+  "queries": [
+   22
+  ]
+ },
+ "doi:10.3390/ani15182731": {
+  "title": "Governance Perspectives on Genetically Modified Animals for Agriculture and Aquaculture: Challenges for the Assessment of Environmental Risks and Broader Societal Concerns.",
+  "year": 2025,
+  "journal": "Animals : an open access journal from MDPI",
+  "doi": "10.3390/ani15182731",
+  "pmid": "41007976",
+  "pmcid": "PMC12466804",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "14-livestock"
+  ],
+  "queries": [
+   22
+  ]
+ },
+ "doi:10.3390/biology15120918": {
+  "title": "Consequences of Heat Stress on Physiology, Microbiome Dynamics, and Multi-Omics in Dairy Cows: More than Meets the Eye.",
+  "year": 2026,
+  "journal": "Biology",
+  "doi": "10.3390/biology15120918",
+  "pmid": "42345774",
+  "pmcid": "PMC13295692",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "14-livestock"
+  ],
+  "queries": [
+   22
+  ]
+ },
+ "doi:10.3390/ani14050778": {
+  "title": "The Direct Effects of Climate Change on Tench (Tinca tinca) Sperm Quality under a Real Heatwave Event Scenario.",
+  "year": 2024,
+  "journal": "Animals : an open access journal from MDPI",
+  "doi": "10.3390/ani14050778",
+  "pmid": "38473163",
+  "pmcid": "PMC10930877",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "15-fisheries"
+  ],
+  "queries": [
+   23
+  ]
+ },
+ "doi:10.1371/journal.pone.0187951": {
+  "title": "Large-scale climatic effects on traditional Hawaiian fishpond aquaculture.",
+  "year": 2017,
+  "journal": "PloS one",
+  "doi": "10.1371/journal.pone.0187951",
+  "pmid": "29145446",
+  "pmcid": "PMC5690667",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "15-fisheries"
+  ],
+  "queries": [
+   23
   ]
  }
 }

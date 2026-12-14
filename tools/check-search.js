@@ -16,7 +16,7 @@ const hidden = idx.filter(x => /(^|\/)\.|node_modules|worktrees/.test(x.u.split(
 ok(!hidden.length, `no hidden folders, worktrees or node_modules in the index${hidden.length ? `: ${hidden[0].u}` : ""}`);
 const wrongGroup = idx.filter(x => (/^\/heat-economy\/businesses\/[^/]+\/$/.test(x.u) && x.g !== "Businesses") || (/^\/cities\/[^/]+\/$/.test(x.u) && x.g !== "Places"));
 ok(!wrongGroup.length, `business profiles sit under Businesses and city pages under Places${wrongGroup.length ? `: ${wrongGroup[0].u} is ${wrongGroup[0].g}` : ""}`);
-ok(idx.some(x => x.g === "Solutions" && /^\/solutions\/#/.test(x.u)), "solutions are searchable, each linking to its card");
+ok(idx.some(x => x.g === "Solutions" && /^\/solutions\/[a-z0-9_]+\/$/.test(x.u)), "solutions are searchable, each linking to its record page");
 const cut = idx.filter(x => x.d.length > 140 || (x.d.endsWith("…") && /\w…$/.test(x.d) && x.d.length < 60));
 ok(!cut.length, `snippets keep to 140 characters and end on a whole word with an ellipsis${cut.length ? `: ${cut[0].u}` : ""}`);
 

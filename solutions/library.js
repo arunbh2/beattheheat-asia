@@ -74,7 +74,7 @@
   function load() { try { var o = JSON.parse(sessionStorage.getItem(KEY) || "{}"); list = (o.ids || []).filter(function (id) { return ID.test(id); }).slice(0, MAX); } catch (e) { list = []; } }
   function save() { try { sessionStorage.setItem(KEY, JSON.stringify({ ids: list, scope: { city: scope.city, loop: scope.loop } })); } catch (e) { /* the shortlist still works on this page */ } }
   load();
-  var names = {};
+  var names = {}, byId = {};
   var title = function (id) { return names[id] || id.replace(/_/g, " "); };
   var live = document.createElement("p"); live.className = "visually-hidden"; live.setAttribute("role", "status");
   function say(t) { live.textContent = ""; setTimeout(function () { live.textContent = t; }, 30); }
@@ -134,7 +134,7 @@
   var q = $("sol-q"), set = $("sol-set"), clim = $("sol-clim"), ev = $("sol-ev"), eq = $("sol-eq"), eqs = $("sol-eqs");
   var types = [].slice.call(document.querySelectorAll(".sol-types button")), type = "", count = $("sol-count"), none = $("sol-none");
   var listEl = $("sol-list"), pagerEl = $("sol-pager"), rangeEl = $("sol-range"), total = +(count.textContent.match(/\d+/) || [0])[0];
-  var idx = null, toks = [], byId = {}, page = 1, eqp = null, eqAsked = null, shown = [];
+  var idx = null, toks = [], page = 1, eqp = null, eqAsked = null, shown = [];
   var P = new URLSearchParams(location.search);
   if (P.get("eq") && [].some.call(eq.options, function (o) { return o.value === P.get("eq"); })) eq.value = P.get("eq");
   if (["inc", "any", "na"].indexOf(P.get("eqs")) >= 0) eqs.value = P.get("eqs");

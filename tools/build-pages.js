@@ -795,8 +795,10 @@ function searchIndex() {
       const g = NAV.groupOf(u.replace(/^\/$/, "/")), uu = u.replace(/\/+/g, "/"), f = family(uu);
       if (f) add(uu, t, d, f[0], f[1], f[2]); else add(uu, t, d, "Pages", 3, g ? g.h : "");
     } });
+  // the solutions first, so each record page is listed once, under Solutions
+  ["passive", "active", "policy_and_finance"].forEach(f => { const j = JSON.parse(fs.readFileSync(path.join(ROOT, `research/2026-10/${f}_solutions.json`), "utf8")); (j[`${f}_solutions`] || j).forEach(x => add(`/solutions/${x.id}/`, x.name, x.mechanism, "Solutions", 2, `solution cooling ${x.family || ""} ${(x.settings || []).join(" ")}`.replace(/_/g, " "))); });
+  require("./solution-records.js").sxPublished().forEach(x => add(`/solutions/${x.id}/`, x.name, x.rec.mechanism, "Solutions", 2, `solution ${x.rec.action} ${(x.rec.setting || []).join(" ")}`));
   walk(ROOT);
-  ["passive", "active", "policy_and_finance"].forEach(f => { const j = JSON.parse(fs.readFileSync(path.join(ROOT, `research/2026-10/${f}_solutions.json`), "utf8")); (j[`${f}_solutions`] || j).forEach(x => add(`/solutions/#${x.id}`, x.name, x.mechanism, "Solutions", 2, `solution cooling ${x.family || ""} ${(x.settings || []).join(" ")}`.replace(/_/g, " "))); });
   D.LOOPS.forEach(l => add(`/loops/#${l.id}`, l.name, l.summary || l.desc || "", "Vicious cycles", 2, "cycle loop"));
   D.GLOSSARY.forEach(g => add(`/glossary/#${g.id}`, g.term, g.text, "Glossary", 2, "term definition"));
   D.HEATWAVES.forEach(h => add(`/heatwaves/#${h.id}`, h.title || h.place, `${h.when || ""} ${h.place || ""}`.trim(), "Heatwaves", 1.5, "heatwave"));

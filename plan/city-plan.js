@@ -260,7 +260,7 @@
     });
     var proposed = lvs.map(function (lv) { var r = p.rows[lv] || {}, ls = links(p).filter(function (l) { return l.leverId === lv; });
       return { t: leverTitle(lv) + ". Leads: " + (P().inst(r.lead) || "not set") + ". Pays: " + (r.payer || "not set") + (phase(r.phase) ? ". When: " + phase(r.phase).toLowerCase() : "") + ".",
-        sub: ls.map(function (l) { return { t: "Option: " + solTitle(l) + (l.question ? ". To check here: " + l.question : "") + (l.localNote ? ". Note: " + l.localNote : ""), r: retired(l) ? 0 : ref("Common Shade solutions library: " + solTitle(l), SITE + "/solutions/#" + l.solutionId) }; }) }; });
+        sub: ls.map(function (l) { return { t: "Option: " + solTitle(l) + (l.question ? ". To check here: " + l.question : "") + (l.localNote ? ". Note: " + l.localNote : ""), r: retired(l) ? 0 : ref("Common Shade solutions library: " + solTitle(l), SITE + "/solutions/" + l.solutionId + "/") }; }) }; });
     var agreed = lvs.filter(function (lv) { var r = p.rows[lv] || {}; return rank(r.status) >= rank("agreed") && String(r.ev || "").trim(); })
       .map(function (lv) { var r = p.rows[lv]; return { t: leverTitle(lv) + ": " + ((LAD[rank(r.status)] || {}).name || "") + ", shown by " + r.ev + "." }; });
     ref("Common Shade, Plan a response (workbook)", SITE + "/plan/");

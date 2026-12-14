@@ -40,7 +40,7 @@ ok(/function needPS\(/.test(require("./site-nav.js").JS || "") || /function need
 // ---- 2. core rules ----
 ok(M.validId("city", "akola") && !M.validId("city", "../x") && !M.validId("nope", "a") && M.validId("search", "?view=open&country=IN") && !M.validId("search", "?q=<x>"), "validId accepts ids and searches and refuses the rest");
 eq(["city:akola", "solution:a", "cycle:clinic", "org:ghhin", "programme:prog-af-lla", "opportunity:opp-x", "signal:sig-x"].map(k => M.path(...k.split(":"))),
-  ["/cities/akola/", "/solutions/#a", "/evidence-map/#ev-clinic", "/heat-network/#org-ghhin", "/heat-economy/money/#fund-prog-af-lla", "/opportunities/opp-x/", "/signals/#sig-x"], "addresses of each kind");
+  ["/cities/akola/", "/solutions/a/", "/evidence-map/#ev-clinic", "/heat-network/#org-ghhin", "/heat-economy/money/#fund-prog-af-lla", "/opportunities/opp-x/", "/signals/#sig-x"], "addresses of each kind");
 { const r = M.readStore(JSON.stringify({ version: 1, refs: [{ type: "city", id: "akola" }, { type: "city", id: "akola" }, { type: "bad", id: "x" }, { type: "opportunity", id: "o" }], reviewed: { "city:akola": { schema: 1, asOf: "2026-12-01", fields: { name: "Akola" } }, "x:y": { schema: 2 } } }));
   ok(r.state === "repaired" && r.store.refs.length === 1 && Object.keys(r.store.reviewed).length === 1, "readStore keeps the good parts and drops duplicates, unknown kinds and listings (which have their own store)");
   eq(M.readStore("{bad").state, "malformed", "readStore: broken text"); eq(M.readStore(JSON.stringify({ version: 2 })).state, "unsupported", "readStore: newer version"); }
@@ -125,7 +125,7 @@ ok(has("index.html", /class="hp-my"><a href="\/my\/"/), "homepage: one quiet lin
 ok((R("index.html").match(/href="\/my\/"/g) || []).length <= 4, "homepage: the link is quiet (drawer, footer, Start here and the one line)");
 ok(has("solutions/index.html", /class="csf__extra"><a href="\/my\/">My Common Shade/), "footer: My Common Shade");
 ok(JSON.parse(R("search-index.json")).some(r => r.u === "/my/" && /saved items/.test(r.k) && /saved searches/.test(r.k) && /my work/.test(r.k)), "search: my work, saved items, saved searches");
-ok(/new RegExp\("\^\/\(solutions\|heat-network\|evidence-map\|heat-economy\/money\|signals/.test(NAVJS), "the header loads /save.js on the pages with savable items");
+ok(/new RegExp\("\^\/\(solutions\(\/\[a-z0-9_\]\+\)\?\|heat-network\|evidence-map\|heat-economy\/money\|signals/.test(NAVJS), "the header loads /save.js on the pages with savable items");
 ok(/My Common Shade/.test(R("privacy/index.html")), "/privacy/ describes My Common Shade");
 ok(!/localStorage\.clear\(/.test(R("my/my.js") + R("my/save-ui.js")), "nothing clears all of storage");
 ok(!/setItem\(\s*["']bth-plan-v1|set\(\s*["']bth-plan-v1/.test(R("my/my.js")), "my.js never writes the plan, except through a ticked removal");

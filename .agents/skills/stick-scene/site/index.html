@@ -765,7 +765,7 @@ var shWait=null;function shOpen(b){if(window.CS_SHARE)return CS_SHARE.open(b);if
  shWait=b;var s=document.createElement("script");s.src=d.js||"/share.js";s.onload=function(){shWait=null;if(window.CS_SHARE)CS_SHARE.open(b)};
  s.onerror=function(){shWait=null;if(!document.getElementById("cs-sh-off")){var m=document.createElement("span");m.id="cs-sh-off";m.className="cs-sh-off";m.setAttribute("role","status");b.parentNode.insertBefore(m,b.nextSibling);m.textContent="Sharing could not load. Copy the address from your browser to share this page."}};document.head.appendChild(s)}
 $$("[data-cs-share]").forEach(function(b){b.hidden=false;b.addEventListener("click",function(){shOpen(b)})});
-(function(){if(!new RegExp("^/(solutions|heat-network|evidence-map|heat-economy/money|signals|opportunities(/[a-z0-9-]+)?|cities/[a-z0-9-]+)/$").test(location.pathname))return;var d={};try{d=JSON.parse(document.getElementById("cs-share-data").textContent)}catch(e){}var v=(d.js||"").split("?v=")[1],s=document.createElement("script");s.src="/save.js"+(v?"?v="+v:"");s.defer=true;document.head.appendChild(s)})();
+(function(){if(!new RegExp("^/(solutions(/[a-z0-9_]+)?|heat-network|evidence-map|heat-economy/money|signals|opportunities(/[a-z0-9-]+)?|cities/[a-z0-9-]+)/$").test(location.pathname))return;var d={};try{d=JSON.parse(document.getElementById("cs-share-data").textContent)}catch(e){}var v=(d.js||"").split("?v=")[1],s=document.createElement("script");s.src="/save.js"+(v?"?v="+v:"");s.defer=true;document.head.appendChild(s)})();
 (function(){var live=load("bth-live-v1",null);if(!live||!live.cities)return;var tip=null;
  function show(a){var m=(a.getAttribute("href")||"").match(new RegExp("(?:/cities/([a-z]+))|(?:#city-([a-z]+))"));if(!m)return;var id=m[1]||m[2],c=live.cities[id];if(!c||Date.now()-live.at>3*36e5)return;
   if(!tip){tip=document.createElement("div");tip.className="cs-tip";tip.setAttribute("role","tooltip");document.body.appendChild(tip)}
@@ -793,7 +793,7 @@ $$("[data-check]").forEach(function(box){var key=box.getAttribute("data-check"),
     (navigator.clipboard?navigator.clipboard.writeText(note):Promise.reject()).catch(function(){});
     if(form)window.open(form,"_blank","noopener");remember({a:"no",d:today});done(thanksNo)})})}});
 $$("[data-csn-copy]").forEach(function(b){b.addEventListener("click",function(){var t=$("[data-csn-cite]").textContent;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent="Copied"},function(){b.textContent="Select and copy"})})});
-})();</script><script src="/ticker.js?v=288" defer></script><script>addEventListener("load",function(){setTimeout(function(){["/join.js?v=288","/everything.js?v=288"].forEach(function(s){var e=document.createElement("script");e.src=s;document.body.appendChild(e)})},2500)})</script><!--/csn-->
+})();</script><script src="/ticker.js?v=289" defer></script><script>addEventListener("load",function(){setTimeout(function(){["/join.js?v=289","/everything.js?v=289"].forEach(function(s){var e=document.createElement("script");e.src=s;document.body.appendChild(e)})},2500)})</script><!--/csn-->
 <footer><span>MIT · by <a href="https://kamran.fyi">Kamran Ahmed</a></span><a href="https://github.com/nilbuild/stick-scene">GitHub</a></footer>
 
 <script src="/stick-scene/assets/catalog.js"></script>
