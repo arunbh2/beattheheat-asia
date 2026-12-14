@@ -45,7 +45,7 @@ jobs:
         run: |
           [[ "$DAYS" =~ ^[0-9]{1,2}$ ]] || { echo "::error::days must be a whole number of days"; exit 1; }
           if [ "$PROBE" = "true" ]; then node tools/funding-harvest.js --probe; exit 0; fi
-          if [ "$CHANNELS" = "true" ]; then node research/2026-12/procurement-channels/probe.js; exit 0; fi
+          if [ "$CHANNELS" = "true" ]; then node research/2026-12/procurement-channels/probe.js; node research/2026-12/procurement-channels/probe2.js; exit 0; fi
           if [ "$DRY" = "true" ]; then node tools/funding-harvest.js --days "$DAYS" --dry-run; else node tools/funding-harvest.js --days "$DAYS"; fi
         env:
           DAYS: ${{ inputs.days || '21' }}
