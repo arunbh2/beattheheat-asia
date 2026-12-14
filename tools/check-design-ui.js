@@ -121,13 +121,18 @@ const sticky = p => p.evaluate(() => { let b = 0; for (const e of document.query
     const s = await top(p, "[data-f=q]"), f = await top(p, ".op-list .op-card, [data-none]:not([hidden])");
     ok(s && s.bottom <= 844, `opportunities 390: search on the first screen (${s && s.top})`);
     ok(f && f.top <= 844 * 1.5, `opportunities 390: the first listing or an empty state within one and a half screens (${f && f.top})`);
-    const order = await p.evaluate(() => [...document.querySelectorAll(".op-card")[0].querySelectorAll(".op-dl > [data-k]")].map(e => e.dataset.k).join(","));
+    const order = await p.evaluate(() => [...document.querySelector(".op-card:not(.op-card--org)").querySelectorAll(".op-dl > [data-k]")].map(e => e.dataset.k).join(","));
     ok(/^deadline,geo,money(,elig)?/.test(order), `opportunities 390: a card reads deadline, place, money, eligibility (${order})`);
+    // an organisational row (Phase 4): title and issuer, then deadline, geography, money and eligibility, top to bottom
+    const rowP = await p.evaluate(() => { const c = document.querySelector(".op-card--org"); return c ? [...c.querySelectorAll(".op-row > .op-c")].sort((a, b) => a.getBoundingClientRect().top - b.getBoundingClientRect().top).map(e => e.className.replace(/.*op-c--/, "")).join(",") : ""; });
+    ok(rowP === "opp,deadline,geo,money,elig", `opportunities 390: an organisational row reads title, deadline, geography, money, eligibility (${rowP})`);
     await p.close(); }
   { const p = await page(1440, 900); await go(p, "/opportunities/");
     const f = await top(p, ".op-list .op-card"); ok(f && f.top < 900, `opportunities 1440: the first listing in view (${f && f.top})`);
-    const cols = await p.evaluate(() => { const c = document.querySelector(".op-card"); return [...c.querySelectorAll(".op-dl > [data-k]")].filter(e => e.dataset.k !== "why" && e.dataset.k !== "x").sort((a, b) => a.getBoundingClientRect().left - b.getBoundingClientRect().left).map(e => e.dataset.k).join(","); });
+    const cols = await p.evaluate(() => { const c = [...document.querySelectorAll(".op-card:not(.op-card--org)")].find(e => e.getClientRects().length); return [...c.querySelectorAll(".op-dl > [data-k]")].filter(e => e.dataset.k !== "why" && e.dataset.k !== "x").sort((a, b) => a.getBoundingClientRect().left - b.getBoundingClientRect().left).map(e => e.dataset.k).join(","); });
     ok(/^money,(elig,)?geo,deadline$/.test(cols), `opportunities 1440: a card scans funding, eligibility, geography, deadline (${cols})`);
+    const rowD = await p.evaluate(() => { const c = document.querySelector(".op-card--org"); return c ? [...c.querySelectorAll(".op-row > .op-c")].sort((a, b) => a.getBoundingClientRect().left - b.getBoundingClientRect().left).map(e => e.className.replace(/.*op-c--/, "")).join(",") : ""; });
+    ok(rowD === "opp,money,elig,geo,deadline", `opportunities 1440: an organisational row reads Opportunity | Funding | Eligibility | Geography | Deadline (${rowD})`);
     await p.close(); }
   { const p = await page(390, 844); await go(p, "/heat-economy/money/");
     const both = await p.evaluate(() => { const a = document.querySelector("[data-lf=q]"), b = document.querySelector("[data-filter=q], [data-filter]"); if (!a || !b) return "missing"; a.value = "zzzz-no-match"; a.dispatchEvent(new Event("input", { bubbles: true })); return [...document.querySelectorAll(".he-card")].some(c => !c.hidden) ? "independent" : "coupled"; });

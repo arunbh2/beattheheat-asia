@@ -3533,6 +3533,15 @@ body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; 
 .hub-h { font-family: var(--font-body); font-weight: 700; text-transform: none; font-size: var(--fs-22); margin: 44px 0 14px; }
 .hub-p { max-width: 70ch; line-height: 1.55; color: var(--grey-700, #39424D); }
 .hub-p a, .path-read a { font-weight: 700; color: var(--ink); text-decoration-color: var(--orange); text-underline-offset: 3px; }
+.fund-tasks { max-width: 760px; margin-bottom: var(--s-6, 32px); }
+.fund-tasks__line { font-family: var(--font-serif); font-size: var(--fs-22); line-height: 1.4; margin: 0 0 var(--s-3, 12px); }
+.fund-tasks__list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line-strong); counter-reset: ft; }
+.fund-tasks__list li { border-bottom: 1px solid var(--line-strong); counter-increment: ft; }
+.fund-tasks__list a { display: grid; grid-template-columns: 2em minmax(0, 1fr); column-gap: var(--s-2, 8px); padding: var(--s-3, 12px) 0; color: var(--ink); text-decoration: none; min-height: 44px; }
+.fund-tasks__list a::before { content: counter(ft); grid-row: 1 / span 2; font-weight: 700; color: var(--grey-700); line-height: 1.4; }
+.fund-tasks__list b { font-size: var(--fs-18); line-height: 1.4; text-decoration: underline; text-decoration-color: var(--orange); text-underline-offset: 3px; }
+.fund-tasks__list span { font-size: var(--fs-14); line-height: 1.5; color: var(--grey-700); }
+.fund-tasks__also { margin: var(--s-3, 12px) 0 0; font-size: var(--fs-14); line-height: 1.5; }
 .hub-lead { display: grid; gap: 10px; padding: clamp(24px, 4vw, 36px); border-radius: var(--r-lg); background: var(--ink); color: var(--canvas); text-decoration: none; position: relative; overflow: hidden; max-width: 760px; }
 .hub-lead::before { content: ""; position: absolute; right: -60px; top: -80px; width: 280px; height: 280px; border-radius: 50%; background: radial-gradient(circle, rgba(242,100,48,.4), transparent 70%); }
 .hub-lead .eyebrow { color: #F6A27C; margin: 0; }
@@ -5070,3 +5079,5 @@ h1, h2, h3, h4, .pg-h1 { overflow-wrap: anywhere; }
 @media (max-width: 1023px) { :is([data-cs-template="tool"], [data-cs-template="database"], [data-cs-template="directory"]) .has-spot > .spot { display: none; } }
 /* Hubs (directory treatment, Phase 2): the section name, then the chapter question the menu asks, then what is here. */
 .pg-hero .hub-q { margin: var(--sp-2) 0 0; max-width: var(--measure-lead); }
+/* the funding landscape: a deep link to a programme lands below the pinned header and filter bar (Phase 4, December 2026) */
+.fo-prog { scroll-margin-top: calc(var(--tk-h, 0px) + var(--csn-h, 72px) + var(--pin-h, 0px) + 12px); }

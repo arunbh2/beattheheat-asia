@@ -44,7 +44,7 @@ let bad = 0; const ok = (c, m) => { console.log(c ? "  ok  " : "  FAIL", m); if 
     const first = def[0];
     if (first) {
       const d = await open(`/opportunities/${first}/`);
-      ok(await d.isVisible(".fo-next") && /official/i.test(await d.textContent(".fo-next")), `${width}px: a listing page leads to the official listing`);
+      ok(await d.isVisible(".fo-next") && /official|procurement notice/i.test(await d.textContent(".fo-next")), `${width}px: a listing page leads to the official listing`);
       ok(await d.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${width}px: no sideways scroll on a listing page`);
       await d.close();
     }

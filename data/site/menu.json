@@ -67,7 +67,7 @@
           ["Paying for protection", "/finance/", "Identify costs and possible payers"]
         ] },
         { "h": "Funding and partnerships", "rows": [
-          ["Open opportunities", "/opportunities/", "Find grants, tenders and jobs"],
+          ["Heat Opportunities", "/opportunities/", "Calls, tenders, jobs and consultancies"],
           ["Funders and funding", "/heat-economy/money/", "Explore funding programmes and gaps"],
           ["Organisations", "/heat-network/", "Find partners working on heat", "organisations"],
           ["Businesses", "/heat-economy/businesses/", "Explore businesses providing protection", "businesses"],
@@ -75,7 +75,7 @@
         ] }
       ],
       "spot": "open",
-      "mobile": ["Paying when heat strikes", "Open opportunities", "Funders and funding", "Public finance and procurement"]
+      "mobile": ["Paying when heat strikes", "Heat Opportunities", "Funders and funding", "Public finance and procurement"]
     },
     "evidence": {
       "short": "Evidence",

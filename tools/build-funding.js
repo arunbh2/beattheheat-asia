@@ -50,28 +50,39 @@ const sig = p => { const ids = ((p.links || {}).signals || []); if (!ids.length)
   const SC = require("./signals-context.js"), D = require("./signals-text.js").load(), rows = ids.map(id => D.signals.find(s => s.id === id)).filter(Boolean);
   return rows.length ? `<div class="sol-f"><h4>On Signals</h4><ul class="sol-ul">${rows.map(s => `<li><a href="/signals/#${esc(s.id)}">${esc(s.title)}</a> <span class="fo-sub">${esc(SC.standing(s))}</span></li>`).join("")}</ul></div>` : ""; };
 // ---- the landscape, at the top of /heat-economy/money/ ----
+// a short status for a programme's linked rounds: never "closed" for the programme because one round closed
+function roundState(opps) {
+  const C = require("../heat-economy/funding-core.js"), now = today();
+  if (!opps.length) return "No linked round in this collection";
+  const st = opps.map(o => C.applicationStatus(o, now));
+  const live = st.find(x => ["open", "closing", "rolling"].includes(x.status)), up = st.find(x => x.status === "upcoming");
+  if (live) return `Round: ${live.label}`;
+  if (up) return `Round: ${up.label}`;
+  return "Linked round closed; programme continues";
+}
 function landscape() {
   const m = M.load(), C = m.C, P = m.PROG.slice().sort((a, b) => (CATEGORY[a.category] || "").localeCompare(CATEGORY[b.category] || "") || a.name.localeCompare(b.name));
   const oppsOf = id => m.OPP.filter(o => o.programme === id);
   const card = p => {
     const org = m.byId[p.org] || {}, opps = oppsOf(p.id), next = C.nextStep(p, today()), rel = (p.relevance || {});
     const past = (p.past_support || []).map(x => `<li>${esc(x.text)}${x.link ? ` <a href="${esc(x.link)}">${esc(x.link_label || "Record")}</a>` : ""}</li>`).join("");
+    const NOT = require("./gap-words.js").NOT_DOC;
     return `<details class="sol he-card fo-prog" id="fund-${esc(p.id)}" data-q="${esc([p.name, org.name, factText(p.remit), rel.why].join(" ").toLowerCase())}" data-access="${esc((p.access || []).join(" "))}" data-rel="${esc(rel.label || "")}" data-cat="${esc(p.category || "")}" data-inst="${esc((p.instruments || []).join(" "))}">
-      <summary><span class="sol-h">${esc(p.name)}</span><span class="sol-tags">${chip("rel", C.RELEVANCE[rel.label] || "")}${(p.access || []).slice(0, 2).map(a => chip("access", C.ACCESS_LABEL[a] || a)).join("")}${p.operational && p.operational !== "operational" ? chip("op", p.operational === "announced" ? "Announced, not yet operational" : "Closed") : ""}</span><span class="sol-sum">${esc(org.name || "")}${p.donors && p.donors.length ? `, with ${esc(p.donors.map(d => (m.byId[d] || {}).name || d).join(", "))}` : ""}</span></summary>
+      <summary><span class="sol-h">${esc(p.name)}</span><span class="sol-tags">${chip("rel", C.RELEVANCE[rel.label] || "")}${(p.access || []).slice(0, 2).map(a => chip("access", C.ACCESS_LABEL[a] || a)).join("")}${p.operational && p.operational !== "operational" ? chip("op", p.operational === "announced" ? "Announced, not yet operational" : "Closed") : ""}${chip("round", roundState(opps))}</span><span class="sol-sum">${esc(org.name || "")}${p.donors && p.donors.length ? `, with ${esc(p.donors.map(d => (m.byId[d] || {}).name || d).join(", "))}` : ""}</span></summary>
       <div class="sol-body">
-        <div class="sol-f"><h4>What it funds</h4><p>${esc(factText(p.remit))}</p></div>
+        <div class="sol-f"><h4>What it supports</h4><p>${esc(factText(p.remit))}</p></div>${(p.activities || []).length ? `
+        <div class="sol-f"><h4>What it could support</h4><p>${esc(p.activities.map(a => (C.ACTIVITIES.find(([k]) => k === a) || [, a])[1]).join(", "))}</p></div>` : ""}
         <div class="sol-f"><h4>How it connects to heat</h4><p><span class="fo-reading">Common Shade's reading.</span> ${esc(rel.why || "")}</p></div>
-        <div class="sol-f"><h4>How to reach it</h4><p>${esc((p.access || []).map(a => C.ACCESS_LABEL[a] || a).join("; "))}. ${esc(factText(p.access_note))}</p></div>
-        <div class="sol-f"><h4>Who can receive money</h4><p>${esc(factText(p.recipients) || require("./gap-words.js").NOT_DOC)}</p></div>
-        <div class="sol-f"><h4>Kind of money</h4><p>${esc((p.instruments || []).map(i => C.INSTRUMENT[i] || i).join(", ") || require("./gap-words.js").NOT_DOC)}</p></div>
-        ${p.geography ? `<div class="sol-f"><h4>Where</h4><p>${esc(factText(p.geography))}</p></div>` : ""}
-        ${(p.activities || []).length ? `<div class="sol-f"><h4>What it could support</h4><p>${esc(p.activities.map(a => (C.ACTIVITIES.find(([k]) => k === a) || [, a])[1]).join(", "))}</p></div>` : ""}
-        <div class="sol-f"><h4>Calls and rounds</h4>${opps.length ? `<ul class="sol-ul">${opps.map(o => `<li><a href="/opportunities/${esc(o.id)}/">${esc(o.title)}</a> · ${esc(C.applicationStatus(o, today()).label)}</li>`).join("")}</ul>` : `<p>No current call recorded here. ${p.access && p.access.includes("periodic-call") ? "Calls have been periodic; the next one is not announced." : ""}</p>`}</div>
-        <div class="sol-f"><h4>Past support (not money available now)</h4>${past ? `<ul class="sol-ul">${past}</ul>` : `<p>${require("./gap-words.js").NOT_DOC}</p>`}</div>
+        <div class="sol-f"><h4>Who can receive money</h4><p>${esc(factText(p.recipients) || NOT)}</p></div>${p.geography ? `
+        <div class="sol-f"><h4>Where</h4><p>${esc(factText(p.geography))}</p></div>` : ""}
+        <div class="sol-f"><h4>How to approach it</h4><p>${esc((p.access || []).map(a => C.ACCESS_LABEL[a] || a).join("; "))}. ${esc(factText(p.access_note))}</p></div>
+        <div class="sol-f"><h4>Restrictions</h4><p>${esc(p.limits_note ? factText(p.limits_note) : NOT)}</p></div>
+        <div class="sol-f"><h4>Kind of money</h4><p>${esc((p.instruments || []).map(i => C.INSTRUMENT[i] || i).join(", ") || NOT)}</p></div>
+        <div class="sol-f"><h4>Linked rounds in this collection</h4>${opps.length ? `<ul class="sol-ul">${opps.map(o => `<li><a href="/opportunities/${esc(o.id)}/">${esc(o.title)}</a> · ${esc(C.applicationStatus(o, today()).label)}</li>`).join("")}</ul><p class="fo-sub">A round that closed does not close the programme.</p>` : `<p>No linked round in this collection. ${p.access && p.access.includes("periodic-call") ? "Calls have been periodic; the next one is not announced." : ""}</p>`}</div>
+        <div class="sol-f"><h4>Past support (not money available now)</h4>${past ? `<ul class="sol-ul">${past}</ul>` : `<p>${NOT}</p>`}</div>
         ${sig(p)}
         ${require("./equity-reach.js").programme(p, { esc, text: factText, orgName: org.name || "the funder" })}
-        ${p.limits_note ? `<div class="sol-f"><h4>Limits of what we know</h4><p>${esc(factText(p.limits_note))}</p></div>` : ""}
-        <p class="sol-go"><a class="fo-next" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(next)}<span class="visually-hidden">: ${esc(p.name)} (opens in a new tab)</span></a></p>
+        <p class="sol-go"><a class="fo-next" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(next)}<span class="visually-hidden">: ${esc(p.name)} (opens in a new tab)</span></a> <a class="fo-btn" href="/plan/#review-funding?programme=${esc(p.id)}">Review this programme<span class="visually-hidden">: ${esc(p.name)}, in Plan a response</span></a></p>
         ${sourcesBlock(p)}
       </div></details>`;
   };
@@ -115,7 +126,9 @@ const LAND_JS = `<script>
 (function(){var cards=[].slice.call(document.querySelectorAll(".fo-prog")),ctl=[].slice.call(document.querySelectorAll("[data-lf]")),out=document.getElementById("fo-land-count"),none=document.getElementById("fo-land-none");if(!cards.length)return;
 function run(){var n=0;cards.forEach(function(c){var ok=ctl.every(function(x){var k=x.getAttribute("data-lf"),v=x.value.trim().toLowerCase();if(!v)return true;if(k==="q")return v.split(/\\s+/).every(function(w){return c.getAttribute("data-q").indexOf(w)>-1});if(k==="access")return (" "+c.getAttribute("data-access")+" ").indexOf(" "+v+" ")>-1;if(k==="rel")return c.getAttribute("data-rel")===v;if(k==="cat")return c.getAttribute("data-cat")===v;return true});c.hidden=!ok;if(ok)n++});out.textContent=n+(n===1?" programme":" programmes")+" shown.";none.hidden=n>0}
 ctl.forEach(function(x){x.addEventListener(x.tagName==="INPUT"?"input":"change",run)});run();
-function open(){var id=decodeURIComponent(location.hash.slice(1));var el=id&&document.getElementById(id);if(el&&el.tagName==="DETAILS"){el.open=true;el.scrollIntoView();}}open();window.addEventListener("hashchange",open);}());
+function open(){var id=decodeURIComponent(location.hash.slice(1));var el=id&&document.getElementById(id);if(!el||el.tagName!=="DETAILS")return;el.open=true;var n=document.getElementById("fo-land-reveal");if(n)n.remove();
+if(el.hidden){n=document.createElement("p");n.id="fo-land-reveal";n.className="cs-note cs-note--watch";n.innerHTML='<span class="cs-note__label">Hidden by your filters</span>The programme this link points to does not match the filters set. <button type="button" class="fo-btn">Clear filters and show it</button>';el.parentNode.insertBefore(n,el);n.querySelector("button").addEventListener("click",function(){ctl.forEach(function(x){x.value=""});run();n.remove();el.scrollIntoView();el.querySelector("summary").focus({preventScroll:true})});n.scrollIntoView();return;}
+el.scrollIntoView();}open();window.addEventListener("hashchange",open);}());
 </script>`;
 
 // ---- the two pages ----
