@@ -42,7 +42,7 @@ const page = ({ slug, title, desc, body, script = "" }) => spaceYears(`<!DOCTYPE
   <meta property="og:image" content="${SITE}/images/social-share-cs.jpg"><meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="${ICON}">
   <link rel="stylesheet" href="/fonts/fonts.css?v=1">
-  <link rel="stylesheet" href="/styles.css?v=${V}">
+  <link rel="stylesheet" href="/styles.css?v=${V}">${/^solutions(\/|$)/.test(slug) ? `\n  <link rel="stylesheet" href="/solutions/library.css?v=${V}">` : ""}
 </head>
 <body data-page="${slug.replace(/\//g, "-")}">
   <a class="skip-link" href="#main">Skip to the content</a>
@@ -94,7 +94,7 @@ function costHTML(c) {
   const src = c.source && c.source.url ? ext(c.source.url, c.source.label) : "";
   return `<ul class="sol-cost">${parts.join("")}</ul><p class="sol-note">${c.year ? `Prices from ${esc(c.year)}. ` : ""}${esc(note)} ${src}</p>`;
 }
-// each field carries data-f, a slug of its label: the comparison on this page (solutions/city.js) reads the card's own words by it
+// each field carries data-f, a slug of its label: the comparison on this page (solutions/library.js) reads the card's own words by it
 const fslug = label => String(label).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const field = (label, html) => html && String(html).trim() ? `<div class="sol-f" data-f="${fslug(label)}"><h4>${esc(label)}</h4>${html}</div>` : "";
 // a core field the sources read do not cover says so, rather than disappearing (tools/gap-words.js)
@@ -200,10 +200,67 @@ function card(rec, lib) {
       </div>
     </details>` };
 }
+/* ---- solutions added by the sx500 programme (data/solutions/sx500.json). tools/solution-records.js decides which
+   are published and which claims show (each only when the source check found its terms). A card here has the same
+   anatomy as the others (details.sol, data-* for the filters, .sol-f[data-f] fields for the comparison), and shows
+   only claims that passed; a field the sources read do not cover says so (GAP). */
+const SR = require("./solution-records.js");
+const KIND = { does: "What it does, as the sources describe it", implemented: "Where it has been done", outcome: "What changed", guidance: "Guidance", contrary: "Conflicting or null findings", water: "Water and power it uses" };
+const SXSRC = Object.fromEntries((SR.sxData().sources || []).map(s => [s.id, s]));
+const sxLib = { type: "practice", label: SR.SX_MODES.practice };
+function sxCard(x) {
+  const rec = x.rec, lib = { type: rec.mode, label: SR.SX_MODES[rec.mode] };
+  const settings = (rec.setting || []).filter(s => D.ACTION_SETTINGS.some(a => a.id === s));
+  const cl = (rec.climates || []).filter(c => /^hot-(dry|humid)$/.test(c));
+  const by = k => x.shown.filter(c => c.k === k);
+  const srcNote = c => { const s = SXSRC[c.s] || {}; return [c.design || s.design, c.place || s.place].filter(Boolean).join("; "); };
+  const li = c => `<li>${esc(c.t)}${srcNote(c) ? ` <span class="sol-note">(${esc(srcNote(c))})</span>` : ""}</li>`;
+  const list = k => by(k).length ? `<ul class="sol-ul">${by(k).map(li).join("")}</ul>` : "";
+  const best = by("outcome").concat(by("implemented")).some(c => c.basis === "evaluated") ? "evaluated" : by("outcome").concat(by("implemented")).some(c => c.basis === "measured") ? "measured" : by("guidance").length ? "guidance" : "reported";
+  const used = [...new Set(x.shown.map(c => c.s))].map(id => SXSRC[id]).filter(Boolean);
+  const srcs = used.map(s => `<li>${ext(s.url, s.title)} <span class="sol-note">${esc([s.publisher, s.year, s.lang && s.lang !== "en" ? "in " + ({ id: "Bahasa Indonesia", hi: "Hindi", bn: "Bengali", th: "Thai", vi: "Vietnamese", es: "Spanish", fr: "French", pt: "Portuguese", zh: "Chinese" }[s.lang] || s.lang) : ""].filter(Boolean).join(", "))}</span></li>`).join("");
+  const near = (rec.nearest || []).map(id => { const n = nameAny(id); return n ? `<a href="/solutions/${esc(id)}/">${esc(n)}</a>` : ""; }).filter(Boolean).join(" · ");
+  const shim = { name: rec.name, mechanism: rec.mechanism, equity_and_risks: rec.limits, stops_it: rec.limits, works_if: rec.action };
+  const em = EQ.matchSolution(shim), eqIds = st => EQ.T.provisions.filter(v => em[v.id].status === st).map(v => v.id).join(" ");
+  const eqList = EQ.T.provisions.filter(v => em[v.id].status !== "notassessed").map(v => { const m = em[v.id]; return `<li data-v="${v.id}"><b>${esc(v.label)}:</b> ${m.status === "includes" ? "Includes it" : "Names it as needed"}. “${esc(m.passage)}” <span class="sol-note">${esc(m.field)}</span></li>`; }).join("");
+  const need = k => ({ yes: "Yes", no: "No" }[(rec.needs || {})[k]] || "Not documented in the sources read");
+  const q = [rec.name, rec.action, rec.mechanism, rec.harm, (DOMAINS[rec.domain] || ""), ...(rec.setting || []), ...(rec.people || []), ...settings.map(setting)].join(" ").toLowerCase();
+  const html = `<details class="sol" id="${esc(rec.id)}" data-type="${lib.type}" data-eqi="${eqIds("includes")}" data-eqr="${eqIds("requires")}" data-settings="${esc(settings.join(" "))}" data-clim="${esc(cl.join(" "))}" data-best="${best}" data-q="${esc(q)}" data-sx="1">
+      <summary><span class="sol-h">${esc(rec.name)}</span><span class="sol-tags"><span class="sol-type sol-type--${lib.type}">${esc(lib.label)}</span>${climLabel(cl) ? `<span class="sol-clim">${esc(climLabel(cl))}</span>` : ""}${tag(best)}</span><span class="sol-sum">${esc(rec.action)}</span></summary>
+      <div class="sol-body">
+        ${field("What it protects against", `<p>${esc(rec.harm)}</p>`)}
+        ${field("How it works", `<p>${esc(rec.mechanism)}</p>`)}
+        ${field("What someone does", `<p>${esc(rec.action)}</p>`)}
+        ${field("Dry or humid heat", climLabel(cl) ? `<p><b>${esc(climLabel(cl))}</b>, the conditions the sources studied.</p>` : "")}
+        ${core("What it has done", list("does") + list("implemented"))}
+        ${core("What changed", list("outcome"))}
+        ${field("Guidance", list("guidance"))}
+        ${field("Conflicting or null findings", list("contrary"))}
+        ${field("Needs water or power", `<p>Water: ${need("water")}. Power: ${need("power")}.</p>${list("water")}`)}
+        ${core("What could stop it", `<p>${esc(rec.limits)}</p>`)}
+        ${core("Rough cost", rec.cost ? `<p>${esc(rec.cost)}</p>` : "")}
+        ${field("Who acts", (rec.actor || []).length ? `<p>${esc(rec.actor.map(inst).join(", "))}. <span class="sol-note">Suggested, not commitments.</span></p>` : "")}
+        ${field("Who it is for", (rec.people || []).length ? `<p>${esc(rec.people.join(", "))}.</p>` : "")}
+        ${core("Fairness and risks", `<p>${esc(rec.limits)}</p>`)}
+        ${field("Nearest alternatives", near ? `<p>${near}</p><p>${esc(rec.distinct)}</p>` : "")}
+        ${rec.single_source_reason ? `<p class="sol-note">One source so far: ${esc(rec.single_source_reason)}</p>` : ""}
+        ${eqList ? `<details class="sol-use" id="${esc(rec.id)}-use"><summary>Can people actually use this?</summary><h5>Equity and access, from this record’s own wording</h5><ul class="sol-eq">${eqList}</ul><p class="sol-note">Read from the record’s published wording. “Not assessed” is not a finding that a provision is missing in practice.</p></details>` : ""}
+        ${core("Evidence", srcs ? `<ul class="sol-srcs">${srcs}</ul>` : "")}
+        <p class="sol-note">Each line above rests on words the source check found in the source. Area of work: ${esc(DOMAINS[rec.domain] || rec.domain)}.</p>
+      </div>
+    </details>`;
+  return { id: rec.id, best, html, lib };
+}
+const DOMAINS = require("../research/2026-12/solutions-500/domains.js");
+const LEGACY_NAMES = Object.fromEntries(LIBS.flatMap(l => J(l.file)[l.key].map(r => [r.id, r.name])));
+const SX_NAMES = Object.fromEntries(SR.sxPublished().map(x => [x.id, x.name]));
+const nameAny = id => LEGACY_NAMES[id] && SR.all().find(r => r.id === id && r.published) ? LEGACY_NAMES[id] : SX_NAMES[id] || "";
 const E = J("common_shade_module_e.json");
 const libs = LIBS.map(l => ({ ...l, recs: J(l.file)[l.key].map(r => card(r, l)).filter(Boolean) }));
+libs.push({ ...sxLib, h: "Practices and operations", p: "Routines, protocols and ways of working that protect people, animals, crops and food in heat, often with little equipment.", recs: [] });
+SR.sxPublished().forEach(x => { const c = sxCard(x); libs.find(l => l.type === c.lib.type).recs.push(c); });
 { // every solution named on the map must have a card here
-  const have = new Set(libs.flatMap(l => l.recs.map(r => r.id)));
+  const have = new Set(libs.flatMap(l => l.recs.filter(r => !/^sx_/.test(r.id)).map(r => r.id)));
   const lost = Object.keys(BREAKS).filter(id => !have.has(id));
   if (lost.length) throw new Error("LOOP_SOLUTIONS names solutions with no card: " + lost.join(", "));
   // the city options manifest (tools/city-solutions.js) uses the same gate, tools/solution-records.js; the two must agree
@@ -212,14 +269,38 @@ const libs = LIBS.map(l => ({ ...l, recs: J(l.file)[l.key].map(r => card(r, l)).
   if (odd.length) throw new Error("tools/solution-records.js and the cards disagree on what is published: " + odd.join(", "));
 }
 const counts = Object.fromEntries(libs.map(l => [l.type, l.recs.length])), total = libs.reduce((t, l) => t + l.recs.length, 0);
+/* ---- the library at scale (Phase 5.25): one page per record, a compact index loaded on demand, a crawlable directory
+   of PER summaries a page, and an A to Z list on the landing page whose items carry the old card ids, so every
+   /solutions/#id link still lands on something real (the page script then moves the reader to the record's page). */
+const LC = require("../solutions/library-core.js");
+const attr = (h, a) => { const m = h.match(new RegExp(` data-${a}="([^"]*)"`)); return m ? m[1].replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&") : ""; };
+const unesc = t => t.replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&amp;/g, "&");
+const ENTRIES = libs.flatMap(l => l.recs.map(r => {
+  const head = r.html.slice(0, r.html.indexOf("</summary>"));
+  const sum = unesc((head.match(/<span class="sol-sum">([^<]*)<\/span>/) || [, ""])[1]);
+  const words = [...new Set(LC.words(attr(r.html, "q")))].join(" ");
+  return { id: r.id, n: unesc((head.match(/<span class="sol-h">([^<]*)<\/span>/) || [, r.id])[1]), t: l.type, l: l.label, s: sum.length > 160 ? sum.slice(0, 157).replace(/\s+\S*$/, "") + "…" : sum,
+    set: attr(r.html, "settings"), clim: attr(r.html, "clim"), best: attr(r.html, "best"), tier: (head.match(/data-tier="(\w+)"/) || [, ""])[1], cl: attr(r.html, "cl"), eqi: attr(r.html, "eqi"), eqr: attr(r.html, "eqr"), q: words, html: r.html };
+}));
+const climTag = c => climLabel(c ? c.split(" ") : []);
+const summary = e => `<li class="sol-s" data-id="${esc(e.id)}"><h3 class="sol-s__h"><a href="/solutions/${esc(e.id)}/">${esc(e.n)}</a></h3><p class="sol-tags"><span class="sol-type sol-type--${e.t}">${esc(e.l)}</span>${climTag(e.clim) ? `<span class="sol-clim">${esc(climTag(e.clim))}</span>` : ""}${tag(e.best)}</p><p class="sol-s__p">${esc(e.s)}</p></li>`;
+const DIR_PAGES = LC.pages(ENTRIES.length);
+const dirUrl = n => n === 1 ? "/solutions/all/" : `/solutions/all/${n}/`;
+const pager = (n, base) => `<nav class="sol-pager" aria-label="Pages of solutions"><p>Page ${n} of ${DIR_PAGES}</p><ul>${n > 1 ? `<li><a href="${base(n - 1)}" rel="prev">Previous page</a></li>` : ""}${Array.from({ length: DIR_PAGES }, (_, i) => i + 1).map(i => `<li>${i === n ? `<span aria-current="page">${i}</span>` : `<a href="${base(i)}">${i}</a>`}</li>`).join("")}${n < DIR_PAGES ? `<li><a href="${base(n + 1)}" rel="next">Next page</a></li>` : ""}</ul></nav>`;
+const AZ = [...ENTRIES].sort((a, b) => a.n.localeCompare(b.n, "en"));
+// each row keeps the record's old card anchor (#id) and, where the card has one, its use-panel anchor (#id-use), so
+// an old /solutions/#id link lands on the right row without a script and on the record's page with one
+const HASUSE = new Set(ENTRIES.filter(e => e.html.includes(`id="${e.id}-use"`)).map(e => e.id));
+const azList = `<ol class="sol-az">${AZ.map(e => `<li id="${esc(e.id)}">${HASUSE.has(e.id) ? `<span id="${esc(e.id)}-use"></span>` : ""}<a href="/solutions/${esc(e.id)}/">${esc(e.n)}</a></li>`).join("")}</ol>`;
 const nameById = Object.fromEntries(LIBS.flatMap(l => J(l.file)[l.key].map(r => [r.id, r.name])));
 const pkgs = (E.packages || []).map(p => `<article class="sol-pkg"><p class="sol-tags">${tag(p.package_status)}${(p.settings || []).map(s => `<span class="sol-clim">${esc(setting(s))}</span>`).join("")}</p>
       <h3>${esc(p.name)}</h3>
       <ol>${(p.sequence || []).map(s => `<li>${esc(s.action)}</li>`).join("")}</ol>
-      <p class="sol-note">Made of: ${(p.module_component_ids || []).filter(id => nameById[id]).map(id => `<a href="#${esc(id)}" data-open>${esc(nameById[id])}</a>`).join(" · ")}</p>
+      <p class="sol-note">Made of: ${(p.module_component_ids || []).filter(id => nameById[id]).map(id => `<a href="/solutions/${esc(id)}/">${esc(nameById[id])}</a>`).join(" · ")}</p>
       <p class="sol-note">${esc(p.package_status_explanation || "")}</p></article>`).join("");
 const spots = (E.blind_spots || []).map(b => `<li><b>${esc(b.name)}.</b> ${esc(b.what_to_measure || b.inferred || "")} ${(b.evidence || []).filter(e => live(e.source && e.source.url)).map(e => `<span class="sol-src">${tag(e.status)} ${ext(e.source.url, e.source.label)}</span>`).join(" ")}</li>`).join("");
 const inno = (E.innovations || []).map(i => `<li>${tag(i.status)} <b>${esc(i.name)}</b>${i.date ? ` (${esc(i.date)})` : ""}. ${esc(i.stage_verified || "")} <span class="sol-note">Watch for: ${esc(i.watch_for || "")}</span> ${(i.evidence || []).filter(e => live(e.source && e.source.url)).map(e => `<span class="sol-src">${ext(e.source.url, e.source.label)}</span>`).join(" ")}</li>`).join("");
+const SHORT = [["worker", "People at work"], ["older", "Older persons"], ["school", "Children at school"], ["home", "Homes"], ["livestock", "Animals"], ["crop", "Crops"], ["food", "Food after harvest"], ["clinic", "Health care"]];
 const settingOpts = D.ACTION_SETTINGS.map(s => `<option value="${s.id}">${esc(s.name)}</option>`).join("");
 const body = `
     <section class="sol-page">
@@ -229,8 +310,9 @@ const body = `
         <h1 class="h2 tool-h1">${total} ways to protect people <br>from heat, and what each needs.</h1>
         <p class="tool-lede">Passive cooling, active cooling, and the plans, rules and money that make protection last, gathered from around the world with a focus on South and Southeast Asia. Each one says how it works, whether it suits dry or humid heat, what it has done, what it costs, who acts and what could stop it.</p>
         <div class="sol-bar" role="search">
-          <label class="sol-search"><span>Search</span><input id="sol-q" type="search" autocomplete="off" placeholder="For example: roof, fan, insurance, school"></label>
-          <div class="sol-types" role="group" aria-label="Kind of solution"><button type="button" data-type="" aria-pressed="true">All <span>${total}</span></button>${libs.map(l => `<button type="button" data-type="${l.type}" aria-pressed="false">${esc(l.label)} <span>${counts[l.type]}</span></button>`).join("")}</div>
+          <label class="sol-search"><span>What are you trying to protect?</span><input id="sol-q" type="search" autocomplete="off" placeholder="For example: children at school, dairy cattle, outdoor workers"></label>
+          <p class="sol-short" aria-label="Common answers">${SHORT.map(([q, l]) => `<a href="/solutions/?q=${encodeURIComponent(q)}" data-q="${esc(q)}">${esc(l)}</a>`).join("")}</p>
+          <div class="sol-types" role="group" aria-label="Kind of solution"><button type="button" data-type="" aria-pressed="true">All <span>${total}</span></button>${libs.filter(l => l.recs.length).map(l => `<button type="button" data-type="${l.type}" aria-pressed="false">${esc(l.label)} <span>${counts[l.type]}</span></button>`).join("")}</div>
           ${require("./more-filters.js").more(`<label><span>Setting</span><select id="sol-set"><option value="">Any setting</option>${settingOpts}</select></label>
           <label><span>Heat</span><select id="sol-clim"><option value="">Dry or humid</option><option value="hot-dry">Suits dry heat</option><option value="hot-humid">Suits humid heat</option></select></label>
           <label><span>Evidence</span><select id="sol-ev"><option value="">Any evidence</option><option value="strong">Measured or independently evaluated</option></select></label>
@@ -245,11 +327,11 @@ const body = `
         <p class="sol-caveat"><b>How to read this.</b> It is a rapid evidence map, not a ranking. The label on each solution is the strongest kind of evidence we found for it, not a score. A label describes the evidence, not how good the solution is. Most solutions have not been independently evaluated for health or income effects; each one says what is known, what is inferred and what is uncertain.</p>
         <p class="sol-caveat"><b>At work.</b> What employers are required to do in heat, country by country: <a href="/act/workplace-heat-law/">Workplace heat law in Asia</a>.</p>
         <!--cs-film-->
-${libs.map(l => `        <section class="sol-group" id="${l.type}" aria-labelledby="${l.type}-h">
-          <h2 id="${l.type}-h" class="sol-gh">${esc(l.h)} <span>${counts[l.type]}</span></h2>
-          <p class="sol-gp">${esc(l.p)}</p>
-          ${l.recs.map(r => r.html).join("\n          ")}
-        </section>`).join("\n")}
+        <section class="sol-results" id="results" aria-labelledby="results-h">
+          <h2 id="results-h" class="sol-gh">Solutions <span id="sol-range">1 to ${Math.min(LC.PER, total)} of ${total}</span></h2>
+          <ol class="sol-sl" id="sol-list">${ENTRIES.slice(0, LC.PER).map(summary).join("")}</ol>
+          ${pager(1, dirUrl).replace('class="sol-pager"', 'class="sol-pager" id="sol-pager"')}
+        </section>
         <p class="sol-none" id="sol-none" hidden>No solution matches. Try fewer filters.</p>
         <section class="sol-group" id="packages" aria-labelledby="packages-h">
           <h2 id="packages-h" class="sol-gh">Combinations that work together</h2>
@@ -266,66 +348,18 @@ ${libs.map(l => `        <section class="sol-group" id="${l.type}" aria-labelled
           <p class="sol-gp">New ideas, labelled honestly by how far they have got.</p>
           <ul class="sol-list">${inno}</ul>
         </section>
+        <section class="sol-group" id="a-z" aria-labelledby="az-h">
+          <h2 id="az-h" class="sol-gh">Every solution, A to Z <span>${total}</span></h2>
+          <p class="sol-gp">Each name opens the solution’s own page. <a href="/solutions/all/">Browse them page by page</a>, with a short description of each. To see how measures can sit side by side in one setting, <a href="/solutions/together/">explore measures that work together</a>, starting with schools.</p>
+          ${azList}
+        </section>
         <p class="tool-alt">Country snapshots: ${COUNTRIES_LINKS()} · <a href="/heat-economy/">The heat economy</a> · <a href="/sources/">All sources</a> · <a href="/practical/">Practical actions</a></p>
       </div>
     </section>`;
 function COUNTRIES_LINKS() { return SNAPS.map(s => `<a href="/countries/${s.slug}/">${esc(s.name)}</a>`).join(" · "); }
 const script = `  <script type="application/json" id="sol-cities">${CITY_JSON}</script>
-  <script src="/solutions/city.js?v=${V}"></script>
-  <script>
-  (function () {
-    var q = document.getElementById("sol-q"), set = document.getElementById("sol-set"), clim = document.getElementById("sol-clim"), ev = document.getElementById("sol-ev"), eq = document.getElementById("sol-eq"), eqs = document.getElementById("sol-eqs");
-    var EQS = ["inc", "any", "na"], P = new URLSearchParams(location.search);
-    if (P.get("eq") && [].some.call(eq.options, function (o) { return o.value === P.get("eq"); })) eq.value = P.get("eq");
-    if (EQS.indexOf(P.get("eqs")) >= 0) eqs.value = P.get("eqs");
-    /* search matches from the start of a word: "cool" finds "cooling", "roof" finds "roofs" but never "proof" or
-       "waterproofing". Words are runs of Unicode letters, numbers and combining marks; punctuation, hyphens and spaces
-       separate them. A short list of plurals is read as the singular (never every trailing s), and every word typed
-       must be in the same record. Each card is split into words once. */
-    var SEP; try { SEP = new RegExp("[^\\\\p{L}\\\\p{N}\\\\p{M}]+", "u"); } catch (e) { SEP = /[^0-9a-z\u00c0-\uffff]+/; }
-    var SAME = { roofs: "roof", fans: "fan", schools: "school", trees: "tree", workers: "worker", markets: "market" };
-    var nf = function (t) { t = String(t || "").toLowerCase(); return t.normalize ? t.normalize("NFC") : t; };
-    var words = function (t) { return nf(t).split(SEP).filter(Boolean); };
-    var asked = function (t) { return words(t).map(function (w) { return SAME[w] || w; }); };
-    var hasAll = function (toks, ws) { return ws.every(function (w) { for (var i = 0; i < toks.length; i++) if (toks[i].lastIndexOf(w, 0) === 0) return true; return false; }); };
-    var cards = [].slice.call(document.querySelectorAll(".sol")), groups = [].slice.call(document.querySelectorAll(".sol-group[id='passive'],.sol-group[id='active'],.sol-group[id='policy']"));
-    var types = [].slice.call(document.querySelectorAll(".sol-types button")), type = "", count = document.getElementById("sol-count"), none = document.getElementById("sol-none"), total = cards.length;
-    var toks = cards.map(function (c) { return words(c.dataset.q); });
-    function run() {
-      var ws = asked(q.value), shown = 0;
-      cards.forEach(function (c, ci) { var d = c.dataset;
-        var ok = (!type || d.type === type) && (!set.value || (" " + d.settings + " ").indexOf(" " + set.value + " ") >= 0) && (!clim.value || d.clim.indexOf(clim.value) >= 0) &&
-          (!ev.value || d.best === "measured" || d.best === "evaluated") && hasAll(toks[ci], ws) && (!X.filter || X.filter(c));
-        var inc = (" " + d.eqi + " ").indexOf(" " + eq.value + " ") >= 0, req = (" " + d.eqr + " ").indexOf(" " + eq.value + " ") >= 0;
-        if (eq.value) ok = ok && (eqs.value === "inc" ? inc : eqs.value === "any" ? inc || req : !inc && !req);
-        var why = c.querySelector(".sol-why"); if (why) why.parentNode.removeChild(why);
-        if (ok && eq.value) { var w = document.createElement("p"); w.className = "sol-why"; var li = c.querySelector('.sol-eq li[data-v="' + eq.value + '"]'); w.textContent = li ? "Why it is listed: " + li.textContent : "Not assessed: this record does not mention it."; c.querySelector("summary").insertAdjacentElement("afterend", w); }
-        c.hidden = !ok; var nx = c.nextElementSibling; if (nx && nx.classList.contains("sol-pick")) nx.hidden = !ok; if (ok) shown++; });
-      groups.forEach(function (g) { g.hidden = !g.querySelector(".sol:not([hidden])"); });
-      count.textContent = X.count ? X.count(shown) : shown === total ? total + " solutions" : shown + " of " + total + " solutions"; none.hidden = shown > 0;
-      if (X.after) X.after(shown);
-    }
-    /* solutions/city.js (a city's options, the shortlist and the comparison) adds to this loop through window.CS_SOL:
-       filter(card) joins the predicate above, count(shown) words the count, after(shown) runs once the rows are set */
-    var X = window.CS_SOL = window.CS_SOL || {}; X.run = run;
-    // the equity choice is linkable (?eq= and ?eqs=); other address data and the fragment are left as they are
-    function keep() {
-      if (!window.history || !history.replaceState) return;
-      var p = new URLSearchParams(location.search);
-      if (eq.value) { p.set("eq", eq.value); if (eqs.value !== "inc") p.set("eqs", eqs.value); else p.delete("eqs"); } else { p.delete("eq"); p.delete("eqs"); }
-      var s = p.toString(); history.replaceState(history.state, "", location.pathname + (s ? "?" + s : "") + location.hash);
-    }
-    [eq, eqs].forEach(function (el) { el.addEventListener("change", keep); });
-    types.forEach(function (b) { b.addEventListener("click", function () { type = b.dataset.type; types.forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); }); run(); }); });
-    [q, set, clim, ev, eq, eqs].forEach(function (el) { el.addEventListener("input", run); el.addEventListener("change", run); });
-    document.getElementById("sol-reset").addEventListener("click", function () { q.value = ""; set.value = ""; clim.value = ""; ev.value = ""; eq.value = ""; eqs.value = "inc"; type = ""; types.forEach(function (x, i) { x.setAttribute("aria-pressed", String(i === 0)); }); keep(); run(); });
-    if (eq.value || X.active) run();
-    function openHash() { var id; try { id = decodeURIComponent(location.hash.slice(1)); } catch (e) { return; } var el = id && /^[A-Za-z0-9_-]+$/.test(id) && document.getElementById(id); if (el && el.tagName === "DETAILS") { if (X.reveal) X.reveal(el); el.open = true; el.scrollIntoView({ block: "start" }); } }
-    X.openHash = openHash;
-    document.addEventListener("click", function (e) { var a = e.target.closest && e.target.closest("a[data-open]"); if (a) setTimeout(openHash, 0); });
-    window.addEventListener("hashchange", openHash); openHash();
-  })();
-  </script>
+  <script src="/solutions/library-core.js?v=${V}"></script>
+  <script src="/solutions/library.js?v=${V}"></script>
 `;
 
 /* ---------------- country snapshots ---------------- */
@@ -409,6 +443,63 @@ function countryPage(s) {
 }
 
 fs.mkdirSync(path.join(ROOT, "solutions"), { recursive: true });
+// one page per record; the card sits between markers so the checks and the API read exactly what the page shows
+const recPage = e => page({ slug: `solutions/${e.id}`, title: e.n, desc: e.s, body: `
+    <section class="sol-page sol-rec"><div class="container">
+      <p class="eyebrow eyebrow--break"><a href="/solutions/">Solutions library</a> · ${esc(e.l)}</p>
+      <h1 class="h2 tool-h1">${esc(e.n)}</h1>
+      <p class="tool-lede">${esc(e.s)}</p>
+      <!--card-->${e.html.replace(/^<details class="sol"/, '<details class="sol" open')}<!--/card-->
+      <p class="sol-caveat"><b>How to read this.</b> A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.</p>
+      <p class="tool-alt"><a href="/solutions/">Back to the solutions library</a> · <a href="/solutions/all/">Every solution, page by page</a> · <a href="/solutions/#compare">Your shortlist</a></p>
+    </div></section>`, script: `  <script type="application/json" id="sol-cities">${CITY_JSON}</script>
+  <script src="/solutions/library-core.js?v=${V}"></script>
+  <script src="/solutions/library.js?v=${V}"></script>
+` });
+const keep = new Set(ENTRIES.map(e => e.id));
+for (const d of fs.readdirSync(path.join(ROOT, "solutions"), { withFileTypes: true })) { const f = path.join(ROOT, "solutions", d.name, "index.html"); if (d.isDirectory() && d.name !== "all" && !keep.has(d.name) && fs.existsSync(f) && fs.readFileSync(f, "utf8").includes("<!--card-->")) fs.rmSync(path.join(ROOT, "solutions", d.name), { recursive: true }); }
+ENTRIES.forEach(e => { fs.mkdirSync(path.join(ROOT, "solutions", e.id), { recursive: true }); fs.writeFileSync(path.join(ROOT, "solutions", e.id, "index.html"), recPage(e)); });
+// the directory: PER summaries a page, every page reachable without JavaScript
+fs.rmSync(path.join(ROOT, "solutions", "all"), { recursive: true, force: true });
+for (let n = 1; n <= DIR_PAGES; n++) {
+  const dir = n === 1 ? path.join(ROOT, "solutions", "all") : path.join(ROOT, "solutions", "all", String(n));
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, "index.html"), page({ slug: n === 1 ? "solutions/all" : `solutions/all/${n}`, title: `Every solution, page ${n} of ${DIR_PAGES}`, desc: `Solutions library directory, page ${n} of ${DIR_PAGES}: each solution with its kind, the heat it suits, its evidence label and a one-line description.`, body: `
+    <section class="sol-page"><div class="container">
+      <p class="eyebrow eyebrow--break"><a href="/solutions/">Solutions library</a></p>
+      <h1 class="h2 tool-h1">Every solution, page ${n} of ${DIR_PAGES}</h1>
+      <p class="tool-lede">In the library’s order: passive cooling, active cooling, plans, work and money, then practices and operations. To search and filter, use the <a href="/solutions/">solutions library</a>.</p>
+      <ol class="sol-sl" start="${(n - 1) * LC.PER + 1}">${ENTRIES.slice((n - 1) * LC.PER, n * LC.PER).map(summary).join("")}</ol>
+      ${pager(n, dirUrl)}
+    </div></section>` }));
+}
+// measures that work together: editorial pathways over published records, never counted (tools/solution-pathways.js)
+{
+  const PW = require("./solution-pathways.js"), byId = new Map(ENTRIES.map(e => [e.id, e]));
+  const miss = PW.pathways.flatMap(p => p.layers.flatMap(l => l.ids)).filter(id => !byId.has(id));
+  if (miss.length) throw new Error("solution-pathways.js names records the library does not publish: " + miss.join(", "));
+  const dir = path.join(ROOT, "solutions", "together");
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, "index.html"), page({ slug: "solutions/together", title: "Measures that work together", desc: "Solutions from the library grouped by what each does in one setting, starting with schools: an editorial reading, not new solutions.", body: `
+    <section class="sol-page"><div class="container">
+      <p class="eyebrow eyebrow--break"><a href="/solutions/">Solutions library</a></p>
+      <h1 class="h2 tool-h1">Measures that work together</h1>
+      <p class="tool-lede">${esc(PW.intro)}</p>
+      <aside class="cs-note cs-note--limit"><p class="cs-note__label">What this is not</p><p>${esc(PW.untested)}</p></aside>
+      ${PW.pathways.map(p => `<section class="sol-group" id="${esc(p.id)}" aria-labelledby="pw-${esc(p.id)}">
+        <h2 id="pw-${esc(p.id)}" class="sol-gh">${esc(p.name)}</h2>
+        <p class="sol-gp">${esc(p.lede)}</p>
+        ${p.layers.map((l, i) => `<h3 class="sol-pw-h">${i + 1}. ${esc(l.h)}</h3><p class="sol-gp">${esc(l.why)}</p>
+        <ol class="sol-sl">${l.ids.map(id => summary(byId.get(id))).join("")}</ol>`).join("")}
+      </section>`).join("")}
+      <p class="tool-alt"><a href="/solutions/">Back to the solutions library</a> · <a href="/solutions/all/">Every solution, page by page</a></p>
+    </div></section>` }));
+}
+// the compact index the page script loads on demand, and the equity passages it loads only when that filter is used
+const IDX = { v: 1, per: LC.PER, total, items: ENTRIES.map(({ html, l, ...e }) => Object.fromEntries(Object.entries(e).filter(([, v]) => v !== ""))), labels: Object.fromEntries(libs.map(l => [l.type, l.label])) };
+fs.writeFileSync(path.join(ROOT, "solutions", "index.json"), JSON.stringify(IDX));
+const EQP = {}; ENTRIES.forEach(e => { [...e.html.matchAll(/<li data-v="([^"]+)">([\s\S]*?)<\/li>/g)].forEach(m => { (EQP[e.id] = EQP[e.id] || {})[m[1]] = unesc(m[2].replace(/<[^>]+>/g, "")); }); });
+fs.writeFileSync(path.join(ROOT, "solutions", "equity.json"), JSON.stringify(EQP));
 fs.writeFileSync(path.join(ROOT, "solutions", "index.html"), page({ slug: "solutions", title: "Solutions library", desc: `${total} ways to protect people from extreme heat: passive cooling, active cooling, and the plans, rules and money that make it last, with evidence, costs and what each depends on.`, body, script }));
 // India: point from its official plans to the heat action plan archive (research/india-hap-archive/), counted from the catalogue
 function withHapArchive(html) {

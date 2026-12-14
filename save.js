@@ -37,7 +37,7 @@
     if (!validId(type, id)) return "";
     switch (type) {
       case "city": return "/cities/" + id + "/";
-      case "solution": return "/solutions/#" + id;
+      case "solution": return "/solutions/" + id + "/";
       case "cycle": return "/evidence-map/#ev-" + id;
       case "org": return "/heat-network/#org-" + id;
       case "programme": return "/heat-economy/money/#fund-" + id;
@@ -153,7 +153,7 @@
       var u = String(p && p[0] || ""), m;
       if ((m = /^\/cities\/([a-z0-9-]+)\/(#[A-Za-z0-9_-]+)?$/.exec(u))) out.push(ref("city", m[1]));
       else if ((m = /^\/evidence-map\/#ev-([a-z0-9-]+)$/.exec(u))) out.push(ref("cycle", m[1]));
-      else if ((m = /^\/solutions\/#([a-z0-9][a-z0-9._-]*)$/.exec(u))) out.push(ref("solution", m[1]));
+      else if ((m = /^\/solutions\/(?:#([a-z0-9][a-z0-9._-]*)|([a-z0-9][a-z0-9_]*)\/)$/.exec(u)) && !/^all$/.test(m[2] || "")) out.push(ref("solution", m[1] || m[2]));
       else if ((m = /^\/heat-network\/#org-([a-z0-9][a-z0-9._-]*)$/.exec(u))) out.push(ref("org", m[1]));
       else if ((m = /^\/heat-economy\/money\/#fund-([a-z0-9][a-z0-9._-]*)$/.exec(u))) out.push(ref("programme", m[1]));
       else if ((m = /^\/opportunities\/([a-z0-9][a-z0-9._-]*)\/$/.exec(u))) out.push(ref("opportunity", m[1]));
@@ -285,7 +285,7 @@
   if (city && document.querySelector(".dz-hero")) {
     var acts = document.querySelector(".dz-btns"), h1 = document.querySelector("main h1");
     if (acts) acts.appendChild(button("city", city[1], text(h1), "dz-btn"));
-  } else if (p === "/solutions/") {
+  } else if (/^\/solutions\/[a-z0-9_]+\/$/.test(p) && p !== "/solutions/all/") {
     each("details.sol[id]", function (d) { if (!M.validId("solution", d.id)) return; var body = d.querySelector(".sol-body") || d; body.appendChild(row(button("solution", d.id, text(d.querySelector(".sol-h") || d.querySelector("summary"))))); });
   } else if (p === "/heat-network/") {
     each("li[id^='org-']", function (li) { var id = li.id.slice(4); if (!M.validId("org", id)) return; li.appendChild(row(button("org", id, text(li.querySelector("h3, h4, strong, a"))))); });

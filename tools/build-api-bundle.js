@@ -53,14 +53,20 @@ const solutions = SOL.map(s => {
     works_if: txt(s.works_if), stops_it: txt(s.stops_it), equity_and_risks: txt(s.equity_and_risks),
     uncertainty: s.uncertainty || null,
     examples: (s.examples || []).slice(0, 4).map(x => ({ place: x.place || null, date: x.date || null, description: x.description || null, status: x.status || null, source: src(x.source) })),
-    url: `${SITE}/solutions/#${s.id}`
+    url: `${SITE}/solutions/${s.id}/`
   };
 });
+// solutions added by the sx500 programme: only published records, only the claims the source check confirmed
+require("./solution-records.js").sxPublished().forEach(x => { const r = x.rec; solutions.push({
+  id: r.id, name: r.name, type: r.mode, family: null, domain: r.domain, settings: r.setting || [], people: r.people || [], climates: r.climates || [],
+  how_it_works: r.mechanism, action: r.action, protects_against: r.harm, needs: r.needs || null, nearest: r.nearest || [], distinct_from_nearest: r.distinct,
+  claims: x.shown.map(c => ({ kind: c.k, text: c.t, basis: c.basis || null, place: c.place || null, design: c.design || null, source: c.source ? { title: c.source.title, url: c.source.url, publisher: c.source.publisher, year: c.source.year } : null })),
+  strongest_evidence: x.shown.some(c => c.basis === "measured" && ["outcome", "implemented"].includes(c.k)) ? "measured" : null,
+  limits: r.limits, single_source_reason: r.single_source_reason || null, url: `${SITE}/solutions/${r.id}/` }); });
 // the card's own words for every field the structured fields above do not already carry in full (tools/api-page-fields.js),
 // so a record an AI assistant receives never says less than the card a person reads (tools/check-api-fields.js)
 const PF = require("./api-page-fields.js");
-const SOL_HTML = path.join(ROOT, "solutions/index.html");
-const solCards = fs.existsSync(SOL_HTML) ? PF.solutionCards(fs.readFileSync(SOL_HTML, "utf8")) : {};
+const solCards = PF.solutionCards(require("./solution-pages.js").cardsHtml());
 solutions.forEach(s => {
   s.page_fields = (solCards[s.id] || []).filter(f => f.text && PF.lost(f.text, s[PF.SOLUTION_FIELD[f.label]]).length).map(f => ({ field: f.field, label: f.label, text: f.text }));
 });

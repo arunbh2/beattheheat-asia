@@ -1,0 +1,252 @@
+{
+ "programme": "sx500",
+ "method_version": "1.0",
+ "taxonomy_version": "domains-24 v1",
+ "baseline": {
+  "commit": "cd11d434882ef7a1a473487ce7c0dc7556f87b56",
+  "date": "2026-12-14",
+  "B": 131,
+  "sha256": "d7be7ec67b549e8889ede54376acfb596c63ac32c083669a9bf046efc751be93",
+  "by_type": {
+   "passive": 52,
+   "active": 37,
+   "policy": 42
+  }
+ },
+ "target": {
+  "eligible_ids": 631,
+  "net_new_concepts": 500
+ },
+ "now": {
+  "eligible_published_ids": 148,
+  "legacy_published": 131,
+  "baseline_retired_or_unpublished": [],
+  "sx_published": 17
+ },
+ "deficit": {
+  "eligible_ids": 483,
+  "net_new_concepts": 483
+ },
+ "complete": false,
+ "counts": {
+  "candidates_raw_leads": 276,
+  "screened": 37,
+  "duplicate": 5,
+  "merged": 5,
+  "rejected": 1,
+  "held": 2,
+  "pending": 7,
+  "accepted": 17,
+  "awaiting_verification": 0,
+  "published": 17,
+  "live": null
+ },
+ "live": null,
+ "batches": [
+  {
+   "batch": "b00",
+   "date": "2026-12-14",
+   "note": "Calibration pilot: livestock, crops, health, food chains, a multilingual source, conflicting evidence, a null result, near-duplicates",
+   "records": [
+    "sx_dairy_sprinkler_fan_cooling",
+    "sx_livestock_feeding_time",
+    "sx_skin_wetting_dry_heat",
+    "sx_onsite_cold_water_immersion",
+    "sx_seed_priming_heat_stage",
+    "sx_produce_precooling"
+   ],
+   "decisions": 8,
+   "published": [
+    "sx_dairy_sprinkler_fan_cooling",
+    "sx_livestock_feeding_time",
+    "sx_skin_wetting_dry_heat",
+    "sx_onsite_cold_water_immersion",
+    "sx_seed_priming_heat_stage",
+    "sx_produce_precooling"
+   ]
+  },
+  {
+   "batch": "b01",
+   "date": "2026-12-14",
+   "note": "Feed additives for poultry, orchard canopy cooling, particle films on crops, cold drinks for workers (including a null field result), recovery cooling for firefighters",
+   "records": [
+    "sx_poultry_betaine_feed",
+    "sx_orchard_canopy_cooling",
+    "sx_crop_particle_film",
+    "sx_worker_cold_drink_ice_slurry",
+    "sx_ppe_recovery_cooling"
+   ],
+   "decisions": 6,
+   "published": [
+    "sx_poultry_betaine_feed",
+    "sx_orchard_canopy_cooling",
+    "sx_crop_particle_film",
+    "sx_worker_cold_drink_ice_slurry",
+    "sx_ppe_recovery_cooling"
+   ]
+  },
+  {
+   "batch": "b02",
+   "date": "2026-12-14",
+   "note": "Kitchens, sowing dates, produce in transit and cold storage, dairy herd monitoring, field cooling devices for exertional heat illness; garment and sawmill bundles recorded as decisions, not new records",
+   "records": [
+    "sx_kitchen_electric_cooking",
+    "sx_sowing_date_shift",
+    "sx_produce_ice_pack_shipping",
+    "sx_produce_thermal_camera_check",
+    "sx_dairy_rumen_bolus_monitoring",
+    "sx_field_refrigerant_cooling_device"
+   ],
+   "decisions": 6,
+   "published": [
+    "sx_kitchen_electric_cooking",
+    "sx_sowing_date_shift",
+    "sx_produce_ice_pack_shipping",
+    "sx_produce_thermal_camera_check",
+    "sx_dairy_rumen_bolus_monitoring",
+    "sx_field_refrigerant_cooling_device"
+   ]
+  }
+ ],
+ "verification": {
+  "batch": "2026-12-sx500",
+  "sources_staged": 34,
+  "sources_checked": 34,
+  "claims_waiting_on": [
+   "sx-avocado-canopy-2022",
+   "sx-dairy-bolus-review"
+  ]
+ },
+ "searches": 38,
+ "duplicate_links": [
+  {
+   "cand": "Automated soaker control to save water in dairy cooling",
+   "decision": "merged",
+   "into": "sx_dairy_sprinkler_fan_cooling",
+   "batch": "b00"
+  },
+  {
+   "cand": "Municipal ordinance mandating rest breaks for construction workers",
+   "decision": "merged",
+   "into": "nonphysical_occupational_standard",
+   "batch": "b00"
+  },
+  {
+   "cand": "Cool roof coating on government schools",
+   "decision": "duplicate",
+   "into": "passive_cool_roof_coating",
+   "batch": "b00"
+  },
+  {
+   "cand": "Heat alert SMS in several languages",
+   "decision": "duplicate",
+   "into": "nonphysical_multilingual_migrant_access",
+   "batch": "b00"
+  },
+  {
+   "cand": "Drinking-water additive with betaine, vitamin C and herbal extracts for broilers",
+   "decision": "merged",
+   "into": "sx_poultry_betaine_feed",
+   "batch": "b01"
+  },
+  {
+   "cand": "Tailored heat risk communication for older adults",
+   "decision": "duplicate",
+   "into": "nonphysical_community_heat_education",
+   "batch": "b01"
+  },
+  {
+   "cand": "Fans, drinking water and a modified roof in garment factories",
+   "decision": "duplicate",
+   "into": "active_bldc_ceiling_fan",
+   "batch": "b02"
+  },
+  {
+   "cand": "Cooling oasis (water, fans, dousing, towels) for indoor sawmill workers",
+   "decision": "duplicate",
+   "into": "active_wetted_garment_cooling",
+   "batch": "b02"
+  },
+  {
+   "cand": "Water-use monitoring for cow cooling with artificial intelligence",
+   "decision": "merged",
+   "into": "sx_dairy_sprinkler_fan_cooling",
+   "batch": "b02"
+  },
+  {
+   "cand": "Prehospital cold-water immersion and ice consistency in immersion tubs",
+   "decision": "merged",
+   "into": "sx_onsite_cold_water_immersion",
+   "batch": "b02"
+  }
+ ],
+ "ids_ever": [
+  "sx_crop_particle_film",
+  "sx_dairy_rumen_bolus_monitoring",
+  "sx_dairy_sprinkler_fan_cooling",
+  "sx_field_refrigerant_cooling_device",
+  "sx_kitchen_electric_cooking",
+  "sx_livestock_feeding_time",
+  "sx_onsite_cold_water_immersion",
+  "sx_orchard_canopy_cooling",
+  "sx_poultry_betaine_feed",
+  "sx_ppe_recovery_cooling",
+  "sx_produce_ice_pack_shipping",
+  "sx_produce_precooling",
+  "sx_produce_thermal_camera_check",
+  "sx_seed_priming_heat_stage",
+  "sx_skin_wetting_dry_heat",
+  "sx_sowing_date_shift",
+  "sx_worker_cold_drink_ice_slurry"
+ ],
+ "published_ever": [
+  "sx_crop_particle_film",
+  "sx_dairy_rumen_bolus_monitoring",
+  "sx_dairy_sprinkler_fan_cooling",
+  "sx_field_refrigerant_cooling_device",
+  "sx_kitchen_electric_cooking",
+  "sx_livestock_feeding_time",
+  "sx_onsite_cold_water_immersion",
+  "sx_orchard_canopy_cooling",
+  "sx_poultry_betaine_feed",
+  "sx_ppe_recovery_cooling",
+  "sx_produce_ice_pack_shipping",
+  "sx_produce_precooling",
+  "sx_produce_thermal_camera_check",
+  "sx_seed_priming_heat_stage",
+  "sx_skin_wetting_dry_heat",
+  "sx_sowing_date_shift",
+  "sx_worker_cold_drink_ice_slurry"
+ ],
+ "reextraction": [
+  {
+   "batch": "b00",
+   "of": 6,
+   "sampled": 5,
+   "claims_agree": 13,
+   "claims_differ": 1,
+   "claims_not_reread": 0,
+   "human_review": "pending"
+  },
+  {
+   "batch": "b01",
+   "of": 5,
+   "sampled": 5,
+   "claims_agree": 13,
+   "claims_differ": 2,
+   "claims_not_reread": 0,
+   "human_review": "pending"
+  },
+  {
+   "batch": "b02",
+   "of": 6,
+   "sampled": 5,
+   "claims_agree": 11,
+   "claims_differ": 0,
+   "claims_not_reread": 0,
+   "human_review": "pending"
+  }
+ ],
+ "failures": [],
+ "next": "Write batches/b03.js (about 25 records from the leads), then node stage.js, node assemble.js and verify-sources.yml"
+}

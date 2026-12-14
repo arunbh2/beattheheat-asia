@@ -1,0 +1,135 @@
+---
+title: "National cooling action plans and cross-sector implementation roadmaps"
+url: https://beattheheat.asia/solutions/system_national_cooling_action_plans/
+updated: 2026-10-01
+licence: CC BY 4.0
+---
+
+> Bring building demand, refrigeration, efficiency, refrigerant transition and institutional responsibilities into a coordinated national strategy; a plan is…
+
+[Solutions library](https://beattheheat.asia/solutions/) · Active cooling
+
+# National cooling action plans and cross-sector implementation roadmaps
+
+Bring building demand, refrigeration, efficiency, refrigerant transition and institutional responsibilities into a coordinated national strategy; a plan is…
+
+National cooling action plans and cross-sector implementation roadmapsActive coolingDry and humid heatOfficial guidance or dataBring building demand, refrigeration, efficiency, refrigerant transition and institutional responsibilities into a coordinated national strategy; a plan is a framework for implementation rather than cooling equipment.
+
+#### How it works
+
+Bring building demand, refrigeration, efficiency, refrigerant transition and institutional responsibilities into a coordinated national strategy; a plan is a framework for implementation rather than cooling equipment.
+
+#### Dry or humid heat
+
+**Dry and humid heat**. Context-dependent governance/finance mechanism relevant in both climates; not a physical cooler. Technical specifications would ideally match local heat, humidity, buildings, users and energy systems.
+
+#### What it has done
+
+- qualitative guidance India launched ICAP; Bangladesh has a verified published national plan. Country-specific examples, See source dates. Not applicable:policy mechanism. Limits: No measured cooling, energy saving or health impact inferred from publication/adoption. [Government of India, ICAP launch ](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1568328&lang=2&reg=48)
+
+#### Energy
+
+This mechanism can influence cooling demand or equipment choice; no watts or kWh apply to a policy itself and no achieved savings are assumed.
+
+#### Refrigerant and emissions
+
+No single refrigerant or GWP belongs to this mechanism. Equipment procurement/standards need explicit efficiency, refrigerant safety, leakage and end-of-life requirements; no zero-emissions claim.
+
+#### In a power cut
+
+The mechanism is not an outage backup. Any cooling equipment financed or regulated still depends on its specified electricity supply unless a separately verified backup exists.
+
+#### The cooling-trap risk
+
+More efficient or easier-to-finance cooling can still increase total electricity use and outdoor heat rejection if appliance ownership, size or operating hours grow. What helps: Combine efficiency and refrigerant provisions with passive demand reduction, appropriate sizing, operational practices and equitable access.
+
+#### For the poorest
+
+Check actual access, recurring bills and exclusion of tenants, informal workers or households without a qualifying connection. Efficiency or credit availability alone does not establish affordability.
+
+#### What makes it work
+
+Assign deliverables, budgets, accountable agencies and monitoring; align refrigerant and energy-efficiency policies.
+
+#### What could stop it
+
+A publication without funded implementation or progress data is insufficient evidence of delivery.
+
+#### Rough cost
+
+No comparable household cooling price or itemised policy-administration lifecycle cost verified; programme budgets and credit terms are not appliance costs.
+
+#### Upkeep
+
+Responsible institutions would ideally fund periodic review, compliance, staff capacity and information maintenance; no universal policy lifespan or recurring unit cost is inferred.
+
+#### Who acts
+
+National governments, City and local governments, Utilities and energy regulators, Development banks, donors and climate funds, International bodies. Suggested, not commitments.
+
+#### Who pays
+
+Public authorities and implementing institutions fund administration; the allocation of product/building costs depends on the mechanism and is best specified locally. No universal subsidy or free access is assumed.
+
+#### Fairness and risks
+
+Ask whether affordable cooling and vulnerable people are represented in implementation budgets, not only national equipment demand projections.
+
+Can people actually use this?
+
+**Access requirements**: Assign deliverables, budgets, accountable agencies and monitoring; More under “What makes it work”.
+
+**Costs in time, money or lost earnings**: See “Rough cost”.
+
+Check actual access, recurring bills and exclusion of tenants, informal workers or households without a qualifying connection.
+
+**Who does the additional work**: “Responsible institutions would ideally fund periodic review, compliance, staff capacity and information maintenance;” Whether that work is paid is not recorded here.
+
+**Who may be left out**: Ask whether affordable cooling and vulnerable people are represented in implementation budgets, not only national equipment demand projections. More under “Fairness and risks”.
+
+**Who decides**: See “Who acts” (suggested, not commitments).
+
+**Who pays and maintains it**: Public authorities and implementing institutions fund administration; More under “Who pays”.
+
+Responsible institutions would ideally fund periodic review, compliance, staff capacity and information maintenance; More under “Upkeep”.
+
+**Evidence and uncertainties**: See “Known, inferred, uncertain”.
+
+##### Equity and access, from this record’s own wording
+
+- **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, tenant protections, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
+
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+
+#### Where it has been tried
+
+- Official guidance or data **India, Launched 2019-03-08.** ICAP launched with long-term demand/efficiency/refrigerant objectives; targets are not achieved savings. Cross-sector national plan [Government of India, ICAP launch ](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1568328&lang=2&reg=48)
+- Official guidance or data **Bangladesh, Published 2022-06-05.** UNDP hosts a plan for Montreal Protocol implementation; statutory adoption and current delivery status not verified. National cooling-plan publication [UNDP Bangladesh, National Cooling Plan publication ](https://www.undp.org/bangladesh/publications/bangladesh-national-cooling-plan-implementation-montreal-protocol)
+
+#### Evidence
+
+- Official guidance or data Supports the specific policy status or programme example stated; not a measured temperature or savings claim. [Government of India, ICAP launch ](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1568328&lang=2&reg=48)
+- Official guidance or data Supports the specific policy status or programme example stated; not a measured temperature or savings claim. [UNDP Bangladesh, National Cooling Plan publication ](https://www.undp.org/bangladesh/publications/bangladesh-national-cooling-plan-implementation-montreal-protocol)
+
+#### Moving it elsewhere
+
+Transfer institutional functions rather than legal thresholds, finance terms or savings percentages. Check current jurisdiction-specific law, enforcement capacity, tariffs, appliance availability, consumer protection and informal housing access.
+
+#### Known, inferred, uncertain
+
+**Known:** India launched ICAP; Bangladesh has a verified published national plan.
+
+**Inferred:** A cross-sector roadmap can help align mandates and funding if operational responsibilities are assigned.
+
+**Uncertain:** Country-wide achieved cooling access, savings, compliance and statutory status of the Bangladesh publication were not verified.
+
+On the map, it can help break: [The global cooling loop](https://beattheheat.asia/story/#loop-global) · [The melting-ice loop](https://beattheheat.asia/story/#loop-ice)
+
+Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+
+**How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
+
+[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+
+---
+Human edition: https://beattheheat.asia/solutions/system_national_cooling_action_plans/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

@@ -27,7 +27,7 @@ const dec = s => s.replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g
 // independent oracles, read from the built files rather than the page scripts
 const SRC = [...read("sources/index.html").matchAll(/<li data-q="([^"]*)"/g)].map(m => dec(m[1]));
 const srcMatch = q => { const w = q.normalize("NFC").toLowerCase().split(/\s+/).filter(Boolean); return SRC.filter(s => w.every(x => s.includes(x))).length; };
-const SOL = [...read("solutions/index.html").matchAll(/<details class="sol" id="([^"]+)"[^>]*data-q="([^"]*)"/g)].map(m => ({ id: m[1], q: dec(m[2]).toLowerCase() }));
+const SOL = [...require("./solution-pages.js").cardsHtml().matchAll(/<details class="sol" id="([^"]+)"[^>]*data-q="([^"]*)"/g)].map(m => ({ id: m[1], q: dec(m[2]).toLowerCase() }));
 const W = t => new RegExp("(^|[^\\p{L}\\p{N}\\p{M}])" + t, "u");
 const STUDIES = JSON.parse(read("evidence-map/studies.json")).studies;
 const EVM = read("evidence-map/index.html");
@@ -143,7 +143,7 @@ const leaks = p => p.evaluate(() => [...document.querySelectorAll("main [hidden]
     const got = {};
     for (const q of ["cool roof", "Cool roofs", "cool-roof", "  cool   roof  "]) {
       await p.fill("#sol-q", q); await p.selectOption("#sol-eq", ""); await p.waitForTimeout(250);
-      got[q] = (await p.evaluate(() => [...document.querySelectorAll(".sol[id]")].filter(s => !s.hidden && s.getClientRects().length && !s.closest("[hidden]")).map(s => s.id))).sort();
+      got[q] = (await p.evaluate(() => [...document.querySelectorAll("#sol-list .sol-s[data-id]")].filter(s => !s.hidden && s.getClientRects().length && !s.closest("[hidden]")).map(s => s.getAttribute("data-id")))).sort();
       ok(JSON.stringify(got[q]) === JSON.stringify(oracle), `"${q}": ${got[q].length} records, oracle ${oracle.length}`);
     }
     ok(oracle.includes("passive_cool_roof_coating") && oracle.includes("system_cool_roof_policy"), "the coating and the policy record are among them");

@@ -1,7 +1,7 @@
 ---
 title: "Funders and philanthropy: a path through Common Shade"
 url: https://beattheheat.asia/paths/funder/
-updated: 2026-12-12
+updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
@@ -29,7 +29,7 @@ Where support could matter most, what works, and who could carry it to people.
 
 ## [What works, and how sure are we?](https://beattheheat.asia/solutions/)
 
-131 ways to protect people, each with its evidence, cost and limits.
+148 ways to protect people, each with its evidence, cost and limits.
 
 **Read first:** [Combinations that work together](https://beattheheat.asia/solutions/#packages) · [Blind spots](https://beattheheat.asia/solutions/#blind-spots)
 

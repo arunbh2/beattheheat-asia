@@ -1,0 +1,165 @@
+{
+ "batch": "b01",
+ "of": 5,
+ "method": "seeded 20% (at least 5), stratified by mode; claims re-read against the checked passages; same pipeline, not independent",
+ "human_review": "pending",
+ "records": [
+  {
+   "id": "sx_orchard_canopy_cooling",
+   "mode": "active",
+   "claims": [
+    {
+     "k": "does",
+     "source": "sx-avocado-canopy-2022",
+     "shown": false,
+     "reread": "differs: check by hand",
+     "quotes_missing": [
+      "sprinkler-based canopy cooling method that uses the existing pressurized irrigation system"
+     ],
+     "numbers_missing": []
+    },
+    {
+     "k": "outcome",
+     "source": "sx-avocado-canopy-2022",
+     "shown": false,
+     "reread": "differs: check by hand",
+     "quotes_missing": [
+      "reduced leaf temperatures by approximately 10 °C",
+      "drought stress and increasing yields"
+     ],
+     "numbers_missing": [
+      "10"
+     ]
+    },
+    {
+     "k": "outcome",
+     "source": "sx-avocado-canopy-2026",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    },
+    {
+     "k": "outcome",
+     "source": "sx-apple-mist-canopy",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    }
+   ]
+  },
+  {
+   "id": "sx_crop_particle_film",
+   "mode": "passive",
+   "claims": [
+    {
+     "k": "outcome",
+     "source": "sx-grape-particle-film",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    },
+    {
+     "k": "outcome",
+     "source": "sx-olive-particle-film",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    },
+    {
+     "k": "does",
+     "source": "sx-dragonfruit-kaolin",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    }
+   ]
+  },
+  {
+   "id": "sx_worker_cold_drink_ice_slurry",
+   "mode": "practice",
+   "claims": [
+    {
+     "k": "outcome",
+     "source": "sx-ice-slurry-sex",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    },
+    {
+     "k": "contrary",
+     "source": "sx-japan-ice-slurry",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    },
+    {
+     "k": "implemented",
+     "source": "sx-japan-ice-slurry",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    }
+   ]
+  },
+  {
+   "id": "sx_poultry_betaine_feed",
+   "mode": "practice",
+   "claims": [
+    {
+     "k": "does",
+     "source": "sx-broiler-betaine-cyclic",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    },
+    {
+     "k": "outcome",
+     "source": "sx-broiler-betaine-cyclic",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    },
+    {
+     "k": "outcome",
+     "source": "sx-layer-betaine-heat",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    }
+   ]
+  },
+  {
+   "id": "sx_ppe_recovery_cooling",
+   "mode": "practice",
+   "claims": [
+    {
+     "k": "does",
+     "source": "sx-firefighter-recovery",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    },
+    {
+     "k": "outcome",
+     "source": "sx-firefighter-recovery",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    }
+   ]
+  }
+ ]
+}

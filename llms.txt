@@ -232,15 +232,15 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 
 ## Everything the site covers: the evidence
 
-- [2,799 sources](https://beattheheat.asia/sources/index.md): cited, every one listed
+- [2,574 sources](https://beattheheat.asia/sources/index.md): cited, every one listed
 - [200 studies graded](https://beattheheat.asia/evidence-map/index.md): cycle by cycle, on the evidence map
 - [63 learning questions](https://beattheheat.asia/evidence-map/index.md): nobody has answered yet
 - [397 report references](https://beattheheat.asia/lancet-countdown-2026/index.md): the Lancet Countdown 2026, in plain language
-- [207 news headlines](https://beattheheat.asia/news/index.md): and 71 articles studied for how heat is reported
+- [208 news headlines](https://beattheheat.asia/news/index.md): and 71 articles studied for how heat is reported
 
 ## Everything the site covers: what helps
 
-- [131 solutions](https://beattheheat.asia/solutions/index.md): each with an evidence label
+- [148 solutions](https://beattheheat.asia/solutions/index.md): each with an evidence label
 - [147 heat action plans](https://beattheheat.asia/resources/heat-action-plans/india/index.md): verified, from India
 - [5 planning tools](https://beattheheat.asia/guide/index.md): from a week in the heat to a plan of your own
 

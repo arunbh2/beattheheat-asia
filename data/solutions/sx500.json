@@ -1,0 +1,1856 @@
+{
+ "programme": "sx500",
+ "note": "Solutions added by the sx500 programme. Publication is decided by tools/solution-records.js from the source check, never by this file.",
+ "batches": [
+  {
+   "batch": "b00",
+   "date": "2026-12-14",
+   "note": "Calibration pilot: livestock, crops, health, food chains, a multilingual source, conflicting evidence, a null result, near-duplicates",
+   "records": [
+    "sx_dairy_sprinkler_fan_cooling",
+    "sx_livestock_feeding_time",
+    "sx_skin_wetting_dry_heat",
+    "sx_onsite_cold_water_immersion",
+    "sx_seed_priming_heat_stage",
+    "sx_produce_precooling"
+   ],
+   "decisions": 8
+  },
+  {
+   "batch": "b01",
+   "date": "2026-12-14",
+   "note": "Feed additives for poultry, orchard canopy cooling, particle films on crops, cold drinks for workers (including a null field result), recovery cooling for firefighters",
+   "records": [
+    "sx_poultry_betaine_feed",
+    "sx_orchard_canopy_cooling",
+    "sx_crop_particle_film",
+    "sx_worker_cold_drink_ice_slurry",
+    "sx_ppe_recovery_cooling"
+   ],
+   "decisions": 6
+  },
+  {
+   "batch": "b02",
+   "date": "2026-12-14",
+   "note": "Kitchens, sowing dates, produce in transit and cold storage, dairy herd monitoring, field cooling devices for exertional heat illness; garment and sawmill bundles recorded as decisions, not new records",
+   "records": [
+    "sx_kitchen_electric_cooking",
+    "sx_sowing_date_shift",
+    "sx_produce_ice_pack_shipping",
+    "sx_produce_thermal_camera_check",
+    "sx_dairy_rumen_bolus_monitoring",
+    "sx_field_refrigerant_cooling_device"
+   ],
+   "decisions": 6
+  }
+ ],
+ "sources": [
+  {
+   "id": "sx-dairy-cyprus-bayes",
+   "title": "Estimating the economic impact of cooling systems on milk yield via bayesian hierarchical modeling of observational farm data",
+   "publisher": "PLOS ONE",
+   "year": 2026,
+   "url": "https://doi.org/10.1371/journal.pone.0350503",
+   "doi": "10.1371/journal.pone.0350503",
+   "design": "before-after natural experiment, one commercial farm",
+   "place": "Cyprus",
+   "lang": "en",
+   "batch": "b00"
+  },
+  {
+   "id": "sx-dairy-smart-soakers",
+   "title": "Reducing water usage to cool cows by applying smart technologies",
+   "publisher": "JDS Communications",
+   "year": 2026,
+   "url": "https://doi.org/10.3168/jdsc.2025-0827",
+   "doi": "10.3168/jdsc.2025-0827",
+   "design": "randomised treatments within one barn, 42 cows",
+   "place": "United States",
+   "lang": "en",
+   "batch": "b00"
+  },
+  {
+   "id": "sx-heifer-feeding-time",
+   "title": "Efek Waktu Pemberian Pakan dan Level Energi terhadap Cekaman Panas Berdasarkan Suhu Rektal dan Kulit Sapi Dara Fries Holland",
+   "publisher": "Jurnal Sain Peternakan Indonesia",
+   "year": 2014,
+   "url": "https://doi.org/10.31186/jspi.id.9.2.117-129",
+   "doi": "10.31186/jspi.id.9.2.117-129",
+   "design": "6 x 6 Latin square, Friesian Holstein heifers",
+   "place": "Indonesia",
+   "lang": "id",
+   "batch": "b00"
+  },
+  {
+   "id": "sx-older-spray-fan",
+   "title": "Evaluating low-energy cooling strategies on thermal and cardiac strain in older adults exposed to very hot and dry heat with accompanying activities of daily living",
+   "publisher": "Journal of Applied Physiology",
+   "year": 2025,
+   "url": "https://doi.org/10.1152/japplphysiol.00390.2025",
+   "doi": "10.1152/japplphysiol.00390.2025",
+   "design": "randomised crossover laboratory trial, 23 adults aged 66-84",
+   "place": "laboratory (47°C, 15% relative humidity)",
+   "lang": "en",
+   "batch": "b00"
+  },
+  {
+   "id": "sx-older-spray-kidney",
+   "title": "Low-energy cooling strategies modulate biomarkers of kidney injury risk in older adults exposed to very hot and dry heat",
+   "publisher": "Journal of Applied Physiology",
+   "year": 2026,
+   "url": "https://doi.org/10.1152/japplphysiol.01195.2025",
+   "doi": "10.1152/japplphysiol.01195.2025",
+   "design": "randomised crossover laboratory trial, 20 adults aged 66-84",
+   "place": "laboratory (47°C, 15% relative humidity)",
+   "lang": "en",
+   "batch": "b00"
+  },
+  {
+   "id": "sx-older-acceptability",
+   "title": "Are 'evidence-based' cooling strategies fit-for-purpose? Investigating the gap between guidance and behaviour",
+   "publisher": "BMC Research Notes",
+   "year": 2026,
+   "url": "https://doi.org/10.1186/s13104-026-07820-8",
+   "doi": "10.1186/s13104-026-07820-8",
+   "design": "self-report surveys, 130 older adults over two summers",
+   "place": "Southeast Queensland, Australia",
+   "lang": "en",
+   "batch": "b00"
+  },
+  {
+   "id": "sx-ehs-icwi-military",
+   "title": "Outcomes of UK military personnel treated with ice cold water immersion for exertional heat stroke",
+   "publisher": "BMJ Military Health",
+   "year": 2024,
+   "url": "https://doi.org/10.1136/military-2022-002133",
+   "doi": "10.1136/military-2022-002133",
+   "design": "prospective case series, 35 patients over three years",
+   "place": "United Kingdom",
+   "lang": "en",
+   "batch": "b00"
+  },
+  {
+   "id": "sx-hri-ed-review",
+   "title": "Heat-Related Illness and Heatstroke: A Narrative and Clinical Review for Emergency Clinicians",
+   "publisher": "Cureus",
+   "year": 2026,
+   "url": "https://doi.org/10.7759/cureus.107294",
+   "doi": "10.7759/cureus.107294",
+   "design": "narrative clinical review",
+   "place": "global",
+   "lang": "en",
+   "batch": "b00"
+  },
+  {
+   "id": "sx-wheat-priming-late",
+   "title": "Seed priming and thermal seed treatments alleviate yield losses in late-sown wheat across two field locations",
+   "publisher": "Research Square (preprint, not peer reviewed)",
+   "year": 2026,
+   "url": "https://doi.org/10.21203/rs.3.rs-10932236/v1",
+   "doi": "10.21203/rs.3.rs-10932236/v1",
+   "design": "split-plot field experiments at two locations, one season",
+   "place": "Bahawalpur and Multan, Pakistan",
+   "lang": "en",
+   "batch": "b00"
+  },
+  {
+   "id": "sx-maize-priming-mle",
+   "title": "Physiological Strategies to Improve the Performance of Spring Maize (Zea mays L.) Planted under Early and Optimum Sowing Conditions",
+   "publisher": "PLOS ONE",
+   "year": 2015,
+   "url": "https://doi.org/10.1371/journal.pone.0124441",
+   "doi": "10.1371/journal.pone.0124441",
+   "design": "field study",
+   "place": "Pakistan",
+   "lang": "en",
+   "batch": "b00"
+  },
+  {
+   "id": "sx-tomato-stepwise-precool",
+   "title": "Stepwise precooling preserves the physicochemical quality and volatile flavor profile of cherry tomatoes",
+   "publisher": "Food Chemistry",
+   "year": 2026,
+   "url": "https://doi.org/10.1016/j.foodchem.2026.149310",
+   "doi": "10.1016/j.foodchem.2026.149310",
+   "design": "laboratory postharvest comparison",
+   "place": "not stated in the abstract",
+   "lang": "en",
+   "batch": "b00"
+  },
+  {
+   "id": "sx-bokchoi-precool",
+   "title": "Influence of different pre-cooling methods on the freshness preservation of bok choi",
+   "publisher": "Food Chemistry: X",
+   "year": 2024,
+   "url": "https://doi.org/10.1016/j.fochx.2024.101599",
+   "doi": "10.1016/j.fochx.2024.101599",
+   "design": "laboratory comparison of six pre-cooling methods",
+   "place": "not stated in the abstract",
+   "lang": "en",
+   "batch": "b00"
+  },
+  {
+   "id": "sx-dallas-rest-break",
+   "title": "Mandated Rest Breaks and Occupational Injuries and Illnesses in Dallas County, Texas Construction Workers",
+   "publisher": "Journal of Occupational and Environmental Medicine",
+   "year": 2024,
+   "url": "https://doi.org/10.1097/jom.0000000000003144",
+   "doi": "10.1097/jom.0000000000003144",
+   "design": "comparative interrupted time series",
+   "place": "Dallas, Texas, United States",
+   "lang": "en",
+   "batch": "b00"
+  },
+  {
+   "id": "sx-texas-hipp",
+   "title": "Outcomes for a Heat Illness Prevention Program in Outdoor Workers: A 9-Year Overview",
+   "publisher": "Journal of Occupational and Environmental Medicine",
+   "year": 2024,
+   "url": "https://doi.org/10.1097/jom.0000000000003051",
+   "doi": "10.1097/jom.0000000000003051",
+   "design": "retrospective cohort, 329 workers",
+   "place": "Central Texas, United States",
+   "lang": "en",
+   "batch": "b00"
+  },
+  {
+   "id": "sx-broiler-betaine-cyclic",
+   "title": "Effects of dietary betaine as a potential choline substitute on growth performance, intestinal histomorphology, tissue malondialdehyde and hepatic HSP70 in broilers exposed to cyclic heat stress",
+   "publisher": "Poultry Science",
+   "year": 2026,
+   "url": "https://doi.org/10.1016/j.psj.2026.107791",
+   "doi": "10.1016/j.psj.2026.107791",
+   "design": "randomised feeding trial, 768 broilers, six diets",
+   "place": "not stated in the abstract",
+   "lang": "en",
+   "batch": "b01"
+  },
+  {
+   "id": "sx-layer-betaine-heat",
+   "title": "Effects of dietary betaine supplementation on the performance, egg quality, hematological parameters, and serum electrolytes of laying hens under heat stress",
+   "publisher": "Journal of Advanced Veterinary and Animal Research",
+   "year": 2026,
+   "url": "https://doi.org/10.5455/javar.2026.m1091",
+   "doi": "10.5455/javar.2026.m1091",
+   "design": "randomised feeding trial, 128 laying hens, four diets, 8 weeks",
+   "place": "not stated in the abstract",
+   "lang": "en",
+   "batch": "b01"
+  },
+  {
+   "id": "sx-avocado-canopy-2022",
+   "title": "Canopy-cooling systems applied on avocado trees to mitigate heatwaves damages",
+   "publisher": "Scientific Reports",
+   "year": 2022,
+   "url": "https://doi.org/10.1038/s41598-022-16839-3",
+   "doi": "10.1038/s41598-022-16839-3",
+   "design": "field experiments with several sprinkler types",
+   "place": "semi-arid Mediterranean orchards",
+   "lang": "en",
+   "batch": "b01"
+  },
+  {
+   "id": "sx-avocado-canopy-2026",
+   "title": "Evaluating Overhead Sprinklers and Sprayers for Heatwave Protection in Avocado Orchards",
+   "publisher": "Plants",
+   "year": 2026,
+   "url": "https://doi.org/10.3390/plants15101516",
+   "doi": "10.3390/plants15101516",
+   "design": "field evaluation over three consecutive seasons",
+   "place": "Hass avocado orchard",
+   "lang": "en",
+   "batch": "b01"
+  },
+  {
+   "id": "sx-apple-mist-canopy",
+   "title": "Spatiotemporal optimization of micro-spray misting for orchard microclimate regulation and water-use efficiency",
+   "publisher": "Frontiers in Plant Science",
+   "year": 2026,
+   "url": "https://doi.org/10.3389/fpls.2026.1895726",
+   "doi": "10.3389/fpls.2026.1895726",
+   "design": "two-year field study, three heights and four durations",
+   "place": "semi-arid apple orchards",
+   "lang": "en",
+   "batch": "b01"
+  },
+  {
+   "id": "sx-grape-particle-film",
+   "title": "Mineral Particle Films as Climate-Change Adaptation Tools: Impacts on Growth, Yield, and Stress Mitigation in Grapevines",
+   "publisher": "Plants",
+   "year": 2026,
+   "url": "https://doi.org/10.3390/plants15152346",
+   "doi": "10.3390/plants15152346",
+   "design": "field trial with two particle films against untreated vines",
+   "place": "Sicily, Italy",
+   "lang": "en",
+   "batch": "b01"
+  },
+  {
+   "id": "sx-olive-particle-film",
+   "title": "Summer Stress Mitigation in Rainfed Olive Trees Across Multiple Sites: Comparative Effects on Yield and Oil Quality of Glycine Betaine, Kaolin and Calcium Carbonate",
+   "publisher": "Plants",
+   "year": 2026,
+   "url": "https://doi.org/10.3390/plants15091294",
+   "doi": "10.3390/plants15091294",
+   "design": "field trials at three sites, two cultivars",
+   "place": "Greece",
+   "lang": "en",
+   "batch": "b01"
+  },
+  {
+   "id": "sx-dragonfruit-kaolin",
+   "title": "Sunburn mitigation in dragon fruit (Hylocereus spp.): unravelling genotype-specific physiological and biochemical responses",
+   "publisher": "Frontiers in Plant Science",
+   "year": 2025,
+   "url": "https://doi.org/10.3389/fpls.2025.1661147",
+   "doi": "10.3389/fpls.2025.1661147",
+   "design": "field comparison of eleven treatments in two genotypes",
+   "place": "not stated in the abstract",
+   "lang": "en",
+   "batch": "b01"
+  },
+  {
+   "id": "sx-japan-ice-slurry",
+   "title": "Limited efficacy of low-volume ice slurry ingestion on physiological heat strain in Japanese outdoor workers during summer",
+   "publisher": "Annals of Human Biology",
+   "year": 2026,
+   "url": "https://doi.org/10.1080/03014460.2026.2705279",
+   "doi": "10.1080/03014460.2026.2705279",
+   "design": "two field experiments with outdoor workers",
+   "place": "Japan",
+   "lang": "en",
+   "batch": "b01"
+  },
+  {
+   "id": "sx-ice-slurry-sex",
+   "title": "Influence of Sex on Whole-Body Heat Exchange Following Cold Beverage Ingestion During Work-Rest Cycles in the Heat",
+   "publisher": "American Journal of Industrial Medicine",
+   "year": 2025,
+   "url": "https://doi.org/10.1002/ajim.70002",
+   "doi": "10.1002/ajim.70002",
+   "design": "laboratory crossover, 20 young adults",
+   "place": "laboratory (40°C, about 12% relative humidity)",
+   "lang": "en",
+   "batch": "b01"
+  },
+  {
+   "id": "sx-firefighter-recovery",
+   "title": "Cooling strategies for firefighters: Effects on physiological, physical, and visuo-motor outcomes following fire-fighting tasks in the heat",
+   "publisher": "Journal of Thermal Biology",
+   "year": 2022,
+   "url": "https://doi.org/10.1016/j.jtherbio.2022.103236",
+   "doi": "10.1016/j.jtherbio.2022.103236",
+   "design": "randomised crossover simulation, 14 firefighters",
+   "place": "simulated hot-humid environment",
+   "lang": "en",
+   "batch": "b01"
+  },
+  {
+   "id": "sx-kampala-ecooking-kitchens",
+   "title": "Changes in Kitchen Thermal Exposure Following the Introduction of Electric Cooking: A Before-and-After Case Study of Three Kampala Kitchens",
+   "publisher": "International Journal of Environmental Research and Public Health",
+   "year": 2026,
+   "url": "https://doi.org/10.3390/ijerph23081034",
+   "doi": "10.3390/ijerph23081034",
+   "design": "exploratory before-and-after case study, three kitchens",
+   "place": "Kampala, Uganda",
+   "lang": "en",
+   "batch": "b02"
+  },
+  {
+   "id": "sx-corn-sowing-date-ncp",
+   "title": "Assessing effects of temperature driven by sowing dates on the grain filling and kernel weight of corn in the North China Plain",
+   "publisher": "Frontiers in Plant Science",
+   "year": 2025,
+   "url": "https://doi.org/10.3389/fpls.2025.1539207",
+   "doi": "10.3389/fpls.2025.1539207",
+   "design": "two-year field study, four sowing dates",
+   "place": "Henan, North China Plain",
+   "lang": "en",
+   "batch": "b02"
+  },
+  {
+   "id": "sx-bangladesh-sowing-windows",
+   "title": "Modeling impacts of climate-induced yield variability and adaptations on wheat and maize in a sub-tropical monsoon climate - using fuzzy logic",
+   "publisher": "Scientific Reports",
+   "year": 2025,
+   "url": "https://doi.org/10.1038/s41598-025-09820-3",
+   "doi": "10.1038/s41598-025-09820-3",
+   "design": "modelling study (fuzzy logic, machine learning)",
+   "place": "northwestern Bangladesh",
+   "lang": "en",
+   "batch": "b02"
+  },
+  {
+   "id": "sx-litchi-ice-pack-logistics",
+   "title": "Effects of Different Litchi E-Commerce Logistics Packaging Methods on Microenvironment and Fruit Quality Variations",
+   "publisher": "Foods",
+   "year": 2025,
+   "url": "https://doi.org/10.3390/foods14081305",
+   "doi": "10.3390/foods14081305",
+   "design": "packaging experiment with several variable factors",
+   "place": "not stated in the abstract",
+   "lang": "en",
+   "batch": "b02"
+  },
+  {
+   "id": "sx-smartphone-ir-produce",
+   "title": "Evaluation of Low-Cost Smartphone-Based Infrared Cameras to Assess the Cooling and Refrigerated Storage Temperatures of Fresh Produce",
+   "publisher": "Foods",
+   "year": 2022,
+   "url": "https://doi.org/10.3390/foods11213440",
+   "doi": "10.3390/foods11213440",
+   "design": "laboratory comparison of devices under simulated hydrocooling and storage",
+   "place": "not stated in the abstract",
+   "lang": "en",
+   "batch": "b02"
+  },
+  {
+   "id": "sx-dairy-bolus-review",
+   "title": "Heat Stress Detection in Dairy Cattle Using Intraruminal Bolus Sensors",
+   "publisher": "Animals",
+   "year": 2026,
+   "url": "https://doi.org/10.3390/ani16162516",
+   "doi": "10.3390/ani16162516",
+   "design": "narrative review",
+   "place": "not place-specific",
+   "lang": "en",
+   "batch": "b02"
+  },
+  {
+   "id": "sx-portable-active-cooling-ehs",
+   "title": "Comparative efficacy of portable active cooling vs. passive cooling for reducing core temperature in exertional heat stroke: a systematic review and meta-analysis",
+   "publisher": "Frontiers in Public Health",
+   "year": 2026,
+   "url": "https://doi.org/10.3389/fpubh.2026.1811173",
+   "doi": "10.3389/fpubh.2026.1811173",
+   "design": "systematic review and meta-analysis of 11 randomised and crossover trials",
+   "place": "trials pooled across settings",
+   "lang": "en",
+   "batch": "b02"
+  },
+  {
+   "id": "sx-garment-factory-cooling-trial",
+   "title": "Sustainable cooling strategies for workers in the ready-made garment factory industry in Bangladesh under simulated extreme heat: a randomised crossover trial",
+   "publisher": "The Lancet Planetary Health",
+   "year": 2025,
+   "url": "https://doi.org/10.1016/j.lanplh.2025.101317",
+   "doi": "10.1016/j.lanplh.2025.101317",
+   "design": "randomised crossover trial in a climate chamber",
+   "place": "simulated Bangladesh garment factory (climate chamber)",
+   "lang": "en",
+   "batch": "b02"
+  },
+  {
+   "id": "sx-thai-sawmill-cooling",
+   "title": "Characterizing Heat Health Hazards and Receptivity of Cooling Interventions Among Indoor Lumber Mill Workers in Southern Thailand",
+   "publisher": "Journal of Agromedicine",
+   "year": 2026,
+   "url": "https://doi.org/10.1080/1059924x.2026.2750264",
+   "doi": "10.1080/1059924x.2026.2750264",
+   "design": "pilot randomised crossover field trial, 12 workers",
+   "place": "southern Thailand",
+   "lang": "en",
+   "batch": "b02"
+  }
+ ],
+ "records": [
+  {
+   "id": "sx_dairy_sprinkler_fan_cooling",
+   "fp": {
+    "hazard": "livestock heat load",
+    "action": "wet the coat and move air",
+    "mechanism": "evaporation",
+    "delivery": "farm equipment",
+    "result": "milk yield"
+   },
+   "name": "Sprinklers or soakers with fans for dairy cattle",
+   "mode": "active",
+   "domain": "14-livestock",
+   "action": "Wet cows' backs with soakers or sprinklers in cycles and move air over them with fans, in addition to shade.",
+   "harm": "Heat stress in dairy cattle lowers milk yield and affects animal welfare.",
+   "mechanism": "Water on the coat evaporates in the moving air from fans and carries body heat away, which shade alone cannot do.",
+   "actor": [
+    "agri"
+   ],
+   "setting": [
+    "farms"
+   ],
+   "people": [
+    "dairy farmers",
+    "dairy cattle"
+   ],
+   "climates": [
+    "hot-dry",
+    "hot-humid"
+   ],
+   "needs": {
+    "water": "yes",
+    "power": "yes"
+   },
+   "claims": [
+    {
+     "k": "does",
+     "t": "Active cooling with shade, fans and soakers is described as one of three main approaches to relieving heat stress in dairy cows, alongside shade and natural ventilation.",
+     "s": "sx-dairy-smart-soakers",
+     "q": [
+      "shade, natural ventilation, and active cooling",
+      "cooling periods with shade, fans, and soakers"
+     ]
+    },
+    {
+     "k": "outcome",
+     "basis": "measured",
+     "t": "On one commercial farm in Cyprus, a before-after comparison after a sprinkler-based cooling system was installed in 2016 estimated averted milk losses of about 0.31 tonnes per lactation cycle (95% CI 0.15 to 0.48); the authors say the result depends on that farm's climate and management.",
+     "s": "sx-dairy-cyprus-bayes",
+     "q": [
+      "sprinkler-based cooling system was installed in 2016",
+      "averted milk yield losses equivalent to approximately 0.31",
+      "tonnes per lactation cycle",
+      "conditional on the specific climatic and management conditions"
+     ],
+     "place": "Cyprus",
+     "design": "before-after, one farm, observational"
+    },
+    {
+     "k": "water",
+     "t": "Soaker water use is large enough that a trial measured it pen by pen and tested automated control to reduce it.",
+     "s": "sx-dairy-smart-soakers",
+     "q": [
+      "pen water usage from soakers"
+     ]
+    }
+   ],
+   "limits": "Uses water and electricity throughout the hot season; one farm's milk figures do not transfer to another climate or herd. Automated soaker control to save water is a refinement of this measure, not a separate one.",
+   "nearest": [
+    "passive_livestock_shade_structures",
+    "passive_silvopasture"
+   ],
+   "distinct": "Shade blocks sun; this adds powered evaporative cooling, with its own water, power, pumps and fans to buy and run.",
+   "single_source_reason": null,
+   "batch": "b00"
+  },
+  {
+   "id": "sx_livestock_feeding_time",
+   "fp": {
+    "hazard": "livestock heat load",
+    "action": "reschedule feeding",
+    "mechanism": "shift digestive heat",
+    "delivery": "farm routine",
+    "result": "body temperature"
+   },
+   "name": "Move livestock feeding to the cool hours",
+   "mode": "practice",
+   "domain": "14-livestock",
+   "action": "Feed cattle early in the morning and in the evening rather than in the hot middle of the day.",
+   "harm": "Digesting feed produces body heat, which adds to the heat load of cattle during hot afternoons.",
+   "mechanism": "Moving the heat produced by digestion away from the hottest hours lowers the animal's heat load when it is least able to shed heat.",
+   "actor": [
+    "agri"
+   ],
+   "setting": [
+    "farms"
+   ],
+   "people": [
+    "livestock keepers",
+    "dairy cattle"
+   ],
+   "climates": [
+    "hot-humid"
+   ],
+   "needs": {
+    "water": "no",
+    "power": "no"
+   },
+   "claims": [
+    {
+     "k": "does",
+     "t": "In a Latin square trial with Friesian Holstein heifers in Indonesia, feeding at 5.00 and 18.00 was compared with feeding at 8.00 and 16.00.",
+     "s": "sx-heifer-feeding-time",
+     "q": [
+      "waktu pemberian pakan pukul 5.00 & 18.00"
+     ]
+    },
+    {
+     "k": "outcome",
+     "basis": "measured",
+     "t": "Heifers fed at 5.00 and 18.00 tended to have lower mean rectal and skin temperatures during daytime heat; the authors conclude that feeding times can help manage heat load (source in Bahasa Indonesia, summarised here in English).",
+     "s": "sx-heifer-feeding-time",
+     "q": [
+      "suhu rektal dan suhu kulit lebih rendah saat ada cekaman panas siang hari",
+      "pengaturan waktu pemberian pakan"
+     ],
+     "place": "Indonesia",
+     "design": "6 x 6 Latin square"
+    }
+   ],
+   "limits": "One small trial on heifers, measuring body temperature rather than milk, growth or welfare. Moving feeding times also moves the work of the people who feed the animals, often women, into early mornings and evenings.",
+   "nearest": [
+    "passive_livestock_shade_structures"
+   ],
+   "distinct": "A change in daily routine with no structure or equipment; it decides when feed is given, not where animals stand.",
+   "single_source_reason": "One trial found in the searches so far; a second, independent study has not yet been located.",
+   "batch": "b00"
+  },
+  {
+   "id": "sx_skin_wetting_dry_heat",
+   "fp": {
+    "hazard": "older persons heat strain",
+    "action": "wet the skin",
+    "mechanism": "evaporation",
+    "delivery": "household practice",
+    "result": "core temperature and cardiac strain"
+   },
+   "name": "Skin wetting instead of electric fans in very hot, dry heat",
+   "mode": "practice",
+   "domain": "11-health",
+   "action": "Advise and equip older people to spray or sponge water on their skin during very hot, dry heat, rather than relying on an electric fan.",
+   "harm": "Older people's bodies shed heat less well, raising strain on the heart and the risk of kidney injury in heatwaves.",
+   "mechanism": "Water on the skin evaporates and cools it even when the body sweats less; a fan blowing air hotter than the skin can add heat instead.",
+   "actor": [
+    "health",
+    "community"
+   ],
+   "setting": [
+    "homes"
+   ],
+   "people": [
+    "older people"
+   ],
+   "climates": [
+    "hot-dry"
+   ],
+   "needs": {
+    "water": "yes",
+    "power": "no"
+   },
+   "claims": [
+    {
+     "k": "outcome",
+     "basis": "measured",
+     "t": "In a randomised crossover laboratory trial with 23 adults aged 66 to 84 at 47°C and 15% relative humidity, water spray reduced, and fans increased, thermal and cardiac strain; the authors do not advise fans under those conditions.",
+     "s": "sx-older-spray-fan",
+     "q": [
+      "Twenty-three older adults (66-84 yr)",
+      "47°C and 15% relative humidity",
+      "Water spray attenuates, whereas fans increase, thermal and cardiac strain",
+      "electric fans are not advised as a cooling intervention under the assessed conditions"
+     ],
+     "place": "laboratory",
+     "design": "randomised crossover"
+    },
+    {
+     "k": "outcome",
+     "basis": "measured",
+     "t": "In a second randomised crossover trial in the same hot, dry conditions, core temperature rose 1.0°C with water spray and 1.9°C with a fan over three hours.",
+     "s": "sx-older-spray-kidney",
+     "q": [
+      "1.0 ± 0.2°C in water spray",
+      "1.9 ± 0.7°C in the fan trial"
+     ],
+     "place": "laboratory",
+     "design": "randomised crossover"
+    },
+    {
+     "k": "contrary",
+     "t": "In a survey of 130 older adults in Australia, water-based strategies such as dampened clothing were less acceptable to many, despite being widely promoted.",
+     "s": "sx-older-acceptability",
+     "q": [
+      "130 older adults",
+      "several widely promoted water-based cooling strategies were reported as unacceptable despite high accessibility"
+     ],
+     "place": "Southeast Queensland, Australia",
+     "design": "self-report survey"
+    }
+   ],
+   "limits": "Both trials are short laboratory exposures in very hot, dry air and come from studies of the same design, so they are not independent confirmation; they do not show the same in humid heat or at home over days. Many older people find water-based cooling uncomfortable or messy. This is not medical advice and sets no temperature at which to change practice.",
+   "nearest": [
+    "active_wetted_garment_cooling",
+    "active_bldc_ceiling_fan"
+   ],
+   "distinct": "A household practice for older people at home, chosen against fan use in dry heat; the wetted garment record is clothing worn at work.",
+   "single_source_reason": null,
+   "batch": "b00"
+  },
+  {
+   "id": "sx_onsite_cold_water_immersion",
+   "fp": {
+    "hazard": "exertional heat stroke",
+    "action": "immerse in cold water",
+    "mechanism": "conductive cooling",
+    "delivery": "on-site clinical protocol",
+    "result": "time to cool, survival"
+   },
+   "name": "On-site cold-water immersion for exertional heat stroke",
+   "mode": "practice",
+   "domain": "11-health",
+   "action": "Keep a tub, water and ice ready where people work or train hard in the heat, with trained staff to immerse a person with suspected exertional heat stroke at once.",
+   "harm": "Exertional heat stroke can kill or cause lasting organ damage; outcomes depend on how quickly core temperature comes down.",
+   "mechanism": "Immersion in cold water draws heat from the body faster than other field methods, shortening the time the body spends dangerously hot.",
+   "actor": [
+    "health",
+    "employers"
+   ],
+   "setting": [
+    "work"
+   ],
+   "people": [
+    "outdoor workers",
+    "military trainees",
+    "athletes"
+   ],
+   "climates": [
+    "hot-dry",
+    "hot-humid"
+   ],
+   "needs": {
+    "water": "yes",
+    "power": "no"
+   },
+   "claims": [
+    {
+     "k": "does",
+     "t": "A UK military study notes that international consensus from sports medicine organisations supports treating exertional heat stroke with early rapid cooling by immersion in cold water.",
+     "s": "sx-ehs-icwi-military",
+     "q": [
+      "International consensus from sports medicine organisations supports treating EHS with early rapid cooling"
+     ]
+    },
+    {
+     "k": "guidance",
+     "t": "An emergency medicine review names cold-water immersion as the gold standard for rapid cooling, with ice sheets or misting with fanning where immersion is impractical, and stresses continuous core temperature monitoring to avoid overcooling.",
+     "s": "sx-hri-ed-review",
+     "q": [
+      "Cold-water immersion remains the gold standard for rapid cooling",
+      "ice sheets, tepid water misting with fanning",
+      "Continuous core temperature monitoring is essential to avoid overcooling"
+     ]
+    },
+    {
+     "k": "implemented",
+     "basis": "measured",
+     "t": "At a UK military training centre that set up on-site ice cold water immersion, 35 patients were treated over three years and none had a serious adverse event.",
+     "s": "sx-ehs-icwi-military",
+     "q": [
+      "on-site ice cold water immersion (ICWI)",
+      "35 patients treated with ICWI over a 3-year period"
+     ],
+     "place": "United Kingdom",
+     "design": "prospective case series"
+    }
+   ],
+   "limits": "Clinical care for trained staff under medical protocols, not advice to the public; the case series has no comparison group. Needs water, ice, a tub, privacy and staff on hand at the right moment; it is no substitute for preventing heat stroke.",
+   "nearest": [
+    "nonphysical_clinic_readiness",
+    "active_cooled_worker_rest_shelter"
+   ],
+   "distinct": "Treatment equipment and a protocol at the place of exertion, before transfer to a clinic; clinic readiness concerns facilities and rest shelters prevent strain.",
+   "single_source_reason": null,
+   "batch": "b00"
+  },
+  {
+   "id": "sx_seed_priming_heat_stage",
+   "fp": {
+    "hazard": "heat at grain filling",
+    "action": "prime seed",
+    "mechanism": "earlier, even establishment",
+    "delivery": "seed treatment",
+    "result": "stand and yield"
+   },
+   "name": "Seed priming for crops that will meet heat at grain filling",
+   "mode": "practice",
+   "domain": "13-crops",
+   "action": "Treat seed before sowing (soaking or priming with water, zinc, proline or plant extracts) when late sowing will push grain filling into hot weather.",
+   "harm": "Late-sown wheat and spring maize meet high temperatures during reproduction and grain filling, cutting yield.",
+   "mechanism": "Primed seed emerges faster and more evenly, giving the crop a stronger start before heat arrives at the sensitive stages.",
+   "actor": [
+    "agri"
+   ],
+   "setting": [
+    "farms"
+   ],
+   "people": [
+    "smallholder farmers"
+   ],
+   "climates": [
+    "hot-dry"
+   ],
+   "needs": {
+    "water": "no",
+    "power": "no"
+   },
+   "claims": [
+    {
+     "k": "does",
+     "t": "Field experiments at two locations in Pakistan tested heat treatment, cold treatment, zinc priming and proline priming of wheat seed for late sowing, which exposes the crop to high temperature at grain development.",
+     "s": "sx-wheat-priming-late",
+     "q": [
+      "exposes late-sown wheat to low and high temperature stresses",
+      "heat treatment, cold treatment, zinc priming, proline priming"
+     ],
+     "place": "Bahawalpur and Multan, Pakistan",
+     "design": "split-plot field trial (preprint)"
+    },
+    {
+     "k": "outcome",
+     "basis": "measured",
+     "t": "Late sowing cut the grain yield of untreated wheat by 38.6% at Bahawalpur and 67.5% at Multan, the loss the treatments aimed to reduce (preprint, not yet peer reviewed).",
+     "s": "sx-wheat-priming-late",
+     "q": [
+      "Late sowing reduced grain yield of untreated plants by 38.6% at Bahawalpur and 67.5% at Multan"
+     ],
+     "place": "Pakistan",
+     "design": "split-plot field trial (preprint)"
+    },
+    {
+     "k": "does",
+     "t": "A field study of spring maize facing high temperature at the reproductive stage found that seed priming with moringa leaf extract, with a foliar spray, improved stand establishment.",
+     "s": "sx-maize-priming-mle",
+     "q": [
+      "high temperature at reproductive stage",
+      "Seed priming plus foliar spray of MLE and kinetin significantly improved stand establishment"
+     ],
+     "place": "Pakistan",
+     "design": "field study"
+    }
+   ],
+   "limits": "The wheat evidence is a single-season preprint; the maize study combines priming with a foliar spray, so the effect of priming alone is not separated. Sowing on time, where possible, avoids the heat rather than coping with it.",
+   "nearest": [
+    "passive_organic_soil_mulch",
+    "passive_crop_shade_nets"
+   ],
+   "distinct": "A seed treatment decided before sowing; mulch and shade nets change the field environment.",
+   "single_source_reason": null,
+   "batch": "b00"
+  },
+  {
+   "id": "sx_produce_precooling",
+   "fp": {
+    "hazard": "field heat in produce",
+    "action": "pre-cool after harvest",
+    "mechanism": "rapid heat removal",
+    "delivery": "post-harvest equipment",
+    "result": "weight loss and decay"
+   },
+   "name": "Pre-cool fresh produce to remove field heat",
+   "mode": "practice",
+   "domain": "16-food",
+   "action": "Cool vegetables and fruit quickly after harvest (with cold water, forced air or vacuum) before they are stored or transported.",
+   "harm": "Produce harvested in heat carries field heat that speeds water loss and decay, cutting what farmers can sell.",
+   "mechanism": "Removing field heat fast slows respiration and water loss before the produce enters storage or the cold chain.",
+   "actor": [
+    "agri",
+    "community"
+   ],
+   "setting": [
+    "farms",
+    "neighbourhoods"
+   ],
+   "people": [
+    "farmers",
+    "traders"
+   ],
+   "climates": [
+    "hot-dry",
+    "hot-humid"
+   ],
+   "needs": {
+    "water": "yes",
+    "power": "yes"
+   },
+   "claims": [
+    {
+     "k": "does",
+     "t": "A protocol combining hydrocooling and forced-air cooling removed field heat from freshly harvested cherry tomatoes before storage.",
+     "s": "sx-tomato-stepwise-precool",
+     "q": [
+      "combining hydrocooling and forced-air cooling",
+      "removing field heat from freshly harvested cherry tomatoes"
+     ]
+    },
+    {
+     "k": "outcome",
+     "basis": "measured",
+     "t": "Compared with forced-air cooling alone, the stepwise protocol cooled the fruit 50-70% faster and reduced weight loss and decay.",
+     "s": "sx-tomato-stepwise-precool",
+     "q": [
+      "accelerated cooling by 50-70%, reduced weight loss and decay"
+     ],
+     "design": "laboratory comparison"
+    },
+    {
+     "k": "does",
+     "t": "A comparison of six pre-cooling methods for bok choi, including vacuum and cold water pre-cooling, identified the most suitable method for that crop.",
+     "s": "sx-bokchoi-precool",
+     "q": [
+      "vacuum pre-cooling (VPC), cold water pre-cooling (CWPC)",
+      "the most suitable pre-cooling method for bok choi"
+     ],
+     "design": "laboratory comparison"
+    }
+   ],
+   "limits": "The studies found are laboratory comparisons of quality, not of farm income or losses in hot markets; the best method differs by crop, and vacuum and forced-air equipment needs power and capital. Hydrocooling water has to be clean to avoid spreading disease.",
+   "nearest": [
+    "active_solar_community_cold_room",
+    "passive_brick_evaporative_chamber"
+   ],
+   "distinct": "A rapid cooling step at harvest, before storage; cold rooms and evaporative chambers keep produce cool once it is stored.",
+   "single_source_reason": null,
+   "batch": "b00"
+  },
+  {
+   "id": "sx_poultry_betaine_feed",
+   "fp": {
+    "hazard": "poultry heat load",
+    "action": "add betaine to feed",
+    "mechanism": "osmolyte and methyl donor supporting cells under heat",
+    "delivery": "feed formulation",
+    "result": "growth, feed conversion, egg quality"
+   },
+   "name": "Betaine in the feed of heat-stressed poultry",
+   "mode": "practice",
+   "domain": "14-livestock",
+   "action": "Add betaine to poultry feed during hot periods, at the levels tested in trials, as part of feeding under heat stress.",
+   "harm": "Heat stress lowers feed intake, growth and egg quality in poultry and can raise losses on farms.",
+   "mechanism": "Betaine helps cells hold water and supports metabolism under heat; it does not lower the temperature the birds live in.",
+   "actor": [
+    "agri"
+   ],
+   "setting": [
+    "farms"
+   ],
+   "people": [
+    "poultry farmers",
+    "broilers",
+    "laying hens"
+   ],
+   "climates": [
+    "hot-dry",
+    "hot-humid"
+   ],
+   "needs": {
+    "water": "no",
+    "power": "no"
+   },
+   "claims": [
+    {
+     "k": "does",
+     "t": "In a randomised trial with 768 broilers kept under cyclic heat (32°C for six hours a day from day 25 to 41), betaine was compared with choline and with a diet without either.",
+     "s": "sx-broiler-betaine-cyclic",
+     "q": [
+      "Cyclic HS was applied from day 25 to 41 at 32 ± 1°C for 6 h daily"
+     ]
+    },
+    {
+     "k": "outcome",
+     "basis": "measured",
+     "t": "Under heat, betaine at a level matching recommended choline, and a betaine-choline mix, improved body weight gain and feed conversion; mortality did not differ between diets, and a higher betaine dose gave no further benefit.",
+     "s": "sx-broiler-betaine-cyclic",
+     "q": [
+      "improved BWG and feed conversion ratio",
+      "mortality did not differ significantly among dietary treatments",
+      "higher betaine supplementation provided no additional benefit"
+     ],
+     "place": "not stated",
+     "design": "randomised feeding trial"
+    },
+    {
+     "k": "outcome",
+     "basis": "measured",
+     "t": "In a separate eight-week trial with 128 laying hens under heat stress, betaine in the diet improved egg quality and the balance of blood electrolytes, as the authors report.",
+     "s": "sx-layer-betaine-heat",
+     "q": [
+      "128 Novogen Brown laying hens",
+      "improved egg quality and optimized serum electrolyte",
+      "reared under heat stress conditions"
+     ],
+     "place": "not stated",
+     "design": "randomised feeding trial"
+    }
+   ],
+   "limits": "Two short feeding trials of different birds; neither found fewer deaths, and the broiler trial found no gain from a higher dose. A feed additive supports birds under heat but does not replace shade, ventilation, water or lower stocking. This record sets no dose; feed formulation is a matter for a qualified animal nutritionist.",
+   "nearest": [
+    "sx_livestock_feeding_time",
+    "passive_livestock_shade_structures"
+   ],
+   "distinct": "Changes what the birds are fed, not when they are fed or where they stand; the feeding-time record moves digestive heat to cooler hours.",
+   "single_source_reason": null,
+   "batch": "b01"
+  },
+  {
+   "id": "sx_orchard_canopy_cooling",
+   "fp": {
+    "hazard": "fruit tree heatwave damage",
+    "action": "spray water over the canopy in pulses",
+    "mechanism": "evaporative cooling of leaves and fruit",
+    "delivery": "orchard irrigation system",
+    "result": "leaf and fruit temperature, yield"
+   },
+   "name": "Overhead sprinkler or mist cooling of orchard canopies during heatwaves",
+   "mode": "active",
+   "domain": "13-crops",
+   "action": "Run pulsing sprinklers, sprayers or micro-misters above or within the tree canopy during heatwaves, using the orchard's pressurised irrigation system.",
+   "harm": "Hot, dry, windy spells during fruit set make young fruit drop and leaves and fruit overheat, cutting yields for the season and beyond.",
+   "mechanism": "Water sprayed over the canopy evaporates and cools leaves and fruit, and raises the humidity around the tree.",
+   "actor": [
+    "agri"
+   ],
+   "setting": [
+    "farms"
+   ],
+   "people": [
+    "fruit growers",
+    "orchard workers"
+   ],
+   "climates": [
+    "hot-dry"
+   ],
+   "needs": {
+    "water": "yes",
+    "power": "yes"
+   },
+   "claims": [
+    {
+     "k": "does",
+     "t": "A canopy cooling method was built on the orchard's existing pressurised irrigation system and tested with sprayers, sprinklers and pulsing sprinklers during spring heatwaves.",
+     "s": "sx-avocado-canopy-2022",
+     "q": [
+      "sprinkler-based canopy cooling method that uses the existing pressurized irrigation system"
+     ]
+    },
+    {
+     "k": "outcome",
+     "basis": "measured",
+     "t": "In avocado orchards in a semi-arid region, the system cut leaf temperature by about 10°C, and the authors report higher yields.",
+     "s": "sx-avocado-canopy-2022",
+     "q": [
+      "reduced leaf temperatures by approximately 10 °C",
+      "drought stress and increasing yields"
+     ],
+     "place": "semi-arid Mediterranean orchards",
+     "design": "field experiments"
+    },
+    {
+     "k": "outcome",
+     "basis": "measured",
+     "t": "Over three seasons in a Hass avocado orchard, overhead cooling lowered foliage temperature by 6 to 8°C and was followed by an average 42% yield increase over the next three years; sprinklers and sprayers performed alike.",
+     "s": "sx-avocado-canopy-2026",
+     "q": [
+      "over three consecutive seasons",
+      "reduced the foliage temperature by 6–8 °C",
+      "average 42% yield increase over the next 3 years",
+      "No significant differences were found between the sprinklers and sprayer"
+     ],
+     "place": "Hass avocado orchard",
+     "design": "field evaluation, three seasons"
+    },
+    {
+     "k": "outcome",
+     "basis": "measured",
+     "t": "In a two-year field study in semi-arid apple orchards, micro-spray misting within the canopy lowered average canopy temperature by 4.3°C.",
+     "s": "sx-apple-mist-canopy",
+     "q": [
+      "two-year field study",
+      "reducing average canopy temperature by 4.3 °C",
+      "semi-arid apple"
+     ],
+     "place": "semi-arid apple orchards",
+     "design": "field study, two years"
+    }
+   ],
+   "limits": "Needs water and a pressurised irrigation system during the hottest days, when water may be scarce; salty water can damage leaves unless the system is adjusted. The studies are in dry, windy orchards and do not show the same benefit in humid heat. Yield gains were measured in avocado and apple and do not transfer as figures to other crops.",
+   "nearest": [
+    "passive_crop_shade_nets",
+    "passive_organic_soil_mulch"
+   ],
+   "distinct": "Cools the canopy with evaporating water during a heatwave; shade nets block sun all season and mulch keeps soil moisture.",
+   "single_source_reason": null,
+   "batch": "b01"
+  },
+  {
+   "id": "sx_crop_particle_film",
+   "fp": {
+    "hazard": "crop heat and sunburn",
+    "action": "spray a reflective mineral film on leaves and fruit",
+    "mechanism": "reflection of sunlight",
+    "delivery": "foliar spray",
+    "result": "fruit dehydration, yield"
+   },
+   "name": "Reflective mineral particle films (such as kaolin) on fruit crops",
+   "mode": "passive",
+   "domain": "13-crops",
+   "action": "Spray a fine white mineral film, such as kaolin clay, on leaves and fruit before and during the hottest weeks.",
+   "harm": "Strong sun and high temperatures scorch fruit, dry out berries and reduce yield and quality.",
+   "mechanism": "The white film reflects part of the sunlight, lowering the heat load on leaves and fruit.",
+   "actor": [
+    "agri"
+   ],
+   "setting": [
+    "farms"
+   ],
+   "people": [
+    "fruit growers"
+   ],
+   "climates": [
+    "hot-dry"
+   ],
+   "needs": {
+    "water": "yes",
+    "power": "no"
+   },
+   "claims": [
+    {
+     "k": "outcome",
+     "basis": "measured",
+     "t": "In grapevines in Sicily, films of calcined kaolin or basalt powder improved yield components against untreated vines, mainly by reducing berry dehydration and keeping bunch and berry mass, without changing ripeness.",
+     "s": "sx-grape-particle-film",
+     "q": [
+      "calcined kaolin and basalt powder",
+      "reducing berry dehydration and maintaining bunch and berry mass",
+      "without altering technological maturity"
+     ],
+     "place": "Sicily, Italy",
+     "design": "field trial"
+    },
+    {
+     "k": "outcome",
+     "basis": "measured",
+     "t": "In rainfed olive trees at three Greek sites, the authors found kaolin the most effective treatment at two sites, and note that results depended strongly on site conditions and cultivar.",
+     "s": "sx-olive-particle-film",
+     "q": [
+      "three Greek sites",
+      "K proved most effective at the other two sites",
+      "strongly influenced by both environmental conditions and cultivar"
+     ],
+     "place": "Greece",
+     "design": "field trials, three sites"
+    },
+    {
+     "k": "does",
+     "t": "In dragon fruit, kaolin at 5% was tested with a shade net and with other sprays; kaolin-based combinations reduced sunburn stress, and the two most effective combinations lowered canopy temperature by 4.2 to 5.1°C.",
+     "s": "sx-dragonfruit-kaolin",
+     "q": [
+      "kaolin (5%) with shade net",
+      "reducing canopy temperature by 4.2–5.1 °C",
+      "Kaolin-based treatments, particularly when combined with neem soap and microbial amendments"
+     ],
+     "place": "not stated",
+     "design": "field comparison"
+    }
+   ],
+   "limits": "Results differed by site, crop and cultivar, and the dragon fruit result comes from kaolin combined with other sprays, not kaolin alone. The film washes off in rain and needs reapplying; fruit may need washing before sale. Field trials so far are mainly in Mediterranean orchards.",
+   "nearest": [
+    "passive_crop_shade_nets",
+    "sx_orchard_canopy_cooling"
+   ],
+   "distinct": "A reflective coating on the plant itself, with no structure and no water during the heatwave; shade nets are a structure over the crop.",
+   "single_source_reason": null,
+   "batch": "b01"
+  },
+  {
+   "id": "sx_worker_cold_drink_ice_slurry",
+   "fp": {
+    "hazard": "worker heat strain",
+    "action": "drink ice slurry or cold fluid before or during work",
+    "mechanism": "internal heat sink",
+    "delivery": "workplace provision",
+    "result": "heat storage, core temperature"
+   },
+   "name": "Ice slurry or cold drinks for workers in the heat",
+   "mode": "practice",
+   "domain": "08-work",
+   "action": "Provide ice slurry or cold drinks to workers before and between bouts of work in hot conditions.",
+   "harm": "Heavy work in heat raises core temperature and heart strain and the risk of heat illness.",
+   "mechanism": "Ice and cold fluid absorb body heat as they warm inside the body, lowering the heat the body stores.",
+   "actor": [
+    "employer"
+   ],
+   "setting": [
+    "workplaces",
+    "outdoors"
+   ],
+   "people": [
+    "outdoor workers"
+   ],
+   "climates": [
+    "hot-dry",
+    "hot-humid"
+   ],
+   "needs": {
+    "water": "yes",
+    "power": "yes"
+   },
+   "claims": [
+    {
+     "k": "outcome",
+     "basis": "measured",
+     "t": "In a laboratory study of 20 young adults (ten women) doing work-rest cycles in dry heat at 40°C, ice slurry reduced the heat stored in the body compared with warm fluid, in women and men alike, though overall heat exchange with the air did not change.",
+     "s": "sx-ice-slurry-sex",
+     "q": [
+      "Twenty young adults (ten females",
+      "ice-slurry ingestion reduced cumulative heat storage",
+      "Whole-body heat exchange was unaffected by beverage temperature"
+     ],
+     "place": "laboratory",
+     "design": "laboratory crossover"
+    },
+    {
+     "k": "contrary",
+     "t": "In field experiments with outdoor workers in Japan in summer, 100 g of ice slurry before work made no measurable difference to heart rate, core temperature or how hot workers felt.",
+     "s": "sx-japan-ice-slurry",
+     "q": [
+      "100 g carbohydrate-electrolyte ice slurry",
+      "No significant differences were observed between the conditions",
+      "A low-volume pre-cooling strategy did not measurably modify these responses"
+     ],
+     "place": "Japan",
+     "design": "field experiments"
+    },
+    {
+     "k": "implemented",
+     "t": "Outdoor workers in Japan were given a pre-work ice slurry during their normal summer duties as part of a field evaluation.",
+     "s": "sx-japan-ice-slurry",
+     "q": [
+      "100 g carbohydrate-electrolyte ice slurry"
+     ],
+     "place": "Japan",
+     "design": "field experiments"
+    }
+   ],
+   "limits": "The benefit seen in the laboratory did not show in the one field study found, where a small amount was given once before work. Ice slurry needs a freezer or ice supply on site. Cold drinks add to, and never replace, enough water, rest and shade; this record sets no amount and is not medical advice.",
+   "nearest": [
+    "active_pcm_ice_vest",
+    "active_cooled_worker_rest_shelter"
+   ],
+   "distinct": "Cools from inside the body through what is drunk; vests and rest shelters cool the skin or the air around the worker.",
+   "single_source_reason": null,
+   "batch": "b01"
+  },
+  {
+   "id": "sx_ppe_recovery_cooling",
+   "fp": {
+    "hazard": "heat strain under protective clothing",
+    "action": "remove protective clothing and cool forearms between tasks",
+    "mechanism": "conductive and evaporative cooling",
+    "delivery": "recovery protocol",
+    "result": "core temperature, heart rate"
+   },
+   "name": "Recovery cooling between tasks for workers in heavy protective clothing",
+   "mode": "practice",
+   "domain": "08-work",
+   "action": "Between tasks, have workers in heavy protective clothing take it off and cool down with forearm immersion or towels, cool drinks and a fan or mist.",
+   "harm": "Protective clothing traps body heat, so core temperature keeps rising through repeated tasks in hot conditions.",
+   "mechanism": "Removing the clothing lets heat escape, and cool water on the forearms, cold drinks and moving air draw heat out during the break.",
+   "actor": [
+    "employer",
+    "emergency"
+   ],
+   "setting": [
+    "workplaces"
+   ],
+   "people": [
+    "firefighters",
+    "workers in protective clothing"
+   ],
+   "climates": [
+    "hot-dry",
+    "hot-humid"
+   ],
+   "needs": {
+    "water": "yes",
+    "power": "yes"
+   },
+   "claims": [
+    {
+     "k": "does",
+     "t": "Two recovery protocols were co-designed with firefighters: removing protective clothing, then either cool drinks, forearm immersion or towels and a fan, or ice slush drinks, cool forearm immersion or ice packs and a misting fan.",
+     "s": "sx-firefighter-recovery",
+     "q": [
+      "Recovery involved removal of protective clothing",
+      "cool-forearm immersion/ice packs, misting-fan"
+     ]
+    },
+    {
+     "k": "outcome",
+     "basis": "measured",
+     "t": "In a randomised crossover simulation with 14 firefighters in hot, humid conditions, both protocols lowered core temperature and heart rate after recovery compared with drinking ambient-temperature water; the authors say the results need confirming in the field.",
+     "s": "sx-firefighter-recovery",
+     "q": [
+      "14 firefighters",
+      "need to be extended to field conditions"
+     ],
+     "place": "simulation",
+     "design": "randomised crossover"
+    }
+   ],
+   "limits": "One simulation study with a small group; field results are not yet shown. Needs water, and for the stronger protocol ice and power, near the work. Taking off protective clothing is only possible where the hazard it protects against is absent during the break.",
+   "nearest": [
+    "active_cooled_worker_rest_shelter",
+    "active_circulating_liquid_vest"
+   ],
+   "distinct": "A short protocol between tasks built on taking protective clothing off; the rest shelter cools the air and the vest is worn during work.",
+   "single_source_reason": "One study found so far; the authors call for field confirmation.",
+   "batch": "b01"
+  },
+  {
+   "id": "sx_kitchen_electric_cooking",
+   "fp": {
+    "hazard": "cooks' heat exposure at combustion stoves",
+    "action": "replace combustion cooking with electric cooking",
+    "mechanism": "less heat released into the kitchen from burning fuel",
+    "delivery": "kitchen equipment change in institutional and commercial kitchens",
+    "result": "near-stove heat index"
+   },
+   "name": "Electric cooking in institutional and commercial kitchens to reduce cooks' heat exposure",
+   "mode": "practice",
+   "domain": "08-work",
+   "action": "Replace charcoal, wood or other combustion stoves with electric cooking appliances in institutional and commercial kitchens, and track kitchen heat before and after.",
+   "harm": "Cooks in kitchens that burn fuel can spend long hours in sustained heat from the stoves, on top of the weather.",
+   "mechanism": "An electric appliance puts less waste heat into the room than an open flame or charcoal stove for the same cooking.",
+   "actor": [
+    "employers"
+   ],
+   "setting": [
+    "work"
+   ],
+   "people": [
+    "cooks",
+    "kitchen workers"
+   ],
+   "climates": [
+    "hot-humid"
+   ],
+   "needs": {
+    "water": "no",
+    "power": "yes"
+   },
+   "claims": [
+    {
+     "k": "does",
+     "t": "Institutional and commercial cooks can face sustained heat from combustion cooking; a study followed three kitchens in Kampala, Uganda, before and after they began cooking with electricity.",
+     "s": "sx-kampala-ecooking-kitchens",
+     "q": [
+      "Institutional and commercial cooks may experience sustained heat exposure from combustion-based cooking",
+      "three purposively selected kitchens in Kampala, Uganda"
+     ],
+     "place": "Kampala, Uganda",
+     "design": "before-and-after case study"
+    },
+    {
+     "k": "outcome",
+     "basis": "measured",
+     "t": "On days with active electric cooking, the mean hourly heat index near the stove fell at all three kitchens, at one from about 33°C to 26°C, as measured with loggers.",
+     "s": "sx-kampala-ecooking-kitchens",
+     "q": [
+      "mean hourly near-stove HI fell from 33.26"
+     ],
+     "place": "Kampala, Uganda",
+     "design": "before-and-after case study"
+    }
+   ],
+   "limits": "An exploratory study of three kitchens chosen on purpose, measured one after another; the authors say workload differences, incomplete records and the lack of radiant, air speed and body measurements prevent reading the result as less heat strain for cooks. Heat index is a temperature and humidity screen, not a measure of heat stress. Electric cooking needs a reliable, affordable supply.",
+   "nearest": [
+    "nonphysical_workhour_changes",
+    "system_worksite_wbgt_action"
+   ],
+   "distinct": "Removes a heat source at the workplace itself; the nearest records change when people work or measure the heat they face.",
+   "single_source_reason": "One case study found so far; kept with its own limits, and a second study of kitchen heat after a change of fuel is sought.",
+   "batch": "b02"
+  },
+  {
+   "id": "sx_sowing_date_shift",
+   "fp": {
+    "hazard": "heat during grain filling",
+    "action": "move the sowing date",
+    "mechanism": "the sensitive crop stage falls in cooler weeks",
+    "delivery": "farm calendar and extension advice",
+    "result": "grain filling and yield"
+   },
+   "name": "Shift sowing dates so the crop's sensitive stage avoids the hottest weeks",
+   "mode": "practice",
+   "domain": "13-crops",
+   "action": "Advance or adjust the sowing date, using local trials or crop models, so that flowering and grain filling fall in cooler weeks.",
+   "harm": "High temperatures during grain filling shorten it and cut kernel weight and yield.",
+   "mechanism": "Changing the calendar moves the heat-sensitive crop stage away from the hottest part of the season; it does not cool the field.",
+   "actor": [
+    "agri"
+   ],
+   "setting": [
+    "farms"
+   ],
+   "people": [
+    "farmers",
+    "extension workers"
+   ],
+   "climates": [
+    "hot-dry",
+    "hot-humid"
+   ],
+   "needs": {
+    "water": "no",
+    "power": "no"
+   },
+   "claims": [
+    {
+     "k": "does",
+     "t": "A two-year field study in the North China Plain grew corn at four sowing dates to change the temperatures the crop met while filling grain.",
+     "s": "sx-corn-sowing-date-ncp",
+     "q": [
+      "four distinct sowing dates"
+     ],
+     "place": "Henan, North China Plain",
+     "design": "field study"
+    },
+    {
+     "k": "outcome",
+     "basis": "measured",
+     "t": "In the hotter year, yield was 8.7% lower; the authors conclude that sowing earlier lengthened grain filling, and recommend moving sowing from mid-June to late May there.",
+     "s": "sx-corn-sowing-date-ncp",
+     "q": [
+      "8.7% reduction in yield",
+      "early sowing could effectively prolong the active grain filling duration",
+      "advancing sowing dates from mid-June to late May is recommended"
+     ],
+     "place": "Henan, North China Plain",
+     "design": "field study"
+    },
+    {
+     "k": "outcome",
+     "basis": "modelled",
+     "t": "A modelling study for northwestern Bangladesh estimated the sowing windows that would best limit climate-related yield losses for wheat and maize, for example 1 to 7 November for wheat.",
+     "s": "sx-bangladesh-sowing-windows",
+     "q": [
+      "northwestern Bangladesh",
+      "prediction of optimum sowing windows for wheat and maize",
+      "optimal planting windows November 1"
+     ],
+     "place": "northwestern Bangladesh",
+     "design": "modelling study"
+    }
+   ],
+   "limits": "The best window is local: it depends on the crop, the variety, the rains and what else the field grows in the year, and an earlier date can bring other risks. One field study and one modelling study; the Bangladesh windows are model estimates, not a field result.",
+   "nearest": [
+    "sx_seed_priming_heat_stage",
+    "passive_crop_shade_nets"
+   ],
+   "distinct": "Changes when the crop is sown; seed priming changes the seed, and shade nets change the field.",
+   "single_source_reason": null,
+   "batch": "b02"
+  },
+  {
+   "id": "sx_produce_ice_pack_shipping",
+   "fp": {
+    "hazard": "fresh produce warming in transit",
+    "action": "pack produce with ice packs in insulated boxes after pre-cooling",
+    "mechanism": "stored cold in the box absorbs heat during the journey",
+    "delivery": "parcel and e-commerce logistics",
+    "result": "fruit-layer temperature and quality"
+   },
+   "name": "Insulated boxes with ice packs for produce sent by parcel",
+   "mode": "passive",
+   "domain": "16-food",
+   "action": "Ship pre-cooled fresh produce in insulated foam boxes with enough ice packs for the journey, choosing the pre-cooling temperature and the number of packs to the route.",
+   "harm": "Produce sent by parcel without refrigerated transport warms on the way and loses quality, and fungi grow faster on warm fruit.",
+   "mechanism": "The insulated box slows heat getting in, and the ice packs absorb what does; pre-cooling first means the box starts cold.",
+   "actor": [
+    "agri"
+   ],
+   "setting": [
+    "farms"
+   ],
+   "people": [
+    "fruit sellers",
+    "small producers selling online"
+   ],
+   "climates": [
+    "hot-humid"
+   ],
+   "needs": {
+    "water": "no",
+    "power": "yes"
+   },
+   "claims": [
+    {
+     "k": "does",
+     "t": "A foam container with ice packs is a common way to ship litchis through e-commerce; a study varied the number of ice packs, the pre-cooling temperature, the load and a foil liner.",
+     "s": "sx-litchi-ice-pack-logistics",
+     "q": [
+      "Foam container + ice pack"
+     ],
+     "design": "packaging experiment"
+    },
+    {
+     "k": "outcome",
+     "basis": "measured",
+     "t": "The pre-cooling temperature had a significant effect on the fruit-layer temperature in the box, and more ice packs slowed the loss of soluble solids over the first two days.",
+     "s": "sx-litchi-ice-pack-logistics",
+     "q": [
+      "the terminal pre-cooling temperature has a significant impact on the daily average temperature of the fruit layer",
+      "Increasing the number of ice packs could significantly reduce the decline rate of fruit soluble solids"
+     ],
+     "design": "packaging experiment"
+    }
+   ],
+   "limits": "One packaging experiment with one fruit. Ice packs need a freezer at the start, and foam boxes add waste unless they are reused. The study does not report losses or prices along a real delivery chain.",
+   "nearest": [
+    "sx_produce_precooling",
+    "system_freeze_preventive_transport"
+   ],
+   "distinct": "Keeps produce cold during a parcel journey after pre-cooling; the pre-cooling record removes field heat before the journey, and the vaccine carrier record is for medicines.",
+   "single_source_reason": "One study found so far; the pre-cooling finding it rests on is consistent with the separate pre-cooling record.",
+   "batch": "b02"
+  },
+  {
+   "id": "sx_produce_thermal_camera_check",
+   "fp": {
+    "hazard": "produce left warm after cooling or in storage",
+    "action": "check produce temperature with a low-cost smartphone thermal camera",
+    "mechanism": "temperature abuse is seen and corrected",
+    "delivery": "packhouse and cold-room routine",
+    "result": "measured produce temperature accuracy"
+   },
+   "name": "Low-cost thermal camera checks of produce cooling and cold storage",
+   "mode": "practice",
+   "domain": "16-food",
+   "action": "Use a smartphone thermal camera to check that produce has cooled after hydrocooling and stays cold in storage, and act on warm spots.",
+   "harm": "Produce that stays warm after harvest, or warms in storage, loses quality, and pathogens can multiply on it.",
+   "mechanism": "Seeing the temperature of the produce itself shows where cooling or storage has failed, so a handler can act.",
+   "actor": [
+    "agri"
+   ],
+   "setting": [
+    "farms"
+   ],
+   "people": [
+    "packhouse workers",
+    "cold-room operators"
+   ],
+   "climates": [
+    "hot-dry",
+    "hot-humid"
+   ],
+   "needs": {
+    "water": "no",
+    "power": "no"
+   },
+   "claims": [
+    {
+     "k": "does",
+     "t": "A study compared smartphone thermal cameras with conventional thermometers for measuring fresh produce during simulated hydrocooling and cold storage.",
+     "s": "sx-smartphone-ir-produce",
+     "q": [
+      "Smartphone-based infrared (SBIR) cameras"
+     ],
+     "design": "laboratory comparison"
+    },
+    {
+     "k": "outcome",
+     "basis": "measured",
+     "t": "The smartphone cameras accurately recorded produce temperatures during simulated hydrocooling and cold storage, and the authors describe them as practical and cost-effective for this use.",
+     "s": "sx-smartphone-ir-produce",
+     "q": [
+      "SBIR cameras accurately acquired temperature profiles of fresh produce during simulated hydrocooling and cold storage",
+      "practical, easy-to-use, and cost-effective devices"
+     ],
+     "design": "laboratory comparison"
+    }
+   ],
+   "limits": "A laboratory comparison under simulated conditions; one camera brand performed better than the other. A camera reads surfaces, and measuring is only useful with a routine for what happens when produce is warm.",
+   "nearest": [
+    "sx_produce_precooling",
+    "system_indoor_heat_monitoring_action"
+   ],
+   "distinct": "Monitors the produce, not the room or people; the indoor monitoring record links room temperature to a protocol for people.",
+   "single_source_reason": "One study found so far.",
+   "batch": "b02"
+  },
+  {
+   "id": "sx_dairy_rumen_bolus_monitoring",
+   "fp": {
+    "hazard": "heat stress in dairy cows",
+    "action": "monitor each cow's internal temperature with a rumen bolus sensor",
+    "mechanism": "early detection against each cow's own baseline triggers cooling",
+    "delivery": "sensor and farm management software",
+    "result": "detection of heat stress"
+   },
+   "name": "Rumen bolus sensors to detect heat stress in individual dairy cows",
+   "mode": "practice",
+   "domain": "14-livestock",
+   "action": "Give cows a rumen bolus sensor that records internal temperature continuously, calibrate alerts to each cow's own baseline and use them to target cooling.",
+   "harm": "Heat stress lowers milk yield and fertility and raises disease, and it can go unnoticed in individual cows until losses show.",
+   "mechanism": "A sensor in the rumen tracks temperature close to core body temperature, so a farmer can see which cows are heating up and cool them.",
+   "actor": [
+    "agri"
+   ],
+   "setting": [
+    "farms"
+   ],
+   "people": [
+    "dairy farmers",
+    "dairy cows"
+   ],
+   "climates": [
+    "hot-dry",
+    "hot-humid"
+   ],
+   "needs": {
+    "water": "no",
+    "power": "yes"
+   },
+   "claims": [
+    {
+     "k": "does",
+     "t": "Intraruminal bolus sensors give continuous access to reticuloruminal temperature over a cow's life, and a review describes their use for heat stress surveillance in dairy herds.",
+     "s": "sx-dairy-bolus-review",
+     "q": [
+      "Intraruminal bolus sensors",
+      "continuous, lifetime access to reticuloruminal temperature"
+     ],
+     "design": "narrative review"
+    },
+    {
+     "k": "does",
+     "t": "The review identifies calibrating to each cow's own baseline, rather than one fixed threshold, as a prerequisite for reliable detection that can target cooling.",
+     "s": "sx-dairy-bolus-review",
+     "q": [
+      "Individual baseline calibration-rather than fixed population thresholds-is identified as a prerequisite for reliable detection",
+      "enabling targeted cooling interventions"
+     ],
+     "design": "narrative review"
+    }
+   ],
+   "limits": "A narrative review, not an evaluation of outcomes on farms; it names drinking-water effects on the readings, sensor precision, communication reliability and the absence of standardized crossbreed validation as open problems. Detection protects animals only when it leads to cooling. Costs per cow may put this out of reach of small herds.",
+   "nearest": [
+    "sx_dairy_sprinkler_fan_cooling",
+    "system_indoor_heat_monitoring_action"
+   ],
+   "distinct": "Detects heat stress in individual animals; the sprinkler record is the cooling a detection would trigger.",
+   "single_source_reason": "One review found so far; it describes the evidence base rather than reporting farm outcomes, so the record carries no outcome claim.",
+   "batch": "b02"
+  },
+  {
+   "id": "sx_field_refrigerant_cooling_device",
+   "fp": {
+    "hazard": "exertional heat stroke where immersion is not possible",
+    "action": "cool the person with a portable refrigerant-based device",
+    "mechanism": "external conductive cooling from a refrigerated device",
+    "delivery": "field medical teams",
+    "result": "core temperature cooling rate"
+   },
+   "name": "Portable refrigerant-based cooling where cold-water immersion is not possible",
+   "mode": "active",
+   "domain": "11-health",
+   "action": "Equip field medical teams at events, worksites and training grounds with portable refrigerant-based external cooling for exertional hyperthermia where cold-water immersion cannot be set up.",
+   "harm": "Exertional heat stroke needs fast cooling, and the reference treatment, immersion in cold water, is not always possible in the field.",
+   "mechanism": "A device chilled by a refrigerant draws heat from the body surface faster than resting in the shade.",
+   "actor": [
+    "health"
+   ],
+   "setting": [
+    "work"
+   ],
+   "people": [
+    "field medical teams",
+    "workers",
+    "athletes",
+    "trainees"
+   ],
+   "climates": [
+    "hot-dry",
+    "hot-humid"
+   ],
+   "needs": {
+    "water": "no",
+    "power": "yes"
+   },
+   "claims": [
+    {
+     "k": "does",
+     "t": "Portable active cooling devices are used in the field where cold-water immersion, the reference treatment, is not feasible; a systematic review pooled 11 trials with 148 participants.",
+     "s": "sx-portable-active-cooling-ehs",
+     "q": [
+      "where cold-water immersion (the gold standard) is not feasible",
+      "148 participants) were included"
+     ],
+     "design": "systematic review and meta-analysis"
+    },
+    {
+     "k": "outcome",
+     "basis": "measured",
+     "t": "Devices using external refrigerant-based cooling cooled faster than passive cooling; wearable pre-cooling systems did not show better results than passive cooling.",
+     "s": "sx-portable-active-cooling-ehs",
+     "q": [
+      "external refrigerant-based cooling (type A) are more effective than passive cooling",
+      "Wearable pre-cooling systems (type B) do not demonstrate superior efficacy"
+     ],
+     "design": "systematic review and meta-analysis"
+    }
+   ],
+   "limits": "The trials were in adults with exercise-induced hyperthermia, mostly not in heat stroke patients; the difference in cooling rate was small. Cold-water immersion remains the reference in the review. This record documents an option for medical teams; it is not treatment advice, and clinical protocols decide care.",
+   "nearest": [
+    "sx_onsite_cold_water_immersion",
+    "active_pcm_ice_vest"
+   ],
+   "distinct": "A refrigerated device used where immersion is not possible; the cold-water immersion record is the reference treatment itself, and a cooling vest is worn during work to prevent strain.",
+   "single_source_reason": "One systematic review that pools 11 trials.",
+   "batch": "b02"
+  }
+ ],
+ "decisions": [
+  {
+   "cand": "Automated soaker control to save water in dairy cooling",
+   "decision": "merged",
+   "into": "sx_dairy_sprinkler_fan_cooling",
+   "reason": "A control refinement of the same evaporative cooling; recorded as a limit and water note on that record.",
+   "sources": [
+    "sx-dairy-smart-soakers"
+   ],
+   "batch": "b00"
+  },
+  {
+   "cand": "Municipal ordinance mandating rest breaks for construction workers",
+   "decision": "merged",
+   "into": "nonphysical_occupational_standard",
+   "reason": "An enforceable occupational duty; the Dallas evaluation (rate ratio 0.89, 95% CI 0.72-1.11) is a null-to-modest finding that strengthens the existing record rather than forming a new concept.",
+   "sources": [
+    "sx-dallas-rest-break"
+   ],
+   "batch": "b00"
+  },
+  {
+   "cand": "Medical surveillance of outdoor workers for heat illness",
+   "decision": "held",
+   "reason": "One retrospective before-after programme overview with a small change; raises privacy and discrimination questions that need occupational health authority evidence before admission.",
+   "sources": [
+    "sx-texas-hipp"
+   ],
+   "batch": "b00"
+  },
+  {
+   "cand": "Cool roof coating on government schools",
+   "decision": "duplicate",
+   "into": "passive_cool_roof_coating",
+   "reason": "Same action and mechanism in a different building type; a setting note, not a new intervention.",
+   "batch": "b00"
+  },
+  {
+   "cand": "Heat alert SMS in several languages",
+   "decision": "duplicate",
+   "into": "nonphysical_multilingual_migrant_access",
+   "reason": "Translation of one delivery mechanism is not a new intervention.",
+   "batch": "b00"
+  },
+  {
+   "cand": "Timely sowing of wheat to escape terminal heat",
+   "decision": "pending",
+   "reason": "Searches so far returned breeding and modelling papers, not a field evaluation of sowing dates; queued for a targeted search of extension and ICAR sources.",
+   "batch": "b00"
+  },
+  {
+   "cand": "Evaporative cooling pads with tunnel ventilation in poultry houses",
+   "decision": "pending",
+   "reason": "Reviews name it; a primary field evaluation is still to be found.",
+   "batch": "b00"
+  },
+  {
+   "cand": "Aeration and pond management for fish and shrimp in heat",
+   "decision": "pending",
+   "reason": "Searches returned disease and microbiome studies; queued for FAO and WorldFish sources.",
+   "batch": "b00"
+  },
+  {
+   "cand": "Drinking-water additive with betaine, vitamin C and herbal extracts for broilers",
+   "decision": "merged",
+   "into": "sx_poultry_betaine_feed",
+   "reason": "A commercial blend that includes betaine; the record covers the active ingredient, and a branded blend is not a new intervention.",
+   "sources": [],
+   "batch": "b01"
+  },
+  {
+   "cand": "Lower stocking density for broilers in hot seasons",
+   "decision": "pending",
+   "reason": "The study found compares stocking density without heat as the stated hazard; a heat-specific evaluation is still to be found.",
+   "sources": [],
+   "batch": "b01"
+  },
+  {
+   "cand": "Building cooling for lactating sows",
+   "decision": "pending",
+   "reason": "One observational study reports building cooling attenuated indoor heat stress but studies feed intake correlates, not the cooling itself.",
+   "sources": [],
+   "batch": "b01"
+  },
+  {
+   "cand": "Tailored heat risk communication for older adults",
+   "decision": "duplicate",
+   "into": "nonphysical_community_heat_education",
+   "reason": "Same action, information to change behaviour, for a different group; a setting note, not a new intervention.",
+   "batch": "b01"
+  },
+  {
+   "cand": "Heat-tolerant cattle breeds",
+   "decision": "pending",
+   "reason": "Searches found breed comparisons of physiology, not an evaluation of switching breeds on farms.",
+   "batch": "b01"
+  },
+  {
+   "cand": "Foliar glycine betaine on olive trees",
+   "decision": "held",
+   "reason": "Found effective at one of three sites in one study; a second evaluation is needed before it forms its own record.",
+   "sources": [
+    "sx-olive-particle-film"
+   ],
+   "batch": "b01"
+  },
+  {
+   "cand": "Fans, drinking water and a modified roof in garment factories",
+   "decision": "duplicate",
+   "into": "active_bldc_ceiling_fan",
+   "reason": "A randomised crossover trial of fans, drinking water, a roof modification and air conditioning, each already a record (fans, roof insulation, paid recovery with water); it is evidence for those records and a bundle, not a new intervention.",
+   "sources": [
+    "sx-garment-factory-cooling-trial"
+   ],
+   "batch": "b02"
+  },
+  {
+   "cand": "Cooling oasis (water, fans, dousing, towels) for indoor sawmill workers",
+   "decision": "duplicate",
+   "into": "active_wetted_garment_cooling",
+   "reason": "A combination of measures already recorded (wetted garments and towels, fans, paid recovery with water); bundles are not counted. The same trial's phase-change vest supports active_pcm_ice_vest.",
+   "sources": [
+    "sx-thai-sawmill-cooling"
+   ],
+   "batch": "b02"
+  },
+  {
+   "cand": "Water-use monitoring for cow cooling with artificial intelligence",
+   "decision": "merged",
+   "into": "sx_dairy_sprinkler_fan_cooling",
+   "reason": "A way of running the same sprinkler cooling more efficiently; a minor variant of that record.",
+   "sources": [],
+   "batch": "b02"
+  },
+  {
+   "cand": "Short-duration, early-maturing wheat varieties to escape terminal heat",
+   "decision": "pending",
+   "reason": "The source found is a narrative review of traits and trade-offs; a field evaluation of adopting such varieties is still to be found.",
+   "sources": [],
+   "batch": "b02"
+  },
+  {
+   "cand": "Low-pressure weather systems and poultry house temperature",
+   "decision": "rejected",
+   "reason": "Describes how weather systems change house conditions; not an action anyone takes.",
+   "sources": [],
+   "batch": "b02"
+  },
+  {
+   "cand": "Prehospital cold-water immersion and ice consistency in immersion tubs",
+   "decision": "merged",
+   "into": "sx_onsite_cold_water_immersion",
+   "reason": "The same action in a different setting, and a detail of how the tub is made up; variants of the existing record.",
+   "sources": [],
+   "batch": "b02"
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+---
+title: "Solar-reflective/light-coloured exterior walls"
+url: https://beattheheat.asia/solutions/passive_reflective_walls/
+updated: 2026-10-01
+licence: CC BY 4.0
+---
+
+> Higher solar reflectance reduces absorbed sunlight and subsequent wall heat storage.
+
+[Solutions library](https://beattheheat.asia/solutions/) · Passive cooling
+
+# Solar-reflective/light-coloured exterior walls
+
+Higher solar reflectance reduces absorbed sunlight and subsequent wall heat storage.
+
+Solar-reflective/light-coloured exterior wallsPassive coolingDry and humid heatMeasured in a studyPassive envelopeHigher solar reflectance reduces absorbed sunlight and subsequent wall heat storage.
+
+#### How it works
+
+Higher solar reflectance reduces absorbed sunlight and subsequent wall heat storage. Surface cooling is not equivalent to indoor air or health improvement.
+
+#### Dry or humid heat
+
+**Dry and humid heat**. Both: solar reflection does not rely on dry air; orientation, nearby reflection and wall insulation alter the result.
+
+#### What it has done
+
+- modelled Countywide albedo scenario produced about 0.2 °C lower July daily-average urban-canyon air temperature. Los Angeles County, USA, 2018 report. County-scale climate simulation; no occupied-household intervention sample. Limits: Modelled area-wide deployment; not indoor temperature or a coating guarantee. [LBNL Cool Walls research programme ](https://heatisland.lbl.gov/index.php/projects/cool-walls)
+
+#### What makes it work
+
+Design is checked against sun exposure, construction and use; safe installation and continuing access are agreed.
+
+#### What could stop it
+
+Screen permissions, insecure tenure, landlord–tenant incentives, unsafe access and installation quality.
+
+#### Rough cost
+
+Not publicly disclosed in reviewed sources; no global price inferred.
+
+#### Upkeep
+
+No transferable service life or maintenance interval verified. Proposed responsible party: owner or agreed maintenance provider; inspect fixings, surfaces and operability according to product/site requirements.
+
+#### Who acts
+
+City and local governments, Employers and businesses, Community and civil society groups, Schools and education authorities. Suggested, not commitments.
+
+#### Who pays
+
+Proposed options: property owner, public housing/education budget, employer or grant support; no financing commitment implied. Tenants cannot safely be assumed to finance capital improvements.
+
+#### Fairness and risks
+
+Assess affordability, tenant rights, gendered use of rooms and controls, disability access, privacy, fire escape and safe installation. No refrigerant is needed for the passive component; embodied impacts and disposal still require assessment. Check glare and reflected solar exposure to neighbours or pedestrians before whitening walls.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
+
+Can people actually use this?
+
+**Access requirements**: Design is checked against sun exposure, construction and use; More under “What makes it work”.
+
+**Costs in time, money or lost earnings**: See “Rough cost”.
+
+**Who does the additional work**: “No transferable service life or maintenance interval verified.” Whether that work is paid is not recorded here.
+
+**Who may be left out**: Assess affordability, tenant rights, gendered use of rooms and controls, disability access, privacy, fire escape and safe installation. More under “Fairness and risks”.
+
+**Who decides**: See “Who acts” (suggested, not commitments).
+
+**Who pays and maintains it**: Proposed options: property owner, public housing/education budget, employer or grant support; More under “Who pays”.
+
+No transferable service life or maintenance interval verified. More under “Upkeep”.
+
+**Evidence and uncertainties**: See “Known, inferred, uncertain”.
+
+##### Equity and access, from this record’s own wording
+
+- **Water, sanitation and privacy:** Names it as needed. “Assess affordability, tenant rights, gendered use of rooms and controls, disability access, privacy, fire escape and safe installation.” Fairness and risks
+- **Tenant protections:** Names it as needed. “Assess affordability, tenant rights, gendered use of rooms and controls, disability access, privacy, fire escape and safe installation.” Fairness and risks
+- **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
+
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+
+#### Where it has been tried
+
+- Measured in a study **Berkeley, California, USA, 2016 onward.** Wall-material weathering test, not a household programme. Material-exposure racks; specimen count not reported on page [LBNL Cool Walls research programme ](https://heatisland.lbl.gov/index.php/projects/cool-walls)
+- Measured in a study **Miami, Florida, USA, 2016 onward.** Humid-climate exposure test; no local indoor benefit reported. Material-exposure site; count not reported [LBNL Cool Walls research programme ](https://heatisland.lbl.gov/index.php/projects/cool-walls)
+
+#### Evidence
+
+- Measured in a study Natural-exposure testing examined wall-coating reflectance retention. [LBNL Cool Walls research programme ](https://heatisland.lbl.gov/index.php/projects/cool-walls)
+
+#### Moving it elsewhere
+
+Transfer the mechanism, not the reported effect size: check orientation, glazing/roof balance, ventilation, climate, occupancy and maintenance capacity.
+
+#### Known, inferred, uncertain
+
+**Known:** Source-specific thermal or design evidence is listed.
+
+**Inferred:** Taxonomy mappings, climate transfer and proposed responsibilities are analytical.
+
+**Uncertain:** Local costs, sustained occupied-building performance and distribution of benefits require verification.
+
+Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics)
+
+**How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
+
+[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+
+---
+Human edition: https://beattheheat.asia/solutions/passive_reflective_walls/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

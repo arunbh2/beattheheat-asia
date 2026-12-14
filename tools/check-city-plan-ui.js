@@ -27,6 +27,7 @@ const KEY = "bth-plan-v1", SKEY = "cs-solution-shortlist-v1", SECRET = "ZQXV syn
 const AK = ["nonphysical_clinic_readiness", "nonphysical_surge_referral", "system_health_critical_power", "nonphysical_impact_based_warning"];
 let STEP = "", LAST = null;
 const fails = [], ok = (c, m) => { if (!c) fails.push(m); };
+const TOTAL = require("../solutions/index.json").items.length;
 const REVIEW = `/plan/#review-solutions?city=akola&loop=clinic&ids=${AK[0]},${AK[1]}`;
 const quiet = ctx => ctx.addInitScript(() => { try { sessionStorage.setItem("bth-invite-v1", "1"); localStorage.setItem("bth-invite-v1", "1"); } catch (e) {} });
 
@@ -64,7 +65,7 @@ const quiet = ctx => ctx.addInitScript(() => { try { sessionStorage.setItem("bth
     await p.waitForURL(/\/solutions\/\?city=akola&loop=clinic/);
     STEP = ".sol-whyhere"; await p.waitForSelector(".sol-whyhere", { state: "attached" });
     const count = await p.textContent("#sol-count, .sol-count").catch(() => "");
-    const vis = await p.$$eval("details.sol", els => els.filter(e => !e.hidden).map(e => e.id));
+    const vis = await p.$$eval("#sol-list .sol-s[data-id]", els => els.map(e => e.getAttribute("data-id")));
     ok(JSON.stringify(vis) === JSON.stringify(AK) || (vis.length === 4 && AK.every(id => vis.includes(id))), `/solutions/?city=akola&loop=clinic: expected the four reference options, saw ${vis.join(",")}`);
     ok(/Showing 4 of 4 options linked to Akola/.test(await p.evaluate(() => document.body.textContent)), `/solutions/?city=akola&loop=clinic: the count does not read "Showing 4 of 4 options linked to Akola" (${count})`);
     ok(/Akola, India/.test(await p.textContent("#city-view")), "/solutions/ city view: no \"Akola, India\" place line");
@@ -93,17 +94,17 @@ const quiet = ctx => ctx.addInitScript(() => { try { sessionStorage.setItem("bth
     // reload keeps the shortlist; Back and Forward keep the view
     await p.reload(); STEP = "#shortlist.is-on"; await p.waitForSelector("#shortlist.is-on");
     ok(await p.$$eval("#shortlist li", e => e.length) === 2, "shortlist: reload lost the shortlist");
+    // an old card link (/solutions/#id) lands on the record's own page and keeps the city
     await p.goto(BASE + "/solutions/?city=akola#passive_cool_roof_coating");
-    STEP = ".sol-hiddennote"; await p.waitForSelector(".sol-hiddennote");
-    ok(/Show this record/.test(await p.textContent(".sol-hiddennote")), "/solutions/?city=akola#passive_cool_roof_coating: no \"Show this record\" for a record outside the view");
-    await p.click(".sol-hiddennote button");
-    ok(await p.$eval("#passive_cool_roof_coating", e => !e.hidden && e.open), "\"Show this record\" did not show and open the record");
+    STEP = "record page"; await p.waitForURL(/\/solutions\/passive_cool_roof_coating\/\?city=akola/);
+    await p.waitForSelector("#passive_cool_roof_coating", { state: "attached" });
+    ok(await p.$eval("#passive_cool_roof_coating", e => !e.hidden), "/solutions/?city=akola#passive_cool_roof_coating: the record page does not show the record");
     await p.goBack(); await p.goForward();
     ok(errs.length === 0, "library: page errors " + errs.join(" | "));
     // unknown city and loop
     await p.goto(BASE + "/solutions/?city=atlantis");
     ok(/City not found/.test(await p.textContent("#city-view").catch(() => "")) || /City not found/.test(await p.evaluate(() => document.body.textContent)), "/solutions/?city=atlantis: no \"City not found\" message");
-    ok(await p.$$eval("details.sol", e => e.filter(x => !x.hidden).length) > 100, "/solutions/?city=atlantis: the full library is not shown");
+    ok(new RegExp("^" + TOTAL + " solutions").test((await p.textContent("#sol-count")).trim()) && await p.$$eval("#sol-list .sol-s", e => e.length) === Math.min(TOTAL, 24), "/solutions/?city=atlantis: the full library is not shown");
     await p.goto(BASE + "/solutions/?city=akola&loop=nope");
     ok(/Issue not found/.test(await p.evaluate(() => document.body.textContent)), "/solutions/?city=akola&loop=nope: no \"Issue not found\" message");
     await p.goto(BASE + "/solutions/");
@@ -295,7 +296,7 @@ const quiet = ctx => ctx.addInitScript(() => { try { sessionStorage.setItem("bth
   {
     const { ctx, p } = await page({ javaScriptEnabled: false });
     await p.goto(BASE + "/solutions/?city=akola&loop=clinic");
-    ok(await p.$$eval("details.sol", e => e.length) > 100, "/solutions/ without JavaScript: the cards are missing");
+    ok(await p.$$eval("#a-z a[href^='/solutions/']", e => e.length) >= TOTAL && await p.$$eval("#sol-list .sol-s", e => e.length) > 0, "/solutions/ without JavaScript: the summaries or the A to Z list are missing");
     await p.goto(BASE + "/plan/");
     ok(await p.$eval("#review-solutions", e => e.hidden), "/plan/ without JavaScript: the review section shows");
     await p.goto(BASE + "/cities/akola/");

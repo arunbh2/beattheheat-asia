@@ -1,0 +1,141 @@
+---
+title: "Ice thermal storage for cooling"
+url: https://beattheheat.asia/solutions/system_ice_thermal_storage/
+updated: 2026-10-01
+licence: CC BY 4.0
+---
+
+> A chiller freezes water when electricity is available or cheaper; melting ice later supplies cooling.
+
+[Solutions library](https://beattheheat.asia/solutions/) · Active cooling
+
+# Ice thermal storage for cooling
+
+A chiller freezes water when electricity is available or cheaper; melting ice later supplies cooling.
+
+Ice thermal storage for coolingActive coolingDry and humid heatReported, not evaluatedA chiller freezes water when electricity is available or cheaper; melting ice later supplies cooling.
+
+#### How it works
+
+A chiller freezes water when electricity is available or cheaper; melting ice later supplies cooling. Latent storage shifts production in time and is distinct from a chilled-water tank.
+
+#### Dry or humid heat
+
+**Dry and humid heat**. Both conditionally: equipment, humidity treatment, heat rejection and service arrangements would be worth designing for the local load.
+
+#### What it has done
+
+- reported Existing Marina Bay thermal-storage tanks were reported to contribute up to 11 MW of electrical load-curtailment capacity. Marina Bay, Singapore, 2022-08-29. Five thermal-storage tanks in the operating network. Limits: Capacity, not MWh saved. The separate George Street pilot was only announced; its original delivery date was superseded by later planning. [EMA/SP thermal-storage pilot announcement and existing tank demand response ](https://www.spgroup.com.sg/about-us/media-resources/news-and-media-releases/EMA-and-SP-Group-to-pilot-thermal-energy-storage-system-at-electricity-substation)
+
+#### Energy
+
+Charging a colder ice-making cycle can add electricity use; off-peak cost or demand savings are not proof of lower total energy.
+
+#### Refrigerant and emissions
+
+Water/ice is the storage medium, not the generating chiller refrigerant. Refrigerant and GWP would be worth obtaining from the actual charging plant; not disclosed for these examples.
+
+#### In a power cut
+
+Stored cooling may reduce compressor operation temporarily, but distribution pumps, fans and controls still need power. No outage duration verified.
+
+#### The cooling-trap risk
+
+Expanded cooling can increase energy demand, refrigerant emissions and heat rejection. What helps: Reduce cooling load first, select and maintain efficient systems, verify refrigerant management and affordable access.
+
+#### For the poorest
+
+No verified purchase/running-cost share of poor-household income. Public subsidy, aggregation or public-service provision would require explicit design.
+
+#### What makes it work
+
+Demand, load profiles, operating capability and payment responsibilities are established before procurement.
+
+#### What could stop it
+
+Screen for unsuitable demand, weak service contracts, unreliable utilities, capital constraints and lack of maintenance capability.
+
+#### Rough cost
+
+Project-specific installed and operating prices not publicly disclosed in the reviewed sources. No universal price or affordability claim inferred.
+
+#### Upkeep
+
+Assign qualified operators, water/refrigerant checks, controls maintenance and funded renewal. Published transferable service life and maintenance frequency not verified.
+
+#### Who acts
+
+City and local governments, Utilities and energy regulators, Employers and businesses, Development banks, donors and climate funds, Community and civil society groups. Suggested, not commitments.
+
+#### Who pays
+
+Proposed: contracted building owners/public institutions pay capital or service charges; providers or investors may finance assets. No funding commitment inferred.
+
+#### Fairness and risks
+
+Assess who can connect, who pays, tariff transparency, continuity for essential services, tenant protections, disability-accessible cooled spaces and gendered exposure. Building-level cooling does not automatically protect outdoor workers or neighbouring households. Tanks need space and capital; check who receives the cooling and who receives demand-response revenue. Charging on a carbon-intensive grid can offset emissions benefits.
+
+Can people actually use this?
+
+**Access requirements**: Demand, load profiles, operating capability and payment responsibilities are established before procurement. More under “What makes it work”.
+
+**Costs in time, money or lost earnings**: See “Rough cost”.
+
+No verified purchase/running-cost share of poor-household income.
+
+**Who does the additional work**: “Assign qualified operators, water/refrigerant checks, controls maintenance and funded renewal.” Whether that work is paid is not recorded here.
+
+**Who may be left out**: Assess who can connect, who pays, tariff transparency, continuity for essential services, tenant protections, disability-accessible cooled spaces… More under “Fairness and risks”.
+
+**Who decides**: See “Who acts” (suggested, not commitments).
+
+**Who pays and maintains it**: Proposed: contracted building owners/public institutions pay capital or service charges; More under “Who pays”.
+
+Assign qualified operators, water/refrigerant checks, controls maintenance and funded renewal. More under “Upkeep”.
+
+**Evidence and uncertainties**: See “Known, inferred, uncertain”.
+
+##### Equity and access, from this record’s own wording
+
+- **Accessible services and cooling:** Names it as needed. “Assess who can connect, who pays, tariff transparency, continuity for essential services, tenant protections, disability-accessible cooled spaces and gendered exposure.” Fairness and risks
+- **Tenant protections:** Names it as needed. “Assess who can connect, who pays, tariff transparency, continuity for essential services, tenant protections, disability-accessible cooled spaces and gendered exposure.” Fairness and risks
+- **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
+
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+
+#### Where it has been tried
+
+- Reported, not evaluated **Marina Bay, Singapore, 2022 report.** Operating demand-response capacity; do not count proposed George Street as completed. Five operating thermal-storage tanks [EMA/SP thermal-storage pilot announcement and existing tank demand response ](https://www.spgroup.com.sg/about-us/media-resources/news-and-media-releases/EMA-and-SP-Group-to-pilot-thermal-energy-storage-system-at-electricity-substation)
+- Reported, not evaluated **TCS software-development centre, India; city not named in report, 2015-08-03 report; installation date not disclosed.** Vendor describes adopted ice-storage tanks; exact location and current status require checking. One 70-acre centre reported [CALMAC vendor report: Indian thermal-storage installations ](https://www.calmac.com/energy-storage-article-thermal-energy-storage-sees-ongoing-development-in-india-1)
+
+#### Evidence
+
+- Reported, not evaluated Operator/regulator account describes existing storage participation and a separate proposed pilot. [EMA/SP thermal-storage pilot announcement and existing tank demand response ](https://www.spgroup.com.sg/about-us/media-resources/news-and-media-releases/EMA-and-SP-Group-to-pilot-thermal-energy-storage-system-at-electricity-substation)
+- Reported, not evaluated Vendor reports ice-storage use at an Indian TCS software-development centre; effects not independently evaluated. [CALMAC vendor report: Indian thermal-storage installations ](https://www.calmac.com/energy-storage-article-thermal-energy-storage-sees-ongoing-development-in-india-1)
+- Reported, not evaluated SP/PUB specifically identifies existing Marina Bay ice storage, separate from the proposed George Street plant. [SP/PUB demand-response release ](https://www.spgroup.com.sg/about-us/media-resources/news-and-media-releases/PUB-the-first-government-agency-to-participate-in-demand-response-programme--partners-SP-Group-to-bolster-grid-resilience)
+
+#### Moving it elsewhere
+
+Transfer the mechanism, not a published percentage. Reassess climate, occupancy, water, electricity mix, supplier capacity and affordable access.
+
+#### Other sources
+
+- [BEE district-cooling guidance report ](https://www.beeindia.gov.in/WriteReadData/L45218/1734437096.pdf)
+- [SP Group Marina Bay operating network and expansion update ](https://www.spgroup.com.sg/about-us/media-resources/news-and-media-releases/SP-Group-marks-20-years-of-MarinaBay-district-cooling-network-operations-with-plans-for-expansion)
+
+#### Known, inferred, uncertain
+
+**Known:** Source-specific installations and findings listed below.
+
+**Inferred:** Taxonomy links, proposed responsibilities and transfer considerations are analytical.
+
+**Uncertain:** Comparable full-life costs, independently verified savings, poor-household access and health effects often not published.
+
+Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Homes](https://beattheheat.asia/practical/#practical-homes) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+
+**How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
+
+[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+
+---
+Human edition: https://beattheheat.asia/solutions/system_ice_thermal_storage/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

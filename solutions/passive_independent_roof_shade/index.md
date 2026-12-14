@@ -1,0 +1,114 @@
+---
+title: "Independent over-roof shade, including ventilated PV shade"
+url: https://beattheheat.asia/solutions/passive_independent_roof_shade/
+updated: 2026-10-01
+licence: CC BY 4.0
+---
+
+> An elevated canopy intercepts solar radiation before it reaches the original roof.
+
+[Solutions library](https://beattheheat.asia/solutions/) · Passive cooling
+
+# Independent over-roof shade, including ventilated PV shade
+
+An elevated canopy intercepts solar radiation before it reaches the original roof.
+
+Independent over-roof shade, including ventilated PV shadePassive coolingDry and humid heatSimulation or testPassive envelopeAn elevated canopy intercepts solar radiation before it reaches the original roof.
+
+#### How it works
+
+An elevated canopy intercepts solar radiation before it reaches the original roof. A ventilated gap helps avoid trapping heated air; PV electricity production is separate from this passive shading function.
+
+#### Dry or humid heat
+
+**Dry and humid heat**. Both climates in principle; geometry, clear airflow and weather resistance govern transfer.
+
+#### What it has done
+
+- measured The roof surface beneath an experimental solar panel was cooler than the exposed grey reference during midday on most days; no numeric underlying-roof difference extracted. Shenzhen, China, December 2017–July 2018; published 2020. One rooftop experiment; one panel and comparison surfaces. Limits: Panel surface itself warmed at midday. Does not demonstrate lower neighbourhood air temperature or health benefit. [Chen et al., four roof surfaces, Shenzhen ](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2019JD031972)
+
+#### What makes it work
+
+Engineered attachment, spacing and roof access; for PV, include electrical safety and distinguish electricity benefit from passive cooling.
+
+#### What could stop it
+
+Wind uplift, extra load, conflicts with roof uses, tenure, fire access and heat trapped under a poorly ventilated cover.
+
+#### Rough cost
+
+Not publicly disclosed in reviewed sources; no universal price or cost saving inferred.
+
+#### Upkeep
+
+Roof owner/canopy operator maintains fixings, clearances, drainage and safe access. PV system maintenance is additional.
+
+#### Who acts
+
+City and local governments, Employers and businesses, Community and civil society groups, Schools and education authorities, Health authorities. Suggested, not commitments.
+
+#### Who pays
+
+Proposed: building owner or public-facility budget; grants/subsidies where occupants cannot afford capital or are tenants. These are funding options, not verified commitments.
+
+#### Fairness and risks
+
+Ask who owns roof space and who receives electricity/thermal benefits. Consider maintenance access, waste and possible hot upper surfaces; no zero-impact claim.
+
+**Cooling tier: Passive envelope.** Cooling tier, as Common Shade sorts it from the record's own words (an editorial label). In Ahmedabad's informal settlements a translucent roof made homes hotter: a passive measure depends on the roof it goes on. [The three tiers of cooling](https://beattheheat.asia/understand/cooling-trap/#tiers)
+
+Can people actually use this?
+
+**Access requirements**: Engineered attachment, spacing and roof access; More under “What makes it work”.
+
+**Costs in time, money or lost earnings**: See “Rough cost”.
+
+**Who does the additional work**: “Consider maintenance access, waste and possible hot upper surfaces;” Whether that work is paid is not recorded here.
+
+**Who may be left out**: Ask who owns roof space and who receives electricity/thermal benefits. More under “Fairness and risks”.
+
+**Who decides**: See “Who acts” (suggested, not commitments).
+
+**Who pays and maintains it**: Proposed: building owner or public-facility budget; More under “Who pays”.
+
+Roof owner/canopy operator maintains fixings, clearances, drainage and safe access. More under “Upkeep”.
+
+**Evidence and uncertainties**: See “Known, inferred, uncertain”.
+
+##### Equity and access, from this record’s own wording
+
+- **Tenant protections:** Names it as needed. “Wind uplift, extra load, conflicts with roof uses, tenure, fire access and heat trapped under a poorly ventilated cover.” What could stop it
+- **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
+
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+
+#### Where it has been tried
+
+- Simulation or test **Shenzhen, China, 2017–2018 campaign; publication 2020.** Panel shading provides an example of independent over-roof shading. One research-rooftop panel experiment [Chen et al., four roof surfaces, Shenzhen ](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2019JD031972)
+
+#### Evidence
+
+- Simulation or test Research rooftop measured both panel and underlying-surface temperature; shading cooled the underlying surface. [Chen et al., four roof surfaces, Shenzhen ](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2019JD031972)
+
+#### Moving it elsewhere
+
+Check roof assembly, occupation schedule, sun exposure, humidity, night temperatures, local material standards and tenure. Field thermal benefits do not establish medical benefit or eliminate need for other protection.
+
+#### Known, inferred, uncertain
+
+**Known:** Underlying-roof shading effect measured in one experiment.
+
+**Inferred:** Taxonomy links and proposed responsibilities identify plausible pathways; they are not measured cycle-breaking impacts.
+
+**Uncertain:** Installed lifecycle costs, long-term performance, health and income effects, and locally equitable access require verification.
+
+On the map, it can help break: [The displacement loop](https://beattheheat.asia/story/#loop-displacement)
+
+Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+
+**How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
+
+[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+
+---
+Human edition: https://beattheheat.asia/solutions/passive_independent_roof_shade/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

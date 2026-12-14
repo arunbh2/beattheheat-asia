@@ -32,6 +32,11 @@ function projection() {
     const r = s.rec;
     solutions[s.id] = { n: s.name, f: { evidence: M.hash([r.evidence, r.verification]), effect: M.hash(r.effect), cost: M.hash(r.cost), examples: M.hash(r.examples), sources: M.hash(r.sources) } };
   });
+  // the solutions added since December 2026: the same five fields, read from the claims each card shows
+  require("./solution-records.js").sxPublished().forEach(s => {
+    const c = s.claims.filter(x => x.shown), of = k => c.filter(x => x.k === k).map(x => x.t);
+    solutions[s.id] = { n: s.name, f: { evidence: M.hash(c.map(x => x.k + ":" + x.t)), effect: M.hash(of("outcome")), cost: M.hash(s.rec.cost || ""), examples: M.hash(of("implemented")), sources: M.hash([...new Set(c.map(x => x.s))]) } };
+  });
   const orgs = {};
   (D.ORGANISATIONS || []).forEach(o => { orgs[o.id] = { n: o.name, f: { name: M.hash(o.name), does: M.hash(o.does) } }; });
   const cycles = {}, st = J("evidence-map/studies.json").studies;

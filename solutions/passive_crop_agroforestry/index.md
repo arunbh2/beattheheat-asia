@@ -1,0 +1,114 @@
+---
+title: "Shade-tree agroforestry for crops"
+url: https://beattheheat.asia/solutions/passive_crop_agroforestry/
+updated: 2026-10-01
+licence: CC BY 4.0
+---
+
+> Tree canopies intercept sunlight and modify the crop microclimate.
+
+[Solutions library](https://beattheheat.asia/solutions/) · Passive cooling
+
+# Shade-tree agroforestry for crops
+
+Tree canopies intercept sunlight and modify the crop microclimate.
+
+Shade-tree agroforestry for cropsPassive coolingDry and humid heatMeasured in a studyTree canopies intercept sunlight and modify the crop microclimate.
+
+#### How it works
+
+Tree canopies intercept sunlight and modify the crop microclimate. Cooling and moisture effects depend on canopy structure and crop placement.
+
+#### Dry or humid heat
+
+**Dry and humid heat**. Both, conditionally. Studies document dry-season daytime moderation and humid coffee settings; species, canopy gaps, water competition and disease conditions need local assessment. Climate transfer is an analytical inference, not a universal suitability finding.
+
+#### What it has done
+
+- measured Air temperature ranged from 42.56°C in the treeless control to 38.44°C under Karanj in the Teak–Karanj treatment in the reported spatial comparison. Plandu/Churu experimental farm, Ranchi, India, 2021 measurements; published 2026. Five treatments, four replications; established 2016; sampling March–June at 15-day intervals. Limits: Not human heat exposure or crop-yield effect; different positions/treatments; do not present a universal 4.12°C cooling guarantee. [Khanna et al., multitier agroforestry, Indian Journal of Agroforestry 2026 ](https://epubs.icar.org.in/index.php/IJA/article/download/174495/66469/531438)
+
+#### What makes it work
+
+Crop light requirements and canopy arrangement are matched; benefit is checked at actual worker/crop positions.
+
+#### What could stop it
+
+Screen tenure, delayed canopy establishment, competition for light/water and lack of tree-care capacity.
+
+#### Rough cost
+
+Not publicly disclosed as separable cooling costs in reviewed sources; no global price inferred.
+
+#### Upkeep
+
+Establish responsibility for tree survival, pruning and replacement; no universal service life or schedule verified.
+
+#### Who acts
+
+Farmers’ organisations and agriculture agencies, Community and civil society groups, National governments. Suggested, not commitments.
+
+#### Who pays
+
+Proposed responsibility: landowner or employer, with grant/public support where needed. No financing commitment is implied.
+
+#### Fairness and risks
+
+Screen who can access the cooling, who controls land and finance, and who carries unpaid maintenance. Do not infer gender or disability outcomes from these thermal studies.
+
+Can people actually use this?
+
+**Access requirements**: Crop light requirements and canopy arrangement are matched; More under “What makes it work”.
+
+**Costs in time, money or lost earnings**: See “Rough cost”.
+
+**Who does the additional work**: “Screen who can access the cooling, who controls land and finance, and who carries unpaid maintenance.” Whether that work is paid is not recorded here.
+
+**Who may be left out**: Screen who can access the cooling, who controls land and finance, and who carries unpaid maintenance. More under “Fairness and risks”.
+
+**Who decides**: See “Who acts” (suggested, not commitments).
+
+**Who pays and maintains it**: Proposed responsibility: landowner or employer, with grant/public support where needed. More under “Who pays”.
+
+Establish responsibility for tree survival, pruning and replacement; More under “Upkeep”.
+
+**Evidence and uncertainties**: See “Known, inferred, uncertain”.
+
+##### Equity and access, from this record’s own wording
+
+- **Tenant protections:** Names it as needed. “Screen tenure, delayed canopy establishment, competition for light/water and lack of tree-care capacity.” What could stop it
+- **Not assessed** (not mentioned in this record): earnings protection, work-rest coverage, water, sanitation and privacy, accessible services and cooling, care-service continuity, confidential, non-punitive reporting, participation in decisions, operational funding, maternal and newborn provisions
+
+Read from the record’s published wording. “Includes it” means the solution’s own description names the provision; “names it as needed” means its fairness notes, conditions or barriers do; “not assessed” is not a finding that the provision is missing in practice.
+
+#### Where it has been tried
+
+- Measured in a study **Plandu/Churu, Ranchi, India, Established 2016; measurements 2021.** Teak/Karanj with pigeon pea or chickpea. Five treatments, four replications [Khanna et al., multitier agroforestry, Indian Journal of Agroforestry 2026 ](https://epubs.icar.org.in/index.php/IJA/article/download/174495/66469/531438)
+- Measured in a study **Pujon, Malang, East Java, Indonesia, Published 2024; observation dates not reported in abstract.** Coffee under pine, lamtoro and durian shade. Purposive farmer sample; number not reported in abstract [Triwanto et al., coffee agroforestry microclimate, Pujon 2024 ](https://irjems.org/irjems-v3i2p109.html)
+
+#### Evidence
+
+- Measured in a study A replicated field experiment measured canopy-linked microclimate; temperature varied with tree species and position. [Khanna et al., multitier agroforestry, Indian Journal of Agroforestry 2026 ](https://epubs.icar.org.in/index.php/IJA/article/download/174495/66469/531438)
+- Measured in a study Direct observation of coffee agroforestry in Pujon described shaded microclimates; no unshaded causal cooling estimate is extracted. [Triwanto et al., coffee agroforestry microclimate, Pujon 2024 ](https://irjems.org/irjems-v3i2p109.html)
+
+#### Moving it elsewhere
+
+In dry sites assess tree-water competition and establishment; humid sites require canopy/airflow and crop-disease checks. Species, crop, canopy maturity and actual worker positions change the outcome.
+
+#### Known, inferred, uncertain
+
+**Known:** Field microclimates differ under tree arrangements.
+
+**Inferred:** Appropriate shade may reduce exposure at work locations.
+
+**Uncertain:** Human health/income effects and affordable establishment/maintenance costs were not verified.
+
+On the map, it can help break: [The dry-soil loop](https://beattheheat.asia/story/#loop-soil) · [The groundwater loop](https://beattheheat.asia/story/#loop-pumping)
+
+Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+
+**How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
+
+[Back to the solutions library](https://beattheheat.asia/solutions/) · [Every solution, page by page](https://beattheheat.asia/solutions/all/) · [Your shortlist](https://beattheheat.asia/solutions/#compare)
+
+---
+Human edition: https://beattheheat.asia/solutions/passive_crop_agroforestry/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

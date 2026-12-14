@@ -40,3 +40,22 @@ Search aliases (each capability is found by these words in site search):
 - The homepage byte budget and its six task labels stay as they are unless the owner decides otherwise.
 - Never show a sample or prefilled assessment as an example; the brief rules out worked examples, demo data and impact claims.
 - Usability testing with real participants is pending: say so if a homepage line describes the tool.
+
+## Phase 5.25: the solutions library at scale
+
+Phase 5.25 did not change the homepage either. What a visitor can now do in the solutions library, for a Phase 5A entry to point at:
+
+| Question | Route | What the reader gets | Works without JavaScript |
+|---|---|---|---|
+| What are you trying to protect? | `/solutions/` | The landing: the question, shortcut chips, filters, the first 24 summaries and the A to Z list of every record | Yes: summaries and the A to Z list are in the HTML |
+| What exactly is this measure, and what is the evidence? | `/solutions/<id>/` | One record: its card, sources, limits and "Can people actually use this?" where assessed | Yes |
+| What is in the library, page by page? | `/solutions/all/` and `/solutions/all/<n>/` | A crawlable directory, 24 a page, with previous and next links | Yes |
+| Which measures can sit side by side in a school? | `/solutions/together/#schools` | Measures grouped by what each does in one setting, labelled an editorial reading, never counted, and not tested as a package | Yes |
+| Which options does the evidence for my city point to? | `/solutions/?city=<id>` | The city view from Phase 3 (unchanged) | Summaries show; the city filter needs the script |
+
+Notes for a homepage entry:
+
+- Counts come from `data/site/counts.json` (`solutions`), never typed. The figure includes only records whose sources passed the source check; batches waiting for the check are not counted anywhere.
+- Old addresses keep working: `/solutions/#<id>` has a real anchor in the A to Z list and the script sends it on to `/solutions/<id>/`, keeping `?city=` and `?loop=`; `#<id>-use` anchors remain for the October records.
+- The landing loads `/solutions/index.json` only when a reader searches or filters, and `/solutions/equity.json` only for the equity filter. Budgets and the 650 and 1,000 record fixtures are in `tools/check-solutions-scale.js`.
+- Pathways live in `tools/solution-pathways.js`. Schools come first; a new setting is one entry there, and the check fails if it names a record the library does not publish.
