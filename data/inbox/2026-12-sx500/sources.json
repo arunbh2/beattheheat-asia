@@ -231,5 +231,185 @@
    "increased during mHIPP, to 7.6 per 1,000 workers"
   ],
   "archive": "https://web.archive.org/web/20261214121437/https://www.ovid.com/jnls/joem/abstract/10.1097/jom.0000000000003051~outcomes-for-a-heat-illness-prevention-program-in-outdoor?redirectionsource=fulltextview"
+ },
+ {
+  "type": "source",
+  "id": "sx-broiler-betaine-cyclic",
+  "title": "Effects of dietary betaine as a potential choline substitute on growth performance, intestinal histomorphology, tissue malondialdehyde and hepatic HSP70 in broilers exposed to cyclic heat stress",
+  "publisher": "Poultry Science",
+  "year": 2026,
+  "url": "https://doi.org/10.1016/j.psj.2026.107791",
+  "doi": "10.1016/j.psj.2026.107791",
+  "kind": "study",
+  "where": "sx500 b01",
+  "expect": [
+   "Cyclic HS was applied from day 25 to 41 at 32 ± 1°C for 6 h daily",
+   "improved BWG and feed conversion ratio",
+   "mortality did not differ significantly among dietary treatments",
+   "higher betaine supplementation provided no additional benefit"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-layer-betaine-heat",
+  "title": "Effects of dietary betaine supplementation on the performance, egg quality, hematological parameters, and serum electrolytes of laying hens under heat stress",
+  "publisher": "Journal of Advanced Veterinary and Animal Research",
+  "year": 2026,
+  "url": "https://doi.org/10.5455/javar.2026.m1091",
+  "doi": "10.5455/javar.2026.m1091",
+  "kind": "study",
+  "where": "sx500 b01",
+  "expect": [
+   "128 Novogen Brown laying hens",
+   "improved egg quality and optimized serum electrolyte",
+   "reared under heat stress conditions"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-avocado-canopy-2022",
+  "title": "Canopy-cooling systems applied on avocado trees to mitigate heatwaves damages",
+  "publisher": "Scientific Reports",
+  "year": 2022,
+  "url": "https://doi.org/10.1038/s41598-022-16839-3",
+  "doi": "10.1038/s41598-022-16839-3",
+  "kind": "study",
+  "where": "sx500 b01",
+  "expect": [
+   "sprinkler-based canopy cooling method that uses the existing pressurized irrigation system",
+   "reduced leaf temperatures by approximately 10 °C",
+   "increasing yields by 8–12%",
+   "requires adjustments to avoid salt damage to the leaves"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-avocado-canopy-2026",
+  "title": "Evaluating Overhead Sprinklers and Sprayers for Heatwave Protection in Avocado Orchards",
+  "publisher": "Plants",
+  "year": 2026,
+  "url": "https://doi.org/10.3390/plants15101516",
+  "doi": "10.3390/plants15101516",
+  "kind": "study",
+  "where": "sx500 b01",
+  "expect": [
+   "over three consecutive seasons",
+   "reduced the foliage temperature by 6–8 °C",
+   "average 42% yield increase over the next 3 years",
+   "No significant differences were found between the sprinklers and sprayer"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-apple-mist-canopy",
+  "title": "Spatiotemporal optimization of micro-spray misting for orchard microclimate regulation and water-use efficiency",
+  "publisher": "Frontiers in Plant Science",
+  "year": 2026,
+  "url": "https://doi.org/10.3389/fpls.2026.1895726",
+  "doi": "10.3389/fpls.2026.1895726",
+  "kind": "study",
+  "where": "sx500 b01",
+  "expect": [
+   "two-year field study",
+   "reducing average canopy temperature by 4.3 °C",
+   "semi-arid apple"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-grape-particle-film",
+  "title": "Mineral Particle Films as Climate-Change Adaptation Tools: Impacts on Growth, Yield, and Stress Mitigation in Grapevines",
+  "publisher": "Plants",
+  "year": 2026,
+  "url": "https://doi.org/10.3390/plants15152346",
+  "doi": "10.3390/plants15152346",
+  "kind": "study",
+  "where": "sx500 b01",
+  "expect": [
+   "calcined kaolin and basalt powder",
+   "reducing berry dehydration and maintaining bunch and berry mass",
+   "without altering technological maturity"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-olive-particle-film",
+  "title": "Summer Stress Mitigation in Rainfed Olive Trees Across Multiple Sites: Comparative Effects on Yield and Oil Quality of Glycine Betaine, Kaolin and Calcium Carbonate",
+  "publisher": "Plants",
+  "year": 2026,
+  "url": "https://doi.org/10.3390/plants15091294",
+  "doi": "10.3390/plants15091294",
+  "kind": "study",
+  "where": "sx500 b01",
+  "expect": [
+   "three Greek sites",
+   "K proved most effective at the other two sites",
+   "strongly influenced by both environmental conditions and cultivar"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-dragonfruit-kaolin",
+  "title": "Sunburn mitigation in dragon fruit (Hylocereus spp.): unravelling genotype-specific physiological and biochemical responses",
+  "publisher": "Frontiers in Plant Science",
+  "year": 2025,
+  "url": "https://doi.org/10.3389/fpls.2025.1661147",
+  "doi": "10.3389/fpls.2025.1661147",
+  "kind": "study",
+  "where": "sx500 b01",
+  "expect": [
+   "kaolin (5%) with shade net",
+   "reducing canopy temperature by 4.2–5.1 °C",
+   "Kaolin-based treatments, particularly when combined with neem soap and microbial amendments"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-japan-ice-slurry",
+  "title": "Limited efficacy of low-volume ice slurry ingestion on physiological heat strain in Japanese outdoor workers during summer",
+  "publisher": "Annals of Human Biology",
+  "year": 2026,
+  "url": "https://doi.org/10.1080/03014460.2026.2705279",
+  "doi": "10.1080/03014460.2026.2705279",
+  "kind": "study",
+  "where": "sx500 b01",
+  "expect": [
+   "100 g carbohydrate-electrolyte ice slurry",
+   "No significant differences were observed between the conditions",
+   "A low-volume pre-cooling strategy did not measurably modify these responses"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-ice-slurry-sex",
+  "title": "Influence of Sex on Whole-Body Heat Exchange Following Cold Beverage Ingestion During Work-Rest Cycles in the Heat",
+  "publisher": "American Journal of Industrial Medicine",
+  "year": 2025,
+  "url": "https://doi.org/10.1002/ajim.70002",
+  "doi": "10.1002/ajim.70002",
+  "kind": "study",
+  "where": "sx500 b01",
+  "expect": [
+   "Twenty young adults (ten females",
+   "ice-slurry ingestion reduced cumulative heat storage",
+   "Whole-body heat exchange was unaffected by beverage temperature"
+  ]
+ },
+ {
+  "type": "source",
+  "id": "sx-firefighter-recovery",
+  "title": "Cooling strategies for firefighters: Effects on physiological, physical, and visuo-motor outcomes following fire-fighting tasks in the heat",
+  "publisher": "Journal of Thermal Biology",
+  "year": 2022,
+  "url": "https://doi.org/10.1016/j.jtherbio.2022.103236",
+  "doi": "10.1016/j.jtherbio.2022.103236",
+  "kind": "study",
+  "where": "sx500 b01",
+  "expect": [
+   "14 firefighters",
+   "Recovery involved removal of protective clothing",
+   "cool-forearm immersion/ice packs, misting-fan",
+   "need to be extended to field conditions"
+  ]
  }
 ]

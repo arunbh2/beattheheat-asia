@@ -29,7 +29,7 @@
  },
  "complete": false,
  "counts": {
-  "candidates_raw_leads": 103,
+  "candidates_raw_leads": 264,
   "screened": 14,
   "duplicate": 2,
   "merged": 2,
@@ -70,14 +70,9 @@
   "batch": "2026-12-sx500",
   "sources_staged": 14,
   "sources_checked": 14,
-  "claims_waiting_on": [
-   "sx-dairy-cyprus-bayes",
-   "sx-older-acceptability",
-   "sx-hri-ed-review",
-   "sx-tomato-stepwise-precool"
-  ]
+  "claims_waiting_on": []
  },
- "searches": 14,
+ "searches": 31,
  "duplicate_links": [
   {
    "cand": "Automated soaker control to save water in dairy cooling",
@@ -125,9 +120,9 @@
    "batch": "b00",
    "of": 6,
    "sampled": 5,
-   "claims_agree": 11,
-   "claims_differ": 2,
-   "claims_not_reread": 1,
+   "claims_agree": 13,
+   "claims_differ": 1,
+   "claims_not_reread": 0,
    "human_review": "pending"
   }
  ],

@@ -339,5 +339,82 @@
   "hits": 6,
   "screened": 4,
   "new_leads": 4
+ },
+ {
+  "n": 31,
+  "date": "2026-12-14",
+  "domain": "13-crops",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "evaporative cooling overhead sprinkler orchard canopy temperature heat",
+  "hits": 4,
+  "screened": 3,
+  "new_leads": 3
+ },
+ {
+  "n": 32,
+  "date": "2026-12-14",
+  "domain": "13-crops",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "foliar potassium application heat stress wheat grain yield field",
+  "hits": 606,
+  "screened": 3,
+  "new_leads": 3
+ },
+ {
+  "n": 33,
+  "date": "2026-12-14",
+  "domain": "14-livestock",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "pig heat stress floor cooling sows trial",
+  "hits": 46,
+  "screened": 3,
+  "new_leads": 3
+ },
+ {
+  "n": 34,
+  "date": "2026-12-14",
+  "domain": "14-livestock",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "poultry house evaporative cooling pad broiler mortality summer",
+  "hits": 21,
+  "screened": 3,
+  "new_leads": 0
+ },
+ {
+  "n": 35,
+  "date": "2026-12-14",
+  "domain": "12-warning",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "text message heat alert intervention randomized",
+  "hits": 329,
+  "screened": 3,
+  "new_leads": 1
+ },
+ {
+  "n": 36,
+  "date": "2026-12-14",
+  "domain": "09-schools",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "classroom ceiling fan students thermal comfort intervention",
+  "hits": 46,
+  "screened": 3,
+  "new_leads": 2
+ },
+ {
+  "n": 37,
+  "date": "2026-12-14",
+  "domain": "05-green-blue",
+  "repository": "Europe PMC",
+  "language": "en",
+  "query": "cool pavement shade sail playground surface temperature",
+  "hits": 0,
+  "screened": 0,
+  "new_leads": 0
  }
 ]

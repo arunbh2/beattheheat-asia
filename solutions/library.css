@@ -8,7 +8,8 @@
 .sol-sl { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 .sol-s { padding: var(--pad-std); background: #fff; border: 1px solid var(--line); border-radius: var(--r-md); content-visibility: auto; contain-intrinsic-size: auto 168px; }
 .sol-s__h { margin: 0 0 6px; font-size: var(--fs-18); line-height: 1.15; font-weight: 700; overflow-wrap: anywhere; }
-.sol-s__h a { color: var(--ink); text-decoration-color: var(--orange); text-underline-offset: 3px; }
+.sol-s__h a { position: relative; color: var(--ink); text-decoration-color: var(--orange); text-underline-offset: 3px; }
+.sol-s__h a::after { content: ""; position: absolute; inset: -4px -4px; }
 .sol-s__p { margin: 6px 0 0; font-size: var(--fs-14); line-height: 1.5; color: var(--grey-700); }
 .sol-s .sol-pick { margin: 10px 0 0; }
 .sol-s .sol-whyhere { margin-top: 10px; }

@@ -18,7 +18,8 @@ async function textOf(s) {
   if (s.doi) { const j = await get(`https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=${encodeURIComponent(`DOI:"${s.doi}"`)}&resultType=core&format=json`);
     try { const x = JSON.parse(j).resultList.result[0]; if (x) t = [x.title, x.authorString, x.abstractText].filter(Boolean).join(" ").replace(/<[^>]+>/g, " "); } catch (e) {} }
   if (!t) t = (await get(s.url || "https://doi.org/" + s.doi)).replace(/<(script|style)[\s\S]*?<\/\1>/gi, " ").replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&");
-  fs.writeFileSync(f, t); return t;
+  if (t.length > 400) fs.writeFileSync(f, t); // never cache a failed or redirect fetch
+  return t;
 }
 (async () => {
   const offline = process.argv.includes("--offline"), out = [], seen = new Map(); let bad = 0;

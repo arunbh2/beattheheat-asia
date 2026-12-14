@@ -19,7 +19,7 @@
     {
      "k": "outcome",
      "source": "sx-dairy-cyprus-bayes",
-     "shown": false,
+     "shown": true,
      "reread": "agrees",
      "quotes_missing": [],
      "numbers_missing": []
@@ -59,15 +59,10 @@
     {
      "k": "contrary",
      "source": "sx-older-acceptability",
-     "shown": false,
-     "reread": "differs: check by hand",
-     "quotes_missing": [
-      "130 older adults",
-      "several widely promoted water-based cooling strategies were reported as unacceptable despite high accessibility"
-     ],
-     "numbers_missing": [
-      "130"
-     ]
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
     }
    ]
   },
@@ -138,7 +133,10 @@
     {
      "k": "guidance",
      "source": "sx-hri-ed-review",
-     "reread": "not re-read: the source check captured no passage"
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
     },
     {
      "k": "implemented",

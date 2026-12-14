@@ -469,7 +469,8 @@
    "14-livestock"
   ],
   "queries": [
-   2
+   2,
+   34
   ]
  },
  "doi:10.1016/j.psj.2026.107819": {
@@ -518,7 +519,8 @@
   ],
   "queries": [
    2,
-   20
+   20,
+   34
   ]
  },
  "doi:10.1016/j.psj.2026.107314": {
@@ -566,7 +568,8 @@
    "14-livestock"
   ],
   "queries": [
-   2
+   2,
+   34
   ]
  },
  "doi:10.3390/ani14172554": {
@@ -1835,7 +1838,8 @@
    "09-schools"
   ],
   "queries": [
-   14
+   14,
+   36
   ]
  },
  "doi:10.1007/s40670-026-02889-z": {
@@ -2175,7 +2179,8 @@
   ],
   "queries": [
    15,
-   18
+   18,
+   35
   ]
  },
  "doi:10.3390/healthcare14223973": {
@@ -3265,7 +3270,8 @@
    "12-warning"
   ],
   "queries": [
-   18
+   18,
+   35
   ]
  },
  "doi:10.5334/aogh.5016": {
@@ -4242,6 +4248,198 @@
   ],
   "queries": [
    30
+  ]
+ },
+ "doi:10.3390/plants15101516": {
+  "title": "Evaluating Overhead Sprinklers and Sprayers for Heatwave Protection in Avocado Orchards.",
+  "year": 2026,
+  "journal": "Plants (Basel, Switzerland)",
+  "doi": "10.3390/plants15101516",
+  "pmid": "42197649",
+  "pmcid": "PMC13210729",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "13-crops"
+  ],
+  "queries": [
+   31
+  ]
+ },
+ "doi:10.3389/fpls.2026.1895726": {
+  "title": "Spatiotemporal optimization of micro-spray misting for orchard microclimate regulation and water-use efficiency in semi-arid apple orchards.",
+  "year": 2026,
+  "journal": "Frontiers in plant science",
+  "doi": "10.3389/fpls.2026.1895726",
+  "pmid": "42682654",
+  "pmcid": "PMC13529754",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "13-crops"
+  ],
+  "queries": [
+   31
+  ]
+ },
+ "doi:10.1038/s41598-022-16839-3": {
+  "title": "Canopy-cooling systems applied on avocado trees to mitigate heatwaves damages.",
+  "year": 2022,
+  "journal": "Scientific reports",
+  "doi": "10.1038/s41598-022-16839-3",
+  "pmid": "35869247",
+  "pmcid": "PMC9307795",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "13-crops"
+  ],
+  "queries": [
+   31
+  ]
+ },
+ "doi:10.3390/plants15213382": {
+  "title": "Biostimulant-Mediated Enhancement of Growth, Yield, and Abiotic Stress Tolerance in Wheat and Barley: Mechanisms, Research Gaps, and Future Perspectives.",
+  "year": 2026,
+  "journal": "Plants (Basel, Switzerland)",
+  "doi": "10.3390/plants15213382",
+  "pmid": "43028992",
+  "pmcid": "PMC13765963",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "13-crops"
+  ],
+  "queries": [
+   32
+  ]
+ },
+ "doi:10.3389/fpls.2026.1926064": {
+  "title": "Exogenous plant growth regulators alleviate natural high temperature stress after anthesis in wheat (&lt;i&gt;Triticum aestivum&lt;/i&gt; L.) by sustaining efficient photosynthesis and antioxidant defense responses.",
+  "year": 2026,
+  "journal": "Frontiers in plant science",
+  "doi": "10.3389/fpls.2026.1926064",
+  "pmid": "42856604",
+  "pmcid": "PMC13649509",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "13-crops"
+  ],
+  "queries": [
+   32
+  ]
+ },
+ "doi:10.3390/plants15213458": {
+  "title": "Recent Advances on PGPR, Beneficial Fungi, and Nanoparticles in Plant Abiotic Stress Tolerance: Current Evidence, Emerging Interactions, and Research Gaps.",
+  "year": 2026,
+  "journal": "Plants (Basel, Switzerland)",
+  "doi": "10.3390/plants15213458",
+  "pmid": "43029067",
+  "pmcid": "PMC13765585",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "13-crops"
+  ],
+  "queries": [
+   32
+  ]
+ },
+ "doi:10.3390/life16081306": {
+  "title": "Heat Stress, Indoor Microclimate, and Lactation Feed Intake in Commercial Mediterranean Sows: Parity Effects and a Daily Resolution Predictive Model.",
+  "year": 2026,
+  "journal": "Life (Basel, Switzerland)",
+  "doi": "10.3390/life16081306",
+  "pmid": "42652994",
+  "pmcid": "PMC13514657",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "14-livestock"
+  ],
+  "queries": [
+   33
+  ]
+ },
+ "doi:10.3390/ani16091353": {
+  "title": "Computer Vision Applied to the Analysis of Pig Behavior Patterns in an Air-Conditioned Environment.",
+  "year": 2026,
+  "journal": "Animals : an open access journal from MDPI",
+  "doi": "10.3390/ani16091353",
+  "pmid": "42121773",
+  "pmcid": "PMC13162668",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "14-livestock"
+  ],
+  "queries": [
+   33
+  ]
+ },
+ "doi:10.3390/ani16172690": {
+  "title": "The Effects of Vitamin D&lt;sub&gt;3&lt;/sub&gt; Supplementation in Late Gestation on Lactation Performance, Constipation and Intestinal Microbiota of Sows.",
+  "year": 2026,
+  "journal": "Animals : an open access journal from MDPI",
+  "doi": "10.3390/ani16172690",
+  "pmid": "42738479",
+  "pmcid": "PMC13564314",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "14-livestock"
+  ],
+  "queries": [
+   33
+  ]
+ },
+ "doi:10.1016/j.bjorl.2026.101903": {
+  "title": "Clinical practice guideline: sudden hearing loss ‒ The Brazilian taskforce (ABORL/SBO) 2026.",
+  "year": 2026,
+  "journal": "Brazilian journal of otorhinolaryngology",
+  "doi": "10.1016/j.bjorl.2026.101903",
+  "pmid": "42981831",
+  "pmcid": "PMC13757513",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "12-warning"
+  ],
+  "queries": [
+   35
+  ]
+ },
+ "doi:10.3389/fped.2026.1875263": {
+  "title": "Effectiveness of enhanced filtration interventions for improving indoor air quality in child-serving facilities.",
+  "year": 2026,
+  "journal": "Frontiers in pediatrics",
+  "doi": "10.3389/fped.2026.1875263",
+  "pmid": "42614430",
+  "pmcid": "PMC13481836",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "09-schools"
+  ],
+  "queries": [
+   36
+  ]
+ },
+ "doi:10.1016/j.mex.2025.103334": {
+  "title": "Air purifiers in classrooms: Effect on air quality, thermal comfort, lung function, and academic performance in a pragmatic controlled trial with counterbalanced crossover interventions.",
+  "year": 2025,
+  "journal": "MethodsX",
+  "doi": "10.1016/j.mex.2025.103334",
+  "pmid": "40352762",
+  "pmcid": "PMC12063149",
+  "src": "MED",
+  "lang": "eng",
+  "domains": [
+   "09-schools"
+  ],
+  "queries": [
+   36
   ]
  }
 }
