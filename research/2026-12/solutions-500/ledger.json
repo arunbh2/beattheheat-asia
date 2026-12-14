@@ -18,27 +18,29 @@
   "net_new_concepts": 500
  },
  "now": {
-  "eligible_published_ids": 148,
+  "eligible_published_ids": 151,
   "legacy_published": 131,
   "baseline_retired_or_unpublished": [],
-  "sx_published": 17
+  "sx_published": 20
  },
  "deficit": {
-  "eligible_ids": 483,
-  "net_new_concepts": 483
+  "eligible_ids": 480,
+  "net_new_concepts": 480
  },
  "complete": false,
  "counts": {
   "candidates_raw_leads": 276,
-  "screened": 37,
+  "screened": 100,
   "duplicate": 5,
-  "merged": 5,
-  "rejected": 1,
+  "merged": 6,
+  "enriched": 39,
+  "rejected": 2,
   "held": 2,
-  "pending": 7,
-  "accepted": 17,
+  "pending": 26,
+  "withdrawn": 0,
+  "accepted": 20,
   "awaiting_verification": 0,
-  "published": 17,
+  "published": 20,
   "live": null
  },
  "live": null,
@@ -106,15 +108,32 @@
     "sx_dairy_rumen_bolus_monitoring",
     "sx_field_refrigerant_cooling_device"
    ]
+  },
+  {
+   "batch": "b03",
+   "date": "2026-12-14",
+   "note": "Intake of six external research registers (schools, maternal care, informal livelihoods, water and sanitation): three new records (doorstep rations when early-childhood centres close for heat, sharing heavy household work in pregnancy, public drinking-water points in heatwaves); the rest enrich existing records, wait for primary evidence or were rejected",
+   "records": [
+    "sx_doorstep_rations_heat_closure",
+    "sx_household_task_sharing_pregnancy",
+    "sx_public_drinking_water_points"
+   ],
+   "decisions": 64,
+   "published": [
+    "sx_doorstep_rations_heat_closure",
+    "sx_household_task_sharing_pregnancy",
+    "sx_public_drinking_water_points"
+   ]
   }
  ],
  "verification": {
   "batch": "2026-12-sx500",
-  "sources_staged": 34,
-  "sources_checked": 34,
+  "sources_staged": 42,
+  "sources_checked": 42,
   "claims_waiting_on": [
    "sx-avocado-canopy-2022",
-   "sx-dairy-bolus-review"
+   "sx-dairy-bolus-review",
+   "sx-delhi-anganwadi-closure-ie"
   ]
  },
  "searches": 38,
@@ -178,13 +197,279 @@
    "decision": "merged",
    "into": "sx_onsite_cold_water_immersion",
    "batch": "b02"
+  },
+  {
+   "cand": "Doorstep or take-home ration substitution during heatwave closure of early-childhood centres",
+   "decision": "accepted",
+   "into": "sx_doorstep_rations_heat_closure",
+   "batch": "b03"
+  },
+  {
+   "cand": "Heat-safe school transport, shaded vehicle staging and supervised dismissal",
+   "decision": "enriched",
+   "into": "nonphysical_school_heat_operations",
+   "batch": "b03"
+  },
+  {
+   "cand": "School meal heat-spoilage checks and tiffin rules",
+   "decision": "enriched",
+   "into": "nonphysical_school_heat_operations",
+   "batch": "b03"
+  },
+  {
+   "cand": "No shifting of school cooling and flexible-learning costs onto parents",
+   "decision": "enriched",
+   "into": "nonphysical_learning_continuity",
+   "batch": "b03"
+  },
+  {
+   "cand": "Multi-tier heat-index and site-facility trigger for class suspension",
+   "decision": "enriched",
+   "into": "nonphysical_learning_continuity",
+   "batch": "b03"
+  },
+  {
+   "cand": "Satellite hotspot and school thermal-audit prioritisation",
+   "decision": "enriched",
+   "into": "nonphysical_vulnerability_targeting",
+   "batch": "b03"
+  },
+  {
+   "cand": "Student-led school heat-hotspot mapping with a reduction toolkit",
+   "decision": "enriched",
+   "into": "system_indoor_heat_monitoring_action",
+   "batch": "b03"
+  },
+  {
+   "cand": "Scheduled water bell, washroom readiness and exam-hall cooling",
+   "decision": "enriched",
+   "into": "nonphysical_school_heat_operations",
+   "batch": "b03"
+  },
+  {
+   "cand": "Cool-first transport-second field cooling for severe heat illness",
+   "decision": "enriched",
+   "into": "sx_onsite_cold_water_immersion",
+   "batch": "b03"
+  },
+  {
+   "cand": "Early-morning timing extended to early-childhood centres",
+   "decision": "enriched",
+   "into": "nonphysical_school_timetables",
+   "batch": "b03"
+  },
+  {
+   "cand": "Dual-use schools as community cooling shelters",
+   "decision": "enriched",
+   "into": "active_public_cooling_centre",
+   "batch": "b03"
+  },
+  {
+   "cand": "School heat action committees in ward and city heat plans",
+   "decision": "enriched",
+   "into": "nonphysical_heat_action_plan",
+   "batch": "b03"
+  },
+  {
+   "cand": "Household care-work redistribution via husbands and mothers-in-law",
+   "decision": "accepted",
+   "into": "sx_household_task_sharing_pregnancy",
+   "batch": "b03"
+  },
+  {
+   "cand": "Maternal, newborn and child heat-impact surveillance indicators",
+   "decision": "enriched",
+   "into": "nonphysical_heat_illness_surveillance",
+   "batch": "b03"
+  },
+  {
+   "cand": "Antenatal medication review and left-lateral first aid",
+   "decision": "enriched",
+   "into": "nonphysical_clinic_readiness",
+   "batch": "b03"
+  },
+  {
+   "cand": "Bottle-roof thermal mass at an early-childhood centre",
+   "decision": "enriched",
+   "into": "passive_low_energy_roof_pond",
+   "batch": "b03"
+  },
+  {
+   "cand": "Household thermal sensors linked to maternal advice",
+   "decision": "enriched",
+   "into": "system_indoor_heat_monitoring_action",
+   "batch": "b03"
+  },
+  {
+   "cand": "Distributed commercial rest-point network for mobile delivery workers",
+   "decision": "enriched",
+   "into": "active_cooled_worker_rest_shelter",
+   "batch": "b03"
+  },
+  {
+   "cand": "Platform-operator heat-safety code of practice for riders",
+   "decision": "enriched",
+   "into": "nonphysical_occupational_standard",
+   "batch": "b03"
+  },
+  {
+   "cand": "Evaporatively cooled mobile produce vending cart",
+   "decision": "enriched",
+   "into": "passive_brick_evaporative_chamber",
+   "batch": "b03"
+  },
+  {
+   "cand": "Member-owned first-loss climate welfare facility",
+   "decision": "merged",
+   "into": "nonphysical_basis_risk_fallback",
+   "batch": "b03"
+  },
+  {
+   "cand": "Singapore outdoor work heat measures extended to platform work",
+   "decision": "enriched",
+   "into": "nonphysical_occupational_standard",
+   "batch": "b03"
+  },
+  {
+   "cand": "PVA cooling vests for platform riders",
+   "decision": "enriched",
+   "into": "active_wetted_garment_cooling",
+   "batch": "b03"
+  },
+  {
+   "cand": "Smartphone warning reach among informal workers in Bangkok",
+   "decision": "enriched",
+   "into": "nonphysical_offline_warning",
+   "batch": "b03"
+  },
+  {
+   "cand": "Waste-worker schedule changes and income loss",
+   "decision": "enriched",
+   "into": "nonphysical_workhour_changes",
+   "batch": "b03"
+  },
+  {
+   "cand": "Solar-powered two-stage evaporative cooling vending cart",
+   "decision": "enriched",
+   "into": "passive_brick_evaporative_chamber",
+   "batch": "b03"
+  },
+  {
+   "cand": "Roadside gig-driver rest hubs with parking-enforcement exemption",
+   "decision": "enriched",
+   "into": "active_cooled_worker_rest_shelter",
+   "batch": "b03"
+  },
+  {
+   "cand": "Barriers to riders using platform rest points",
+   "decision": "enriched",
+   "into": "active_cooled_worker_rest_shelter",
+   "batch": "b03"
+  },
+  {
+   "cand": "Exclusion of self-employed and platform workers from heat standards",
+   "decision": "enriched",
+   "into": "nonphysical_occupational_standard",
+   "batch": "b03"
+  },
+  {
+   "cand": "Reach limits of smartphone heat warnings among informal workers",
+   "decision": "enriched",
+   "into": "nonphysical_impact_based_warning",
+   "batch": "b03"
+  },
+  {
+   "cand": "Shade gaps, layered umbrella cloths and produce shade for vendors",
+   "decision": "enriched",
+   "into": "passive_public_shade_structures",
+   "batch": "b03"
+  },
+  {
+   "cand": "Fiscal costing of heat-triggered cash transfers",
+   "decision": "enriched",
+   "into": "nonphysical_noninsurance_cash",
+   "batch": "b03"
+  },
+  {
+   "cand": "Income loss and debt from heat-induced hour cuts",
+   "decision": "enriched",
+   "into": "nonphysical_workhour_changes",
+   "batch": "b03"
+  },
+  {
+   "cand": "Public drinking-water kiosks and water ATMs at transit and heat hotspots",
+   "decision": "accepted",
+   "into": "sx_public_drinking_water_points",
+   "batch": "b03"
+  },
+  {
+   "cand": "Low-energy fan-and-ventilation public cooling centres",
+   "decision": "enriched",
+   "into": "active_public_cooling_centre",
+   "batch": "b03"
+  },
+  {
+   "cand": "Doorstep take-home rations for closed early-childhood centres",
+   "decision": "accepted",
+   "into": "sx_doorstep_rations_heat_closure",
+   "batch": "b03"
+  },
+  {
+   "cand": "Heat-season school meal spoilage control and tiffin advisory",
+   "decision": "enriched",
+   "into": "nonphysical_school_heat_operations",
+   "batch": "b03"
+  },
+  {
+   "cand": "Heat-safe exam-centre water, shaded waiting and first aid",
+   "decision": "enriched",
+   "into": "nonphysical_school_heat_operations",
+   "batch": "b03"
+  },
+  {
+   "cand": "School transport heat protocol with shaded parking",
+   "decision": "enriched",
+   "into": "nonphysical_school_heat_operations",
+   "batch": "b03"
+  },
+  {
+   "cand": "Participatory school heat audit linked to budgeted repairs",
+   "decision": "enriched",
+   "into": "system_indoor_heat_monitoring_action",
+   "batch": "b03"
+  },
+  {
+   "cand": "Water bell, buddy checks and washroom hygiene escalation",
+   "decision": "enriched",
+   "into": "nonphysical_school_heat_operations",
+   "batch": "b03"
+  },
+  {
+   "cand": "Gendered childcare burden, digital exclusion and budget gaps in school closures",
+   "decision": "enriched",
+   "into": "nonphysical_learning_continuity",
+   "batch": "b03"
+  },
+  {
+   "cand": "Ceiling fans under uninsulated tin school roofs and morning shifts",
+   "decision": "enriched",
+   "into": "nonphysical_school_timetables",
+   "batch": "b03"
+  },
+  {
+   "cand": "Four-tier heat-index school continuity continuum",
+   "decision": "enriched",
+   "into": "nonphysical_learning_continuity",
+   "batch": "b03"
   }
  ],
  "ids_ever": [
   "sx_crop_particle_film",
   "sx_dairy_rumen_bolus_monitoring",
   "sx_dairy_sprinkler_fan_cooling",
+  "sx_doorstep_rations_heat_closure",
   "sx_field_refrigerant_cooling_device",
+  "sx_household_task_sharing_pregnancy",
   "sx_kitchen_electric_cooking",
   "sx_livestock_feeding_time",
   "sx_onsite_cold_water_immersion",
@@ -194,6 +479,7 @@
   "sx_produce_ice_pack_shipping",
   "sx_produce_precooling",
   "sx_produce_thermal_camera_check",
+  "sx_public_drinking_water_points",
   "sx_seed_priming_heat_stage",
   "sx_skin_wetting_dry_heat",
   "sx_sowing_date_shift",
@@ -203,7 +489,9 @@
   "sx_crop_particle_film",
   "sx_dairy_rumen_bolus_monitoring",
   "sx_dairy_sprinkler_fan_cooling",
+  "sx_doorstep_rations_heat_closure",
   "sx_field_refrigerant_cooling_device",
+  "sx_household_task_sharing_pregnancy",
   "sx_kitchen_electric_cooking",
   "sx_livestock_feeding_time",
   "sx_onsite_cold_water_immersion",
@@ -213,6 +501,7 @@
   "sx_produce_ice_pack_shipping",
   "sx_produce_precooling",
   "sx_produce_thermal_camera_check",
+  "sx_public_drinking_water_points",
   "sx_seed_priming_heat_stage",
   "sx_skin_wetting_dry_heat",
   "sx_sowing_date_shift",
@@ -245,8 +534,17 @@
    "claims_differ": 0,
    "claims_not_reread": 0,
    "human_review": "pending"
+  },
+  {
+   "batch": "b03",
+   "of": 3,
+   "sampled": 3,
+   "claims_agree": 8,
+   "claims_differ": 1,
+   "claims_not_reread": 1,
+   "human_review": "pending"
   }
  ],
  "failures": [],
- "next": "Write batches/b03.js (about 25 records from the leads), then node stage.js, node assemble.js and verify-sources.yml"
+ "next": "Write batches/b04.js (about 25 records from the leads), then node stage.js, node assemble.js and verify-sources.yml"
 }

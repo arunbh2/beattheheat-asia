@@ -29,7 +29,7 @@ Where support could matter most, what works, and who could carry it to people.
 
 ## [What works, and how sure are we?](https://beattheheat.asia/solutions/)
 
-148 ways to protect people, each with its evidence, cost and limits.
+151 ways to protect people, each with its evidence, cost and limits.
 
 **Read first:** [Combinations that work together](https://beattheheat.asia/solutions/#packages) · [Blind spots](https://beattheheat.asia/solutions/#blind-spots)
 

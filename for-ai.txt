@@ -19,7 +19,7 @@ COUNTS (calculated at build time)
 - sources: 2,574
 - studies graded: 200
 - learning questions: 63
-- solutions: 148
+- solutions: 151
 - heat action plans verified: 147
 - schemes: 98
 - financial instruments: 36

@@ -1,0 +1,105 @@
+{
+ "batch": "b03",
+ "of": 3,
+ "method": "seeded 20% (at least 5), stratified by mode; claims re-read against the checked passages; same pipeline, not independent",
+ "human_review": "pending",
+ "records": [
+  {
+   "id": "sx_public_drinking_water_points",
+   "mode": "policy",
+   "claims": [
+    {
+     "k": "implemented",
+     "source": "sx-dhaka-heatwave-water-ds",
+     "shown": true,
+     "reread": "differs: check by hand",
+     "quotes_missing": [],
+     "numbers_missing": [
+      "2024"
+     ]
+    },
+    {
+     "k": "guidance",
+     "source": "sx-bhubaneswar-hap-2025",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    },
+    {
+     "k": "guidance",
+     "source": "sx-dhangadhi-hap-2025",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    },
+    {
+     "k": "contrary",
+     "source": "sx-delhi-water-audit-gp",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    }
+   ]
+  },
+  {
+   "id": "sx_household_task_sharing_pregnancy",
+   "mode": "practice",
+   "claims": [
+    {
+     "k": "implemented",
+     "source": "sx-kilifi-heat-pregnancy-pilot",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    },
+    {
+     "k": "outcome",
+     "source": "sx-kilifi-heat-pregnancy-pilot",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    },
+    {
+     "k": "contrary",
+     "source": "sx-kilifi-heat-pregnancy-pilot",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    },
+    {
+     "k": "contrary",
+     "source": "sx-kilifi-coping-formative",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    }
+   ]
+  },
+  {
+   "id": "sx_doorstep_rations_heat_closure",
+   "mode": "policy",
+   "claims": [
+    {
+     "k": "does",
+     "source": "sx-delhi-anganwadi-closure-it",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    },
+    {
+     "k": "does",
+     "source": "sx-delhi-anganwadi-closure-ie",
+     "reread": "not re-read: the source check captured no passage"
+    }
+   ]
+  }
+ ]
+}
