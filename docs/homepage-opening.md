@@ -4,7 +4,50 @@
 
 The five-act story, which was the homepage, moved whole to `/story/` (`story/index.html`, its opening, acts, films and map unchanged). Old addresses keep working: an inline script on the new homepage sends any `/#…` that is not one of its own bands to `/story/#…`, and links across the site point at `/story/#…`. The rules below about the opening now apply to the story's opening.
 
-The homepage (`/`) is built by `tools/build-home.js` from `tools/home-text.js`, with `home.css`. It answers three questions within seconds (authority, relevance, utility) in six bands:
+The homepage (`/`) is built by `tools/build-home.js` from `tools/home-text.js`, with `home.css`. It answers three questions within seconds (authority, relevance, utility).
+
+### Phase 5A (December 2026): the opening as a working surface
+
+The opening (`OPEN` and `MAP` in `tools/home-text.js`) holds, in reading order:
+- the regional label "South & Southeast Asia", with a link to `/my/` beside it
+- one h1, "Extreme heat in Asia", and the question "How can one hot day lead to lost wages, power cuts or crowded clinics?"
+- the search box, which hands what is typed to the header's search dialog and takes focus back when that dialog closes
+- the map captured at rest, the largest object on the screen, with "Open the interactive map" under it
+- four linked counts: cities, solutions, studies, sources. Each is read from `CITY_PROFILES` and `counts.json`; each label stays visible and its accessible name says what is counted.
+- six tasks in two columns
+- three named consequences (Lost wages, Power cuts, Crowded clinics); hovering or focusing one rings its dot on the map
+- "All N systems and how to read the map", a disclosure holding the caption, the systems and the text version of the map (`/the-web/`)
+
+The map button and the map's centre both go to `/story/#map-stage`; `#explore` stays the chapter's own address. On a desktop the grid is `minmax(0, 5fr) minmax(0, 7fr)`, with the map `min(100%, clamp(450px, calc(100svh - 306px), 720px))` wide. On a phone the map is `min(100%, clamp(224px, 37.5svh, 350px))`, and at 390 x 844 everything from the label to the counts fits in the first screen. The title shrinks with the width below 390px, so it stays on one line.
+
+**The workspace link.** It reads "My Common Shade", or "Continue my work" when this browser holds saved work. Both labels sit in one grid cell, so the change moves nothing. `tools/home-my.js` decides, using the rules of the stores themselves:
+- refs in `cs-my-v1`
+- saved listings, Signals records or searches
+- an assessment holding something a person entered (the fields `started()` reads in `plan/investment/core.js`)
+- a plan that `plan-state.js` reads as work, with that file loaded on demand only when a plan is stored
+
+The link always goes to `/my/`, carries the same counted name either way, shows nothing that was saved and writes nothing. `tools/check-home.js` runs the rule and the assessment's own reader over the same fixtures.
+
+**The bands below**, in order:
+1. the jump links and the short paths
+2. "What can you do with it?" (`#do`), opening on "What needs to keep working during extreme heat?" and Assess a heat investment, with its five tasks in a disclosure (open on wide screens), the school pathway (`/solutions/together/#schools`, shown only while that group exists) and then Plan, Fund and Brief
+3. "Explore heat by sector" (`#sectors`)
+4. "The scale of Common Shade" (`#scale`)
+5. "How far does the evidence go?" (`#evidence`)
+6. the day in the heat (`#day`), reached from the Heat Clock strip under the opening
+
+**Weight.** The page stays at or under 225,280 bytes and makes no new requests: no library index, capabilities file, `data.js` or `script.js`. To keep it there, the map snapshot writes empty shapes as self-closing, its dots carry only a `<title>`, the comments in the inline scripts live in the builder, and the task arrows are drawn with CSS.
+
+**Checks.** `tools/check-home.js` holds the contract and its negative fixtures. `tools/check-home-opening-ui.js` (browser, `--base`) covers:
+- the first screens at twelve sizes
+- the map stage, reached by the button and by a real press on the centre
+- the named consequences
+- five saved states, with nothing saved shown, sent or changed
+- the search hand-off
+- the jump links and the investment tasks
+- the requests a visit makes
+
+The bands as first published (12 December 2026):
 
 1. **Extreme heat in Asia**: the title (retitled from "wicked"; the story keeps that word one tap away), search, and the map itself, captured at rest from the interactive map by `tools/home-map/render.js` into `tools/home-map/map.svg` and inlined, every dot a link into `/story/`. The page loads no `data.js` or `script.js`.
 2. **The scale of Common Shade**: the collections and their counts, the same list as the exit card (`tools/collections.js`).

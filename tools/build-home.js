@@ -39,20 +39,42 @@ module.exports = function buildHome() {
   const links = [];
   const a = (href, text, cls, track, extra = "") => { links.push(href); return `<a${cls ? ` class="${cls}"` : ""} href="${href}"${track ? ` data-goatcounter-click="home-${track}"` : ""}${extra}>${text}</a>`; };
 
-  // 1. the opening
+  // 1. the opening (Phase 5A): who it is for and the reader's own work, the subject, the human question, search, the map
+  // with its one orange action, four linked measures, six tasks, three consequences named in the question, then the key.
+  // One copy of each action, in reading order; home.css places them in two columns from 960px.
+  const CNS = new Map(D.CONSEQUENCES.map(c => [c.id, c]));
+  const EG = T.MAP.eg.map(([t, id]) => { const c = CNS.get(id); if (!c) throw new Error(`build-home: MAP.eg names ${id}, which is not a consequence on the map (tools/home-text.js)`);
+    const s = SYS.find(x => x.id === c.sys); if (!s) throw new Error(`build-home: consequence ${id} sits in no system`); return { t, id, color: s.color }; });
+  if ((SVG.match(/href="\/story\/#map-stage" tabindex="-1" data-id="heat"/g) || []).length !== 1) throw new Error("build-home: the map's centre does not open /story/#map-stage. Run node tools/home-map/render.js, then rebuild.");
+  EG.forEach(e => { if (!SVG.includes(`data-id="${e.id}"`)) throw new Error(`build-home: the map picture has no dot for ${e.id}. Run node tools/home-map/render.js.`); });
+  links.push("/story/#map-stage");
+  const COUNT = { cities: D.CITY_PROFILES.length, solutions: C.solutions, studies: C.studies, sources: C.sources };
+  T.OPEN.counts.forEach(([, , k]) => { if (!Number.isInteger(COUNT[k])) throw new Error(`build-home: no figure for the measure ${k}`); });
+  const arrow = ' <span aria-hidden="true">→</span>';
   const open = `<section class="hp-open" aria-labelledby="hp-h"><div class="hp-in">
-<div class="hp-open__head"><p class="hp-k">${esc(T.OPEN.k)}</p><h1 class="hp-title" id="hp-h">${esc(T.OPEN.h)}</h1>
-<p class="hp-open__lede">${esc(T.OPEN.lede)}</p><p class="hp-open__sub">${esc(T.OPEN.sub)}</p></div>
+<div class="hp-lead"><div class="hp-id"><p class="hp-k">${esc(T.OPEN.k)}</p>${a(T.OPEN.my.href, `<span>${esc(T.OPEN.my.t)}</span><span>${esc(T.OPEN.my.back)}</span>${arrow}`, "hp-id__my", "my", " data-hp-my")}</div>
+<h1 class="hp-title" id="hp-h">${esc(T.OPEN.h)}</h1>
+<p class="hp-q">${esc(T.OPEN.q)}</p>
 <form class="hp-search" role="search" action="/sources/" data-hp-search><label class="hp-vh" for="hp-q">${esc(T.OPEN.searchLabel)}</label>
-<div class="hp-search__row"><input id="hp-q" name="q" type="search" placeholder="${esc(T.OPEN.searchHint)}" autocomplete="off" enterkeyhint="search"><button type="submit">${esc(T.OPEN.searchGo)}</button></div>
-<ul class="hp-try"><li>${esc(T.OPEN.tryK)}</li>${T.OPEN.tries.map(([t, u]) => `<li>${a(u, esc(t), "", "try")}</li>`).join("")}</ul></form>
-<ul class="hp-ways">${T.OPEN.ways.map(([u, t]) => `<li>${a(u, esc(t) + ' <span aria-hidden="true">→</span>', "", "way")}</li>`).join("")}</ul>
-<figure class="hp-fig" aria-labelledby="hp-map-cap"><div class="hp-fig__map" role="img" aria-label="${esc(T.MAP.label)}">${SVG}</div>
-<p class="hp-fig__go">${a("/story/#explore", esc(T.MAP.go), "btn btn--cta", "map")}</p>
-<figcaption class="hp-fig__cap" id="hp-map-cap">${esc(T.MAP.caption(nums))}</figcaption>
-<ul class="hp-sys" aria-label="${esc(T.MAP.sysK)}"><li class="hp-k">${esc(T.MAP.sysK)}</li>${SYS.map(s => `<li>${a(`/story/#${s.id}`, `<i style="--c:${s.color}" aria-hidden="true"></i><span>${esc(s.label)}</span>`, "", "system")}</li>`).join("")}</ul></figure>
+<div class="hp-search__row"><input id="hp-q" name="q" type="search" placeholder="${esc(T.OPEN.searchHint)}" autocomplete="off" enterkeyhint="search"><button type="submit">${esc(T.OPEN.searchGo)}</button></div></form></div>
+<figure class="hp-fig"><div class="hp-fig__map" role="img" aria-label="${esc(T.MAP.label)}">${SVG}</div>
+<p class="hp-fig__go">${a("/story/#map-stage", esc(T.MAP.go) + arrow, "btn btn--cta", "map")}</p></figure>
+<ul class="hp-counts">${T.OPEN.counts.map(([t, u, k, name]) => `<li>${a(u, `<b>${n(COUNT[k])}</b><span>${esc(t)}</span>`, "", "count", ` aria-label="${esc(name(n(COUNT[k])))}"`)}</li>`).join("")}</ul>
+<ul class="hp-tasks">${T.OPEN.tasks.map(([u, t]) => `<li>${a(u, `<span>${esc(t)}</span>`, "", "task")}</li>`).join("")}</ul>
+<div class="hp-eg"><p class="hp-k" id="hp-eg-k">${esc(T.MAP.egK)}</p><ul aria-labelledby="hp-eg-k">${EG.map(e => `<li>${a(`/story/#${e.id}`, `<i style="--c:${e.color}" aria-hidden="true"></i>${esc(e.t)}`, "", "example", ` data-eg="${e.id}"`)}</li>`).join("")}</ul></div>
+<details class="hp-key"><summary>${esc(T.MAP.key(nums.systems))}</summary>
+<p class="hp-fig__cap">${esc(T.MAP.caption(nums))}</p>
+<ul class="hp-sys" aria-label="${esc(T.MAP.sysK)}"><li class="hp-k">${esc(T.MAP.sysK)}</li>${SYS.map(s => `<li>${a(`/story/#${s.id}`, `<i style="--c:${s.color}" aria-hidden="true"></i><span>${esc(s.label)}</span>`, "", "system")}</li>`).join("")}</ul>
+<p class="hp-key__text">${a(T.MAP.text[0], esc(T.MAP.text[1]) + arrow, "hp-arrow", "map-text")}</p></details>
 </div></section>`;
-  links.push("/story/#explore");
+  // the three consequences ring their own dot on the picture while named (hover or keyboard focus); the dot is the map's own
+  const egStyle = `<style>${EG.map(e => `.hp-open:has([data-eg="${e.id}"]:is(:hover,:focus-visible)) .hm a[data-id="${e.id}"] circle`).join(",")}{stroke:var(--ink);stroke-width:14px;paint-order:stroke}</style>`;
+
+  // the way on from the opening: jump links to the bands below (the Heat Clock strip, when on, is the day's own shortcut)
+  const CLOCK_SW = !!(T.CLOCK && T.CLOCK.on);
+  const jump = `<nav class="hp-jump" aria-label="${esc(T.OPEN.jumpK)}"><div class="hp-in"><ul>${T.OPEN.jump(CLOCK_SW).filter(([id]) => !(CLOCK_SW && id === "day")).map(([id, t]) => `<li>${a("#" + id, esc(t), "", "jump")}</li>`).join("")}</ul>
+<p class="hp-intro">${esc(T.OPEN.line)} ${esc(T.OPEN.sub)}</p>
+<ul class="hp-try"><li>${esc(T.OPEN.tryK)}</li>${T.OPEN.tries.map(([t, u]) => `<li>${a(u, esc(t), "", "try")}</li>`).join("")}${T.OPEN.ways.map(([u, t]) => `<li>${a(u, esc(t) + arrow, "hp-arrow", "way")}</li>`).join("")}</ul></div></nav>`;
 
   // a band's head
   const head = (id, B, more) => `<div class="hp-head"><p class="hp-k">${esc(B.k)}</p><h2 class="hp-h" id="${id}-h">${esc(B.h)}</h2>${B.lede ? `<p class="hp-lede">${esc(B.lede)}</p>` : ""}${more || ""}</div>`;
@@ -84,7 +106,19 @@ module.exports = function buildHome() {
   LENSES.cards.forEach(c => { if (!T.SECTORS.sys[c.u]) throw new Error(`build-home: lens ${c.u} has no system in SECTORS.sys (tools/home-text.js)`); });
 
   // 4. what do you need to do
+  // the band opens on a decision: the heat investment check, its five tasks (one native disclosure, open on wide screens
+  // by a small script that respects the reader's own choice), and one school question while the schools group is published
+  const HI = require("./heat-investment-text.js"), L = T.DO.lead;
+  const caps = HI.CAPS.map(c => { const r = HI.ROUTES.find(x => x.key === c.key); const w = L.label[c.key];
+    if (!r || !w) throw new Error(`build-home: capability ${c.key} has no route or no label choice in DO.lead.label`); return [r.path, w === "h1" ? r.h1 : c.action]; });
+  if (!HI.ROUTES.some(r => r.path === L.go[0])) throw new Error(`build-home: ${L.go[0]} is not an investment route`);
+  const SCH = T.DO.school, schoolOn = require("./solution-pathways.js").pathways.some(p => p.id === SCH.group);
+  const school = schoolOn ? `<p class="hp-school">${a(SCH.href, esc(SCH.q) + arrow, "hp-arrow", "do-school")}<small>${esc(SCH.note)}</small></p>` : "";
+  const lead = `<div class="hp-inv"><div class="hp-inv__q"><p class="hp-inv__h">${esc(L.q)}</p><p>${esc(L.p)}</p>
+<p class="hp-inv__go">${a(L.go[0], esc(L.go[1]) + arrow, "hp-arrow", "do-invest")} <small>${esc(L.note)}</small></p>${school}</div>
+<details class="hp-inv__tasks" data-hp-open><summary>${esc(L.more)}</summary><ul>${caps.map(([u, t]) => `<li>${a(u, `<span>${esc(t)}</span>`, "", "do-invest-task")}</li>`).join("")}</ul></details></div>`;
   const doBand = `<section class="hp-band" id="do" aria-labelledby="do-h"><div class="hp-in">${head("do", T.DO)}
+${lead}
 <div class="hp-routes">${T.DO.routes({ solutions: n(C.solutions), heatTools: n(C.heatTools) }).map(r => `<section class="hp-route" aria-labelledby="hp-r-${r.id}"><p class="hp-k">${esc(r.k)}</p><h3 id="hp-r-${r.id}">${esc(r.h)}</h3><p>${esc(r.p)}</p>
 ${a(r.lead[0], esc(r.lead[1]), "btn", "do-" + r.id)}<ul>${r.more.map(([u, t]) => `<li>${a(u, esc(t), "", "do-" + r.id)}</li>`).join("")}</ul></section>`).join("")}</div>
 <p class="hp-my">${a(T.DO.my.href, esc(T.DO.my.t), "", "do-my")}: ${esc(T.DO.my.p)}</p>
@@ -160,6 +194,8 @@ ${goRow}
 
   // the homepage's ids: anything else in the address belonged to the old single-page homepage and now lives at /story/
   const IDS = ["main", "scale", "sectors", "do", "evidence", "day"];
+  // the saved-work question, written once in tools/home-my.js and inlined as text, so the check runs the same code
+  const MYW = require("./home-my.js").work.toString().replace(/\n\s*/g, "");
   const GC = (D.SITE_ANALYTICS || {}).goatcounter || "";
   const html = `<!DOCTYPE html>
 <html lang="en">
@@ -177,24 +213,35 @@ ${goRow}
 <link rel="stylesheet" href="/fonts/fonts.css?v=1">
 <link rel="stylesheet" href="/styles.css?v=${V}">
 <link rel="stylesheet" href="/home.css?v=${V}">${clockHead}${LIV ? LIV.head : ""}
+${egStyle}
 ${ld.map(j => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join("\n")}
 </head>
 <body class="home">
 <main id="main" class="hp">
 ${open}
-${strip}${scale}
+${jump}
+${strip}${doBand}
 ${sectors}
-${doBand}
+${scale}
 ${evidence}
 ${day}
 </main>
-<script>(function(){"use strict";
-/* the search box hands what is typed to the site's search (the header's search dialog, tools/site-nav.js) */
+${/* the search box hands what is typed to the site's search (the header's search dialog, tools/site-nav.js) */ ""}<script>(function(){"use strict";
 var f=document.querySelector("[data-hp-search]"),i=f&&f.querySelector("input");if(!f||!i)return;
-function go(){var b=document.querySelector("[data-csn-search]"),q;if(!b)return false;b.click();q=document.getElementById("csn-q");if(!q)return false;q.value=i.value;i.value="";q.dispatchEvent(new Event("input",{bubbles:true}));return true}
+function go(){var b=document.querySelector("[data-csn-search]"),q,d;if(!b)return false;b.click();q=document.getElementById("csn-q");if(!q)return false;q.value=i.value;i.value="";q.dispatchEvent(new Event("input",{bubbles:true}));d=q.closest("dialog");if(d)d.addEventListener("close",function(){setTimeout(function(){if(document.activeElement===document.body)i.focus({preventScroll:true})},0)},{once:true});return true}
 f.addEventListener("submit",function(e){if(go())e.preventDefault()});
 i.addEventListener("input",function(){if(i.value)go()});
 i.addEventListener("pointerdown",function(e){if(go())e.preventDefault()});
+})();</script>
+${/* the identity row's link reads "Continue my work" when this browser holds saved work (tools/home-my.js); both go to
+   /my/. Reads only; shows no saved detail. The five investment tasks open by themselves on wide screens. Comments stay
+   here in the builder, not in the page, so the homepage keeps under its limit */ ""}<script>(function(){"use strict";
+var a=document.querySelector("[data-hp-my]"),W=${MYW},P=0;
+function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function ps(cb){if(window.CS_PLAN_STATE)return cb(window.CS_PLAN_STATE);if(P)return P.push(cb);P=[cb];var s=document.createElement("script");s.src="/plan-state.js?v=${V}";s.onload=s.onerror=function(){var q=P;P=0;q.forEach(function(f){f(window.CS_PLAN_STATE)})};document.head.appendChild(s)}
+function run(){if(a)W(get,function(y){a.classList.toggle("is-back",!!y)},ps)}
+run();addEventListener("pageshow",function(e){if(e.persisted)run()});addEventListener("storage",run);
+var d=document.querySelector("[data-hp-open]");if(d&&matchMedia("(min-width: 960px)").matches)d.open=true;
 })();</script>${clockLoad}${LIV ? LIV.loader : ""}
 ${GC ? `<script>addEventListener("load",function(){var s=document.createElement("script");s.async=true;s.src="https://gc.zgo.at/count.js";s.dataset.goatcounter="https://${GC}.goatcounter.com/count";document.head.appendChild(s)})</script>` : ""}
 </body>

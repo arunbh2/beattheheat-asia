@@ -7,61 +7,97 @@ licence: CC BY 4.0
 
 > An open evidence platform on extreme heat in South and Southeast Asia: how heat breaks the systems people rely on, who it reaches first, and what helps.
 
-Common Shade · South and Southeast Asia
+South & Southeast Asia
+
+[My Common ShadeContinue my work](https://beattheheat.asia/my/)
 
 # Extreme heat in Asia
 
-How heat breaks the systems people rely on, who it reaches first, and what helps.
+How can one hot day lead to lost wages, power cuts or crowded clinics?
 
-An open evidence platform for city officials, health workers, unions, funders and researchers. Every claim names its source; where the evidence is thin, the pages say so.
+[Open the interactive map](https://beattheheat.asia/story/#map-stage)
 
-- [Read it as a story, in five acts](https://beattheheat.asia/story/)
-- [Short paths for your role](https://beattheheat.asia/paths/)
+- [25Cities](https://beattheheat.asia/cities/)
+- [151Solutions](https://beattheheat.asia/solutions/)
+- [200Studies](https://beattheheat.asia/evidence-map/)
+- [2,574Sources](https://beattheheat.asia/sources/)
 
-[Open the interactive map](https://beattheheat.asia/story/#explore)
+- [Find my city](https://beattheheat.asia/cities/)
+- [Compare solutions](https://beattheheat.asia/solutions/)
+- [Plan a response](https://beattheheat.asia/plan/)
+- [Find funding](https://beattheheat.asia/fund/)
+- [Check the evidence](https://beattheheat.asia/evidence-map/)
+- [Read the story](https://beattheheat.asia/story/)
 
+Follow one consequence
+
+- [All 10 systems and how to read the map
 Extreme heat at the centre, 10 systems around it, 92 consequences, 22 vicious cycles and 37 places where a cycle can be broken. Every link is sourced; where the evidence is thin, the map says so.
-
-- Start from a system
+Start from a system](https://beattheheat.asia/story/#lost)
 - -
 - -
 - -
 - -
-- -
+- [The same map as text, one consequence at a time](https://beattheheat.asia/the-web/)
 
 [The Heat Clock 02:00 · Dhaka Spend a minute](#day)
 
-Explore the evidence base
+What you can do
 
-## The scale of Common Shade
+## What can you do with it?
 
-One open evidence base, built source by source. Every figure opens its collection.
+Three routes from the evidence to a decision.
 
-### Understand heat
+What needs to keep working during extreme heat?
 
-- [92consequences mappedwith 22 vicious cycles and 37 ways to break them](https://beattheheat.asia/story/#explore)
-- [25city profilesand 7 country snapshots](https://beattheheat.asia/cities/)
-- [10heatwavesthat shaped South and Southeast Asia](https://beattheheat.asia/heatwaves/)
+Check who can use a proposed investment, compare options and decide what to measure.
 
-### The evidence
+[Assess a heat investment](https://beattheheat.asia/plan/investment/) Testing with practitioners is still pending.
 
-- [2,574sourcescited, every one listed](https://beattheheat.asia/sources/)
-- [200studies gradedcycle by cycle, on the evidence map](https://beattheheat.asia/evidence-map/)
-- [63learning questionsnobody has answered yet](https://beattheheat.asia/evidence-map/#questions)
-- [397report referencesthe Lancet Countdown 2026, in plain language](https://beattheheat.asia/lancet-countdown-2026/)
-- [208news headlinesand 71 articles studied for how heat is reported](https://beattheheat.asia/news/)
+[Which measures could work together at a school?](https://beattheheat.asia/solutions/together/#schools)The library groups these measures for comparison. It does not establish their combined effect.
 
-### What helps
+Choose a specific task
 
-- [151solutionseach with an evidence label](https://beattheheat.asia/solutions/)
-- [147heat action plansverified, from India](https://beattheheat.asia/resources/heat-action-plans/india/)
-- [5planning toolsfrom a week in the heat to a plan of your own](https://beattheheat.asia/guide/)
+- [Check who can use it](https://beattheheat.asia/plan/investment/gender/)
+- [Open a sector workbook](https://beattheheat.asia/plan/investment/sectors/)
+- [Compare investment options](https://beattheheat.asia/plan/investment/compare/)
+- [Can people act on a warning?](https://beattheheat.asia/plan/investment/warnings/)
+- [Choose what to measure](https://beattheheat.asia/plan/investment/indicators/)
 
-### Money and people
+Plan
 
-- [98schemesand 36 financial instruments, and whether they paid](https://beattheheat.asia/paying-when-heat-strikes/)
-- [192businessesand 78 funders in the heat economy](https://beattheheat.asia/heat-economy/)
-- [387organisationsmapped, each with a profile](https://beattheheat.asia/heat-network/)
+### Plan a response
+
+Turn the evidence into a heat plan for a city, a district or a country, step by step. What you enter stays in your browser.
+
+[Open the planning workbook](https://beattheheat.asia/plan/)
+- [National heat plan workbook](https://beattheheat.asia/plan/national/)
+- [151 solutions, each with its evidence and limits](https://beattheheat.asia/solutions/)
+- [35 tools in the Heat Tool Finder](https://beattheheat.asia/heat-tools/)
+
+Fund
+
+### Find funding, or make the case
+
+See who funds heat work, which calls are open, and how protection is paid for when heat strikes.
+
+[Open calls, grants, tenders and jobs](https://beattheheat.asia/opportunities/)
+- [The funding landscape](https://beattheheat.asia/heat-economy/money/#landscape)
+- [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/)
+- [Company giving and heat](https://beattheheat.asia/understand/csr/)
+
+Brief
+
+### Brief a colleague, a board or a minister
+
+Short, sourced material to carry into a meeting, ready to print, share or cite.
+
+[State of the field, the monthly briefing](https://beattheheat.asia/whats-new/)
+- [Printable sheets](https://beattheheat.asia/print/)
+- [Evidence packs for your own AI](https://beattheheat.asia/use-with-ai/)
+- [How to cite Common Shade](https://beattheheat.asia/cite/)
+
+[My Common Shade](https://beattheheat.asia/my/): Return to the places, evidence and decisions you saved in this browser.
 
 Where heat enters your world
 
@@ -102,46 +138,37 @@ What investors price, where capital is moving, and what markets cannot yet see.]
 
 [Every lens, side by side](https://beattheheat.asia/understand/#lenses)
 
-What you can do
+Explore the evidence base
 
-## What can you do with it?
+## The scale of Common Shade
 
-Three routes from the evidence to a decision.
+One open evidence base, built source by source. Every figure opens its collection.
 
-Plan
+### Understand heat
 
-### Plan a response
+- [92consequences mappedwith 22 vicious cycles and 37 ways to break them](https://beattheheat.asia/story/#explore)
+- [25city profilesand 7 country snapshots](https://beattheheat.asia/cities/)
+- [10heatwavesthat shaped South and Southeast Asia](https://beattheheat.asia/heatwaves/)
 
-Turn the evidence into a heat plan for a city, a district or a country, step by step. What you enter stays in your browser.
+### The evidence
 
-[Open the planning workbook](https://beattheheat.asia/plan/)
-- [National heat plan workbook](https://beattheheat.asia/plan/national/)
-- [151 solutions, each with its evidence and limits](https://beattheheat.asia/solutions/)
-- [35 tools in the Heat Tool Finder](https://beattheheat.asia/heat-tools/)
+- [2,574sourcescited, every one listed](https://beattheheat.asia/sources/)
+- [200studies gradedcycle by cycle, on the evidence map](https://beattheheat.asia/evidence-map/)
+- [63learning questionsnobody has answered yet](https://beattheheat.asia/evidence-map/#questions)
+- [397report referencesthe Lancet Countdown 2026, in plain language](https://beattheheat.asia/lancet-countdown-2026/)
+- [208news headlinesand 71 articles studied for how heat is reported](https://beattheheat.asia/news/)
 
-Fund
+### What helps
 
-### Find funding, or make the case
+- [151solutionseach with an evidence label](https://beattheheat.asia/solutions/)
+- [147heat action plansverified, from India](https://beattheheat.asia/resources/heat-action-plans/india/)
+- [5planning toolsfrom a week in the heat to a plan of your own](https://beattheheat.asia/guide/)
 
-See who funds heat work, which calls are open, and how protection is paid for when heat strikes.
+### Money and people
 
-[Open calls, grants, tenders and jobs](https://beattheheat.asia/opportunities/)
-- [The funding landscape](https://beattheheat.asia/heat-economy/money/#landscape)
-- [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/)
-- [Company giving and heat](https://beattheheat.asia/understand/csr/)
-
-Brief
-
-### Brief a colleague, a board or a minister
-
-Short, sourced material to carry into a meeting, ready to print, share or cite.
-
-[State of the field, the monthly briefing](https://beattheheat.asia/whats-new/)
-- [Printable sheets](https://beattheheat.asia/print/)
-- [Evidence packs for your own AI](https://beattheheat.asia/use-with-ai/)
-- [How to cite Common Shade](https://beattheheat.asia/cite/)
-
-[My Common Shade](https://beattheheat.asia/my/): Return to the places, evidence and decisions you saved in this browser.
+- [98schemesand 36 financial instruments, and whether they paid](https://beattheheat.asia/paying-when-heat-strikes/)
+- [192businessesand 78 funders in the heat economy](https://beattheheat.asia/heat-economy/)
+- [387organisationsmapped, each with a profile](https://beattheheat.asia/heat-network/)
 
 What we know and what we don't
 
