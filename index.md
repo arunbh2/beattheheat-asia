@@ -45,11 +45,11 @@ One open evidence base, built source by source. Every figure opens its collectio
 
 ### The evidence
 
-- [2,573sourcescited, every one listed](https://beattheheat.asia/sources/)
+- [2,574sourcescited, every one listed](https://beattheheat.asia/sources/)
 - [200studies gradedcycle by cycle, on the evidence map](https://beattheheat.asia/evidence-map/)
 - [63learning questionsnobody has answered yet](https://beattheheat.asia/evidence-map/#questions)
 - [397report referencesthe Lancet Countdown 2026, in plain language](https://beattheheat.asia/lancet-countdown-2026/)
-- [207news headlinesand 71 articles studied for how heat is reported](https://beattheheat.asia/news/)
+- [208news headlinesand 71 articles studied for how heat is reported](https://beattheheat.asia/news/)
 
 ### What helps
 
@@ -163,7 +163,7 @@ Source: Common Shade evidence map. [Download the studies (CSV)](https://beattheh
 
 ### 1,921 of the 2,988 sources put through an automated word-for-word check passed it
 
-The automated check covers the sources staged for it, a part of all 2,573 sources cited. Each is read for the exact words a claim rests on; a page that only opened is not evidence.
+The automated check covers the sources staged for it, a part of all 2,574 sources cited. Each is read for the exact words a claim rests on; a page that only opened is not evidence.
 
 **1,921**
 - **Not every word found, or the page could not be opened automatically**1,067**

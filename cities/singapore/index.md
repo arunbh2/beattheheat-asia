@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Singapore: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/singapore/
-updated: 2026-12-13
+updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
@@ -182,9 +182,9 @@ Workplace monitors found more heat stress than nearby weather stations reported.
 
 Headlines that name Singapore and speak of heat or El Niño, in English or the city's own language, as each outlet published them. Not reviewed by Common Shade and not translated: listed to help you follow the conversation, not as endorsements.
 
-- [Singapore year - end winter unlikely to be affected by El Nino : Experts – Asia News Network](https://asianews.network/singapores-year-end-winter-unlikely-to-be-affected-by-el-nino-experts/) asianews.network · 2026-11-30
+Not found yet: no headline in the last two weeks names Singapore and speaks of heat or El Niño in the sources read. This describes the news sources, not the city.
 
-List last changed 2026-12-06. Checked every six hours. [All heat news](https://beattheheat.asia/news/).
+List last changed 2026-12-14. Checked every six hours. [All heat news](https://beattheheat.asia/news/).
 
 How headlines are found
 
@@ -196,13 +196,13 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- Rain in the last 30 days326.3 mmModelled for one point; showers vary from street to street.
-- Reference evapotranspiration, last 7 days29.2 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Rain in the last 30 days312.2 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days29.8 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
 - Highest vapour pressure deficit, last 7 days2.47 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
-- Soil moisture in the top metre0.482 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- River flow at the nearest model river cell6.6 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
+- Soil moisture in the top metre0.483 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell4.13 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 12 December 2026; soil moisture for 12 December 2026 (it is published a few days behind); river flow for 13 December 2026.
+Weather to 13 December 2026; soil moisture for 13 December 2026 (it is published a few days behind); river flow for 14 December 2026.
 
 What these figures are not
 
@@ -410,7 +410,6 @@ Show every source and credit
 - [Cooling Singapore, citing Chow and Roth, 2006](https://www.thegpsc.org/sites/gpsc/files/cooling_singapore_-_digital_urban_climate_twin.pdf) thegpsc.org
 - [Esperon-Rodriguez et al., Nature Climate Change, 2022](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf) vibrantcitieslab.com
 - [NUS Project HeatSafe, 2024](https://medicine.nus.edu.sg/wp-content/uploads/2024/03/PRESS-RELEASE_Project-HeatSafe-18MAR2024-FOR-IMMEDIATE-RELEASE.pdf) medicine.nus.edu.sg
-- [Singapore year - end winter unlikely to be affected by El Nino : Experts – Asia News Network](https://asianews.network/singapores-year-end-winter-unlikely-to-be-affected-by-el-nino-experts/) asianews.network
 - [Weather data by Open-Meteo.com](https://open-meteo.com/) open-meteo.com
 - [terms](https://open-meteo.com/en/license) open-meteo.com
 - [River flow: GloFAS, Copernicus Emergency Management Service, read through the Open-Meteo Flood API](https://open-meteo.com/en/docs/flood-api) open-meteo.com
