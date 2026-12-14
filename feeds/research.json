@@ -1,8 +1,18 @@
 {
- "updated": "2026-12-13T21:59:07.829Z",
+ "updated": "2026-12-14T14:34:09.527Z",
  "days": 120,
  "source": "Europe PMC",
  "items": [
+  {
+   "title": "Road traffic deaths in relation to ambient temperature and urban heat: an exploratory longitudinal ecological study in Kolkata, India.",
+   "journal": "Journal of injury & violence research",
+   "date": "2026-12-14",
+   "doi": "",
+   "pmid": "43182658",
+   "preprint": false,
+   "url": "https://europepmc.org/article/MED/43182658",
+   "firstAuthor": "Roy S."
+  },
   {
    "title": "Heat stress drives contrasting redox shifts in temperate and tropical Drosophila melanogaster embryos.",
    "journal": "The Journal of experimental biology",
@@ -592,16 +602,6 @@
    "preprint": false,
    "url": "https://doi.org/10.1016/j.jtherbio.2026.104583",
    "firstAuthor": "Liu H"
-  },
-  {
-   "title": "Spatial differentiation and potential influencing factors of land-surface heat exposure based on street-view imagery: a case study of Luolong District, Luoyang.",
-   "journal": "Frontiers in public health",
-   "date": "2026-10-07",
-   "doi": "10.3389/fpubh.2026.1960954",
-   "pmid": "42909079",
-   "preprint": false,
-   "url": "https://doi.org/10.3389/fpubh.2026.1960954",
-   "firstAuthor": "Hu J"
   }
  ]
 }
