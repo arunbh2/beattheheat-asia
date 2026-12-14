@@ -1,0 +1,251 @@
+[
+ {
+  "type": "source",
+  "id": "hia-ta",
+  "title": "Investing in Resilience to Extreme Heat: Sector and Gender-Responsive Adaptation Solutions (technical assistance report, 59391-001)",
+  "publisher": "Asian Development Bank",
+  "year": 2025,
+  "url": "https://www.adb.org/sites/default/files/project-documents/59391/59391-001-tar-en.pdf",
+  "kind": "Technical assistance report",
+  "expect": [
+   "climate, sector, and gender assessments",
+   "gendered vulnerabilities, needs, and capacities",
+   "project-level climate, sector, and gender assessments",
+   "monitoring tool to track progress, learning",
+   "national consultations to discuss, validate",
+   "categorized gender equality objective",
+   "agriculture, urban, water, energy, transport, and health",
+   "into the design of two sector investment projects"
+  ],
+  "probe": [],
+  "note": "Staged for the heat investment assessment method (December 2026). Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hia-wp",
+  "title": "Extreme Heat in Asia and the Pacific: The Emerging Science and Its Implications (ADB Sustainable Development Working Paper 114)",
+  "publisher": "Asian Development Bank",
+  "year": 2025,
+  "url": "https://www.adb.org/sites/default/files/publication/1103016/sdwp-114-extreme-heat-asia-pacific.pdf",
+  "kind": "Working paper",
+  "expect": [
+   "Five Recommendations on Integrating Emerging Science",
+   "Key Terms Used to Describe Extreme Heat Impacts on Sectors",
+   "air temperature, humidity, radiative heat, and air movement",
+   "impact-based forecasting",
+   "compounding"
+  ],
+  "probe": [],
+  "note": "Staged for the heat investment assessment method (December 2026). Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hia-bh",
+  "title": "Beating the Heat: Investing in Pro-Poor Solutions for Urban Resilience",
+  "publisher": "Asian Development Bank",
+  "year": 2022,
+  "url": "https://www.adb.org/sites/default/files/publication/815696/beating-heat-pro-poor-solutions-urban-resilience.pdf",
+  "kind": "Report",
+  "expect": [
+   "individual and household, neighborhood, and city",
+   "Worker Productivity and Local Economy",
+   "maladaptation"
+  ],
+  "probe": [],
+  "note": "Staged for the heat investment assessment method (December 2026). Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hia-gb-mcda",
+  "title": "Use of Multi-Criteria Decision Analysis in options appraisal of economic cases (Green Book supplementary guidance)",
+  "publisher": "HM Treasury",
+  "year": 2024,
+  "url": "https://www.gov.uk/government/publications/green-book-supplementary-guidance-multi-criteria-decision-analysis/use-of-multi-criteria-decision-analysis-in-options-appraisal-of-economic-cases",
+  "kind": "Official guidance",
+  "expect": [
+   "Multi-Criteria Decision Analysis",
+   "longlist",
+   "sensitivity analysis",
+   "weight",
+   "swing",
+   "additive",
+   "preference independence",
+   "scoring"
+  ],
+  "probe": [
+   "swing",
+   "additive",
+   "preference independence",
+   "scoring"
+  ],
+  "note": "Staged for the heat investment assessment method (December 2026). Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hia-undrr-ewea",
+  "title": "Inclusive early warning early action: checklist and implementation guide",
+  "publisher": "UNDRR",
+  "year": 2023,
+  "url": "https://www.undrr.org/publication/documents-and-publications/inclusive-early-warning-early-action-checklist-and-0",
+  "kind": "Guidance",
+  "expect": [
+   "Inclusive early warning early action",
+   "checklist",
+   "disability",
+   "gender",
+   "risk knowledge",
+   "dissemination"
+  ],
+  "probe": [
+   "disability",
+   "gender",
+   "risk knowledge",
+   "dissemination"
+  ],
+  "note": "Staged for the heat investment assessment method (December 2026). Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hia-unfccc-mel",
+  "title": "Toolkit for Monitoring, Evaluation, and Learning for National Adaptation Plan Processes",
+  "publisher": "UNFCCC",
+  "year": 2024,
+  "url": "https://unfccc.int/topics/adaptation-and-resilience/resources/publications/toolkit-MEL-for-NAP-processes",
+  "kind": "Guidance",
+  "expect": [
+   "Monitoring, Evaluation, and Learning",
+   "National Adaptation Plan"
+  ],
+  "probe": [],
+  "note": "Staged for the heat investment assessment method (December 2026). Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hia-unfccc-mel-node",
+  "title": "Toolkit for Monitoring, Evaluation, and Learning for National Adaptation Plan Processes (UNFCCC publication page)",
+  "publisher": "UNFCCC",
+  "year": 2024,
+  "url": "https://unfccc.int/node/640222",
+  "kind": "Guidance",
+  "expect": [
+   "Monitoring, Evaluation, and Learning",
+   "National Adaptation Plan"
+  ],
+  "probe": [],
+  "note": "Staged for the heat investment assessment method (December 2026). Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hia-adb-gender",
+  "title": "Guidelines for Gender Mainstreaming Categories of ADB Projects",
+  "publisher": "Asian Development Bank",
+  "year": 2025,
+  "url": "https://www.adb.org/documents/guidelines-gender-mainstreaming-categories-adb-projects",
+  "kind": "Institutional guidelines",
+  "expect": [
+   "Gender Mainstreaming Categories",
+   "gender equity theme",
+   "effective gender mainstreaming",
+   "some gender elements",
+   "gender equality objective"
+  ],
+  "probe": [
+   "gender equity theme",
+   "effective gender mainstreaming",
+   "some gender elements",
+   "gender equality objective"
+  ],
+  "note": "Staged for the heat investment assessment method (December 2026). Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hia-adb-gender-pdf",
+  "title": "Guidelines for Gender Mainstreaming Categories of ADB Projects (PDF)",
+  "publisher": "Asian Development Bank",
+  "year": 2025,
+  "url": "https://www.adb.org/sites/default/files/institutional-document/33623/guidelines-gender-mainstreaming-categories-adb-projects.pdf",
+  "kind": "Institutional guidelines",
+  "expect": [
+   "Gender Mainstreaming Categories",
+   "effective gender mainstreaming",
+   "some gender elements",
+   "gender equality objective",
+   "design and monitoring framework"
+  ],
+  "probe": [
+   "effective gender mainstreaming",
+   "some gender elements",
+   "gender equality objective",
+   "design and monitoring framework"
+  ],
+  "note": "Staged for the heat investment assessment method (December 2026). Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hia-who-hhws",
+  "title": "Heatwaves and health: guidance on warning-system development",
+  "publisher": "World Meteorological Organization and World Health Organization",
+  "year": 2015,
+  "url": "https://www.who.int/publications/m/item/heatwaves-and-health--guidance-on-warning-system-development",
+  "kind": "Guidance",
+  "expect": [
+   "Heatwaves and health",
+   "warning-system development",
+   "not meant to be prescriptive",
+   "risk communication"
+  ],
+  "probe": [
+   "not meant to be prescriptive",
+   "risk communication"
+  ],
+  "note": "Staged for the heat investment assessment method (December 2026). Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hia-pa-missing",
+  "title": "Missing voices: experiences of marginalized gender groups in disaster in Nepal and Peru",
+  "publisher": "Practical Action",
+  "year": 2019,
+  "url": "https://practicalaction.org/knowledge-centre/resources/missing-voices-experiences-of-marginalized-gender-groups-in-disaster-in-nepal-and-peru/",
+  "kind": "Research report",
+  "expect": [
+   "Missing voices",
+   "Nepal",
+   "Peru",
+   "early warning",
+   "flood",
+   "intersectional"
+  ],
+  "probe": [
+   "early warning",
+   "flood",
+   "intersectional"
+  ],
+  "note": "Staged for the heat investment assessment method (December 2026). Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "hia-pa-missing-pdf",
+  "title": "Missing voices: experiences of marginalized gender groups in disaster in Nepal and Peru (report copy hosted by UN Women)",
+  "publisher": "Practical Action",
+  "year": 2019,
+  "url": "https://wrd.unwomen.org/sites/default/files/2021-11/Missing%20Voices.pdf",
+  "kind": "Research report",
+  "expect": [
+   "Missing",
+   "Nepal",
+   "Peru",
+   "early warning",
+   "flood",
+   "intersectional",
+   "transgender"
+  ],
+  "probe": [
+   "early warning",
+   "flood",
+   "intersectional",
+   "transgender"
+  ],
+  "note": "Staged for the heat investment assessment method (December 2026). Not published from the inbox."
+ }
+]
