@@ -5,7 +5,7 @@ updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 177 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 178 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,11 +13,41 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-177 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,167 works the commons draws on carry a publication date, and 808 are still being dated.
+178 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,167 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
 ## Updates, newest first
+
+Evidence added · Financing
+
+### Three ADB documents on extreme heat, five institutions, and Check a heat investment on the plan
+
+Added 14 December 2026 · Documents read and institutions searched 14 December 2026
+
+Why it matters our readingADB's technical assistance on extreme heat, its working paper on heat in Asia and the Pacific and Beating the Heat (2022) are read into the money page, the sources and the plan, beside the heat work of AFD, the UK's FCDO, British International Investment and DFAT. Each action in a plan can now carry an optional check: what needs to keep working in extreme heat, whether people can act on a warning, who can change the design and whether the service will hold up, with a printable note naming the documents behind each question.
+
+- South and Southeast Asia
+- Bangladesh
+- Thailand
+
+ReviewA target in a project document is shown as a target, never a result; projections keep their vintage and are never alerts; a modelled labour potential is not wages lost; money is never added up, converted or ranked across institutions.. 408 checked · 62 confirmed · 137 not confirmed, each recorded.
+
+What it took to add this
+
+- **The question.** Can someone trace a proposed heat investment back to the original evidence, see whose input changed it, and tell who will keep the service working on the hottest day?
+- **The search.** 408 sources were gathered for checking.
+
+- **The checking.** Each source was opened and read for the terms and numbers it was cited for: 62 confirmed, and 137 could not be (48 blocked automated reading, 16 did not respond, 73 did not show the expected text).
+
+- **What is still open.** Pages from AFD and DFAT, and one ADB project page, did not open in the source check, so their records are held; references the check has not yet reached are listed as not reached.
+
+See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-12-institutional-heat/link-check.json)
+
+[Open the plan](https://beattheheat.asia/plan/)
+[Heat money](https://beattheheat.asia/heat-economy/money/)[Sources](https://beattheheat.asia/sources/#institutional-heat)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Three%20ADB%20documents%20on%20extreme%20heat%2C%20five%20institutions%2C%20and%20Check%20a%20heat%20investment%20on%20the%20plan&ref=g-institutional-heat#way-share)
 
 Tool improved · Evidence
 

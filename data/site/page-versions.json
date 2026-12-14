@@ -1,8 +1,8 @@
 {
  "/": {
-  "hash": "37b49ce4f1dd283b",
+  "hash": "7173c1e0fbf3a98c",
   "changed": "2026-12-14",
-  "t": "c0fabf01e2b0856c"
+  "t": "5069df9808a890eb"
  },
  "/.agents/skills/stick-scene/site/": {
   "hash": "8f7caeca0429bc3f",
@@ -17010,7 +17010,7 @@
   "t": "e022dba20296cd54"
  },
  "/actions/": {
-  "hash": "ef34ff52720e4dba",
+  "hash": "fe9b3eb9e7482fc2",
   "changed": "2026-12-13",
   "t": "bf2f6071234dcb9f"
  },
@@ -17565,9 +17565,9 @@
   "t": "b1b969395a8fe073"
  },
  "/for-ai/": {
-  "hash": "7982c323d5a26113",
+  "hash": "16296f19fea08efe",
   "changed": "2026-12-14",
-  "t": "53d4bbbee0d7683f"
+  "t": "ccc0d5505ed477ac"
  },
  "/fund/": {
   "hash": "64f980f3b771bac7",
@@ -17595,9 +17595,9 @@
   "t": "e8e5e624dc4ff1aa"
  },
  "/growing/": {
-  "hash": "00e31e8e4c19a603",
+  "hash": "aefa5eacfdaa26c9",
   "changed": "2026-12-14",
-  "t": "f5a733b4bf250eef"
+  "t": "fe6934410aa0bc7b"
  },
  "/guide/": {
   "hash": "a25a159b1439020c",
@@ -17620,7 +17620,7 @@
   "t": "c00b7972f68c75a3"
  },
  "/heat-assembly/": {
-  "hash": "5103d507a10e056b",
+  "hash": "1aaf41f92dd0a6e4",
   "changed": "2026-12-13",
   "t": "bce5c774ef498f47"
  },
@@ -18610,9 +18610,9 @@
   "t": "e7bb70f4b639eef6"
  },
  "/heat-economy/money/": {
-  "hash": "1f556f58b7f8ef35",
+  "hash": "c3057b6b64c8aa2e",
   "changed": "2026-12-14",
-  "t": "6235dc653beded0d"
+  "t": "7941aebe519850ef"
  },
  "/heat-economy/money/careers/": {
   "hash": "40f6cb4a7eab6edd",
@@ -18658,7 +18658,7 @@
   "t": "a11e352dc5da2317"
  },
  "/heat-network/": {
-  "hash": "031d60e9579a77fb",
+  "hash": "35c3946f9c2ea085",
   "changed": "2026-12-13",
   "t": "526adec552ef2855"
  },
@@ -18918,7 +18918,7 @@
   "t": "e23ab9ced124e33d"
  },
  "/live-through-a-heatwave/": {
-  "hash": "26266f9675b35d51",
+  "hash": "8372f8b9204631a5",
   "changed": "2026-12-13",
   "t": "3c93f17a0283637b"
  },
@@ -19817,7 +19817,7 @@
   "t": "12d0be3c20948fe1"
  },
  "/plan/": {
-  "hash": "ebb1c296534e2291",
+  "hash": "914965721daa71e9",
   "changed": "2026-12-14",
   "t": "68cd060bf573dff5"
  },
@@ -20457,7 +20457,7 @@
   "t": "ab4ed29cddc4a4ab"
  },
  "/signals/": {
-  "hash": "a3b1d91147ef044b",
+  "hash": "7f7f279741328576",
   "changed": "2026-12-13",
   "t": "8fd4d345b5a59042"
  },
@@ -20477,9 +20477,9 @@
   "t": "e1e9674356c13d7e"
  },
  "/sources/": {
-  "hash": "3e3a44b240ff1b2d",
+  "hash": "c781d3fa849862bc",
   "changed": "2026-12-14",
-  "t": "79fe72675cf38545"
+  "t": "b96834756aa05734"
  },
  "/sources/open-data/": {
   "hash": "eaba56a52124bd5b",

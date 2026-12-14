@@ -1,0 +1,2049 @@
+{
+ "about": "Occurrence ledger: one row per author-year citation found in the body of the report, resolved to the printed reference entry (ref = its n in refs-wp.json). Rows marked unresolved are text that looks like a citation and matched no entry: some are dates or names in running text; each was looked at (see README).",
+ "occurrences": [
+  {
+   "printed_page": 2,
+   "pdf_page": 14,
+   "cited_as": "IPCC 2021",
+   "ref": 74,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 2,
+   "pdf_page": 14,
+   "cited_as": "IPCC 2021",
+   "ref": 74,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 3,
+   "pdf_page": 15,
+   "cited_as": "IEA 2024",
+   "ref": 72,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 3,
+   "pdf_page": 15,
+   "cited_as": "ILO 2024",
+   "ref": null,
+   "relationship": "cited in the body, absent from the reference list"
+  },
+  {
+   "printed_page": 3,
+   "pdf_page": 15,
+   "cited_as": "ILO 2024",
+   "ref": null,
+   "relationship": "cited in the body, absent from the reference list"
+  },
+  {
+   "printed_page": 3,
+   "pdf_page": 15,
+   "cited_as": "ADB 2022",
+   "ref": 7,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 3,
+   "pdf_page": 15,
+   "cited_as": "Lu and Romps 2023",
+   "ref": 105,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 3,
+   "pdf_page": 15,
+   "cited_as": "ILO 2024",
+   "ref": null,
+   "relationship": "cited in the body, absent from the reference list"
+  },
+  {
+   "printed_page": 3,
+   "pdf_page": 15,
+   "cited_as": "Añel et al. 2017",
+   "ref": 5,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 3,
+   "pdf_page": 15,
+   "cited_as": "Uptime Institute 2022",
+   "ref": 162,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 3,
+   "pdf_page": 15,
+   "cited_as": "ADB 2022",
+   "ref": 7,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 4,
+   "pdf_page": 16,
+   "cited_as": "ILO 2024",
+   "ref": null,
+   "relationship": "cited in the body, absent from the reference list"
+  },
+  {
+   "printed_page": 4,
+   "pdf_page": 16,
+   "cited_as": "Matthews et al. 2025",
+   "ref": 110,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 4,
+   "pdf_page": 16,
+   "cited_as": "ADB 2022",
+   "ref": 7,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 4,
+   "pdf_page": 16,
+   "cited_as": "ADB 2022",
+   "ref": 7,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 4,
+   "pdf_page": 16,
+   "cited_as": "Brimicombe 2024",
+   "ref": 15,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 5,
+   "pdf_page": 17,
+   "cited_as": "IPCC 2021",
+   "ref": 74,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 5,
+   "pdf_page": 17,
+   "cited_as": "Lee 2021",
+   "ref": 96,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 6,
+   "pdf_page": 18,
+   "cited_as": "IPCC 2021",
+   "ref": 74,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 7,
+   "pdf_page": 19,
+   "cited_as": "Alizadeh 2024",
+   "ref": 3,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 8,
+   "pdf_page": 20,
+   "cited_as": "Zachariah et al. 2024",
+   "ref": 186,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 8,
+   "pdf_page": 20,
+   "cited_as": "Thompson et al. 2023",
+   "ref": 153,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 8,
+   "pdf_page": 20,
+   "cited_as": "Zhou, Liang, and Yuan 2024",
+   "ref": 194,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 8,
+   "pdf_page": 20,
+   "cited_as": "Thompson et al. 2023",
+   "ref": 153,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 8,
+   "pdf_page": 20,
+   "cited_as": "Shaw et al. 2022",
+   "ref": 145,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 8,
+   "pdf_page": 20,
+   "cited_as": "Clarke et al. 2023",
+   "ref": null,
+   "relationship": "cited in the body, absent from the reference list"
+  },
+  {
+   "printed_page": 8,
+   "pdf_page": 20,
+   "cited_as": "Domeisen et al. 2023",
+   "ref": 38,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 9,
+   "pdf_page": 21,
+   "cited_as": "Zachariah et al. 2024",
+   "ref": 186,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 9,
+   "pdf_page": 21,
+   "cited_as": "Zachariah et al. (2024",
+   "ref": 186,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 9,
+   "pdf_page": 21,
+   "cited_as": "Holbrook et al. 2022",
+   "ref": 65,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 9,
+   "pdf_page": 21,
+   "cited_as": "Shaw et al. 2022",
+   "ref": 145,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 9,
+   "pdf_page": 21,
+   "cited_as": "Holbrook et al. 2022",
+   "ref": 65,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 9,
+   "pdf_page": 21,
+   "cited_as": "Thompson et al. 2023",
+   "ref": 153,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 9,
+   "pdf_page": 21,
+   "cited_as": "Kim et al. 2023",
+   "ref": 81,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 9,
+   "pdf_page": 21,
+   "cited_as": "Suarez-Gutierrez et al. 2020",
+   "ref": 148,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 10,
+   "pdf_page": 22,
+   "cited_as": "Kornhuber et al. 2024",
+   "ref": 86,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 10,
+   "pdf_page": 22,
+   "cited_as": "Pan et al. 2024",
+   "ref": 124,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 10,
+   "pdf_page": 22,
+   "cited_as": "Dong et al. 2021",
+   "ref": 40,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 10,
+   "pdf_page": 22,
+   "cited_as": "Shaw et al. 2024",
+   "ref": 145,
+   "relationship": "cites (year or spelling differs from the entry)"
+  },
+  {
+   "printed_page": 10,
+   "pdf_page": 22,
+   "cited_as": "Matthews, Wilby, and Murphy 2017",
+   "ref": 111,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 10,
+   "pdf_page": 22,
+   "cited_as": "Corlett 2011",
+   "ref": 27,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 10,
+   "pdf_page": 22,
+   "cited_as": "Dong et al 2021",
+   "ref": 40,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 10,
+   "pdf_page": 22,
+   "cited_as": "Kim et al. 2023",
+   "ref": 81,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 10,
+   "pdf_page": 22,
+   "cited_as": "Kim et al. 2023",
+   "ref": 81,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 10,
+   "pdf_page": 22,
+   "cited_as": "Cai et al. 2021",
+   "ref": 18,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 10,
+   "pdf_page": 22,
+   "cited_as": "Wills et al. 2022",
+   "ref": 180,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 10,
+   "pdf_page": 22,
+   "cited_as": "Wills et al. 2022",
+   "ref": 180,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 10,
+   "pdf_page": 22,
+   "cited_as": "Cai et al. 2021",
+   "ref": 18,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 10,
+   "pdf_page": 22,
+   "cited_as": "Wills et al. 2022",
+   "ref": 180,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 11,
+   "pdf_page": 23,
+   "cited_as": "Thanvisitthpon et al. 2023",
+   "ref": 152,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 11,
+   "pdf_page": 23,
+   "cited_as": "Thanvisitthpon et al. 2023",
+   "ref": 152,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 11,
+   "pdf_page": 23,
+   "cited_as": "Im, Pal, and Eltahir 2017",
+   "ref": 70,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 11,
+   "pdf_page": 23,
+   "cited_as": "Niu et al. 2019",
+   "ref": 121,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 11,
+   "pdf_page": 23,
+   "cited_as": "Burra et al. 2021",
+   "ref": 17,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 11,
+   "pdf_page": 23,
+   "cited_as": "Krakauer, Cook, and Puma 2020",
+   "ref": 91,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 12,
+   "pdf_page": 24,
+   "cited_as": "Holbrook et al. 2022",
+   "ref": 65,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 12,
+   "pdf_page": 24,
+   "cited_as": "Lee et al. 2023",
+   "ref": 97,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 12,
+   "pdf_page": 24,
+   "cited_as": "Holbrook et al. 2022",
+   "ref": 65,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 12,
+   "pdf_page": 24,
+   "cited_as": "Rogers et al. 2021",
+   "ref": 137,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 12,
+   "pdf_page": 24,
+   "cited_as": "Raymond et al. 2021",
+   "ref": 135,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 12,
+   "pdf_page": 24,
+   "cited_as": "Matthews 2018",
+   "ref": 109,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 12,
+   "pdf_page": 24,
+   "cited_as": "Rogers 2021",
+   "ref": 137,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 12,
+   "pdf_page": 24,
+   "cited_as": "Raymond 2021",
+   "ref": 135,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 12,
+   "pdf_page": 24,
+   "cited_as": "Zhang and Boos 2023",
+   "ref": 188,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 12,
+   "pdf_page": 24,
+   "cited_as": "Duan, Ahmed, and Neelin 2024",
+   "ref": 41,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 12,
+   "pdf_page": 24,
+   "cited_as": "Duan, Ahmed, and Neelin 2024",
+   "ref": 41,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 12,
+   "pdf_page": 24,
+   "cited_as": "Zhang and Boos 2023",
+   "ref": 188,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 13,
+   "pdf_page": 25,
+   "cited_as": "Vries et al. 2024",
+   "ref": 36,
+   "relationship": "cites (year or spelling differs from the entry)"
+  },
+  {
+   "printed_page": 13,
+   "pdf_page": 25,
+   "cited_as": "Fischer et al. 2023",
+   "ref": 38,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 15,
+   "pdf_page": 27,
+   "cited_as": "Domeisen et al. 2023",
+   "ref": 38,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 15,
+   "pdf_page": 27,
+   "cited_as": "Fang and Lu 2020",
+   "ref": 44,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 16,
+   "pdf_page": 28,
+   "cited_as": "ADB 2022",
+   "ref": 7,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 16,
+   "pdf_page": 28,
+   "cited_as": "Domeisen et al. (2023",
+   "ref": 38,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 16,
+   "pdf_page": 28,
+   "cited_as": "Tak et al. 2024",
+   "ref": 151,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 16,
+   "pdf_page": 28,
+   "cited_as": "Leach et al. 2024",
+   "ref": 94,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 17,
+   "pdf_page": 29,
+   "cited_as": "Hsu et al. 2020",
+   "ref": 68,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 18,
+   "pdf_page": 30,
+   "cited_as": "Materia et al. 2024",
+   "ref": 108,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 18,
+   "pdf_page": 30,
+   "cited_as": "Lee et al. 2024",
+   "ref": 98,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 18,
+   "pdf_page": 30,
+   "cited_as": "Yu et al. 2021",
+   "ref": 185,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 18,
+   "pdf_page": 30,
+   "cited_as": "Seong, Choi, and Jiao 2024",
+   "ref": 143,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 18,
+   "pdf_page": 30,
+   "cited_as": "Cho et al. 2020",
+   "ref": 25,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 18,
+   "pdf_page": 30,
+   "cited_as": "Lo et al. 2023",
+   "ref": 103,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 18,
+   "pdf_page": 30,
+   "cited_as": "Guo et al. 2024",
+   "ref": 57,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 18,
+   "pdf_page": 30,
+   "cited_as": "Kotharkar, Dongarsane, and Keskar 2023",
+   "ref": 90,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 18,
+   "pdf_page": 30,
+   "cited_as": "Kotharkar et al. 2024",
+   "ref": 89,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 18,
+   "pdf_page": 30,
+   "cited_as": "Blunn et al. 2024",
+   "ref": 13,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 18,
+   "pdf_page": 30,
+   "cited_as": "Jacox et al. 2022",
+   "ref": 76,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 18,
+   "pdf_page": 30,
+   "cited_as": "Holbrook et al. 2022",
+   "ref": 65,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 19,
+   "pdf_page": 31,
+   "cited_as": "White et al. 2023",
+   "ref": 178,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 19,
+   "pdf_page": 31,
+   "cited_as": "Li et al. 2024",
+   "ref": 101,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 19,
+   "pdf_page": 31,
+   "cited_as": "Das 2022",
+   "ref": 31,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 19,
+   "pdf_page": 31,
+   "cited_as": "Kim and Kim 2023",
+   "ref": 81,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 19,
+   "pdf_page": 31,
+   "cited_as": "Lam et al. 2023",
+   "ref": 93,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 19,
+   "pdf_page": 31,
+   "cited_as": "Perez et al. 2018",
+   "ref": 28,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 19,
+   "pdf_page": 31,
+   "cited_as": "Ratnam et al. 2023",
+   "ref": 133,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 19,
+   "pdf_page": 31,
+   "cited_as": "Lehner and Formayer 2023",
+   "ref": 99,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 19,
+   "pdf_page": 31,
+   "cited_as": "Nguyen and Dockery 2016",
+   "ref": 120,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 19,
+   "pdf_page": 31,
+   "cited_as": "Knowlton et al. 2024",
+   "ref": 84,
+   "relationship": "cites (year or spelling differs from the entry)"
+  },
+  {
+   "printed_page": 19,
+   "pdf_page": 31,
+   "cited_as": "Kotharkar and Ghosh 2022",
+   "ref": 88,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 20,
+   "pdf_page": 32,
+   "cited_as": "Sharma, Andhikaputra, and Wang 2022",
+   "ref": 144,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 20,
+   "pdf_page": 32,
+   "cited_as": "Wilby and Lu 2022",
+   "ref": 179,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 20,
+   "pdf_page": 32,
+   "cited_as": "Saminathan and Mitra 2024",
+   "ref": 139,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 21,
+   "pdf_page": 33,
+   "cited_as": "Merz et al. 2020",
+   "ref": 114,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 21,
+   "pdf_page": 33,
+   "cited_as": "Kotharkar and Ghosh 2021",
+   "ref": 87,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 21,
+   "pdf_page": 33,
+   "cited_as": "ADB 2022",
+   "ref": 7,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 21,
+   "pdf_page": 33,
+   "cited_as": "Klok and Kluck 2018",
+   "ref": 83,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 24,
+   "pdf_page": 36,
+   "cited_as": "Zscheischler et al. 2018",
+   "ref": 196,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 24,
+   "pdf_page": 36,
+   "cited_as": "Barriopedro et al. 2023",
+   "ref": 11,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 24,
+   "pdf_page": 36,
+   "cited_as": "Tilloy et al. 2019",
+   "ref": 157,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 24,
+   "pdf_page": 36,
+   "cited_as": "Aadhar and Mishra 2023",
+   "ref": 1,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 24,
+   "pdf_page": 36,
+   "cited_as": "Kornhuber et al. 2020",
+   "ref": 85,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 25,
+   "pdf_page": 37,
+   "cited_as": "Hassan, Nayak, and Azam 2024",
+   "ref": 61,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 25,
+   "pdf_page": 37,
+   "cited_as": "Hassan, Nayak, and Azam 2024",
+   "ref": 61,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 25,
+   "pdf_page": 37,
+   "cited_as": "Sun et al. 2024",
+   "ref": 150,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 25,
+   "pdf_page": 37,
+   "cited_as": "Vecellio et al. 2023",
+   "ref": 166,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 25,
+   "pdf_page": 37,
+   "cited_as": "Im, Pal, and Eltahir 2017",
+   "ref": 70,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 25,
+   "pdf_page": 37,
+   "cited_as": "Zscheischler and Seneviratne 2017",
+   "ref": 195,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 25,
+   "pdf_page": 37,
+   "cited_as": "Hassan et al. (2024",
+   "ref": 61,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 27,
+   "pdf_page": 39,
+   "cited_as": "Vogel et al. 2017",
+   "ref": 168,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 27,
+   "pdf_page": 39,
+   "cited_as": "Zscheischler and Seneviratne 2017",
+   "ref": 195,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 27,
+   "pdf_page": 39,
+   "cited_as": "Hao et al. 2018",
+   "ref": 59,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 27,
+   "pdf_page": 39,
+   "cited_as": "Thirumalai et al. 2017",
+   "ref": 155,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 28,
+   "pdf_page": 40,
+   "cited_as": "Zscheischler and Seneviratne (2017",
+   "ref": 195,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 28,
+   "pdf_page": 40,
+   "cited_as": "Lesk et al. 2022",
+   "ref": 100,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 28,
+   "pdf_page": 40,
+   "cited_as": "Wang et al. 2017",
+   "ref": 173,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 28,
+   "pdf_page": 40,
+   "cited_as": "Christidis et al. 2018",
+   "ref": 26,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 29,
+   "pdf_page": 41,
+   "cited_as": "Rai et al. 2023",
+   "ref": 130,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 29,
+   "pdf_page": 41,
+   "cited_as": "Wang et al. 2017",
+   "ref": 173,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 29,
+   "pdf_page": 41,
+   "cited_as": "Wang et al. 2017",
+   "ref": 173,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 29,
+   "pdf_page": 41,
+   "cited_as": "Ballester et al. 2023",
+   "ref": 9,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 29,
+   "pdf_page": 41,
+   "cited_as": "Chen et al. 2021",
+   "ref": 22,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 29,
+   "pdf_page": 41,
+   "cited_as": "Di Capua et al. 2021",
+   "ref": 37,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 29,
+   "pdf_page": 41,
+   "cited_as": "Ballester et al. 2023",
+   "ref": 9,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 29,
+   "pdf_page": 41,
+   "cited_as": "Hunt et al. 2021",
+   "ref": 69,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 29,
+   "pdf_page": 41,
+   "cited_as": "Welton 2011",
+   "ref": 177,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 29,
+   "pdf_page": 41,
+   "cited_as": "Bukhari and Rizvi 2017",
+   "ref": 16,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 29,
+   "pdf_page": 41,
+   "cited_as": "Scott 2011",
+   "ref": 141,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 29,
+   "pdf_page": 41,
+   "cited_as": "Shimpo et al. 2019",
+   "ref": 146,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 29,
+   "pdf_page": 41,
+   "cited_as": "Justine et al. 2023",
+   "ref": 79,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 29,
+   "pdf_page": 41,
+   "cited_as": "Zhang and Boos 2023",
+   "ref": 188,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 29,
+   "pdf_page": 41,
+   "cited_as": "Segal et al. 1998",
+   "ref": 142,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 29,
+   "pdf_page": 41,
+   "cited_as": "Matanó et al. 2024",
+   "ref": 107,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 29,
+   "pdf_page": 41,
+   "cited_as": "AghaKouchak et al. 2020",
+   "ref": 2,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 30,
+   "pdf_page": 42,
+   "cited_as": "Nanditha et al. 2023",
+   "ref": 119,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 30,
+   "pdf_page": 42,
+   "cited_as": "Ombadi et al. 2023",
+   "ref": 122,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 30,
+   "pdf_page": 42,
+   "cited_as": "Yeung 2018",
+   "ref": 184,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 30,
+   "pdf_page": 42,
+   "cited_as": "Asadgol et al. 2020",
+   "ref": 6,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 30,
+   "pdf_page": 42,
+   "cited_as": "Matthews, Wilby, and Murphy 2019",
+   "ref": 112,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 30,
+   "pdf_page": 42,
+   "cited_as": "Matthews, Wilby, and Murphy 2019",
+   "ref": 112,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 30,
+   "pdf_page": 42,
+   "cited_as": "Houser and Marsters 2018",
+   "ref": 67,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 30,
+   "pdf_page": 42,
+   "cited_as": "Vecellio et al. 2023",
+   "ref": 166,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 30,
+   "pdf_page": 42,
+   "cited_as": "Baker 2018",
+   "ref": 8,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 30,
+   "pdf_page": 42,
+   "cited_as": "Jay et al 2021",
+   "ref": 77,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 30,
+   "pdf_page": 42,
+   "cited_as": "Vanos 2023",
+   "ref": 165,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 30,
+   "pdf_page": 42,
+   "cited_as": "Knowlton et al. 2014",
+   "ref": 84,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 31,
+   "pdf_page": 43,
+   "cited_as": "Perez et al. 2023",
+   "ref": 29,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 31,
+   "pdf_page": 43,
+   "cited_as": "Morris et al. 2021",
+   "ref": 117,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 31,
+   "pdf_page": 43,
+   "cited_as": "Matthews, Wilby, and Murphy 2019",
+   "ref": 112,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 31,
+   "pdf_page": 43,
+   "cited_as": "Boas et al. 2023",
+   "ref": 14,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 31,
+   "pdf_page": 43,
+   "cited_as": "Webster 2023",
+   "ref": 174,
+   "relationship": "cites (year or spelling differs from the entry)"
+  },
+  {
+   "printed_page": 32,
+   "pdf_page": 44,
+   "cited_as": "Vries et al. 2024",
+   "ref": 36,
+   "relationship": "cites (year or spelling differs from the entry)"
+  },
+  {
+   "printed_page": 32,
+   "pdf_page": 44,
+   "cited_as": "Zscheischler et al. 2018",
+   "ref": 196,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 35,
+   "pdf_page": 47,
+   "cited_as": "FAO (2023",
+   "ref": 45,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 35,
+   "pdf_page": 47,
+   "cited_as": "FAO (2024",
+   "ref": 46,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 35,
+   "pdf_page": 47,
+   "cited_as": "Puskur (2025",
+   "ref": 128,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 35,
+   "pdf_page": 47,
+   "cited_as": "Lee (2025",
+   "ref": 95,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 35,
+   "pdf_page": 47,
+   "cited_as": "Ranganathan and Pearson (2025",
+   "ref": 132,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 36,
+   "pdf_page": 48,
+   "cited_as": "Lo 2024",
+   "ref": 104,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 36,
+   "pdf_page": 48,
+   "cited_as": "Lo et al. 2023",
+   "ref": 103,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 36,
+   "pdf_page": 48,
+   "cited_as": "Guo et al. 2024",
+   "ref": 57,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 36,
+   "pdf_page": 48,
+   "cited_as": "Mishra, Tiwari, and Kumar 2022",
+   "ref": 115,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 36,
+   "pdf_page": 48,
+   "cited_as": "Romanello et al. 2022",
+   "ref": 138,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 36,
+   "pdf_page": 48,
+   "cited_as": "Damtew et al. 2023",
+   "ref": 30,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 36,
+   "pdf_page": 48,
+   "cited_as": "Long, Yoshida, and Kajikawa 2024",
+   "ref": 106,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 36,
+   "pdf_page": 48,
+   "cited_as": "Geoffroy et al. 2021",
+   "ref": 33,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 36,
+   "pdf_page": 48,
+   "cited_as": "Wehner et al. 2016",
+   "ref": 175,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 36,
+   "pdf_page": 48,
+   "cited_as": "Ghumman and Horney 2016",
+   "ref": 53,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 36,
+   "pdf_page": 48,
+   "cited_as": "Flouris et al. 2024",
+   "ref": 50,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 36,
+   "pdf_page": 48,
+   "cited_as": "Feigin et al. 2021",
+   "ref": 47,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 37,
+   "pdf_page": 49,
+   "cited_as": "Cheng and Huang 2019",
+   "ref": 24,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 37,
+   "pdf_page": 49,
+   "cited_as": "Chen and Magramo 2024",
+   "ref": 23,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 37,
+   "pdf_page": 49,
+   "cited_as": "Preña and Labayo 2024",
+   "ref": 126,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 37,
+   "pdf_page": 49,
+   "cited_as": "UNICEF 2025",
+   "ref": 158,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 37,
+   "pdf_page": 49,
+   "cited_as": "UNICEF (2025",
+   "ref": 158,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 37,
+   "pdf_page": 49,
+   "cited_as": "Devraj (2024",
+   "ref": 35,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 37,
+   "pdf_page": 49,
+   "cited_as": "Children International (2024",
+   "ref": 140,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 37,
+   "pdf_page": 49,
+   "cited_as": "Schwarz and Sabarwal (2024",
+   "ref": 167,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 37,
+   "pdf_page": 49,
+   "cited_as": "Ioannou et al. 2022",
+   "ref": 73,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 37,
+   "pdf_page": 49,
+   "cited_as": "Donatti et al. 2024",
+   "ref": 39,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 37,
+   "pdf_page": 49,
+   "cited_as": "Zhao et al. 2024",
+   "ref": 193,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 37,
+   "pdf_page": 49,
+   "cited_as": "Foster et al. 2021",
+   "ref": 51,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 37,
+   "pdf_page": 49,
+   "cited_as": "Ioannou et al. 2022",
+   "ref": 73,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 38,
+   "pdf_page": 50,
+   "cited_as": "Matthews et al. 2025",
+   "ref": 110,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 38,
+   "pdf_page": 50,
+   "cited_as": "Matthews et al. 2025",
+   "ref": 110,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 38,
+   "pdf_page": 50,
+   "cited_as": "Flouris et al. 2024",
+   "ref": 50,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 38,
+   "pdf_page": 50,
+   "cited_as": "Flouris et al. 2024",
+   "ref": 50,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 38,
+   "pdf_page": 50,
+   "cited_as": "Foster et al. 2021",
+   "ref": 51,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 38,
+   "pdf_page": 50,
+   "cited_as": "Ioannou et al. 2022",
+   "ref": 73,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 38,
+   "pdf_page": 50,
+   "cited_as": "Flouris et al. 2019",
+   "ref": 49,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 38,
+   "pdf_page": 50,
+   "cited_as": "Rekha et al. 2024",
+   "ref": 136,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 38,
+   "pdf_page": 50,
+   "cited_as": "Flouris et al. 2019",
+   "ref": 49,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 39,
+   "pdf_page": 51,
+   "cited_as": "Ioannou et al. (2022",
+   "ref": 73,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 39,
+   "pdf_page": 51,
+   "cited_as": "Sun et al. 2024",
+   "ref": 150,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 40,
+   "pdf_page": 52,
+   "cited_as": "Sun et al. (2024",
+   "ref": 150,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 40,
+   "pdf_page": 52,
+   "cited_as": "Mehrabi 2020",
+   "ref": 113,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 40,
+   "pdf_page": 52,
+   "cited_as": "Gaupp et al. 2019",
+   "ref": 52,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 41,
+   "pdf_page": 53,
+   "cited_as": "UN, ADB, and UNDP 2024",
+   "ref": 159,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 41,
+   "pdf_page": 53,
+   "cited_as": "Pankaj et al. 2021",
+   "ref": 125,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 41,
+   "pdf_page": 53,
+   "cited_as": "Kath et al. 2021",
+   "ref": 80,
+   "relationship": "cites (year or spelling differs from the entry)"
+  },
+  {
+   "printed_page": 41,
+   "pdf_page": 53,
+   "cited_as": "Hebbar et al. 2020",
+   "ref": 62,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 41,
+   "pdf_page": 53,
+   "cited_as": "Lahive, Hadley, and Daymond 2019",
+   "ref": 92,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 41,
+   "pdf_page": 53,
+   "cited_as": "Barange et al. 2018",
+   "ref": 10,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 41,
+   "pdf_page": 53,
+   "cited_as": "Mugwanya et al. 2022",
+   "ref": 118,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 41,
+   "pdf_page": 53,
+   "cited_as": "Barange et al. 2018",
+   "ref": 10,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 41,
+   "pdf_page": 53,
+   "cited_as": "Holbrook et al. 2022",
+   "ref": 65,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 42,
+   "pdf_page": 54,
+   "cited_as": "Holbrook et al. 2022",
+   "ref": 65,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 42,
+   "pdf_page": 54,
+   "cited_as": "Hobday et al. 2018",
+   "ref": 64,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 42,
+   "pdf_page": 54,
+   "cited_as": "Hobday et al. 2018",
+   "ref": 64,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 42,
+   "pdf_page": 54,
+   "cited_as": "Perez et al. 2023",
+   "ref": 29,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 42,
+   "pdf_page": 54,
+   "cited_as": "Perez et al. (2023",
+   "ref": 29,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 42,
+   "pdf_page": 54,
+   "cited_as": "Vliet et al. 2023",
+   "ref": 163,
+   "relationship": "cites (year or spelling differs from the entry)"
+  },
+  {
+   "printed_page": 42,
+   "pdf_page": 54,
+   "cited_as": "Rajesh and Rehana 2022",
+   "ref": 131,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 43,
+   "pdf_page": 55,
+   "cited_as": "Molden et al. 2022",
+   "ref": 116,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 43,
+   "pdf_page": 55,
+   "cited_as": "USIP 2023",
+   "ref": 161,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 43,
+   "pdf_page": 55,
+   "cited_as": "Vliet 2023",
+   "ref": 163,
+   "relationship": "cites (year or spelling differs from the entry)"
+  },
+  {
+   "printed_page": 43,
+   "pdf_page": 55,
+   "cited_as": "ADB 2022",
+   "ref": 7,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 43,
+   "pdf_page": 55,
+   "cited_as": "Zune, Rodrigues, and Gillott 2020",
+   "ref": 197,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 43,
+   "pdf_page": 55,
+   "cited_as": "ADB 2022",
+   "ref": 7,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 43,
+   "pdf_page": 55,
+   "cited_as": "United Nations Human Settlements Programme 2020",
+   "ref": 160,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 43,
+   "pdf_page": 55,
+   "cited_as": "ADB 2022",
+   "ref": 7,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 44,
+   "pdf_page": 56,
+   "cited_as": "Sultana and Satyanarayana 2018",
+   "ref": 149,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 44,
+   "pdf_page": 56,
+   "cited_as": "Matthews, Wilby, and Murphy 2017",
+   "ref": 111,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 44,
+   "pdf_page": 56,
+   "cited_as": "Estoque, Murayama, and Myint 2017",
+   "ref": 43,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 44,
+   "pdf_page": 56,
+   "cited_as": "ADB 2022",
+   "ref": 7,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 44,
+   "pdf_page": 56,
+   "cited_as": "UNICEF 2025",
+   "ref": 158,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 44,
+   "pdf_page": 56,
+   "cited_as": "Yalew et al. 2020",
+   "ref": 183,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 44,
+   "pdf_page": 56,
+   "cited_as": "IEA 2018",
+   "ref": 71,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 44,
+   "pdf_page": 56,
+   "cited_as": "IEA 2024",
+   "ref": 72,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 44,
+   "pdf_page": 56,
+   "cited_as": "Añel et al. 2017",
+   "ref": 5,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 44,
+   "pdf_page": 56,
+   "cited_as": "Stone et al. 2023",
+   "ref": 147,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 44,
+   "pdf_page": 56,
+   "cited_as": "IEA 2018",
+   "ref": 71,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 45,
+   "pdf_page": 57,
+   "cited_as": "Zhang et al. (2022",
+   "ref": 189,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 45,
+   "pdf_page": 57,
+   "cited_as": "Harish et al. (2020",
+   "ref": 60,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 45,
+   "pdf_page": 57,
+   "cited_as": "Handayani et al. (2020",
+   "ref": 58,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 45,
+   "pdf_page": 57,
+   "cited_as": "IEA (2024",
+   "ref": 72,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 45,
+   "pdf_page": 57,
+   "cited_as": "Anadolu Agency (2018",
+   "ref": 4,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 45,
+   "pdf_page": 57,
+   "cited_as": "TERI 2017",
+   "ref": 154,
+   "relationship": "cites (year or spelling differs from the entry)"
+  },
+  {
+   "printed_page": 45,
+   "pdf_page": 57,
+   "cited_as": "Palin et al. 2021",
+   "ref": 123,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 46,
+   "pdf_page": 58,
+   "cited_as": "Blondin (2023",
+   "ref": 12,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 46,
+   "pdf_page": 58,
+   "cited_as": "Abreu, Santos, and Monteiro 2022",
+   "ref": 32,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 46,
+   "pdf_page": 58,
+   "cited_as": "Wang et al. 2024",
+   "ref": 171,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 46,
+   "pdf_page": 58,
+   "cited_as": "India 2022",
+   "ref": 127,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 46,
+   "pdf_page": 58,
+   "cited_as": "Wang et al. 2024",
+   "ref": 171,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 46,
+   "pdf_page": 58,
+   "cited_as": "WEF 2024",
+   "ref": 182,
+   "relationship": "cites (year or spelling differs from the entry)"
+  },
+  {
+   "printed_page": 46,
+   "pdf_page": 58,
+   "cited_as": "India 2022",
+   "ref": 127,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 46,
+   "pdf_page": 58,
+   "cited_as": "Challinor et al. 2018",
+   "ref": 20,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 46,
+   "pdf_page": 58,
+   "cited_as": "Uptime Institute 2022",
+   "ref": 162,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 46,
+   "pdf_page": 58,
+   "cited_as": "Wang et al. 2024",
+   "ref": 171,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 46,
+   "pdf_page": 58,
+   "cited_as": "Guo et al. 2024",
+   "ref": 57,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 47,
+   "pdf_page": 59,
+   "cited_as": "GSMA 2024",
+   "ref": 56,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 47,
+   "pdf_page": 59,
+   "cited_as": "Wei and Hedenqvist 2023",
+   "ref": 176,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 47,
+   "pdf_page": 59,
+   "cited_as": "Perez et al. 2023",
+   "ref": 29,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 47,
+   "pdf_page": 59,
+   "cited_as": "Matthews et al. 2025",
+   "ref": 110,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 47,
+   "pdf_page": 59,
+   "cited_as": "Flouris et al. 2024",
+   "ref": 50,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 47,
+   "pdf_page": 59,
+   "cited_as": "Perez et al. 2023",
+   "ref": 29,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 47,
+   "pdf_page": 59,
+   "cited_as": "Challinor et al. 2018",
+   "ref": 20,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 47,
+   "pdf_page": 59,
+   "cited_as": "Sun et al. 2024",
+   "ref": 150,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 48,
+   "pdf_page": 60,
+   "cited_as": "Quiggin et al. 2021",
+   "ref": 129,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 48,
+   "pdf_page": 60,
+   "cited_as": "Holloway and Sturridge 2024",
+   "ref": 66,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 48,
+   "pdf_page": 60,
+   "cited_as": "Perez et al. 2023",
+   "ref": 29,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 48,
+   "pdf_page": 60,
+   "cited_as": "Fischer et al. 2023",
+   "ref": 38,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 48,
+   "pdf_page": 60,
+   "cited_as": "Challinor et al. 2018",
+   "ref": 20,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 48,
+   "pdf_page": 60,
+   "cited_as": "Chandra, Khandekar, and Maringanti 2023",
+   "ref": 21,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 48,
+   "pdf_page": 60,
+   "cited_as": "Quiggin et al. 2021",
+   "ref": 129,
+   "relationship": "cites"
+  },
+  {
+   "printed_page": 49,
+   "pdf_page": 61,
+   "cited_as": "TERI 2017",
+   "ref": 154,
+   "relationship": "cites (year or spelling differs from the entry)"
+  },
+  {
+   "printed_page": 49,
+   "pdf_page": 61,
+   "cited_as": "Sun et al. 2024",
+   "ref": 150,
+   "relationship": "cites"
+  }
+ ],
+ "refs_never_matched": [
+  {
+   "n": 19,
+   "author": "Cárdenas Belleza, G. A., M. F. P. Bierkens, and M. T. H. van Vliet",
+   "year": "2023"
+  },
+  {
+   "n": 34,
+   "author": "de Lima, C.Z., J. R. Buzan, F. C. Moore, U. L. C. Baldos, M. Huber and T. W. Hertel",
+   "year": "2021"
+  },
+  {
+   "n": 42,
+   "author": "Eggeling, J., C. Gao, D. An, et al",
+   "year": "2024"
+  },
+  {
+   "n": 48,
+   "author": "Fischer, E. M., U. Beyerle, L. Bloin-Wibe, et al",
+   "year": "2023"
+  },
+  {
+   "n": 54,
+   "author": "Global Heat Health Information Network",
+   "year": "n.d."
+  },
+  {
+   "n": 55,
+   "author": "Grüter, R., T. Trachsel, P. Laube, and I. Jaisli",
+   "year": "2022"
+  },
+  {
+   "n": 63,
+   "author": "Heise Online",
+   "year": "2024"
+  },
+  {
+   "n": 75,
+   "author": "",
+   "year": ""
+  },
+  {
+   "n": 78,
+   "author": "",
+   "year": ""
+  },
+  {
+   "n": 82,
+   "author": "Kim, Y. H., J. B. Ahn, M. S. Suh, et al",
+   "year": "2023"
+  },
+  {
+   "n": 102,
+   "author": "Lim, J. A., J. S. Yaacob, S. R. A. Mohd Rasli, J. E. Eyahmalay, H. A. El Enshasy and M. R. S. Zakaria",
+   "year": "2023"
+  },
+  {
+   "n": 134,
+   "author": "Raymond, C., T. Matthews, and R. M. Horton",
+   "year": "2020"
+  },
+  {
+   "n": 156,
+   "author": "Thornton, P., G. Nelson, D. Mayberry, and M. Herrero",
+   "year": "2021"
+  },
+  {
+   "n": 164,
+   "author": "Van Wyk de Vries, M., T. Matthews, L. B. Perry, N. Thapa, and R. Wilby",
+   "year": "2024"
+  },
+  {
+   "n": 169,
+   "author": "",
+   "year": ""
+  },
+  {
+   "n": 170,
+   "author": "Wang, P., Y. Yang, D. Xue, Y. Qu, J. Tang, L. R. Leung, and H. Liao",
+   "year": "2023"
+  },
+  {
+   "n": 172,
+   "author": "Wang, Y., S. Zhao, Y. Wei, K. Li, X. Jiang, C. Li, C. Ren, S. Yin, J. Ho, J. Ran, L. Han, B. C-Y. Zee and K. C. Chong",
+   "year": "2023"
+  },
+  {
+   "n": 181,
+   "author": "Woods, Z",
+   "year": "2023"
+  },
+  {
+   "n": 187,
+   "author": "Zhang, H., S. Chapman, R. Trancoso, N. Toombs, and J. Syktus",
+   "year": "2024"
+  },
+  {
+   "n": 190,
+   "author": "Zhang, T., H. Xu, J. Ma, and J. Deng",
+   "year": "2023"
+  },
+  {
+   "n": 191,
+   "author": "Zhang, X., N. Zhao, Z. Han, and Z. Dai",
+   "year": "2024"
+  },
+  {
+   "n": 192,
+   "author": "Zhang, Y., W. R. Boos, I. M. Held, C. J. Paciorek, and S. Fueglistaler",
+   "year": "2023"
+  }
+ ]
+}

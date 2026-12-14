@@ -1,0 +1,6166 @@
+{
+ "about": "Canonical works across the three reference lists: one row per work, the entries (n) that print it in each list, body citations from the occurrence ledgers, the batch it was first staged in when that was earlier, and its status after the source check. Written by works.js; never edit by hand.",
+ "totals": {
+  "entries": {
+   "ta": 15,
+   "wp": 197,
+   "bh": 212
+  },
+  "works": 419,
+  "in_two_or_more_lists": 4,
+  "in_all_three": 0,
+  "already_on_site_before_this_batch": 25,
+  "status": {
+   "passed": 69,
+   "opened": 80,
+   "not reached": 265,
+   "not staged": 5
+  },
+  "printed_twice_in_one_list": 1
+ },
+ "works": [
+  {
+   "work": "ch-m-amd-roofs",
+   "title": "Combating Climate Change-Induced Heat Stress: Assessing Cool Roofs and Its Impact on the Indoor Ambient Temperature of the Households in the Urban Slums of Ahmedabad",
+   "year": "2020",
+   "in": {
+    "bh": [
+     190
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "2026-11-city-heat",
+   "status": "passed"
+  },
+  {
+   "work": "ew-ilo-2024",
+   "title": "Heat at Work: Implications for Safety and Health",
+   "year": "2024",
+   "in": {
+    "wp": [
+     50
+    ]
+   },
+   "body_citations": {
+    "wp": 4
+   },
+   "earlier_batch": "2026-12-esg-workplace",
+   "status": "opened"
+  },
+  {
+   "work": "hr-cool-61",
+   "title": "Ahmedabad Heat Action Plan 2019: Guide to Extreme Heat Planning in Ahmedabad, India",
+   "year": "2018",
+   "in": {
+    "bh": [
+     59
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "2026-12-heat-reports",
+   "status": "not reached"
+  },
+  {
+   "work": "hr-esc-112",
+   "title": "Heatwaves in South Asia: Characterization, Consequences on Human Health, and Adaptation Strategies",
+   "year": "2022",
+   "in": {
+    "wp": [
+     144
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "2026-12-escap-heat",
+   "status": "not reached"
+  },
+  {
+   "work": "hr-esc-33",
+   "title": "Heat Impacts on Human Health in the Western Pacific Region: An Umbrella Review",
+   "year": "2024",
+   "in": {
+    "wp": [
+     104
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "2026-12-escap-heat",
+   "status": "passed"
+  },
+  {
+   "work": "hr-lan-113",
+   "title": "Workers’ Health and Productivity under Occupational Heat Strain: A Systematic Review and Meta-Analysis",
+   "year": "2018",
+   "in": {
+    "bh": [
+     50
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "2026-12-heat-reports",
+   "status": "passed"
+  },
+  {
+   "work": "hr-lan-5",
+   "title": "New Approach to Identifying Proper Thresholds for a Heat Warning System Using Health Risk Increments",
+   "year": "2019",
+   "in": {
+    "bh": [
+     29
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "2026-12-heat-reports",
+   "status": "passed"
+  },
+  {
+   "work": "hr-wef-15",
+   "title": "Global, regional, and national burden of mortality associated with non-optimal ambient temperatures from 2000 to 2019: a three-stage modelling study",
+   "year": 2021,
+   "in": {
+    "ta": [
+     7
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "2026-12-heat-reports-2",
+   "status": "passed"
+  },
+  {
+   "work": "hx-d-supply-chains",
+   "title": "Global Supply Chains Amplify Economic Costs of Future Extreme Heat Risk",
+   "year": "2024",
+   "in": {
+    "wp": [
+     150
+    ]
+   },
+   "body_citations": {
+    "wp": 5
+   },
+   "earlier_batch": "2026-12-heat-economy-wave-d",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-57051-page",
+   "title": "Regional: Strengthening Women's Resilience to Heat Stress in Asia and the Pacific (project 57051-001)",
+   "year": "",
+   "in": {
+    "ta": [
+     12
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-1",
+   "title": "Long-Term Variation in Aerosol Optical Properties and Their Climatic Implications over Major Cities of Pakistan",
+   "year": "2020",
+   "in": {
+    "bh": [
+     1
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-bh-10",
+   "title": "Optimizing Roof Insulation for Roofs with High Albedo Coating and Radiant Barriers in India",
+   "year": "2015",
+   "in": {
+    "bh": [
+     10
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-bh-100",
+   "title": "Effect of Irrigation on Humid Heat Extremes",
+   "year": "2020",
+   "in": {
+    "bh": [
+     100
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-101",
+   "title": "Scraping Social Media Data for Disaster Communication: How the Pattern of Twitter Users Affects Disasters in Asia and the Pacific",
+   "year": "2020",
+   "in": {
+    "bh": [
+     101
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-102",
+   "title": "https://www.lancetcountdown.org/",
+   "year": "n.d.",
+   "in": {
+    "bh": [
+     102
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-103",
+   "title": "Lancet Countdown on Health and Climate Change Data Explorer",
+   "year": "n.d.",
+   "in": {
+    "bh": [
+     103
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-104",
+   "title": "Heat-Stress-Related Climate-Change Adaptation in Informal Urban Communities",
+   "year": "2020",
+   "in": {
+    "bh": [
+     104
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-105",
+   "title": "Causal Links on Interannual Timescale between ENSO and the IOD in CMIP5 Future Simulations",
+   "year": "2019",
+   "in": {
+    "bh": [
+     105
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-106",
+   "title": "Escalating Global Exposure to Compound Heat-Humidity Extremes with Warming",
+   "year": "2020",
+   "in": {
+    "bh": [
+     106
+    ]
+   },
+   "body_citations": {
+    "bh": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-107",
+   "title": "Elevated Increases in Human-Perceived Temperature under Climate Warming",
+   "year": "2018",
+   "in": {
+    "bh": [
+     107
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-108",
+   "title": "Mapping Heat Wave Risk of the World",
+   "year": "2015",
+   "in": {
+    "bh": [
+     108
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-109",
+   "title": "Evaluating the Impacts of High-Temperature Outdoor Working Environments on Construction Labor Productivity in China: A Case Study of Rebar Workers",
+   "year": "2016",
+   "in": {
+    "bh": [
+     109
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-11",
+   "title": "Water-Sensitive Informal Settlement Upgrading: Overall Principles and Approach",
+   "year": "2021",
+   "in": {
+    "bh": [
+     11,
+     153
+    ]
+   },
+   "body_citations": {
+    "bh": 5
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-bh-110",
+   "title": "Heat Wave Trends in Southeast Asia during 1979–2018: The Impact of Humidity",
+   "year": "2020",
+   "in": {
+    "bh": [
+     110
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-111",
+   "title": "Making the Climate Crisis Personal through a Focus on Human Health",
+   "year": "2021",
+   "in": {
+    "bh": [
+     111
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-112",
+   "title": "Thermal Comfort Standards, Measured Internal Temperatures and Thermal Resilience to Climate Change of Free-Running Buildings: A Case-Study of Hospital Wards",
+   "year": "2012",
+   "in": {
+    "bh": [
+     112
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-113",
+   "title": "Mobilities and Livelihoods in Urban Development Contexts: Introduction",
+   "year": "2016",
+   "in": {
+    "bh": [
+     113
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-114",
+   "title": "Climate Change, Heat Waves and Thermal Comfort— Reflections on Housing Policy in India",
+   "year": "2020",
+   "in": {
+    "bh": [
+     114
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-115",
+   "title": "Development Poverty and Politics: Putting Communities in the Driver’s Seat",
+   "year": "2009",
+   "in": {
+    "bh": [
+     115
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-116",
+   "title": "The Deadly Heat Wave of Pakistan, June 2015",
+   "year": "2015",
+   "in": {
+    "bh": [
+     116
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-117",
+   "title": "Eye on the Storm: Death Valley, California, May Have Recorded the Hottest Temperature in World History",
+   "year": "2020",
+   "in": {
+    "bh": [
+     117
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-118",
+   "title": "How Are Healthy, Working Populations Affected by Increasing Temperatures in The Tropics?",
+   "year": "2019",
+   "in": {
+    "bh": [
+     118
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-119",
+   "title": "Humid Heat and Climate Change",
+   "year": "2018",
+   "in": {
+    "bh": [
+     119
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-12",
+   "title": "ADB Launches Strategy 2030 to Respond to Changing Needs of Asia and Pacific",
+   "year": "2018",
+   "in": {
+    "bh": [
+     12
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-bh-120",
+   "title": "Death Valley: World-Beating Temperatures, No Sweat",
+   "year": "2020",
+   "in": {
+    "bh": [
+     120
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-121",
+   "title": "Communicating the Deadly Consequences of Global Warming for Human Heat Stress",
+   "year": "2017",
+   "in": {
+    "bh": [
+     121
+    ]
+   },
+   "body_citations": {
+    "bh": 2
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-bh-122",
+   "title": "An Emerging Tropical Cyclone-Deadly Heat Compound Hazard",
+   "year": "2019",
+   "in": {
+    "bh": [
+     122
+    ]
+   },
+   "body_citations": {
+    "bh": 2
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-bh-123",
+   "title": "Which Is Better – A Cool Roof or Green Roof?",
+   "year": "2016",
+   "in": {
+    "bh": [
+     123
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-124",
+   "title": "Indian Ocean Dipole in CMIP5 and CMIP6: Characteristics, Biases, and Links to ENSO",
+   "year": "2020",
+   "in": {
+    "bh": [
+     124
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-125",
+   "title": "Extreme High-Temperature Events: Changes in Their Probabilities with Changes in Mean Temperature",
+   "year": "1984",
+   "in": {
+    "bh": [
+     125
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-126",
+   "title": ")",
+   "year": "n.d.",
+   "in": {
+    "bh": [
+     126
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-127",
+   "title": ")",
+   "year": "n.d.",
+   "in": {
+    "bh": [
+     127
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-128",
+   "title": "Transforming Vulnerability: Shelter, Adaptation and Climate Thresholds",
+   "year": "2017",
+   "in": {
+    "bh": [
+     128
+    ]
+   },
+   "body_citations": {
+    "bh": 3
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-129",
+   "title": "Urban Sprawl during Five Decadal Period over National Capital Region of India: Impact on Urban Heat Island and Thermal Comfort",
+   "year": "2020",
+   "in": {
+    "bh": [
+     129
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-13",
+   "title": "Heat-Related Mortality in India: Excess All-Cause Mortality Associated with the 2010 Ahmedabad Heat Wave",
+   "year": "2014",
+   "in": {
+    "bh": [
+     13
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-bh-130",
+   "title": "Global Risk of Deadly Heat",
+   "year": "2017",
+   "in": {
+    "bh": [
+     130
+    ]
+   },
+   "body_citations": {
+    "bh": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-131",
+   "title": "Rising Temperatures, Deadly Threat: Recommendations for Slum Communities in Ahmedabad",
+   "year": "2013",
+   "in": {
+    "bh": [
+     131
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-132",
+   "title": "Cool Roofs: Protecting Local Communities and Saving Energy",
+   "year": "2018",
+   "in": {
+    "bh": [
+     132
+    ]
+   },
+   "body_citations": {
+    "bh": 3
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-133",
+   "title": "Personal Assessment of Urban Heat Exposure: A Systematic Review",
+   "year": "2021",
+   "in": {
+    "bh": [
+     133
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-134",
+   "title": "Health Must Be Number One Priority of Urban Planners",
+   "year": "2018",
+   "in": {
+    "bh": [
+     134
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-135",
+   "title": "Defining and Predicting Heat Waves in Bangladesh",
+   "year": "2017",
+   "in": {
+    "bh": [
+     135
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-136",
+   "title": "Effects of White Roofs on Urban Temperature in a Global Climate Model",
+   "year": "2010",
+   "in": {
+    "bh": [
+     136
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-137",
+   "title": "Interactions between Urbanization, Heat Stress, and Climate Change",
+   "year": "2015",
+   "in": {
+    "bh": [
+     137
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-138",
+   "title": "Future Temperature in Southwest Asia Projected to Exceed a Threshold for Human Adaptability",
+   "year": "2016",
+   "in": {
+    "bh": [
+     138
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-139",
+   "title": "Differing Spatial Patterns of the Urban Heat Exposure of Elderly Populations in Two Megacities Identifies Alternate Adaptation Strategies",
+   "year": "2021",
+   "in": {
+    "bh": [
+     139
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-14",
+   "title": "Adaptation Strategies for Minimizing Heat Wave Induced Morbidity and Its Determinants",
+   "year": "2018",
+   "in": {
+    "bh": [
+     14
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-bh-140",
+   "title": "Human Thermal Environment: The Effects of Hot, Moderate and Cold Temperatures on Human Health, Comfort and Performance",
+   "year": "2014",
+   "in": {
+    "bh": [
+     140
+    ]
+   },
+   "body_citations": {
+    "bh": 3
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-141",
+   "title": "Emerging Climate Change-Related Public Health Challenges in Africa: A Case Study of the Heat– Health Vulnerability of Informal Settlement Residents in Dar es Salaam, Tanzania",
+   "year": "2020",
+   "in": {
+    "bh": [
+     141
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-142",
+   "title": "Community-Level Assessment of Heatwaves in Odisha State, India: Effects, Resilience and Implications",
+   "year": "2018",
+   "in": {
+    "bh": [
+     142
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-143",
+   "title": "Heat Wave over India during Summer 2015: An Assessment of Real Time Extended Range Forecast",
+   "year": "2017",
+   "in": {
+    "bh": [
+     143
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-144",
+   "title": "A Review on the Scientific Understanding of Heatwaves—Their Measurement, Driving Mechanisms, and Changes at the Global Scale",
+   "year": "2015",
+   "in": {
+    "bh": [
+     144
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-145",
+   "title": "Changes in Regional Heatwave Characteristics as a Function of Increasing Global Temperature",
+   "year": "2017",
+   "in": {
+    "bh": [
+     145
+    ]
+   },
+   "body_citations": {
+    "bh": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-146",
+   "title": "Compound Climate Risks in the COVID-19 Pandemic",
+   "year": "2020",
+   "in": {
+    "bh": [
+     146
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-147",
+   "title": "Effects of Rapid Climate Change on Violence and Conflict",
+   "year": "2017",
+   "in": {
+    "bh": [
+     147
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-148",
+   "title": "Heat Stress Impacts on Cardiac Mortality in Nepali Migrant Workers in Qatar",
+   "year": "2019",
+   "in": {
+    "bh": [
+     148
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-149",
+   "title": "The Trend of Heatwave Events in the Northern Hemisphere",
+   "year": "2020",
+   "in": {
+    "bh": [
+     149
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-15",
+   "title": "Towards Improved Linkage of Disaster Risk Reduction and Climate Change Adaptation in Health: A Review",
+   "year": "2018",
+   "in": {
+    "bh": [
+     15
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-bh-150",
+   "title": "Impact of Ganga Canal on Thermal Comfort in the City of Roorkee, India",
+   "year": "2020",
+   "in": {
+    "bh": [
+     150
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-151",
+   "title": "Creditworthiness and Climate: Identifying a Hidden Financial Co-Benefit of Municipal Climate Adaptation and Mitigation Policies",
+   "year": "2019",
+   "in": {
+    "bh": [
+     151
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-154",
+   "title": "Future Projections of Heat Waves over India from CMIP5 Models",
+   "year": "2019",
+   "in": {
+    "bh": [
+     154
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-155",
+   "title": "The Advantages and Disadvantages of Cool Roofing",
+   "year": "n.d.",
+   "in": {
+    "bh": [
+     155
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-156",
+   "title": "Maternal and Newborn Health Risks of Climate Change: A Call for Awareness and Global Action",
+   "year": "2021",
+   "in": {
+    "bh": [
+     156
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-157",
+   "title": "Magnitude of Extreme Heat Waves in Present Climate and Their Projection in a Warming World",
+   "year": "2014",
+   "in": {
+    "bh": [
+     157
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-158",
+   "title": "Deadly Heat Stress to Become Commonplace across South Asia Already at 1.5°C of Global Warming",
+   "year": "2021",
+   "in": {
+    "bh": [
+     158
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-159",
+   "title": "Heat Wave and the Risk of Intimate Partner Violence",
+   "year": "2018",
+   "in": {
+    "bh": [
+     159
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-16",
+   "title": "Swelter in the City: Urban Greenery and Its Effects on Temperature in Guwahati, India",
+   "year": "2020",
+   "in": {
+    "bh": [
+     16
+    ]
+   },
+   "body_citations": {
+    "bh": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-160",
+   "title": "Heat Stress Indicators in CMIP6: Estimating Future Trends and Exceedances of ImpactRelevant Thresholds",
+   "year": "2021",
+   "in": {
+    "bh": [
+     160
+    ]
+   },
+   "body_citations": {
+    "bh": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-161",
+   "title": "Allowable CO2 Emissions Based on Regional and Impact-Related Climate Targets",
+   "year": "2016",
+   "in": {
+    "bh": [
+     161
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-163",
+   "title": "Urban Heat Island and Future Climate Change—Implications for Delhi’s Heat",
+   "year": "2019",
+   "in": {
+    "bh": [
+     163
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-164",
+   "title": "Increasing Frequency and Spatial Extent of Concurrent Meteorological Droughts and Heatwaves in India",
+   "year": "2017",
+   "in": {
+    "bh": [
+     164
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-165",
+   "title": "Piloting a City Health Adaptation Typology with Data from ClimateEngaged Cities: Toward Identification of an Urban Health Adaptation Gap",
+   "year": "2021",
+   "in": {
+    "bh": [
+     165
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-166",
+   "title": "Temporal Trends in Human Vulnerability to Excessive Heat",
+   "year": "2018",
+   "in": {
+    "bh": [
+     166
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-167",
+   "title": "Climate Change Adaptation in Indian Cities: A Review of Existing Actions and Spaces for Triple Wins",
+   "year": "2021",
+   "in": {
+    "bh": [
+     167
+    ]
+   },
+   "body_citations": {
+    "bh": 5
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-168",
+   "title": "Sustainable Building Design for Affordable Housing in Warm-Humid Climate Region of India",
+   "year": "2021",
+   "in": {
+    "bh": [
+     168
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-169",
+   "title": "Human Health: Impacts, Adaptation, and Co-Benefits",
+   "year": "2014",
+   "in": {
+    "bh": [
+     169
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-17",
+   "title": "Health Risks of Climate Change in the World Health Organization South-East Asia Region",
+   "year": "2017",
+   "in": {
+    "bh": [
+     17
+    ]
+   },
+   "body_citations": {
+    "bh": 2
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-bh-170",
+   "title": "The Assessment of Sultriness",
+   "year": "1979",
+   "in": {
+    "bh": [
+     170
+    ]
+   },
+   "body_citations": {
+    "bh": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-171",
+   "title": "Urban Heat Island Intensity during Winter over Metropolitan Cities of India Using Remote-Sensing Techniques: Impact of Urbanization",
+   "year": "2018",
+   "in": {
+    "bh": [
+     171
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-172",
+   "title": "Evaluating the Impact of Urban Green Space and Landscape Design Parameters on Thermal Comfort in Hot Summer by Numerical Simulation",
+   "year": "2017",
+   "in": {
+    "bh": [
+     172
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-173",
+   "title": "Ill-Health and Poverty: A Literature Review on Health in Informal Settlements",
+   "year": "2011",
+   "in": {
+    "bh": [
+     173
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-174",
+   "title": "Scaled Distribution Mapping: A Bias Correction Method That Preserves Raw Climate Model Projected Changes",
+   "year": "2017",
+   "in": {
+    "bh": [
+     174
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-175",
+   "title": "Population Dynamics in the South-West of Bangladesh",
+   "year": "2018",
+   "in": {
+    "bh": [
+     175
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-176",
+   "title": "Using Passive Cooling Strategies to Improve Thermal Performance and Reduce Energy Consumption of Residential Buildings in U.A.E",
+   "year": "2014",
+   "in": {
+    "bh": [
+     176
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-177",
+   "title": "Urban Governance for Adaptation: Assessing Climate Change Resilience in Ten Asian Cities",
+   "year": "2009",
+   "in": {
+    "bh": [
+     177
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-178",
+   "title": "Profiling Urban Vulnerabilities to Climate Change: An Indicator-Based Vulnerability Assessment for European Cities",
+   "year": "2017",
+   "in": {
+    "bh": [
+     178
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-179",
+   "title": "Modeling the Influence of Open Water Surfaces on the Summertime Temperature and Thermal Comfort in the City",
+   "year": "2013",
+   "in": {
+    "bh": [
+     179
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-18",
+   "title": "How to Adapt Your City to Extreme Heat",
+   "year": "2021",
+   "in": {
+    "bh": [
+     18
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-180",
+   "title": "Extreme Temperatures in Southeast Asia Caused by El Niño and Worsened by Global Warming",
+   "year": "2017",
+   "in": {
+    "bh": [
+     180
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-bh-181",
+   "title": "Evaluating the Effectiveness of Heat Warning Systems: Systematic Review of Epidemiological Evidence",
+   "year": "2013",
+   "in": {
+    "bh": [
+     181
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-182",
+   "title": "Assessment with Satellite Data of the Urban Heat Island Effects in Asian Mega Cities",
+   "year": "2006",
+   "in": {
+    "bh": [
+     182
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-183",
+   "title": "Heatwaves and Hospital Admissions for Mental Disorders in Northern Vietnam",
+   "year": "2016",
+   "in": {
+    "bh": [
+     183
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-184",
+   "title": "Small-Scale Enterprise Livelihoods and Social Capital in Eastern Indonesia: Ethnic Embeddedness and Exclusion",
+   "year": "2007",
+   "in": {
+    "bh": [
+     184
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-185",
+   "title": "Global Hazards Weekly Bulletin",
+   "year": "n.d.",
+   "in": {
+    "bh": [
+     185
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-186",
+   "title": "World Urbanization Prospects: The 2018 Revision, Online Edition",
+   "year": "2018",
+   "in": {
+    "bh": [
+     186
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-187",
+   "title": "Heat Island Cooling Strategies",
+   "year": "n.d.",
+   "in": {
+    "bh": [
+     187
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-188",
+   "title": "What Is Green Infrastructure",
+   "year": "n.d.",
+   "in": {
+    "bh": [
+     188
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-189",
+   "title": "Climate Services for Society: Origins, Institutional Arrangements, and Design Elements for an Evaluation Framework",
+   "year": "2014",
+   "in": {
+    "bh": [
+     189
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-19",
+   "title": "ENSO and Greenhouse Warming",
+   "year": "2015",
+   "in": {
+    "bh": [
+     19
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-191",
+   "title": "The Effect of Urban Green Infrastructure on Local Microclimate and Human Thermal Comfort",
+   "year": "2016",
+   "in": {
+    "bh": [
+     191
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-192",
+   "title": "Health and Climate Change: Policy Responses to Protect Public Health",
+   "year": "2015",
+   "in": {
+    "bh": [
+     192
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-193",
+   "title": "The Lancet Countdown: Tracking Progress on Health and Climate Change",
+   "year": "2017",
+   "in": {
+    "bh": [
+     193
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-194",
+   "title": "The 2020 Report of The Lancet Countdown on Health and Climate Change: Responding to Converging Crises",
+   "year": "2021",
+   "in": {
+    "bh": [
+     194
+    ]
+   },
+   "body_citations": {
+    "bh": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-195",
+   "title": "The Deadly Combination of Heat and Humidity in India and Pakistan in Summer 2015",
+   "year": "2016",
+   "in": {
+    "bh": [
+     195
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-196",
+   "title": "A Review of Climate Change Impacts on the Built Environment",
+   "year": "2007",
+   "in": {
+    "bh": [
+     196
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-197",
+   "title": "Monitoring and Moderating Extreme Indoor Temperatures in Low-Income Urban Communities",
+   "year": "2021",
+   "in": {
+    "bh": [
+     197
+    ]
+   },
+   "body_citations": {
+    "bh": 3
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-198",
+   "title": "Planetary Health Approaches for Dry Cities: Water Quality and Heat Mitigation",
+   "year": "2020",
+   "in": {
+    "bh": [
+     198
+    ]
+   },
+   "body_citations": {
+    "bh": 4
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-199",
+   "title": "Addressing Climate Change with Low-Cost Green Housing: Where Green Equals Affordable",
+   "year": "2012",
+   "in": {
+    "bh": [
+     199
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-2",
+   "title": "Mortality Risk from Heat Stress Expected to Hit Poorest Nations the Hardest",
+   "year": "2019",
+   "in": {
+    "bh": [
+     2
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-bh-20",
+   "title": "Cities on the Route to 2030",
+   "year": "2021",
+   "in": {
+    "bh": [
+     20
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-200",
+   "title": "Atlas of Mortality and Economic Losses from Weather, Climate and Water Extremes (1970–2012)",
+   "year": "2014",
+   "in": {
+    "bh": [
+     200
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-202",
+   "title": "Substantial Increase in the Joint Occurrence and Human Exposure of Heatwave and High-PM Hazards over South Asia in the Mid-21st Century",
+   "year": "2020",
+   "in": {
+    "bh": [
+     202
+    ]
+   },
+   "body_citations": {
+    "bh": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-203",
+   "title": "ENSO Atmospheric Teleconnections and Their Response to Greenhouse Gas Forcing",
+   "year": "2018",
+   "in": {
+    "bh": [
+     203
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-204",
+   "title": "Changing Trends of Thermal Extremes in Pakistan",
+   "year": "2012",
+   "in": {
+    "bh": [
+     204
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-205",
+   "title": "Projections of Tropical Heat Stress Constrained by Atmospheric Dynamics",
+   "year": "2021",
+   "in": {
+    "bh": [
+     205
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-206",
+   "title": "Global Multi-Model Projections of Local Urban Climates",
+   "year": "2021",
+   "in": {
+    "bh": [
+     206
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-207",
+   "title": "Rooftop Surface Temperature Analysis in an Urban Residential Environment",
+   "year": "2015",
+   "in": {
+    "bh": [
+     207
+    ]
+   },
+   "body_citations": {
+    "bh": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-208",
+   "title": "Estimating Heat Stress from Climate-Based Indicators: Present-Day Biases and Future Spreads in the CMIP5 Global Climate Model Ensemble",
+   "year": "2015",
+   "in": {
+    "bh": [
+     208
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-209",
+   "title": "Indian Ocean Dipole Response to Global Warming in the CMIP5 Multimodel Ensemble",
+   "year": "2013",
+   "in": {
+    "bh": [
+     209
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-21",
+   "title": "Overheating and Hospitals: What Do We Know",
+   "year": "2013",
+   "in": {
+    "bh": [
+     21
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-bh-210",
+   "title": "Conspicuous Temperature Extremes over Southeast Asia: Seasonal Variations under 1.5°C and 2°C Global Warming",
+   "year": "2020",
+   "in": {
+    "bh": [
+     210
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-211",
+   "title": "Future Climate Risk from Compound Events",
+   "year": "2018",
+   "in": {
+    "bh": [
+     211
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-bh-212",
+   "title": "Appraisal of the Heat Vulnerability Index in Punjab: A Case Study of Spatial Pattern for Exposure, Sensitivity, and Adaptive Capacity in Megacity Lahore, Pakistan",
+   "year": "2019",
+   "in": {
+    "bh": [
+     212
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-22",
+   "title": "Implementing the Sustainable Livelihoods Approach",
+   "year": "1998",
+   "in": {
+    "bh": [
+     22
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-23",
+   "title": "Mining Social Media to Identify Heat Waves",
+   "year": "2019",
+   "in": {
+    "bh": [
+     23
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-bh-24",
+   "title": "Heat-Related Deaths among Crop Workers – United States, 1992–2006",
+   "year": "2008",
+   "in": {
+    "bh": [
+     24
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-25",
+   "title": "Sustainable Rural Livelihoods: Practical Concepts for the 21st Century",
+   "year": "1992",
+   "in": {
+    "bh": [
+     25
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-26",
+   "title": "Editorial: Urban Livelihoods: Reframing Theory and Policy",
+   "year": "2016",
+   "in": {
+    "bh": [
+     26
+    ]
+   },
+   "body_citations": {
+    "bh": 3
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-27",
+   "title": "Home-Based Workers and Cities, Environment and Urbanization",
+   "year": "2016",
+   "in": {
+    "bh": [
+     27
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-28",
+   "title": "Changes in Global and Regional Characteristics of Heat Stress Waves in the 21st Century",
+   "year": "2020",
+   "in": {
+    "bh": [
+     28
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-3",
+   "title": "Urban Transportation and Equity: A Case Study of Beijing and Karachi",
+   "year": "2008",
+   "in": {
+    "bh": [
+     3
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-bh-30",
+   "title": "Prediction and Comparison of Monthly Indoor Heat Stress (WBGT and PHS) for RMG Production Spaces in Dhaka, Bangladesh",
+   "year": "2017",
+   "in": {
+    "bh": [
+     30
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-31",
+   "title": "Impact of Extreme Weather Conditions on Healthcare Provision in Urban Ghana",
+   "year": "2020",
+   "in": {
+    "bh": [
+     31
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-32",
+   "title": "Temperature and Humidity Based Projections of a Rapid Rise in Global Heat Stress Exposure during the 21st Century",
+   "year": "2017",
+   "in": {
+    "bh": [
+     32
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-33",
+   "title": "Between Policies, Programs, and Projects: How Local Actors Steer Domestic Urban Climate Adaptation Finance in India",
+   "year": "2018",
+   "in": {
+    "bh": [
+     33
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-34",
+   "title": "Exploring the Frontier of Livelihoods Research",
+   "year": "2005",
+   "in": {
+    "bh": [
+     34
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-35",
+   "title": "Green Infrastructure: How to Manage Water in a Sustainable Way",
+   "year": "2019",
+   "in": {
+    "bh": [
+     35
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-36",
+   "title": "Household Income Inequality Aggravates High-Temperature Exposure Inequality in Urban China",
+   "year": "2020",
+   "in": {
+    "bh": [
+     36
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-37",
+   "title": "Effect of Ambient Heat on All-Cause Mortality in the Coastal City of Surat, India",
+   "year": "2015",
+   "in": {
+    "bh": [
+     37
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-38",
+   "title": "dmi: 2018 Design Value Award Winner",
+   "year": "n.d.",
+   "in": {
+    "bh": [
+     38
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-39",
+   "title": "Energy Efficient Buildings as Central Part of Integrated Resource Management in Asian Cities: The Urban Nexus II",
+   "year": "2017",
+   "in": {
+    "bh": [
+     39
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-4",
+   "title": "Three Decades of Urban Heat Islands and Mitigation Technologies Research",
+   "year": "2016",
+   "in": {
+    "bh": [
+     4
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-bh-40",
+   "title": "Analysis and Prediction of a Catastrophic Indian Coastal Heat Wave of 2015",
+   "year": "2017",
+   "in": {
+    "bh": [
+     40
+    ]
+   },
+   "body_citations": {
+    "bh": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-41",
+   "title": "New Climate and Socio-Economic Scenarios for Assessing Global Human Health Challenges due to Heat Risk",
+   "year": "2015",
+   "in": {
+    "bh": [
+     41
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-42",
+   "title": "Extreme Heat Waves under 1.5°C and 2°C Global Warming",
+   "year": "2018",
+   "in": {
+    "bh": [
+     42
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-43",
+   "title": "Reductions in Labour Capacity from Heat Stress under Climate Warming",
+   "year": "2013",
+   "in": {
+    "bh": [
+     43
+    ]
+   },
+   "body_citations": {
+    "bh": 3
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-44",
+   "title": "Cool Roofs Factsheet",
+   "year": "2012",
+   "in": {
+    "bh": [
+     44
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-45",
+   "title": "Livelihoods in Motion: Linking Transport, Mobility and Income-Generating Activities in Accra",
+   "year": "2016",
+   "in": {
+    "bh": [
+     45
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-46",
+   "title": "Effects of Landscape Composition and Pattern on Land Surface Temperature: An Urban Heat Island Study in the Megacities of Southeast Asia",
+   "year": "2017",
+   "in": {
+    "bh": [
+     46
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-bh-47",
+   "title": "Heat Health Risk Assessment in Philippine Cities Using Remotely Sensed Data and Social-Ecological Indicators",
+   "year": "2020",
+   "in": {
+    "bh": [
+     47
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-48",
+   "title": "Projected Behavioral Impacts of Global Climate Change",
+   "year": "2019",
+   "in": {
+    "bh": [
+     48
+    ]
+   },
+   "body_citations": {
+    "bh": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-49",
+   "title": "Understanding the Impact of Urbanization on Surface Urban Heat Islands—A Longitudinal Analysis of the Oasis Effect in Subtropical Desert Cities",
+   "year": "2017",
+   "in": {
+    "bh": [
+     49
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-5",
+   "title": "Global Cooling Updates: Reflective Roofs and Pavements, Energy and Buildings",
+   "year": "2012",
+   "in": {
+    "bh": [
+     5
+    ]
+   },
+   "body_citations": {
+    "bh": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-51",
+   "title": "The Status of Climate Change Adaptation in Africa and Asia",
+   "year": "2015",
+   "in": {
+    "bh": [
+     51
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-52",
+   "title": "The Value of Green Infrastructure for Urban Climate Adaptation",
+   "year": "2011",
+   "in": {
+    "bh": [
+     52
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-53",
+   "title": "Integrating Public Health into Climate Change Policy and Planning: State of Practice Update",
+   "year": "2019",
+   "in": {
+    "bh": [
+     53
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-54",
+   "title": "Public Health Co-Benefits of Greenhouse Gas Emissions Reduction: A Systematic Review",
+   "year": "2018",
+   "in": {
+    "bh": [
+     54
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-55",
+   "title": "Projections of Temperature-Related Excess Mortality under Climate Change Scenarios",
+   "year": "2017",
+   "in": {
+    "bh": [
+     55
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-56",
+   "title": "“Whitest Ever” Paint Reflects 98% of Sunlight",
+   "year": "2021",
+   "in": {
+    "bh": [
+     56
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-57",
+   "title": "Hyderabad Announces Cool Roofs Initiative with Experts",
+   "year": "2017",
+   "in": {
+    "bh": [
+     57
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-58",
+   "title": "Vulnerability to Extreme Weather Events in Cities: Implications for Infrastructure and Livelihoods",
+   "year": "2019",
+   "in": {
+    "bh": [
+     58
+    ]
+   },
+   "body_citations": {
+    "bh": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-6",
+   "title": "Global Cooling: Increasing World-Wide Urban Albedos to Offset CO2",
+   "year": "2008",
+   "in": {
+    "bh": [
+     6
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-60",
+   "title": "Change in Mean Temperature as a Predictor of Extreme Temperature Change in the Asia–Pacific Region",
+   "year": "2005",
+   "in": {
+    "bh": [
+     60
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-61",
+   "title": "Urbanization and Global Environmental Change: Local Effects of Urban Warming",
+   "year": "2007",
+   "in": {
+    "bh": [
+     61
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-62",
+   "title": "Utilising Green and Bluespace to Mitigate Urban Heat Island Intensity",
+   "year": "2017",
+   "in": {
+    "bh": [
+     62
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-63",
+   "title": "Warming in Tropical Climates: Implications for Health and Productivity",
+   "year": "2016",
+   "in": {
+    "bh": [
+     63
+    ]
+   },
+   "body_citations": {
+    "bh": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-64",
+   "title": "Climate Change and Mental Health: Risks, Impacts and Priority Actions",
+   "year": "2018",
+   "in": {
+    "bh": [
+     64
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-65",
+   "title": "Web Annex D",
+   "year": "2018",
+   "in": {
+    "bh": [
+     65
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-66",
+   "title": "Towards a Liveable Urban Climate: Lessons from Stuttgart",
+   "year": "2012",
+   "in": {
+    "bh": [
+     66
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-68",
+   "title": "Greater Increases in Temperature Extremes in Low Versus High Income Countries",
+   "year": "2017",
+   "in": {
+    "bh": [
+     68
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-7",
+   "title": "Passive Cooling Techniques through Reflective and Radiative Roofs in Tropical Houses in Southeast Asia: A Literature Review",
+   "year": "2014",
+   "in": {
+    "bh": [
+     7
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-bh-70",
+   "title": "Overheating and Passive Habitability: Indoor Health and Heat Indices",
+   "year": "2016",
+   "in": {
+    "bh": [
+     70
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-71",
+   "title": "Assessment with Satellite Data of the Urban Heat Island Effects in Asian Mega Cities",
+   "year": "2006",
+   "in": {
+    "bh": [
+     71
+    ]
+   },
+   "body_citations": {
+    "bh": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-73",
+   "title": "Climate Change Increased the Likelihood of the 2016 Heat Extremes in Asia",
+   "year": "2018",
+   "in": {
+    "bh": [
+     73
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-74",
+   "title": "Global Warming of 1.5°C",
+   "year": "2018",
+   "in": {
+    "bh": [
+     74
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-76",
+   "title": "Working on a Warming Planet: The Impact of Heat Stress on Labour Productivity and Decent Work",
+   "year": "2019",
+   "in": {
+    "bh": [
+     76
+    ]
+   },
+   "body_citations": {
+    "bh": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-77",
+   "title": "Gendered Space and Climate Resilience in Informal Settlements in Khulna City, Bangladesh",
+   "year": "2019",
+   "in": {
+    "bh": [
+     77
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-78",
+   "title": "Patterns of Outdoor Exposure to Heat in Three South Asian Cities",
+   "year": "2019",
+   "in": {
+    "bh": [
+     78
+    ]
+   },
+   "body_citations": {
+    "bh": 3
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-79",
+   "title": "Heat Stress Risk and Vulnerability Under Climate Change in Durban Metropolitan, South Africa—Identifying Urban Planning Priorities for Adaptation",
+   "year": "2020",
+   "in": {
+    "bh": [
+     79
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-8",
+   "title": "Methods to Calculate the Heat Index as an Exposure Metric in Environmental Health Research",
+   "year": "2013",
+   "in": {
+    "bh": [
+     8
+    ]
+   },
+   "body_citations": {
+    "bh": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-81",
+   "title": "Should Electric Fans Be Used During A Heat Wave?",
+   "year": "2015",
+   "in": {
+    "bh": [
+     81
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-82",
+   "title": "Pacific Urbanisation and the Rise of Informal Settlements: Trends and Implications From Port Moresby",
+   "year": "2012",
+   "in": {
+    "bh": [
+     82
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-83",
+   "title": "Redefining Maladaptation",
+   "year": "2016",
+   "in": {
+    "bh": [
+     83
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-84",
+   "title": "Transformational Adaptation When Incremental Adaptations to Climate Change Are Insufficient",
+   "year": "2012",
+   "in": {
+    "bh": [
+     84
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-85",
+   "title": "Cities and Extreme Weather Events: Impacts of Flooding and Extreme Heat on Water and Electricity Services in Ghana",
+   "year": "2021",
+   "in": {
+    "bh": [
+     85
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-86",
+   "title": "Indoor Thermal Condition of Factory Building in Bangladesh",
+   "year": "2011",
+   "in": {
+    "bh": [
+     86
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-87",
+   "title": "Selection of GCMs for the Projection of Spatial Distribution of Heat Waves in Pakistan",
+   "year": "2020",
+   "in": {
+    "bh": [
+     87
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-88",
+   "title": "Trends in Heat Wave Related Indices in Pakistan",
+   "year": "2019",
+   "in": {
+    "bh": [
+     88
+    ]
+   },
+   "body_citations": {
+    "bh": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-89",
+   "title": "A Review of the Consequences of Global Climate Change on Human Health",
+   "year": "2014",
+   "in": {
+    "bh": [
+     89
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-9",
+   "title": "The Characteristics of Urban Heat Island in Bangkok, Thailand",
+   "year": "2015",
+   "in": {
+    "bh": [
+     9
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-bh-90",
+   "title": "Temporal Trends in Heat-Related Mortality: Implications for Future Projections",
+   "year": "2018",
+   "in": {
+    "bh": [
+     90
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-91",
+   "title": "Estimating Population Heat Exposure and Impacts on Working People in Conjunction with Climate Change",
+   "year": "2018",
+   "in": {
+    "bh": [
+     91
+    ]
+   },
+   "body_citations": {
+    "bh": 6
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-92",
+   "title": "Workplace Heat Stress, Health and Productivity – An Increasing Challenge for Low and Middle Income Countries during Climate Change",
+   "year": "2009",
+   "in": {
+    "bh": [
+     92
+    ]
+   },
+   "body_citations": {
+    "bh": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-93",
+   "title": "The Direct Impact of Climate Change on Regional Labour Productivity",
+   "year": "2009",
+   "in": {
+    "bh": [
+     93
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-94",
+   "title": "Impact of Climate Conditions on Occupational Health and Related Economic Losses: A New Feature of Global and Urban Health in the Context of Climate Change",
+   "year": "2016",
+   "in": {
+    "bh": [
+     94
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-95",
+   "title": "Development and Implementation of South Asia’s First Heat-Health Action Plan in Ahmedabad (Gujarat, India)",
+   "year": "2014",
+   "in": {
+    "bh": [
+     95
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-96",
+   "title": "Review of Heat Wave Studies and Related Urban Policies in South Asia",
+   "year": "2021",
+   "in": {
+    "bh": [
+     96
+    ]
+   },
+   "body_citations": {
+    "bh": 5
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-bh-98",
+   "title": "Climate, Climate Change and Human Health in Asian Cities",
+   "year": "2008",
+   "in": {
+    "bh": [
+     98
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-bh-99",
+   "title": "Heat Stress and Public Health: A Critical Review",
+   "year": "2008",
+   "in": {
+    "bh": [
+     99
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-ta-10",
+   "title": "The unjust climate: Measuring the impacts of climate change on rural poor, women and youth",
+   "year": 2024,
+   "in": {
+    "ta": [
+     10
+    ],
+    "wp": [
+     46
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-ta-2",
+   "title": "Climate Change Action Plan, 2023-2030",
+   "year": 2023,
+   "in": {
+    "ta": [
+     2
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-ta-3",
+   "title": "National Adaptation Plan of Bangladesh (2023-2050)",
+   "year": 2021,
+   "in": {
+    "ta": [
+     3
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-ta-5",
+   "title": "Thailand's National Adaptation Plan (NAP)",
+   "year": 2023,
+   "in": {
+    "ta": [
+     5
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-ta-6",
+   "title": "Timor-Leste's National Adaptation Plan: Addressing climate risks and building climate resilience",
+   "year": 2021,
+   "in": {
+    "ta": [
+     6
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-ta-8",
+   "title": "Annex II: Glossary. In: Climate Change 2022: Impacts, Adaptation and Vulnerability",
+   "year": 2022,
+   "in": {
+    "ta": [
+     8
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-ta-9",
+   "title": "The 2024 Annual Climate Summary: Global Climate Highlights 2024",
+   "year": 2025,
+   "in": {
+    "ta": [
+     9
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-1",
+   "title": "The 2022 Mega Heatwave in South Asia in the Observed and Projected Future Climate",
+   "year": "2023",
+   "in": {
+    "wp": [
+     1
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-10",
+   "title": "Impacts of Climate Change on Fisheries and Aquaculture: Synthesis of Current Knowledge, Adaptation and Mitigation Options",
+   "year": "2018",
+   "in": {
+    "wp": [
+     10
+    ]
+   },
+   "body_citations": {
+    "wp": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-100",
+   "title": "Compound Heat and Moisture Extreme Impacts on Global Crop Yields Under Climate Change",
+   "year": "2022",
+   "in": {
+    "wp": [
+     100
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-101",
+   "title": "Generative Emulation of Weather Forecast Ensembles With Diffusion Models",
+   "year": "2024",
+   "in": {
+    "wp": [
+     101
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-102",
+   "title": "Mitigating the Repercussions of Climate Change on Diseases Affecting Important Crop Commodities in Southeast Asia, for Food Security and Environmental Sustainability—A Review",
+   "year": "2023",
+   "in": {
+    "wp": [
+     102
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-103",
+   "title": "Optimal Heat Stress Metric for Modelling Heat-Related Mortality Varies From Country to Country",
+   "year": "2023",
+   "in": {
+    "wp": [
+     103
+    ]
+   },
+   "body_citations": {
+    "wp": 2
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-105",
+   "title": "Predicting Fatal Heat and Humidity Using the Heat Index Model",
+   "year": "2023",
+   "in": {
+    "wp": [
+     105
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-106",
+   "title": "Extreme Heat Disproportionately Exacerbates Health Issues by Threatening Fresh Food Supply",
+   "year": "2024",
+   "in": {
+    "wp": [
+     106
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-107",
+   "title": "Compound and Consecutive Drought-Flood Events at a Global Scale",
+   "year": "2024",
+   "in": {
+    "wp": [
+     107
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-108",
+   "title": "Artificial Intelligence for Climate Prediction of Extremes: State of the Art, Challenges, and Future Perspectives",
+   "year": "2024",
+   "in": {
+    "wp": [
+     108
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-109",
+   "title": "Humid Heat and Climate Change",
+   "year": "2018",
+   "in": {
+    "wp": [
+     109
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-11",
+   "title": "Heat Waves: Physical Understanding and Scientific Challenges",
+   "year": "2023",
+   "in": {
+    "wp": [
+     11
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-110",
+   "title": "Mortality Impacts of the Most Extreme Heat Events",
+   "year": "2025",
+   "in": {
+    "wp": [
+     110
+    ]
+   },
+   "body_citations": {
+    "wp": 4
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-111",
+   "title": "Communicating the Deadly Consequences of Global Warming for Human Heat Stress",
+   "year": "2017",
+   "in": {
+    "wp": [
+     111
+    ]
+   },
+   "body_citations": {
+    "wp": 2
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-112",
+   "title": "An Emerging Tropical Cyclone Deadly Heat Compound Hazard",
+   "year": "2019",
+   "in": {
+    "wp": [
+     112
+    ]
+   },
+   "body_citations": {
+    "wp": 3
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-113",
+   "title": "Food System Collapse",
+   "year": "2020",
+   "in": {
+    "wp": [
+     113
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-114",
+   "title": "Impact Forecasting to Support Emergency Management of Natural Hazards",
+   "year": "2020",
+   "in": {
+    "wp": [
+     114
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-115",
+   "title": "Warming Climate and ENSO Variability Enhance the Risk of Sequential Extremes in India",
+   "year": "2022",
+   "in": {
+    "wp": [
+     115
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-116",
+   "title": "The Great Glacier and Snow-Dependent Rivers of Asia and Climate Change: Heading for Troubled Waters",
+   "year": "2022",
+   "in": {
+    "wp": [
+     116
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-118",
+   "title": "Anthropogenic Temperature Fluctuations and Their Effect on Aquaculture: A Comprehensive Review",
+   "year": "2022",
+   "in": {
+    "wp": [
+     118
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-119",
+   "title": "The Pakistan Flood of August 2022: Causes and Implications",
+   "year": "2023",
+   "in": {
+    "wp": [
+     119
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-12",
+   "title": "The Dual Relationship Between Human Mobility and Climate Change in Central Asia: Tackling the Vulnerability of Mobility Infrastructure and Transport-Related Environmental Issues",
+   "year": "2023",
+   "in": {
+    "wp": [
+     12
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-120",
+   "title": "Daily Indoor-to-Outdoor Temperature and Humidity Relationships: A Sample Across Seasons and Diverse Climatic Regions",
+   "year": "2016",
+   "in": {
+    "wp": [
+     120
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-121",
+   "title": "Impact of Future Land Use and Land Cover Change on Temperature Projections Over East Asia",
+   "year": "2019",
+   "in": {
+    "wp": [
+     121
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-122",
+   "title": "Warming-Induced Reduction in Snow Fraction Amplifies Rainfall Extremes",
+   "year": "2023",
+   "in": {
+    "wp": [
+     122
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-123",
+   "title": "Implications of Climate Change for Railway Infrastructure",
+   "year": "2021",
+   "in": {
+    "wp": [
+     123
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-124",
+   "title": "Future Projections of Temperature Extremes Over East Asia Based on a Deep Learning Downscaled CMIP6 High-Resolution (0.1°) Dataset",
+   "year": "2024",
+   "in": {
+    "wp": [
+     124
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-125",
+   "title": "Climate Resilient Animal Husbandry",
+   "year": "2021",
+   "in": {
+    "wp": [
+     125
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-126",
+   "title": "Policy Responses to Extreme Heat and Its Impact on Education: The Philippine Experience",
+   "year": "2024",
+   "in": {
+    "wp": [
+     126
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-127",
+   "title": "Number of Employees in IT",
+   "year": "2022",
+   "in": {
+    "wp": [
+     127
+    ]
+   },
+   "body_citations": {
+    "wp": 2
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-128",
+   "title": "Heat Stress-Agriculture-Gender",
+   "year": "2025",
+   "in": {
+    "wp": [
+     128
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-129",
+   "title": "Climate Change Risk Assessment 2021",
+   "year": "2021",
+   "in": {
+    "wp": [
+     129
+    ]
+   },
+   "body_citations": {
+    "wp": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-13",
+   "title": "Machine Learning Bias Correction and Downscaling of Urban Heatwave Temperature Predictions From Kilometre to Hectometre Scale",
+   "year": "2024",
+   "in": {
+    "wp": [
+     13
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-130",
+   "title": "Heat-Related Cardiorespiratory Mortality: Effect Modification by Air Pollution Across 482 Cities From 24 Countries",
+   "year": "2023",
+   "in": {
+    "wp": [
+     130
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-131",
+   "title": "Impact of Climate Change on River Water Temperature and Dissolved Oxygen: Indian Riverine Thermal Regimes",
+   "year": "2022",
+   "in": {
+    "wp": [
+     131
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-132",
+   "title": "Heat and Gender-Based Violence: An Evidence Review and Implications",
+   "year": "2025",
+   "in": {
+    "wp": [
+     132
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-133",
+   "title": "Predicting Maximum Temperatures Over India 10-Days Ahead Using Machine Learning Models",
+   "year": "2023",
+   "in": {
+    "wp": [
+     133
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-135",
+   "title": "On the Controlling Factors for Globally Extreme Humid Heat",
+   "year": "2021",
+   "in": {
+    "wp": [
+     135
+    ]
+   },
+   "body_citations": {
+    "wp": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-137",
+   "title": "Recent Increases in Exposure to Extreme Humid–Heat Events Disproportionately Affect Populated Regions",
+   "year": "2021",
+   "in": {
+    "wp": [
+     137
+    ]
+   },
+   "body_citations": {
+    "wp": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-138",
+   "title": "The 2022 Report of the Lancet Countdown on Health and Climate Change: Health at the Mercy of Fossil Fuels",
+   "year": "2022",
+   "in": {
+    "wp": [
+     138
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-139",
+   "title": "Probabilistic Post-Processing of Short to Medium Range Temperature Forecasts: Implications for Heatwave Prediction in India",
+   "year": "2024",
+   "in": {
+    "wp": [
+     139
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-14",
+   "title": "Seasonal Soil Moisture and Crop Yield Prediction With Fifth-Generation Seasonal Forecasting System (SEAS5) LongRange Meteorological Forecasts in a Land Surface Modelling Approach",
+   "year": "2023",
+   "in": {
+    "wp": [
+     14
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-140",
+   "title": "More Than Half of Pakistan’s School Age Children Will Be Out of School due to Extreme Heat",
+   "year": "2024",
+   "in": {
+    "wp": [
+     140
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-141",
+   "title": "Heavy Rains and Drylands Don’t Mix: Reflections on the 2010 Pakistan Flood",
+   "year": "2011",
+   "in": {
+    "wp": [
+     141
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-142",
+   "title": "On the Potential Impact of Irrigated Areas in North America on Summer Rainfall Caused by Large-Scale Systems",
+   "year": "1998",
+   "in": {
+    "wp": [
+     142
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-143",
+   "title": "IoT Sensors as a Tool for Assessing Spatiotemporal Risk to Extreme Heat",
+   "year": "2024",
+   "in": {
+    "wp": [
+     143
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-145",
+   "title": "Asia",
+   "year": "2022",
+   "in": {
+    "wp": [
+     145
+    ]
+   },
+   "body_citations": {
+    "wp": 3
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-146",
+   "title": "Primary Factors Behind the Heavy Rain Event of July 2018 and the Subsequent Heat Wave in Japan",
+   "year": "2019",
+   "in": {
+    "wp": [
+     146
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-148",
+   "title": "Hotspots of Extreme Heat Under Global Warming",
+   "year": "2020",
+   "in": {
+    "wp": [
+     148
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-149",
+   "title": "Urban Heat Island Intensity during Winter over Metropolitan Cities of India Using Remote-Sensing Techniques: Impact of Urbanization",
+   "year": "2018",
+   "in": {
+    "wp": [
+     149
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-15",
+   "title": "A Scoping Review on Heat Indices Used to Measure the Effects of Heat on Maternal and Perinatal Health",
+   "year": "2024",
+   "in": {
+    "wp": [
+     15
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-151",
+   "title": "Probabilistic Medium-Range Forecasts of Extreme Heat Events Over East Asia Based on a Global Ensemble Forecasting System",
+   "year": "2024",
+   "in": {
+    "wp": [
+     151
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-152",
+   "title": "Climate Change-Induced Urban Heat Island Trend Projection and Land Surface Temperature: A Case Study of Thailand’s Bangkok Metropolitan",
+   "year": "2023",
+   "in": {
+    "wp": [
+     152
+    ]
+   },
+   "body_citations": {
+    "wp": 2
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-153",
+   "title": "The Most At-Risk Regions in the World for High-Impact Heatwaves",
+   "year": "2023",
+   "in": {
+    "wp": [
+     153
+    ]
+   },
+   "body_citations": {
+    "wp": 3
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-154",
+   "title": "Reducing Carbon Footprint and Enhancing Climate Resilience of National Highways in India",
+   "year": "2017",
+   "in": {
+    "wp": [
+     154
+    ]
+   },
+   "body_citations": {
+    "wp": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-155",
+   "title": "Extreme Temperatures in Southeast Asia Caused by El Niño and Worsened by Global Warming",
+   "year": "2017",
+   "in": {
+    "wp": [
+     155
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-156",
+   "title": "Increases in Extreme Heat Stress in Domesticated Livestock Species During the Twenty-First Century",
+   "year": "2021",
+   "in": {
+    "wp": [
+     156
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-157",
+   "title": "A Review of Quantification Methodologies for Multi-Hazard Interrelationships",
+   "year": "2019",
+   "in": {
+    "wp": [
+     157
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-159",
+   "title": "People and Planet: Addressing the Interlinked Challenges of Climate Change, Poverty and Hunger in Asia and the Pacific",
+   "year": "2024",
+   "in": {
+    "wp": [
+     159
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-16",
+   "title": "Impact of 2010 Floods on Pakistan’s Agriculture",
+   "year": "2017",
+   "in": {
+    "wp": [
+     16
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-160",
+   "title": "World Cities Report 2020: The Value of Sustainable Urbanization",
+   "year": "2020",
+   "in": {
+    "wp": [
+     160
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-161",
+   "title": "How Heat Waves Are Destabilizing Asia",
+   "year": "2023",
+   "in": {
+    "wp": [
+     161
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-162",
+   "title": "Extreme Heat Stress-Tests European Data Centers—Again",
+   "year": "2022",
+   "in": {
+    "wp": [
+     162
+    ]
+   },
+   "body_citations": {
+    "wp": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-163",
+   "title": "Global River Water Quality Under Climate Change and Hydroclimatic Extremes",
+   "year": "2023",
+   "in": {
+    "wp": [
+     163
+    ]
+   },
+   "body_citations": {
+    "wp": 2
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-164",
+   "title": "At-Scale Model Output Statistics in Mountain Environments (AtsMOS v1.0)",
+   "year": "2024",
+   "in": {
+    "wp": [
+     164
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-165",
+   "title": "A Physiological Approach for Assessing Human Survivability and Liveability to Heat in a Changing Climate",
+   "year": "2023",
+   "in": {
+    "wp": [
+     165
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-167",
+   "title": "Impacts of Extreme Weather Events on Education Outcomes: A Review of Evidence",
+   "year": "2024",
+   "in": {
+    "wp": [
+     167
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-168",
+   "title": "Regional Amplification of Projected Changes in Extreme Temperatures Strongly Controlled by Soil MoistureTemperature Feedbacks",
+   "year": "2017",
+   "in": {
+    "wp": [
+     168
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-169",
+   "title": "Walchem",
+   "year": "",
+   "in": {
+    "wp": [
+     169
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-17",
+   "title": "Drivers of Land Use Complexity Along an Agricultural Transition Gradient in Southeast Asia",
+   "year": "2021",
+   "in": {
+    "wp": [
+     17
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-170",
+   "title": "Increasing Compound Hazards of Tropical Cyclones and Heatwaves Over Southeastern Coast of China Under Climate Warming",
+   "year": "2023",
+   "in": {
+    "wp": [
+     170
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-171",
+   "title": "Exposure of Global Rail and Road Infrastructures in Future Record-Breaking Climate Extremes",
+   "year": "2024",
+   "in": {
+    "wp": [
+     171
+    ]
+   },
+   "body_citations": {
+    "wp": 3
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-172",
+   "title": "Impact of Climate Change on Dengue Fever Epidemics in South and Southeast Asian Settings: A Modelling Study",
+   "year": "2023",
+   "in": {
+    "wp": [
+     172
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-173",
+   "title": "Adverse Effects of Increasing Drought on Air Quality via Natural Processes",
+   "year": "2017",
+   "in": {
+    "wp": [
+     173
+    ]
+   },
+   "body_citations": {
+    "wp": 3
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-174",
+   "title": "Improve Weather Forecasts for the Developing World",
+   "year": "2013",
+   "in": {
+    "wp": [
+     174
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-175",
+   "title": "The Deadly Combination of Heat and Humidity in India and Pakistan in Summer 2015",
+   "year": "2016",
+   "in": {
+    "wp": [
+     175
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-176",
+   "title": "Heatwaves Hasten Polymer Degradation and Failure",
+   "year": "2023",
+   "in": {
+    "wp": [
+     176
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-177",
+   "title": "The Impact of Russia’s 2010 Grain Export Ban",
+   "year": "2011",
+   "in": {
+    "wp": [
+     177
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-178",
+   "title": "The Unprecedented Pacific Northwest Heatwave of June 2021",
+   "year": "2023",
+   "in": {
+    "wp": [
+     178
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-179",
+   "title": "Tailoring Climate Information and Services for Adaptation Actors With Diverse Capabilities",
+   "year": "2022",
+   "in": {
+    "wp": [
+     179
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-18",
+   "title": "Changing El Niño Southern Oscillation in a Warming Climate",
+   "year": "2021",
+   "in": {
+    "wp": [
+     18
+    ]
+   },
+   "body_citations": {
+    "wp": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-180",
+   "title": "Systematic Climate Model Biases in the Large-Scale Patterns of Recent Sea-Surface Temperature and Sea-Level Pressure Change",
+   "year": "2022",
+   "in": {
+    "wp": [
+     180
+    ]
+   },
+   "body_citations": {
+    "wp": 3
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-181",
+   "title": "How to Address the Impact of Climate Change-Driven Extreme Heat on Women’s Lives",
+   "year": "2023",
+   "in": {
+    "wp": [
+     181
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-182",
+   "title": "How Power-Positive Data Centres Can Unlock AI’s Potential While Transforming Communities",
+   "year": "2024",
+   "in": {
+    "wp": [
+     182
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-183",
+   "title": "Impacts of Climate Change on Energy Systems in Global and Regional Scenarios",
+   "year": "2020",
+   "in": {
+    "wp": [
+     183
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-184",
+   "title": "Japan Floods: Heat Wave Adds to Misery in Devastated Areas",
+   "year": "2018",
+   "in": {
+    "wp": [
+     184
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-185",
+   "title": "Using Long Short-Term Memory (LSTM) and Internet of Things (IoT) for Localized Surface Temperature Forecasting in an Urban Environment",
+   "year": "2021",
+   "in": {
+    "wp": [
+     185
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-186",
+   "title": "Climate Change Made the Deadly Heatwaves That Hit Millions of Highly Vulnerable People Across Large Parts of Asia More Frequent and Extreme",
+   "year": "2024",
+   "in": {
+    "wp": [
+     186
+    ]
+   },
+   "body_citations": {
+    "wp": 3
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-187",
+   "title": "Assessing the Impact of Bias Correction Approaches on Climate Extremes and the Climate Change Signal",
+   "year": "2024",
+   "in": {
+    "wp": [
+     187
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-188",
+   "title": "The 2023 China Report of the Lancet Countdown on Health and Climate Change: Taking Stock for a Thriving Future",
+   "year": "2023",
+   "in": {
+    "wp": [
+     188
+    ]
+   },
+   "body_citations": {
+    "wp": 3
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-189",
+   "title": "Extreme Temperatures and Residential Electricity Consumption: Evidence From Chinese Households",
+   "year": "2022",
+   "in": {
+    "wp": [
+     189
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-19",
+   "title": "Sectoral Water Use Responses to Droughts and Heatwaves: Analyses From Local to Global Scales for 1990–2019",
+   "year": "2023",
+   "in": {
+    "wp": [
+     19
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-190",
+   "title": "Predictability of Northwest Pacific Marine Heatwaves in Summer Based on NUIST-CFS1.0 Hindcasts",
+   "year": "2023",
+   "in": {
+    "wp": [
+     190
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-191",
+   "title": "Large Spread in Marine Heatwave Assessments for Asia and the Indo-Pacific Between Sea-Surface-Temperature Products",
+   "year": "2024",
+   "in": {
+    "wp": [
+     191
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-192",
+   "title": "Forecasting Tropical Annual Maximum Wet-Bulb Temperatures Months in Advance from the Current State of El Niño",
+   "year": "2023",
+   "in": {
+    "wp": [
+     192
+    ],
+    "bh": [
+     67
+    ]
+   },
+   "body_citations": {
+    "bh": 4
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-193",
+   "title": "Global, Regional, and National Burden of Heatwave-Related Mortality from 1990 to 2019: A Three-Stage Modelling Study",
+   "year": "2024",
+   "in": {
+    "wp": [
+     193
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-194",
+   "title": "Impact of Upwind Flash Drought on 2022 Record-Shattering Heatwave over East China",
+   "year": "2024",
+   "in": {
+    "wp": [
+     194
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-195",
+   "title": "Dependence of Drivers Affects Risks Associated with Compound Events",
+   "year": "2017",
+   "in": {
+    "wp": [
+     195
+    ]
+   },
+   "body_citations": {
+    "wp": 3
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-196",
+   "title": "Future Climate Risk from Compound Events",
+   "year": "2018",
+   "in": {
+    "wp": [
+     196
+    ]
+   },
+   "body_citations": {
+    "wp": 2
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-197",
+   "title": "The Vulnerability of Homes to Overheating in Myanmar Today and in the Future: A Heat Index Analysis of Measured and Simulated Data",
+   "year": "2020",
+   "in": {
+    "wp": [
+     197
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-2",
+   "title": "Climate Extremes and Compound Hazards in a Warming World",
+   "year": "2020",
+   "in": {
+    "wp": [
+     2
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-20",
+   "title": "Transmission of Climate Risks Across Sectors and Borders",
+   "year": "2018",
+   "in": {
+    "wp": [
+     20
+    ]
+   },
+   "body_citations": {
+    "wp": 3
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-21",
+   "title": "Towards a Climate-Health Approach in Indian Healthcare: Perspectives of Specialist Doctors on Health Impacts of Extreme Heat in Hyderabad",
+   "year": "2023",
+   "in": {
+    "wp": [
+     21
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-22",
+   "title": "Mortality Risk Attributable to Wildfire-Related PM2.5 Pollution: A Global Time Series Study in 749 Locations",
+   "year": "2021",
+   "in": {
+    "wp": [
+     22
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-23",
+   "title": "Blast-Furnace Heat Every Day: Record Temperatures Cancel Classes, Widening Learning Gaps Across Southeast Asia",
+   "year": "2024",
+   "in": {
+    "wp": [
+     23
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-24",
+   "title": "Assessing the Health Effects of Extreme Temperature and Development of Adaptation Strategies to Climate Change in Selected Countries in the Asia-Pacific Region",
+   "year": "2019",
+   "in": {
+    "wp": [
+     24
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-25",
+   "title": "Comparative Assessment of Various Machine Learning–Based Bias Correction Methods for Numerical Weather Prediction Model Forecasts of Extreme Air Temperatures in Urban Areas",
+   "year": "2020",
+   "in": {
+    "wp": [
+     25
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-26",
+   "title": "The Hot and Dry April of 2016 in Thailand",
+   "year": "2018",
+   "in": {
+    "wp": [
+     26
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-27",
+   "title": "Impacts of Warming on Tropical Lowland Rainforests",
+   "year": "2011",
+   "in": {
+    "wp": [
+     27
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-28",
+   "title": "Global Predictability of Temperature Extremes",
+   "year": "2018",
+   "in": {
+    "wp": [
+     28
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-29",
+   "title": "Potential for Surprising Heat and Drought Events in Wheat-Producing Regions of USA and China",
+   "year": "2023",
+   "in": {
+    "wp": [
+     29
+    ]
+   },
+   "body_citations": {
+    "wp": 6
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-3",
+   "title": "A Review of ENSO Teleconnections at Present and Under Future Global Warming",
+   "year": "2024",
+   "in": {
+    "wp": [
+     3
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-30",
+   "title": "Effects of High Temperatures and Heatwaves on Dengue Fever: A Systematic Review and Meta-Analysis",
+   "year": "2023",
+   "in": {
+    "wp": [
+     30
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-31",
+   "title": "Challenges in Predicting Extreme Weather Events Over the South Asian Region",
+   "year": "2022",
+   "in": {
+    "wp": [
+     31
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-32",
+   "title": "Climate Change Impacts on the Road Transport Infrastructure: A Systematic Review on Adaptation Measures",
+   "year": "2022",
+   "in": {
+    "wp": [
+     32
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-33",
+   "title": "Adapting Humanitarian Action to the Effects of Climate Change",
+   "year": "2021",
+   "in": {
+    "wp": [
+     33
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-34",
+   "title": "Heat Stress on Agricultural Workers Exacerbates Crop Impacts of Climate Change",
+   "year": "2021",
+   "in": {
+    "wp": [
+     34
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-35",
+   "title": "Climate Change Widening Asia’s Education Gap",
+   "year": "2024",
+   "in": {
+    "wp": [
+     35
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-36",
+   "title": "Western Europe’s Extreme July 2019 Heatwave in a Warmer World",
+   "year": "2024",
+   "in": {
+    "wp": [
+     36
+    ]
+   },
+   "body_citations": {
+    "wp": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-37",
+   "title": "Drivers Behind the Summer 2010 Wave Train Leading to Russian Heatwave and Pakistan Flooding",
+   "year": "2021",
+   "in": {
+    "wp": [
+     37
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-38",
+   "title": "Prediction and Projection of Heatwaves",
+   "year": "2023",
+   "in": {
+    "wp": [
+     38
+    ]
+   },
+   "body_citations": {
+    "wp": 5
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-39",
+   "title": "Global Hotspots of Climate-Related Disasters",
+   "year": "2024",
+   "in": {
+    "wp": [
+     39
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-4",
+   "title": "Azerbaijan to Fix Electricity Blackout Soon",
+   "year": "2018",
+   "in": {
+    "wp": [
+     4
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-40",
+   "title": "Heatwaves in Southeast Asia and Their Changes in a Warmer World",
+   "year": "2021",
+   "in": {
+    "wp": [
+     40
+    ]
+   },
+   "body_citations": {
+    "wp": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-41",
+   "title": "Moist Heatwaves Intensified by Entrainment of Dry Air That Limits Deep Convection",
+   "year": "2024",
+   "in": {
+    "wp": [
+     41
+    ]
+   },
+   "body_citations": {
+    "wp": 2
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-42",
+   "title": "Spatiotemporal Link Between El Niño Southern Oscillation (ENSO), Extreme Heat, and Thermal Stress in the Asia Pacific Region",
+   "year": "2024",
+   "in": {
+    "wp": [
+     42
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-43",
+   "title": "Effects of Landscape Composition and Pattern on Land Surface Temperature: An Urban Heat Island Study in the Megacities of Southeast Asia",
+   "year": "2017",
+   "in": {
+    "wp": [
+     43
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-44",
+   "title": "Heatwave and Blocking in the Northeastern Asia: Occurrence, Variability, and Association",
+   "year": "2020",
+   "in": {
+    "wp": [
+     44
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-45",
+   "title": "The Status of Women in Agrifood Systems",
+   "year": "2023",
+   "in": {
+    "wp": [
+     45
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-47",
+   "title": "Global, Regional, and National Burden of Stroke and its Risk Factors, 1990–2021: A Systematic Analysis for the Global Burden of Disease Study",
+   "year": "2021",
+   "in": {
+    "wp": [
+     47
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-48",
+   "title": "Storylines for Unprecedented Heatwaves Based on Ensemble Boosting",
+   "year": "2023",
+   "in": {
+    "wp": [
+     48
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-49",
+   "title": "Assessment of Occupational Heat Strain and Mitigation Strategies in Qatar—Key Findings",
+   "year": "2019",
+   "in": {
+    "wp": [
+     49
+    ]
+   },
+   "body_citations": {
+    "wp": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-5",
+   "title": "Impact of Cold Waves and Heat Waves on the Energy Production Sector",
+   "year": "2017",
+   "in": {
+    "wp": [
+     5
+    ]
+   },
+   "body_citations": {
+    "wp": 2
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-51",
+   "title": "An Advanced Empirical Model for Quantifying the Impact of Heat and Climate Change on Human Physical Work Capacity",
+   "year": "2021",
+   "in": {
+    "wp": [
+     51
+    ]
+   },
+   "body_citations": {
+    "wp": 2
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-52",
+   "title": "Increasing Risks of Multiple Breadbasket Failure Under 1.5 and 2°C Global Warming",
+   "year": "2019",
+   "in": {
+    "wp": [
+     52
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-53",
+   "title": "Characterizing the Impact of Extreme Heat on Mortality, Karachi, Pakistan, June 2015",
+   "year": "2016",
+   "in": {
+    "wp": [
+     53
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-54",
+   "title": "https://ghhin.org/",
+   "year": "n.d.",
+   "in": {
+    "wp": [
+     54
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-55",
+   "title": "Expected Global Suitability of Coffee, Cashew and Avocado due to Climate Change",
+   "year": "2022",
+   "in": {
+    "wp": [
+     55
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-56",
+   "title": "The Mobile Economy Asia Pacific 2024",
+   "year": "2024",
+   "in": {
+    "wp": [
+     56
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-57",
+   "title": "Regional Variation in the Role of Humidity on City-Level Heat-Related Mortality",
+   "year": "2024",
+   "in": {
+    "wp": [
+     57
+    ]
+   },
+   "body_citations": {
+    "wp": 3
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-58",
+   "title": "Seeking for a Climate Change Mitigation and Adaptation Nexus: Analysis of a Long-Term Power System Expansion",
+   "year": "2020",
+   "in": {
+    "wp": [
+     58
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-59",
+   "title": "Quantifying the Relationship Between Compound Dry and Hot Events and El Niño Southern Oscillation (ENSO) at the Global Scale",
+   "year": "2018",
+   "in": {
+    "wp": [
+     59
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-6",
+   "title": "How Climate Change Can Affect Cholera Incidence and Prevalence?",
+   "year": "2020",
+   "in": {
+    "wp": [
+     6
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-61",
+   "title": "Intensifying Spatially Compound Heatwaves: Global Implications to Crop Production and Human Population",
+   "year": "2024",
+   "in": {
+    "wp": [
+     61
+    ]
+   },
+   "body_citations": {
+    "wp": 3
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-62",
+   "title": "Understanding Physiology and Impacts of High Temperature Stress on the Progamic Phase of Coconut (Cocos nucifera L.)",
+   "year": "2020",
+   "in": {
+    "wp": [
+     62
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-63",
+   "title": "Extreme Heat Challenges Data Centres in India",
+   "year": "2024",
+   "in": {
+    "wp": [
+     63
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-64",
+   "title": "Categorizing and Naming Marine Heatwaves",
+   "year": "2018",
+   "in": {
+    "wp": [
+     64
+    ]
+   },
+   "body_citations": {
+    "wp": 2
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-65",
+   "title": "Impacts of Marine Heatwaves on Tropical Western and Central Pacific Island Nations and Their Communities",
+   "year": "2022",
+   "in": {
+    "wp": [
+     65
+    ]
+   },
+   "body_citations": {
+    "wp": 7
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-66",
+   "title": "Climate Change, Conflict and Displacement",
+   "year": "2024",
+   "in": {
+    "wp": [
+     66
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-67",
+   "title": "The World’s Second Largest Blackout",
+   "year": "2018",
+   "in": {
+    "wp": [
+     67
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-68",
+   "title": "Role of Abnormally Enhanced MJO Over the Western Pacific in the Formation and Subseasonal Predictability of the Record-Breaking Northeast Asian Heatwave in the Summer of 2018",
+   "year": "2020",
+   "in": {
+    "wp": [
+     68
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-69",
+   "title": "Agricultural and Food Security Impacts from the 2010 Russia Flash Drought",
+   "year": "2021",
+   "in": {
+    "wp": [
+     69
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-7",
+   "title": "Beating the Heat: Investing in Pro-Poor Solutions for Urban Resilience",
+   "year": "2022",
+   "in": {
+    "wp": [
+     7
+    ]
+   },
+   "body_citations": {
+    "wp": 10
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-71",
+   "title": "The Future of Cooling",
+   "year": "2018",
+   "in": {
+    "wp": [
+     71
+    ]
+   },
+   "body_citations": {
+    "wp": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-72",
+   "title": "Climate Resilience for Energy Security in Southeast Asia",
+   "year": "2024",
+   "in": {
+    "wp": [
+     72
+    ]
+   },
+   "body_citations": {
+    "wp": 3
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-73",
+   "title": "Occupational Heat Strain in Outdoor Workers: A Comprehensive Review and Meta-Analysis",
+   "year": "2022",
+   "in": {
+    "wp": [
+     73
+    ]
+   },
+   "body_citations": {
+    "wp": 4
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-74",
+   "title": "Annex VII: Glossary [Matthews, J.B.R., V",
+   "year": "2021",
+   "in": {
+    "wp": [
+     74
+    ]
+   },
+   "body_citations": {
+    "wp": 4
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-75",
+   "title": "IPCC",
+   "year": "",
+   "in": {
+    "wp": [
+     75
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-76",
+   "title": "Global Seasonal Forecasts of Marine Heatwaves",
+   "year": "2022",
+   "in": {
+    "wp": [
+     76
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-78",
+   "title": "John Hopkins Medicine",
+   "year": "",
+   "in": {
+    "wp": [
+     78
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-79",
+   "title": "The Diurnal Variation of Wet Bulb Temperatures and Exceedance of Physiological Thresholds Relevant to Human Health in South Asia",
+   "year": "2023",
+   "in": {
+    "wp": [
+     79
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-8",
+   "title": "Reflection on Lessons Learned: An Analysis of the Adverse Outcomes Observed During the Hurricane Rita Evacuation",
+   "year": "2018",
+   "in": {
+    "wp": [
+     8
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-80",
+   "title": "Not So Robust: Robusta Coffee Production Is Highly Sensitive to Temperature",
+   "year": "2020",
+   "in": {
+    "wp": [
+     80
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-81",
+   "title": "Evaluation of Observation Impact on the Meteorological Forecasts Associated With Heat Wave in 2018 Over East Asia Using Observing System Experiments",
+   "year": "2023",
+   "in": {
+    "wp": [
+     81
+    ]
+   },
+   "body_citations": {
+    "wp": 4
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-82",
+   "title": "Future Changes in Extreme Heatwaves in Terms of Intensity and Duration Over the CORDEX–East Asia Phase Two Domain Using Multi-GCM and Multi-RCM Chains",
+   "year": "2023",
+   "in": {
+    "wp": [
+     82
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-83",
+   "title": "Reasons to Adapt to Urban Heat (in the Netherlands)",
+   "year": "2018",
+   "in": {
+    "wp": [
+     83
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-84",
+   "title": "Development and Implementation of South Asia’s First HeatHealth Action Plan in Ahmedabad (Gujarat, India)",
+   "year": "2014",
+   "in": {
+    "wp": [
+     84
+    ]
+   },
+   "body_citations": {
+    "wp": 2
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-85",
+   "title": "Amplified Rossby Waves Enhance Risk of Concurrent Heatwaves in Major Breadbasket Regions",
+   "year": "2020",
+   "in": {
+    "wp": [
+     85
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-86",
+   "title": "Global Emergence of Regional Heatwave Hotspots Outpaces Climate Model Simulations",
+   "year": "2024",
+   "in": {
+    "wp": [
+     86
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-87",
+   "title": "Review of Heat Wave Studies and Related Urban Policies in South Asia",
+   "year": "2021",
+   "in": {
+    "wp": [
+     87
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-88",
+   "title": "Progress in Extreme Heat Management and Warning Systems: A Systematic Review of Heat-Health Action Plans (1995–2020)",
+   "year": "2022",
+   "in": {
+    "wp": [
+     88
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-89",
+   "title": "Numerical Analysis of Extreme Heat in Nagpur City Using Heat Stress Indices, All-Cause Mortality and Local Climate Zone Classification",
+   "year": "2024",
+   "in": {
+    "wp": [
+     89
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-9",
+   "title": "Heat-Related Mortality in Europe During the Summer of 2022",
+   "year": "2023",
+   "in": {
+    "wp": [
+     9
+    ]
+   },
+   "body_citations": {
+    "wp": 2
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-90",
+   "title": "Determining Influence of Urban Morphology on Air Temperature and Heat Index With Hourly Emphasis",
+   "year": "2023",
+   "in": {
+    "wp": [
+     90
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-91",
+   "title": "Effect of Irrigation on Humid Heat Extremes",
+   "year": "2020",
+   "in": {
+    "wp": [
+     91
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-92",
+   "title": "The Physiological Responses of Cacao to the Environment and the Implications for Climate Change Resilience",
+   "year": "2019",
+   "in": {
+    "wp": [
+     92
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-93",
+   "title": "Learning Skillful Medium-Range Global Weather Forecasting",
+   "year": "2023",
+   "in": {
+    "wp": [
+     93
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-94",
+   "title": "Heatwave Attribution Based on Reliable Operational Weather Forecasts",
+   "year": "2024",
+   "in": {
+    "wp": [
+     94
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "passed"
+  },
+  {
+   "work": "ihr-wp-95",
+   "title": "Extreme Heat: A Challenge to Health and Equality",
+   "year": "2025",
+   "in": {
+    "wp": [
+     95
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-96",
+   "title": "Future Global Climate: Scenario-Based Projections and Near-Term Information",
+   "year": "2021",
+   "in": {
+    "wp": [
+     96
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-97",
+   "title": "Rapidly Changing East Asian Marine Heatwaves Under a Warming Climate",
+   "year": "2023",
+   "in": {
+    "wp": [
+     97
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "ihr-wp-98",
+   "title": "Unveiling Teleconnection Drivers for Heatwave Prediction in South Korea Using Explainable Artificial Intelligence",
+   "year": "2024",
+   "in": {
+    "wp": [
+     98
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "opened"
+  },
+  {
+   "work": "ihr-wp-99",
+   "title": "Insights on the Climate of Bhutan From a New Daily 1 km Gridded Data Set for Temperature and Precipitation",
+   "year": "2023",
+   "in": {
+    "wp": [
+     99
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "",
+   "status": "not reached"
+  },
+  {
+   "work": "nhs-bd-ncp",
+   "title": "Bangladesh National Cooling Plan for the Implementation of the Montreal Protocol",
+   "year": 2021,
+   "in": {
+    "ta": [
+     4
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "2026-12-national-scaffold",
+   "status": "passed"
+  },
+  {
+   "work": "pf2-blackout-heat",
+   "title": "How Blackouts During Heat Waves Amplify Mortality and Morbidity Risk",
+   "year": "2023",
+   "in": {
+    "wp": [
+     147
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "2026-12-pmc-frontiers-2",
+   "status": "passed"
+  },
+  {
+   "work": "src-ce-ahm-nrdc",
+   "title": "New Cool Roof Programs in India – Ahmedabad (Part 2)",
+   "year": "2019",
+   "in": {
+    "bh": [
+     80
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "2026-11-city-ecosystems",
+   "status": "passed"
+  },
+  {
+   "work": "src-enc-hess",
+   "title": "Building Resilience to Climate Change: Pilot Evaluation of the Impact of India’s First Heat Action Plan on All-Cause Mortality",
+   "year": "2018",
+   "in": {
+    "bh": [
+     69
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "2026-11-el-nino-cities",
+   "status": "passed"
+  },
+  {
+   "work": "src-fh-fans",
+   "title": "Electric Fan Use for Cooling During Hot Weather: A Biophysical Modelling Study",
+   "year": "2021",
+   "in": {
+    "wp": [
+     117
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "2026-11-factory-heat",
+   "status": "passed"
+  },
+  {
+   "work": "src-fh-jay",
+   "title": "Reducing the Health Effects of Hot Weather and Heat Extremes: From Personal Cooling Strategies to Green Cities",
+   "year": "2021",
+   "in": {
+    "wp": [
+     77
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "2026-11-factory-heat",
+   "status": "passed"
+  },
+  {
+   "work": "src-gl-l1-s2",
+   "title": "Heat Stress and Adverse Pregnancy Outcome: Prospective Cohort Study",
+   "year": "2024",
+   "in": {
+    "wp": [
+     136
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "2026-11-gap-lenses",
+   "status": "opened"
+  },
+  {
+   "work": "src-gl-l5-s4",
+   "title": "Impact of Temperature on Electricity Demand: Evidence From Delhi and Indian States",
+   "year": "2020",
+   "in": {
+    "wp": [
+     60
+    ]
+   },
+   "body_citations": {
+    "wp": 1
+   },
+   "earlier_batch": "2026-11-gap-lenses",
+   "status": "passed"
+  },
+  {
+   "work": "src-hv-s18",
+   "title": "Deadly Heat Waves Projected in the Densely Populated Agricultural Regions of South Asia",
+   "year": "2017",
+   "in": {
+    "wp": [
+     70
+    ],
+    "bh": [
+     72
+    ]
+   },
+   "body_citations": {
+    "wp": 2,
+    "bh": 1
+   },
+   "earlier_batch": "2026-11-heat-visibility",
+   "status": "opened"
+  },
+  {
+   "work": "src-hv-s23",
+   "title": "The Emergence of Heat and Humidity Too Severe for Human Tolerance",
+   "year": "2020",
+   "in": {
+    "wp": [
+     134
+    ],
+    "bh": [
+     152
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "2026-11-heat-visibility",
+   "status": "passed"
+  },
+  {
+   "work": "src-hv-s59",
+   "title": "Climate Change 2022: Impacts, Adaptation and Vulnerability",
+   "year": "2022",
+   "in": {
+    "bh": [
+     75
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "2026-11-heat-visibility",
+   "status": "passed"
+  },
+  {
+   "work": "src-hv-s8",
+   "title": "Heatwaves and Health: Guidance on Warning System Development",
+   "year": "2015",
+   "in": {
+    "bh": [
+     201
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "2026-11-heat-visibility",
+   "status": "passed"
+  },
+  {
+   "work": "src-lk-wb-brickfields",
+   "title": "Effects of Occupational Heat Exposure on Female Brick Workers in West Bengal, India",
+   "year": "2014",
+   "in": {
+    "bh": [
+     162
+    ]
+   },
+   "body_citations": {
+    "bh": 2
+   },
+   "earlier_batch": "2026-11-lk-wave1-india",
+   "status": "passed"
+  },
+  {
+   "work": "src-mh-unicef",
+   "title": "Learning Interrupted: Global Snapshot of Climate-Related School Disruptions in 2024",
+   "year": "2025",
+   "in": {
+    "wp": [
+     158
+    ]
+   },
+   "body_citations": {
+    "wp": 3
+   },
+   "earlier_batch": "2026-11-market-heat",
+   "status": "passed"
+  },
+  {
+   "work": "unstaged:ta-1",
+   "title": "ADB business opportunities listing of TA 59391-001",
+   "year": 2025,
+   "in": {
+    "ta": [
+     1
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not staged"
+  },
+  {
+   "work": "unstaged:ta-11",
+   "title": "ADB analysis of developing member countries' exposure to extreme heat (June 2025)",
+   "year": 2025,
+   "in": {
+    "ta": [
+     11
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not staged"
+  },
+  {
+   "work": "unstaged:ta-13",
+   "title": "Analysis of DMC climate policies and plans prepared for TA 59391-001",
+   "year": 2025,
+   "in": {
+    "ta": [
+     13
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not staged"
+  },
+  {
+   "work": "unstaged:ta-14",
+   "title": "Linked documents of TA 59391-001 (Annex 1 cost estimates; Annex 2 terms of reference)",
+   "year": 2025,
+   "in": {
+    "ta": [
+     14
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not staged"
+  },
+  {
+   "work": "unstaged:ta-15",
+   "title": "ADB Heat and Gender Taskforce (internal, May 2024)",
+   "year": 2024,
+   "in": {
+    "ta": [
+     15
+    ]
+   },
+   "body_citations": {},
+   "earlier_batch": "",
+   "status": "not staged"
+  },
+  {
+   "work": "wb-kotharkar-2018",
+   "title": "Urban Heat Island Studies in South Asia: A Critical Review",
+   "year": "2018",
+   "in": {
+    "bh": [
+     97
+    ]
+   },
+   "body_citations": {
+    "bh": 1
+   },
+   "earlier_batch": "2026-12-wb-heat",
+   "status": "opened"
+  },
+  {
+   "work": "wb-vecellio-2023",
+   "title": "Greatly Enhanced Risk to Humans as a Consequence of Empirically Determined Lower Moist Heat Stress Tolerance",
+   "year": "2023",
+   "in": {
+    "wp": [
+     166
+    ]
+   },
+   "body_citations": {
+    "wp": 2
+   },
+   "earlier_batch": "2026-12-wb-heat",
+   "status": "passed"
+  }
+ ]
+}

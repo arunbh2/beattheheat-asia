@@ -710,6 +710,7 @@ md.push(require("./esg-workplace-text.js").md(SITE));
 md.push(require("./csr-text.js").md(SITE));
 md.push(require("./build-atlas-india.js").llmsText());   // empty until the observed record exists (tools/atlas-india-text.js)
 md.push(require("./new-reads.js").md(SITE));
+md.push(require("./build-institutional-heat.js").md(SITE));
 { const FL = require("./fund-lenses-text.js"); md.push(FL.lensesMd(SITE)); FL.PAGES.forEach(p => md.push(FL.md(p, SITE))); }
 { const SL = require("./system-lenses-text.js"); SL.PAGES.forEach(p => md.push(SL.md(p, SITE))); }
 md.push("## Tools on the lens and report pages\n\n" + require("./build-lens-tools.js").md(SITE));   // the same words and items as the pages (tools/lens-tools-text.js)
@@ -859,3 +860,4 @@ require("./build-national-scaffold.js").context();   // "Heat resilience, stage 
 require("./build-atlas-india.js").context();   // the district panel on the Akola, Nanded and Jalgaon pages (tools/atlas-india-text.js CITY)
 require("./build-atlas-india.js").openData();  // data/static/atlas-india/: the figures the pages show, for the partner API
 require("./build-heat-economy.js").exportData(ROOT);
+require("./build-institutional-heat.js").build();   // "Check a heat investment" in Plan a response, the ADB card on the money page, open data (tools/institutional-heat-text.js)

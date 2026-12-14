@@ -5,8 +5,15 @@
   <link href="https://beattheheat.asia/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://beattheheat.asia/growing/" rel="alternate" type="text/html"/>
   <id>https://beattheheat.asia/</id>
-  <updated>2026-12-12T00:00:00Z</updated>
+  <updated>2026-12-14T00:00:00Z</updated>
   <rights>CC BY 4.0</rights>
+  <entry>
+    <title>Three ADB documents on extreme heat, five institutions, and Check a heat investment on the plan</title>
+    <link href="https://beattheheat.asia/growing/#g-institutional-heat" rel="alternate" type="text/html"/>
+    <id>https://beattheheat.asia/growing/#g-institutional-heat</id>
+    <updated>2026-12-14T00:00:00Z</updated>
+    <summary>ADB's technical assistance on extreme heat, its working paper on heat in Asia and the Pacific and Beating the Heat (2022) are read into the money page, the sources and the plan, beside the heat work of AFD, the UK's FCDO, British International Investment and DFAT. Each action in a plan can now carry an optional check: what needs to keep working in extreme heat, whether people can act on a warning, who can change the design and whether the service will hold up, with a printable note naming the documents behind each question.</summary>
+  </entry>
   <entry>
     <title>India’s heat, district by district</title>
     <link href="https://beattheheat.asia/growing/#g-india-heat-atlas" rel="alternate" type="text/html"/>
@@ -209,12 +216,5 @@
     <id>https://beattheheat.asia/growing/#g-100x-films-1</id>
     <updated>2026-12-07T00:00:00Z</updated>
     <summary>A narrated film of under a minute now opens a page in each section of the newest pages: what the rules say about heat at work, how heat enters budgets, loans and investments, how heat moves through cooling and food, and how the big reports are read for action. Each fact is a checked line or a step already on Signals.</summary>
-  </entry>
-  <entry>
-    <title>Heat on construction sites, zone by zone</title>
-    <link href="https://beattheheat.asia/growing/#g-construction-heat-1" rel="alternate" type="text/html"/>
-    <id>https://beattheheat.asia/growing/#g-construction-heat-1</id>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <summary>A guide that follows heat across a building site, from the open roof slab and scaffolds to the labour camp at night: a site plan, an intervention library with a finder and shortlist, worked examples, what is not yet known, and a one-page worksheet for walking the site together.</summary>
   </entry>
 </feed>

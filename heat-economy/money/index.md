@@ -1450,6 +1450,16 @@ Health and equity reach
 
 Read by script from this record's checked remit, recipients and geography. A programme mentioning households does not show who in a household benefits, and a remit is not a gender-responsive budget.
 
+#### What the project document sets out
+
+- A technical assistance of US$1 million, from ADB's Technical Assistance Special Fund, supports Bangladesh, Thailand and Timor-Leste on extreme heat.
+- Implementation runs from November 2025 to November 2027.
+- **Target for 2027.** Its output targets for 2027 include assessments covering climate, sector and gender, investments validated by governments at workshops, and training where at least 60% of 80 participants, including 40% women, report improved understanding.
+- **Expected by 2028.** Its expected outcome by 2028 is at least two ADB sector investment projects, in at least two countries, that integrate extreme heat adaptation and gender-responsive solutions, and at least one draft national strategy, policy or guidance document.
+- An earlier technical assistance, 57051-001 (August 2023, US$1 million), set out to help selected countries, including Cambodia and Pakistan, understand how heat stress affects women and men differently. It is a separate project, not part of this one.
+
+A target in a project document is not a result. This is technical assistance carried out through ADB's own operations, not an open call. Source: [ADB technical assistance report 59391-001](https://www.adb.org/sites/default/files/project-documents/59391/59391-001-tar-en.pdf).
+
 [Check institutional eligibility](https://www.adb.org/projects/59391-001/main) [Review this programme](https://beattheheat.asia/plan/#review-funding?programme=prog-adb-heat-ta)
 
 **Source checked:** 5 December 2026 · [Asian Development Bank: 59391-001: Investing in Resilience to Extreme Heat: Sector and Gender-Responsive Adaptation Solutions](https://www.adb.org/projects/59391-001/main)
