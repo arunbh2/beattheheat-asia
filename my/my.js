@@ -1,5 +1,5 @@
 /* Common Shade: My Common Shade (/my/). Reads what this browser saved, never sends it anywhere, and never writes the plan
-   (bth-plan-v1): the plan is read through the shared classifier (window.CS_PLAN_STATE, from the header script).
+   (bth-plan-v1): the plan is read through the shared classifier (window.CS_PLAN_STATE, from /plan-state.js, loaded before this script).
    Stores read: cs-my-v1 (written here and by /save.js), cs-opp-saved, cs-opp-searches, cs-signals-saved, cs-path,
    cs-path-seen, cs-national-workbook (presence only). Public files read on demand: /my/projection.json, and only when
    something of that kind is saved, /opportunities/opportunities.json (with the shared deadline rules) and

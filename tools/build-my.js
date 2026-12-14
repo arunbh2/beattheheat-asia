@@ -90,7 +90,7 @@ module.exports = function buildMy({ page, write, V }) {
       <div data-my-preview hidden></div><p class="my-status" role="status" data-my-transfer-status></p>`, " hidden data-js")}
   </div>
 </div>
-<script src="/my/core.js?v=${V}" defer></script><script src="/my/my.js?v=${V}" defer></script>`;
+<script src="/plan-state.js?v=${V}" defer></script><script src="/my/core.js?v=${V}" defer></script><script src="/my/my.js?v=${V}" defer></script>`;
   write("my", page("my", "My Common Shade", "Come back to the places, evidence and decisions you kept on Common Shade. Saved in this browser on this device; nothing is sent anywhere.", body, `\n  <link rel="stylesheet" href="/my/my.css?v=${V}">\n  <meta name="robots" content="noindex">`));
   console.log("My Common Shade: page and projection (" + Object.keys(p.cities).length + " cities, " + Object.keys(p.solutions).length + " solutions, " + Object.keys(p.orgs).length + " organisations, " + Object.keys(p.cycles).length + " cycles, " + Object.keys(p.programmes).length + " programmes, " + p.entries.length + " matched entries)");
 };

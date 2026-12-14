@@ -34,6 +34,8 @@ cases.forEach(([t, st, k]) => { const r = PS.read(t); ok(r.state === st && (r.ki
 eq(PS.read(P({ fundingReviews: [{ id: "b", reviewOn: "2026-12-30" }, { id: "a", reviewOn: "2026-12-16" }, { id: "c", reviewOn: "2026-02-30" }] })).due.map(d => d.id), ["a", "b"], "plan-state: due follow-ups sorted, impossible dates left out");
 ok(!/localStorage\.setItem|removeItem/.test(R("plan-state.js")), "plan-state.js never writes storage");
 ok(/CS_PLAN_STATE\.work\(plan\)/.test(R("script.js")), "script.js hasWork reads the shared classifier");
+for (const f of ["plan/index.html", "story/index.html", "my/index.html"]) { const h = R(f), i = h.indexOf("/plan-state.js?v="); ok(i > -1 && i < Math.max(h.indexOf("/script.js?v="), h.indexOf("/my/my.js?v=")), `${f} loads plan-state.js before the script that reads it`); }
+ok(/function needPS\(/.test(require("./site-nav.js").JS || "") || /function needPS\(/.test(R("tools/site-nav.js")), "the header loads plan-state.js only when a continuation needs it");
 
 // ---- 2. core rules ----
 ok(M.validId("city", "akola") && !M.validId("city", "../x") && !M.validId("nope", "a") && M.validId("search", "?view=open&country=IN") && !M.validId("search", "?q=<x>"), "validId accepts ids and searches and refuses the rest");

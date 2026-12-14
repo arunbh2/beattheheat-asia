@@ -1530,7 +1530,7 @@
   // a draft worth protecting, and one with something to print: actions, a place, money routes or funding reviews (a plan may be finance only)
   const reviewsN = () => (plan.fundingReviews || []).length;
   /* one reading of "work worth protecting" for the planner, the menu's continuation and My Common Shade: plan-state.js,
-     inlined in every page's header script. Without it (a page with no header), any difference from an empty plan counts. */
+     loaded before this script on /plan/ and /story/. Without it, any difference from an empty plan counts. */
   const hasWork = () => window.CS_PLAN_STATE ? window.CS_PLAN_STATE.work(plan) : JSON.stringify(plan) !== JSON.stringify(emptyPlan());
   const canOutput = () => !!(plan.levers.length || reviewsN() || finDone());
   function finHTML() {

@@ -549,9 +549,9 @@ function js() {
   P.names = Object.fromEntries(PATHS.paths.flatMap(p => p.stops.map(s => [s.url, NAMES[s.url] || s.q])));
   P.my = { t: W.my, cue: W.my_cue };
   P.w = { cont: W.continue, path: W.path, fin: W.plan_fin, check: W.plan_check };
-  // the shared reading of a saved plan (plan-state.js at the site root), inlined so the header needs no extra request
-  const PS = fs.readFileSync(path.join(__dirname, "..", "plan-state.js"), "utf8").replace(/^\s*\/\*[\s\S]*?\*\/\s*/, "").replace(/^\s*\/\/.*$/gm, "").replace(/\n\s*/g, "\n").trim();
-  return `${PS}\n(function(){var P=${JSON.stringify(P)},G=${JSON.stringify(G)},KEY="cs-path",H=document.querySelector(".csn");if(!H)return;
+  // the shared reading of a saved plan (plan-state.js at the site root) loads only when a continuation is about to show
+  // (Act's panel, the drawer), so the header carries no plan logic on pages where no one opens them
+  return `(function(){var P=${JSON.stringify(P)},G=${JSON.stringify(G)},KEY="cs-path",H=document.querySelector(".csn");if(!H)return;
 var $=function(s,r){return(r||document).querySelector(s)},$$=function(s,r){return[].slice.call((r||document).querySelectorAll(s))};
 var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
 var get=function(){try{return localStorage.getItem(KEY)}catch(e){return null}},set=function(v){try{v?localStorage.setItem(KEY,v):localStorage.removeItem(KEY)}catch(e){}};
@@ -619,7 +619,9 @@ function spots(p){var s=$("[data-csn-spot]",p),D=P.spot;if(!s)return;if(s._first
   if(snap)use(snap);else{if(!snapAsk&&window.fetch)snapAsk=fetch(D.open.url,{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){snap=j;return j},function(){snapAsk=null;return null});if(snapAsk)snapAsk.then(function(j){if(j&&!p.hidden)use(j)})}}}
 /* one continuation at most: a plan saved in this browser (Act and the drawer), else the next stop not yet seen on the
    reader's chosen path; nothing when neither is there, when storage is blocked, or when the link is already in view */
+var psAsk=null;function needPS(cb){if(window.CS_PLAN_STATE)return cb();if(!psAsk){psAsk=[];var d={};try{d=JSON.parse(document.getElementById("cs-share-data").textContent)}catch(e){}var v=(d.js||"").split("?v=")[1],s=document.createElement("script");s.src="/plan-state.js"+(v?"?v="+v:"");s.onload=s.onerror=function(){var q=psAsk;psAsk=false;q.forEach(function(f){f()})};document.head.appendChild(s)}if(psAsk)psAsk.push(cb);else cb()}
 function cont(where,root){var c=$('[data-csn-cont="'+where+'"]',root||document);if(!c)return;var row=null;
+ if((where==="act"||where==="drawer")&&!window.CS_PLAN_STATE&&psAsk!==false){var hasPlan=false;try{hasPlan=!!localStorage.getItem(P.plan.key)}catch(e){}if(hasPlan)return needPS(function(){cont(where,root)})}
  if(where==="act"||where==="drawer"){var raw=null;try{raw=localStorage.getItem(P.plan.key)}catch(e){}var ps=window.CS_PLAN_STATE?CS_PLAN_STATE.read(raw):{state:"none"};
   /* the same reading as the planner (plan-state.js): actions, a place or other entered work resume the plan; money routes or
      funding reviews with no action resume the funding part; a file this site cannot read goes to My Common Shade, which explains */
@@ -759,4 +761,7 @@ $$("[data-csn-copy]").forEach(function(b){b.addEventListener("click",function(){
 })();`;
 }
 
-module.exports = { PIN_JS, SHARE_BUTTON, GROUPS, PATHS, NAMES, TEXT, MENU, header, footer, ending, pathCards, CSS, JS: js(), esc, groupOf, openSnapshot, spotValid, browse, allN, countOf };
+// the header script's comments stay in this file for maintainers and are left out of every page (about 3 KB each);
+// each one sits on lines of its own, so removing whole comment lines cannot touch the code around them
+const stripComments = t => t.replace(/^[ \t]*\/\*[\s\S]*?\*\/[ \t]*\n?/gm, "");
+module.exports = { PIN_JS, SHARE_BUTTON, GROUPS, PATHS, NAMES, TEXT, MENU, header, footer, ending, pathCards, CSS, JS: stripComments(js()), esc, groupOf, openSnapshot, spotValid, browse, allN, countOf };

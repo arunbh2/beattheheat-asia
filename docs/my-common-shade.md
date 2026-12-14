@@ -6,7 +6,7 @@
 
 | File | What it holds |
 | --- | --- |
-| `plan-state.js` | The one read-only plan classifier (`window.CS_PLAN_STATE`), shared by the header (inlined into `NAV.JS` in `tools/site-nav.js`), `script.js` and `/my/`. `read(text)` gives `state` (none, empty, work, malformed, unsupported) and `kind` (actions, finance, place, fields). It never writes. |
+| `plan-state.js` | The one read-only plan classifier (`window.CS_PLAN_STATE`), shared by the header (loaded by `needPS()` in `tools/site-nav.js` only when a continuation is about to show and a plan is saved), `script.js` (/plan/ and /story/ load it first) and `/my/`. `read(text)` gives `state` (none, empty, work, malformed, unsupported) and `kind` (actions, finance, place, fields). It never writes. |
 | `my/core.js` | Rules shared by the page, the save buttons and both checks (`window.CS_MY`): ids and paths, the store, hashing, civil dates, comparisons, growth-entry matching, listing facts, the primary action, the weekly note, export and import. |
 | `my/my.js` | The page script. |
 | `my/save-ui.js` | Save buttons on the five kinds of page; `tools/build-my.js` writes `/save.js` from core.js and this file (edit those, never `/save.js`). The header loads `/save.js` only on the pages that carry a save. |
