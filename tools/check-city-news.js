@@ -29,7 +29,10 @@ ok(m.length === N.MAX && m[0].url === "https://e.org/a" && !m.some(x => x.url ==
 ok(N.groupOf(LIVE, now).length > 0 && new Set(Array.from({ length: 5 }, (x, i) => N.groupOf(LIVE, now + i * 6 * 3600e3)).flat().map(c => c.id)).size === LIVE.length, "GDELT is asked about every city in turn, one group a run");
 ok(!/key=|token|apikey/i.test(N.gdeltQuery(LIVE.slice(0, 5))) && /El Nino/.test(N.gdeltQuery(LIVE.slice(0, 5))), "the GDELT query asks about heat and El Niño, with no key");
 (async () => {
-  const r = await N.run({ dry: true, now: Date.now(), gdeltFn: async () => { throw new Error("fixture failure"); } });
+  // Anchored to the newest stored headline, so a headline ageing out of the two-week window on the clock is not read as a change made by the failed request.
+  const stored = fs.readdirSync(path.join(ROOT, "feeds/cities")).flatMap(f => JSON.parse(read("feeds/cities/" + f)).items || []);
+  const quietNow = Math.max(Date.parse("2026-12-06T12:00:00Z"), ...stored.map(i => Date.parse(i.date) || 0));
+  const r = await N.run({ dry: true, now: quietNow, gdeltFn: async () => { throw new Error("fixture failure"); } });
   ok(r.changed.length === 0 && /failed/.test(r.gdelt), "a failed GDELT request on a quiet run changes no file, and the last headlines stay");
   const src = read("tools/fetch-city-news.js");
   ok(!/require\("(?!\.|fs|path)/.test(src) && /AbortSignal\.timeout/.test(src), "plain fetch with a timeout, no package");
