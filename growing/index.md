@@ -5,7 +5,7 @@ updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
-> See what we are learning, what is changing, and how it connects to protection from extreme heat. 178 changes recorded since 23 October 2026, with what it took to add each one.
+> See what we are learning, what is changing, and how it connects to protection from extreme heat. 179 changes recorded since 23 October 2026, with what it took to add each one.
 
 News and evidence
 
@@ -13,7 +13,7 @@ News and evidence
 
 See what we are learning, what is changing, and how it connects to protection from extreme heat.
 
-178 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,167 works the commons draws on carry a publication date, and 808 are still being dated.
+179 changes recorded since 23 October 2026: 10 corrections or revised interpretations, 16 connections documented and 19 questions opened. Beneath them, 1,167 works the commons draws on carry a publication date, and 808 are still being dated.
 
 This is a record of how the knowledge on Common Shade changes. Growth here means more is known and connected; it never means people protected, partnerships formed or impact delivered.
 
@@ -48,6 +48,23 @@ See for yourself: [the check results](https://beattheheat.asia/data/inbox/2026-1
 [Heat money](https://beattheheat.asia/heat-economy/money/)[Sources](https://beattheheat.asia/sources/#institutional-heat)
 
 Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Three%20ADB%20documents%20on%20extreme%20heat%2C%20five%20institutions%2C%20and%20Check%20a%20heat%20investment%20on%20the%20plan&ref=g-institutional-heat#way-share)
+
+Tool improved · Practical measures
+
+### Assess a heat investment
+
+Added 14 December 2026 · Underlying work: dates vary; each source shows its own
+
+Why it matters our readingA set of pages for checking a proposed heat investment before it is built: who can use it and who would struggle, what needs to keep working in six sectors, how options compare when priorities change, whether people can act on a warning, and what to measure. Answers stay in the reader's browser, saved only when asked, and turn into a draft note for local review.
+
+- South and Southeast Asia
+
+ReviewNo assessment is published or prefilled; the method names its source, or says it is Common Shade's design choice, for every rule; a comparison reports the conditions under which its order holds, never a single answer; usability testing with real participants is still pending..
+
+[Start an assessment](https://beattheheat.asia/plan/investment/)
+[How the assessment works](https://beattheheat.asia/plan/investment/method/)
+
+Know something that would improve this? [Share evidence, experience or a correction](https://beattheheat.asia/join/?about=Assess%20a%20heat%20investment&ref=g-heat-investment-assessment#way-share)
 
 Tool improved · Evidence
 

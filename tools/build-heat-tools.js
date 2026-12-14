@@ -97,6 +97,7 @@ module.exports = function heatTools({ page, write, esc, hero, V, D }) {
     ${ensoRoute()}
     <section class="ht-sec" id="pathways" aria-labelledby="ht-paths-h"><h2 class="ht-h2" id="ht-paths-h">${["None", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight"][CAT.curated_pathways.length] || CAT.curated_pathways.length} illustrative workflows</h2>
       <p class="ht-p">For a practitioner, the useful answer is often a combination: regional context, an official warning or local measurement, then institutional action. These are illustrative workflows, not validated protocols, automated recommendations or endorsed procedures, and no partnership with any provider is implied.</p>
+      <p class="ht-p">Once a tool has informed a choice, <a href="/plan/investment/">Assess a heat investment</a> helps check who can benefit, compare options, follow a warning through to action and choose indicators, in this browser only.</p>
       <div class="ht-paths">${CAT.curated_pathways.map(pathway).join("")}</div></section>
 
     <section class="ht-sec ht-about" aria-labelledby="ht-about-h"><h2 class="ht-h2" id="ht-about-h">How this catalogue works</h2>

@@ -1,0 +1,101 @@
+{
+ "_terms": {
+  "https://www.adb.org/sites/default/files/project-documents/59391/59391-001-tar-en.pdf": {
+   "climate, sector, and gender assessments": true,
+   "gendered vulnerabilities, needs, and capacities": true,
+   "project-level climate, sector, and gender assessments": true,
+   "monitoring tool to track progress, learning": true,
+   "national consultations to discuss, validate": true,
+   "categorized gender equality objective": true,
+   "agriculture, urban, water, energy, transport, and health": true,
+   "into the design of two sector investment projects": true
+  },
+  "https://www.adb.org/sites/default/files/publication/1103016/sdwp-114-extreme-heat-asia-pacific.pdf": {
+   "Five Recommendations on Integrating Emerging Science": true,
+   "Key Terms Used to Describe Extreme Heat Impacts on Sectors": true,
+   "air temperature, humidity, radiative heat, and air movement": true,
+   "impact-based forecasting": true,
+   "compounding": true
+  },
+  "https://www.adb.org/sites/default/files/publication/815696/beating-heat-pro-poor-solutions-urban-resilience.pdf": {
+   "individual and household, neighborhood, and city": true,
+   "Worker Productivity and Local Economy": true,
+   "maladaptation": true
+  },
+  "https://www.gov.uk/government/publications/green-book-supplementary-guidance-multi-criteria-decision-analysis/use-of-multi-criteria-decision-analysis-in-options-appraisal-of-economic-cases": {
+   "Multi-Criteria Decision Analysis": true,
+   "longlist": true,
+   "sensitivity analysis": true,
+   "weight": true,
+   "swing": true,
+   "additive": false,
+   "preference independence": false,
+   "scoring": true
+  },
+  "https://www.undrr.org/publication/documents-and-publications/inclusive-early-warning-early-action-checklist-and-0": {
+   "Inclusive early warning early action": false,
+   "checklist": false,
+   "disability": false,
+   "gender": false,
+   "risk knowledge": false,
+   "dissemination": false
+  },
+  "https://unfccc.int/topics/adaptation-and-resilience/resources/publications/toolkit-MEL-for-NAP-processes": {
+   "Monitoring, Evaluation, and Learning": true,
+   "National Adaptation Plan": true
+  },
+  "https://unfccc.int/node/640222": {
+   "Monitoring, Evaluation, and Learning": true,
+   "National Adaptation Plan": true
+  },
+  "https://www.adb.org/documents/guidelines-gender-mainstreaming-categories-adb-projects": {
+   "Gender Mainstreaming Categories": true,
+   "gender equity theme": false,
+   "effective gender mainstreaming": false,
+   "some gender elements": false,
+   "gender equality objective": false
+  },
+  "https://www.adb.org/sites/default/files/institutional-document/33623/guidelines-gender-mainstreaming-categories-adb-projects.pdf": {
+   "Gender Mainstreaming Categories": true,
+   "effective gender mainstreaming": true,
+   "some gender elements": true,
+   "gender equality objective": true,
+   "design and monitoring framework": true
+  },
+  "https://www.who.int/publications/m/item/heatwaves-and-health--guidance-on-warning-system-development": {
+   "Heatwaves and health": true,
+   "warning-system development": true,
+   "not meant to be prescriptive": false,
+   "risk communication": false
+  },
+  "https://practicalaction.org/knowledge-centre/resources/missing-voices-experiences-of-marginalized-gender-groups-in-disaster-in-nepal-and-peru/": {
+   "Missing voices": false,
+   "Nepal": false,
+   "Peru": false,
+   "early warning": false,
+   "flood": false,
+   "intersectional": false
+  },
+  "https://wrd.unwomen.org/sites/default/files/2021-11/Missing%20Voices.pdf": {
+   "Missing": false,
+   "Nepal": false,
+   "Peru": false,
+   "early warning": false,
+   "flood": false,
+   "intersectional": false,
+   "transgender": false
+  }
+ },
+ "https://www.adb.org/sites/default/files/project-documents/59391/59391-001-tar-en.pdf": "OK",
+ "https://www.adb.org/sites/default/files/publication/1103016/sdwp-114-extreme-heat-asia-pacific.pdf": "OK",
+ "https://www.adb.org/sites/default/files/publication/815696/beating-heat-pro-poor-solutions-urban-resilience.pdf": "OK",
+ "https://www.gov.uk/government/publications/green-book-supplementary-guidance-multi-criteria-decision-analysis/use-of-multi-criteria-decision-analysis-in-options-appraisal-of-economic-cases": "OK",
+ "https://www.undrr.org/publication/documents-and-publications/inclusive-early-warning-early-action-checklist-and-0": "BLOCKED",
+ "https://unfccc.int/topics/adaptation-and-resilience/resources/publications/toolkit-MEL-for-NAP-processes": "OK",
+ "https://unfccc.int/node/640222": "OK",
+ "https://www.adb.org/documents/guidelines-gender-mainstreaming-categories-adb-projects": "OK",
+ "https://www.adb.org/sites/default/files/institutional-document/33623/guidelines-gender-mainstreaming-categories-adb-projects.pdf": "OK",
+ "https://www.who.int/publications/m/item/heatwaves-and-health--guidance-on-warning-system-development": "OK",
+ "https://practicalaction.org/knowledge-centre/resources/missing-voices-experiences-of-marginalized-gender-groups-in-disaster-in-nepal-and-peru/": "BLOCKED",
+ "https://wrd.unwomen.org/sites/default/files/2021-11/Missing%20Voices.pdf": "BLOCKED"
+}
