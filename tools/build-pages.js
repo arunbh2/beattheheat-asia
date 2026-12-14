@@ -66,7 +66,7 @@ for (const g of NAVJ.groups) {
   // the chapter question is the menu's own (data/site/menu.json), so the hub and its menu panel ask the same thing
   const q = (require("../data/site/menu.json").groups[g.id] || {}).q;
   const body = `${hero("Section", esc(g.h), esc(g.intro)).replace('</h1>', `</h1>${q ? `<p class="cs-lead hub-q">${esc(q)}</p>` : ""}`)}
-    <section class="container hub">${g.id === "fund" ? "\n      " + (T => `<nav class="fund-tasks" aria-labelledby="fund-tasks-h"><p class="fund-tasks__line" id="fund-tasks-h">${esc(T.line)}</p><ol class="fund-tasks__list">${T.items.map(([u, t, d]) => `<li><a href="${esc(u)}"><b>${esc(t)}</b><span>${esc(d)}</span></a></li>`).join("")}</ol><p class="fund-tasks__also"><a href="${esc(T.also[0])}">${esc(T.also[1])}</a></p></nav>`)(require("./funding-text.js").TASKS) : ""}
+    <section class="container hub">${g.id === "fund" ? "\n      " + (T => `<nav class="fund-tasks" aria-labelledby="fund-tasks-h"><p class="fund-tasks__line" id="fund-tasks-h">${esc(T.line)}</p><ol class="fund-tasks__list">${T.items.map(([u, t, d]) => `<li><a href="${esc(u)}"><b>${esc(t)}</b><span>${esc(d)}</span></a></li>`).join("")}</ol><p class="fund-tasks__also">${T.also.map(([u, t]) => `<a href="${esc(u)}">${esc(t)}</a>`).join(" · ")}</p></nav>`)(require("./funding-text.js").TASKS) : ""}
       <a class="hub-lead" href="${g.lead[0]}"><span class="eyebrow">Start with</span><b>${esc(g.lead[1])}</b><span>${esc(fillCounts(g.lead[2]))}</span><span class="hub-go">Open <span aria-hidden="true">→</span></span></a>
       <h2 class="hub-h">The core pages</h2>
       <ul class="hub-grid">${g.items.filter(i => i[3] === 1).map(card).join("")}</ul>
@@ -694,6 +694,8 @@ require("./build-heat-security.js")({ page, write, esc, ROOT });
 require("./build-cooling-spaces.js")({ page, write, esc, ROOT });
 // ---- National heat plan workbook and the country scaffold data (tools/build-national-scaffold.js) ----
 require("./build-national-scaffold.js").page({ page, write });
+// ---- Assess a heat investment: five tasks, six sector workbooks, method and note (tools/build-heat-investment.js) ----
+require("./build-heat-investment.js").page({ page, write });
 // ---- India's heat, district by district: the atlas pages for the country and each state (tools/build-atlas-india.js) ----
 require("./build-atlas-india.js").page({ page, write });
 // ---- The Institutional Lenses on money: public finance, banks and regulators, private capital (tools/build-fund-lenses.js) ----
@@ -768,6 +770,10 @@ function searchIndex() {
       "fund/private-capital": "private capital investors investment private equity venture capital REIT CaaS cooling as a service district cooling cold chain cat bonds catastrophe bonds reinsurance blended finance guarantees" };
     FL.PAGES.forEach(p => add(`/${p.slug}/`, p.title, p.desc, "Pages", 3.5, KW[p.slug]));
     add("/understand/#lenses", FL.LENSES.h, FL.LENSES.lede, "Pages", 3, "institutional lenses system lenses power defence treasury banks investors fund cooling food"); }
+  // Assess a heat investment and its five capabilities, found by the words people use for each (CAPS aliases in tools/heat-investment-text.js)
+  { const HI = require("./heat-investment-text.js"), byKey = Object.fromEntries(HI.CAPS.map(c => [c.key, c]));
+    add(HI.BASE, HI.OPEN.title, HI.OPEN.lede, "Pages", 3.25, "heat investment assessment appraisal investment note " + HI.CAPS.flatMap(c => c.aliases).join(" "));
+    HI.ROUTES.filter(r => byKey[r.key]).forEach(r => add(r.path, r.title, byKey[r.key].question + " " + byKey[r.key].output, "Pages", 3, byKey[r.key].aliases.join(" "))); }
   // "When heat reaches lenders" on /finance/, found by the words of its own citation (FINANCE.lenders.source, outlet and date; no personal names)
   if (D.FINANCE && D.FINANCE.lenders) { const L = D.FINANCE.lenders;
     add("/finance/#fin-lenders", L.title, L.intro, "Pages", 3, `lenders banks microfinance loan repayments collections heat risk ${L.source.label.replace(/,\s*/g, " ")}`); }

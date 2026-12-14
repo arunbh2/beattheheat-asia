@@ -120,6 +120,7 @@
     return '<div class="ic-saved"><p><strong>' + esc(D.words.open) + "</strong> " + esc(c.keep || "Not set") + (s ? ' <span class="cp-tag">' + esc(s.name) + "</span>" : "") + "</p>" +
       "<p>" + esc(D.chain.h) + " " + rec + " of " + STEPS.length + " steps shown by a record. " + (c.hold.who ? "Kept working by: " + esc(c.hold.who) + "." : "No one named yet to keep it working.") + "</p>" +
       (g.length ? '<p class="plan-row__warn">Still open: ' + esc(g.filter(function (x) { return x.indexOf("chain:") !== 0; }).concat(g.some(function (x) { return x.indexOf("chain:") === 0; }) ? ["warning steps not shown by a record"] : []).join("; ")) + ".</p>" : "") +
+      '<p><a href="/plan/investment/?action=' + encodeURIComponent(lv) + '">Assess this investment further</a> (who can benefit, comparing options, warnings, indicators)</p>' +
       '<p class="cp-btns"><button type="button" class="link" data-ic-edit="' + esc(lv) + '">Edit this check</button> <button type="button" class="link" data-ic-remove="' + esc(lv) + '">Remove this check<span class="visually-hidden">: ' + esc(title(lv)) + "</span></button></p></div>";
   }
 

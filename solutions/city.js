@@ -218,7 +218,7 @@
     cmpEl.innerHTML = '<h2 id="compare-h" class="sol-gh">Compare ' + cs.length + ' options</h2><p class="sol-gp">Side by side in each record’s own words. Not a ranking: the order is the order you chose. Costs stay in the currency the source used and are never converted or added up.</p>' +
       '<div class="sol-cmp__wide" role="region" aria-label="Comparison table" tabindex="0"><table class="sol-cmp"><thead><tr><td></td>' + head + "</tr></thead><tbody>" + rows + "</tbody></table></div>" +
       '<div class="sol-cmp__narrow">' + phone + "</div>" +
-      '<p class="sol-tray__go"><a class="sol-btn" href="' + esc(planUrl()) + '">Review in plan</a> <button type="button" class="sol-btn" data-sol-print>Print shortlist</button> <a class="sol-btn" href="#shortlist">Back to the list</a></p>';
+      '<p class="sol-tray__go"><a class="sol-btn" href="' + esc(planUrl()) + '">Review in plan</a> <a class="sol-btn" href="/plan/investment/compare/?solutions=' + cs.map(function (c) { return encodeURIComponent(c.id); }).join(",") + '">Compare as investment options</a> <button type="button" class="sol-btn" data-sol-print>Print shortlist</button> <a class="sol-btn" href="#shortlist">Back to the list</a></p>';
     cmpEl.hidden = false;
   }
   function onHash() { if (location.hash === "#compare") { if (scope.city && !manifest) whyAll(); compare(); if (!cmpEl.hidden) { cmpEl.scrollIntoView({ block: "start" }); cmpEl.focus({ preventScroll: true }); } } else cmpEl.hidden = true; }

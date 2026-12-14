@@ -1,0 +1,160 @@
+{
+ "about": "Common Shade: Assess a heat investment. What each capability does and where it lives. It holds no assessment and no answer.",
+ "method": {
+  "version": "1.0",
+  "reviewed": "2026-12-14",
+  "schema": 1
+ },
+ "capabilities": [
+  {
+   "id": "A",
+   "route": "/plan/investment/gender/",
+   "title": "Who can use the investment?",
+   "question": "Who would struggle to use this investment?",
+   "primary_action": "Check who can use it",
+   "output": "Design changes to consider, each with who it affects, its evidence and who decides",
+   "aliases": [
+    "gender assessment",
+    "gender responsive",
+    "who benefits",
+    "access barriers",
+    "time use",
+    "women workers",
+    "inclusion"
+   ],
+   "hub": "act",
+   "owns": "assessment.domains, groups, periods, changes",
+   "reads": [
+    "bth-plan-v1 investChecks (read only)"
+   ],
+   "storage": "cs-heat-assessment-v1",
+   "method": "1.0",
+   "status": "built"
+  },
+  {
+   "id": "B",
+   "route": "/plan/investment/sectors/",
+   "title": "Choose a sector",
+   "question": "What needs to keep working in my sector?",
+   "primary_action": "Open a sector workbook",
+   "output": "A climate, sector and gender assessment for one service or livelihood",
+   "aliases": [
+    "sector workbook",
+    "agriculture heat",
+    "water service heat",
+    "clinic heat",
+    "transport heat",
+    "energy heat",
+    "urban heat investment"
+   ],
+   "hub": "act",
+   "owns": "assessment.sectorData",
+   "reads": [
+    "bth-plan-v1 investChecks (read only)"
+   ],
+   "storage": "cs-heat-assessment-v1",
+   "method": "1.0",
+   "status": "built",
+   "children": [
+    {
+     "slug": "agriculture",
+     "route": "/plan/investment/sectors/agriculture/"
+    },
+    {
+     "slug": "urban-development",
+     "route": "/plan/investment/sectors/urban-development/"
+    },
+    {
+     "slug": "water",
+     "route": "/plan/investment/sectors/water/"
+    },
+    {
+     "slug": "energy",
+     "route": "/plan/investment/sectors/energy/"
+    },
+    {
+     "slug": "transport",
+     "route": "/plan/investment/sectors/transport/"
+    },
+    {
+     "slug": "health",
+     "route": "/plan/investment/sectors/health/"
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "route": "/plan/investment/compare/",
+   "title": "Compare investment options",
+   "question": "Which option holds up when priorities change?",
+   "primary_action": "Compare options",
+   "output": "A comparison across eleven criteria, with conditions checked first and the tests that could change the order",
+   "aliases": [
+    "multi-criteria",
+    "mcda",
+    "compare options",
+    "prioritise investment",
+    "sensitivity",
+    "swing weights",
+    "option appraisal"
+   ],
+   "hub": "fund",
+   "owns": "assessment.options, compare",
+   "reads": [
+    "sessionStorage cs-solution-shortlist-v1 (solution ids)",
+    "assessment.changes (accepted)"
+   ],
+   "storage": "cs-heat-assessment-v1",
+   "method": "1.0",
+   "status": "built"
+  },
+  {
+   "id": "D",
+   "route": "/plan/investment/warnings/",
+   "title": "Can people act on a warning?",
+   "question": "Can people act on a warning?",
+   "primary_action": "Review the warning chain",
+   "output": "The earliest open step from warning to protection, with roles, fallbacks and a draft action protocol",
+   "aliases": [
+    "early warning",
+    "early action",
+    "heat alert",
+    "warning chain",
+    "action protocol",
+    "heat health warning"
+   ],
+   "hub": "act",
+   "owns": "assessment.warning",
+   "reads": [
+    "bth-plan-v1 investChecks (read only)"
+   ],
+   "storage": "cs-heat-assessment-v1",
+   "method": "1.0",
+   "status": "built"
+  },
+  {
+   "id": "E",
+   "route": "/plan/investment/indicators/",
+   "title": "Choose what to measure",
+   "question": "How will we know whether it helped?",
+   "primary_action": "Choose what to measure",
+   "output": "A small measurement plan with a baseline, owner, review date and what would change the design",
+   "aliases": [
+    "indicators",
+    "monitoring",
+    "evaluation",
+    "MEL",
+    "measurement plan",
+    "results framework"
+   ],
+   "hub": "evidence",
+   "owns": "assessment.indicators",
+   "reads": [
+    "assessment.sector"
+   ],
+   "storage": "cs-heat-assessment-v1",
+   "method": "1.0",
+   "status": "built"
+  }
+ ]
+}

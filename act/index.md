@@ -1,7 +1,7 @@
 ---
 title: "Act"
 url: https://beattheheat.asia/act/
-updated: 2026-12-13
+updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
@@ -44,6 +44,7 @@ One place each, in depth: a plan of the place, a library of measures with what t
 - [Cooling India, read for action New since the November 2026 editionThe World Bank's 2022 report on India's cooling sector: who has cooling, the national plan and eight investment opportunities](https://beattheheat.asia/cooling-investment-india/)
 - [Community cooling spaces New since the November 2026 editionA masterclass in cool hours: why cool rooms stand empty, design principles, ideas to test and a tool to design your own experiment](https://beattheheat.asia/community-cooling-spaces/)
 - [National heat plan workbook New since the November 2026 editionTurn a heat plan into budget lines: intervention type, readiness, costs, who does what, and each country's checked records stage by stage](https://beattheheat.asia/plan/national/)
+- [Assess a heat investment New since the November 2026 editionCheck who can benefit, compare options and decide what still needs evidence: five tasks, six sector workbooks and a draft note](https://beattheheat.asia/plan/investment/)
 - [Assessing a city's heat risk New since the November 2026 editionThree levels of assessment, the questions to ask about heat, health, work and infrastructure, and the methods that answer them](https://beattheheat.asia/heat-risk-assessment/)
 - [Worked plansHow places in Asia turned heat risk into a planOn the path for: City teams, National](https://beattheheat.asia/worked-plans/)
 - [El Niño and smaller cities New since the November 2026 editionWhat a smaller Indian city can prepare before its hot season, and how to check people got relief](https://beattheheat.asia/el-nino-and-cities/)

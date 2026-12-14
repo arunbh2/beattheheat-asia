@@ -81,6 +81,7 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 - [Heat and security: what defence documents see, and what they miss](https://beattheheat.asia/heat-and-security/index.md): what defence and intelligence documents say about extreme heat (troops, aircraft, power grids, cascading failure, displacement), in their own checked words, with a labelled reading of what they do not yet see about ordinary people and every document with its check
 - [Community cooling spaces: a masterclass in cool hours](https://beattheheat.asia/community-cooling-spaces/index.md): why cooling centres stand empty while people nearby suffer, the night and daytime livelihood problems in checked sources, design principles, ideas to test in parks, streets, markets and public buildings, risks, two pilots and a tool to design an experiment
 - [National heat plan workbook](https://beattheheat.asia/plan/national/index.md): a workbook for city and county teams turning a heat plan into budget lines (intervention type, readiness, capital and running costs, who does what, budget integration), with each country's checked records stage by stage; JSON data
+- [Assess a heat investment](https://beattheheat.asia/plan/investment/index.md): check who can benefit from a heat investment, compare two or three options with current practice, follow a warning to a protective action and choose what to measure; six sector workbooks, a method page and a draft note, with answers kept in the visitor's browser only
 - [Public finance and extreme heat](https://beattheheat.asia/fund/public-finance/index.md): what budgets, finance commissions and audits in South and Southeast Asia show about heat, in their own checked words, with a labelled reading of who public budgets do not yet reach
 - [Banks, microfinance and regulators](https://beattheheat.asia/fund/banks-regulators/index.md): how central banks, lenders and insurance rules see heat, in their own checked words, with instruments already working and a labelled reading
 - [Private capital and extreme heat](https://beattheheat.asia/fund/private-capital/index.md): what investors price and where capital is moving on heat, in their own checked words, with a labelled reading of what markets do not yet see
@@ -231,7 +232,7 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 
 ## Everything the site covers: the evidence
 
-- [2,848 sources](https://beattheheat.asia/sources/index.md): cited, every one listed
+- [2,799 sources](https://beattheheat.asia/sources/index.md): cited, every one listed
 - [200 studies graded](https://beattheheat.asia/evidence-map/index.md): cycle by cycle, on the evidence map
 - [63 learning questions](https://beattheheat.asia/evidence-map/index.md): nobody has answered yet
 - [397 report references](https://beattheheat.asia/lancet-countdown-2026/index.md): the Lancet Countdown 2026, in plain language
@@ -277,6 +278,7 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 - [Heat on construction sites](https://beattheheat.asia/construction-heat/index.md): From the open slab to the labour camp at night: a site plan, an intervention library and a worksheet; first published 2026-12-07
 - [Heat at brick kilns](https://beattheheat.asia/kiln-heat/index.md): From the moulding ground to the firing top and the huts at night: a kiln plan, an intervention library and a worksheet; first published 2026-12-07
 - [National heat plan workbook](https://beattheheat.asia/plan/national/index.md): Turn a heat plan into budget lines: intervention type, readiness, costs, who does what, and each country's checked records stage by stage; first published 2026-12-09
+- [Assess a heat investment](https://beattheheat.asia/plan/investment/index.md): Check who can benefit, compare options and decide what still needs evidence: five tasks, six sector workbooks and a draft note; first published 2026-12-14
 - [Assessing a city's heat risk](https://beattheheat.asia/heat-risk-assessment/index.md): Three levels of assessment, the questions to ask about heat, health, work and infrastructure, and the methods that answer them; first published 2026-12-05
 - [El Niño and smaller cities](https://beattheheat.asia/el-nino-and-cities/index.md): What a smaller Indian city can prepare before its hot season, and how to check people got relief; first published 2026-11-18
 - [The Heat Assembly](https://beattheheat.asia/heat-assembly/index.md): A game for one person or a group: who could use heat protection, and why; first published 2026-11-16

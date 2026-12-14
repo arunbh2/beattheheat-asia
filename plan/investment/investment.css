@@ -1,0 +1,87 @@
+/* Common Shade: Assess a heat investment (/plan/investment/, tools/build-heat-investment.js). Uses the site's tokens and
+   the World Bank heat pages' stylesheet; only what these pages add is here. */
+.hia { padding-bottom: var(--s-8); }
+.hia-head .hia-priv { font-size: var(--fs-14); line-height: 1.5; color: var(--grey-700); margin: var(--s-2) 0 0; max-width: 62ch; }
+.hia-nav { margin: var(--s-4) 0; }
+.hia-nav ul { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: var(--s-1) var(--s-2); }
+.hia-nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--s-3); border: 1px solid var(--line); border-radius: 999px; font-size: var(--fs-14); line-height: 1.4; color: var(--ink); text-decoration: none; background: #fff; }
+.hia-nav a[aria-current="page"] { border-color: var(--ink); font-weight: 700; }
+@media (hover: hover) and (pointer: fine) { .hia-nav a:hover { border-color: var(--line-strong); } }
+.hia-bar { margin: var(--s-4) 0; }
+.hia-bar[hidden], .hia-js[hidden], [data-hia-print][hidden] { display: none; }
+.hia-bar__now { margin: 0 0 var(--s-2); font-size: var(--fs-14); line-height: 1.5; }
+.hia-mode { color: var(--grey-700); }
+.hia-row { display: flex; flex-wrap: wrap; gap: var(--s-2); align-items: center; margin: var(--s-2) 0; }
+.hia-row select { font: inherit; font-size: 16px; min-height: 44px; max-width: 100%; padding: 0 var(--s-2); border: 1px solid var(--line-strong); border-radius: var(--r-sm); background: #fff; }
+.hia-file { cursor: pointer; }
+.hia-status { font-size: var(--fs-14); line-height: 1.5; margin: var(--s-2) 0 0; min-height: 1.5em; }
+.hia-more summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-size: var(--fs-14); font-weight: 700; }
+.hia-f { display: grid; gap: var(--s-1); margin: 0 0 var(--s-3); min-width: 0; }
+.hia-f label { font-weight: 700; font-size: var(--fs-14); line-height: 1.4; }
+.hia-f input[type=text], .hia-f input[type=time], .hia-f input[type=date], .hia-f input[type=search], .hia-f select, .hia-f textarea, .hia-crit input[type=text], .hia-crit select, .hia-crit textarea {
+  font: inherit; font-size: 16px; min-height: 44px; width: 100%; max-width: 100%; box-sizing: border-box; padding: var(--s-2); border: 1px solid var(--line-strong); border-radius: var(--r-sm); background: #fff; color: var(--ink); }
+.hia-f textarea { min-height: 88px; resize: vertical; }
+.hia-f--c { display: flex; gap: var(--s-2); align-items: flex-start; }
+.hia-f--c input { width: 24px; height: 24px; margin: 0; flex: none; }
+.hia-f--c label { font-weight: 400; font-size: var(--fs-16); line-height: 1.4; }
+.hia-hint { display: block; font-size: var(--fs-14); line-height: 1.5; color: var(--grey-700); }
+.hia-warn { display: block; font-size: var(--fs-14); line-height: 1.5; color: var(--ink); background: var(--sand-50); border: 1px solid var(--line); border-radius: var(--r-sm); padding: var(--s-1) var(--s-2); }
+.hia-pair { display: grid; gap: 0 var(--s-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
+.hia-q, .hia-dom { margin: 0 0 var(--s-3); min-width: 0; }
+.hia-q legend, .hia-dom legend { font-weight: 700; font-size: var(--fs-18); line-height: 1.15; padding: 0 var(--s-1); }
+.hia-n { display: inline-flex; align-items: center; justify-content: center; min-width: 1.6em; height: 1.6em; border-radius: 999px; border: 1px solid var(--line-strong); font-size: var(--fs-14); margin-right: var(--s-1); }
+.hia-qq { font-weight: 700; margin: var(--s-2) 0 var(--s-1); }
+.hia-why summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-size: var(--fs-14); }
+.hia-tasks { padding-left: 1.4em; margin: var(--s-3) 0 0; }
+.hia-tasks > li { padding: var(--s-3) 0; border-top: 1px solid var(--line); }
+.hia-tasks > li:last-child { border-bottom: 1px solid var(--line); }
+.hia-tasks a { color: inherit; }
+.hia-cards { list-style: none; padding: 0; margin: var(--s-4) 0; display: grid; gap: var(--s-3); grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); }
+.hia-cards .cs-card { margin: 0; }
+.hia-ct { font-size: var(--fs-18); line-height: 1.15; margin: 0 0 var(--s-2); }
+.hia-h3 { font-size: var(--fs-18); line-height: 1.15; margin: var(--s-5) 0 var(--s-2); }
+.hia-item { border-top: 1px solid var(--line); padding-top: var(--s-3); }
+.hia-list { display: grid; gap: var(--s-2); }
+.hia-it { border: 1px solid var(--line); border-radius: var(--r-md); padding: var(--s-3); margin: 0; min-width: 0; }
+.hia-it legend { font-weight: 700; font-size: var(--fs-14); padding: 0 var(--s-1); }
+.hia-scroll { overflow-x: auto; max-width: 100%; }
+.hia-crit { width: 100%; border-collapse: collapse; font-size: var(--fs-14); line-height: 1.5; }
+.hia-crit th, .hia-crit td { text-align: left; vertical-align: top; padding: var(--s-2); border-bottom: 1px solid var(--line); overflow-wrap: break-word; }
+.hia-crit thead th { font-size: var(--fs-12); text-transform: uppercase; letter-spacing: var(--label-track); }
+.hia-crit th .hia-hint { font-weight: 400; }
+.hia-crit td input + input, .hia-crit td select + input { margin-top: var(--s-1); }
+.hia-mx { min-width: 640px; }
+.hia-mx tr.is-off th, .hia-mx tr.is-off td { color: var(--grey-700); }
+.hia-mini { display: flex; gap: var(--s-1); align-items: center; font-weight: 400; font-size: var(--fs-14); margin-top: var(--s-1); min-height: 24px; }
+.hia-mini input { width: 20px; height: 20px; }
+.hia-weights { display: grid; gap: 0 var(--s-3); grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); }
+.hia-reading { font-size: var(--fs-18); line-height: 1.4; margin: 0 0 var(--s-2); }
+.hia-out { font-size: var(--fs-16); line-height: 1.5; margin: var(--s-2) 0; }
+.hia-dl dt { font-weight: 700; margin-top: var(--s-2); }
+.hia-dl dd { margin: 0; }
+.hia-inds { list-style: none; padding: 0; margin: var(--s-3) 0; display: grid; gap: var(--s-3); }
+.hia-ind { margin: 0; content-visibility: auto; contain-intrinsic-size: auto 220px; }
+.hia-ind[hidden] { display: none; }
+.hia-tags { display: flex; flex-wrap: wrap; gap: var(--s-1); margin: 0 0 var(--s-2); padding: 0; }
+.hia-tags span { font-size: var(--fs-12); font-weight: 700; text-transform: uppercase; letter-spacing: var(--label-track); line-height: 1.4; padding: 2px 8px; border: 1px solid var(--line); border-radius: 999px; background: var(--sand-50); }
+.hia-filters { display: grid; gap: 0 var(--s-3); grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); }
+.hia-filters[hidden] { display: none; }
+.hia-draft { border: 1px solid var(--line-strong); border-radius: var(--r-md); padding: var(--s-2) var(--s-3); background: var(--sand-50); margin: var(--s-3) 0; }
+.hia-notebody h2 { font-size: var(--fs-22); line-height: 1.15; margin: 0 0 var(--s-1); }
+.hia-mline { font-size: var(--fs-14); line-height: 1.5; color: var(--grey-700); margin-top: var(--s-6); }
+.hia-blank { width: 100%; border-collapse: collapse; margin: var(--s-3) 0; font-size: var(--fs-14); }
+.hia-blank caption { text-align: left; font-weight: 700; padding-bottom: var(--s-1); }
+.hia-blank th, .hia-blank td { border: 1px solid var(--line-strong); padding: var(--s-2); height: 2.2em; text-align: left; }
+.hia-print-only { display: none; }
+@media print {
+  .hia-nav, .hia-bar, .hia-noprint, .hia-row button, .hia-why summary, .hia-js { display: none !important; }
+  .hia-print-only { display: table; }
+  div.hia-print-only { display: block; }
+  .hia-why > *:not(summary), .hia-ind details > * { display: block; }
+  .hia-ind { content-visibility: visible; break-inside: avoid; }
+  .hia-dom, .hia-q, .hia-it { break-inside: avoid; }
+  .hia-f input, .hia-f textarea, .hia-f select { border-color: #000; }
+  .hia-scroll { overflow: visible; }
+  .hia-mx { min-width: 0; }
+  @page { size: A4; margin: 15mm; }
+}

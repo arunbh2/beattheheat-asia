@@ -150,6 +150,17 @@
     if (ps.state === "malformed" || ps.state === "unsupported") return '<div class="my-row my-row--warn"><p class="my-row__t">A plan saved in this browser could not be read here' + (ps.state === "unsupported" ? " (it was saved by a newer version of the plan page)" : "") + '. Nothing has been changed.</p><p class="my-acts"><button type="button" class="my-btn" data-my-rescue>Download it as a file</button><a class="my-btn" href="/plan/">Open the plan page</a></p></div>';
     return '<div class="my-row"><p class="my-row__t">No plan in this browser yet.</p><p><a class="my-btn" href="/plan/">Open or start a plan</a></p></div>';
   }
+  // A heat investment assessment (cs-heat-assessment-v1), read with the assessment's own classifier (/plan/investment/core.js,
+  // readStore): a row only when an assessment holds an answer, resumed at the page it was last saved from (a route the
+  // classifier has already checked). An untouched blank never claims "in progress"; a broken store is named, never changed.
+  function heatAssessment() {
+    var raw = get("cs-heat-assessment-v1"), A = window.CS_HIA; if (!raw || !A) return null;
+    var st = A.readStore(raw);
+    if (st.state === "malformed" || st.state === "unsupported") return { t: "A heat investment assessment saved in this browser could not be read here. Nothing has been changed.", href: "/plan/investment/" };
+    if (st.state !== "work") return null;
+    var n = st.list.filter(A.started).length;
+    return { t: n === 1 ? "A heat investment assessment in progress." : "Heat investment assessments in progress, " + n + " in this browser.", href: st.last ? st.last.route : "/plan/investment/" };
+  }
   function renderWork(m) {
     var h = planLine();
     if (m.followups.length) {
@@ -157,6 +168,7 @@
         return '<li><span class="my-tag' + (f.group === "overdue" ? " my-tag--due" : "") + '">' + esc(f.group ? M.GROUP[f.group] : "Later") + "</span> " + esc(f.decision ? f.decision.slice(0, 140) : "A funding follow-up") + ' <span class="my-muted">(' + esc(M.say(f.date)) + ')</span></li>';
       }).join("") + '</ul><p><a href="/plan/#plan-fin">Open your funding review</a></p>';
     }
+    var ha = heatAssessment(); if (ha) h += '<div class="my-row"><p class="my-row__t">' + esc(ha.t) + '</p><p><a class="my-btn" href="' + esc(ha.href) + '">Continue where you left off</a></p></div>';
     if (get("cs-national-workbook")) h += '<div class="my-row"><p class="my-row__t">A national heat plan workbook in progress.</p><p><a class="my-btn" href="/plan/national/">Open the workbook</a></p></div>';
     $("[data-my-work]").innerHTML = h;
   }
@@ -200,7 +212,7 @@
       '<p><button type="button" class="my-btn" data-my-wipe>Remove the ticked items</button></p></fieldset><p class="my-muted">Only what is ticked is removed. Nothing else in this browser is touched.</p>';
   }
   var REMOVE = [["cs-my-v1", "Saved cities, solutions, organisations, evidence and programmes, with their change history"], ["cs-opp-saved", "Saved listings"], ["cs-opp-searches", "Saved opportunity searches"],
-    ["cs-signals-saved", "Saved Signals records"], ["cs-path", "Your chosen path"], ["bth-plan-v1", "Your plan"], ["cs-national-workbook", "Your national heat plan workbook"]];
+    ["cs-signals-saved", "Saved Signals records"], ["cs-path", "Your chosen path"], ["bth-plan-v1", "Your plan"], ["cs-national-workbook", "Your national heat plan workbook"], ["cs-heat-assessment-v1", "Your heat investment assessments"]];
 
   // ---- the week ----
   function weekModel(m) {
@@ -329,7 +341,7 @@
     render().then(function () { $("[data-my-transfer-status]").textContent = "Added " + (n === 1 ? "one reference." : n + " references.") + (full ? " " + (full === 1 ? "One search was" : full + " searches were") + " not added: the opportunities page keeps ten saved searches at most." : ""); });
   }
 
-  window.addEventListener("storage", function (e) { if (!e.key || /^(cs-my-v1|bth-plan-v1|cs-opp-saved|cs-opp-searches|cs-signals-saved|cs-path|cs-national-workbook)$/.test(e.key)) render(); });
+  window.addEventListener("storage", function (e) { if (!e.key || /^(cs-my-v1|bth-plan-v1|cs-opp-saved|cs-opp-searches|cs-signals-saved|cs-path|cs-national-workbook|cs-heat-assessment-v1)$/.test(e.key)) render(); });
   // the week is read afresh each time it is asked for, so it never shows what was saved before another change in this tab
   window.addEventListener("hashchange", function () { if (location.hash === "#week") render().then(function () { openWeek(true); }); });
   window.addEventListener("afterprint", function () { document.documentElement.classList.remove("my-printing"); });

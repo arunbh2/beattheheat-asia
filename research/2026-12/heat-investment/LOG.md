@@ -30,8 +30,15 @@ institutions, scores for gender, or ranking of the solutions library.
 ## Milestones
 
 - [x] M0 baseline and inventory (this file)
-- [ ] M1 method sources staged (`stage.js`, batch `2026-12-heat-investment`) and checked
-- [ ] M2 core engine (`plan/investment/core.js`), definitions (`tools/heat-investment-text.js`), oracle check
-- [ ] M3 routes, pages, page script, print, note, storage
-- [ ] M4 integration: /plan/, /solutions/, /fund/, /act/, /heat-tools/, /my/, search, capability manifest, Phase 5A file
+- [x] M1 method sources staged (`stage.js`, batch `2026-12-heat-investment`) and checked. Two did not open on GitHub's runners (UNDRR's checklist, Practical Action's Missing Voices); their method rows show as Common Shade's design choices until a later run confirms them. Green Book: "additive" and "preference independence" not found, so no row rests on them.
+- [x] M2 core engine (`plan/investment/core.js`), definitions (`tools/heat-investment-text.js`), oracle check
+- [x] M3 routes, pages, page script, print, note, storage (14 pages; `cs-heat-assessment-v1`; resume through `last`)
+- [x] M4 integration: /plan/, /solutions/, /fund/, /act/, /heat-tools/, /my/, search, capability manifest, Phase 5A file
 - [ ] M5 checks, browser and print, PR, merge, production
+
+## Results (14 December 2026)
+
+- Fast check `tools/check-heat-investment.js`: all cases pass, including the C7 oracle (64 and 66; 65.7143 and 64.2857; switch at 66.67 raw, 62.5 points; the range [58, 70]; the reversed anchor 75).
+- Browser check `tools/check-heat-investment-ui.js`: 14 routes at 390, 1440, 320, 768 and 1024, flows, print, no JavaScript.
+- Two builds in a row give identical output.
+- Usability testing with real participants: pending. No one outside the build has used the pages yet.

@@ -8079,6 +8079,36 @@
    "/plan/"
   ],
   "links": []
+ },
+ {
+  "id": "g-heat-investment-assessment",
+  "kind": "tool",
+  "root": "practical",
+  "added": "2026-12-14",
+  "pr": 520,
+  "title": "Assess a heat investment",
+  "why": "A set of pages for checking a proposed heat investment before it is built: who can use it and who would struggle, what needs to keep working in six sectors, how options compare when priorities change, whether people can act on a warning, and what to measure. Answers stay in the reader's browser, saved only when asked, and turn into a draft note for local review.",
+  "places": [
+   "region"
+  ],
+  "people": [],
+  "topics": [],
+  "review": "No assessment is published or prefilled; the method names its source, or says it is Common Shade's design choice, for every rule; a comparison reports the conditions under which its order holds, never a single answer; usability testing with real participants is still pending.",
+  "pages": [
+   [
+    "/plan/investment/",
+    "Assess a heat investment"
+   ],
+   [
+    "/plan/investment/method/",
+    "How the assessment works"
+   ]
+  ],
+  "action": [
+   "Start an assessment",
+   "/plan/investment/"
+  ],
+  "links": []
  }
  ]
 }

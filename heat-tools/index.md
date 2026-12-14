@@ -1,7 +1,7 @@
 ---
 title: "Heat Tool Finder: which heat tool fits your decision"
 url: https://beattheheat.asia/heat-tools/
-updated: 2026-12-10
+updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
@@ -807,6 +807,8 @@ Listed for the decisions they support; none is a Common Shade partner, and none 
 ## Four illustrative workflows
 
 For a practitioner, the useful answer is often a combination: regional context, an official warning or local measurement, then institutional action. These are illustrative workflows, not validated protocols, automated recommendations or endorsed procedures, and no partnership with any provider is implied.
+
+Once a tool has informed a choice, [Assess a heat investment](https://beattheheat.asia/plan/investment/) helps check who can benefit, compare options, follow a warning through to action and choose indicators, in this browser only.
 
 Illustrative workflow, not an official recommendation
 
