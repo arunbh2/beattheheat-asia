@@ -1,0 +1,86 @@
+{
+ "_terms": {
+  "https://doi.org/10.1371/journal.pone.0350503": {
+   "sprinkler-based cooling system was installed in 2016": true,
+   "averted milk yield losses equivalent to approximately 0.31 (95% CI: 0.15-0.48) tonnes per lactation cycle": false,
+   "conditional on the specific climatic and management conditions": true
+  },
+  "https://doi.org/10.3168/jdsc.2025-0827": {
+   "shade, natural ventilation, and active cooling": true,
+   "cooling periods with shade, fans, and soakers": true,
+   "pen water usage from soakers": true
+  },
+  "https://doi.org/10.31186/jspi.id.9.2.117-129": {
+   "waktu pemberian pakan pukul 5.00 & 18.00": true,
+   "suhu rektal dan suhu kulit lebih rendah saat ada cekaman panas siang hari": true,
+   "pengaturan waktu pemberian pakan": true
+  },
+  "https://doi.org/10.1152/japplphysiol.00390.2025": {
+   "Twenty-three older adults (66-84 yr)": true,
+   "47°C and 15% relative humidity": true,
+   "Water spray attenuates, whereas fans increase, thermal and cardiac strain": true,
+   "electric fans are not advised as a cooling intervention under the assessed conditions": true
+  },
+  "https://doi.org/10.1152/japplphysiol.01195.2025": {
+   "water spray and fan use would modulate biomarkers of AKI risk": true,
+   "1.0 ± 0.2°C in water spray": true,
+   "1.9 ± 0.7°C in the fan trial": true
+  },
+  "https://doi.org/10.1186/s13104-026-07820-8": {
+   "130 older adults": false,
+   "dampened clothing (64 [56–72]%)": false,
+   "several widely promoted water-based cooling strategies were reported as unacceptable despite high accessibility": false
+  },
+  "https://doi.org/10.1136/military-2022-002133": {
+   "on-site ice cold water immersion (ICWI)": true,
+   "35 patients treated with ICWI over a 3-year period": true,
+   "International consensus from sports medicine organisations supports treating EHS with early rapid cooling": true
+  },
+  "https://doi.org/10.7759/cureus.107294": {
+   "Cold-water immersion remains the gold standard for rapid cooling": false,
+   "ice sheets, tepid water misting with fanning": false,
+   "Continuous core temperature monitoring is essential to avoid overcooling": false
+  },
+  "https://doi.org/10.21203/rs.3.rs-10932236/v1": {
+   "exposes late-sown wheat to low and high temperature stresses": true,
+   "heat treatment, cold treatment, zinc priming, proline priming": true,
+   "Late sowing reduced grain yield of untreated plants by 38.6% at Bahawalpur and 67.5% at Multan": true
+  },
+  "https://doi.org/10.1371/journal.pone.0124441": {
+   "high temperature at reproductive stage": true,
+   "Seed priming and foliar spray with 3% moringa leaf extract": true,
+   "Seed priming plus foliar spray of MLE and kinetin significantly improved stand establishment": true
+  },
+  "https://doi.org/10.1016/j.foodchem.2026.149310": {
+   "combining hydrocooling and forced-air cooling": false,
+   "removing field heat from freshly harvested cherry tomatoes": false,
+   "accelerated cooling by 50-70%, reduced weight loss and decay": false
+  },
+  "https://doi.org/10.1016/j.fochx.2024.101599": {
+   "vacuum pre-cooling (VPC), cold water pre-cooling (CWPC)": true,
+   "the most suitable pre-cooling method for bok choi": true
+  },
+  "https://doi.org/10.1097/jom.0000000000003144": {
+   "rest break ordinance, implemented for construction workers in Dallas, Texas in 2016": false,
+   "0.89, 95% confidence interval: 0.72-1.11": false
+  },
+  "https://doi.org/10.1097/jom.0000000000003051": {
+   "removing the medical surveillance component": false,
+   "increased during mHIPP, to 7.6 per 1,000 workers": false
+  }
+ },
+ "https://doi.org/10.1371/journal.pone.0350503": "REDIRECT",
+ "https://doi.org/10.3168/jdsc.2025-0827": "REDIRECT",
+ "https://doi.org/10.31186/jspi.id.9.2.117-129": "REDIRECT",
+ "https://doi.org/10.1152/japplphysiol.00390.2025": "BLOCKED",
+ "https://doi.org/10.1152/japplphysiol.01195.2025": "BLOCKED",
+ "https://doi.org/10.1186/s13104-026-07820-8": "REDIRECT",
+ "https://doi.org/10.1136/military-2022-002133": "BLOCKED",
+ "https://doi.org/10.7759/cureus.107294": "BLOCKED",
+ "https://doi.org/10.21203/rs.3.rs-10932236/v1": "REDIRECT",
+ "https://doi.org/10.1371/journal.pone.0124441": "REDIRECT",
+ "https://doi.org/10.1016/j.foodchem.2026.149310": "REDIRECT",
+ "https://doi.org/10.1016/j.fochx.2024.101599": "REDIRECT",
+ "https://doi.org/10.1097/jom.0000000000003144": "BLOCKED",
+ "https://doi.org/10.1097/jom.0000000000003051": "BLOCKED"
+}

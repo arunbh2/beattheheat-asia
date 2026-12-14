@@ -1,0 +1,228 @@
+{
+ "sx-dairy-cyprus-bayes": {
+  "url": "https://doi.org/10.1371/journal.pone.0350503",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "https://web.archive.org/web/20261214120724/https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0350503",
+  "title": "Estimating the economic impact of cooling systems on milk yield via bayesian hierarchical modeling of observational farm data | PLOS One",
+  "found": {
+   "sprinkler-based cooling system was installed in 2016": true,
+   "averted milk yield losses equivalent to approximately 0.31 (95% CI: 0.15-0.48) tonnes per lactation cycle": false,
+   "conditional on the specific climatic and management conditions": true
+  },
+  "around": [
+   " measures such as cooling systems, are contingent on reliable estimates of their economic return, yet the available data is typically observational and subject to confounding. We address this challenge using Bayesian hierarchical modeling, where heat sensitivity of milk yield is modeled as a linear perturbation of the exponential decay term in the Wood’s lactation curve equation, and show that it provides a principled framework for estimating the impact of an intervention. Using data from a single commercial dairy farm in Cyprus, we take advantage of a before-after natural experiment, where a sprinkler-based cooling system was installed in 2016. The model yields full posterior distributions over all parameters at both the individual-lactation and farm levels, providing a complete quantification of uncertainty. We find a marked reduction in heat stress effects following the intervention, with averted milk yield losses equivalent to approximately 0.31 (95% CI: 0.15–0.48) tonnes per lactation cycle, corresponding to a positive return on investment with greater than 97.5% posterior probability. These results are conditional on the specific climatic and management conditions of the observations but they demonstrate that Bayesian hierarchical models can recover meaningful intervention effects from real-world observational data, offering a coherent and reproducible framework for economic evaluation of farm interventions. Citation: Christodoulou L, Mavrommati SA, Symeou V, Dovrolis C (2026) Estimating the economic impact of cooling systems on milk yield via bayesian hierarchical modeling of observational farm data. PLoS One 21(12): e0350503. https://doi.org/10.1371/journal.pone.0350503 Editor: Manuel Gonzalez Ronquillo, Autonomous University of Mexico State, MEXICO Received: May 8, 2026; Accepted: November 17, 2026; Published: December 8, 2026 Copyright: © 2026 Christodoulou et al. This is an open access article distributed under the terms of the Creative Commons Attribution License , which permits "
+  ],
+  "opening": "Estimating the economic impact of cooling systems on milk yield via bayesian hierarchical modeling of observational farm data | PLOS One Skip to main content Advertisement PLOS One Publish Submissions Getting Started Submission Guidelines Figures Tables Supporting Information LaTeX What We Publish Preprints Revising Your Manuscript Submit Now Calls for Papers Policies Best Practices in Research Reporting Human Subjects Research Animal Research Competing Interests Disclosure of Funding Sources Licenses and Copyright Data Availability Complementary Research Materials, Software and Code Sharing Ethical Publishing Practice Authorship Corrections, Expressions of Concern, and Retractions Manuscript Review and Publication Criteria for Publication Editorial and Peer Review Process Editor Center Guidelines for Reviewers Accepted Manuscripts Comments Submit Your Manuscript Discover a faster, simpler path to publishing in a high-quality journal. PLOS ONE promises fair, rigorous peer review, broad scope, and wide readership – a perfect fit for your research every time. Learn More Submit Now About Why Publish with PLOS ONE Journal Information Staff Editors Editorial Board Section Editors Advisory Groups Find and Read Articles Publishing Information Publication Fees Press and Media Contact Browse Search Search advanced search Browse Subject Areas ? Click through the PLOS taxonomy to find articles in your field. For more information about PLOS Subject Areas, click here . Loading metrics Ope"
+ },
+ "sx-dairy-smart-soakers": {
+  "url": "https://doi.org/10.3168/jdsc.2025-0827",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "https://web.archive.org/web/20261214120752/https://jdscommun.org/retrieve/pii/S2666910225002273",
+  "title": "Redirecting",
+  "found": {
+   "shade, natural ventilation, and active cooling": true,
+   "cooling periods with shade, fans, and soakers": true,
+   "pen water usage from soakers": true
+  },
+  "around": [
+   "Redirecting Reducing water usage to cool cows by applying smart technologies. Casarotto LT, Amaro FX, Lance JM, Onan-Martinez D, Toledo IM, Dahl GE. JDS communications 2026 2025-12-04 2025-12-04 When trying to achieve optimum production, lactating, and dry dairy cows must be provided with relief from heat stress. The most practical and common methods to alleviate the negative effects of heat and humidity on lactating and dry dairy cows consist of 3 main approaches: shade, natural ventilation, and active cooling, with active cooling being the most advantageous. Our objective was to determine if an automated smart system (Agpro, Paris, TX) for controlling soaker output is as effective as the conventional approach to controlling soakers, which relies on a set frequency after a threshold temperature is reached. Nulliparous (n = 12) and multiparous (n = 30) pregnant Holsteins cows were dried off 40 ± 9 d (multiparous only) before expected calving and randomly assigned to one of 3 treatments in the same barn: 5-min interval (30s on, 5 min off) cooling periods with shade, fans, and soakers (CL; n = 14); Agpro smart cooling with shade, fans, and soakers (SS; n = 14); and heat stress with only shade and natural ventilation and no active cooling system (HT; n = 14) during the dry period until parturition. Daily DMI of individual cows, pen water intake, and pen water usage from soakers were measured daily. Blood samples for hematocrit were taken weekly. Respiration rate (in breaths per minute [bpm]) and rectal temperature (RT) were measured 3 times weekly. Calf birth weight and gestation length were recorded upon parturition. No differences were observed for gestation length, calf birth weight, dry period length, or hematocrit among the treatments. However, HT cows had lower overall DMI than SS (8.6 vs. 10.1 ± 0.4 kg/d;  P  = 0.01) and tended to be lower than CL (8.6 vs. 9.5 ± 0.4 kg/d;  P  = 0.11). Water usage per cow was lowest in the HT group compared with the CL and SS groups (89.6 vs. 225.3 vs. 80.6 ± 156.5 L/cow per day). Respiration rate (68 vs. 53 vs. 48 ± 1.2 bpm;  P   P  < 0.01), and vaginal temperatures (38.9°C vs. 38.6°C vs. 38.7°C ± 0.09°C) were affected by treatment with HT, having the higher values relative to CL and SS, resp"
+  ],
+  "opening": "Redirecting Reducing water usage to cool cows by applying smart technologies. Casarotto LT, Amaro FX, Lance JM, Onan-Martinez D, Toledo IM, Dahl GE. JDS communications 2026 2025-12-04 2025-12-04 When trying to achieve optimum production, lactating, and dry dairy cows must be provided with relief from heat stress. The most practical and common methods to alleviate the negative effects of heat and humidity on lactating and dry dairy cows consist of 3 main approaches: shade, natural ventilation, and active cooling, with active cooling being the most advantageous. Our objective was to determine if an automated smart system (Agpro, Paris, TX) for controlling soaker output is as effective as the conventional approach to controlling soakers, which relies on a set frequency after a threshold temperature is reached. Nulliparous (n = 12) and multiparous (n = 30) pregnant Holsteins cows were dried off 40 ± 9 d (multiparous only) before expected calving and randomly assigned to one of 3 treatments in the same barn: 5-min interval (30s on, 5 min off) cooling periods with shade, fans, and soakers (CL; n = 14); Agpro smart cooling with shade, fans, and soakers (SS; n = 14); and heat stress with only shade and natural ventilation and no active cooling system (HT; n = 14) during the dry period until parturition. Daily DMI of individual cows, pen water intake, and pen water usage from soakers were measured daily. Blood samples for hematocrit were taken weekly. Respiration rate (in breaths per "
+ },
+ "sx-heifer-feeding-time": {
+  "url": "https://doi.org/10.31186/jspi.id.9.2.117-129",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "https://web.archive.org/web/20261214120822/https://ejournal.unib.ac.id/index.php/jspi/article/view/362",
+  "title": "Efek Waktu Pemberian Pakan dan Level Energi terhadap Cekaman Panas Berdasarkan Suhu Rektal dan Kulit Sapi Dara Fries Holland | Jurnal Sain Peternakan Indonesia",
+  "found": {
+   "waktu pemberian pakan pukul 5.00 & 18.00": true,
+   "suhu rektal dan suhu kulit lebih rendah saat ada cekaman panas siang hari": true,
+   "pengaturan waktu pemberian pakan": true
+  },
+  "around": [
+   "evel Energi terhadap Cekaman Panas Berdasarkan Suhu Rektal dan Kulit Sapi Dara Fries Holland Dadang Suherman dadangsuherman707@yahoo.com (Primary Contact) Laboratorium Jurusan Peternakan Universitas Bengkulu Article Sidebar Download PDF (Bahasa Indonesia) Statistic Read Counter : 1757 Download : 1431 Downloads Download data is not yet available. Table Of Contents Main Article Content Abstract ABSTRAK Tujuan penelitian ini untuk mengevaluasi respon suhu rektal dan kulit sapi dara FH pada waktu pemberian pakan berbeda yang diberi konsentrat dengan kandungan TDN berbeda pula. Enam perlakuan: P1 (waktu pemberian pakan pukul 5.00 & 18.00), P2 (pukul 8.00 & 16.00) dan R1 (level TDN konsentrat 70%), R2 (level TDN konsentrat 75%), R3 (TDN konsentrat 75% mengandung minyak kelapa 3,5%). Secara keseluruhan, enam perlakuan: P1R1 (A), P1R2 (B), P1R3 (C), P2R1 (D), P2R2 (E), dan P2R3 (F). Penelitian dilakukan selama enam periode dan setiap periode selama 14 hari. Pengambilan data dilakukan setiap jam pada hari ke 4, 8, 12, dan 14 dari pukul 05.00 hingga pukul 20.00. Parameter unsur cuaca (suhu udara, kelembaban udara, kecepatan angin, dan radiasi matahari), parameter respon fisiologias (suhu rektal dan suhu kulit). Rancangan digunakan Rancangan Bujur Sangkar Latin 6 x 6. Analisis lanjut menggunakan Uji Tukey dan Kontras Ortogonal. Hasil penelitian didapatkan bahwa ternak yang mengkonsumsi pakan pada pukul 05.00 dan 18.00 cenderung memiliki rataan respon suhu rektal dan suhu kulit lebih rendah saat ada cekaman panas siang hari. Kesimpulan dari penelitian ini adalah beban cekaman panas dari sapi dara dapat diatasi dengan pengaturan waktu pemberian pakan dan pemberian pakan dengan energi mudah dicerna. Kata kunci: Waktu pemberian pakan, suhu rektal, suhu kulit, sapi perah dara Article Details License The author who submits the manuscript must understand and agree that Jurnal Sain Peternakan Indonesia holds the copyrights published. Copyright includes rights to reproduce, distribute and sell every part of journal articles in all forms and media. This is a copyright transfer form (Download) signed by the corresponding author. All articles published in Open Access will be immediately and permanently free for everyone to read and download. We are continuously working with our author communities to select the best choice of license options, currently being defined for this journal as follows: • Creative Commons Attribution-ShareAlike (CC BY-SA) Jurnal Sain Peternakan Indonesia is licensed under a Creative Comm"
+  ],
+  "opening": "Efek Waktu Pemberian Pakan dan Level Energi terhadap Cekaman Panas Berdasarkan Suhu Rektal dan Kulit Sapi Dara Fries Holland | Jurnal Sain Peternakan Indonesia Quick jump to page content Main Navigation Main Content Sidebar Toggle navigation Register Login Jurnal Sain Peternakan Indonesia Home Current Archives Announcements About About the Journal Details Submissions Editorial Team Privacy Statement Contact Search Home Archives Vol. 9 No. 2 (2014) Articles Section Articles Efek Waktu Pemberian Pakan dan Level Energi terhadap Cekaman Panas Berdasarkan Suhu Rektal dan Kulit Sapi Dara Fries Holland Dadang Suherman dadangsuherman707@yahoo.com (Primary Contact) Laboratorium Jurusan Peternakan Universitas Bengkulu Article Sidebar Download PDF (Bahasa Indonesia) Statistic Read Counter : 1757 Download : 1431 Downloads Download data is not yet available. Table Of Contents Main Article Content Abstract ABSTRAK Tujuan penelitian ini untuk mengevaluasi respon suhu rektal dan kulit sapi dara FH pada waktu pemberian pakan berbeda yang diberi konsentrat dengan kandungan TDN berbeda pula. Enam perlakuan: P1 (waktu pemberian pakan pukul 5.00 & 18.00), P2 (pukul 8.00 & 16.00) dan R1 (level TDN konsentrat 70%), R2 (level TDN konsentrat 75%), R3 (TDN konsentrat 75% mengandung minyak kelapa 3,5%). Secara keseluruhan, enam perlakuan: P1R1 (A), P1R2 (B), P1R3 (C), P2R1 (D), P2R2 (E), dan P2R3 (F). Penelitian dilakukan selama enam periode dan setiap periode selama 14 hari. Pengambilan data dilakukan"
+ },
+ "sx-older-spray-fan": {
+  "url": "https://doi.org/10.1152/japplphysiol.00390.2025",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Twenty-three older adults (66-84 yr)": true,
+   "47°C and 15% relative humidity": true,
+   "Water spray attenuates, whereas fans increase, thermal and cardiac strain": true,
+   "electric fans are not advised as a cooling intervention under the assessed conditions": true
+  },
+  "around": [
+   " Evaluating low-energy cooling strategies on thermal and cardiac strain in older adults exposed to very hot and dry heat with accompanying activities of daily living. McKenna ZJ, Atkins WC, Sarma S, Gideon EA, Wallace T, Farooqi IA, Oldham ZR, Crandall CG. Journal of applied physiology (Bethesda, Md. : 1985) 2025 2025-06-18 2025-06-18 We tested the hypothesis that skin wetting would attenuate, whereas electric fans would increase, thermal and cardiac strain in older adults exposed to very hot and dry heat. Twenty-three older adults (66-84 yr) were exposed (randomized) to 3 h of ambient heating (47°C and 15% relative humidity) with water spray, fan use, water spray + fan use, or no cooling intervention. We assessed thermal, cardiovascular, and cardiac responses. Compared with control, water spray reduced the increase in core temperature by -0.24°C [95% CI: -0.42, -0.06] ( P  = 0.007), ending skin temperature by -2.1°C [-2.6, -1.5] ( P   P   P  = 0.004), and ending rate pressure product by -1,027 beats/min·mmHg [-1,733, -321] ( P  = 0.004). Fan use augmented the increase in core temperature by 0.60°C [0.36, 0.84] ( P   P   P   P   P  = 0.003). Water spray + fan had no effect on core temperature ( P  = 0.308) or skin temperature ( P  = 0.114). However, sweat rate (0.07 L/h [0.001, 0.13];  P  = 0.031) and ending heart rate (8 beats/min [1, 15];  P  = 0.046) were higher with water spray + fan. Water spray attenuates, whereas fans increase, thermal and cardiac strain in older adults exposed to very hot and dry conditions. Thus, electric fans are not advised as a cooling intervention under the assessed conditions. Water spray offers some cooling benefits when access to energy is unavailable. NEW & NOTEWORTHY  Extreme heat increases morbidity and mortality, particularly among older adults. Air conditioning can mitigate heat strain but may be inaccessible; thus, there is a need to identify nonair conditioning-dependent cooling strategies. We show that water spray attenuates, whereas fans increase, thermal and cardiac strain in older adults exposed to very hot and dry conditions. Importantly, our findings highlight that water spray offers the greatest benefit for individuals who are vulnerable to hyperthermia and tachycardia associated with heat stress."
+  ],
+  "opening": " Evaluating low-energy cooling strategies on thermal and cardiac strain in older adults exposed to very hot and dry heat with accompanying activities of daily living. McKenna ZJ, Atkins WC, Sarma S, Gideon EA, Wallace T, Farooqi IA, Oldham ZR, Crandall CG. Journal of applied physiology (Bethesda, Md. : 1985) 2025 2025-06-18 2025-06-18 We tested the hypothesis that skin wetting would attenuate, whereas electric fans would increase, thermal and cardiac strain in older adults exposed to very hot and dry heat. Twenty-three older adults (66-84 yr) were exposed (randomized) to 3 h of ambient heating (47°C and 15% relative humidity) with water spray, fan use, water spray + fan use, or no cooling intervention. We assessed thermal, cardiovascular, and cardiac responses. Compared with control, water spray reduced the increase in core temperature by -0.24°C [95% CI: -0.42, -0.06] ( P  = 0.007), ending skin temperature by -2.1°C [-2.6, -1.5] ( P   P   P  = 0.004), and ending rate pressure product by -1,027 beats/min·mmHg [-1,733, -321] ( P  = 0.004). Fan use augmented the increase in core temperature by 0.60°C [0.36, 0.84] ( P   P   P   P   P  = 0.003). Water spray + fan had no effect on core temperature ( P  = 0.308) or skin temperature ( P  = 0.114). However, sweat rate (0.07 L/h [0.001, 0.13];  P  = 0.031) and ending heart rate (8 beats/min [1, 15];  P  = 0.046) were higher with water spray + fan. Water spray attenuates, whereas fans increase, thermal and cardiac strain in older adult"
+ },
+ "sx-older-spray-kidney": {
+  "url": "https://doi.org/10.1152/japplphysiol.01195.2025",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "water spray and fan use would modulate biomarkers of AKI risk": true,
+   "1.0 ± 0.2°C in water spray": true,
+   "1.9 ± 0.7°C in the fan trial": true
+  },
+  "around": [
+   " Low-energy cooling strategies modulate biomarkers of kidney injury risk in older adults exposed to very hot and dry heat. McKenna ZJ, Schlader ZJ, Sarma S, Crandall CG. Journal of applied physiology (Bethesda, Md. : 1985) 2026 2026-01-29 2026-01-29 Acute kidney injury (AKI) contributes to excess hospital admissions observed during heatwaves. We tested the hypothesis that water spray and fan use would modulate biomarkers of AKI risk in older adults exposed to 3 h of very hot and dry heat. On each of 3 days (randomized), older adults (12 males/8 females; 66-84 yr) were exposed to 3 h of heating (47°C, 15% relative humidity) with no cooling intervention (control), water spray, or fan use. We assessed core temperature, fluid loss, biomarkers of AKI risk (AKIRISK score), and kidney function (plasma creatinine and cystatin C). The increase in core temperature was 1.3 ± 0.5°C (means ± SD) in control, 1.0 ± 0.2°C in water spray, and 1.9 ± 0.7°C in the fan trial. Fluid loss was 0.9 ± 0.2% in control, 0.4 ± 0.2% in water spray, and 1.5 ± 0.4% in fan. Compared with control, the AKIRISK score at end-heating was -0.18 [95% CI: -0.35, -0.02] lower in water spray ( P  = 0.047) and 0.26 [0.09, 0.44] higher in fan ( P  = 0.002). Repeated-measures correlations demonstrated positive associations between end-heating core temperature ( r  = 0.77;  P   r  = 0.48;  P  = 0.001), both relative to the end-heating AKIRISK score. Compared with control, end-heating plasma creatinine was not different ( P  = 0.43), but plasma cystatin C was 0.07 [-0.13, -0.01] mg/L lower ( P  = 0.025) in water spray. Compared with control, end-heating creatinine was 0.08 [0.03, 0.12] mg/dL higher ( P   P  = 0.026) in the fan trial. These findings suggest that in very hot and dry conditions, water spray can attenuate, whereas fans elevate heat-related inc"
+  ],
+  "opening": " Low-energy cooling strategies modulate biomarkers of kidney injury risk in older adults exposed to very hot and dry heat. McKenna ZJ, Schlader ZJ, Sarma S, Crandall CG. Journal of applied physiology (Bethesda, Md. : 1985) 2026 2026-01-29 2026-01-29 Acute kidney injury (AKI) contributes to excess hospital admissions observed during heatwaves. We tested the hypothesis that water spray and fan use would modulate biomarkers of AKI risk in older adults exposed to 3 h of very hot and dry heat. On each of 3 days (randomized), older adults (12 males/8 females; 66-84 yr) were exposed to 3 h of heating (47°C, 15% relative humidity) with no cooling intervention (control), water spray, or fan use. We assessed core temperature, fluid loss, biomarkers of AKI risk (AKIRISK score), and kidney function (plasma creatinine and cystatin C). The increase in core temperature was 1.3 ± 0.5°C (means ± SD) in control, 1.0 ± 0.2°C in water spray, and 1.9 ± 0.7°C in the fan trial. Fluid loss was 0.9 ± 0.2% in control, 0.4 ± 0.2% in water spray, and 1.5 ± 0.4% in fan. Compared with control, the AKIRISK score at end-heating was -0.18 [95% CI: -0.35, -0.02] lower in water spray ( P  = 0.047) and 0.26 [0.09, 0.44] higher in fan ( P  = 0.002). Repeated-measures correlations demonstrated positive associations between end-heating core temperature ( r  = 0.77;  P   r  = 0.48;  P  = 0.001), both relative to the end-heating AKIRISK score. Compared with control, end-heating plasma creatinine was not different ( "
+ },
+ "sx-older-acceptability": {
+  "url": "https://doi.org/10.1186/s13104-026-07820-8",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "Client Challenge",
+  "found": {
+   "130 older adults": false,
+   "dampened clothing (64 [56–72]%)": false,
+   "several widely promoted water-based cooling strategies were reported as unacceptable despite high accessibility": false
+  },
+  "around": [],
+  "opening": "Client Challenge A required part of this site couldn’t load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a different browser."
+ },
+ "sx-ehs-icwi-military": {
+  "url": "https://doi.org/10.1136/military-2022-002133",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "on-site ice cold water immersion (ICWI)": true,
+   "35 patients treated with ICWI over a 3-year period": true,
+   "International consensus from sports medicine organisations supports treating EHS with early rapid cooling": true
+  },
+  "around": [
+   " Outcomes of UK military personnel treated with ice cold water immersion for exertional heat stroke. Wood F, Roiz-de-Sa D, Pynn H, Smith JE, Bishop J, Hemingway R. BMJ military health 2024 2024-05-22 2024-05-22  Introduction Despite mitigation efforts, exertional heat stroke (EHS) is known to occur in military personnel during training and operations. It has significant potential to cause preventable morbidity and mortality. International consensus from sports medicine organisations supports treating EHS with early rapid cooling by immersing the casualty in cold water. However, evidence remains sparse and the practice is not yet widespread in the UK. Methods Following changes to enable on-site ice cold water immersion (ICWI) at the Royal Marines Commando Training Centre, Lympstone, UK, we prospectively gathered data on 35 patients treated with ICWI over a 3-year period. These data included the incidence of adverse events (e.g. death, cardiac arrest or critical care admission) as the primary outcome. Basic anthropometric data, cooling rates achieved and biochemical and haematological test results on days 0-5 were also gathered and analysed. Results Despite being a cohort of patients in whom we might expect significant morbidity and mortality based on the severity of EHS at presentation, none experienced a serious adverse event. In this cohort with rapid initiation of effective cooling, biochemical derangement appeared less severe than that reported in previous studies. Higher body mass index (BMI) was associated with a lower cooling rate across a range of values previously reported as potentially of clinical significance. Conclusions This case series supports recent updates to UK military guidance that"
+  ],
+  "opening": " Outcomes of UK military personnel treated with ice cold water immersion for exertional heat stroke. Wood F, Roiz-de-Sa D, Pynn H, Smith JE, Bishop J, Hemingway R. BMJ military health 2024 2024-05-22 2024-05-22  Introduction Despite mitigation efforts, exertional heat stroke (EHS) is known to occur in military personnel during training and operations. It has significant potential to cause preventable morbidity and mortality. International consensus from sports medicine organisations supports treating EHS with early rapid cooling by immersing the casualty in cold water. However, evidence remains sparse and the practice is not yet widespread in the UK. Methods Following changes to enable on-site ice cold water immersion (ICWI) at the Royal Marines Commando Training Centre, Lympstone, UK, we prospectively gathered data on 35 patients treated with ICWI over a 3-year period. These data included the incidence of adverse events (e.g. death, cardiac arrest or critical care admission) as the primary outcome. Basic anthropometric data, cooling rates achieved and biochemical and haematological test results on days 0-5 were also gathered and analysed. Results Despite being a cohort of patients in whom we might expect significant morbidity and mortality based on the severity of EHS at presentation, none experienced a serious adverse event. In this cohort with rapid initiation of effective cooling, biochemical derangement appeared less severe than that reported in previous studies. Higher "
+ },
+ "sx-hri-ed-review": {
+  "url": "https://doi.org/10.7759/cureus.107294",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "Cold-water immersion remains the gold standard for rapid cooling": false,
+   "ice sheets, tepid water misting with fanning": false,
+   "Continuous core temperature monitoring is essential to avoid overcooling": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "sx-wheat-priming-late": {
+  "url": "https://doi.org/10.21203/rs.3.rs-10932236/v1",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "Seed priming and thermal seed treatments alleviate yield losses in late-sown wheat across two field locations | Research Square",
+  "found": {
+   "exposes late-sown wheat to low and high temperature stresses": true,
+   "heat treatment, cold treatment, zinc priming, proline priming": true,
+   "Late sowing reduced grain yield of untreated plants by 38.6% at Bahawalpur and 67.5% at Multan": true
+  },
+  "around": [
+   "nter Sign In Submit a Preprint Cite Share Download PDF Research Article Seed priming and thermal seed treatments alleviate yield losses in late-sown wheat across two field locations Muhammad Waqar Nasir, Muhammad Haseeb Javaid, Changwei Tan, Azra Yasmeen, and 2 more This is a preprint; it has not been peer reviewed by a journal. https://doi.org/ 10.21203/rs.3.rs-10932236/v1 This work is licensed under a CC BY 4.0 License Status: Under Review Version 1 posted 12 You are reading this latest preprint version Abstract Background Wheat sowing is delayed in Rice-Wheat and Cotton-Wheat rotations. It exposes late-sown wheat to low and high temperature stresses at germination and grain development stages, respectively, affecting the growth and productivity of wheat. Therefore, this study evaluated the effect of late-sowing on wheat performance and the potential of seed treatments to alleviate yield losses in late-sown wheat. Field experiments were conducted during 2021 2022 at Bahawalpur (EL1) and Multan (EL2), Pakistan. A split-plot randomized complete block design with three replications was used at both locations, with sowing date as the main-plot factor and seed treatment as the subplot factor. Sowing was performed on 15 November 2021 for recommended sowing, and 15 December 2021 for delayed sowing at both experimental locations. Seeds were subjected to five treatments: heat treatment, cold treatment, zinc priming, proline priming, and an untreated control. Results Late sowing reduced grain yield of untreated plants by 38.6% at Bahawalpur and 67.5% at Multan and decreased their germination index by 21.4% and 25.8%, respectively. It also reduced plant growth, spike development, and yield-related traits, although the magnitude of these effects differed between locations. Heat treatment improved germination under late-sown conditions and produced the highest late-sown grain yield at Bahawalpur (5.11 t ha⁻ ). Zinc priming produced the highest late-sown grain yield at Multan (2.48 t ha⁻ ), while zinc and proline priming generally improved growth, spike traits, physiological performance, and grain yield. Zinc and proline priming also enhanced antioxidant responses, although treatment effects were location-dependent. Cold treatment provided no consistent benefit and resulted in poor crop establishment under delayed sowing at Multan. Conclusions Delayed so"
+  ],
+  "opening": "Seed priming and thermal seed treatments alleviate yield losses in late-sown wheat across two field locations | Research Square Browse Preprints In Review Journals COVID-19 Preprints AJE Video Bytes Research Tools Research Promotion AJE Professional Editing AJE Rubriq About Preprint Platform In Review Editorial Policies Help Center Sign In Submit a Preprint Cite Share Download PDF Research Article Seed priming and thermal seed treatments alleviate yield losses in late-sown wheat across two field locations Muhammad Waqar Nasir, Muhammad Haseeb Javaid, Changwei Tan, Azra Yasmeen, and 2 more This is a preprint; it has not been peer reviewed by a journal. https://doi.org/ 10.21203/rs.3.rs-10932236/v1 This work is licensed under a CC BY 4.0 License Status: Under Review Version 1 posted 12 You are reading this latest preprint version Abstract Background Wheat sowing is delayed in Rice-Wheat and Cotton-Wheat rotations. It exposes late-sown wheat to low and high temperature stresses at germination and grain development stages, respectively, affecting the growth and productivity of wheat. Therefore, this study evaluated the effect of late-sowing on wheat performance and the potential of seed treatments to alleviate yield losses in late-sown wheat. Field experiments were conducted during 2021 2022 at Bahawalpur (EL1) and Multan (EL2), Pakistan. A split-plot randomized complete block design with three replications was used at both locations, with sowing date as the main-plot factor and "
+ },
+ "sx-maize-priming-mle": {
+  "url": "https://doi.org/10.1371/journal.pone.0124441",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "https://web.archive.org/web/20261214121214/https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0124441",
+  "title": "Physiological Strategies to Improve the Performance of Spring Maize (Zea mays L.) Planted under Early and Optimum Sowing Conditions | PLOS One",
+  "found": {
+   "high temperature at reproductive stage": true,
+   "Seed priming and foliar spray with 3% moringa leaf extract": true,
+   "Seed priming plus foliar spray of MLE and kinetin significantly improved stand establishment": true
+  },
+  "around": [
+   "38040, Pakistan, Department of Agricultural Extension and Rural Society, College of Food and Agriculture Sciences, King Saud University, Riyadh, Saudi Arabia Physiological Strategies to Improve the Performance of Spring Maize ( Zea mays L.) Planted under Early and Optimum Sowing Conditions Muhammad Amir Bakhtavar, Irfan Afzal, Shahzad Maqsood Ahmed Basra, Azraf-ul-Haq Ahmad, Mehmood Ali Noor x Published: April 30, 2015 https://doi.org/10.1371/journal.pone.0124441 Article Authors Metrics Comments Media Coverage Reader Comments Figures Figures Abstract Low temperature at stand establishment and high temperature at reproductive stage are involved in reduction of grain yield of spring maize. A field study was therefore conducted to evaluate different physiological strategies for improving performance of spring maize under temperature extremes. Seed priming and foliar spray with 3% moringa leaf extract (MLE) and 100 mg L -1 kinetin solution alone or in all possible combinations with each other at three growth stages (knee height, tasseling and grain filling stage) and hydropriming was compared with control. Seed priming plus foliar spray of MLE and kinetin significantly improved stand establishment especially under early sown crop as indicated by reduced mean emergence time (MET), improved emergence index (EI) and final emergence percentage (FEP). Similarly increased chlorophyll contents, crop growth rate, leaf area index, photosynthetic rate, transpiration rate, relative water content and decreased membrane permeability were recorded in both early and optimum sowing conditions in MLE priming plus foliar spray treatment. All these improvements were harvested in the form of increased yield and harvest index compared with control treatment. Overall crop sown at optimum time performed best but exogenous application of MLE through seed priming and foliar spray maximally improved the performance of early sown maize crop which is attributed more likely due to improved stand establishment, chlorop"
+  ],
+  "opening": "Physiological Strategies to Improve the Performance of Spring Maize (Zea mays L.) Planted under Early and Optimum Sowing Conditions | PLOS One Skip to main content Advertisement PLOS One Publish Submissions Getting Started Submission Guidelines Figures Tables Supporting Information LaTeX What We Publish Preprints Revising Your Manuscript Submit Now Calls for Papers Policies Best Practices in Research Reporting Human Subjects Research Animal Research Competing Interests Disclosure of Funding Sources Licenses and Copyright Data Availability Complementary Research Materials, Software and Code Sharing Ethical Publishing Practice Authorship Corrections, Expressions of Concern, and Retractions Manuscript Review and Publication Criteria for Publication Editorial and Peer Review Process Editor Center Guidelines for Reviewers Accepted Manuscripts Comments Submit Your Manuscript Discover a faster, simpler path to publishing in a high-quality journal. PLOS ONE promises fair, rigorous peer review, broad scope, and wide readership – a perfect fit for your research every time. Learn More Submit Now About Why Publish with PLOS ONE Journal Information Staff Editors Editorial Board Section Editors Advisory Groups Find and Read Articles Publishing Information Publication Fees Press and Media Contact Browse Search Search advanced search Browse Subject Areas ? Click through the PLOS taxonomy to find articles in your field. For more information about PLOS Subject Areas, click here . Loading metri"
+ },
+ "sx-tomato-stepwise-precool": {
+  "url": "https://doi.org/10.1016/j.foodchem.2026.149310",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "https://web.archive.org/web/20261214121235/https://www.sciencedirect.com/science/article/pii/S0308814626014688?via%3Dihub",
+  "title": "Redirecting",
+  "found": {
+   "combining hydrocooling and forced-air cooling": false,
+   "removing field heat from freshly harvested cherry tomatoes": false,
+   "accelerated cooling by 50-70%, reduced weight loss and decay": false
+  },
+  "around": [],
+  "opening": "Redirecting"
+ },
+ "sx-bokchoi-precool": {
+  "url": "https://doi.org/10.1016/j.fochx.2024.101599",
+  "status": "REDIRECT",
+  "http": 200,
+  "checked": "2026-12-14",
+  "archive": "https://web.archive.org/web/20261214121325/https://www.sciencedirect.com/science/article/pii/S2590157524004875?via%3Dihub",
+  "title": "Redirecting",
+  "found": {
+   "vacuum pre-cooling (VPC), cold water pre-cooling (CWPC)": true,
+   "the most suitable pre-cooling method for bok choi": true
+  },
+  "around": [
+   "Redirecting Influence of different pre-cooling methods on the freshness preservation of bok choi( Brassica rapa  var.  chinensis ). Tao S, Wang J, Xie J. Food chemistry: X 2024 2024-06-27 2024-06-27 Several pre-cooling methods for bok choi were used, such as natural convection pre-cooling (NCPC), strong wind pre-cooling (SWPC), vacuum pre-cooling (VPC), cold water pre-cooling (CWPC), electrolyzed water pre-cooling (EWPC), and fluid ice pre-cooling (FIPC), in order to determine the most suitable precooling method. It was found that VPC reduced the respiration rate, inhibited the increase of malondialdehyde (MDA) and relative electrolyte leakage, and significantly decreased the total bacterial count. This may be due to the rapid decompression process during vacuum pre-cooling, which disrupts the microbial structure and has a certain sterilizing effect. Bok choi pre-cooled by VPC had the best color, hardness value, chlorophyll, titratable acid (TA) content, vitamin C (VC) content, total phenolic (TP) content, soluble sugar content, superoxide dismutase (SOD) activity, ascorbate peroxidase (APX) activity, and catalase (CAT) activity. Therefore, the most suitable pre-cooling method for bok choi among the above pre-cooling methods was the VPC method."
+  ],
+  "opening": "Redirecting Influence of different pre-cooling methods on the freshness preservation of bok choi( Brassica rapa  var.  chinensis ). Tao S, Wang J, Xie J. Food chemistry: X 2024 2024-06-27 2024-06-27 Several pre-cooling methods for bok choi were used, such as natural convection pre-cooling (NCPC), strong wind pre-cooling (SWPC), vacuum pre-cooling (VPC), cold water pre-cooling (CWPC), electrolyzed water pre-cooling (EWPC), and fluid ice pre-cooling (FIPC), in order to determine the most suitable precooling method. It was found that VPC reduced the respiration rate, inhibited the increase of malondialdehyde (MDA) and relative electrolyte leakage, and significantly decreased the total bacterial count. This may be due to the rapid decompression process during vacuum pre-cooling, which disrupts the microbial structure and has a certain sterilizing effect. Bok choi pre-cooled by VPC had the best color, hardness value, chlorophyll, titratable acid (TA) content, vitamin C (VC) content, total phenolic (TP) content, soluble sugar content, superoxide dismutase (SOD) activity, ascorbate peroxidase (APX) activity, and catalase (CAT) activity. Therefore, the most suitable pre-cooling method for bok choi among the above pre-cooling methods was the VPC method."
+ },
+ "sx-dallas-rest-break": {
+  "url": "https://doi.org/10.1097/jom.0000000000003144",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "rest break ordinance, implemented for construction workers in Dallas, Texas in 2016": false,
+   "0.89, 95% confidence interval: 0.72-1.11": false
+  },
+  "around": [],
+  "opening": ""
+ },
+ "sx-texas-hipp": {
+  "url": "https://doi.org/10.1097/jom.0000000000003051",
+  "status": "BLOCKED",
+  "http": 403,
+  "checked": "2026-12-14",
+  "archive": "",
+  "title": "",
+  "found": {
+   "removing the medical surveillance component": false,
+   "increased during mHIPP, to 7.6 per 1,000 workers": false
+  },
+  "around": [],
+  "opening": ""
+ }
+}
