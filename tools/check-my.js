@@ -122,7 +122,8 @@ ok(/csn-d__my/.test(NAVJS) && /Return to saved work/.test(NAVJS) && (NAVJS.match
 ok(/csn__dend[\s\S]{0,400}href="\/my\/"\$\{here\("\/my\/"\)\}/.test(R("tools/site-nav.js")), "drawer: My Common Shade in the utility area");
 ok(/Continue your funding review/.test(NAVJS) && /\/plan\/#plan-fin/.test(NAVJS), "continuation: a finance-only plan continues the funding review");
 ok(has("index.html", /class="hp-my"><a href="\/my\/"/), "homepage: one quiet link to /my/");
-ok((R("index.html").match(/href="\/my\/"/g) || []).length <= 4, "homepage: the link is quiet (drawer, footer, Start here and the one line)");
+ok(has("index.html", /href="\/my\/" data-goatcounter-click="home-my" data-hp-my/), "homepage: the identity row links to /my/ (Phase 5A)");
+ok((R("index.html").match(/href="\/my\/"/g) || []).length <= 5, "homepage: the link is quiet (drawer, footer, Start here, the identity row and the one line)");
 ok(has("solutions/index.html", /class="csf__extra"><a href="\/my\/">My Common Shade/), "footer: My Common Shade");
 ok(JSON.parse(R("search-index.json")).some(r => r.u === "/my/" && /saved items/.test(r.k) && /saved searches/.test(r.k) && /my work/.test(r.k)), "search: my work, saved items, saved searches");
 ok(/new RegExp\("\^\/\(solutions\(\/\[a-z0-9_\]\+\)\?\|heat-network\|evidence-map\|heat-economy\/money\|signals/.test(NAVJS), "the header loads /save.js on the pages with savable items");

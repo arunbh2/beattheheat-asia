@@ -239,8 +239,8 @@ ${/* the identity row's link reads "Continue my work" when this browser holds sa
 var a=document.querySelector("[data-hp-my]"),W=${MYW},P=0;
 function get(k){try{return localStorage.getItem(k)}catch(e){return null}}
 function ps(cb){if(window.CS_PLAN_STATE)return cb(window.CS_PLAN_STATE);if(P)return P.push(cb);P=[cb];var s=document.createElement("script");s.src="/plan-state.js?v=${V}";s.onload=s.onerror=function(){var q=P;P=0;q.forEach(function(f){f(window.CS_PLAN_STATE)})};document.head.appendChild(s)}
-function run(){if(a)W(get,function(y){a.classList.toggle("is-back",!!y)},ps)}
-run();addEventListener("pageshow",function(e){if(e.persisted)run()});addEventListener("storage",run);
+function mark(){if(a)W(get,function(y){a.classList.toggle("is-back",!!y)},ps)}
+mark();addEventListener("pageshow",function(e){if(e.persisted)mark()});addEventListener("storage",mark);
 var d=document.querySelector("[data-hp-open]");if(d&&matchMedia("(min-width: 960px)").matches)d.open=true;
 })();</script>${clockLoad}${LIV ? LIV.loader : ""}
 ${GC ? `<script>addEventListener("load",function(){var s=document.createElement("script");s.async=true;s.src="https://gc.zgo.at/count.js";s.dataset.goatcounter="https://${GC}.goatcounter.com/count";document.head.appendChild(s)})</script>` : ""}
