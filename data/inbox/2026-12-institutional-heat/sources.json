@@ -336,7 +336,13 @@
   "cite": {
    "title": "Climate Change Action Plan, 2023-2030",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Climate Change Action Plan 2023–2030",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.22617/spr230536-2"
  },
  {
   "type": "source",
@@ -354,6 +360,11 @@
   "cite": {
    "title": "National Adaptation Plan of Bangladesh (2023-2050)",
    "year": 2021
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -372,6 +383,11 @@
   "cite": {
    "title": "Thailand's National Adaptation Plan (NAP)",
    "year": 2023
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -390,6 +406,11 @@
   "cite": {
    "title": "Timor-Leste's National Adaptation Plan: Addressing climate risks and building climate resilience",
    "year": 2021
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -408,6 +429,11 @@
   "cite": {
    "title": "Annex II: Glossary. In: Climate Change 2022: Impacts, Adaptation and Vulnerability",
    "year": 2022
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -426,6 +452,11 @@
   "cite": {
    "title": "The 2024 Annual Climate Summary: Global Climate Highlights 2024",
    "year": 2025
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -459,7 +490,13 @@
   "cite": {
    "title": "The 2022 Mega Heatwave in South Asia in the Observed and Projected Future Climate",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "The 2022 mega heatwave in South Asia in the observed and projected future climate",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1088/1748-9326/acf778"
  },
  {
   "type": "source",
@@ -477,7 +514,13 @@
   "cite": {
    "title": "Climate Extremes and Compound Hazards in a Warming World",
    "year": 2020
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Climate Extremes and Compound Hazards in a Warming World",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1146/annurev-earth-071719-055228"
  },
  {
   "type": "source",
@@ -495,7 +538,13 @@
   "cite": {
    "title": "A Review of ENSO Teleconnections at Present and Under Future Global Warming",
    "year": 2024
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "A review of\n                    <scp>ENSO</scp>\n                    teleconnections at present and under future global warming",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1002/wcc.861"
  },
  {
   "type": "source",
@@ -528,7 +577,13 @@
   "cite": {
    "title": "Impact of Cold Waves and Heat Waves on the Energy Production Sector",
    "year": 2017
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Impact of Cold Waves and Heat Waves on the Energy Production Sector",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.3390/atmos8110209"
  },
  {
   "type": "source",
@@ -546,6 +601,11 @@
   "cite": {
    "title": "How Climate Change Can Affect Cholera Incidence and Prevalence?",
    "year": 2020
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -564,6 +624,11 @@
   "cite": {
    "title": "Beating the Heat: Investing in Pro-Poor Solutions for Urban Resilience",
    "year": 2022
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -582,7 +647,13 @@
   "cite": {
    "title": "Reflection on Lessons Learned: An Analysis of the Adverse Outcomes Observed During the Hurricane Rita Evacuation",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Reflection on Lessons Learned: An Analysis of the Adverse Outcomes Observed During the Hurricane Rita Evacuation.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1017/dmp.2017.27"
  },
  {
   "type": "source",
@@ -600,7 +671,13 @@
   "cite": {
    "title": "Heat-Related Mortality in Europe During the Summer of 2022",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Heat-related mortality in Europe during the summer of 2022.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/s41591-023-02419-z"
  },
  {
   "type": "source",
@@ -618,6 +695,11 @@
   "cite": {
    "title": "Impacts of Climate Change on Fisheries and Aquaculture: Synthesis of Current Knowledge, Adaptation and Mitigation Options",
    "year": 2018
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -636,7 +718,13 @@
   "cite": {
    "title": "Heat Waves: Physical Understanding and Scientific Challenges",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Heat Waves: Physical Understanding and Scientific Challenges",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1029/2022rg000780"
  },
  {
   "type": "source",
@@ -654,7 +742,13 @@
   "cite": {
    "title": "The Dual Relationship Between Human Mobility and Climate Change in Central Asia: Tackling the Vulnerability of Mobility Infrastructure and Transport-Related Environmental Issues",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "The Dual Relationship Between Human Mobility and Climate Change in Central Asia: Tackling the Vulnerability of Mobility Infrastructure and Transport-Related Environmental Issues",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1007/978-3-031-29831-8_9"
  },
  {
   "type": "source",
@@ -672,7 +766,13 @@
   "cite": {
    "title": "Machine Learning Bias Correction and Downscaling of Urban Heatwave Temperature Predictions From Kilometre to Hectometre Scale",
    "year": 2024
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Machine learning bias correction and downscaling of urban heatwave temperature predictions from kilometre to hectometre scale",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1002/met.2200"
  },
  {
   "type": "source",
@@ -690,7 +790,13 @@
   "cite": {
    "title": "Seasonal Soil Moisture and Crop Yield Prediction With Fifth-Generation Seasonal Forecasting System (SEAS5) LongRange Meteorological Forecasts in a Land Surface Modelling Approach",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Seasonal soil moisture and crop yield prediction   with fifth-generation seasonal forecasting system (SEAS5) long-range meteorological forecasts   in a land surface modelling approach",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.5194/hess-27-3143-2023"
  },
  {
   "type": "source",
@@ -708,7 +814,13 @@
   "cite": {
    "title": "A Scoping Review on Heat Indices Used to Measure the Effects of Heat on Maternal and Perinatal Health",
    "year": 2024
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "A scoping review on heat indices used to measure the effects of heat on maternal and perinatal health.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1136/bmjph-2023-000308"
  },
  {
   "type": "source",
@@ -726,7 +838,13 @@
   "cite": {
    "title": "Impact of 2010 Floods on Pakistan’s Agriculture",
    "year": 2017
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Impact of 2010 Floods on Pakistan’s Agriculture",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.4172/2161-0525.1000424"
  },
  {
   "type": "source",
@@ -744,7 +862,13 @@
   "cite": {
    "title": "Drivers of Land Use Complexity Along an Agricultural Transition Gradient in Southeast Asia",
    "year": 2021
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Drivers of land use complexity along an agricultural transition gradient in Southeast Asia",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.ecolind.2021.107402"
  },
  {
   "type": "source",
@@ -762,6 +886,11 @@
   "cite": {
    "title": "Changing El Niño Southern Oscillation in a Warming Climate",
    "year": 2021
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -780,7 +909,13 @@
   "cite": {
    "title": "Sectoral Water Use Responses to Droughts and Heatwaves: Analyses From Local to Global Scales for 1990–2019",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Sectoral water use responses to droughts and heatwaves: analyses from local to global scales from 1990-2019",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.5194/egusphere-egu23-1645"
  },
  {
   "type": "source",
@@ -798,7 +933,13 @@
   "cite": {
    "title": "Transmission of Climate Risks Across Sectors and Borders",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Transmission of climate risks across sectors and borders.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1098/rsta.2017.0301"
  },
  {
   "type": "source",
@@ -816,7 +957,13 @@
   "cite": {
    "title": "Towards a Climate-Health Approach in Indian Healthcare: Perspectives of Specialist Doctors on Health Impacts of Extreme Heat in Hyderabad",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Towards a climate-health approach in Indian healthcare: Perspectives of specialist doctors on health impacts of extreme heat in Hyderabad",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.joclim.2023.100269"
  },
  {
   "type": "source",
@@ -834,6 +981,11 @@
   "cite": {
    "title": "Mortality Risk Attributable to Wildfire-Related PM2.5 Pollution: A Global Time Series Study in 749 Locations",
    "year": 2021
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -867,7 +1019,13 @@
   "cite": {
    "title": "Assessing the Health Effects of Extreme Temperature and Development of Adaptation Strategies to Climate Change in Selected Countries in the Asia-Pacific Region",
    "year": 2019
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Assessing the health effects of extreme temperature and development of adaptation strategies to climate change in selected countries in the Asia-Pacific region",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.30852/sb.2019.854"
  },
  {
   "type": "source",
@@ -885,7 +1043,13 @@
   "cite": {
    "title": "Comparative Assessment of Various Machine Learning–Based Bias Correction Methods for Numerical Weather Prediction Model Forecasts of Extreme Air Temperatures in Urban Areas",
    "year": 2020
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Comparative Assessment of Various Machine Learning‐Based Bias Correction Methods for Numerical Weather Prediction Model Forecasts of Extreme Air Temperatures in Urban Areas",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1029/2019ea000740"
  },
  {
   "type": "source",
@@ -903,7 +1067,13 @@
   "cite": {
    "title": "The Hot and Dry April of 2016 in Thailand",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "The Hot and Dry April of 2016 in Thailand",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1175/bams-d-17-0071.1"
  },
  {
   "type": "source",
@@ -921,7 +1091,13 @@
   "cite": {
    "title": "Impacts of Warming on Tropical Lowland Rainforests",
    "year": 2011
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Impacts of warming on tropical lowland rainforests.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.tree.2011.06.015"
  },
  {
   "type": "source",
@@ -939,7 +1115,13 @@
   "cite": {
    "title": "Global Predictability of Temperature Extremes",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Global predictability of temperature extremes",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1088/1748-9326/aab94a"
  },
  {
   "type": "source",
@@ -957,7 +1139,13 @@
   "cite": {
    "title": "Potential for Surprising Heat and Drought Events in Wheat-Producing Regions of USA and China",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Potential for surprising heat and drought events in wheat-producing regions of USA and China.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/s41612-023-00361-y"
  },
  {
   "type": "source",
@@ -975,7 +1163,13 @@
   "cite": {
    "title": "Effects of High Temperatures and Heatwaves on Dengue Fever: A Systematic Review and Meta-Analysis",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Effects of high temperatures and heatwaves on dengue fever: a systematic review and meta-analysis.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.ebiom.2023.104582"
  },
  {
   "type": "source",
@@ -993,7 +1187,13 @@
   "cite": {
    "title": "Challenges in Predicting Extreme Weather Events Over the South Asian Region",
    "year": 2022
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Challenges in Predicting Extreme Weather Events Over the South Asian Region",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1007/978-981-19-2511-5_3"
  },
  {
   "type": "source",
@@ -1011,7 +1211,13 @@
   "cite": {
    "title": "Climate Change Impacts on the Road Transport Infrastructure: A Systematic Review on Adaptation Measures",
    "year": 2022
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Climate Change Impacts on the Road Transport Infrastructure: A Systematic Review on Adaptation Measures",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.3390/su14148864"
  },
  {
   "type": "source",
@@ -1029,6 +1235,11 @@
   "cite": {
    "title": "Adapting Humanitarian Action to the Effects of Climate Change",
    "year": 2021
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -1047,7 +1258,13 @@
   "cite": {
    "title": "Heat Stress on Agricultural Workers Exacerbates Crop Impacts of Climate Change",
    "year": 2021
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Heat stress on agricultural workers exacerbates crop impacts of climate change",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1088/1748-9326/abeb9f"
  },
  {
   "type": "source",
@@ -1080,7 +1297,13 @@
   "cite": {
    "title": "Western Europe’s Extreme July 2019 Heatwave in a Warmer World",
    "year": 2024
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Western Europe’s extreme July 2019 heatwave in a warmer world",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1088/2752-5295/ad519f"
  },
  {
   "type": "source",
@@ -1098,7 +1321,13 @@
   "cite": {
    "title": "Drivers Behind the Summer 2010 Wave Train Leading to Russian Heatwave and Pakistan Flooding",
    "year": 2021
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Drivers behind the summer 2010 wave train leading to Russian heatwave and Pakistan flooding",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/s41612-021-00211-9"
  },
  {
   "type": "source",
@@ -1116,7 +1345,13 @@
   "cite": {
    "title": "Prediction and Projection of Heatwaves",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Prediction and projection of heatwaves",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/s43017-022-00371-z"
  },
  {
   "type": "source",
@@ -1134,7 +1369,13 @@
   "cite": {
    "title": "Global Hotspots of Climate-Related Disasters",
    "year": 2024
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Global Hotspots of Climate-Related Disasters",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.2139/ssrn.4596888"
  },
  {
   "type": "source",
@@ -1152,7 +1393,13 @@
   "cite": {
    "title": "Heatwaves in Southeast Asia and Their Changes in a Warmer World",
    "year": 2021
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Heatwaves in Southeast Asia and Their Changes in a Warmer World",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1029/2021ef001992"
  },
  {
   "type": "source",
@@ -1170,7 +1417,13 @@
   "cite": {
    "title": "Moist Heatwaves Intensified by Entrainment of Dry Air That Limits Deep Convection",
    "year": 2024
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Moist heatwaves intensified by entrainment of dry air that limits deep convection",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/s41561-024-01498-y"
  },
  {
   "type": "source",
@@ -1188,7 +1441,13 @@
   "cite": {
    "title": "Spatiotemporal Link Between El Niño Southern Oscillation (ENSO), Extreme Heat, and Thermal Stress in the Asia Pacific Region",
    "year": 2024
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Spatiotemporal link between El Niño Southern Oscillation (ENSO), extreme heat, and thermal stress in the Asia-Pacific region.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/s41598-024-58288-0"
  },
  {
   "type": "source",
@@ -1206,7 +1465,13 @@
   "cite": {
    "title": "Effects of Landscape Composition and Pattern on Land Surface Temperature: An Urban Heat Island Study in the Megacities of Southeast Asia",
    "year": 2017
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Effects of landscape composition and pattern on land surface temperature: An urban heat island study in the megacities of Southeast Asia.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.scitotenv.2016.10.195"
  },
  {
   "type": "source",
@@ -1224,7 +1489,13 @@
   "cite": {
    "title": "Heatwave and Blocking in the Northeastern Asia: Occurrence, Variability, and Association",
    "year": 2020
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Heatwave and Blocking in the Northeastern Asia: Occurrence, Variability, and Association",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1029/2019jd031627"
  },
  {
   "type": "source",
@@ -1257,6 +1528,11 @@
   "cite": {
    "title": "Global, Regional, and National Burden of Stroke and its Risk Factors, 1990–2021: A Systematic Analysis for the Global Burden of Disease Study",
    "year": 2021
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -1275,7 +1551,13 @@
   "cite": {
    "title": "Storylines for Unprecedented Heatwaves Based on Ensemble Boosting",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Storylines for unprecedented heatwaves based on ensemble boosting.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/s41467-023-40112-4"
  },
  {
   "type": "source",
@@ -1293,6 +1575,11 @@
   "cite": {
    "title": "Assessment of Occupational Heat Strain and Mitigation Strategies in Qatar—Key Findings",
    "year": 2019
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -1311,7 +1598,13 @@
   "cite": {
    "title": "An Advanced Empirical Model for Quantifying the Impact of Heat and Climate Change on Human Physical Work Capacity",
    "year": 2021
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "An advanced empirical model for quantifying the impact of heat and climate change on human physical work capacity.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1007/s00484-021-02105-0"
  },
  {
   "type": "source",
@@ -1329,7 +1622,13 @@
   "cite": {
    "title": "Increasing Risks of Multiple Breadbasket Failure Under 1.5 and 2°C Global Warming",
    "year": 2019
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Increasing risks of multiple breadbasket failure under 1.5 and 2 °C global warming",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.agsy.2019.05.010"
  },
  {
   "type": "source",
@@ -1347,7 +1646,13 @@
   "cite": {
    "title": "Characterizing the Impact of Extreme Heat on Mortality, Karachi, Pakistan, June 2015",
    "year": 2016
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Characterizing the Impact of Extreme Heat on Mortality, Karachi, Pakistan, June 2015.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1017/s1049023x16000273"
  },
  {
   "type": "source",
@@ -1379,7 +1684,13 @@
   "cite": {
    "title": "Expected Global Suitability of Coffee, Cashew and Avocado due to Climate Change",
    "year": 2022
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Expected global suitability of coffee, cashew and avocado due to climate change.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1371/journal.pone.0261976"
  },
  {
   "type": "source",
@@ -1412,7 +1723,13 @@
   "cite": {
    "title": "Regional Variation in the Role of Humidity on City-Level Heat-Related Mortality",
    "year": 2024
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Regional variation in the role of humidity on city-level heat-related mortality.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1093/pnasnexus/pgae290"
  },
  {
   "type": "source",
@@ -1430,7 +1747,13 @@
   "cite": {
    "title": "Seeking for a Climate Change Mitigation and Adaptation Nexus: Analysis of a Long-Term Power System Expansion",
    "year": 2020
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Seeking for a climate change mitigation and adaptation nexus: Analysis of a long-term power system expansion",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.apenergy.2019.114485"
  },
  {
   "type": "source",
@@ -1448,7 +1771,13 @@
   "cite": {
    "title": "Quantifying the Relationship Between Compound Dry and Hot Events and El Niño Southern Oscillation (ENSO) at the Global Scale",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Quantifying the relationship between compound dry and hot events and El Niño–southern Oscillation (ENSO) at the global scale",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.jhydrol.2018.10.022"
  },
  {
   "type": "source",
@@ -1466,7 +1795,13 @@
   "cite": {
    "title": "Intensifying Spatially Compound Heatwaves: Global Implications to Crop Production and Human Population",
    "year": 2024
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Intensifying spatially compound heatwaves: Global implications to crop production and human population.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.scitotenv.2024.172914"
  },
  {
   "type": "source",
@@ -1484,7 +1819,13 @@
   "cite": {
    "title": "Understanding Physiology and Impacts of High Temperature Stress on the Progamic Phase of Coconut (Cocos nucifera L.)",
    "year": 2020
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Understanding Physiology and Impacts of High Temperature Stress on the Progamic Phase of Coconut (Cocos nucifera L.).",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.3390/plants9121651"
  },
  {
   "type": "source",
@@ -1517,7 +1858,13 @@
   "cite": {
    "title": "Categorizing and Naming Marine Heatwaves",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Categorizing and Naming Marine Heatwaves",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.5670/oceanog.2018.205"
  },
  {
   "type": "source",
@@ -1535,7 +1882,13 @@
   "cite": {
    "title": "Impacts of Marine Heatwaves on Tropical Western and Central Pacific Island Nations and Their Communities",
    "year": 2022
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Impacts of marine heatwaves on tropical western and central Pacific Island nations and their communities",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.gloplacha.2021.103680"
  },
  {
   "type": "source",
@@ -1553,6 +1906,11 @@
   "cite": {
    "title": "Climate Change, Conflict and Displacement",
    "year": 2024
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -1586,7 +1944,13 @@
   "cite": {
    "title": "Role of Abnormally Enhanced MJO Over the Western Pacific in the Formation and Subseasonal Predictability of the Record-Breaking Northeast Asian Heatwave in the Summer of 2018",
    "year": 2020
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Role of Abnormally Enhanced MJO over the Western Pacific in the Formation and Subseasonal Predictability of the Record-Breaking Northeast Asian Heatwave in the Summer of 2018",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1175/jcli-d-19-0337.1"
  },
  {
   "type": "source",
@@ -1604,7 +1968,13 @@
   "cite": {
    "title": "Agricultural and Food Security Impacts from the 2010 Russia Flash Drought",
    "year": 2021
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Agricultural and food security impacts from the 2010 Russia flash drought",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.wace.2021.100383"
  },
  {
   "type": "source",
@@ -1622,7 +1992,13 @@
   "cite": {
    "title": "The Future of Cooling",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "The Future of Cooling",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1787/9789264301993-en"
  },
  {
   "type": "source",
@@ -1640,6 +2016,11 @@
   "cite": {
    "title": "Climate Resilience for Energy Security in Southeast Asia",
    "year": 2024
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -1702,7 +2083,13 @@
   "cite": {
    "title": "Global Seasonal Forecasts of Marine Heatwaves",
    "year": 2022
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Global seasonal forecasts of marine heatwaves.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/s41586-022-04573-9"
  },
  {
   "type": "source",
@@ -1734,7 +2121,13 @@
   "cite": {
    "title": "The Diurnal Variation of Wet Bulb Temperatures and Exceedance of Physiological Thresholds Relevant to Human Health in South Asia",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "The diurnal variation of wet bulb temperatures and exceedance of physiological thresholds relevant to human health in South Asia",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/s43247-023-00897-0"
  },
  {
   "type": "source",
@@ -1752,7 +2145,13 @@
   "cite": {
    "title": "Not So Robust: Robusta Coffee Production Is Highly Sensitive to Temperature",
    "year": 2020
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Not so robust: Robusta coffee production is highly sensitive to temperature",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1111/gcb.15097"
  },
  {
   "type": "source",
@@ -1770,7 +2169,13 @@
   "cite": {
    "title": "Evaluation of Observation Impact on the Meteorological Forecasts Associated With Heat Wave in 2018 Over East Asia Using Observing System Experiments",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Evaluation of observation impact on the meteorological forecasts associated with heat wave in 2018 over East Asia using observing system experiments",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.heliyon.2023.e23064"
  },
  {
   "type": "source",
@@ -1788,7 +2193,13 @@
   "cite": {
    "title": "Future Changes in Extreme Heatwaves in Terms of Intensity and Duration Over the CORDEX–East Asia Phase Two Domain Using Multi-GCM and Multi-RCM Chains",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Future changes in extreme heatwaves in terms of intensity and duration over the CORDEX-East Asia Phase Two domain using multi-GCM and multi-RCM chains",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1088/1748-9326/acb727"
  },
  {
   "type": "source",
@@ -1806,7 +2217,13 @@
   "cite": {
    "title": "Reasons to Adapt to Urban Heat (in the Netherlands)",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Reasons to adapt to urban heat (in the Netherlands)",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.uclim.2016.10.005"
  },
  {
   "type": "source",
@@ -1824,6 +2241,11 @@
   "cite": {
    "title": "Development and Implementation of South Asia’s First HeatHealth Action Plan in Ahmedabad (Gujarat, India)",
    "year": 2014
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -1842,7 +2264,13 @@
   "cite": {
    "title": "Amplified Rossby Waves Enhance Risk of Concurrent Heatwaves in Major Breadbasket Regions",
    "year": 2020
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Amplified Rossby waves enhance risk of concurrent heatwaves in major breadbasket regions",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/s41558-019-0637-z"
  },
  {
   "type": "source",
@@ -1860,7 +2288,13 @@
   "cite": {
    "title": "Global Emergence of Regional Heatwave Hotspots Outpaces Climate Model Simulations",
    "year": 2024
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Global emergence of regional heatwave hotspots outpaces climate model simulations.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1073/pnas.2411258121"
  },
  {
   "type": "source",
@@ -1878,7 +2312,13 @@
   "cite": {
    "title": "Review of Heat Wave Studies and Related Urban Policies in South Asia",
    "year": 2021
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Review of heat wave studies and related urban policies in South Asia",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.uclim.2021.100777"
  },
  {
   "type": "source",
@@ -1896,7 +2336,13 @@
   "cite": {
    "title": "Progress in Extreme Heat Management and Warning Systems: A Systematic Review of Heat-Health Action Plans (1995–2020)",
    "year": 2022
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Progress in extreme heat management and warning systems: A systematic review of heat-health action plans (1995-2020)",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.scs.2021.103487"
  },
  {
   "type": "source",
@@ -1914,7 +2360,13 @@
   "cite": {
    "title": "Numerical Analysis of Extreme Heat in Nagpur City Using Heat Stress Indices, All-Cause Mortality and Local Climate Zone Classification",
    "year": 2024
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Numerical analysis of extreme heat in Nagpur city using heat stress indices, all-cause mortality and local climate zone classification",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.scs.2023.105099"
  },
  {
   "type": "source",
@@ -1932,7 +2384,13 @@
   "cite": {
    "title": "Determining Influence of Urban Morphology on Air Temperature and Heat Index With Hourly Emphasis",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Determining influence of urban morphology on air temperature and heat index with hourly emphasis",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.buildenv.2023.110044"
  },
  {
   "type": "source",
@@ -1950,7 +2408,13 @@
   "cite": {
    "title": "Effect of Irrigation on Humid Heat Extremes",
    "year": 2020
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Effect of irrigation on humid heat extremes",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1088/1748-9326/ab9ecf"
  },
  {
   "type": "source",
@@ -1968,7 +2432,13 @@
   "cite": {
    "title": "The Physiological Responses of Cacao to the Environment and the Implications for Climate Change Resilience",
    "year": 2019
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "The physiological responses of cacao to the environment and the implications for climate change resilience. A review",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1007/s13593-018-0552-0"
  },
  {
   "type": "source",
@@ -1986,7 +2456,13 @@
   "cite": {
    "title": "Learning Skillful Medium-Range Global Weather Forecasting",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Learning skillful medium-range global weather forecasting.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1126/science.adi2336"
  },
  {
   "type": "source",
@@ -2004,7 +2480,13 @@
   "cite": {
    "title": "Heatwave Attribution Based on Reliable Operational Weather Forecasts",
    "year": 2024
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Heatwave attribution based on reliable operational weather forecasts",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/s41467-024-48280-7"
  },
  {
   "type": "source",
@@ -2022,6 +2504,11 @@
   "cite": {
    "title": "Extreme Heat: A Challenge to Health and Equality",
    "year": 2025
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -2055,7 +2542,13 @@
   "cite": {
    "title": "Rapidly Changing East Asian Marine Heatwaves Under a Warming Climate",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Rapidly Changing East Asian Marine Heatwaves Under a Warming Climate",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1029/2023jc019761"
  },
  {
   "type": "source",
@@ -2073,7 +2566,13 @@
   "cite": {
    "title": "Unveiling Teleconnection Drivers for Heatwave Prediction in South Korea Using Explainable Artificial Intelligence",
    "year": 2024
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Unveiling teleconnection drivers for heatwave prediction in South Korea using explainable artificial intelligence",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/s41612-024-00722-1"
  },
  {
   "type": "source",
@@ -2091,7 +2590,13 @@
   "cite": {
    "title": "Insights on the Climate of Bhutan From a New Daily 1 km Gridded Data Set for Temperature and Precipitation",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Insights on the climate of Bhutan from a new daily 1 km gridded data set for temperature and precipitation",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1002/joc.8125"
  },
  {
   "type": "source",
@@ -2109,7 +2614,13 @@
   "cite": {
    "title": "Compound Heat and Moisture Extreme Impacts on Global Crop Yields Under Climate Change",
    "year": 2022
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Compound heat and moisture extreme impacts on global crop yields under climate change",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/s43017-022-00368-8"
  },
  {
   "type": "source",
@@ -2127,7 +2638,13 @@
   "cite": {
    "title": "Generative Emulation of Weather Forecast Ensembles With Diffusion Models",
    "year": 2024
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Generative emulation of weather forecast ensembles with diffusion models.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1126/sciadv.adk4489"
  },
  {
   "type": "source",
@@ -2145,7 +2662,13 @@
   "cite": {
    "title": "Mitigating the Repercussions of Climate Change on Diseases Affecting Important Crop Commodities in Southeast Asia, for Food Security and Environmental Sustainability—A Review",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Mitigating the repercussions of climate change on diseases affecting important crop commodities in Southeast Asia, for food security and environmental sustainability—A review",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.3389/fsufs.2022.1030540"
  },
  {
   "type": "source",
@@ -2163,7 +2686,13 @@
   "cite": {
    "title": "Optimal Heat Stress Metric for Modelling Heat-Related Mortality Varies From Country to Country",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Optimal heat stress metric for modelling heat‐related mortality varies from country to country",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1002/joc.8160"
  },
  {
   "type": "source",
@@ -2181,7 +2710,13 @@
   "cite": {
    "title": "Predicting Fatal Heat and Humidity Using the Heat Index Model",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Predicting fatal heat and humidity using the heat index model",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1152/japplphysiol.00417.2022"
  },
  {
   "type": "source",
@@ -2199,7 +2734,13 @@
   "cite": {
    "title": "Extreme Heat Disproportionately Exacerbates Health Issues by Threatening Fresh Food Supply",
    "year": 2024
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Extreme heat disproportionately exacerbates health issues by threatening fresh food supply",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/s41558-024-02172-2"
  },
  {
   "type": "source",
@@ -2217,7 +2758,13 @@
   "cite": {
    "title": "Compound and Consecutive Drought-Flood Events at a Global Scale",
    "year": 2024
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Compound and consecutive drought-flood events at a global scale",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1088/1748-9326/ad4b46"
  },
  {
   "type": "source",
@@ -2235,7 +2782,13 @@
   "cite": {
    "title": "Artificial Intelligence for Climate Prediction of Extremes: State of the Art, Challenges, and Future Perspectives",
    "year": 2024
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Artificial intelligence for climate prediction of extremes: State of the art, challenges, and future perspectives",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1002/wcc.914"
  },
  {
   "type": "source",
@@ -2253,6 +2806,11 @@
   "cite": {
    "title": "Humid Heat and Climate Change",
    "year": 2018
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -2271,7 +2829,13 @@
   "cite": {
    "title": "Mortality Impacts of the Most Extreme Heat Events",
    "year": 2025
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Mortality impacts of the most extreme heat events",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/s43017-024-00635-w"
  },
  {
   "type": "source",
@@ -2289,7 +2853,13 @@
   "cite": {
    "title": "Communicating the Deadly Consequences of Global Warming for Human Heat Stress",
    "year": 2017
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Communicating the deadly consequences of global warming for human heat stress.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1073/pnas.1617526114"
  },
  {
   "type": "source",
@@ -2307,7 +2877,13 @@
   "cite": {
    "title": "An Emerging Tropical Cyclone Deadly Heat Compound Hazard",
    "year": 2019
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "An emerging tropical cyclone–deadly heat compound hazard",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/s41558-019-0525-6"
  },
  {
   "type": "source",
@@ -2325,7 +2901,13 @@
   "cite": {
    "title": "Food System Collapse",
    "year": 2020
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Food system collapse",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/s41558-019-0643-1"
  },
  {
   "type": "source",
@@ -2343,7 +2925,13 @@
   "cite": {
    "title": "Impact Forecasting to Support Emergency Management of Natural Hazards",
    "year": 2020
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Impact Forecasting to Support Emergency Management of Natural Hazards",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1029/2020rg000704"
  },
  {
   "type": "source",
@@ -2361,7 +2949,13 @@
   "cite": {
    "title": "Warming Climate and ENSO Variability Enhance the Risk of Sequential Extremes in India",
    "year": 2022
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Warming climate and ENSO variability enhance the risk of sequential extremes in India",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.oneear.2022.10.013"
  },
  {
   "type": "source",
@@ -2379,7 +2973,13 @@
   "cite": {
    "title": "The Great Glacier and Snow-Dependent Rivers of Asia and Climate Change: Heading for Troubled Waters",
    "year": 2022
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "The Great Glacier and Snow-Dependent Rivers of Asia and Climate Change: Heading for Troubled Waters",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1007/978-981-16-5493-0_12"
  },
  {
   "type": "source",
@@ -2397,7 +2997,13 @@
   "cite": {
    "title": "Anthropogenic Temperature Fluctuations and Their Effect on Aquaculture: A Comprehensive Review",
    "year": 2022
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Anthropogenic temperature fluctuations and their effect on aquaculture: A comprehensive review",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.aaf.2021.12.005"
  },
  {
   "type": "source",
@@ -2415,7 +3021,13 @@
   "cite": {
    "title": "The Pakistan Flood of August 2022: Causes and Implications",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "The Pakistan flood of August 2022: causes and implications",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1002/essoar.10512560.1"
  },
  {
   "type": "source",
@@ -2433,7 +3045,13 @@
   "cite": {
    "title": "Daily Indoor-to-Outdoor Temperature and Humidity Relationships: A Sample Across Seasons and Diverse Climatic Regions",
    "year": 2016
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Daily indoor-to-outdoor temperature and humidity relationships: a sample across seasons and diverse climatic regions",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1007/s00484-015-1019-5"
  },
  {
   "type": "source",
@@ -2451,7 +3069,13 @@
   "cite": {
    "title": "Impact of Future Land Use and Land Cover Change on Temperature Projections Over East Asia",
    "year": 2019
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Impact of future land use and land cover change on temperature projections over East Asia",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1007/s00382-018-4525-4"
  },
  {
   "type": "source",
@@ -2469,7 +3093,13 @@
   "cite": {
    "title": "Warming-Induced Reduction in Snow Fraction Amplifies Rainfall Extremes",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "A warming-induced reduction in snow fraction amplifies rainfall extremes",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/s41586-023-06092-7"
  },
  {
   "type": "source",
@@ -2487,7 +3117,13 @@
   "cite": {
    "title": "Implications of Climate Change for Railway Infrastructure",
    "year": 2021
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Implications of climate change for railway infrastructure",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1002/wcc.728"
  },
  {
   "type": "source",
@@ -2505,7 +3141,13 @@
   "cite": {
    "title": "Future Projections of Temperature Extremes Over East Asia Based on a Deep Learning Downscaled CMIP6 High-Resolution (0.1°) Dataset",
    "year": 2024
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Future projections of temperature extremes over East Asia based on a deep learning downscaled CMIP6 high-resolution (0.1°) dataset",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.atmosres.2024.107448"
  },
  {
   "type": "source",
@@ -2523,6 +3165,11 @@
   "cite": {
    "title": "Climate Resilient Animal Husbandry",
    "year": 2021
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -2541,6 +3188,11 @@
   "cite": {
    "title": "Policy Responses to Extreme Heat and Its Impact on Education: The Philippine Experience",
    "year": 2024
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -2574,6 +3226,11 @@
   "cite": {
    "title": "Heat Stress-Agriculture-Gender",
    "year": 2025
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -2592,6 +3249,11 @@
   "cite": {
    "title": "Climate Change Risk Assessment 2021",
    "year": 2021
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -2610,7 +3272,13 @@
   "cite": {
    "title": "Heat-Related Cardiorespiratory Mortality: Effect Modification by Air Pollution Across 482 Cities From 24 Countries",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Heat-related cardiorespiratory mortality: Effect modification by air pollution across 482 cities from 24 countries",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.envint.2023.107825"
  },
  {
   "type": "source",
@@ -2628,7 +3296,13 @@
   "cite": {
    "title": "Impact of Climate Change on River Water Temperature and Dissolved Oxygen: Indian Riverine Thermal Regimes",
    "year": 2022
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Impact of climate change on river water temperature and dissolved oxygen: Indian riverine thermal regimes",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/s41598-022-12996-7"
  },
  {
   "type": "source",
@@ -2646,6 +3320,11 @@
   "cite": {
    "title": "Heat and Gender-Based Violence: An Evidence Review and Implications",
    "year": 2025
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -2664,7 +3343,13 @@
   "cite": {
    "title": "Predicting Maximum Temperatures Over India 10-Days Ahead Using Machine Learning Models",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Predicting maximum temperatures over India 10-days ahead using machine learning models",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/s41598-023-44286-1"
  },
  {
   "type": "source",
@@ -2682,7 +3367,13 @@
   "cite": {
    "title": "On the Controlling Factors for Globally Extreme Humid Heat",
    "year": 2021
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "On the Controlling Factors for Globally Extreme Humid Heat",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1029/2021gl096082"
  },
  {
   "type": "source",
@@ -2700,7 +3391,13 @@
   "cite": {
    "title": "Recent Increases in Exposure to Extreme Humid–Heat Events Disproportionately Affect Populated Regions",
    "year": 2021
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Recent Increases in Exposure to Extreme Humid‐Heat Events Disproportionately Affect Populated Regions",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1029/2021gl094183"
  },
  {
   "type": "source",
@@ -2718,6 +3415,11 @@
   "cite": {
    "title": "The 2022 Report of the Lancet Countdown on Health and Climate Change: Health at the Mercy of Fossil Fuels",
    "year": 2022
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -2736,7 +3438,13 @@
   "cite": {
    "title": "Probabilistic Post-Processing of Short to Medium Range Temperature Forecasts: Implications for Heatwave Prediction in India",
    "year": 2024
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Probabilistic post-processing of short to medium range temperature forecasts: Implications for heatwave prediction in India",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1007/s10661-024-12418-3"
  },
  {
   "type": "source",
@@ -2769,6 +3477,11 @@
   "cite": {
    "title": "Heavy Rains and Drylands Don’t Mix: Reflections on the 2010 Pakistan Flood",
    "year": 2011
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -2787,7 +3500,13 @@
   "cite": {
    "title": "On the Potential Impact of Irrigated Areas in North America on Summer Rainfall Caused by Large-Scale Systems",
    "year": 1998
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "On the Potential Impact of Irrigated Areas in North America on Summer Rainfall Caused by Large-Scale Systems",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1175/1520-0450-37.3.325"
  },
  {
   "type": "source",
@@ -2805,7 +3524,13 @@
   "cite": {
    "title": "IoT Sensors as a Tool for Assessing Spatiotemporal Risk to Extreme Heat",
    "year": 2024
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "IoT sensors as a tool for assessing spatiotemporal risk to extreme heat",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1080/09640568.2024.2320257"
  },
  {
   "type": "source",
@@ -2838,7 +3563,13 @@
   "cite": {
    "title": "Primary Factors Behind the Heavy Rain Event of July 2018 and the Subsequent Heat Wave in Japan",
    "year": 2019
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Primary Factors behind the Heavy Rain Event of July 2018 and the Subsequent Heat Wave in Japan",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.2151/sola.15a-003"
  },
  {
   "type": "source",
@@ -2856,7 +3587,13 @@
   "cite": {
    "title": "Hotspots of Extreme Heat Under Global Warming",
    "year": 2020
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Hotspots of Extreme Heat under Global Warming",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.5194/egusphere-egu2020-5192"
  },
  {
   "type": "source",
@@ -2874,7 +3611,13 @@
   "cite": {
    "title": "Urban Heat Island Intensity during Winter over Metropolitan Cities of India Using Remote-Sensing Techniques: Impact of Urbanization",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Urban heat island intensity during winter over metropolitan cities of India using remote-sensing techniques: impact of urbanization",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1080/01431161.2018.1466072"
  },
  {
   "type": "source",
@@ -2892,7 +3635,13 @@
   "cite": {
    "title": "Probabilistic Medium-Range Forecasts of Extreme Heat Events Over East Asia Based on a Global Ensemble Forecasting System",
    "year": 2024
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Probabilistic medium-range forecasts of extreme heat events over East Asia based on a global ensemble forecasting system",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.wace.2024.100694"
  },
  {
   "type": "source",
@@ -2910,7 +3659,13 @@
   "cite": {
    "title": "Climate Change-Induced Urban Heat Island Trend Projection and Land Surface Temperature: A Case Study of Thailand’s Bangkok Metropolitan",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Climate change-induced urban heat Island trend projection and land surface temperature: A case study of Thailand's Bangkok metropolitan",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.uclim.2023.101484"
  },
  {
   "type": "source",
@@ -2928,7 +3683,13 @@
   "cite": {
    "title": "The Most At-Risk Regions in the World for High-Impact Heatwaves",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "The most at-risk regions in the world for high-impact heatwaves.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/s41467-023-37554-1"
  },
  {
   "type": "source",
@@ -2946,6 +3707,11 @@
   "cite": {
    "title": "Reducing Carbon Footprint and Enhancing Climate Resilience of National Highways in India",
    "year": 2017
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -2964,7 +3730,13 @@
   "cite": {
    "title": "Extreme Temperatures in Southeast Asia Caused by El Niño and Worsened by Global Warming",
    "year": 2017
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Extreme temperatures in Southeast Asia caused by El Niño and worsened by global warming.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/ncomms15531"
  },
  {
   "type": "source",
@@ -2982,7 +3754,13 @@
   "cite": {
    "title": "Increases in Extreme Heat Stress in Domesticated Livestock Species During the Twenty-First Century",
    "year": 2021
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Increases in extreme heat stress in domesticated livestock species during the twenty-first century.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1111/gcb.15825"
  },
  {
   "type": "source",
@@ -3000,7 +3778,13 @@
   "cite": {
    "title": "A Review of Quantification Methodologies for Multi-Hazard Interrelationships",
    "year": 2019
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "A review of quantification methodologies for multi-hazard interrelationships",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.earscirev.2019.102881"
  },
  {
   "type": "source",
@@ -3033,6 +3817,11 @@
   "cite": {
    "title": "World Cities Report 2020: The Value of Sustainable Urbanization",
    "year": 2020
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -3051,6 +3840,11 @@
   "cite": {
    "title": "How Heat Waves Are Destabilizing Asia",
    "year": 2023
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -3084,7 +3878,13 @@
   "cite": {
    "title": "Global River Water Quality Under Climate Change and Hydroclimatic Extremes",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Global river water quality under climate change and hydroclimatic extremes",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/s43017-023-00472-3"
  },
  {
   "type": "source",
@@ -3102,7 +3902,13 @@
   "cite": {
    "title": "At-Scale Model Output Statistics in Mountain Environments (AtsMOS v1.0)",
    "year": 2024
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "At-scale Model Output Statistics in mountain environments (AtsMOS v1.0)",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.5194/gmd-17-7629-2024"
  },
  {
   "type": "source",
@@ -3120,7 +3926,13 @@
   "cite": {
    "title": "A Physiological Approach for Assessing Human Survivability and Liveability to Heat in a Changing Climate",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "A physiological approach for assessing human survivability and liveability to heat in a changing climate",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/s41467-023-43121-5"
  },
  {
   "type": "source",
@@ -3138,7 +3950,13 @@
   "cite": {
    "title": "Impacts of Extreme Weather Events on Education Outcomes: A Review of Evidence",
    "year": 2024
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Impacts of Extreme Weather Events on Education Outcomes: A Review of Evidence",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1596/41935"
  },
  {
   "type": "source",
@@ -3156,6 +3974,11 @@
   "cite": {
    "title": "Regional Amplification of Projected Changes in Extreme Temperatures Strongly Controlled by Soil MoistureTemperature Feedbacks",
    "year": 2017
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -3188,7 +4011,13 @@
   "cite": {
    "title": "Increasing Compound Hazards of Tropical Cyclones and Heatwaves Over Southeastern Coast of China Under Climate Warming",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Increasing Compound Hazards of Tropical Cyclones and Heatwaves over Southeastern Coast of China under Climate Warming",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1175/jcli-d-22-0279.1"
  },
  {
   "type": "source",
@@ -3206,7 +4035,13 @@
   "cite": {
    "title": "Exposure of Global Rail and Road Infrastructures in Future Record-Breaking Climate Extremes",
    "year": 2024
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Exposure of Global Rail and Road Infrastructures in Future Record‐Breaking Climate Extremes",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1029/2023ef003632"
  },
  {
   "type": "source",
@@ -3224,7 +4059,13 @@
   "cite": {
    "title": "Impact of Climate Change on Dengue Fever Epidemics in South and Southeast Asian Settings: A Modelling Study",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Impact of climate change on dengue fever epidemics in South and Southeast Asian settings: A modelling study.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.idm.2023.05.008"
  },
  {
   "type": "source",
@@ -3242,7 +4083,13 @@
   "cite": {
    "title": "Adverse Effects of Increasing Drought on Air Quality via Natural Processes",
    "year": 2017
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Adverse effects of increasing drought on air quality via natural processes",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.5194/acp-17-12827-2017"
  },
  {
   "type": "source",
@@ -3260,7 +4107,13 @@
   "cite": {
    "title": "Improve Weather Forecasts for the Developing World",
    "year": 2013
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Improve weather forecasts for the developing world",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/493017a"
  },
  {
   "type": "source",
@@ -3278,7 +4131,13 @@
   "cite": {
    "title": "The Deadly Combination of Heat and Humidity in India and Pakistan in Summer 2015",
    "year": 2016
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "The Deadly Combination of Heat and Humidity in India and Pakistan in Summer 2015",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1175/bams-d-16-0145.1"
  },
  {
   "type": "source",
@@ -3296,7 +4155,13 @@
   "cite": {
    "title": "Heatwaves Hasten Polymer Degradation and Failure",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Heatwaves hasten polymer degradation and failure.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1126/science.adj4036"
  },
  {
   "type": "source",
@@ -3314,6 +4179,11 @@
   "cite": {
    "title": "The Impact of Russia’s 2010 Grain Export Ban",
    "year": 2011
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -3332,7 +4202,13 @@
   "cite": {
    "title": "The Unprecedented Pacific Northwest Heatwave of June 2021",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "The unprecedented Pacific Northwest heatwave of June 2021.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/s41467-023-36289-3"
  },
  {
   "type": "source",
@@ -3350,7 +4226,13 @@
   "cite": {
    "title": "Tailoring Climate Information and Services for Adaptation Actors With Diverse Capabilities",
    "year": 2022
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Tailoring climate information and services for adaptation actors with diverse capabilities",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1007/s10584-022-03452-6"
  },
  {
   "type": "source",
@@ -3368,7 +4250,13 @@
   "cite": {
    "title": "Systematic Climate Model Biases in the Large-Scale Patterns of Recent Sea-Surface Temperature and Sea-Level Pressure Change",
    "year": 2022
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Systematic Climate Model Biases in the Large‐Scale Patterns of Recent Sea‐Surface Temperature and Sea‐Level Pressure Change",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1029/2022gl100011"
  },
  {
   "type": "source",
@@ -3401,6 +4289,11 @@
   "cite": {
    "title": "How Power-Positive Data Centres Can Unlock AI’s Potential While Transforming Communities",
    "year": 2024
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -3419,6 +4312,11 @@
   "cite": {
    "title": "Impacts of Climate Change on Energy Systems in Global and Regional Scenarios",
    "year": 2020
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -3452,7 +4350,13 @@
   "cite": {
    "title": "Using Long Short-Term Memory (LSTM) and Internet of Things (IoT) for Localized Surface Temperature Forecasting in an Urban Environment",
    "year": 2021
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Using Long Short-Term Memory (LSTM) and Internet of Things (IoT) for Localized Surface Temperature Forecasting in an Urban Environment",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1109/access.2021.3116809"
  },
  {
   "type": "source",
@@ -3470,6 +4374,11 @@
   "cite": {
    "title": "Climate Change Made the Deadly Heatwaves That Hit Millions of Highly Vulnerable People Across Large Parts of Asia More Frequent and Extreme",
    "year": 2024
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -3488,7 +4397,13 @@
   "cite": {
    "title": "Assessing the Impact of Bias Correction Approaches on Climate Extremes and the Climate Change Signal",
    "year": 2024
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Assessing the impact of bias correction approaches on climate extremes and the climate change signal",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.36334/modsim.2023.zhang49"
  },
  {
   "type": "source",
@@ -3506,7 +4421,13 @@
   "cite": {
    "title": "The 2023 China Report of the Lancet Countdown on Health and Climate Change: Taking Stock for a Thriving Future",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "The 2023 China report of the Lancet Countdown on health and climate change: taking stock for a thriving future.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/s2468-2667(23)00245-1"
  },
  {
   "type": "source",
@@ -3524,7 +4445,13 @@
   "cite": {
    "title": "Extreme Temperatures and Residential Electricity Consumption: Evidence From Chinese Households",
    "year": 2022
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Extreme temperatures and residential electricity consumption: Evidence from Chinese households",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.eneco.2022.105890"
  },
  {
   "type": "source",
@@ -3542,7 +4469,13 @@
   "cite": {
    "title": "Predictability of Northwest Pacific Marine Heatwaves in Summer Based on NUIST-CFS1.0 Hindcasts",
    "year": 2023
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Predictability of Northwest Pacific Marine Heatwaves in Summer Based on Nuist-Cfs1.0 Hindcasts",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.2139/ssrn.4502252"
  },
  {
   "type": "source",
@@ -3560,7 +4493,13 @@
   "cite": {
    "title": "Large Spread in Marine Heatwave Assessments for Asia and the Indo-Pacific Between Sea-Surface-Temperature Products",
    "year": 2024
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Large spread in marine heatwave assessments for Asia and the Indo-Pacific between sea-surface-temperature products",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/s43247-024-01369-9"
  },
  {
   "type": "source",
@@ -3593,7 +4532,13 @@
   "cite": {
    "title": "Global, Regional, and National Burden of Heatwave-Related Mortality from 1990 to 2019: A Three-Stage Modelling Study",
    "year": 2024
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Global, regional, and national burden of heatwave-related mortality from 1990 to 2019: A three-stage modelling study",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1371/journal.pmed.1004364"
  },
  {
   "type": "source",
@@ -3611,7 +4556,13 @@
   "cite": {
    "title": "Impact of Upwind Flash Drought on 2022 Record-Shattering Heatwave over East China",
    "year": 2024
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Impact of upwind flash drought on 2022 record-shattering heatwave over East China",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1007/s00382-024-07211-4"
  },
  {
   "type": "source",
@@ -3644,7 +4595,13 @@
   "cite": {
    "title": "Future Climate Risk from Compound Events",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Future climate risk from compound events",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/s41558-018-0156-3"
  },
  {
   "type": "source",
@@ -3662,7 +4619,13 @@
   "cite": {
    "title": "The Vulnerability of Homes to Overheating in Myanmar Today and in the Future: A Heat Index Analysis of Measured and Simulated Data",
    "year": 2020
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "The vulnerability of homes to overheating in Myanmar today and in the future: A heat index analysis of measured and simulated data",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.enbuild.2020.110201"
  },
  {
   "type": "source",
@@ -3680,7 +4643,13 @@
   "cite": {
    "title": "Long-Term Variation in Aerosol Optical Properties and Their Climatic Implications over Major Cities of Pakistan",
    "year": 2020
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Long-term variation in aerosol optical properties and their climatic implications over major cities of Pakistan",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.jastp.2020.105419"
  },
  {
   "type": "source",
@@ -3698,7 +4667,13 @@
   "cite": {
    "title": "Mortality Risk from Heat Stress Expected to Hit Poorest Nations the Hardest",
    "year": 2019
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Mortality risk from heat stress expected to hit poorest nations the hardest",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1007/s10584-018-2348-2"
  },
  {
   "type": "source",
@@ -3716,7 +4691,13 @@
   "cite": {
    "title": "Urban Transportation and Equity: A Case Study of Beijing and Karachi",
    "year": 2008
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Urban transportation and equity: A case study of Beijing and Karachi",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.tra.2007.06.004"
  },
  {
   "type": "source",
@@ -3734,7 +4715,13 @@
   "cite": {
    "title": "Three Decades of Urban Heat Islands and Mitigation Technologies Research",
    "year": 2016
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Three decades of urban heat islands and mitigation technologies research",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.enbuild.2016.09.067"
  },
  {
   "type": "source",
@@ -3752,6 +4739,11 @@
   "cite": {
    "title": "Global Cooling Updates: Reflective Roofs and Pavements, Energy and Buildings",
    "year": 2012
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -3785,7 +4777,13 @@
   "cite": {
    "title": "Passive Cooling Techniques through Reflective and Radiative Roofs in Tropical Houses in Southeast Asia: A Literature Review",
    "year": 2014
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Passive cooling techniques through reflective and radiative roofs in tropical houses in Southeast Asia: A literature review",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.foar.2014.06.002"
  },
  {
   "type": "source",
@@ -3803,7 +4801,13 @@
   "cite": {
    "title": "Methods to Calculate the Heat Index as an Exposure Metric in Environmental Health Research",
    "year": 2013
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Methods to calculate the heat index as an exposure metric in environmental health research.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1289/ehp.1206273"
  },
  {
   "type": "source",
@@ -3821,7 +4825,13 @@
   "cite": {
    "title": "The Characteristics of Urban Heat Island in Bangkok, Thailand",
    "year": 2015
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "The Characteristics of Urban Heat Island in Bangkok, Thailand",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.sbspro.2015.06.484"
  },
  {
   "type": "source",
@@ -3839,7 +4849,13 @@
   "cite": {
    "title": "Optimizing Roof Insulation for Roofs with High Albedo Coating and Radiant Barriers in India",
    "year": 2015
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Optimizing roof insulation for roofs with high albedo coating and radiant barriers in India",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.jobe.2015.04.004"
  },
  {
   "type": "source",
@@ -3887,7 +4903,13 @@
   "cite": {
    "title": "Heat-Related Mortality in India: Excess All-Cause Mortality Associated with the 2010 Ahmedabad Heat Wave",
    "year": 2014
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Correction: Heat-Related Mortality in India: Excess All-Cause Mortality Associated with the 2010 Ahmedabad Heat Wave",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1371/journal.pone.0109457"
  },
  {
   "type": "source",
@@ -3905,7 +4927,13 @@
   "cite": {
    "title": "Adaptation Strategies for Minimizing Heat Wave Induced Morbidity and Its Determinants",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Adaptation strategies for minimizing heat wave induced morbidity and its determinants",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.scs.2018.05.021"
  },
  {
   "type": "source",
@@ -3923,7 +4951,13 @@
   "cite": {
    "title": "Towards Improved Linkage of Disaster Risk Reduction and Climate Change Adaptation in Health: A Review",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Towards Improved Linkage of Disaster Risk Reduction and Climate Change Adaptation in Health: A Review.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.3390/ijerph15040793"
  },
  {
   "type": "source",
@@ -3941,7 +4975,13 @@
   "cite": {
    "title": "Swelter in the City: Urban Greenery and Its Effects on Temperature in Guwahati, India",
    "year": 2020
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Swelter in the city: Urban greenery and its effects on temperature in Guwahati, India",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1111/sjtg.12328"
  },
  {
   "type": "source",
@@ -3959,7 +4999,13 @@
   "cite": {
    "title": "Health Risks of Climate Change in the World Health Organization South-East Asia Region",
    "year": 2017
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Health risks of climate change in the World Health Organization South-East Asia Region.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.4103/2224-3151.213789"
  },
  {
   "type": "source",
@@ -3992,6 +5038,11 @@
   "cite": {
    "title": "ENSO and Greenhouse Warming",
    "year": 2015
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -4025,7 +5076,13 @@
   "cite": {
    "title": "Overheating and Hospitals: What Do We Know",
    "year": 2013
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Overheating and Hospitals - What do we know?",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.5430/jha.v2n1p1"
  },
  {
   "type": "source",
@@ -4043,6 +5100,11 @@
   "cite": {
    "title": "Implementing the Sustainable Livelihoods Approach",
    "year": 1998
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -4061,7 +5123,13 @@
   "cite": {
    "title": "Mining Social Media to Identify Heat Waves",
    "year": 2019
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Mining Social Media to Identify Heat Waves.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.3390/ijerph16050762"
  },
  {
   "type": "source",
@@ -4079,7 +5147,13 @@
   "cite": {
    "title": "Heat-Related Deaths among Crop Workers – United States, 1992–2006",
    "year": 2008
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Heat-Related Deaths Among Crop Workers—United States, 1992-2006",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1001/jama.300.9.1017"
  },
  {
   "type": "source",
@@ -4097,6 +5171,11 @@
   "cite": {
    "title": "Sustainable Rural Livelihoods: Practical Concepts for the 21st Century",
    "year": 1992
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -4115,7 +5194,13 @@
   "cite": {
    "title": "Editorial: Urban Livelihoods: Reframing Theory and Policy",
    "year": 2016
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Editorial: Urban livelihoods: reframing theory and policy",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1177/0956247816662405"
  },
  {
   "type": "source",
@@ -4133,6 +5218,11 @@
   "cite": {
    "title": "Home-Based Workers and Cities, Environment and Urbanization",
    "year": 2016
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -4151,7 +5241,13 @@
   "cite": {
    "title": "Changes in Global and Regional Characteristics of Heat Stress Waves in the 21st Century",
    "year": 2020
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Changes in Global and Regional Characteristics of Heat Stress Waves in the 21st Century",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1029/2020ef001636"
  },
  {
   "type": "source",
@@ -4169,7 +5265,13 @@
   "cite": {
    "title": "Prediction and Comparison of Monthly Indoor Heat Stress (WBGT and PHS) for RMG Production Spaces in Dhaka, Bangladesh",
    "year": 2017
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Prediction and comparison of monthly indoor heat stress (WBGT and PHS) for RMG production spaces in Dhaka, Bangladesh",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.scs.2016.11.012"
  },
  {
   "type": "source",
@@ -4187,7 +5289,13 @@
   "cite": {
    "title": "Impact of Extreme Weather Conditions on Healthcare Provision in Urban Ghana",
    "year": 2020
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Impact of extreme weather conditions on healthcare provision in urban Ghana.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.socscimed.2020.113072"
  },
  {
   "type": "source",
@@ -4205,7 +5313,13 @@
   "cite": {
    "title": "Temperature and Humidity Based Projections of a Rapid Rise in Global Heat Stress Exposure during the 21st Century",
    "year": 2017
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Temperature and humidity based projections of a rapid rise in global heat stress exposure during the 21st century",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1088/1748-9326/aaa00e"
  },
  {
   "type": "source",
@@ -4223,7 +5337,13 @@
   "cite": {
    "title": "Between Policies, Programs, and Projects: How Local Actors Steer Domestic Urban Climate Adaptation Finance in India",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Between Policies, Programs, and Projects: How Local Actors Steer Domestic Urban Climate Adaptation Finance in India",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1007/978-3-319-65003-6_13"
  },
  {
   "type": "source",
@@ -4241,7 +5361,13 @@
   "cite": {
    "title": "Exploring the Frontier of Livelihoods Research",
    "year": 2005
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Exploring the Frontier of Livelihoods Research",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1111/j.0012-155x.2005.00401.x"
  },
  {
   "type": "source",
@@ -4274,7 +5400,13 @@
   "cite": {
    "title": "Household Income Inequality Aggravates High-Temperature Exposure Inequality in Urban China",
    "year": 2020
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Household income inequality aggravates high-temperature exposure inequality in urban China.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.jenvman.2020.111224"
  },
  {
   "type": "source",
@@ -4292,6 +5424,11 @@
   "cite": {
    "title": "Effect of Ambient Heat on All-Cause Mortality in the Coastal City of Surat, India",
    "year": 2015
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -4324,6 +5461,11 @@
   "cite": {
    "title": "Energy Efficient Buildings as Central Part of Integrated Resource Management in Asian Cities: The Urban Nexus II",
    "year": 2017
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -4342,7 +5484,13 @@
   "cite": {
    "title": "Analysis and Prediction of a Catastrophic Indian Coastal Heat Wave of 2015",
    "year": 2017
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Analysis and prediction of a catastrophic Indian coastal heat wave of 2015",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1007/s11069-017-2769-7"
  },
  {
   "type": "source",
@@ -4360,7 +5508,13 @@
   "cite": {
    "title": "New Climate and Socio-Economic Scenarios for Assessing Global Human Health Challenges due to Heat Risk",
    "year": 2015
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "New climate and socio-economic scenarios for assessing global human health challenges due to heat risk",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1007/s10584-015-1372-8"
  },
  {
   "type": "source",
@@ -4378,7 +5532,13 @@
   "cite": {
    "title": "Extreme Heat Waves under 1.5°C and 2°C Global Warming",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Extreme heat waves under 1.5 °C and 2 °C global warming",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1088/1748-9326/aab827"
  },
  {
   "type": "source",
@@ -4396,7 +5556,13 @@
   "cite": {
    "title": "Reductions in Labour Capacity from Heat Stress under Climate Warming",
    "year": 2013
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Reductions in labour capacity from heat stress under climate warming",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/nclimate1827"
  },
  {
   "type": "source",
@@ -4414,6 +5580,11 @@
   "cite": {
    "title": "Cool Roofs Factsheet",
    "year": 2012
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -4432,7 +5603,13 @@
   "cite": {
    "title": "Livelihoods in Motion: Linking Transport, Mobility and Income-Generating Activities in Accra",
    "year": 2016
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Livelihoods in motion: Linking transport, mobility and income-generating activities",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.jtrangeo.2016.06.020"
  },
  {
   "type": "source",
@@ -4450,7 +5627,13 @@
   "cite": {
    "title": "Effects of Landscape Composition and Pattern on Land Surface Temperature: An Urban Heat Island Study in the Megacities of Southeast Asia",
    "year": 2017
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Effects of landscape composition and pattern on land surface temperature: An urban heat island study in the megacities of Southeast Asia.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.scitotenv.2016.10.195"
  },
  {
   "type": "source",
@@ -4468,7 +5651,13 @@
   "cite": {
    "title": "Heat Health Risk Assessment in Philippine Cities Using Remotely Sensed Data and Social-Ecological Indicators",
    "year": 2020
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Heat health risk assessment in Philippine cities using remotely sensed data and social-ecological indicators",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1038/s41467-020-15218-8"
  },
  {
   "type": "source",
@@ -4486,7 +5675,13 @@
   "cite": {
    "title": "Projected Behavioral Impacts of Global Climate Change",
    "year": 2019
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Projected Behavioral Impacts of Global Climate Change.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1146/annurev-psych-010418-103023"
  },
  {
   "type": "source",
@@ -4504,7 +5699,13 @@
   "cite": {
    "title": "Understanding the Impact of Urbanization on Surface Urban Heat Islands—A Longitudinal Analysis of the Oasis Effect in Subtropical Desert Cities",
    "year": 2017
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Understanding the Impact of Urbanization on Surface Urban Heat Islands—A Longitudinal Analysis of the Oasis Effect in Subtropical Desert Cities",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.3390/rs9070672"
  },
  {
   "type": "source",
@@ -4522,7 +5723,13 @@
   "cite": {
    "title": "The Status of Climate Change Adaptation in Africa and Asia",
    "year": 2015
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "The status of climate change adaptation in Africa and Asia",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1007/s10113-014-0648-2"
  },
  {
   "type": "source",
@@ -4540,6 +5747,11 @@
   "cite": {
    "title": "The Value of Green Infrastructure for Urban Climate Adaptation",
    "year": 2011
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -4558,7 +5770,13 @@
   "cite": {
    "title": "Integrating Public Health into Climate Change Policy and Planning: State of Practice Update",
    "year": 2019
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Integrating Public Health into Climate Change Policy and Planning: State of Practice Update.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.3390/ijerph16183232"
  },
  {
   "type": "source",
@@ -4576,7 +5794,13 @@
   "cite": {
    "title": "Public Health Co-Benefits of Greenhouse Gas Emissions Reduction: A Systematic Review",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Public health co-benefits of greenhouse gas emissions reduction: A systematic review.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.scitotenv.2018.01.193"
  },
  {
   "type": "source",
@@ -4594,6 +5818,11 @@
   "cite": {
    "title": "Projections of Temperature-Related Excess Mortality under Climate Change Scenarios",
    "year": 2017
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -4642,7 +5871,13 @@
   "cite": {
    "title": "Vulnerability to Extreme Weather Events in Cities: Implications for Infrastructure and Livelihoods",
    "year": 2019
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Vulnerability to extreme weather events in cities: implications for infrastructure\n            and livelihoods",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.5871/jba/007s2.155"
  },
  {
   "type": "source",
@@ -4660,7 +5895,13 @@
   "cite": {
    "title": "Change in Mean Temperature as a Predictor of Extreme Temperature Change in the Asia–Pacific Region",
    "year": 2005
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Change in mean temperature as a predictor of extreme temperature change in the Asia–Pacific region",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1002/joc.1194"
  },
  {
   "type": "source",
@@ -4678,7 +5919,13 @@
   "cite": {
    "title": "Urbanization and Global Environmental Change: Local Effects of Urban Warming",
    "year": 2007
-  }
+  },
+  "resolved": {
+   "via": "Crossref",
+   "matched": "Urbanization and global environmental change: local effects of urban warming",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1111/j.1475-4959.2007.232_3.x"
  },
  {
   "type": "source",
@@ -4696,7 +5943,13 @@
   "cite": {
    "title": "Utilising Green and Bluespace to Mitigate Urban Heat Island Intensity",
    "year": 2017
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Utilising green and bluespace to mitigate urban heat island intensity.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1016/j.scitotenv.2017.01.158"
  },
  {
   "type": "source",
@@ -4714,6 +5967,11 @@
   "cite": {
    "title": "Warming in Tropical Climates: Implications for Health and Productivity",
    "year": 2016
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -4732,7 +5990,13 @@
   "cite": {
    "title": "Climate Change and Mental Health: Risks, Impacts and Priority Actions",
    "year": 2018
-  }
+  },
+  "resolved": {
+   "via": "Europe PMC",
+   "matched": "Climate change and mental health: risks, impacts and priority actions.",
+   "on": "2026-12-14"
+  },
+  "url": "https://doi.org/10.1186/s13033-018-0210-6"
  },
  {
   "type": "source",
@@ -4750,6 +6014,11 @@
   "cite": {
    "title": "Web Annex D",
    "year": 2018
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
@@ -4768,6 +6037,11 @@
   "cite": {
    "title": "Towards a Liveable Urban Climate: Lessons from Stuttgart",
    "year": 2012
+  },
+  "resolved": {
+   "via": "",
+   "matched": "",
+   "on": "2026-12-14"
   }
  },
  {
