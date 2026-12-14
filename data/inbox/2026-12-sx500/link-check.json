@@ -68,6 +68,65 @@
   "https://doi.org/10.1097/jom.0000000000003051": {
    "removing the medical surveillance component": true,
    "increased during mHIPP, to 7.6 per 1,000 workers": true
+  },
+  "https://doi.org/10.1016/j.psj.2026.107791": {
+   "Cyclic HS was applied from day 25 to 41 at 32 ± 1°C for 6 h daily": false,
+   "improved BWG and feed conversion ratio": false,
+   "mortality did not differ significantly among dietary treatments": false,
+   "higher betaine supplementation provided no additional benefit": false
+  },
+  "https://doi.org/10.5455/javar.2026.m1091": {
+   "128 Novogen Brown laying hens": true,
+   "improved egg quality and optimized serum electrolyte": true,
+   "reared under heat stress conditions": true
+  },
+  "https://doi.org/10.1038/s41598-022-16839-3": {
+   "sprinkler-based canopy cooling method that uses the existing pressurized irrigation system": true,
+   "reduced leaf temperatures by approximately 10 °C": true,
+   "increasing yields by 8–12%": false,
+   "requires adjustments to avoid salt damage to the leaves": true
+  },
+  "https://doi.org/10.3390/plants15101516": {
+   "over three consecutive seasons": true,
+   "reduced the foliage temperature by 6–8 °C": true,
+   "average 42% yield increase over the next 3 years": true,
+   "No significant differences were found between the sprinklers and sprayer": true
+  },
+  "https://doi.org/10.3389/fpls.2026.1895726": {
+   "two-year field study": true,
+   "reducing average canopy temperature by 4.3 °C": true,
+   "semi-arid apple": true
+  },
+  "https://doi.org/10.3390/plants15152346": {
+   "calcined kaolin and basalt powder": true,
+   "reducing berry dehydration and maintaining bunch and berry mass": true,
+   "without altering technological maturity": true
+  },
+  "https://doi.org/10.3390/plants15091294": {
+   "three Greek sites": true,
+   "K proved most effective at the other two sites": true,
+   "strongly influenced by both environmental conditions and cultivar": true
+  },
+  "https://doi.org/10.3389/fpls.2025.1661147": {
+   "kaolin (5%) with shade net": true,
+   "reducing canopy temperature by 4.2–5.1 °C": true,
+   "Kaolin-based treatments, particularly when combined with neem soap and microbial amendments": true
+  },
+  "https://doi.org/10.1080/03014460.2026.2705279": {
+   "100 g carbohydrate-electrolyte ice slurry": true,
+   "No significant differences were observed between the conditions": true,
+   "A low-volume pre-cooling strategy did not measurably modify these responses": true
+  },
+  "https://doi.org/10.1002/ajim.70002": {
+   "Twenty young adults (ten females": true,
+   "ice-slurry ingestion reduced cumulative heat storage": true,
+   "Whole-body heat exchange was unaffected by beverage temperature": true
+  },
+  "https://doi.org/10.1016/j.jtherbio.2022.103236": {
+   "14 firefighters": false,
+   "Recovery involved removal of protective clothing": false,
+   "cool-forearm immersion/ice packs, misting-fan": false,
+   "need to be extended to field conditions": false
   }
  },
  "https://doi.org/10.1371/journal.pone.0350503": "REDIRECT",
@@ -83,5 +142,16 @@
  "https://doi.org/10.1016/j.foodchem.2026.149310": "REDIRECT",
  "https://doi.org/10.1016/j.fochx.2024.101599": "REDIRECT",
  "https://doi.org/10.1097/jom.0000000000003144": "BLOCKED",
- "https://doi.org/10.1097/jom.0000000000003051": "BLOCKED"
+ "https://doi.org/10.1097/jom.0000000000003051": "BLOCKED",
+ "https://doi.org/10.1016/j.psj.2026.107791": "REDIRECT",
+ "https://doi.org/10.5455/javar.2026.m1091": "REDIRECT",
+ "https://doi.org/10.1038/s41598-022-16839-3": "REDIRECT",
+ "https://doi.org/10.3390/plants15101516": "REDIRECT",
+ "https://doi.org/10.3389/fpls.2026.1895726": "REDIRECT",
+ "https://doi.org/10.3390/plants15152346": "REDIRECT",
+ "https://doi.org/10.3390/plants15091294": "REDIRECT",
+ "https://doi.org/10.3389/fpls.2025.1661147": "REDIRECT",
+ "https://doi.org/10.1080/03014460.2026.2705279": "BLOCKED",
+ "https://doi.org/10.1002/ajim.70002": "BLOCKED",
+ "https://doi.org/10.1016/j.jtherbio.2022.103236": "REDIRECT"
 }
