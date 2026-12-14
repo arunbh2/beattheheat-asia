@@ -1,17 +1,41 @@
 ---
-title: "Every solution, page 5 of 6"
+title: "Every solution, page 5 of 7"
 url: https://beattheheat.asia/solutions/all/5/
 updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
-> Solutions library directory, page 5 of 6: each solution with its kind, the heat it suits, its evidence label and a one-line description.
+> Solutions library directory, page 5 of 7: each solution with its kind, the heat it suits, its evidence label and a one-line description.
 
 [Solutions library](https://beattheheat.asia/solutions/)
 
-# Every solution, page 5 of 6
+# Every solution, page 5 of 7
 
 In the library’s order: passive cooling, active cooling, plans, work and money, then practices and operations. To search and filter, use the [solutions library](https://beattheheat.asia/solutions/).
+
+- [Locally calibrated impact-based heat-warning triggers](https://beattheheat.asia/solutions/nonphysical_impact_based_warning/)
+
+Plans, work and moneyDry and humid heatOfficial guidance or data
+
+Use forecast conditions and population vulnerability to trigger specific protective actions.
+
+- [Warning delivery without a smartphone](https://beattheheat.asia/solutions/nonphysical_offline_warning/)
+
+Plans, work and moneyDry and humid heatReported, not evaluated
+
+Use trusted people, local radio, loudspeakers or printed communication alongside digital alerts.
+
+- [Heat-vulnerability mapping linked to beneficiary targeting](https://beattheheat.asia/solutions/nonphysical_vulnerability_targeting/)
+
+Plans, work and moneyDry and humid heatMeasured in a study
+
+Combine exposure, vulnerability and local knowledge to decide where and whom protection could prioritise.
+
+- [Pre-season drills and operational handovers](https://beattheheat.asia/solutions/nonphysical_readiness_drills/)
+
+Plans, work and moneyDry and humid heatOfficial guidance or data
+
+Rehearse authorisation, communication, transport and payment steps before a forecast crisis.
 
 - [Independent service audits and corrective-action review](https://beattheheat.asia/solutions/nonphysical_independent_service_audit/)
 
@@ -132,30 +156,6 @@ Prepare service workflows, supplies and staff skills before heat emergencies.
 Plans, work and moneyDry and humid heatOfficial guidance or data
 
 Plan additional service capacity and referral/ambulance coordination before demand exceeds routine capacity.
-
-- [Reduce financial barriers to heat-related care](https://beattheheat.asia/solutions/nonphysical_financial_access_to_care/)
-
-Plans, work and moneyDry and humid heatOfficial guidance or data
-
-Link early assessment and necessary care to verified fee protection, coverage and essential-service availability.
-
-- [Timely heat-illness and death surveillance](https://beattheheat.asia/solutions/nonphysical_heat_illness_surveillance/)
-
-Plans, work and moneyDry and humid heatOfficial guidance or data
-
-Use consistent case reporting and timely aggregation to support response and learning.
-
-- [All-cause and excess-mortality analysis for heat attribution](https://beattheheat.asia/solutions/nonphysical_excess_mortality/)
-
-Plans, work and moneyDry and humid heatMeasured in a study
-
-Compare observed mortality with an explicit counterfactual to estimate burden beyond certified heatstroke.
-
-- [Heat-death investigation and consistent certification](https://beattheheat.asia/solutions/nonphysical_heat_death_certification/)
-
-Plans, work and moneyDry and humid heatOfficial guidance or data
-
-Improve recognition of heat as a cause or contributor while keeping certification separate from statistical attribution.
 
 ---
 Human edition: https://beattheheat.asia/solutions/all/5/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

@@ -1,0 +1,126 @@
+{
+ "batch": "b02",
+ "of": 6,
+ "method": "seeded 20% (at least 5), stratified by mode; claims re-read against the checked passages; same pipeline, not independent",
+ "human_review": "pending",
+ "records": [
+  {
+   "id": "sx_field_refrigerant_cooling_device",
+   "mode": "active",
+   "claims": [
+    {
+     "k": "does",
+     "source": "sx-portable-active-cooling-ehs",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    },
+    {
+     "k": "outcome",
+     "source": "sx-portable-active-cooling-ehs",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    }
+   ]
+  },
+  {
+   "id": "sx_produce_ice_pack_shipping",
+   "mode": "passive",
+   "claims": [
+    {
+     "k": "does",
+     "source": "sx-litchi-ice-pack-logistics",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    },
+    {
+     "k": "outcome",
+     "source": "sx-litchi-ice-pack-logistics",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    }
+   ]
+  },
+  {
+   "id": "sx_produce_thermal_camera_check",
+   "mode": "practice",
+   "claims": [
+    {
+     "k": "does",
+     "source": "sx-smartphone-ir-produce",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    },
+    {
+     "k": "outcome",
+     "source": "sx-smartphone-ir-produce",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    }
+   ]
+  },
+  {
+   "id": "sx_kitchen_electric_cooking",
+   "mode": "practice",
+   "claims": [
+    {
+     "k": "does",
+     "source": "sx-kampala-ecooking-kitchens",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    },
+    {
+     "k": "outcome",
+     "source": "sx-kampala-ecooking-kitchens",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    }
+   ]
+  },
+  {
+   "id": "sx_sowing_date_shift",
+   "mode": "practice",
+   "claims": [
+    {
+     "k": "does",
+     "source": "sx-corn-sowing-date-ncp",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    },
+    {
+     "k": "outcome",
+     "source": "sx-corn-sowing-date-ncp",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    },
+    {
+     "k": "outcome",
+     "source": "sx-bangladesh-sowing-windows",
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
+    }
+   ]
+  }
+ ]
+}

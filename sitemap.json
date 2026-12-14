@@ -3647,17 +3647,17 @@
     {
       "url": "https://beattheheat.asia/solutions/all/",
       "markdown": "https://beattheheat.asia/solutions/all/index.md",
-      "updated": "2026-10-01"
+      "updated": "2026-12-14"
     },
     {
       "url": "https://beattheheat.asia/solutions/all/2/",
       "markdown": "https://beattheheat.asia/solutions/all/2/index.md",
-      "updated": "2026-10-01"
+      "updated": "2026-12-14"
     },
     {
       "url": "https://beattheheat.asia/solutions/all/3/",
       "markdown": "https://beattheheat.asia/solutions/all/3/index.md",
-      "updated": "2026-10-01"
+      "updated": "2026-12-14"
     },
     {
       "url": "https://beattheheat.asia/solutions/all/4/",
@@ -3673,6 +3673,11 @@
       "url": "https://beattheheat.asia/solutions/all/6/",
       "markdown": "https://beattheheat.asia/solutions/all/6/index.md",
       "updated": "2026-12-14"
+    },
+    {
+      "url": "https://beattheheat.asia/solutions/all/7/",
+      "markdown": "https://beattheheat.asia/solutions/all/7/index.md",
+      "updated": "2026-10-01"
     },
     {
       "url": "https://beattheheat.asia/solutions/nonphysical_acclimatisation/",
@@ -4145,9 +4150,29 @@
       "updated": "2026-10-01"
     },
     {
+      "url": "https://beattheheat.asia/solutions/sx_crop_particle_film/",
+      "markdown": "https://beattheheat.asia/solutions/sx_crop_particle_film/index.md",
+      "updated": "2026-10-01"
+    },
+    {
+      "url": "https://beattheheat.asia/solutions/sx_dairy_rumen_bolus_monitoring/",
+      "markdown": "https://beattheheat.asia/solutions/sx_dairy_rumen_bolus_monitoring/index.md",
+      "updated": "2026-10-01"
+    },
+    {
       "url": "https://beattheheat.asia/solutions/sx_dairy_sprinkler_fan_cooling/",
       "markdown": "https://beattheheat.asia/solutions/sx_dairy_sprinkler_fan_cooling/index.md",
       "updated": "2026-12-14"
+    },
+    {
+      "url": "https://beattheheat.asia/solutions/sx_field_refrigerant_cooling_device/",
+      "markdown": "https://beattheheat.asia/solutions/sx_field_refrigerant_cooling_device/index.md",
+      "updated": "2026-10-01"
+    },
+    {
+      "url": "https://beattheheat.asia/solutions/sx_kitchen_electric_cooking/",
+      "markdown": "https://beattheheat.asia/solutions/sx_kitchen_electric_cooking/index.md",
+      "updated": "2026-10-01"
     },
     {
       "url": "https://beattheheat.asia/solutions/sx_livestock_feeding_time/",
@@ -4160,9 +4185,34 @@
       "updated": "2026-12-14"
     },
     {
+      "url": "https://beattheheat.asia/solutions/sx_orchard_canopy_cooling/",
+      "markdown": "https://beattheheat.asia/solutions/sx_orchard_canopy_cooling/index.md",
+      "updated": "2026-10-01"
+    },
+    {
+      "url": "https://beattheheat.asia/solutions/sx_poultry_betaine_feed/",
+      "markdown": "https://beattheheat.asia/solutions/sx_poultry_betaine_feed/index.md",
+      "updated": "2026-10-01"
+    },
+    {
+      "url": "https://beattheheat.asia/solutions/sx_ppe_recovery_cooling/",
+      "markdown": "https://beattheheat.asia/solutions/sx_ppe_recovery_cooling/index.md",
+      "updated": "2026-10-01"
+    },
+    {
+      "url": "https://beattheheat.asia/solutions/sx_produce_ice_pack_shipping/",
+      "markdown": "https://beattheheat.asia/solutions/sx_produce_ice_pack_shipping/index.md",
+      "updated": "2026-10-01"
+    },
+    {
       "url": "https://beattheheat.asia/solutions/sx_produce_precooling/",
       "markdown": "https://beattheheat.asia/solutions/sx_produce_precooling/index.md",
       "updated": "2026-12-14"
+    },
+    {
+      "url": "https://beattheheat.asia/solutions/sx_produce_thermal_camera_check/",
+      "markdown": "https://beattheheat.asia/solutions/sx_produce_thermal_camera_check/index.md",
+      "updated": "2026-10-01"
     },
     {
       "url": "https://beattheheat.asia/solutions/sx_seed_priming_heat_stage/",
@@ -4173,6 +4223,16 @@
       "url": "https://beattheheat.asia/solutions/sx_skin_wetting_dry_heat/",
       "markdown": "https://beattheheat.asia/solutions/sx_skin_wetting_dry_heat/index.md",
       "updated": "2026-12-14"
+    },
+    {
+      "url": "https://beattheheat.asia/solutions/sx_sowing_date_shift/",
+      "markdown": "https://beattheheat.asia/solutions/sx_sowing_date_shift/index.md",
+      "updated": "2026-10-01"
+    },
+    {
+      "url": "https://beattheheat.asia/solutions/sx_worker_cold_drink_ice_slurry/",
+      "markdown": "https://beattheheat.asia/solutions/sx_worker_cold_drink_ice_slurry/index.md",
+      "updated": "2026-10-01"
     },
     {
       "url": "https://beattheheat.asia/solutions/system_ac_commissioning_controls/",

@@ -1,17 +1,29 @@
 ---
-title: "Every solution, page 4 of 6"
+title: "Every solution, page 4 of 7"
 url: https://beattheheat.asia/solutions/all/4/
 updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
-> Solutions library directory, page 4 of 6: each solution with its kind, the heat it suits, its evidence label and a one-line description.
+> Solutions library directory, page 4 of 7: each solution with its kind, the heat it suits, its evidence label and a one-line description.
 
 [Solutions library](https://beattheheat.asia/solutions/)
 
-# Every solution, page 4 of 6
+# Every solution, page 4 of 7
 
 In the library’s order: passive cooling, active cooling, plans, work and money, then practices and operations. To search and filter, use the [solutions library](https://beattheheat.asia/solutions/).
+
+- [Validated cold transport: freeze-preventive vaccine carriers](https://beattheheat.asia/solutions/system_freeze_preventive_transport/)
+
+Active coolingDry and humid heatMeasured in a study
+
+Insulation and a thermal-buffer liner separate vaccines from frozen packs, reducing accidental freezing while maintaining a transport cold chain.
+
+- [Resilient power for health-facility cooling and cold-chain loads](https://beattheheat.asia/solutions/system_health_critical_power/)
+
+Active coolingDry and humid heatReported, not evaluated
+
+Solar and suitably designed backup supply can support essential electrical loads during unreliable power.
 
 - [Solar/hybrid pumping with water storage for resilient water service](https://beattheheat.asia/solutions/system_water_power_resilience/)
 
@@ -121,6 +133,18 @@ Active coolingDry and humid heatMeasured in a study
 
 Wet cows' backs with soakers or sprinklers in cycles and move air over them with fans, in addition to shade.
 
+- [Overhead sprinkler or mist cooling of orchard canopies during heatwaves](https://beattheheat.asia/solutions/sx_orchard_canopy_cooling/)
+
+Active coolingDry heatMeasured in a study
+
+Run pulsing sprinklers, sprayers or micro-misters above or within the tree canopy during heatwaves, using the orchard's pressurised irrigation system.
+
+- [Portable refrigerant-based cooling where cold-water immersion is not possible](https://beattheheat.asia/solutions/sx_field_refrigerant_cooling_device/)
+
+Active coolingDry and humid heatMeasured in a study
+
+Equip field medical teams at events, worksites and training grounds with portable refrigerant-based external cooling for exertional hyperthermia where…
+
 - [Heat action plans with a seasonal responsibility matrix](https://beattheheat.asia/solutions/nonphysical_heat_action_plan/)
 
 Plans, work and moneyDry and humid heatMeasured in a study
@@ -132,30 +156,6 @@ Connect forecasts, sector responsibilities and pre-agreed actions in a place-spe
 Plans, work and moneyDry and humid heatMeasured in a study
 
 Give coordination a named institutional home and escalation route, with resources and accepted authority.
-
-- [Locally calibrated impact-based heat-warning triggers](https://beattheheat.asia/solutions/nonphysical_impact_based_warning/)
-
-Plans, work and moneyDry and humid heatOfficial guidance or data
-
-Use forecast conditions and population vulnerability to trigger specific protective actions.
-
-- [Warning delivery without a smartphone](https://beattheheat.asia/solutions/nonphysical_offline_warning/)
-
-Plans, work and moneyDry and humid heatReported, not evaluated
-
-Use trusted people, local radio, loudspeakers or printed communication alongside digital alerts.
-
-- [Heat-vulnerability mapping linked to beneficiary targeting](https://beattheheat.asia/solutions/nonphysical_vulnerability_targeting/)
-
-Plans, work and moneyDry and humid heatMeasured in a study
-
-Combine exposure, vulnerability and local knowledge to decide where and whom protection could prioritise.
-
-- [Pre-season drills and operational handovers](https://beattheheat.asia/solutions/nonphysical_readiness_drills/)
-
-Plans, work and moneyDry and humid heatOfficial guidance or data
-
-Rehearse authorisation, communication, transport and payment steps before a forecast crisis.
 
 ---
 Human edition: https://beattheheat.asia/solutions/all/4/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

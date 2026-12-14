@@ -1,8 +1,8 @@
 {
  "/": {
-  "hash": "eeb1b041a59de3eb",
+  "hash": "6b2aaf4536ddb90e",
   "changed": "2026-12-14",
-  "t": "c9150d15ae28c358"
+  "t": "c87742bb11d62fa8"
  },
  "/.agents/skills/stick-scene/site/": {
   "hash": "8f7caeca0429bc3f",
@@ -17000,9 +17000,9 @@
   "t": "009a5ec334f3abe6"
  },
  "/act/": {
-  "hash": "a9ee5137458a48f9",
+  "hash": "e0c01a205ad783f9",
   "changed": "2026-12-14",
-  "t": "6f916871cb4dea59"
+  "t": "5bebde1e8320cfeb"
  },
  "/act/workplace-heat-law/": {
   "hash": "90b16815aa3f41c6",
@@ -17565,9 +17565,9 @@
   "t": "b1b969395a8fe073"
  },
  "/for-ai/": {
-  "hash": "6cec9135e594b776",
+  "hash": "1e466904559c0361",
   "changed": "2026-12-14",
-  "t": "a42d30938c2da93d"
+  "t": "e04c4608facd9c85"
  },
  "/fund/": {
   "hash": "60367581644d8bc2",
@@ -19752,9 +19752,9 @@
   "t": "a53b52868e57ec20"
  },
  "/paths/funder/": {
-  "hash": "40bb37d6e29e05e0",
+  "hash": "3afb42a68185d570",
   "changed": "2026-12-14",
-  "t": "22691db6a6ede4be"
+  "t": "ce75d5823fbebe82"
  },
  "/paths/health/": {
   "hash": "7515e4902dde7982",
@@ -20542,9 +20542,9 @@
   "t": "74927764ed1f5879"
  },
  "/solutions/": {
-  "hash": "e9e263b8c25a0290",
+  "hash": "117718e4dffab1a9",
   "changed": "2026-12-14",
-  "t": "5ff875503d5780dd"
+  "t": "51123f5db7445beb"
  },
  "/solutions/active_bldc_ceiling_fan/": {
   "hash": "75c6d731f24d6cc2",
@@ -20627,34 +20627,39 @@
   "t": "0e4346188c690875"
  },
  "/solutions/all/": {
-  "hash": "af88bfa8d0853130",
-  "changed": "2026-10-01",
-  "t": "d2902b313be5f3bb"
+  "hash": "391362608529b262",
+  "changed": "2026-12-14",
+  "t": "17d37cd45cb83278"
  },
  "/solutions/all/2/": {
-  "hash": "d2217dd3797fbb1f",
-  "changed": "2026-10-01",
-  "t": "3163ca29ae663483"
+  "hash": "ea9d4d0096559da3",
+  "changed": "2026-12-14",
+  "t": "d1c84438b74cf156"
  },
  "/solutions/all/3/": {
-  "hash": "6c2ad618cce8a67f",
-  "changed": "2026-10-01",
-  "t": "5a0aa68900180e62"
+  "hash": "c7abe643ddbb3e5a",
+  "changed": "2026-12-14",
+  "t": "8fa44f3e3762581a"
  },
  "/solutions/all/4/": {
-  "hash": "8994a949f05a0df0",
+  "hash": "cc72ab580d21e917",
   "changed": "2026-12-14",
-  "t": "efe795c9697aac54"
+  "t": "9c873a4225000698"
  },
  "/solutions/all/5/": {
-  "hash": "e6e1cf5105876d33",
+  "hash": "7e07c4edea336852",
   "changed": "2026-12-14",
-  "t": "90d377dbe4dd77f2"
+  "t": "da57fc93ece30cb1"
  },
  "/solutions/all/6/": {
-  "hash": "9bc8bf2757883c82",
+  "hash": "ff4ea25711433f16",
   "changed": "2026-12-14",
-  "t": "46b230e29f69df56"
+  "t": "8be02e928c894a12"
+ },
+ "/solutions/all/7/": {
+  "hash": "53b5ea5c60192d73",
+  "changed": "2026-10-01",
+  "t": "4da7958a431e1e3f"
  },
  "/solutions/nonphysical_acclimatisation/": {
   "hash": "d6f819e3d4f5b20c",
@@ -21126,10 +21131,30 @@
   "changed": "2026-10-01",
   "t": "dc849e0d5f772a33"
  },
+ "/solutions/sx_crop_particle_film/": {
+  "hash": "5db889f5a9eafeac",
+  "changed": "2026-10-01",
+  "t": "6e5d74ab2c5693f5"
+ },
+ "/solutions/sx_dairy_rumen_bolus_monitoring/": {
+  "hash": "ec95778cb7f77d07",
+  "changed": "2026-10-01",
+  "t": "c5e6fb4c4bc00994"
+ },
  "/solutions/sx_dairy_sprinkler_fan_cooling/": {
   "hash": "26e2cfb4c1b6ec82",
   "changed": "2026-12-14",
   "t": "e0bde950dea15fc4"
+ },
+ "/solutions/sx_field_refrigerant_cooling_device/": {
+  "hash": "9b78cbba2a18da16",
+  "changed": "2026-10-01",
+  "t": "fc926829ae84066d"
+ },
+ "/solutions/sx_kitchen_electric_cooking/": {
+  "hash": "61d6d27c175bbad3",
+  "changed": "2026-10-01",
+  "t": "84e94127129d12ba"
  },
  "/solutions/sx_livestock_feeding_time/": {
   "hash": "8c178d11a7419a01",
@@ -21141,10 +21166,35 @@
   "changed": "2026-12-14",
   "t": "ae8c49329eef0cb4"
  },
+ "/solutions/sx_orchard_canopy_cooling/": {
+  "hash": "eb077128f1b06504",
+  "changed": "2026-10-01",
+  "t": "044985e52318405a"
+ },
+ "/solutions/sx_poultry_betaine_feed/": {
+  "hash": "c0cc7c99b7694dbf",
+  "changed": "2026-10-01",
+  "t": "02ae4d5a91a70fae"
+ },
+ "/solutions/sx_ppe_recovery_cooling/": {
+  "hash": "65c3c4db4ca50d24",
+  "changed": "2026-10-01",
+  "t": "7d7ad12e47b4128d"
+ },
+ "/solutions/sx_produce_ice_pack_shipping/": {
+  "hash": "efe3d4c9aae1766b",
+  "changed": "2026-10-01",
+  "t": "36b764964d305fb5"
+ },
  "/solutions/sx_produce_precooling/": {
   "hash": "28c76b2bc7890649",
   "changed": "2026-12-14",
   "t": "165628c50a014de0"
+ },
+ "/solutions/sx_produce_thermal_camera_check/": {
+  "hash": "eadbecd7c2b93d2c",
+  "changed": "2026-10-01",
+  "t": "2cd028fbed16dd26"
  },
  "/solutions/sx_seed_priming_heat_stage/": {
   "hash": "74ef898ab5cb74bf",
@@ -21155,6 +21205,16 @@
   "hash": "7aa2ffbeb784d68b",
   "changed": "2026-12-14",
   "t": "a1576a1604390b8e"
+ },
+ "/solutions/sx_sowing_date_shift/": {
+  "hash": "ed48ad5a22b9edae",
+  "changed": "2026-10-01",
+  "t": "c3de7b80eca631a2"
+ },
+ "/solutions/sx_worker_cold_drink_ice_slurry/": {
+  "hash": "61ab7bfdd992a978",
+  "changed": "2026-10-01",
+  "t": "7e55688a616d10f6"
  },
  "/solutions/system_ac_commissioning_controls/": {
   "hash": "8aba6cebdf1e3ab7",

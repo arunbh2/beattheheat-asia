@@ -5,11 +5,11 @@ updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
-> 137 ways to protect people from extreme heat: passive cooling, active cooling, and the plans, rules and money that make it last, with evidence, costs and what each depends on.
+> 148 ways to protect people from extreme heat: passive cooling, active cooling, and the plans, rules and money that make it last, with evidence, costs and what each depends on.
 
 What works, and how sure are we?
 
-137 ways to protect people, each with its evidence, cost and limits.
+148 ways to protect people, each with its evidence, cost and limits.
 
 **Read first:** [Combinations that work together](#packages) · [Blind spots](#blind-spots)
 
@@ -19,7 +19,7 @@ What works, and how sure are we?
 
 Solutions library
 
-# 137 ways to protect people
+# 148 ways to protect people
 from heat, and what each needs.
 
 Passive cooling, active cooling, and the plans, rules and money that make protection last, gathered from around the world with a focus on South and Southeast Asia. Each one says how it works, whether it suits dry or humid heat, what it has done, what it costs, who acts and what could stop it.
@@ -37,7 +37,7 @@ Provision
 Shown as
 One provision at a time. Read from each record’s own wording. “Not yet assessed” lists records that do not mention the provision: silence is not a finding that it is missing. [What each provision means](https://beattheheat.asia/heat-health-and-equity/#taxonomy)
 
-137 solutions
+148 solutions
 
 **How to read this.** It is a rapid evidence map, not a ranking. The label on each solution is the strongest kind of evidence we found for it, not a score. A label describes the evidence, not how good the solution is. Most solutions have not been independently evaluated for health or income effects; each one says what is known, what is inferred and what is uncertain.
 
@@ -47,7 +47,7 @@ One provision at a time. Read from each record’s own wording. “Not yet asses
 
 **Watch: 131 ways to protect people** · 0:35 · narrated, captions in the picture
 
-## Solutions 1 to 24 of 137
+## Solutions 1 to 24 of 148
 
 - [Solar-reflective roof coatings](https://beattheheat.asia/solutions/passive_cool_roof_coating/)
 
@@ -333,7 +333,7 @@ New ideas, labelled honestly by how far they have got.
 - Design concept **Cooling finance for informal food vendors** (2026 announcement). Funded project design; deployment and results not verified in announcement. Watch for: Worker agency, demand, food safety, maintenance, trigger failure and repayment affordability. [ClimateWorks extreme-heat grantee announcement ](https://www.climateworks.org/blog/meet-the-grantees-from-our-global-call-for-extreme-heat-solutions/)
 - Design concept **Participatory structural heat adaptation trial** (Listed ongoing at October 2026 check; start date not verified). Trial design officially listed; recruitment or installed intervention status not established here. Watch for: Confirm registration, dates, protocol, measured outcomes and adverse-event reporting before changing label. [SHAPES structural adaptation trial ](https://www.aku.edu/mrtc-pk/research/Pages/Projects/Structural-Heat-Adaptation.aspx)
 
-## Every solution, A to Z 137
+## Every solution, A to Z 148
 
 Each name opens the solution’s own page. [Browse them page by page](https://beattheheat.asia/solutions/all/), with a short description of each. To see how measures can sit side by side in one setting, [explore measures that work together](https://beattheheat.asia/solutions/together/), starting with schools.
 
@@ -342,6 +342,7 @@ Each name opens the solution’s own page. [Browse them page by page](https://be
 - [Accountable heat officer or cross-departmental coordinator](https://beattheheat.asia/solutions/nonphysical_heat_coordinator/)
 - [All-cause and excess-mortality analysis for heat attribution](https://beattheheat.asia/solutions/nonphysical_excess_mortality/)
 - [Artificial shade shelters for livestock](https://beattheheat.asia/solutions/passive_livestock_shade_structures/)
+- [Betaine in the feed of heat-stressed poultry](https://beattheheat.asia/solutions/sx_poultry_betaine_feed/)
 - [Bio-based phase-change thermal storage in wall panels (emerging)](https://beattheheat.asia/solutions/passive_bio_pcm_wall/)
 - [Blue-green river corridors and naturalised drainage landscapes](https://beattheheat.asia/solutions/passive_bluegreen_corridors/)
 - [Brick-and-wet-sand zero-energy produce chamber](https://beattheheat.asia/solutions/passive_brick_evaporative_chamber/)
@@ -372,6 +373,7 @@ Each name opens the solution’s own page. [Browse them page by page](https://be
 - [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/active_bldc_ceiling_fan/)
 - [Efficient DC table/pedestal fans, including solar-home-system operation](https://beattheheat.asia/solutions/active_dc_table_pedestal_fan/)
 - [Efficient variable-speed/inverter room air conditioner](https://beattheheat.asia/solutions/active_efficient_inverter_room_ac/)
+- [Electric cooking in institutional and commercial kitchens to reduce cooks' heat exposure](https://beattheheat.asia/solutions/sx_kitchen_electric_cooking/)
 - [Enforceable occupational heat-protection duties](https://beattheheat.asia/solutions/nonphysical_occupational_standard/)
 - [Engineered or plastered bamboo wall assembly](https://beattheheat.asia/solutions/passive_bamboo_wall/)
 - [Exterior fabric roller screens](https://beattheheat.asia/solutions/passive_external_fabric_screens/)
@@ -390,14 +392,17 @@ Each name opens the solution’s own page. [Browse them page by page](https://be
 - [Heat-triggered cash outside an insurance contract](https://beattheheat.asia/solutions/nonphysical_noninsurance_cash/)
 - [Heat-vulnerability mapping linked to beneficiary targeting](https://beattheheat.asia/solutions/nonphysical_vulnerability_targeting/)
 - [Heatwave grid-readiness planning and emergency resource coordination](https://beattheheat.asia/solutions/system_heatwave_grid_readiness/)
+- [Ice slurry or cold drinks for workers in the heat](https://beattheheat.asia/solutions/sx_worker_cold_drink_ice_slurry/)
 - [Ice thermal storage for cooling](https://beattheheat.asia/solutions/system_ice_thermal_storage/)
 - [Independent over-roof shade, including ventilated PV shade](https://beattheheat.asia/solutions/passive_independent_roof_shade/)
 - [Independent service audits and corrective-action review](https://beattheheat.asia/solutions/nonphysical_independent_service_audit/)
 - [Indirect/dew-point evaporative cooling](https://beattheheat.asia/solutions/active_indirect_evaporative_cooler/)
 - [Indoor temperature and humidity monitoring linked to an action protocol](https://beattheheat.asia/solutions/system_indoor_heat_monitoring_action/)
+- [Insulated boxes with ice packs for produce sent by parcel](https://beattheheat.asia/solutions/sx_produce_ice_pack_shipping/)
 - [Integrated dehumidification with separate sensible cooling](https://beattheheat.asia/solutions/active_decoupled_latent_sensible_cooling/)
 - [Leak prevention, refrigerant recovery and end-of-life management](https://beattheheat.asia/solutions/system_refrigerant_service_recovery/)
 - [Locally calibrated impact-based heat-warning triggers](https://beattheheat.asia/solutions/nonphysical_impact_based_warning/)
+- [Low-cost thermal camera checks of produce cooling and cold storage](https://beattheheat.asia/solutions/sx_produce_thermal_camera_check/)
 - [Low-emissivity radiant barrier beneath roof or ceiling](https://beattheheat.asia/solutions/passive_radiant_barrier/)
 - [Mechanically cooled worker rest shelter](https://beattheheat.asia/solutions/active_cooled_worker_rest_shelter/)
 - [Minimum energy performance standards for cooling appliances](https://beattheheat.asia/solutions/system_minimum_energy_performance_standards/)
@@ -411,12 +416,14 @@ Each name opens the solution’s own page. [Browse them page by page](https://be
 - [On-site cold-water immersion for exertional heat stroke](https://beattheheat.asia/solutions/sx_onsite_cold_water_immersion/)
 - [Operable exterior shutters](https://beattheheat.asia/solutions/passive_external_shutters/)
 - [Organic residue mulch for cooler crop root zones](https://beattheheat.asia/solutions/passive_organic_soil_mulch/)
+- [Overhead sprinkler or mist cooling of orchard canopies during heatwaves](https://beattheheat.asia/solutions/sx_orchard_canopy_cooling/)
 - [Paid rest, shade and drinking-water protocols](https://beattheheat.asia/solutions/nonphysical_paid_recovery/)
 - [Parametric heat insurance for income shocks](https://beattheheat.asia/solutions/nonphysical_parametric_heat_insurance/)
 - [Passive radiative-cooling film or laminate (emerging)](https://beattheheat.asia/solutions/passive_radiative_film/)
 - [PCM or ice-pack cooling vest](https://beattheheat.asia/solutions/active_pcm_ice_vest/)
 - [Permeable pavements retaining rainfall for evaporative surface cooling](https://beattheheat.asia/solutions/passive_permeable_pavements/)
 - [Pooled pre-arranged finance for heat action](https://beattheheat.asia/solutions/nonphysical_pooled_risk_finance/)
+- [Portable refrigerant-based cooling where cold-water immersion is not possible](https://beattheheat.asia/solutions/sx_field_refrigerant_cooling_device/)
 - [Powered direct evaporative air cooler](https://beattheheat.asia/solutions/active_direct_evaporative_cooler/)
 - [Pre-agreed heat anticipatory action and forecast finance](https://beattheheat.asia/solutions/nonphysical_forecast_based_finance/)
 - [Pre-cool fresh produce to remove field heat](https://beattheheat.asia/solutions/sx_produce_precooling/)
@@ -428,13 +435,16 @@ Each name opens the solution’s own page. [Browse them page by page](https://be
 - [Public shade structures, sails and market/queue canopies](https://beattheheat.asia/solutions/passive_public_shade_structures/)
 - [Raised-floor buildings and open breezeways](https://beattheheat.asia/solutions/passive_elevated_breezeway/)
 - [Recognise heat in disaster-funding rules and eligibility](https://beattheheat.asia/solutions/nonphysical_disaster_law_fund_access/)
+- [Recovery cooling between tasks for workers in heavy protective clothing](https://beattheheat.asia/solutions/sx_ppe_recovery_cooling/)
 - [Reduce financial barriers to heat-related care](https://beattheheat.asia/solutions/nonphysical_financial_access_to_care/)
 - [Reflective cool pavements with pedestrian radiation screening](https://beattheheat.asia/solutions/passive_reflective_pavements/)
+- [Reflective mineral particle films (such as kaolin) on fruit crops](https://beattheheat.asia/solutions/sx_crop_particle_film/)
 - [Reflective single-ply roof membranes](https://beattheheat.asia/solutions/passive_cool_roof_membrane/)
 - [Reschedule work and reduce peak-heat task exposure](https://beattheheat.asia/solutions/nonphysical_workhour_changes/)
 - [Resilient power for health-facility cooling and cold-chain loads](https://beattheheat.asia/solutions/system_health_critical_power/)
 - [Retain or restore urban lakes and ponds with climate screening](https://beattheheat.asia/solutions/passive_urban_waterbodies/)
 - [Roof pond with intermittent water refresh (low-energy hybrid)](https://beattheheat.asia/solutions/passive_low_energy_roof_pond/)
+- [Rumen bolus sensors to detect heat stress in individual dairy cows](https://beattheheat.asia/solutions/sx_dairy_rumen_bolus_monitoring/)
 - [Scale up existing social protection for heat risk](https://beattheheat.asia/solutions/nonphysical_shock_responsive_social_protection/)
 - [School heat operating plans, water access and escalation](https://beattheheat.asia/solutions/nonphysical_school_heat_operations/)
 - [Schoolyard greening, depaving and shade as a coordinated retrofit](https://beattheheat.asia/solutions/passive_schoolyard_greening/)
@@ -444,6 +454,7 @@ Each name opens the solution’s own page. [Browse them page by page](https://be
 - [Shade-tree agroforestry for crops](https://beattheheat.asia/solutions/passive_crop_agroforestry/)
 - [Shaded thermal mass with a heat-rejection strategy](https://beattheheat.asia/solutions/passive_thermal_mass/)
 - [Shared solar-powered food cold rooms](https://beattheheat.asia/solutions/active_solar_community_cold_room/)
+- [Shift sowing dates so the crop's sensitive stage avoids the hottest weeks](https://beattheheat.asia/solutions/sx_sowing_date_shift/)
 - [Silvopasture: trees integrated with grazing livestock](https://beattheheat.asia/solutions/passive_silvopasture/)
 - [Skin wetting instead of electric fans in very hot, dry heat](https://beattheheat.asia/solutions/sx_skin_wetting_dry_heat/)
 - [Solar-control low-e glazing and secondary-glazing retrofits](https://beattheheat.asia/solutions/passive_low_e_secondary_glazing/)

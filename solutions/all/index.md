@@ -1,15 +1,15 @@
 ---
-title: "Every solution, page 1 of 6"
+title: "Every solution, page 1 of 7"
 url: https://beattheheat.asia/solutions/all/
-updated: 2026-10-01
+updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
-> Solutions library directory, page 1 of 6: each solution with its kind, the heat it suits, its evidence label and a one-line description.
+> Solutions library directory, page 1 of 7: each solution with its kind, the heat it suits, its evidence label and a one-line description.
 
 [Solutions library](https://beattheheat.asia/solutions/)
 
-# Every solution, page 1 of 6
+# Every solution, page 1 of 7
 
 In the library’s order: passive cooling, active cooling, plans, work and money, then practices and operations. To search and filter, use the [solutions library](https://beattheheat.asia/solutions/).
 

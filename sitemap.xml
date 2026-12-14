@@ -734,6 +734,7 @@
   <url><loc>https://beattheheat.asia/solutions/all/4/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/solutions/all/5/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/solutions/all/6/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://beattheheat.asia/solutions/all/7/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/solutions/nonphysical_acclimatisation/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/solutions/nonphysical_basis_risk_fallback/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/solutions/nonphysical_clinic_readiness/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
@@ -828,12 +829,23 @@
   <url><loc>https://beattheheat.asia/solutions/passive_ventilated_double_roof/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/solutions/passive_windcatcher/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/solutions/passive_window_area_orientation/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://beattheheat.asia/solutions/sx_crop_particle_film/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://beattheheat.asia/solutions/sx_dairy_rumen_bolus_monitoring/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/solutions/sx_dairy_sprinkler_fan_cooling/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://beattheheat.asia/solutions/sx_field_refrigerant_cooling_device/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://beattheheat.asia/solutions/sx_kitchen_electric_cooking/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/solutions/sx_livestock_feeding_time/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/solutions/sx_onsite_cold_water_immersion/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://beattheheat.asia/solutions/sx_orchard_canopy_cooling/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://beattheheat.asia/solutions/sx_poultry_betaine_feed/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://beattheheat.asia/solutions/sx_ppe_recovery_cooling/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://beattheheat.asia/solutions/sx_produce_ice_pack_shipping/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/solutions/sx_produce_precooling/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://beattheheat.asia/solutions/sx_produce_thermal_camera_check/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/solutions/sx_seed_priming_heat_stage/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/solutions/sx_skin_wetting_dry_heat/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://beattheheat.asia/solutions/sx_sowing_date_shift/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
+  <url><loc>https://beattheheat.asia/solutions/sx_worker_cold_drink_ice_slurry/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/solutions/system_ac_commissioning_controls/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/solutions/system_appliance_energy_labels/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>
   <url><loc>https://beattheheat.asia/solutions/system_building_energy_codes/</loc><lastmod>2026-12-14</lastmod><priority>0.7</priority></url>

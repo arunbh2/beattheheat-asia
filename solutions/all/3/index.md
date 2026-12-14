@@ -1,15 +1,15 @@
 ---
-title: "Every solution, page 3 of 6"
+title: "Every solution, page 3 of 7"
 url: https://beattheheat.asia/solutions/all/3/
-updated: 2026-10-01
+updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
-> Solutions library directory, page 3 of 6: each solution with its kind, the heat it suits, its evidence label and a one-line description.
+> Solutions library directory, page 3 of 7: each solution with its kind, the heat it suits, its evidence label and a one-line description.
 
 [Solutions library](https://beattheheat.asia/solutions/)
 
-# Every solution, page 3 of 6
+# Every solution, page 3 of 7
 
 In the library’s order: passive cooling, active cooling, plans, work and money, then practices and operations. To search and filter, use the [solutions library](https://beattheheat.asia/solutions/).
 
@@ -36,6 +36,18 @@ A porous shading cover reduces incoming solar radiation while allowing air excha
 Passive coolingDry and humid heatMeasured in a study
 
 A cover of organic residues shades and buffers the soil surface, altering soil temperature and moisture exchange.
+
+- [Reflective mineral particle films (such as kaolin) on fruit crops](https://beattheheat.asia/solutions/sx_crop_particle_film/)
+
+Passive coolingDry heatMeasured in a study
+
+Spray a fine white mineral film, such as kaolin clay, on leaves and fruit before and during the hottest weeks.
+
+- [Insulated boxes with ice packs for produce sent by parcel](https://beattheheat.asia/solutions/sx_produce_ice_pack_shipping/)
+
+Passive coolingHumid heatMeasured in a study
+
+Ship pre-cooled fresh produce in insulated foam boxes with enough ice packs for the journey, choosing the pre-cooling temperature and the number of packs to…
 
 - [Efficient BLDC ceiling fans](https://beattheheat.asia/solutions/active_bldc_ceiling_fan/)
 
@@ -144,18 +156,6 @@ PV electricity runs a refrigeration compressor directly; integrated cold storage
 Active coolingDry and humid heatReported, not evaluated
 
 Solar electricity supplies compressor-based cooling in insulated storage.
-
-- [Validated cold transport: freeze-preventive vaccine carriers](https://beattheheat.asia/solutions/system_freeze_preventive_transport/)
-
-Active coolingDry and humid heatMeasured in a study
-
-Insulation and a thermal-buffer liner separate vaccines from frozen packs, reducing accidental freezing while maintaining a transport cold chain.
-
-- [Resilient power for health-facility cooling and cold-chain loads](https://beattheheat.asia/solutions/system_health_critical_power/)
-
-Active coolingDry and humid heatReported, not evaluated
-
-Solar and suitably designed backup supply can support essential electrical loads during unreliable power.
 
 ---
 Human edition: https://beattheheat.asia/solutions/all/3/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

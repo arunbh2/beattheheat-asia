@@ -11,18 +11,25 @@
     {
      "k": "does",
      "source": "sx-avocado-canopy-2022",
-     "shown": true,
-     "reread": "agrees",
-     "quotes_missing": [],
+     "shown": false,
+     "reread": "differs: check by hand",
+     "quotes_missing": [
+      "sprinkler-based canopy cooling method that uses the existing pressurized irrigation system"
+     ],
      "numbers_missing": []
     },
     {
      "k": "outcome",
      "source": "sx-avocado-canopy-2022",
      "shown": false,
-     "reread": "agrees",
-     "quotes_missing": [],
-     "numbers_missing": []
+     "reread": "differs: check by hand",
+     "quotes_missing": [
+      "reduced leaf temperatures by approximately 10 °C",
+      "drought stress and increasing yields"
+     ],
+     "numbers_missing": [
+      "10"
+     ]
     },
     {
      "k": "outcome",
@@ -109,28 +116,17 @@
     {
      "k": "does",
      "source": "sx-broiler-betaine-cyclic",
-     "shown": false,
-     "reread": "differs: check by hand",
-     "quotes_missing": [
-      "Cyclic HS was applied from day 25 to 41 at 32 ± 1°C for 6 h daily"
-     ],
-     "numbers_missing": [
-      "768",
-      "32",
-      "25",
-      "41"
-     ]
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
     },
     {
      "k": "outcome",
      "source": "sx-broiler-betaine-cyclic",
-     "shown": false,
-     "reread": "differs: check by hand",
-     "quotes_missing": [
-      "improved BWG and feed conversion ratio",
-      "mortality did not differ significantly among dietary treatments",
-      "higher betaine supplementation provided no additional benefit"
-     ],
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
      "numbers_missing": []
     },
     {
@@ -150,26 +146,18 @@
     {
      "k": "does",
      "source": "sx-firefighter-recovery",
-     "shown": false,
-     "reread": "differs: check by hand",
-     "quotes_missing": [
-      "Recovery involved removal of protective clothing",
-      "cool-forearm immersion/ice packs, misting-fan"
-     ],
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
      "numbers_missing": []
     },
     {
      "k": "outcome",
      "source": "sx-firefighter-recovery",
-     "shown": false,
-     "reread": "differs: check by hand",
-     "quotes_missing": [
-      "14 firefighters",
-      "need to be extended to field conditions"
-     ],
-     "numbers_missing": [
-      "14"
-     ]
+     "shown": true,
+     "reread": "agrees",
+     "quotes_missing": [],
+     "numbers_missing": []
     }
    ]
   }

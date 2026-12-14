@@ -240,7 +240,7 @@ The interactive map is at https://beattheheat.asia/ and needs JavaScript. The li
 
 ## Everything the site covers: what helps
 
-- [137 solutions](https://beattheheat.asia/solutions/index.md): each with an evidence label
+- [148 solutions](https://beattheheat.asia/solutions/index.md): each with an evidence label
 - [147 heat action plans](https://beattheheat.asia/resources/heat-action-plans/india/index.md): verified, from India
 - [5 planning tools](https://beattheheat.asia/guide/index.md): from a week in the heat to a plan of your own
 
