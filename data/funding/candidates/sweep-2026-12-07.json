@@ -1,0 +1,928 @@
+{
+ "about": "Leads from the heat network sweep (tools/opportunities-sweep.js). Leads for review, never published records; fetched text is untrusted data.",
+ "cycle": "2026-12-07",
+ "orgs": {
+  "acre": [
+   {
+    "url": "https://acreafrica.com/finance-administration-associate/",
+    "title": "Finance & Administration Associate",
+    "link_text": "Finance & Administration Associate",
+    "from": "https://acreafrica.com/careers/",
+    "heat": [],
+    "related": [
+     "social protection",
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "sability Cover Climate Risk Solutions Advanced Climate Index Ecosystem & Environmental Risk Energy & Infrastructure Protection Financial & Credit Risk Health & Social Protection Digital Innovations Marketplace TARA Training Hub Careers Blog & News Resource Center Gallery Home About Us Regional Offices Tanzania Rwanda Zambia Nigeria Zim"
+   },
+   {
+    "url": "https://acreafrica.com/regional-manager-francophone-region/",
+    "title": "Regional Manager, Francophone Region",
+    "link_text": "Regional Manager, Francophone Region",
+    "from": "https://acreafrica.com/careers/",
+    "heat": [],
+    "related": [
+     "social protection",
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "sability Cover Climate Risk Solutions Advanced Climate Index Ecosystem & Environmental Risk Energy & Infrastructure Protection Financial & Credit Risk Health & Social Protection Digital Innovations Marketplace TARA Training Hub Careers Blog & News Resource Center Gallery Home About Us Regional Offices Tanzania Rwanda Zambia Nigeria Zim"
+   },
+   {
+    "url": "https://acreafrica.com/project-implementation-delivery-manager/",
+    "title": "Project Implementation & Delivery Manager",
+    "link_text": "Project Implementation & Delivery Manager",
+    "from": "https://acreafrica.com/careers/",
+    "heat": [],
+    "related": [
+     "social protection",
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "sability Cover Climate Risk Solutions Advanced Climate Index Ecosystem & Environmental Risk Energy & Infrastructure Protection Financial & Credit Risk Health & Social Protection Digital Innovations Marketplace TARA Training Hub Careers Blog & News Resource Center Gallery Home About Us Regional Offices Tanzania Rwanda Zambia Nigeria Zim"
+   }
+  ],
+  "adb": [
+   {
+    "url": "https://www.adb.org/work-with-us/careers/internship-program",
+    "title": "ADB Internship Program",
+    "link_text": "Internship Program",
+    "from": "https://www.adb.org/work-with-us",
+    "heat": [],
+    "related": [
+     "disaster risk"
+    ],
+    "deadline_text": "apply by 16 March 2026",
+    "evidence": "s Asia Pacific Tax Hub ADB and Civil Society Development Asia ADB Blogs ADB Data Library Topics Agriculture and Food Security Climate Change Digital Technology Disaster Risk Management Education Energy Environment Finance Sector Fragility and Vulnerability Gender Equality Governance Health Markets Development and Public-Private Par"
+   },
+   {
+    "url": "https://www.adb.org/careers/261060",
+    "title": "Associate Procurement Officer",
+    "link_text": "Associate Procurement Officer / 261060",
+    "from": "https://www.adb.org/work-with-us/careers",
+    "heat": [],
+    "related": [
+     "disaster risk"
+    ],
+    "deadline_text": "Closing Date Thursday, December 10, 2026",
+    "evidence": "s Asia Pacific Tax Hub ADB and Civil Society Development Asia ADB Blogs ADB Data Library Topics Agriculture and Food Security Climate Change Digital Technology Disaster Risk Management Education Energy Environment Finance Sector Fragility and Vulnerability Gender Equality Governance Health Markets Development and Public-Private Par"
+   },
+   {
+    "url": "https://www.adb.org/careers/260789",
+    "title": "Retirement Benefits Analyst",
+    "link_text": "Retirement Benefits Analyst / 260789",
+    "from": "https://www.adb.org/work-with-us/careers",
+    "heat": [],
+    "related": [
+     "disaster risk"
+    ],
+    "deadline_text": "Closing Date Friday, December 11, 2026",
+    "evidence": "s Asia Pacific Tax Hub ADB and Civil Society Development Asia ADB Blogs ADB Data Library Topics Agriculture and Food Security Climate Change Digital Technology Disaster Risk Management Education Energy Environment Finance Sector Fragility and Vulnerability Gender Equality Governance Health Markets Development and Public-Private Par"
+   },
+   {
+    "url": "https://www.adb.org/careers/261114",
+    "title": "Project Analyst",
+    "link_text": "Project Analyst / 261114",
+    "from": "https://www.adb.org/work-with-us/careers",
+    "heat": [],
+    "related": [
+     "disaster risk"
+    ],
+    "deadline_text": "Closing Date Tuesday, December 15, 2026",
+    "evidence": "s Asia Pacific Tax Hub ADB and Civil Society Development Asia ADB Blogs ADB Data Library Topics Agriculture and Food Security Climate Change Digital Technology Disaster Risk Management Education Energy Environment Finance Sector Fragility and Vulnerability Gender Equality Governance Health Markets Development and Public-Private Par"
+   },
+   {
+    "url": "https://www.adb.org/careers/261096",
+    "title": "Associate Project Officer",
+    "link_text": "Associate Project Officer / 261096",
+    "from": "https://www.adb.org/work-with-us/careers",
+    "heat": [],
+    "related": [
+     "disaster risk"
+    ],
+    "deadline_text": "Closing Date Tuesday, December 15, 2026",
+    "evidence": "s Asia Pacific Tax Hub ADB and Civil Society Development Asia ADB Blogs ADB Data Library Topics Agriculture and Food Security Climate Change Digital Technology Disaster Risk Management Education Energy Environment Finance Sector Fragility and Vulnerability Gender Equality Governance Health Markets Development and Public-Private Par"
+   },
+   {
+    "url": "https://www.adb.org/work-with-us/careers/internship-program",
+    "title": "ADB Internship Program",
+    "link_text": "Internship",
+    "from": "https://www.adb.org/work-with-us/careers",
+    "heat": [],
+    "related": [
+     "disaster risk"
+    ],
+    "deadline_text": "apply by 16 March 2026",
+    "evidence": "s Asia Pacific Tax Hub ADB and Civil Society Development Asia ADB Blogs ADB Data Library Topics Agriculture and Food Security Climate Change Digital Technology Disaster Risk Management Education Energy Environment Finance Sector Fragility and Vulnerability Gender Equality Governance Health Markets Development and Public-Private Par"
+   },
+   {
+    "url": "https://www.adb.org/work-with-us/careers/adb-visiting-fellow-program",
+    "title": "ADB Visiting Fellow Program",
+    "link_text": "Visiting Fellow",
+    "from": "https://www.adb.org/work-with-us/careers",
+    "heat": [],
+    "related": [
+     "disaster risk"
+    ],
+    "deadline_text": null,
+    "evidence": "s Asia Pacific Tax Hub ADB and Civil Society Development Asia ADB Blogs ADB Data Library Topics Agriculture and Food Security Climate Change Digital Technology Disaster Risk Management Education Energy Environment Finance Sector Fragility and Vulnerability Gender Equality Governance Health Markets Development and Public-Private Par"
+   },
+   {
+    "url": "https://www.adb.org/careers/261092",
+    "title": "Advisor",
+    "link_text": "Advisor / 261092",
+    "from": "https://www.adb.org/work-with-us/careers/current-opportunities",
+    "heat": [],
+    "related": [
+     "disaster risk"
+    ],
+    "deadline_text": "Closing Date Tuesday, January 5, 2027",
+    "evidence": "s Asia Pacific Tax Hub ADB and Civil Society Development Asia ADB Blogs ADB Data Library Topics Agriculture and Food Security Climate Change Digital Technology Disaster Risk Management Education Energy Environment Finance Sector Fragility and Vulnerability Gender Equality Governance Health Markets Development and Public-Private Par"
+   },
+   {
+    "url": "https://www.adb.org/careers/261117",
+    "title": "Senior Regional Cooperation Specialist",
+    "link_text": "Senior Regional Cooperation Specialist / 261117",
+    "from": "https://www.adb.org/work-with-us/careers/current-opportunities",
+    "heat": [],
+    "related": [
+     "disaster risk"
+    ],
+    "deadline_text": "Closing Date Thursday, December 17, 2026",
+    "evidence": "s Asia Pacific Tax Hub ADB and Civil Society Development Asia ADB Blogs ADB Data Library Topics Agriculture and Food Security Climate Change Digital Technology Disaster Risk Management Education Energy Environment Finance Sector Fragility and Vulnerability Gender Equality Governance Health Markets Development and Public-Private Par"
+   },
+   {
+    "url": "https://www.adb.org/careers/261141",
+    "title": "Human Resource Specialist",
+    "link_text": "Human Resource Specialist / 261141",
+    "from": "https://www.adb.org/work-with-us/careers/current-opportunities",
+    "heat": [],
+    "related": [
+     "disaster risk"
+    ],
+    "deadline_text": "Closing Date Thursday, December 17, 2026",
+    "evidence": "s Asia Pacific Tax Hub ADB and Civil Society Development Asia ADB Blogs ADB Data Library Topics Agriculture and Food Security Climate Change Digital Technology Disaster Risk Management Education Energy Environment Finance Sector Fragility and Vulnerability Gender Equality Governance Health Markets Development and Public-Private Par"
+   },
+   {
+    "url": "https://www.adb.org/careers/261145",
+    "title": "Senior Planning and Policy Specialist",
+    "link_text": "Senior Planning and Policy Specialist / 261145",
+    "from": "https://www.adb.org/work-with-us/careers/current-opportunities",
+    "heat": [],
+    "related": [
+     "disaster risk"
+    ],
+    "deadline_text": "Closing Date Thursday, December 17, 2026",
+    "evidence": "s Asia Pacific Tax Hub ADB and Civil Society Development Asia ADB Blogs ADB Data Library Topics Agriculture and Food Security Climate Change Digital Technology Disaster Risk Management Education Energy Environment Finance Sector Fragility and Vulnerability Gender Equality Governance Health Markets Development and Public-Private Par"
+   },
+   {
+    "url": "https://www.adb.org/careers/261148",
+    "title": "Remedial Management Specialist",
+    "link_text": "Remedial Management Specialist / 261148",
+    "from": "https://www.adb.org/work-with-us/careers/current-opportunities",
+    "heat": [],
+    "related": [
+     "disaster risk"
+    ],
+    "deadline_text": "Closing Date Friday, December 18, 2026",
+    "evidence": "s Asia Pacific Tax Hub ADB and Civil Society Development Asia ADB Blogs ADB Data Library Topics Agriculture and Food Security Climate Change Digital Technology Disaster Risk Management Education Energy Environment Finance Sector Fragility and Vulnerability Gender Equality Governance Health Markets Development and Public-Private Par"
+   },
+   {
+    "url": "https://www.adb.org/careers/261147",
+    "title": "Risk Management Specialist",
+    "link_text": "Risk Management Specialist / 261147",
+    "from": "https://www.adb.org/work-with-us/careers/current-opportunities",
+    "heat": [],
+    "related": [
+     "disaster risk"
+    ],
+    "deadline_text": "Closing Date Monday, January 4, 2027",
+    "evidence": "s Asia Pacific Tax Hub ADB and Civil Society Development Asia ADB Blogs ADB Data Library Topics Agriculture and Food Security Climate Change Digital Technology Disaster Risk Management Education Energy Environment Finance Sector Fragility and Vulnerability Gender Equality Governance Health Markets Development and Public-Private Par"
+   },
+   {
+    "url": "https://www.adb.org/careers/261129",
+    "title": "Transaction Support Officer",
+    "link_text": "Transaction Support Officer / 261129",
+    "from": "https://www.adb.org/work-with-us/careers/current-opportunities",
+    "heat": [],
+    "related": [
+     "disaster risk"
+    ],
+    "deadline_text": "Closing Date Wednesday, December 16, 2026",
+    "evidence": "s Asia Pacific Tax Hub ADB and Civil Society Development Asia ADB Blogs ADB Data Library Topics Agriculture and Food Security Climate Change Digital Technology Disaster Risk Management Education Energy Environment Finance Sector Fragility and Vulnerability Gender Equality Governance Health Markets Development and Public-Private Par"
+   }
+  ],
+  "bureauofenergyefficiency": [
+   {
+    "url": "https://beeindia.gov.in/show_content.php?lang=1&level=0&ls_id=912&lid=745",
+    "title": "Web Information Manager",
+    "link_text": "Web Information Manager",
+    "from": "https://beeindia.gov.in/index.php",
+    "heat": [
+     "space cooling"
+    ],
+    "related": [
+     "energy efficiency"
+    ],
+    "deadline_text": "Deadline for Submission of RCO Compliance for FY 2024 25 till 31st Oct 2025",
+    "evidence": ") , opens in a new window Humara Pran Urja Sanrakshan Submenu: Humara Pran Urja Sanrakshan Humara Pran Urja Sanrakshan (JPG, 123.68 KB) , opens in a new window Space Cooling #RaiseItBy1Degree (24 Degrees) Submenu: Space Cooling #RaiseItBy1Degree (24 Degrees) Every 1 degree increase in AC temperature saves 6% electricity, which mean"
+   }
+  ],
+  "clasp": [
+   {
+    "url": "https://www.clasp.ngo/associate-india-program/",
+    "title": "Associates (2 Positions), India Program",
+    "link_text": "Associates (2 Positions) India CLASP seeks Program Associates to help plan and execute our portfolio of energy efficiency programs and projects in India.",
+    "from": "https://www.clasp.ngo/careers/",
+    "heat": [],
+    "related": [
+     "climate adaptation",
+     "energy efficiency"
+    ],
+    "deadline_text": null,
+    "evidence": "Associates (2 Positions), India Program - CLASP CLASP Skip to navigation [n] Skip to content [c] Skip to footer [f] Menu Impact Areas of Focus Agriculture Climate Adaptation Climate Mitigation Energy Access Equity Green Jobs & Livelihoods Health Humanitarian Aid Pollution & Waste Programs The Clean Lighting Coalition Efficiency for"
+   }
+  ],
+  "descartes": [
+   {
+    "url": "https://careers.descartesunderwriting.com/jobs/8544219-data-scientist-intern",
+    "title": "Data Scientist - Intern",
+    "link_text": "Underwriting Paris, FR Data Scientist - Intern",
+    "from": "https://descartesunderwriting.com/careers",
+    "heat": [],
+    "related": [
+     "climate resilience",
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "tists and engineers from world-class institutions and research labs; Real Impact : Join a company with a true purpose and directly contribute to solving global climate resilience challenges using cutting-edge data; Dynamic Culture : Thrive in a collaborative, fast-growing scale-up driven by our core value of diversity and openness acros"
+   },
+   {
+    "url": "https://careers.descartesunderwriting.com/jobs/8508673-head-of-americas",
+    "title": "Head of Americas",
+    "link_text": "Business Development US Head of Americas",
+    "from": "https://descartesunderwriting.com/careers",
+    "heat": [],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "rtes is a corporate insurance group for worldwide companies and institutions. Descartes was born from a conviction that the growing complexity of corporate and climate risks demands a new approach to insurance. At the forefront of AI and Data analysis, Descartes utilises cutting-edge technology combined with a new generation of da"
+   }
+  ],
+  "escap": [
+   {
+    "url": "https://www.unescap.org/jobs/internships",
+    "title": "Careers",
+    "link_text": "Internship Opportunities",
+    "from": "https://www.unescap.org/jobs",
+    "heat": [],
+    "related": [
+     "social protection",
+     "disaster risk"
+    ],
+    "deadline_text": "Deadline: 17 December 2026",
+    "evidence": "-Pacific SDG Gateway Asia-Pacific SDG Partnership (with ADB and UNDP) Database of Agreements related to International Road Transport Risk and Resilience Portal Social Protection Online Toolbox Trade Intelligence and Negotiation Adviser (TINA) Urban SDG Knowledge Platform More ESCAP websites Contact us Contact us The United Nations Buil"
+   },
+   {
+    "url": "https://www.unescap.org/procurement/expression-of-interest",
+    "title": "Procurement",
+    "link_text": "Expression of Interest",
+    "from": "https://www.unescap.org/procurement",
+    "heat": [],
+    "related": [
+     "social protection",
+     "disaster risk"
+    ],
+    "deadline_text": null,
+    "evidence": "-Pacific SDG Gateway Asia-Pacific SDG Partnership (with ADB and UNDP) Database of Agreements related to International Road Transport Risk and Resilience Portal Social Protection Online Toolbox Trade Intelligence and Negotiation Adviser (TINA) Urban SDG Knowledge Platform More ESCAP websites Contact us Contact us The United Nations Buil"
+   }
+  ],
+  "ghhin": [
+   {
+    "url": "https://heathealth.info/resources/senior-heat-policy-fellow/",
+    "title": "Senior Heat Policy Fellow",
+    "link_text": "Senior Heat Policy Fellow",
+    "from": "https://heathealth.info/opportunities/",
+    "heat": [
+     "extreme heat",
+     "heat action",
+     "heat health",
+     "heat risk"
+    ],
+    "related": [],
+    "deadline_text": null,
+    "evidence": "in the Environment – Heat in Sports – Heat & COVID-19 Glossary Act & Advocate Public Health Advice Heat Policy & Planning Communicating Heat Risk Reporting on Extreme Heat Our Network About Us – Management Committee Partners Regional Hubs – South Asia – Southeast Asia Key Activities – Heat Governance – Global evidence for action"
+   },
+   {
+    "url": "https://heathealth.info/resources/plos-climate-call-for-submissions-on-heat-and-health/",
+    "title": "PLOS Climate: call for submissions on heat and health",
+    "link_text": "PLOS Climate: call for submissions on heat and health",
+    "from": "https://heathealth.info/opportunities/",
+    "heat": [
+     "extreme heat",
+     "heat health",
+     "heat resilience",
+     "heat risk",
+     "rising temperatures"
+    ],
+    "related": [
+     "early warning",
+     "occupational health"
+    ],
+    "deadline_text": null,
+    "evidence": "in the Environment – Heat in Sports – Heat & COVID-19 Glossary Act & Advocate Public Health Advice Heat Policy & Planning Communicating Heat Risk Reporting on Extreme Heat Our Network About Us – Management Committee Partners Regional Hubs – South Asia – Southeast Asia Key Activities – Heat Governance – Global evidence for action"
+   }
+  ],
+  "ghhinsea": [
+   {
+    "url": "https://heathealth.info/resources/senior-heat-policy-fellow/",
+    "title": "Senior Heat Policy Fellow",
+    "link_text": "Senior Heat Policy Fellow",
+    "from": "https://heathealth.info/opportunities/",
+    "heat": [
+     "extreme heat",
+     "heat action",
+     "heat health",
+     "heat risk"
+    ],
+    "related": [],
+    "deadline_text": null,
+    "evidence": "in the Environment – Heat in Sports – Heat & COVID-19 Glossary Act & Advocate Public Health Advice Heat Policy & Planning Communicating Heat Risk Reporting on Extreme Heat Our Network About Us – Management Committee Partners Regional Hubs – South Asia – Southeast Asia Key Activities – Heat Governance – Evidence Synthesis – Indoor"
+   },
+   {
+    "url": "https://heathealth.info/resources/plos-climate-call-for-submissions-on-heat-and-health/",
+    "title": "PLOS Climate: call for submissions on heat and health",
+    "link_text": "PLOS Climate: call for submissions on heat and health",
+    "from": "https://heathealth.info/opportunities/",
+    "heat": [
+     "extreme heat",
+     "heat health",
+     "heat resilience",
+     "heat risk",
+     "rising temperatures"
+    ],
+    "related": [
+     "early warning",
+     "occupational health"
+    ],
+    "deadline_text": null,
+    "evidence": "in the Environment – Heat in Sports – Heat & COVID-19 Glossary Act & Advocate Public Health Advice Heat Policy & Planning Communicating Heat Risk Reporting on Extreme Heat Our Network About Us – Management Committee Partners Regional Hubs – South Asia – Southeast Asia Key Activities – Heat Governance – Evidence Synthesis – Indoor"
+   }
+  ],
+  "idrc": [
+   {
+    "url": "https://idrc-crdi.ca/en/funding/idrc-invites-applications-john-g-bene-fellowship-2026",
+    "title": "IDRC invites applications for the John G. Bene Fellowship 2026",
+    "link_text": "IDRC invites applications for the John G. Bene Fellowship 2026",
+    "from": "https://idrc-crdi.ca/en/funding",
+    "heat": [],
+    "related": [
+     "nature-based solutions"
+    ],
+    "deadline_text": "Deadline Monday, November 30, 2026",
+    "evidence": "tems restoration and management including within fire prone, degraded or disputed landscapes. Linking the broader climate-food-inclusivity nexus, it emphasizes nature-based solutions and approaches that have the potential to drive transformative change for smallholder farmers, including youth, women, and Indigenous communities in developing"
+   },
+   {
+    "url": "https://idrc-crdi.ca/en/funding/call-concept-notes-socio-economic-impacts-artificial-intelligence-africa",
+    "title": "Call for concept notes: Socio-economic impacts of artificial intelligence in Africa",
+    "link_text": "Call for concept notes: Socio-economic impacts of artificial intelligence in Africa",
+    "from": "https://idrc-crdi.ca/en/funding",
+    "heat": [],
+    "related": [
+     "informal workers"
+    ],
+    "deadline_text": "Deadline Wednesday, September 17, 2025",
+    "evidence": "h should align with one or more of the following themes: Labour and Livelihoods: How AI is transforming labour markets and employment, especially for youth and informal workers. Productivity and Economic Transformation: The role of AI in reshaping sectors and supporting inclusive growth. Poverty and Inequality: Risks of exclusion and"
+   },
+   {
+    "url": "https://idrc-crdi.ca/en/funding/global-call-research-concept-notes-climate-smart-livestock-systems",
+    "title": "Global call for research concept notes: climate-smart livestock systems",
+    "link_text": "Global call for research concept notes: climate-smart livestock systems",
+    "from": "https://idrc-crdi.ca/en/funding",
+    "heat": [],
+    "related": [
+     "climate adaptation"
+    ],
+    "deadline_text": "Deadline Thursday, January 25, 2024",
+    "evidence": "(CSLS) in Africa. The focus of the fund will be to develop new climate-smart livestock technologies and business models to improve animal productivity, promote climate adaptation and lower emission intensity for smallholder livestock farmers in climatic hotspots in Africa. The CSLS programming will have two streams of research: climate-"
+   }
+  ],
+  "indianinstituteoftropica": [
+   {
+    "url": "https://www.tropmet.res.in/retired_scientists.php",
+    "title": "आईआईटीएम IITM",
+    "link_text": "Retired Scientist",
+    "from": "https://tropmet.res.in/Careers",
+    "heat": [],
+    "related": [
+     "early warning",
+     "air quality"
+    ],
+    "deadline_text": null,
+    "evidence": "roducts SAFAR Online Short and Medium Range Prediction System Seasonal Prediction System Extended Range Prediction Climate Data Portal EIACP Portal Air Quality Early Warning System Publications Research Publication Research Reports Scientific Reports IITM e-Newsletter Technical Reports Annual Reports Misc. Reports Other Reports Inf"
+   },
+   {
+    "url": "https://www.tropmet.res.in/retired_scientists.php?menu_id=290",
+    "title": "आईआईटीएम IITM",
+    "link_text": "Retired Scientist",
+    "from": "https://tropmet.res.in/Careers",
+    "heat": [],
+    "related": [
+     "early warning",
+     "air quality"
+    ],
+    "deadline_text": null,
+    "evidence": "roducts SAFAR Online Short and Medium Range Prediction System Seasonal Prediction System Extended Range Prediction Climate Data Portal EIACP Portal Air Quality Early Warning System Publications Research Publication Research Reports Scientific Reports IITM e-Newsletter Technical Reports Annual Reports Misc. Reports Other Reports Inf"
+   }
+  ],
+  "nrdc-india": [
+   {
+    "url": "https://www.nrdcindia.org/jobdetail/Analyst-Consultant-CEHSC",
+    "title": "Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)",
+    "link_text": "Analyst Consultant CEHSC",
+    "from": "https://www.nrdcindia.org/careers",
+    "heat": [
+     "extreme heat",
+     "heat action",
+     "heat resilience",
+     "sustainable cooling"
+    ],
+    "related": [
+     "climate adaptation",
+     "climate resilience",
+     "energy efficiency",
+     "vulnerability assessment"
+    ],
+    "deadline_text": "send your application by December 11, 2026",
+    "evidence": "eople to clean air, clean water, and healthy communities. POSITION SUMMARY NRDC India is hiring a Junior Consultant – Climate Resilience to support its work on extreme heat and access to cooling, particularly in the state of Maharashtra. Working closely with the Senior Consultant, the incumbent will support the technical assistanc"
+   },
+   {
+    "url": "https://www.nrdcindia.org/jobdetail/Senior-Analyst-Consultant-CEHSC",
+    "title": "Senior Analyst (Consultant) - Centre of Excellence for Heat Resilience and Sustainable Cooling (CEHSC)",
+    "link_text": "Senior Analyst Consultant CEHSC",
+    "from": "https://www.nrdcindia.org/careers",
+    "heat": [
+     "extreme heat",
+     "heat action",
+     "heat-health",
+     "heat resilience",
+     "thermal comfort",
+     "sustainable cooling"
+    ],
+    "related": [
+     "climate-health",
+     "health and climate",
+     "climate resilience",
+     "energy efficiency",
+     "built environment"
+    ],
+    "deadline_text": "send your application by December 11, 2026",
+    "evidence": "ticularly for the state of Maharashtra. The incumbent will lead comprehensive research, data analysis, and collaboration with experts to support evidence-based extreme heat and access to cooling projects of NRDC India. In particular the senior consultant will oversee and manage the activities of the NRDC India’s technical support"
+   },
+   {
+    "url": "https://www.nrdcindia.org/jobdetail/Director-of-program",
+    "title": "Director of Program",
+    "link_text": "Director of Program",
+    "from": "https://www.nrdcindia.org/careers",
+    "heat": [],
+    "related": [
+     "climate resilience",
+     "energy efficiency"
+    ],
+    "deadline_text": "send your Application by November 30, 2026",
+    "evidence": "ty-based solutions that prioritize public health and equity, create jobs, and boost resiliency. Our advisory work falls within five interconnected focus areas: climate resilience and health, renewable energy growth and access, cooling and energy efficiency, and climate goals and global engagement. NRDC India also partners alongside Natu"
+   },
+   {
+    "url": "https://www.nrdcindia.org/jobdetail/Renewable-energy-specialist",
+    "title": "Renewable Energy Specialist",
+    "link_text": "Renewable Energy Specialist",
+    "from": "https://www.nrdcindia.org/careers",
+    "heat": [],
+    "related": [
+     "health and climate",
+     "climate resilience",
+     "energy efficiency"
+    ],
+    "deadline_text": "send your application by November 22, 2026",
+    "evidence": "tiatives, including but not limited to accelerating clean energy and energy access, energy efficiency and cooling, clean transportation, climate resilience and health and climate policy. Essential Functions: To perform this job successfully, an individual must be able to perform each essential duty satisfactorily. Reasonable accommodati"
+   },
+   {
+    "url": "https://www.nrdcindia.org/jobdetail/Power-sector-renewable-energy-specialist",
+    "title": "Power Sector & Renewable Energy Specialist",
+    "link_text": "Power Sector & Renewable Energy Specialist",
+    "from": "https://www.nrdcindia.org/careers",
+    "heat": [],
+    "related": [
+     "health and climate",
+     "climate resilience",
+     "energy efficiency"
+    ],
+    "deadline_text": "send your application by November 22, 2026",
+    "evidence": "deployment and integration, strengthening power systems and grids, energy storage, energy efficiency and cooling, clean transportation, climate resilience, and health and climate policy. Essential Functions: To perform this job successfully, an individual must be able to perform each essential duty satisfactorily. Reasonable accommodati"
+   }
+  ],
+  "selco": [
+   {
+    "url": "https://selcofoundation.org/careers/program-manager-disaster-climate-resilience/",
+    "title": "Program Manager-Disaster & Climate Resilience",
+    "link_text": "Program Manager-Disaster & Climate Resilience",
+    "from": "https://selcofoundation.org/careers/",
+    "heat": [],
+    "related": [
+     "climate adaptation",
+     "climate resilience",
+     "built environment",
+     "disaster risk"
+    ],
+    "deadline_text": null,
+    "evidence": "cture planning), During disaster (emergency energy/livelihood relief access), and Post-disaster (sustainable livelihood recovery, rehabilitation, and long-term climate adaptation). KEY RESPONSIBILITIES 1. Strategic Program Design & Livelihood Resilience Conceptualize and implement decentralized renewable energy (DRE)-led disaster resili"
+   },
+   {
+    "url": "https://selcofoundation.org/tender-15-energy-for-health-karnataka-dre-for-phc-150-nos/",
+    "title": "TENDER 15 – Energy For Health – Karnataka – DRE for PHC- 150 nos",
+    "link_text": "TENDER 15 – Energy For Health – Karnataka – DRE for PHC- 150 nos",
+    "from": "https://selcofoundation.org/tender/",
+    "heat": [],
+    "related": [
+     "built environment"
+    ],
+    "deadline_text": "Last date & time for the bid submission 21-12-2026",
+    "evidence": "ivelihood Agriculture Animal Husbandry Crafts and Textile Micro-Businesses Millet Mentor Entrepreneurs With Disabilities Cooling Healthcare Education Household Built Environments WORK AT 45°C: Design for Dignified Work Incubation Skills Institute Inclusive Finance Resources Case studies Documents Article Our Videos Tender Consultancy P"
+   },
+   {
+    "url": "https://selcofoundation.org/tender-14-energy-for-health-maharashtra-dre-for-phc-54-nos/",
+    "title": "TENDER 14 – Energy For Health – Maharashtra – DRE for PHC- 54 nos",
+    "link_text": "TENDER 14 – Energy For Health – Maharashtra – DRE for PHC- 54 nos",
+    "from": "https://selcofoundation.org/tender/",
+    "heat": [],
+    "related": [
+     "built environment"
+    ],
+    "deadline_text": "Last date & time for the bid submission 19-12-2026",
+    "evidence": "ivelihood Agriculture Animal Husbandry Crafts and Textile Micro-Businesses Millet Mentor Entrepreneurs With Disabilities Cooling Healthcare Education Household Built Environments WORK AT 45°C: Design for Dignified Work Incubation Skills Institute Inclusive Finance Resources Case studies Documents Article Our Videos Tender Consultancy P"
+   },
+   {
+    "url": "https://selcofoundation.org/tender-13-dre-for-awcs-in-south-odisha/",
+    "title": "Tender 13: DRE for AWCs in South Odisha",
+    "link_text": "Tender 13: DRE for AWCs in South Odisha",
+    "from": "https://selcofoundation.org/tender/",
+    "heat": [],
+    "related": [
+     "built environment"
+    ],
+    "deadline_text": "Last date & time for the bid submission 05-12-2026",
+    "evidence": "ivelihood Agriculture Animal Husbandry Crafts and Textile Micro-Businesses Millet Mentor Entrepreneurs With Disabilities Cooling Healthcare Education Household Built Environments WORK AT 45°C: Design for Dignified Work Incubation Skills Institute Inclusive Finance Resources Case studies Documents Article Our Videos Tender Consultancy P"
+   },
+   {
+    "url": "https://selcofoundation.org/tender-12-dre-for-32-health-centers-puducherry/",
+    "title": "Tender 12 : DRE for 32 Health Centers Puducherry",
+    "link_text": "Tender 12 : DRE for 32 Health Centers Puducherry",
+    "from": "https://selcofoundation.org/tender/",
+    "heat": [],
+    "related": [
+     "built environment"
+    ],
+    "deadline_text": "Last date & time for the bid submission 25-11-2026",
+    "evidence": "ivelihood Agriculture Animal Husbandry Crafts and Textile Micro-Businesses Millet Mentor Entrepreneurs With Disabilities Cooling Healthcare Education Household Built Environments WORK AT 45°C: Design for Dignified Work Incubation Skills Institute Inclusive Finance Resources Case studies Documents Article Our Videos Tender Consultancy P"
+   },
+   {
+    "url": "https://selcofoundation.org/tor-for-selco-champion-program-call-for-partners/",
+    "title": "Tor for SELCO Champion Program – Call for Partners",
+    "link_text": "Tor for SELCO Champion Program – Call for Partners",
+    "from": "https://selcofoundation.org/consultancy/",
+    "heat": [],
+    "related": [
+     "built environment"
+    ],
+    "deadline_text": "closing date: 28 February 2027",
+    "evidence": "ivelihood Agriculture Animal Husbandry Crafts and Textile Micro-Businesses Millet Mentor Entrepreneurs With Disabilities Cooling Healthcare Education Household Built Environments WORK AT 45°C: Design for Dignified Work Incubation Skills Institute Inclusive Finance Resources Case studies Documents Article Our Videos Tender Consultancy P"
+   },
+   {
+    "url": "https://selcofoundation.org/careers/program-manager-spxlab-centre-for-systems-practice/",
+    "title": "Program Manager – SPxLab, Centre for Systems Practice",
+    "link_text": "Program Manager – SPxLab, Centre for Systems Practice",
+    "from": "https://selcofoundation.org/careers/",
+    "heat": [],
+    "related": [
+     "climate resilience",
+     "built environment"
+    ],
+    "deadline_text": null,
+    "evidence": "nd systems practice. It connects grassroots practitioners, civil society groups, communities, and institutions to tackle complex challenges around livelihoods, climate resilience, and social inequality. Three core pillars: SPx Lab (Capacity Building): Hosts hands-on, field-based learning spaces—including a flagship Systems Practice Fell"
+   },
+   {
+    "url": "https://selcofoundation.org/careers/senior-manager-procurement-and-logistics-2/",
+    "title": "Senior Manager – Procurement & Logistics",
+    "link_text": "Senior Manager – Procurement & Logistics",
+    "from": "https://selcofoundation.org/careers/",
+    "heat": [],
+    "related": [
+     "built environment"
+    ],
+    "deadline_text": null,
+    "evidence": "ivelihood Agriculture Animal Husbandry Crafts and Textile Micro-Businesses Millet Mentor Entrepreneurs With Disabilities Cooling Healthcare Education Household Built Environments WORK AT 45°C: Design for Dignified Work Incubation Skills Institute Inclusive Finance Resources Case studies Documents Article Our Videos Tender Consultancy P"
+   },
+   {
+    "url": "https://selcofoundation.org/careers/senior-program-manager-rural-innovation-ecosystem-development/",
+    "title": "Senior Program Manager Rural Innovation & Ecosystem Development",
+    "link_text": "Senior Program Manager Rural Innovation & Ecosystem Development",
+    "from": "https://selcofoundation.org/careers/",
+    "heat": [],
+    "related": [
+     "climate resilience",
+     "built environment"
+    ],
+    "deadline_text": null,
+    "evidence": "l lead efforts to identify, engage, and strengthen mission-driven organizations and innovators working on sustainable livelihoods, decentralized energy access, climate resilience, and community-centered development solutions across underserved regions of India. The role requires a unique combination of strategic thinking, ecosystem enga"
+   },
+   {
+    "url": "https://selcofoundation.org/careers/intern-livelihoods-scaling-selco-foundation/",
+    "title": "Intern-Livelihoods Scaling-SELCO Foundation",
+    "link_text": "Intern-Livelihoods Scaling-SELCO Foundation",
+    "from": "https://selcofoundation.org/careers/",
+    "heat": [],
+    "related": [
+     "climate resilience",
+     "built environment"
+    ],
+    "deadline_text": null,
+    "evidence": "lets, oilseeds, spices, dairy, poultry, horticulture, and post-harvest systems to improve productivity, diversify farm incomes, reduce drudgery, and strengthen climate resilience. Our work focuses on enabling smallholder farmers, FPOs/FPCs, SHGs, entrepreneurs, and ecosystem stakeholders through innovative technologies, research, and ca"
+   },
+   {
+    "url": "https://selcofoundation.org/careers/consultant-project-architect-be-for-health/",
+    "title": "Consultant Project Architect – BE for Health",
+    "link_text": "Consultant Project Architect – BE for Health",
+    "from": "https://selcofoundation.org/careers/",
+    "heat": [
+     "thermal comfort"
+    ],
+    "related": [
+     "built environment"
+    ],
+    "deadline_text": null,
+    "evidence": "m statements and uncover design opportunities through a design thinking approach. Carry out spatial and technical assessments of existing facilities, capturing thermal comfort, daylighting, ventilation, infection control, WASH, privacy, and energy access gaps. Synthesise field insights into research briefs, evidence maps, and design"
+   }
+  ],
+  "startnetwork": [
+   {
+    "url": "https://startnetwork.org/about/jobs/senior-innovation-learning-manager-0",
+    "title": "Senior Innovation & Learning Manager",
+    "link_text": "Senior Innovation & Learning Manager",
+    "from": "https://startnetwork.org/about/jobs",
+    "heat": [],
+    "related": [
+     "anticipatory action",
+     "disaster risk"
+    ],
+    "deadline_text": null,
+    "evidence": "upport grants ARC replica FOREWARN Past programmes Focus areas Overview Locally-led action Systems innovation Early and rapid financing Disaster risk financing Anticipatory action Climate Impact Overview Evaluation and learning Start Fund impact Alerts dashboards Performance dashboard Community impact monitoring Crisis response summaries"
+   },
+   {
+    "url": "https://startnetwork.org/about/jobs/grant-and-finance-advisor",
+    "title": "Grant and Finance Advisor",
+    "link_text": "Grant and Finance Advisor",
+    "from": "https://startnetwork.org/about/jobs",
+    "heat": [],
+    "related": [
+     "anticipatory action",
+     "disaster risk"
+    ],
+    "deadline_text": null,
+    "evidence": "upport grants ARC replica FOREWARN Past programmes Focus areas Overview Locally-led action Systems innovation Early and rapid financing Disaster risk financing Anticipatory action Climate Impact Overview Evaluation and learning Start Fund impact Alerts dashboards Performance dashboard Community impact monitoring Crisis response summaries"
+   },
+   {
+    "url": "https://startnetwork.org/about/jobs/network-impact-and-learning-advisor",
+    "title": "Network Impact and Learning Advisor",
+    "link_text": "Network Impact and Learning Advisor",
+    "from": "https://startnetwork.org/about/jobs",
+    "heat": [],
+    "related": [
+     "anticipatory action",
+     "disaster risk"
+    ],
+    "deadline_text": null,
+    "evidence": "upport grants ARC replica FOREWARN Past programmes Focus areas Overview Locally-led action Systems innovation Early and rapid financing Disaster risk financing Anticipatory action Climate Impact Overview Evaluation and learning Start Fund impact Alerts dashboards Performance dashboard Community impact monitoring Crisis response summaries"
+   },
+   {
+    "url": "https://startnetwork.org/about/jobs/rfp-ai-enabled-rapid-humanitarian-analysis-platform",
+    "title": "RFP | AI-Enabled Rapid Humanitarian Analysis Platform",
+    "link_text": "RFP | AI-Enabled Rapid Humanitarian Analysis Platform",
+    "from": "https://startnetwork.org/about/jobs",
+    "heat": [],
+    "related": [
+     "anticipatory action",
+     "disaster risk"
+    ],
+    "deadline_text": "deadline: 11 December 2026",
+    "evidence": "upport grants ARC replica FOREWARN Past programmes Focus areas Overview Locally-led action Systems innovation Early and rapid financing Disaster risk financing Anticipatory action Climate Impact Overview Evaluation and learning Start Fund impact Alerts dashboards Performance dashboard Community impact monitoring Crisis response summaries"
+   },
+   {
+    "url": "https://startnetwork.org/about/jobs/rfp-tiered-due-diligence-assessments-new-members-afghanistan",
+    "title": "RFP | Tiered Due Diligence Assessments for New Members in Afghanistan",
+    "link_text": "RFP | Tiered Due Diligence Assessments for New Members in Afghanistan",
+    "from": "https://startnetwork.org/about/jobs",
+    "heat": [],
+    "related": [
+     "anticipatory action",
+     "disaster risk"
+    ],
+    "deadline_text": null,
+    "evidence": "upport grants ARC replica FOREWARN Past programmes Focus areas Overview Locally-led action Systems innovation Early and rapid financing Disaster risk financing Anticipatory action Climate Impact Overview Evaluation and learning Start Fund impact Alerts dashboards Performance dashboard Community impact monitoring Crisis response summaries"
+   },
+   {
+    "url": "https://startnetwork.org/about/jobs/rfp-tiered-due-diligence-assessments-new-and-existing-members-philippines",
+    "title": "RFP | Tiered Due Diligence Assessments for New and Existing Members in the Philippines",
+    "link_text": "RFP | Tiered Due Diligence Assessments for New and Existing Members in the Philippines",
+    "from": "https://startnetwork.org/about/jobs",
+    "heat": [],
+    "related": [
+     "anticipatory action",
+     "disaster risk"
+    ],
+    "deadline_text": null,
+    "evidence": "upport grants ARC replica FOREWARN Past programmes Focus areas Overview Locally-led action Systems innovation Early and rapid financing Disaster risk financing Anticipatory action Climate Impact Overview Evaluation and learning Start Fund impact Alerts dashboards Performance dashboard Community impact monitoring Crisis response summaries"
+   }
+  ],
+  "ukmetoffice": [
+   {
+    "url": "https://weather.metoffice.gov.uk/specialist-forecasts",
+    "title": "Specialist forecasts",
+    "link_text": "Specialist forecasts",
+    "from": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy",
+    "heat": [],
+    "related": [
+     "air quality"
+    ],
+    "deadline_text": null,
+    "evidence": "ist How Met Office science is reviewed Collaboration Modelling systems Monitoring Our research staff Weather science Weather science Atmospheric dispersion and air quality Space Applications and Nowcasting Ensemble forecasting Observations research and development Ocean forecasting Research to operations Satellite and Surface Ass"
+   },
+   {
+    "url": "https://weather.metoffice.gov.uk/specialist-forecasts/coast-and-sea",
+    "title": "Coast and Sea",
+    "link_text": "Coast and Sea",
+    "from": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy",
+    "heat": [],
+    "related": [
+     "air quality"
+    ],
+    "deadline_text": null,
+    "evidence": "ist How Met Office science is reviewed Collaboration Modelling systems Monitoring Our research staff Weather science Weather science Atmospheric dispersion and air quality Space Applications and Nowcasting Ensemble forecasting Observations research and development Ocean forecasting Research to operations Satellite and Surface Ass"
+   },
+   {
+    "url": "https://weather.metoffice.gov.uk/specialist-forecasts/mountain",
+    "title": "Mountain weather",
+    "link_text": "Mountain",
+    "from": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy",
+    "heat": [],
+    "related": [
+     "air quality"
+    ],
+    "deadline_text": null,
+    "evidence": "ist How Met Office science is reviewed Collaboration Modelling systems Monitoring Our research staff Weather science Weather science Atmospheric dispersion and air quality Space Applications and Nowcasting Ensemble forecasting Observations research and development Ocean forecasting Research to operations Satellite and Surface Ass"
+   },
+   {
+    "url": "https://weather.metoffice.gov.uk/specialist-forecasts/space-weather",
+    "title": "Space Weather",
+    "link_text": "Space Weather",
+    "from": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy",
+    "heat": [],
+    "related": [
+     "air quality"
+    ],
+    "deadline_text": null,
+    "evidence": "ist How Met Office science is reviewed Collaboration Modelling systems Monitoring Our research staff Weather science Weather science Atmospheric dispersion and air quality Space Applications and Nowcasting Ensemble forecasting Observations research and development Ocean forecasting Research to operations Satellite and Surface Ass"
+   },
+   {
+    "url": "https://www.metoffice.gov.uk/research/approach/overview",
+    "title": "Overview by our Chief Scientist",
+    "link_text": "Overview by our Chief Scientist",
+    "from": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy",
+    "heat": [],
+    "related": [
+     "air quality"
+    ],
+    "deadline_text": null,
+    "evidence": "ist How Met Office science is reviewed Collaboration Modelling systems Monitoring Our research staff Weather science Weather science Atmospheric dispersion and air quality Space Applications and Nowcasting Ensemble forecasting Observations research and development Ocean forecasting Research to operations Satellite and Surface Ass"
+   },
+   {
+    "url": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy/contact-industry-scientists",
+    "title": "Contact our industry scientists",
+    "link_text": "scientists",
+    "from": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy",
+    "heat": [],
+    "related": [
+     "air quality"
+    ],
+    "deadline_text": null,
+    "evidence": "ist How Met Office science is reviewed Collaboration Modelling systems Monitoring Our research staff Weather science Weather science Atmospheric dispersion and air quality Space Applications and Nowcasting Ensemble forecasting Observations research and development Ocean forecasting Research to operations Satellite and Surface Ass"
+   },
+   {
+    "url": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy/weather-sensitivity-analysis-for-business",
+    "title": "Weather Sensitivity Analysis for business",
+    "link_text": "Weather analytics",
+    "from": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy",
+    "heat": [],
+    "related": [
+     "air quality"
+    ],
+    "deadline_text": null,
+    "evidence": "ist How Met Office science is reviewed Collaboration Modelling systems Monitoring Our research staff Weather science Weather science Atmospheric dispersion and air quality Space Applications and Nowcasting Ensemble forecasting Observations research and development Ocean forecasting Research to operations Satellite and Surface Ass"
+   },
+   {
+    "url": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy/infrastructure",
+    "title": "Infrastructure – weather and climate insights",
+    "link_text": "Resilient and efficient infrastructure",
+    "from": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy",
+    "heat": [
+     "high temperatures"
+    ],
+    "related": [
+     "air quality",
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "ncrease efficiencies across the infrastructure asset’s lifecycle. UK infrastructure can be vulnerable to a range of natural hazards including flooding, ice and high temperatures. These potential threats need to be considered at all stages of the infrastructure lifecycle; from investment and planning decisions, through design and operat"
+   },
+   {
+    "url": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy/climate-change-data-training",
+    "title": "Assessing your climate risk training course",
+    "link_text": "Climate data for reporting and decision making course",
+    "from": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy",
+    "heat": [],
+    "related": [
+     "air quality",
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "ist How Met Office science is reviewed Collaboration Modelling systems Monitoring Our research staff Weather science Weather science Atmospheric dispersion and air quality Space Applications and Nowcasting Ensemble forecasting Observations research and development Ocean forecasting Research to operations Satellite and Surface Ass"
+   },
+   {
+    "url": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy/the-good-business-festival",
+    "title": "The Good Business Festival",
+    "link_text": "RESEARCH CONSULTING The Good Business Festival Read",
+    "from": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy",
+    "heat": [
+     "rising temperatures"
+    ],
+    "related": [
+     "air quality"
+    ],
+    "deadline_text": null,
+    "evidence": "e forecast for the year 2050 . The video is a stark illustration of what we can expect to experience by summer 2050 under a high emissions scenario. As well as rising temperatures, the video outlines some of the other physical changes in the climate we can expect by 2050 and how these would impact business and industry. Met Office Chief"
+   },
+   {
+    "url": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy/goal-13-impacts-platform",
+    "title": "Goal 13 Impact Platform",
+    "link_text": "RESEARCH CONSULTING Goal 13 Impact Platform Read",
+    "from": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy",
+    "heat": [],
+    "related": [
+     "climate adaptation",
+     "air quality"
+    ],
+    "deadline_text": null,
+    "evidence": "prioritise resilience. Tom Butcher, Met Office Head of Research and Consultancy Propositions, explores this in more detail in the study included in the report ‘Climate adaptation and resilience: the poor cousin to the race to net zero?’ You can download the Goal 13 Impact Platform Report on the Deloitte website. “Reducing CO2 emissions"
+   },
+   {
+    "url": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy/wabi",
+    "title": "Weather Analytics for Business Insights",
+    "link_text": "RESEARCH CONSULTING Weather Analytics for Business Insights Read",
+    "from": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy",
+    "heat": [],
+    "related": [
+     "air quality"
+    ],
+    "deadline_text": null,
+    "evidence": "ist How Met Office science is reviewed Collaboration Modelling systems Monitoring Our research staff Weather science Weather science Atmospheric dispersion and air quality Space Applications and Nowcasting Ensemble forecasting Observations research and development Ocean forecasting Research to operations Satellite and Surface Ass"
+   },
+   {
+    "url": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy/extreme-value-analysis",
+    "title": "Extreme Value Analysis",
+    "link_text": "RESEARCH CONSULTING Extreme Value Analysis Read",
+    "from": "https://www.metoffice.gov.uk/services/research-consulting/weather-climate-consultancy",
+    "heat": [],
+    "related": [
+     "air quality"
+    ],
+    "deadline_text": null,
+    "evidence": "ist How Met Office science is reviewed Collaboration Modelling systems Monitoring Our research staff Weather science Weather science Atmospheric dispersion and air quality Space Applications and Nowcasting Ensemble forecasting Observations research and development Ocean forecasting Research to operations Satellite and Surface Ass"
+   }
+  ],
+  "wrms": [
+   {
+    "url": "https://wrmsglobal.com/jobs/business-development-manager/",
+    "title": "Business Development Manager",
+    "link_text": "Business Development Manager Business Developement Manager Gurgaon More Details",
+    "from": "https://wrmsglobal.com/careers/",
+    "heat": [],
+    "related": [
+     "climate risk"
+    ],
+    "deadline_text": null,
+    "evidence": "e, PowerPoint, and project management tools. Preferred Attributes Prior experience in working with development agencies and government bodies. Understanding of climate risk, agriculture, insurance, or rural livelihoods sectors. Ability to work in a fast-paced, entrepreneurial environment with minimal supervision. Job Category: Bus"
+   }
+  ]
+ }
+}

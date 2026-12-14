@@ -1,16 +1,16 @@
 {
  "about": "",
  "cycle": {
-  "id": "2026-11-28",
-  "started": "2026-11-28",
+  "id": "2026-12-07",
+  "started": "2026-12-13",
   "ended": null
  },
  "orgs": {
   "cstep": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-06",
+   "last_success": "2026-12-06",
    "last_success_status": "none",
    "pages": [
     {
@@ -25,12 +25,23 @@
    "notes": []
   },
   "ilo": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-08",
+   "last_success": "2026-12-08",
    "last_success_status": "none",
    "pages": [
+    {
+     "url": "https://www.ilo.org/resource/article/how-do-you-get-first-job-when-every-job-requires-experience",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://www.ilo.org/resource/news/more-one-three-jobs-asia-pacific-highly-exposed-el-ni%C3%B1o-related-risks",
+     "status": "read",
+     "http": 200,
+     "heat": 2
+    },
     {
      "url": "https://podcast.ilo.org/episode/artificial-intelligence-and-creative-professions-threats-or-opportunities",
      "status": "read",
@@ -43,10 +54,10 @@
    "notes": []
   },
   "nrdc-india": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11",
    "last_success_status": "candidates",
    "pages": [
     {
@@ -57,16 +68,16 @@
    ],
    "identity": "names \"NRDC\"",
    "identity_ok": true,
-   "candidates": 6,
+   "candidates": 5,
    "notes": [],
    "reviewed": "found",
-   "review_note": "Two CEHSC consultancies on heat resilience and sustainable cooling (Nagpur and Mumbai), a closed climate resilience post, and two roles with no heat-specific duties (one closed by the provider)."
+   "review_note": "The two CEHSC consultancies on heat resilience and sustainable cooling are already listed; their stated deadline was 11 December 2026. The other posts (programme director, renewable energy and power sector) have no heat-specific duties and their deadlines have passed."
   },
   "wiego": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-04",
+   "last_success": "2026-12-04",
    "last_success_status": "candidates",
    "pages": [
     {
@@ -88,9 +99,9 @@
    "review_note": "A call for comments on guidelines for informal workers in Africa; not a heat opportunity."
   },
   "iea": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-08",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -100,10 +111,10 @@
    ]
   },
   "hera": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11",
    "last_success_status": "none",
    "pages": [
     {
@@ -119,29 +130,22 @@
    "notes": []
   },
   "coolcoalition": {
-   "cycle": "2026-11-28",
-   "status": "none",
-   "attempted": "2026-11-28",
+   "cycle": "2026-12-07",
+   "status": "blocked",
+   "attempted": "2026-12-12",
    "last_success": "2026-11-28",
    "last_success_status": "none",
-   "pages": [
-    {
-     "url": "https://coolcoalition.org/working-groups/minimum-energy-performance-standards-meps-and-procurement",
-     "status": "read",
-     "http": 200,
-     "heat": 5
-    }
-   ],
-   "identity": "names unep, cool, coalition",
-   "identity_ok": true,
+   "pages": [],
    "candidates": 0,
-   "notes": []
+   "notes": [
+    "Homepage refused automated reading (HTTP 403)."
+   ]
   },
   "climatecentre": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13",
    "last_success_status": "none",
    "pages": [
     {
@@ -156,10 +160,10 @@
    "notes": []
   },
   "seforall": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-07",
+   "last_success": "2026-12-07",
    "last_success_status": "none",
    "pages": [
     {
@@ -171,6 +175,12 @@
      "url": "https://www.seforall.org/our-focus/green-industries-jobs",
      "status": "read",
      "http": 200
+    },
+    {
+     "url": "https://www.seforall.org/events/carbon-free-energy-scaling-grid-decarbonization-through-corporate-procurement-in-asia-report",
+     "status": "read",
+     "http": 200,
+     "heat": 1
     }
    ],
    "identity": "names sustainable, energy, all",
@@ -179,9 +189,9 @@
    "notes": []
   },
   "deped": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-07",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -191,10 +201,10 @@
    ]
   },
   "nrcs": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13",
    "last_success_status": "none",
    "pages": [
     {
@@ -214,10 +224,10 @@
    "notes": []
   },
   "unicef": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-09",
+   "last_success": "2026-12-09",
    "last_success_status": "none",
    "pages": [
     {
@@ -242,6 +252,11 @@
      "url": "https://www.unicef.org/take-action/campaigns/funding-cuts",
      "status": "read",
      "http": 200
+    },
+    {
+     "url": "https://www.unicef.org/press-releases/unicef-goodwill-ambassador-orlando-bloom-visits-honduras-armed-violence-recruitment",
+     "status": "read",
+     "http": 200
     }
    ],
    "identity": "names unicef",
@@ -250,28 +265,21 @@
    "notes": []
   },
   "zcra": {
-   "cycle": "2026-11-28",
-   "status": "none",
-   "attempted": "2026-11-28",
+   "cycle": "2026-12-07",
+   "status": "blocked",
+   "attempted": "2026-12-10",
    "last_success": "2026-11-28",
    "last_success_status": "none",
-   "pages": [
-    {
-     "url": "https://zcralliance.org/resources/item/opportunities-and-challenges-for-people-centered-multi-hazard-early-warning-systems-perspectives-from-the-global-south/",
-     "status": "read",
-     "http": 200,
-     "heat": 1
-    }
-   ],
-   "identity": "names zurich, climate, resilience, alliance",
-   "identity_ok": true,
+   "pages": [],
    "candidates": 0,
-   "notes": []
+   "notes": [
+    "Homepage refused automated reading (HTTP 403)."
+   ]
   },
   "bdrcs": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-08",
    "last_success": null,
    "last_success_status": null,
    "pages": [
@@ -295,21 +303,21 @@
    ]
   },
   "dncc": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "unavailable",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-12",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
    "candidates": 0,
    "notes": [
-    "Homepage did not respond (no response)."
+    "Homepage did not respond (TypeError)."
    ]
   },
   "ndrrma": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-10",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -322,10 +330,10 @@
    ]
   },
   "escap": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11",
    "last_success_status": "candidates",
    "pages": [
     {
@@ -345,12 +353,12 @@
    "candidates": 2,
    "notes": [],
    "reviewed": "none",
-   "review_note": "Internship and procurement pages with no heat-specific listing."
+   "review_note": "Careers and procurement pages with no heat-specific listing; the deadline found belongs to the general careers page."
   },
   "imd": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-12",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -363,10 +371,10 @@
    ]
   },
   "ghhin": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-07",
+   "last_success": "2026-12-07",
    "last_success_status": "candidates",
    "pages": [
     {
@@ -381,13 +389,13 @@
    "candidates": 2,
    "notes": [],
    "reviewed": "none",
-   "review_note": "A US heat policy fellowship (undated, outside the region) and a journal call for papers, not an opportunity in the sense used here."
+   "review_note": "The same two pages as the last cycle: a US heat policy fellowship (undated, outside the region) and the PLOS Climate call, which is already listed."
   },
   "mom": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-07",
+   "last_success": "2026-12-07",
    "last_success_status": "none",
    "pages": [
     {
@@ -402,9 +410,9 @@
    "notes": []
   },
   "ceew": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-12",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -414,9 +422,9 @@
    ]
   },
   "pagasa": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-13",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -429,21 +437,21 @@
    ]
   },
   "hko": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "unavailable",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-10",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
    "candidates": 0,
    "notes": [
-    "Homepage did not respond (no response)."
+    "Homepage did not respond (TypeError)."
    ]
   },
   "tmd": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-11",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -455,10 +463,10 @@
    ]
   },
   "lancet": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13",
    "last_success_status": "none",
    "pages": [
     {
@@ -478,91 +486,79 @@
    "notes": []
   },
   "ncdc": {
-   "cycle": "2026-11-28",
-   "status": "none",
-   "attempted": "2026-11-28",
+   "cycle": "2026-12-07",
+   "status": "blocked",
+   "attempted": "2026-12-08",
    "last_success": "2026-11-28",
    "last_success_status": "none",
-   "pages": [
-    {
-     "url": "https://ncdc.mohfw.gov.in/includes/Work_With_Us/Vacancies.php",
-     "status": "read",
-     "http": 200
-    },
-    {
-     "url": "https://ncdc.mohfw.gov.in/includes/Work_With_Us/internship.php",
-     "status": "read",
-     "http": 200
-    },
-    {
-     "url": "https://ncdc.mohfw.gov.in/includes/Work_With_Us/training_fellowship.php",
-     "status": "read",
-     "http": 200
-    },
-    {
-     "url": "https://ncdc.mohfw.gov.in/includes/Tenders/index.php",
-     "status": "read",
-     "http": 200
-    }
-   ],
-   "identity": "names disease, control",
-   "identity_ok": true,
-   "candidates": 0,
-   "notes": []
-  },
-  "brac": {
-   "cycle": "2026-11-28",
-   "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
-   "last_success_status": "none",
-   "pages": [
-    {
-     "url": "https://bracjpgsph.org/career",
-     "status": "read",
-     "http": 200
-    }
-   ],
-   "identity": "names brac, james, grant, school",
-   "identity_ok": true,
-   "candidates": 0,
-   "notes": []
-  },
-  "iiser": {
-   "cycle": "2026-11-28",
-   "status": "unavailable",
-   "attempted": "2026-11-28",
-   "last_success": null,
-   "last_success_status": null,
    "pages": [],
    "candidates": 0,
    "notes": [
-    "Homepage did not respond (no response)."
+    "Homepage refused automated reading (HTTP 403)."
    ]
   },
-  "irri": {
-   "cycle": "2026-11-28",
-   "status": "none",
-   "attempted": "2026-11-28",
+  "brac": {
+   "cycle": "2026-12-07",
+   "status": "blocked",
+   "attempted": "2026-12-11",
    "last_success": "2026-11-28",
+   "last_success_status": "none",
+   "pages": [],
+   "candidates": 0,
+   "notes": [
+    "Homepage refused automated reading (HTTP 403)."
+   ]
+  },
+  "iiser": {
+   "cycle": "2026-12-07",
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12",
    "last_success_status": "none",
    "pages": [
     {
-     "url": "https://www.irri.org/jobs",
+     "url": "https://www.iiserpune.ac.in/education/career-development-and-placement-cell",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://www.iiserpune.ac.in/opportunities",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://www.iiserpune.ac.in/users/login?returnurl=/recruitment",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://www.iiserpune.ac.in/tenders",
      "status": "read",
      "http": 200
     }
    ],
-   "identity": "names \"IRRI\"",
+   "identity": "names iiser, pune",
    "identity_ok": true,
    "candidates": 0,
    "notes": []
   },
-  "iied": {
-   "cycle": "2026-11-28",
-   "status": "none",
-   "attempted": "2026-11-28",
+  "irri": {
+   "cycle": "2026-12-07",
+   "status": "blocked",
+   "attempted": "2026-12-09",
    "last_success": "2026-11-28",
+   "last_success_status": "none",
+   "pages": [],
+   "candidates": 0,
+   "notes": [
+    "Homepage refused automated reading (HTTP 403)."
+   ]
+  },
+  "iied": {
+   "cycle": "2026-12-07",
+   "status": "none",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13",
    "last_success_status": "none",
    "pages": [
     {
@@ -577,65 +573,61 @@
    "notes": []
   },
   "nea": {
-   "cycle": "2026-11-28",
-   "status": "candidates",
-   "attempted": "2026-11-28",
+   "cycle": "2026-12-07",
+   "status": "manual",
+   "attempted": "2026-12-09",
    "last_success": "2026-11-28",
    "last_success_status": "candidates",
-   "pages": [
-    {
-     "url": "https://www.nea.gov.sg/corporate-functions/who-we-are/careers",
-     "status": "read",
-     "http": 200
-    },
-    {
-     "url": "https://www.nea.gov.sg/programmes-grants",
-     "status": "read",
-     "http": 200
-    },
-    {
-     "url": "https://www.nea.gov.sg/programmes-grants/grants-and-awards",
-     "status": "read",
-     "http": 200
-    },
-    {
-     "url": "https://www.nea.gov.sg/corporate-functions/resources/tender-notices",
-     "status": "read",
-     "http": 200
-    },
-    {
-     "url": "https://www.nea.gov.sg/corporate-functions/resources/tender-notices",
-     "status": "read",
-     "http": 200
-    }
-   ],
-   "identity": "names environment, agency, singapore",
-   "identity_ok": true,
-   "candidates": 2,
-   "notes": [],
-   "reviewed": "none",
-   "review_note": "General job and tender pages; no heat-specific listing found."
-  },
-  "nushrpc": {
-   "cycle": "2026-11-28",
-   "status": "manual",
-   "attempted": "2026-11-28",
-   "last_success": null,
-   "last_success_status": null,
    "pages": [],
-   "identity": "homepage did not name nus, heat, resilience, performance",
+   "identity": "homepage did not name environment, agency, singapore",
    "identity_ok": false,
    "candidates": 0,
    "notes": [
     "No careers, procurement or grants page found from the homepage; needs a person to look.",
+    "Identity not confirmed: homepage did not name environment, agency, singapore."
+   ]
+  },
+  "nushrpc": {
+   "cycle": "2026-12-07",
+   "status": "manual",
+   "attempted": "2026-12-07",
+   "last_success": null,
+   "last_success_status": null,
+   "pages": [
+    {
+     "url": "https://medicine.nus.edu.sg/current-students/undergraduate-research-opportunities-programme-urop/",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://medicine.nus.edu.sg/research-programmes/",
+     "status": "read",
+     "http": 200,
+     "heat": 1
+    },
+    {
+     "url": "https://www.nus.edu.sg/careers/",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://medicine.nus.edu.sg/equal-opportunities-career-development-eocd-2/",
+     "status": "read",
+     "http": 200
+    }
+   ],
+   "identity": "homepage did not name nus, heat, resilience, performance",
+   "identity_ok": false,
+   "candidates": 0,
+   "notes": [
     "Identity not confirmed: homepage did not name nus, heat, resilience, performance."
    ]
   },
   "cornellgli": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-08",
+   "last_success": "2026-12-08",
    "last_success_status": "none",
    "pages": [
     {
@@ -657,6 +649,11 @@
      "url": "https://www.ilr.cornell.edu/current-students/credit-and-non-credit-internships",
      "status": "read",
      "http": 200
+    },
+    {
+     "url": "https://www.ilr.cornell.edu/news/research/want-more-women-your-job-candidate-pool-ask-more-referrals",
+     "status": "read",
+     "http": 200
     }
    ],
    "identity": "names cornell, labor",
@@ -665,16 +662,16 @@
    "notes": []
   },
   "adb": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10",
    "last_success_status": "candidates",
    "pages": [
     {
      "url": "https://www.adb.org/projects",
-     "status": "read",
-     "http": 200
+     "status": "blocked",
+     "http": 403
     },
     {
      "url": "https://www.adb.org/work-with-us",
@@ -709,22 +706,22 @@
    ],
    "identity": "names asian",
    "identity_ok": true,
-   "candidates": 13,
+   "candidates": 14,
    "notes": [],
    "reviewed": "none",
-   "review_note": "Open posts are general (finance, procurement, operations); the matching words came from the site's menus."
+   "review_note": "Open posts are general (procurement, risk, human resources, planning, operations); the matching words came from the site's menus."
   },
   "wriindia": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-09",
    "last_success": null,
    "last_success_status": null,
    "pages": [
     {
      "url": "https://wri.wd501.myworkdayjobs.com/en-US/WRI_India",
-     "status": "thin",
-     "http": 200,
+     "status": "blocked",
+     "http": 429,
      "ats": "https://wri.wd501.myworkdayjobs.com/en-US/WRI_India"
     },
     {
@@ -739,29 +736,27 @@
    "notes": []
   },
   "icimod": {
-   "cycle": "2026-11-28",
-   "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
-   "last_success_status": "candidates",
+   "cycle": "2026-12-07",
+   "status": "none",
+   "attempted": "2026-12-09",
+   "last_success": "2026-12-09",
+   "last_success_status": "none",
    "pages": [
     {
-     "url": "https://www.icimod.org/get-involved/vacancies/",
+     "url": "https://www.icimod.org/get-involved/career-opportunities/",
      "status": "read",
      "http": 200
     }
    ],
    "identity": "names icimod",
    "identity_ok": true,
-   "candidates": 1,
-   "notes": [],
-   "reviewed": "none",
-   "review_note": "A message from the Director General, not a listing."
+   "candidates": 0,
+   "notes": []
   },
   "iihs": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-05",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -771,10 +766,10 @@
    ]
   },
   "irade": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-04",
+   "last_success": "2026-12-04",
    "last_success_status": "none",
    "pages": [
     {
@@ -789,10 +784,10 @@
    "notes": []
   },
   "usyd": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-07",
+   "last_success": "2026-12-07",
    "last_success_status": "none",
    "pages": [
     {
@@ -807,35 +802,22 @@
    "notes": []
   },
   "gbl": {
-   "cycle": "2026-11-28",
-   "status": "manual",
-   "attempted": "2026-11-28",
+   "cycle": "2026-12-07",
+   "status": "blocked",
+   "attempted": "2026-12-13",
    "last_success": null,
    "last_success_status": null,
-   "pages": [
-    {
-     "url": "https://lirneasia.net/careers/",
-     "status": "read",
-     "http": 200
-    },
-    {
-     "url": "https://lirneasia.net/2026/09/request-for-proposals-development-of-a-website-for-the-asia-ai4d-observatory/",
-     "status": "read",
-     "http": 200
-    }
-   ],
-   "identity": "homepage did not name good, business, lab",
-   "identity_ok": false,
-   "candidates": 1,
+   "pages": [],
+   "candidates": 0,
    "notes": [
-    "Identity not confirmed: homepage did not name good, business, lab."
+    "Homepage refused automated reading (HTTP 403)."
    ]
   },
   "smu": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13",
    "last_success_status": "none",
    "pages": [
     {
@@ -850,9 +832,9 @@
    "notes": []
   },
   "kul": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-12",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -864,9 +846,9 @@
    ]
   },
   "lshtm": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-05",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -876,10 +858,10 @@
    ]
   },
   "salata": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-08",
+   "last_success": "2026-12-08",
    "last_success_status": "none",
    "pages": [
     {
@@ -914,10 +896,10 @@
    "notes": []
   },
   "sfc": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11",
    "last_success_status": "none",
    "pages": [
     {
@@ -932,21 +914,23 @@
    "notes": []
   },
   "lbnl": {
-   "cycle": "2026-11-28",
-   "status": "blocked",
-   "attempted": "2026-11-28",
+   "cycle": "2026-12-07",
+   "status": "manual",
+   "attempted": "2026-12-11",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
+   "identity": "names heat, island, group, lawrence",
+   "identity_ok": true,
    "candidates": 0,
    "notes": [
-    "Homepage refused automated reading (HTTP 429)."
+    "No careers, procurement or grants page found from the homepage; needs a person to look."
    ]
   },
   "pci": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-04",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -956,9 +940,9 @@
    ]
   },
   "hkust": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-04",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -970,10 +954,10 @@
    ]
   },
   "wmo": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-06",
+   "last_success": "2026-12-06",
    "last_success_status": "none",
    "pages": [
     {
@@ -1000,9 +984,9 @@
    "notes": []
   },
   "c40": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-10",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -1012,9 +996,9 @@
    ]
   },
   "icddrb": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-10",
    "last_success": null,
    "last_success_status": null,
    "pages": [
@@ -1051,64 +1035,51 @@
    ],
    "identity": "homepage did not name icddr",
    "identity_ok": false,
-   "candidates": 2,
+   "candidates": 0,
    "notes": [
     "Identity not confirmed: homepage did not name icddr."
    ]
   },
   "ahmedabad": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "unavailable",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-11",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
    "candidates": 0,
    "notes": [
-    "Homepage did not respond (no response)."
+    "Homepage did not respond (TypeError)."
    ]
   },
   "sriher": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "unavailable",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-06",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
    "candidates": 0,
    "notes": [
-    "Homepage did not respond (no response)."
+    "Homepage did not respond (TypeError)."
    ]
   },
   "practicalaction": {
-   "cycle": "2026-11-28",
-   "status": "candidates",
-   "attempted": "2026-11-28",
+   "cycle": "2026-12-07",
+   "status": "blocked",
+   "attempted": "2026-12-13",
    "last_success": "2026-11-28",
    "last_success_status": "candidates",
-   "pages": [
-    {
-     "url": "https://practicalaction.org/careers/",
-     "status": "read",
-     "http": 200
-    },
-    {
-     "url": "https://practicalaction.org/careers/other-opportunities/",
-     "status": "read",
-     "http": 200
-    }
-   ],
-   "identity": "names practical, action",
-   "identity_ok": true,
-   "candidates": 1,
-   "notes": [],
-   "reviewed": "none",
-   "review_note": "A chief executive post with no heat-specific duties."
+   "pages": [],
+   "candidates": 0,
+   "notes": [
+    "Homepage refused automated reading (HTTP 403)."
+   ]
   },
   "duke": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-12",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -1120,9 +1091,9 @@
    ]
   },
   "cept": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-10",
    "last_success": null,
    "last_success_status": null,
    "pages": [
@@ -1165,33 +1136,64 @@
    ]
   },
   "ndma": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "unavailable",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-09",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
    "candidates": 0,
    "notes": [
-    "Homepage did not respond (no response)."
+    "Homepage did not respond (TypeError)."
    ]
   },
   "undp": {
-   "cycle": "2026-11-28",
-   "status": "blocked",
-   "attempted": "2026-11-28",
-   "last_success": null,
-   "last_success_status": null,
-   "pages": [],
+   "cycle": "2026-11-30",
+   "status": "none",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05",
+   "last_success_status": "none",
+   "pages": [
+    {
+     "url": "https://www.undp.org/press-releases/undp-launches-global-investment-and-jobs-initiatives-boost-growth-developing-countries",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://feature.undp.org/your-work-is-our-work/",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://www.undp.org/our-partners",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://www.undp.org/funding",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://www.undp.org/careers",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://www.undp.org/procurement",
+     "status": "read",
+     "http": 200
+    }
+   ],
+   "identity": "names \"UNDP\"",
+   "identity_ok": true,
    "candidates": 0,
-   "notes": [
-    "Homepage refused automated reading (HTTP 403)."
-   ]
+   "notes": []
   },
   "undrr": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-10",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -1201,10 +1203,10 @@
    ]
   },
   "worldbank": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05",
    "last_success_status": "none",
    "pages": [
     {
@@ -1244,9 +1246,9 @@
    "notes": []
   },
   "gbpn": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-12",
    "last_success": null,
    "last_success_status": null,
    "pages": [
@@ -1264,24 +1266,29 @@
    ]
   },
   "vital": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-11",
    "last_success": null,
    "last_success_status": null,
-   "pages": [],
+   "pages": [
+    {
+     "url": "https://www.nationthailand.com/news/world/40074537",
+     "status": "read",
+     "http": 200
+    }
+   ],
    "identity": "homepage did not name vital, strategies",
    "identity_ok": false,
    "candidates": 0,
    "notes": [
-    "No careers, procurement or grants page found from the homepage; needs a person to look.",
     "Identity not confirmed: homepage did not name vital, strategies."
    ]
   },
   "ifrc": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-05",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -1291,33 +1298,22 @@
    ]
   },
   "rcn": {
-   "cycle": "2026-11-28",
-   "status": "none",
-   "attempted": "2026-11-28",
+   "cycle": "2026-12-07",
+   "status": "blocked",
+   "attempted": "2026-12-11",
    "last_success": "2026-11-28",
    "last_success_status": "none",
-   "pages": [
-    {
-     "url": "https://resilientcitiesnetwork.org/events/world-cities-summit-2026/",
-     "status": "read",
-     "http": 200
-    },
-    {
-     "url": "https://resilientcitiesnetwork.org/events/resilient-cities-forum/",
-     "status": "read",
-     "http": 200
-    }
-   ],
-   "identity": "names resilient, cities",
-   "identity_ok": true,
+   "pages": [],
    "candidates": 0,
-   "notes": []
+   "notes": [
+    "Homepage refused automated reading (HTTP 403)."
+   ]
   },
   "mercycorps": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-04",
+   "last_success": "2026-12-04",
    "last_success_status": "none",
    "pages": [
     {
@@ -1334,10 +1330,10 @@
    "notes": []
   },
   "uclg": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13",
    "last_success_status": "none",
    "pages": [
     {
@@ -1349,11 +1345,6 @@
      "url": "https://uclg-aspac.org/vacancy/",
      "status": "read",
      "http": 200
-    },
-    {
-     "url": "https://uclg-aspac.org/young-people-finding-their-future-in-agriculture-sejong-citys-school-4-h-career-exploration-programme/",
-     "status": "read",
-     "http": 200
     }
    ],
    "identity": "names \"UCLG ASPAC\"",
@@ -1362,10 +1353,10 @@
    "notes": []
   },
   "iclei": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12",
    "last_success_status": "none",
    "pages": [
     {
@@ -1396,9 +1387,9 @@
    "notes": []
   },
   "cdkn": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-06",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -1410,10 +1401,10 @@
    ]
   },
   "u4e": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10",
    "last_success_status": "none",
    "pages": [
     {
@@ -1445,10 +1436,10 @@
    "notes": []
   },
   "unhabitat": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-06",
+   "last_success": "2026-12-06",
    "last_success_status": "none",
    "pages": [
     {
@@ -1484,10 +1475,10 @@
    "notes": []
   },
   "mht": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12",
    "last_success_status": "none",
    "pages": [
     {
@@ -1502,9 +1493,9 @@
    "notes": []
   },
   "homenet": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-04",
    "last_success": null,
    "last_success_status": null,
    "pages": [
@@ -1527,10 +1518,10 @@
    ]
   },
   "startnetwork": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13",
    "last_success_status": "candidates",
    "pages": [
     {
@@ -1552,24 +1543,19 @@
      "url": "https://startnetwork.org/focus-areas/climate/cop-31",
      "status": "read",
      "http": 200
-    },
-    {
-     "url": "https://startnetwork.org/whats-new/news-and-blogs/new-funding-supports-venezuelas-earthquake-recovery",
-     "status": "read",
-     "http": 200
     }
    ],
    "identity": "names start",
    "identity_ok": true,
-   "candidates": 5,
+   "candidates": 6,
    "notes": [],
    "reviewed": "none",
-   "review_note": "Advisor posts and RFPs on anticipatory action and insurance; the forecasting consultancy closed on 31 October 2026 and none is heat-specific."
+   "review_note": "Advisor and manager posts and RFPs (a humanitarian analysis platform that closed on 11 December 2026, due diligence assessments in Afghanistan and the Philippines); none is heat-specific."
   },
   "janpahal": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-04",
    "last_success": null,
    "last_success_status": null,
    "pages": [
@@ -1592,10 +1578,10 @@
    ]
   },
   "chintan": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12",
    "last_success_status": "none",
    "pages": [
     {
@@ -1610,9 +1596,9 @@
    "notes": []
   },
   "heatwatch": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-11",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -1624,9 +1610,9 @@
    ]
   },
   "savechildren": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-06",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -1636,10 +1622,10 @@
    ]
   },
   "rmi": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11",
    "last_success_status": "none",
    "pages": [
     {
@@ -1679,10 +1665,10 @@
    "notes": []
   },
   "jansahas": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05",
    "last_success_status": "none",
    "pages": [
     {
@@ -1697,10 +1683,10 @@
    "notes": []
   },
   "seeds": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-06",
+   "last_success": "2026-12-06",
    "last_success_status": "none",
    "pages": [
     {
@@ -1735,10 +1721,10 @@
    "notes": []
   },
   "adra": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13",
    "last_success_status": "none",
    "pages": [
     {
@@ -1753,10 +1739,10 @@
    "notes": []
   },
   "aidmi": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05",
    "last_success_status": "candidates",
    "pages": [
     {
@@ -1778,9 +1764,9 @@
    "review_note": "A general internship programme; no heat-specific listing."
   },
   "hasirudala": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-13",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -1792,10 +1778,10 @@
    ]
   },
   "crrc": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12",
    "last_success_status": "none",
    "pages": [
     {
@@ -1811,9 +1797,9 @@
    "notes": []
   },
   "icicilombard": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-11",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -1823,9 +1809,9 @@
    ]
   },
   "ibisa": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-10",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -1837,10 +1823,10 @@
    ]
   },
   "clasp": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10",
    "last_success_status": "candidates",
    "pages": [
     {
@@ -1860,13 +1846,13 @@
    "candidates": 1,
    "notes": [],
    "reviewed": "found",
-   "review_note": "An India programme associate role (appliance energy efficiency; no heat-specific duties), accepted until filled."
+   "review_note": "The India programme associate role is already listed (now two positions; no heat-specific duties)."
   },
   "tarutium": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-04",
+   "last_success": "2026-12-04",
    "last_success_status": "none",
    "pages": [
     {
@@ -1881,10 +1867,10 @@
    "notes": []
   },
   "crc": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05",
    "last_success_status": "none",
    "pages": [
     {
@@ -1901,10 +1887,10 @@
    "notes": []
   },
   "selco": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10",
    "last_success_status": "candidates",
    "pages": [
     {
@@ -1915,8 +1901,7 @@
     {
      "url": "https://selcofoundation.org/consultancy/",
      "status": "read",
-     "http": 200,
-     "heat": 1
+     "http": 200
     },
     {
      "url": "https://selcofoundation.org/careers/",
@@ -1926,28 +1911,28 @@
    ],
    "identity": "names selco",
    "identity_ok": true,
-   "candidates": 8,
+   "candidates": 11,
    "notes": [],
    "reviewed": "found",
-   "review_note": "A consultant architect role for healthcare buildings that includes thermal comfort assessments, and a disaster and climate resilience programme manager role with no heat-specific duties. Two solar tenders and a partner call were read and not listed: no heat focus."
+   "review_note": "The healthcare buildings architect role (thermal comfort) and the disaster and climate resilience manager role are already listed. Tenders 14 and 15 (distributed renewable energy for primary health centres in Maharashtra and Karnataka), earlier tenders and the partner call were read and not listed: power supply with no heat focus, as in the last cycle."
   },
   "ecozen": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "unavailable",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-13",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
    "candidates": 0,
    "notes": [
-    "Homepage did not respond (no response)."
+    "Homepage did not respond (TypeError)."
    ]
   },
   "swissre": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-06",
+   "last_success": "2026-12-06",
    "last_success_status": "candidates",
    "pages": [
     {
@@ -1993,10 +1978,10 @@
    "review_note": "General corporate posts; the matching words came from site-wide text."
   },
   "sewa": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11",
    "last_success_status": "none",
    "pages": [
     {
@@ -2011,10 +1996,10 @@
    "notes": []
   },
   "ifc": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-04",
+   "last_success": "2026-12-04",
    "last_success_status": "none",
    "pages": [
     {
@@ -2024,11 +2009,6 @@
     },
     {
      "url": "https://www.ifc.org/en/about/funding-and-investor-relations",
-     "status": "read",
-     "http": 200
-    },
-    {
-     "url": "https://www.ifc.org/en/stories/2026/how-ifc-is-helping-caribbean-msmes-create-jobs",
      "status": "read",
      "http": 200
     },
@@ -2044,9 +2024,9 @@
    "notes": []
   },
   "howden": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-12",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -2058,9 +2038,9 @@
    ]
   },
   "wtw": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-13",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -2070,9 +2050,9 @@
    ]
   },
   "godigit": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-12",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -2082,10 +2062,10 @@
    ]
   },
   "base": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05",
    "last_success_status": "none",
    "pages": [
     {
@@ -2097,12 +2077,6 @@
      "url": "https://energy-base.org/request-for-quotation-for-services/",
      "status": "read",
      "http": 200
-    },
-    {
-     "url": "https://epic-deploy.energy-base.org/",
-     "status": "read",
-     "http": 200,
-     "heat": 1
     }
    ],
    "identity": "names \"BASE\"",
@@ -2111,10 +2085,10 @@
    "notes": []
   },
   "bluemarble": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-06",
+   "last_success": "2026-12-06",
    "last_success_status": "none",
    "pages": [
     {
@@ -2134,10 +2108,10 @@
    "notes": []
   },
   "cpi": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13",
    "last_success_status": "none",
    "pages": [
     {
@@ -2152,23 +2126,24 @@
    "notes": []
   },
   "celsiuspro": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-10",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
-   "identity": "names celsiuspro, group, parametrics",
-   "identity_ok": true,
+   "identity": "homepage did not name celsiuspro, group, including, parametrics",
+   "identity_ok": false,
    "candidates": 0,
    "notes": [
-    "No careers, procurement or grants page found from the homepage; needs a person to look."
+    "No careers, procurement or grants page found from the homepage; needs a person to look.",
+    "Identity not confirmed: homepage did not name celsiuspro, group, including, parametrics."
    ]
   },
   "kmdastur": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-11",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -2180,10 +2155,10 @@
    ]
   },
   "marsh": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05",
    "last_success_status": "none",
    "pages": [
     {
@@ -2198,10 +2173,10 @@
    "notes": []
   },
   "aon": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-04",
+   "last_success": "2026-12-04",
    "last_success_status": "candidates",
    "pages": [
     {
@@ -2224,10 +2199,10 @@
    "review_note": "Articles, not listings."
   },
   "hannoverre": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10",
    "last_success_status": "none",
    "pages": [
     {
@@ -2242,10 +2217,10 @@
    "notes": []
   },
   "munichre": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-06",
+   "last_success": "2026-12-06",
    "last_success_status": "none",
    "pages": [
     {
@@ -2260,10 +2235,10 @@
    "notes": []
   },
   "msig": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05",
    "last_success_status": "none",
    "pages": [
     {
@@ -2278,10 +2253,10 @@
    "notes": []
   },
   "axaclimate": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-04",
+   "last_success": "2026-12-04",
    "last_success_status": "none",
    "pages": [
     {
@@ -2297,10 +2272,10 @@
    "notes": []
   },
   "hdfcergo": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13",
    "last_success_status": "none",
    "pages": [
     {
@@ -2315,10 +2290,10 @@
    "notes": []
   },
   "scor": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11",
    "last_success_status": "none",
    "pages": [
     {
@@ -2352,10 +2327,10 @@
    "notes": []
   },
   "generali": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10",
    "last_success_status": "none",
    "pages": [
     {
@@ -2370,11 +2345,11 @@
    "notes": []
   },
   "arbol": {
-   "cycle": "2026-11-28",
-   "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
-   "last_success_status": "candidates",
+   "cycle": "2026-12-07",
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12",
+   "last_success_status": "none",
    "pages": [
     {
      "url": "https://www.arbol.io/careers",
@@ -2384,16 +2359,14 @@
    ],
    "identity": "names arbol",
    "identity_ok": true,
-   "candidates": 1,
-   "notes": [],
-   "reviewed": "none",
-   "review_note": "An engineering post with no heat-specific duties."
+   "candidates": 0,
+   "notes": []
   },
   "pula": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-06",
+   "last_success": "2026-12-06",
    "last_success_status": "none",
    "pages": [
     {
@@ -2409,22 +2382,22 @@
    "notes": []
   },
   "tokiomarine": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "unavailable",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-06",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
    "candidates": 0,
    "notes": [
-    "Homepage did not respond (no response)."
+    "Homepage did not respond (TypeError)."
    ]
   },
   "descartes": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11",
    "last_success_status": "candidates",
    "pages": [
     {
@@ -2435,15 +2408,15 @@
    ],
    "identity": "names descartes, underwriting",
    "identity_ok": true,
-   "candidates": 5,
+   "candidates": 2,
    "notes": [],
    "reviewed": "none",
    "review_note": "Internships and corporate posts with no heat-specific duties."
   },
   "raincoat": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-05",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -2455,9 +2428,9 @@
    ]
   },
   "hillridge": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-04",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -2469,10 +2442,10 @@
    ]
   },
   "teri": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10",
    "last_success_status": "none",
    "pages": [
     {
@@ -2487,22 +2460,22 @@
    "notes": []
   },
   "htparekh": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "unavailable",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-10",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
    "candidates": 0,
    "notes": [
-    "Homepage did not respond (no response)."
+    "Homepage did not respond (TypeError)."
    ]
   },
   "wrms": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13",
    "last_success_status": "candidates",
    "pages": [
     {
@@ -2524,10 +2497,10 @@
    "review_note": "A business development post with no heat-specific duties."
   },
   "floodflash": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12",
    "last_success_status": "none",
    "pages": [
     {
@@ -2549,9 +2522,9 @@
    "notes": []
   },
   "oko": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-10",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -2563,10 +2536,10 @@
    ]
   },
   "gicre": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12",
    "last_success_status": "none",
    "pages": [
     {
@@ -2606,11 +2579,11 @@
    "notes": []
   },
   "rockefeller": {
-   "cycle": "2026-11-28",
-   "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
-   "last_success_status": "candidates",
+   "cycle": "2026-11-30",
+   "status": "none",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05",
+   "last_success_status": "none",
    "pages": [
     {
      "url": "https://www.rockefellerfoundation.org/about-us/careers/",
@@ -2645,16 +2618,14 @@
    ],
    "identity": "names rockefeller",
    "identity_ok": true,
-   "candidates": 2,
-   "notes": [],
-   "reviewed": "none",
-   "review_note": "Bellagio residency calls whose deadlines have passed."
+   "candidates": 0,
+   "notes": []
   },
   "rainmatter": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11",
    "last_success_status": "none",
    "pages": [
     {
@@ -2669,10 +2640,10 @@
    "notes": []
   },
   "temasektrust": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05",
    "last_success_status": "none",
    "pages": [
     {
@@ -2687,10 +2658,10 @@
    "notes": []
   },
   "ciff": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13",
    "last_success_status": "none",
    "pages": [
     {
@@ -2729,10 +2700,10 @@
    "notes": []
   },
   "rnp": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-06",
+   "last_success": "2026-12-06",
    "last_success_status": "none",
    "pages": [
     {
@@ -2747,10 +2718,10 @@
    "notes": []
   },
   "prudence": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13",
    "last_success_status": "none",
    "pages": [
     {
@@ -2771,8 +2742,8 @@
     },
     {
      "url": "https://prudential.wd3.myworkdayjobs.com/prudential",
-     "status": "thin",
-     "http": 200,
+     "status": "blocked",
+     "http": 429,
      "ats": "https://prudential.wd3.myworkdayjobs.com/prudential"
     }
    ],
@@ -2782,10 +2753,10 @@
    "notes": []
   },
   "climateworks": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-04",
+   "last_success": "2026-12-04",
    "last_success_status": "none",
    "pages": [
     {
@@ -2800,10 +2771,10 @@
    "notes": []
   },
   "icc": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05",
    "last_success_status": "none",
    "pages": [
     {
@@ -2823,10 +2794,10 @@
    "notes": []
   },
   "acre": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11",
    "last_success_status": "candidates",
    "pages": [
     {
@@ -2848,10 +2819,10 @@
    "review_note": "Posts in Africa with no heat-specific duties."
   },
   "paa": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-04",
+   "last_success": "2026-12-04",
    "last_success_status": "candidates",
    "pages": [
     {
@@ -2875,13 +2846,13 @@
    "candidates": 1,
    "notes": [],
    "reviewed": "none",
-   "review_note": "A blog article, not a listing."
+   "review_note": "A blog article, not a listing; its date is the article's own."
   },
   "ccc": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-06",
+   "last_success": "2026-12-06",
    "last_success_status": "none",
    "pages": [
     {
@@ -2897,28 +2868,22 @@
    "notes": []
   },
   "wotr": {
-   "cycle": "2026-11-28",
-   "status": "none",
-   "attempted": "2026-11-28",
+   "cycle": "2026-12-07",
+   "status": "blocked",
+   "attempted": "2026-12-12",
    "last_success": "2026-11-28",
    "last_success_status": "none",
-   "pages": [
-    {
-     "url": "https://wotr.org/careers-at-wotr/",
-     "status": "read",
-     "http": 200
-    }
-   ],
-   "identity": "names \"WOTR\"",
-   "identity_ok": true,
+   "pages": [],
    "candidates": 0,
-   "notes": []
+   "notes": [
+    "Homepage refused automated reading (HTTP 403)."
+   ]
   },
   "ikeafdn": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12",
    "last_success_status": "none",
    "pages": [
     {
@@ -2933,9 +2898,9 @@
    "notes": []
   },
   "icrisat": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-11",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -2945,30 +2910,56 @@
    ]
   },
   "laudes": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-10",
    "last_success": null,
    "last_success_status": null,
    "pages": [
     {
-     "url": "https://icccad.net/opportunities/",
-     "status": "thin",
+     "url": "https://icccad.net/publications/event-report/icccad-youth-fellowship-2025/",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://icccad.net/vacancies/",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://icccad.net/vacancies/apply-vr/",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://icccad.net/publications/project-report/strength-capacity-bridging-grants/",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://icccad.net/opportunities/capacity-building-workshop-climate-change-policy-and-governance-for-young-professionals/",
+     "status": "read",
+     "http": 200,
+     "heat": 1
+    },
+    {
+     "url": "https://icccad.net/category/opportunities/",
+     "status": "read",
      "http": 200
     }
    ],
    "identity": "homepage did not name laudes",
    "identity_ok": false,
-   "candidates": 0,
+   "candidates": 10,
    "notes": [
     "Identity not confirmed: homepage did not name laudes."
    ]
   },
   "howdenfdn": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-04",
+   "last_success": "2026-12-04",
    "last_success_status": "none",
    "pages": [
     {
@@ -2989,10 +2980,10 @@
    "notes": []
   },
   "cimmyt": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10",
    "last_success_status": "none",
    "pages": [
     {
@@ -3017,10 +3008,10 @@
    "notes": []
   },
   "scbf": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13",
    "last_success_status": "none",
    "pages": [
     {
@@ -3066,10 +3057,10 @@
    "notes": []
   },
   "wellcome": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-06",
+   "last_success": "2026-12-06",
    "last_success_status": "candidates",
    "pages": [
     {
@@ -3111,9 +3102,9 @@
    "review_note": "Funding guidance pages, not a current heat call."
   },
   "chfc": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-12",
    "last_success": null,
    "last_success_status": null,
    "pages": [
@@ -3156,10 +3147,10 @@
    ]
   },
   "cdd": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10",
    "last_success_status": "none",
    "pages": [
     {
@@ -3174,10 +3165,10 @@
    "notes": []
   },
   "hi": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11",
    "last_success_status": "none",
    "pages": [
     {
@@ -3192,10 +3183,10 @@
    "notes": []
   },
   "nrfsg": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-06",
+   "last_success": "2026-12-06",
    "last_success_status": "none",
    "pages": [
     {
@@ -3235,10 +3226,10 @@
    "notes": []
   },
   "helpage": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-04",
+   "last_success": "2026-12-04",
    "last_success_status": "none",
    "pages": [
     {
@@ -3273,24 +3264,19 @@
    "notes": []
   },
   "hrw": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12",
    "last_success_status": "none",
    "pages": [
-    {
-     "url": "https://www.hrw.org/join-us/human-rights-watch-council",
-     "status": "read",
-     "http": 200
-    },
     {
      "url": "https://www.hrw.org/careers",
      "status": "read",
      "http": 200
     },
     {
-     "url": "https://www.hrw.org/news/2026/11/26/germany-funding-cuts-threaten-anti-discrimination-efforts",
+     "url": "https://www.hrw.org/join-us/human-rights-watch-council",
      "status": "read",
      "http": 200
     }
@@ -3301,22 +3287,27 @@
    "notes": []
   },
   "novonordisk": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13",
    "last_success_status": "none",
    "pages": [
     {
-     "url": "https://novonordiskfonden.dk/grant/",
+     "url": "https://novonordiskfonden.dk/grant",
      "status": "read",
      "http": 200
     },
     {
-     "url": "https://novonordiskfonden.dk/karriere-og-jobs/",
+     "url": "https://novonordiskfonden.dk/karriere-og-jobs",
      "status": "read",
      "http": 200,
      "ats": "https://apply.workable.com/novonordiskfoundation/"
+    },
+    {
+     "url": "https://novonordiskfonden.dk/grant",
+     "status": "read",
+     "http": 200
     }
    ],
    "identity": "names novo, nordisk",
@@ -3325,10 +3316,10 @@
    "notes": []
   },
   "idrc": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11",
    "last_success_status": "candidates",
    "pages": [
     {
@@ -3372,9 +3363,9 @@
    "review_note": "A fellowship on nature-based work and calls whose deadlines have passed; none heat-specific."
   },
   "earthon": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-04",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -3386,10 +3377,10 @@
    ]
   },
   "ramboll": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05",
    "last_success_status": "none",
    "pages": [
     {
@@ -3419,10 +3410,10 @@
    "notes": []
   },
   "bracngo": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13",
    "last_success_status": "none",
    "pages": [
     {
@@ -3437,9 +3428,9 @@
    "notes": []
   },
   "forskningsradet": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-11",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -3452,9 +3443,9 @@
    ]
   },
   "nihr": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-04",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -3466,15 +3457,16 @@
    ]
   },
   "nsf": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12",
    "last_success_status": "none",
    "pages": [
     {
      "url": "https://www.nsf.gov/funding/opportunities",
-     "status": "robots"
+     "status": "thin",
+     "http": 202
     },
     {
      "url": "https://www.nsf.gov/funding/initiatives",
@@ -3508,9 +3500,9 @@
    "notes": []
   },
   "rgchk": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-10",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -3522,9 +3514,9 @@
    ]
   },
   "ncf": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-06",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -3537,53 +3529,21 @@
    ]
   },
   "apn": {
-   "cycle": "2026-11-28",
-   "status": "none",
-   "attempted": "2026-11-28",
+   "cycle": "2026-12-07",
+   "status": "blocked",
+   "attempted": "2026-12-13",
    "last_success": "2026-11-28",
    "last_success_status": "none",
-   "pages": [
-    {
-     "url": "https://www.apn-gcr.org/opportunities/",
-     "status": "read",
-     "http": 200
-    },
-    {
-     "url": "https://www.apn-gcr.org/opportunities/call-for-reviewers/",
-     "status": "read",
-     "http": 200
-    },
-    {
-     "url": "https://www.apn-gcr.org/opportunities/calls-for-proposals/",
-     "status": "read",
-     "http": 200
-    },
-    {
-     "url": "https://www.apn-gcr.org/opportunities/calls-for-proposals/frequently-asked-questions/",
-     "status": "read",
-     "http": 200
-    },
-    {
-     "url": "https://www.apn-gcr.org/opportunities/for-early-career-professionals/",
-     "status": "read",
-     "http": 200
-    },
-    {
-     "url": "https://www.apn-gcr.org/news/2026-call-for-proposals-under-the-crrp-and-capable-programmes/",
-     "status": "read",
-     "http": 200,
-     "heat": 2
-    }
-   ],
-   "identity": "names \"APN\"",
-   "identity_ok": true,
+   "pages": [],
    "candidates": 0,
-   "notes": []
+   "notes": [
+    "Homepage refused automated reading (HTTP 403)."
+   ]
   },
   "moes": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-10",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -3593,10 +3553,10 @@
    ]
   },
   "pdjf": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05",
    "last_success_status": "none",
    "pages": [
     {
@@ -3611,9 +3571,9 @@
    "notes": []
   },
   "snsf": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-06",
    "last_success": null,
    "last_success_status": null,
    "pages": [
@@ -3641,10 +3601,10 @@
    ]
   },
   "pdmasindh": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05",
    "last_success_status": "none",
    "pages": [
     {
@@ -3666,10 +3626,10 @@
    "notes": []
   },
   "atecf": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10",
    "last_success_status": "none",
    "pages": [
     {
@@ -3684,9 +3644,9 @@
    "notes": []
   },
   "dst": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-11",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -3699,9 +3659,9 @@
    ]
   },
   "hdfclife": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-04",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -3711,10 +3671,10 @@
    ]
   },
   "lemelson": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13",
    "last_success_status": "none",
    "pages": [
     {
@@ -3755,9 +3715,9 @@
    "notes": []
   },
   "boschstiftung": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-06",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -3769,9 +3729,9 @@
    ]
   },
   "hkjc": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-04",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -3784,9 +3744,9 @@
    ]
   },
   "cipla": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-12",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -3799,10 +3759,10 @@
    ]
   },
   "dsgroup": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13",
    "last_success_status": "none",
    "pages": [
     {
@@ -3832,9 +3792,9 @@
    "notes": []
   },
   "dcmshriram": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-11",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -3846,10 +3806,10 @@
    ]
   },
   "cimbfdn": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05",
    "last_success_status": "none",
    "pages": [
     {
@@ -3864,37 +3824,21 @@
    "notes": []
   },
   "wfasia": {
-   "cycle": "2026-11-28",
-   "status": "none",
-   "attempted": "2026-11-28",
+   "cycle": "2026-12-07",
+   "status": "blocked",
+   "attempted": "2026-12-11",
    "last_success": "2026-11-28",
    "last_success_status": "none",
-   "pages": [
-    {
-     "url": "https://www.womensfundasia.org/legal-fellowship/",
-     "status": "read",
-     "http": 200
-    },
-    {
-     "url": "https://www.womensfundasia.org/vacancies/",
-     "status": "read",
-     "http": 200
-    },
-    {
-     "url": "https://www.womensfundasia.org/thematic-areas/",
-     "status": "read",
-     "http": 200
-    }
-   ],
-   "identity": "names women, fund, asia",
-   "identity_ok": true,
+   "pages": [],
    "candidates": 0,
-   "notes": []
+   "notes": [
+    "Homepage refused automated reading (HTTP 403)."
+   ]
   },
   "tewa": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-12",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -3907,9 +3851,9 @@
    ]
   },
   "bothends": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-04",
    "last_success": null,
    "last_success_status": null,
    "pages": [
@@ -3937,10 +3881,10 @@
    ]
   },
   "mamacash": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13",
    "last_success_status": "none",
    "pages": [
     {
@@ -3965,9 +3909,9 @@
    "notes": []
   },
   "metlife": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-12",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -3977,10 +3921,10 @@
    ]
   },
   "icmr": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05",
    "last_success_status": "none",
    "pages": [
     {
@@ -4020,9 +3964,9 @@
    "notes": []
   },
   "suezfdn": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-05",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -4032,10 +3976,10 @@
    ]
   },
   "gfcf": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05",
    "last_success_status": "candidates",
    "pages": [
     {
@@ -4057,10 +4001,10 @@
    "review_note": "A news item on a past fellowship cohort."
   },
   "goodenergies": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10",
    "last_success_status": "none",
    "pages": [
     {
@@ -4080,9 +4024,9 @@
    "notes": []
   },
   "doen": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-06",
    "last_success": "2026-11-28",
    "last_success_status": "none",
    "pages": [],
@@ -4094,9 +4038,9 @@
    ]
   },
   "hecpk": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-12",
    "last_success": null,
    "last_success_status": null,
    "pages": [
@@ -4134,10 +4078,10 @@
    ]
   },
   "luce": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11",
    "last_success_status": "none",
    "pages": [
     {
@@ -4177,10 +4121,10 @@
    "notes": []
   },
   "yayasanpetronas": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-06",
+   "last_success": "2026-12-06",
    "last_success_status": "candidates",
    "pages": [
     {
@@ -4217,10 +4161,10 @@
    "review_note": "A procurement exercise that closed in April 2026."
   },
   "halton": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-06",
+   "last_success": "2026-12-06",
    "last_success_status": "none",
    "pages": [
     {
@@ -4240,9 +4184,9 @@
    "notes": []
   },
   "nusantarafund": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-10",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -4255,10 +4199,10 @@
    ]
   },
   "takeda": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10",
    "last_success_status": "none",
    "pages": [
     {
@@ -4278,9 +4222,9 @@
    "notes": []
   },
   "bsp": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-10",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -4290,10 +4234,10 @@
    ]
   },
   "botnar": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12",
    "last_success_status": "none",
    "pages": [
     {
@@ -4308,10 +4252,10 @@
    "notes": []
   },
   "opecfund": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13",
    "last_success_status": "none",
    "pages": [
     {
@@ -4351,9 +4295,9 @@
    "notes": []
   },
   "bangladeshbank": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-12",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -4363,9 +4307,9 @@
    ]
   },
   "sbv": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-11",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -4375,9 +4319,9 @@
    ]
   },
   "danonecomm": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-11",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -4389,10 +4333,10 @@
    ]
   },
   "waterloo": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-04",
+   "last_success": "2026-12-04",
    "last_success_status": "none",
    "pages": [
     {
@@ -4432,22 +4376,22 @@
    "notes": []
   },
   "mas": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "unavailable",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-04",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
    "candidates": 0,
    "notes": [
-    "Homepage did not respond (no response)."
+    "Homepage did not respond (TypeError)."
    ]
   },
   "cfi": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10",
    "last_success_status": "none",
    "pages": [
     {
@@ -4463,10 +4407,10 @@
    "notes": []
   },
   "komida": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-06",
+   "last_success": "2026-12-06",
    "last_success_status": "none",
    "pages": [
     {
@@ -4481,9 +4425,9 @@
    "notes": []
   },
   "sbfn": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-05",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -4495,40 +4439,34 @@
    ]
   },
   "bracuniversityjamespgran": {
-   "cycle": "2026-11-28",
-   "status": "none",
-   "attempted": "2026-11-28",
+   "cycle": "2026-12-07",
+   "status": "blocked",
+   "attempted": "2026-12-11",
    "last_success": "2026-11-28",
    "last_success_status": "none",
-   "pages": [
-    {
-     "url": "https://bracjpgsph.org/career",
-     "status": "read",
-     "http": 200
-    }
-   ],
-   "identity": "names brac, james, grant, school",
-   "identity_ok": true,
+   "pages": [],
    "candidates": 0,
-   "notes": []
+   "notes": [
+    "Homepage refused automated reading (HTTP 403)."
+   ]
   },
   "bot": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "unavailable",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-05",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
    "candidates": 0,
    "notes": [
-    "Homepage did not respond (no response)."
+    "Homepage did not respond (TypeError)."
    ]
   },
   "rbi": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-04",
+   "last_success": "2026-12-04",
    "last_success_status": "none",
    "pages": [
     {
@@ -4553,23 +4491,21 @@
    "notes": []
   },
   "bmkgindonesia": {
-   "cycle": "2026-11-28",
-   "status": "manual",
-   "attempted": "2026-11-28",
+   "cycle": "2026-12-07",
+   "status": "blocked",
+   "attempted": "2026-12-10",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
-   "identity": "names bmkg, indonesia",
-   "identity_ok": true,
    "candidates": 0,
    "notes": [
-    "No careers, procurement or grants page found from the homepage; needs a person to look."
+    "Homepage refused automated reading (HTTP 403)."
    ]
   },
   "ministryofenvironmentind": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-06",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -4582,9 +4518,9 @@
    ]
   },
   "indiameteorologicaldepar": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-13",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -4596,14 +4532,19 @@
    ]
   },
   "worldhealthorganization": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-04",
+   "last_success": "2026-12-04",
    "last_success_status": "none",
    "pages": [
     {
      "url": "https://www.who.int/emergencies/funding",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://www.who.int/emergencies/funding/health-emergency-appeals/2025",
      "status": "read",
      "http": 200
     },
@@ -4618,16 +4559,14 @@
      "http": 200
     },
     {
-     "url": "https://www.who.int/careers",
+     "url": "https://www.who.int/emergencies/funding",
      "status": "read",
-     "http": 200,
-     "ats": "https://www.who.int/careers"
+     "http": 200
     },
     {
-     "url": "https://www.who.int/about/accountability/procurement",
+     "url": "https://www.who.int/about/funding",
      "status": "read",
-     "http": 200,
-     "ats": "https://www.ungm.org/"
+     "http": 200
     }
    ],
    "identity": "names world, health",
@@ -4636,9 +4575,9 @@
    "notes": []
   },
   "asianinstituteoftechnolo": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-05",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -4648,12 +4587,17 @@
    ]
   },
   "seadrifinsurancecompany": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-04",
+   "last_success": "2026-12-04",
    "last_success_status": "candidates",
    "pages": [
+    {
+     "url": "https://seadrif.org/news/seadrif-philippine-treasury-and-wfp-launch-nationwide-disaster-insurance-to-unlock-rapid-funding-and-protect-public-finances/",
+     "status": "read",
+     "http": 200
+    },
     {
      "url": "https://seadrif.org/news/joint-grant-agreement-marks-the-next-step-in-the-philippines-disaster-risk-financing-agenda/",
      "status": "read",
@@ -4668,22 +4612,22 @@
    "review_note": "Posts with no heat-specific duties."
   },
   "universitasindonesia": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "unavailable",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-11",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
    "candidates": 0,
    "notes": [
-    "Homepage did not respond (no response)."
+    "Homepage did not respond (TypeError)."
    ]
   },
   "rujakcenterforurbanstudi": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-06",
+   "last_success": "2026-12-06",
    "last_success_status": "none",
    "pages": [
     {
@@ -4698,28 +4642,24 @@
    "notes": []
   },
   "diponegorouniversity": {
-   "cycle": "2026-11-28",
-   "status": "none",
-   "attempted": "2026-11-28",
+   "cycle": "2026-12-07",
+   "status": "manual",
+   "attempted": "2026-12-13",
    "last_success": "2026-11-28",
    "last_success_status": "none",
-   "pages": [
-    {
-     "url": "https://undip.ac.id/language/en/post/23527/opportunities-for-talented-and-outstanding-students-through-sbub-undip.html",
-     "status": "read",
-     "http": 200
-    }
-   ],
+   "pages": [],
    "identity": "names diponegoro",
    "identity_ok": true,
    "candidates": 0,
-   "notes": []
+   "notes": [
+    "No careers, procurement or grants page found from the homepage; needs a person to look."
+   ]
   },
   "stonefamily": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13",
    "last_success_status": "none",
    "pages": [
     {
@@ -4744,10 +4684,10 @@
    "notes": []
   },
   "universitikebangsaanmala": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10",
    "last_success_status": "none",
    "pages": [
     {
@@ -4762,9 +4702,9 @@
    "notes": []
   },
   "hasanuddinuniversity": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-12",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -4776,9 +4716,9 @@
    ]
   },
   "ministryofhealthindonesi": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-05",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -4791,9 +4731,9 @@
    ]
   },
   "kotakitafoundation": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-11",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -4805,10 +4745,10 @@
    ]
   },
   "alluvium": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-04",
+   "last_success": "2026-12-04",
    "last_success_status": "none",
    "pages": [
     {
@@ -4823,33 +4763,35 @@
    "notes": []
   },
   "royaluniversityofphnompe": {
-   "cycle": "2026-11-28",
-   "status": "unavailable",
-   "attempted": "2026-11-28",
+   "cycle": "2026-11-30",
+   "status": "manual",
+   "attempted": "2026-12-05",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
+   "identity": "names royal, phnom, penh",
+   "identity_ok": true,
    "candidates": 0,
    "notes": [
-    "Homepage returned HTTP 409."
+    "No careers, procurement or grants page found from the homepage; needs a person to look."
    ]
   },
   "ahmedabadmunicipalcorpor": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "unavailable",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-13",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
    "candidates": 0,
    "notes": [
-    "Homepage did not respond (no response)."
+    "Homepage did not respond (TypeError)."
    ]
   },
   "thailandenvironmentinsti": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-12",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -4862,10 +4804,10 @@
    ]
   },
   "shrikashivishwanathtempl": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12",
    "last_success_status": "none",
    "pages": [
     {
@@ -4880,9 +4822,9 @@
    "notes": []
   },
   "varanasimunicipalcorpora": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-10",
    "last_success": null,
    "last_success_status": null,
    "pages": [
@@ -4900,10 +4842,10 @@
    ]
   },
   "nrb": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13",
    "last_success_status": "none",
    "pages": [
     {
@@ -4928,10 +4870,10 @@
    "notes": []
   },
   "homenetsouthasia": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-06",
+   "last_success": "2026-12-06",
    "last_success_status": "none",
    "pages": [
     {
@@ -4951,22 +4893,22 @@
    "notes": []
   },
   "rmituniversityvietnam": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "unavailable",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-13",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
    "candidates": 0,
    "notes": [
-    "Homepage did not respond (no response)."
+    "Homepage did not respond (TypeError)."
    ]
   },
   "indianinstituteofpublich": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-06",
+   "last_success": "2026-12-06",
    "last_success_status": "candidates",
    "pages": [
     {
@@ -4996,9 +4938,9 @@
    "review_note": "A profile page and a listing whose deadline passed in 2023."
   },
   "americanredcross": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-12",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -5008,10 +4950,10 @@
    ]
   },
   "britishredcross": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11",
    "last_success_status": "none",
    "pages": [
     {
@@ -5026,10 +4968,10 @@
    "notes": []
   },
   "indianinstituteoftropica": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12",
    "last_success_status": "candidates",
    "pages": [
     {
@@ -5044,8 +4986,8 @@
     },
     {
      "url": "https://iitmjobs.tropmet.res.in/job/research-associate-rolling-adv/",
-     "status": "unavailable",
-     "http": 0
+     "status": "thin",
+     "http": 200
     },
     {
      "url": "https://tropmet.res.in/-rss_feed_tenders",
@@ -5066,21 +5008,37 @@
    "review_note": "Staff pages, not listings."
   },
   "tatatrusts": {
-   "cycle": "2026-11-28",
-   "status": "unavailable",
-   "attempted": "2026-11-28",
-   "last_success": null,
-   "last_success_status": null,
-   "pages": [],
+   "cycle": "2026-11-30",
+   "status": "none",
+   "attempted": "2026-12-04",
+   "last_success": "2026-12-04",
+   "last_success_status": "none",
+   "pages": [
+    {
+     "url": "https://tatatrusts.org/explore-our-work/enabling-human-potential/individual-grants",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://tatatrusts.org/join-us/work-with-us",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://tatatrusts.org/join-us/opportunities-for-grantees",
+     "status": "read",
+     "http": 200
+    }
+   ],
+   "identity": "names tata, trusts",
+   "identity_ok": true,
    "candidates": 0,
-   "notes": [
-    "Homepage returned HTTP 503."
-   ]
+   "notes": []
   },
   "peopleinneed": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-04",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -5092,10 +5050,10 @@
    ]
   },
   "instituteofhimalayanrisk": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13",
    "last_success_status": "none",
    "pages": [
     {
@@ -5125,19 +5083,14 @@
    "notes": []
   },
   "dhangadhisubmetropolitan": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10",
    "last_success_status": "none",
    "pages": [
     {
      "url": "https://dhangadhimun.gov.np/category/tender-award-notice/",
-     "status": "read",
-     "http": 200
-    },
-    {
-     "url": "https://dhangadhimun.gov.np/content/333/notice-regarding-submission-of-rates--procurement-for/",
      "status": "read",
      "http": 200
     }
@@ -5148,10 +5101,10 @@
    "notes": []
   },
   "communityselfreliancecen": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-06",
+   "last_success": "2026-12-06",
    "last_success_status": "none",
    "pages": [
     {
@@ -5166,10 +5119,10 @@
    "notes": []
   },
   "globalresiliencepartners": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05",
    "last_success_status": "none",
    "pages": [
     {
@@ -5189,9 +5142,9 @@
    "notes": []
   },
   "youthinnovationlab": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-11",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -5203,10 +5156,10 @@
    ]
   },
   "danchurchaid": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05",
    "last_success_status": "none",
    "pages": [
     {
@@ -5231,10 +5184,10 @@
    "notes": []
   },
   "srilankaredcrosssociety": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10",
    "last_success_status": "none",
    "pages": [
     {
@@ -5249,28 +5202,22 @@
    "notes": []
   },
   "pakistanmeteorologicalde": {
-   "cycle": "2026-11-28",
-   "status": "unavailable",
-   "attempted": "2026-11-28",
+   "cycle": "2026-11-30",
+   "status": "blocked",
+   "attempted": "2026-12-05",
    "last_success": null,
    "last_success_status": null,
-   "pages": [
-    {
-     "url": "https://tender.pmd.gov.pk/",
-     "status": "unavailable",
-     "http": 500
-    }
-   ],
-   "identity": "names pakistan, meteorological",
-   "identity_ok": true,
+   "pages": [],
    "candidates": 0,
-   "notes": []
+   "notes": [
+    "Homepage refused automated reading (HTTP 403)."
+   ]
   },
   "departmentofhydrologyand": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12",
    "last_success_status": "none",
    "pages": [
     {
@@ -5285,9 +5232,9 @@
    "notes": []
   },
   "centralenvironmentalauth": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-12",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -5300,10 +5247,10 @@
    ]
   },
   "localinitiativesforbiodi": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10",
    "last_success_status": "none",
    "pages": [
     {
@@ -5338,10 +5285,10 @@
    "notes": []
   },
   "ukmetoffice": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13",
    "last_success_status": "candidates",
    "pages": [
     {
@@ -5357,16 +5304,16 @@
    ],
    "identity": "names met, office",
    "identity_ok": true,
-   "candidates": 14,
+   "candidates": 13,
    "notes": [],
    "reviewed": "none",
-   "review_note": "A prediction scientist post with no heat-specific duties, and service pages."
+   "review_note": "Service, product and event pages, not listings."
   },
   "mdecinssansfrontiressout": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-04",
+   "last_success": "2026-12-04",
    "last_success_status": "none",
    "pages": [
     {
@@ -5381,39 +5328,39 @@
    "notes": []
   },
   "nationalbuildingresearch": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13",
    "last_success_status": "none",
    "pages": [
     {
-     "url": "https://nbri.gov.lk/index.php?option=com_content&view=article&id=32&Itemid=186&lang=en",
+     "url": "https://nbro.gov.lk/index.php?option=com_content&view=article&id=32&Itemid=186&lang=en",
      "status": "read",
      "http": 200
     },
     {
-     "url": "https://nbri.gov.lk/index.php?option=com_content&view=article&id=33&Itemid=187&lang=en",
+     "url": "https://nbro.gov.lk/index.php?option=com_content&view=article&id=33&Itemid=187&lang=en",
      "status": "read",
      "http": 200
     },
     {
-     "url": "https://nbri.gov.lk/index.php?option=com_content&view=article&id=34&Itemid=188&lang=en",
+     "url": "https://nbro.gov.lk/index.php?option=com_content&view=article&id=34&Itemid=188&lang=en",
      "status": "read",
      "http": 200
     },
     {
-     "url": "https://nbri.gov.lk/index.php?option=com_content&view=article&id=70&Itemid=276&lang=en",
+     "url": "https://nbro.gov.lk/index.php?option=com_content&view=article&id=70&Itemid=276&lang=en",
      "status": "read",
      "http": 200
     },
     {
-     "url": "https://nbri.gov.lk/index.php?option=com_content&view=article&id=59&Itemid=230&lang=en",
+     "url": "https://nbro.gov.lk/index.php?option=com_content&view=article&id=59&Itemid=230&lang=en",
      "status": "read",
      "http": 200
     },
     {
-     "url": "https://nbri.gov.lk/index.php?option=com_content&view=article&id=118&Itemid=427&lang=en",
+     "url": "https://nbro.gov.lk/index.php?option=com_content&view=article&id=118&Itemid=427&lang=en",
      "status": "read",
      "http": 200
     }
@@ -5424,10 +5371,10 @@
    "notes": []
   },
   "agakhanuniversity": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-04",
+   "last_success": "2026-12-04",
    "last_success_status": "none",
    "pages": [
     {
@@ -5468,10 +5415,10 @@
    "notes": []
   },
   "ashden": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05",
    "last_success_status": "none",
    "pages": [
     {
@@ -5491,9 +5438,9 @@
    "notes": []
   },
   "theconduitfoundation": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-10",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -5505,28 +5452,22 @@
    ]
   },
   "htparekhfoundation": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "unavailable",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-13",
    "last_success": null,
    "last_success_status": null,
-   "pages": [
-    {
-     "url": "https://www.htparekhfoundation.com/careers",
-     "status": "unavailable",
-     "http": 404
-    }
-   ],
-   "identity": "names parekh",
-   "identity_ok": true,
+   "pages": [],
    "candidates": 0,
-   "notes": []
+   "notes": [
+    "Homepage did not respond (TypeError)."
+   ]
   },
   "streetnetinternational": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11",
    "last_success_status": "none",
    "pages": [
     {
@@ -5541,23 +5482,27 @@
    "notes": []
   },
   "internationalunionoffood": {
-   "cycle": "2026-11-28",
-   "status": "manual",
-   "attempted": "2026-11-28",
-   "last_success": null,
-   "last_success_status": null,
-   "pages": [],
+   "cycle": "2026-12-07",
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12",
+   "last_success_status": "none",
+   "pages": [
+    {
+     "url": "https://www.iuf.org/news/editorial-corporate-investors-broken-jobs-promises-have-an-even-greater-impact-on-gen-z/",
+     "status": "read",
+     "http": 200
+    }
+   ],
    "identity": "names \"IUF\"",
    "identity_ok": true,
    "candidates": 0,
-   "notes": [
-    "No careers, procurement or grants page found from the homepage; needs a person to look."
-   ]
+   "notes": []
   },
   "cbalance": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-06",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -5570,10 +5515,10 @@
    ]
   },
   "sindhintegratedemergency": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-06",
+   "last_success": "2026-12-06",
    "last_success_status": "none",
    "pages": [
     {
@@ -5613,22 +5558,22 @@
    "notes": []
   },
   "churudistrictadministrat": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "unavailable",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-11",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
    "candidates": 0,
    "notes": [
-    "Homepage did not respond (no response)."
+    "Homepage did not respond (TypeError)."
    ]
   },
   "sattvaconsulting": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-04",
+   "last_success": "2026-12-04",
    "last_success_status": "none",
    "pages": [
     {
@@ -5659,10 +5604,10 @@
    "notes": []
   },
   "bengalurusustainabilityf": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05",
    "last_success_status": "none",
    "pages": [
     {
@@ -5683,10 +5628,10 @@
    "notes": []
   },
   "helpageindia": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11",
    "last_success_status": "none",
    "pages": [
     {
@@ -5711,10 +5656,10 @@
    "notes": []
   },
   "dawateislamifgrf": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12",
    "last_success_status": "none",
    "pages": [
     {
@@ -5729,9 +5674,9 @@
    "notes": []
   },
   "heatwatchfoundation": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-06",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -5743,10 +5688,10 @@
    ]
   },
   "geohazardsinternational": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12",
    "last_success_status": "none",
    "pages": [
     {
@@ -5761,9 +5706,9 @@
    "notes": []
   },
   "departmentofagricultured": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-06",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -5773,10 +5718,10 @@
    ]
   },
   "energymanagementcentreke": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11",
    "last_success_status": "none",
    "pages": [
     {
@@ -5791,10 +5736,10 @@
    "notes": []
   },
   "woodwellclimateresearchc": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13",
    "last_success_status": "none",
    "pages": [
     {
@@ -5828,10 +5773,10 @@
    "notes": []
   },
   "directorategeneralofheal": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-06",
+   "last_success": "2026-12-06",
    "last_success_status": "none",
    "pages": [
     {
@@ -5846,9 +5791,9 @@
    "notes": []
   },
   "bangkokmetropolitanadmin": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-10",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -5858,22 +5803,22 @@
    ]
   },
   "generaleducationdepartme": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "unavailable",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-10",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
    "candidates": 0,
    "notes": [
-    "Homepage did not respond (no response)."
+    "Homepage did not respond (TypeError)."
    ]
   },
   "ghhinsea": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12",
    "last_success_status": "candidates",
    "pages": [
     {
@@ -5888,25 +5833,27 @@
    "candidates": 2,
    "notes": [],
    "reviewed": "found",
-   "review_note": "An open call for communities and practitioners to share traditional heat management practices (unpaid contributions)."
+   "review_note": "The call to share traditional heat management practices stays listed. The Senior Heat Policy Fellow page is the US fellowship read in the last cycle (undated, outside the region), and the PLOS Climate call on heat and health is already listed."
   },
   "departmentofmeteorologys": {
-   "cycle": "2026-11-28",
-   "status": "unavailable",
-   "attempted": "2026-11-28",
+   "cycle": "2026-12-07",
+   "status": "manual",
+   "attempted": "2026-12-11",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
+   "identity": "names meteorology, sri, lanka",
+   "identity_ok": true,
    "candidates": 0,
    "notes": [
-    "Homepage did not respond (no response)."
+    "No careers, procurement or grants page found from the homepage; needs a person to look."
    ]
   },
   "ojk": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-06",
+   "last_success": "2026-12-06",
    "last_success_status": "none",
    "pages": [
     {
@@ -5946,10 +5893,10 @@
    "notes": []
   },
   "keralastatedisastermanag": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05",
    "last_success_status": "none",
    "pages": [
     {
@@ -5989,10 +5936,10 @@
    "notes": []
   },
   "bangladeshmeteorological": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05",
    "last_success_status": "none",
    "pages": [
     {
@@ -6032,9 +5979,9 @@
    "notes": []
   },
   "housingdevelopmentboards": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-10",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -6044,10 +5991,10 @@
    ]
   },
   "pagasa2": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11",
    "last_success_status": "none",
    "pages": [
     {
@@ -6067,9 +6014,9 @@
    "notes": []
   },
   "ministryofsustainability": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-13",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -6081,9 +6028,9 @@
    ]
   },
   "sentosadevelopmentcorpor": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-05",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -6095,10 +6042,10 @@
    ]
   },
   "stjohnsmedicalcollegehos": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10",
    "last_success_status": "none",
    "pages": [
     {
@@ -6123,10 +6070,10 @@
    "notes": []
   },
   "workplacesafetyandhealth": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-04",
+   "last_success": "2026-12-04",
    "last_success_status": "candidates",
    "pages": [
     {
@@ -6148,28 +6095,24 @@
    "review_note": "A staff profile page, not a listing."
   },
   "buildingandconstructiona": {
-   "cycle": "2026-11-28",
-   "status": "none",
-   "attempted": "2026-11-28",
+   "cycle": "2026-12-07",
+   "status": "manual",
+   "attempted": "2026-12-13",
    "last_success": "2026-11-28",
    "last_success_status": "none",
-   "pages": [
-    {
-     "url": "https://www1.bca.gov.sg/kranji/",
-     "status": "read",
-     "http": 200
-    }
-   ],
+   "pages": [],
    "identity": "names building, construction, singapore",
    "identity_ok": true,
    "candidates": 0,
-   "notes": []
+   "notes": [
+    "No careers, procurement or grants page found from the homepage; needs a person to look."
+   ]
   },
   "spgroup": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-06",
+   "last_success": "2026-12-06",
    "last_success_status": "none",
    "pages": [
     {
@@ -6189,10 +6132,10 @@
    "notes": []
   },
   "banpunext": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11",
    "last_success_status": "none",
    "pages": [
     {
@@ -6207,14 +6150,14 @@
    "notes": []
   },
   "urbanredevelopmentauthor": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-04",
+   "last_success": "2026-12-04",
    "last_success_status": "none",
    "pages": [
     {
-     "url": "https://www.ura.gov.sg/news/media/pr26-83/",
+     "url": "https://www.ura.gov.sg/news/media/pr26-87/",
      "status": "read",
      "http": 200
     },
@@ -6230,10 +6173,10 @@
    "notes": []
   },
   "singaporeethcentre": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05",
    "last_success_status": "none",
    "pages": [
     {
@@ -6248,9 +6191,9 @@
    "notes": []
   },
   "ministryoflabourandemplo": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-13",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -6260,9 +6203,9 @@
    ]
   },
   "icicilombardgeneralinsur": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-13",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -6272,10 +6215,10 @@
    ]
   },
   "buildchange": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05",
    "last_success_status": "none",
    "pages": [
     {
@@ -6290,25 +6233,44 @@
    "notes": []
   },
   "singaporemanagementunive": {
-   "cycle": "2026-11-28",
-   "status": "manual",
-   "attempted": "2026-11-28",
-   "last_success": null,
-   "last_success_status": null,
-   "pages": [],
-   "identity": "homepage did not name singapore, management",
-   "identity_ok": false,
+   "cycle": "2026-11-30",
+   "status": "none",
+   "attempted": "2026-12-06",
+   "last_success": "2026-12-06",
+   "last_success_status": "none",
+   "pages": [
+    {
+     "url": "https://careerservices.smu.edu.sg/employers",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://careers.smu.edu.sg/",
+     "status": "read",
+     "http": 200,
+     "ats": "https://smucareers.taleo.net/careersection/smu_ext_ft/jobsearch.ftl"
+    },
+    {
+     "url": "https://admissions.smu.edu.sg/mastersday",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://giving.smu.edu.sg/",
+     "status": "read",
+     "http": 200
+    }
+   ],
+   "identity": "names singapore, management",
+   "identity_ok": true,
    "candidates": 0,
-   "notes": [
-    "No careers, procurement or grants page found from the homepage; needs a person to look.",
-    "Identity not confirmed: homepage did not name singapore, management."
-   ]
+   "notes": []
   },
   "cgap": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-04",
+   "last_success": "2026-12-04",
    "last_success_status": "none",
    "pages": [
     {
@@ -6328,10 +6290,10 @@
    "notes": []
   },
   "singaporemitallianceforr": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10",
    "last_success_status": "none",
    "pages": [
     {
@@ -6356,10 +6318,10 @@
    "notes": []
   },
   "cambridgecares": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12",
    "last_success_status": "none",
    "pages": [
     {
@@ -6374,10 +6336,10 @@
    "notes": []
   },
   "stepchange": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11",
    "last_success_status": "none",
    "pages": [
     {
@@ -6392,14 +6354,19 @@
    "notes": []
   },
   "africanriskcapacitylimit": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13",
    "last_success_status": "none",
    "pages": [
     {
      "url": "https://arc.int/opportunities",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://arc.int/index.php/opportunities",
      "status": "read",
      "http": 200
     }
@@ -6410,25 +6377,40 @@
    "notes": []
   },
   "internationalfoodpolicyr": {
-   "cycle": "2026-11-28",
-   "status": "manual",
-   "attempted": "2026-11-28",
-   "last_success": null,
-   "last_success_status": null,
-   "pages": [],
-   "identity": "homepage did not name food, policy",
-   "identity_ok": false,
+   "cycle": "2026-12-07",
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10",
+   "last_success_status": "none",
+   "pages": [
+    {
+     "url": "https://www.ifpri.org/landing/work-with-us/",
+     "status": "read",
+     "http": 200,
+     "ats": "https://phf.tbe.taleo.net/phf04/ats/careers/v2/jobSearch?act=redirectCwsV2&cws=43&org=IFPRI"
+    },
+    {
+     "url": "https://www.ifpri.org/event/nigeria-national-conference-reimagining-youth-employment-in-nigerias-agrifood-systems-evidence-innovation-and-opportunities/",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://www.ifpri.org/landing/work-with-us/",
+     "status": "read",
+     "http": 200,
+     "ats": "https://phf.tbe.taleo.net/phf04/ats/careers/v2/jobSearch?act=redirectCwsV2&cws=43&org=IFPRI"
+    }
+   ],
+   "identity": "names food, policy",
+   "identity_ok": true,
    "candidates": 0,
-   "notes": [
-    "No careers, procurement or grants page found from the homepage; needs a person to look.",
-    "Identity not confirmed: homepage did not name food, policy."
-   ]
+   "notes": []
   },
   "internationallivestockre": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-04",
+   "last_success": "2026-12-04",
    "last_success_status": "none",
    "pages": [
     {
@@ -6443,9 +6425,9 @@
    "notes": []
   },
   "universityofthessalyfame": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "unavailable",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-10",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -6455,10 +6437,10 @@
    ]
   },
   "foodandagricultureorgani": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05",
    "last_success_status": "none",
    "pages": [
     {
@@ -6478,9 +6460,9 @@
    "notes": []
   },
   "ukforeigncommonwealthand": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-06",
    "last_success": null,
    "last_success_status": null,
    "pages": [
@@ -6503,10 +6485,10 @@
    ]
   },
   "icleilocalgovernmentsfor": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11",
    "last_success_status": "none",
    "pages": [
     {
@@ -6521,9 +6503,9 @@
    "notes": []
   },
   "unenvironmentprogramme": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-13",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -6533,9 +6515,9 @@
    ]
   },
   "singaporegreenbuildingco": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-12",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -6547,22 +6529,22 @@
    ]
   },
   "employeesstateinsurancec": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "unavailable",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-04",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
    "candidates": 0,
    "notes": [
-    "Homepage did not respond (no response)."
+    "Homepage did not respond (TypeError)."
    ]
   },
   "citiesclimatefinancelead": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12",
    "last_success_status": "none",
    "pages": [
     {
@@ -6571,7 +6553,7 @@
      "http": 200
     },
     {
-     "url": "https://citiesclimatefinance.org/publications/catalyzing-aggregated-purchasing-power",
+     "url": "https://citiesclimatefinance.org/publications/city-subnational-levers-for-urban-adaptation",
      "status": "read",
      "http": 200
     }
@@ -6582,9 +6564,9 @@
    "notes": []
   },
   "komida2": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-06",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -6596,22 +6578,22 @@
    ]
   },
   "microsaveconsulting": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "unavailable",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-12",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
    "candidates": 0,
    "notes": [
-    "Homepage did not respond (no response)."
+    "Homepage did not respond (TypeError)."
    ]
   },
   "quezoncitygovernment": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10",
    "last_success_status": "none",
    "pages": [
     {
@@ -6626,10 +6608,10 @@
    "notes": []
   },
   "globalenvironmentfacilit": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-04",
+   "last_success": "2026-12-04",
    "last_success_status": "none",
    "pages": [
     {
@@ -6669,9 +6651,9 @@
    "notes": []
   },
   "brihanmumbaimunicipalcor": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-11",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -6684,10 +6666,10 @@
    ]
   },
   "tumcreate": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11",
    "last_success_status": "none",
    "pages": [
     {
@@ -6707,10 +6689,10 @@
    "notes": []
   },
   "karachimetropolitancorpo": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12",
    "last_success_status": "none",
    "pages": [
     {
@@ -6725,28 +6707,24 @@
    "notes": []
   },
   "freetowncitycouncil": {
-   "cycle": "2026-11-28",
-   "status": "none",
-   "attempted": "2026-11-28",
+   "cycle": "2026-12-07",
+   "status": "manual",
+   "attempted": "2026-12-13",
    "last_success": "2026-11-28",
    "last_success_status": "none",
-   "pages": [
-    {
-     "url": "https://fcc.gov.sl/job-vacancy/",
-     "status": "read",
-     "http": 200,
-     "heat": 3
-    }
-   ],
-   "identity": "names freetown",
-   "identity_ok": true,
+   "pages": [],
+   "identity": "homepage did not name freetown",
+   "identity_ok": false,
    "candidates": 0,
-   "notes": []
+   "notes": [
+    "No careers, procurement or grants page found from the homepage; needs a person to look.",
+    "Identity not confirmed: homepage did not name freetown."
+   ]
   },
   "greeelectricappliances": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-06",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -6758,53 +6736,45 @@
    ]
   },
   "jakartaprovincialgovernm": {
-   "cycle": "2026-11-28",
-   "status": "manual",
-   "attempted": "2026-11-28",
+   "cycle": "2026-11-30",
+   "status": "unavailable",
+   "attempted": "2026-12-06",
    "last_success": null,
    "last_success_status": null,
-   "pages": [
-    {
-     "url": "https://disnakertransgi.jakarta.go.id/pusat-informasi/v/jakarta-job-fair-2025-suku-dinas-tkte-wilayah-jakarta-timur-26-27-februari-2025",
-     "status": "unavailable",
-     "http": 0
-    }
-   ],
-   "identity": "homepage did not name jakarta, provincial",
-   "identity_ok": false,
+   "pages": [],
    "candidates": 0,
    "notes": [
-    "Identity not confirmed: homepage did not name jakarta, provincial."
+    "Homepage did not respond (TypeError)."
    ]
   },
   "daikin": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "unavailable",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-05",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
    "candidates": 0,
    "notes": [
-    "Homepage did not respond (no response)."
+    "Homepage did not respond (TypeError)."
    ]
   },
   "nikkensekkei": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "unavailable",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-11",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
    "candidates": 0,
    "notes": [
-    "Homepage did not respond (no response)."
+    "Homepage did not respond (TypeError)."
    ]
   },
   "indianhotelscompanylimit": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-06",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -6814,22 +6784,22 @@
    ]
   },
   "tsinghuauniversity": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "unavailable",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-10",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
    "candidates": 0,
    "notes": [
-    "Homepage did not respond (no response)."
+    "Homepage did not respond (TypeError)."
    ]
   },
   "allianceforanenergyeffic": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-04",
+   "last_success": "2026-12-04",
    "last_success_status": "none",
    "pages": [
     {
@@ -6851,9 +6821,9 @@
    "notes": []
   },
   "internationalorganizatio": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-10",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -6863,9 +6833,9 @@
    ]
   },
   "disabilityrightsuk": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-13",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -6875,37 +6845,35 @@
    ]
   },
   "ateenterprises": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "unavailable",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-13",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
    "candidates": 0,
    "notes": [
-    "Homepage did not respond (no response)."
+    "Homepage did not respond (TypeError)."
    ]
   },
   "cityofathens": {
-   "cycle": "2026-11-28",
-   "status": "manual",
-   "attempted": "2026-11-28",
+   "cycle": "2026-11-30",
+   "status": "blocked",
+   "attempted": "2026-12-04",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
-   "identity": "names athens",
-   "identity_ok": true,
    "candidates": 0,
    "notes": [
-    "No careers, procurement or grants page found from the homepage; needs a person to look."
+    "Homepage refused automated reading (HTTP 403)."
    ]
   },
   "ceptuniversity": {
-   "cycle": "2026-11-28",
-   "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
-   "last_success_status": "candidates",
+   "cycle": "2026-11-30",
+   "status": "none",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05",
+   "last_success_status": "none",
    "pages": [
     {
      "url": "https://cept.ac.in/jobs",
@@ -6915,15 +6883,13 @@
    ],
    "identity": "names cept",
    "identity_ok": true,
-   "candidates": 1,
-   "notes": [],
-   "reviewed": "none",
-   "review_note": "A faculty post with no heat-specific duties."
+   "candidates": 0,
+   "notes": []
   },
   "ministryofjalshaktiindia": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-04",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -6936,10 +6902,10 @@
    ]
   },
   "laislanetwork": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-04",
+   "last_success": "2026-12-04",
    "last_success_status": "none",
    "pages": [
     {
@@ -6961,10 +6927,10 @@
    "notes": []
   },
   "bureauofenergyefficiency": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "candidates",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12",
    "last_success_status": "candidates",
    "pages": [
     {
@@ -6972,11 +6938,6 @@
      "status": "read",
      "http": 200,
      "heat": 1
-    },
-    {
-     "url": "https://beeindia.gov.in/careers.php",
-     "status": "unavailable",
-     "http": 404
     }
    ],
    "identity": "names bureau, energy, efficiency",
@@ -6984,12 +6945,12 @@
    "candidates": 1,
    "notes": [],
    "reviewed": "none",
-   "review_note": "A notice about compliance filing, not an opportunity."
+   "review_note": "A staff post with no heat-specific duties and a notice about compliance filing."
   },
   "healthserve": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-05",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -6999,10 +6960,10 @@
    ]
   },
   "delhiurbanshelterimprove": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11",
    "last_success_status": "none",
    "pages": [
     {
@@ -7017,64 +6978,52 @@
    "notes": []
   },
   "nipponpaintindia": {
-   "cycle": "2026-11-28",
-   "status": "none",
-   "attempted": "2026-11-28",
+   "cycle": "2026-12-07",
+   "status": "blocked",
+   "attempted": "2026-12-13",
    "last_success": "2026-11-28",
    "last_success_status": "none",
-   "pages": [
-    {
-     "url": "https://nipponpaint.co.in/careers/",
-     "status": "read",
-     "http": 200
-    }
-   ],
-   "identity": "names nippon, paint",
-   "identity_ok": true,
-   "candidates": 0,
-   "notes": []
-  },
-  "socratus": {
-   "cycle": "2026-11-28",
-   "status": "manual",
-   "attempted": "2026-11-28",
-   "last_success": null,
-   "last_success_status": null,
-   "pages": [
-    {
-     "url": "https://www.globalresiliencepartnership.org/partner/climate-change-africa-opportunities-ccao/",
-     "status": "read",
-     "http": 200
-    },
-    {
-     "url": "https://www.globalresiliencepartnership.org/vacancies/",
-     "status": "read",
-     "http": 200
-    }
-   ],
-   "identity": "homepage did not name socratus",
-   "identity_ok": false,
+   "pages": [],
    "candidates": 0,
    "notes": [
-    "Identity not confirmed: homepage did not name socratus."
+    "Homepage refused automated reading (HTTP 403)."
    ]
   },
-  "sensinglocal": {
-   "cycle": "2026-11-28",
-   "status": "blocked",
-   "attempted": "2026-11-28",
+  "socratus": {
+   "cycle": "2026-12-07",
+   "status": "unavailable",
+   "attempted": "2026-12-11",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
    "candidates": 0,
    "notes": [
-    "Homepage refused automated reading (HTTP 200)."
+    "Homepage did not respond (TypeError)."
    ]
   },
+  "sensinglocal": {
+   "cycle": "2026-12-07",
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12",
+   "last_success_status": "none",
+   "pages": [
+    {
+     "url": "https://www.sensinglocal.in/jobs",
+     "status": "read",
+     "http": 200,
+     "heat": 1
+    }
+   ],
+   "identity": "names sensing, local",
+   "identity_ok": true,
+   "candidates": 0,
+   "notes": []
+  },
   "baf": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-13",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -7087,9 +7036,9 @@
    ]
   },
   "greaterbengaluruautho": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-04",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -7099,9 +7048,9 @@
    ]
   },
   "bsesdelhidistributionuti": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-10",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -7114,16 +7063,16 @@
    ]
   },
   "bengaluruheatcollective": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-06",
    "last_success": null,
    "last_success_status": null,
    "pages": [
     {
      "url": "https://wri.wd501.myworkdayjobs.com/en-US/WRI_India",
-     "status": "thin",
-     "http": 200,
+     "status": "blocked",
+     "http": 429,
      "ats": "https://wri.wd501.myworkdayjobs.com/en-US/WRI_India"
     },
     {
@@ -7138,10 +7087,10 @@
    "notes": []
   },
   "delhidisastermanagementa": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-05",
+   "last_success": "2026-12-05",
    "last_success_status": "none",
    "pages": [
     {
@@ -7166,10 +7115,10 @@
    "notes": []
   },
   "nimhans": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11",
    "last_success_status": "none",
    "pages": [
     {
@@ -7189,20 +7138,25 @@
    "notes": []
   },
   "artpark": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10",
    "last_success_status": "none",
    "pages": [
     {
-     "url": "https://www.artpark.in/work-in-progress/careers",
+     "url": "https://careers.artpark.in/",
+     "status": "thin",
+     "http": 200
+    },
+    {
+     "url": "https://www.artpark.in/tenders",
      "status": "read",
      "http": 200
     },
     {
-     "url": "https://www.artpark.in/work-in-progress/tenders",
-     "status": "read",
+     "url": "https://careers.artpark.in/",
+     "status": "thin",
      "http": 200
     },
     {
@@ -7217,9 +7171,9 @@
    "notes": []
   },
   "bengalurunorthcitycorp": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-13",
    "last_success": null,
    "last_success_status": null,
    "pages": [
@@ -7243,9 +7197,9 @@
    ]
   },
   "bengalurusouthcitycorp": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-04",
    "last_success": null,
    "last_success_status": null,
    "pages": [
@@ -7267,9 +7221,9 @@
    "notes": []
   },
   "haqdarshak": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-04",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -7281,9 +7235,9 @@
    ]
   },
   "ksdma": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-06",
    "last_success": null,
    "last_success_status": null,
    "pages": [
@@ -7311,20 +7265,25 @@
    ]
   },
   "karnatakahealthdept": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-10",
    "last_success": null,
    "last_success_status": null,
    "pages": [
     {
-     "url": "https://www.artpark.in/work-in-progress/careers",
+     "url": "https://careers.artpark.in/",
+     "status": "thin",
+     "http": 200
+    },
+    {
+     "url": "https://www.artpark.in/tenders",
      "status": "read",
      "http": 200
     },
     {
-     "url": "https://www.artpark.in/work-in-progress/tenders",
-     "status": "read",
+     "url": "https://careers.artpark.in/",
+     "status": "thin",
      "http": 200
     },
     {
@@ -7341,22 +7300,22 @@
    ]
   },
   "ksndmc": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "unavailable",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-05",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
    "candidates": 0,
    "notes": [
-    "Homepage did not respond (no response)."
+    "Homepage did not respond (TypeError)."
    ]
   },
   "khpt": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10",
    "last_success_status": "none",
    "pages": [
     {
@@ -7371,17 +7330,16 @@
    "notes": []
   },
   "welllabs": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12",
    "last_success_status": "none",
    "pages": [
     {
      "url": "https://welllabs.org/careers/",
      "status": "read",
-     "http": 200,
-     "ats": "https://welllabs.zohorecruit.in/jobs/Careers/196632000000671181/Research-Associate-Urban-Designer-Landscape-Architect?source=CareerSite"
+     "http": 200
     }
    ],
    "identity": "names well, labs",
@@ -7390,10 +7348,10 @@
    "notes": []
   },
   "delhijalboard": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-06",
+   "last_success": "2026-12-06",
    "last_success_status": "none",
    "pages": [
     {
@@ -7433,9 +7391,9 @@
    "notes": []
   },
   "tngcc": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-05",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -7445,9 +7403,9 @@
    ]
   },
   "iforest": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-12",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -7460,10 +7418,10 @@
    ]
   },
   "twc2": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-06",
+   "last_success": "2026-12-06",
    "last_success_status": "none",
    "pages": [
     {
@@ -7488,7 +7446,7 @@
     },
     {
      "url": "https://twc2.org.sg/2026/09/23/agent-channelled-recruitment-fees-through-suspicious-channels/",
-     "status": "thin",
+     "status": "read",
      "http": 200
     },
     {
@@ -7503,9 +7461,9 @@
    "notes": []
   },
   "bhubaneswarmunicipalcorp": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-13",
    "last_success": null,
    "last_success_status": null,
    "pages": [
@@ -7515,7 +7473,17 @@
      "http": 200
     },
     {
-     "url": "https://odishatv.in/odisha/students-parents-lock-jajpur-school-gate-over-teacher-shortage-demand-immediate-recruitment-12848966",
+     "url": "https://odishatv.in/odisha/sudhir-patra-murder-case-berhampur-court-grants-bail-to-niece-nibedita-12904542",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://odishatv.in/odisha/odisha-job-scam-over-15-aspirants-allegedly-cheated-of-more-than-rs-3-crore-12904668",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://odishatv.in/jobs/upsc-launches-revamped-website-with-ai-translation-in-22-indian-languages-12856804",
      "status": "read",
      "http": 200
     },
@@ -7525,17 +7493,7 @@
      "http": 200
     },
     {
-     "url": "https://odishatv.in/odisha/orissa-hc-recruitment-2026-apply-for-research-assistant-posts-from-dec-1-check-details-12846054",
-     "status": "read",
-     "http": 200
-    },
-    {
-     "url": "https://odishatv.in/odisha/ousssc-tightens-exam-security-for-recruitment-of-933-odisha-sub-inspector-posts-12844960",
-     "status": "read",
-     "http": 200
-    },
-    {
-     "url": "https://odishatv.in/jobs/sainik-school-ambikapur-recruitment-2026-vacancies-for-nursing-assistant-general-employee-posts-12809127",
+     "url": "https://odishatv.in/jobs/opsc-recruitment-2026-over-55-vacancies-announced-for-posts-in-group-a-check-details-12859199",
      "status": "read",
      "http": 200
     }
@@ -7548,10 +7506,10 @@
    ]
   },
   "iucn": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11",
    "last_success_status": "none",
    "pages": [
     {
@@ -7576,10 +7534,10 @@
    "notes": []
   },
   "shaktifoundation": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13",
    "last_success_status": "none",
    "pages": [
     {
@@ -7594,9 +7552,9 @@
    "notes": []
   },
   "greaterchennaicorp": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-04",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -7609,10 +7567,10 @@
    ]
   },
   "niua-ccube": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12",
    "last_success_status": "none",
    "pages": [
     {
@@ -7637,9 +7595,9 @@
    "notes": []
   },
   "greenpeaceindia": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-10",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -7651,9 +7609,9 @@
    ]
   },
   "nationalhawkersfed": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-11",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -7666,10 +7624,10 @@
    ]
   },
   "cse": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-06",
+   "last_success": "2026-12-06",
    "last_success_status": "none",
    "pages": [
     {
@@ -7689,9 +7647,9 @@
    "notes": []
   },
   "kolkatamunicipalcorp": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "blocked",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-12",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -7701,43 +7659,43 @@
    ]
   },
   "bruhatbengalurumahanagar": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "unavailable",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-05",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
    "candidates": 0,
    "notes": [
-    "Homepage did not respond (no response)."
+    "Homepage did not respond (TypeError)."
    ]
   },
   "asci": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "unavailable",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-05",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
    "candidates": 0,
    "notes": [
-    "Homepage did not respond (no response)."
+    "Homepage did not respond (TypeError)."
    ]
   },
   "ghmc": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-10",
    "last_success": null,
    "last_success_status": null,
    "pages": [
     {
-     "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/toll-gate-tantrum-five-staffers-at-toll-gate-lose-job-as-ap-cmo-official-gets-enraged-2008810",
+     "url": "https://www.deccanchronicle.com/invest-telangana-global-summit/telangana-global-summit-draws-97-lakh-cr-investments-3-lakh-jobs-cm-2012312",
      "status": "read",
      "http": 200
     },
     {
-     "url": "https://www.deccanchronicle.com/business/sap-weighs-cutting-at-least-10000-jobs-in-ai-restructuring-2008448",
+     "url": "https://www.deccanchronicle.com/sports/isl-sc-delhi-fight-back-to-hold-kerala-blasters-to-a-draw-2012660",
      "status": "read",
      "http": 200
     }
@@ -7750,9 +7708,9 @@
    ]
   },
   "igsss": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-12",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -7764,9 +7722,9 @@
    ]
   },
   "bengalurucentralcitycorp": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-05",
    "last_success": null,
    "last_success_status": null,
    "pages": [
@@ -7784,26 +7742,31 @@
    ]
   },
   "iwmbangladesh": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "unavailable",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-04",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
    "candidates": 0,
    "notes": [
-    "Homepage did not respond (no response)."
+    "Homepage did not respond (TypeError)."
    ]
   },
   "iiith": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-06",
+   "last_success": "2026-12-06",
    "last_success_status": "none",
    "pages": [
     {
      "url": "https://www.iiit.ac.in/careers/",
+     "status": "read",
+     "http": 200
+    },
+    {
+     "url": "https://www.iiit.ac.in/notice-inviting-tender-nit-under-two-cover-bid-system-for-supply-of-storage-server-login-node/",
      "status": "read",
      "http": 200
     },
@@ -7823,11 +7786,6 @@
      "http": 200
     },
     {
-     "url": "https://www.iiit.ac.in/notice-inviting-tender-nit-under-two-cover-bid-system-for-supply-of-gpu-server-with-2-x-nvidia-rtx-pro-6000-96-gb/",
-     "status": "read",
-     "http": 200
-    },
-    {
      "url": "https://iiit.ac.in/careers/%20",
      "status": "unavailable",
      "http": 0
@@ -7839,22 +7797,22 @@
    "notes": []
   },
   "maudtelangana": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "unavailable",
-   "attempted": "2026-11-28",
+   "attempted": "2026-12-11",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
    "candidates": 0,
    "notes": [
-    "Homepage did not respond (no response)."
+    "Homepage did not respond (TypeError)."
    ]
   },
   "godrejenterprisesapplian": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-11-28",
-   "last_success": "2026-11-28",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12",
    "last_success_status": "none",
    "pages": [
     {
@@ -7884,9 +7842,9 @@
    "notes": []
   },
   "manilaobservatory": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-12-05",
+   "attempted": "2026-12-11",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -7908,7 +7866,7 @@
    ]
   },
   "mccnetwork": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "blocked",
    "attempted": "2026-12-05",
    "last_success": null,
@@ -7920,9 +7878,9 @@
    ]
   },
   "iitdelhi": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-11-30",
    "status": "manual",
-   "attempted": "2026-12-05",
+   "attempted": "2026-12-06",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -7935,10 +7893,10 @@
    ]
   },
   "adpc": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-12-05",
-   "last_success": "2026-12-05",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10",
    "last_success_status": "none",
    "pages": [
     {
@@ -7958,9 +7916,9 @@
    "notes": []
   },
   "wwa": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-12-05",
+   "attempted": "2026-12-13",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -7972,9 +7930,9 @@
    ]
   },
   "elrha": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-12-05",
+   "attempted": "2026-12-12",
    "last_success": null,
    "last_success_status": null,
    "pages": [
@@ -8030,10 +7988,10 @@
    ]
   },
   "prayas": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-12-05",
-   "last_success": "2026-12-05",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13",
    "last_success_status": "none",
    "pages": [
     {
@@ -8048,7 +8006,7 @@
    "notes": []
   },
   "wri": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
    "attempted": "2026-12-10",
    "last_success": "2026-12-10",
@@ -8086,10 +8044,10 @@
    "notes": []
   },
   "climategroup": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-12-10",
-   "last_success": "2026-12-10",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11",
    "last_success_status": "none",
    "pages": [
     {
@@ -8109,10 +8067,10 @@
    "notes": []
   },
   "cdri": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
-   "attempted": "2026-12-10",
-   "last_success": "2026-12-10",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12",
    "last_success_status": "none",
    "pages": [
     {
@@ -8163,7 +8121,7 @@
    "notes": []
   },
   "palangmerahindonesia": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "none",
    "attempted": "2026-12-10",
    "last_success": "2026-12-10",
@@ -8181,9 +8139,9 @@
    "notes": []
   },
   "concernworldwide": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "blocked",
-   "attempted": "2026-12-10",
+   "attempted": "2026-12-11",
    "last_success": null,
    "last_success_status": null,
    "pages": [],
@@ -8193,9 +8151,9 @@
    ]
   },
   "socialalpha": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-12-10",
+   "attempted": "2026-12-12",
    "last_success": null,
    "last_success_status": null,
    "pages": [
@@ -8233,9 +8191,9 @@
    ]
   },
   "upaya": {
-   "cycle": "2026-11-28",
+   "cycle": "2026-12-07",
    "status": "manual",
-   "attempted": "2026-12-10",
+   "attempted": "2026-12-13",
    "last_success": null,
    "last_success_status": null,
    "pages": [
@@ -8320,5 +8278,5 @@
    "notes": []
   }
  },
- "updated": "2026-12-10"
+ "updated": "2026-12-13"
 }

@@ -1,283 +1,284 @@
 {
  "about": "Coverage of the heat network by the opportunities sweep in the latest review cycle. 'none' means none found in the pages reviewed, not that the organisation has no opportunities anywhere.",
- "cycle": "2026-12-04 to 2026-12-10",
- "from": "2026-12-05",
- "to": "2026-12-10",
+ "cycle": "2026-12-07 to 2026-12-13",
+ "from": "2026-12-07",
+ "to": "2026-12-13",
  "total": 387,
- "checked": 9,
+ "checked": 121,
  "by": {
-  "unchecked": 367,
-  "none": 8,
-  "manual": 7,
-  "blocked": 3,
-  "unavailable": 1,
+  "none": 116,
+  "blocked": 39,
+  "unavailable": 20,
+  "manual": 62,
+  "unchecked": 145,
+  "found": 4,
   "candidates": 1
  },
  "organisations": [
   {
    "id": "ghhin",
    "name": "Global Heat Health Information Network (WHO, WMO and NOAA)",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-07",
+   "last_success": "2026-12-07"
   },
   {
    "id": "ilo",
    "name": "International Labour Organization",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-08",
+   "last_success": "2026-12-08"
   },
   {
    "id": "unicef",
    "name": "UNICEF",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-09",
+   "last_success": "2026-12-09"
   },
   {
    "id": "zcra",
    "name": "Zurich Climate Resilience Alliance",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-10",
    "last_success": "2026-11-28"
   },
   {
    "id": "hera",
    "name": "Heat Resilience Action (HERA), formerly Climate Resilience for All",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11"
   },
   {
    "id": "coolcoalition",
    "name": "UNEP Cool Coalition",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-12",
    "last_success": "2026-11-28"
   },
   {
    "id": "climatecentre",
    "name": "Red Cross Red Crescent Climate Centre",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13"
   },
   {
    "id": "seforall",
    "name": "Sustainable Energy for All",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-07",
+   "last_success": "2026-12-07"
   },
   {
    "id": "iea",
    "name": "International Energy Agency",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-08",
    "last_success": null
   },
   {
    "id": "ndma",
    "name": "National Disaster Management Authority, India",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "unavailable",
+   "attempted": "2026-12-09",
    "last_success": null
   },
   {
    "id": "ndrrma",
    "name": "National Disaster Risk Reduction and Management Authority, Nepal",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-10",
    "last_success": null
   },
   {
    "id": "ahmedabad",
    "name": "Ahmedabad Municipal Corporation, with IIPH Gandhinagar and NRDC",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "unavailable",
+   "attempted": "2026-12-11",
    "last_success": null
   },
   {
    "id": "dncc",
    "name": "Dhaka North City Corporation",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "unavailable",
+   "attempted": "2026-12-12",
    "last_success": null
   },
   {
    "id": "nrcs",
    "name": "Nepal Red Cross Society",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13"
   },
   {
    "id": "deped",
    "name": "Department of Education, Philippines",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-07",
    "last_success": null
   },
   {
    "id": "bdrcs",
    "name": "Bangladesh Red Crescent Society",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-08",
    "last_success": null
   },
   {
    "id": "icimod",
    "name": "ICIMOD",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-09",
+   "last_success": "2026-12-09"
   },
   {
    "id": "adb",
    "name": "Asian Development Bank",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
   },
   {
    "id": "escap",
    "name": "UN ESCAP",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11"
   },
   {
    "id": "imd",
    "name": "India Meteorological Department and IITM Pune",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-12",
    "last_success": null
   },
   {
    "id": "pagasa",
    "name": "PAGASA, Philippines",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-13",
    "last_success": null
   },
   {
    "id": "mom",
    "name": "Ministry of Manpower, Singapore",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-07",
+   "last_success": "2026-12-07"
   },
   {
    "id": "ncdc",
    "name": "National Centre for Disease Control, India",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-08",
    "last_success": "2026-11-28"
   },
   {
    "id": "nea",
    "name": "National Environment Agency, Singapore",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-09",
    "last_success": "2026-11-28"
   },
   {
    "id": "hko",
    "name": "Hong Kong Observatory",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "unavailable",
+   "attempted": "2026-12-10",
    "last_success": null
   },
   {
    "id": "tmd",
    "name": "Thai Meteorological Department",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-11",
    "last_success": null
   },
   {
    "id": "ceew",
    "name": "Council on Energy, Environment and Water (CEEW)",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-12",
    "last_success": null
   },
   {
    "id": "lancet",
    "name": "Lancet Countdown",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13"
   },
   {
    "id": "nushrpc",
    "name": "NUS Heat Resilience & Performance Centre",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-07",
    "last_success": null
   },
   {
    "id": "cornellgli",
    "name": "Cornell Global Labor Institute",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-08",
+   "last_success": "2026-12-08"
   },
   {
    "id": "irri",
    "name": "International Rice Research Institute (IRRI)",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-09",
    "last_success": "2026-11-28"
   },
   {
    "id": "icddrb",
    "name": "icddr,b",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-10",
    "last_success": null
   },
   {
    "id": "brac",
    "name": "BRAC James P Grant School of Public Health",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-11",
    "last_success": "2026-11-28"
   },
   {
    "id": "iiser",
    "name": "IISER Pune",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": null
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12"
   },
   {
    "id": "iied",
    "name": "International Institute for Environment and Development (IIED)",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13"
   },
   {
    "id": "usyd",
    "name": "Heat and Health Research Centre, University of Sydney",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-07",
+   "last_success": "2026-12-07"
   },
   {
    "id": "salata",
    "name": "Salata Institute, Harvard University",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-08",
+   "last_success": "2026-12-08"
   },
   {
    "id": "wriindia",
    "name": "WRI India",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-09",
    "last_success": null
   },
   {
@@ -291,21 +292,21 @@
    "id": "climategroup",
    "name": "Climate Group (Under2 Coalition)",
    "status": "none",
-   "attempted": "2026-12-10",
-   "last_success": "2026-12-10"
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11"
   },
   {
    "id": "cdri",
    "name": "Coalition for Disaster Resilient Infrastructure (CDRI)",
    "status": "none",
-   "attempted": "2026-12-10",
-   "last_success": "2026-12-10"
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12"
   },
   {
    "id": "gbl",
    "name": "Good Business Lab",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-13",
    "last_success": null
   },
   {
@@ -313,7 +314,7 @@
    "name": "Integrated Research and Action for Development (IRADe)",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-04"
   },
   {
    "id": "iihs",
@@ -327,35 +328,35 @@
    "name": "Center for Study of Science, Technology and Policy (CSTEP)",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-06"
   },
   {
    "id": "teri",
    "name": "The Energy and Resources Institute (TERI)",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
   },
   {
    "id": "sfc",
    "name": "Sustainable Futures Collaborative",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11"
   },
   {
    "id": "kul",
    "name": "Karachi Urban Lab",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-12",
    "last_success": null
   },
   {
    "id": "smu",
    "name": "Singapore Management University, Urban Institute",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13"
   },
   {
    "id": "hkust",
@@ -381,29 +382,29 @@
   {
    "id": "cept",
    "name": "CEPT University, Centre for Advanced Research in Building Science and Energy",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-10",
    "last_success": null
   },
   {
    "id": "lbnl",
    "name": "Heat Island Group, Lawrence Berkeley National Laboratory",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-11",
    "last_success": null
   },
   {
    "id": "duke",
    "name": "Heat Policy Innovation Hub, Duke University",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-12",
    "last_success": null
   },
   {
    "id": "practicalaction",
    "name": "Practical Action",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-13",
    "last_success": "2026-11-28"
   },
   {
@@ -418,98 +419,98 @@
    "name": "World Bank",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-05"
   },
   {
    "id": "wmo",
    "name": "World Meteorological Organization",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-06"
   },
   {
    "id": "c40",
    "name": "C40 Cities",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-10",
    "last_success": null
   },
   {
    "id": "vital",
    "name": "Vital Strategies",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-11",
    "last_success": null
   },
   {
    "id": "gbpn",
    "name": "Global Buildings Performance Network",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-12",
    "last_success": null
   },
   {
    "id": "startnetwork",
    "name": "Start Network",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13"
   },
   {
    "id": "mercycorps",
    "name": "Mercy Corps",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-04"
   },
   {
    "id": "undp",
    "name": "United Nations Development Programme (UNDP)",
    "status": "unchecked",
    "attempted": null,
-   "last_success": null
+   "last_success": "2026-12-05"
   },
   {
    "id": "unhabitat",
    "name": "UN-Habitat",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-06"
   },
   {
    "id": "undrr",
    "name": "UN Office for Disaster Risk Reduction (UNDRR)",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-10",
    "last_success": null
   },
   {
    "id": "rcn",
    "name": "Resilient Cities Network",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-11",
    "last_success": "2026-11-28"
   },
   {
    "id": "iclei",
    "name": "ICLEI South Asia",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12"
   },
   {
    "id": "uclg",
    "name": "United Cities and Local Governments Asia-Pacific (UCLG ASPAC)",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13"
   },
   {
    "id": "wiego",
    "name": "Women in Informal Employment: Globalizing and Organizing (WIEGO)",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-04"
   },
   {
    "id": "ifrc",
@@ -528,30 +529,30 @@
   {
    "id": "u4e",
    "name": "United for Efficiency (UNEP-led)",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
   },
   {
    "id": "sewa",
    "name": "Self Employed Women’s Association (SEWA)",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11"
   },
   {
    "id": "mht",
    "name": "Mahila Housing Trust",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12"
   },
   {
    "id": "adra",
    "name": "ADRA India",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13"
   },
   {
    "id": "homenet",
@@ -565,41 +566,41 @@
    "name": "All India Disaster Mitigation Institute (AIDMI)",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-05"
   },
   {
    "id": "seeds",
    "name": "SEEDS",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-06"
   },
   {
    "id": "selco",
    "name": "SELCO Foundation",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "found",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
   },
   {
    "id": "heatwatch",
    "name": "HeatWatch India",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-11",
    "last_success": null
   },
   {
    "id": "chintan",
    "name": "Chintan Environmental Research and Action Group",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12"
   },
   {
    "id": "hasirudala",
    "name": "Hasiru Dala",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-13",
    "last_success": null
   },
   {
@@ -614,7 +615,7 @@
    "name": "Jan Sahas",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-05"
   },
   {
    "id": "savechildren",
@@ -626,29 +627,29 @@
   {
    "id": "clasp",
    "name": "CLASP",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "found",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
   },
   {
    "id": "rmi",
    "name": "RMI",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11"
   },
   {
    "id": "crrc",
    "name": "Cool Roof Rating Council",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12"
   },
   {
    "id": "ecozen",
    "name": "Ecozen",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "unavailable",
+   "attempted": "2026-12-13",
    "last_success": null
   },
   {
@@ -656,97 +657,97 @@
    "name": "Tarutium Global Consulting (formerly TARU Leading Edge)",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-04"
   },
   {
    "id": "crc",
    "name": "Atlantic Council Climate Resilience Center (formerly Arsht-Rock)",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-05"
   },
   {
    "id": "swissre",
    "name": "Swiss Re",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-06"
   },
   {
    "id": "ibisa",
    "name": "IBISA",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-10",
    "last_success": null
   },
   {
    "id": "icicilombard",
    "name": "ICICI Lombard",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-11",
    "last_success": null
   },
   {
    "id": "howden",
    "name": "Howden",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-12",
    "last_success": null
   },
   {
    "id": "cpi",
    "name": "Climate Policy Initiative",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13"
   },
   {
    "id": "ifc",
    "name": "International Finance Corporation (IFC)",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-04"
   },
   {
    "id": "base",
    "name": "Basel Agency for Sustainable Energy (BASE)",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-05"
   },
   {
    "id": "bluemarble",
    "name": "Blue Marble",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-06"
   },
   {
    "id": "celsiuspro",
    "name": "CelsiusPro Group, including Global Parametrics",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-10",
    "last_success": null
   },
   {
    "id": "kmdastur",
    "name": "K.M. Dastur Insurance and Reinsurance Brokers",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-11",
    "last_success": null
   },
   {
    "id": "godigit",
    "name": "Go Digit General Insurance",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-12",
    "last_success": null
   },
   {
    "id": "wtw",
    "name": "WTW (Willis)",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-13",
    "last_success": null
   },
   {
@@ -754,63 +755,63 @@
    "name": "Aon",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-04"
   },
   {
    "id": "marsh",
    "name": "Marsh",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-05"
   },
   {
    "id": "munichre",
    "name": "Munich Re",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-06"
   },
   {
    "id": "hannoverre",
    "name": "Hannover Re",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
   },
   {
    "id": "scor",
    "name": "SCOR",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11"
   },
   {
    "id": "gicre",
    "name": "General Insurance Corporation of India (GIC Re)",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12"
   },
   {
    "id": "hdfcergo",
    "name": "HDFC ERGO General Insurance",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13"
   },
   {
    "id": "axaclimate",
    "name": "AXA Climate",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-04"
   },
   {
    "id": "msig",
    "name": "MSIG (Mitsui Sumitomo Insurance)",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-05"
   },
   {
    "id": "tokiomarine",
@@ -822,30 +823,30 @@
   {
    "id": "generali",
    "name": "Generali Global Corporate & Commercial",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
   },
   {
    "id": "descartes",
    "name": "Descartes Underwriting",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11"
   },
   {
    "id": "arbol",
    "name": "Arbol",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12"
   },
   {
    "id": "wrms",
    "name": "Weather Risk Management Services (WRMS)",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13"
   },
   {
    "id": "hillridge",
@@ -866,196 +867,196 @@
    "name": "Pula",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-06"
   },
   {
    "id": "oko",
    "name": "OKO",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-10",
    "last_success": null
   },
   {
    "id": "acre",
    "name": "ACRE Africa",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11"
   },
   {
    "id": "floodflash",
    "name": "FloodFlash",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12"
   },
   {
    "id": "prudence",
    "name": "Prudence Foundation",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13"
   },
   {
    "id": "paa",
    "name": "Philanthropy Asia Alliance",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-04"
   },
   {
    "id": "temasektrust",
    "name": "Temasek Trust (through Temasek Foundation)",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-05"
   },
   {
    "id": "rnp",
    "name": "Rohini Nilekani Philanthropies",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-06"
   },
   {
    "id": "htparekh",
    "name": "HT Parekh Foundation",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "unavailable",
+   "attempted": "2026-12-10",
    "last_success": null
   },
   {
    "id": "rainmatter",
    "name": "Rainmatter Foundation",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11"
   },
   {
    "id": "chfc",
    "name": "Climate & Health Funders Coalition",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-12",
    "last_success": null
   },
   {
    "id": "ciff",
    "name": "Children’s Investment Fund Foundation",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13"
   },
   {
    "id": "climateworks",
    "name": "ClimateWorks Foundation",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-04"
   },
   {
    "id": "rockefeller",
    "name": "The Rockefeller Foundation",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-05"
   },
   {
    "id": "wellcome",
    "name": "Wellcome",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-06"
   },
   {
    "id": "laudes",
    "name": "Laudes Foundation",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-10",
    "last_success": null
   },
   {
    "id": "idrc",
    "name": "International Development Research Centre (IDRC)",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11"
   },
   {
    "id": "ikeafdn",
    "name": "IKEA Foundation",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12"
   },
   {
    "id": "scbf",
    "name": "Swiss Capacity Building Facility (SCBF)",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13"
   },
   {
    "id": "howdenfdn",
    "name": "Howden Foundation",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-04"
   },
   {
    "id": "icc",
    "name": "India Climate Collaborative",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-05"
   },
   {
    "id": "ccc",
    "name": "Clean Cooling Collaborative (ClimateWorks Foundation)",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-06"
   },
   {
    "id": "cimmyt",
    "name": "CIMMYT (International Maize and Wheat Improvement Center)",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
   },
   {
    "id": "icrisat",
    "name": "ICRISAT",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-11",
    "last_success": null
   },
   {
    "id": "wotr",
    "name": "Watershed Organisation Trust (WOTR)",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-12",
    "last_success": "2026-11-28"
   },
   {
    "id": "bracngo",
    "name": "BRAC",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13"
   },
   {
    "id": "helpage",
    "name": "HelpAge International",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-04"
   },
   {
    "id": "pdmasindh",
    "name": "Provincial Disaster Management Authority, Sindh (Pakistan)",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-05"
   },
   {
    "id": "ncf",
@@ -1067,30 +1068,30 @@
   {
    "id": "cdd",
    "name": "Centre for Disability in Development (CDD), with CBM",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
   },
   {
    "id": "hi",
    "name": "Humanity & Inclusion (HI)",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11"
   },
   {
    "id": "hrw",
    "name": "Human Rights Watch",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12"
   },
   {
    "id": "novonordisk",
    "name": "Novo Nordisk Foundation",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13"
   },
   {
    "id": "earthon",
@@ -1104,41 +1105,41 @@
    "name": "Ramboll Foundation",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-05"
   },
   {
    "id": "nrfsg",
    "name": "National Research Foundation, Singapore",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-06"
   },
   {
    "id": "rgchk",
    "name": "Research Grants Council, Hong Kong",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-10",
    "last_success": null
   },
   {
    "id": "forskningsradet",
    "name": "Research Council of Norway",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-11",
    "last_success": null
   },
   {
    "id": "nsf",
    "name": "U.S. National Science Foundation",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12"
   },
   {
    "id": "apn",
    "name": "Asia-Pacific Network for Global Change Research (APN)",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-13",
    "last_success": "2026-11-28"
   },
   {
@@ -1153,7 +1154,7 @@
    "name": "Indian Council of Medical Research (ICMR)",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-05"
   },
   {
    "id": "snsf",
@@ -1165,30 +1166,30 @@
   {
    "id": "moes",
    "name": "Ministry of Earth Sciences, Government of India",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-10",
    "last_success": null
   },
   {
    "id": "dst",
    "name": "Department of Science and Technology, Government of India",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-11",
    "last_success": null
   },
   {
    "id": "hecpk",
    "name": "Higher Education Commission, Pakistan",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-12",
    "last_success": null
   },
   {
    "id": "lemelson",
    "name": "The Lemelson Foundation",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13"
   },
   {
    "id": "hkjc",
@@ -1202,7 +1203,7 @@
    "name": "Poul Due Jensen Foundation (Grundfos Foundation)",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-05"
   },
   {
    "id": "boschstiftung",
@@ -1214,30 +1215,30 @@
   {
    "id": "atecf",
    "name": "A.T.E. Chandra Foundation",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
   },
   {
    "id": "dcmshriram",
    "name": "DCM Shriram Foundation",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-11",
    "last_success": null
   },
   {
    "id": "cipla",
    "name": "Cipla Foundation",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-12",
    "last_success": null
   },
   {
    "id": "dsgroup",
    "name": "Dharampal Satyapal Limited (DS Group) CSR",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13"
   },
   {
    "id": "hdfclife",
@@ -1251,42 +1252,42 @@
    "name": "CIMB Foundation",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-05"
   },
   {
    "id": "yayasanpetronas",
    "name": "Yayasan PETRONAS",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-06"
   },
   {
    "id": "nusantarafund",
    "name": "Nusantara Fund (Dana Nusantara)",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-10",
    "last_success": null
   },
   {
    "id": "wfasia",
    "name": "Women’s Fund Asia",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-11",
    "last_success": "2026-11-28"
   },
   {
    "id": "tewa",
    "name": "Tewa, Nepal Women’s Fund",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-12",
    "last_success": null
   },
   {
    "id": "mamacash",
    "name": "Mama Cash",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13"
   },
   {
    "id": "bothends",
@@ -1300,7 +1301,7 @@
    "name": "Global Fund for Community Foundations",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-05"
   },
   {
    "id": "doen",
@@ -1312,37 +1313,37 @@
   {
    "id": "goodenergies",
    "name": "Good Energies Foundation",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
   },
   {
    "id": "luce",
    "name": "Henry Luce Foundation",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11"
   },
   {
    "id": "metlife",
    "name": "MetLife Foundation",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-12",
    "last_success": null
   },
   {
    "id": "stonefamily",
    "name": "Stone Family Foundation",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13"
   },
   {
    "id": "waterloo",
    "name": "The Waterloo Foundation",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-04"
   },
   {
    "id": "suezfdn",
@@ -1356,35 +1357,35 @@
    "name": "Halton Foundation",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-06"
   },
   {
    "id": "takeda",
    "name": "Takeda (Global CSR Program)",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
   },
   {
    "id": "danonecomm",
    "name": "Danone Communities",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-11",
    "last_success": null
   },
   {
    "id": "botnar",
    "name": "Fondation Botnar",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12"
   },
   {
    "id": "opecfund",
    "name": "OPEC Fund for International Development",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13"
   },
   {
    "id": "mas",
@@ -1405,42 +1406,42 @@
    "name": "Otoritas Jasa Keuangan (Financial Services Authority), Indonesia",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-06"
   },
   {
    "id": "bsp",
    "name": "Bangko Sentral ng Pilipinas",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-10",
    "last_success": null
   },
   {
    "id": "sbv",
    "name": "State Bank of Vietnam",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-11",
    "last_success": null
   },
   {
    "id": "bangladeshbank",
    "name": "Bangladesh Bank",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-12",
    "last_success": null
   },
   {
    "id": "nrb",
    "name": "Nepal Rastra Bank",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13"
   },
   {
    "id": "rbi",
    "name": "Reserve Bank of India",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-04"
   },
   {
    "id": "sbfn",
@@ -1454,34 +1455,34 @@
    "name": "KOMIDA, with Build Change (Indonesia)",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-06"
   },
   {
    "id": "cfi",
    "name": "Center for Financial Inclusion",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
   },
   {
    "id": "bracuniversityjamespgran",
    "name": "BRAC University: James P Grant School of Public Health",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-11",
    "last_success": "2026-11-28"
   },
   {
    "id": "indianinstituteoftropica",
    "name": "Indian Institute of Tropical Meteorology",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12"
   },
   {
    "id": "indiameteorologicaldepar",
    "name": "India Meteorological Department",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-13",
    "last_success": null
   },
   {
@@ -1489,7 +1490,7 @@
    "name": "World Health Organization",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-04"
   },
   {
    "id": "ministryofhealthindonesi",
@@ -1508,29 +1509,29 @@
   {
    "id": "bmkgindonesia",
    "name": "BMKG: Indonesia",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-10",
    "last_success": null
   },
   {
    "id": "universitasindonesia",
    "name": "Universitas Indonesia",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "unavailable",
+   "attempted": "2026-12-11",
    "last_success": null
   },
   {
    "id": "hasanuddinuniversity",
    "name": "Hasanuddin University",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-12",
    "last_success": null
   },
   {
    "id": "diponegorouniversity",
    "name": "Diponegoro University",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-13",
    "last_success": "2026-11-28"
   },
   {
@@ -1538,7 +1539,7 @@
    "name": "SEADRIF Insurance Company",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-04"
   },
   {
    "id": "asianinstituteoftechnolo",
@@ -1552,34 +1553,34 @@
    "name": "Rujak Center for Urban Studies",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-06"
   },
   {
    "id": "universitikebangsaanmala",
    "name": "Universiti Kebangsaan Malaysia",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
   },
   {
    "id": "kotakitafoundation",
    "name": "Kota Kita Foundation",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-11",
    "last_success": null
   },
   {
    "id": "thailandenvironmentinsti",
    "name": "Thailand Environment Institute",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-12",
    "last_success": null
   },
   {
    "id": "rmituniversityvietnam",
    "name": "RMIT University Vietnam",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "unavailable",
+   "attempted": "2026-12-13",
    "last_success": null
   },
   {
@@ -1587,7 +1588,7 @@
    "name": "Alluvium",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-04"
   },
   {
    "id": "royaluniversityofphnompe",
@@ -1601,34 +1602,34 @@
    "name": "Indian Institute of Public Health Gandhinagar",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-06"
   },
   {
    "id": "varanasimunicipalcorpora",
    "name": "Varanasi Municipal Corporation",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-10",
    "last_success": null
   },
   {
    "id": "churudistrictadministrat",
    "name": "Churu District Administration",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "unavailable",
+   "attempted": "2026-12-11",
    "last_success": null
   },
   {
    "id": "shrikashivishwanathtempl",
    "name": "Shri Kashi Vishwanath Temple Trust",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12"
   },
   {
    "id": "ahmedabadmunicipalcorpor",
    "name": "Ahmedabad Municipal Corporation",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "unavailable",
+   "attempted": "2026-12-13",
    "last_success": null
   },
   {
@@ -1636,49 +1637,49 @@
    "name": "Tata Trusts",
    "status": "unchecked",
    "attempted": null,
-   "last_success": null
+   "last_success": "2026-12-04"
   },
   {
    "id": "globalresiliencepartners",
    "name": "Global Resilience Partnership",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-05"
   },
   {
    "id": "homenetsouthasia",
    "name": "HomeNet South Asia",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-06"
   },
   {
    "id": "dhangadhisubmetropolitan",
    "name": "Dhangadhi Sub-Metropolitan City",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
   },
   {
    "id": "britishredcross",
    "name": "British Red Cross",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11"
   },
   {
    "id": "americanredcross",
    "name": "American Red Cross",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-12",
    "last_success": null
   },
   {
    "id": "instituteofhimalayanrisk",
    "name": "Institute of Himalayan Risk Reduction",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13"
   },
   {
    "id": "peopleinneed",
@@ -1692,49 +1693,49 @@
    "name": "DanChurchAid",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-05"
   },
   {
    "id": "communityselfreliancecen",
    "name": "Community Self Reliance Centre",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-06"
   },
   {
    "id": "localinitiativesforbiodi",
    "name": "Local Initiatives for Biodiversity, Research and Development (LI-BIRD)",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
   },
   {
    "id": "youthinnovationlab",
    "name": "Youth Innovation Lab",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-11",
    "last_success": null
   },
   {
    "id": "departmentofhydrologyand",
    "name": "Department of Hydrology and Meteorology, Nepal",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12"
   },
   {
    "id": "ukmetoffice",
    "name": "UK Met Office",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13"
   },
   {
    "id": "agakhanuniversity",
    "name": "Aga Khan University",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-04"
   },
   {
    "id": "pakistanmeteorologicalde",
@@ -1748,49 +1749,49 @@
    "name": "Sindh Integrated Emergency and Health Services",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-06"
   },
   {
    "id": "srilankaredcrosssociety",
    "name": "Sri Lanka Red Cross Society",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
   },
   {
    "id": "departmentofmeteorologys",
    "name": "Department of Meteorology, Sri Lanka",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-11",
    "last_success": null
   },
   {
    "id": "centralenvironmentalauth",
    "name": "Central Environmental Authority, Sri Lanka",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-12",
    "last_success": null
   },
   {
    "id": "nationalbuildingresearch",
    "name": "National Building Research Organisation, Sri Lanka",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13"
   },
   {
    "id": "mdecinssansfrontiressout",
    "name": "Médecins Sans Frontières: South Asia",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-04"
   },
   {
    "id": "ashden",
    "name": "Ashden",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-05"
   },
   {
    "id": "cbalance",
@@ -1802,29 +1803,29 @@
   {
    "id": "theconduitfoundation",
    "name": "The Conduit Foundation",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-10",
    "last_success": null
   },
   {
    "id": "streetnetinternational",
    "name": "StreetNet International",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11"
   },
   {
    "id": "internationalunionoffood",
    "name": "International Union of Food, Agricultural, Hotel, Restaurant, Catering, Tobacco and Allied Workers’ Associations (IUF)",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": null
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12"
   },
   {
    "id": "htparekhfoundation",
    "name": "H T Parekh Foundation",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "unavailable",
+   "attempted": "2026-12-13",
    "last_success": null
   },
   {
@@ -1832,14 +1833,14 @@
    "name": "Sattva Consulting",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-04"
   },
   {
    "id": "bengalurusustainabilityf",
    "name": "Bengaluru Sustainability Forum",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-05"
   },
   {
    "id": "heatwatchfoundation",
@@ -1851,29 +1852,29 @@
   {
    "id": "stjohnsmedicalcollegehos",
    "name": "St John’s Medical College Hospital",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
   },
   {
    "id": "helpageindia",
    "name": "HelpAge India",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11"
   },
   {
    "id": "dawateislamifgrf",
    "name": "Dawat-e-Islami: FGRF",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12"
   },
   {
    "id": "ministryoflabourandemplo",
    "name": "Ministry of Labour and Employment, India",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-13",
    "last_success": null
   },
   {
@@ -1888,7 +1889,7 @@
    "name": "Kerala State Disaster Management Authority",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-05"
   },
   {
    "id": "departmentofagricultured",
@@ -1900,30 +1901,30 @@
   {
    "id": "generaleducationdepartme",
    "name": "General Education Department, Kerala",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "unavailable",
+   "attempted": "2026-12-10",
    "last_success": null
   },
   {
    "id": "energymanagementcentreke",
    "name": "Energy Management Centre, Kerala",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11"
   },
   {
    "id": "geohazardsinternational",
    "name": "GeoHazards International",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12"
   },
   {
    "id": "woodwellclimateresearchc",
    "name": "Woodwell Climate Research Center",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13"
   },
   {
    "id": "ministryofjalshaktiindia",
@@ -1937,41 +1938,41 @@
    "name": "Bangladesh Meteorological Department",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-05"
   },
   {
    "id": "directorategeneralofheal",
    "name": "Directorate General of Health Services, Bangladesh",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-06"
   },
   {
    "id": "bangkokmetropolitanadmin",
    "name": "Bangkok Metropolitan Administration",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-10",
    "last_success": null
   },
   {
    "id": "pagasa2",
    "name": "PAGASA",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11"
   },
   {
    "id": "ghhinsea",
    "name": "Global Heat Health Information Network, Southeast Asia Hub",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "found",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12"
   },
   {
    "id": "ministryofsustainability",
    "name": "Ministry of Sustainability and the Environment, Singapore",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-13",
    "last_success": null
   },
   {
@@ -1979,7 +1980,7 @@
    "name": "Workplace Safety and Health Council, Singapore",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-04"
   },
   {
    "id": "sentosadevelopmentcorpor",
@@ -1993,34 +1994,34 @@
    "name": "SP Group",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-06"
   },
   {
    "id": "housingdevelopmentboards",
    "name": "Housing & Development Board, Singapore",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-10",
    "last_success": null
   },
   {
    "id": "banpunext",
    "name": "Banpu NEXT",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11"
   },
   {
    "id": "singaporegreenbuildingco",
    "name": "Singapore Green Building Council",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-12",
    "last_success": null
   },
   {
    "id": "buildingandconstructiona",
    "name": "Building and Construction Authority, Singapore",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-13",
    "last_success": "2026-11-28"
   },
   {
@@ -2028,48 +2029,48 @@
    "name": "Urban Redevelopment Authority, Singapore",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-04"
   },
   {
    "id": "singaporeethcentre",
    "name": "Singapore-ETH Centre",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-05"
   },
   {
    "id": "singaporemanagementunive",
    "name": "Singapore Management University",
    "status": "unchecked",
    "attempted": null,
-   "last_success": null
+   "last_success": "2026-12-06"
   },
   {
    "id": "singaporemitallianceforr",
    "name": "Singapore-MIT Alliance for Research and Technology",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
   },
   {
    "id": "tumcreate",
    "name": "TUMCREATE",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11"
   },
   {
    "id": "cambridgecares",
    "name": "Cambridge CARES",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12"
   },
   {
    "id": "icicilombardgeneralinsur",
    "name": "ICICI Lombard General Insurance",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-13",
    "last_success": null
   },
   {
@@ -2077,14 +2078,14 @@
    "name": "CGAP",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-04"
   },
   {
    "id": "buildchange",
    "name": "Build Change",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-05"
   },
   {
    "id": "komida2",
@@ -2096,44 +2097,44 @@
   {
    "id": "internationalfoodpolicyr",
    "name": "International Food Policy Research Institute",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": null
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
   },
   {
    "id": "stepchange",
    "name": "StepChange",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11"
   },
   {
    "id": "microsaveconsulting",
    "name": "MicroSave Consulting",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "unavailable",
+   "attempted": "2026-12-12",
    "last_success": null
   },
   {
    "id": "africanriskcapacitylimit",
    "name": "African Risk Capacity Limited",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13"
   },
   {
    "id": "internationallivestockre",
    "name": "International Livestock Research Institute",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-04"
   },
   {
    "id": "foodandagricultureorgani",
    "name": "Food and Agriculture Organization of the United Nations",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-05"
   },
   {
    "id": "ukforeigncommonwealthand",
@@ -2145,29 +2146,29 @@
   {
    "id": "universityofthessalyfame",
    "name": "University of Thessaly: FAME Laboratory",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "unavailable",
+   "attempted": "2026-12-10",
    "last_success": null
   },
   {
    "id": "icleilocalgovernmentsfor",
    "name": "ICLEI: Local Governments for Sustainability",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11"
   },
   {
    "id": "citiesclimatefinancelead",
    "name": "Cities Climate Finance Leadership Alliance",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12"
   },
   {
    "id": "unenvironmentprogramme",
    "name": "UN Environment Programme",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-13",
    "last_success": null
   },
   {
@@ -2175,7 +2176,7 @@
    "name": "Global Environment Facility",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-04"
   },
   {
    "id": "bruhatbengalurumahanagar",
@@ -2194,29 +2195,29 @@
   {
    "id": "quezoncitygovernment",
    "name": "Quezon City Government",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
   },
   {
    "id": "brihanmumbaimunicipalcor",
    "name": "Brihanmumbai Municipal Corporation",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-11",
    "last_success": null
   },
   {
    "id": "karachimetropolitancorpo",
    "name": "Karachi Metropolitan Corporation",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12"
   },
   {
    "id": "freetowncitycouncil",
    "name": "Freetown City Council",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-13",
    "last_success": "2026-11-28"
   },
   {
@@ -2243,29 +2244,29 @@
   {
    "id": "tsinghuauniversity",
    "name": "Tsinghua University",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "unavailable",
+   "attempted": "2026-12-10",
    "last_success": null
   },
   {
    "id": "nikkensekkei",
    "name": "Nikken Sekkei",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "unavailable",
+   "attempted": "2026-12-11",
    "last_success": null
   },
   {
    "id": "godrejenterprisesapplian",
    "name": "Godrej Enterprises: Appliances",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12"
   },
   {
    "id": "ateenterprises",
    "name": "A.T.E. Enterprises",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "unavailable",
+   "attempted": "2026-12-13",
    "last_success": null
   },
   {
@@ -2273,14 +2274,14 @@
    "name": "Alliance for an Energy Efficient Economy",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-04"
   },
   {
    "id": "ceptuniversity",
    "name": "CEPT University",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-05"
   },
   {
    "id": "indianhotelscompanylimit",
@@ -2292,29 +2293,29 @@
   {
    "id": "internationalorganizatio",
    "name": "International Organization for Standardization",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-10",
    "last_success": null
   },
   {
    "id": "nrdc-india",
    "name": "Natural Resources Defense Council (NRDC), India programme",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "found",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11"
   },
   {
    "id": "bureauofenergyefficiency",
    "name": "Bureau of Energy Efficiency, India",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12"
   },
   {
    "id": "disabilityrightsuk",
    "name": "Disability Rights UK",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-13",
    "last_success": null
   },
   {
@@ -2322,48 +2323,48 @@
    "name": "La Isla Network",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-04"
   },
   {
    "id": "delhidisastermanagementa",
    "name": "Delhi Disaster Management Authority",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-05"
   },
   {
    "id": "delhijalboard",
    "name": "Delhi Jal Board",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-06"
   },
   {
    "id": "bsesdelhidistributionuti",
    "name": "BSES Delhi distribution utilities",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-10",
    "last_success": null
   },
   {
    "id": "delhiurbanshelterimprove",
    "name": "Delhi Urban Shelter Improvement Board",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11"
   },
   {
    "id": "niua-ccube",
    "name": "National Institute of Urban Affairs, Climate Centre for Cities (C-Cube)",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12"
   },
   {
    "id": "nipponpaintindia",
    "name": "Nippon Paint India",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-13",
    "last_success": "2026-11-28"
   },
   {
@@ -2385,34 +2386,34 @@
    "name": "Transient Workers Count Too (TWC2)",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-06"
   },
   {
    "id": "artpark",
    "name": "ARTPARK (AI & Robotics Technology Park, IISc)",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
   },
   {
    "id": "socratus",
    "name": "Socratus",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "unavailable",
+   "attempted": "2026-12-11",
    "last_success": null
   },
   {
    "id": "sensinglocal",
    "name": "Sensing Local",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": null
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12"
   },
   {
    "id": "baf",
    "name": "Bangalore Apartment Federation",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-13",
    "last_success": null
   },
   {
@@ -2439,29 +2440,29 @@
   {
    "id": "khpt",
    "name": "KHPT",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
   },
   {
    "id": "nimhans",
    "name": "NIMHANS (National Institute of Mental Health and Neurosciences), Bengaluru",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11"
   },
   {
    "id": "welllabs",
    "name": "WELL Labs",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-12",
+   "last_success": "2026-12-12"
   },
   {
    "id": "bengalurunorthcitycorp",
    "name": "Bengaluru North City Corporation",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-13",
    "last_success": null
   },
   {
@@ -2488,29 +2489,29 @@
   {
    "id": "karnatakahealthdept",
    "name": "Department of Health, Government of Karnataka",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-10",
    "last_success": null
   },
   {
    "id": "iucn",
    "name": "International Union for Conservation of Nature (IUCN)",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-11",
+   "last_success": "2026-12-11"
   },
   {
    "id": "iforest",
    "name": "International Forum for Environment, Sustainability and Technology (iFOREST)",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-12",
    "last_success": null
   },
   {
    "id": "bhubaneswarmunicipalcorp",
    "name": "Bhubaneswar Municipal Corporation",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-13",
    "last_success": null
   },
   {
@@ -2532,35 +2533,35 @@
    "name": "Centre for Science and Environment (CSE)",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-06"
   },
   {
    "id": "greenpeaceindia",
    "name": "Greenpeace India",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-10",
    "last_success": null
   },
   {
    "id": "nationalhawkersfed",
    "name": "National Hawkers Federation",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-11",
    "last_success": null
   },
   {
    "id": "igsss",
    "name": "Indo-Global Social Service Society (IGSSS)",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-12",
    "last_success": null
   },
   {
    "id": "shaktifoundation",
    "name": "Shakti Foundation",
-   "status": "unchecked",
-   "attempted": null,
-   "last_success": "2026-11-28"
+   "status": "none",
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13"
   },
   {
    "id": "iwmbangladesh",
@@ -2581,90 +2582,90 @@
    "name": "IIIT Hyderabad",
    "status": "unchecked",
    "attempted": null,
-   "last_success": "2026-11-28"
+   "last_success": "2026-12-06"
   },
   {
    "id": "ghmc",
    "name": "Greater Hyderabad Municipal Corporation (GHMC)",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "manual",
+   "attempted": "2026-12-10",
    "last_success": null
   },
   {
    "id": "maudtelangana",
    "name": "Municipal Administration and Urban Development Department, Telangana",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "unavailable",
+   "attempted": "2026-12-11",
    "last_success": null
   },
   {
    "id": "kolkatamunicipalcorp",
    "name": "Kolkata Municipal Corporation",
-   "status": "unchecked",
-   "attempted": null,
+   "status": "blocked",
+   "attempted": "2026-12-12",
    "last_success": null
   },
   {
    "id": "wwa",
    "name": "World Weather Attribution",
    "status": "manual",
-   "attempted": "2026-12-05",
+   "attempted": "2026-12-13",
    "last_success": null
   },
   {
    "id": "climatecentral",
    "name": "Climate Central",
-   "status": "blocked",
-   "attempted": "2026-12-05",
+   "status": "unchecked",
+   "attempted": null,
    "last_success": null
   },
   {
    "id": "mccnetwork",
    "name": "Multi-Country Multi-City (MCC) Collaborative Research Network",
-   "status": "blocked",
-   "attempted": "2026-12-05",
+   "status": "unchecked",
+   "attempted": null,
    "last_success": null
   },
   {
    "id": "iitdelhi",
    "name": "Indian Institute of Technology Delhi (urban heat vulnerability research)",
-   "status": "manual",
-   "attempted": "2026-12-05",
+   "status": "unchecked",
+   "attempted": null,
    "last_success": null
   },
   {
    "id": "adpc",
    "name": "Asian Disaster Preparedness Center (ADPC)",
    "status": "none",
-   "attempted": "2026-12-05",
-   "last_success": "2026-12-05"
+   "attempted": "2026-12-10",
+   "last_success": "2026-12-10"
   },
   {
    "id": "manilaobservatory",
    "name": "Manila Observatory",
    "status": "manual",
-   "attempted": "2026-12-05",
+   "attempted": "2026-12-11",
    "last_success": null
   },
   {
    "id": "elrha",
    "name": "Elrha",
    "status": "manual",
-   "attempted": "2026-12-05",
+   "attempted": "2026-12-12",
    "last_success": null
   },
   {
    "id": "prayas",
    "name": "Prayas (Energy Group)",
    "status": "none",
-   "attempted": "2026-12-05",
-   "last_success": "2026-12-05"
+   "attempted": "2026-12-13",
+   "last_success": "2026-12-13"
   },
   {
    "id": "iitkharagpur",
    "name": "Indian Institute of Technology Kharagpur",
-   "status": "manual",
-   "attempted": "2026-12-05",
+   "status": "unchecked",
+   "attempted": null,
    "last_success": null
   },
   {
@@ -2692,21 +2693,21 @@
    "id": "concernworldwide",
    "name": "Concern Worldwide",
    "status": "blocked",
-   "attempted": "2026-12-10",
+   "attempted": "2026-12-11",
    "last_success": null
   },
   {
    "id": "socialalpha",
    "name": "Social Alpha",
    "status": "manual",
-   "attempted": "2026-12-10",
+   "attempted": "2026-12-12",
    "last_success": null
   },
   {
    "id": "upaya",
    "name": "Upaya Social Ventures",
    "status": "manual",
-   "attempted": "2026-12-10",
+   "attempted": "2026-12-13",
    "last_success": null
   },
   {

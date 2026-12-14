@@ -1,7 +1,7 @@
 ---
 title: "India: heat country snapshot"
 url: https://beattheheat.asia/countries/india/
-updated: 2026-12-13
+updated: 2026-12-14
 licence: CC BY 4.0
 ---
 

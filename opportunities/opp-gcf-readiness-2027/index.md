@@ -1,7 +1,7 @@
 ---
 title: "GCF Readiness support: proposals accepted at any time, recommended by 31 March 2027 (Green Climate Fund)"
 url: https://beattheheat.asia/opportunities/opp-gcf-readiness-2027/
-updated: 2026-12-13
+updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
@@ -32,7 +32,7 @@ Technical assistance and readiness Rolling (as stated) Verified Verified open
 
 **First deadline for a new applicant**: 31 March 2027 (cut-off time not published)As published: “recommended proposal submission date of no later than 31 March 2027”
 
-**Status and check**: Rolling (as stated): The source says applications are accepted on a rolling basis.Verification: Verified. Source checked 5 December 2026. Added to Common Shade date not recorded.
+**Status and check**: Rolling (as stated): The source says applications are accepted on a rolling basis.Verification: Verified. Source checked 13 December 2026. Added to Common Shade date not recorded.
 
 **Heat relevance and its limits**: Related to heat resilience. Readiness can support adaptation planning that covers heat, where national priorities include it.
 
