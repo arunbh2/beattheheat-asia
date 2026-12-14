@@ -88,6 +88,7 @@ const FAMILIES = [
   { name: "printable sheet", re: /^\/print\/[^/]+\/$/, template: null, status: "exception", builder: "tools/build-print.js and section builders", reason: "A4 sheet: print layout with its own footer, never application chrome" },
   { name: "printable worksheet", re: /^\/[a-z-]+\/(worksheet|check)\/$/, template: null, status: "exception", builder: "tools/setting-playbook.js, tools/build-disability-heat.js", reason: "A printable worksheet or check: print layout" },
   { name: "solution record", re: /^\/solutions\/(?:passive|active|nonphysical|system|sx)_[a-z0-9_]+\/$/, template: "database", variant: "record", status: "planned", builder: "tools/build-solutions.js", first: "main h1" },
+  { name: "solutions pathways", re: /^\/solutions\/together\/$/, template: "database", variant: "directory", status: "planned", builder: "tools/build-solutions.js", first: "main h1" },
   { name: "solutions directory", re: /^\/solutions\/all\/(?:\d+\/)?$/, template: "database", variant: "directory", status: "planned", builder: "tools/build-solutions.js", first: "main h1" },
   { name: "tool profile", re: /^\/heat-tools\/[a-z0-9_]+\/$/, template: "database", variant: "record", status: "planned", builder: "tools/build-heat-tools.js", first: "main h1" },
   { name: "business profile", re: /^\/heat-economy\/businesses\/[^/]+\/$/, template: "database", variant: "record", status: "planned", builder: "tools/build-heat-businesses.js", first: "main h1" },

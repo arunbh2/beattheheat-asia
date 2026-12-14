@@ -1,7 +1,7 @@
 ---
 title: "Skin wetting instead of electric fans in very hot, dry heat"
 url: https://beattheheat.asia/solutions/sx_skin_wetting_dry_heat/
-updated: 2026-10-01
+updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
@@ -40,6 +40,10 @@ Not documented in the sources read.
 - In a randomised crossover laboratory trial with 23 adults aged 66 to 84 at 47°C and 15% relative humidity, water spray reduced, and fans increased, thermal and cardiac strain; the authors do not advise fans under those conditions. (randomised crossover; laboratory)
 - In a second randomised crossover trial in the same hot, dry conditions, core temperature rose 1.0°C with water spray and 1.9°C with a fan over three hours. (randomised crossover; laboratory)
 
+#### Conflicting or null findings
+
+- In a survey of 130 older adults in Australia, water-based strategies such as dampened clothing were less acceptable to many, despite being widely promoted. (self-report survey; Southeast Queensland, Australia)
+
 #### Needs water or power
 
 Water: Yes. Power: No.
@@ -74,6 +78,7 @@ A household practice for older people at home, chosen against fan use in dry hea
 
 - [Evaluating low-energy cooling strategies on thermal and cardiac strain in older adults exposed to very hot and dry heat with accompanying activities of daily living ](https://doi.org/10.1152/japplphysiol.00390.2025) Journal of Applied Physiology, 2025
 - [Low-energy cooling strategies modulate biomarkers of kidney injury risk in older adults exposed to very hot and dry heat ](https://doi.org/10.1152/japplphysiol.01195.2025) Journal of Applied Physiology, 2026
+- [Are 'evidence-based' cooling strategies fit-for-purpose? Investigating the gap between guidance and behaviour ](https://doi.org/10.1186/s13104-026-07820-8) BMC Research Notes, 2026
 
 Each line above rests on words the source check found in the source. Area of work: Health services and clinical care.
 

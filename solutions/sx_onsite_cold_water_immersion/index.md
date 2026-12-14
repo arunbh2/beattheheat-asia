@@ -1,7 +1,7 @@
 ---
 title: "On-site cold-water immersion for exertional heat stroke"
 url: https://beattheheat.asia/solutions/sx_onsite_cold_water_immersion/
-updated: 2026-10-01
+updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
@@ -40,6 +40,10 @@ Keep a tub, water and ice ready where people work or train hard in the heat, wit
 #### What changed
 
 Not documented in the sources read.
+
+#### Guidance
+
+- An emergency medicine review names cold-water immersion as the gold standard for rapid cooling, with ice sheets or misting with fanning where immersion is impractical, and stresses continuous core temperature monitoring to avoid overcooling. (narrative clinical review; global)
 
 #### Needs water or power
 
@@ -82,6 +86,7 @@ Read from the record’s published wording. “Not assessed” is not a finding 
 #### Evidence
 
 - [Outcomes of UK military personnel treated with ice cold water immersion for exertional heat stroke ](https://doi.org/10.1136/military-2022-002133) BMJ Military Health, 2024
+- [Heat-Related Illness and Heatstroke: A Narrative and Clinical Review for Emergency Clinicians ](https://doi.org/10.7759/cureus.107294) Cureus, 2026
 
 Each line above rests on words the source check found in the source. Area of work: Health services and clinical care.
 

@@ -350,7 +350,7 @@ const body = `
         </section>
         <section class="sol-group" id="a-z" aria-labelledby="az-h">
           <h2 id="az-h" class="sol-gh">Every solution, A to Z <span>${total}</span></h2>
-          <p class="sol-gp">Each name opens the solution’s own page. <a href="/solutions/all/">Browse them page by page</a>, with a short description of each.</p>
+          <p class="sol-gp">Each name opens the solution’s own page. <a href="/solutions/all/">Browse them page by page</a>, with a short description of each. To see how measures can sit side by side in one setting, <a href="/solutions/together/">explore measures that work together</a>, starting with schools.</p>
           ${azList}
         </section>
         <p class="tool-alt">Country snapshots: ${COUNTRIES_LINKS()} · <a href="/heat-economy/">The heat economy</a> · <a href="/sources/">All sources</a> · <a href="/practical/">Practical actions</a></p>
@@ -471,6 +471,28 @@ for (let n = 1; n <= DIR_PAGES; n++) {
       <p class="tool-lede">In the library’s order: passive cooling, active cooling, plans, work and money, then practices and operations. To search and filter, use the <a href="/solutions/">solutions library</a>.</p>
       <ol class="sol-sl" start="${(n - 1) * LC.PER + 1}">${ENTRIES.slice((n - 1) * LC.PER, n * LC.PER).map(summary).join("")}</ol>
       ${pager(n, dirUrl)}
+    </div></section>` }));
+}
+// measures that work together: editorial pathways over published records, never counted (tools/solution-pathways.js)
+{
+  const PW = require("./solution-pathways.js"), byId = new Map(ENTRIES.map(e => [e.id, e]));
+  const miss = PW.pathways.flatMap(p => p.layers.flatMap(l => l.ids)).filter(id => !byId.has(id));
+  if (miss.length) throw new Error("solution-pathways.js names records the library does not publish: " + miss.join(", "));
+  const dir = path.join(ROOT, "solutions", "together");
+  fs.mkdirSync(dir, { recursive: true });
+  fs.writeFileSync(path.join(dir, "index.html"), page({ slug: "solutions/together", title: "Measures that work together", desc: "Solutions from the library grouped by what each does in one setting, starting with schools: an editorial reading, not new solutions.", body: `
+    <section class="sol-page"><div class="container">
+      <p class="eyebrow eyebrow--break"><a href="/solutions/">Solutions library</a></p>
+      <h1 class="h2 tool-h1">Measures that work together</h1>
+      <p class="tool-lede">${esc(PW.intro)}</p>
+      <aside class="cs-note cs-note--limit"><p class="cs-note__label">What this is not</p><p>${esc(PW.untested)}</p></aside>
+      ${PW.pathways.map(p => `<section class="sol-group" id="${esc(p.id)}" aria-labelledby="pw-${esc(p.id)}">
+        <h2 id="pw-${esc(p.id)}" class="sol-gh">${esc(p.name)}</h2>
+        <p class="sol-gp">${esc(p.lede)}</p>
+        ${p.layers.map((l, i) => `<h3 class="sol-pw-h">${i + 1}. ${esc(l.h)}</h3><p class="sol-gp">${esc(l.why)}</p>
+        <ol class="sol-sl">${l.ids.map(id => summary(byId.get(id))).join("")}</ol>`).join("")}
+      </section>`).join("")}
+      <p class="tool-alt"><a href="/solutions/">Back to the solutions library</a> · <a href="/solutions/all/">Every solution, page by page</a></p>
     </div></section>` }));
 }
 // the compact index the page script loads on demand, and the equity passages it loads only when that filter is used

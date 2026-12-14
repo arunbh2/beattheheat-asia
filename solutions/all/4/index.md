@@ -117,7 +117,7 @@ Measure worksite heat load with a wet-bulb globe temperature assessment and use 
 
 - [Sprinklers or soakers with fans for dairy cattle](https://beattheheat.asia/solutions/sx_dairy_sprinkler_fan_cooling/)
 
-Active coolingDry and humid heatReported, not evaluated
+Active coolingDry and humid heatMeasured in a study
 
 Wet cows' backs with soakers or sprinklers in cycles and move air over them with fans, in addition to shade.
 

@@ -50,6 +50,18 @@ ok([...Array(pagesN).keys()].every(i => SM.includes(i ? `/solutions/all/${i + 1}
 const JS = rd("solutions/library.js");
 ok(!/IntersectionObserver|onscroll|addEventListener\("scroll"/.test(JS), "no infinite scroll: the page script never loads more on scrolling");
 ok(/MAX = 3/.test(JS), "the comparison stays limited to three");
+{ // measures that work together: every pathway id is a published record, the page says what it is not, and nothing is counted
+  const PW = require("./solution-pathways.js"), ids = new Set(IDX.items.map(x => x.id)), f = path.join(ROOT, "solutions/together/index.html");
+  const named = PW.pathways.flatMap(p => p.layers.flatMap(l => l.ids));
+  named.filter(id => !ids.has(id)).forEach(id => ok(false, `pathway names ${id}, which the library does not publish`));
+  ok(PW.pathways[0].id === "schools", "the first pathway is schools");
+  ok(fs.existsSync(f), "the pathways page exists at /solutions/together/");
+  const T = fs.existsSync(f) ? fs.readFileSync(f, "utf8") : "";
+  ok(T.includes(PW.untested.slice(0, 60)), "the pathways page says the measures were not tested together");
+  ok(named.every(id => T.includes(`href="/solutions/${id}/"`)), "the pathways page links every measure it names to its record page");
+  ok(!ids.has("together"), "a pathway is never counted as a solution");
+  ok(/href="\/solutions\/together\/"/.test(fs.readFileSync(path.join(ROOT, "solutions/index.html"), "utf8")), "the library links the pathways page");
+}
 // the library's own weight is what sits in <main>; the shared header and footer travel with every page and have
 // their own budget in check-weight.js
 const MAIN = (landing.match(/<main[\s\S]*<\/main>/) || [""])[0];

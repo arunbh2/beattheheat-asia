@@ -1,8 +1,8 @@
 {
  "/": {
-  "hash": "436bbb9730ebb8bb",
+  "hash": "eeb1b041a59de3eb",
   "changed": "2026-12-14",
-  "t": "4ea537aa0349c583"
+  "t": "c9150d15ae28c358"
  },
  "/.agents/skills/stick-scene/site/": {
   "hash": "8f7caeca0429bc3f",
@@ -17010,7 +17010,7 @@
   "t": "e022dba20296cd54"
  },
  "/actions/": {
-  "hash": "285ebc41334300d7",
+  "hash": "6609cffaaaf69a69",
   "changed": "2026-12-13",
   "t": "bf2f6071234dcb9f"
  },
@@ -17620,7 +17620,7 @@
   "t": "c00b7972f68c75a3"
  },
  "/heat-assembly/": {
-  "hash": "6ab4b37bd79526d4",
+  "hash": "1c862dfaffe6372d",
   "changed": "2026-12-13",
   "t": "bce5c774ef498f47"
  },
@@ -18658,7 +18658,7 @@
   "t": "a11e352dc5da2317"
  },
  "/heat-network/": {
-  "hash": "9b87d3a366d418fd",
+  "hash": "4847cc0e35492d62",
   "changed": "2026-12-13",
   "t": "526adec552ef2855"
  },
@@ -18918,7 +18918,7 @@
   "t": "e23ab9ced124e33d"
  },
  "/live-through-a-heatwave/": {
-  "hash": "57105b411757d9af",
+  "hash": "cb97456c469e5b5d",
   "changed": "2026-12-13",
   "t": "3c93f17a0283637b"
  },
@@ -20527,7 +20527,7 @@
   "t": "ab4ed29cddc4a4ab"
  },
  "/signals/": {
-  "hash": "52b4822e6343f5e0",
+  "hash": "30a201c2ef2e2b09",
   "changed": "2026-12-13",
   "t": "8fd4d345b5a59042"
  },
@@ -20542,9 +20542,9 @@
   "t": "74927764ed1f5879"
  },
  "/solutions/": {
-  "hash": "51ece859d5ed48d5",
+  "hash": "e9e263b8c25a0290",
   "changed": "2026-12-14",
-  "t": "b2331a47b6b640a4"
+  "t": "5ff875503d5780dd"
  },
  "/solutions/active_bldc_ceiling_fan/": {
   "hash": "75c6d731f24d6cc2",
@@ -20642,7 +20642,7 @@
   "t": "5a0aa68900180e62"
  },
  "/solutions/all/4/": {
-  "hash": "0857f8cbc30e8599",
+  "hash": "8994a949f05a0df0",
   "changed": "2026-12-14",
   "t": "efe795c9697aac54"
  },
@@ -20652,7 +20652,7 @@
   "t": "90d377dbe4dd77f2"
  },
  "/solutions/all/6/": {
-  "hash": "8f327568f43286e7",
+  "hash": "9bc8bf2757883c82",
   "changed": "2026-12-14",
   "t": "46b230e29f69df56"
  },
@@ -21127,9 +21127,9 @@
   "t": "dc849e0d5f772a33"
  },
  "/solutions/sx_dairy_sprinkler_fan_cooling/": {
-  "hash": "f8114f0eb01981db",
-  "changed": "2026-10-01",
-  "t": "7aaca2c27a5b5936"
+  "hash": "26e2cfb4c1b6ec82",
+  "changed": "2026-12-14",
+  "t": "e0bde950dea15fc4"
  },
  "/solutions/sx_livestock_feeding_time/": {
   "hash": "8c178d11a7419a01",
@@ -21137,14 +21137,14 @@
   "t": "02776e31af35a59b"
  },
  "/solutions/sx_onsite_cold_water_immersion/": {
-  "hash": "0cb043bcfdf06b4b",
-  "changed": "2026-10-01",
-  "t": "47904522c167ddec"
+  "hash": "c0875bde216d6e51",
+  "changed": "2026-12-14",
+  "t": "ae8c49329eef0cb4"
  },
  "/solutions/sx_produce_precooling/": {
-  "hash": "bd77847c32f33b51",
-  "changed": "2026-10-01",
-  "t": "82710fed0de70178"
+  "hash": "28c76b2bc7890649",
+  "changed": "2026-12-14",
+  "t": "165628c50a014de0"
  },
  "/solutions/sx_seed_priming_heat_stage/": {
   "hash": "74ef898ab5cb74bf",
@@ -21152,9 +21152,9 @@
   "t": "0aebeab22a8bb165"
  },
  "/solutions/sx_skin_wetting_dry_heat/": {
-  "hash": "386164c2023a8fe8",
-  "changed": "2026-10-01",
-  "t": "b38183cbb030ba06"
+  "hash": "7aa2ffbeb784d68b",
+  "changed": "2026-12-14",
+  "t": "a1576a1604390b8e"
  },
  "/solutions/system_ac_commissioning_controls/": {
   "hash": "8aba6cebdf1e3ab7",
@@ -21260,6 +21260,11 @@
   "hash": "c1ed3dce1db2673e",
   "changed": "2026-10-01",
   "t": "b8b7b82a002aa38c"
+ },
+ "/solutions/together/": {
+  "hash": "3f131525b986e287",
+  "changed": "2026-10-01",
+  "t": "fbb847a13d9629ac"
  },
  "/sources/": {
   "hash": "a4e48f1efbc6c3f3",

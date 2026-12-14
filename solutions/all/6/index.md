@@ -111,7 +111,7 @@ Treat seed before sowing (soaking or priming with water, zinc, proline or plant 
 
 - [Pre-cool fresh produce to remove field heat](https://beattheheat.asia/solutions/sx_produce_precooling/)
 
-Practices and operationsDry and humid heatReported, not evaluated
+Practices and operationsDry and humid heatMeasured in a study
 
 Cool vegetables and fruit quickly after harvest (with cold water, forced air or vacuum) before they are stored or transported.
 

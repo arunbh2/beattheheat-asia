@@ -1,7 +1,7 @@
 ---
 title: "Sprinklers or soakers with fans for dairy cattle"
 url: https://beattheheat.asia/solutions/sx_dairy_sprinkler_fan_cooling/
-updated: 2026-10-01
+updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
@@ -13,7 +13,7 @@ licence: CC BY 4.0
 
 Wet cows' backs with soakers or sprinklers in cycles and move air over them with fans, in addition to shade.
 
-Sprinklers or soakers with fans for dairy cattleActive coolingDry and humid heatReported, not evaluatedWet cows' backs with soakers or sprinklers in cycles and move air over them with fans, in addition to shade.
+Sprinklers or soakers with fans for dairy cattleActive coolingDry and humid heatMeasured in a studyWet cows' backs with soakers or sprinklers in cycles and move air over them with fans, in addition to shade.
 
 #### What it protects against
 
@@ -37,7 +37,7 @@ Wet cows' backs with soakers or sprinklers in cycles and move air over them with
 
 #### What changed
 
-Not documented in the sources read.
+- On one commercial farm in Cyprus, a before-after comparison after a sprinkler-based cooling system was installed in 2016 estimated averted milk losses of about 0.31 tonnes per lactation cycle (95% CI 0.15 to 0.48); the authors say the result depends on that farm's climate and management. (before-after, one farm, observational; Cyprus)
 
 #### Needs water or power
 
@@ -74,6 +74,7 @@ Shade blocks sun; this adds powered evaporative cooling, with its own water, pow
 #### Evidence
 
 - [Reducing water usage to cool cows by applying smart technologies ](https://doi.org/10.3168/jdsc.2025-0827) JDS Communications, 2026
+- [Estimating the economic impact of cooling systems on milk yield via bayesian hierarchical modeling of observational farm data ](https://doi.org/10.1371/journal.pone.0350503) PLOS ONE, 2026
 
 Each line above rests on words the source check found in the source. Area of work: Livestock.
 

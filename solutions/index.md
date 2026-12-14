@@ -335,7 +335,7 @@ New ideas, labelled honestly by how far they have got.
 
 ## Every solution, A to Z 137
 
-Each name opens the solution’s own page. [Browse them page by page](https://beattheheat.asia/solutions/all/), with a short description of each.
+Each name opens the solution’s own page. [Browse them page by page](https://beattheheat.asia/solutions/all/), with a short description of each. To see how measures can sit side by side in one setting, [explore measures that work together](https://beattheheat.asia/solutions/together/), starting with schools.
 
 - [A fallback funding layer when an index misses real harm](https://beattheheat.asia/solutions/nonphysical_basis_risk_fallback/)
 - [AC sizing, commissioning and operational controls](https://beattheheat.asia/solutions/system_ac_commissioning_controls/)
