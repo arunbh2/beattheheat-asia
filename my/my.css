@@ -1,0 +1,56 @@
+/* Common Shade: My Common Shade (/my/). Builds on the shared tokens in styles.css; only what the workspace needs. */
+.my-body { padding-block: var(--s-5, 24px) var(--s-7, 48px); max-width: 860px; }
+.my-privacy { margin: 8px 0 0; color: var(--grey-700); font-size: var(--fs-14); line-height: 1.5; max-width: 62ch; }
+.my-sec { margin-block: var(--s-6, 32px); }
+.my-h { font-size: var(--fs-22); line-height: 1.15; font-weight: 700; margin: 0 0 var(--s-3, 12px); }
+.my-h3 { font-size: var(--fs-18); line-height: 1.15; font-weight: 700; margin: var(--s-4, 16px) 0 8px; }
+.my-muted { color: var(--grey-700); font-size: var(--fs-14); line-height: 1.5; }
+.my-note { color: var(--grey-700); }
+.my-next { margin-block: 0 var(--s-5, 24px); padding: var(--pad-std); border: 1px solid var(--line); border-radius: var(--r-md); background: var(--sand-50); }
+.my-next p { margin: 0 0 8px; }
+.my-next p:last-child { margin: 0; }
+.my-next__k { font-size: var(--fs-12); font-weight: 700; letter-spacing: var(--label-track); text-transform: uppercase; color: var(--grey-700); }
+.my-next__t { font-size: var(--fs-18); line-height: 1.4; font-weight: 700; }
+.my-routes { list-style: none; padding: 0; margin: var(--s-4, 16px) 0; display: grid; gap: var(--s-3, 12px); grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); }
+.my-routes li { padding: var(--pad-std); border: 1px solid var(--line); border-radius: var(--r-md); background: var(--white); }
+.my-routes a { display: inline-block; min-height: 24px; font-weight: 700; color: var(--ink); text-decoration-color: var(--orange); text-underline-offset: 3px; }
+.my-routes span { display: block; margin-top: 4px; color: var(--grey-700); font-size: var(--fs-14); line-height: 1.5; }
+.my-quiet a { display: inline-block; min-height: 24px; }
+.my-btn { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 14px; border: 1px solid var(--line-strong); border-radius: 999px; background: var(--white); color: var(--ink); font: inherit; font-size: var(--fs-14); font-weight: 600; line-height: 1.4; cursor: pointer; text-decoration: none; touch-action: manipulation; }
+.my-btn--go { background: var(--orange); border-color: var(--orange); color: var(--ink); }
+.my-btn--quiet { min-height: 44px; border-color: var(--line); }
+.my-btn:active { transform: scale(.98); }
+@media (prefers-reduced-motion: no-preference) { .my-btn { transition: transform 120ms cubic-bezier(.2, .8, .2, 1); } }
+.my-acts { display: flex; flex-wrap: wrap; gap: 8px; }
+.my-row { margin-block: 8px; padding: var(--pad-std); border: 1px solid var(--line); border-radius: var(--r-md); background: var(--white); }
+.my-row p { margin: 0 0 8px; }
+.my-row p:last-child { margin: 0; }
+.my-row__t { font-weight: 700; }
+.my-row--warn { background: color-mix(in srgb, var(--amber) 8%, #fff); }
+.my-list { padding-left: 1.2em; }
+.my-list li { margin-block: 6px; }
+.my-tag { display: inline-block; padding: 2px 8px; border: 1px solid var(--line); border-radius: 999px; background: var(--canvas); font-size: var(--fs-12); font-weight: 700; line-height: 1.4; }
+.my-tag--due { background: color-mix(in srgb, var(--amber) 14%, #fff); }
+.my-chg { margin-block: 12px; padding: var(--pad-std); border: 1px solid var(--line); border-radius: var(--r-md); background: var(--white); }
+.my-chg p { margin: 0 0 8px; }
+.my-chg ul { margin: 0 0 8px; padding-left: 1.2em; }
+.my-chg__t { font-weight: 700; }
+.my-saved { list-style: none; padding: 0; margin: 0; }
+.my-saved li { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; justify-content: space-between; padding-block: 10px; border-bottom: 1px solid var(--line); }
+.my-saved__n { flex: 1 1 260px; min-width: 0; overflow-wrap: anywhere; }
+.my-saved__n a { font-weight: 700; color: var(--ink); text-decoration-color: var(--orange); text-underline-offset: 3px; }
+.my-facts { display: block; color: var(--grey-700); font-size: var(--fs-14); line-height: 1.5; }
+.my-status { min-height: 1.5em; color: var(--grey-700); font-size: var(--fs-14); line-height: 1.5; }
+.my-check { display: flex; gap: 8px; align-items: flex-start; min-height: 44px; padding-block: 8px; line-height: 1.4; }
+.my-check input { width: 20px; height: 20px; flex: none; margin-top: 1px; }
+.my-fs { margin: var(--s-4, 16px) 0; padding: var(--pad-std); border: 1px solid var(--line); border-radius: var(--r-md); }
+.my-fs legend { font-weight: 700; padding-inline: 4px; }
+.my-file { position: relative; overflow: hidden; }
+.my-file input { position: absolute; inset: 0; opacity: 0; cursor: pointer; font-size: var(--fs-16); }
+.my-file:focus-within { outline: 3px solid var(--ink); outline-offset: 2px; }
+.my-note-box { margin-block: 12px; padding: var(--pad-std); border: 1px solid var(--line); border-radius: var(--r-md); background: var(--white); }
+.my-week__g { margin: 12px 0 4px; font-size: var(--fs-12); font-weight: 700; letter-spacing: var(--label-track); text-transform: uppercase; }
+@media print {
+  .my-printing body > *:not(main), .my-printing .pg-hero, .my-printing .my-sec:not(#week), .my-printing .my-next, .my-printing .my-first, .my-printing .my-acts, .my-printing .my-check, .my-printing #week > p, .my-printing .wkp-foot { display: none !important; }
+  .my-note-box { border: 0; padding: 0; }
+}

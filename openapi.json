@@ -178,7 +178,7 @@
                 "example": {
                   "name": "Common Shade",
                   "url": "https://beattheheat.asia/",
-                  "updated": "2026-12-13",
+                  "updated": "2026-12-14",
                   "license": "CC BY 4.0"
                 }
               }
@@ -508,7 +508,7 @@
                 "schema": {
                   "type": "string"
                 },
-                "example": "---\ntitle: \"Common Shade · Extreme heat in Asia, an open evidence platform\"\nurl: https://beattheheat.asia/\nupdated: 2026-12-13\nlicence: CC BY 4.0\n---"
+                "example": "---\ntitle: \"Common Shade · Extreme heat in Asia, an open evidence platform\"\nurl: https://beattheheat.asia/\nupdated: 2026-12-14\nlicence: CC BY 4.0\n---"
               }
             }
           }

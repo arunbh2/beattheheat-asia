@@ -61,6 +61,8 @@ const DO = {
     { id: "brief", k: "Brief", h: "Brief a colleague, a board or a minister", p: "Short, sourced material to carry into a meeting, ready to print, share or cite.",
       lead: ["/whats-new/", "State of the field, the monthly briefing"],
       more: [["/print/", "Printable sheets"], ["/use-with-ai/", "Evidence packs for your own AI"], ["/cite/", "How to cite Common Shade"]] }],
+  // one quiet text link back to what a reader kept in this browser (Phase 5)
+  my: { href: "/my/", t: "My Common Shade", p: "Return to the places, evidence and decisions you saved in this browser." },
 };
 
 const EVIDENCE = {

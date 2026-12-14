@@ -87,6 +87,7 @@ module.exports = function buildHome() {
   const doBand = `<section class="hp-band" id="do" aria-labelledby="do-h"><div class="hp-in">${head("do", T.DO)}
 <div class="hp-routes">${T.DO.routes({ solutions: n(C.solutions), heatTools: n(C.heatTools) }).map(r => `<section class="hp-route" aria-labelledby="hp-r-${r.id}"><p class="hp-k">${esc(r.k)}</p><h3 id="hp-r-${r.id}">${esc(r.h)}</h3><p>${esc(r.p)}</p>
 ${a(r.lead[0], esc(r.lead[1]), "btn", "do-" + r.id)}<ul>${r.more.map(([u, t]) => `<li>${a(u, esc(t), "", "do-" + r.id)}</li>`).join("")}</ul></section>`).join("")}</div>
+<p class="hp-my">${a(T.DO.my.href, esc(T.DO.my.t), "", "do-my")}: ${esc(T.DO.my.p)}</p>
 </div></section>`;
 
   // 5. how far the evidence goes: the evidence map's studies by kind, and the word-for-word source check

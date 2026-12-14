@@ -133,7 +133,7 @@ function header(pathname, title) {
     <a class="csn__dmap" href="/story/#explore">${MAPI}<span>${esc(W.map)}</span></a>
     ${GROUPS.map(g => chapter(g, pathname)).join("\n    ")}
     <p class="csn__cont csn__cont--d" data-csn-cont="drawer" hidden></p>
-    <ul class="csn__dend">${MENU.drawer_end.map(([t, u]) => `<li><a href="${u}"${here(u)}>${esc(t)}${ARROW}</a></li>`).join("")}<li><a href="/signals/"${here("/signals/")}><span class="csn__sdot" aria-hidden="true"></span>${esc(W.signals)}${ARROW}</a></li><li><button type="button" class="csn__start csn__start--d" data-csn-paths>${esc(W.start)}</button></li></ul>
+    <ul class="csn__dend">${MENU.drawer_end.map(([t, u]) => `<li><a href="${u}"${here(u)}>${esc(t)}${ARROW}</a></li>`).join("")}<li><a href="/signals/"${here("/signals/")}><span class="csn__sdot" aria-hidden="true"></span>${esc(W.signals)}${ARROW}</a></li><li><a href="/my/"${here("/my/")}>${esc(W.my)}${ARROW}</a></li><li><button type="button" class="csn__start csn__start--d" data-csn-paths>${esc(W.start)}</button></li></ul>
   </div>
   <dialog class="csn-d" id="csn-search-d" aria-label="Search the site"><form method="dialog" class="csn-d__bar"><label class="csn-vh" for="csn-q">Search the site</label>${LENS}<input id="csn-q" type="search" role="combobox" aria-controls="csn-res" aria-expanded="false" aria-autocomplete="list" placeholder="Search: a city, a term, a solution, a funder…" autocomplete="off"><button class="csn-d__x" aria-label="Close search">Esc</button></form><p class="csn-d__hint" id="csn-hint">Guides, places, cycles, the glossary, tools, local practices and businesses. Use ↑ ↓ and Enter.</p><div class="csn-d__chips" id="csn-chips"><span>Try</span><button type="button">Ahmedabad</button><button type="button">Insurance</button><button type="button">Cool roofs</button><button type="button">Disability</button><button type="button">Signals</button></div><ul class="csn-d__res" id="csn-res" role="listbox" aria-label="Results"></ul></dialog>
   <dialog class="csn-d csn-d--paths" id="csn-paths-d" aria-labelledby="csn-paths-h"><form method="dialog"><button class="csn-d__x csn-d__x--top" aria-label="Close">Close</button></form><div id="csn-paths-body"></div></dialog>
@@ -373,6 +373,7 @@ const CSS = `
 #csn-paths-body{padding:28px clamp(18px,4vw,36px) 30px;overflow-y:auto}
 .csn-d__h{margin:0 0 6px;font-family:Anton,"Anton fallback",Impact,"Arial Narrow",sans-serif;font-weight:400;font-size:2rem;letter-spacing:.02em;text-transform:uppercase;line-height:1.05}
 .csn-d__p{margin:0 0 20px;color:var(--ink2);max-width:60ch}
+.csn-d__my{margin:-8px 0 16px;font-size:.875rem;line-height:1.5;color:var(--ink2)}.csn-d__my a{display:inline-block;min-height:24px;font-weight:700;color:var(--ink);text-decoration-color:var(--orange,#C2410C);text-underline-offset:3px}
 .csn-d__cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
 .csn-d__card{display:flex;flex-direction:column;gap:6px;text-align:left;padding:16px 18px;border:1.5px solid var(--line);border-radius:16px;background:#fff}
 .csn-d__card:hover{border-color:var(--ink)}a.csn-d__card{color:var(--ink);text-decoration:none}.csn-d__card--inv b{font-size:1.125rem}.csn-d__more{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:20px 0 0}.csn-d__card b{font-size:1rem}.csn-d__card span{font-size:.85rem;color:var(--grey)}
@@ -544,10 +545,13 @@ function js() {
   // what the spotlights may say, decided at build time and checked again in the browser when a panel opens
   P.spot = spotData();
   // the continuation row: a saved plan (the plan page's own resume key) and the titles of path stops, never a guess
-  P.plan = { key: "bth-plan-v1", url: "/plan/", t: W.plan, title: NAMES["/plan/"] || "Plan a response" };
+  P.plan = { key: "bth-plan-v1", url: "/plan/", fin: "/plan/#plan-fin", finTitle: W.plan_fin_title, my: W.my, t: W.plan, title: NAMES["/plan/"] || "Plan a response" };
   P.names = Object.fromEntries(PATHS.paths.flatMap(p => p.stops.map(s => [s.url, NAMES[s.url] || s.q])));
-  P.w = { cont: W.continue, path: W.path };
-  return `(function(){var P=${JSON.stringify(P)},G=${JSON.stringify(G)},KEY="cs-path",H=document.querySelector(".csn");if(!H)return;
+  P.my = { t: W.my, cue: W.my_cue };
+  P.w = { cont: W.continue, path: W.path, fin: W.plan_fin, check: W.plan_check };
+  // the shared reading of a saved plan (plan-state.js at the site root), inlined so the header needs no extra request
+  const PS = fs.readFileSync(path.join(__dirname, "..", "plan-state.js"), "utf8").replace(/^\s*\/\*[\s\S]*?\*\/\s*/, "").replace(/^\s*\/\/.*$/gm, "").replace(/\n\s*/g, "\n").trim();
+  return `${PS}\n(function(){var P=${JSON.stringify(P)},G=${JSON.stringify(G)},KEY="cs-path",H=document.querySelector(".csn");if(!H)return;
 var $=function(s,r){return(r||document).querySelector(s)},$$=function(s,r){return[].slice.call((r||document).querySelectorAll(s))};
 var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})};
 var get=function(){try{return localStorage.getItem(KEY)}catch(e){return null}},set=function(v){try{v?localStorage.setItem(KEY,v):localStorage.removeItem(KEY)}catch(e){}};
@@ -616,7 +620,11 @@ function spots(p){var s=$("[data-csn-spot]",p),D=P.spot;if(!s)return;if(s._first
 /* one continuation at most: a plan saved in this browser (Act and the drawer), else the next stop not yet seen on the
    reader's chosen path; nothing when neither is there, when storage is blocked, or when the link is already in view */
 function cont(where,root){var c=$('[data-csn-cont="'+where+'"]',root||document);if(!c)return;var row=null;
- if(where==="act"||where==="drawer"){var pl=load(P.plan.key,null);if(pl&&Array.isArray(pl.levers)&&pl.levers.length)row=[P.plan.url,P.plan.t,P.plan.title]}
+ if(where==="act"||where==="drawer"){var raw=null;try{raw=localStorage.getItem(P.plan.key)}catch(e){}var ps=window.CS_PLAN_STATE?CS_PLAN_STATE.read(raw):{state:"none"};
+  /* the same reading as the planner (plan-state.js): actions, a place or other entered work resume the plan; money routes or
+     funding reviews with no action resume the funding part; a file this site cannot read goes to My Common Shade, which explains */
+  if(ps.state==="work")row=ps.kind==="finance"?[P.plan.fin,P.w.fin,P.plan.finTitle]:[P.plan.url,P.plan.t,P.plan.title];
+  else if(ps.state==="malformed"||ps.state==="unsupported")row=["/my/#work",P.w.check,P.plan.my]}
  if(!row){var p=byId(get());if(p){var seen=load("cs-path-seen",{}),done=(seen&&seen[p.id])||[],stop=p.stops.filter(function(s){return s.url!==here&&done.indexOf(s.url)<0&&(where==="drawer"||groupOf(s.url)===where)})[0];
   if(stop&&!$$("a",root).some(function(a){return a.getAttribute("href")===stop.url}))row=[stop.url,P.w.path,P.names[stop.url]||stop.q]}}
  if(!row){c.hidden=true;c.innerHTML="";return}c.innerHTML=esc(row[1])+': <a href="'+esc(row[0])+'">'+esc(row[2])+' <span aria-hidden="true">→</span></a>';c.hidden=false}
@@ -672,11 +680,13 @@ if(q){q.addEventListener("input",function(){full=false;run()});q.addEventListene
 /* paths by role */
 var pd=$("#csn-paths-d"),body=$("#csn-paths-body"),here=location.pathname;
 var byId=function(id){return P.paths.filter(function(p){return p.id===id})[0]};
+/* My Common Shade, one quiet link near the top of Start here (the chooser and a chosen path), never instead of either */
+function myLink(){return'<p class="csn-d__my"><a href="/my/"'+(here==="/my/"?' aria-current="page"':'')+'>'+esc(P.my.t)+'</a> <span>'+esc(P.my.cue)+'</span></p>'}
 function chooser(){var inv=[["/story/#day","Feel it","Spend a minute inside someone’s hot day."],["/story/#explore","Understand it","Explore how heat travels through "+P.sys+" connected systems."],["/act/","Act on it","Find tools and protection for your work."]],cur=byId(get());
- body.innerHTML='<h2 class="csn-d__h" id="csn-paths-h">Where would you like to begin?</h2><div class="csn-d__cards csn-d__cards--inv">'+inv.map(function(i){return'<a class="csn-d__card csn-d__card--inv" href="'+i[0]+'"><b>'+esc(i[1])+' <span aria-hidden="true">→</span></b><span>'+esc(i[2])+'</span></a>'}).join("")+'</div><p class="csn-d__p csn-d__more">'+(cur?'<button type="button" class="csn__btn" data-resume>Continue the '+esc(cur.short)+' path</button> ':'')+'<button type="button" class="csn__btn" data-roles>Browse by role</button> <button type="button" class="csn-d__link" data-csn-findq>Already know what you need? Search Common Shade.</button></p>'}
+ body.innerHTML='<h2 class="csn-d__h" id="csn-paths-h">Where would you like to begin?</h2>'+myLink()+'<div class="csn-d__cards csn-d__cards--inv">'+inv.map(function(i){return'<a class="csn-d__card csn-d__card--inv" href="'+i[0]+'"><b>'+esc(i[1])+' <span aria-hidden="true">→</span></b><span>'+esc(i[2])+'</span></a>'}).join("")+'</div><p class="csn-d__p csn-d__more">'+(cur?'<button type="button" class="csn__btn" data-resume>Continue the '+esc(cur.short)+' path</button> ':'')+'<button type="button" class="csn__btn" data-roles>Browse by role</button> <button type="button" class="csn-d__link" data-csn-findq>Already know what you need? Search Common Shade.</button></p>'}
 function roles(){body.innerHTML='<h2 class="csn-d__h" id="csn-paths-h">A short route for your work</h2><p class="csn-d__p">Choose a path for a short, guided route through the site. You can leave it at any time, and nothing is shared: your choice stays in this browser.</p><div class="csn-d__cards">'+P.paths.map(function(p){return'<button type="button" class="csn-d__card" data-pick="'+p.id+'"><b>'+esc(p.label)+'</b><span>'+esc(p.card)+'</span></button>'}).join("")+'</div><p class="csn-d__p csn-d__more"><button type="button" class="csn-d__link" data-back>Back to where to begin</button><a class="csn-d__all" href="/paths/">See every path as a page</a></p>'}
 function view(p){var at=-1;p.stops.forEach(function(s,i){if(s.url===here)at=i});
- body.innerHTML='<h2 class="csn-d__h" id="csn-paths-h">'+esc(p.label)+'</h2><p class="csn-d__p">'+esc(p.card)+'</p><ol class="csn-d__stops">'+p.stops.map(function(s,i){return'<li><span><a href="'+s.url+'">'+esc(s.q)+'</a>'+(i===at?'<small>You are here</small>':'')+'</span></li>'}).join("")+'<li><span><a href="'+P.end.url+'">'+esc(P.end.q)+'</a><small>'+esc(p.join)+'</small></span></li></ol><div class="csn-d__row"><a class="csp__go" href="'+p.stops[Math.max(0,at+1<p.stops.length?at+1:0)].url+'">'+(at<0?"Start at stop 1":at+1<p.stops.length?"Go to the next stop":"Start again")+' <span aria-hidden="true">→</span></a><button type="button" class="csn__btn" data-change>Change path</button><button type="button" class="csn-d__link" data-csn-leave>Leave the path: show everything</button></div><p class="csn-d__p csn-d__more"><button type="button" class="csn-d__link" data-back>Where would you like to begin?</button></p>'}
+ body.innerHTML='<h2 class="csn-d__h" id="csn-paths-h">'+esc(p.label)+'</h2>'+myLink()+'<p class="csn-d__p">'+esc(p.card)+'</p><ol class="csn-d__stops">'+p.stops.map(function(s,i){return'<li><span><a href="'+s.url+'">'+esc(s.q)+'</a>'+(i===at?'<small>You are here</small>':'')+'</span></li>'}).join("")+'<li><span><a href="'+P.end.url+'">'+esc(P.end.q)+'</a><small>'+esc(p.join)+'</small></span></li></ol><div class="csn-d__row"><a class="csp__go" href="'+p.stops[Math.max(0,at+1<p.stops.length?at+1:0)].url+'">'+(at<0?"Start at stop 1":at+1<p.stops.length?"Go to the next stop":"Start again")+' <span aria-hidden="true">→</span></a><button type="button" class="csn__btn" data-change>Change path</button><button type="button" class="csn-d__link" data-csn-leave>Leave the path: show everything</button></div><p class="csn-d__p csn-d__more"><button type="button" class="csn-d__link" data-back>Where would you like to begin?</button></p>'}
 function openPaths(){if(!pd||!pd.showModal)return location.href="/paths/";sheetSet(false,true);close(false,true);var p=byId(get());p?view(p):chooser();pd.showModal()}
 $$("[data-csn-paths]").forEach(function(b){b.addEventListener("click",openPaths)});
 if(body)body.addEventListener("click",function(e){var k=e.target.closest("[data-pick]");if(k){set(k.getAttribute("data-pick"));apply();view(byId(get()));return}if(e.target.closest("[data-change]")||e.target.closest("[data-roles]")){roles();return}if(e.target.closest("[data-back]")){chooser();return}if(e.target.closest("[data-resume]")){view(byId(get()));return}if(e.target.closest("[data-csn-findq]")){pd.close();openSearch(false)}});
@@ -714,6 +724,8 @@ var shWait=null;function shOpen(b){if(window.CS_SHARE)return CS_SHARE.open(b);if
  shWait=b;var s=document.createElement("script");s.src=d.js||"/share.js";s.onload=function(){shWait=null;if(window.CS_SHARE)CS_SHARE.open(b)};
  s.onerror=function(){shWait=null;if(!document.getElementById("cs-sh-off")){var m=document.createElement("span");m.id="cs-sh-off";m.className="cs-sh-off";m.setAttribute("role","status");b.parentNode.insertBefore(m,b.nextSibling);m.textContent="Sharing could not load. Copy the address from your browser to share this page."}};document.head.appendChild(s)}
 $$("[data-cs-share]").forEach(function(b){b.hidden=false;b.addEventListener("click",function(){shOpen(b)})});
+/* My Common Shade: the Save buttons (/save.js, written by tools/build-my.js), only on pages that hold savable items */
+(function(){if(!new RegExp("^/(solutions|heat-network|evidence-map|heat-economy/money|signals|opportunities(/[a-z0-9-]+)?|cities/[a-z0-9-]+)/$").test(location.pathname))return;var d={};try{d=JSON.parse(document.getElementById("cs-share-data").textContent)}catch(e){}var v=(d.js||"").split("?v=")[1],s=document.createElement("script");s.src="/save.js"+(v?"?v="+v:"");s.defer=true;document.head.appendChild(s)})();
 /* hover or focus a city: its heat right now, from the readings the live ticker already keeps */
 (function(){var live=load("bth-live-v1",null);if(!live||!live.cities)return;var tip=null;
  function show(a){var m=(a.getAttribute("href")||"").match(new RegExp("(?:/cities/([a-z]+))|(?:#city-([a-z]+))"));if(!m)return;var id=m[1]||m[2],c=live.cities[id];if(!c||Date.now()-live.at>3*36e5)return;

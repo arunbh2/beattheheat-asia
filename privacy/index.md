@@ -1,7 +1,7 @@
 ---
 title: "Privacy and terms"
 url: https://beattheheat.asia/privacy/
-updated: 2026-12-13
+updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
@@ -18,6 +18,8 @@ Common Shade is free to read, and it asks nothing of you. Here is what it keeps,
 There are no accounts and no sign-up. What you choose on the site, such as a map view, a workbook draft or an answer to a pop-up, stays in your own browser (local storage or the address bar) and is never sent to us. Clearing your browser data removes it. The site sets no cookies of its own.
 
 A shortlist of solutions is kept for this browser tab only (session storage) and goes when the tab closes. When options move from the solutions library into a plan, the plan page reads the list of options from the site itself and sends nothing; the place, the options and any question or note you write stay in your browser until you save or share them yourself.
+
+My Common Shade ([/my/](https://beattheheat.asia/my/)) shows what you saved in this browser: the places, solutions, organisations, evidence, funding programmes, listings, Signals records and searches you pressed Save on, and your plan. It keeps them, with the date you last marked each one reviewed, in this browser's local storage. To see what changed, it reads the site's own public files, the same ones the pages use, and compares them in your browser; it never sends what you saved anywhere. The weekly note is prepared only when you ask for it, and leaves your plan's words out unless you tick the option for that visit. "Download saved references" gives you a file of references only, with no plan, notes or change history. Anyone using the same browser profile may be able to see what is saved; Manage what is saved removes each kind separately.
 
 ## What the site asks other services for
 

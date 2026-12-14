@@ -723,6 +723,7 @@ require("./signals-context.js").inject({ D, esc });   // "What is moving here": 
 require("./build-use-with-ai.js").page({ page, write, esc, hero, D });
 require("./build-for-ai.js")({ page, write, esc, hero, V, D, ROOT });
 require("./build-privacy.js")({ page, write, esc, hero });
+require("./build-my.js")({ page, write, V });   // /my/: My Common Shade, its public projection and /save.js
 require("./build-health-equity.js")({ page, write, esc, hero, V });
 require("./build-disability-heat.js")({ page, write, esc, hero, V });   // /heat-and-disability/: disability and extreme heat, with its printable check   // health and gender equity: route and three flagships
 require("./build-wet-bulb-wall.js")({ page, write, esc, hero, V });   // /wet-bulb-wall/: heat, humidity and cooling
@@ -775,6 +776,9 @@ function searchIndex() {
       "understand/cooling-trap": "cooling trap air conditioner AC BLDC ceiling fans ISEER MEPS CSPF star rating Kigali refrigerants HFC R-290 R-32 cool roof passive cooling district cooling peak demand grid technicians servicing EESL",
       "understand/food-and-agriculture": "food agriculture farming wheat rice pulses dairy milk poultry aquaculture fish cold chain packhouse post-harvest loss PMFBY RWBCIS crop insurance food inflation food prices sticky seeds heat-tolerant varieties seed replacement El Niño farm workers" };
     SL.PAGES.forEach(p => add(`/${p.slug}/`, p.title, p.desc, "Pages", 3.5, KW[p.slug])); }
+  // My Common Shade: found by the words people use for a place to come back to (Phase 5)
+  { const f = path.join(ROOT, "my", "index.html"), s = fs.existsSync(f) ? fs.readFileSync(f, "utf8") : "";
+    if (s) add("/my/", "My Common Shade", (s.match(/name="description" content="([^"]*)"/) || [, ""])[1].replace(/&amp;/g, "&"), "Pages", 3.5, "my work saved items saved searches my saves saved bookmarks workspace return to saved work"); }
   PATHS.paths.forEach(p => add(`/paths/${p.id}/`, `Path: ${p.label}`, p.card, "Paths by role", 3, "path role"));
   const walk = dir => fs.readdirSync(dir, { withFileTypes: true }).forEach(e => {
     if (e.isDirectory() && !e.name.startsWith(".") && !/^(node_modules|\.git|research|tools|data|media|images|feeds|print|docs)$/.test(e.name)) walk(path.join(dir, e.name));

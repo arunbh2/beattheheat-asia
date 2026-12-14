@@ -1529,7 +1529,9 @@
   const finDone = () => FIN ? FIN.needs.filter(n => ((fin().needs || {})[n.id] || {}).route).length : 0;
   // a draft worth protecting, and one with something to print: actions, a place, money routes or funding reviews (a plan may be finance only)
   const reviewsN = () => (plan.fundingReviews || []).length;
-  const hasWork = () => !!(plan.levers.length || plan.place || reviewsN() || finDone());
+  /* one reading of "work worth protecting" for the planner, the menu's continuation and My Common Shade: plan-state.js,
+     inlined in every page's header script. Without it (a page with no header), any difference from an empty plan counts. */
+  const hasWork = () => window.CS_PLAN_STATE ? window.CS_PLAN_STATE.work(plan) : JSON.stringify(plan) !== JSON.stringify(emptyPlan());
   const canOutput = () => !!(plan.levers.length || reviewsN() || finDone());
   function finHTML() {
     if (!FIN) return "";
@@ -3075,7 +3077,7 @@
   // so they add nothing to the first view of the homepage
   let CITIES = [], cityById = {}, profilesPromise = null, cityDrawn = false, cityWanted = null;
   function loadProfiles() {
-    if (!profilesPromise) profilesPromise = fetch("/cities/profiles.json?v=285").then(r => { if (!r.ok) throw new Error("profiles " + r.status); return r.json(); })
+    if (!profilesPromise) profilesPromise = fetch("/cities/profiles.json?v=286").then(r => { if (!r.ok) throw new Error("profiles " + r.status); return r.json(); })
       .then(list => { CITIES = Array.isArray(list) ? list.filter(p => LIVE.some(c => c.id === p.id)) : []; cityById = Object.fromEntries(CITIES.map(p => [p.id, p])); if (!CITIES.length) throw new Error("no profiles"); return CITIES; })
       .catch(e => { profilesPromise = null; throw e; });
     return profilesPromise;
