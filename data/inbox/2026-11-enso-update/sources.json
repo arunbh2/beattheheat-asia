@@ -45,13 +45,16 @@
    "Since June 2026",
    "30 November 2026",
    "The latest weekly",
-   "2.4ºC"
+   "2.4ºC",
+   "14 December 2026",
+   "2.5ºC"
   ],
   "claims": [
    "u-noaa-weekly",
    "u-noaa-weekly-date",
    "u-noaa-indonesia",
-   "d-noaa-weekly-1130"
+   "d-noaa-weekly-1130",
+   "d-noaa-weekly-1214"
   ],
   "archive": "https://web.archive.org/web/20261118061311/https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.pdf",
   "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
@@ -502,11 +505,14 @@
    "Currently very strong El Niño conditions prevail over the Pacific Ocean",
    "El Niño conditions are likely to persist till May 2027",
    "has crossed the threshold for a positive IOD event",
-   "neutral IOD conditions are likely to prevail during December 2026"
+   "neutral IOD conditions are likely to prevail during December 2026",
+   "above-normal minimum temperatures are likely over most parts of the country",
+   "below normal cold wave duration over large parts of northwest India"
   ],
   "claims": [
    "d-imd-lrf",
-   "d-imd-iod"
+   "d-imd-iod",
+   "d-imd-winter"
   ],
   "archive": "https://web.archive.org/web/20261201113412/https://mausam.imd.gov.in/Forecast/marquee_data/Press_release_LRF_DJF_2026-27.pdf",
   "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
@@ -840,7 +846,51 @@
   "claims": [
    "u-noaa-archive-dec"
   ],
-  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox.",
-  "archive": "https://web.archive.org/web/20261211044319/https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.pdf"
+  "archive": "https://web.archive.org/web/20261211044319/https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.pdf",
+  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ensu-etv-imd-brief",
+  "type": "source",
+  "keys": [
+   "etv-imd-brief"
+  ],
+  "title": "Strong El Niño Raises Fears Of Warmer Winter, Weak Monsoon In India",
+  "publisher": "ETV Bharat",
+  "year": 2026,
+  "url": "https://www.etvbharat.com/en/bharat/strong-el-nino-raises-fears-of-warmer-winter-and-weak-monsoon-in-india-enn26121506425",
+  "kind": "Press report of IMD's briefing (secondary)",
+  "where": "El Niño pages update",
+  "expect": [
+   "IMD",
+   "2.46 degrees Celsius during August-October 2026",
+   "2.04 degrees Celsius that was set in 1997",
+   "El Niño does not guarantee a poor monsoon",
+   "Of the 17 El Niño years since 1951, seven saw deficient rainfall"
+  ],
+  "claims": [
+   "d-press-1215"
+  ],
+  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
+ },
+ {
+  "id": "src-ensu-dh-imd-brief-1215",
+  "type": "source",
+  "keys": [
+   "dh-imd-brief-1215"
+  ],
+  "title": "El Nino to turn even stronger in December and January: IMD",
+  "publisher": "Deccan Herald",
+  "year": 2026,
+  "url": "https://www.deccanherald.com/science/el-nino-to-turn-even-stronger-in-december-and-january-imd-4255465",
+  "kind": "Press report of IMD's briefing (secondary)",
+  "where": "El Niño pages update",
+  "expect": [
+   "IMD"
+  ],
+  "claims": [
+   "d-press-1215"
+  ],
+  "note": "Staged from the El Niño update batch (26 November 2026) to check the page opens and holds these terms before any page change rests on it. Not published from the inbox."
  }
 ]

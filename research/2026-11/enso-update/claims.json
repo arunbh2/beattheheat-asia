@@ -355,6 +355,30 @@
    "expect": [
     "DIAGNOSTIC DISCUSSION"
    ]
+  },
+  {
+   "key": "etv-imd-brief",
+   "title": "Strong El Niño Raises Fears Of Warmer Winter, Weak Monsoon In India",
+   "publisher": "ETV Bharat",
+   "year": 2026,
+   "issued": "2026-12-15",
+   "kind": "Press report of IMD's briefing (secondary)",
+   "url": "https://www.etvbharat.com/en/bharat/strong-el-nino-raises-fears-of-warmer-winter-and-weak-monsoon-in-india-enn26121506425",
+   "expect": [
+    "IMD"
+   ]
+  },
+  {
+   "key": "dh-imd-brief-1215",
+   "title": "El Nino to turn even stronger in December and January: IMD",
+   "publisher": "Deccan Herald",
+   "year": 2026,
+   "issued": "2026-12-15",
+   "kind": "Press report of IMD's briefing (secondary)",
+   "url": "https://www.deccanherald.com/science/el-nino-to-turn-even-stronger-in-december-and-january-imd-4255465",
+   "expect": [
+    "IMD"
+   ]
   }
  ],
  "claims": [
@@ -1484,6 +1508,73 @@
     [
      "noaa-dec-pdf",
      "January-March 2027"
+    ]
+   ]
+  },
+  {
+   "id": "d-noaa-weekly-1214",
+   "where": "Shared outlook: weekly monitoring",
+   "text": "NOAA's weekly ENSO update of 14 December 2026 keeps the El Niño Advisory; its latest weekly Niño 3.4 departure is +2.5 °C. It is a weekly monitoring summary, not a new monthly outlook.",
+   "rests_on": [
+    [
+     "noaa-weekly",
+     "14 December 2026"
+    ],
+    [
+     "noaa-weekly",
+     "El Niño Advisory"
+    ],
+    [
+     "noaa-weekly",
+     "The latest weekly"
+    ],
+    [
+     "noaa-weekly",
+     "2.5ºC"
+    ]
+   ]
+  },
+  {
+   "id": "d-imd-winter",
+   "where": "Shared outlook: IMD winter outlook",
+   "text": "IMD's winter outlook expects above-normal minimum temperatures over most parts of India from December 2026 to February 2027, and below-normal cold wave duration over large parts of northwest India.",
+   "rests_on": [
+    [
+     "imd-lrf-dec",
+     "above-normal minimum temperatures are likely over most parts of the country"
+    ],
+    [
+     "imd-lrf-dec",
+     "below normal cold wave duration over large parts of northwest India"
+    ]
+   ]
+  },
+  {
+   "id": "d-press-1215",
+   "where": "Press reports of IMD's briefing, 15 December 2026 (held: secondary)",
+   "text": "Press reports of IMD's briefing on 15 December 2026 say IMD put the Niño-region anomaly at 2.46 °C for August to October 2026, above the 2.04 °C set in 1997, and said El Niño does not guarantee a poor monsoon: of 17 El Niño years since 1951, seven had deficient rainfall.",
+   "rests_on": [
+    [
+     "etv-imd-brief",
+     "2.46 degrees Celsius during August-October 2026"
+    ],
+    [
+     "etv-imd-brief",
+     "2.04 degrees Celsius that was set in 1997"
+    ],
+    [
+     "etv-imd-brief",
+     "El Niño does not guarantee a poor monsoon"
+    ],
+    [
+     "etv-imd-brief",
+     "Of the 17 El Niño years since 1951, seven saw deficient rainfall"
+    ]
+   ],
+   "alt": [
+    [
+     "dh-imd-brief-1215",
+     "IMD"
     ]
    ]
   }
