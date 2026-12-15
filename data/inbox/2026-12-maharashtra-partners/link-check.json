@@ -1,0 +1,32 @@
+{
+ "_terms": {
+  "https://aidmi.org/call-for-quotations-cool-roof-coating-at-shelter-home-akola-maharashtra/": {
+   "Cool Roof Coating at Shelter Home, Akola, Maharashtra": true,
+   "heat-reflective cool roof coating": true,
+   "improve indoor thermal comfort for shelter residents": true
+  },
+  "https://aidmi.org/": {
+   "All India Disaster Mitigation Institute": true,
+   "Extreme Heat": true
+  },
+  "https://www.krushivikas.org/": {
+   "Secure water. Resilient farms. Dignified livelihoods.": true,
+   "Nature-based Solutions": true,
+   "Malkapur": true
+  },
+  "https://ssmandal.net/about-us/": {
+   "1959": true,
+   "Sanskriti Samvardhan Mandal": true,
+   "Nanded": true,
+   "to promote education at grass root level": true
+  },
+  "https://practicalaction.org/": {
+   "Practical Action": false
+  }
+ },
+ "https://aidmi.org/call-for-quotations-cool-roof-coating-at-shelter-home-akola-maharashtra/": "OK",
+ "https://aidmi.org/": "OK",
+ "https://www.krushivikas.org/": "OK",
+ "https://ssmandal.net/about-us/": "OK",
+ "https://practicalaction.org/": "BLOCKED"
+}
