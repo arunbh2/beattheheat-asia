@@ -667,10 +667,10 @@
    "Share your community": true
   },
   "https://crda.ap.gov.in/apcrdav2/views/NotificationsView.aspx": {
-   "Seed Access Road": true,
-   "District Cooling System for Business Entities": true,
+   "Seed Access Road": false,
+   "District Cooling System for Business Entities": false,
    "Public Private Partnership": true,
-   "15/12/2026": true
+   "15/12/2026": false
   },
   "https://www.ungm.org/Public/Notice/313737": {
    "UNDP-BRC-00239": true,
