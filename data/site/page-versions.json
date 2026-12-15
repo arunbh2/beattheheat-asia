@@ -1,8 +1,8 @@
 {
  "/": {
-  "hash": "7e8e76f521a73236",
+  "hash": "317265395b46c20a",
   "changed": "2026-12-15",
-  "t": "8784dc4224b599f4"
+  "t": "dec91358951e20ae"
  },
  "/.agents/skills/stick-scene/site/": {
   "hash": "8f7caeca0429bc3f",
@@ -17535,9 +17535,9 @@
   "t": "0a9fe975879cfdb5"
  },
  "/el-nino/": {
-  "hash": "4024ce13ec3ae62b",
-  "changed": "2026-12-11",
-  "t": "86eb666ef18d3cb1"
+  "hash": "5b881eaf34bdcb9a",
+  "changed": "2026-12-15",
+  "t": "ed3da2453d016be6"
  },
  "/evidence-map/": {
   "hash": "00ad1de373a5987b",
@@ -17720,7 +17720,7 @@
   "t": "e8e5e624dc4ff1aa"
  },
  "/growing/": {
-  "hash": "a7f044df0eee6cc6",
+  "hash": "843734912de8df54",
   "changed": "2026-12-15",
   "t": "9adaacfcbb8297ce"
  },
