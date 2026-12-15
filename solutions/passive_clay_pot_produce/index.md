@@ -1,7 +1,7 @@
 ---
 title: "Clay pot-in-pot or pot-in-dish produce cooler"
 url: https://beattheheat.asia/solutions/passive_clay_pot_produce/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -107,6 +107,8 @@ Translate pot sizes, local pottery, vegetable choice and water availability; do 
 **Uncertain:** Local installed price, regular water demand and long-term household income effects are not established here.
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_clay_pot_produce)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

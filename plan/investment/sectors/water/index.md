@@ -1,7 +1,7 @@
 ---
 title: "Water: heat investment workbook"
 url: https://beattheheat.asia/plan/investment/sectors/water/
-updated: 2026-12-14
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -129,6 +129,10 @@ How sure is this?
 - [Change in unpaid time to use or run the measure](https://beattheheat.asia/plan/investment/indicators/#ind-unintended-time)
 
 [How this assessment works](https://beattheheat.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
+
+**What to check here** Is the water service reliable through the hottest hours, and who waits when it is not?
+
+[What to check on the ground](https://beattheheat.asia/plan/field-check/?sector=water)
 
 ---
 Human edition: https://beattheheat.asia/plan/investment/sectors/water/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

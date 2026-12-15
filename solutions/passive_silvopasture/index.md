@@ -1,7 +1,7 @@
 ---
 title: "Silvopasture: trees integrated with grazing livestock"
 url: https://beattheheat.asia/solutions/passive_silvopasture/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -104,6 +104,8 @@ Adapt tree species, herd breed, stocking and shade access; dry-site establishmen
 **Uncertain:** No generic yield gain, Asian cost, worker-health benefit or guaranteed animal safety threshold is established.
 
 Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_silvopasture)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

@@ -1,7 +1,7 @@
 ---
 title: "Agriculture: heat investment workbook"
 url: https://beattheheat.asia/plan/investment/sectors/agriculture/
-updated: 2026-12-14
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -134,6 +134,10 @@ How sure is this?
 - [Coverage among an intended subgroup](https://beattheheat.asia/plan/investment/indicators/#ind-distribution-coverage)
 
 [How this assessment works](https://beattheheat.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
+
+**What to check here** Does a forecast arrive before the day's work is fixed?
+
+[What to check on the ground](https://beattheheat.asia/plan/field-check/?sector=agriculture)
 
 ---
 Human edition: https://beattheheat.asia/plan/investment/sectors/agriculture/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

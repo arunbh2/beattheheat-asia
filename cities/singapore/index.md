@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Singapore: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/singapore/
-updated: 2026-12-14
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -311,6 +311,20 @@ City deep dive [Singapore: who is doing what about heat?](https://beattheheat.as
 - [C40 Cities](https://www.deccanherald.com/india/karnataka/bengaluru/bengaluru-joins-global-coalition-to-beat-extreme-heat-3786724): Its Cool Cities Accelerator brings together cities including Ahmedabad, Bengaluru, Mumbai and Singapore on early warnings, building standards and tree cover.
 
 Listing does not imply partnership, affiliation or endorsement.
+
+## What to check here
+
+### What the map tells us
+
+- Each figure on this page names its level (country, state, district or city) and its date. A city inside a district never takes the district's label. (Common Shade's editorial rule)
+
+### What it cannot tell us
+
+### What to check locally
+
+- The plan names a cooling space. Who opens it when the power goes off? (Common Shade's editorial rule)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?place=singapore)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 

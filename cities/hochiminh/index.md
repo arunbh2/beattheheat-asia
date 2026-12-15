@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Ho Chi Minh City: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/hochiminh/
-updated: 2026-12-14
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -276,6 +276,20 @@ Heat and drought kill city trees. Without their shade the streets get hotter, an
 - [Cornell Global Labor Institute](https://www.ilr.cornell.edu/global-labor-institute/higher-ground-fashions-climate-breakdown): With Schroders, mapped heat and flood risk in garment hubs including Dhaka, Hanoi, Ho Chi Minh City and Phnom Penh, and found few fashion brands require heat protection in their supplier codes.
 
 Listing does not imply partnership, affiliation or endorsement.
+
+## What to check here
+
+### What the map tells us
+
+- Each figure on this page names its level (country, state, district or city) and its date. A city inside a district never takes the district's label. (Common Shade's editorial rule)
+
+### What it cannot tell us
+
+### What to check locally
+
+- The plan names a cooling space. Who opens it when the power goes off? (Common Shade's editorial rule)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?place=hochiminh)
 
 **Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
 

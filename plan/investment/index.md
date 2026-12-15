@@ -1,7 +1,7 @@
 ---
 title: "Assess a heat investment"
 url: https://beattheheat.asia/plan/investment/
-updated: 2026-12-14
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -76,6 +76,10 @@ Each task stands on its own. Doing them in order lets each one use what the one 
 A structured aid for a team preparing or reviewing a heat investment. No worked examples, no thresholds, no scores for people or groups, no ranking of solutions, no benefit-cost claim, no bankability rating. A filled worksheet is not a validated one.
 
 [How this assessment works](https://beattheheat.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
+
+**What to check here** Prepare a field visit before money is committed: three answers, a first check, a printable sheet and a record of what changed.
+
+[What to check on the ground](https://beattheheat.asia/plan/field-check/)
 
 ---
 Human edition: https://beattheheat.asia/plan/investment/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

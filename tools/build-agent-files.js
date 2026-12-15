@@ -29,7 +29,7 @@ const VERS = JSON.parse(fs.readFileSync(path.join(ROOT, "data", "site", "page-ve
 // ---- HTML to Markdown, no dependencies: the page's own words, headings, links, lists and tables ----
 function toMd(html) {
   const m = html.match(/<main[\s\S]*<\/main>/); let s = m ? m[0] : html;
-  s = s.replace(/<!--[\s\S]*?-->/g, "").replace(/<(script|style|svg|noscript|template|button|form|select|nav|dialog)\b[\s\S]*?<\/\1>/gi, "")
+  s = s.replace(/<!--no-twin-->[\s\S]*?<!--\/no-twin-->/g, "").replace(/<!--[\s\S]*?-->/g, "").replace(/<(script|style|svg|noscript|template|button|form|select|nav|dialog)\b[\s\S]*?<\/\1>/gi, "")
     .replace(/<[^>]+\bhidden\b[^>]*>[\s\S]*?<\/(div|section|p|span)>/gi, "")
     .replace(/<span class="visually-hidden">[\s\S]*?<\/span>/g, "")
     .replace(/<h([1-6])[^>]*>([\s\S]*?)<\/h\1>/gi, (_, n, t) => `\n\n${"#".repeat(+n)} ${t}\n\n`)

@@ -1,7 +1,7 @@
 ---
 title: "Pre-agreed heat anticipatory action and forecast finance"
 url: https://beattheheat.asia/solutions/nonphysical_forecast_based_finance/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -134,6 +134,8 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 On the map, it can help break: [The wildfire loop](https://beattheheat.asia/story/#loop-fire) · [The farm-debt loop](https://beattheheat.asia/story/#loop-farmdebt) · [The reactive-spending loop](https://beattheheat.asia/story/#loop-reactive)
 
 Related practical actions: [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=nonphysical_forecast_based_finance)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

@@ -1,7 +1,7 @@
 ---
 title: "Overhead sprinkler or mist cooling of orchard canopies during heatwaves"
 url: https://beattheheat.asia/solutions/sx_orchard_canopy_cooling/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -76,6 +76,8 @@ Cools the canopy with evaporating water during a heatwave; shade nets block sun 
 - [Spatiotemporal optimization of micro-spray misting for orchard microclimate regulation and water-use efficiency ](https://doi.org/10.3389/fpls.2026.1895726) Frontiers in Plant Science, 2026
 
 Each line above rests on words the source check found in the source. Area of work: Crops.
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=sx_orchard_canopy_cooling)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

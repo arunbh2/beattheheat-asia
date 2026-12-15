@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Phnom Penh: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/phnompenh/
-updated: 2026-12-14
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -229,6 +229,20 @@ Children pulled out of school earn less as adults, and poorer families pull more
 - [World Bank](https://www.worldbank.org/en/region/sar/publication/a-livable-future-protecting-jobs-and-growth-from-extreme-heat-in-south-asia-s-cities): Its 2026 report A Livable Future finds extreme heat already costs South Asia the equivalent of about 31 million full-time jobs a year, and sets out how cities can protect jobs and growth.
 
 Listing does not imply partnership, affiliation or endorsement.
+
+## What to check here
+
+### What the map tells us
+
+- Each figure on this page names its level (country, state, district or city) and its date. A city inside a district never takes the district's label. (Common Shade's editorial rule)
+
+### What it cannot tell us
+
+### What to check locally
+
+- The plan names a cooling space. Who opens it when the power goes off? (Common Shade's editorial rule)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?place=phnompenh)
 
 **Businesses offering protection here.** Businesses that say they sell or deliver protection from heat in this country: cooling, cool roofs, cold storage, heat sensors, warnings, insurance and more.
 

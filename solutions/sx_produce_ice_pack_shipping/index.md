@@ -1,7 +1,7 @@
 ---
 title: "Insulated boxes with ice packs for produce sent by parcel"
 url: https://beattheheat.asia/solutions/sx_produce_ice_pack_shipping/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -76,6 +76,8 @@ One source so far: One study found so far; the pre-cooling finding it rests on i
 - [Effects of Different Litchi E-Commerce Logistics Packaging Methods on Microenvironment and Fruit Quality Variations ](https://doi.org/10.3390/foods14081305) Foods, 2025
 
 Each line above rests on words the source check found in the source. Area of work: Food chains and markets.
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=sx_produce_ice_pack_shipping)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

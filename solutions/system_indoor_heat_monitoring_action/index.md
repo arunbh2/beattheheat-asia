@@ -1,7 +1,7 @@
 ---
 title: "Indoor temperature and humidity monitoring linked to an action protocol"
 url: https://beattheheat.asia/solutions/system_indoor_heat_monitoring_action/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -130,6 +130,8 @@ Use local indoor measurements and service capacity; retain humidity and broader 
 **Uncertain:** Isolated mortality/illness benefits, lifecycle prices and implementation fidelity not established.
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=system_indoor_heat_monitoring_action)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

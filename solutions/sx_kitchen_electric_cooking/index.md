@@ -1,7 +1,7 @@
 ---
 title: "Electric cooking in institutional and commercial kitchens to reduce cooks' heat exposure"
 url: https://beattheheat.asia/solutions/sx_kitchen_electric_cooking/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -84,6 +84,8 @@ Read from the record’s published wording. “Not assessed” is not a finding 
 - [Changes in Kitchen Thermal Exposure Following the Introduction of Electric Cooking: A Before-and-After Case Study of Three Kampala Kitchens ](https://doi.org/10.3390/ijerph23081034) International Journal of Environmental Research and Public Health, 2026
 
 Each line above rests on words the source check found in the source. Area of work: Work and workplaces.
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=sx_kitchen_electric_cooking)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

@@ -1,7 +1,7 @@
 ---
 title: "Worker and supervisor training linked to action"
 url: https://beattheheat.asia/solutions/nonphysical_worker_training/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -135,6 +135,8 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 **Uncertain:** Local implementation quality, complete lifecycle cost, current availability and attributable outcomes beyond each source’s scope.
 
 Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=nonphysical_worker_training)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

@@ -1,7 +1,7 @@
 ---
 title: "Sharing heavy household work in hot weather during pregnancy and after birth"
 url: https://beattheheat.asia/solutions/sx_household_task_sharing_pregnancy/
-updated: 2026-12-14
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -90,6 +90,8 @@ Read from the record’s published wording. “Not assessed” is not a finding 
 - [Left to cope alone: how pregnant and postpartum women and their newborns manage extreme heat in coastal Kilifi, Kenya ](https://doi.org/10.3389/fgwh.2026.1825348) Frontiers in Global Women's Health, 2026
 
 Each line above rests on words the source check found in the source. Area of work: Care and older persons.
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=sx_household_task_sharing_pregnancy)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

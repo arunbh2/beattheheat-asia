@@ -1,7 +1,7 @@
 ---
 title: "Wetted terracotta screen or water-wall module"
 url: https://beattheheat.asia/solutions/passive_terracotta_evaporative_screen/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -107,6 +107,8 @@ Require local wet-bulb/climate testing, measured outlet and occupied-zone condit
 **Uncertain:** Independent occupied-space effect, water use, energy use and cost are not verified.
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_terracotta_evaporative_screen)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

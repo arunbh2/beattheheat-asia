@@ -309,8 +309,18 @@
       "<h3 class=\"hia-h3\">Warning to action</h3>" + (n.warning ? "<p>" + (n.warning.first ? "Earliest step not yet arranged: " + esc(D.stages.filter(function (s) { return s.id === n.warning.first; })[0].name) + ". " : "Every step arranged. ") + "Trigger: " + esc(n.warning.trigger || "not known") + ".</p>" : "<p>Not reviewed.</p>") +
       "<h3 class=\"hia-h3\">What will be measured</h3>" + (n.indicators.length ? "<ul class=\"he-list\">" + n.indicators.map(function (i) { var d = D.indicators.filter(function (x) { return x.id === i.id; })[0]; return li(esc(d ? d.name : i.id) + ": baseline " + (i.plan && i.plan.baseline === "set" ? "set" : "pending") + (i.plan && i.plan.institution ? ", " + esc(i.plan.institution) : "")); }).join("") + "</ul>" : "<p>Nothing chosen.</p>") +
       "<h3 class=\"hia-h3\">Next</h3><p>" + esc(n.next.action || "Not entered") + (n.next.role ? " (" + esc(n.next.role) + ")" : "") + (n.next.date ? ", by " + esc(n.next.date) : "") + "</p>" +
+      fieldOut(a) +
       (n.gaps.length ? "<h3 class=\"hia-h3\">Still missing</h3><ul class=\"he-list\">" + n.gaps.map(function (g) { return li(esc(g)); }).join("") + "</ul>" : "") +
       "<p class=\"hia-hint\">" + (a.note.reviewed ? "Marked as reviewed on " + esc(a.note.reviewed.on) + "." : "Not marked as reviewed.") + " Built only from what the team entered. Not a validated assessment.</p></div>";
+  }
+  // the field visit, sent from What to check on the ground. (/plan/field-check/): the six questions and what changed, as the team wrote them
+  function fieldOut(a) {
+    var items = a.field && Array.isArray(a.field.items) ? a.field.items : [], Q = D.fieldQ || {}, C = D.fieldChoice || {};
+    if (!items.length) return "";
+    return "<h3 class=\"hia-h3\">Field visit</h3>" + items.map(function (it) {
+      return "<p>" + esc([it.place, it.group, it.period].filter(Boolean).join("; ") || "Place not named") + (it.choice ? ". After the visit: " + esc(C[it.choice] || it.choice) + (it.reason ? " (" + esc(it.reason) + ")" : "") : "") + "</p>" +
+        "<ul class=\"he-list\">" + Object.keys(Q).map(function (k) { var v = it.questions && it.questions[k]; return "<li>" + esc(Q[k]) + " " + (v ? esc(v) : "<em>Not answered yet.</em>") + "</li>"; }).join("") + "</ul>";
+    }).join("") + "<p class=\"hia-hint\">From the team's field sheet. Field records are the team's own and are not published evidence.</p>";
   }
   function wireNote() {
     var rv = $("#hia-reviewed"); if (rv) rv.onclick = function () { if (!st.cur) return; st.cur.note.reviewed = { rev: H.rev(H.noteInputs(H.clean(st.cur, KNOWN))), on: today() }; touch(); status("Marked as reviewed. Any later change will be flagged."); };

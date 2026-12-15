@@ -1,7 +1,7 @@
 ---
 title: "Skin wetting instead of electric fans in very hot, dry heat"
 url: https://beattheheat.asia/solutions/sx_skin_wetting_dry_heat/
-updated: 2026-12-14
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -81,6 +81,8 @@ A household practice for older people at home, chosen against fan use in dry hea
 - [Are 'evidence-based' cooling strategies fit-for-purpose? Investigating the gap between guidance and behaviour ](https://doi.org/10.1186/s13104-026-07820-8) BMC Research Notes, 2026
 
 Each line above rests on words the source check found in the source. Area of work: Health services and clinical care.
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=sx_skin_wetting_dry_heat)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

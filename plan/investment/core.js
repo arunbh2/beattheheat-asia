@@ -74,7 +74,7 @@
       warning: { mode: "design", action: "", group: "", setting: "", issue: "", source: "", role: "", lead: "", trigger: "", stages: {}, times: {}, reach: null },
       indicators: { selected: [], plan: {}, change: "" },
       note: { recommendation: "", selected: "", reason: "", dissent: "", next: "", nextRole: "", nextDate: "", institution: "", reviewed: null },
-      review: null };
+      review: null, field: null };
   }
   function cleanList(a, n, f) { if (!Array.isArray(a)) return []; var out = [], seen = {}; for (var i = 0; i < a.length && out.length < n; i++) { var x = f(a[i]); if (x && !(x.id && seen[x.id])) { if (x.id) seen[x.id] = 1; out.push(x); } } return out; }
   function cleanState(s) { return pick(s, STATES, "unanswered"); }
@@ -164,6 +164,8 @@
       if (obj(a.note.reviewed) && typeof a.note.reviewed.rev === "string") b.note.reviewed = { rev: str(a.note.reviewed.rev, 20), on: DATE.test(String(a.note.reviewed.on || "")) ? a.note.reviewed.on : "" }; }
     // the funding case review (Phase 5.3) is optional: absent stays absent, present is cleaned whole on every save
     b.review = obj(a.review) ? cleanReview(a.review) : null;
+    // what a field check (plan/field-check/, Phase 5.4) handed over: optional, absent stays absent
+    b.field = obj(a.field) ? cleanField(a.field) : null;
     return b;
   }
   // does an assessment hold anything a person entered? (an untouched blank never claims "in progress")
@@ -568,6 +570,16 @@
     });
     return out;
   }
+  // the field check's part (plan/field-check/core.js apply()): one item per sheet, the six questions for the note, and
+  // the fingerprint of each value as last imported, so a later import never overwrites what was edited here
+  var FSHAPE = { items: { list: 20, item: { sheet: "id", place: s_, group: s_, period: s_, decision: ["", "visit", "compare", "plan", "funding"], pathway: ["", "school", "market", "clinic", "housing", "agriculture"],
+    choice: ["", "retain", "modify", "investigate", "drop"], reason: t_, earlier: t_, key: s_,
+    questions: { evidence: t_, reverse: t_, pays: t_, service: t_, otherwise: t_, checked: t_ } } } };
+  function cleanField(f) {
+    var o = cleanBy(f, FSHAPE); o.imported = {};
+    if (obj(f.imported)) for (var k in f.imported) if (own(f.imported, k) && !UNSAFE[k] && /^(fc-[a-z0-9-]{1,80}|ind-[a-z0-9-]{1,60})$/.test(k) && /^[a-z0-9]{1,12}$/.test(String(f.imported[k]))) o.imported[k] = f.imported[k];
+    return o;
+  }
   function blankReview() { return cleanBy({}, SHAPE); }
   function cleanReview(r) { return obj(r) ? cleanBy(r, SHAPE) : null; }
   function reviewStarted(r) {
@@ -590,5 +602,5 @@
     chain: chain, instant: instant, margin: margin, reach: reach,
     proportion: proportion, gapPoints: gapPoints, durationChange: durationChange, compute: compute, suggest: suggest, search: search,
     noteInputs: noteInputs, compareInputs: compareInputs, stale: stale, note: note, planDiff: planDiff,
-    RSTATES: RSTATES, RKINDS: RKINDS, CONTROL: CONTROL, ACT_STATUS: ACT_STATUS, ALLOC: ALLOC, VIEWS: VIEWS, blankReview: blankReview, cleanReview: cleanReview, reviewStarted: reviewStarted, obj: obj, num: num };
+    RSTATES: RSTATES, RKINDS: RKINDS, CONTROL: CONTROL, ACT_STATUS: ACT_STATUS, ALLOC: ALLOC, VIEWS: VIEWS, blankReview: blankReview, cleanReview: cleanReview, cleanField: cleanField, reviewStarted: reviewStarted, obj: obj, num: num };
 }));

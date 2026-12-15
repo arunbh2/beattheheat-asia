@@ -1,7 +1,7 @@
 ---
 title: "Portable refrigerant-based cooling where cold-water immersion is not possible"
 url: https://beattheheat.asia/solutions/sx_field_refrigerant_cooling_device/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -76,6 +76,8 @@ One source so far: One systematic review that pools 11 trials.
 - [Comparative efficacy of portable active cooling vs. passive cooling for reducing core temperature in exertional heat stroke: a systematic review and meta-analysis ](https://doi.org/10.3389/fpubh.2026.1811173) Frontiers in Public Health, 2026
 
 Each line above rests on words the source check found in the source. Area of work: Health services and clinical care.
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=sx_field_refrigerant_cooling_device)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

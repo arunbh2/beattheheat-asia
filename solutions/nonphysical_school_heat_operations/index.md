@@ -1,7 +1,7 @@
 ---
 title: "School heat operating plans, water access and escalation"
 url: https://beattheheat.asia/solutions/nonphysical_school_heat_operations/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -137,6 +137,8 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 On the map, it can help break: [The lost-schooling loop](https://beattheheat.asia/story/#loop-school)
 
 Related practical actions: [Schools and childcare](https://beattheheat.asia/practical/#practical-schools)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=nonphysical_school_heat_operations)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

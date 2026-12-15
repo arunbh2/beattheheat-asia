@@ -1,7 +1,7 @@
 ---
 title: "Energy: heat investment workbook"
 url: https://beattheheat.asia/plan/investment/sectors/energy/
-updated: 2026-12-14
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -129,6 +129,10 @@ How sure is this?
 - [New costs to users after the measure](https://beattheheat.asia/plan/investment/indicators/#ind-unintended-cost)
 
 [How this assessment works](https://beattheheat.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
+
+**What to check here** Can households afford the power a measure needs through the hot season?
+
+[What to check on the ground](https://beattheheat.asia/plan/field-check/?sector=energy)
 
 ---
 Human edition: https://beattheheat.asia/plan/investment/sectors/energy/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

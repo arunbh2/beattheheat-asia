@@ -1,7 +1,7 @@
 ---
 title: "Urban development: heat investment workbook"
 url: https://beattheheat.asia/plan/investment/sectors/urban-development/
-updated: 2026-12-14
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -129,6 +129,10 @@ How sure is this?
 - [Documented new burden found in a defined review](https://beattheheat.asia/plan/investment/indicators/#ind-unintended-burden)
 
 [How this assessment works](https://beattheheat.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
+
+**What to check here** Which rooms and spaces stay hot while people use them?
+
+[What to check on the ground](https://beattheheat.asia/plan/field-check/?sector=urban-development)
 
 ---
 Human edition: https://beattheheat.asia/plan/investment/sectors/urban-development/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

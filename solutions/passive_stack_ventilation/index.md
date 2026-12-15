@@ -1,7 +1,7 @@
 ---
 title: "Stack ventilation with high and low openings"
 url: https://beattheheat.asia/solutions/passive_stack_ventilation/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -110,6 +110,8 @@ Use a full airflow and fire-safety design; do not transfer a single air-well vel
 **Uncertain:** Isolated real-world health/income benefits, comparable lifecycle cost, service life, and effectiveness in extreme hot nights remain unverified in this collection.
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_stack_ventilation)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

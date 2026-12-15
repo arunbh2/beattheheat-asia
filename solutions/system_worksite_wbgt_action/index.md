@@ -1,7 +1,7 @@
 ---
 title: "Worksite WBGT monitoring linked to heat protection"
 url: https://beattheheat.asia/solutions/system_worksite_wbgt_action/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -132,6 +132,8 @@ Adapt instrument selection, measurement positions, worker consultation and actio
 **Uncertain:** Isolated mortality/illness benefits, lifecycle prices and implementation fidelity not established.
 
 Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=system_worksite_wbgt_action)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

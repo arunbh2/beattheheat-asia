@@ -1,7 +1,7 @@
 ---
 title: "External fabric awnings"
 url: https://beattheheat.asia/solutions/passive_external_awnings/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -111,6 +111,8 @@ Transfer the mechanism, not the reported effect size: check orientation, glazing
 **Uncertain:** Local costs, sustained occupied-building performance and distribution of benefits require verification.
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_external_awnings)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

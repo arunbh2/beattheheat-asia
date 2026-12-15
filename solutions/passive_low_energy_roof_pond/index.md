@@ -1,7 +1,7 @@
 ---
 title: "Roof pond with intermittent water refresh (low-energy hybrid)"
 url: https://beattheheat.asia/solutions/passive_low_energy_roof_pond/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -102,6 +102,8 @@ Transfer only after structural/water-budget review; do not equate surface coolin
 **Uncertain:** Second tried location for this exact configuration, long-duration performance, upkeep price and cost-base year were not verified.
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_low_energy_roof_pond)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

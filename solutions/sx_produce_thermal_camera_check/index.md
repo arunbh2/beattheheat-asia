@@ -1,7 +1,7 @@
 ---
 title: "Low-cost thermal camera checks of produce cooling and cold storage"
 url: https://beattheheat.asia/solutions/sx_produce_thermal_camera_check/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -76,6 +76,8 @@ One source so far: One study found so far.
 - [Evaluation of Low-Cost Smartphone-Based Infrared Cameras to Assess the Cooling and Refrigerated Storage Temperatures of Fresh Produce ](https://doi.org/10.3390/foods11213440) Foods, 2022
 
 Each line above rests on words the source check found in the source. Area of work: Food chains and markets.
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=sx_produce_thermal_camera_check)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

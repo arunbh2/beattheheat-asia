@@ -1,0 +1,2865 @@
+{
+ "generated": "ledger.js",
+ "pages": 253,
+ "by_document": {
+  "A": 68,
+  "B": 45,
+  "C": 69,
+  "D": 15,
+  "E": 56
+ },
+ "rows": [
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 1,
+   "printed": null,
+   "topic": "cover, licence, about CEEW, contents",
+   "words": 26,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "front"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 2,
+   "printed": null,
+   "topic": "cover, licence, about CEEW, contents",
+   "words": 343,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "front"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 3,
+   "printed": null,
+   "topic": "cover, licence, about CEEW, contents",
+   "words": 26,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "front"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 4,
+   "printed": null,
+   "topic": "cover, licence, about CEEW, contents",
+   "words": 21,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "front"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 5,
+   "printed": null,
+   "topic": "cover, licence, about CEEW, contents",
+   "words": 627,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "front"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 6,
+   "printed": null,
+   "topic": "cover, licence, about CEEW, contents",
+   "words": 22,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "front"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 7,
+   "printed": null,
+   "topic": "cover, licence, about CEEW, contents",
+   "words": 131,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "front"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 8,
+   "printed": null,
+   "topic": "cover, licence, about CEEW, contents",
+   "words": 29,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "front"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 9,
+   "printed": "1",
+   "topic": "executive summary",
+   "words": 269,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "covered"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 10,
+   "printed": "2",
+   "topic": "executive summary",
+   "words": 496,
+   "disposition": "extracted",
+   "claims": [
+    "fc-a-hri"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 11,
+   "printed": "3",
+   "topic": "executive summary",
+   "words": 277,
+   "disposition": "extracted",
+   "claims": [
+    "fc-a-417",
+    "fc-a-relative"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 12,
+   "printed": "4",
+   "topic": "executive summary",
+   "words": 484,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "covered"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 13,
+   "printed": "5",
+   "topic": "executive summary",
+   "words": 135,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "covered"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 14,
+   "printed": "6",
+   "topic": "executive summary",
+   "words": 262,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "covered"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 15,
+   "printed": "7",
+   "topic": "executive summary",
+   "words": 523,
+   "disposition": "extracted",
+   "claims": [
+    "fc-a-ground"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 16,
+   "printed": "8",
+   "topic": "executive summary",
+   "words": 507,
+   "disposition": "extracted",
+   "claims": [
+    "fc-a-sdmf"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 17,
+   "printed": "9",
+   "topic": "introduction, heatwave definitions, India's 2024 season, plans and their gaps",
+   "words": 153,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 18,
+   "printed": "10",
+   "topic": "introduction, heatwave definitions, India's 2024 season, plans and their gaps",
+   "words": 423,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 19,
+   "printed": "11",
+   "topic": "introduction, heatwave definitions, India's 2024 season, plans and their gaps",
+   "words": 233,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 20,
+   "printed": "12",
+   "topic": "introduction, heatwave definitions, India's 2024 season, plans and their gaps",
+   "words": 487,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 21,
+   "printed": "13",
+   "topic": "introduction, heatwave definitions, India's 2024 season, plans and their gaps",
+   "words": 457,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 22,
+   "printed": "14",
+   "topic": "introduction, heatwave definitions, India's 2024 season, plans and their gaps",
+   "words": 381,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 23,
+   "printed": "15",
+   "topic": "introduction, heatwave definitions, India's 2024 season, plans and their gaps",
+   "words": 554,
+   "disposition": "extracted",
+   "claims": [
+    "fc-a-haps"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 24,
+   "printed": "16",
+   "topic": "introduction, heatwave definitions, India's 2024 season, plans and their gaps",
+   "words": 40,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 25,
+   "printed": "17",
+   "topic": "approach and method: risk framework, indicators, weights (AHP), IMDAA hazard, trends, normalisation",
+   "words": 324,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 26,
+   "printed": "18",
+   "topic": "approach and method: risk framework, indicators, weights (AHP), IMDAA hazard, trends, normalisation",
+   "words": 356,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 27,
+   "printed": "19",
+   "topic": "approach and method: risk framework, indicators, weights (AHP), IMDAA hazard, trends, normalisation",
+   "words": 476,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 28,
+   "printed": "20",
+   "topic": "approach and method: risk framework, indicators, weights (AHP), IMDAA hazard, trends, normalisation",
+   "words": 382,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 29,
+   "printed": "21",
+   "topic": "approach and method: risk framework, indicators, weights (AHP), IMDAA hazard, trends, normalisation",
+   "words": 258,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 30,
+   "printed": "22",
+   "topic": "approach and method: risk framework, indicators, weights (AHP), IMDAA hazard, trends, normalisation",
+   "words": 422,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 31,
+   "printed": "23",
+   "topic": "approach and method: risk framework, indicators, weights (AHP), IMDAA hazard, trends, normalisation",
+   "words": 562,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 32,
+   "printed": "24",
+   "topic": "approach and method: risk framework, indicators, weights (AHP), IMDAA hazard, trends, normalisation",
+   "words": 297,
+   "disposition": "extracted",
+   "claims": [
+    "fc-a-imdaa"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 33,
+   "printed": "25",
+   "topic": "approach and method: risk framework, indicators, weights (AHP), IMDAA hazard, trends, normalisation",
+   "words": 572,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 34,
+   "printed": "26",
+   "topic": "approach and method: risk framework, indicators, weights (AHP), IMDAA hazard, trends, normalisation",
+   "words": 608,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 35,
+   "printed": "27",
+   "topic": "approach and method: risk framework, indicators, weights (AHP), IMDAA hazard, trends, normalisation",
+   "words": 513,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 36,
+   "printed": "28",
+   "topic": "approach and method: risk framework, indicators, weights (AHP), IMDAA hazard, trends, normalisation",
+   "words": 539,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 37,
+   "printed": "29",
+   "topic": "approach and method: risk framework, indicators, weights (AHP), IMDAA hazard, trends, normalisation",
+   "words": 456,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 38,
+   "printed": "30",
+   "topic": "approach and method: risk framework, indicators, weights (AHP), IMDAA hazard, trends, normalisation",
+   "words": 270,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 39,
+   "printed": "31",
+   "topic": "approach and method: risk framework, indicators, weights (AHP), IMDAA hazard, trends, normalisation",
+   "words": 398,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 40,
+   "printed": "32",
+   "topic": "divider",
+   "words": 40,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "image"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 41,
+   "printed": "33",
+   "topic": "results: day and night heat, humidity, hazard, exposure and vulnerability findings",
+   "words": 257,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 42,
+   "printed": "34",
+   "topic": "results: day and night heat, humidity, hazard, exposure and vulnerability findings",
+   "words": 301,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 43,
+   "printed": "35",
+   "topic": "results: day and night heat, humidity, hazard, exposure and vulnerability findings",
+   "words": 593,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 44,
+   "printed": "36",
+   "topic": "results: day and night heat, humidity, hazard, exposure and vulnerability findings",
+   "words": 302,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 45,
+   "printed": "37",
+   "topic": "results: day and night heat, humidity, hazard, exposure and vulnerability findings",
+   "words": 298,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 46,
+   "printed": "38",
+   "topic": "results: day and night heat, humidity, hazard, exposure and vulnerability findings",
+   "words": 167,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 47,
+   "printed": "39",
+   "topic": "results: day and night heat, humidity, hazard, exposure and vulnerability findings",
+   "words": 184,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 48,
+   "printed": "40",
+   "topic": "results: day and night heat, humidity, hazard, exposure and vulnerability findings",
+   "words": 342,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 49,
+   "printed": "41",
+   "topic": "results: day and night heat, humidity, hazard, exposure and vulnerability findings",
+   "words": 107,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 50,
+   "printed": "42",
+   "topic": "results: day and night heat, humidity, hazard, exposure and vulnerability findings",
+   "words": 80,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 51,
+   "printed": "43",
+   "topic": "results: day and night heat, humidity, hazard, exposure and vulnerability findings",
+   "words": 476,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 52,
+   "printed": "44",
+   "topic": "state table with an overall rank",
+   "words": 424,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "table"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 53,
+   "printed": "45",
+   "topic": "state table with an overall rank",
+   "words": 255,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "table"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 54,
+   "printed": "46",
+   "topic": "divider",
+   "words": 43,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "image"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 55,
+   "printed": "47",
+   "topic": "recommendations and way forward",
+   "words": 308,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 56,
+   "printed": "48",
+   "topic": "recommendations and way forward",
+   "words": 303,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 57,
+   "printed": "49",
+   "topic": "recommendations and way forward",
+   "words": 435,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 58,
+   "printed": "50",
+   "topic": "divider",
+   "words": 33,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "image"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 59,
+   "printed": "51",
+   "topic": "acronyms",
+   "words": 197,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "front"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 60,
+   "printed": "52",
+   "topic": "references",
+   "words": 454,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "refs"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 61,
+   "printed": "53",
+   "topic": "references",
+   "words": 447,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "refs"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 62,
+   "printed": "54",
+   "topic": "references",
+   "words": 495,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "refs"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 63,
+   "printed": "55",
+   "topic": "references",
+   "words": 395,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "refs"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 64,
+   "printed": "56",
+   "topic": "references",
+   "words": 450,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "refs"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 65,
+   "printed": "57",
+   "topic": "references",
+   "words": 255,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "refs"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 66,
+   "printed": "58",
+   "topic": "the authors",
+   "words": 216,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "people"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 67,
+   "printed": "59",
+   "topic": "the authors",
+   "words": 180,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "people"
+  },
+  {
+   "doc": "A",
+   "source": "gc-ceew-hri",
+   "pdf": 68,
+   "printed": "60",
+   "topic": "back cover",
+   "words": 47,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "front"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 1,
+   "printed": null,
+   "topic": "cover, acknowledgements",
+   "words": 31,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "front"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 2,
+   "printed": null,
+   "topic": "cover, acknowledgements",
+   "words": 176,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "front"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 3,
+   "printed": "1",
+   "topic": "executive summary, contents",
+   "words": 314,
+   "disposition": "extracted",
+   "claims": [
+    "fc-b-hap-shift"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 4,
+   "printed": "2",
+   "topic": "executive summary, contents",
+   "words": 70,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 5,
+   "printed": "3",
+   "topic": "evolution of heat action plans in India",
+   "words": 405,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 6,
+   "printed": "4",
+   "topic": "evolution of heat action plans in India",
+   "words": 427,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 7,
+   "printed": "5",
+   "topic": "barriers to heat action at scale",
+   "words": 321,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 8,
+   "printed": "6",
+   "topic": "barriers to heat action at scale",
+   "words": 381,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 9,
+   "printed": "7",
+   "topic": "the seven layers and the risk framework",
+   "words": 387,
+   "disposition": "extracted",
+   "claims": [
+    "fc-b-ward"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 10,
+   "printed": "8",
+   "topic": "the seven layers and the risk framework",
+   "words": 330,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 11,
+   "printed": "9",
+   "topic": "the seven layers and the risk framework",
+   "words": 349,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 12,
+   "printed": "10",
+   "topic": "the seven layers and the risk framework",
+   "words": 197,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 13,
+   "printed": "11",
+   "topic": "what CHAITRA enables, by user",
+   "words": 316,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 14,
+   "printed": "12",
+   "topic": "what CHAITRA enables, by user",
+   "words": 255,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 15,
+   "printed": "13",
+   "topic": "Agra: wards, land surface temperature hotspots, population heat risk",
+   "words": 310,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 16,
+   "printed": "14",
+   "topic": "Agra: wards, land surface temperature hotspots, population heat risk",
+   "words": 140,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 17,
+   "printed": "15",
+   "topic": "Agra: wards, land surface temperature hotspots, population heat risk",
+   "words": 232,
+   "disposition": "extracted",
+   "claims": [
+    "fc-b-agra-hotspot"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 18,
+   "printed": "16",
+   "topic": "Agra: emergency response budget (Table 2) and shelter cost build-up",
+   "words": 196,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "table"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 19,
+   "printed": "17",
+   "topic": "Agra: emergency response budget (Table 2) and shelter cost build-up",
+   "words": 384,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "table"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 20,
+   "printed": "18",
+   "topic": "Agra: emergency response budget (Table 2) and shelter cost build-up",
+   "words": 508,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "table"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 21,
+   "printed": "19",
+   "topic": "Agra: cool roof priority and Table 3",
+   "words": 204,
+   "disposition": "extracted",
+   "claims": [
+    "fc-b-roof",
+    "fc-b-ward-avg"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 22,
+   "printed": "20",
+   "topic": "Agra: cool roof priority and Table 3",
+   "words": 207,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "table"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 23,
+   "printed": "21",
+   "topic": "Agra: tree planting priority and Table 4",
+   "words": 264,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "table"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 24,
+   "printed": "22",
+   "topic": "Agra: tree planting priority and Table 4",
+   "words": 335,
+   "disposition": "extracted",
+   "claims": [
+    "fc-b-trees-land"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 25,
+   "printed": "23",
+   "topic": "Agra: 24-hour heat zones and Table 5",
+   "words": 239,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "table"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 26,
+   "printed": "24",
+   "topic": "Agra: 24-hour heat zones and Table 5",
+   "words": 294,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "table"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 27,
+   "printed": "25",
+   "topic": "Agra: 24-hour heat zones and Table 5",
+   "words": 333,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "table"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 28,
+   "printed": "26",
+   "topic": "Agra: dense housing and the composite index",
+   "words": 32,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 29,
+   "printed": "27",
+   "topic": "Agra: dense housing and the composite index",
+   "words": 436,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 30,
+   "printed": "28",
+   "topic": "data inputs, framework, limitations",
+   "words": 389,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 31,
+   "printed": "29",
+   "topic": "data inputs, framework, limitations",
+   "words": 469,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 32,
+   "printed": "30",
+   "topic": "data inputs, framework, limitations",
+   "words": 448,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 33,
+   "printed": "31",
+   "topic": "data inputs, framework, limitations",
+   "words": 459,
+   "disposition": "extracted",
+   "claims": [
+    "fc-b-daytime"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 34,
+   "printed": "32",
+   "topic": "data inputs, framework, limitations",
+   "words": 377,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 35,
+   "printed": "33",
+   "topic": "data inputs, framework, limitations",
+   "words": 436,
+   "disposition": "extracted",
+   "claims": [
+    "fc-b-smooth"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 36,
+   "printed": "34",
+   "topic": "data inputs, framework, limitations",
+   "words": 174,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 37,
+   "printed": "35",
+   "topic": "conclusion",
+   "words": 314,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 38,
+   "printed": "36",
+   "topic": "references",
+   "words": 323,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "refs"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 39,
+   "printed": "37",
+   "topic": "references",
+   "words": 361,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "refs"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 40,
+   "printed": "38",
+   "topic": "references",
+   "words": 337,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "refs"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 41,
+   "printed": "39",
+   "topic": "references",
+   "words": 256,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "refs"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 42,
+   "printed": "40",
+   "topic": "technical annexure",
+   "words": 334,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 43,
+   "printed": "41",
+   "topic": "technical annexure",
+   "words": 279,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 44,
+   "printed": "42",
+   "topic": "technical annexure",
+   "words": 307,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "B",
+   "source": "gc-chaitra",
+   "pdf": 45,
+   "printed": "43",
+   "topic": "technical annexure",
+   "words": 321,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 1,
+   "printed": null,
+   "topic": "cover, acknowledgements",
+   "words": 20,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "front"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 2,
+   "printed": null,
+   "topic": "cover, acknowledgements",
+   "words": 188,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "front"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 3,
+   "printed": "1",
+   "topic": "executive summary",
+   "words": 514,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "covered"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 4,
+   "printed": "2",
+   "topic": "executive summary",
+   "words": 199,
+   "disposition": "extracted",
+   "claims": [
+    "fc-c-share",
+    "fc-c-valid",
+    "fc-c-shram"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 5,
+   "printed": "3",
+   "topic": "contents",
+   "words": 76,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "front"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 6,
+   "printed": "4",
+   "topic": "introduction and why current indices underestimate worker risk",
+   "words": 463,
+   "disposition": "extracted",
+   "claims": [
+    "fc-c-clothing"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 7,
+   "printed": "5",
+   "topic": "introduction and why current indices underestimate worker risk",
+   "words": 530,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 8,
+   "printed": "6",
+   "topic": "introduction and why current indices underestimate worker risk",
+   "words": 524,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 9,
+   "printed": "7",
+   "topic": "introduction and why current indices underestimate worker risk",
+   "words": 320,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 10,
+   "printed": "8",
+   "topic": "the index and its method: metabolic rate, blood flow and sweat limits, radiant load, heat balance, parameters",
+   "words": 397,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 11,
+   "printed": "9",
+   "topic": "the index and its method: metabolic rate, blood flow and sweat limits, radiant load, heat balance, parameters",
+   "words": 387,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 12,
+   "printed": "10",
+   "topic": "the index and its method: metabolic rate, blood flow and sweat limits, radiant load, heat balance, parameters",
+   "words": 455,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 13,
+   "printed": "11",
+   "topic": "the index and its method: metabolic rate, blood flow and sweat limits, radiant load, heat balance, parameters",
+   "words": 315,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 14,
+   "printed": "12",
+   "topic": "the index and its method: metabolic rate, blood flow and sweat limits, radiant load, heat balance, parameters",
+   "words": 330,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 15,
+   "printed": "13",
+   "topic": "the index and its method: metabolic rate, blood flow and sweat limits, radiant load, heat balance, parameters",
+   "words": 370,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 16,
+   "printed": "14",
+   "topic": "the index and its method: metabolic rate, blood flow and sweat limits, radiant load, heat balance, parameters",
+   "words": 411,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 17,
+   "printed": "15",
+   "topic": "the index and its method: metabolic rate, blood flow and sweat limits, radiant load, heat balance, parameters",
+   "words": 522,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 18,
+   "printed": "16",
+   "topic": "the index and its method: metabolic rate, blood flow and sweat limits, radiant load, heat balance, parameters",
+   "words": 269,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 19,
+   "printed": "17",
+   "topic": "the index and its method: metabolic rate, blood flow and sweat limits, radiant load, heat balance, parameters",
+   "words": 288,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 20,
+   "printed": "18",
+   "topic": "the index and its method: metabolic rate, blood flow and sweat limits, radiant load, heat balance, parameters",
+   "words": 289,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 21,
+   "printed": "19",
+   "topic": "the index and its method: metabolic rate, blood flow and sweat limits, radiant load, heat balance, parameters",
+   "words": 235,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 22,
+   "printed": "20",
+   "topic": "comparison with existing indices",
+   "words": 323,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 23,
+   "printed": "21",
+   "topic": "comparison with existing indices",
+   "words": 301,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 24,
+   "printed": "22",
+   "topic": "comparison with existing indices",
+   "words": 213,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 25,
+   "printed": "23",
+   "topic": "results: intensity, zones, operational implications",
+   "words": 309,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 26,
+   "printed": "24",
+   "topic": "results: intensity, zones, operational implications",
+   "words": 407,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 27,
+   "printed": "25",
+   "topic": "results: intensity, zones, operational implications",
+   "words": 397,
+   "disposition": "extracted",
+   "claims": [
+    "fc-c-same"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 28,
+   "printed": "26",
+   "topic": "results: intensity, zones, operational implications",
+   "words": 240,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 29,
+   "printed": "27",
+   "topic": "maps of the maximum category reached",
+   "words": 187,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "table"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 30,
+   "printed": "28",
+   "topic": "maps of the maximum category reached",
+   "words": 132,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "table"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 31,
+   "printed": "29",
+   "topic": "maps of the maximum category reached",
+   "words": 120,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "table"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 32,
+   "printed": "30",
+   "topic": "maps of the maximum category reached",
+   "words": 134,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "table"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 33,
+   "printed": "31",
+   "topic": "coverage by measure; moderate conditions; warming",
+   "words": 444,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 34,
+   "printed": "32",
+   "topic": "coverage by measure; moderate conditions; warming",
+   "words": 356,
+   "disposition": "extracted",
+   "claims": [
+    "fc-c-public"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 35,
+   "printed": "33",
+   "topic": "coverage by measure; moderate conditions; warming",
+   "words": 417,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 36,
+   "printed": "34",
+   "topic": "time to core temperatures (Table 6) and work-rest cycles",
+   "words": 424,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "table"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 37,
+   "printed": "35",
+   "topic": "time to core temperatures (Table 6) and work-rest cycles",
+   "words": 344,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "table"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 38,
+   "printed": "36",
+   "topic": "time to core temperatures (Table 6) and work-rest cycles",
+   "words": 494,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "table"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 39,
+   "printed": "37",
+   "topic": "time to core temperatures (Table 6) and work-rest cycles",
+   "words": 168,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "table"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 40,
+   "printed": "38",
+   "topic": "limitations and future work",
+   "words": 398,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 41,
+   "printed": "39",
+   "topic": "limitations and future work",
+   "words": 420,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 42,
+   "printed": "40",
+   "topic": "limitations and future work",
+   "words": 381,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 43,
+   "printed": "41",
+   "topic": "SHRAM: deployment and how to use it",
+   "words": 249,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 44,
+   "printed": "42",
+   "topic": "SHRAM: deployment and how to use it",
+   "words": 338,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 45,
+   "printed": "43",
+   "topic": "SHRAM: deployment and how to use it",
+   "words": 215,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 46,
+   "printed": "44",
+   "topic": "SHRAM: deployment and how to use it",
+   "words": 226,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 47,
+   "printed": "45",
+   "topic": "conclusion",
+   "words": 448,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 48,
+   "printed": "46",
+   "topic": "conclusion",
+   "words": 167,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 49,
+   "printed": "47",
+   "topic": "references",
+   "words": 321,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "refs"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 50,
+   "printed": "48",
+   "topic": "references",
+   "words": 353,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "refs"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 51,
+   "printed": "49",
+   "topic": "references",
+   "words": 322,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "refs"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 52,
+   "printed": "50",
+   "topic": "references",
+   "words": 344,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "refs"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 53,
+   "printed": "51",
+   "topic": "references",
+   "words": 355,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "refs"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 54,
+   "printed": "52",
+   "topic": "references",
+   "words": 341,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "refs"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 55,
+   "printed": "53",
+   "topic": "references",
+   "words": 173,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "refs"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 56,
+   "printed": "54",
+   "topic": "appendix: model complexity and comparison of indices",
+   "words": 255,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 57,
+   "printed": "55",
+   "topic": "appendix: model complexity and comparison of indices",
+   "words": 143,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 58,
+   "printed": "56",
+   "topic": "appendix: model complexity and comparison of indices",
+   "words": 259,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 59,
+   "printed": "57",
+   "topic": "appendix: model complexity and comparison of indices",
+   "words": 241,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 60,
+   "printed": "58",
+   "topic": "appendix: model complexity and comparison of indices",
+   "words": 309,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 61,
+   "printed": "59",
+   "topic": "appendix: model complexity and comparison of indices",
+   "words": 193,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 62,
+   "printed": "60",
+   "topic": "appendix: model complexity and comparison of indices",
+   "words": 300,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 63,
+   "printed": "61",
+   "topic": "appendix: model complexity and comparison of indices",
+   "words": 274,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 64,
+   "printed": "62",
+   "topic": "appendix: model complexity and comparison of indices",
+   "words": 290,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 65,
+   "printed": "63",
+   "topic": "appendix: model complexity and comparison of indices",
+   "words": 298,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 66,
+   "printed": "64",
+   "topic": "appendix: model complexity and comparison of indices",
+   "words": 337,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 67,
+   "printed": "65",
+   "topic": "appendix: model complexity and comparison of indices",
+   "words": 342,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 68,
+   "printed": "66",
+   "topic": "appendix: model complexity and comparison of indices",
+   "words": 321,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "C",
+   "source": "gc-ehin",
+   "pdf": 69,
+   "printed": "67",
+   "topic": "appendix: model complexity and comparison of indices",
+   "words": 105,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "D",
+   "source": "gc-khanduri",
+   "pdf": 1,
+   "printed": null,
+   "topic": "download page",
+   "words": 55,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "front"
+  },
+  {
+   "doc": "D",
+   "source": "gc-khanduri",
+   "pdf": 2,
+   "printed": null,
+   "topic": "abstract and introduction",
+   "words": 630,
+   "disposition": "extracted",
+   "claims": [
+    "fc-d-aor"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "D",
+   "source": "gc-khanduri",
+   "pdf": 3,
+   "printed": "2",
+   "topic": "abstract and introduction",
+   "words": 820,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "D",
+   "source": "gc-khanduri",
+   "pdf": 4,
+   "printed": "3",
+   "topic": "data and methods",
+   "words": 327,
+   "disposition": "extracted",
+   "claims": [
+    "fc-d-self"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "D",
+   "source": "gc-khanduri",
+   "pdf": 5,
+   "printed": "4",
+   "topic": "data and methods",
+   "words": 766,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "method"
+  },
+  {
+   "doc": "D",
+   "source": "gc-khanduri",
+   "pdf": 6,
+   "printed": "5",
+   "topic": "results and Table 1 (prevalence by group)",
+   "words": 746,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "D",
+   "source": "gc-khanduri",
+   "pdf": 7,
+   "printed": "6",
+   "topic": "results and Table 1 (prevalence by group)",
+   "words": 228,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "D",
+   "source": "gc-khanduri",
+   "pdf": 8,
+   "printed": "7",
+   "topic": "figures and tables of results",
+   "words": 384,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "table"
+  },
+  {
+   "doc": "D",
+   "source": "gc-khanduri",
+   "pdf": 9,
+   "printed": "8",
+   "topic": "figures and tables of results",
+   "words": 309,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "table"
+  },
+  {
+   "doc": "D",
+   "source": "gc-khanduri",
+   "pdf": 10,
+   "printed": "9",
+   "topic": "figures and tables of results",
+   "words": 430,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "table"
+  },
+  {
+   "doc": "D",
+   "source": "gc-khanduri",
+   "pdf": 11,
+   "printed": "10",
+   "topic": "discussion, limitations, conclusion",
+   "words": 869,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "D",
+   "source": "gc-khanduri",
+   "pdf": 12,
+   "printed": "11",
+   "topic": "discussion, limitations, conclusion",
+   "words": 374,
+   "disposition": "extracted",
+   "claims": [
+    "fc-d-confirm",
+    "fc-d-ac"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "D",
+   "source": "gc-khanduri",
+   "pdf": 13,
+   "printed": "12",
+   "topic": "contributions and start of references",
+   "words": 1032,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "people"
+  },
+  {
+   "doc": "D",
+   "source": "gc-khanduri",
+   "pdf": 14,
+   "printed": "13",
+   "topic": "references",
+   "words": 1121,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "refs"
+  },
+  {
+   "doc": "D",
+   "source": "gc-khanduri",
+   "pdf": 15,
+   "printed": "14",
+   "topic": "references",
+   "words": 365,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "refs"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 1,
+   "printed": null,
+   "topic": "cover, title, authors, contents",
+   "words": 9,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "front"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 2,
+   "printed": null,
+   "topic": "cover, title, authors, contents",
+   "words": 9,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "front"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 3,
+   "printed": null,
+   "topic": "cover, title, authors, contents",
+   "words": 62,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "front"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 4,
+   "printed": null,
+   "topic": "cover, title, authors, contents",
+   "words": 717,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "front"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 5,
+   "printed": "1",
+   "topic": "glossaries (page 6 blank)",
+   "words": 183,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "front"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 6,
+   "printed": null,
+   "topic": "glossaries (page 6 blank)",
+   "words": 0,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "image"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 7,
+   "printed": "3",
+   "topic": "glossaries (page 6 blank)",
+   "words": 282,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "front"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 8,
+   "printed": "4",
+   "topic": "glossaries (page 6 blank)",
+   "words": 247,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "front"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 9,
+   "printed": "5",
+   "topic": "background: the paper's synthesis",
+   "words": 565,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 10,
+   "printed": "6",
+   "topic": "background: the paper's synthesis",
+   "words": 551,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 11,
+   "printed": "7",
+   "topic": "background: the paper's synthesis",
+   "words": 607,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 12,
+   "printed": "8",
+   "topic": "background: the paper's synthesis",
+   "words": 229,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 13,
+   "printed": "9",
+   "topic": "chapter 1: India's heat challenge (Huybers)",
+   "words": 287,
+   "disposition": "extracted",
+   "claims": [
+    "fc-e-trend"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 14,
+   "printed": "10",
+   "topic": "chapter 1: India's heat challenge (Huybers)",
+   "words": 343,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 15,
+   "printed": "11",
+   "topic": "chapter 1: India's heat challenge (Huybers)",
+   "words": 547,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 16,
+   "printed": "12",
+   "topic": "chapter 1: India's heat challenge (Huybers)",
+   "words": 262,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 17,
+   "printed": "13",
+   "topic": "chapter 2: forecasts for farmers (Zeppetello)",
+   "words": 310,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 18,
+   "printed": "14",
+   "topic": "chapter 2: forecasts for farmers (Zeppetello)",
+   "words": 552,
+   "disposition": "extracted",
+   "claims": [
+    "fc-e-forecast"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 19,
+   "printed": "15",
+   "topic": "chapter 2: forecasts for farmers (Zeppetello)",
+   "words": 522,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 20,
+   "printed": "16",
+   "topic": "chapter 3: how hot is too hot (Meade, Pillai, Balsari)",
+   "words": 305,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 21,
+   "printed": "17",
+   "topic": "chapter 3: how hot is too hot (Meade, Pillai, Balsari)",
+   "words": 672,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 22,
+   "printed": "18",
+   "topic": "chapter 3: how hot is too hot (Meade, Pillai, Balsari)",
+   "words": 210,
+   "disposition": "extracted",
+   "claims": [
+    "fc-e-whom"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 23,
+   "printed": "19",
+   "topic": "chapter 3: how hot is too hot (Meade, Pillai, Balsari)",
+   "words": 451,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 24,
+   "printed": "20",
+   "topic": "chapter 4: heat solutions are not just on the roof (Rawal, Khosla)",
+   "words": 358,
+   "disposition": "extracted",
+   "claims": [
+    "fc-e-roof"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 25,
+   "printed": "21",
+   "topic": "chapter 4: heat solutions are not just on the roof (Rawal, Khosla)",
+   "words": 154,
+   "disposition": "extracted",
+   "claims": [
+    "fc-e-lst"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 26,
+   "printed": "22",
+   "topic": "chapter 4: heat solutions are not just on the roof (Rawal, Khosla)",
+   "words": 548,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 27,
+   "printed": "23",
+   "topic": "chapter 4: heat solutions are not just on the roof (Rawal, Khosla)",
+   "words": 237,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 28,
+   "printed": "24",
+   "topic": "chapter 5: heat action plans (Pillai)",
+   "words": 291,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 29,
+   "printed": "25",
+   "topic": "chapter 5: heat action plans (Pillai)",
+   "words": 627,
+   "disposition": "extracted",
+   "claims": [
+    "fc-e-hap-term",
+    "fc-e-hap-impl",
+    "fc-e-hap-power"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 30,
+   "printed": "26",
+   "topic": "chapter 5: heat action plans (Pillai)",
+   "words": 61,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 31,
+   "printed": "27",
+   "topic": "chapter 6: parametric insurance (Buckee, Gow)",
+   "words": 335,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 32,
+   "printed": "28",
+   "topic": "chapter 6: parametric insurance (Buckee, Gow)",
+   "words": 542,
+   "disposition": "extracted",
+   "claims": [
+    "fc-e-payout",
+    "fc-e-station"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 33,
+   "printed": "29",
+   "topic": "chapter 6: parametric insurance (Buckee, Gow)",
+   "words": 292,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 34,
+   "printed": "30",
+   "topic": "chapter 7: workforce protections (Nayak, Block)",
+   "words": 338,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 35,
+   "printed": "31",
+   "topic": "chapter 7: workforce protections (Nayak, Block)",
+   "words": 573,
+   "disposition": "extracted",
+   "claims": [
+    "fc-e-informal"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 36,
+   "printed": "32",
+   "topic": "chapter 7: workforce protections (Nayak, Block)",
+   "words": 553,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 37,
+   "printed": "33",
+   "topic": "chapter 7: workforce protections (Nayak, Block)",
+   "words": 367,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 38,
+   "printed": "34",
+   "topic": "chapter 8: the health agenda (Khemka, Krishna)",
+   "words": 254,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 39,
+   "printed": "35",
+   "topic": "chapter 8: the health agenda (Khemka, Krishna)",
+   "words": 496,
+   "disposition": "extracted",
+   "claims": [
+    "fc-e-thresh",
+    "fc-e-private"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 40,
+   "printed": "36",
+   "topic": "chapter 8: the health agenda (Khemka, Krishna)",
+   "words": 482,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 41,
+   "printed": "37",
+   "topic": "chapter 9: finance for heat adaptation (Bhatotia, Bhatt, Gastelumendi)",
+   "words": 290,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 42,
+   "printed": "38",
+   "topic": "chapter 9: finance for heat adaptation (Bhatotia, Bhatt, Gastelumendi)",
+   "words": 527,
+   "disposition": "extracted",
+   "claims": [
+    "fc-e-sdmf"
+   ],
+   "reason": null
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 43,
+   "printed": "39",
+   "topic": "chapter 9: finance for heat adaptation (Bhatotia, Bhatt, Gastelumendi)",
+   "words": 535,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 44,
+   "printed": "40",
+   "topic": "chapter 9: finance for heat adaptation (Bhatotia, Bhatt, Gastelumendi)",
+   "words": 551,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 45,
+   "printed": "41",
+   "topic": "chapter 9: finance for heat adaptation (Bhatotia, Bhatt, Gastelumendi)",
+   "words": 108,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 46,
+   "printed": "42",
+   "topic": "reflection (Khanna)",
+   "words": 540,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 47,
+   "printed": "43",
+   "topic": "reflection (Khanna)",
+   "words": 548,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "read"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 48,
+   "printed": "44",
+   "topic": "bibliography",
+   "words": 343,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "refs"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 49,
+   "printed": "45",
+   "topic": "bibliography",
+   "words": 395,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "refs"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 50,
+   "printed": "46",
+   "topic": "bibliography",
+   "words": 404,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "refs"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 51,
+   "printed": "47",
+   "topic": "bibliography",
+   "words": 429,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "refs"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 52,
+   "printed": "48",
+   "topic": "bibliography",
+   "words": 387,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "refs"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 53,
+   "printed": "49",
+   "topic": "bibliography",
+   "words": 396,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "refs"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 54,
+   "printed": "50",
+   "topic": "bibliography",
+   "words": 426,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "refs"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 55,
+   "printed": "51",
+   "topic": "bibliography",
+   "words": 236,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "refs"
+  },
+  {
+   "doc": "E",
+   "source": "gc-critical",
+   "pdf": 56,
+   "printed": null,
+   "topic": "back cover",
+   "words": 8,
+   "disposition": "not extracted",
+   "claims": [],
+   "reason": "front"
+  }
+ ]
+}

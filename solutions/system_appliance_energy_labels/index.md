@@ -1,7 +1,7 @@
 ---
 title: "Comparable appliance energy labels and product registries"
 url: https://beattheheat.asia/solutions/system_appliance_energy_labels/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -125,6 +125,8 @@ Transfer institutional functions rather than legal thresholds, finance terms or 
 **Uncertain:** Consumer comprehension, enforcement performance and savings achieved through labels alone are not verified.
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=system_appliance_energy_labels)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

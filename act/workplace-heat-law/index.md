@@ -1,7 +1,7 @@
 ---
 title: "Workplace heat law in Asia: a practical guide"
 url: https://beattheheat.asia/act/workplace-heat-law/
-updated: 2026-12-13
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -249,6 +249,8 @@ A source is linked once it opened and the words its lines rest on were found the
 - [DOLE releases advisory on safety protocols during El Nino](https://www.newswatchplus.ph/2026/10/28/dole-releases-advisory-on-safety-protocols-during-el-nino/) NewsWatch Plus · 2026 · Opened and checked
 - [Too Hot to Handle? Legal Realities of Workplace Heat Stress](https://www.rajahtannasia.com/viewpoints/too-hot-to-handle-legal-realities-of-workplace-heat-stress/) Rajah & Tann Asia · 2026 · Opened and checked
 - [Odisha heatwave: state government bars outdoor labour work from 11 am to 3 pm](https://www.newindianexpress.com/states/odisha/2026/Mar/24/odisha-heatwave-state-govt-bars-outdoor-labour-work-from-11-am-to-3-pm) The New Indian Express · 2026 · Opened and checked
+
+Measures [Same afternoon, different work](https://beattheheat.asia/wet-bulb-wall/#same-afternoon): the same weather read for light and heavy work, in shade and sun, and seven measures of heat side by side.
 
 ---
 Human edition: https://beattheheat.asia/act/workplace-heat-law/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

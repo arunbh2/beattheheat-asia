@@ -1,7 +1,7 @@
 ---
 title: "Organic residue mulch for cooler crop root zones"
 url: https://beattheheat.asia/solutions/passive_organic_soil_mulch/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -108,6 +108,8 @@ Transfer by soil, crop, rainfall, salinity, material and season. Separate coolin
 On the map, it can help break: [The dry-soil loop](https://beattheheat.asia/story/#loop-soil) · [The groundwater loop](https://beattheheat.asia/story/#loop-pumping) · [The farm-debt loop](https://beattheheat.asia/story/#loop-farmdebt)
 
 Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_organic_soil_mulch)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

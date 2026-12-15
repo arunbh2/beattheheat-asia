@@ -1,7 +1,7 @@
 ---
 title: "Passive radiative-cooling film or laminate (emerging)"
 url: https://beattheheat.asia/solutions/passive_radiative_film/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -105,6 +105,8 @@ Use US case only as a materials/durability learning route; do not import its cos
 **Uncertain:** Independent occupied-house effectiveness, multi-season humid performance, lifecycle cost and complete programme evaluation are not verified.
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_radiative_film)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

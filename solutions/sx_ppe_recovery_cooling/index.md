@@ -1,7 +1,7 @@
 ---
 title: "Recovery cooling between tasks for workers in heavy protective clothing"
 url: https://beattheheat.asia/solutions/sx_ppe_recovery_cooling/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -76,6 +76,8 @@ One source so far: One study found so far; the authors call for field confirmati
 - [Cooling strategies for firefighters: Effects on physiological, physical, and visuo-motor outcomes following fire-fighting tasks in the heat ](https://doi.org/10.1016/j.jtherbio.2022.103236) Journal of Thermal Biology, 2022
 
 Each line above rests on words the source check found in the source. Area of work: Work and workplaces.
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=sx_ppe_recovery_cooling)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

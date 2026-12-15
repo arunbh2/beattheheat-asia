@@ -5081,3 +5081,20 @@ h1, h2, h3, h4, .pg-h1 { overflow-wrap: anywhere; }
 .pg-hero .hub-q { margin: var(--sp-2) 0 0; max-width: var(--measure-lead); }
 /* the funding landscape: a deep link to a programme lands below the pinned header and filter bar (Phase 4, December 2026) */
 .fo-prog { scroll-margin-top: calc(var(--tk-h, 0px) + var(--csn-h, 72px) + var(--pin-h, 0px) + 12px); }
+/* What should we check here? (Phase 5.4, tools/build-field-check.js): the blocks it adds to atlas, solution, plan, wet-bulb
+   and heat action plan pages. City pages carry their own copy in cities/dossier.css. */
+.fc-map { margin: var(--s-5) 0; }
+.fc-map__cols { display: grid; gap: var(--s-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
+.fc-map h3 { font-size: var(--fs-18); line-height: 1.15; margin: 0 0 var(--s-2); }
+.fc-list { padding-left: 1.15em; line-height: 1.55; margin: 0; }
+.fc-list li { margin-bottom: var(--s-2); }
+.fc-src { font-size: var(--fs-14); color: var(--grey-700); }
+.fc-map__go, .fc-sollink a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
+.fc-planline { margin: var(--s-5) auto; max-width: var(--max); }
+.fc-same fieldset { border: 0; padding: 0; margin: 0 0 var(--s-2); display: flex; flex-wrap: wrap; gap: var(--s-1) var(--s-3); align-items: center; }
+.fc-same legend { font-weight: 700; padding: 0; margin-right: var(--s-2); float: left; }
+.fc-same .fc-opt { display: inline-flex; align-items: center; gap: var(--s-2); min-height: 44px; }
+.fc-same__out { font-size: var(--fs-18); font-weight: 700; min-height: 1.5em; }
+.fc-absent { color: var(--grey-700); font-style: italic; }
+[data-cell].is-on { outline: 2px solid var(--ink); outline-offset: -2px; }
+.fc-hapform select, .fc-hapform input { font: inherit; font-size: var(--fs-16); min-height: 44px; max-width: 100%; }

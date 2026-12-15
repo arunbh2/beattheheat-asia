@@ -1,7 +1,7 @@
 ---
 title: "Community-health-worker heat education and referral"
 url: https://beattheheat.asia/solutions/nonphysical_community_heat_education/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -134,6 +134,8 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 On the map, it can help break: [The medical-debt trap](https://beattheheat.asia/story/#loop-debt)
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=nonphysical_community_heat_education)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

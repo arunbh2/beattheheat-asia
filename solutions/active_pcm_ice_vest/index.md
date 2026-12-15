@@ -1,7 +1,7 @@
 ---
 title: "PCM or ice-pack cooling vest"
 url: https://beattheheat.asia/solutions/active_pcm_ice_vest/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -131,6 +131,8 @@ Check actual sun, humidity, workload and clothing; Iranian laboratory and Hong K
 **Uncertain:** Full-shift health benefit, independent lifecycle cost, inclusive sizing and performance during grid interruption are not verified.
 
 Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=active_pcm_ice_vest)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

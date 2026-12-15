@@ -1,7 +1,7 @@
 ---
 title: "Efficient DC table/pedestal fans, including solar-home-system operation"
 url: https://beattheheat.asia/solutions/active_dc_table_pedestal_fan/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -136,6 +136,8 @@ Hot-climate building and laboratory findings would ideally be matched to climate
 **Uncertain:** Standalone safety, local affordability and performance in severe heat for each intended user.
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=active_dc_table_pedestal_fan)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

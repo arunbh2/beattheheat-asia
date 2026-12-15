@@ -1,7 +1,7 @@
 ---
 title: "Heat Tool Finder: which heat tool fits your decision"
 url: https://beattheheat.asia/heat-tools/
-updated: 2026-12-14
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -939,6 +939,8 @@ Reviewed never means validated or certified, and none of these tools was run by 
 Records are reviewed monthly, with a broader search each quarter; a record older than 90 days is flagged for recheck and kept, not deleted. Know of a tool we have missed, or a detail that has changed? [Tell us, with its source](https://beattheheat.asia/join/?about=Heat%20Tool%20Finder#way-share): suggestions are checked before they appear. The catalogue is open as [one JSON file](https://beattheheat.asia/data/heat-tools/catalogue.json).
 
 Inspired by UNEP FI's approach to making risk tools easier to compare. Independently developed by Common Shade.
+
+Measures [Same afternoon, different work](https://beattheheat.asia/wet-bulb-wall/#same-afternoon): the same weather read for light and heavy work, in shade and sun, and seven measures of heat side by side.
 
 ---
 Human edition: https://beattheheat.asia/heat-tools/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

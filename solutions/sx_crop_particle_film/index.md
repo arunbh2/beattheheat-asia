@@ -1,7 +1,7 @@
 ---
 title: "Reflective mineral particle films (such as kaolin) on fruit crops"
 url: https://beattheheat.asia/solutions/sx_crop_particle_film/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -77,6 +77,8 @@ A reflective coating on the plant itself, with no structure and no water during 
 - [Sunburn mitigation in dragon fruit (Hylocereus spp.): unravelling genotype-specific physiological and biochemical responses ](https://doi.org/10.3389/fpls.2025.1661147) Frontiers in Plant Science, 2025
 
 Each line above rests on words the source check found in the source. Area of work: Crops.
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=sx_crop_particle_film)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

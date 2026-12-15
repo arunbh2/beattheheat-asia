@@ -1,7 +1,7 @@
 ---
 title: "What will this money change?"
 url: https://beattheheat.asia/plan/investment/review/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -483,6 +483,10 @@ This review records what the team knows and what it still needs. It is not clima
 Describe groups and parties by role or institution. Leave out names, contact details, exact addresses, proprietary documents and financial records; amounts stay in this browser.
 
 [How this assessment works](https://beattheheat.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
+
+**What to check here** Prepare a field visit before money is committed: three answers, a first check, a printable sheet and a record of what changed.
+
+[What to check on the ground](https://beattheheat.asia/plan/field-check/)
 
 ---
 Human edition: https://beattheheat.asia/plan/investment/review/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

@@ -1,7 +1,7 @@
 ---
 title: "Brick-and-wet-sand zero-energy produce chamber"
 url: https://beattheheat.asia/solutions/passive_brick_evaporative_chamber/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -103,6 +103,8 @@ Use storage-demand and local climate assessment before replicating the Gujarat c
 On the map, it can help break: [The storage gap](https://beattheheat.asia/story/#loop-coldgap)
 
 Related practical actions: [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_brick_evaporative_chamber)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
