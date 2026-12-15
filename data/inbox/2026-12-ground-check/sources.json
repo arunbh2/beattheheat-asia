@@ -61,8 +61,16 @@
   "licence": "not stated in the document",
   "expect": [
    "correspond to Zone 4 at MET 3, Zone 5 at MET 6, and Zone 6 at MET 6*",
+   "for example 34°C and 60% RH",
+   "light work in shade (MET 3)",
+   "heavy work in full sun",
    "83% of the country reached conditions where heavy outdoor work could drive core temperature up uncompensably",
    "only 25% of India met the IMD",
+   "16% classified as Extreme Danger by the NOAA Heat Index",
+   "EHI-6 (Shaded)",
+   "44%",
+   "All metrics evaluated 06:00 to 20:00 IST",
+   "83% of land pixels in",
    "have not yet been validated against laboratory or field measurements",
    "EHI-N* is freely available through the SHRAM dashboard",
    "The NOAA Heat Index reports 38°C (Extreme Caution)",
@@ -602,12 +610,12 @@
    "title": "Rank Correlation Methods",
    "year": null
   },
+  "url": "https://doi.org/10.2307/2333282",
   "resolved": {
    "via": "Crossref",
    "matched": "Rank Correlation Methods.",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.2307/2333282"
+  }
  },
  {
   "type": "source",
@@ -1268,12 +1276,12 @@
    "title": "Combining GOES-R and ECOSTRESS land surface temperature data to investigate diurnal variations of surface urban heat island",
    "year": 2022
   },
+  "url": "https://doi.org/10.1016/j.scitotenv.2022.153652",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Combining GOES-R and ECOSTRESS land surface temperature data to investigate diurnal variations of surface urban heat island.",
    "on": "2026-12-15"
   },
-  "url": "https://doi.org/10.1016/j.scitotenv.2022.153652",
   "archive": "https://web.archive.org/web/20261215013852/https://www.sciencedirect.com/science/article/pii/S0048969722007446?via%3Dihub"
  },
  {
@@ -1292,12 +1300,12 @@
    "title": "Monitoring diurnal dynamics of surface urban heat island for urban agglomerations using ECOSTRESS land surface temperature observations",
    "year": 2023
   },
+  "url": "https://doi.org/10.1016/j.scs.2023.104833",
   "resolved": {
    "via": "Crossref",
    "matched": "Monitoring diurnal dynamics of surface urban heat island for urban agglomerations using ECOSTRESS land surface temperature observations",
    "on": "2026-12-15"
   },
-  "url": "https://doi.org/10.1016/j.scs.2023.104833",
   "archive": "https://web.archive.org/web/20261215013946/https://www.sciencedirect.com/science/article/pii/S2210670723004444?via%3Dihub"
  },
  {
@@ -1404,12 +1412,12 @@
    "title": "Estimation of intra-urban thermal variability in Ahmedabad city using moving vehicle transects",
    "year": 2023
   },
+  "url": "https://doi.org/10.1007/s12040-023-02063-8",
   "resolved": {
    "via": "Crossref",
    "matched": "Estimation of intra-urban thermal variability in Ahmedabad city using moving vehicle transects",
    "on": "2026-12-15"
   },
-  "url": "https://doi.org/10.1007/s12040-023-02063-8",
   "archive": "https://web.archive.org/web/20261215014031/https://link.springer.com/article/10.1007/s12040-023-02063-8"
  },
  {
@@ -1428,12 +1436,12 @@
    "title": "Narrowband to broadband conversions of land surface albedo: I",
    "year": 2001
   },
+  "url": "https://doi.org/10.1016/s0034-4257(00)00205-4",
   "resolved": {
    "via": "Crossref",
    "matched": "Narrowband to broadband conversions of land surface albedo I",
    "on": "2026-12-15"
   },
-  "url": "https://doi.org/10.1016/s0034-4257(00)00205-4",
   "archive": "https://web.archive.org/web/20261215014128/https://www.sciencedirect.com/science/article/pii/S0034425700002054?via%3Dihub"
  },
  {
@@ -1577,12 +1585,12 @@
    "title": "Climate Resilient Cities: Assessing Differential Vulnerability to Climate Hazards in Urban India",
    "year": 2024
   },
+  "url": "https://doi.org/10.46830/wrirpt.22.00055",
   "resolved": {
    "via": "Crossref",
    "matched": "Climate Resilient Cities Assessing Differential Vulnerability to Climate Hazards in Urban India",
    "on": "2026-12-15"
   },
-  "url": "https://doi.org/10.46830/wrirpt.22.00055",
   "archive": "https://web.archive.org/web/20261215014229/https://wri-india.org/research/climate-resilient-cities-assessing-differential-vulnerability-climate-hazards-urban-india"
  },
  {
@@ -1601,12 +1609,12 @@
    "title": "Disaggregating Census Data for Population Mapping Using Random Forests with Remotely-Sensed and Ancillary Data",
    "year": 2015
   },
+  "url": "https://doi.org/10.1371/journal.pone.0107042",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Disaggregating census data for population mapping using random forests with remotely-sensed and ancillary data.",
    "on": "2026-12-15"
   },
-  "url": "https://doi.org/10.1371/journal.pone.0107042",
   "archive": "https://web.archive.org/web/20261215014302/https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0107042"
  },
  {
@@ -1691,12 +1699,12 @@
    "title": "VIIRS night-time lights",
    "year": 2017
   },
+  "url": "https://doi.org/10.1080/01431161.2017.1342050",
   "resolved": {
    "via": "Crossref",
    "matched": "VIIRS night-time lights",
    "on": "2026-12-15"
   },
-  "url": "https://doi.org/10.1080/01431161.2017.1342050",
   "archive": "https://web.archive.org/web/20261215014325/https://www.tandfonline.com/doi/full/10.1080/01431161.2017.1342050"
  },
  {
@@ -1825,12 +1833,12 @@
    "title": "Land surface temperature retrieval from Landsat 5, 7, and 8 over rural areas: Assessment of different retrieval algorithms and emissivity models and toolbox implementation",
    "year": 2020
   },
+  "url": "https://doi.org/10.3390/rs12020294",
   "resolved": {
    "via": "Crossref",
    "matched": "Land Surface Temperature Retrieval from Landsat 5, 7, and 8 over Rural Areas: Assessment of Different Retrieval Algorithms and Emissivity Models and Toolbox Implementation",
    "on": "2026-12-15"
   },
-  "url": "https://doi.org/10.3390/rs12020294",
   "archive": "https://web.archive.org/web/20261215014359/https://www.mdpi.com/2072-4292/12/2/294"
  },
  {
@@ -1871,12 +1879,12 @@
    "title": "WorldPop, open data for spatial demography",
    "year": 2017
   },
+  "url": "https://doi.org/10.1038/sdata.2017.4",
   "resolved": {
    "via": "Europe PMC",
    "matched": "WorldPop, open data for spatial demography.",
    "on": "2026-12-15"
   },
-  "url": "https://doi.org/10.1038/sdata.2017.4",
   "archive": "https://web.archive.org/web/20261215014420/https://www.nature.com/articles/sdata20174"
  },
  {
@@ -1939,12 +1947,12 @@
    "title": "Thermal remote sensing of urban climates",
    "year": 2003
   },
+  "url": "https://doi.org/10.1016/s0034-4257(03)00079-8",
   "resolved": {
    "via": "Crossref",
    "matched": "Thermal remote sensing of urban climates",
    "on": "2026-12-15"
   },
-  "url": "https://doi.org/10.1016/s0034-4257(03)00079-8",
   "archive": "https://web.archive.org/web/20261215014511/https://www.sciencedirect.com/science/article/pii/S0034425703000798?via%3Dihub"
  },
  {
@@ -1963,12 +1971,12 @@
    "title": "New refinements and validation of the collection-6 MODIS land-surface temperature/emissivity product",
    "year": 2014
   },
+  "url": "https://doi.org/10.1016/j.rse.2013.08.027",
   "resolved": {
    "via": "Europe PMC",
    "matched": "New refinements and validation of the collection-6 MODIS land-surface temperature/emissivity product",
    "on": "2026-12-15"
   },
-  "url": "https://doi.org/10.1016/j.rse.2013.08.027",
   "archive": "https://web.archive.org/web/20261215014531/https://www.sciencedirect.com/science/article/pii/S003442571300285X?via%3Dihub"
  },
  {
@@ -2693,12 +2701,12 @@
    "title": "Human heat stress",
    "year": 2019
   },
+  "url": "https://doi.org/10.1201/9780429020834-1",
   "resolved": {
    "via": "Crossref",
    "matched": "Human Heat Stress",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1201/9780429020834-1"
+  }
  },
  {
   "type": "source",
@@ -2932,12 +2940,12 @@
    "title": "Short-term effects of extreme temperatures on cause specific cardiovascular admissions in Beijing, China",
    "year": 2020
   },
+  "url": "https://doi.org/10.1016/j.envres.2020.109455",
   "resolved": {
    "via": "Crossref",
    "matched": "Short-term effects of extreme temperatures on cause specific cardiovascular admissions in Beijing, China",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1016/j.envres.2020.109455"
+  }
  },
  {
   "type": "source",
@@ -2999,12 +3007,12 @@
    "title": "Fifty years of stroke researches in India",
    "year": 2016
   },
+  "url": "https://doi.org/10.4103/0972-2327.168631",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Fifty years of stroke researches in India.",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.4103/0972-2327.168631"
+  }
  },
  {
   "type": "source",
@@ -3022,12 +3030,12 @@
    "title": "Effects of heat on first-ever strokes and the effect modification of atmospheric pressure: a time-series study in Shenzhen, China",
    "year": 2019
   },
+  "url": "https://doi.org/10.1016/j.scitotenv.2018.11.101",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Effects of heat on first-ever strokes and the effect modification of atmospheric pressure: A time-series study in Shenzhen, China.",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1016/j.scitotenv.2018.11.101"
+  }
  },
  {
   "type": "source",
@@ -3045,12 +3053,12 @@
    "title": "Analyzing stroke burden and risk factors in India using data from the Global Burden of Disease Study",
    "year": 2024
   },
+  "url": "https://doi.org/10.1038/s41598-024-72551-4",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Analyzing stroke burden and risk factors in India using data from the Global Burden of Disease Study.",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1038/s41598-024-72551-4"
+  }
  },
  {
   "type": "source",
@@ -3068,12 +3076,12 @@
    "title": "Validity of self-reported hypertension in India: evidence from nationally representative survey of adult population over 45 years",
    "year": 2022
   },
+  "url": "https://doi.org/10.1111/jch.14542",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Validity of self-reported hypertension in India: Evidence from nationally representative survey of adult population over 45 years.",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1111/jch.14542"
+  }
  },
  {
   "type": "source",
@@ -3091,12 +3099,12 @@
    "title": "Sex differences in human thermoregulatory response to heat and cold stress",
    "year": 1979
   },
+  "url": "https://doi.org/10.1177/001872087912210606",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Sex differences in human thermoregulatory response to heat and cold stress.",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1177/001872087912210606"
+  }
  },
  {
   "type": "source",
@@ -3114,12 +3122,12 @@
    "title": "Autonomic control of body temperature and blood pressure: influences of female sex hormones",
    "year": 2017
   },
+  "url": "https://doi.org/10.1007/s10286-017-0420-z",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Autonomic control of body temperature and blood pressure: influences of female sex hormones.",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1007/s10286-017-0420-z"
+  }
  },
  {
   "type": "source",
@@ -3137,12 +3145,12 @@
    "title": "Urban-rural differential in diabetes and hypertension among elderly in India: a study of prevalence, factors, and treatment-seeking Diabetes",
    "year": 2021
   },
+  "url": "https://doi.org/10.1016/j.dsx.2021.102201",
   "resolved": {
    "via": "Crossref",
    "matched": "Urban-rural differential in diabetes and hypertension among elderly in India: A study of prevalence, factors, and treatment-seeking",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1016/j.dsx.2021.102201"
+  }
  },
  {
   "type": "source",
@@ -3160,12 +3168,12 @@
    "title": "Association of ischemic and hemorrhagic strokes hospital admission with extreme temperature in Nanchang, China—a case-crossover study",
    "year": 2017
   },
+  "url": "https://doi.org/10.1016/j.jocn.2017.04.044",
   "resolved": {
    "via": "Crossref",
    "matched": "Association of ischemic and hemorrhagic strokes hospital admission with extreme temperature in Nanchang, China—A case-crossover study",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1016/j.jocn.2017.04.044"
+  }
  },
  {
   "type": "source",
@@ -3226,12 +3234,12 @@
    "title": "Low ambient temperature exposure increases the risk of ischemic stroke by promoting platelet activation",
    "year": 2024
   },
+  "url": "https://doi.org/10.1016/j.scitotenv.2023.169235",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Low ambient temperature exposure increases the risk of ischemic stroke by promoting platelet activation.",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1016/j.scitotenv.2023.169235"
+  }
  },
  {
   "type": "source",
@@ -3248,12 +3256,12 @@
    "title": "The underlying mechanisms of cold exposure-induced ischemic stroke",
    "year": null
   },
+  "url": "https://doi.org/10.1016/j.scitotenv.2022.155514",
   "resolved": {
    "via": "Crossref",
    "matched": "The underlying mechanisms of cold exposure-induced ischemic stroke",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1016/j.scitotenv.2022.155514"
+  }
  },
  {
   "type": "source",
@@ -3271,12 +3279,12 @@
    "title": "Thermoregulatory disorders and illness related to heat and cold stress",
    "year": 2016
   },
+  "url": "https://doi.org/10.1016/j.autneu.2016.01.001",
   "resolved": {
    "via": "Crossref",
    "matched": "Thermoregulatory disorders and illness related to heat and cold stress",
    "on": "2026-12-15"
   },
-  "url": "https://doi.org/10.1016/j.autneu.2016.01.001",
   "archive": "https://web.archive.org/web/20261215015008/https://autonomicneuroscience.com/retrieve/pii/S1566070216300017"
  },
  {
@@ -3295,12 +3303,12 @@
    "title": "Excess mortality risk due to heat stress in different climatic zones of India",
    "year": 2024
   },
+  "url": "https://doi.org/10.1021/acs.est.3c05218",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Excess Mortality Risk Due to Heat Stress in Different Climatic Zones of India.",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1021/acs.est.3c05218"
+  }
  },
  {
   "type": "source",
@@ -3318,12 +3326,12 @@
    "title": "Identifying groups at-risk to extreme heat: intersections of age, race/ethnicity, and socioeconomic status",
    "year": 2024
   },
+  "url": "https://doi.org/10.1016/j.envint.2024.108988",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Identifying groups at-risk to extreme heat: Intersections of age, race/ethnicity, and socioeconomic status.",
    "on": "2026-12-15"
   },
-  "url": "https://doi.org/10.1016/j.envint.2024.108988",
   "archive": "https://web.archive.org/web/20261215015115/https://www.sciencedirect.com/science/article/pii/S0160412024005749?via%3Dihub"
  },
  {
@@ -3342,12 +3350,12 @@
    "title": "Urban heat island impacts on heat-related cardiovascular morbidity: a time series analysis of older adults in US metropolitan areas",
    "year": 2023
   },
+  "url": "https://doi.org/10.1016/j.envint.2023.108005",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Urban heat island impacts on heat-related cardiovascular morbidity: A time series analysis of older adults in US metropolitan areas.",
    "on": "2026-12-15"
   },
-  "url": "https://doi.org/10.1016/j.envint.2023.108005",
   "archive": "https://web.archive.org/web/20261215015145/https://www.sciencedirect.com/science/article/pii/S0160412023002787?via%3Dihub"
  },
  {
@@ -3366,12 +3374,12 @@
    "title": "Investigation of urban microclimate parameters in an urban center",
    "year": 2013
   },
+  "url": "https://doi.org/10.1016/j.enbuild.2013.04.014",
   "resolved": {
    "via": "Crossref",
    "matched": "Investigation of urban microclimate parameters in an urban center",
    "on": "2026-12-15"
   },
-  "url": "https://doi.org/10.1016/j.enbuild.2013.04.014",
   "archive": "https://web.archive.org/web/20261215015219/https://www.sciencedirect.com/science/article/pii/S0378778813002508?via%3Dihub"
  },
  {
@@ -3405,12 +3413,12 @@
    "title": "Global burden of stroke",
    "year": 2017
   },
+  "url": "https://doi.org/10.1016/b978-0-323-29544-4.00013-x",
   "resolved": {
    "via": "Crossref",
    "matched": "Global Burden of Stroke",
    "on": "2026-12-15"
   },
-  "url": "https://doi.org/10.1016/b978-0-323-29544-4.00013-x",
   "archive": "https://web.archive.org/web/20261215015254/https://www.sciencedirect.com/science/article/pii/B978032329544400013X?via%3Dihub"
  },
  {
@@ -3429,12 +3437,12 @@
    "title": "Cooling methods in heat stroke",
    "year": 2016
   },
+  "url": "https://doi.org/10.1016/j.jemermed.2015.09.014",
   "resolved": {
    "via": "Crossref",
    "matched": "Cooling Methods in Heat Stroke",
    "on": "2026-12-15"
   },
-  "url": "https://doi.org/10.1016/j.jemermed.2015.09.014",
   "archive": "https://web.archive.org/web/20261215015314/https://jem-journal.com/retrieve/pii/S0736467915009440"
  },
  {
@@ -3453,12 +3461,12 @@
    "title": "Cardiovascular diseases and ageing in India: a propensity score matching analysis of the effects of various risk factors",
    "year": 2023
   },
+  "url": "https://doi.org/10.1016/j.cpcardiol.2023.101606",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Cardiovascular Diseases and Ageing in India: A Propensity Score Matching Analysis of the Effects of Various Risk Factors.",
    "on": "2026-12-15"
   },
-  "url": "https://doi.org/10.1016/j.cpcardiol.2023.101606",
   "archive": "https://web.archive.org/web/20261215015333/https://www.sciencedirect.com/science/article/pii/S0146280623000233?via%3Dihub"
  },
  {
@@ -3514,12 +3522,12 @@
    "title": "Older persons and heat-susceptibility: the role of health promotion in a changing climate Health",
    "year": 2011
   },
+  "url": "https://doi.org/10.1071/he11417",
   "resolved": {
    "via": "Crossref",
    "matched": "Older persons and heat-susceptibility: the role of health promotion in a changing climate",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1071/he11417"
+  }
  },
  {
   "type": "source",
@@ -3537,12 +3545,12 @@
    "title": "Nocturnal heat exposure and stroke risk",
    "year": 2024
   },
+  "url": "https://doi.org/10.1093/eurheartj/ehae277",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Nocturnal heat exposure and stroke risk.",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1093/eurheartj/ehae277"
+  }
  },
  {
   "type": "source",
@@ -3560,12 +3568,12 @@
    "title": "Socioeconomic gradients of cardiovascular risk factors in China and India: results from the China health and retirement longitudinal study and longitudinal aging study in India",
    "year": 2017
   },
+  "url": "https://doi.org/10.1007/s00038-017-0968-3",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Socioeconomic gradients of cardiovascular risk factors in China and India: results from the China health and retirement longitudinal study and longitudinal aging study in India.",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1007/s00038-017-0968-3"
+  }
  },
  {
   "type": "source",
@@ -3605,12 +3613,12 @@
    "title": "Cardiovascular diseases among Indian older adults: a comprehensive review Cardiovascular",
    "year": 2024
   },
+  "url": "https://doi.org/10.1155/2024/6894693",
   "resolved": {
    "via": "Crossref",
    "matched": "Cardiovascular Diseases Among Indian Older Adults: A Comprehensive Review",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1155/2024/6894693"
+  }
  },
  {
   "type": "source",
@@ -3628,12 +3636,12 @@
    "title": "Stroke in India: a systematic review of the incidence, prevalence, and case fatality",
    "year": 2022
   },
+  "url": "https://doi.org/10.1177/17474930211027834",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Stroke in India: A systematic review of the incidence, prevalence, and case fatality.",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1177/17474930211027834"
+  }
  },
  {
   "type": "source",
@@ -3651,12 +3659,12 @@
    "title": "Extreme heat and pediatric health in a warming world: a space-time stratified case-crossover investigation in Ontario, Canada",
    "year": 2025
   },
+  "url": "https://doi.org/10.1186/s12940-025-01153-y",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Extreme heat and pediatric health in a warming world: a space-time stratified case-crossover investigation in Ontario, Canada.",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1186/s12940-025-01153-y"
+  }
  },
  {
   "type": "source",
@@ -3674,12 +3682,12 @@
    "title": "Associated covariates of functional limitation among older adults in India: an exploration Ageing",
    "year": 2016
   },
+  "url": "https://doi.org/10.1007/s12126-016-9241-y",
   "resolved": {
    "via": "Crossref",
    "matched": "Associated Covariates of Functional Limitation Among Older Adults in India: an Exploration",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1007/s12126-016-9241-y"
+  }
  },
  {
   "type": "source",
@@ -3719,12 +3727,12 @@
    "title": "Influence of age and health behaviors on stroke risk: lessons from longitudinal studies",
    "year": 2010
   },
+  "url": "https://doi.org/10.1111/j.1532-5415.2010.02915.x",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Influence of age and health behaviors on stroke risk: lessons from longitudinal studies.",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1111/j.1532-5415.2010.02915.x"
+  }
  },
  {
   "type": "source",
@@ -3742,12 +3750,12 @@
    "title": "Heat waves, aging, and human cardiovascular health",
    "year": 2014
   },
+  "url": "https://doi.org/10.1249/mss.0000000000000325",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Heat waves, aging, and human cardiovascular health.",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1249/mss.0000000000000325"
+  }
  },
  {
   "type": "source",
@@ -3765,12 +3773,12 @@
    "title": "Invited review: aging and human temperature regulation",
    "year": 2003
   },
+  "url": "https://doi.org/10.1152/japplphysiol.00202.2003",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Invited review: aging and human temperature regulation.",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1152/japplphysiol.00202.2003"
+  }
  },
  {
   "type": "source",
@@ -3810,12 +3818,12 @@
    "title": "Prevalence and associated factors of stroke among older adults in India: analysis of the longitudinal aging study in India-wave 1, 2017–2018 Indian",
    "year": 2022
   },
+  "url": "https://doi.org/10.4103/ijph.ijph_1659_21",
   "resolved": {
    "via": "Crossref",
    "matched": "Prevalence and Associated Factors of Stroke among Older Adults in India: Analysis of the Longitudinal Aging Study in India-Wave 1, 2017–2018",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.4103/ijph.ijph_1659_21"
+  }
  },
  {
   "type": "source",
@@ -3833,12 +3841,12 @@
    "title": "Climate change: effects on the older adult",
    "year": 2022
   },
+  "url": "https://doi.org/10.1016/j.nurpra.2022.01.007",
   "resolved": {
    "via": "Crossref",
    "matched": "Climate Change: Effects on the Older Adult",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1016/j.nurpra.2022.01.007"
+  }
  },
  {
   "type": "source",
@@ -3856,12 +3864,12 @@
    "title": "Analysis of heat stress and heat wave in the four metropolitan cities of India in recent period",
    "year": 2022
   },
+  "url": "https://doi.org/10.1016/j.scitotenv.2021.151788",
   "resolved": {
    "via": "Crossref",
    "matched": "Analysis of heat stress and heat wave in the four metropolitan cities of India in recent period",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1016/j.scitotenv.2021.151788"
+  }
  },
  {
   "type": "source",
@@ -3879,12 +3887,12 @@
    "title": "Rapid changes in warm and cold extremes in recent decades and their future projections for India",
    "year": 2025
   },
+  "url": "https://doi.org/10.1016/j.jenvman.2025.125832",
   "resolved": {
    "via": "Crossref",
    "matched": "Rapid changes in warm and cold extremes in recent decades and their future projections for India",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1016/j.jenvman.2025.125832"
+  }
  },
  {
   "type": "source",
@@ -3902,12 +3910,12 @@
    "title": "Aging will amplify the heat-related mortality risk under a changing climate: projection for the elderly in Beijing, China",
    "year": 2016
   },
+  "url": "https://doi.org/10.1038/srep28161",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Aging Will Amplify the Heat-related Mortality Risk under a Changing Climate: Projection for the Elderly in Beijing, China.",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1038/srep28161"
+  }
  },
  {
   "type": "source",
@@ -3947,12 +3955,12 @@
    "title": "Rising cause-specific mortality risk and burden of compound heatwaves amid climate change",
    "year": 2024
   },
+  "url": "https://doi.org/10.1038/s41558-024-02137-5",
   "resolved": {
    "via": "Crossref",
    "matched": "Rising cause-specific mortality risk and burden of compound heatwaves amid climate change",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1038/s41558-024-02137-5"
+  }
  },
  {
   "type": "source",
@@ -3970,12 +3978,12 @@
    "title": "Heat exposure and cardiovascular health outcomes: a systematic review and meta-analysis Lancet",
    "year": 2022
   },
+  "url": "https://doi.org/10.1016/s2542-5196(22)00117-6",
   "resolved": {
    "via": "Crossref",
    "matched": "Heat exposure and cardiovascular health outcomes: a systematic review and meta-analysis",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1016/s2542-5196(22)00117-6"
+  }
  },
  {
   "type": "source",
@@ -3993,12 +4001,12 @@
    "title": "Why extreme heat weather is a global health emergency: a retrospective analysis",
    "year": 2025
   },
+  "url": "https://doi.org/10.1186/s12245-025-01062-4",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Why extreme heat weather is a global health emergency: a retrospective analysis.",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1186/s12245-025-01062-4"
+  }
  },
  {
   "type": "source",
@@ -4060,12 +4068,12 @@
    "title": "Impairments to thermoregulation in the elderly during heat exposure events",
    "year": 2020
   },
+  "url": "https://doi.org/10.1177/2333721420932432",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Impairments to Thermoregulation in the Elderly During Heat Exposure Events.",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1177/2333721420932432"
+  }
  },
  {
   "type": "source",
@@ -4127,12 +4135,12 @@
    "title": "Impact of heat stress on cardiovascular health outcomes of older adults: a mini review Aging Health",
    "year": 2024
   },
+  "url": "https://doi.org/10.1016/j.ahr.2024.100189",
   "resolved": {
    "via": "Crossref",
    "matched": "Impact of heat stress on cardiovascular health outcomes of older adults: A mini review",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1016/j.ahr.2024.100189"
+  }
  },
  {
   "type": "source",
@@ -4150,12 +4158,12 @@
    "title": "Assessing heat-related mortality risks among rural populations: a systematic review and meta-analysis of epidemiological evidence",
    "year": 2018
   },
+  "url": "https://doi.org/10.3390/ijerph15081597",
   "resolved": {
    "via": "Crossref",
    "matched": "Assessing Heat-Related Mortality Risks among Rural Populations: A Systematic Review and Meta-Analysis of Epidemiological Evidence",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.3390/ijerph15081597"
+  }
  },
  {
   "type": "source",
@@ -4173,12 +4181,12 @@
    "title": "Cardiovascular risks of climate change",
    "year": 2021
   },
+  "url": "https://doi.org/10.1038/s41569-020-00473-5",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Cardiovascular risks of climate change.",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1038/s41569-020-00473-5"
+  }
  },
  {
   "type": "source",
@@ -4240,12 +4248,12 @@
    "title": "Housing as a critical determinant of heat vulnerability and health",
    "year": 2020
   },
+  "url": "https://doi.org/10.1016/j.scitotenv.2020.137296",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Housing as a critical determinant of heat vulnerability and health.",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1016/j.scitotenv.2020.137296"
+  }
  },
  {
   "type": "source",
@@ -4285,12 +4293,12 @@
    "title": "The mortality response to absolute and relative temperature extremes",
    "year": 2019
   },
+  "url": "https://doi.org/10.3390/ijerph16091493",
   "resolved": {
    "via": "Europe PMC",
    "matched": "The Mortality Response to Absolute and Relative Temperature Extremes.",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.3390/ijerph16091493"
+  }
  },
  {
   "type": "source",
@@ -4308,12 +4316,12 @@
    "title": "The effect of ambient temperature on cardiovascular mortality in 27 Brazilian cities",
    "year": 2019
   },
+  "url": "https://doi.org/10.1016/j.scitotenv.2019.06.493",
   "resolved": {
    "via": "Europe PMC",
    "matched": "The effect of ambient temperature on cardiovascular mortality in 27 Brazilian cities.",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1016/j.scitotenv.2019.06.493"
+  }
  },
  {
   "type": "source",
@@ -4331,12 +4339,12 @@
    "title": "Spatial and intraseasonal variation in changing susceptibility to extreme heat in the United States",
    "year": 2021
   },
+  "url": "https://doi.org/10.1097/ee9.0000000000000136",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Spatial and intraseasonal variation in changing susceptibility to extreme heat in the United States.",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1097/ee9.0000000000000136"
+  }
  },
  {
   "type": "source",
@@ -4354,12 +4362,12 @@
    "title": "Seasonal variations in cardiovascular disease",
    "year": 2017
   },
+  "url": "https://doi.org/10.1038/nrcardio.2017.76",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Seasonal variations in cardiovascular disease.",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1038/nrcardio.2017.76"
+  }
  },
  {
   "type": "source",
@@ -4377,12 +4385,12 @@
    "title": "The impact of cold spells and heat waves frequencies on the prevalence and incidence of stroke in middle-to-elderly age population in China: evidence from the China health and retirement longitudinal study (CHARLS)",
    "year": 2025
   },
+  "url": "https://doi.org/10.1007/s00484-025-02885-9",
   "resolved": {
    "via": "Europe PMC",
    "matched": "The impact of cold spells and heat waves frequencies on the prevalence and incidence of stroke in middle-to-elderly age population in China: evidence from the China Health and Retirement Longitudinal Study (CHARLS).",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1007/s00484-025-02885-9"
+  }
  },
  {
   "type": "source",
@@ -4400,12 +4408,12 @@
    "title": "Evaluation of hot temperature extremes and heat waves in the Mississippi River Basin",
    "year": 2020
   },
+  "url": "https://doi.org/10.1016/j.atmosres.2020.104907",
   "resolved": {
    "via": "Crossref",
    "matched": "Evaluation of hot temperature extremes and heat waves in the Mississippi River Basin",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1016/j.atmosres.2020.104907"
+  }
  },
  {
   "type": "source",
@@ -4437,12 +4445,12 @@
    "title": "The prevalence of disability in elderly in India—analysis of 2011 census data",
    "year": 2016
   },
+  "url": "https://doi.org/10.1016/j.dhjo.2016.04.003",
   "resolved": {
    "via": "Europe PMC",
    "matched": "The prevalence of disability in elderly in India - Analysis of 2011 census data.",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1016/j.dhjo.2016.04.003"
+  }
  },
  {
   "type": "source",
@@ -4460,12 +4468,12 @@
    "title": "High ambient temperature in summer and risk of stroke or transient ischemic attack: a national study in Israel",
    "year": 2020
   },
+  "url": "https://doi.org/10.1016/j.envres.2020.109678",
   "resolved": {
    "via": "Crossref",
    "matched": "High ambient temperature in summer and risk of stroke or transient ischemic attack: A national study in Israel",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1016/j.envres.2020.109678"
+  }
  },
  {
   "type": "source",
@@ -4483,12 +4491,12 @@
    "title": "The pathogenesis and therapeutic strategies of heat stroke-induced endothelial injury",
    "year": 2025
   },
+  "url": "https://doi.org/10.3389/fcell.2025.1569346",
   "resolved": {
    "via": "Europe PMC",
    "matched": "The pathogenesis and therapeutic strategies of heat stroke-induced endothelial injury.",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.3389/fcell.2025.1569346"
+  }
  },
  {
   "type": "source",
@@ -4506,12 +4514,12 @@
    "title": "Association between ambient temperature and risk of stroke morbidity and mortality: a systematic review and meta-analysis Brain",
    "year": 2023
   },
+  "url": "https://doi.org/10.1002/brb3.3078",
   "resolved": {
    "via": "Crossref",
    "matched": "Association between ambient temperature and risk of stroke morbidity and mortality: A systematic review and meta‐analysis",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1002/brb3.3078"
+  }
  },
  {
   "type": "source",
@@ -4653,12 +4661,12 @@
    "title": "Heat and mortality for ischemic and hemorrhagic stroke in 12 cities of Jiangsu Province, China",
    "year": 2017
   },
+  "url": "https://doi.org/10.1289/isee.2016.3186",
   "resolved": {
    "via": "Crossref",
    "matched": "Heat and ischemic and hemorrhagic stroke mortality in 12 cities of Jiangsu Province, China",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1289/isee.2016.3186"
+  }
  },
  {
   "type": "source",
@@ -4676,12 +4684,12 @@
    "title": "Potential mechanisms of ischemic stroke induced by heat exposure",
    "year": 2024
   },
+  "url": "https://doi.org/10.1016/j.scitotenv.2024.175815",
   "resolved": {
    "via": "Europe PMC",
    "matched": "Potential mechanisms of ischemic stroke induced by heat exposure.",
    "on": "2026-12-15"
-  },
-  "url": "https://doi.org/10.1016/j.scitotenv.2024.175815"
+  }
  },
  {
   "type": "source",
