@@ -23,8 +23,16 @@
   },
   "https://iecc.gspp.berkeley.edu/wp-content/uploads/2026/09/IECC-EHI-N-Tech-ReportSEP26-Web.pdf": {
    "correspond to Zone 4 at MET 3, Zone 5 at MET 6, and Zone 6 at MET 6*": true,
+   "for example 34°C and 60% RH": true,
+   "light work in shade (MET 3)": true,
+   "heavy work in full sun": true,
    "83% of the country reached conditions where heavy outdoor work could drive core temperature up uncompensably": true,
    "only 25% of India met the IMD": true,
+   "16% classified as Extreme Danger by the NOAA Heat Index": true,
+   "EHI-6 (Shaded)": true,
+   "44%": true,
+   "All metrics evaluated 06:00 to 20:00 IST": true,
+   "83% of land pixels in": true,
    "have not yet been validated against laboratory or field measurements": true,
    "EHI-N* is freely available through the SHRAM dashboard": true,
    "The NOAA Heat Index reports 38°C (Extreme Caution)": true,
@@ -243,7 +251,7 @@
    "Dynamic World, Near real-time global 10": true
   },
   "https://doi.org/10.1016/j.scitotenv.2022.153652": {
-   "Combining GOES-R and ECOSTRESS land surface": false
+   "Combining GOES-R and ECOSTRESS land surface": true
   },
   "https://doi.org/10.1016/j.scs.2023.104833": {
    "Monitoring diurnal dynamics of surface urban": false
@@ -508,6 +516,339 @@
   },
   "https://doi.org/10.1093/eurheartj/ehae277": {
    "Nocturnal heat exposure and stroke risk": true
+  },
+  "https://doi.org/10.1007/s00038-017-0968-3": {
+   "Socioeconomic gradients of cardiovascular risk factors": true
+  },
+  "https://doi.org/10.1155/2024/6894693": {
+   "Cardiovascular diseases among Indian older adults": true
+  },
+  "https://doi.org/10.1177/17474930211027834": {
+   "Stroke in India": true
+  },
+  "https://doi.org/10.1186/s12940-025-01153-y": {
+   "Extreme heat and pediatric health in": true
+  },
+  "https://doi.org/10.1007/s12126-016-9241-y": {
+   "Associated covariates of functional limitation among": false
+  },
+  "https://doi.org/10.1111/j.1532-5415.2010.02915.x": {
+   "Influence of age and health behaviors": true
+  },
+  "https://doi.org/10.1249/mss.0000000000000325": {
+   "Heat waves, aging, and human cardiovascular": true
+  },
+  "https://doi.org/10.1152/japplphysiol.00202.2003": {
+   "Invited review": true
+  },
+  "https://doi.org/10.4103/ijph.ijph_1659_21": {
+   "Prevalence and associated factors of stroke": true
+  },
+  "https://doi.org/10.1016/j.nurpra.2022.01.007": {
+   "Climate change": false
+  },
+  "https://doi.org/10.1016/j.scitotenv.2021.151788": {
+   "Analysis of heat stress and heat": false
+  },
+  "https://doi.org/10.1016/j.jenvman.2025.125832": {
+   "Rapid changes in warm and cold": true
+  },
+  "https://doi.org/10.1038/srep28161": {
+   "Aging will amplify the heat-related mortality": true
+  },
+  "https://doi.org/10.1038/s41558-024-02137-5": {
+   "Rising cause-specific mortality risk and burden": false
+  },
+  "https://doi.org/10.1016/s2542-5196(22)00117-6": {
+   "Heat exposure and cardiovascular health outcomes": true
+  },
+  "https://doi.org/10.1186/s12245-025-01062-4": {
+   "Why extreme heat weather is a": false
+  },
+  "https://doi.org/10.1177/2333721420932432": {
+   "Impairments to thermoregulation in the elderly": true
+  },
+  "https://doi.org/10.1016/j.ahr.2024.100189": {
+   "Impact of heat stress on cardiovascular": false
+  },
+  "https://doi.org/10.3390/ijerph15081597": {
+   "Assessing heat-related mortality risks among rural": true
+  },
+  "https://doi.org/10.1038/s41569-020-00473-5": {
+   "Cardiovascular risks of climate change": false
+  },
+  "https://doi.org/10.1016/j.scitotenv.2020.137296": {
+   "Housing as a critical determinant of": true
+  },
+  "https://doi.org/10.3390/ijerph16091493": {
+   "The mortality response to absolute and": true
+  },
+  "https://doi.org/10.1016/j.scitotenv.2019.06.493": {
+   "The effect of ambient temperature on": true
+  },
+  "https://doi.org/10.1097/ee9.0000000000000136": {
+   "Spatial and intraseasonal variation in changing": true
+  },
+  "https://doi.org/10.1038/nrcardio.2017.76": {
+   "Seasonal variations in cardiovascular disease": true
+  },
+  "https://doi.org/10.1007/s00484-025-02885-9": {
+   "The impact of cold spells and": true
+  },
+  "https://doi.org/10.1016/j.atmosres.2020.104907": {
+   "Evaluation of hot temperature extremes and": false
+  },
+  "https://india.unfpa.org/en/news/india-ageing-elderly-make-20-population-2050-unfpa-report": {
+   "India ageing": true
+  },
+  "https://doi.org/10.1016/j.dhjo.2016.04.003": {
+   "The prevalence of disability in elderly": false
+  },
+  "https://doi.org/10.1016/j.envres.2020.109678": {
+   "High ambient temperature in summer and": false
+  },
+  "https://doi.org/10.3389/fcell.2025.1569346": {
+   "The pathogenesis and therapeutic strategies of": true
+  },
+  "https://doi.org/10.1002/brb3.3078": {
+   "Association between ambient temperature and risk": false
+  },
+  "https://wmo.int/news/media-centre/past-eight-years-confirmed-be-eight-warmest-record": {
+   "Past eight years confirmed to be": true
+  },
+  "https://doi.org/10.1289/isee.2016.3186": {
+   "Heat and mortality for ischemic and": false
+  },
+  "https://doi.org/10.1016/j.scitotenv.2024.175815": {
+   "Potential mechanisms of ischemic stroke induced": true
+  },
+  "https://aidmi.org/building-adaptation-and-resil-ience-to-heat-waves1/": {
+   "Building Adaptation and Resilience to Heatwaves": false
+  },
+  "https://aidmi.org/heat-as-humanitar-ian-crisis-what-local-organisations-are-doing/": {
+   "Heat as Humanitarian Crisis": false
+  },
+  "https://api.crossref.org/works/10.1073/pnas.0700144104": {
+   "Empirical Evidence for a Recent Slowdown": true
+  },
+  "https://api.crossref.org/works/10.1001/archinte.167.20.ira70009": {
+   "Prognostic Factors in Heat Wave–Related Deaths": false
+  },
+  "https://api.crossref.org/works/10.1016/j.rse.2025.115045": {
+   "Is Satellite Land Surface Temperature an": true
+  },
+  "https://api.crossref.org/works/10.1111/sms.70041": {
+   "Elevated Humidity Impairs Evaporative Heat Loss": true
+  },
+  "https://api.crossref.org/works/10.1136/bmj.q1437": {
+   "Why India Is Failing to Track": true
+  },
+  "https://api.crossref.org/works/10.1038/s41597-024-03742-x": {
+   "A Dynamically Consistent ENsemble of Temperature": true
+  },
+  "https://www.ris.org.in/sites/default/files/Publication/DPI_Handbook.pdf": {
+   "Foundations of Digital Public Infrastructure": true
+  },
+  "https://api.crossref.org/works/10.1007/s00382-021-06023-0": {
+   "Evolution of the Indian Summer Monsoon": true
+  },
+  "https://www.climatepol-icyinitiative.org/resources/data-visualizations/global-landscape-of-climate-finance-data-dashboard/": {
+   "Global Landscape of Climate Finance Data": false
+  },
+  "https://api.crossref.org/works/10.1136/bm-jph-2024-002332": {
+   "Evaluation of Community-Based Heat Adaptation Interventions": false
+  },
+  "https://api.crossref.org/works/10.1371/journal.pclm.0000724": {
+   "A Post- AR6 Update on Observed": false
+  },
+  "https://api.crossref.org/works/10.1016/j.buildenv.2019.01.026": {
+   "A Study of Indoor Thermal Parameters": true
+  },
+  "https://api.crossref.org/works/10.1146/annurev-environ-102017-025739": {
+   "The Politics of Climate Change Adaptation": true
+  },
+  "https://api.crossref.org/works/10.1007/s12061-024-09569-8": {
+   "Housing Informality and Labor Informality in": true
+  },
+  "https://api.crossref.org/works/10.1080/15583058.2019.1650134": {
+   "Damage Assessment and Remediation of an": true
+  },
+  "https://api.crossref.org/works/10.1093/pnasnexus/pgaf400": {
+   "A Megastudy of Behavioral Interventions to": true
+  },
+  "https://www.sustainableviews.com/india-has-a-climate-finance-rule-book-now-comes-the-hard-part-fc2af770/": {
+   "India Has a Climate Finance Rule": false
+  },
+  "https://api.crossref.org/works/10.1038/s41467-022-32942-5": {
+   "Strong Influence of North Pacific Ocean": true
+  },
+  "https://api.crossref.org/works/10.1017/s0003055409990104": {
+   "Myopic Voters and Natural Disaster Policy": true
+  },
+  "https://api.crossref.org/works/10.1080/09640568.2024.2445832": {
+   "Extreme Heat Adaptation Planning": true
+  },
+  "https://api.crossref.org/works/10.1016/j.enbuild.2023.113581": {
+   "Resolving Indoor Shortwave and Longwave Human": true
+  },
+  "https://www.ifrc.org/sites/default/files/2022-05/IFRC_Operational_Framework_for_Anticipatory%20_Action_2021-2025_fi-nal_0.pdf": {
+   "IFRC Operational Framework for Anticipatory Action": false
+  },
+  "https://www.who.int/news/item/13-10-2020-impact-of-covid-19-on-people%27s-livelihoods-their-health-and-our-food-systems": {
+   "Impact of COVID-19 on People's Livelihoods": false
+  },
+  "https://api.crossref.org/works/10.1097/jom.0000000000003332": {
+   "The Impact of Workplace Heat and": true
+  },
+  "https://www.ilr.cornell.edu/sites/default/files-d8/2024-09/Din-digul%20Year%202%20Final%209-4-24.pdf": {
+   "Dindigul Agreement to Eliminate Gender-Based Violence": false
+  },
+  "https://api.crossref.org/works/10.1038/s41467-022-31962-5": {
+   "Limited Influence of Irrigation on Pre-Monsoon": true
+  },
+  "https://api.crossref.org/works/10.1038/s41467-024-47276-7": {
+   "Decreased Indian Ocean Dipole Variability under": true
+  },
+  "https://api.crossref.org/works/10.1029/2002gl014687": {
+   "Evidence of Surface Cooling from Absorbing": true
+  },
+  "https://api.crossref.org/works/10.1007/978-981-15-4327-2_13": {
+   "Correction to": true
+  },
+  "https://api.crossref.org/works/10.1596/978-0-8213-9618-6": {
+   "Government-Sponsored Health Insurance in India": true
+  },
+  "https://api.crossref.org/works/10.1007/s13143-022-00273-6": {
+   "Past, Present and Future Perspectives of": true
+  },
+  "https://api.crossref.org/works/10.1038/s41598-019-45430-6": {
+   "Real Time Extended Range Prediction of": true
+  },
+  "https://api.crossref.org/works/10.1007/s00382-024-07539-x": {
+   "Heat Waves in India": true
+  },
+  "https://api.crossref.org/works/10.1016/j.buildenv.2018.10.063": {
+   "Performance Evaluation of Climate Responsive Buildings": true
+  },
+  "https://api.crossref.org/works/10.1126/sciadv.1700066": {
+   "Increasing Probability of Mortality during Indian": true
+  },
+  "https://api.crossref.org/works/10.1038/s41467-025-57868-6": {
+   "Meta-Analysis of Heat-Induced Changes in Cardiac": true
+  },
+  "https://api.crossref.org/works/10.1016/j.oneear.2024.06.007": {
+   "Human Heat Resilience in a Warming": true
+  },
+  "https://api.crossref.org/works/10.1073/pnas.2421281122": {
+   "Validating New Limits for Human Thermoregulation": true
+  },
+  "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/06/Guidelines-for-Green-and-Climate-Resil-ient-Healthcare-Facilities_Feb2023.pdf": {
+   "Guidelines for Green and Climate Resilient": false
+  },
+  "https://api.crossref.org/works/10.1016/j.oneear.2022.04.008": {
+   "Rising Temperatures Erode Human Sleep Globally": true
+  },
+  "https://api.crossref.org/works/10.1007/s00382-022-06424-9": {
+   "Diagnosing Whether the Increasing Horizontal Resolution": true
+  },
+  "https://api.crossref.org/works/10.1038/s41598-026-36299-3": {
+   "Emerging Heat Stress Patterns across India": true
+  },
+  "https://api.crossref.org/works/10.1038/nclimate2825": {
+   "Cooling of US Midwest Summer Temperature": true
+  },
+  "https://api.crossref.org/works/10.1038/s41612-023-00367-6": {
+   "Aerosol Demasking Enhances Climate Warming over": true
+  },
+  "https://api.crossref.org/works/10.1016/j.lanplh.2025.06.006": {
+   "Extreme Heat and Heatwaves": true
+  },
+  "https://api.crossref.org/works/10.1016/j.scitotenv.2023.167306": {
+   "Land Surface and Air Temperature Dynamics": true
+  },
+  "https://comptroller.nyc.gov/wp-content/uploads/documents/Safeguarding-Outdoor-Work-ers-in-a-Changing-Climate.pdf": {
+   "Safeguarding Outdoor Workers in a Changing": false
+  },
+  "https://sdgknowledgehub.undp.org.in/wp-content/uploads/2024/11/2.-Global-to-National-and-Subnational-Indias-SDG-model.pdf": {
+   "Global to National and Subnational": true
+  },
+  "https://api.crossref.org/works/10.54302/mausam.v70i2.170": {
+   "Evolution of Operational Extended Range Forecast": true
+  },
+  "https://cprindia.org/briefs-reports/how-is-india-adapting-to-heatwaves-an-assessment-of-heat-action-plans-with-insights-for-transformative-climate-action/": {
+   "How Is India Adapting to Heatwaves": true
+  },
+  "https://www.sustainablefutures.org/publication/is-india-ready-for-a-warming-world-how-heat-resilience-measures-are-being-implemented-for-11-of-indias-urban-population-in-some-of-its-most-at-risk-cities/": {
+   "Is India Ready for a Warming": true
+  },
+  "https://api.crossref.org/works/10.1126/sciadv.adg9297": {
+   "Observational and Model Evidence Together Support": true
+  },
+  "https://www.pib.gov.in/PressReleseDetailm.aspx-": {
+   "Tagging of Climate Budget in Budgetary": false
+  },
+  "https://api.crossref.org/works/10.1038/ngeo156": {
+   "Global and Regional Climate Changes Due": true
+  },
+  "https://api.crossref.org/works/10.2105/ajph.2022.307217": {
+   "Planning to Reduce the Health Impacts": true
+  },
+  "https://www3.weforum.org/docs/WEF_Reshaping_af-fordability_2024.pdf": {
+   "Informal Settlements Are Growing Worldwide—Here's What": false
+  },
+  "https://www.forbes.com/sites/christinero/2023/05/27/the-new-type-of-insurance-that-protects-indian-women-during-extreme-heat/": {
+   "The New Type of Insurance That": false
+  },
+  "https://api.crossref.org/works/10.1038/nature08238": {
+   "Satellite-Based Estimates of Groundwater Depletion in": true
+  },
+  "https://api.crossref.org/works/10.2166/wcc.2023.127": {
+   "Indian Summer Monsoon Rainfall in a": true
+  },
+  "https://api.crossref.org/works/10.3390/land10080867": {
+   "Urban Heat Island and Its Regional": true
+  },
+  "https://api.crossref.org/works/10.3390/rs12081271": {
+   "The Trend Inconsistency between Land Surface": true
+  },
+  "https://api.crossref.org/works/10.1002/cphy.c130022": {
+   "Human Heat Adaptation": true
+  },
+  "https://api.crossref.org/works/10.1029/2009gl039401": {
+   "Dwindling Groundwater Resources in Northern India": true
+  },
+  "https://api.crossref.org/works/10.1097/ee9.0000000000000169": {
+   "Geographical Variations of the Minimum Mortality": true
+  },
+  "https://api.crossref.org/works/10.1088/1748-9326/ac73a9": {
+   "How Are Cities Planning for Heat": true
+  },
+  "https://api.crossref.org/works/10.59117/20.500.11822/48798": {
+   "Adaptation Gap Report 2025": true
+  },
+  "https://api.crossref.org/works/10.1073/pnas.1806393116": {
+   "Assessment of Extreme Heat and Hospitalizations": true
+  },
+  "https://api.crossref.org/works/10.1186/s12961-020-00645-2": {
+   "Governing Heatwaves in Europe": true
+  },
+  "https://api.crossref.org/works/10.1126/sciadv.adj5778": {
+   "Addressing Climate Change with Behavioral Science": true
+  },
+  "https://api.crossref.org/works/10.1029/2021rg000757": {
+   "Mechanisms and Impacts of Earth System": true
+  },
+  "https://reliefweb.int/report/world/narrative-analysis-case-studies-heat-resil-ience-july-2025": {
+   "Narrative Analysis": false
+  },
+  "https://www.gic.com.sg/thinkspace/sustainability/sizing-the-climate-adaptation-opportunity/": {
+   "Sizing the Inevitable Investment Opportunity": true
+  },
+  "https://api.crossref.org/works/10.1596/35174": {
+   "Climate Change Budget Tagging": true
+  },
+  "https://api.crossref.org/works/10.48550/arxiv.2509.16568": {
+   "Satellite-Derived Land Surface Temperatures Strongly Mischaracterise": false
   }
  },
  "https://www.ceew.in/sites/default/files/ceew-madrehow-extreme-heat-is-impacting-india-final-web-file.pdf": "OK",
@@ -666,5 +1007,116 @@
  "https://doi.org/10.1016/j.cpcardiol.2023.101606": "REDIRECT",
  "https://nhm.uk.gov.in/division/national-program-for-cancer-diabetes-cardiovascular-diseases-stroke-npcdcs": "OK",
  "https://doi.org/10.1071/he11417": "BLOCKED",
- "https://doi.org/10.1093/eurheartj/ehae277": "BLOCKED"
+ "https://doi.org/10.1093/eurheartj/ehae277": "BLOCKED",
+ "https://doi.org/10.1007/s00038-017-0968-3": "REDIRECT",
+ "https://doi.org/10.1155/2024/6894693": "BLOCKED",
+ "https://doi.org/10.1177/17474930211027834": "BLOCKED",
+ "https://doi.org/10.1186/s12940-025-01153-y": "REDIRECT",
+ "https://doi.org/10.1007/s12126-016-9241-y": "REDIRECT",
+ "https://doi.org/10.1111/j.1532-5415.2010.02915.x": "BLOCKED",
+ "https://doi.org/10.1249/mss.0000000000000325": "REDIRECT",
+ "https://doi.org/10.1152/japplphysiol.00202.2003": "BLOCKED",
+ "https://doi.org/10.4103/ijph.ijph_1659_21": "REDIRECT",
+ "https://doi.org/10.1016/j.nurpra.2022.01.007": "REDIRECT",
+ "https://doi.org/10.1016/j.scitotenv.2021.151788": "REDIRECT",
+ "https://doi.org/10.1016/j.jenvman.2025.125832": "REDIRECT",
+ "https://doi.org/10.1038/srep28161": "REDIRECT",
+ "https://doi.org/10.1038/s41558-024-02137-5": "REDIRECT",
+ "https://doi.org/10.1016/s2542-5196(22)00117-6": "REDIRECT",
+ "https://doi.org/10.1186/s12245-025-01062-4": "REDIRECT",
+ "https://doi.org/10.1177/2333721420932432": "BLOCKED",
+ "https://doi.org/10.1016/j.ahr.2024.100189": "REDIRECT",
+ "https://doi.org/10.3390/ijerph15081597": "REDIRECT",
+ "https://doi.org/10.1038/s41569-020-00473-5": "REDIRECT",
+ "https://doi.org/10.1016/j.scitotenv.2020.137296": "REDIRECT",
+ "https://doi.org/10.3390/ijerph16091493": "REDIRECT",
+ "https://doi.org/10.1016/j.scitotenv.2019.06.493": "REDIRECT",
+ "https://doi.org/10.1097/ee9.0000000000000136": "BLOCKED",
+ "https://doi.org/10.1038/nrcardio.2017.76": "REDIRECT",
+ "https://doi.org/10.1007/s00484-025-02885-9": "REDIRECT",
+ "https://doi.org/10.1016/j.atmosres.2020.104907": "REDIRECT",
+ "https://india.unfpa.org/en/news/india-ageing-elderly-make-20-population-2050-unfpa-report": "OK",
+ "https://doi.org/10.1016/j.dhjo.2016.04.003": "REDIRECT",
+ "https://doi.org/10.1016/j.envres.2020.109678": "REDIRECT",
+ "https://doi.org/10.3389/fcell.2025.1569346": "REDIRECT",
+ "https://doi.org/10.1002/brb3.3078": "BLOCKED",
+ "https://wmo.int/news/media-centre/past-eight-years-confirmed-be-eight-warmest-record": "OK",
+ "https://doi.org/10.1289/isee.2016.3186": "FAIL",
+ "https://doi.org/10.1016/j.scitotenv.2024.175815": "REDIRECT",
+ "https://aidmi.org/building-adaptation-and-resil-ience-to-heat-waves1/": "FAIL",
+ "https://aidmi.org/heat-as-humanitar-ian-crisis-what-local-organisations-are-doing/": "FAIL",
+ "https://api.crossref.org/works/10.1073/pnas.0700144104": "OK",
+ "https://api.crossref.org/works/10.1001/archinte.167.20.ira70009": "OK",
+ "https://api.crossref.org/works/10.1016/j.rse.2025.115045": "OK",
+ "https://api.crossref.org/works/10.1111/sms.70041": "OK",
+ "https://api.crossref.org/works/10.1136/bmj.q1437": "OK",
+ "https://api.crossref.org/works/10.1038/s41597-024-03742-x": "OK",
+ "https://www.ris.org.in/sites/default/files/Publication/DPI_Handbook.pdf": "OK",
+ "https://api.crossref.org/works/10.1007/s00382-021-06023-0": "OK",
+ "https://www.climatepol-icyinitiative.org/resources/data-visualizations/global-landscape-of-climate-finance-data-dashboard/": "FAIL",
+ "https://api.crossref.org/works/10.1136/bm-jph-2024-002332": "FAIL",
+ "https://api.crossref.org/works/10.1371/journal.pclm.0000724": "OK",
+ "https://api.crossref.org/works/10.1016/j.buildenv.2019.01.026": "OK",
+ "https://api.crossref.org/works/10.1146/annurev-environ-102017-025739": "OK",
+ "https://api.crossref.org/works/10.1007/s12061-024-09569-8": "OK",
+ "https://api.crossref.org/works/10.1080/15583058.2019.1650134": "OK",
+ "https://api.crossref.org/works/10.1093/pnasnexus/pgaf400": "OK",
+ "https://www.sustainableviews.com/india-has-a-climate-finance-rule-book-now-comes-the-hard-part-fc2af770/": "BLOCKED",
+ "https://api.crossref.org/works/10.1038/s41467-022-32942-5": "OK",
+ "https://api.crossref.org/works/10.1017/s0003055409990104": "OK",
+ "https://api.crossref.org/works/10.1080/09640568.2024.2445832": "OK",
+ "https://api.crossref.org/works/10.1016/j.enbuild.2023.113581": "OK",
+ "https://www.ifrc.org/sites/default/files/2022-05/IFRC_Operational_Framework_for_Anticipatory%20_Action_2021-2025_fi-nal_0.pdf": "FAIL",
+ "https://www.who.int/news/item/13-10-2020-impact-of-covid-19-on-people%27s-livelihoods-their-health-and-our-food-systems": "OK",
+ "https://api.crossref.org/works/10.1097/jom.0000000000003332": "OK",
+ "https://www.ilr.cornell.edu/sites/default/files-d8/2024-09/Din-digul%20Year%202%20Final%209-4-24.pdf": "FAIL",
+ "https://api.crossref.org/works/10.1038/s41467-022-31962-5": "OK",
+ "https://api.crossref.org/works/10.1038/s41467-024-47276-7": "OK",
+ "https://api.crossref.org/works/10.1029/2002gl014687": "OK",
+ "https://api.crossref.org/works/10.1007/978-981-15-4327-2_13": "OK",
+ "https://api.crossref.org/works/10.1596/978-0-8213-9618-6": "OK",
+ "https://api.crossref.org/works/10.1007/s13143-022-00273-6": "OK",
+ "https://api.crossref.org/works/10.1038/s41598-019-45430-6": "OK",
+ "https://api.crossref.org/works/10.1007/s00382-024-07539-x": "OK",
+ "https://api.crossref.org/works/10.1016/j.buildenv.2018.10.063": "OK",
+ "https://api.crossref.org/works/10.1126/sciadv.1700066": "OK",
+ "https://api.crossref.org/works/10.1038/s41467-025-57868-6": "OK",
+ "https://api.crossref.org/works/10.1016/j.oneear.2024.06.007": "OK",
+ "https://api.crossref.org/works/10.1073/pnas.2421281122": "OK",
+ "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/06/Guidelines-for-Green-and-Climate-Resil-ient-Healthcare-Facilities_Feb2023.pdf": "FAIL",
+ "https://api.crossref.org/works/10.1016/j.oneear.2022.04.008": "OK",
+ "https://api.crossref.org/works/10.1007/s00382-022-06424-9": "OK",
+ "https://api.crossref.org/works/10.1038/s41598-026-36299-3": "OK",
+ "https://api.crossref.org/works/10.1038/nclimate2825": "OK",
+ "https://api.crossref.org/works/10.1038/s41612-023-00367-6": "OK",
+ "https://api.crossref.org/works/10.1016/j.lanplh.2025.06.006": "OK",
+ "https://api.crossref.org/works/10.1016/j.scitotenv.2023.167306": "OK",
+ "https://comptroller.nyc.gov/wp-content/uploads/documents/Safeguarding-Outdoor-Work-ers-in-a-Changing-Climate.pdf": "FAIL",
+ "https://sdgknowledgehub.undp.org.in/wp-content/uploads/2024/11/2.-Global-to-National-and-Subnational-Indias-SDG-model.pdf": "OK",
+ "https://api.crossref.org/works/10.54302/mausam.v70i2.170": "OK",
+ "https://cprindia.org/briefs-reports/how-is-india-adapting-to-heatwaves-an-assessment-of-heat-action-plans-with-insights-for-transformative-climate-action/": "OK",
+ "https://www.sustainablefutures.org/publication/is-india-ready-for-a-warming-world-how-heat-resilience-measures-are-being-implemented-for-11-of-indias-urban-population-in-some-of-its-most-at-risk-cities/": "OK",
+ "https://api.crossref.org/works/10.1126/sciadv.adg9297": "OK",
+ "https://www.pib.gov.in/PressReleseDetailm.aspx-": "FAIL",
+ "https://api.crossref.org/works/10.1038/ngeo156": "OK",
+ "https://api.crossref.org/works/10.2105/ajph.2022.307217": "OK",
+ "https://www3.weforum.org/docs/WEF_Reshaping_af-fordability_2024.pdf": "FAIL",
+ "https://www.forbes.com/sites/christinero/2023/05/27/the-new-type-of-insurance-that-protects-indian-women-during-extreme-heat/": "BLOCKED",
+ "https://api.crossref.org/works/10.1038/nature08238": "OK",
+ "https://api.crossref.org/works/10.2166/wcc.2023.127": "OK",
+ "https://api.crossref.org/works/10.3390/land10080867": "OK",
+ "https://api.crossref.org/works/10.3390/rs12081271": "OK",
+ "https://api.crossref.org/works/10.1002/cphy.c130022": "OK",
+ "https://api.crossref.org/works/10.1029/2009gl039401": "OK",
+ "https://api.crossref.org/works/10.1097/ee9.0000000000000169": "OK",
+ "https://api.crossref.org/works/10.1088/1748-9326/ac73a9": "OK",
+ "https://api.crossref.org/works/10.59117/20.500.11822/48798": "OK",
+ "https://api.crossref.org/works/10.1073/pnas.1806393116": "OK",
+ "https://api.crossref.org/works/10.1186/s12961-020-00645-2": "OK",
+ "https://api.crossref.org/works/10.1126/sciadv.adj5778": "OK",
+ "https://api.crossref.org/works/10.1029/2021rg000757": "OK",
+ "https://reliefweb.int/report/world/narrative-analysis-case-studies-heat-resil-ience-july-2025": "FAIL",
+ "https://www.gic.com.sg/thinkspace/sustainability/sizing-the-climate-adaptation-opportunity/": "OK",
+ "https://api.crossref.org/works/10.1596/35174": "OK",
+ "https://api.crossref.org/works/10.48550/arxiv.2509.16568": "FAIL"
 }
