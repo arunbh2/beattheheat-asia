@@ -14,9 +14,11 @@
    "23 November 2026": false,
    "persisted over Indonesia": true,
    "Since June 2026": true,
-   "30 November 2026": true,
+   "30 November 2026": false,
    "The latest weekly": true,
-   "2.4ºC": true
+   "2.4ºC": false,
+   "14 December 2026": true,
+   "2.5ºC": true
   },
   "https://www.bom.gov.au/climate/enso/": {
    "El Niño": true,
@@ -133,7 +135,9 @@
    "Currently very strong El Niño conditions prevail over the Pacific Ocean": true,
    "El Niño conditions are likely to persist till May 2027": true,
    "has crossed the threshold for a positive IOD event": true,
-   "neutral IOD conditions are likely to prevail during December 2026": true
+   "neutral IOD conditions are likely to prevail during December 2026": true,
+   "above-normal minimum temperatures are likely over most parts of the country": true,
+   "below normal cold wave duration over large parts of northwest India": true
   },
   "https://www.deccanherald.com/india/delhi/strong-el-nino-to-impact-winter-as-imd-predicts-warmer-conditions-across-india-4236846": {
    "IMD": true,
@@ -242,6 +246,16 @@
    "10 December 2026": true,
    "Advisory": true,
    "January-March 2027": true
+  },
+  "https://www.etvbharat.com/en/bharat/strong-el-nino-raises-fears-of-warmer-winter-and-weak-monsoon-in-india-enn26121506425": {
+   "IMD": true,
+   "2.46 degrees Celsius during August-October 2026": true,
+   "2.04 degrees Celsius that was set in 1997": true,
+   "El Niño does not guarantee a poor monsoon": true,
+   "Of the 17 El Niño years since 1951, seven saw deficient rainfall": true
+  },
+  "https://www.deccanherald.com/science/el-nino-to-turn-even-stronger-in-december-and-january-imd-4255465": {
+   "IMD": true
   }
  },
  "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_nov2026/ensodisc.pdf": "OK",
@@ -274,5 +288,7 @@
  "https://wmo.int/resources/publication-series/el-ninola-nina-updates/november-2026": "OK",
  "https://wmo.int/resources/publication-series/global-seasonal-climate-updates/gscu-d2026-jf2027": "OK",
  "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027": "OK",
- "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.pdf": "OK"
+ "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/enso_disc_dec2026/ensodisc.pdf": "OK",
+ "https://www.etvbharat.com/en/bharat/strong-el-nino-raises-fears-of-warmer-winter-and-weak-monsoon-in-india-enn26121506425": "OK",
+ "https://www.deccanherald.com/science/el-nino-to-turn-even-stronger-in-december-and-january-imd-4255465": "OK"
 }
