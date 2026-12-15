@@ -1,0 +1,13 @@
+﻿line,unit,quantity,rate_usd,needs_quote,who_pays,cohort,total_usd
+Programme design and adaptation,days,20,,yes,delivery,both,
+Faculty sessions,sessions,36,,yes,delivery,both,
+"In-person delivery (venue, refreshments)",days,4,,yes,host,both,
+Investor clinics (practitioner time),half-days,2,,yes,delivery,both,
+One-to-one coaching,coach-hours,30,,yes,delivery,both,
+Platform,cohort,1,0,no,delivery,both,0
+Printed materials,participants,30,,yes,host,both,
+"Monitoring, evaluation, learning and accountability",days,10,,yes,delivery,both,
+"Accessibility (captions, interpretation, accommodations)",lump sum,1,,yes,delivery,both,
+Travel: local cohort,participant-trips,120,,yes,delivery,local,
+Travel: travelling cohort (fares and lodging),participant-trips,120,,yes,delivery,travelling,
+Overhead,lump sum,1,,yes,delivery,both,

@@ -30,6 +30,7 @@ Where money for protection comes from, where it reaches, and what to ask before 
 - [Follow the moneyWhere funding for protection comes from, where it reaches, and the cycles it has not yet reached.On the path for: Funders](https://beattheheat.asia/heat-economy/flows/)
 - [Paying for protectionWhat needs paying for, and when money is neededOn the path for: City teams, National](https://beattheheat.asia/finance/)
 - [Funders and fundingWho funds heat work and how to reach them, open calls and careers; 52 pieces of funding traced](https://beattheheat.asia/heat-economy/money/)
+- [Climate to Capital New since the November 2026 editionTake a climate project from its first assumption to a funding decision: illustrative heat cases or your own project, a week-by-week course, a working model and editable files](https://beattheheat.asia/fund/climate-to-capital/)
 - [Heat as an economic risk, read for action New since the November 2026 editionInsurance, IMF, development finance and consulting studies on what heat costs to growth, in Asia and India, each figure in its own frame](https://beattheheat.asia/heat-economic-risk/)
 - [Questions to askBefore you buy, fund or start something](https://beattheheat.asia/heat-economy/conditions/)
 - [Ideas to explore32 ideas, one or more for every cycle](https://beattheheat.asia/heat-economy/opportunities/)
@@ -46,6 +47,10 @@ Short, guided routes for each kind of reader. Choose one, and the site points yo
 - [Employers and businessesWhat heat does to work and pay, and what protects people and the business.](https://beattheheat.asia/paths/employer/)
 - [Worker and community organisationsWho is exposed, what protection needs, and how to make it work together.](https://beattheheat.asia/paths/community/)
 - [National government and regulatorsCountry snapshots, worked plans, the evidence and how protection is paid for.](https://beattheheat.asia/paths/national/)
+
+Learn it with a case
+
+Climate to Capital takes a climate project from its first assumption to a funding decision, with six illustrative heat cases or your own project. [Open Climate to Capital](https://beattheheat.asia/fund/climate-to-capital/)
 
 ---
 Human edition: https://beattheheat.asia/fund/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

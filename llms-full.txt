@@ -10995,7 +10995,7 @@ Dated by the publication date of the work Common Shade draws on (1168 of 2001 wo
 
 - 2025: 221 works published (126 with a known month), 908 in all by the end of the period. Financing: 173; Institutions and plans: 117; Practical measures: 193; Experience: 76; Evidence: 349.
 
-- 2026 so far: 260 works published (152 with a known month), 1168 in all by the end of the period. Financing: 230; Institutions and plans: 136; Practical measures: 260; Experience: 111; Evidence: 431.
+- 2026 so far: 260 works published (153 with a known month), 1168 in all by the end of the period. Financing: 230; Institutions and plans: 136; Practical measures: 260; Experience: 111; Evidence: 431.
 
 ### Changes, newest first
 
@@ -13568,6 +13568,50 @@ Findings are your team's own records. They are not independently verified and ar
 Seven measures of heat, side by side: Heat Index (takes in air temperature and relative humidity; used for public heat advisories in several countries; leaves out: calibrated for a lightly active person in shade); Wet-bulb temperature (takes in air temperature and humidity (and air pressure); used for how much cooling sweat can give; leaves out: leaves out sun, wind and work; one figure is not a survival limit); WBGT (takes in natural wet-bulb, globe (sun) and air temperature; used for workplace heat stress standards and sport; leaves out: needs instruments or an approximation; estimates from weather data differ from site readings); UTCI (takes in air temperature, humidity, wind and radiation, with a model of a person; used for outdoor thermal comfort and stress categories; leaves out: a modelled reference person walking outdoors); Land surface temperature (takes in satellite thermal readings of surfaces; used for finding hot surfaces in a city; leaves out: surface, not air; mostly daytime; can mislead about where people feel heat). For a heat warning where you are, follow your national weather service. Common Shade shows official warnings it can read from the WMO register on its open data page; no warning shown is never an all-clear.
 
 Limits: This tool prepares a visit; it does not assess a place, rate a plan, certify anything as safe or replace local knowledge, a clinician or the national weather service. Nothing here is a worked or sample field visit, and the questions are prompts, not a survey instrument. Findings recorded here are the team's own and are never published as evidence.
+
+
+## Climate to Capital
+
+A free, self-paced and cohort-ready course: take a climate project from its first assumption to a funding decision, with six illustrative heat cases, an editable model, a committee rehearsal and downloadable files.
+
+Educational pilot. No independent professional review has taken place yet. Educational material, not financial, tax or legal advice. Illustrative figures are not prices, benchmarks or lender terms. Real decisions need local review.
+
+Start: https://beattheheat.asia/fund/climate-to-capital/
+
+### The six cases (illustrative)
+- [Heat-resilient municipal market](https://beattheheat.asia/fund/climate-to-capital/cases/market/): Market
+- [Passive cooling in government schools](https://beattheheat.asia/fund/climate-to-capital/cases/school/): School
+- [Solar-powered agricultural cold storage](https://beattheheat.asia/fund/climate-to-capital/cases/storage/): Cold storage
+- [Factory heat and productivity](https://beattheheat.asia/fund/climate-to-capital/cases/factory/): Factory
+- [Affordable cooling for low-income housing](https://beattheheat.asia/fund/climate-to-capital/cases/housing/): Housing
+- [Warning and income protection](https://beattheheat.asia/fund/climate-to-capital/cases/warning/): Warning
+
+### Twelve weeks (60 learning hours: 18 hours of instruction, 42 of application)
+- [W01 What decision needs money?](https://beattheheat.asia/fund/climate-to-capital/weeks/w01/): Separate a hazard from the decision that needs money, and state who can change what.
+- [W02 Where does value go?](https://beattheheat.asia/fund/climate-to-capital/weeks/w02/): Map who uses, owns, operates, pays and decides, and trace one benefit to the person who receives it.
+- [W03 What would change anyway?](https://beattheheat.asia/fund/climate-to-capital/weeks/w03/): Build a baseline and a testable counterfactual, and grade the evidence behind it. Gate 1.
+- [W04 What does it cost to keep working?](https://beattheheat.asia/fund/climate-to-capital/weeks/w04/): Build a cost book with quantities, unit rates, timing, replacement and running costs, each with a source and price date.
+- [W05 Whose cash flow?](https://beattheheat.asia/fund/climate-to-capital/weeks/w05/): Model receipts and payments by period for the entity that actually pays, including delays and seasonal gaps.
+- [W06 What is a credible return?](https://beattheheat.asia/fund/climate-to-capital/weeks/w06/): Discount from first principles, and read NPV, IRR, payback, cash available for debt service and the cover ratio for what each can and cannot show. Gate 2.
+- [W07 What could fail?](https://beattheheat.asia/fund/climate-to-capital/weeks/w07/): Build a risk register with owners, controls and residual risk, and write one reason the project might stop.
+- [W08 When does the decision change?](https://beattheheat.asia/fund/climate-to-capital/weeks/w08/): Stress a model one variable at a time, in combination and in reverse, and revise the design.
+- [W09 What capital fits?](https://beattheheat.asia/fund/climate-to-capital/weeks/w09/): Compare a public budget or grant, commercial funding and a mixed option on the same uses, with sources and uses and debt service. Gate 3.
+- [W10 What does catalytic capital unlock?](https://beattheheat.asia/fund/climate-to-capital/weeks/w10/): Name a specific barrier and test whether a subsidy is needed, how much and for how long.
+- [W11 Would a committee support it?](https://beattheheat.asia/fund/climate-to-capital/weeks/w11/): Answer a committee's questions in writing, revise the model and record the decision with dissent.
+- [W12 What are we asking for?](https://beattheheat.asia/fund/climate-to-capital/weeks/w12/): Present a proposition, model, memo, pitch, risk register, delivery plan and verification log, and say what decision changed. Gate 4.
+
+### Method
+- Fixtures: five equal annual periods plus year zero, year-end receipts and payments, constant illustrative prices, an 8% real discount rate, no taxes, residual values, inflation or working capital, and no flows beyond those stated.
+- All fixture amounts are in rupees, stored as full rupees and shown with Indian grouping (lakh, crore) or international grouping without changing stored values.
+- NPV signs refer to incremental pre-finance cash at the stated entity before budget allocations. A negative public net cash flow describes expenditure and implies no judgement of social worth.
+- A blank input is unknown, never zero. A result that cannot be computed says why: unavailable, not applicable, ambiguous or impossible.
+- IRR is searched over -99% to 1,000% a period; more than one root is reported as ambiguous with every root found.
+- Debt: equal principal or level payment, a stated grace period (with or without capitalised interest), a balloon and the outstanding balance at the horizon.
+- Rates: (1 + nominal) = (1 + real) × (1 + inflation); an effective annual rate becomes a monthly rate as (1 + r)^(1/12) − 1; a contractual APR is divided by twelve. Mixed bases are refused.
+- Transfers are recorded in pairs and cancel in the consolidated view. A grant or budget never changes pre-finance project metrics. A guarantee is cover, outside cash totals. A reserve is a use.
+- Unpaid time is hours × frequency × people. The cash to pay for the work and the time given are shown side by side and never added.
+
+Educational pilot. The conventions are teaching choices, read against the sources listed; no institution has reviewed or endorsed this model or the illustrative rates. Real decisions need local financial, tax, legal, safeguarding and technical review.
 
 
 ## Corporate ESG and supply chains: who counts heat?

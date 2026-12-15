@@ -1,8 +1,8 @@
 {
  "/": {
-  "hash": "7ba821f6334a88f1",
+  "hash": "7e8e76f521a73236",
   "changed": "2026-12-15",
-  "t": "709897072f8eba42"
+  "t": "8784dc4224b599f4"
  },
  "/.agents/skills/stick-scene/site/": {
   "hash": "8f7caeca0429bc3f",
@@ -17550,9 +17550,9 @@
   "t": "7a229bfb5e4615bf"
  },
  "/factory-heat/": {
-  "hash": "97c27620d5156421",
-  "changed": "2026-12-10",
-  "t": "f3f9300c29f9ca11"
+  "hash": "262fe73e2693356c",
+  "changed": "2026-12-15",
+  "t": "857ca26e507919fa"
  },
  "/factory-heat/worksheet/": {
   "hash": "0b6d8f6faa6b8005",
@@ -17570,14 +17570,139 @@
   "t": "2822c2b76d38807b"
  },
  "/fund/": {
-  "hash": "60f175e7ebfc9150",
+  "hash": "b5afc78b2de8c7b5",
   "changed": "2026-12-15",
-  "t": "0e237b0d15f16b6a"
+  "t": "b5dacea609751c32"
  },
  "/fund/banks-regulators/": {
   "hash": "a4d7f3b62830400d",
   "changed": "2026-12-14",
   "t": "4992af0c1a37f37c"
+ },
+ "/fund/climate-to-capital/": {
+  "hash": "68ef5df304064505",
+  "changed": "2026-12-15",
+  "t": "da52b52bfad5fe70"
+ },
+ "/fund/climate-to-capital/cases/": {
+  "hash": "7b04aa3bc7ef8323",
+  "changed": "2026-12-15",
+  "t": "036c0f765dcba334"
+ },
+ "/fund/climate-to-capital/cases/factory/": {
+  "hash": "66e919bf2aedbcf9",
+  "changed": "2026-10-01",
+  "t": "7c460346c9bb01f5"
+ },
+ "/fund/climate-to-capital/cases/housing/": {
+  "hash": "92727b4c39f5830f",
+  "changed": "2026-10-01",
+  "t": "98d1492a32d65d04"
+ },
+ "/fund/climate-to-capital/cases/market/": {
+  "hash": "cf5c1543dec84a20",
+  "changed": "2026-12-15",
+  "t": "ae00e869b3df94d4"
+ },
+ "/fund/climate-to-capital/cases/school/": {
+  "hash": "6b39cb2bbcc6c77f",
+  "changed": "2026-10-01",
+  "t": "afc435adb836dca3"
+ },
+ "/fund/climate-to-capital/cases/storage/": {
+  "hash": "6953f8d076726d32",
+  "changed": "2026-12-15",
+  "t": "a8c635d2a97ec534"
+ },
+ "/fund/climate-to-capital/cases/warning/": {
+  "hash": "d699ac9242abc44a",
+  "changed": "2026-10-01",
+  "t": "cc8e11088a078e29"
+ },
+ "/fund/climate-to-capital/downloads/": {
+  "hash": "0f2f9591d56d76a8",
+  "changed": "2026-10-01",
+  "t": "2a70e967a5a86e21"
+ },
+ "/fund/climate-to-capital/facilitator/": {
+  "hash": "ff21f401b51943ef",
+  "changed": "2026-10-01",
+  "t": "43b5139626d04ac0"
+ },
+ "/fund/climate-to-capital/methods/": {
+  "hash": "eb9b1ab915ebddca",
+  "changed": "2026-12-15",
+  "t": "2a7488986f361a59"
+ },
+ "/fund/climate-to-capital/weeks/": {
+  "hash": "160acfc6d3a71e6c",
+  "changed": "2026-10-01",
+  "t": "dc5b6c1c92d80557"
+ },
+ "/fund/climate-to-capital/weeks/w01/": {
+  "hash": "ec70b01893bd6ded",
+  "changed": "2026-10-01",
+  "t": "1d332197d098b568"
+ },
+ "/fund/climate-to-capital/weeks/w02/": {
+  "hash": "f1489e67159ace96",
+  "changed": "2026-10-01",
+  "t": "4e750b2561cd1759"
+ },
+ "/fund/climate-to-capital/weeks/w03/": {
+  "hash": "1b4d7fbf4954ee29",
+  "changed": "2026-10-01",
+  "t": "01006d96c669fee6"
+ },
+ "/fund/climate-to-capital/weeks/w04/": {
+  "hash": "1cbcc0fea713f5a3",
+  "changed": "2026-10-01",
+  "t": "e6c03c096afb491e"
+ },
+ "/fund/climate-to-capital/weeks/w05/": {
+  "hash": "84fc766834d541b6",
+  "changed": "2026-10-01",
+  "t": "0f6d56ce2b3c80b2"
+ },
+ "/fund/climate-to-capital/weeks/w06/": {
+  "hash": "5ef5caca2e594ce7",
+  "changed": "2026-10-01",
+  "t": "611c224558bdc42e"
+ },
+ "/fund/climate-to-capital/weeks/w07/": {
+  "hash": "a51974c0dd8d29ae",
+  "changed": "2026-10-01",
+  "t": "3b746805e3bdf28f"
+ },
+ "/fund/climate-to-capital/weeks/w08/": {
+  "hash": "72c1745eeb2763fe",
+  "changed": "2026-10-01",
+  "t": "5486736227462b52"
+ },
+ "/fund/climate-to-capital/weeks/w09/": {
+  "hash": "219dfb3ce7b24063",
+  "changed": "2026-10-01",
+  "t": "f8ed4a83ad890dbf"
+ },
+ "/fund/climate-to-capital/weeks/w10/": {
+  "hash": "a71db23bcceb6932",
+  "changed": "2026-10-01",
+  "t": "1987b394f4fd0a17"
+ },
+ "/fund/climate-to-capital/weeks/w11/": {
+  "hash": "343f8823caab2cad",
+  "changed": "2026-10-01",
+  "t": "3fe685970f3df43a"
+ },
+ "/fund/climate-to-capital/weeks/w12/": {
+  "hash": "5a06dbf547a85f1c",
+  "changed": "2026-10-01",
+  "t": "d17e1acada3eef69"
+ },
+ "/fund/climate-to-capital/workspace/": {
+  "hash": "602417114ac8ea4e",
+  "changed": "2026-10-01",
+  "t": "bf4f95a5b2ec187c"
  },
  "/fund/private-capital/": {
   "hash": "3c4952b6dbaf6116",
@@ -17595,9 +17720,9 @@
   "t": "e8e5e624dc4ff1aa"
  },
  "/growing/": {
-  "hash": "f55a09e4cee60307",
+  "hash": "a7f044df0eee6cc6",
   "changed": "2026-12-15",
-  "t": "b847678822828a50"
+  "t": "9adaacfcbb8297ce"
  },
  "/guide/": {
   "hash": "a25a159b1439020c",
@@ -19493,9 +19618,9 @@
   "t": "654f5a11e15d0ff4"
  },
  "/market-heat/": {
-  "hash": "43d37521eaeced80",
-  "changed": "2026-11-30",
-  "t": "37008ad1bc587502"
+  "hash": "074a1b36b95ac2e5",
+  "changed": "2026-12-15",
+  "t": "db0b77b8fa47ab69"
  },
  "/market-heat/worksheet/": {
   "hash": "9c04ebba32f8c5e0",
@@ -19782,9 +19907,9 @@
   "t": "0c93da5dbabf1842"
  },
  "/paying-when-heat-strikes/insurance/": {
-  "hash": "13aad7c6fdeaf1b4",
-  "changed": "2026-12-05",
-  "t": "66e6cf7e99907bc2"
+  "hash": "456e4d81e701afd5",
+  "changed": "2026-12-15",
+  "t": "14f9866ade8af432"
  },
  "/paying-when-heat-strikes/insurance/city-records/": {
   "hash": "01f0dd1416d3b4c8",
@@ -19857,9 +19982,9 @@
   "t": "98ced2c838a01467"
  },
  "/plan/investment/review/": {
-  "hash": "7887ab2c9041d718",
+  "hash": "2e8f89756e10452d",
   "changed": "2026-12-15",
-  "t": "53352b0fe8c7124f"
+  "t": "b530b002b64ae413"
  },
  "/plan/investment/sectors/": {
   "hash": "942ec7e068b2e3c5",
@@ -21392,9 +21517,9 @@
   "t": "59888237f9e3379d"
  },
  "/understand/food-and-agriculture/": {
-  "hash": "6f0ef42f97e4c8a3",
-  "changed": "2026-12-13",
-  "t": "492159f0e88d9872"
+  "hash": "5d910d2e3979e872",
+  "changed": "2026-12-15",
+  "t": "f006fc67f0d23be5"
  },
  "/use-with-ai/": {
   "hash": "6a0b73611039878b",

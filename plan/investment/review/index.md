@@ -488,5 +488,9 @@ Describe groups and parties by role or institution. Leave out names, contact det
 
 [What to check on the ground](https://beattheheat.asia/plan/field-check/)
 
+Practise the financial case
+
+Build the cash flows, the annual gap and the debt schedule behind a funding case, and rehearse a committee. [Open the Climate to Capital workspace](https://beattheheat.asia/fund/climate-to-capital/workspace/?case=blank)
+
 ---
 Human edition: https://beattheheat.asia/plan/investment/review/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

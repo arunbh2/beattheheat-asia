@@ -247,9 +247,9 @@
    "label": "AIDMI, 2026: Call for Quotations: Cool Roof Coating at Shelter Home, Akola, Maharashtra",
    "root": "experience",
    "org": false,
-   "date": "2026",
-   "precision": "year",
-   "how": "label"
+   "date": "2026-11-03",
+   "precision": "day",
+   "how": "meta"
   },
   {
    "url": "https://aidmi.org/heatwave-preparedness/",

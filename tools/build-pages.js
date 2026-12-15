@@ -698,6 +698,8 @@ require("./build-national-scaffold.js").page({ page, write });
 require("./build-heat-investment.js").page({ page, write });
 // ---- What to check on the ground. The field check tool (tools/build-field-check.js); its blocks on other pages run at the end of build-static.js ----
 require("./build-field-check.js").page({ page, write });
+// ---- Climate to Capital: a learning course on financing climate projects (tools/build-climate-to-capital.js) ----
+require("./build-climate-to-capital.js").page({ page, write });
 // ---- India's heat, district by district: the atlas pages for the country and each state (tools/build-atlas-india.js) ----
 require("./build-atlas-india.js").page({ page, write });
 // ---- The Institutional Lenses on money: public finance, banks and regulators, private capital (tools/build-fund-lenses.js) ----

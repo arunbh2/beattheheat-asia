@@ -1,7 +1,7 @@
 ---
 title: "Heat inside factories"
 url: https://beattheheat.asia/factory-heat/
-updated: 2026-12-10
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -3244,6 +3244,10 @@ This library will keep growing as new interventions and evidence are checked. Fo
 - [Plan a responsethe planning workbook](https://beattheheat.asia/plan/)
 
 **Find tools for this decision.** Planning protection for workers indoors? Compare heat stress apps, workplace guidance and warning services, with what each cannot tell you. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?decision=protect_workers)
+
+A teaching case
+
+Factory heat and productivity: Which option goes forward? [Open the case](https://beattheheat.asia/fund/climate-to-capital/cases/factory/)
 
 ---
 Human edition: https://beattheheat.asia/factory-heat/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

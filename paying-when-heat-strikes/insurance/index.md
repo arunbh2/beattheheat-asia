@@ -1,7 +1,7 @@
 ---
 title: "Heat insurance and financial protection: Paying when heat strikes"
 url: https://beattheheat.asia/paying-when-heat-strikes/insurance/
-updated: 2026-12-05
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -105,6 +105,10 @@ The report is clear that parametric insurance has limits: products can become fi
 [See every product record](https://beattheheat.asia/paying-when-heat-strikes/insurance/products/) · [Compare documented designs](https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#compare) · [Organisations, rules, data and evaluations](https://beattheheat.asia/paying-when-heat-strikes/insurance/evidence/) (24 organisations, 3 rules, 3 datasets, 4 evaluations checked so far) · [How this was researched, and the gaps](https://beattheheat.asia/paying-when-heat-strikes/insurance/method/)
 
 Common Shade's summary of the documented record, not a recommendation of any product, provider or arrangement.
+
+A teaching case
+
+Warning and income protection: What does the district fund first? [Open the case](https://beattheheat.asia/fund/climate-to-capital/cases/warning/)
 
 ---
 Human edition: https://beattheheat.asia/paying-when-heat-strikes/insurance/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
