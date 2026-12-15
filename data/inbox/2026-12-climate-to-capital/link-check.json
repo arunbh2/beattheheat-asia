@@ -1,0 +1,17 @@
+{
+ "_terms": {
+  "https://www.adb.org/sites/default/files/institutional-document/32256/economic-analysis-projects.pdf": {
+   "financial analysis": true,
+   "economic analysis": true,
+   "without the project": true,
+   "transfer payments": true
+  },
+  "https://doi.org/10.1787/e4a13d2c-en": {
+   "Blended Finance Guidance": false,
+   "additionality": false,
+   "concessional": false
+  }
+ },
+ "https://www.adb.org/sites/default/files/institutional-document/32256/economic-analysis-projects.pdf": "OK",
+ "https://doi.org/10.1787/e4a13d2c-en": "BLOCKED"
+}
