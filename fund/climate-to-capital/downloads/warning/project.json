@@ -1,0 +1,192 @@
+{
+  "format": "common-shade-climate-to-capital",
+  "version": 1,
+  "id": "warning",
+  "mode": "fixture",
+  "title": "Warning and income protection",
+  "caseId": "warning",
+  "currency": "INR",
+  "priceDate": "Constant illustrative prices",
+  "jurisdiction": "Fictional",
+  "boundary": "The public programme's cash before allocations. Payouts to workers are not programme revenue.",
+  "decision": "Funded preparedness, a reserve, or a layered arrangement with risk transfer?",
+  "entity": "public",
+  "horizon": null,
+  "inputs": [
+    {
+      "id": "horizon",
+      "label": "Horizon",
+      "unit": "years",
+      "value": 5,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": "Five equal annual periods after year zero."
+    },
+    {
+      "id": "rate",
+      "label": "Discount rate (real)",
+      "unit": "per year",
+      "value": 0.08,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": "An illustrative real rate for the exercise, not a recommended hurdle."
+    },
+    {
+      "id": "capex",
+      "label": "Set-up",
+      "unit": "INR at t0",
+      "value": 500000,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "ops",
+      "label": "Communication, drills and delivery",
+      "unit": "INR a year",
+      "value": 80000,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "premium",
+      "label": "Hypothetical risk-transfer premium",
+      "unit": "INR a year",
+      "value": 120000,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": "Not an offer or a quote."
+    },
+    {
+      "id": "premiumFactor",
+      "label": "Premium change",
+      "unit": "multiplier",
+      "value": 1,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "allocation",
+      "label": "Annual allocation",
+      "unit": "INR a year",
+      "value": 160000,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    }
+  ],
+  "items": [
+    {
+      "id": "setup",
+      "label": "Set-up",
+      "ledger": "public",
+      "kind": "capex",
+      "f": [
+        "capex"
+      ],
+      "sign": -1,
+      "years": "t0",
+      "unit": ""
+    },
+    {
+      "id": "delivery",
+      "label": "Communication, drills and delivery",
+      "ledger": "public",
+      "kind": "opex",
+      "f": [
+        "ops"
+      ],
+      "sign": -1,
+      "years": "ops",
+      "unit": ""
+    },
+    {
+      "id": "prem",
+      "label": "Risk-transfer premium",
+      "ledger": "public",
+      "kind": "opex",
+      "f": [
+        "premium",
+        "premiumFactor"
+      ],
+      "sign": -1,
+      "years": "ops",
+      "unit": ""
+    },
+    {
+      "id": "alloc",
+      "label": "Annual allocation",
+      "ledger": "public",
+      "kind": "budget",
+      "f": [
+        "allocation"
+      ],
+      "sign": 1,
+      "years": "ops",
+      "unit": ""
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "base",
+      "label": "Public cost",
+      "overrides": {},
+      "rationale": "",
+      "plausibility": "",
+      "actor": "",
+      "timing": "",
+      "response": "",
+      "residual": "",
+      "frozen": true
+    },
+    {
+      "id": "premium",
+      "label": "Premium up 25%",
+      "overrides": {
+        "premiumFactor": 1.25
+      },
+      "rationale": "",
+      "plausibility": "",
+      "actor": "",
+      "timing": "",
+      "response": "",
+      "residual": "",
+      "frozen": true
+    }
+  ],
+  "actors": [],
+  "risks": [],
+  "indicators": [],
+  "ai": [],
+  "challenges": [],
+  "sources": [],
+  "uses": [],
+  "schedule": [],
+  "time": [],
+  "memo": {},
+  "revisions": [],
+  "appendix": []
+}

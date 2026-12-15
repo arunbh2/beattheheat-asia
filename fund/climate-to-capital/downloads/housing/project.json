@@ -1,0 +1,251 @@
+{
+  "format": "common-shade-climate-to-capital",
+  "version": 1,
+  "id": "housing",
+  "mode": "fixture",
+  "title": "Affordable cooling for low-income housing",
+  "caseId": "housing",
+  "currency": "INR",
+  "priceDate": "Constant illustrative prices",
+  "jurisdiction": "Fictional",
+  "boundary": "The owner's incremental cash; tenants and the public ledger beside it.",
+  "decision": "Who pays for cooling a rented block, and who keeps the saving?",
+  "entity": "owner",
+  "horizon": null,
+  "inputs": [
+    {
+      "id": "horizon",
+      "label": "Horizon",
+      "unit": "years",
+      "value": 5,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": "Five equal annual periods after year zero."
+    },
+    {
+      "id": "rate",
+      "label": "Discount rate (real)",
+      "unit": "per year",
+      "value": 0.08,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": "An illustrative real rate for the exercise, not a recommended hurdle."
+    },
+    {
+      "id": "households",
+      "label": "Households",
+      "unit": "homes",
+      "value": 50,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "capex",
+      "label": "Owner's investment",
+      "unit": "INR at t0",
+      "value": 1000000,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "upkeep",
+      "label": "Owner's upkeep",
+      "unit": "INR a year",
+      "value": 40000,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "saving",
+      "label": "Tenant's hypothetical bill saving",
+      "unit": "INR per home a month",
+      "value": 150,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "fee",
+      "label": "Cooling fee",
+      "unit": "INR per home a month",
+      "value": 100,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "feeOn",
+      "label": "Fee charged (1) or not (0)",
+      "unit": "switch",
+      "value": 0,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "collection",
+      "label": "Share of fees collected",
+      "unit": "share",
+      "value": 1,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "months",
+      "label": "Months a year",
+      "unit": "months",
+      "value": 12,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    }
+  ],
+  "items": [
+    {
+      "id": "build",
+      "label": "Roof, shade and fans",
+      "ledger": "owner",
+      "kind": "capex",
+      "f": [
+        "capex"
+      ],
+      "sign": -1,
+      "years": "t0",
+      "unit": ""
+    },
+    {
+      "id": "upkeep",
+      "label": "Upkeep",
+      "ledger": "owner",
+      "kind": "opex",
+      "f": [
+        "upkeep"
+      ],
+      "sign": -1,
+      "years": "ops",
+      "unit": ""
+    },
+    {
+      "id": "feeIn",
+      "label": "Cooling fee received",
+      "ledger": "owner",
+      "kind": "transfer",
+      "f": [
+        "fee",
+        "feeOn",
+        "households",
+        "months",
+        "collection"
+      ],
+      "sign": 1,
+      "years": "ops",
+      "pair": "fee",
+      "unit": ""
+    },
+    {
+      "id": "feeOut",
+      "label": "Cooling fee paid",
+      "ledger": "tenants",
+      "kind": "transfer",
+      "f": [
+        "fee",
+        "feeOn",
+        "households",
+        "months",
+        "collection"
+      ],
+      "sign": -1,
+      "years": "ops",
+      "pair": "fee",
+      "unit": ""
+    },
+    {
+      "id": "billSave",
+      "label": "Bill saving",
+      "ledger": "tenants",
+      "kind": "saving",
+      "f": [
+        "saving",
+        "households",
+        "months"
+      ],
+      "sign": 1,
+      "years": "ops",
+      "unit": ""
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "base",
+      "label": "Owner, no fee",
+      "overrides": {},
+      "rationale": "",
+      "plausibility": "",
+      "actor": "",
+      "timing": "",
+      "response": "",
+      "residual": "",
+      "frozen": true
+    },
+    {
+      "id": "fee",
+      "label": "Owner with fee",
+      "overrides": {
+        "feeOn": 1
+      },
+      "rationale": "",
+      "plausibility": "",
+      "actor": "",
+      "timing": "",
+      "response": "",
+      "residual": "",
+      "frozen": true
+    }
+  ],
+  "actors": [],
+  "risks": [],
+  "indicators": [],
+  "ai": [],
+  "challenges": [],
+  "sources": [],
+  "uses": [],
+  "schedule": [],
+  "time": [],
+  "memo": {},
+  "revisions": [],
+  "appendix": []
+}

@@ -1,0 +1,35 @@
+[
+ {
+  "type": "source",
+  "id": "c2c-adb-economic",
+  "title": "Guidelines for the Economic Analysis of Projects",
+  "publisher": "Asian Development Bank",
+  "year": "2017",
+  "url": "https://www.adb.org/sites/default/files/institutional-document/32256/economic-analysis-projects.pdf",
+  "kind": "multilateral guidance",
+  "expect": [
+   "financial analysis",
+   "economic analysis",
+   "without the project",
+   "transfer payments"
+  ],
+  "probe": [],
+  "note": "Staged for the Climate to Capital methods page (Phase 5.5, December 2026). Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "c2c-oecd-blended",
+  "title": "OECD DAC Blended Finance Guidance 2025",
+  "publisher": "OECD",
+  "year": "2025",
+  "url": "https://doi.org/10.1787/e4a13d2c-en",
+  "kind": "multilateral guidance",
+  "expect": [
+   "Blended Finance Guidance",
+   "additionality",
+   "concessional"
+  ],
+  "probe": [],
+  "note": "Staged for the Climate to Capital methods page (Phase 5.5, December 2026). Not published from the inbox."
+ }
+]

@@ -1,0 +1,327 @@
+{
+  "format": "common-shade-climate-to-capital",
+  "version": 1,
+  "id": "market",
+  "mode": "fixture",
+  "title": "Heat-resilient municipal market",
+  "caseId": "market",
+  "currency": "INR",
+  "priceDate": "Constant illustrative prices",
+  "jurisdiction": "Fictional",
+  "boundary": "The city's incremental cash for the market works before budget allocations.",
+  "decision": "Who will pay to keep shade, water and rest points working after the first summer?",
+  "entity": "city",
+  "horizon": null,
+  "inputs": [
+    {
+      "id": "horizon",
+      "label": "Horizon",
+      "unit": "years",
+      "value": 5,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": "Five equal annual periods after year zero."
+    },
+    {
+      "id": "rate",
+      "label": "Discount rate (real)",
+      "unit": "per year",
+      "value": 0.08,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": "An illustrative real rate for the exercise, not a recommended hurdle."
+    },
+    {
+      "id": "stalls",
+      "label": "Occupied stalls",
+      "unit": "stalls",
+      "value": 500,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "capShade",
+      "label": "Shade structures",
+      "unit": "INR at t0",
+      "value": 800000,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "capWater",
+      "label": "Drinking water points",
+      "unit": "INR at t0",
+      "value": 250000,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "capWorks",
+      "label": "Rest points and works",
+      "unit": "INR at t0",
+      "value": 150000,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "opex",
+      "label": "Routine operations, repairs and water",
+      "unit": "INR a year",
+      "value": 180000,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "budget",
+      "label": "Annual operations budget line",
+      "unit": "INR a year",
+      "value": 120000,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "stewardPaid",
+      "label": "Stewardship paid (1) or assumed free (0)",
+      "unit": "switch",
+      "value": 0,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": "The design needs stewards; the base assumes their time is unpaid."
+    },
+    {
+      "id": "stewardCost",
+      "label": "Paid stewardship",
+      "unit": "INR a year",
+      "value": 60000,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "collection",
+      "label": "Share of stalls that pay",
+      "unit": "share",
+      "value": 1,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "months",
+      "label": "Months a year",
+      "unit": "months",
+      "value": 12,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "stewardHours",
+      "label": "Unpaid stewardship hours a day",
+      "unit": "hours",
+      "value": 2,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": "Illustrative: who gives this time is the question."
+    },
+    {
+      "id": "stewardDays",
+      "label": "Trading days a year",
+      "unit": "days",
+      "value": 300,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "stewardPeople",
+      "label": "Vendors who take turns",
+      "unit": "people",
+      "value": 4,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    }
+  ],
+  "items": [
+    {
+      "id": "shade",
+      "label": "Shade structures",
+      "ledger": "city",
+      "kind": "capex",
+      "f": [
+        "capShade"
+      ],
+      "sign": -1,
+      "years": "t0",
+      "unit": ""
+    },
+    {
+      "id": "water",
+      "label": "Drinking water points",
+      "ledger": "city",
+      "kind": "capex",
+      "f": [
+        "capWater"
+      ],
+      "sign": -1,
+      "years": "t0",
+      "unit": ""
+    },
+    {
+      "id": "works",
+      "label": "Rest points and works",
+      "ledger": "city",
+      "kind": "capex",
+      "f": [
+        "capWorks"
+      ],
+      "sign": -1,
+      "years": "t0",
+      "unit": ""
+    },
+    {
+      "id": "ops",
+      "label": "Routine operations, repairs and water",
+      "ledger": "city",
+      "kind": "opex",
+      "f": [
+        "opex"
+      ],
+      "sign": -1,
+      "years": "ops",
+      "unit": ""
+    },
+    {
+      "id": "steward",
+      "label": "Paid stewardship",
+      "ledger": "city",
+      "kind": "opex",
+      "f": [
+        "stewardPaid",
+        "stewardCost"
+      ],
+      "sign": -1,
+      "years": "ops",
+      "unit": ""
+    },
+    {
+      "id": "budgetLine",
+      "label": "Operations budget line",
+      "ledger": "city",
+      "kind": "budget",
+      "f": [
+        "budget"
+      ],
+      "sign": 1,
+      "years": "ops",
+      "unit": ""
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "base",
+      "label": "Base: stewards assumed free",
+      "overrides": {},
+      "rationale": "",
+      "plausibility": "",
+      "actor": "",
+      "timing": "",
+      "response": "",
+      "residual": "",
+      "frozen": true
+    },
+    {
+      "id": "paid",
+      "label": "Paid stewardship",
+      "overrides": {
+        "stewardPaid": 1
+      },
+      "rationale": "The design needs stewards whose time was assumed free.",
+      "plausibility": "",
+      "actor": "",
+      "timing": "",
+      "response": "",
+      "residual": "",
+      "frozen": true
+    },
+    {
+      "id": "collect80",
+      "label": "Paid stewardship, 80% of stalls pay",
+      "overrides": {
+        "stewardPaid": 1,
+        "collection": 0.8
+      },
+      "rationale": "",
+      "plausibility": "",
+      "actor": "",
+      "timing": "",
+      "response": "",
+      "residual": "",
+      "frozen": true
+    }
+  ],
+  "actors": [],
+  "risks": [],
+  "indicators": [],
+  "ai": [],
+  "challenges": [],
+  "sources": [],
+  "uses": [],
+  "schedule": [],
+  "time": [],
+  "memo": {},
+  "revisions": [],
+  "appendix": []
+}

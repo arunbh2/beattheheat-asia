@@ -1,7 +1,7 @@
 ---
 title: "Heat in markets and street vending"
 url: https://beattheheat.asia/market-heat/
-updated: 2026-11-30
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -937,6 +937,10 @@ Found something we missed, or tried one of these measures in a market? [Tell us 
 - [Who could help a household through a hot seasonincome protection when heat stops work](https://beattheheat.asia/social-protection/)
 
 - [Plan a responsethe planning workbook](https://beattheheat.asia/plan/)
+
+A teaching case
+
+Heat-resilient municipal market: Who will pay to keep it working next summer? [Open the case](https://beattheheat.asia/fund/climate-to-capital/cases/market/)
 
 ---
 Human edition: https://beattheheat.asia/market-heat/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

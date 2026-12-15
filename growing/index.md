@@ -5327,7 +5327,7 @@ Steps toward protection this year: [Delhi launches its 2025 Heat Action Plan](ht
 
 - 2026 so far
 
-260 works published, 152 of them with a known month; 1,168 in all by the end of the year. 13 of the verified Indian heat action plans carry this year.
+260 works published, 153 of them with a known month; 1,168 in all by the end of the year. 13 of the verified Indian heat action plans carry this year.
 
 Steps toward protection this year: [Bangkok opens 304 cooling centres](https://beattheheat.asia/atlas/); [The first Global Heat Forum, in Bangkok](https://beattheheat.asia/atlas/).
 

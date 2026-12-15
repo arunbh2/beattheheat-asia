@@ -1,7 +1,7 @@
 ---
 title: "From seed to plate: extreme heat across South and Southeast Asia's food system"
 url: https://beattheheat.asia/understand/food-and-agriculture/
-updated: 2026-12-13
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -259,6 +259,10 @@ Every document behind this page, with its kind. A document is linked once it ope
 - [IRRI Develops Promising Heat-Tolerant Rice Hybrids as El Niño Raises Production Risks](https://www.irri.org/news-and-events/news/irri-develops-promising-heat-tolerant-rice-hybrids-el-nino-raises-production) International Rice Research Institute (IRRI) · 2026 · Official · Opened and checked
 - [Starred Question No. 25: Pending Claims of PMFBY (July 2026)](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS25_tpFUNy.pdf?source=lsapps) Lok Sabha / Ministry of Agriculture & Farmers Welfare, India · 2026 · Official · Opened and checked
 - [Scaling Up Investment in Clean and Efficient Cold-Chain in India (Project Brief)](https://coolcoalition.org/download/file/394b93ab-35d8-4603-a4c8-d7cc461aa870%3Ffilename%3DUNEP-Project%20Brief-29042026%20%282%29.pdf) UNEP Cool Coalition · 2026 · Multilateral or industry · Opened and checked
+
+A teaching case
+
+Solar-powered agricultural cold storage: How will the cold room be paid for? [Open the case](https://beattheheat.asia/fund/climate-to-capital/cases/storage/)
 
 ---
 Human edition: https://beattheheat.asia/understand/food-and-agriculture/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt
