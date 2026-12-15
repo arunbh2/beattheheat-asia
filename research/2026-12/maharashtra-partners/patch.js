@@ -32,7 +32,7 @@ const NEW = [
 
 // the joint work, as the owner described it on 15 December 2026 (README.md); the same words for each city but the partners
 const WORK = (city, partners) => `${partners} are working on extreme heat and water stress in ${city} through community-led, nature-based solutions. The work brings together municipal institutions, local organisations and communities to identify and develop responses suited to the place, such as shaded public spaces, greening and rainwater harvesting, alongside the questions that decide whether a measure lasts: water availability, maintenance, local ownership and the resources needed to keep it working.`;
-const NOTE = "Described to Common Shade in December 2026. A published account of this joint work was not found in the sources read.";
+const NOTE = "A new project, described to Common Shade by the partners in December 2026, so no published account of it is in the sources read yet.";
 const P3 = third => `AIDMI (All India Disaster Mitigation Institute), Practical Action and ${third}`;
 const KV = "Krushi Vikas (Krushi Vikas va Gramin Prashikshan Sanstha)", SSM = "Sanskriti Samvardhan Mandal (SSM)";
 const CITY = {
@@ -61,5 +61,15 @@ for (const [id, c] of Object.entries(CITY)) {
   p.work = Object.assign({ text: WORK(c.name, c.partners), note: NOTE }, trace.length ? { trace } : {});
 }
 if (held.length) console.log("held until the source check confirms them:\n  " + held.join("\n  "));
-if (!DRY) { fs.writeFileSync(core("ORGANISATIONS"), ser(ORGS) + "\n"); fs.writeFileSync(core("CITY_PROFILES"), ser(PROF) + "\n"); }
+// the heat network's side (both deliver work on the ground) and reviewed facets (place from the description's own words)
+const FS = core("ORG_SIDE"), FE = path.join(__dirname, "..", "..", "2026-11", "heat-network", "facets-edits.json");
+const SIDE = JSON.parse(fs.readFileSync(FS, "utf8")), EDIT = JSON.parse(fs.readFileSync(FE, "utf8"));
+const FACET = { krushivikas: { countries: ["IN"], why: "its own site names its head office in Malkapur, Maharashtra" },
+  ssm: { countries: ["IN"], why: "its own site describes it as a Nanded district organisation" } };
+// Practical Action's places, as the owner set them out on 15 December 2026: global work (Asia, Africa, Latin America); in Asia,
+// India, Nepal, Bangladesh, Sri Lanka, Vietnam, Indonesia, the Philippines and Singapore
+EDIT.practicalaction = { countries: ["IN", "NP", "BD", "LK", "VN", "ID", "PH", "SG"], scale: "global",
+  why: "works across Asia, Africa and Latin America; in Asia, in India, Nepal, Bangladesh, Sri Lanka, Vietnam, Indonesia, the Philippines and Singapore, as the owner set out (December 2026)" };
+for (const id of Object.keys(FACET)) if (have.has(id) && ORGS.some(o => o.id === id)) { SIDE[id] = "supply"; EDIT[id] = FACET[id]; }
+if (!DRY) { fs.writeFileSync(core("ORGANISATIONS"), ser(ORGS) + "\n"); fs.writeFileSync(core("CITY_PROFILES"), ser(PROF) + "\n"); fs.writeFileSync(FS, JSON.stringify(SIDE, null, 2) + "\n"); fs.writeFileSync(FE, JSON.stringify(EDIT, null, 1) + "\n"); }
 console.log(`${DRY ? "would write" : "wrote"}: ${Object.keys(CITY).map(id => `${id} (${PROF.find(x => x.id === id).orgs.join(", ")})`).join("; ")}`);

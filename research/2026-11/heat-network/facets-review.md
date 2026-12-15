@@ -269,3 +269,5 @@ Rows where the record's own words did not settle the draft. Decisions go in `fac
 | upaya | Upaya Social Ventures | IN | country | finance | type from its group |
 | path | PATH | IN | country | ngo | type from its group |
 | ibm | IBM | IN | country | ngo | type from its group |
+| krushivikas | Krushi Vikas (Krushi Vikas va Gramin Prashikshan Sanstha) | IN | country | ngo | type from its group |
+| ssm | Sanskriti Samvardhan Mandal (SSM) | - | unstated | ngo | no place named; type from its group |

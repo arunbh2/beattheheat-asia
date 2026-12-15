@@ -29,7 +29,9 @@ Cycle | Why here | One action that breaks it |
 
 ## Already at work here
 
-Not found yet in the heat network's list.
+- All India Disaster Mitigation Institute (AIDMI)
+- Practical Action
+- Sanskriti Samvardhan Mandal (SSM)
 
 Listing does not imply partnership, affiliation or endorsement.
 

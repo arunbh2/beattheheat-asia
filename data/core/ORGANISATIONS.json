@@ -3094,5 +3094,21 @@
     "url": "https://www.ibm.com/responsibility/programs/ibm-impact-accelerator",
     "does": "With C40 Cities, the Global Covenant of Mayors for Climate and Energy and the Group on Earth Observations, built the Heat Insights Tool, a free and publicly available AI platform that helps governments find neighbourhoods with high heat exposure and plan adaptation; IBM's page says it was piloted in India and Brazil.",
     "levers": ["hap"]
+  },
+  {
+    "id": "krushivikas",
+    "role": "ground",
+    "name": "Krushi Vikas (Krushi Vikas va Gramin Prashikshan Sanstha)",
+    "url": "https://www.krushivikas.org/",
+    "does": "A Maharashtra organisation with its head office in Malkapur, Buldhana district. Its own site describes its work as secure water, resilient farms and dignified livelihoods, including renewable energy and nature-based solutions. With AIDMI and Practical Action it works on extreme heat and water stress in Akola and Jalgaon.",
+    "levers": ["greencity","keepgreen","soilwater"]
+  },
+  {
+    "id": "ssm",
+    "role": "ground",
+    "name": "Sanskriti Samvardhan Mandal (SSM)",
+    "url": "https://ssmandal.net/about-us/",
+    "does": "A Nanded district organisation, founded in 1959 to promote education at the grassroots. With AIDMI and Practical Action it works on extreme heat and water stress in Nanded.",
+    "levers": ["greencity","keepgreen"]
   }
 ]

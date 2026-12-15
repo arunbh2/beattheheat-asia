@@ -1,8 +1,8 @@
 {
  "/": {
-  "hash": "f7d391c5d2359b19",
+  "hash": "7ba821f6334a88f1",
   "changed": "2026-12-15",
-  "t": "b5cc3aad541321e3"
+  "t": "709897072f8eba42"
  },
  "/.agents/skills/stick-scene/site/": {
   "hash": "8f7caeca0429bc3f",
@@ -17010,7 +17010,7 @@
   "t": "4d170f49ef602dcf"
  },
  "/actions/": {
-  "hash": "ed9154eaaf58ce70",
+  "hash": "4b81e8ee9c448d80",
   "changed": "2026-12-13",
   "t": "bf2f6071234dcb9f"
  },
@@ -17275,9 +17275,9 @@
   "t": "9b2de936d1231cf2"
  },
  "/cities/akola/": {
-  "hash": "c823700078af4420",
+  "hash": "064a9594ebff6edc",
   "changed": "2026-12-15",
-  "t": "acd543b0617b3427"
+  "t": "53474500eded9b05"
  },
  "/cities/bangkok/": {
   "hash": "0084930836a87d61",
@@ -17385,9 +17385,9 @@
   "t": "d209f4f2423140d3"
  },
  "/cities/jalgaon/": {
-  "hash": "e979005838164152",
+  "hash": "5607e99c75e26104",
   "changed": "2026-12-15",
-  "t": "90a3b8fc8e175cba"
+  "t": "4db31bdcad5aedb3"
  },
  "/cities/kathmandu/": {
   "hash": "7e34ca36b234f160",
@@ -17425,9 +17425,9 @@
   "t": "50d7de6e6b50b1fb"
  },
  "/cities/nanded/": {
-  "hash": "1c8e0fa109bf8b52",
+  "hash": "e2b99e023f8c7967",
   "changed": "2026-12-15",
-  "t": "f1c2a1546d7d80d7"
+  "t": "3a6cca8878b52d6a"
  },
  "/cities/phnompenh/": {
   "hash": "0dcf7453e5fbd8a8",
@@ -17565,14 +17565,14 @@
   "t": "b1b969395a8fe073"
  },
  "/for-ai/": {
-  "hash": "697ebf7bdae1a9f3",
+  "hash": "4d67235864674968",
   "changed": "2026-12-15",
-  "t": "2401fbb67d3a293a"
+  "t": "2822c2b76d38807b"
  },
  "/fund/": {
-  "hash": "229938782fc6e82b",
-  "changed": "2026-12-14",
-  "t": "a7a7eb49cdc56664"
+  "hash": "60f175e7ebfc9150",
+  "changed": "2026-12-15",
+  "t": "0e237b0d15f16b6a"
  },
  "/fund/banks-regulators/": {
   "hash": "a4d7f3b62830400d",
@@ -17595,9 +17595,9 @@
   "t": "e8e5e624dc4ff1aa"
  },
  "/growing/": {
-  "hash": "9b1b5441bfa12dd3",
-  "changed": "2026-12-14",
-  "t": "1479d814199f27cc"
+  "hash": "f55a09e4cee60307",
+  "changed": "2026-12-15",
+  "t": "b847678822828a50"
  },
  "/guide/": {
   "hash": "a25a159b1439020c",
@@ -18658,9 +18658,9 @@
   "t": "a11e352dc5da2317"
  },
  "/heat-network/": {
-  "hash": "39da357f379be940",
-  "changed": "2026-12-13",
-  "t": "526adec552ef2855"
+  "hash": "e79bacb67a06852f",
+  "changed": "2026-12-15",
+  "t": "b2dd3a3ca060f7b2"
  },
  "/heat-risk-assessment/": {
   "hash": "009c6d2c3d434513",
@@ -19513,9 +19513,9 @@
   "t": "7312260592ae2750"
  },
  "/opportunities/": {
-  "hash": "3c980837f75d237e",
-  "changed": "2026-12-14",
-  "t": "bc3556b80203a74d"
+  "hash": "b62e1e10f92ef44c",
+  "changed": "2026-12-15",
+  "t": "63eada16c792503e"
  },
  "/opportunities/car-clasp-associate-india/": {
   "hash": "35271f8c91bd1753",
@@ -19633,9 +19633,9 @@
   "t": "16f81e9a5f94bc26"
  },
  "/opportunities/coverage/": {
-  "hash": "977cdd7dcfd668e1",
-  "changed": "2026-12-14",
-  "t": "441af5778c680173"
+  "hash": "be415f47e377f837",
+  "changed": "2026-12-15",
+  "t": "96ffd5e023aa41fb"
  },
  "/opportunities/opp-apcrda-district-cooling-seed-road-2026/": {
   "hash": "7d54b5864e9d1411",
@@ -19752,9 +19752,9 @@
   "t": "a53b52868e57ec20"
  },
  "/paths/funder/": {
-  "hash": "dfe8193216b394e8",
-  "changed": "2026-12-14",
-  "t": "80cc695beba30bb2"
+  "hash": "ed2dd9f23188d695",
+  "changed": "2026-12-15",
+  "t": "632bfadcd0aa6d9f"
  },
  "/paths/health/": {
   "hash": "7515e4902dde7982",
@@ -20152,9 +20152,9 @@
   "t": "53b7d7245f3177ac"
  },
  "/print/city-akola/": {
-  "hash": "35d2a8464090612f",
+  "hash": "bce359ee9af901ed",
   "changed": "2026-12-15",
-  "t": "5a49cac2de4e29b1"
+  "t": "66f64d00347cd1e5"
  },
  "/print/city-bangkok/": {
   "hash": "e607b75c8c5861d9",
@@ -20222,9 +20222,9 @@
   "t": "5dd357b203c2df24"
  },
  "/print/city-jalgaon/": {
-  "hash": "8c588903fd6cd2e4",
+  "hash": "53f46bc33df7a2bd",
   "changed": "2026-12-15",
-  "t": "41806716b762ec9c"
+  "t": "a2225034a087c6f5"
  },
  "/print/city-kathmandu/": {
   "hash": "dba143b6066a3798",
@@ -20247,9 +20247,9 @@
   "t": "4b9e4edfe5b11196"
  },
  "/print/city-nanded/": {
-  "hash": "b98e6e7e9881d89f",
+  "hash": "8236f1817bf13c6e",
   "changed": "2026-12-15",
-  "t": "687928275575ebed"
+  "t": "46138759435c1d2c"
  },
  "/print/city-phnompenh/": {
   "hash": "40ea699a5f2b273c",
@@ -21352,9 +21352,9 @@
   "t": "fbb847a13d9629ac"
  },
  "/sources/": {
-  "hash": "597240e75b56b386",
-  "changed": "2026-12-14",
-  "t": "d50fc4a79ccef2e2"
+  "hash": "9c860429748fb18c",
+  "changed": "2026-12-15",
+  "t": "a5511f532175f70e"
  },
  "/sources/open-data/": {
   "hash": "b0ca4fd942ac43df",

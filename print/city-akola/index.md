@@ -31,7 +31,9 @@ Cycle | Why here | One action that breaks it |
 
 ## Already at work here
 
-Not found yet in the heat network's list.
+- All India Disaster Mitigation Institute (AIDMI)
+- Practical Action
+- Krushi Vikas (Krushi Vikas va Gramin Prashikshan Sanstha)
 
 Listing does not imply partnership, affiliation or endorsement.
 

@@ -384,4 +384,6 @@
 "socialalpha":{"countries":["IN"],"basis":"text","scale":"country","type":"company","link":"work","year":2026},
 "upaya":{"countries":["IN"],"basis":"text","scale":"country","type":"finance","link":"work","year":2026},
 "path":{"countries":["IN"],"basis":"text","scale":"country","type":"ngo","link":"work"},
-"ibm":{"countries":["IN"],"basis":"text","scale":"country","type":"ngo","link":"work"}}
+"ibm":{"countries":["IN"],"basis":"text","scale":"country","type":"ngo","link":"work"},
+"krushivikas":{"countries":["IN"],"basis":"text","scale":"country","type":"ngo","link":"home"},
+"ssm":{"countries":[],"scale":"unstated","type":"ngo","link":"work"}}

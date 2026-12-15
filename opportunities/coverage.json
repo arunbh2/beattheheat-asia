@@ -1,16 +1,16 @@
 {
  "about": "Coverage of the heat network by the opportunities sweep in the latest review cycle. 'none' means none found in the pages reviewed, not that the organisation has no opportunities anywhere.",
- "cycle": "2026-12-07 to 2026-12-13",
- "from": "2026-12-07",
- "to": "2026-12-13",
- "total": 387,
- "checked": 121,
+ "cycle": "2026-12-09 to 2026-12-15",
+ "from": "2026-12-09",
+ "to": "2026-12-15",
+ "total": 389,
+ "checked": 116,
  "by": {
-  "none": 116,
-  "blocked": 39,
+  "unchecked": 157,
+  "none": 111,
+  "blocked": 36,
   "unavailable": 20,
-  "manual": 62,
-  "unchecked": 145,
+  "manual": 60,
   "found": 4,
   "candidates": 1
  },
@@ -18,15 +18,15 @@
   {
    "id": "ghhin",
    "name": "Global Heat Health Information Network (WHO, WMO and NOAA)",
-   "status": "none",
-   "attempted": "2026-12-07",
+   "status": "unchecked",
+   "attempted": null,
    "last_success": "2026-12-07"
   },
   {
    "id": "ilo",
    "name": "International Labour Organization",
-   "status": "none",
-   "attempted": "2026-12-08",
+   "status": "unchecked",
+   "attempted": null,
    "last_success": "2026-12-08"
   },
   {
@@ -67,15 +67,15 @@
   {
    "id": "seforall",
    "name": "Sustainable Energy for All",
-   "status": "none",
-   "attempted": "2026-12-07",
+   "status": "unchecked",
+   "attempted": null,
    "last_success": "2026-12-07"
   },
   {
    "id": "iea",
    "name": "International Energy Agency",
-   "status": "blocked",
-   "attempted": "2026-12-08",
+   "status": "unchecked",
+   "attempted": null,
    "last_success": null
   },
   {
@@ -116,15 +116,15 @@
   {
    "id": "deped",
    "name": "Department of Education, Philippines",
-   "status": "blocked",
-   "attempted": "2026-12-07",
+   "status": "unchecked",
+   "attempted": null,
    "last_success": null
   },
   {
    "id": "bdrcs",
    "name": "Bangladesh Red Crescent Society",
-   "status": "manual",
-   "attempted": "2026-12-08",
+   "status": "unchecked",
+   "attempted": null,
    "last_success": null
   },
   {
@@ -165,15 +165,15 @@
   {
    "id": "mom",
    "name": "Ministry of Manpower, Singapore",
-   "status": "none",
-   "attempted": "2026-12-07",
+   "status": "unchecked",
+   "attempted": null,
    "last_success": "2026-12-07"
   },
   {
    "id": "ncdc",
    "name": "National Centre for Disease Control, India",
-   "status": "blocked",
-   "attempted": "2026-12-08",
+   "status": "unchecked",
+   "attempted": null,
    "last_success": "2026-11-28"
   },
   {
@@ -214,15 +214,15 @@
   {
    "id": "nushrpc",
    "name": "NUS Heat Resilience & Performance Centre",
-   "status": "manual",
-   "attempted": "2026-12-07",
+   "status": "unchecked",
+   "attempted": null,
    "last_success": null
   },
   {
    "id": "cornellgli",
    "name": "Cornell Global Labor Institute",
-   "status": "none",
-   "attempted": "2026-12-08",
+   "status": "unchecked",
+   "attempted": null,
    "last_success": "2026-12-08"
   },
   {
@@ -263,15 +263,15 @@
   {
    "id": "usyd",
    "name": "Heat and Health Research Centre, University of Sydney",
-   "status": "none",
-   "attempted": "2026-12-07",
+   "status": "unchecked",
+   "attempted": null,
    "last_success": "2026-12-07"
   },
   {
    "id": "salata",
    "name": "Salata Institute, Harvard University",
-   "status": "none",
-   "attempted": "2026-12-08",
+   "status": "unchecked",
+   "attempted": null,
    "last_success": "2026-12-08"
   },
   {
@@ -2723,6 +2723,20 @@
    "status": "none",
    "attempted": "2026-12-10",
    "last_success": "2026-12-10"
+  },
+  {
+   "id": "krushivikas",
+   "name": "Krushi Vikas (Krushi Vikas va Gramin Prashikshan Sanstha)",
+   "status": "none",
+   "attempted": "2026-12-15",
+   "last_success": "2026-12-15"
+  },
+  {
+   "id": "ssm",
+   "name": "Sanskriti Samvardhan Mandal (SSM)",
+   "status": "none",
+   "attempted": "2026-12-15",
+   "last_success": "2026-12-15"
   }
  ]
 }

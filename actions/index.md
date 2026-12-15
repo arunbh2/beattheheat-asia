@@ -174,7 +174,7 @@ Sources: [Hansen et al., chapter 10 in Nature-Based Solutions for Cities, 2023](
 
 - [Climate change increases global risk to urban forests: which city tree species are at risk](https://www.vibrantcitieslab.com/wordpress/wp-content/uploads/2023/08/climate-change-increases-global-risk-to-urban-forests.pdf) Esperon-Rodriguez et al., Nature Climate Change, 2022
 
-[See it on the map](https://beattheheat.asia/story/#break-keepgreen)
+[See it on the map](https://beattheheat.asia/story/#break-keepgreen) · [Who works on this](https://beattheheat.asia/heat-network/?action=keepgreen)
 
 ## Green without pushing people out
 

@@ -12,8 +12,7 @@
 - Websites named by the owner: aidmi.org, practicalaction.org, ssmandal.net/about-us/, krushivikas.org.
 
 **How it reaches the pages.** The joint work is not described on any page read (the four home pages, AIDMI's site search
-for each city): it rests on the owner's statement, and each city page says so in its own words ("Described to Common
-Shade in December 2026. A published account of this joint work was not found in the sources read."). What the pages say
+for each city): it rests on the owner's statement, and each city page says so in its own words ("A new project, described to Common Shade by the partners in December 2026, so no published account of it is in the sources read yet."); the owner confirmed it with the partners. What the pages say
 about each organisation, and the one published trace found (AIDMI's call for quotations for a cool roof at a shelter home
 in Akola, November 2026), rests on pages staged by `stage.js` (batch `2026-12-maharashtra-partners`) and shows only once
 `verify-sources.yml` found every term. `patch.js` writes the records. practicalaction.org refused an automated reader

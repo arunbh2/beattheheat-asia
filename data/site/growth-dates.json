@@ -243,6 +243,15 @@
    "how": "meta"
   },
   {
+   "url": "https://aidmi.org/call-for-quotations-cool-roof-coating-at-shelter-home-akola-maharashtra/",
+   "label": "AIDMI, 2026: Call for Quotations: Cool Roof Coating at Shelter Home, Akola, Maharashtra",
+   "root": "experience",
+   "org": false,
+   "date": "2026",
+   "precision": "year",
+   "how": "label"
+  },
+  {
    "url": "https://aidmi.org/heatwave-preparedness/",
    "label": "All India Disaster Mitigation Institute (AIDMI): heatwave guidelines for schools",
    "root": "practical",
@@ -9213,6 +9222,12 @@
    "how": "label"
   },
   {
+   "url": "https://ssmandal.net/about-us/",
+   "label": "Sanskriti Samvardhan Mandal (SSM)",
+   "root": "institutions",
+   "org": true
+  },
+  {
    "url": "https://startnetwork.org/disaster-risk-financing-pakistan",
    "label": "Start Network: Pakistan DRF design and 2020 learning",
    "root": "financing",
@@ -14200,6 +14215,12 @@
    "date": "2025-07-16",
    "precision": "day",
    "how": "url"
+  },
+  {
+   "url": "https://www.krushivikas.org/",
+   "label": "Krushi Vikas (Krushi Vikas va Gramin Prashikshan Sanstha)",
+   "root": "institutions",
+   "org": true
   },
   {
    "url": "https://www.ksat.com/health/2025/06/07/how-an-innovative-portable-shelter-could-help-indias-outdoor-workers-beat-the-heat/",

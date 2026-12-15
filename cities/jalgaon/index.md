@@ -256,7 +256,14 @@ A failed harvest pushes farmers into debt. Debt leaves less for seed, water and 
 
 ## Already at work here
 
+AIDMI (All India Disaster Mitigation Institute), Practical Action and Krushi Vikas (Krushi Vikas va Gramin Prashikshan Sanstha) are working on extreme heat and water stress in Jalgaon through community-led, nature-based solutions. The work brings together municipal institutions, local organisations and communities to identify and develop responses suited to the place, such as shaded public spaces, greening and rainwater harvesting, alongside the questions that decide whether a measure lasts: water availability, maintenance, local ownership and the resources needed to keep it working.
+
+A new project, described to Common Shade by the partners in December 2026, so no published account of it is in the sources read yet.
+
 - [Mahila Housing Trust](https://citizenmatters.in/new-cool-roof-solutions-heat-in-informal-settlements/): Cools homes in informal settlements with reflective and modular roofs, and runs heat income insurance for women workers.
+- [All India Disaster Mitigation Institute (AIDMI)](https://aidmi.org/key-resources-on-extreme-heat-cooling/): An Ahmedabad-based institute that helps Indian states, districts and cities turn heat warnings into local action. It supports local heat action planning, surveyed 121 street vendors, auto drivers and construction and domestic workers in Lucknow on how heat hits their work, offers Afat Vimo disaster microinsurance to low-income families, and runs a regular southasiadisasters.net series on extreme heat.
+- [Practical Action](https://practicalaction.org/news-stories/zurich-climate-resilience-alliance-to-expand-focus-on-destructive-extreme-heat/): Connects heat risk intelligence, local action, practical technology, institutions and finance, following a Sense → Decide → Act → Sustain logic. In Nepal, Dhangadhi’s heat action plan links temperature, humidity and health data, hotspot mapping and community views to thresholds and set municipal responses. In Bangladesh, heat is being built into early warning and livelihood work. A partner in the Zurich Climate Resilience Alliance.
+- [Krushi Vikas (Krushi Vikas va Gramin Prashikshan Sanstha)](https://www.krushivikas.org/): A Maharashtra organisation with its head office in Malkapur, Buldhana district. Its own site describes its work as secure water, resilient farms and dignified livelihoods, including renewable energy and nature-based solutions. With AIDMI and Practical Action it works on extreme heat and water stress in Akola and Jalgaon.
 
 Listing does not imply partnership, affiliation or endorsement.
 
@@ -362,6 +369,9 @@ Show every source and credit
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
 - [Mahila Housing Trust](https://citizenmatters.in/new-cool-roof-solutions-heat-in-informal-settlements/) citizenmatters.in
+- [All India Disaster Mitigation Institute (AIDMI)](https://aidmi.org/key-resources-on-extreme-heat-cooling/) aidmi.org
+- [Practical Action](https://practicalaction.org/news-stories/zurich-climate-resilience-alliance-to-expand-focus-on-destructive-extreme-heat/) practicalaction.org
+- [Krushi Vikas (Krushi Vikas va Gramin Prashikshan Sanstha)](https://www.krushivikas.org/) krushivikas.org
 - [IJAEES (Peer-Reviewed Field Evaluation), 2024](https://www.extensionjournal.com/article/view/712/7-6-36) extensionjournal.com
 - [Lok Sabha / Ministry of Agriculture &amp; Farmers Welfare, India, 2026](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS25_tpFUNy.pdf?source=lsapps) sansad.in
 - [ca2013.com, 2024](https://ca2013.com/?p=1551) ca2013.com

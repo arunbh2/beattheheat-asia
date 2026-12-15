@@ -54,7 +54,7 @@
  "cept": {"countries":[],"type":"research","scale":"unstated","link":"work","checked":"2026-11-26"},
  "lbnl": {"countries":[],"type":"research","scale":"unstated","link":"work","checked":"2026-11-26"},
  "duke": {"countries":[],"type":"research","scale":"unstated","link":"work","checked":"2026-11-26"},
- "practicalaction": {"countries":["BD","NP"],"basis":"text","type":"ngo","scale":"multi-country","link":"work","checked":"2026-11-26"},
+ "practicalaction": {"countries":["IN","NP","BD","LK","VN","ID","PH","SG"],"basis":"edit","type":"ngo","scale":"global","link":"work","checked":"2026-11-26"},
  "pci": {"countries":[],"type":"ngo","scale":"regional","link":"third","linkStatus":"blocked"},
  "worldbank": {"countries":[],"type":"multilateral","scale":"regional","link":"work","year":2026,"checked":"2026-11-26"},
  "wmo": {"countries":["IN"],"basis":"text","type":"multilateral","scale":"country","link":"work","checked":"2026-11-26"},
@@ -385,5 +385,7 @@
  "socialalpha": {"countries":["IN"],"basis":"edit","type":"company","scale":"country","link":"work","year":2026},
  "upaya": {"countries":["IN"],"basis":"edit","type":"finance","scale":"country","link":"work","year":2026},
  "path": {"countries":["IN"],"basis":"edit","type":"ngo","scale":"country","link":"work"},
- "ibm": {"countries":["IN"],"basis":"edit","type":"ngo","scale":"country","link":"work"}
+ "ibm": {"countries":["IN"],"basis":"edit","type":"ngo","scale":"country","link":"work"},
+ "krushivikas": {"countries":["IN"],"basis":"edit","type":"ngo","scale":"country","link":"home"},
+ "ssm": {"countries":["IN"],"basis":"edit","type":"ngo","scale":"country","link":"work"}
 }
