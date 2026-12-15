@@ -2,6 +2,13 @@
  "note": "Every item that has appeared on /news/. Built by tools/archive-news.js.",
  "news": [
   {
+   "title": "Hot weather persists in Ho Chi Minh City as Xmas around the corner",
+   "url": "https://e.vnexpress.net/news/news/environment/hot-weather-persists-in-ho-chi-minh-city-as-xmas-around-the-corner-5156063.html",
+   "via": "VnExpress International",
+   "date": "2026-12-14T23:15:10Z",
+   "place": "Vietnam"
+  },
+  {
    "title": "Hanoi temperature tops 33 C in the middle of winter as dozens of heat records set nationwide",
    "url": "https://e.vnexpress.net/news/news/environment/hanoi-temperature-tops-33-c-in-the-middle-of-winter-as-dozens-of-heat-records-set-nationwide-5153379.html",
    "via": "VnExpress International",
@@ -243,6 +250,14 @@
    "preprint": false
   },
   {
+   "title": "A city-level predictive model for heat-induced death risk using cumulative heat stress measures and geographic disease mapping.",
+   "url": "https://doi.org/10.1080/09603123.2026.2777924",
+   "journal": "International journal of environmental health research",
+   "date": "2026-12-14",
+   "firstAuthor": "Wekalao J",
+   "preprint": false
+  },
+  {
    "title": "Beetroot ameliorates heat-stress-induced brain dysfunction through an eNOS/NO-dependent mechanism.",
    "url": "https://doi.org/10.1007/s00484-026-03395-y",
    "journal": "International journal of biometeorology",
@@ -304,6 +319,14 @@
    "journal": "Open forum infectious diseases",
    "date": "2026-12-01",
    "firstAuthor": "",
+   "preprint": false
+  },
+  {
+   "title": "Depth, Taxon, Heat Stress, and Habitat Heterogeneity Together Shape Coral Bleaching",
+   "url": "https://europepmc.org/article/PMC/PMC13865857",
+   "journal": "Ecology and evolution",
+   "date": "2026-12-01",
+   "firstAuthor": "MacDonald C",
    "preprint": false
   },
   {
@@ -1636,5 +1659,5 @@
    "issue": "2027-07-28"
   }
  ],
- "updated": "2026-12-14T14:34:09.614Z"
+ "updated": "2026-12-15T14:12:53.500Z"
 }
