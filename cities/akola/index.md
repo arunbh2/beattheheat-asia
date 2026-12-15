@@ -230,6 +230,20 @@ Heat illness floods clinics. Overwhelmed clinics treat people later, and more ca
 
 - [Workers in heat-exposed jobs](https://beattheheat.asia/who-is-at-risk/#workers)
 
+## Already at work here
+
+AIDMI (All India Disaster Mitigation Institute), Practical Action and Krushi Vikas (Krushi Vikas va Gramin Prashikshan Sanstha) are working on extreme heat and water stress in Akola through community-led, nature-based solutions. The work brings together municipal institutions, local organisations and communities to identify and develop responses suited to the place, such as shaded public spaces, greening and rainwater harvesting, alongside the questions that decide whether a measure lasts: water availability, maintenance, local ownership and the resources needed to keep it working.
+
+AIDMI has published a call for quotations to coat the roof of a shelter home in Akola with a heat-reflective cool roof coating, to improve indoor comfort for its residents. Source: [AIDMI, 2026: Call for Quotations: Cool Roof Coating at Shelter Home, Akola, Maharashtra](https://aidmi.org/call-for-quotations-cool-roof-coating-at-shelter-home-akola-maharashtra/)
+
+A new project, described to Common Shade by the partners in December 2026, so no published account of it is in the sources read yet.
+
+- [All India Disaster Mitigation Institute (AIDMI)](https://aidmi.org/key-resources-on-extreme-heat-cooling/): An Ahmedabad-based institute that helps Indian states, districts and cities turn heat warnings into local action. It supports local heat action planning, surveyed 121 street vendors, auto drivers and construction and domestic workers in Lucknow on how heat hits their work, offers Afat Vimo disaster microinsurance to low-income families, and runs a regular southasiadisasters.net series on extreme heat.
+- [Practical Action](https://practicalaction.org/news-stories/zurich-climate-resilience-alliance-to-expand-focus-on-destructive-extreme-heat/): Connects heat risk intelligence, local action, practical technology, institutions and finance, following a Sense → Decide → Act → Sustain logic. In Nepal, Dhangadhi’s heat action plan links temperature, humidity and health data, hotspot mapping and community views to thresholds and set municipal responses. In Bangladesh, heat is being built into early warning and livelihood work. A partner in the Zurich Climate Resilience Alliance.
+- [Krushi Vikas (Krushi Vikas va Gramin Prashikshan Sanstha)](https://www.krushivikas.org/): A Maharashtra organisation with its head office in Malkapur, Buldhana district. Its own site describes its work as secure water, resilient farms and dignified livelihoods, including renewable energy and nature-based solutions. With AIDMI and Practical Action it works on extreme heat and water stress in Akola and Jalgaon.
+
+Listing does not imply partnership, affiliation or endorsement.
+
 ## The national picture
 
 Plans and law, warnings, rules for heat at work, cooling, money and other cities in India: [the India country snapshot](https://beattheheat.asia/countries/india/).
@@ -294,7 +308,6 @@ Gaps in the sources read so far for Akola. Each describes the record, not the ci
 
 - **What a checked study says heat costs here.** No checked estimate found yet for this city.
 - **Heat over time.** No checked station record found yet for this city. The model reconstruction alone leaves out the built-up city, so no trend is shown.
-- **Already at work here.** Not found yet: the heat network lists no organisation whose work is in this city. This describes the list, not the city.
 - **Heat action plans on file.** The [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/) has no verified document for Akola itself yet. It holds 2 state-level plans for Maharashtra, which cover the city: [see the Maharashtra plans](https://beattheheat.asia/resources/heat-action-plans/india/?state=Maharashtra&level=state).
 
 Who is at risk across the region: [who is at risk](https://beattheheat.asia/who-is-at-risk/) · the [heat network](https://beattheheat.asia/heat-network/).
@@ -334,6 +347,10 @@ Show every source and credit
 - [Open the map editor at this city](https://www.openstreetmap.org/edit#map=15/20.7/77) openstreetmap.org
 - [A beginner's guide to mapping (LearnOSM)](https://learnosm.org/en/beginner/) learnosm.org
 - [How to tag a drinking water point](https://wiki.openstreetmap.org/wiki/Tag:amenity%3Ddrinking_water) wiki.openstreetmap.org
+- [AIDMI, 2026: Call for Quotations: Cool Roof Coating at Shelter Home, Akola, Maharashtra](https://aidmi.org/call-for-quotations-cool-roof-coating-at-shelter-home-akola-maharashtra/) aidmi.org
+- [All India Disaster Mitigation Institute (AIDMI)](https://aidmi.org/key-resources-on-extreme-heat-cooling/) aidmi.org
+- [Practical Action](https://practicalaction.org/news-stories/zurich-climate-resilience-alliance-to-expand-focus-on-destructive-extreme-heat/) practicalaction.org
+- [Krushi Vikas (Krushi Vikas va Gramin Prashikshan Sanstha)](https://www.krushivikas.org/) krushivikas.org
 - [IJAEES (Peer-Reviewed Field Evaluation), 2024](https://www.extensionjournal.com/article/view/712/7-6-36) extensionjournal.com
 - [Lok Sabha / Ministry of Agriculture &amp; Farmers Welfare, India, 2026](https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AS25_tpFUNy.pdf?source=lsapps) sansad.in
 - [ca2013.com, 2024](https://ca2013.com/?p=1551) ca2013.com

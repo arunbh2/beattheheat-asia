@@ -2986,7 +2986,7 @@ From interviews with city officials in October and November 2024 and published m
 
 ## Organisations working on extreme heat
 
-387 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
+389 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
 
 Each organisation is marked with its main side in a heat alliance. Demand: Holds the need or the duty to protect people: governments and public agencies, employers, and organisations of the workers and communities affected. Supply: Provides what protection needs: technology, services and delivery on the ground, insurance, lending and grants, research and data. Platform: Connects demand and supply: networks, alliances and conveners, and the bodies that set shared rules or standards for a market. Many play more than one part; this is the main one.
 
@@ -3022,7 +3022,7 @@ Focus is an editorial reading of each listing's own words, matched by keyword an
 
 - Coalition for Disaster Resilient Infrastructure (CDRI) (Supply; UN or multilateral body; India, Nepal; focus: Buildings, cities and cooling): Works on infrastructure that keeps running in heat: a scoping note with Prayas (Energy Group) on extreme heat and India's power sector, a community of practice on heat in public transport, and fellowship projects on older commuters in Jodhpur and on parks and ponds cooling Kathmandu Valley. (https://cdri.world/navigating-the-indian-power-sector-in-the-face-of-extreme-heat-a-scoping-note/)
 
-- Practical Action (Supply; Non-profit organisation; Bangladesh, Nepal; focus: Climate, weather and urban heat, Public health, Policy and governance): Connects heat risk intelligence, local action, practical technology, institutions and finance, following a Sense → Decide → Act → Sustain logic. In Nepal, Dhangadhi’s heat action plan links temperature, humidity and health data, hotspot mapping and community views to thresholds and set municipal responses. In Bangladesh, heat is being built into early warning and livelihood work. A partner in the Zurich Climate Resilience Alliance. (https://practicalaction.org/news-stories/zurich-climate-resilience-alliance-to-expand-focus-on-destructive-extreme-heat/)
+- Practical Action (Supply; Non-profit organisation; India, Nepal, Bangladesh, Sri Lanka, Viet Nam, Indonesia, Philippines, Singapore; focus: Climate, weather and urban heat, Public health, Policy and governance): Connects heat risk intelligence, local action, practical technology, institutions and finance, following a Sense → Decide → Act → Sustain logic. In Nepal, Dhangadhi’s heat action plan links temperature, humidity and health data, hotspot mapping and community views to thresholds and set municipal responses. In Bangladesh, heat is being built into early warning and livelihood work. A partner in the Zurich Climate Resilience Alliance. (https://practicalaction.org/news-stories/zurich-climate-resilience-alliance-to-expand-focus-on-destructive-extreme-heat/)
 
 - People’s Courage International (Supply; Non-profit organisation; Across the region; focus: Work and the body): Works on safe migration and labour protection for migrant workers in South and Southeast Asia. Its Migrants Resilience Collaborative supports more than seven million households. (https://www.weforum.org/organizations/peoples-courage-international/)
 
@@ -3499,6 +3499,10 @@ Focus is an editorial reading of each listing's own words, matched by keyword an
 - Indo-Global Social Service Society (IGSSS) (Supply; Non-profit organisation; India; focus: Buildings, cities and cooling): Fitted thirty Delhi homes with wall panels in a pilot from April 2022 to March 2023. (https://india.mongabay.com/2025/01/when-heat-rises-incomes-fall-for-the-informal-workforce/)
 
 - Shakti Foundation (Supply; Non-profit organisation; Bangladesh): Local partner in Dhaka North City Corporation's Chief Heat Officer initiative (2023). (https://onebillionresilient.org/2023/05/03/bushra-afreen-dhaka-chief-heat-officer/)
+
+- Krushi Vikas (Krushi Vikas va Gramin Prashikshan Sanstha) (Supply; Non-profit organisation; India): A Maharashtra organisation with its head office in Malkapur, Buldhana district. Its own site describes its work as secure water, resilient farms and dignified livelihoods, including renewable energy and nature-based solutions. With AIDMI and Practical Action it works on extreme heat and water stress in Akola and Jalgaon. (https://www.krushivikas.org/)
+
+- Sanskriti Samvardhan Mandal (SSM) (Supply; Non-profit organisation; India): A Nanded district organisation, founded in 1959 to promote education at the grassroots. With AIDMI and Practical Action it works on extreme heat and water stress in Nanded. (https://ssmandal.net/about-us/)
 
 ### Cooling solutions
 
@@ -5772,7 +5776,9 @@ Heat today and the next three days: the page shows estimated heat stress (wbgt) 
 
 Who heat hits hardest: Workers in heat-exposed jobs
 
-Already at work: Not found yet: the heat network lists no organisation whose work is in this city. This describes the list, not the city.
+What partners are doing here: AIDMI (All India Disaster Mitigation Institute), Practical Action and Krushi Vikas (Krushi Vikas va Gramin Prashikshan Sanstha) are working on extreme heat and water stress in Akola through community-led, nature-based solutions. The work brings together municipal institutions, local organisations and communities to identify and develop responses suited to the place, such as shaded public spaces, greening and rainwater harvesting, alongside the questions that decide whether a measure lasts: water availability, maintenance, local ownership and the resources needed to keep it working. AIDMI has published a call for quotations to coat the roof of a shelter home in Akola with a heat-reflective cool roof coating, to improve indoor comfort for its residents. (Source: AIDMI, 2026: Call for Quotations: Cool Roof Coating at Shelter Home, Akola, Maharashtra, https://aidmi.org/call-for-quotations-cool-roof-coating-at-shelter-home-akola-maharashtra/.) A new project, described to Common Shade by the partners in December 2026, so no published account of it is in the sources read yet.
+
+Already at work: All India Disaster Mitigation Institute (AIDMI); Practical Action; Krushi Vikas (Krushi Vikas va Gramin Prashikshan Sanstha)
 
 Page: https://beattheheat.asia/cities/akola/
 
@@ -5884,7 +5890,9 @@ Heat today and the next three days: the page shows estimated heat stress (wbgt) 
 
 Who heat hits hardest: Not found yet in the sources read for this city.
 
-Already at work: Not found yet: the heat network lists no organisation whose work is in this city. This describes the list, not the city.
+What partners are doing here: AIDMI (All India Disaster Mitigation Institute), Practical Action and Sanskriti Samvardhan Mandal (SSM) are working on extreme heat and water stress in Nanded through community-led, nature-based solutions. The work brings together municipal institutions, local organisations and communities to identify and develop responses suited to the place, such as shaded public spaces, greening and rainwater harvesting, alongside the questions that decide whether a measure lasts: water availability, maintenance, local ownership and the resources needed to keep it working. A new project, described to Common Shade by the partners in December 2026, so no published account of it is in the sources read yet.
+
+Already at work: All India Disaster Mitigation Institute (AIDMI); Practical Action; Sanskriti Samvardhan Mandal (SSM)
 
 Page: https://beattheheat.asia/cities/nanded/
 
@@ -6000,7 +6008,9 @@ Heat today and the next three days: the page shows estimated heat stress (wbgt) 
 
 Who heat hits hardest: People in informal settlements
 
-Already at work: Mahila Housing Trust
+What partners are doing here: AIDMI (All India Disaster Mitigation Institute), Practical Action and Krushi Vikas (Krushi Vikas va Gramin Prashikshan Sanstha) are working on extreme heat and water stress in Jalgaon through community-led, nature-based solutions. The work brings together municipal institutions, local organisations and communities to identify and develop responses suited to the place, such as shaded public spaces, greening and rainwater harvesting, alongside the questions that decide whether a measure lasts: water availability, maintenance, local ownership and the resources needed to keep it working. A new project, described to Common Shade by the partners in December 2026, so no published account of it is in the sources read yet.
+
+Already at work: Mahila Housing Trust; All India Disaster Mitigation Institute (AIDMI); Practical Action; Krushi Vikas (Krushi Vikas va Gramin Prashikshan Sanstha)
 
 Page: https://beattheheat.asia/cities/jalgaon/
 
@@ -10977,7 +10987,7 @@ See what we are learning, what is changing, and how it connects to protection fr
 
 ### How the work behind the commons grew
 
-Dated by the publication date of the work Common Shade draws on (1167 of 2000 works dated; 808 have no established date yet, 25 only an "online by" date; 494 links to organisations are counted apart and never dated). Common Shade began gathering this work in October 2026; the dates below are when the work was published, not when it was added.
+Dated by the publication date of the work Common Shade draws on (1168 of 2001 works dated; 808 have no established date yet, 25 only an "online by" date; 496 links to organisations are counted apart and never dated). Common Shade began gathering this work in October 2026; the dates below are when the work was published, not when it was added.
 
 - Before 2024: 482 works. Financing: 81; Institutions and plans: 64; Practical measures: 102; Experience: 25; Evidence: 210.
 
@@ -10985,7 +10995,7 @@ Dated by the publication date of the work Common Shade draws on (1167 of 2000 wo
 
 - 2025: 221 works published (126 with a known month), 908 in all by the end of the period. Financing: 173; Institutions and plans: 117; Practical measures: 193; Experience: 76; Evidence: 349.
 
-- 2026 so far: 259 works published (152 with a known month), 1167 in all by the end of the period. Financing: 230; Institutions and plans: 136; Practical measures: 260; Experience: 110; Evidence: 431.
+- 2026 so far: 260 works published (152 with a known month), 1168 in all by the end of the period. Financing: 230; Institutions and plans: 136; Practical measures: 260; Experience: 111; Evidence: 431.
 
 ### Changes, newest first
 
@@ -12155,7 +12165,7 @@ Find work, research and funding opportunities to help protect people from extrem
 
 https://beattheheat.asia/opportunities/ · feed https://beattheheat.asia/opportunities/feed.xml · data https://beattheheat.asia/opportunities/opportunities.json · coverage https://beattheheat.asia/opportunities/coverage.json
 
-Coverage: checked 121 of 387 heat network organisations in review cycle 2026-12-07 to 2026-12-13. "None found" means none in the pages reviewed, not that the organisation has no opportunities anywhere.
+Coverage: checked 116 of 389 heat network organisations in review cycle 2026-12-09 to 2026-12-15. "None found" means none in the pages reviewed, not that the organisation has no opportunities anywhere.
 
 Open (direct or related heat relevance):
 - APCRDA tender: district cooling system for business entities along Seed Access Road, Amaravati (PPP), Amaravati Capital Region Development Authority (APCRDA) (Tenders and consulting contracts: Contract (procurement, not a grant); Related to heat resilience). Amaravati, Andhra Pradesh, India.. Deadline day; deadline: 15 December 2026 (cut-off time not published). https://beattheheat.asia/opportunities/opp-apcrda-district-cooling-seed-road-2026/

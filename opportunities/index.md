@@ -1,7 +1,7 @@
 ---
 title: "Heat Opportunities"
 url: https://beattheheat.asia/opportunities/
-updated: 2026-12-14
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -13,7 +13,7 @@ Opportunities
 
 Find work, research and funding opportunities to help protect people from extreme heat.
 
-Checked 121 of 387 network organisations in the latest review cycle (7 December 2026 to 13 December 2026). [How complete is this?](https://beattheheat.asia/opportunities/coverage/)
+Checked 116 of 389 network organisations in the latest review cycle (9 December 2026 to 15 December 2026). [How complete is this?](https://beattheheat.asia/opportunities/coverage/)
 
 FundingEligibilityGeographyDeadline
 
@@ -718,7 +718,7 @@ Jobs, individual consultancies, fellowships and research posts for people; grant
 
 [Jobs and consultancies5 current · Paid roles and individual consultancies, each linked to the employer's own listing.](?view=jobs)[For organisations6 current · Grants, research calls, tenders, readiness support, challenges and unpaid calls for contributions, each with what kind of support it offers.](?view=funding)[Fellowships and research7 current · Fellowships, studentships, internships, research posts and research funding calls.](?view=research)
 
-Checked 121 of 387 network organisations in the latest review cycle (7 December 2026 to 13 December 2026). [How complete is this?](https://beattheheat.asia/opportunities/coverage/)
+Checked 116 of 389 network organisations in the latest review cycle (9 December 2026 to 15 December 2026). [How complete is this?](https://beattheheat.asia/opportunities/coverage/)
 
 ## Archive
 

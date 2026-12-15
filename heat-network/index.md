@@ -1,11 +1,11 @@
 ---
 title: "Organisations working on extreme heat | Common Shade"
 url: https://beattheheat.asia/heat-network/
-updated: 2026-12-13
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
-> 387 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
+> 389 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
 
 Who could we work with?
 
@@ -19,7 +19,7 @@ Organisations already at work, by the part they play.
 
 # Organisations working on extreme heat
 
-387 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
+389 organisations across Asia and the world already working on parts of the web of extreme heat. Inclusion describes relevant published work. It does not imply partnership, affiliation or endorsement.
 
 [Open the interactive network](https://beattheheat.asia/story/#network)
 
@@ -77,7 +77,7 @@ Works on: [Cool by design](https://beattheheat.asia/actions/#coolbydesign)
 UN or multilateral bodyIndia, NepalBuildings, cities and cooling
 Works on: [Cool by design](https://beattheheat.asia/actions/#coolbydesign), [Power that doesn’t need water](https://beattheheat.asia/actions/#drypower)
 - [Practical Action](https://practicalaction.org/news-stories/zurich-climate-resilience-alliance-to-expand-focus-on-destructive-extreme-heat/) (Supply): Connects heat risk intelligence, local action, practical technology, institutions and finance, following a Sense → Decide → Act → Sustain logic. In Nepal, Dhangadhi’s heat action plan links temperature, humidity and health data, hotspot mapping and community views to thresholds and set municipal responses. In Bangladesh, heat is being built into early warning and livelihood work. A partner in the Zurich Climate Resilience Alliance.
-Non-profit organisationBangladesh, NepalClimate, weather and urban heatPublic healthPolicy and governance
+Non-profit organisationIndia, Nepal, Bangladesh, Sri Lanka, Viet Nam, Indonesia, Philippines, SingaporeClimate, weather and urban heatPublic healthPolicy and governance
 Works on: [Heat action plans](https://beattheheat.asia/actions/#hap), [Dedicated heat budgets](https://beattheheat.asia/actions/#heatbudget), [Cool by design](https://beattheheat.asia/actions/#coolbydesign), [Green, cool cities](https://beattheheat.asia/actions/#greencity)
 - [People’s Courage International](https://www.weforum.org/organizations/peoples-courage-international/) (Supply): Works on safe migration and labour protection for migrant workers in South and Southeast Asia. Its Migrants Resilience Collaborative supports more than seven million households.
 Non-profit organisationAcross the regionWork and the bodyLink not confirmed: the site turned the check away
@@ -786,6 +786,12 @@ Works on: [Cool, affordable housing](https://beattheheat.asia/actions/#coolhousi
 - [Shakti Foundation](https://onebillionresilient.org/2023/05/03/bushra-afreen-dhaka-chief-heat-officer/) (Supply): Local partner in Dhaka North City Corporation's Chief Heat Officer initiative (2023).
 Non-profit organisationBangladesh
 Works on: [Heat action plans](https://beattheheat.asia/actions/#hap)
+- [Krushi Vikas (Krushi Vikas va Gramin Prashikshan Sanstha)](https://www.krushivikas.org/) (Supply): A Maharashtra organisation with its head office in Malkapur, Buldhana district. Its own site describes its work as secure water, resilient farms and dignified livelihoods, including renewable energy and nature-based solutions. With AIDMI and Practical Action it works on extreme heat and water stress in Akola and Jalgaon.
+Non-profit organisationIndiaLink opens the homepage only
+Works on: [Green, cool cities](https://beattheheat.asia/actions/#greencity), [Keep city trees alive](https://beattheheat.asia/actions/#keepgreen), [Keep water in the soil](https://beattheheat.asia/actions/#soilwater)
+- [Sanskriti Samvardhan Mandal (SSM)](https://ssmandal.net/about-us/) (Supply): A Nanded district organisation, founded in 1959 to promote education at the grassroots. With AIDMI and Practical Action it works on extreme heat and water stress in Nanded.
+Non-profit organisationIndia
+Works on: [Green, cool cities](https://beattheheat.asia/actions/#greencity), [Keep city trees alive](https://beattheheat.asia/actions/#keepgreen)
 
 ## Cooling solutions
 

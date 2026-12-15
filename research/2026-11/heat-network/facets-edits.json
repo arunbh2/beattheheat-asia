@@ -706,5 +706,31 @@
    "TH"
   ],
   "why": "HERA's own programme pages for India, Pakistan and Thailand, checked in wave F"
+ },
+ "krushivikas": {
+  "countries": [
+   "IN"
+  ],
+  "why": "its own site names its head office in Malkapur, Maharashtra"
+ },
+ "ssm": {
+  "countries": [
+   "IN"
+  ],
+  "why": "its own site describes it as a Nanded district organisation"
+ },
+ "practicalaction": {
+  "countries": [
+   "IN",
+   "NP",
+   "BD",
+   "LK",
+   "VN",
+   "ID",
+   "PH",
+   "SG"
+  ],
+  "scale": "global",
+  "why": "works across Asia, Africa and Latin America; in Asia, in India, Nepal, Bangladesh, Sri Lanka, Vietnam, Indonesia, the Philippines and Singapore, as the owner set out (December 2026)"
  }
 }

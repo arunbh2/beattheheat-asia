@@ -1019,9 +1019,22 @@
         }
       }
     ],
-    "orgs": [],
+    "orgs": ["aidmi","practicalaction","krushivikas"],
     "examples": [],
-    "risk": ["workers"]
+    "risk": ["workers"],
+    "work": {
+      "text": "AIDMI (All India Disaster Mitigation Institute), Practical Action and Krushi Vikas (Krushi Vikas va Gramin Prashikshan Sanstha) are working on extreme heat and water stress in Akola through community-led, nature-based solutions. The work brings together municipal institutions, local organisations and communities to identify and develop responses suited to the place, such as shaded public spaces, greening and rainwater harvesting, alongside the questions that decide whether a measure lasts: water availability, maintenance, local ownership and the resources needed to keep it working.",
+      "note": "A new project, described to Common Shade by the partners in December 2026, so no published account of it is in the sources read yet.",
+      "trace": [
+        {
+          "text": "AIDMI has published a call for quotations to coat the roof of a shelter home in Akola with a heat-reflective cool roof coating, to improve indoor comfort for its residents.",
+          "src": {
+            "label": "AIDMI, 2026: Call for Quotations: Cool Roof Coating at Shelter Home, Akola, Maharashtra",
+            "url": "https://aidmi.org/call-for-quotations-cool-roof-coating-at-shelter-home-akola-maharashtra/"
+          }
+        }
+      ]
+    }
   },
   {
     "id": "nanded",
@@ -1059,9 +1072,13 @@
         }
       }
     ],
-    "orgs": [],
+    "orgs": ["aidmi","practicalaction","ssm"],
     "examples": [],
-    "risk": []
+    "risk": [],
+    "work": {
+      "text": "AIDMI (All India Disaster Mitigation Institute), Practical Action and Sanskriti Samvardhan Mandal (SSM) are working on extreme heat and water stress in Nanded through community-led, nature-based solutions. The work brings together municipal institutions, local organisations and communities to identify and develop responses suited to the place, such as shaded public spaces, greening and rainwater harvesting, alongside the questions that decide whether a measure lasts: water availability, maintenance, local ownership and the resources needed to keep it working.",
+      "note": "A new project, described to Common Shade by the partners in December 2026, so no published account of it is in the sources read yet."
+    }
   },
   {
     "id": "jalgaon",
@@ -1099,8 +1116,12 @@
         }
       }
     ],
-    "orgs": ["mht"],
+    "orgs": ["mht","aidmi","practicalaction","krushivikas"],
     "examples": [],
-    "risk": ["settlements"]
+    "risk": ["settlements"],
+    "work": {
+      "text": "AIDMI (All India Disaster Mitigation Institute), Practical Action and Krushi Vikas (Krushi Vikas va Gramin Prashikshan Sanstha) are working on extreme heat and water stress in Jalgaon through community-led, nature-based solutions. The work brings together municipal institutions, local organisations and communities to identify and develop responses suited to the place, such as shaded public spaces, greening and rainwater harvesting, alongside the questions that decide whether a measure lasts: water availability, maintenance, local ownership and the resources needed to keep it working.",
+      "note": "A new project, described to Common Shade by the partners in December 2026, so no published account of it is in the sources read yet."
+    }
   }
 ]

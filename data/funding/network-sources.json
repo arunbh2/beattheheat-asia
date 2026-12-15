@@ -6192,6 +6192,38 @@
    "feed": null,
    "funder_id": null,
    "notes": ""
+  },
+  {
+   "id": "krushivikas",
+   "name": "Krushi Vikas (Krushi Vikas va Gramin Prashikshan Sanstha)",
+   "aliases": [],
+   "domain": "krushivikas.org",
+   "domain_source": "network record's own link",
+   "domain_confirmed": false,
+   "careers": null,
+   "procurement": null,
+   "grants": null,
+   "research": null,
+   "ats": null,
+   "feed": null,
+   "funder_id": null,
+   "notes": ""
+  },
+  {
+   "id": "ssm",
+   "name": "Sanskriti Samvardhan Mandal (SSM)",
+   "aliases": [],
+   "domain": "ssmandal.net",
+   "domain_source": "network record's own link",
+   "domain_confirmed": false,
+   "careers": null,
+   "procurement": null,
+   "grants": null,
+   "research": null,
+   "ats": null,
+   "feed": null,
+   "funder_id": null,
+   "notes": ""
   }
  ]
 }
