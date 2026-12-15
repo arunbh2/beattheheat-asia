@@ -1,7 +1,7 @@
 ---
 title: "White reflective tiles or china-mosaic roof finish"
 url: https://beattheheat.asia/solutions/passive_reflective_roof_tiles/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -108,6 +108,8 @@ Check roof assembly, occupation schedule, sun exposure, humidity, night temperat
 **Uncertain:** Installed lifecycle costs, long-term performance, health and income effects, and locally equitable access require verification.
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_reflective_roof_tiles)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

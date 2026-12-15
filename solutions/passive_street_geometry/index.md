@@ -1,7 +1,7 @@
 ---
 title: "Climate-responsive street orientation and canyon geometry"
 url: https://beattheheat.asia/solutions/passive_street_geometry/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -103,6 +103,8 @@ Transfer mechanism rather than a numerical cooling promise. Check solar geometry
 **Uncertain:** Causal welfare effect of changing geometry and transferable optimal orientation are not established.
 
 Related practical actions: [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_street_geometry)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

@@ -1,7 +1,7 @@
 ---
 title: "Shift sowing dates so the crop's sensitive stage avoids the hottest weeks"
 url: https://beattheheat.asia/solutions/sx_sowing_date_shift/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -76,6 +76,8 @@ Changes when the crop is sown; seed priming changes the seed, and shade nets cha
 - [Modeling impacts of climate-induced yield variability and adaptations on wheat and maize in a sub-tropical monsoon climate - using fuzzy logic ](https://doi.org/10.1038/s41598-025-09820-3) Scientific Reports, 2025
 
 Each line above rests on words the source check found in the source. Area of work: Crops.
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=sx_sowing_date_shift)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

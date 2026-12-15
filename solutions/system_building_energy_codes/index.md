@@ -1,7 +1,7 @@
 ---
 title: "Building energy and environmental sustainability codes"
 url: https://beattheheat.asia/solutions/system_building_energy_codes/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -125,6 +125,8 @@ Transfer institutional functions rather than legal thresholds, finance terms or 
 **Uncertain:** Actual energy savings, indoor exposure outcomes and state-by-state India adoption are not established in this record.
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=system_building_energy_codes)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

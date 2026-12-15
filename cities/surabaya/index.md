@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Surabaya: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/surabaya/
-updated: 2026-12-14
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -189,6 +189,18 @@ Every change is checked before it appears. [What changed this month](https://bea
 ## The national picture
 
 Plans and law, warnings, rules for heat at work, cooling, money and other cities in Indonesia: [the Indonesia country snapshot](https://beattheheat.asia/countries/indonesia/).
+
+## What to check here
+
+### What the map tells us
+
+- Each figure on this page names its level (country, state, district or city) and its date. A city inside a district never takes the district's label. (Common Shade's editorial rule)
+
+### What to check locally
+
+- The plan names a cooling space. Who opens it when the power goes off? (Common Shade's editorial rule)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?place=surabaya)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 

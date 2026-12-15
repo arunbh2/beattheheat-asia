@@ -1,7 +1,7 @@
 ---
 title: "Solar-direct-drive vaccine refrigeration"
 url: https://beattheheat.asia/solutions/active_solar_direct_vaccine_fridge/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -131,6 +131,8 @@ Transfer mechanisms rather than copying equipment sizes, tariffs or reported out
 **Uncertain:** Local installed costs, model-specific refrigerant/consumption, outage autonomy and independent service outcomes are not established by these accounts.
 
 Related practical actions: [Health facilities](https://beattheheat.asia/practical/#practical-clinics)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=active_solar_direct_vaccine_fridge)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

@@ -1,7 +1,7 @@
 ---
 title: "Demand response and scheduled flexible loads to relieve heat-period peaks"
 url: https://beattheheat.asia/solutions/system_demand_flexibility/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -127,6 +127,8 @@ Transfer mechanisms rather than copying equipment sizes, tariffs or reported out
 On the map, it can help break: [The energy–water loop](https://beattheheat.asia/story/#loop-energywater)
 
 Related practical actions: [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Health facilities](https://beattheheat.asia/practical/#practical-clinics)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=system_demand_flexibility)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

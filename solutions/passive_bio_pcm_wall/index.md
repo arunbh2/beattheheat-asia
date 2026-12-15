@@ -1,7 +1,7 @@
 ---
 title: "Bio-based phase-change thermal storage in wall panels (emerging)"
 url: https://beattheheat.asia/solutions/passive_bio_pcm_wall/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -103,6 +103,8 @@ Do not generalise a highland two-day test to humid lowland bedrooms or claim bet
 **Uncertain:** Second deployment location, durability, fire certification, long-duration heatwave benefit and cost are not verified.
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_bio_pcm_wall)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

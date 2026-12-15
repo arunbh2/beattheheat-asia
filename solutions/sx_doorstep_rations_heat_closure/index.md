@@ -1,7 +1,7 @@
 ---
 title: "Doorstep rations when early-childhood centres close for heat"
 url: https://beattheheat.asia/solutions/sx_doorstep_rations_heat_closure/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -74,6 +74,8 @@ Keeps a nutrition service running by moving its delivery when a heat closure sto
 - [Delhi government announces closure of Anganwadis centres till June 30 due to heatwave ](https://www.indiatoday.in/cities/delhi/story/delhi-anganwadi-centre-closed-essential-services-government-2548649-2024-06-04) India Today, 2024
 
 Each line above rests on words the source check found in the source. Area of work: Schools and children.
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=sx_doorstep_rations_heat_closure)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

@@ -1,7 +1,7 @@
 ---
 title: "Resilient power for health-facility cooling and cold-chain loads"
 url: https://beattheheat.asia/solutions/system_health_critical_power/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -127,6 +127,8 @@ Transfer mechanisms rather than copying equipment sizes, tariffs or reported out
 On the map, it can help break: [The overwhelmed-clinic loop](https://beattheheat.asia/story/#loop-clinic)
 
 Related practical actions: [Health facilities](https://beattheheat.asia/practical/#practical-clinics)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=system_health_critical_power)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

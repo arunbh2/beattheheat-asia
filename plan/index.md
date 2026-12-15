@@ -1,7 +1,7 @@
 ---
 title: "Plan a response to extreme heat | Common Shade"
 url: https://beattheheat.asia/plan/
-updated: 2026-12-14
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -91,6 +91,10 @@ A plan holds up when it names the shared arrangement it depends on. Check that y
 **Local practices documented for this topic.** [Lime or alum coating of roofs and floors, and lime plaster](https://beattheheat.asia/living-knowledge/lime-coating/); [Public water points: pots, taps and reservoirs](https://beattheheat.asia/living-knowledge/public-water/); [Village information groups that pass on heat alerts](https://beattheheat.asia/living-knowledge/village-alert-group/); [Chalivendrams: summer drinking-water booths kept by social organisations](https://beattheheat.asia/living-knowledge/chalivendram/); [Light-coloured and lime-washed roofs in Karnataka's and Ahmedabad's heat plans](https://beattheheat.asia/living-knowledge/plan-light-roofs/). Each with its evidence and limits. [Living Knowledge](https://beattheheat.asia/living-knowledge/)
 
 **Find tools for this decision.** Before you name triggers and payers, compare the warning services, assessments and guidance that could inform them, with what each cannot tell you. [Heat Tool Finder](https://beattheheat.asia/heat-tools/?decision=check_warnings,prioritise_places,plan_response)
+
+**What to check here** Prepare a field visit before money is committed: three answers, a first check, a printable sheet and a record of what changed.
+
+[What to check on the ground](https://beattheheat.asia/plan/field-check/)
 
 ---
 Human edition: https://beattheheat.asia/plan/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

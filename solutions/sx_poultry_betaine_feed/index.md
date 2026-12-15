@@ -1,7 +1,7 @@
 ---
 title: "Betaine in the feed of heat-stressed poultry"
 url: https://beattheheat.asia/solutions/sx_poultry_betaine_feed/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -76,6 +76,8 @@ Changes what the birds are fed, not when they are fed or where they stand; the f
 - [Effects of dietary betaine supplementation on the performance, egg quality, hematological parameters, and serum electrolytes of laying hens under heat stress ](https://doi.org/10.5455/javar.2026.m1091) Journal of Advanced Veterinary and Animal Research, 2026
 
 Each line above rests on words the source check found in the source. Area of work: Livestock.
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=sx_poultry_betaine_feed)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

@@ -1,7 +1,7 @@
 ---
 title: "Night flushing / night-purge ventilation"
 url: https://beattheheat.asia/solutions/passive_night_flushing/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -108,6 +108,8 @@ Do not use a universal diurnal threshold as a safety rule. Test local night prof
 On the map, it can help break: [The sleepless-nights loop](https://beattheheat.asia/story/#loop-sleep)
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_night_flushing)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

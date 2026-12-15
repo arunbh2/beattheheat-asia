@@ -1,7 +1,7 @@
 ---
 title: "Bihar: how the hot season has changed"
 url: https://beattheheat.asia/atlas/india/bihar/
-updated: 2026-12-12
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -654,6 +654,18 @@ Meeting both lines is not a measure of risk, need or any government's work, and 
 - [Bihar Heat Action Plan](https://beattheheat.asia/resources/heat-action-plans/india/#IN-BR-STATE-BR-2019) State-wide · state · 2019
 
 From the [India heat action plan archive](https://beattheheat.asia/resources/heat-action-plans/india/), as printed. A plan's presence here says nothing about how it is carried out.
+
+## What to check here
+
+### What the map tells us
+
+- Each figure on this page names its level (country, state, district or city) and its date. A city inside a district never takes the district's label. (Common Shade's editorial rule)
+
+### What to check locally
+
+- The plan names a cooling space. Who opens it when the power goes off? (Common Shade's editorial rule)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?place=state-bihar)
 
 ## How the figures were made
 

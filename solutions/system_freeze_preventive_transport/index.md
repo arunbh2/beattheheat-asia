@@ -1,7 +1,7 @@
 ---
 title: "Validated cold transport: freeze-preventive vaccine carriers"
 url: https://beattheheat.asia/solutions/system_freeze_preventive_transport/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -126,6 +126,8 @@ Transfer mechanisms rather than copying equipment sizes, tariffs or reported out
 **Uncertain:** Other-climate performance, lifetime cost, transport-mode differences and health outcomes are not established by a single regional study.
 
 Related practical actions: [Health facilities](https://beattheheat.asia/practical/#practical-clinics)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=system_freeze_preventive_transport)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

@@ -1,7 +1,7 @@
 ---
 title: "India heat action plan archive"
 url: https://beattheheat.asia/resources/heat-action-plans/india/
-updated: 2026-11-30
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -3352,6 +3352,26 @@ Monitoring and accountability | Explicitp. 32 | Not assessed | Explicitp. 5 | Ex
 - **Monitoring and accountability:** Explicit provision found✓ Mention✓ Concrete action✓ Named responsible body– Resources✓ Monitoringby giving adequate and emergency medical care. This would require continuous planning, coordination, capacity building, monitoring, appraising, and acting in accordance with the laid down procedures along with collaborative efforts … page 33; also mentioned on pages 14, 30, 34, 35, 37, 40
 
 The same records as data: [hap-equity-review.json](https://beattheheat.asia/data/site/hap-equity-review.json). Something wrong? [Corrections](https://beattheheat.asia/corrections/).
+
+## Read one action in a plan
+
+A voluntary guide for reading one named action in a heat action plan at a time. Answers stay in this browser. Every field starts as not assessed.
+
+Field | Default |
+What the plan says | Not assessed |
+Responsible agency | Not assessed |
+Budget | Not assessed |
+Delivery | Not assessed |
+Maintenance | Not assessed |
+Outcome | Not assessed |
+Who it reaches | Not assessed |
+
+- **Not found in the material reviewed:** Describes what was read, not what the city did. A budget not found in the plan is not an unfunded action.
+- **Conflicting:** Two sources disagree; give the reason.
+- **Not applicable:** Give the reason.
+- From a source outside the plan (for example a budget document or an audit), kept apart from the plan's own text.
+
+No action has been reviewed with this guide on Common Shade yet.
 
 ## How it was checked
 

@@ -1,7 +1,7 @@
 ---
 title: "Spectrally engineered daytime radiative-cooling paint (emerging)"
 url: https://beattheheat.asia/solutions/passive_radiative_paint/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -109,6 +109,8 @@ Require hot-humid tests and inhabited-building measurements before copying dry o
 **Uncertain:** Real-house indoor effect, regional availability, lifecycle price and durable climate-specific benefit remain uncertain.
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_radiative_paint)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

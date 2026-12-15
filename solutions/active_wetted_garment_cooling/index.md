@@ -1,7 +1,7 @@
 ---
 title: "Wetted garments or towels, including fan-assisted clothing"
 url: https://beattheheat.asia/solutions/active_wetted_garment_cooling/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -126,6 +126,8 @@ Separate low-energy textile wetting from powered fan support; do not publish a u
 **Uncertain:** Clinical benefit, safe use for all ages/illnesses, humid full-shift benefit and costs are not established.
 
 Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Homes](https://beattheheat.asia/practical/#practical-homes)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=active_wetted_garment_cooling)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

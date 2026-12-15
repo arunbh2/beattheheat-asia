@@ -1,7 +1,7 @@
 ---
 title: "Public air-conditioned cooling centre or shared refuge"
 url: https://beattheheat.asia/solutions/active_public_cooling_centre/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -130,6 +130,8 @@ Transfer the service-design lesson, not Canadian laboratory effect size or Seoul
 On the map, it can help break: [The displacement loop](https://beattheheat.asia/story/#loop-displacement)
 
 Related practical actions: [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=active_public_cooling_centre)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

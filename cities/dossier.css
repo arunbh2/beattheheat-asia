@@ -154,3 +154,10 @@ a.dz-pill::after { content: ""; position: absolute; inset: -6px -4px; }
 .dz-main .br-tablewrap { position: relative; }
 /* Phase 2 page templates: the same 3px ink focus ring as the other template pages. */
 .dz-main :focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+/* What should we check here? (Phase 5.4, tools/build-field-check.js) on city pages */
+.fc-map__cols { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
+.fc-map h3 { font-size: 1.125rem; line-height: 1.15; margin: 0 0 8px; }
+.fc-list { padding-left: 1.15em; line-height: 1.55; margin: 0; }
+.fc-list li { margin-bottom: 8px; }
+.fc-src { font-size: var(--fs-14); color: var(--grey-700); }
+.fc-map__go { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }

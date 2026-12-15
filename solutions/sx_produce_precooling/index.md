@@ -1,7 +1,7 @@
 ---
 title: "Pre-cool fresh produce to remove field heat"
 url: https://beattheheat.asia/solutions/sx_produce_precooling/
-updated: 2026-12-14
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -76,6 +76,8 @@ A rapid cooling step at harvest, before storage; cold rooms and evaporative cham
 - [Influence of different pre-cooling methods on the freshness preservation of bok choi ](https://doi.org/10.1016/j.fochx.2024.101599) Food Chemistry: X, 2024
 
 Each line above rests on words the source check found in the source. Area of work: Food chains and markets.
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=sx_produce_precooling)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

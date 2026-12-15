@@ -79,6 +79,7 @@ const ROUTES = {
 
 // families, in order: the first that matches wins; a second match is reported as an overlap
 const FAMILIES = [
+  { name: "field check", re: /^\/plan\/field-check\/$/, template: "tool", variant: "assessment", status: "planned", builder: "tools/build-field-check.js", first: "main h1" },
   { name: "heat investment assessment", re: /^\/plan\/investment\/(?:[a-z-]+\/){0,2}$/, template: "tool", variant: "assessment", status: "planned", builder: "tools/build-heat-investment.js", first: "main h1" },
   { name: "city dossier", re: /^\/cities\/[a-z]+\/$/, template: "dashboard", variant: "city", status: "migrated", builder: "tools/build-static.js page() + tools/city-dossier.js", first: ".dz-pill" },
   { name: "city ecosystem profile", re: /^\/cities\/[a-z]+\/who-is-doing-what\/$/, template: "editorial", variant: "place", status: "planned", builder: "tools/build-city-ecosystem.js", first: "main h1" },

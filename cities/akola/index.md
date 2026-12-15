@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Akola: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/akola/
-updated: 2026-12-14
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -233,6 +233,20 @@ Heat illness floods clinics. Overwhelmed clinics treat people later, and more ca
 ## The national picture
 
 Plans and law, warnings, rules for heat at work, cooling, money and other cities in India: [the India country snapshot](https://beattheheat.asia/countries/india/).
+
+## What to check here
+
+### What the map tells us
+
+- Each figure on this page names its level (country, state, district or city) and its date. A city inside a district never takes the district's label. (Common Shade's editorial rule)
+
+### What to check locally
+
+- The plan names a cooling space. Who opens it when the power goes off? (Common Shade's editorial rule)
+
+The district panel on this page describes the whole district. The city sits inside it and does not take its figures.
+
+[What to check here](https://beattheheat.asia/plan/field-check/?place=akola)
 
 ## Read on the newest pages
 

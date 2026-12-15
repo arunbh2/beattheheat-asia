@@ -1,7 +1,7 @@
 ---
 title: "Engineered or plastered bamboo wall assembly"
 url: https://beattheheat.asia/solutions/passive_bamboo_wall/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -106,6 +106,8 @@ Use the Indonesian specimen result only to guide assembly testing; winter Chines
 **Uncertain:** Two fully located hot-climate cooling deployments, summer occupied-building performance and lifecycle cost were not verified.
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_bamboo_wall)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

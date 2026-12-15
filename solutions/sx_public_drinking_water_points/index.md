@@ -1,7 +1,7 @@
 ---
 title: "Free public drinking-water points at busy places during heatwaves"
 url: https://beattheheat.asia/solutions/sx_public_drinking_water_points/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -94,6 +94,8 @@ Read from the record’s published wording. “Not assessed” is not a finding 
 - [Water audit of informal settlements in Delhi ](https://www.greenpeace.org/static/planet4-india-stateless/2025/08/18d5d2dd-water-audit-report-1.pdf) Greenpeace India, 2025
 
 Each line above rests on words the source check found in the source. Area of work: Drinking water and sanitation.
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=sx_public_drinking_water_points)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

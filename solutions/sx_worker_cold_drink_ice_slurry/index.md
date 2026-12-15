@@ -1,7 +1,7 @@
 ---
 title: "Ice slurry or cold drinks for workers in the heat"
 url: https://beattheheat.asia/solutions/sx_worker_cold_drink_ice_slurry/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -79,6 +79,8 @@ Cools from inside the body through what is drunk; vests and rest shelters cool t
 - [Limited efficacy of low-volume ice slurry ingestion on physiological heat strain in Japanese outdoor workers during summer ](https://doi.org/10.1080/03014460.2026.2705279) Annals of Human Biology, 2026
 
 Each line above rests on words the source check found in the source. Area of work: Work and workplaces.
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=sx_worker_cold_drink_ice_slurry)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

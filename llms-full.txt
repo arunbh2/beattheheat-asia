@@ -6,7 +6,7 @@ Common Shade is in beta, currently at beattheheat.asia. A group of organisations
 
 Text, data, films and illustrations © Common Shade contributors, shared under Creative Commons Attribution 4.0 (CC BY 4.0, https://creativecommons.org/licenses/by/4.0/): you may copy, adapt and translate them, with credit and a link to beattheheat.asia. Code is under the MIT licence. Linked sources, quotations, and organisations’ names and logos remain their owners’ and are not covered.
 
-Interactive map: https://beattheheat.asia/ · Generated 2026-12-14
+Interactive map: https://beattheheat.asia/ · Generated 2026-12-15
 
 ## The web of extreme heat: every consequence, system by system
 
@@ -13500,6 +13500,66 @@ Where the funding case review comes from: Scope of the first playbook: British I
 Limits: No worked examples, no thresholds, no scores for people or groups, no ranking of solutions, no benefit-cost claim, no bankability rating. A filled worksheet is not a validated one.
 
 
+## What to check on the ground
+
+https://beattheheat.asia/plan/field-check/: There is enough evidence to visit a place. What is still to learn before money is spent there? Prepare a field visit before money is committed: three answers, a first check, a printable sheet and a record of what changed. Your answers stay in this browser. Nothing is sent anywhere. They are kept only while this page is open, unless you press Save on this device; Clear removes them. Do not write names, addresses, health details or contact details: the sheet never asks for them.
+
+Three prompts: 1. Where are you looking? 2. Who is here, and when? 3. What decision are you considering? Decisions: Prioritise a visit; Compare interventions; Review a plan; Prepare a funding discussion.
+
+### School
+
+First check: Walk the occupied rooms during afternoon lessons and note which are hottest, and at what time.
+1. Which occupied rooms are hottest, and at what times? (Why: Common Shade's editorial rule: heat matters where and when people are, so a check starts with occupied rooms and hours, not with the surface a satellite sees.)
+2. Which surfaces, windows, airflow, occupancy or power conditions might explain it? (Why: Common Shade's editorial rule: a question to take to the place. The document it draws on is shown once the source check confirms it.)
+3. Who can confirm the roof can take a measure, and who will maintain it? (Why: Common Shade's editorial rule: a question to take to the place. The document it draws on is shown once the source check confirms it.)
+Gender and inclusion: Who was missing when the options were discussed: pupils, teachers, cleaning and kitchen staff, parents? Could the change add unpaid work for any of them, and how can they turn it down or change it?
+Never on this sheet: A satellite class cannot choose the intervention. The sheet never asks for pupils' names.
+
+### Market
+
+First check: Watch where people load, sell and wait during the hottest trading hours, and who uses the shade that exists.
+1. Where are people loading, selling and waiting at peak hours? (Why: Common Shade's editorial rule: a question to take to the place. The document it draws on is shown once the source check confirms it.)
+2. Who controls shade, water and permission to pause? (Why: Common Shade's editorial rule: a measure people cannot control, afford or keep up is checked before it is costed.)
+3. What income or customer access might a change cost? (Why: Common Shade's editorial rule: a question to take to the place. The document it draws on is shown once the source check confirms it.)
+Gender and inclusion: Who controls the stall, the money and the space: the trader, a family member, a landlord, the market body? Could a change move women vendors to worse spots or add unpaid work, and how can traders turn it down or change it?
+Never on this sheet: Residential population counts miss the people who are at work in the market in the afternoon.
+
+### Clinic
+
+First check: Find out which waiting areas and essential services are exposed during a power cut, and what the fallback is.
+1. Which waiting areas and essential services are exposed during outages? (Why: Common Shade's editorial rule: a service that people need through heat is checked for what happens when the power or water stops.)
+2. What is the fallback, and who is responsible for it? (Why: Common Shade's editorial rule: a service that people need through heat is checked for what happens when the power or water stops.)
+3. Where do records miss people, for example care given privately or outside registries? (Why: Common Shade's editorial rule: a question to take to the place. The document it draws on is shown once the source check confirms it.)
+Gender and inclusion: Who waits longest, and who cannot come back another day: older persons, persons with disabilities, people with young children, people who lose a day's pay? How can patients and staff turn down or change the option?
+Never on this sheet: A facility upgrade is never read as a change in anyone's health. No diagnoses or contact details are recorded.
+
+### Housing
+
+First check: Ask which rooms stay uncomfortable overnight, and keep day and night observations apart.
+1. Which rooms remain uncomfortable overnight? (Why: Common Shade's editorial rule: a question to take to the place. The document it draws on is shown once the source check confirms it.)
+2. What can tenants change without the owner's permission? (Why: Common Shade's editorial rule: a measure people cannot control, afford or keep up is checked before it is costed.)
+3. How do bills, water, care work, privacy and ventilation affect the options? (Why: Common Shade's editorial rule: a measure people cannot control, afford or keep up is checked before it is costed.)
+Gender and inclusion: Who stays home through the hottest hours, and who decides about the room: tenants, owners, women doing care work, older persons? Could the change raise bills or rents, and how can residents turn it down or change it?
+Never on this sheet: One home's observations are never carried to another.
+
+### Agriculture
+
+First check: Name the task, season and hours that drive exposure, and the last moment a forecast could still change the plan.
+1. Which task, season and time window drive exposure? (Why: Common Shade's editorial rule: heat matters where and when people are, so a check starts with occupied rooms and hours, not with the surface a satellite sees.)
+2. Does a forecast arrive before labour, transport or irrigation decisions are locked in? (Why: Common Shade's editorial rule: a forecast helps only if it arrives before the decision it is meant to change.)
+3. Who can change a work schedule without losing earnings, or shifting the burden to women? (Why: Common Shade's editorial rule: a question to take to the place. The document it draws on is shown once the source check confirms it.)
+Gender and inclusion: Who does the hottest tasks, who is paid by the day, and who controls the land, the water and the money? Could a schedule change add unpaid work at home, and how can workers turn it down or change it?
+Never on this sheet: A forecast of the season is not a forecast of a single heatwave.
+
+Six questions carried into the Heat Investment Note: What evidence justifies investigating this place, and who may be missing? What observation would reverse the decision? Who pays for installation, operation and replacement? Who benefits or loses income? What service has to keep working during heat or an outage? What differs from what would have happened anyway? Which result will be checked, by whom, and when?
+
+Findings are your team's own records. They are not independently verified and are never published as evidence. Quantity times rate, with any unit conversion written out. A blank stays open and never counts as zero; currencies and price years are never added together.
+
+Seven measures of heat, side by side: Heat Index (takes in air temperature and relative humidity; used for public heat advisories in several countries; leaves out: calibrated for a lightly active person in shade); Wet-bulb temperature (takes in air temperature and humidity (and air pressure); used for how much cooling sweat can give; leaves out: leaves out sun, wind and work; one figure is not a survival limit); WBGT (takes in natural wet-bulb, globe (sun) and air temperature; used for workplace heat stress standards and sport; leaves out: needs instruments or an approximation; estimates from weather data differ from site readings); UTCI (takes in air temperature, humidity, wind and radiation, with a model of a person; used for outdoor thermal comfort and stress categories; leaves out: a modelled reference person walking outdoors); Land surface temperature (takes in satellite thermal readings of surfaces; used for finding hot surfaces in a city; leaves out: surface, not air; mostly daytime; can mislead about where people feel heat). For a heat warning where you are, follow your national weather service. Common Shade shows official warnings it can read from the WMO register on its open data page; no warning shown is never an all-clear.
+
+Limits: This tool prepares a visit; it does not assess a place, rate a plan, certify anything as safe or replace local knowledge, a clinician or the national weather service. Nothing here is a worked or sample field visit, and the questions are prompts, not a survey instrument. Findings recorded here are the team's own and are never published as evidence.
+
+
 ## Corporate ESG and supply chains: who counts heat?
 https://beattheheat.asia/understand/corporate-esg/
 Companies now report on their environmental, social and governance record to regulators, raters and lenders. Most of that reporting was built to count carbon. Extreme heat asks a different question: how a company's sites, suppliers and workers keep going in the heat that is already here.
@@ -13835,7 +13895,7 @@ The Telangana Climate Atlas, by the Bharti Institute of Public Policy at the Ind
 
 ## Behind the newest pages: reports, laws, policies and briefings
 
-The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 14 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. A document listed here was read for a page; being listed is not an endorsement, and not every claim in it was checked. (https://beattheheat.asia/news/#new-reads)
+The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 15 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. A document listed here was read for a page; being listed is not an endorsement, and not every claim in it was checked. (https://beattheheat.asia/news/#new-reads)
 
 ### Understand
 
@@ -13871,7 +13931,7 @@ Read on: [India's heat, district by district](https://beattheheat.asia/atlas/ind
 
 ### Act
 
-Read on: [Community cooling spaces: a masterclass in cool hours](https://beattheheat.asia/community-cooling-spaces/), [Assess a heat investment](https://beattheheat.asia/plan/investment/), [National heat plan workbook](https://beattheheat.asia/plan/national/)
+Read on: [Community cooling spaces: a masterclass in cool hours](https://beattheheat.asia/community-cooling-spaces/), [What to check on the ground](https://beattheheat.asia/plan/field-check/), [Assess a heat investment](https://beattheheat.asia/plan/investment/), [National heat plan workbook](https://beattheheat.asia/plan/national/)
 
 - [Auditing Delhi's heat action plan: a ground study, part II](https://theleaflet.in/amp/story/governance-and-policy/auditing-delhis-heat-action-plan-a-ground-study-part-ii): Policy, plan or guidance, The Leaflet, 2026
 - [Bangkok cooling centres draw 59,000 visits in two weeks, says BMA](https://www.nationthailand.com/thailand/bangkok/40064738): News or commentary, Nation Thailand, 2026

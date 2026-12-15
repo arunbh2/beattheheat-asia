@@ -1,7 +1,7 @@
 ---
 title: "On-site cold-water immersion for exertional heat stroke"
 url: https://beattheheat.asia/solutions/sx_onsite_cold_water_immersion/
-updated: 2026-12-14
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -89,6 +89,8 @@ Read from the record’s published wording. “Not assessed” is not a finding 
 - [Heat-Related Illness and Heatstroke: A Narrative and Clinical Review for Emergency Clinicians ](https://doi.org/10.7759/cureus.107294) Cureus, 2026
 
 Each line above rests on words the source check found in the source. Area of work: Health services and clinical care.
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=sx_onsite_cold_water_immersion)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

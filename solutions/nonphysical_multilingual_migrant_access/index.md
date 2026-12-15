@@ -1,7 +1,7 @@
 ---
 title: "Multilingual heat information and routes for migrant workers"
 url: https://beattheheat.asia/solutions/nonphysical_multilingual_migrant_access/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -136,6 +136,8 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 On the map, it can help break: [The displacement loop](https://beattheheat.asia/story/#loop-displacement)
 
 Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=nonphysical_multilingual_migrant_access)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

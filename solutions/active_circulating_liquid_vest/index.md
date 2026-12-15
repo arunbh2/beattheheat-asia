@@ -1,7 +1,7 @@
 ---
 title: "Circulating-liquid personal cooling vest"
 url: https://beattheheat.asia/solutions/active_circulating_liquid_vest/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -131,6 +131,8 @@ Protective-suit laboratory evidence cannot establish effectiveness for every inf
 **Uncertain:** Actual pump watts, recharge kWh, field downtime, full lifecycle cost and heat-illness reduction are not verified.
 
 Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=active_circulating_liquid_vest)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

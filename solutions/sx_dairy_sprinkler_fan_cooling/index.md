@@ -1,7 +1,7 @@
 ---
 title: "Sprinklers or soakers with fans for dairy cattle"
 url: https://beattheheat.asia/solutions/sx_dairy_sprinkler_fan_cooling/
-updated: 2026-12-14
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -77,6 +77,8 @@ Shade blocks sun; this adds powered evaporative cooling, with its own water, pow
 - [Estimating the economic impact of cooling systems on milk yield via bayesian hierarchical modeling of observational farm data ](https://doi.org/10.1371/journal.pone.0350503) PLOS ONE, 2026
 
 Each line above rests on words the source check found in the source. Area of work: Livestock.
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=sx_dairy_sprinkler_fan_cooling)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

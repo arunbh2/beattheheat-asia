@@ -1,7 +1,7 @@
 ---
 title: "Mobile shaded rest shelters for agricultural workers"
 url: https://beattheheat.asia/solutions/passive_mobile_farmworker_shade/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -104,6 +104,8 @@ Adapt mobility to work patterns, break access to employment/payment arrangements
 **Uncertain:** The separate causal contribution or price of shade, transfer to smallholder/informal work and chronic-disease prevention remain unestablished.
 
 Related practical actions: [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Before summer: for municipalities](https://beattheheat.asia/practical/#practical-summer)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_mobile_farmworker_shade)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

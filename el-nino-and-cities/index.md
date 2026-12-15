@@ -1,7 +1,7 @@
 ---
 title: "El Niño and India's smaller cities: preparing for summer 2027"
 url: https://beattheheat.asia/el-nino-and-cities/
-updated: 2026-12-12
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -487,6 +487,8 @@ Sources for this section (6)
 The method travels; the warnings do not. Outside India, use your own country's weather service and disaster authority.
 
 See something to correct? [Tell us](https://beattheheat.asia/join/#join-form); corrections are listed on [Corrections](https://beattheheat.asia/corrections/).
+
+Measures [Same afternoon, different work](https://beattheheat.asia/wet-bulb-wall/#same-afternoon): the same weather read for light and heavy work, in shade and sun, and seven measures of heat side by side.
 
 ---
 Human edition: https://beattheheat.asia/el-nino-and-cities/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

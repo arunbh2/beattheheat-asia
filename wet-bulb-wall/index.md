@@ -1,7 +1,7 @@
 ---
 title: "The wet-bulb wall"
 url: https://beattheheat.asia/wet-bulb-wall/
-updated: 2026-12-10
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -147,6 +147,21 @@ Income protection, employer duties and local heat plans decide whether stopping 
 - [Income protection in heatwaves](https://beattheheat.asia/actions/#heatcash)Cash paid when a measured temperature index crosses a threshold set in the contract (a contract term, not a medical danger line), which can help people afford to stop. Triggers need careful design to limit basis risk: heat that hurts people without triggering a payout.**Watch for:** A payout trigger set too high can pay nothing: the first year of a heat insurance scheme for informal women workers in India paid nothing for that reason, until the threshold was redesigned.
 - [Social protection floors](https://beattheheat.asia/actions/#socialprotection)Basic income security that keeps households above the line between one hot season and the next.
 - [Heat action plans](https://beattheheat.asia/actions/#hap)Early warnings, public cooling spaces and outreach to the people most at risk prevent illness before it reaches hospital.**Watch for:** Plans are often sized to the worst heatwave in memory. A 2026 modelling study found that even with low emissions, 6 to 11% of future heatwaves in India and Pakistan, Europe and North Africa could outlast each region’s recent record heatwave; with high emissions, close to 1 in 5 in India and Pakistan.
+
+## Seven measures of heat, side by side
+
+Each answers a different question. The source beside each row is the method's own primary record.
+
+Measure | What it takes in | Used for | What it leaves out | Method record |
+Air temperature | Air temperature in the shade, about 2 m above the ground | Weather records and many heatwave declarations | Leaves out humidity, sun, wind and the work being done | held until the source check confirms it |
+Heat Index | Air temperature and relative humidity | Public heat advisories in several countries | Calibrated for a lightly active person in shade | held until the source check confirms it |
+Wet-bulb temperature | Air temperature and humidity (and air pressure) | How much cooling sweat can give | Leaves out sun, wind and work; one figure is not a survival limit | held until the source check confirms it |
+WBGT | Natural wet-bulb, globe (sun) and air temperature | Workplace heat stress standards and sport | Needs instruments or an approximation; estimates from weather data differ from site readings | International Organization for Standardization, ISO 7243:2017 Ergonomics of the thermal environment: assessment of heat stress using the WBGT index (2017); Australian Bureau of Meteorology, Thermal comfort observations: about the approximation to the WBGT (2010) |
+UTCI | Air temperature, humidity, wind and radiation, with a model of a person | Outdoor thermal comfort and stress categories | A modelled reference person walking outdoors | held until the source check confirms it |
+EHI-N* | Temperature and humidity, with work rate and sun | Research on heat stress in heavy and outdoor work in India | Not yet validated against laboratory or field measurements | held until the source check confirms it |
+Land surface temperature | Satellite thermal readings of surfaces | Finding hot surfaces in a city | Surface, not air; mostly daytime; can mislead about where people feel heat | held until the source check confirms it |
+
+Warnings For a heat warning where you are, follow your national weather service. Common Shade shows official warnings it can read from the WMO register on its open data page; no warning shown is never an all-clear. [Open data](https://beattheheat.asia/sources/open-data/)
 
 ## Evidence and method
 

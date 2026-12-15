@@ -1,7 +1,7 @@
 ---
 title: "Compressed-earth block envelope with designed insulation and heat release"
 url: https://beattheheat.asia/solutions/passive_compressed_earth_envelope/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -104,6 +104,8 @@ Hot-dry African test-building results cannot be transferred unchanged to hot-hum
 **Uncertain:** Two independently identifiable built-location examples and general low-income lifecycle prices were not verified.
 
 Related practical actions: [Homes](https://beattheheat.asia/practical/#practical-homes) · [Outdoor and hot workplaces](https://beattheheat.asia/practical/#practical-work) · [Schools and childcare](https://beattheheat.asia/practical/#practical-schools)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=passive_compressed_earth_envelope)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 

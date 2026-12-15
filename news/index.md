@@ -1,7 +1,7 @@
 ---
 title: "Heat in the news, and new research | Common Shade"
 url: https://beattheheat.asia/news/
-updated: 2026-12-14
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -30,7 +30,7 @@ How the region’s media covers heat, and what it leaves less visible: [How heat
 
 ## Behind the newest pages: reports, laws, policies and briefings
 
-The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 14 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 60 documents in all.
+The documents dated 2025 or later that Common Shade's newest pages read directly, from the pages first published in the week to 15 December 2026. Each one opened when checked, and the words its lines rest on were found there. Grouped by section, newest first, each with the pages that read it. Commitments among them are followed step by step on Signals. 60 documents in all.
 
 **Understand** 27 documents
 
@@ -66,7 +66,7 @@ Read on: [India's heat, district by district](https://beattheheat.asia/atlas/ind
 
 **Act** 33 documents
 
-Read on: [Community cooling spaces: a masterclass in cool hours](https://beattheheat.asia/community-cooling-spaces/) · [Assess a heat investment](https://beattheheat.asia/plan/investment/) · [National heat plan workbook](https://beattheheat.asia/plan/national/)
+Read on: [Community cooling spaces: a masterclass in cool hours](https://beattheheat.asia/community-cooling-spaces/) · [What to check on the ground](https://beattheheat.asia/plan/field-check/) · [Assess a heat investment](https://beattheheat.asia/plan/investment/) · [National heat plan workbook](https://beattheheat.asia/plan/national/)
 
 - [Auditing Delhi's heat action plan: a ground study, part II](https://theleaflet.in/amp/story/governance-and-policy/auditing-delhis-heat-action-plan-a-ground-study-part-ii) Policy, plan or guidance · The Leaflet · 2026
 - [Bangkok cooling centres draw 59,000 visits in two weeks, says BMA](https://www.nationthailand.com/thailand/bangkok/40064738) News or commentary · Nation Thailand · 2026

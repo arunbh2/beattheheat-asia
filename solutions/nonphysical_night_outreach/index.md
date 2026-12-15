@@ -1,7 +1,7 @@
 ---
 title: "Night-time and round-the-clock outreach with heat escalation"
 url: https://beattheheat.asia/solutions/nonphysical_night_outreach/
-updated: 2026-10-01
+updated: 2026-12-15
 licence: CC BY 4.0
 ---
 
@@ -136,6 +136,8 @@ Transfer the function and operating questions, not another jurisdiction’s lega
 On the map, it can help break: [The sleepless-nights loop](https://beattheheat.asia/story/#loop-sleep)
 
 Related practical actions: [Markets and neighbourhoods](https://beattheheat.asia/practical/#practical-neighbourhoods) · [Homes](https://beattheheat.asia/practical/#practical-homes)
+
+[What to check here](https://beattheheat.asia/plan/field-check/?solution=nonphysical_night_outreach)
 
 **How to read this.** A rapid evidence map, not a ranking. The label is the strongest kind of evidence found for this solution, not a score. Not medical, legal or engineering advice.
 
