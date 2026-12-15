@@ -1,0 +1,635 @@
+{
+ "about": "Candidates from the weekly funding and careers harvest (tools/funding-harvest.js). Not published and not evidence. For each: open the link, find the primary page (an aggregator is discovery only), and set decision to 'propose' (stage its facts for the source check), or 'reject' with a reason in 'note'. 'relevance' is a hint from words in the feed. 'status_changes' lists published records whose status the dates now change, for review.",
+ "run": {
+  "date": "2026-12-03",
+  "since": "2026-11-12",
+  "days": 21
+ },
+ "summary": {
+  "added": 18,
+  "changed": 2,
+  "expired": 2,
+  "review_due": 5,
+  "rejected": 780,
+  "rejected_detail": {
+   "off_topic": 567,
+   "old": 208,
+   "known": 5
+  }
+ },
+ "sources": [
+  {
+   "id": "uncareers",
+   "name": "UN Careers job openings (the portal's public data: every active opening, read in pages of 100; the portal's keyword filter matches titles only, so relevance is tested here on title and description)",
+   "status": "OK",
+   "items": 433,
+   "kept": 9
+  },
+  {
+   "id": "wb-procurement",
+   "name": "World Bank procurement notices (public API)",
+   "status": "OK",
+   "items": 211,
+   "kept": 4
+  },
+  {
+   "id": "eu-ft-calls",
+   "name": "EU Funding and Tenders portal search (public SEDIA key)",
+   "status": "OK",
+   "items": 93,
+   "kept": 0
+  },
+  {
+   "id": "reliefweb-jobs",
+   "name": "ReliefWeb jobs (API; needs the approved app name in RELIEFWEB_APPNAME)",
+   "status": "waiting for an approved app name (RELIEFWEB_APPNAME secret not set)",
+   "items": 0
+  },
+  {
+   "id": "ilo-jobs-rss",
+   "name": "ILO jobs (career site RSS)",
+   "status": "OK",
+   "items": 20,
+   "kept": 1
+  },
+  {
+   "id": "unicef-jobs-rss",
+   "name": "UNICEF jobs (RSS)",
+   "status": "OK",
+   "items": 0,
+   "kept": 0
+  },
+  {
+   "id": "nus-jobs-rss",
+   "name": "National University of Singapore jobs (career site RSS, 'heat')",
+   "status": "OK",
+   "items": 15,
+   "kept": 4
+  },
+  {
+   "id": "ilo-jobs-heat-rss",
+   "name": "ILO jobs (career site RSS, 'heat')",
+   "status": "OK",
+   "items": 1,
+   "kept": 0
+  },
+  {
+   "id": "who-jobs-rss",
+   "name": "WHO vacancies (RSS)",
+   "status": "OK",
+   "items": 0,
+   "kept": 0
+  },
+  {
+   "id": "undp-jobs-rss",
+   "name": "UNDP jobs (RSS)",
+   "status": "OK",
+   "items": 0,
+   "kept": 0
+  },
+  {
+   "id": "uncareers-rss",
+   "name": "UN Careers (RSS)",
+   "status": "OK",
+   "items": 0,
+   "kept": 0
+  },
+  {
+   "id": "devnetjobs-rss",
+   "name": "DevNetJobs India (RSS, discovery only)",
+   "status": "OK",
+   "items": 0,
+   "kept": 0
+  },
+  {
+   "id": "iisd-jobs-rss",
+   "name": "IISD community job board (aggregator RSS, discovery only)",
+   "status": "OK",
+   "items": 25,
+   "kept": 0
+  }
+ ],
+ "status_changes": [
+  {
+   "id": "opp-iki-medium-2026",
+   "title": "IKI Medium Grants 2026",
+   "verification": "conflicting",
+   "why": "The IKI page lists Medium Grants 2026 as closed; secondary listings gave a deadline of 12 January 2027. The official page is followed here."
+  },
+  {
+   "id": "opp-apn-2026",
+   "title": "APN calls for proposals 2026: CRRP and CAPaBLE",
+   "was": "open",
+   "now": "closed",
+   "why": "The deadline day has ended everywhere."
+  },
+  {
+   "id": "opp-apn-2026",
+   "title": "APN calls for proposals 2026: CRRP and CAPaBLE",
+   "verification": "unconfirmed",
+   "why": "Some key facts were not found on the official page."
+  },
+  {
+   "id": "opp-he-envhlth-02-2027",
+   "title": "Horizon Europe: integrating climate-related exposures into the human exposome (HORIZON-HLTH-2027-01-ENVHLTH-02)",
+   "verification": "conflicting",
+   "why": "Published deadlines for this topic differ between sources (17 February 2027 and 13 April 2027); check the Funding and Tenders portal."
+  },
+  {
+   "id": "opp-ctcn-ap-2026",
+   "title": "CTCN and Adaptation Fund: Climate Adaptation Innovation in Asia Pacific",
+   "verification": "unconfirmed",
+   "why": "Some key facts were not found on the official page."
+  },
+  {
+   "id": "opp-cwf-2026",
+   "title": "Commonwealth Foundation open grants call 2026 to 2027",
+   "verification": "unconfirmed",
+   "why": "Some key facts were not found on the official page."
+  },
+  {
+   "id": "car-unep-scccs-mel-287469",
+   "title": "Programme support and MEL expert: Sustainable Cooling and Cold Chain Solutions programme",
+   "was": "open",
+   "now": "closed",
+   "why": "The published deadline has passed."
+  }
+ ],
+ "candidates": [
+  {
+   "feed": "careers",
+   "source": "uncareers",
+   "discovery_only": false,
+   "title": "Sri Lanka & Bhutan VSR/VLR and Urban Resilience Regional Consultant",
+   "org": "Economic and Social Commission for Asia and the Pacific",
+   "url": "https://careers.un.org/jobSearchDescription/283160?language=en",
+   "published": "2026-12-02",
+   "deadline_text": "2026-12-10T04:59:59.000Z",
+   "location": "BANGKOK",
+   "relevance": {
+    "strength": "adjacent",
+    "terms": [
+     "urban resilience"
+    ],
+    "asia": true
+   },
+   "summary": "Sri Lanka & Bhutan VSR/VLR and Urban Resilience Regional Consultant. Result of Service Outputs: a. Activity 1: Inception and Programme Preparation (by 21 September 2026) This activity establishes the technical, institutional and operational foundation for implementation of the VNR localization and u",
+   "extra": {
+    "job_id": "283160",
+    "data_url": "https://careers.un.org/api/public/opening/jo/283160/en",
+    "level": "CON",
+    "category": {
+     "code": "CON",
+     "name": "Affiliate Personnel – Consultants/Individual Contractors"
+    }
+   },
+   "decision": "pending"
+  },
+  {
+   "feed": "careers",
+   "source": "uncareers",
+   "discovery_only": false,
+   "title": "Information Management Intern: Data and Artificial intelligence (AI)",
+   "org": "United Nations Office for Disaster Risk Reduction",
+   "url": "https://careers.un.org/jobSearchDescription/289085?language=en",
+   "published": "2026-12-02",
+   "deadline_text": "2026-12-19T04:59:59.000Z",
+   "location": "BANGKOK",
+   "relevance": {
+    "strength": "adjacent",
+    "terms": [
+     "disaster risk"
+    ],
+    "asia": true
+   },
+   "summary": "Information Management Intern: Data and Artificial intelligence (AI). Work Location Bangkok Expected duration 6 months Duties and Responsibilities Created in December 1999, the United Nations Office for Disaster Risk Reduction (UNDRR) is the designated focal point in the United Nations system for th",
+   "extra": {
+    "job_id": "289085",
+    "data_url": "https://careers.un.org/api/public/opening/jo/289085/en",
+    "level": "I-1",
+    "category": {
+     "code": "INT",
+     "name": "Affiliate Personnel – Internships"
+    }
+   },
+   "decision": "pending"
+  },
+  {
+   "feed": "careers",
+   "source": "uncareers",
+   "discovery_only": false,
+   "title": "Information Management Intern: UX Design",
+   "org": "United Nations Office for Disaster Risk Reduction",
+   "url": "https://careers.un.org/jobSearchDescription/289074?language=en",
+   "published": "2026-12-02",
+   "deadline_text": "2026-12-19T04:59:59.000Z",
+   "location": "BANGKOK",
+   "relevance": {
+    "strength": "adjacent",
+    "terms": [
+     "disaster risk"
+    ],
+    "asia": true
+   },
+   "summary": "Information Management Intern: UX Design. Work Location Bangkok Expected duration 6 months Duties and Responsibilities Created in December 1999, the United Nations Office for Disaster Risk Reduction (UNDRR) is the designated focal point in the United Nations system for the coordination of efforts to",
+   "extra": {
+    "job_id": "289074",
+    "data_url": "https://careers.un.org/api/public/opening/jo/289074/en",
+    "level": "I-1",
+    "category": {
+     "code": "INT",
+     "name": "Affiliate Personnel – Internships"
+    }
+   },
+   "decision": "pending"
+  },
+  {
+   "feed": "careers",
+   "source": "uncareers",
+   "discovery_only": false,
+   "title": "Senior Consultant on Probabilistic Rice Loss Modelling for the Philippines",
+   "org": "United Nations Office for Disaster Risk Reduction",
+   "url": "https://careers.un.org/jobSearchDescription/289400?language=en",
+   "published": "2026-12-02",
+   "deadline_text": "2026-12-09T04:59:59.000Z",
+   "location": "BANGKOK",
+   "relevance": {
+    "strength": "adjacent",
+    "terms": [
+     "disaster risk"
+    ],
+    "asia": true
+   },
+   "summary": "Senior Consultant on Probabilistic Rice Loss Modelling for the Philippines. Result of Service The ultimate result of the service is a full set of probabilistic rice loss results for the Philippines, calculated on the full Oasis stochastic event set (10,000-year stochastic catalog), that can be used ",
+   "extra": {
+    "job_id": "289400",
+    "data_url": "https://careers.un.org/api/public/opening/jo/289400/en",
+    "level": "CON",
+    "category": {
+     "code": "CON",
+     "name": "Affiliate Personnel – Consultants/Individual Contractors"
+    }
+   },
+   "decision": "pending"
+  },
+  {
+   "feed": "careers",
+   "source": "uncareers",
+   "discovery_only": false,
+   "title": "Senior Consultant on Rice Damage Functions for the Philippines",
+   "org": "United Nations Office for Disaster Risk Reduction",
+   "url": "https://careers.un.org/jobSearchDescription/289394?language=en",
+   "published": "2026-12-01",
+   "deadline_text": "2026-12-08T04:59:59.000Z",
+   "location": "BANGKOK",
+   "relevance": {
+    "strength": "adjacent",
+    "terms": [
+     "disaster risk"
+    ],
+    "asia": true
+   },
+   "summary": "Senior Consultant on Rice Damage Functions for the Philippines. Result of Service The ultimate result of the service is a documented, calibrated set of rice damage functions for the Philippines that can be used to calculate probabilistic rice losses on the full Oasis stochastic event. Work Location ",
+   "extra": {
+    "job_id": "289394",
+    "data_url": "https://careers.un.org/api/public/opening/jo/289394/en",
+    "level": "CON",
+    "category": {
+     "code": "CON",
+     "name": "Affiliate Personnel – Consultants/Individual Contractors"
+    }
+   },
+   "decision": "pending"
+  },
+  {
+   "feed": "careers",
+   "source": "uncareers",
+   "discovery_only": false,
+   "title": "Energy Efficiency Specialist",
+   "org": "United Nations Environment Programme",
+   "url": "https://careers.un.org/jobSearchDescription/288890?language=en",
+   "published": "2026-11-26",
+   "deadline_text": "2026-12-12T04:59:59.000Z",
+   "location": "PARIS",
+   "relevance": {
+    "strength": "direct",
+    "terms": [
+     "efficient cooling"
+    ],
+    "asia": true
+   },
+   "summary": "Energy Efficiency Specialist. Result of Service • An advanced university degree (Masters or equivalent degree) in energy or environmental policy, energy, environmental or international economics, or a related engineering or science field. • A minimum of 6 years professional experience (may include r",
+   "extra": {
+    "job_id": "288890",
+    "data_url": "https://careers.un.org/api/public/opening/jo/288890/en",
+    "level": "CON",
+    "category": {
+     "code": "CON",
+     "name": "Affiliate Personnel – Consultants/Individual Contractors"
+    }
+   },
+   "decision": "pending"
+  },
+  {
+   "feed": "careers",
+   "source": "uncareers",
+   "discovery_only": false,
+   "title": "Technical Editor",
+   "org": "Economic and Social Commission for Asia and the Pacific",
+   "url": "https://careers.un.org/jobSearchDescription/288711?language=en",
+   "published": "2026-11-25",
+   "deadline_text": "2026-12-04T04:59:59.000Z",
+   "location": "BANGKOK",
+   "relevance": {
+    "strength": "adjacent",
+    "terms": [
+     "disaster risk"
+    ],
+    "asia": true
+   },
+   "summary": "Technical Editor. Result of Service A fully edited, publication-ready manuscript of the Asia-Pacific Disaster Report 2027, including an executive summary, foreword, annexes and associated outreach products, consistent with United Nations editorial standards. Work Location Remotely Expected duration ",
+   "extra": {
+    "job_id": "288711",
+    "data_url": "https://careers.un.org/api/public/opening/jo/288711/en",
+    "level": "CON",
+    "category": {
+     "code": "CON",
+     "name": "Affiliate Personnel – Consultants/Individual Contractors"
+    }
+   },
+   "decision": "pending"
+  },
+  {
+   "feed": "careers",
+   "source": "uncareers",
+   "discovery_only": false,
+   "title": "Project Support on Climate Resilient and Inclusive Social Protection",
+   "org": "Economic and Social Commission for Asia and the Pacific",
+   "url": "https://careers.un.org/jobSearchDescription/288988?language=en",
+   "published": "2026-11-25",
+   "deadline_text": "2026-12-04T04:59:59.000Z",
+   "location": "BANGKOK",
+   "relevance": {
+    "strength": "adjacent",
+    "terms": [
+     "social protection"
+    ],
+    "asia": true
+   },
+   "summary": "Project Support on Climate Resilient and Inclusive Social Protection. Result of Service Under the direct supervision of the project manager and general supervision of the Chief, Sustainable Socioeconomic Transformation Section, the individual contractor will perform the following duties: Coordinate ",
+   "extra": {
+    "job_id": "288988",
+    "data_url": "https://careers.un.org/api/public/opening/jo/288988/en",
+    "level": "CON",
+    "category": {
+     "code": "CON",
+     "name": "Affiliate Personnel – Consultants/Individual Contractors"
+    }
+   },
+   "decision": "pending"
+  },
+  {
+   "feed": "careers",
+   "source": "uncareers",
+   "discovery_only": false,
+   "title": "Intern - Human Rights",
+   "org": "Office of the High Commissioner for Human Rights",
+   "url": "https://careers.un.org/jobSearchDescription/283456?language=en",
+   "published": "2026-08-24",
+   "deadline_text": "2027-08-25T03:59:59.000Z",
+   "location": "BANGKOK",
+   "relevance": {
+    "strength": "adjacent",
+    "terms": [
+     "early warning"
+    ],
+    "asia": true
+   },
+   "summary": "Intern - Human Rights. Work Location In-person in Bangkok office Expected duration This internship is designed to be full-time (6 months) and in-person. Duties and Responsibilities The intern shall support OHCHR in fulfilling its mission: to work for the protection of all human rights for all people",
+   "extra": {
+    "job_id": "283456",
+    "data_url": "https://careers.un.org/api/public/opening/jo/283456/en",
+    "level": "I-1",
+    "category": {
+     "code": "INT",
+     "name": "Affiliate Personnel – Internships"
+    }
+   },
+   "decision": "pending"
+  },
+  {
+   "feed": "procurement",
+   "source": "wb-procurement",
+   "discovery_only": false,
+   "title": "Procurement of Equipment and Material for Public Health lab (Food Testing Lab in DSCC & CCC): Urban Health, Nutrition and Population Project",
+   "org": "Local Government Division",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484368",
+   "published": "2026-11-28",
+   "deadline_text": "2026-12-17T00:00:00Z",
+   "location": "Bangladesh",
+   "relevance": {
+    "strength": "adjacent",
+    "terms": [
+     "public health"
+    ],
+    "asia": true
+   },
+   "summary": "Procurement of Equipment and Material for Public Health lab (Food Testing Lab in DSCC & CCC). Invitation for Bids. Request for Bids. Urban Health, Nutrition and Population Project. Bangladesh. View IFT /PQ / REOI / RFP / PPS Notice Details Ministry : Ministry of Local Government, Rural Development a",
+   "extra": {
+    "notice_type": "Invitation for Bids",
+    "method": "Request for Bids",
+    "project": "P171144"
+   },
+   "decision": "pending"
+  },
+  {
+   "feed": "procurement",
+   "source": "wb-procurement",
+   "discovery_only": false,
+   "title": "Construction of channel No.1 from Hung Hoa 1 retention lake to Hoi Chua pumping station and channel operation and maintenance road system: Nghe An Province's Vinh City Priority Infrastructure and Urban Resilience Development Project",
+   "org": "World Bank-financed project",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484555",
+   "published": "2026-11-30",
+   "deadline_text": "2026-11-30T00:00:00Z",
+   "location": "Viet Nam",
+   "relevance": {
+    "strength": "adjacent",
+    "terms": [
+     "urban resilience"
+    ],
+    "asia": true
+   },
+   "summary": "Construction of channel No.1 from Hung Hoa 1 retention lake to Hoi Chua pumping station and channel operation and maintenance road system. Contract Award. Request for Bids. Nghe An Province's Vinh City Priority Infrastructure and Urban Resilience Development Project. Viet Nam. Contract Award Project",
+   "extra": {
+    "notice_type": "Contract Award",
+    "method": "Request for Bids",
+    "project": "P174157"
+   },
+   "decision": "pending"
+  },
+  {
+   "feed": "procurement",
+   "source": "wb-procurement",
+   "discovery_only": false,
+   "title": "Construction of channel No.2 from Hung Hoa 1 retention lake to Hung Hoa 2 retention lake, connecting channel from Hung Hoa 2 retention lake to Hoi Chua pumping station and channel operation and maintenance road system: Nghe An Province's Vinh City Priority Infrastructure and Urban Resilience Development Project",
+   "org": "World Bank-financed project",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484497",
+   "published": "2026-11-29",
+   "deadline_text": "2026-11-29T00:00:00Z",
+   "location": "Viet Nam",
+   "relevance": {
+    "strength": "adjacent",
+    "terms": [
+     "urban resilience"
+    ],
+    "asia": true
+   },
+   "summary": "Construction of channel No.2 from Hung Hoa 1 retention lake to Hung Hoa 2 retention lake, connecting channel from Hung Hoa 2 retention lake to Hoi Chua pumping station and channel operation and maintenance road system. Contract Award. Request for Bids. Nghe An Province's Vinh City Priority Infrastru",
+   "extra": {
+    "notice_type": "Contract Award",
+    "method": "Request for Bids",
+    "project": "P174157"
+   },
+   "decision": "pending"
+  },
+  {
+   "feed": "procurement",
+   "source": "wb-procurement",
+   "discovery_only": false,
+   "title": "Environmental Junior Specialist 2: Indonesia: National Urban Flood Resilience Project (NUFReP)",
+   "org": "Ministry of National Development Planning / National Development Planning Agency",
+   "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00482535",
+   "published": "2026-11-19",
+   "deadline_text": "2026-12-04T00:00:00Z",
+   "location": "Indonesia",
+   "relevance": {
+    "strength": "adjacent",
+    "terms": [
+     "nature-based solutions"
+    ],
+    "asia": true
+   },
+   "summary": "Environmental Junior Specialist 2. Request for Expression of Interest. Individual Consultant Selection. Indonesia: National Urban Flood Resilience Project (NUFReP). Indonesia. PENGUMUMAN Undangan untuk Memasukkan Pernyataan Berminat (Request for Expressions of Interest) INDIVIDUAL CONSULTANT Republi",
+   "extra": {
+    "notice_type": "Request for Expression of Interest",
+    "method": "Individual Consultant Selection",
+    "project": "P173671"
+   },
+   "decision": "pending"
+  },
+  {
+   "feed": "careers",
+   "source": "ilo-jobs-rss",
+   "discovery_only": false,
+   "title": "Migration and Social Protection Technical Officer (Beirut, LB)",
+   "org": "",
+   "url": "https://jobs.ilo.org/job/Beirut-Migration-and-Social-Protection-Technical-Officer/1461406733/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "published": "2026-11-27",
+   "deadline_text": "not stated in the feed",
+   "location": "not stated",
+   "relevance": {
+    "strength": "adjacent",
+    "terms": [
+     "social protection"
+    ],
+    "asia": true
+   },
+   "summary": "Migration and Social Protection Technical Officer (Beirut, LB). Grade: P3 Vacancy no.: BEY/DC/P/2026/09 Publication date: 27 November 2026 Application deadline (midnight l ocal time): 15 D ec ember 2026 Job ID: 13957 Department: RO-Arab States/DWT-Beirut Organization Unit: RO-Arab States/DWT-Beirut ",
+   "extra": {},
+   "decision": "pending"
+  },
+  {
+   "feed": "careers",
+   "source": "nus-jobs-rss",
+   "discovery_only": false,
+   "title": "Project Officer, Policy & ASEAN Engagement (1-year contract) (YONG LOO LIN SCH OF MEDICINE, Kent Ridge Campus, SG)",
+   "org": "",
+   "url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Project-Officer%2C-Policy-&-ASEAN-Engagement-%281-year-contract%29-Kent/61938444/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "published": "2026-11-30",
+   "deadline_text": "not stated in the feed",
+   "location": "not stated",
+   "relevance": {
+    "strength": "direct",
+    "terms": [
+     "heat health",
+     "heat resilience",
+     "extreme heat",
+     "heat-health"
+    ],
+    "asia": true
+   },
+   "summary": "Project Officer, Policy & ASEAN Engagement (1-year contract) (YONG LOO LIN SCH OF MEDICINE, Kent Ridge Campus, SG). Job Description The Global Heat Health Information Network (GHHIN) Southeast Asia Regional Hub, hosted by the Heat Resilience and Performance Centre (HRPC) at NUS Medicine, brings toge",
+   "extra": {},
+   "decision": "pending"
+  },
+  {
+   "feed": "careers",
+   "source": "nus-jobs-rss",
+   "discovery_only": false,
+   "title": "Assistant Manager, Communications & Engagement (1-year contract) (YONG LOO LIN SCH OF MEDICINE, Kent Ridge Campus, SG)",
+   "org": "",
+   "url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Assistant-Manager%2C-Communications-&-Engagement-%281-year-contract%29-Kent/61938344/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "published": "2026-11-30",
+   "deadline_text": "not stated in the feed",
+   "location": "not stated",
+   "relevance": {
+    "strength": "direct",
+    "terms": [
+     "heat health",
+     "heat resilience",
+     "extreme heat",
+     "heat-health"
+    ],
+    "asia": true
+   },
+   "summary": "Assistant Manager, Communications & Engagement (1-year contract) (YONG LOO LIN SCH OF MEDICINE, Kent Ridge Campus, SG). Job Description The Global Heat Health Information Network (GHHIN) Southeast Asia Regional Hub, hosted by the Heat Resilience and Performance Centre (HRPC) at NUS Medicine, is a re",
+   "extra": {},
+   "decision": "pending"
+  },
+  {
+   "feed": "careers",
+   "source": "nus-jobs-rss",
+   "discovery_only": false,
+   "title": "Research Fellow (Environmental, Energy and Thermal Simulation) (COLLEGE OF DESIGN & ENG, Kent Ridge Campus, SG)",
+   "org": "",
+   "url": "https://careers.nus.edu.sg/NUS/job/COLLEGE-OF-DESIGN-&-ENG-Research-Fellow-%28Environmental%2C-Energy-and-Thermal-Simulation%29-Kent/61760544/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "published": "2026-11-23",
+   "deadline_text": "not stated in the feed",
+   "location": "not stated",
+   "relevance": {
+    "strength": "direct",
+    "terms": [
+     "urban heat",
+     "thermal comfort"
+    ],
+    "asia": false
+   },
+   "summary": "Research Fellow (Environmental, Energy and Thermal Simulation) (COLLEGE OF DESIGN & ENG, Kent Ridge Campus, SG). Job Description CoolNUS-BEAM is a campus-scale living laboratory for urban heat, built around a 40-station weather and microclimate sensor network across the NUS campus. This position dev",
+   "extra": {},
+   "decision": "pending"
+  },
+  {
+   "feed": "careers",
+   "source": "nus-jobs-rss",
+   "discovery_only": false,
+   "title": "Research Assistant (Heat Resilience and Performance Centre) (YONG LOO LIN SCH OF MEDICINE, Kent Ridge Campus, SG)",
+   "org": "",
+   "url": "https://careers.nus.edu.sg/NUS/job/YONG-LOO-LIN-SCH-OF-MEDICINE-Research-Assistant-%28Heat-Resilience-and-Performance-Centre%29-Kent/58192044/?feedId=null&utm_source=J2WRSS&utm_medium=rss&utm_campaign=J2W_RSS",
+   "published": "2026-11-17",
+   "deadline_text": "not stated in the feed",
+   "location": "not stated",
+   "relevance": {
+    "strength": "direct",
+    "terms": [
+     "heat resilience",
+     "extreme heat",
+     "heat health"
+    ],
+    "asia": true
+   },
+   "summary": "Research Assistant (Heat Resilience and Performance Centre) (YONG LOO LIN SCH OF MEDICINE, Kent Ridge Campus, SG). Job Description The National University of Singapore (NUS) invites applications for the role of Research Assistant with the Heat Resilience & Performance Centre (HRPC), Yong Loo Lin Sch",
+   "extra": {},
+   "decision": "pending"
+  }
+ ]
+}
