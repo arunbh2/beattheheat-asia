@@ -1,6 +1,6 @@
 {
  "about": "The current El Niño outlook, shared by the El Niño watch on /signals/, the explainer at /el-nino/, the guide at /el-nino-and-cities/ and the printable briefing (read through tools/enso-outlook.js, which also checks this record and supplies the sentences every page repeats). Each entry keeps the issuer's own issue date, forecast period, geography and index; entries with different indices or baselines are never combined or averaged. Every entry names the claims it rests on in research/2026-11/enso-asia/claims.json or research/2026-11/enso-update/claims.json; the build stops if one has not passed the source check. To update: stage the new bulletin in a batch, run verify-sources.yml and the batch's gate.js, move the superseded entry to 'history', then edit this file. 'checked' is the editorial check date: it appears in source details and metadata only, never as a date the content was added. A failed fetch changes nothing here: the last verified bulletin stays until a newer one is confirmed.",
- "checked": "2026-12-11",
+ "checked": "2026-12-15",
  "status": {
   "label": "El Niño Advisory",
   "means": "NOAA's alert status when El Niño conditions are observed and expected to continue.",
@@ -87,16 +87,16 @@
   {
    "issuer": "NOAA Climate Prediction Center",
    "title": "ENSO: Recent Evolution, Current Status and Predictions (weekly update)",
-   "issued": "2026-11-30",
+   "issued": "2026-12-14",
    "kind": "Observed",
-   "period": "recent weeks to 30 November 2026",
+   "period": "recent weeks to 14 December 2026",
    "geography": "Tropical Pacific",
    "index": "Weekly Niño indices and RONI (weekly values are not three-month indices)",
-   "says": "A weekly monitoring summary between monthly discussions, not a new outlook. It keeps the El Niño Advisory; the latest weekly Niño 3.4 departure is +2.4 °C (a weekly value, not the three-month RONI). Suppressed convection and rainfall has persisted over Indonesia since June 2026.",
+   "says": "A weekly monitoring summary between monthly discussions, not a new outlook. It keeps the El Niño Advisory; the latest weekly Niño 3.4 departure is +2.5 °C (a weekly value, not the three-month RONI). Suppressed convection and rainfall has persisted over Indonesia since June 2026.",
    "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.pdf",
    "claims": [
     "u-noaa-weekly",
-    "d-noaa-weekly-1130",
+    "d-noaa-weekly-1214",
     "u-noaa-indonesia"
    ]
   },
@@ -143,12 +143,13 @@
    "period": "current conditions; El Niño outlook to May 2027",
    "geography": "Pacific and Indian Oceans, read for India",
    "index": "IMD's Climate Forecast System models; Dipole Mode Index",
-   "says": "Very strong El Niño conditions prevail over the Pacific Ocean and, according to IMD's Climate Forecast System models, are likely to persist till May 2027. The Dipole Mode Index has crossed the threshold for a positive Indian Ocean Dipole event, while the models indicate neutral conditions are likely during December 2026.",
+   "says": "Very strong El Niño conditions prevail over the Pacific Ocean and, according to IMD's Climate Forecast System models, are likely to persist till May 2027. The Dipole Mode Index has crossed the threshold for a positive Indian Ocean Dipole event, while the models indicate neutral conditions are likely during December 2026. For India, IMD expects above-normal minimum temperatures over most parts of the country from December 2026 to February 2027, and below-normal cold wave duration over large parts of northwest India.",
    "url": "https://mausam.imd.gov.in/Forecast/marquee_data/Press_release_LRF_DJF_2026-27.pdf",
    "link": "IMD's winter outlook",
    "claims": [
     "d-imd-lrf",
-    "d-imd-iod"
+    "d-imd-iod",
+    "d-imd-winter"
    ]
   },
   {
@@ -224,6 +225,22 @@
  "interpretation": "The odds favour El Niño persisting into the start of the hot season in much of South and Southeast Asia, then easing. That is a reason to get ordinary heat protection working early, in the places where people already spend the hottest hours. It is not a forecast of a heatwave anywhere.",
  "local_uncertainty": "A Pacific probability is not any town's chance of a heatwave, a water shortage or a flood. NOAA's strength odds describe the Pacific index, not the strength of local impacts. Local outcomes depend on the season, geography, other drivers such as the Indian Ocean Dipole, long-term warming and local conditions; national seasonal outlooks and official local warnings carry that detail.",
  "history": [
+  {
+   "issuer": "NOAA Climate Prediction Center",
+   "title": "ENSO: Recent Evolution, Current Status and Predictions (weekly update)",
+   "issued": "2026-11-30",
+   "kind": "Observed",
+   "period": "recent weeks to 30 November 2026",
+   "geography": "Tropical Pacific",
+   "index": "Weekly Niño indices and RONI (weekly values are not three-month indices)",
+   "says": "A weekly monitoring summary between monthly discussions, not a new outlook. It keeps the El Niño Advisory; the latest weekly Niño 3.4 departure is +2.4 °C (a weekly value, not the three-month RONI). Suppressed convection and rainfall has persisted over Indonesia since June 2026. Superseded by the weekly update of 14 December 2026.",
+   "url": "https://www.cpc.ncep.noaa.gov/products/analysis_monitoring/lanina/enso_evolution-status-fcsts-web.pdf",
+   "claims": [
+    "u-noaa-weekly",
+    "d-noaa-weekly-1130",
+    "u-noaa-indonesia"
+   ]
+  },
   {
    "issuer": "NOAA Climate Prediction Center",
    "title": "ENSO Diagnostic Discussion",

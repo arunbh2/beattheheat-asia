@@ -1,8 +1,8 @@
 {
  "/": {
-  "hash": "7e8e76f521a73236",
+  "hash": "f6934d96609129a4",
   "changed": "2026-12-15",
-  "t": "8784dc4224b599f4"
+  "t": "2f348abb540aef59"
  },
  "/.agents/skills/stick-scene/site/": {
   "hash": "8f7caeca0429bc3f",
@@ -17535,9 +17535,9 @@
   "t": "0a9fe975879cfdb5"
  },
  "/el-nino/": {
-  "hash": "4024ce13ec3ae62b",
-  "changed": "2026-12-11",
-  "t": "86eb666ef18d3cb1"
+  "hash": "5b881eaf34bdcb9a",
+  "changed": "2026-12-15",
+  "t": "ed3da2453d016be6"
  },
  "/evidence-map/": {
   "hash": "00ad1de373a5987b",
@@ -17565,9 +17565,9 @@
   "t": "b1b969395a8fe073"
  },
  "/for-ai/": {
-  "hash": "4d67235864674968",
+  "hash": "d705bf7c8686d4f9",
   "changed": "2026-12-15",
-  "t": "2822c2b76d38807b"
+  "t": "21250861a37d10cd"
  },
  "/fund/": {
   "hash": "b5afc78b2de8c7b5",
@@ -17720,7 +17720,7 @@
   "t": "e8e5e624dc4ff1aa"
  },
  "/growing/": {
-  "hash": "a7f044df0eee6cc6",
+  "hash": "843734912de8df54",
   "changed": "2026-12-15",
   "t": "9adaacfcbb8297ce"
  },
@@ -21477,9 +21477,9 @@
   "t": "fbb847a13d9629ac"
  },
  "/sources/": {
-  "hash": "9c860429748fb18c",
+  "hash": "2ede727dbb8f61f8",
   "changed": "2026-12-15",
-  "t": "a5511f532175f70e"
+  "t": "e9b5ff06d871e788"
  },
  "/sources/open-data/": {
   "hash": "b0ca4fd942ac43df",

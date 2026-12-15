@@ -227,3 +227,29 @@ None is presented as a partner, and none turns ENSO odds into a local heatwave f
 **Not rechecked:** the Bureau of Meteorology, ASMC and IMD entries keep their November dates; no newer bulletin from them was read for this update.
 
 **How the pages show it:** the status panel, phase and strength sentences, the historic-event sentence and "What changed?" come from `facts()`; the cities guide's WMO line reads the record's WMO entry. No date of this check is shown on the pages; bulletin issue dates are.
+
+
+## Update of 15 December 2026
+
+**Why:** a press report of IMD's briefing on 15 December 2026 (Deccan Herald, shared by the owner) prompted a look for newer bulletins. Every El Niño page reads the one record, so all of them move together.
+
+**Sources checked (15 December 2026):**
+
+| Source | What it says | Status |
+|---|---|---|
+| NOAA CPC, weekly ENSO update, 14 December 2026 | El Niño Advisory kept; latest weekly Niño 3.4 departure +2.5 °C (a weekly value, not the three-month RONI); suppressed convection over Indonesia continues | Confirmed (`d-noaa-weekly-1214`, `u-noaa-weekly`, `u-noaa-indonesia`) |
+| IMD, winter outlook press release (December 2026 to February 2027), read again | Above-normal minimum temperatures likely over most parts of the country; below-normal cold wave duration over large parts of northwest India | Confirmed (`d-imd-winter`) |
+| ETV Bharat, report of IMD's briefing on 15 December 2026 (secondary) | IMD put the Niño-region anomaly at 2.46 °C for August to October 2026, above 1997's 2.04 °C; El Niño does not guarantee a poor monsoon (7 of 17 El Niño years since 1951 deficient) | Confirmed as a press report (`d-press-1215`); held off the pages |
+| Deccan Herald, report of the same briefing | The same briefing | Not checked: the site refuses automated readers |
+
+**Moved to history:** NOAA's weekly update of 30 November 2026.
+
+**Left out:**
+- Everything from the press reports, including the 2.46 °C comparison with 1997 and the monsoon record since 1951: the record carries issuers' own words, and IMD's own text for these was not found (as with the press reports of 30 November).
+- The wheat sowing figures in the reports: no ministry release holding them was read.
+- Personal names in the reports, and their superlatives ("strongest since 1950").
+- Monsoon 2027 expectations: no IMD forecast for the 2027 monsoon has been issued.
+
+**Not rechecked or unchanged:** IMD's ENSO and IOD bulletin online is still the October 2026 edition; ASMC's status page is still dated 20 November 2026; the Bureau of Meteorology refused the reader. Their entries keep their dates.
+
+**How the pages show it:** the weekly line in the outlook table and llms-full.txt, and IMD's winter outlook line, read from the record. No date of this check is shown on the pages.
