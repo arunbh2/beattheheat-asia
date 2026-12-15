@@ -1,0 +1,76 @@
+[
+ {
+  "type": "source",
+  "id": "mp-aidmi-akola-roof",
+  "title": "Call for Quotations: Cool Roof Coating at Shelter Home, Akola, Maharashtra",
+  "publisher": "All India Disaster Mitigation Institute (AIDMI)",
+  "year": 2026,
+  "date": "2026-11-03",
+  "url": "https://aidmi.org/call-for-quotations-cool-roof-coating-at-shelter-home-akola-maharashtra/",
+  "kind": "Call for quotations",
+  "expect": [
+   "Cool Roof Coating at Shelter Home, Akola, Maharashtra",
+   "heat-reflective cool roof coating",
+   "improve indoor thermal comfort for shelter residents"
+  ],
+  "note": "Staged to check that the page opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "mp-aidmi",
+  "title": "The All India Disaster Mitigation Institute",
+  "publisher": "All India Disaster Mitigation Institute (AIDMI)",
+  "year": 2026,
+  "url": "https://aidmi.org/",
+  "kind": "Organisation website",
+  "expect": [
+   "All India Disaster Mitigation Institute",
+   "Extreme Heat"
+  ],
+  "note": "Staged to check that the page opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "mp-krushivikas",
+  "title": "Krushi Vikas: Secure water. Resilient farms. Dignified livelihoods.",
+  "publisher": "Krushi Vikas va Gramin Prashikshan Sanstha",
+  "year": 2026,
+  "url": "https://www.krushivikas.org/",
+  "kind": "Organisation website",
+  "expect": [
+   "Secure water. Resilient farms. Dignified livelihoods.",
+   "Nature-based Solutions",
+   "Malkapur"
+  ],
+  "note": "Staged to check that the page opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "mp-ssm",
+  "title": "About us",
+  "publisher": "Sanskriti Samvardhan Mandal",
+  "year": 2026,
+  "url": "https://ssmandal.net/about-us/",
+  "kind": "Organisation website",
+  "expect": [
+   "Sanskriti Samvardhan Mandal",
+   "Nanded",
+   "1959",
+   "to promote education at grass root level"
+  ],
+  "note": "Staged to check that the page opens and holds these terms before the site uses it. Not published from the inbox."
+ },
+ {
+  "type": "source",
+  "id": "mp-practicalaction",
+  "title": "Practical Action",
+  "publisher": "Practical Action",
+  "year": 2026,
+  "url": "https://practicalaction.org/",
+  "kind": "Organisation website",
+  "expect": [
+   "Practical Action"
+  ],
+  "note": "Staged to check that the page opens and holds these terms before the site uses it. Not published from the inbox."
+ }
+]
