@@ -29,7 +29,7 @@ Educational pilot. No independent professional review has taken place yet. Educa
 
 ### Sources read for the conventions
 
-- **Guidelines for the Economic Analysis of Projects**, Asian Development Bank (2017). Used for: Separating financial and economic analysis, and comparing the situation with and without the project. Not yet checked against the original; read as a pointer only.
+- **Guidelines for the Economic Analysis of Projects**, Asian Development Bank (2017). Used for: Separating financial and economic analysis, and comparing the situation with and without the project. Checked against the original.
 - **OECD DAC Blended Finance Guidance 2025**, OECD (2025). Used for: Additionality, minimum concessionality and the questions asked of blended support. Not yet checked against the original; read as a pointer only.
 
 Limits

@@ -23,7 +23,7 @@ read it first after a context break. Status words: done, in progress, pending, p
 | Facilitator and programme packs, rubric (5.5H) | done: prebuilt downloads, byte-equal to a fresh build | `fund/climate-to-capital/downloads/` |
 | Integration (Fund, investment review, sitemap, search, llms) | done | `tools/build-pages.js`, `build-static.js`, `page-templates.js`, `data/site/nav.json`, `share.json` |
 | Weight | the workspace loads case words, review rules and the committee, AI and memo panels only when needed (budget 160 KB) | `c2c.js` (`needCase`, `needReview`) |
-| Method sources (ADB, OECD) batch `2026-12-climate-to-capital` | staged; the source check on GitHub is pending | `research/2026-12/climate-to-capital/stage.js` |
+| Method sources (ADB, OECD) batch `2026-12-climate-to-capital` | ADB passed (all four terms found); the OECD DOI page refused the checker (BLOCKED), so it stays pending and held | `research/2026-12/climate-to-capital/stage.js` |
 | Human validation pack | the independent professional review is pending human review; the pilot label stays on every page | |
 
 ## Failures and fixes
