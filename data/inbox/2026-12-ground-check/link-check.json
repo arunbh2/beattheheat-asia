@@ -1,0 +1,670 @@
+{
+ "_terms": {
+  "https://www.ceew.in/sites/default/files/ceew-madrehow-extreme-heat-is-impacting-india-final-web-file.pdf": {
+   "covers 734 districts across all Indian states": true,
+   "based on 35 indicators": true,
+   "IMDAA provides data at a spatial resolution of 12 km": true,
+   "417 out of 734 Indian districts": true,
+   "This does not indicate that these districts are free of heat risk": true,
+   "will be validated through further ground-truthing": true,
+   "We reviewed 15 publicly available state and UT-level heat action plans": true,
+   "only 2 had undertaken heat risk and vulnerability assessments": true,
+   "Utilise the state disaster mitigation fund (SDMF) for heat risk reduction": true
+  },
+  "https://iecc.gspp.berkeley.edu/wp-content/uploads/2026/09/IECC-CHAITRA-Report-SEP-26-web-FINAL.pdf": {
+   "not a ward priority ranking": true,
+   "ranks low on population exposure or vulnerability": true,
+   "50% rooftop assumption": true,
+   "the ward level average": true,
+   "Ground-truthing is still needed to ensure there is land available for tree plantation": true,
+   "will have WorldPop values that undercount the population present during peak heat hours": true,
+   "Ward-level aggregation smooths intra-ward variation": true,
+   "India’s principal framework for urban heat preparedness": true
+  },
+  "https://iecc.gspp.berkeley.edu/wp-content/uploads/2026/09/IECC-EHI-N-Tech-ReportSEP26-Web.pdf": {
+   "correspond to Zone 4 at MET 3, Zone 5 at MET 6, and Zone 6 at MET 6*": true,
+   "83% of the country reached conditions where heavy outdoor work could drive core temperature up uncompensably": true,
+   "only 25% of India met the IMD": true,
+   "have not yet been validated against laboratory or field measurements": true,
+   "EHI-N* is freely available through the SHRAM dashboard": true,
+   "The NOAA Heat Index reports 38°C (Extreme Caution)": true,
+   "Many assume sedentary to light activity, shaded conditions, and light clothing": true
+  },
+  "https://api.crossref.org/works/10.1088/2752-5309/ae4b60": {
+   "associated with 18% higher odds for stroke (AOR, 1.18; 95% CI, 1.02": true,
+   "self-reported stroke prevalence": true,
+   "were not confirmed clinically": false,
+   "leaving the possibility of residual confounding": false
+  },
+  "https://clje.law.harvard.edu/app/uploads/2026/04/April-2026-Critical-Perspectives-on-Extreme-Heat-in-India_web.pdf": {
+   "too hot for whom": true,
+   "falling short in the implementation of long-term structural changes": true,
+   "heat plans are written to be comprehensive rather than implementable": true,
+   "what authority is the coordinating institution vested with": true,
+   "predominantly depict daytime land surface temperatures": true,
+   "constitute only a small portion of a building": true,
+   "must decide whether to stop working on a given day before knowing whether the payout conditions will be met": true,
+   "While the closest weather station may record 45°C": true,
+   "What level and duration of heat should trigger protections in various informal workplaces": true,
+   "Current thresholds for declaring heat waves in India are environmental, not epidemiological": true,
+   "nearly two-thirds of all inpatient care": true,
+   "The mitigation window remains underused": true,
+   "long-range forecasts of individual heat waves over India are unlikely to be reliable": true,
+   "we cannot interpret local historical trends as direct measures of background warming alone": true
+  },
+  "https://shram.info/": {
+   "System for Heat Risk Assessment for Manual labor": true,
+   "Beta version": true
+  },
+  "https://api.crossref.org/works/10.1029/2019jd030973": {
+   "IMDAA Regional Reanalysis": true
+  },
+  "https://api.crossref.org/works/10.1029/2005jd006290": {
+   "Global Observed Changes in Daily Climate": true
+  },
+  "https://api.crossref.org/works/10.1016/j.nhres.2023.05.005": {
+   "A Review of Socio-Economic Vulnerability": true
+  },
+  "https://api.crossref.org/works/10.22376/ijpbs/lpr.2021.11.2.l190-193": {
+   "Climate Change and Emerging Vector-Borne Diseases": true
+  },
+  "https://api.crossref.org/works/10.1023/a:1005334926618": {
+   "Vulnerability and Adaptive Response in the": true
+  },
+  "https://api.crossref.org/works/10.1126/sciadv.add3726": {
+   "Globally Unequal Effect of Extreme Heat": true
+  },
+  "https://api.crossref.org/works/10.5194/nhess-14-3005-2014": {
+   "Extreme Temperature Days and Their Potential": true
+  },
+  "http://www.jstor.org/stable/24103439": {
+   "Impact of Heat Waves Over India": false
+  },
+  "https://api.crossref.org/works/10.1029/2024gl109785": {
+   "Spatiotemporal Characteristics and Physical Drivers of": true
+  },
+  "https://api.crossref.org/works/10.1016/j.pdisas.2020.100110": {
+   "Linking IPCC AR4 & AR5 Frameworks": true
+  },
+  "https://api.crossref.org/works/10.1175/2011jamc2687.1": {
+   "Changes in the Frequency of Different": true
+  },
+  "https://fincomindia.nic.in/commission-reports-fifteenth": {
+   "Climate Vulnerability Assessment for Adaptation Planning": false
+  },
+  "https://api.crossref.org/works/10.1029/2009jd011895": {
+   "Inferring the Composition and Concentration of": true
+  },
+  "https://api.crossref.org/works/10.1007/bf01093855": {
+   "Strategies to Enhance Adaptability": true
+  },
+  "https://www.thenationalnews.com/future/science/2024/03/19/feeling-the-heat-it-might-be-making-you-more-prone-to-illness/": {
+   "Feeling the Heat": true
+  },
+  "https://api.crossref.org/works/10.1175/jcli3990.1": {
+   "Robust Responses of the Hydrological Cycle": true
+  },
+  "https://api.crossref.org/works/10.1016/j.envres.2018.09.032": {
+   "Comparison of Health Risks by Heat": true
+  },
+  "https://www.pmi.spglobal.com/Public/Home/PressRelease/520528e7268340079378211ef98e0ec7": {
+   "HSBC India Manufacturing PMI®": true
+  },
+  "https://www.iied.org/20781g": {
+   "Analytic Hierarchy Process (AHP)": true
+  },
+  "https://internal.imd.gov.in/section/nhac/dynamic/": {
+   "FAQ on Heat Wave": false
+  },
+  "https://internal.imd.gov.in/press_": {
+   "Annual Climate Summary 2024": false
+  },
+  "https://api.crossref.org/works/10.54302/mausam.v62i2.270": {
+   "Recent Climatology and Trends in Surface": true
+  },
+  "https://api.crossref.org/works/10.1108/s2040-7262(2011)0000006009": {
+   "Mapping Climate and Disaster Resilience in": true
+  },
+  "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/urban-heat-islands-managing-extreme-heat-keep-cities-cool-2024-07-22_en": {
+   "Urban Heat Islands": true
+  },
+  "https://doi.org/10.2307/2333282": {
+   "Rank Correlation Methods": false
+  },
+  "https://api.crossref.org/works/10.1503/cmaj.081050": {
+   "Heat Stress in Older Individuals and": true
+  },
+  "https://api.crossref.org/works/10.1007/978-981-15-4327-2": {
+   "Assessment of Climate Change over the": true
+  },
+  "https://api.crossref.org/works/10.1002/joc.7409": {
+   "Dynamical and Thermodynamical Aspects of Precipitation": true
+  },
+  "https://api.crossref.org/works/10.1016/j.coastaleng.2021.104001": {
+   "A Storm Hazard Matrix Combining Coastal": true
+  },
+  "https://api.crossref.org/works/10.1016/j.wace.2018.08.001": {
+   "Extreme Weather Events Induced Deaths in": true
+  },
+  "https://api.crossref.org/works/10.1002/asl.808": {
+   "Indian Monsoon Data Assimilation and Analysis": true
+  },
+  "https://api.crossref.org/works/10.1002/joc.6978": {
+   "Evidence of Asymmetric Change in Diurnal": true
+  },
+  "https://www.jstor.org/stable/1907187": {
+   "Nonparametric Tests Against Trend": false
+  },
+  "https://www.epa.gov/polluted-runoff-nonpoint-source-pollution/nonpoint-source-monitoring-": {
+   "Statistical Analysis for Monotonic Trends": false
+  },
+  "https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW2203": {
+   "Amendment to the Guidelines on Constitution": false
+  },
+  "https://www.reinsurancene.ws/nagaland-processes-first-claim-under-parametric-disaster-insurance/": {
+   "Nagaland Processes First Claim under Parametric": true
+  },
+  "https://www.moes.gov.in/sites/default/files/RS-in-": {
+   "Heat Waves Across India": false
+  },
+  "https://api.crossref.org/works/10.1002/2016jd025301": {
+   "Past and Future Trends of Hydroclimatic": true
+  },
+  "https://api.crossref.org/works/10.1038/s41598-018-35348-w": {
+   "A Sixfold Rise in Concurrent Day": true
+  },
+  "https://api.crossref.org/works/10.3390/ijerph120100227": {
+   "The Excess Heat Factor": true
+  },
+  "https://rds.ncmrwf.gov.in/": {
+   "Reanalysis Data Services (RDS) Portal": false
+  },
+  "https://www.climate.gov/enso": {
+   "El Niño & La Niña (El": true
+  },
+  "https://api.crossref.org/works/10.5694/j.1326-5377.2007.tb01466.x": {
+   "Morbidity and Mortality During Heatwaves in": true
+  },
+  "https://webarchive.nationalarchives.gov.uk/ukgwa/20080728195915/http://www.communities.gov.uk/archived/publications/corporate/multicriteriaanalysismanual": {
+   "DTLR Multi-Criteria Analysis Manual": false
+  },
+  "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/12/Report-of-Heat-Related-Activities-2024_NPCCHH.pdf": {
+   ". Report": false
+  },
+  "https://api.crossref.org/works/10.54302/mausam.v64i4.742.56": {
+   "Long Term Climatology and Trends of": false
+  },
+  "https://api.crossref.org/works/10.1002/2016jd026292": {
+   "Increasing Heat Waves and Warm Spells": true
+  },
+  "https://api.crossref.org/works/10.1016/j.isci.2021.103248": {
+   "Chronic Heat Stress in Tropical Urban": true
+  },
+  "https://api.crossref.org/works/10.1016/0270-0255(87)90473-8": {
+   "The Analytic Hierarchy Process—What It Is": false
+  },
+  "https://api.crossref.org/works/10.1038/s44284-024-00074-0": {
+   "Urbanization and Regional Climate Change-Linked Warming": true
+  },
+  "https://api.crossref.org/works/10.1016/j.atmosres.2021.105679": {
+   "Assessment of Newly-Developed High Resolution Reanalyses": true
+  },
+  "https://api.crossref.org/works/10.1002/asl.232": {
+   "Development of a High Resolution Daily": true
+  },
+  "https://api.crossref.org/works/10.1175/1520-0450(1979)018<0861:taospi>2.0.co": {
+   "The Assessment of Sultriness. Part I": false
+  },
+  "https://ndma.gov.in/sites/default/files/February2023NL/images/Developing_Local_": {
+   "Developing Local Thresholds for Heat Health": false
+  },
+  "https://news.un.org/en/story/2024/08/1152766#:~:text=Estimates%20show%20that%20globally%2C%20": {
+   "Secretary-General's Press Conference on Extreme Heat": false
+  },
+  "https://www.researchgate.net/publication/322696936_Climate_Change_and_its_effects_on_Vector_Borne_Diseases_in_India": {
+   "Climate Change and Its Effects on": false
+  },
+  "https://api.crossref.org/works/10.1029/2005gl024379": {
+   "Maximum and Minimum Temperature Trends for": true
+  },
+  "https://wmo.int/content/climate-change-and-heatwaves": {
+   "Climate Change and Heatwaves": false
+  },
+  "https://wmo.int/news/media-centre/wmo-confirms-2024-warmest-year-record-about-155degc-above-pre-industrial-level": {
+   "WMO Confirms 2024 as Warmest Year": true
+  },
+  "https://api.crossref.org/works/10.1088/2752-5295/acf4b6": {
+   "Attribution of 2022 Early-Spring Heatwave in": true
+  },
+  "https://api.crossref.org/works/10.1016/j.atmosres.2025.108007": {
+   "Increasing Trends of Land and Coastal": true
+  },
+  "https://api.crossref.org/works/10.1038/s41597-022-01307-4": {
+   "Dynamic World, Near real-time global 10": true
+  },
+  "https://doi.org/10.1016/j.scitotenv.2022.153652": {
+   "Combining GOES-R and ECOSTRESS land surface": false
+  },
+  "https://doi.org/10.1016/j.scs.2023.104833": {
+   "Monitoring diurnal dynamics of surface urban": false
+  },
+  "https://doi.org/10.1007/s12040-023-02063-8": {
+   "Estimation of intra-urban thermal variability in": false
+  },
+  "https://doi.org/10.1016/s0034-4257(00)00205-4": {
+   "Narrowband to broadband conversions of land": false
+  },
+  "https://api.crossref.org/works/10.2905/9f06f36f-4b11-47ec-abb0-4f8b7b1d72ea": {
+   "GHS-BUILT-S R2023A": false
+  },
+  "https://doi.org/10.46830/wrirpt.22.00055": {
+   "Climate Resilient Cities": true
+  },
+  "https://doi.org/10.1371/journal.pone.0107042": {
+   "Disaggregating Census Data for Population Mapping": true
+  },
+  "https://doi.org/10.1080/01431161.2017.1342050": {
+   "VIIRS night-time lights": false
+  },
+  "https://doi.org/10.3390/rs12020294": {
+   "Land surface temperature retrieval from Landsat": true
+  },
+  "https://doi.org/10.1038/sdata.2017.4": {
+   "WorldPop, open data for spatial demography": true
+  },
+  "https://doi.org/10.1016/s0034-4257(03)00079-8": {
+   "Thermal remote sensing of urban climates": false
+  },
+  "https://doi.org/10.1016/j.rse.2013.08.027": {
+   "New refinements and validation of the": true
+  },
+  "https://api.crossref.org/works/10.5281/zenodo.7254221": {
+   "ESA WorldCover 10 m 2021 v200": false
+  },
+  "https://api.crossref.org/works/10.1249/mss.0b013e31821ece12": {
+   "2011 Compendium of Physical Activities": true
+  },
+  "https://api.crossref.org/works/10.1249/mss.0b013e31802fa199": {
+   "Exertional heat illness during training and": true
+  },
+  "https://api.crossref.org/works/10.1080/02640414.2019.163": {
+   "Normative data for sweating rate, sweat": false
+  },
+  "https://api.crossref.org/works/10.7163/gpol.2013.1": {
+   "An introduction to the Universal Thermal": true
+  },
+  "https://api.crossref.org/works/10.1056/nejmra011089": {
+   "Heat stroke": true
+  },
+  "https://api.crossref.org/works/10.3390/biology12050695": {
+   "A systematic review of post-work core": true
+  },
+  "https://api.crossref.org/works/10.1007/s00484-011-0454-1": {
+   "Deriving the operational procedure for the": true
+  },
+  "https://api.crossref.org/works/10.1371/journal.pone.0255676": {
+   "Trends of adult height in India": true
+  },
+  "https://api.crossref.org/works/10.1152/japplphysiol.01312.2013": {
+   "Selecting the correct exercise intensity for": true
+  },
+  "https://api.crossref.org/works/10.1016/j.autneu.2016.03.001": {
+   "Biophysical aspects of human thermoregulation during": true
+  },
+  "https://api.crossref.org/works/10.1152/japplphysiol.00191.2018": {
+   "Partitional calorimetry": true
+  },
+  "https://api.crossref.org/works/10.1152/physrev.00047.2021": {
+   "Human temperature regulation under heat stress": true
+  },
+  "https://api.crossref.org/works/10.1002/j.2040-4603.2015.tb00604.x": {
+   "Human cardiovascular responses to passive heat": true
+  },
+  "https://api.crossref.org/works/10.1007/s00484-020-01900-5": {
+   "Mean radiant temperature from global-scale numerical": true
+  },
+  "https://api.crossref.org/works/10.1001/archinte.1916.00080130010002": {
+   "Clinical calorimetry": true
+  },
+  "https://api.crossref.org/works/10.2486/indhealth.44.388": {
+   "Thermal comfort and the heat stress": true
+  },
+  "https://api.crossref.org/works/10.1139/h07-185": {
+   "Children's thermoregulation during exercise in the": true
+  },
+  "https://api.crossref.org/works/10.1152/jappl.1999.87.5.1957": {
+   "A computer model of human thermoregulation": true
+  },
+  "https://api.crossref.org/works/10.1007/s004840100099": {
+   "Computer prediction of human thermoregulatory and": true
+  },
+  "https://api.crossref.org/works/10.1002/cphy.cp040104": {
+   "Mechanisms of heat exchange": true
+  },
+  "https://api.crossref.org/works/10.1016/b978-0-444-63912-7.00013-8": {
+   "Sweating as a heat loss thermoeffector": true
+  },
+  "https://api.crossref.org/works/10.1002/j.2040-4603.2016.tb00668.x": {
+   "Thermal indices and thermophysiological modeling for": true
+  },
+  "https://api.crossref.org/works/10.1002/qj.3803": {
+   "The ERA5 global reanalysis": true
+  },
+  "https://api.crossref.org/works/10.1007/s004840050118": {
+   "The physiological equivalent temperature": true
+  },
+  "https://www.ilo.org/publications/women-and-men-informal-economy-statistical-picture-third-edition": {
+   "Women and men in the informal": true
+  },
+  "https://www.iso.org/standard/74443.html": {
+   "ISO 8996:2021 Ergonomics of the thermal": false
+  },
+  "https://api.crossref.org/works/10.1016/j.buildenv.2021.108714": {
+   "Interpretation of standard effective temperature (SET)": true
+  },
+  "https://api.crossref.org/works/10.1146/annurev-publhealth-032315-021740": {
+   "Heat, human performance, and occupational health": true
+  },
+  "https://doi.org/10.1175/": {
+   "Extending the heat index": false
+  },
+  "https://api.crossref.org/works/10.2486/indhealth.2012-0089": {
+   "Effects of heat stress on working": true
+  },
+  "https://doi.org/10.1016/": {
+   "Development and validation of the predicted": false
+  },
+  "https://api.crossref.org/works/10.1016/j.scitotenv.2019.06.085": {
+   "Micrometeorological determinants of pedestrian thermal exposure": true
+  },
+  "https://api.crossref.org/works/10.1186/s12940-020-00641-7": {
+   "Sustainable solutions to mitigate occupational heat": true
+  },
+  "https://api.crossref.org/works/10.1007/s10113-014-0660-6": {
+   "Intensification of future severe heat waves": true
+  },
+  "https://api.crossref.org/works/10.3389/fenvh.2026.1789071": {
+   "Estimating heatwave-induced excess mortality in India's": true
+  },
+  "https://ndma.gov.in/Governance/Guidelines": {
+   "National guidelines for preparation of action": false
+  },
+  "https://api.crossref.org/works/10.2486/indhealth.44.368": {
+   "Heat stress standard ISO 7243 and": true
+  },
+  "https://api.crossref.org/works/10.1201/b16750": {
+   "Human thermal environments": true
+  },
+  "https://doi.org/10.1201/9780429020834-1": {
+   "Human heat stress": true
+  },
+  "https://api.crossref.org/works/10.1088/1748-9326/ac3dae": {
+   "Global labor loss due to humid": true
+  },
+  "https://api.crossref.org/works/10.1016/j.wace.2021.100315": {
+   "An assessment of long-term changes in": true
+  },
+  "https://api.crossref.org/works/10.1088/1748-9326/ac8945": {
+   "Chronically underestimated": true
+  },
+  "https://www.weather.gov/media/ffc/ta_htindx.PDF": {
+   "The heat index equation (or, more": false
+  },
+  "https://api.crossref.org/works/10.1152/physrev.1974.54.1.75": {
+   "Human cardiovascular adjustments to exercise and": true
+  },
+  "https://api.crossref.org/works/10.1002/j.2040-4603.2011.tb00385.x": {
+   "Integrated physiological mechanisms of exercise performance": true
+  },
+  "https://api.crossref.org/works/10.1175/1520-0450(1984)023<1674:ausoat>2.0.co": {
+   "A universal scale of apparent temperature": false
+  },
+  "https://api.crossref.org/works/10.1016/s0378-7788(02)00014-2": {
+   "Evaluation of thermal comfort using combined": true
+  },
+  "https://api.crossref.org/works/10.1002/joc.1537": {
+   "Different methods for estimating the mean": true
+  },
+  "https://api.crossref.org/works/10.1016/j.uclim.2014.01.004": {
+   "Mean radiant temperature": true
+  },
+  "https://api.crossref.org/works/10.3390/ijerph13010089": {
+   "Occupational heat stress profiles in selected": true
+  },
+  "https://api.crossref.org/works/10.1152/japplphysiol.00737.2021": {
+   "Critical environmental limits for young, healthy": true
+  },
+  "https://api.crossref.org/works/10.1177/10482911251390889": {
+   "Climate change and workplace heat stress": true
+  },
+  "https://doi.org/10.21236/": {
+   "Prevention of heat casualties at Marine": false
+  },
+  "https://doi.org/10.1016/j.envres.2020.109455": {
+   "Short-term effects of extreme temperatures on": true
+  },
+  "https://doi.org/10.4103/0972-2327.168631": {
+   "Fifty years of stroke researches in": true
+  },
+  "https://doi.org/10.1016/j.scitotenv.2018.11.101": {
+   "Effects of heat on first-ever strokes": true
+  },
+  "https://doi.org/10.1038/s41598-024-72551-4": {
+   "Analyzing stroke burden and risk factors": true
+  },
+  "https://doi.org/10.1111/jch.14542": {
+   "Validity of self-reported hypertension in India": true
+  },
+  "https://doi.org/10.1177/001872087912210606": {
+   "Sex differences in human thermoregulatory response": true
+  },
+  "https://doi.org/10.1007/s10286-017-0420-z": {
+   "Autonomic control of body temperature and": true
+  },
+  "https://doi.org/10.1016/j.dsx.2021.102201": {
+   "Urban-rural differential in diabetes and hypertension": true
+  },
+  "https://doi.org/10.1016/j.jocn.2017.04.044": {
+   "Association of ischemic and hemorrhagic strokes": true
+  },
+  "https://doi.org/10.1016/j.scitotenv.2023.169235": {
+   "Low ambient temperature exposure increases the": true
+  },
+  "https://doi.org/10.1016/j.scitotenv.2022.155514": {
+   "The underlying mechanisms of cold exposure-induced": true
+  },
+  "https://doi.org/10.1016/j.autneu.2016.01.001": {
+   "Thermoregulatory disorders and illness related to": true
+  },
+  "https://doi.org/10.1021/acs.est.3c05218": {
+   "Excess mortality risk due to heat": true
+  },
+  "https://doi.org/10.1016/j.envint.2024.108988": {
+   "Identifying groups at-risk to extreme heat": true
+  },
+  "https://doi.org/10.1016/j.envint.2023.108005": {
+   "Urban heat island impacts on heat-related": true
+  },
+  "https://doi.org/10.1016/j.enbuild.2013.04.014": {
+   "Investigation of urban microclimate parameters in": false
+  },
+  "https://support.esri.com/en-us/patches-updates/2022/arcgis-pro-2-9-patch-5-2-9-5-announcement-8071": {
+   "ArcGIS Pro 2.9 Patch 5 (2.9.5)": true
+  },
+  "https://doi.org/10.1016/b978-0-323-29544-4.00013-x": {
+   "Global burden of stroke": false
+  },
+  "https://doi.org/10.1016/j.jemermed.2015.09.014": {
+   "Cooling methods in heat stroke": true
+  },
+  "https://doi.org/10.1016/j.cpcardiol.2023.101606": {
+   "Cardiovascular diseases and ageing in India": true
+  },
+  "https://nhm.uk.gov.in/division/national-program-for-cancer-diabetes-cardiovascular-diseases-stroke-npcdcs": {
+   "National program for cancer, diabetes, cardiovascular": true
+  },
+  "https://doi.org/10.1071/he11417": {
+   "Older persons and heat-susceptibility": true
+  },
+  "https://doi.org/10.1093/eurheartj/ehae277": {
+   "Nocturnal heat exposure and stroke risk": true
+  }
+ },
+ "https://www.ceew.in/sites/default/files/ceew-madrehow-extreme-heat-is-impacting-india-final-web-file.pdf": "OK",
+ "https://iecc.gspp.berkeley.edu/wp-content/uploads/2026/09/IECC-CHAITRA-Report-SEP-26-web-FINAL.pdf": "OK",
+ "https://iecc.gspp.berkeley.edu/wp-content/uploads/2026/09/IECC-EHI-N-Tech-ReportSEP26-Web.pdf": "OK",
+ "https://api.crossref.org/works/10.1088/2752-5309/ae4b60": "OK",
+ "https://clje.law.harvard.edu/app/uploads/2026/04/April-2026-Critical-Perspectives-on-Extreme-Heat-in-India_web.pdf": "OK",
+ "https://shram.info/": "OK",
+ "https://api.crossref.org/works/10.1029/2019jd030973": "OK",
+ "https://api.crossref.org/works/10.1029/2005jd006290": "OK",
+ "https://api.crossref.org/works/10.1016/j.nhres.2023.05.005": "OK",
+ "https://api.crossref.org/works/10.22376/ijpbs/lpr.2021.11.2.l190-193": "OK",
+ "https://api.crossref.org/works/10.1023/a:1005334926618": "OK",
+ "https://api.crossref.org/works/10.1126/sciadv.add3726": "OK",
+ "https://api.crossref.org/works/10.5194/nhess-14-3005-2014": "OK",
+ "http://www.jstor.org/stable/24103439": "OK",
+ "https://api.crossref.org/works/10.1029/2024gl109785": "OK",
+ "https://api.crossref.org/works/10.1016/j.pdisas.2020.100110": "OK",
+ "https://api.crossref.org/works/10.1175/2011jamc2687.1": "OK",
+ "https://fincomindia.nic.in/commission-reports-fifteenth": "OK",
+ "https://api.crossref.org/works/10.1029/2009jd011895": "OK",
+ "https://api.crossref.org/works/10.1007/bf01093855": "OK",
+ "https://www.thenationalnews.com/future/science/2024/03/19/feeling-the-heat-it-might-be-making-you-more-prone-to-illness/": "OK",
+ "https://api.crossref.org/works/10.1175/jcli3990.1": "OK",
+ "https://api.crossref.org/works/10.1016/j.envres.2018.09.032": "OK",
+ "https://www.pmi.spglobal.com/Public/Home/PressRelease/520528e7268340079378211ef98e0ec7": "OK",
+ "https://www.iied.org/20781g": "OK",
+ "https://internal.imd.gov.in/section/nhac/dynamic/": "OK",
+ "https://internal.imd.gov.in/press_": "FAIL",
+ "https://api.crossref.org/works/10.54302/mausam.v62i2.270": "OK",
+ "https://api.crossref.org/works/10.1108/s2040-7262(2011)0000006009": "OK",
+ "https://joint-research-centre.ec.europa.eu/jrc-news-and-updates/urban-heat-islands-managing-extreme-heat-keep-cities-cool-2024-07-22_en": "OK",
+ "https://doi.org/10.2307/2333282": "REDIRECT",
+ "https://api.crossref.org/works/10.1503/cmaj.081050": "OK",
+ "https://api.crossref.org/works/10.1007/978-981-15-4327-2": "OK",
+ "https://api.crossref.org/works/10.1002/joc.7409": "OK",
+ "https://api.crossref.org/works/10.1016/j.coastaleng.2021.104001": "OK",
+ "https://api.crossref.org/works/10.1016/j.wace.2018.08.001": "OK",
+ "https://api.crossref.org/works/10.1002/asl.808": "OK",
+ "https://api.crossref.org/works/10.1002/joc.6978": "OK",
+ "https://www.jstor.org/stable/1907187": "OK",
+ "https://www.epa.gov/polluted-runoff-nonpoint-source-pollution/nonpoint-source-monitoring-": "FAIL",
+ "https://ndmindia.mha.gov.in/ndmi/viewUploadedDocument?uid=NEW2203": "FAIL",
+ "https://www.reinsurancene.ws/nagaland-processes-first-claim-under-parametric-disaster-insurance/": "OK",
+ "https://www.moes.gov.in/sites/default/files/RS-in-": "FAIL",
+ "https://api.crossref.org/works/10.1002/2016jd025301": "OK",
+ "https://api.crossref.org/works/10.1038/s41598-018-35348-w": "OK",
+ "https://api.crossref.org/works/10.3390/ijerph120100227": "OK",
+ "https://rds.ncmrwf.gov.in/": "OK",
+ "https://www.climate.gov/enso": "OK",
+ "https://api.crossref.org/works/10.5694/j.1326-5377.2007.tb01466.x": "OK",
+ "https://webarchive.nationalarchives.gov.uk/ukgwa/20080728195915/http://www.communities.gov.uk/archived/publications/corporate/multicriteriaanalysismanual": "FAIL",
+ "https://ncdc.mohfw.gov.in/wp-content/uploads/2024/12/Report-of-Heat-Related-Activities-2024_NPCCHH.pdf": "FAIL",
+ "https://api.crossref.org/works/10.54302/mausam.v64i4.742.56": "FAIL",
+ "https://api.crossref.org/works/10.1002/2016jd026292": "OK",
+ "https://api.crossref.org/works/10.1016/j.isci.2021.103248": "OK",
+ "https://api.crossref.org/works/10.1016/0270-0255(87)90473-8": "OK",
+ "https://api.crossref.org/works/10.1038/s44284-024-00074-0": "OK",
+ "https://api.crossref.org/works/10.1016/j.atmosres.2021.105679": "OK",
+ "https://api.crossref.org/works/10.1002/asl.232": "OK",
+ "https://api.crossref.org/works/10.1175/1520-0450(1979)018<0861:taospi>2.0.co": "FAIL",
+ "https://ndma.gov.in/sites/default/files/February2023NL/images/Developing_Local_": "FAIL",
+ "https://news.un.org/en/story/2024/08/1152766#:~:text=Estimates%20show%20that%20globally%2C%20": "OK",
+ "https://www.researchgate.net/publication/322696936_Climate_Change_and_its_effects_on_Vector_Borne_Diseases_in_India": "BLOCKED",
+ "https://api.crossref.org/works/10.1029/2005gl024379": "OK",
+ "https://wmo.int/content/climate-change-and-heatwaves": "FAIL",
+ "https://wmo.int/news/media-centre/wmo-confirms-2024-warmest-year-record-about-155degc-above-pre-industrial-level": "OK",
+ "https://api.crossref.org/works/10.1088/2752-5295/acf4b6": "OK",
+ "https://api.crossref.org/works/10.1016/j.atmosres.2025.108007": "OK",
+ "https://api.crossref.org/works/10.1038/s41597-022-01307-4": "OK",
+ "https://doi.org/10.1016/j.scitotenv.2022.153652": "REDIRECT",
+ "https://doi.org/10.1016/j.scs.2023.104833": "REDIRECT",
+ "https://doi.org/10.1007/s12040-023-02063-8": "REDIRECT",
+ "https://doi.org/10.1016/s0034-4257(00)00205-4": "REDIRECT",
+ "https://api.crossref.org/works/10.2905/9f06f36f-4b11-47ec-abb0-4f8b7b1d72ea": "FAIL",
+ "https://doi.org/10.46830/wrirpt.22.00055": "REDIRECT",
+ "https://doi.org/10.1371/journal.pone.0107042": "REDIRECT",
+ "https://doi.org/10.1080/01431161.2017.1342050": "BLOCKED",
+ "https://doi.org/10.3390/rs12020294": "REDIRECT",
+ "https://doi.org/10.1038/sdata.2017.4": "REDIRECT",
+ "https://doi.org/10.1016/s0034-4257(03)00079-8": "REDIRECT",
+ "https://doi.org/10.1016/j.rse.2013.08.027": "REDIRECT",
+ "https://api.crossref.org/works/10.5281/zenodo.7254221": "FAIL",
+ "https://api.crossref.org/works/10.1249/mss.0b013e31821ece12": "OK",
+ "https://api.crossref.org/works/10.1249/mss.0b013e31802fa199": "OK",
+ "https://api.crossref.org/works/10.1080/02640414.2019.163": "FAIL",
+ "https://api.crossref.org/works/10.7163/gpol.2013.1": "OK",
+ "https://api.crossref.org/works/10.1056/nejmra011089": "OK",
+ "https://api.crossref.org/works/10.3390/biology12050695": "OK",
+ "https://api.crossref.org/works/10.1007/s00484-011-0454-1": "OK",
+ "https://api.crossref.org/works/10.1371/journal.pone.0255676": "OK",
+ "https://api.crossref.org/works/10.1152/japplphysiol.01312.2013": "OK",
+ "https://api.crossref.org/works/10.1016/j.autneu.2016.03.001": "OK",
+ "https://api.crossref.org/works/10.1152/japplphysiol.00191.2018": "OK",
+ "https://api.crossref.org/works/10.1152/physrev.00047.2021": "OK",
+ "https://api.crossref.org/works/10.1002/j.2040-4603.2015.tb00604.x": "OK",
+ "https://api.crossref.org/works/10.1007/s00484-020-01900-5": "OK",
+ "https://api.crossref.org/works/10.1001/archinte.1916.00080130010002": "OK",
+ "https://api.crossref.org/works/10.2486/indhealth.44.388": "OK",
+ "https://api.crossref.org/works/10.1139/h07-185": "OK",
+ "https://api.crossref.org/works/10.1152/jappl.1999.87.5.1957": "OK",
+ "https://api.crossref.org/works/10.1007/s004840100099": "OK",
+ "https://api.crossref.org/works/10.1002/cphy.cp040104": "OK",
+ "https://api.crossref.org/works/10.1016/b978-0-444-63912-7.00013-8": "OK",
+ "https://api.crossref.org/works/10.1002/j.2040-4603.2016.tb00668.x": "OK",
+ "https://api.crossref.org/works/10.1002/qj.3803": "OK",
+ "https://api.crossref.org/works/10.1007/s004840050118": "OK",
+ "https://www.ilo.org/publications/women-and-men-informal-economy-statistical-picture-third-edition": "OK",
+ "https://www.iso.org/standard/74443.html": "BLOCKED",
+ "https://api.crossref.org/works/10.1016/j.buildenv.2021.108714": "OK",
+ "https://api.crossref.org/works/10.1146/annurev-publhealth-032315-021740": "OK",
+ "https://doi.org/10.1175/": "FAIL",
+ "https://api.crossref.org/works/10.2486/indhealth.2012-0089": "OK",
+ "https://doi.org/10.1016/": "FAIL",
+ "https://api.crossref.org/works/10.1016/j.scitotenv.2019.06.085": "OK",
+ "https://api.crossref.org/works/10.1186/s12940-020-00641-7": "OK",
+ "https://api.crossref.org/works/10.1007/s10113-014-0660-6": "OK",
+ "https://api.crossref.org/works/10.3389/fenvh.2026.1789071": "OK",
+ "https://ndma.gov.in/Governance/Guidelines": "FAIL",
+ "https://api.crossref.org/works/10.2486/indhealth.44.368": "OK",
+ "https://api.crossref.org/works/10.1201/b16750": "OK",
+ "https://doi.org/10.1201/9780429020834-1": "REDIRECT",
+ "https://api.crossref.org/works/10.1088/1748-9326/ac3dae": "OK",
+ "https://api.crossref.org/works/10.1016/j.wace.2021.100315": "OK",
+ "https://api.crossref.org/works/10.1088/1748-9326/ac8945": "OK",
+ "https://www.weather.gov/media/ffc/ta_htindx.PDF": "OK",
+ "https://api.crossref.org/works/10.1152/physrev.1974.54.1.75": "OK",
+ "https://api.crossref.org/works/10.1002/j.2040-4603.2011.tb00385.x": "OK",
+ "https://api.crossref.org/works/10.1175/1520-0450(1984)023<1674:ausoat>2.0.co": "FAIL",
+ "https://api.crossref.org/works/10.1016/s0378-7788(02)00014-2": "OK",
+ "https://api.crossref.org/works/10.1002/joc.1537": "OK",
+ "https://api.crossref.org/works/10.1016/j.uclim.2014.01.004": "OK",
+ "https://api.crossref.org/works/10.3390/ijerph13010089": "OK",
+ "https://api.crossref.org/works/10.1152/japplphysiol.00737.2021": "OK",
+ "https://api.crossref.org/works/10.1177/10482911251390889": "OK",
+ "https://doi.org/10.21236/": "FAIL",
+ "https://doi.org/10.1016/j.envres.2020.109455": "REDIRECT",
+ "https://doi.org/10.4103/0972-2327.168631": "REDIRECT",
+ "https://doi.org/10.1016/j.scitotenv.2018.11.101": "REDIRECT",
+ "https://doi.org/10.1038/s41598-024-72551-4": "REDIRECT",
+ "https://doi.org/10.1111/jch.14542": "BLOCKED",
+ "https://doi.org/10.1177/001872087912210606": "BLOCKED",
+ "https://doi.org/10.1007/s10286-017-0420-z": "REDIRECT",
+ "https://doi.org/10.1016/j.dsx.2021.102201": "REDIRECT",
+ "https://doi.org/10.1016/j.jocn.2017.04.044": "REDIRECT",
+ "https://doi.org/10.1016/j.scitotenv.2023.169235": "REDIRECT",
+ "https://doi.org/10.1016/j.scitotenv.2022.155514": "REDIRECT",
+ "https://doi.org/10.1016/j.autneu.2016.01.001": "REDIRECT",
+ "https://doi.org/10.1021/acs.est.3c05218": "BLOCKED",
+ "https://doi.org/10.1016/j.envint.2024.108988": "REDIRECT",
+ "https://doi.org/10.1016/j.envint.2023.108005": "REDIRECT",
+ "https://doi.org/10.1016/j.enbuild.2013.04.014": "REDIRECT",
+ "https://support.esri.com/en-us/patches-updates/2022/arcgis-pro-2-9-patch-5-2-9-5-announcement-8071": "OK",
+ "https://doi.org/10.1016/b978-0-323-29544-4.00013-x": "REDIRECT",
+ "https://doi.org/10.1016/j.jemermed.2015.09.014": "REDIRECT",
+ "https://doi.org/10.1016/j.cpcardiol.2023.101606": "REDIRECT",
+ "https://nhm.uk.gov.in/division/national-program-for-cancer-diabetes-cardiovascular-diseases-stroke-npcdcs": "OK",
+ "https://doi.org/10.1071/he11417": "BLOCKED",
+ "https://doi.org/10.1093/eurheartj/ehae277": "BLOCKED"
+}
