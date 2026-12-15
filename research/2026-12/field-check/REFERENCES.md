@@ -9,10 +9,10 @@ Written by `refs.js`; never edited by hand. Entries are split from the printed l
 | Disposition | Works |
 |---|---|
 | existing | 52 |
-| staged | 324 |
-| newly verified | 0 |
-| inaccessible | 0 |
-| unresolved | 3 |
+| staged | 0 |
+| newly verified | 197 |
+| inaccessible | 37 |
+| unresolved | 93 |
 | secondary only | 10 |
 | irrelevant | 0 |
 

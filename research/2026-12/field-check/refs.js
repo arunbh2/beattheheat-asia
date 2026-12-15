@@ -79,6 +79,8 @@ for (const o of occ) {
 for (const w of [...works.values()]) if (!w.doi) { const t = tkey(w.title, w.year), twin = [...works.values()].find(x => x !== w && x.doi && w.title && tkey(x.title, x.year) === t);
   if (twin) { twin.occurrences.push(...w.occurrences); works.delete(w.key); for (const o of occ) if (o.key === w.key) { o.key = twin.key; o.duplicate = true; } } }
 const STAGED = fs.existsSync(path.join(__dirname, "staged-refs.json")) ? require("./staged-refs.json") : {};
+// once the batch has been checked, a work with no record there was left out by stage.js
+const CHECKED = fs.existsSync(path.join(__dirname, "../../../data/inbox/2026-12-ground-check/link-check.json"));
 let n = 0;
 for (const w of works.values()) {
   w.id = "gc-r" + String(++n).padStart(3, "0");
@@ -88,6 +90,7 @@ for (const w of works.values()) {
   if (w.url && SECONDARY.test(w.url)) { w.disposition = "secondary only"; w.reason = "a news story, press release or opinion piece reporting work done elsewhere"; continue; }
   if (!w.title) { w.disposition = "unresolved"; w.reason = "no title could be read from the printed entry"; continue; }
   const st = G.get(w.id);
+  if (!st && CHECKED) { w.disposition = "unresolved"; w.reason = "not staged: its title gives no run of two plain words to show the record is the one cited (stage.js)"; continue; }
   if (!st) { w.disposition = "staged"; w.reason = "to be checked in batch 2026-12-ground-check"; continue; }
   if (st.ok) { w.disposition = "newly verified"; w.reason = "its title was found where its link points"; }
   else if (!st.url) { w.disposition = "unresolved"; w.reason = "printed without a link; no record with the same title and year was found"; }

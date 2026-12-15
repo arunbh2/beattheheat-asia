@@ -18,7 +18,8 @@ const missing = Object.keys(need).filter(id => !parents.some(p => p.id === id));
 const run = t => { const o = []; for (const w of String(t).replace(/\s+/g, " ").trim().split(" ")) { if (/^[–—-]$/.test(w) || w === "|") break; o.push(w); if (/[:?]$/.test(w) || o.length === 6) break; }
   return o.join(" ").replace(/[:,;.?’']+$/, "").replace(/[‘’]/g, "'"); };
 const out = parents.map(p => ({ type: "source", id: p.id, title: p.title, publisher: p.publisher, year: p.year, date: p.date, kind: p.kind, url: p.url, read: p.read, doi: p.doi, licence: p.licence, expect: need[p.id], note: NOTE }));
-const refs = R.works.filter(w => w.disposition === "staged");
+// once checked, a reference keeps its staged record: "newly verified", "inaccessible" and the unresolved records with a link
+const refs = R.works.filter(w => w.disposition === "staged" || w.disposition === "newly verified" || w.disposition === "inaccessible" || (w.disposition === "unresolved" && !/^not staged/.test(w.reason || "")));
 for (const w of refs) {
   const s = { type: "source", id: w.id, title: w.title, publisher: "cited in " + w.occurrences.join(", "), year: w.year, kind: w.doi ? "Peer-reviewed article or registered work" : "Report, web page or book", expect: [run(w.title)], citation: w.cite, note: NOTE };
   if (w.doi) { s.url = "https://api.crossref.org/works/" + w.doi; s.doi = w.doi; } else if (w.url) s.url = w.url; else s.cite = { title: w.title, year: w.year };

@@ -148,12 +148,14 @@ Income protection, employer duties and local heat plans decide whether stopping 
 - [Social protection floors](https://beattheheat.asia/actions/#socialprotection)Basic income security that keeps households above the line between one hot season and the next.
 - [Heat action plans](https://beattheheat.asia/actions/#hap)Early warnings, public cooling spaces and outreach to the people most at risk prevent illness before it reaches hospital.**Watch for:** Plans are often sized to the worst heatwave in memory. A 2026 modelling study found that even with low emissions, 6 to 11% of future heatwaves in India and Pakistan, Europe and North Africa could outlast each region’s recent record heatwave; with high emissions, close to 1 in 5 in India and Pakistan.
 
+## Same afternoon, different work
+
 ## Seven measures of heat, side by side
 
 Each answers a different question. The source beside each row is the method's own primary record.
 
 Measure | What it takes in | Used for | What it leaves out | Method record |
-Air temperature | Air temperature in the shade, about 2 m above the ground | Weather records and many heatwave declarations | Leaves out humidity, sun, wind and the work being done | held until the source check confirms it |
+Air temperature | Air temperature in the shade, about 2 m above the ground | Weather records and many heatwave declarations | Leaves out humidity, sun, wind and the work being done | India Energy and Climate Center, UC Berkeley, EHI-N*: A Modified Extended Heat Index for Laboring Populations (2026), p. 2 |
 Heat Index | Air temperature and relative humidity | Public heat advisories in several countries | Calibrated for a lightly active person in shade | India Energy and Climate Center, UC Berkeley, EHI-N*: A Modified Extended Heat Index for Laboring Populations (2026), p. 32 |
 Wet-bulb temperature | Air temperature and humidity (and air pressure) | How much cooling sweat can give | Leaves out sun, wind and work; one figure is not a survival limit | held until the source check confirms it |
 WBGT | Natural wet-bulb, globe (sun) and air temperature | Workplace heat stress standards and sport | Needs instruments or an approximation; estimates from weather data differ from site readings | International Organization for Standardization, ISO 7243:2017 Ergonomics of the thermal environment: assessment of heat stress using the WBGT index (2017); Australian Bureau of Meteorology, Thermal comfort observations: about the approximation to the WBGT (2010) |
