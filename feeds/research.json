@@ -1,8 +1,18 @@
 {
- "updated": "2026-12-14T14:34:09.527Z",
+ "updated": "2026-12-15T14:12:53.413Z",
  "days": 120,
  "source": "Europe PMC",
  "items": [
+  {
+   "title": "A city-level predictive model for heat-induced death risk using cumulative heat stress measures and geographic disease mapping.",
+   "journal": "International journal of environmental health research",
+   "date": "2026-12-14",
+   "doi": "10.1080/09603123.2026.2777924",
+   "pmid": "43187972",
+   "preprint": false,
+   "url": "https://doi.org/10.1080/09603123.2026.2777924",
+   "firstAuthor": "Wekalao J"
+  },
   {
    "title": "Road traffic deaths in relation to ambient temperature and urban heat: an exploratory longitudinal ecological study in Kolkata, India.",
    "journal": "Journal of injury & violence research",
@@ -62,6 +72,16 @@
    "preprint": false,
    "url": "https://doi.org/10.1007/s10661-026-16260-7",
    "firstAuthor": "Singh M"
+  },
+  {
+   "title": "Depth, Taxon, Heat Stress, and Habitat Heterogeneity Together Shape Coral Bleaching",
+   "journal": "Ecology and evolution",
+   "date": "2026-12-01",
+   "doi": "",
+   "pmid": "",
+   "preprint": false,
+   "url": "https://europepmc.org/article/PMC/PMC13865857",
+   "firstAuthor": "MacDonald C"
   },
   {
    "title": "P-1409. Association of Residential Greenness and Ambient Temperature With Pulmonary Cryptococcosis in HIV-Negative Adults: A Propensity Score-Matched Case-Control Study",
@@ -582,26 +602,6 @@
    "preprint": false,
    "url": "https://doi.org/10.5271/sjweh.4336",
    "firstAuthor": "Tantipanjaporn T"
-  },
-  {
-   "title": "Effect of occupation-related heat stress exposure on productivity among sugarcane workers in Thailand.",
-   "journal": "Scandinavian journal of work, environment & health",
-   "date": "2026-10-09",
-   "doi": "10.5271/sjweh.4336",
-   "pmid": "42853598",
-   "preprint": false,
-   "url": "https://doi.org/10.5271/sjweh.4336",
-   "firstAuthor": "Tantipanjaporn T"
-  },
-  {
-   "title": "Thermoregulatory and cognitive responses to ambient temperature under resting and exercise conditions.",
-   "journal": "Journal of thermal biology",
-   "date": "2026-10-08",
-   "doi": "10.1016/j.jtherbio.2026.104583",
-   "pmid": "42858518",
-   "preprint": false,
-   "url": "https://doi.org/10.1016/j.jtherbio.2026.104583",
-   "firstAuthor": "Liu H"
   }
  ]
 }
