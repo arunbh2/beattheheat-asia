@@ -1,7 +1,7 @@
 ---
 title: "Banks, microfinance and regulators: how financial supervision sees extreme heat"
 url: https://beattheheat.asia/fund/banks-regulators/
-updated: 2026-12-13
+updated: 2026-12-14
 licence: CC BY 4.0
 ---
 

@@ -135,7 +135,7 @@ module.exports = function build({ page, write, esc, ROOT }) {
   fs.writeFileSync(path.join(ROOT, "fund", "fund-lenses.css"), CSS);
   const HEAD = `<link rel="stylesheet" href="/a-livable-future/wb-heat.css?v=${V}"><link rel="stylesheet" href="/fund/fund-lenses.css?v=${V}">`;
   const D = documents(ROOT);
-  const next = () => `<nav class="cs-next" aria-label="Next"><p class="cs-next__k">Next</p><a class="cs-next__go" href="/opportunities/?view=funding">Open funding calls and tenders</a><a href="/heat-economy/where-costs-land/">Where heat's costs land</a><a href="/paying-when-heat-strikes/">Paying when heat strikes</a></nav>`;
+  const next = () => `<nav class="cs-next" aria-label="Next"><p class="cs-next__k">Next</p><a class="cs-next__go" href="/opportunities/?view=funding">Open funding calls and tenders</a><a href="/heat-economy/where-costs-land/">Where heat's costs land</a><a href="/paying-when-heat-strikes/">Paying when heat strikes</a><a href="/plan/investment/review/">Review a heat investment's funding case</a></nav>`;
   const out = lensPages(T, D, { section: "Fund", sibs: "The other lenses on money", data: "public-finance-sources", also: require("./system-lenses-text.js").PAGES, next }, { page, write, esc, ROOT, HEAD });
 
   // the two source lists as open data: bibliographic fields and the check, not the shared summaries (unchecked claims)

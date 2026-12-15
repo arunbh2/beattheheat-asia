@@ -143,6 +143,7 @@
       compareUI();
     }
     if (PAGE === "warnings") listUI($("#hia-channels"), "warning.reach.channels", [["label", "Channel"], ["reached", "People reached by it"]], "Channel", 8);
+    if (PAGE === "review") rvLists();
     outputs();
   }
   function outputs() {
@@ -160,7 +161,8 @@
     if (PAGE === "compare") result();
     if (PAGE === "warnings") warnOut();
     if (PAGE === "indicators") indPlan();
-    if (PAGE === "note") noteOut();
+    if (PAGE === "note") { noteOut(); fcaseOut(); }
+    if (PAGE === "review") reviewOut();
   }
   document.addEventListener("click", function (e) { var id = e.target.getAttribute && e.target.getAttribute("data-draft"); if (!id) return; var d = st.cur.domains[id] || {};
     addItem("changes", 60, function (l) { return { id: nid("c", l), domain: id, barrier: d.answer || "", evidence: d.evidence || "", status: "proposed" }; }); status("A draft change was added below. It stays a proposal until the team accepts it."); });
@@ -341,6 +343,24 @@
       from.textContent = "Started from the plan action: " + l.title + "." + (qc ? " Its quick check is in Plan a response and is read from there, not copied." : ""); } }
   }
 
+  // ---------- the funding case review (Phase 5.3) ----------
+  // Its screen and the note's one-page funding case are plan/investment/review-ui.js, loaded (before this file) only by the
+  // review and note pages, with the review's reading (plan/investment/review-core.js); the other pages do without them.
+  var RVUI = null, RVLOAD = 0;
+  function rvReady() { if (!RVUI && typeof window.CS_HIA_REVIEW_UI === "function" && typeof H.fundingCase === "function" && D.review) RVUI = window.CS_HIA_REVIEW_UI({ H: H, D: D, $: $, st: st, esc: esc, status: status, KNOWN: KNOWN, listUI: listUI, addItem: addItem, nid: nid, ensure: ensure, touch: touch }); return RVUI; }
+  // the note page fetches the review's two scripts from this site only when the open assessment has a review started
+  function rvLoad() {
+    var box = $("#hia-fcase"); if (RVLOAD || !box) return; RVLOAD = 1; box.innerHTML = "<p>Loading the funding case…</p>";
+    var v = (($("script[src*=\"/investment.js\"]") || {}).src || "").split("?")[1] || "";
+    var add = function (n, next) { var s = document.createElement("script"); s.src = "/plan/investment/" + n + ".js" + (v ? "?" + v : ""); s.onload = next;
+      s.onerror = function () { RVLOAD = 0; box.innerHTML = "<p>The funding case could not be loaded. Check the connection, then reload the page. Your answers are still saved in this browser.</p>"; }; document.head.appendChild(s); };
+    add("review-core", function () { add("review-ui", function () { fcaseOut(); }); });
+  }
+  function rvLists() { if (rvReady()) RVUI.rvLists(); }
+  function reviewOut() { if (rvReady()) RVUI.reviewOut(); }
+  function wireReview() { if (rvReady()) RVUI.wireReview(); }
+  function fcaseOut() { if (rvReady()) RVUI.fcaseOut(); else if (st.cur && H.reviewStarted(st.cur.review)) rvLoad(); }
+
   function render() { fill(); lists(); bar(); if (PAGE === "indicators") indFilter(); }
   function start() {
     load();
@@ -355,6 +375,7 @@
     bind("#hia-add-channel", "warning.reach.channels", 8, function (l) { return { id: nid("ch", l), label: "" }; });
     if (PAGE === "home") home();
     if (PAGE === "compare") shortlist();
+    if (PAGE === "review") wireReview();
     // the saved route lets /my/ resume here; it moves only with an explicit save
     render();
   }

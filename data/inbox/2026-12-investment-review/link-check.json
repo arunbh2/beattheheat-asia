@@ -1,0 +1,83 @@
+{
+ "_terms": {
+  "https://assets.bii.co.uk/wp-content/uploads/2024/06/28115333/Climate-Investment-Playbook-1.pdf": {
+   "This playbook supports PE and VC investors to originate and assess climate deals": true,
+   "equally applicable to providers of debt capital": true,
+   "The Five Dimensions of Impact": true,
+   "Quantifying the proportion of investment going towards climate action": true,
+   "A company offering climate solutions": true,
+   "Turnover: linked to the specific economic activity": true,
+   "how could the investor support the achievement of the intended impact": true,
+   "what is the likelihood the impact will be different than expected": true,
+   "enables others to prepare for, prevent, respond to, and/or recover from climate shocks and stresses": true,
+   "Gender, diversity, and inclusion are critical factors": true,
+   "should not be construed as, an offer": true
+  },
+  "https://fmo.procurios.cloud/l/en/library/download/urn:uuid:9e463cde-0f60-4ae6-bc68-efcacc39c335/climate-investment-playbook-1.pdf": {
+   "This playbook supports PE and VC investors to originate and assess climate deals": true,
+   "equally applicable to providers of debt capital": true,
+   "The Five Dimensions of Impact": true,
+   "Quantifying the proportion of investment going towards climate action": true,
+   "A company offering climate solutions": true,
+   "Turnover: linked to the specific economic activity": true,
+   "how could the investor support the achievement of the intended impact": true,
+   "what is the likelihood the impact will be different than expected": true,
+   "enables others to prepare for, prevent, respond to, and/or recover from climate shocks and stresses": true,
+   "Gender, diversity, and inclusion are critical factors": true,
+   "should not be construed as, an offer": true
+  },
+  "https://www.unepfi.org/wordpress/wp-content/uploads/2024/10/ARIC-PCR-Playbook-2.pdf": {
+   "in the context of corporate finance": true,
+   "The coverage of climate-related risks is limited to physical climate risk": true,
+   "hazards, exposure, and vulnerability": true,
+   "Screening for physical climate risks": true,
+   "Determining physical climate risk materiality": true,
+   "Managing physical climate risks": true,
+   "a material and proportional manner": true,
+   "Adaptation Action Plan": true,
+   "asset-level assessment is typically impractical": true,
+   "Soft adaptation measures": true,
+   "updated residual risk rating": true,
+   "does not imply endorsement or recommendation": true
+  },
+  "https://www.unepfi.org/themes/climate-change/physical-climate-risk-assessment-and-management-an-investor-playbook/": {
+   "Physical climate risk assessment and management": true
+  },
+  "https://rfcatalytic.org/wp-content/uploads/2026/05/Climate-Impact-Investing-IMM-Playbook_Update-May-2026.pdf": {
+   "LAST UPDATED FEBRUARY 27, 2026": true,
+   "intended to address the causes and/or effects of climate change": true,
+   "Some assessments look backward": true,
+   "What would likely happen in the absence of this solution": true,
+   "Potential Risks of Harm": true,
+   "Enabling or Adapted": true,
+   "Output-Level A&R": true,
+   "Outcome Level A&R": true,
+   "intended and unintended ripple effects": true
+  },
+  "https://rfcatalytic.org/climate-impact-investing-imm-playbook/": {
+   "Prime Coalition": true
+  },
+  "https://reports.weforum.org/docs/WEF_Chief_Financial_Officer_Playbook_for_Resilience_Capital_2026.pdf": {
+   "The Resilience Capital Ladder": true,
+   "Mandate": true,
+   "Evidence": true,
+   "Appraisal": true,
+   "Funding": true,
+   "Name a climate risk owner": true,
+   "When losses start matters more than the discount rate": true,
+   "Deliver value regardless of hazard": true,
+   "Perform across multiple futures": true,
+   "Design for scale": true,
+   "Capitalization is one of four common outcomes": true,
+   "Looking beyond the fenceline": true,
+   "do not necessarily represent the views of the World Economic Forum": true
+  }
+ },
+ "https://assets.bii.co.uk/wp-content/uploads/2024/06/28115333/Climate-Investment-Playbook-1.pdf": "OK",
+ "https://fmo.procurios.cloud/l/en/library/download/urn:uuid:9e463cde-0f60-4ae6-bc68-efcacc39c335/climate-investment-playbook-1.pdf": "OK",
+ "https://www.unepfi.org/wordpress/wp-content/uploads/2024/10/ARIC-PCR-Playbook-2.pdf": "OK",
+ "https://www.unepfi.org/themes/climate-change/physical-climate-risk-assessment-and-management-an-investor-playbook/": "OK",
+ "https://rfcatalytic.org/wp-content/uploads/2026/05/Climate-Impact-Investing-IMM-Playbook_Update-May-2026.pdf": "OK",
+ "https://rfcatalytic.org/climate-impact-investing-imm-playbook/": "OK",
+ "https://reports.weforum.org/docs/WEF_Chief_Financial_Officer_Playbook_for_Resilience_Capital_2026.pdf": "OK"
+}

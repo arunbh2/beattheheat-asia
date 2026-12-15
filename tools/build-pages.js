@@ -773,7 +773,8 @@ function searchIndex() {
   // Assess a heat investment and its five capabilities, found by the words people use for each (CAPS aliases in tools/heat-investment-text.js)
   { const HI = require("./heat-investment-text.js"), byKey = Object.fromEntries(HI.CAPS.map(c => [c.key, c]));
     add(HI.BASE, HI.OPEN.title, HI.OPEN.lede, "Pages", 3.25, "heat investment assessment appraisal investment note " + HI.CAPS.flatMap(c => c.aliases).join(" "));
-    HI.ROUTES.filter(r => byKey[r.key]).forEach(r => add(r.path, r.title, byKey[r.key].question + " " + byKey[r.key].output, "Pages", 3, byKey[r.key].aliases.join(" "))); }
+    HI.ROUTES.filter(r => byKey[r.key]).forEach(r => add(r.path, r.title, byKey[r.key].question + " " + byKey[r.key].output, "Pages", 3, byKey[r.key].aliases.join(" ")));
+    add(HI.BASE + "review/", HI.REVIEW.h1, HI.REVIEW.intro, "Pages", 3, HI.REVIEW.aliases.join(" ")); }
   // "When heat reaches lenders" on /finance/, found by the words of its own citation (FINANCE.lenders.source, outlet and date; no personal names)
   if (D.FINANCE && D.FINANCE.lenders) { const L = D.FINANCE.lenders;
     add("/finance/#fin-lenders", L.title, L.intro, "Pages", 3, `lenders banks microfinance loan repayments collections heat risk ${L.source.label.replace(/,\s*/g, " ")}`); }

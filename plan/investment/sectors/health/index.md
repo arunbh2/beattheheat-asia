@@ -1,7 +1,7 @@
 ---
 title: "Health: heat investment workbook"
 url: https://beattheheat.asia/plan/investment/sectors/health/
-updated: 2026-10-01
+updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
@@ -105,6 +105,8 @@ The critical issue in this sector: Whether the fallback works in a real event, n
 How sure is this?
 
 The ten questions in [Who can use the investment?](https://beattheheat.asia/plan/investment/gender/) go further, for any sector.
+
+For the funding case: Which authorised facility function is most sensitive to simultaneous heat and electricity interruption? [Will it keep working through the heat?](https://beattheheat.asia/plan/investment/review/#risk)
 
 ## Delivery, running and upkeep
 

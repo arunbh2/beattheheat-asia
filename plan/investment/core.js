@@ -73,7 +73,8 @@
       options: [], compare: { criteria: {}, anchors: {}, scenarios: [], mode: "table", objective: "", confirmed: false, reviewed: null },
       warning: { mode: "design", action: "", group: "", setting: "", issue: "", source: "", role: "", lead: "", trigger: "", stages: {}, times: {}, reach: null },
       indicators: { selected: [], plan: {}, change: "" },
-      note: { recommendation: "", selected: "", reason: "", dissent: "", next: "", nextRole: "", nextDate: "", institution: "", reviewed: null } };
+      note: { recommendation: "", selected: "", reason: "", dissent: "", next: "", nextRole: "", nextDate: "", institution: "", reviewed: null },
+      review: null };
   }
   function cleanList(a, n, f) { if (!Array.isArray(a)) return []; var out = [], seen = {}; for (var i = 0; i < a.length && out.length < n; i++) { var x = f(a[i]); if (x && !(x.id && seen[x.id])) { if (x.id) seen[x.id] = 1; out.push(x); } } return out; }
   function cleanState(s) { return pick(s, STATES, "unanswered"); }
@@ -161,6 +162,8 @@
     if (obj(a.note)) { ["recommendation", "reason", "dissent", "next"].forEach(function (k) { b.note[k] = str(a.note[k]); }); b.note.selected = ID.test(String(a.note.selected || "")) ? a.note.selected : "";
       ["nextRole", "institution"].forEach(function (k) { b.note[k] = str(a.note[k], LIMIT.short); }); b.note.nextDate = DATE.test(String(a.note.nextDate || "")) ? a.note.nextDate : "";
       if (obj(a.note.reviewed) && typeof a.note.reviewed.rev === "string") b.note.reviewed = { rev: str(a.note.reviewed.rev, 20), on: DATE.test(String(a.note.reviewed.on || "")) ? a.note.reviewed.on : "" }; }
+    // the funding case review (Phase 5.3) is optional: absent stays absent, present is cleaned whole on every save
+    b.review = obj(a.review) ? cleanReview(a.review) : null;
     return b;
   }
   // does an assessment hold anything a person entered? (an untouched blank never claims "in progress")
@@ -169,7 +172,7 @@
     var t = ["title", "setting", "decision", "current", "keep", "missing", "boundaries", "constraints"].some(function (k) { return str(a[k]) !== ""; });
     var d = obj(a.domains) && Object.keys(a.domains).some(function (k) { var x = a.domains[k]; return obj(x) && (x.answer || x.state !== "unanswered"); });
     return t || !!a.sector || d || (a.groups || []).length > 0 || (a.periods || []).length > 0 || (a.options || []).length > 0 || (a.changes || []).length > 0 ||
-      (a.indicators && a.indicators.selected.length > 0) || !!(a.warning && (a.warning.action || Object.keys(a.warning.stages || {}).length));
+      (a.indicators && a.indicators.selected.length > 0) || !!(a.warning && (a.warning.action || Object.keys(a.warning.stages || {}).length)) || reviewStarted(a.review);
   }
   // the store: { format, version, rev, assessments: [...] }. read() never throws and never mutates its input
   function readStore(text, known) {
@@ -185,7 +188,7 @@
     if (obj(p.last) && out.list.some(function (a) { return a.id === p.last.id; }) && ROUTE.test(String(p.last.route || ""))) out.last = { id: p.last.id, route: p.last.route };
     return out;
   }
-  var ROUTE = /^\/plan\/investment\/(?:(?:gender|sectors|compare|warnings|indicators|note|method)\/|sectors\/(?:agriculture|urban-development|water|energy|transport|health)\/)?$/;
+  var ROUTE = /^\/plan\/investment\/(?:(?:gender|sectors|compare|warnings|indicators|note|method|review)\/|sectors\/(?:agriculture|urban-development|water|energy|transport|health)\/)?$/;
   function writeStore(list, rev, last) { var o = { format: FORMAT, version: SCHEMA, rev: rev, assessments: list }; if (last && ROUTE.test(String(last.route || ""))) o.last = { id: last.id, route: last.route }; return JSON.stringify(o); }
   // an imported file: every check before anything changes. Returns {ok, errors, list}
   function readImport(text, known) {
@@ -497,6 +500,86 @@
     return { add: add, already: already };
   }
 
+  // ---------- the funding case review (Phase 5.3): "What will this money change?" ----------
+  // One optional part of the same assessment (a.review), never a separate store. Nothing in it is a score: each function
+  // returns what the user's own records support, what is missing and why a figure is withheld. Shapes are cleaned from a
+  // table so every writer (any page of the assessment) keeps the review intact.
+  var RSTATES = ["unanswered", "unknown", "assumed", "reported", "supported", "conflicting", "na"];
+  var RKINDS = ["service", "grant", "enterprise", "exploring"];
+  var CONTROL = ["", "asserted", "evidenced", "tested", "failed", "unknown", "proposed"];
+  var ACT_STATUS = ["proposed", "agreed", "financed", "implemented", "tested", "shown"];
+  var ALLOC = ["", "direct", "shared", "unrelated", "unresolved"];
+  var VIEWS = ["budget", "financing", "actual"];
+  var YNU = ["", "yes", "no", "uncertain", "na"];
+  var s_ = "s", t_ = "t", b_ = "b", d_ = "d";
+  var ST = { answer: t_, state: RSTATES, reason: s_ };
+  var SHAPE = {
+    v: "n", kind: [""].concat(RKINDS), target: ["", "action", "option", "unlinked"], option: "id", proposal: t_, decision: t_,
+    q: { protect: ST, trace: ST, after: ST },
+    chain: { condition: ST, disruption: ST, people: ST, action: ST, change: ST, evidence: ST },
+    dims: { what: { answer: t_, follow: t_, state: RSTATES }, who: { answer: t_, follow: t_, excluded: t_, effort: t_, changed: t_, state: RSTATES },
+      much: { reach: s_, depth: s_, duration: s_, denominator: s_, unit: s_, baseline: s_, window: s_, method: s_, state: RSTATES },
+      adds: { answer: t_, without: t_, funded: t_, nonfin: t_, alternatives: t_, state: RSTATES },
+      undermine: { answer: t_, owner: s_, mitigation: t_, date: d_, revisit: s_, state: RSTATES } },
+    synth: t_,
+    risk: { quick: { keep: ST, disrupt: ST, exists: ST, wrong: ST },
+      boundary: { activity: s_, people: s_, operator: s_, scale: s_, season: s_, window: s_, project: s_, financing: s_, life: s_ },
+      hazard: { kind: ["", "acute", "persistent", "nights", "seasonal"], metric: s_, unit: s_, period: s_, reference: s_, basis: ["", "observed", "projected", "qualitative"], scenario: s_, horizon: s_, geography: s_,
+        level: ["", "regional", "city", "station", "indoor", "personal"], source: s_, resolution: s_, limits: t_ },
+      sites: { mode: ["", "single", "group", "network"], selection: t_, assessed: s_, unassessed: s_, shared: t_, escalation: t_, outlier: t_ }, priority: "id" },
+    pathways: { list: 12, item: { option: "id", condition: s_, func: s_, exposed: ["", "premises", "operations", "workforce", "users", "upstream", "downstream", "shared"], dependency: s_, disruption: s_, consequence: s_, who: s_,
+      implication: ["", "service", "cost", "revenue", "livelihood", "damage", "unverified"], evidence: s_, state: RSTATES, control: s_, controlState: CONTROL, tested: d_, sameInput: b_, activate: s_,
+      without: t_, today: t_, after: t_, serious: b_, excluded: b_, critical: b_, monitorBasis: s_, monitorRole: s_, monitorDate: d_, judgement: s_, judgementReason: t_ } },
+    claims: { list: 12, item: { path: ["plan", "after"], kind: ["", "enabling", "own", "both"], indicator: s_, tags: s_, scope: s_, group: s_, period: s_, scale: s_, target: s_, projected: s_, assumptions: t_, made: d_,
+      observed: s_, method: s_, comparator: s_, limits: t_, source: s_, reporter: ["", "management", "local", "independent", "own"], reviewer: s_, revisit: s_,
+      bValue: s_, bUnit: s_, bMeasure: s_, bPlace: s_, bSeason: s_, bHours: s_, bGroup: s_, oValue: s_, oUnit: s_, oMeasure: s_, oPlace: s_, oSeason: s_, oHours: s_, oGroup: s_,
+      provided: s_, could: s_, used: s_, changed: s_, lasted: s_, weak: s_, control: ["", "direct", "negotiated", "partnership", "none"], request: s_, confirmed: s_,
+      next: ["", "monitor", "design", "access", "evidence", "funding", "pause"] } },
+    costs: { list: 60, item: { view: VIEWS, desc: s_, amount: s_, currency: s_, year: s_, recur: ["one-off", "recurrent"], payer: s_, category: s_, alloc: ALLOC, share: s_, reason: s_, ref: s_, confidence: s_, note: s_, parent: "id", restUnrelated: b_ } },
+    turnover: { line: s_, period: s_, answer: t_, state: RSTATES },
+    after: { ends: s_, obligations: t_, successor: s_, status: ["", "none", "named", "accepted", "resourced"], doc: s_ },
+    budget: { approver: s_, runs: s_, bears: s_, controls: s_, decision: t_, next: s_, standard: ["", "yes", "no", "unknown"], authority: s_, scope: s_, date: s_, source: s_, missing: t_,
+      reason: ["", "operating", "continuity", "limit", "public", "unclear"], reason2: ["", "operating", "continuity", "limit", "public"], operating: t_, continuity: t_, limit: t_, scheduled: b_,
+      timing: { choice: ["", "now", "next", "defer"], first: s_, before: t_, close: s_, temp: t_, bears: s_, ordinary: t_, persistent: t_, severe: t_, only: s_, nextDate: d_, revisit: t_ },
+      f: { routine: { a: YNU, why: s_ }, futures: { a: YNU, why: s_ }, upfront: { a: YNU, why: s_ }, control: { a: YNU, why: s_ }, repeat: { a: YNU, why: s_ } } },
+    harms: { list: 20, item: { kind: ["", "peak", "refrigerant", "water", "maintenance", "displacement", "access", "afford", "exclusion", "compound", "other"], source: ["", "intervention", "provider"], other: s_, group: s_, consequence: t_, evidence: s_,
+      mitigation: t_, role: s_, resources: s_, deadline: d_, residual: t_, check: s_, state: RSTATES } },
+    stage: { at: ["", "first", "before", "decision", "delivery", "end"], needed: t_, requester: s_, outcome: ["", "evidence", "revise", "forward", "aside"], rationale: t_, keeper: s_, obligations: t_, stops: t_, reporter: s_, nextCheck: d_, successor: ["", "named", "accepted", "resourced"] },
+    actions: { list: 30, item: { pathways: s_, change: t_, group: s_, role: s_, authority: s_, payer: s_, cost: "id", gap: s_, due: s_, proof: s_, indicator: s_, verifier: s_, next: d_, contingency: s_, remaining: t_,
+      status: ACT_STATUS, mark: ["", "clarify", "follow", "monitor"], agreed: s_, superseded: b_ } },
+    events: { list: 20, item: { kind: ["drill", "event"], date: d_, failed: t_, duration: s_, missed: s_, fallback: s_, corrective: t_, retest: d_ } },
+    agree: { list: 12, item: { asset: s_, controller: s_, beneficiary: s_, bearer: s_, residual: s_, authority: s_, contribution: s_, status: ["", "unknown", "requested", "discussed", "confirmed", "declined"], after: s_, next: s_, missing: s_, shift: t_ } },
+    funding: { copied: d_, origin: s_, rev: s_, items: { list: 10, item: { ref: s_, title: s_, status: s_ } } },
+    reviewed: { rev: s_, on: d_ }
+  };
+  function cleanBy(x, shape) {
+    var out = {};
+    Object.keys(shape).forEach(function (k) {
+      var sp = shape[k], v = obj(x) ? x[k] : undefined;
+      if (sp === s_) out[k] = str(v, LIMIT.short);
+      else if (sp === t_) out[k] = str(v);
+      else if (sp === b_) out[k] = v === true;
+      else if (sp === d_) out[k] = DATE.test(String(v || "")) ? v : "";
+      else if (sp === "id") out[k] = ID.test(String(v || "")) ? v : "";
+      else if (sp === "n") out[k] = 1;
+      else if (Array.isArray(sp)) out[k] = pick(v, sp, sp[0]);
+      else if (sp.list) out[k] = cleanList(v, sp.list, function (it) { if (!obj(it) || !ID.test(String(it.id || ""))) return null; var c = cleanBy(it, sp.item); c.id = it.id; return c; });
+      else out[k] = cleanBy(v, sp);
+    });
+    return out;
+  }
+  function blankReview() { return cleanBy({}, SHAPE); }
+  function cleanReview(r) { return obj(r) ? cleanBy(r, SHAPE) : null; }
+  function reviewStarted(r) {
+    if (!obj(r)) return false;
+    var any = function (o) { return Object.keys(o).some(function (k) { var v = o[k]; return typeof v === "string" ? v !== "" && !/^(unanswered|one-off|budget|drill|proposed|plan)$/.test(v) && k !== "v" : v === true ? true : Array.isArray(v) ? v.length > 0 : obj(v) ? any(v) : false; }); };
+    return any(r);
+  }
+
+  // The rest of the funding case review (the reading of a started review: next steps, risk routing, claims, cost
+  // trace, budget meeting, harms, actions and the one-page funding case) is plan/investment/review-core.js, which the
+  // review and note pages load after this file, so the other pages of the assessment do not carry it.
+
   return { KEY: KEY, FORMAT: FORMAT, SCHEMA: SCHEMA, METHOD: METHOD, LIMIT: LIMIT, SECTORS: SECTORS, STATES: STATES, CHANGE: CHANGE, GATE: GATE,
     PLAN_STAGE: PLAN_STAGE, EVENT_STAGE: EVENT_STAGE, MODES: MODES, CRITERIA: CRITERIA, STAGES: STAGES, ID: ID,
     str: str, esc: esc, csvCell: csvCell, parseNum: parseNum, rev: rev, newId: newId,
@@ -506,5 +589,6 @@
     comparable: comparable, evaluate: evaluate, sensitivity: sensitivity, order: order, switchPoint: switchPoint, topChanges: topChanges, reading: reading,
     chain: chain, instant: instant, margin: margin, reach: reach,
     proportion: proportion, gapPoints: gapPoints, durationChange: durationChange, compute: compute, suggest: suggest, search: search,
-    noteInputs: noteInputs, compareInputs: compareInputs, stale: stale, note: note, planDiff: planDiff };
+    noteInputs: noteInputs, compareInputs: compareInputs, stale: stale, note: note, planDiff: planDiff,
+    RSTATES: RSTATES, RKINDS: RKINDS, CONTROL: CONTROL, ACT_STATUS: ACT_STATUS, ALLOC: ALLOC, VIEWS: VIEWS, blankReview: blankReview, cleanReview: cleanReview, reviewStarted: reviewStarted, obj: obj, num: num };
 }));

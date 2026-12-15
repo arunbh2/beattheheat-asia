@@ -18,7 +18,9 @@ const ROUTES = [
   { key: "warnings", path: BASE + "warnings/", title: "Can people act on a warning?", h1: "Can people act on a warning?", cap: "D" },
   { key: "indicators", path: BASE + "indicators/", title: "Choose what to measure", h1: "Choose what to measure", cap: "E" },
   { key: "method", path: BASE + "method/", title: "How the assessment works", h1: "How the assessment works" },
-  { key: "note", path: BASE + "note/", title: "Review the investment note", h1: "Review the investment note" }
+  { key: "note", path: BASE + "note/", title: "Review the investment note", h1: "Review the investment note" },
+  // Phase 5.3: an optional review inside the same assessment, not a sixth capability
+  { key: "review", path: BASE + "review/", title: "What will this money change?", h1: "What will this money change?" }
 ];
 
 // the five capabilities, one record each (the capability manifest is written from these)
@@ -427,4 +429,109 @@ const METHOD_TEXT = {
   versions: [{ v: "1.0", date: "2026-12-14", what: "First published version." }]
 };
 
-module.exports = { METHOD, BASE, DESIGN, ROUTES, CAPS, OPEN, QUICK, DOMAINS, CLIMATE, SECTOR_LIST, CRITERIA, GATES, MCDA, STAGE_LIST, WARN, INDICATORS, IND_DOMAINS, IND_FIELDS, TRACE, METHOD_TEXT };
+
+// ---------- the funding case review (Phase 5.3): one optional review of the same assessment ----------
+// Four playbooks inform it (research/2026-12/investment-review/terms.js, batch 2026-12-investment-review). Each is an
+// investor or corporate finance guide; applying them to public budgets, grants, CSR, schools and NGOs is Common Shade's
+// adaptation, and the questions here are written for this site, not copied. Nothing here is advice, a score, an eligibility
+// finding or an assurance.
+const REVIEW = {
+  h1: "What will this money change?",
+  intro: "Trace the proposed spending to the protection people could use. Record what still needs checking and who will take it forward.",
+  start: "Start the review", cont: "Continue the review", how: "How this works",
+  optional: "This review is optional. The five parts of the assessment work without it, and nothing here changes the comparison of options.",
+  tasks: [["#quick", "Answer three questions", "a next step for each"], ["#claim", "Check an impact claim", "expected and observed kept apart"], ["#risk", "Find what could stop the service", "the failure pathway and the next check"], ["#budget", "Prepare a budget decision", "who decides, why now, which conversation first"], ["/plan/investment/note/#funding-case", "Inspect the draft note", "the one-page funding case"]],
+  questions: [
+    { k: "protect", q: "What protection will this money make possible that would otherwise be missing?", hint: "A service or condition people could use during heat, such as a classroom usable in the hottest occupied hours. Equipment bought is not yet protection." },
+    { k: "trace", q: "How much of the proposed spending can we trace to that protection?", hint: "In words for now. The cost worksheet below shows a share only from lines with a reason and a reference." },
+    { k: "after", q: "What will we check, and who keeps it working after the first funding ends?", hint: "A role and a budget, never a person's name." }],
+  kinds: { service: "A service or public budget", grant: "A grant or company giving (CSR)", enterprise: "Financing for an enterprise", exploring: "Still exploring" },
+  kindHint: { service: "Who approves the budget line, and which service standard applies?", grant: "When does the support end, and which budget takes over the running costs?", enterprise: "Is this the whole company, or one product or business line?", exploring: "Which decision would this case support first?" },
+  targets: { action: "An action already in my plan", option: "One of the options compared", unlinked: "A proposal not yet linked" },
+  states: { unanswered: "Not asked yet", unknown: "Not known", assumed: "A recorded assumption", reported: "Reported, no document attached", supported: "Documented evidence", conflicting: "Accounts conflict", na: "Not applicable, with a reason" },
+  chain: [["condition", "Heat condition", "The specific condition: hot afternoons, warm nights, a long hot spell. Not \"climate resilient\"."], ["disruption", "What it disrupts", "The specific disruption, such as a classroom too hot to use after noon."], ["people", "Who or what service is affected", "A group by role or setting, or a named service."], ["action", "The proposed action", "What the money pays for."], ["change", "The intended change", "What people can do that they could not before."], ["evidence", "Evidence still needed", "What would show the change happened."]],
+  dims: [
+    { k: "what", q: "What changes?", hint: "Name the service or outcome, why people value it, and what it is compared with. Equipment bought, its use and the protection it gives are three different things.", follow: "Is this the provider's own assets, its workers, or customers and communities coping with heat? Count each benefit once." },
+    { k: "who", q: "Who experiences it?", hint: "Intended users, who may be left out, who decides, and who takes on extra effort or cost.", follow: "What in the design changed because of affected people's input? Attendance alone does not show influence." },
+    { k: "much", q: "How much changes?", hint: "Reach, depth and how long, each on its own, with the denominator, baseline, time window, unit and how it will be monitored. People, households, visits and facilities stay separate; reach in different years is not added as unique people." },
+    { k: "adds", q: "What does this support add?", hint: "What happens without the requested support? What is already funded? Does it change scale, timing, affordability, quality, evidence or inclusion? Expertise or coordination count too.", follow: "Taking part is not the same as causing the change: record what is uncertain and the credible alternatives." },
+    { k: "undermine", q: "What could undermine the result?", hint: "Fragile assumptions, who could lose out, unintended effects, and what evidence would contradict the claim.", follow: "Who owns the risk, how it is reduced, and when the team revisits it." }],
+  synthesis: { we: "We expect", for: "for", during: "during", adds: "The requested support would", verify: "We still need to verify", none: "Nothing to summarise yet: the summary uses only answers that are entered." },
+  quickRisk: [["keep", "What has to keep working, for whom, and during which hours or season?"], ["disrupt", "What could heat disrupt directly? What outside service or supplier could fail at the same time?"], ["exists", "What protection already exists, and when was it last shown to work?"], ["wrong", "What could still go wrong, and who can resolve the most important uncertainty?"]],
+  exposed: { premises: "Premises or equipment", operations: "Operations", workforce: "Workforce", users: "Users", upstream: "Upstream inputs", downstream: "Downstream access", shared: "Shared infrastructure" },
+  dependencyQ: "Which dependency would stop the service even if the building itself stayed usable? Water, power, transport, communications, supplies, staffing?",
+  control: { "": "Not recorded", asserted: "Asserted", evidenced: "Evidenced", tested: "Tested under comparable conditions", failed: "Failed", unknown: "Unknown", proposed: "Proposed, not in place" },
+  implication: { "": "Not recorded", service: "Reduced service", cost: "Higher costs", revenue: "Lost revenue", livelihood: "Disrupted livelihoods", damage: "Potential damage", unverified: "Not yet verified" },
+  hazardKind: { "": "Not recorded", acute: "Acute episodes", persistent: "Persistent warming", nights: "Warm nights", seasonal: "Changes to seasonal demand" },
+  level: { "": "Not recorded", regional: "Regional or grid", city: "City", station: "Outdoor station", indoor: "Indoor room", personal: "Personal exposure" },
+  steps: { condition: "Heat condition", func: "Function exposed", disruption: "Immediate disruption", consequence: "Downstream consequence", who: "Who bears it", implication: "Financial or development implication" },
+  routes: { depth: "Review in depth", verify: "Verify locally", monitor: "Monitor", open: "Left open" },
+  routeHint: { depth: "Triggered by the factors listed. Verification questions stay visible.", verify: "Exposure or evidence is missing or uncertain.", monitor: "The team recorded a basis, a responsible role and a review date.", open: "No trigger, no basis recorded for monitoring: the review stays open." },
+  risk3: [["without", "What could happen without protection?"], ["today", "What remains with the measures operating today?"], ["after", "What might remain after the proposed changes?"]],
+  sites: { "": "Not recorded", single: "A single site", group: "A group of similar sites", network: "An operating network" },
+  claimIntro: "What changed for the people or service this investment was meant to protect?",
+  claimPaths: { plan: "Planning: no measured results yet", after: "After delivery: compare with what was expected" },
+  claimKinds: { "": "Not recorded", enabling: "Helps others adapt", own: "Strengthens its own operations", both: "Both, with separate outcomes" },
+  claimLinks: [["provided", "What was provided"], ["could", "Who could use it"], ["used", "Who actually used it"], ["changed", "What changed"], ["lasted", "How long it lasted"]],
+  reporter: { "": "Not recorded", management: "Management's account", local: "Local observation", independent: "Independent finding", own: "The team's own judgement" },
+  influence: { "": "Not recorded", direct: "Direct control", negotiated: "Negotiated influence", partnership: "Partnership", none: "No current authority" },
+  nextDecision: { "": "Not chosen", monitor: "Continue monitoring", design: "Change the design", access: "Repair an access barrier", evidence: "Collect missing evidence", funding: "Reassess funding", pause: "Pause expansion" },
+  noteHeads: { expected: "Expected", observed: "Observed", uncertain: "What remains uncertain", change: "What we will change" },
+  views: { budget: "Proposed budget", financing: "Financing secured or requested", actual: "Actual expenditure" },
+  alloc: { "": "Not decided", direct: "Directly for heat protection", shared: "Shared, with a documented split", unrelated: "Unrelated (its use is known)", unresolved: "Unresolved" },
+  shareLabel: "Share of the entered budget traced to heat protection",
+  shareNote: "A description of the team's own records, not a climate finance classification or an eligibility finding.",
+  turnover: "For a business with several product lines: what share of turnover in the same reporting period comes from the line that gives heat protection? This is kept apart from how the money will be used; a revenue share is not the share of this investment, and not evidence of protection.",
+  after: { none: "No successor named", named: "A successor is named", accepted: "The successor has accepted in writing", resourced: "Accepted, with a budget documented" },
+  budgetIntro: "One decision first. Open the detail only for what is missing.",
+  reasons: { "": "Not chosen", operating: "Ordinary operating benefit", continuity: "Service continuity", limit: "Meeting an authorised limit or duty", public: "Another public purpose", unclear: "The case is still unclear" },
+  reasonAsk: { operating: "What improves even in a season without a severe heatwave? Comparable running costs, service performance, maintenance, and who receives the benefit.", continuity: "What has to keep working during heat? Service hours at risk, reliable alternatives, how long a disruption lasts, and who would lose access. Outcomes that are not money count.", limit: "Which exposure goes beyond an agreed tolerance or service obligation? Who set the limit, the document that shows it, and who can confirm the response. Nothing here marks a legal or safety duty as met.", public: "Which public purpose, and who decided it? A service for a marginalised group can deserve consideration without a payback.", unclear: "Which missing fact would make the case clear?" },
+  timing: { "": "Not chosen", now: "Implement now", next: "With the next scheduled repair or procurement", defer: "Defer, with interim arrangements" },
+  conditions: [["ordinary", "Ordinary conditions"], ["persistent", "Persistent heat"], ["severe", "A severe episode with an important dependency failing"]],
+  conditionsNote: "These are planning conditions the team writes, not forecasts. Nothing here estimates a probability, a loss or a discount rate, and the comparison of options is unchanged.",
+  fq: [["routine", "Does the measure give routine benefit?"], ["futures", "Is it useful under several plausible conditions?"], ["upfront", "Is the upfront cost manageable within a stated budget?"], ["control", "Does the owner control the asset?"], ["repeat", "Could it be repeated at other sites with similar prerequisites?"]],
+  yn: { "": "Not answered", yes: "Yes", no: "No", uncertain: "Uncertain", na: "Not applicable (say why)" },
+  talksNote: "A conversation to start, never an eligibility finding, an open opportunity or a commitment. Insurance is a question about evidence and risk transfer, not a source of money for prevention.",
+  harms: { "": "Choose a concern", peak: "Electricity peak demand and outages", refrigerant: "Refrigerants and emissions", water: "Competing water use", maintenance: "Unpaid maintenance", displacement: "Displacement", access: "Unequal access", afford: "Affordability", exclusion: "Exclusion", compound: "Failure under compound heat", other: "Another harm" },
+  harmSource: { "": "Not recorded", intervention: "Caused by the intervention", provider: "Linked to the provider's capacity or practices" },
+  stages: { "": "Not chosen", first: "First review", before: "Before commitment", decision: "At decision", delivery: "During delivery", end: "At grant end, transfer or exit" },
+  outcomes: { "": "Not recorded", evidence: "Seek more evidence", revise: "Revise the proposal", forward: "Take forward for review", aside: "Set aside" },
+  outcomeNote: "The team's own judgement. It is not an approval, and not investment advice.",
+  actStatus: { proposed: "Proposed", agreed: "Agreed", financed: "Financed", implemented: "Implemented", tested: "Tested", shown: "Shown to work" },
+  marks: { "": "Not marked", clarify: "Clarify before commitment", follow: "Follow up in implementation", monitor: "Monitor" },
+  agreeStatus: { "": "Not recorded", unknown: "Unknown", requested: "Requested", discussed: "Discussed", confirmed: "Confirmed in writing", declined: "Declined" },
+  agreeQ: "Does any cost or work move to households or unpaid carers?",
+  sharedNote: "Where several schools depend on one water system, or traders share a market roof, a shared service conversation may help more than separate purchases. A shared cost stays one line: no beneficiary carries a copy of it.",
+  limits: "This review records what the team knows and what it still needs. It is not climate due diligence, a transition risk analysis, a regulated financial assessment, an impact rating, investment advice or a compliance finding, and it does not use any playbook's rating bands.",
+  privacy: "Describe groups and parties by role or institution. Leave out names, contact details, exact addresses, proprietary documents and financial records; amounts stay in this browser.",
+  school: "Which classrooms stay usable during the hottest occupied hours if power or water is interrupted?",
+  sector: { agriculture: "If the irrigation supply fails during a hot spell, which crop stage and workers are most exposed?", "urban-development": "Will the shaded space be accessible during peak use, and who maintains it when water is scarce?", water: "Can the service continue when pumping stops as demand rises?", energy: "Which critical load loses cooling first, and does the fallback depend on the same supply?", transport: "What happens to passenger and staff exposure when the wait becomes longer?", health: "Which authorised facility function is most sensitive to simultaneous heat and electricity interruption?" },
+  aliases: ["funding case", "additionality", "investment review", "operating costs", "handover", "use of proceeds", "physical climate risk", "impact claim", "budget meeting"],
+  sources: ["cip", "aric", "imm", "wef"]
+};
+// the four playbooks as method lines: each names its source only once the source check finds the terms (G.found)
+const IR = require("../research/2026-12/investment-review/terms.js");
+const IRT = (k, g) => IR[k].terms[g];
+const REVIEW_TRACE = [
+  { part: "Scope of the first playbook", basis: "ir-cip", alt: "ir-cip-fmo", terms: IRT("cip", "scope"), page: "pp. 5-6", use: "Written for private equity and venture capital investors in companies offering climate solutions, and said to apply to debt. Using it for public budgets, grants, CSR and NGOs is Common Shade's adaptation.", kind: "adaptation" },
+  { part: "Five dimensions of impact", basis: "ir-cip", alt: "ir-cip-fmo", terms: IRT("cip", "dims").concat(IRT("cip", "contribution"), IRT("cip", "risk")), page: "pp. 19, 24", use: "The five questions (what changes, who, how much, what this support adds, what could undermine it) are written for this site as an interview; the playbook's checklist is not reproduced.", kind: "adapted" },
+  { part: "Enabling others to adapt", basis: "ir-cip", alt: "ir-cip-fmo", terms: IRT("cip", "enable"), page: "pp. 22-23", use: "The review keeps a provider's own resilience apart from what it enables people and services to do.", kind: "adapted" },
+  { part: "The share of an investment and turnover", basis: "ir-cip", alt: "ir-cip-fmo", terms: IRT("cip", "proportion").concat(IRT("cip", "turnover")), page: "p. 20", use: "The cost worksheet shows a share of the entered budget from the team's own allocation records. The turnover question stays separate. Neither is a climate finance classification.", kind: "adapted" },
+  { part: "Gender and inclusion", basis: "ir-cip", alt: "ir-cip-fmo", terms: IRT("cip", "gender"), page: "p. 16", use: "The 'who experiences it' question reuses the assessment's own review of who can use the investment.", kind: "reference" },
+  { part: "Physical risk as hazard, exposure and vulnerability", basis: "ir-aric", terms: IRT("aric", "equation"), page: "p. 6", use: "The review asks about exposure, sensitivity and the capacity to respond separately. It never multiplies ordinal scores: the relationship is a framework, not a loss model.", kind: "distinction" },
+  { part: "Scope of the second playbook", basis: "ir-aric", terms: IRT("aric", "scope"), page: "p. 4", use: "A corporate finance guide limited to physical risk. This review is a bounded screen for heat and what interacts with it, not complete climate due diligence; public services, schools and community governance are Common Shade's application.", kind: "adaptation" },
+  { part: "Screening, materiality and management in stages", basis: "ir-aric", terms: IRT("aric", "steps").concat(IRT("aric", "proportion")), page: "pp. 7, 13", use: "A quick check first, detail only when useful. The routing (Verify locally, Review in depth, Monitor) is Common Shade's design; the playbook's rating bands are not used.", kind: "adapted" },
+  { part: "An adaptation action plan", basis: "ir-aric", terms: IRT("aric", "plan").concat(IRT("aric", "soft"), IRT("aric", "monitor")), page: "pp. 16-17", use: "Each material pathway can carry an action, physical or operational, with its status kept apart: proposed, agreed, financed, implemented, tested, shown to work.", kind: "adapted" },
+  { part: "Many sites", basis: "ir-aric", terms: IRT("aric", "distributed"), page: "p. 15", use: "For a network, the review asks how sites were chosen and which were not assessed, and keeps a high-consequence exception visible.", kind: "adapted" },
+  { part: "Impact objectives and harm", basis: "ir-imm", alt: "ir-imm-page", terms: IRT("imm", "scope").concat(IRT("imm", "harm")), page: "pp. 8, 27", use: "A result can come with co-benefits and possible harm; the review records them on one claim without counting them as separate outcomes.", kind: "adapted" },
+  { part: "Estimates and observations", basis: "ir-imm", alt: "ir-imm-page", terms: IRT("imm", "lookback").concat(IRT("imm", "counterfactual")), page: "pp. 22, 27", use: "Much of that discussion is about greenhouse gases. Only the discipline of keeping a forecast apart from an observation is used; no avoided-emissions formula is applied to heat harm.", kind: "adapted" },
+  { part: "Enabling or adapted, outputs or outcomes", basis: "ir-imm", alt: "ir-imm-page", terms: IRT("imm", "enabling"), page: "p. 27", use: "A claim says whether the organisation helps others adapt, strengthens its own operations, or both, and whether the evidence is an output or an outcome.", kind: "adapted" },
+  { part: "From mandate to funding", basis: "ir-wef", terms: IRT("wef", "ladder").concat(IRT("wef", "owner")), page: "p. 6", use: "'Prepare for the budget meeting' asks who can decide, what evidence they have, the main reason to spend and how it could be paid for. The ladder is a corporate framework; its use by schools, public bodies and NGOs is Common Shade's adaptation.", kind: "adaptation" },
+  { part: "When losses start", basis: "ir-wef", terms: IRT("wef", "timing"), page: "p. 18", use: "The timing questions ask when the first credible disruption could occur. No loss, discount rate or return is calculated.", kind: "adapted" },
+  { part: "Characteristics that narrow the conversation", basis: "ir-wef", terms: IRT("wef", "traits"), page: "p. 20", use: "Five plain questions, answered yes, no, uncertain or not applicable, point to at most two conversations. Nothing is summed or charted.", kind: "adapted" },
+  { part: "Where the cost lands", basis: "ir-wef", terms: IRT("wef", "lands").concat(IRT("wef", "fenceline")), page: "pp. 24-25, 29", use: "Accounting treatment, budget authority and the source of funds stay separate, and treatment is left to the finance team. Dependencies outside direct control lead to the 'Who needs to agree?' table.", kind: "distinction" },
+  { part: "The share of a budget, and when it is withheld", basis: "", terms: [], use: "Common Shade's choice: documented share = documented amount / complete entered budget x 100, within one view, one kind of cost, one currency and one price year. It is withheld when an amount is missing, a currency or year differs, a refund is unreconciled, a line overlaps its parent, or the total is zero.", kind: "design" },
+  { part: "Routing a risk pathway", basis: "", terms: [], use: "Common Shade's choice: a serious interruption, harm to an excluded group, an untested critical dependency, a fallback on the same supply or conflicting evidence leads to 'Review in depth'; missing exposure or evidence to 'Verify locally'; 'Monitor' only with a basis, a role and a date. A reviewer can record a different judgement with a reason; the flags stay.", kind: "design" }
+];
+
+module.exports = { REVIEW, REVIEW_TRACE, METHOD, BASE, DESIGN, ROUTES, CAPS, OPEN, QUICK, DOMAINS, CLIMATE, SECTOR_LIST, CRITERIA, GATES, MCDA, STAGE_LIST, WARN, INDICATORS, IND_DOMAINS, IND_FIELDS, TRACE, METHOD_TEXT };

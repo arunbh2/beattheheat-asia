@@ -11,14 +11,14 @@
 "use strict";
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
-const T = require("./heat-investment-text.js"), H = require("../plan/investment/core.js"), G = require("./source-gate.js");
+const T = require("./heat-investment-text.js"), H = require("../plan/investment/review-core.js"), G = require("./source-gate.js");
 const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const V = () => (fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/styles\.css\?v=(\d+)/) || [, "1"])[1];
 const SITE = "https://beattheheat.asia";
 
 // ---------- method gate ----------
-function trace() {
-  return T.TRACE.map(t => {
+function trace(list) {
+  return (list || T.TRACE).map(t => {
     const src = t.basis ? G.get(t.basis) : null, alt = t.alt ? G.get(t.alt) : null;
     let shown = !!(t.basis && G.found(t.basis, t.terms)), use = src;
     if (!shown && t.alt && G.found(t.alt, t.terms)) { shown = true; use = alt; }
@@ -29,6 +29,7 @@ function domainBasis(d) {
   const b = d.basis, ok = b.src && G.found(b.src, b.terms || []);
   return { ok, src: ok ? G.get(b.src) : null, why: ok ? b.why : (b.src ? "Common Shade design choice: " + b.why.replace(/^Common Shade design choice: /, "") : b.why) };
 }
+const rtrace = () => trace(T.REVIEW_TRACE);
 const srcLink = s => s ? `<a href="${esc(s.url)}" rel="noopener" target="_blank">${esc((s.publisher ? s.publisher + ": " : "") + s.title)}${s.year ? ", " + esc(s.year) : ""}<span class="visually-hidden"> (opens in a new tab)</span></a>` : "";
 
 // ---------- fields: the worksheet and the form are one ----------
@@ -63,7 +64,7 @@ function head(r, eyebrow, lede) {
   return `<header class="br-head hia-head"><p class="eyebrow">${esc(eyebrow || "Act · Plan a response")}</p><h1 class="pg-h1">${esc(r.h1)}</h1>${lede ? `<p class="pg-lede">${esc(lede)}</p>` : ""}${PRIV}</header>`;
 }
 function subnav(key) {
-  const items = [["home", "Start"], ["gender", "A. Who can use it"], ["sectors", "B. Sector workbooks"], ["compare", "C. Compare options"], ["warnings", "D. Warning to action"], ["indicators", "E. What to measure"], ["note", "The note"], ["method", "How this works"]];
+  const items = [["home", "Start"], ["gender", "A. Who can use it"], ["sectors", "B. Sector workbooks"], ["compare", "C. Compare options"], ["warnings", "D. Warning to action"], ["indicators", "E. What to measure"], ["note", "The note"], ["review", "Funding case"], ["method", "How this works"]];
   return `<nav class="hia-nav" aria-label="Assess a heat investment"><ul>${items.map(([k, l]) => { const r = T.ROUTES.find(x => x.key === k); return `<li><a href="${r.path}"${k === key ? ' aria-current="page"' : ""}${k === "method" ? ' class="hia-method-link"' : ""}>${esc(l)}</a></li>`; }).join("")}</ul></nav>`;
 }
 const noJs = `<noscript><div class="cs-note cs-note--watch"><p class="cs-note__label">Without JavaScript</p><p>${esc(T.OPEN.noJs)}</p></div></noscript>`;
@@ -153,7 +154,8 @@ function sector(s) {
     <section class="br-s" aria-labelledby="hia-s-gender"><h2 id="hia-s-gender">Gender assessment</h2>
       <div class="hia-item">${text(`${p}.gender.g1.answer`, s.gender, "", 3)}${stateSel(`${p}.gender.g1.state`)}</div>
       <div class="hia-item">${text(`${p}.gender.g2.answer`, "The critical issue in this sector: " + s.critical, "", 2)}${stateSel(`${p}.gender.g2.state`)}</div>
-      <p>The ten questions in <a href="${T.BASE}gender/">Who can use the investment?</a> go further, for any sector.</p></section>
+      <p>The ten questions in <a href="${T.BASE}gender/">Who can use the investment?</a> go further, for any sector.</p>
+      ${T.REVIEW.sector[s.slug] ? `<p class="hia-hint">For the funding case: ${esc(T.REVIEW.sector[s.slug])} <a href="${T.BASE}review/#risk">Will it keep working through the heat?</a></p>` : ""}</section>
     <section class="br-s" aria-labelledby="hia-s-run"><h2 id="hia-s-run">Delivery, running and upkeep</h2>
       ${s.delivery.map((q, i) => `<div class="hia-item">${text(`${p}.sector.d${i + 1}.answer`, q, "", 2)}${stateSel(`${p}.sector.d${i + 1}.state`)}</div>`).join("")}
       <div class="hia-item">${text(`${p}.sector.m1.answer`, s.maintain, "", 2)}${stateSel(`${p}.sector.m1.state`)}</div></section>
@@ -188,7 +190,8 @@ function compare(r) {
       <p class="hia-hint">${esc(T.MCDA.points)} ${esc(T.MCDA.bounds)}</p>
       <div id="hia-result" aria-live="polite"><p>Nothing is computed until the conditions, evidence and weights above are entered.</p></div>
       <p class="hia-hint">${esc(T.MCDA.tests)}</p>
-      <dl class="hia-dl">${Object.entries(T.MCDA.readings).map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl></section>
+      <dl class="hia-dl">${Object.entries(T.MCDA.readings).map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>
+      <p class="hia-row hia-next"><a class="btn btn--ghost" href="${T.BASE}review/">Review the funding case</a> <span class="hia-hint">Optional: what the money for the chosen option would change, and what could still stop it working.</span></p></section>
     ${printBtn}${methodLine}
   </article>`;
 }
@@ -275,6 +278,11 @@ function method(r, tr) {
     <section class="br-s" aria-labelledby="hia-m-c"><h2 id="hia-m-c">Comparing options</h2><p>${esc(T.MCDA.intro)}</p><p>${esc(T.MCDA.additive)}</p><p>${esc(T.MCDA.swing)}</p><p>${esc(T.MCDA.points)}</p><p>${esc(T.MCDA.tests)}</p><p>${esc(T.MCDA.bounds)}</p>
       <p>Weights are normalised so they add to one, and shown in whole points that add to 100. Totals are computed at full precision; two options whose totals round to the same whole number are shown as tied, with no hidden tie-breaker. Nothing is computed when every weight is zero, and a blank weight is never read as zero.</p></section>
     <section class="br-s" aria-labelledby="hia-m-d"><h2 id="hia-m-d">Warning to action</h2><p>${esc(T.WARN.frameworks)}</p><p>${esc(T.WARN.limits)}</p></section>
+    <section class="br-s" aria-labelledby="hia-m-rv" id="funding-case-method"><h2 id="hia-m-rv">Reviewing the funding case</h2>
+      <p>${esc(T.REVIEW.optional)} ${esc(T.REVIEW.limits)}</p>
+      <p>Four playbooks written for investors and finance teams inform the questions. Applying them to public budgets, grants, company giving, schools and community organisations is Common Shade's adaptation; the questions are written for this site and no checklist, figure, graphic or rating band is reproduced. Reading a playbook is not an endorsement by its publisher.</p>
+      <div class="hia-scroll" role="region" aria-label="Where the funding case review comes from" tabindex="0"><table class="hia-crit"><thead><tr><th scope="col">Part</th><th scope="col">Rests on</th><th scope="col">How it is used here</th></tr></thead><tbody>${rtrace().map(t => `<tr><th scope="row">${esc(t.part)}</th><td>${t.shown ? srcLink(t.src) + (t.page ? `, ${esc(t.page)}` : "") : t.held ? "Common Shade's reading, beside a playbook the source check has not yet confirmed" : "Common Shade design choice"}</td><td>${esc(t.use)}</td></tr>`).join("")}</tbody></table></div>
+      <p>The documented share is withheld, with every reason, when an amount is missing or not a number, a currency or price year differs, a refund is not reconciled, a line overlaps its parent, or the total is zero. Proposed budget, financing and actual spending are three views that are never added together, nor are one-off and recurrent costs. A cost line linked to several actions or risks is counted once.</p></section>
     <section class="br-s" aria-labelledby="hia-m-x"><h2 id="hia-m-x">Approaches left out, and why</h2><ul class="he-list">${M.rejected.map(x => `<li>${esc(x)}</li>`).join("")}</ul></section>
     <section class="br-s" aria-labelledby="hia-m-pr"><h2 id="hia-m-pr">Privacy</h2><p>Answers stay in this browser (the key cs-heat-assessment-v1), and only when the visitor chooses to save. Nothing is sent, synced or counted. No answer, text or place a visitor enters is written into a web address. A file downloaded is the visitor's own. See <a href="/privacy/">Privacy</a>.</p></section>
     <section class="br-s" aria-labelledby="hia-m-test"><h2 id="hia-m-test">Testing with practitioners</h2><p>Usability testing with practitioners is planned and pending: no participant has yet taken part, and no field validation has been done.</p></section>
@@ -293,7 +301,146 @@ function note(r) {
       <p class="hia-row"><button type="button" class="btn btn--ghost" id="hia-reviewed">Mark this note as reviewed</button> <button type="button" class="btn btn--ghost" data-hia-print>Print</button> <button type="button" class="btn btn--ghost" id="hia-note-json">Download as JSON</button></p>
       <h3 class="hia-h3">Add to my plan</h3><p>Accepted actions can be added to Plan a response. You see exactly what would change first; nothing is added twice.</p>
       <p class="hia-row"><button type="button" class="btn btn--ghost" id="hia-plan-diff">Show what would change</button></p><div id="hia-plan-out" aria-live="polite"></div></section>
+    <section class="br-s" aria-labelledby="funding-case-h" id="funding-case"><h2 id="funding-case-h">Funding case</h2>
+      <p class="hia-row"><a class="btn btn--ghost" href="${T.BASE}review/">Review the funding case</a> <span class="hia-hint">Optional. ${esc(T.REVIEW.intro)}</span></p>
+      <div id="hia-fcase"><p>No funding case yet. It appears here, on one page with its annexes, once the optional review is started.</p></div></section>
     ${methodLine}
+  </article>`;
+}
+
+// ---------- the funding case review (Phase 5.3) ----------
+const RV = T.REVIEW;
+const ents = o => Object.entries(o).filter(([k]) => k !== "");
+function rstate(p, label) { const id = fid(p); return `<p class="hia-f hia-f--s"><label for="${id}">${esc(label || "How sure is this?")}</label><select id="${id}" data-f="${esc(p)}">${H.RSTATES.map(s => `<option value="${s}">${esc(RV.states[s])}</option>`).join("")}</select></p>`; }
+function dateF(p, label) { const id = fid(p); return `<p class="hia-f hia-f--s"><label for="${id}">${esc(label)}</label><input id="${id}" type="date" data-f="${esc(p)}"></p>`; }
+const blankTable = (cap, cols, n) => `<table class="hia-blank"><caption>${esc(cap)} (blank worksheet)</caption><thead><tr>${cols.map(c => `<th scope="col">${esc(c)}</th>`).join("")}</tr></thead><tbody>${Array.from({ length: n || 4 }, () => `<tr>${cols.map(() => "<td></td>").join("")}</tr>`).join("")}</tbody></table>`;
+const both = t => `<noscript>${t}</noscript><div class="hia-print-only">${t}</div>`;
+const addBtn = (id, label) => `<p class="hia-row hia-js"><button type="button" class="btn btn--ghost" id="${id}" hidden>${esc(label)}</button></p>`;
+function review(r) {
+  const b = "review.";
+  return `<article class="container br hia" data-hia-page="review">
+    ${head(r, "Assess a heat investment · Funding case", RV.intro)}${subnav("review")}${noJs}${bar()}
+    <div class="cs-note cs-note--example"><p class="cs-note__label">Optional</p><p>${esc(RV.optional)}</p>
+      <p class="hia-row hia-js" hidden><button type="button" class="btn" id="rv-start" hidden>${esc(RV.start)}</button> <a class="hia-method-link" href="${T.BASE}method/#funding-case-method">${esc(RV.how)}</a></p></div>
+    <nav class="hia-tasks" aria-label="In this review"><ul class="he-list">${RV.tasks.map(([h, t, d]) => `<li><a href="${h}">${esc(t)}</a>: ${esc(d)}</li>`).join("")}</ul></nav>
+
+    <section class="br-s" aria-labelledby="rv-h-quick" id="quick"><h2 id="rv-h-quick">What will this money change?</h2>
+      ${select(b + "kind", "What kind of decision is this?", ents(RV.kinds))}
+      <dl class="hia-dl">${ents(RV.kinds).map(([k, l]) => `<dt>${esc(l)}</dt><dd>${esc(RV.kindHint[k])}</dd>`).join("")}</dl>
+      ${select(b + "target", "What does the review look at?", ents(RV.targets))}
+      <p class="hia-f hia-f--s"><label for="rv-option">The option, if one was compared</label><select id="rv-option" data-f="review.option"><option value="">None chosen</option></select></p>
+      ${text(b + "proposal", "The proposal, if it is not yet linked", "In a sentence: what the money pays for.", 2)}
+      ${text(b + "decision", "The decision this supports, and who makes it", "A role or a body, never a person's name.", 2)}
+      ${RV.questions.map((q, i) => `<div class="hia-item">${text(`${b}q.${q.k}.answer`, `${i + 1}. ${q.q}`, q.hint, 3)}${rstate(`${b}q.${q.k}.state`)}</div>`).join("")}
+      <div id="rv-quick" aria-live="polite"></div></section>
+
+    <section class="br-s" aria-labelledby="rv-h-case" id="case"><h2 id="rv-h-case">The heat case</h2>
+      <p>One sentence, link by link: the heat condition, what it disrupts, who, the action, the change, and the evidence still needed. A link left blank stays visible as missing.</p>
+      ${RV.chain.map(([k, l, h]) => `<div class="hia-item">${text(`${b}chain.${k}.answer`, l, h, 2)}${rstate(`${b}chain.${k}.state`)}</div>`).join("")}
+      <h3 class="hia-h3">Five questions about the change</h3>
+      ${RV.dims.map(d => `<details class="hia-why"><summary>${esc(d.q)}</summary><p class="hia-hint">${esc(d.hint)}</p>
+        ${d.k === "much" ? [["reach", "Reach"], ["depth", "Depth of change"], ["duration", "How long it lasts"], ["denominator", "Out of how many"], ["unit", "Unit (people, households, visits, facilities)"], ["baseline", "Baseline"], ["window", "Time window"], ["method", "How it will be monitored"]].map(([k, l]) => text(`${b}dims.much.${k}`, l, "")).join("")
+          : text(`${b}dims.${d.k}.answer`, d.q, "", 3) + (d.follow ? text(`${b}dims.${d.k}.${d.k === "undermine" ? "mitigation" : d.k === "adds" ? "alternatives" : "follow"}`, d.follow, "", 2) : "") +
+            (d.k === "who" ? text(`${b}dims.who.excluded`, "Who may be left out", "", 2) + text(`${b}dims.who.effort`, "Who takes on extra effort or cost", "", 2) : "") +
+            (d.k === "adds" ? text(`${b}dims.adds.without`, "What happens without the requested support?", "", 2) + text(`${b}dims.adds.funded`, "What is already funded?", "", 2) + text(`${b}dims.adds.nonfin`, "Support other than money (expertise, coordination)", "", 2) : "") +
+            (d.k === "undermine" ? text(`${b}dims.undermine.owner`, "Who owns the risk (a role)", "") + dateF(`${b}dims.undermine.date`, "When the team revisits it") : "")}
+        ${rstate(`${b}dims.${d.k}.state`)}</details>`).join("")}
+      <h3 class="hia-h3">In one paragraph</h3>
+      <div id="rv-synth" aria-live="polite"><p>${esc(RV.synthesis.none)}</p></div>
+      ${text(b + "synth", "Your own wording, if you edit the summary", "The built summary stays beside it, so an edit never hides a missing answer.", 3)}</section>
+
+    <section class="br-s" aria-labelledby="rv-h-risk" id="risk"><h2 id="rv-h-risk">Will it keep working through the heat?</h2>
+      <p>Four questions first. Open the detail only where an answer is missing, uncertain or serious.</p>
+      ${RV.quickRisk.map(([k, q]) => `<div class="hia-item">${text(`${b}risk.quick.${k}.answer`, q, "", 2)}${rstate(`${b}risk.quick.${k}.state`)}</div>`).join("")}
+      <p class="hia-hint">${esc(RV.dependencyQ)}</p><p class="hia-hint">If the investment is a school: ${esc(RV.school)}</p>
+      <div id="rv-riskquick" aria-live="polite"></div>
+      <details class="hia-more" id="risk-detail"><summary>The detailed view</summary>
+        <h3 class="hia-h3">A. What the review covers</h3>
+        ${[["activity", "Activity or service"], ["people", "People served"], ["operator", "Who operates it"], ["scale", "Scale"], ["season", "Season"], ["window", "Hours that matter"], ["project", "Project period (years)"], ["financing", "Funding period (years)"], ["life", "Useful life of the asset (years)"]].map(([k, l]) => text(`${b}risk.boundary.${k}`, l, "")).join("")}
+        <h3 class="hia-h3">B. The heat evidence</h3>
+        ${select(b + "risk.hazard.kind", "Kind of heat", ents(RV.hazardKind))}${text(b + "risk.hazard.metric", "Measure used", "")}${text(b + "risk.hazard.unit", "Unit", "")}${text(b + "risk.hazard.period", "Period", "")}${text(b + "risk.hazard.reference", "Reference period", "")}
+        ${select(b + "risk.hazard.basis", "Observed or projected", [["observed", "Observed"], ["projected", "Projected"], ["qualitative", "Described in words"]])}${text(b + "risk.hazard.scenario", "Scenario, if projected", "")}${text(b + "risk.hazard.horizon", "Horizon", "")}
+        ${select(b + "risk.hazard.level", "Where the evidence describes", ents(RV.level))}${text(b + "risk.hazard.source", "Source", "")}${text(b + "risk.hazard.limits", "What it cannot show", "", 2)}
+        <h3 class="hia-h3">C. One site or many</h3>
+        ${select(b + "risk.sites.mode", "Sites", ents(RV.sites))}${text(b + "risk.sites.selection", "How sites were chosen", "", 2)}${text(b + "risk.sites.assessed", "Sites assessed", "")}${text(b + "risk.sites.unassessed", "Sites not assessed", "")}
+        ${text(b + "risk.sites.shared", "Shared services", "", 2)}<p class="hia-hint">${esc(RV.sharedNote)}</p>${text(b + "risk.sites.outlier", "A high-consequence exception", "", 2)}
+        <div id="rv-flags" aria-live="polite"></div>
+        <h3 class="hia-h3">D to H. Failure pathways</h3>
+        <p>Each pathway runs: ${Object.values(RV.steps).map(esc).join(" → ")}. Then the protection in place, whether it was tested, and the risk ${RV.risk3.map(([, q]) => esc(q.toLowerCase())).join(", ")}</p>
+        <p class="hia-hint">${Object.entries(RV.routes).map(([k, l]) => `<b>${esc(l)}</b>: ${esc(RV.routeHint[k])}`).join(" ")} The routing never changes the weights in the comparison of options.</p>
+        <div id="rv-pathways" class="hia-list"></div>${addBtn("rv-add-pathway", "Add a failure pathway")}
+        <div id="rv-risk" aria-live="polite"></div></details>
+      ${both(blankTable("Failure pathways", ["Heat condition", "Function exposed", "Disruption", "Consequence", "Who bears it", "Protection in place, last tested"], 4))}</section>
+
+    <section class="br-s" aria-labelledby="rv-h-claim" id="claim"><h2 id="rv-h-claim">Check the impact claim</h2>
+      <p>${esc(RV.claimIntro)}</p>
+      <dl class="hia-dl">${ents(RV.claimPaths).map(([k, l]) => `<dt>${esc(l)}</dt><dd>${k === "plan" ? "Record what is expected, from what assumptions, and when it will be checked." : "Set what was observed beside what was expected. A change is computed only when the unit, measure, place, season, hours and group match."}</dd>`).join("")}</dl>
+      <p class="hia-hint">The chain: ${RV.claimLinks.map(([, l]) => esc(l)).join(" → ")}. Equipment provided is an output; it does not stand for a change in people's conditions.</p>
+      <div id="rv-claims" class="hia-list"></div>${addBtn("rv-add-claim", "Add an impact claim")}
+      ${both(blankTable("Impact claims", ["Indicator", "Expected", "Baseline (value, unit, place, season)", "Observed (value, unit, place, season)", "Source", "What we will change"], 3))}
+      <div id="rv-claimout" aria-live="polite"></div></section>
+
+    <section class="br-s" aria-labelledby="rv-h-costs" id="costs"><h2 id="rv-h-costs">Which costs can we trace to heat protection?</h2>
+      <p>Enter each cost line once, in one view: ${ents(RV.views).map(([, l]) => esc(l.toLowerCase())).join(", ")}. Say how it is allocated, why, and the document that shows it. Amounts stay in this browser.</p>
+      <div id="rv-costs" class="hia-list"></div>${addBtn("rv-add-cost", "Add a cost line")}
+      ${both(blankTable("Cost lines", ["Description", "Amount", "Currency", "Price year", "One-off or recurrent", "Allocation", "Reason and reference"], 6))}
+      <div id="rv-costout" aria-live="polite"><p>${esc(RV.shareLabel)}: not shown until cost lines are entered.</p></div>
+      <p class="hia-hint">${esc(RV.shareNote)}</p>
+      <details class="hia-why"><summary>Turnover, for a business with several product lines</summary><p class="hia-hint">${esc(RV.turnover)}</p>
+        ${text(b + "turnover.line", "The product or business line", "")}${text(b + "turnover.period", "Reporting period", "")}${text(b + "turnover.answer", "Share of turnover, as the company's records show it", "", 2)}${rstate(b + "turnover.state")}</details>
+      <h3 class="hia-h3">After the first funding ends</h3>
+      ${text(b + "after.ends", "When the first funding ends", "")}${text(b + "after.obligations", "What has to keep being paid or done", "", 2)}${text(b + "after.successor", "The budget or body that takes over (a role or institution)", "")}
+      ${select(b + "after.status", "How settled is that?", ents(RV.after))}${text(b + "after.doc", "The document that confirms it", "")}</section>
+
+    <section class="br-s" aria-labelledby="rv-h-budget" id="budget"><h2 id="rv-h-budget">Prepare for the budget meeting</h2>
+      <p>${esc(RV.budgetIntro)}</p>
+      ${text(b + "budget.decision", "The decision being asked for", "", 2)}${text(b + "budget.approver", "Who approves it (a role or body)", "")}${text(b + "budget.next", "When the next budget decision is", "")}
+      <details class="hia-why"><summary>Who decides, and with what mandate</summary>
+        ${text(b + "budget.runs", "Who runs the service", "")}${text(b + "budget.bears", "Who bears the disruption", "")}${text(b + "budget.controls", "Who controls the asset", "")}
+        ${select(b + "budget.standard", "Is there an agreed service standard or limit?", [["yes", "Yes"], ["no", "No"], ["unknown", "Not known"]])}${text(b + "budget.authority", "Who set it", "")}${text(b + "budget.source", "The document that shows it", "")}${text(b + "budget.missing", "Evidence still missing for the meeting", "", 2)}</details>
+      ${select(b + "budget.reason", "The main reason to spend", ents(RV.reasons))}
+      <dl class="hia-dl">${ents(RV.reasons).map(([k, l]) => `<dt>${esc(l)}</dt><dd>${esc(RV.reasonAsk[k])}</dd>`).join("")}</dl>
+      ${select(b + "budget.reason2", "A second reason, if there is one", ents(RV.reasons).filter(([k]) => k !== "unclear"))}
+      ${text(b + "budget.operating", "Notes on the main reason", "", 3)}
+      ${check(b + "budget.scheduled", "A replacement, repair or procurement is already scheduled")}
+      <h3 class="hia-h3">When</h3>
+      ${select(b + "budget.timing.choice", "Timing", ents(RV.timing))}${text(b + "budget.timing.first", "When the first credible disruption could occur", "")}${text(b + "budget.timing.close", "When the window to change specifications closes", "")}
+      ${text(b + "budget.timing.temp", "Interim protection until the option operates", "", 2)}${text(b + "budget.timing.bears", "Who bears a delay", "")}
+      <details class="hia-why"><summary>Three planning conditions</summary><p class="hia-hint">${esc(RV.conditionsNote)}</p>
+        ${RV.conditions.map(([k, l]) => text(`${b}budget.timing.${k}`, `${l}: how does the option hold up?`, "", 2)).join("")}${text(b + "budget.timing.only", "Works in one condition only (say which)", "")}</details>
+      <h3 class="hia-h3">Five funding questions</h3>
+      ${RV.fq.map(([k, q]) => `<div class="hia-pair">${select(`${b}budget.f.${k}.a`, q, ents(RV.yn))}${text(`${b}budget.f.${k}.why`, "Why, or why not applicable", "")}</div>`).join("")}
+      <div id="rv-talks" aria-live="polite"></div><p class="hia-hint">${esc(RV.talksNote)}</p>
+      <h3 class="hia-h3">Funding routes under review in your plan</h3>
+      <p class="hia-row hia-js" hidden><button type="button" class="btn btn--ghost" id="rv-funding">Copy the funding routes from my plan</button></p><div id="rv-fundout" aria-live="polite"></div></section>
+
+    <section class="br-s" aria-labelledby="rv-h-harm" id="harms"><h2 id="rv-h-harm">What could it harm, and where does the decision stand?</h2>
+      <div id="rv-harms" class="hia-list"></div>${addBtn("rv-add-harm", "Add a possible harm")}
+      ${both(blankTable("Possible harms", ["Concern", "Who", "Mitigation and role", "What remains"], 3))}
+      <h3 class="hia-h3">Decision stage</h3>
+      ${select(b + "stage.at", "Stage", ents(RV.stages))}${select(b + "stage.outcome", "Outcome at this stage", ents(RV.outcomes))}<p class="hia-hint">${esc(RV.outcomeNote)}</p>
+      ${text(b + "stage.needed", "What is needed for the next stage", "", 2)}${text(b + "stage.rationale", "Why", "", 2)}${dateF(b + "stage.nextCheck", "Next check")}
+      <details class="hia-why"><summary>At grant end, transfer or exit</summary>${text(b + "stage.keeper", "Who keeps it working", "")}${text(b + "stage.obligations", "Obligations that continue", "", 2)}${text(b + "stage.stops", "What stops, and who is affected", "", 2)}${select(b + "stage.successor", "Successor", [["named", "Named"], ["accepted", "Accepted in writing"], ["resourced", "Accepted, with a budget"]])}</details></section>
+
+    <section class="br-s" aria-labelledby="rv-h-act" id="actions"><h2 id="rv-h-act">What will the team do?</h2>
+      <p>Each action shows the status its records support: ${H.ACT_STATUS.map(k => esc(RV.actStatus[k])).join(", ")}. A date or a tick alone never moves an action up.</p>
+      <div id="rv-actions" class="hia-list"></div>${addBtn("rv-add-action", "Add an action")}
+      ${both(blankTable("Action plan", ["Change", "Role responsible", "Who pays", "Proof it works", "Status"], 5))}
+      <h3 class="hia-h3">Drills and real events</h3><p class="hia-hint">A drill and a real event are recorded separately.</p>
+      <div id="rv-events" class="hia-list"></div>${addBtn("rv-add-event", "Add a drill or event")}
+      <div id="rv-actout" aria-live="polite"></div></section>
+
+    <section class="br-s" aria-labelledby="rv-h-agree" id="agree"><h2 id="rv-h-agree">Who needs to agree?</h2>
+      <p class="hia-hint">${esc(RV.agreeQ)}</p>
+      <div id="rv-agree" class="hia-list"></div>${addBtn("rv-add-agree", "Add a party to agree with")}
+      ${both(blankTable("Who needs to agree", ["Asset or service", "Who controls it", "Who benefits", "Who bears the cost", "Status", "Next conversation"], 4))}
+      <div id="rv-agenda" aria-live="polite"></div></section>
+
+    <section class="br-s" aria-labelledby="rv-h-note"><h2 id="rv-h-note">The funding case</h2>
+      <p>The review adds a one-page Funding case, with annexes, to <a href="${T.BASE}note/#funding-case">the investment note</a>. It names what is supported, what is assumed and what is still missing.</p>
+      <div class="cs-note cs-note--limit"><p class="cs-note__label">Limits</p><p>${esc(RV.limits)}</p></div>
+      <p class="hia-hint">${esc(RV.privacy)}</p></section>
+    ${printBtn}${methodLine}
   </article>`;
 }
 
@@ -311,8 +458,14 @@ function page({ page: pg, write }) {
   const data = { base: T.BASE, method: T.METHOD, criteria: T.CRITERIA.map(c => ({ id: c.id, name: c.name, dir: c.dir })), gates: T.GATES.map(([id, name]) => ({ id, name })),
     domains: T.DOMAINS.map(d => ({ id: d.id, title: d.title, response: d.response })), stages: T.STAGE_LIST.map(s => ({ id: s.id, name: s.name })), sectors: T.SECTOR_LIST.map(s => ({ slug: s.slug, name: s.name, indicators: s.indicators })),
     indicators: T.INDICATORS.map(d => ({ id: d.id, name: d.name, domain: d.domain, role: d.role, level: d.level, burden: d.burden, sourceKind: d.sourceKind, sectors: d.sectors, definition: d.definition, calc: d.calc, unit: d.unit })),
-    quick: T.QUICK.map(q => ({ id: q.id, q: q.q })), warn: { plan: T.WARN.plan, event: T.WARN.event, modes: T.WARN.modes }, readings: T.MCDA.readings, states: T.METHOD_TEXT.states, levers };
-  const HEAD = `<link rel="stylesheet" href="/a-livable-future/wb-heat.css?v=${v}"><link rel="stylesheet" href="/plan/investment/investment.css?v=${v}"><script>window.HIA_DEF=${JSON.stringify(data).replace(/</g, "\\u003c")}</script><script src="/plan/investment/core.js?v=${v}" defer></script><script src="/plan/investment/investment.js?v=${v}" defer></script>`;
+    quick: T.QUICK.map(q => ({ id: q.id, q: q.q })), warn: { plan: T.WARN.plan, event: T.WARN.event, modes: T.WARN.modes }, readings: T.MCDA.readings, states: T.METHOD_TEXT.states, levers,
+    review: { states: RV.states, kinds: RV.kinds, targets: RV.targets, chain: RV.chain.map(([k, l]) => [k, l]), synthesis: RV.synthesis, steps: RV.steps, routes: RV.routes, exposed: RV.exposed, control: RV.control, implication: RV.implication, claimKinds: RV.claimKinds, claimPaths: RV.claimPaths, claimLinks: RV.claimLinks, reporter: RV.reporter, influence: RV.influence, nextDecision: RV.nextDecision, noteHeads: RV.noteHeads, views: RV.views, alloc: RV.alloc, shareLabel: RV.shareLabel, after: RV.after, reasons: RV.reasons, timing: RV.timing, fq: RV.fq, harms: RV.harms, harmSource: RV.harmSource, stages: RV.stages, outcomes: RV.outcomes, actStatus: RV.actStatus, marks: RV.marks, agreeStatus: RV.agreeStatus, start: RV.start, cont: RV.cont, limits: RV.limits } };
+  // the funding case review's definitions and scripts travel only to the two pages that show it (review, note)
+  // (the note page carries the definitions and loads the two scripts itself, only once an assessment has a review);
+  // full indicator definitions go only to the indicators page, every other page needs their ids and names
+  const WITH_REVIEW = new Set(["review", "note"]);
+  const headFor = key => { const rv = WITH_REVIEW.has(key), d = Object.assign({}, data, { review: rv ? data.review : undefined, indicators: key === "indicators" ? data.indicators : data.indicators.map(i => ({ id: i.id, name: i.name })) });
+    return `<link rel="stylesheet" href="/a-livable-future/wb-heat.css?v=${v}"><link rel="stylesheet" href="/plan/investment/investment.css?v=${v}"><script>window.HIA_DEF=${JSON.stringify(d).replace(/</g, "\\u003c")}</script><script src="/plan/investment/core.js?v=${v}" defer></script>${key === "review" ? `<script src="/plan/investment/review-core.js?v=${v}" defer></script><script src="/plan/investment/review-ui.js?v=${v}" defer></script>` : ""}<script src="/plan/investment/investment.js?v=${v}" defer></script>`; };
   const desc = { home: "Check who can benefit from a heat investment, compare options and decide what still needs evidence. Five tasks, blank worksheets, answers kept in your browser only.",
     gender: "Ten questions on who can use a heat investment, with design changes the team can accept or decline. No scores, no names.",
     sectors: "Six sector workbooks for heat investments (agriculture, urban development, water, energy, transport, health), each with a climate, sector and gender assessment.",
@@ -320,13 +473,14 @@ function page({ page: pg, write }) {
     warnings: "Follow one heat warning to one protective action in six steps, find the earliest step not yet arranged, and draft an action protocol for local approval.",
     indicators: "A library of fully defined measures for heat investments across nine domains, with a small measurement plan. Values stay blank until measured.",
     method: "How the heat investment assessment works: version, sources for each part, states of evidence, the comparison method and what it leaves out.",
-    note: "A draft note for local review, built only from the team's own assessment in this browser." };
-  const build = { home, gender, sectors: sectorsIndex, compare, warnings, indicators, method: x => method(x, tr), note };
-  for (const r of T.ROUTES) write(r.path.replace(/^\/|\/$/g, ""), pg(r.path.replace(/^\/|\/$/g, ""), r.title, desc[r.key], build[r.key](r), HEAD));
-  for (const s of T.SECTOR_LIST) write(`plan/investment/sectors/${s.slug}`, pg(`plan/investment/sectors/${s.slug}`, `${s.name}: heat investment workbook`, `${s.decision} A climate, sector and gender assessment for ${s.name.toLowerCase()}, with blank worksheets and answers kept in your browser only.`, sector(s), HEAD));
+    note: "A draft note for local review, built only from the team's own assessment in this browser.",
+    review: "An optional review of a heat investment's funding case: trace the spending to the protection people could use, check what could stop it working, and record who takes it forward." };
+  const build = { home, gender, sectors: sectorsIndex, compare, warnings, indicators, method: x => method(x, tr), note, review };
+  for (const r of T.ROUTES) write(r.path.replace(/^\/|\/$/g, ""), pg(r.path.replace(/^\/|\/$/g, ""), r.title, desc[r.key], build[r.key](r), headFor(r.key)));
+  for (const s of T.SECTOR_LIST) write(`plan/investment/sectors/${s.slug}`, pg(`plan/investment/sectors/${s.slug}`, `${s.name}: heat investment workbook`, `${s.decision} A climate, sector and gender assessment for ${s.name.toLowerCase()}, with blank worksheets and answers kept in your browser only.`, sector(s), headFor("sectors")));
   // the capability manifest (public: what each capability is, never what anyone entered)
   fs.writeFileSync(path.join(ROOT, "plan", "investment", "capabilities.json"), JSON.stringify({ about: "Common Shade: Assess a heat investment. What each capability does and where it lives. It holds no assessment and no answer.", method: T.METHOD, capabilities: capabilities() }, null, 1) + "\n");
-  const held = tr.filter(t => t.held).map(t => t.basis);
+  const held = tr.concat(rtrace()).filter(t => t.held).map(t => t.basis).filter((x, i, a) => a.indexOf(x) === i);
   console.log(`  plan/investment: ${T.ROUTES.length + T.SECTOR_LIST.length} pages, ${T.INDICATORS.length} indicator definitions, ${tr.filter(t => t.shown).length} method rows on checked sources${held.length ? `; shown as design choices until their source passes: ${held.join(", ")}` : ""}`);
 }
 
@@ -341,6 +495,8 @@ function md(site) {
     "Six steps from warning to action: " + T.STAGE_LIST.map(s => s.name).join("; ") + ". " + T.WARN.limits, "",
     `Indicator library: ${T.INDICATORS.length} definitions across ${T.IND_DOMAINS.length} domains (${T.IND_DOMAINS.map(d => d[1]).join(", ")}). Values stay blank until measured.`, "",
     "Where each part comes from: " + tr.map(t => `${t.part}: ${t.shown ? (t.src.publisher ? t.src.publisher + ", " : "") + t.src.title : "Common Shade design choice"}.`).join(" "), "",
+    `Funding case review (optional, ${site}${T.BASE}review/): ${T.REVIEW.intro} It asks three questions (${T.REVIEW.questions.map(q => q.q).join(" ")}), traces the heat case link by link, checks whether the service keeps working through the heat, sets an impact claim's expected and observed values side by side, shows the share of the entered budget traced to heat protection only from documented lines, and prepares a budget meeting. ${T.REVIEW.limits}`, "",
+    "Where the funding case review comes from: " + rtrace().map(t => `${t.part}: ${t.shown ? (t.src.publisher ? t.src.publisher + ", " : "") + t.src.title : "Common Shade design choice"}.`).join(" "), "",
     "Limits: " + T.METHOD_TEXT.limits, ""].join("\n");
 }
 

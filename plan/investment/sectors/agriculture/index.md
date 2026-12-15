@@ -1,7 +1,7 @@
 ---
 title: "Agriculture: heat investment workbook"
 url: https://beattheheat.asia/plan/investment/sectors/agriculture/
-updated: 2026-10-01
+updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
@@ -110,6 +110,8 @@ The critical issue in this sector: Whether workers keep their income when work s
 How sure is this?
 
 The ten questions in [Who can use the investment?](https://beattheheat.asia/plan/investment/gender/) go further, for any sector.
+
+For the funding case: If the irrigation supply fails during a hot spell, which crop stage and workers are most exposed? [Will it keep working through the heat?](https://beattheheat.asia/plan/investment/review/#risk)
 
 ## Delivery, running and upkeep
 

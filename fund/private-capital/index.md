@@ -1,7 +1,7 @@
 ---
 title: "Private capital and extreme heat: what investors price, and what they cannot yet see"
 url: https://beattheheat.asia/fund/private-capital/
-updated: 2026-12-13
+updated: 2026-12-14
 licence: CC BY 4.0
 ---
 

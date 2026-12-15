@@ -1,7 +1,7 @@
 ---
 title: "Compare investment options"
 url: https://beattheheat.asia/plan/investment/compare/
-updated: 2026-10-01
+updated: 2026-12-14
 licence: CC BY 4.0
 ---
 
@@ -116,6 +116,8 @@ The tests below (each weight times 0.8 and 1.2, each criterion left out, ranges 
 **Evidence ranges overlap**: The range of possible totals of two options overlap, so neither is clearly ahead.
 
 **More evidence needed**: Some weighted values are unknown, or totals are indistinguishable at the precision shown.
+
+[Review the funding case](https://beattheheat.asia/plan/investment/review/) Optional: what the money for the chosen option would change, and what could still stop it working.
 
 [How this assessment works](https://beattheheat.asia/plan/investment/method/) · Method version 1.0, reviewed 2026-12-14.
 
