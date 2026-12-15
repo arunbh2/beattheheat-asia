@@ -3371,6 +3371,8 @@ Who it reaches | Not assessed |
 - **Not applicable:** Give the reason.
 - From a source outside the plan (for example a budget document or an audit), kept apart from the plan's own text.
 
+Why read one action at a time: Council on Energy, Environment and Water (CEEW), How Extreme Heat is Impacting India: Assessing District-level Heat Risk (2025), p. 15; Salata Institute for Climate and Sustainability, Harvard University, Critical Perspectives on Extreme Heat in India (2026), p. 25
+
 No action has been reviewed with this guide on Common Shade yet.
 
 ## How it was checked

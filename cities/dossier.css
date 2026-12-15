@@ -134,6 +134,7 @@ a.dz-pill::after { content: ""; position: absolute; inset: -6px -4px; }
 .dz-opt__why { margin: 0 0 var(--sp-2); font-size: var(--fs-16); line-height: 1.55; }
 .dz-opt__list { margin: 0 0 var(--sp-2); padding-left: 20px; }
 .dz-opt__list li { margin: 6px 0; line-height: 1.4; }
+.dz-opt__list li a { display: inline-block; padding-block: 2px; }
 .dz-opt__go { margin: 0; }
 .dz-opt__go a, .dz-opts__more a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; }
 .dz-opts__more { display: flex; flex-wrap: wrap; gap: 0 var(--sp-2); align-items: center; }

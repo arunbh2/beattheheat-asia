@@ -46,8 +46,8 @@
 .fc-find legend, #fc-change legend, #fc-cost legend { font-weight: 700; font-size: var(--fs-18); padding: 0; }
 .fc-sheet__page { border: 1px solid var(--line); border-radius: var(--r-md); background: #fff; padding: var(--pad-roomy); }
 .fc-sheet__brand { font-size: var(--fs-12); font-weight: 700; text-transform: uppercase; letter-spacing: var(--label-track); margin: 0 0 var(--s-2); }
-.fc-sheet__t { width: 100%; border-collapse: collapse; }
-.fc-sheet__t th, .fc-sheet__t td { border: 1px solid var(--line-strong); padding: var(--s-2); vertical-align: top; text-align: left; font-size: var(--fs-14); line-height: 1.4; overflow-wrap: break-word; }
+.fc-sheet__t { width: 100%; border-collapse: collapse; table-layout: fixed; }
+.fc-sheet__t th, .fc-sheet__t td { border: 1px solid var(--line-strong); padding: var(--s-2); vertical-align: top; text-align: left; font-size: var(--fs-14); line-height: 1.4; overflow-wrap: anywhere; }
 .fc-sheet__t th { width: 32%; background: var(--sand-50); }
 .fc-sheet__t td { min-height: 2.6em; height: 2.6em; }
 .fc-sheet__app ol { font-size: var(--fs-12); line-height: 1.4; }

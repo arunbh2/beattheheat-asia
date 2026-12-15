@@ -200,6 +200,8 @@ Plans and law, warnings, rules for heat at work, cooling, money and other cities
 
 - Each figure on this page names its level (country, state, district or city) and its date. A city inside a district never takes the district's label. (Common Shade's editorial rule)
 
+### What it cannot tell us
+
 ### What to check locally
 
 - The plan names a cooling space. Who opens it when the power goes off? (Common Shade's editorial rule)

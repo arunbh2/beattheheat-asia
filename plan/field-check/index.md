@@ -25,7 +25,7 @@ First check
 
 Walk the occupied rooms during afternoon lessons and note which are hottest, and at what time.
 
-Why this appears: Common Shade's editorial rule: heat matters where and when people are, so a check starts with occupied rooms and hours, not with the surface a satellite sees.
+Why this appears: Salata Institute for Climate and Sustainability, Harvard University, Critical Perspectives on Extreme Heat in India (2026), p. 20
 
 Three questions to take
 
@@ -35,11 +35,11 @@ Why this appears: Common Shade's editorial rule: heat matters where and when peo
 
 - Which surfaces, windows, airflow, occupancy or power conditions might explain it?
 
-Why this appears: Common Shade's editorial rule: a question to take to the place. The document it draws on is shown once the source check confirms it.
+Why this appears: Salata Institute for Climate and Sustainability, Harvard University, Critical Perspectives on Extreme Heat in India (2026), p. 20
 
 - Who can confirm the roof can take a measure, and who will maintain it?
 
-Why this appears: Common Shade's editorial rule: a question to take to the place. The document it draws on is shown once the source check confirms it.
+Why this appears: India Energy and Climate Center, UC Berkeley, CHAITRA - City Heat Action Intelligence and Risk Atlas: scaling data-driven heat action planning (2026), p. 19
 
 Methods, comparisons and monitoring
 
@@ -61,13 +61,13 @@ First check
 
 Watch where people load, sell and wait during the hottest trading hours, and who uses the shade that exists.
 
-Why this appears: Common Shade's editorial rule: heat matters where and when people are, so a check starts with occupied rooms and hours, not with the surface a satellite sees.
+Why this appears: India Energy and Climate Center, UC Berkeley, CHAITRA - City Heat Action Intelligence and Risk Atlas: scaling data-driven heat action planning (2026), p. 31
 
 Three questions to take
 
 - Where are people loading, selling and waiting at peak hours?
 
-Why this appears: Common Shade's editorial rule: a question to take to the place. The document it draws on is shown once the source check confirms it.
+Why this appears: India Energy and Climate Center, UC Berkeley, CHAITRA - City Heat Action Intelligence and Risk Atlas: scaling data-driven heat action planning (2026), p. 31
 
 - Who controls shade, water and permission to pause?
 
@@ -75,13 +75,13 @@ Why this appears: Common Shade's editorial rule: a measure people cannot control
 
 - What income or customer access might a change cost?
 
-Why this appears: Common Shade's editorial rule: a question to take to the place. The document it draws on is shown once the source check confirms it.
+Why this appears: Salata Institute for Climate and Sustainability, Harvard University, Critical Perspectives on Extreme Heat in India (2026), p. 28
 
 Methods, comparisons and monitoring
 
 - Record who uses shaded spaces by time and group, whether water is there when it is needed, and whether any vendors were moved.
 - Ask whose livelihood a permanent structure could shut out.
-- Ask what level and length of heat would lead traders to pause, and what a pause costs them. (Common Shade's editorial rule: a question to take to the place. The document it draws on is shown once the source check confirms it.)
+- Ask what level and length of heat would lead traders to pause, and what a pause costs them. (Salata Institute for Climate and Sustainability, Harvard University, Critical Perspectives on Extreme Heat in India (2026), p. 31)
 
 Gender and inclusion
 
@@ -111,12 +111,12 @@ Why this appears: Common Shade's editorial rule: a service that people need thro
 
 - Where do records miss people, for example care given privately or outside registries?
 
-Why this appears: Common Shade's editorial rule: a question to take to the place. The document it draws on is shown once the source check confirms it.
+Why this appears: Salata Institute for Climate and Sustainability, Harvard University, Critical Perspectives on Extreme Heat in India (2026), p. 35
 
 Methods, comparisons and monitoring
 
 - Track interruption hours and service availability in aggregate. No patient data is recorded.
-- Ask which heat warnings the clinic acts on, and what those warnings are based on. (Common Shade's editorial rule: a question to take to the place. The document it draws on is shown once the source check confirms it.)
+- Ask which heat warnings the clinic acts on, and what those warnings are based on. (Salata Institute for Climate and Sustainability, Harvard University, Critical Perspectives on Extreme Heat in India (2026), p. 35)
 
 Gender and inclusion
 
@@ -132,13 +132,13 @@ First check
 
 Ask which rooms stay uncomfortable overnight, and keep day and night observations apart.
 
-Why this appears: Common Shade's editorial rule: heat matters where and when people are, so a check starts with occupied rooms and hours, not with the surface a satellite sees.
+Why this appears: Salata Institute for Climate and Sustainability, Harvard University, Critical Perspectives on Extreme Heat in India (2026), p. 21
 
 Three questions to take
 
 - Which rooms remain uncomfortable overnight?
 
-Why this appears: Common Shade's editorial rule: a question to take to the place. The document it draws on is shown once the source check confirms it.
+Why this appears: Salata Institute for Climate and Sustainability, Harvard University, Critical Perspectives on Extreme Heat in India (2026), p. 21
 
 - What can tenants change without the owner's permission?
 
@@ -146,12 +146,12 @@ Why this appears: Common Shade's editorial rule: a measure people cannot control
 
 - How do bills, water, care work, privacy and ventilation affect the options?
 
-Why this appears: Common Shade's editorial rule: a measure people cannot control, afford or keep up is checked before it is costed.
+Why this appears: Salata Institute for Climate and Sustainability, Harvard University, Critical Perspectives on Extreme Heat in India (2026), p. 20
 
 Methods, comparisons and monitoring
 
 - Record day and night observations separately, and who bears maintenance or any change in rent.
-- Where planting is proposed, check that the land is there and who controls it. (Common Shade's editorial rule: a question to take to the place. The document it draws on is shown once the source check confirms it.)
+- Where planting is proposed, check that the land is there and who controls it. (India Energy and Climate Center, UC Berkeley, CHAITRA - City Heat Action Intelligence and Risk Atlas: scaling data-driven heat action planning (2026), p. 22)
 
 Gender and inclusion
 
@@ -167,7 +167,7 @@ First check
 
 Name the task, season and hours that drive exposure, and the last moment a forecast could still change the plan.
 
-Why this appears: Common Shade's editorial rule: a forecast helps only if it arrives before the decision it is meant to change.
+Why this appears: Salata Institute for Climate and Sustainability, Harvard University, Critical Perspectives on Extreme Heat in India (2026), p. 14
 
 Three questions to take
 
@@ -177,11 +177,11 @@ Why this appears: Common Shade's editorial rule: heat matters where and when peo
 
 - Does a forecast arrive before labour, transport or irrigation decisions are locked in?
 
-Why this appears: Common Shade's editorial rule: a forecast helps only if it arrives before the decision it is meant to change.
+Why this appears: Salata Institute for Climate and Sustainability, Harvard University, Critical Perspectives on Extreme Heat in India (2026), p. 14
 
 - Who can change a work schedule without losing earnings, or shifting the burden to women?
 
-Why this appears: Common Shade's editorial rule: a question to take to the place. The document it draws on is shown once the source check confirms it.
+Why this appears: Salata Institute for Climate and Sustainability, Harvard University, Critical Perspectives on Extreme Heat in India (2026), p. 28
 
 Methods, comparisons and monitoring
 
@@ -199,11 +199,11 @@ Any other place
 
 - This estimate covers many neighbourhoods. Which rooms or spaces stay hot while people use them?
 
-Why this appears: Common Shade's editorial rule: a question to take to the place. The document it draws on is shown once the source check confirms it.
+Why this appears: Council on Energy, Environment and Water (CEEW), How Extreme Heat is Impacting India: Assessing District-level Heat Risk (2025), p. 24; India Energy and Climate Center, UC Berkeley, CHAITRA - City Heat Action Intelligence and Risk Atlas: scaling data-driven heat action planning (2026), p. 33
 
 - A satellite sees a dark surface. Is it a roof, a road or a courtyard?
 
-Why this appears: Common Shade's editorial rule: a question to take to the place. The document it draws on is shown once the source check confirms it.
+Why this appears: Salata Institute for Climate and Sustainability, Harvard University, Critical Perspectives on Extreme Heat in India (2026), p. 21; India Energy and Climate Center, UC Berkeley, CHAITRA - City Heat Action Intelligence and Risk Atlas: scaling data-driven heat action planning (2026), p. 19
 
 - The plan names a cooling space. Who opens it when the power goes off?
 
@@ -259,15 +259,23 @@ Quantity times rate, with any unit conversion written out. A blank stays open an
 
 Preview exactly what would be added to an assessment in Assess a heat investment. Nothing changes until you press Add. Anything edited in the assessment since the last import is kept unless you choose otherwise.
 
+## An example from Agra: two layers, two different visits
+
+Limits
+
+Indicative only. The layers describe one city's wards relative to each other; they do not rank wards across cities, predict illness or estimate lives saved.
+
+The report also prices rooftop work for government buildings. Its stated total and the product of its own area and rate differ, so neither figure is carried into a field sheet or a proposal here.
+
 ## Where these reasons come from
 
 Five documents shared with Common Shade in December 2026. A line resting on one of them shows only once the source check found the words it rests on in the document at its address. Their words are credited where they are used; tables and figures are not reproduced.
 
-- [How Extreme Heat is Impacting India: Assessing District-level Heat Risk](https://www.ceew.in/publications/mapping-climate-risks-and-impacts-of-extreme-heatwave-disaster-in-indian-districts), Council on Energy, Environment and Water (CEEW) (2025-05). report; licence: CC BY-NC 4.0. (held until the source check confirms it)
-- [CHAITRA - City Heat Action Intelligence and Risk Atlas: scaling data-driven heat action planning](https://iecc.gspp.berkeley.edu/resources/heat-action-planning-chaitra/), India Energy and Climate Center, UC Berkeley (2026-09). report; licence: not stated in the document. (held until the source check confirms it)
-- [EHI-N*: A Modified Extended Heat Index for Laboring Populations](https://iecc.gspp.berkeley.edu/resources/heat-stress-monitoring/), India Energy and Climate Center, UC Berkeley (2026-09). working paper; licence: not stated in the document. (held until the source check confirms it)
-- [Extreme heat events increase stroke risk among India's older adults: evidence from longitudinal ageing study in India](https://iopscience.iop.org/article/10.1088/2752-5309/ae4b60), Environmental Research: Health (IOP Publishing) (2026). study; licence: CC BY 4.0. (held until the source check confirms it)
-- [Critical Perspectives on Extreme Heat in India](https://salatainstitute.harvard.edu/rethinking-how-india-adapts-to-extreme-heat/), Salata Institute for Climate and Sustainability, Harvard University (2026-04). report; licence: not stated in the document. (held until the source check confirms it)
+- [How Extreme Heat is Impacting India: Assessing District-level Heat Risk](https://www.ceew.in/publications/mapping-climate-risks-and-impacts-of-extreme-heatwave-disaster-in-indian-districts), Council on Energy, Environment and Water (CEEW) (2025-05). report; licence: CC BY-NC 4.0.
+- [CHAITRA - City Heat Action Intelligence and Risk Atlas: scaling data-driven heat action planning](https://iecc.gspp.berkeley.edu/resources/heat-action-planning-chaitra/), India Energy and Climate Center, UC Berkeley (2026-09). report; licence: not stated in the document.
+- [EHI-N*: A Modified Extended Heat Index for Laboring Populations](https://iecc.gspp.berkeley.edu/resources/heat-stress-monitoring/), India Energy and Climate Center, UC Berkeley (2026-09). working paper; licence: not stated in the document.
+- [Extreme heat events increase stroke risk among India's older adults: evidence from longitudinal ageing study in India](https://iopscience.iop.org/article/10.1088/2752-5309/ae4b60), Environmental Research: Health (IOP Publishing) (2026). study; licence: CC BY 4.0.
+- [Critical Perspectives on Extreme Heat in India](https://salatainstitute.harvard.edu/rethinking-how-india-adapts-to-extreme-heat/), Salata Institute for Climate and Sustainability, Harvard University (2026-04). report; licence: not stated in the document.
 
 Lines from documents whose licence is not stated, or does not allow commercial reuse, appear on this page only. They are left out of Common Shade's open data, AI files and feeds.
 

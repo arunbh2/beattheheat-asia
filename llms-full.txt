@@ -13538,7 +13538,7 @@ Never on this sheet: A facility upgrade is never read as a change in anyone's he
 First check: Ask which rooms stay uncomfortable overnight, and keep day and night observations apart.
 1. Which rooms remain uncomfortable overnight? (Why: Common Shade's editorial rule: a question to take to the place. The document it draws on is shown once the source check confirms it.)
 2. What can tenants change without the owner's permission? (Why: Common Shade's editorial rule: a measure people cannot control, afford or keep up is checked before it is costed.)
-3. How do bills, water, care work, privacy and ventilation affect the options? (Why: Common Shade's editorial rule: a measure people cannot control, afford or keep up is checked before it is costed.)
+3. How do bills, water, care work, privacy and ventilation affect the options? (Why: Common Shade's editorial rule: a question to take to the place. The document it draws on is shown once the source check confirms it.)
 Gender and inclusion: Who stays home through the hottest hours, and who decides about the room: tenants, owners, women doing care work, older persons? Could the change raise bills or rents, and how can residents turn it down or change it?
 Never on this sheet: One home's observations are never carried to another.
 
@@ -13546,7 +13546,7 @@ Never on this sheet: One home's observations are never carried to another.
 
 First check: Name the task, season and hours that drive exposure, and the last moment a forecast could still change the plan.
 1. Which task, season and time window drive exposure? (Why: Common Shade's editorial rule: heat matters where and when people are, so a check starts with occupied rooms and hours, not with the surface a satellite sees.)
-2. Does a forecast arrive before labour, transport or irrigation decisions are locked in? (Why: Common Shade's editorial rule: a forecast helps only if it arrives before the decision it is meant to change.)
+2. Does a forecast arrive before labour, transport or irrigation decisions are locked in? (Why: Common Shade's editorial rule: a question to take to the place. The document it draws on is shown once the source check confirms it.)
 3. Who can change a work schedule without losing earnings, or shifting the burden to women? (Why: Common Shade's editorial rule: a question to take to the place. The document it draws on is shown once the source check confirms it.)
 Gender and inclusion: Who does the hottest tasks, who is paid by the day, and who controls the land, the water and the money? Could a schedule change add unpaid work at home, and how can workers turn it down or change it?
 Never on this sheet: A forecast of the season is not a forecast of a single heatwave.
