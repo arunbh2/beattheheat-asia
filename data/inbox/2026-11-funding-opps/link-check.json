@@ -65,11 +65,11 @@
    "call": true
   },
   "https://www.apn-gcr.org/opportunities/calls-for-proposals/": {
-   "2026": false,
-   "CRRP": false,
-   "CAPaBLE": false,
+   "2026": true,
+   "CRRP": true,
+   "CAPaBLE": true,
    "30 November 2026": false,
-   "summary proposal": false
+   "summary proposal": true
   },
   "https://www.greenclimate.fund/readiness": {
    "Readiness": true,
@@ -766,7 +766,7 @@
  "https://www.international-climate-initiative.com/en/find-funding/medium-grants/": "OK",
  "https://www.international-climate-initiative.com/en/find-funding/small-grants/": "OK",
  "https://iki-small-grants.de/": "OK",
- "https://www.apn-gcr.org/opportunities/calls-for-proposals/": "BLOCKED",
+ "https://www.apn-gcr.org/opportunities/calls-for-proposals/": "REDIRECT",
  "https://www.greenclimate.fund/readiness": "OK",
  "https://www.greenclimate.fund/sites/default/files/documents/2026-06/guide-accessing-readiness-support-country-support-modality.pdf": "OK",
  "https://www.greenclimate.fund/partners/accredited-entities": "OK",
