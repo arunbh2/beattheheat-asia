@@ -1,7 +1,7 @@
 ---
 title: "India: heat country snapshot"
 url: https://beattheheat.asia/countries/india/
-updated: 2026-12-14
+updated: 2026-12-16
 licence: CC BY 4.0
 ---
 
@@ -649,7 +649,7 @@ What each lever is expected to change comes from its own source; an evaluation, 
 
 [Turn this into budget lines: the national workbook](https://beattheheat.asia/plan/national/?country=india) [Print two pages for India](https://beattheheat.asia/print/stage-by-stage-india/)
 
-**Open heat opportunities in India:** [APCRDA tender: district cooling system for business entities along Seed Access Road, Amaravati (PPP)](https://beattheheat.asia/opportunities/opp-apcrda-district-cooling-seed-road-2026/) (Amaravati Capital Region Development Authority (APCRDA); 15 December 2026); [Consultant Project Architect - BE for Health](https://beattheheat.asia/opportunities/car-selco-architect-be-health/) (SELCO Foundation; No deadline published). [Heat Opportunities](https://beattheheat.asia/opportunities/?country=IN)
+**Open heat opportunities in India:** [Consultant Project Architect - BE for Health](https://beattheheat.asia/opportunities/car-selco-architect-be-health/) (SELCO Foundation; No deadline published). [Heat Opportunities](https://beattheheat.asia/opportunities/?country=IN)
 
 **Where heat's costs land here.** Checked records of where heat's costs fall in this place: on work and earnings, health and care, household budgets, public budgets and more.
 

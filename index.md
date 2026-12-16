@@ -1,7 +1,7 @@
 ---
 title: "Common Shade · Extreme heat in Asia, an open evidence platform"
 url: https://beattheheat.asia/
-updated: 2026-12-15
+updated: 2026-12-16
 licence: CC BY 4.0
 ---
 
@@ -42,21 +42,24 @@ Start from a system](https://beattheheat.asia/story/#lost)
 
 [The Heat Clock 02:00 · Dhaka Spend a minute](#day)
 
-What you can do
+Planning and finance
 
-## What can you do with it?
+## What are you trying to decide?
 
-Three routes from the evidence to a decision.
+- [Prepare a field visit](https://beattheheat.asia/plan/field-check/)
 
-What needs to keep working during extreme heat?
+Choose a place, who uses it and when. Print a sheet of questions to check locally.
 
-Check who can use a proposed investment, compare options and decide what to measure.
+- [Assess a heat investment](https://beattheheat.asia/plan/investment/)
 
-[Assess a heat investment](https://beattheheat.asia/plan/investment/) Testing with practitioners is still pending.
+Compare options, see who can use them and choose what to measure.
 
-[Which measures could work together at a school?](https://beattheheat.asia/solutions/together/#schools)The library groups these measures for comparison. It does not establish their combined effect.
+Testing with practitioners is still pending.
+- [Review a funding case](https://beattheheat.asia/plan/investment/review/)
 
-Choose a specific task
+Trace what the money would pay for, who benefits and what still needs evidence. Draft a one-page note.
+
+Investment assessment tools
 
 - [Check who can use it](https://beattheheat.asia/plan/investment/gender/)
 - [Open a sector workbook](https://beattheheat.asia/plan/investment/sectors/)
@@ -64,33 +67,39 @@ Choose a specific task
 - [Can people act on a warning?](https://beattheheat.asia/plan/investment/warnings/)
 - [Choose what to measure](https://beattheheat.asia/plan/investment/indicators/)
 
-Plan
+[Which measures could work together at a school?](https://beattheheat.asia/solutions/together/#schools)The library groups these measures for comparison. It does not establish their combined effect.
+
+### Climate to Capital
+
+A city can pay for shade in a market. Who pays to keep it working next summer?
+
+Practise a funding decision with six illustrative cases or bring your own project.
+
+[Explore Climate to Capital](https://beattheheat.asia/fund/climate-to-capital/) [Try the market case](https://beattheheat.asia/fund/climate-to-capital/workspace/?case=market)
+
+Educational pilot. No independent professional review has taken place yet.
 
 ### Plan a response
 
-Turn the evidence into a heat plan for a city, a district or a country, step by step. What you enter stays in your browser.
+Build a heat plan for a city, district or country. What you enter stays in your browser.
 
 [Open the planning workbook](https://beattheheat.asia/plan/)
 - [National heat plan workbook](https://beattheheat.asia/plan/national/)
 - [151 solutions, each with its evidence and limits](https://beattheheat.asia/solutions/)
 - [35 tools in the Heat Tool Finder](https://beattheheat.asia/heat-tools/)
 
-Fund
+### Find funding
 
-### Find funding, or make the case
-
-See who funds heat work, which calls are open, and how protection is paid for when heat strikes.
+Explore calls, grants and the organisations paying for heat protection.
 
 [Open calls, grants, tenders and jobs](https://beattheheat.asia/opportunities/)
 - [The funding landscape](https://beattheheat.asia/heat-economy/money/#landscape)
 - [Paying when heat strikes](https://beattheheat.asia/paying-when-heat-strikes/)
 - [Company giving and heat](https://beattheheat.asia/understand/csr/)
 
-Brief
+### Brief a colleague
 
-### Brief a colleague, a board or a minister
-
-Short, sourced material to carry into a meeting, ready to print, share or cite.
+Take a sourced summary into a meeting.
 
 [State of the field, the monthly briefing](https://beattheheat.asia/whats-new/)
 - [Printable sheets](https://beattheheat.asia/print/)
@@ -209,7 +218,7 @@ A day in the heat
 
 One hot day across the region, hour by hour. The people here are illustrative composites, not real individuals; the cycles they are caught in are on the map.
 
-The Heat Clock
+Climate to Capital
 
 Choose an hour
 

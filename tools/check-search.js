@@ -37,6 +37,8 @@ first("insurance", "/paying-when-heat-strikes/insurance/");
 first("Ahmedabad", "/cities/ahmedabad/");
 first("disability", "/heat-and-disability/");
 ["jobs", "careers", "fellowships", "grants", "tenders"].forEach(q => first(q, "/opportunities/"));   // the one place for every opportunity (December 2026)
+// the homepage's decisions and the course, by the words readers use (Phase 5A.1)
+[["field visit", "/plan/field-check/"], ["field sheet", "/plan/field-check/"], ["what to check on the ground", "/plan/field-check/"], ["funding case", "/plan/investment/review/"], ["Climate to Capital", "/fund/climate-to-capital/"], ["climate finance course", "/fund/climate-to-capital/"]].forEach(([q, u]) => first(q, u));
 const typo = search("insurnce");
 ok(typo.length > 0 && typo[0].u.startsWith("/paying-when-heat-strikes/"), `a typo ("insurnce") still finds the insurance guide${typo.length ? "" : " (no results)"}`);
 ok(search("zzqx").length === 0, "nonsense finds nothing (typo tolerance stays narrow)");

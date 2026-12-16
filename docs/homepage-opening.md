@@ -30,13 +30,13 @@ The link always goes to `/my/`, carries the same counted name either way, shows 
 
 **The bands below**, in order:
 1. the jump links and the short paths
-2. "What can you do with it?" (`#do`), opening on "What needs to keep working during extreme heat?" and Assess a heat investment, with its five tasks in a disclosure (open on wide screens), the school pathway (`/solutions/together/#schools`, shown only while that group exists) and then Plan, Fund and Brief
+2. "What are you trying to decide?" (`#do`, jump label "Fieldwork, planning & finance"; Phase 5A.1, December 2026): three decisions as one list of rows, each title a direct link (Prepare a field visit, `/plan/field-check/`; Assess a heat investment, `/plan/investment/`, with its note that testing with practitioners is pending; Review a funding case, `/plan/investment/review/`); beside them "Investment assessment tools" (the five tasks in a disclosure, open on wide screens) and the school pathway (`/solutions/together/#schools`, shown only while that group exists); then Climate to Capital (`#climate-to-capital`: its question, its case count read from the course's own list, "Explore Climate to Capital", "Try the market case" at `?case=market`, and the course's own status line, `PAGE.pilot` in `tools/climate-to-capital-text.js`); then Plan, Fund and Brief. From 960px the decisions take about 56% of the width and the tools about 44%; the DOM order is the reading order at every width
 3. "Explore heat by sector" (`#sectors`)
 4. "The scale of Common Shade" (`#scale`)
 5. "How far does the evidence go?" (`#evidence`)
 6. the day in the heat (`#day`), reached from the Heat Clock strip under the opening
 
-**Weight.** The page stays at or under 225,280 bytes and makes no new requests: no library index, capabilities file, `data.js` or `script.js`. To keep it there, the map snapshot writes empty shapes as self-closing, its dots carry only a `<title>`, the comments in the inline scripts live in the builder, and the task arrows are drawn with CSS.
+**Weight.** The page stays at or under 225,280 bytes and makes no new requests: no library index, capabilities file, `data.js` or `script.js`. To keep it there, the map snapshot writes empty shapes as self-closing, its dots carry only a `<title>`, the comments in the inline scripts live in the builder, the task arrows are drawn with CSS, and the map's arrowheads move from each link into its class's one style rule (`hoistMarkers()` in `tools/build-home.js`, which stops when a class carries two sets of arrowheads; Phase 5A.1).
 
 **Checks.** `tools/check-home.js` holds the contract and its negative fixtures. `tools/check-home-opening-ui.js` (browser, `--base`) covers:
 - the first screens at twelve sizes
@@ -69,13 +69,15 @@ What each component answers, and where it is configured:
 | Four linked counts in the opening | Authority | `OPEN.counts` in `tools/home-text.js`, figures from `data/site/counts.json` | Any number of measures, one row (`grid-auto-flow: column` in `home.css`); the check compares the page with the list, at least three |
 | Search, examples, six tasks | Relevance | `OPEN.tries`, `MAP.eg`, `OPEN.tasks` | The check compares each with its list, in order |
 | #do lead, "Assess a heat investment" | Utility | `DO.lead` in `tools/home-text.js`; its task list is every capability in `CAPS` and `ROUTES` of `tools/heat-investment-text.js` (also written to `plan/investment/capabilities.json`) | A new capability appears in "Choose a specific task" with its own action words; `DO.lead.label` only chooses the page title instead |
-| #do routes (Plan, Fund, Brief) | Utility | `DO.routes()`; the lede's number is read from the routes | A route or a link in `more` is one entry |
+| #do decisions (field visit, investment, funding case) | Utility | `DO.decide` in `tools/home-text.js` (the build stops unless the order is field visit, investment, funding case) | Each row is one direct link; the check needs each visible, outside scripts and closed disclosures |
+| Climate to Capital in #do | Learning | `DO.c2c`; the case count from `ORDER` and the status from `PAGE.pilot` in `tools/climate-to-capital-text.js` | One feature; the check needs both links (the market link with `?case=market`) and the status line |
+| #do routes (Plan, Fund, Brief) | Utility | `DO.routes()` | A route or a link in `more` is one entry |
 | Fund hub opening | Utility for money | `TASKS` in `tools/funding-text.js` (`items`, `also`) | A numbered list of any length |
 
 When Phase 5.3 ships, update these, in this order, once each capability is live and its own checks pass:
 
 1. **The capability registry**: add each new part (physical climate risk, additionality and contribution, impact measurement, financial justification, capital allocation, shared financing and responsibilities, the decision note) to `CAPS` and `ROUTES` in `tools/heat-investment-text.js`, with its route and its rules in `TRACE`. The homepage's task list, `plan/investment/capabilities.json` and /my/ follow from that; add a label choice to `DO.lead.label` only to show the page title.
-2. **The #do lead's words**: `DO.lead.p` describes what the assessment does today; widen it only to what is live. Remove `DO.lead.note` once testing with practitioners has taken place.
+2. **The #do decisions' words**: each row in `DO.decide` describes what its tool does today; widen it only to what is live. Remove `DO.lead.note` once testing with practitioners has taken place, and the course's status changes only when `PAGE.pilot` does.
 3. **The Fund hub**: add an appraisal or resilience finance task to `TASKS.items` (or `also`) in `tools/funding-text.js`, and the Fund route's `more` in `DO.routes()` if it is one of the three links a reader most needs there.
 4. **The menu**: place new pages in Act or Fund through `data/site/nav.json` (tier 2 on the hub page unless it replaces a tier 1 page) and `data/site/menu.json`; no new top-level section. `tools/check-nav-coverage.js` fails on a page in neither.
 5. **A new count**: only if a new collection has a figure the build records in `counts.json`; add it to `OPEN.counts`.

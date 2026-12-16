@@ -1,7 +1,7 @@
 ---
 title: "APCRDA tender: district cooling system for business entities along Seed Access Road, Amaravati (PPP) (Amaravati Capital Region Development Authority (APCRDA))"
 url: https://beattheheat.asia/opportunities/opp-apcrda-district-cooling-seed-road-2026/
-updated: 2026-12-14
+updated: 2026-12-16
 licence: CC BY 4.0
 ---
 
@@ -13,7 +13,9 @@ licence: CC BY 4.0
 
 Amaravati Capital Region Development Authority (APCRDA) · Amaravati, Andhra Pradesh, India.
 
-Tenders and consulting contracts Deadline day Verified Verified open
+Tenders and consulting contracts Deadline passed Verified
+
+Not openThe deadline day has ended everywhere. This listing is kept in the archive for the record.
 
 **Issued by**: Amaravati Capital Region Development Authority (APCRDA) Round: 2026 Reference: 38/MAU61-USI0HB(OTH)/206/2026-CEAG
 
@@ -31,7 +33,7 @@ Tenders and consulting contracts Deadline day Verified Verified open
 
 **First deadline for a new applicant**: 15 December 2026 (cut-off time not published)As published: “Tender/Auction Valid up to 15/12/2026”
 
-**Status and check**: Deadline day: Today is the deadline day somewhere; the cut-off time is not published, so check the source.Verification: Verified. Source checked 5 December 2026. Added to Common Shade date not recorded.
+**Status and check**: Deadline passed: The deadline day has ended everywhere.Verification: Verified. Source checked 5 December 2026. Added to Common Shade date not recorded.
 
 **Heat relevance and its limits**: Related to heat resilience. District cooling supplies chilled water to cool buildings; the notice names cooling, not heat or health.
 
@@ -39,7 +41,7 @@ Tenders and consulting contracts Deadline day Verified Verified open
 
 **Programme**: No programme is recorded for this listing.
 
-[View procurement notice](https://crda.ap.gov.in/apcrdav2/views/NotificationsView.aspx)
+[View the official listing (closed)](https://crda.ap.gov.in/apcrdav2/views/NotificationsView.aspx)
 
 [Add to funding review](https://beattheheat.asia/plan/#review-funding?ids=opp-apcrda-district-cooling-seed-road-2026)
 

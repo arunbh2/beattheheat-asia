@@ -779,6 +779,13 @@ function searchIndex() {
     add(HI.BASE, HI.OPEN.title, HI.OPEN.lede, "Pages", 3.25, "heat investment assessment appraisal investment note " + HI.CAPS.flatMap(c => c.aliases).join(" "));
     HI.ROUTES.filter(r => byKey[r.key]).forEach(r => add(r.path, r.title, byKey[r.key].question + " " + byKey[r.key].output, "Pages", 3, byKey[r.key].aliases.join(" ")));
     add(HI.BASE + "review/", HI.REVIEW.h1, HI.REVIEW.intro, "Pages", 3, HI.REVIEW.aliases.join(" ")); }
+  // the field check and the Climate to Capital course, found by the words the homepage and readers use for them (Phase 5A.1);
+  // title and description are each page's own
+  [["plan/field-check", "field visit field sheet site visit ground check what to check on the ground printable sheet questions to check locally"],
+   ["fund/climate-to-capital", "climate finance course climate to capital learning course training project finance municipal market case"]].forEach(([slug, kw]) => {
+    const f = path.join(ROOT, slug, "index.html"), s = fs.existsSync(f) ? fs.readFileSync(f, "utf8") : "";
+    if (s) add(`/${slug}/`, (s.match(/<title>([\s\S]*?)<\/title>/) || [, ""])[1].replace(/\s*[·|]\s*Common Shade\s*$/, "").replace(/&amp;/g, "&").trim(),
+      (s.match(/name="description" content="([^"]*)"/) || [, ""])[1].replace(/&amp;/g, "&").replace(/&quot;/g, '"'), "Pages", 3, kw); });
   // "When heat reaches lenders" on /finance/, found by the words of its own citation (FINANCE.lenders.source, outlet and date; no personal names)
   if (D.FINANCE && D.FINANCE.lenders) { const L = D.FINANCE.lenders;
     add("/finance/#fin-lenders", L.title, L.intro, "Pages", 3, `lenders banks microfinance loan repayments collections heat risk ${L.source.label.replace(/,\s*/g, " ")}`); }
