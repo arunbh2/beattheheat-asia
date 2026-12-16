@@ -1,10 +1,10 @@
-/* Common Shade: Climate to Capital, the six teaching cases as project documents (window.CS_C2C_CASES; module.exports in Node).
+/* Common Shade: the Heat Finance Lab, the six teaching cases as project documents (window.CS_C2C_CASES; module.exports in Node).
    These are the "Check the maths" fixtures: invented arithmetic exercises in INR, five equal annual periods plus year
    zero, year-end flows, constant illustrative prices, an 8% real discount rate, no tax, residual, inflation or working
    capital. They are not local prices, benchmarks, lender terms or recommended designs. Each document is data only:
    inputs by stable id, line items that multiply inputs, scenarios as override maps. The engine (c2c-core.js) computes
    every result from them; nothing here holds an answer. The independent expected values live in
-   research/2026-12/climate-to-capital/fixtures/ and in tools/check-climate-to-capital.js, never in this file. */
+   research/2026-12/climate-to-capital/fixtures/ and in tools/check-heat-finance-lab.js, never in this file. */
 (function (root, factory) {
   if (typeof module === "object" && module.exports) module.exports = factory();
   else root.CS_C2C_CASES = factory();
@@ -13,11 +13,11 @@
   var FX = "fixture";
   function inp(id, label, unit, value, note) { return { id: id, label: label, unit: unit, value: value, fictional: true, status: FX, source: "Check the maths fixture (invented)", note: note || "" }; }
   var common = function () { return [inp("horizon", "Horizon", "years", 5, "Five equal annual periods after year zero."), inp("rate", "Discount rate (real)", "per year", 0.08, "An illustrative real rate for the exercise, not a recommended hurdle.")]; };
-  function doc(o) { o.format = "common-shade-climate-to-capital"; o.version = 1; o.mode = "fixture"; o.currency = "INR"; o.priceDate = "Constant illustrative prices"; o.jurisdiction = "Fictional"; return o; }
+  function doc(o) { o.format = "common-shade-heat-finance-lab"; o.version = 1; o.mode = "fixture"; o.currency = "INR"; o.priceDate = "Constant illustrative prices"; o.jurisdiction = "Fictional"; return o; }
 
   var CASES = {};
   // B1 market: shared costs and public goods
-  CASES.market = doc({ id: "market", caseId: "market", title: "Heat-resilient municipal market", entity: "city", decision: "Who will pay to keep shade, water and rest points working after the first summer?",
+  CASES.market = doc({ id: "market", caseId: "market", title: "Heat-resilient municipal markets", entity: "city", decision: "Who will pay to keep shade, water and rest points working after the first summer?",
     boundary: "The city's incremental cash for the market works before budget allocations.",
     inputs: common().concat([
       inp("stalls", "Occupied stalls", "stalls", 500), inp("capShade", "Shade structures", "INR at t0", 800000), inp("capWater", "Drinking water points", "INR at t0", 250000), inp("capWorks", "Rest points and works", "INR at t0", 150000),
@@ -80,7 +80,7 @@
       { id: "billSave", label: "Bill saving", ledger: "tenants", kind: "saving", f: ["saving", "households", "months"], sign: 1, years: "ops" }],
     scenarios: [{ id: "base", label: "Owner, no fee", overrides: {}, frozen: true }, { id: "fee", label: "Owner with fee", overrides: { feeOn: 1 }, frozen: true }] });
   // B6 warning and income protection: public finance and risk transfer
-  CASES.warning = doc({ id: "warning", caseId: "warning", title: "Warning and income protection", entity: "public", decision: "Funded preparedness, a reserve, or a layered arrangement with risk transfer?",
+  CASES.warning = doc({ id: "warning", caseId: "warning", title: "Heat early warning and income protection", entity: "public", decision: "Funded preparedness, a reserve, or a layered arrangement with risk transfer?",
     boundary: "The public programme's cash before allocations. Payouts to workers are not programme revenue.",
     inputs: common().concat([inp("capex", "Set-up", "INR at t0", 500000), inp("ops", "Communication, drills and delivery", "INR a year", 80000), inp("premium", "Hypothetical risk-transfer premium", "INR a year", 120000, "Not an offer or a quote."),
       inp("premiumFactor", "Premium change", "multiplier", 1), inp("allocation", "Annual allocation", "INR a year", 160000)]),
@@ -93,7 +93,7 @@
   var ORDER = ["market", "school", "storage", "factory", "housing", "warning"];
   // a blank project: the same structure with nothing filled in, so no illustrative value travels into a user's work
   function blank(id) {
-    return { format: "common-shade-climate-to-capital", version: 1, id: id || "my-project", mode: "own", title: "", currency: "INR", priceDate: "", jurisdiction: "", boundary: "", decision: "", entity: "entity",
+    return { format: "common-shade-heat-finance-lab", version: 1, id: id || "my-project", mode: "own", title: "", currency: "INR", priceDate: "", jurisdiction: "", boundary: "", decision: "", entity: "entity",
       inputs: [{ id: "horizon", label: "Horizon", unit: "years", value: null, status: "draft" }, { id: "rate", label: "Discount rate", unit: "per year", value: null, status: "draft" }],
       items: [], scenarios: [{ id: "base", label: "Base", overrides: {} }], actors: [], risks: [], indicators: [], ai: [], challenges: [], memo: {}, revisions: [] };
   }

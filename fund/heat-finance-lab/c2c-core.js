@@ -1,4 +1,4 @@
-/* Common Shade: Climate to Capital, the calculation engine (window.CS_C2C in the browser, module.exports in Node).
+/* Common Shade: the Heat Finance Lab, the calculation engine (window.CS_C2C in the browser, module.exports in Node).
    Pure, deterministic functions, kept apart from the page and its words. No eval, no network, no storage.
    Every calculation returns one of three shapes:
      { ok: true,  value, unit, trace: [lines], note? }            a number with its unit and the substituted arithmetic
@@ -9,13 +9,21 @@
    rounding happens only when a figure is displayed (round half away from zero, `round`).
    The project document (`doc`) is versioned: inputs by stable id, line items that multiply inputs, scenarios as
    override maps keyed by input id, and the records around them. Derived results are recomputed on every load and an
-   imported total is never trusted. Method: docs/climate-to-capital.md. */
+   imported total is never trusted. Method: docs/heat-finance-lab.md. */
 (function (root, factory) {
   if (typeof module === "object" && module.exports) module.exports = factory();
   else root.CS_C2C = factory();
 })(typeof self !== "undefined" ? self : this, function () {
   "use strict";
-  var VERSION = "1.0", FORMAT = "common-shade-climate-to-capital", SCHEMA = 1, KEY = "cs-c2c-v1";
+  // The public identity, defined once: the pages, the homepage, the menu, the share words, the search index and every
+  // downloadable file read it from here (tools/heat-finance-lab-identity.js hands it to the builders). The c2c names in
+  // files, classes and storage keys are private implementation details and stay, so saved work keeps loading.
+  var LAB = { name: "The Heat Finance Lab", shortName: "Heat Finance Lab", slug: "heat-finance-lab", basePath: "/fund/heat-finance-lab/",
+    question: "How do we pay for protection from extreme heat?", description: "A practical laboratory for designing, testing and financing climate adaptation projects.",
+    question2: "What makes a good idea worth financing?", promise: "Take a project from an observed problem to a financing proposition you can defend.",
+    file: "Common-Shade-Heat-Finance-Lab" };
+  // project files: new ones carry FORMAT; files written before the rename carry the earlier format name and still import
+  var VERSION = "1.0", FORMAT = "common-shade-heat-finance-lab", FORMATS = [FORMAT, "common-shade-climate-to-capital"], SCHEMA = 1, KEY = "cs-c2c-v1";
   var FIXTURE_NOTE = "Check the maths fixture: an invented arithmetic exercise in INR, not a local price, benchmark, lender term or recommended design.";
 
   // ---------- results ----------
@@ -414,7 +422,7 @@
     if (typeof text !== "string") return { ok: false, errors: ["Nothing to read."] };
     if (text.length > MAX.bytes) return { ok: false, errors: ["The file is larger than this tool reads (2 MB)."] };
     var p; try { p = JSON.parse(text, function (k, v) { return UNSAFE.test(k) ? undefined : v; }); } catch (e) { return { ok: false, errors: ["The file is not valid JSON."] }; }
-    if (!p || p.format !== FORMAT) return { ok: false, errors: ["This is not a Climate to Capital project file."] };
+    if (!p || FORMATS.indexOf(p.format) < 0) return { ok: false, errors: ["This is not a " + LAB.shortName + " project file."] };
     if (typeof p.version !== "number" || p.version > SCHEMA) return { ok: false, errors: ["This file was written by a newer version and cannot be read here."] };
     var c = cleanDoc(p); return c;
   }
@@ -434,7 +442,7 @@
   // spreadsheet safety: text that would run as a formula is prefixed; real numbers (including negatives) are left alone
   function cellText(s) { s = String(s == null ? "" : s); return /^[=+\-@\t\r]/.test(s) && !/^-?\d+(\.\d+)?$/.test(s) ? "'" + s : s; }
 
-  return { VERSION: VERSION, FORMAT: FORMAT, SCHEMA: SCHEMA, KEY: KEY, FIXTURE_NOTE: FIXTURE_NOTE, STATUS: STATUS, KINDS: KINDS, DECISIONS: DECISIONS, IRR_LO: IRR_LO, IRR_HI: IRR_HI,
+  return { LAB: LAB, VERSION: VERSION, FORMAT: FORMAT, FORMATS: FORMATS, SCHEMA: SCHEMA, KEY: KEY, FIXTURE_NOTE: FIXTURE_NOTE, STATUS: STATUS, KINDS: KINDS, DECISIONS: DECISIONS, IRR_LO: IRR_LO, IRR_HI: IRR_HI,
     num: num, round: round, fmt: fmt, toRupees: toRupees, areaCost: areaCost, nominalFromReal: nominalFromReal, realFromNominal: realFromNominal, monthlyFromEffective: monthlyFromEffective, monthlyFromAPR: monthlyFromAPR,
     npv: npv, irr: irr, npvProfile: npvProfile, payback: payback, debtSchedule: debtSchedule, dscr: dscr, breakEven: breakEven, coverageUtilisation: coverageUtilisation, costPerUnit: costPerUnit, bcr: bcr,
     timeBurden: timeBurden, chargePerUnit: chargePerUnit, sourcesUses: sourcesUses, treasury: treasury,

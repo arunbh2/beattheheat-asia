@@ -1,4 +1,4 @@
-/* Common Shade: Climate to Capital, the workspace (/fund/climate-to-capital/workspace/; tools/build-climate-to-capital.js).
+/* Common Shade: the Heat Finance Lab, the workspace (/fund/heat-finance-lab/workspace/; tools/build-heat-finance-lab.js).
    One project document (CS_C2C format), edited in place: inputs, scenarios and line items; results, ledgers and the
    "What changes?" panel; stress; capital; people and unpaid time; the committee rehearsal (CS_C2C_REVIEW); an optional
    AI prompt builder with a verification register; the memo and the decision record; files and import. Every figure is
@@ -218,7 +218,7 @@
       var c = CASE();
       return "<h2>Your files</h2><p class=\"c2c-hint\">Made in this browser from the project as it stands. Nothing is uploaded. Every result is recalculated; a section with no words says \"Not yet written.\"" + (c ? " For a teaching case, text you have not written is the case's illustrative text, labelled as such." : "") + "</p>" +
         '<p class="c2c-row"><button type="button" class="btn btn--primary" data-dl="pack">Download the project pack (ZIP)</button></p><p class="c2c-row">' + [["proposition.docx", "Proposition (Word)"], ["proposition.html", "Proposition (print)"], ["investment-memo.docx", "Investment memo (Word)"], ["pitch.pptx", "Pitch (PowerPoint)"], ["workbook.xlsx", "Workbook (Excel)"], ["project.json", "Project file (to restore or share)"]].map(function (f) { return '<button type="button" class="c2c-btn" data-dl="' + f[0] + '">' + f[1] + "</button>"; }).join(" ") + '</p><p id="dl-out" class="c2c-trace" aria-live="polite"></p>' +
-        '<h2>Bring a project in</h2><p class="c2c-hint">A Climate to Capital project file (.json). It is checked before anything is read; a file that imports twice adds nothing twice, and a figure you have changed is kept.</p><p class="c2c-row"><label class="c2c-field">Project file <input type="file" id="imp" accept=".json,application/json"></label></p><div id="imp-out" aria-live="polite"></div>' +
+        '<h2>Bring a project in</h2><p class="c2c-hint">A project file from this workspace (.json). It is checked before anything is read; a file that imports twice adds nothing twice, and a figure you have changed is kept.</p><p class="c2c-row"><label class="c2c-field">Project file <input type="file" id="imp" accept=".json,application/json"></label></p><div id="imp-out" aria-live="polite"></div>' +
         "<h2>This device</h2><p>" + esc(store.consent ? L.storage.saved : L.storage.unsaved) + '</p><p class="c2c-row">' + (c ? '<button type="button" class="c2c-btn" data-act="restore">Restore the case as published</button> ' : "") + (store.consent ? '<button type="button" class="c2c-btn" data-act="forget">Remove everything from this device</button>' : '<button type="button" class="c2c-btn" data-act="keep">' + esc(L.storage.yes) + "</button>") + "</p>";
     }
   };
@@ -364,9 +364,9 @@
     var out = $("#dl-out"); out.textContent = "Preparing the file…";
     getLibs().then(function (words) {
       var P = window.CS_C2C_DOCS, w = words[S.doc.caseId && S.doc.mode !== "own" ? S.doc.caseId : "own"] || words.own, slug = (S.doc.title || "project").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 40) || "project";
-      if (name === "pack") { saveBlob(slug + "-pack.zip", P.pack(S.doc, w, S.scen), TYPES.zip); out.textContent = "Downloaded the pack."; return; }
+      if (name === "pack") { saveBlob(C.LAB.file + "-" + slug + "-pack.zip", P.pack(S.doc, w, S.scen), TYPES.zip); out.textContent = "Downloaded the pack."; return; }
       var f = P.files(S.doc, w, S.scen).filter(function (x) { return x.name === name; })[0]; if (!f) { out.textContent = "That file is not available."; return; }
-      saveBlob(slug + "-" + name, f.data, TYPES[name.split(".").pop()] || "application/octet-stream"); out.textContent = "Downloaded " + name + ".";
+      saveBlob(C.LAB.file + "-" + slug + "-" + name, f.data, TYPES[name.split(".").pop()] || "application/octet-stream"); out.textContent = "Downloaded " + name + ".";
     }).catch(function () { out.textContent = "The file builder could not load. Check the connection and try again; your work is still here."; });
   }
 

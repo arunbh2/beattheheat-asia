@@ -1,6 +1,6 @@
-/* Common Shade: Climate to Capital, the committee rehearsal's rules (window.CS_C2C_REVIEW; module.exports in Node for
+/* Common Shade: the Heat Finance Lab, the committee rehearsal's rules (window.CS_C2C_REVIEW; module.exports in Node for
    the checks). Each rule reads the project document and its results and says, in words, why it fired. A rule is a
-   prompt to ask a question, never a verdict: the perspectives (tools/climate-to-capital-review-text.js) ask; the team
+   prompt to ask a question, never a verdict: the perspectives (tools/heat-finance-lab-review-text.js) ask; the team
    answers, revises or records the risk. ctx.has(key) says whether a memo section has words (the team's, or, for a
    teaching case, the case's own). */
 (function (root, factory) {

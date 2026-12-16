@@ -1,4 +1,4 @@
-/* Common Shade: Climate to Capital, the small script for the course pages (tools/build-climate-to-capital.js).
+/* Common Shade: the Heat Finance Lab, the small script for the course pages (tools/build-heat-finance-lab.js).
    The first decision shows its consequence, a week's three views become tabs, and "Resume on this device" shows only
    when this browser holds saved work. Nothing is written or sent. Without it every page reads in full. */
 (function () {

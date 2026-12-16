@@ -1,7 +1,7 @@
-// Climate to Capital: the twelve teaching weeks and the transfer assignments, in words.
+// The Heat Finance Lab: the twelve teaching weeks and the transfer assignments, in words.
 // Each week is 5 learning hours: 90 minutes of structured instruction and 210 minutes of application (coached work,
 // independent modelling, field checks and critique). The minutes are listed activity by activity and checked to add up
-// (tools/check-climate-to-capital-pages.js): 12 × 90 = 1,080 minutes (18 hours), 12 × 210 = 2,520 minutes (42 hours).
+// (tools/check-heat-finance-lab-pages.js): 12 × 90 = 1,080 minutes (18 hours), 12 × 210 = 2,520 minutes (42 hours).
 "use strict";
 // instruction (90) and application (210) blocks; roles: L learner, F facilitator, C coach, P practitioner, R reviewer
 const I = (a, b, c) => [{ min: 30, part: "instruction", medium: a[0], what: a[1], output: a[2], roles: "F, L" }, { min: 30, part: "instruction", medium: b[0], what: b[1], output: b[2], roles: "F, L" }, { min: 30, part: "instruction", medium: c[0], what: c[1], output: c[2], roles: "F, L" }];

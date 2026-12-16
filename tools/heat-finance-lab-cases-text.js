@@ -1,6 +1,6 @@
-// Climate to Capital: the six teaching cases, in words. Numbers live in fund/climate-to-capital/c2c-cases.js (the
+// The Heat Finance Lab: the six teaching cases, in words. Numbers live in fund/heat-finance-lab/c2c-cases.js (the
 // fixtures) and every result is computed by the engine; nothing here states a result the engine does not produce,
-// except where the text names a fixture value the check confirms (tools/check-climate-to-capital.js).
+// except where the text names a fixture value the check confirms (tools/check-heat-finance-lab.js).
 // Places, people and organisations in these cases are fictional. No testimony is invented and no organisation is named.
 "use strict";
 
@@ -8,7 +8,7 @@ const CASES = {
   market: {
     additionality: "The capital would not be built without the city's decision, so the build is additional to doing nothing. Running support is a permanent public service, which is legitimate without an exit; the question is whether the operations line is large enough, not whether support ends.",
     maintenance: "The works department hands over to the markets officer. Stewards check shade fixings and water points daily; repairs within a week; awnings replaced after five seasons (not yet in the model).",
-    title: "Heat-resilient municipal market", short: "Market", sector: "Shared costs and public goods", transfers: "Urban infrastructure",
+    title: "Heat-resilient municipal markets", teaches: "Who pays for a public benefit when the financial gains are spread across hundreds of people?", short: "Market", sector: "Shared costs and public goods", transfers: "Urban infrastructure",
     scene: "Nadipur's covered market has 500 occupied stalls and almost no shade between the rows. In April, the city's works department has money for shade, drinking water and rest points before the hot season. Nobody has yet said who will look after them in the second summer.",
     owner: "The city's markets officer, with the works department. Decision due before the budget for next year closes, about eight weeks before the hot season.",
     groups: [
@@ -52,7 +52,7 @@ const CASES = {
   school: {
     additionality: "A public budget request, not a subsidy to a private party. Ask whether free room changes alone would deliver most of the pupil-hours, and fund only what they cannot.",
     maintenance: "The authority's maintenance staff inspect the roof coating each year before the hot season; window shades are checked termly; a broken shade is reported by the head teacher.",
-    title: "Passive cooling in government schools", short: "School", sector: "Economic appraisal", transfers: "Education and health",
+    title: "Passive cooling in government schools", teaches: "How do we justify an investment whose most important benefits are difficult to express in money?", short: "School", sector: "Economic appraisal", transfers: "Education and health",
     scene: "Twelve classrooms on the top floor of a district school run hot from March to May. The school authority has a capital line and three ideas: treat the roof, shade the west windows from outside, and move the youngest classes downstairs in the afternoon.",
     owner: "The district school authority's engineer and the head teacher. The budget request is due in October for works in the December holidays.",
     groups: [{ who: "Pupils on the top floor", priority: "Cooler rooms during the hours they are in them." }, { who: "Teachers", priority: "Rooms they can teach in, and timetables that do not lengthen their day." }, { who: "Parents and carers", priority: "School hours that do not change at short notice." }, { who: "The authority's finance office", priority: "A capital request it can defend, and upkeep it can budget." }],
@@ -81,7 +81,7 @@ const CASES = {
   storage: {
     additionality: "Ask what would happen without support: would members build a smaller room themselves, or a private operator serve the area? A grant for batteries is justified only if the loan cannot carry them and members keep paying fixed costs.",
     maintenance: "A trained member runs the room; the solar supplier services panels and batteries under a contract; the cooperative keeps a repair reserve as a use of cash.",
-    title: "Solar-powered agricultural cold storage", short: "Cold storage", sector: "Enterprise and utilisation", transfers: "Agriculture and energy",
+    title: "Solar-powered agricultural cold storage", teaches: "How much paid demand is needed before borrowing becomes viable?", short: "Cold storage", sector: "Enterprise and utilisation", transfers: "Agriculture and energy",
     scene: "A farmers' cooperative in the dry hills of Kesavaram loses tomatoes and leafy greens to heat between harvest and market. It wants a solar-powered cold room that members and neighbours can book by the crate-day.",
     owner: "The cooperative's board, with its treasurer. The lender asks for projections before the harvest season starts.",
     groups: [{ who: "Women producers with small lots", priority: "Booking a few crates at a time, and control over the sale receipts." }, { who: "Larger growers", priority: "Reliable space at peak harvest." }, { who: "The cooperative's board", priority: "A service that pays its costs and its loan." }, { who: "Traders", priority: "Steady supply." }],
@@ -110,7 +110,7 @@ const CASES = {
   factory: {
     additionality: "The owner gains from lower bills, so public support is hard to justify unless the measure also protects workers in ways the owner would not pay for. Name that part and fund only it.",
     maintenance: "The facilities team services fans and coolers monthly in the hot season; the cooling unit is replaced in year three (often left out of first drafts).",
-    title: "Factory heat and productivity", short: "Factory", sector: "Operational savings", transfers: "Industry and clean manufacturing",
+    title: "Factory heat and productivity", teaches: "Which improvements produce measurable financial savings, and which remain assumptions?", short: "Factory", sector: "Operational savings", transfers: "Industry and clean manufacturing",
     scene: "A garment factory on the edge of Varunagar loses output on hot afternoons, and its sewing floor reaches temperatures that workers report as hard to work in. Management compares an envelope upgrade with ventilation against a lower-cost change of shifts and processes.",
     owner: "The factory's operations manager, reporting to the owner. The decision is due before the summer order book is confirmed.",
     groups: [{ who: "Sewing operators, most of them women", priority: "A cooler floor, and shifts that do not clash with care at home." }, { who: "Night-shift workers", priority: "Safe travel and rest if work moves later." }, { who: "Management", priority: "Savings it can verify." }, { who: "Buyers", priority: "On-time orders and documented working conditions." }],
@@ -139,7 +139,7 @@ const CASES = {
   housing: {
     additionality: "The split incentive is the barrier: the owner pays, tenants save. A targeted grant with rent protection is additional only if the owner would not retrofit otherwise; test a smaller grant and a rule requiring cool roofs at the next re-roofing.",
     maintenance: "The owner maintains roofs; tenants report leaks to a named caretaker; the coating is renewed every five years.",
-    title: "Affordable cooling for low-income housing", short: "Housing", sector: "Split incentives", transfers: "Housing and clean energy",
+    title: "Affordable cooling for low-income housing", teaches: "What happens when the landlord pays for improvements and the tenant receives the savings?", short: "Housing", sector: "Split incentives", transfers: "Housing and clean energy",
     scene: "A private landlord owns a block of 50 rented homes in Ravipeth with tin roofs and no shade. A city programme offers advice on roof coatings, shade and efficient fans. The landlord would pay; tenants would feel the difference and, perhaps, pay lower bills.",
     owner: "The landlord, with the city's housing officer. The decision falls before the next rent review.",
     groups: [{ who: "Tenants without written leases", priority: "Not being moved out after the works, or priced out by rent rises." }, { who: "Women tenants who work at home", priority: "A cooler home during the day, when they are in it." }, { who: "The landlord", priority: "A return, or at least not a loss." }, { who: "The city", priority: "Cooler homes without a large subsidy." }],
@@ -168,7 +168,7 @@ const CASES = {
   warning: {
     additionality: "Ask what the warning service would reach without the insurance layer. Premium support is justified only for losses the service cannot prevent, and the payout is never operating revenue.",
     maintenance: "The district emergency office runs the warning chain; the meteorological office maintains the forecast; volunteer networks are trained before each season and their time is recorded.",
-    title: "Warning and income protection", short: "Warning", sector: "Public finance, risk transfer and additionality", transfers: "Disaster resilience and insurance",
+    title: "Heat early warning and income protection", teaches: "How can public expenditure, financial protection and preparedness work together?", short: "Warning", sector: "Public finance, risk transfer and additionality", transfers: "Disaster resilience and insurance",
     scene: "A district in the plains around Sonagarh wants heat warnings that reach outdoor workers, with drills, and income support when a heatwave stops work. A hypothetical insurer offers to pay out when a temperature index passes a set level.",
     owner: "The district disaster management office, with the finance department. Decision before the pre-monsoon season.",
     groups: [{ who: "Outdoor workers without phones", priority: "Warnings they hear, and income when they cannot work." }, { who: "Workers who cannot leave paid work", priority: "A reason they can show their employer for stopping." }, { who: "The finance department", priority: "A predictable annual cost." }, { who: "Women home-based workers", priority: "Warnings that reach the home, and support that counts their work." }],

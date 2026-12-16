@@ -1,4 +1,4 @@
-// Climate to Capital: workbook parity with an independent spreadsheet engine (LibreOffice, run headless). For every case
+// The Heat Finance Lab: workbook parity with an independent spreadsheet engine (LibreOffice, run headless). For every case
 // and scenario, and for a blank project, the workbook is written WITHOUT cached results, so LibreOffice has to evaluate
 // every formula itself; its NPV, yearly flows, annual gap and cover ratios are compared with the web engine and with the
 // independent benchmark (research/2026-12/climate-to-capital/fixtures/benchmark.csv). Then one real input in each
@@ -9,11 +9,11 @@
 (function main() {
 const fs = require("fs"), path = require("path"), os = require("os"), { execFileSync } = require("child_process");
 const ROOT = path.join(__dirname, "..");
-const C = require("../fund/climate-to-capital/c2c-core.js"), K = require("../fund/climate-to-capital/c2c-cases.js"), E = require("../fund/climate-to-capital/c2c-export.js");
+const C = require("../fund/heat-finance-lab/c2c-core.js"), K = require("../fund/heat-finance-lab/c2c-cases.js"), E = require("../fund/heat-finance-lab/c2c-export.js");
 const errs = [], fail = m => errs.push(m);
 const which = () => { try { return execFileSync("sh", ["-c", "command -v soffice || command -v libreoffice"], { encoding: "utf8" }).trim(); } catch (e) { return ""; } };
 const SOFFICE = which();
-if (!SOFFICE) { console.error("check-climate-to-capital-xlsx: no LibreOffice (soffice) on this machine, so workbook recalculation could not be tested independently. Install LibreOffice or run where it exists."); process.exit(1); }
+if (!SOFFICE) { console.error("check-heat-finance-lab-xlsx: no LibreOffice (soffice) on this machine, so workbook recalculation could not be tested independently. Install LibreOffice or run where it exists."); process.exit(1); }
 const dir = fs.mkdtempSync(path.join(os.tmpdir(), "c2c-xlsx-"));
 const CSVOPT = "csv:Text - txt - csv (StarCalc):44,34,76,1,,0,false,true,false,false,false,-1";
 function lo(file, to) { execFileSync(SOFFICE, ["--headless", "-env:UserInstallation=file://" + dir + "/profile", "--convert-to", to, "--outdir", dir, file], { stdio: "pipe", timeout: 180000 }); }
@@ -54,8 +54,8 @@ for (const id of K.ORDER) { const doc = K.get(id); for (const s of doc.scenarios
 { const doc = K.get("market"), x = E.xlsx(doc, { scenario: "paid", noCache: true }), f = path.join(dir, "switch.xlsx"); fs.writeFileSync(f, x.bytes); lo(f, CSVOPT); const S = sheets("switch"); if (numOf(cell(S, x.map.gap1)) !== 120000) fail(`market: selecting the paid stewardship scenario in the workbook gives a gap of ${cell(S, x.map.gap1)}`); }
 // Word and PowerPoint: they open and convert; the archives hold no external links
 if (process.env.C2C_SKIP_DOCS) { report(); return; }
-const words = require("./climate-to-capital-text.js");
-const P = require("../fund/climate-to-capital/c2c-docs.js");
+const words = require("./heat-finance-lab-text.js");
+const P = require("../fund/heat-finance-lab/c2c-docs.js");
 for (const id of K.ORDER) {
   const doc = K.get(id), files = P.files(doc, words.forDocs(id), "base");
   for (const f of files.filter(f => /\.(docx|pptx)$/.test(f.name))) {
@@ -68,7 +68,7 @@ for (const id of K.ORDER) {
 report();
 function report() {
 fs.rmSync(dir, { recursive: true, force: true });
-if (errs.length) { console.error(errs.map(e => "  ✗ " + e).join("\n")); console.error(`check-climate-to-capital-xlsx: ${errs.length} problem(s)`); process.exit(1); }
-console.log(`check-climate-to-capital-xlsx: ${n} workbooks recalculated by LibreOffice match the engine and the benchmark (one input edited in each case); documents and presentations convert; no external links`);
+if (errs.length) { console.error(errs.map(e => "  ✗ " + e).join("\n")); console.error(`check-heat-finance-lab-xlsx: ${errs.length} problem(s)`); process.exit(1); }
+console.log(`check-heat-finance-lab-xlsx: ${n} workbooks recalculated by LibreOffice match the engine and the benchmark (one input edited in each case); documents and presentations convert; no external links`);
 }
 })();

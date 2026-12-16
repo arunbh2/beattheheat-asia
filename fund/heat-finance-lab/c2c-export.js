@@ -1,4 +1,4 @@
-/* Common Shade: Climate to Capital, the downloadable files (window.CS_C2C_EXPORT; module.exports in Node for the checks).
+/* Common Shade: the Heat Finance Lab, the downloadable files (window.CS_C2C_EXPORT; module.exports in Node for the checks).
    Loaded only when a reader asks for a file. Real document packages, written by hand with no library:
      zip(files)            a ZIP archive (stored entries, CRC-32), as a Uint8Array
      xlsx(doc, opt)        a workbook whose results are spreadsheet formulas over its own input cells (no macros, no links)
@@ -83,7 +83,7 @@
     sheets.forEach(function (s, i) { files.push({ name: "xl/worksheets/sheet" + (i + 1) + ".xml", data: s.xml() }); });
     return zip(files);
   }
-  function core(title) { return '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><dc:title>' + X(title) + '</dc:title><dc:creator>Common Shade, Climate to Capital</dc:creator><dc:description>' + X(LABEL) + "</dc:description></cp:coreProperties>"; }
+  function core(title) { return '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>\n<cp:coreProperties xmlns:cp="http://schemas.openxmlformats.org/package/2006/metadata/core-properties" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"><dc:title>' + X(title) + '</dc:title><dc:creator>Common Shade, ' + X(C.LAB.name) + '</dc:creator><dc:description>' + X(LABEL) + "</dc:description></cp:coreProperties>"; }
 
   // the workbook for one project document. `scenario` is the scenario shown first (the selector cell switches it).
   // The cell map returned with the bytes lets the check find each result: { npv, gap1, flows:[..], dscr:[..], inputs:{id: cell} }

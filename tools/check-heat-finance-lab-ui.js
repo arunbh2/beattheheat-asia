@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Common Shade: checks Climate to Capital (/fund/climate-to-capital/) in a browser, on the illustrative cases and on
+// Common Shade: checks the Heat Finance Lab (/fund/heat-finance-lab/) in a browser, on the illustrative cases and on
 // synthetic entries typed by the check only. At 1440x900, 1024x768, 390x844 and 360x800 and at 200% zoom: no sideways
 // scroll, no script error, a first visit writes nothing, only the local server is asked. Then the spec's flows:
 // the market case with paid stewards (gap 60,000 to 120,000) and a conditional decision; the school case (no loan or
@@ -11,7 +11,7 @@
 "use strict";
 const { chromium } = require("playwright");
 const fs = require("fs"), path = require("path"), os = require("os");
-const B = process.env.BASE || "http://localhost:8765", R = B + "/fund/climate-to-capital/";
+const B = process.env.BASE || "http://localhost:8765", R = B + "/fund/heat-finance-lab/";
 const KEY = "cs-c2c-v1";
 // the site-wide services already named on /privacy/ (live heat, analytics); nothing else may be asked
 const ALLOWED = /^https:\/\/(api\.open-meteo\.com|api-open\.data\.gov\.sg|[a-z0-9-]+\.goatcounter\.com|gc\.zgo\.at)\//;
@@ -172,6 +172,6 @@ const num = s => Number(String(s).replace(/[^0-9.\-]/g, ""));
   }
 
   await b.close();
-  console.log(fails ? `\n${fails} check(s) failed.` : "\nClimate to Capital works in a browser at four widths and 200% zoom, on the spec's flows. Comprehension needs people.");
+  console.log(fails ? `\n${fails} check(s) failed.` : "\nThe Heat Finance Lab works in a browser at four widths and 200% zoom, on the spec's flows. Comprehension needs people.");
   process.exit(fails ? 1 : 0);
 })().catch(e => { console.error(e); process.exit(1); });

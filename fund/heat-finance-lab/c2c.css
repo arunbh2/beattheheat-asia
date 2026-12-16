@@ -1,4 +1,4 @@
-/* Common Shade: Climate to Capital (/fund/climate-to-capital/, tools/build-climate-to-capital.js). Uses the site's tokens,
+/* Common Shade: The Heat Finance Lab (/fund/heat-finance-lab/, tools/build-heat-finance-lab.js). Uses the site's tokens,
    the brief layout (.br) and the four shared box shapes; only what the course adds is here. No accent stripes. */
 .c2c { padding-bottom: var(--s-8); }
 .c2c-ws { max-width: 1200px; }
@@ -108,3 +108,10 @@
 .c2c-memo-sec { border-top: 1px solid var(--line); padding-top: var(--s-2); margin-top: var(--s-3); }
 .c2c-link { margin-top: var(--s-6); }
 @media print { .c2c-nav, .c2c-actions, .c2c-viewnav, .c2c-pager, .c2c-tabs, .c2c-side, .c2c-bar { display: none !important; } .c2c-views .c2c-view[hidden] { display: block !important; } .c2c-reveal, .c2c-run { break-inside: avoid; } }
+/* the eight stages and four questions: a quiet numbered list; the case in brief: label and answer */
+.c2c-stages { padding-left: 0; list-style: none; margin: var(--s-3) 0; }
+.c2c-stages > li { padding: var(--s-2) 0; border-top: 1px solid var(--line); }
+.c2c-stages > li:last-child { border-bottom: 1px solid var(--line); }
+.c2c-brief { margin: var(--s-3) 0; }
+.c2c-brief dt { font-weight: 700; margin-top: var(--s-2); }
+.c2c-brief dd { margin: 0 0 var(--s-1); }

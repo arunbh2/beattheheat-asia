@@ -1,18 +1,18 @@
-// Climate to Capital (/fund/climate-to-capital/): the course pages, the workspace shell, the downloadable files and
-// the contextual links on other pages. Words: tools/climate-to-capital-text.js (and the cases, weeks and review
-// modules it re-exports). Engine: fund/climate-to-capital/c2c-core.js; every figure on a page is computed here from
-// the case documents (fund/climate-to-capital/c2c-cases.js) at build time, never typed.
+// The Heat Finance Lab (/fund/heat-finance-lab/): the course pages, the workspace shell, the downloadable files and
+// the contextual links on other pages. Words: tools/heat-finance-lab-text.js (and the cases, weeks and review
+// modules it re-exports). Engine: fund/heat-finance-lab/c2c-core.js; every figure on a page is computed here from
+// the case documents (fund/heat-finance-lab/c2c-cases.js) at build time, never typed.
 //   page({ page, write })   the routes (called by build-pages.js)
 //   context()               links on Fund, the investment review, matching solution and sector pages (end of build-static.js)
 //   md(site)                the llms-full.txt section
 "use strict";
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
-const T = require("./climate-to-capital-text.js");
-const C = require("../fund/climate-to-capital/c2c-core.js");
-const K = require("../fund/climate-to-capital/c2c-cases.js");
-const E = require("../fund/climate-to-capital/c2c-export.js");
-const P = require("../fund/climate-to-capital/c2c-docs.js");
+const T = require("./heat-finance-lab-text.js");
+const C = require("../fund/heat-finance-lab/c2c-core.js");
+const K = require("../fund/heat-finance-lab/c2c-cases.js");
+const E = require("../fund/heat-finance-lab/c2c-export.js");
+const P = require("../fund/heat-finance-lab/c2c-docs.js");
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const V = () => (fs.readFileSync(path.join(ROOT, "index.html"), "utf8").match(/styles\.css\?v=(\d+)/) || [, "1"])[1];
 const B = T.BASE, F = x => C.fmt(x), mins = n => `${n} min`;
@@ -28,7 +28,7 @@ function head(h1, lede, eyebrow) {
     <p class="c2c-pilot"><span class="c2c-tag">${esc(T.PAGE.pilot)}</span> ${esc(T.PAGE.notAdvice)}</p></header>`;
 }
 function subnav(key) {
-  return `<nav class="c2c-nav" aria-label="Climate to Capital"><ul>${T.PAGE.routes.map(r => `<li><a href="${r.path}"${r.id === key ? ' aria-current="page"' : ""}>${esc(r.title)}</a></li>`).join("")}</ul></nav>`;
+  return `<nav class="c2c-nav" aria-label="${esc(T.PAGE.title)}"><ul>${T.PAGE.routes.map(r => `<li><a href="${r.path}"${r.id === key ? ' aria-current="page"' : ""}>${esc(r.title)}</a></li>`).join("")}</ul></nav>`;
 }
 const tbl = (cap, head, rows, cls) => `<div class="br-tablewrap" role="region" aria-label="${esc(cap)}" tabindex="0"><table class="br-table ${cls || ""}"><caption>${esc(cap)}</caption><thead><tr>${head.map(h => `<th scope="col">${esc(h)}</th>`).join("")}</tr></thead><tbody>${rows.map(r => `<tr>${r.map((c, i) => i === 0 ? `<th scope="row">${c}</th>` : `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
 const note = (label, text, kind) => `<div class="cs-note cs-note--${kind || "limit"}"><p class="cs-note__label">${esc(label)}</p><p>${esc(text)}</p></div>`;
@@ -54,37 +54,53 @@ function figures(id) {
 }
 
 // ---------- start ----------
+const lk = ([href, label]) => `<a href="${/^\//.test(href) ? href : B + href}">${esc(label)}</a>`;
+const list = a => a.map(lk).join(", ");
 function start() {
-  const Fc = T.FIRST;
+  const Fc = T.FIRST, P = T.PAGE;
   const opts = Fc.options.map(o => `<p class="c2c-opt"><input type="radio" name="c2c-first" id="c2c-first-${o.id}" value="${o.id}"> <label for="c2c-first-${o.id}">${esc(o.label)}</label></p>`).join("");
   const consequences = Fc.options.map(o => `<div class="c2c-out" data-first-out="${o.id}" hidden><p><strong>${esc(o.label)}.</strong> ${esc(o.consequence)}</p><p class="c2c-q">${esc(o.question)}</p></div>`).join("");
-  const cases = T.ORDER.map(id => { const c = T.CASES[id]; return `<li><a href="${B}cases/${id}/"><b>${esc(c.title)}</b></a>: ${esc(c.choice.question)} <span class="c2c-hint">${esc(c.sector)}</span></li>`; }).join("");
+  const cases = T.ORDER.map(id => { const c = T.CASES[id]; return `<li><a href="${B}cases/${id}/"><b>${esc(c.title)}</b></a>: ${esc(c.teaches)} <span class="c2c-hint">${esc(c.sector)}</span></li>`; }).join("");
+  const S = T.STAGES, Q = T.QUESTIONS, W = T.PATHWAYS;
   return `<article class="container br c2c" data-c2c-page="start">
-    ${head(T.PAGE.title, T.PAGE.deck)}
-    <section class="br-s c2c-first" aria-labelledby="c2c-first-h"><p class="c2c-tag c2c-tag--fic">${esc(T.PAGE.fictional)}</p>
+    <header class="br-head c2c-head"><p class="eyebrow">${esc(P.eyebrow)}</p><h1 class="pg-h1">${esc(P.title)}</h1>
+      <p class="pg-lede">${esc(P.question)}</p>
+      <p>${esc(P.descriptor)} ${esc(P.promise)}</p>
+      <p>${esc(P.deck)}</p>
+      <p class="c2c-hint">${esc(P.transfer)}</p>
+      <p class="c2c-actions"><a class="btn btn--primary" href="${B}workspace/?case=market">${esc(P.actions.primary)}</a> <a class="btn btn--ghost" href="${B}workspace/?case=blank">${esc(P.actions.secondary)}</a><span data-c2c-resume hidden> <a href="${B}workspace/?resume=1">${esc(P.actions.resume)}</a></span></p>
+      <p class="c2c-pilot"><span class="c2c-tag">${esc(P.pilot)}</span> ${esc(P.notAdvice)}</p></header>
+    ${subnav("start")}
+    <section class="br-s" aria-labelledby="c2c-ways-h"><h2 id="c2c-ways-h">${esc(W.h)}</h2><p>${esc(W.note)}</p>
+      <ul class="he-list c2c-ways">${W.list.map(x => `<li id="way-${x.id}"><strong>${esc(x.who)}</strong> ${esc(x.text)} ${list(x.links)}.</li>`).join("")}</ul></section>
+    <section class="br-s c2c-first" aria-labelledby="c2c-first-h"><p class="c2c-tag c2c-tag--fic">${esc(P.fictional)}</p>
       <h2 id="c2c-first-h" class="c2c-ask">${esc(Fc.question)}</h2>
       <fieldset class="c2c-choice"><legend class="visually-hidden">Choose who pays</legend>${opts}</fieldset>
       <div aria-live="polite" class="c2c-outs">${consequences}</div>
       <noscript>${Fc.options.map(o => `<p><strong>${esc(o.label)}:</strong> ${esc(o.consequence)} <em>${esc(o.question)}</em></p>`).join("")}</noscript>
       <p class="c2c-hint">There is no single right answer. You can change your mind at any time.</p>
       <p class="c2c-next" data-first-next hidden>${esc(Fc.next)}</p>
-      <p class="c2c-actions"><a class="btn btn--primary" href="${B}workspace/?case=market">${esc(T.PAGE.actions.primary)}</a> <a class="btn btn--ghost" href="${B}workspace/?case=blank">${esc(T.PAGE.actions.secondary)}</a></p>
-      <p class="c2c-quiet"><a href="${B}cases/">${esc(T.PAGE.actions.quiet[0])}</a> · <a href="${B}methods/#glossary">${esc(T.PAGE.actions.quiet[1])}</a> · <a href="${B}facilitator/">${esc(T.PAGE.actions.quiet[2])}</a><span data-c2c-resume hidden> · <a href="${B}workspace/?resume=1">${esc(T.PAGE.actions.resume)}</a></span></p>
+      <p class="c2c-quiet"><a href="${B}cases/">${esc(P.actions.quiet[0])}</a> · <a href="${B}methods/#glossary">${esc(P.actions.quiet[1])}</a> · <a href="${B}facilitator/">${esc(P.actions.quiet[2])}</a></p>
     </section>
-    ${subnav("start")}
-    <section class="br-s" aria-labelledby="c2c-routes-h"><h2 id="c2c-routes-h">Two ways through</h2><p>${esc(T.PAGE.routesNote)}</p>
-      <div class="c2c-two"><div class="cs-card"><h3>A short route through one case</h3><ol>${T.PAGE.shortRoute.map(x => `<li>${esc(x)}</li>`).join("")}</ol><p><a href="${B}workspace/?case=market">Start the short route</a></p></div>
-      <div class="cs-card"><h3>The twelve-week programme</h3><p>${T.WEEKS.length} teaching weeks, ${(T.WEEKS.length * 5)} learning hours: ${T.WEEKS.length * 90 / 60} hours of instruction and ${T.WEEKS.length * 210 / 60} of application, with four gates.</p><p><a href="${B}weeks/">See the twelve weeks</a></p></div></div></section>
-    <section class="br-s" aria-labelledby="c2c-cases-h"><h2 id="c2c-cases-h">Six illustrative cases</h2><p>Each case is a fictional setting with invented figures, built to teach one kind of financing decision.</p><ul class="he-list">${cases}</ul></section>
+    <section class="br-s" aria-labelledby="c2c-stages-h"><h2 id="c2c-stages-h">${esc(S.h)}</h2><p>${esc(S.lede)}</p><p class="c2c-hint">${esc(S.note)}</p>
+      <ol class="c2c-stages">${S.list.map(x => `<li id="stage-${x.n}"><strong>${esc(x.n)}. ${esc(x.name)}.</strong> ${esc(x.q)}<br><span class="c2c-hint">In the Lab: ${list(x.lab)}. Across Common Shade: ${list(x.site)}.</span></li>`).join("")}</ol></section>
+    <section class="br-s" aria-labelledby="c2c-four-h"><h2 id="c2c-four-h">${esc(Q.h)}</h2>
+      <ol class="c2c-stages">${Q.list.map(x => `<li><strong>${esc(x.q)}</strong> ${esc(x.a)}<br><span class="c2c-hint">See it in ${list(x.see)}.</span></li>`).join("")}</ol>
+      ${note("Worth remembering", Q.observation, "example")}
+      <h3>${esc(Q.pairsH)}</h3>${ul(Q.pairs)}</section>
+    <section class="br-s" aria-labelledby="c2c-cases-h"><h2 id="c2c-cases-h">${esc(P.heads.cases)}</h2><p>Each case is a fictional setting with invented figures, built to teach one kind of financing decision.</p><ul class="he-list">${cases}</ul></section>
+    <section class="br-s" aria-labelledby="c2c-routes-h"><h2 id="c2c-routes-h">Two ways through</h2><p>${esc(P.routesNote)}</p>
+      <div class="c2c-two"><div class="cs-card"><h3>A short route through one case</h3><ol>${P.shortRoute.map(x => `<li>${esc(x)}</li>`).join("")}</ol><p><a href="${B}workspace/?case=market">Start the short route</a></p></div>
+      <div class="cs-card"><h3>The ${T.NWEEKS}-week programme</h3><p>${T.WEEKS.length} teaching weeks, ${(T.WEEKS.length * 5)} learning hours: ${T.WEEKS.length * 90 / 60} hours of instruction and ${T.WEEKS.length * 210 / 60} of application, with four gates. The schedule is an adaptable teaching resource: a cohort can take it at its own pace.</p><p><a href="${B}weeks/">See the ${T.NWEEKS} weeks</a></p></div></div></section>
     <section class="br-s" aria-labelledby="c2c-what-h"><h2 id="c2c-what-h">What this is, and is not</h2>
-      <p>A free learning environment for people who prepare, review or fund climate projects, with or without a finance background. A well-defended decision to fund a public service, change a design, gather evidence or stop counts as a good outcome. Nothing here raises money, scores a project or says whether it would be funded.</p>
-      <p>${esc(T.PAGE.storage.explain)}</p></section>
+      <p>A free learning environment for people who design, assess, finance and implement climate projects, with or without a finance background. A well-defended decision to fund a public service, change a design, gather evidence or stop counts as a good outcome. Nothing here raises money, scores a project or says whether it would be funded.</p>
+      <p>${esc(P.storage.explain)}</p></section>
   </article>`;
 }
 
 // ---------- cases ----------
 function casesIndex() {
-  return `<article class="container br c2c" data-c2c-page="cases">${head("The six cases", "Six fictional settings, each built to teach one kind of financing decision. Every figure is an invented exercise.")}${subnav("cases")}
+  return `<article class="container br c2c" data-c2c-page="cases">${head(T.PAGE.heads.cases, "Six fictional settings, each built to teach one kind of financing decision. Every figure is an invented exercise.")}${subnav("cases")}
     ${T.ORDER.map(id => { const c = T.CASES[id], f = figures(id), b = f.scen[0]; return `<section class="br-s cs-card c2c-casecard"><h2><a href="${B}cases/${id}/">${esc(c.title)}</a></h2><p class="c2c-hint">${esc(c.sector)}</p><p>${esc(c.choice.question)}</p><p>${esc(T.CASES[id].metric)} in the base scenario: ${b.maxGap !== null && /gap/i.test(c.metric) ? F(Math.max(0, b.maxGap)) : res(b.r.npv)} INR (illustrative).</p></section>`; }).join("")}
   </article>`;
 }
@@ -93,6 +109,23 @@ const ratio = v => v === null || v === undefined ? "–" : v.toFixed(2);
 const irrCell = r => r.irr.ok ? (r.irr.value * 100).toFixed(2) + "%" : `<span class="c2c-na">${esc(r.irr.state === "ambiguous" ? "More than one rate" : "Not applicable")}</span>`;
 function caseRow(f, s) { const k = cols(f.doc), r = s.r, row = [esc(s.label), res(r.npv)]; if (k.gap) row.push(s.maxGap === null ? "–" : s.maxGap > 0 ? F(s.maxGap) : "None"); if (k.dscr) row.push(ratio(s.minD)); row.push(irrCell(r)); return row; }
 const ledgerName = id => id ? id[0].toUpperCase() + id.slice(1) : "";
+// The case in brief: ten things a reader needs before the detail, each read from the case record or computed from its model
+function brief(id, c, f, doc) {
+  const top = f.ranked && f.ranked.length ? f.ranked[0] : null, inp = top ? (doc.inputs.find(i => i.id === top.id) || {}).label || top.id : null;
+  const rows = [
+    ["The decision", c.alternatives[0] + ", or one of the alternatives below"],
+    ["Who decides", c.owner],
+    ["Who is affected", c.groups.map(g => g.who).join("; ")],
+    ["The financing question", c.teaches],
+    ["The assumption most likely to change the decision", inp ? `${inp}: of the inputs tested 20% lower and higher, it moves the ${doc.debt ? "lowest cover ratio" : "net present value"} most.${c.reverse ? " " + c.reverse.question : ""}` : "Not computed for this case."],
+    ["Who gains and who carries the risk", c.inclusion],
+    ["What the model can show", `Cash flows by year for the entity that pays, the ${c.metric.toLowerCase()}, and how both move under each shock, in combination and in reverse.`],
+    ["What the model cannot show", "Whether any figure holds in a real place: every figure is invented. It cannot show whether the intervention works, or who benefits in practice."],
+    ["Evidence needed before investing", `${c.fieldCheck} ${c.changeCourse}`],
+    ["How the lesson travels", c.transfer]
+  ];
+  return `<section class="br-s" aria-labelledby="cb-h"><h2 id="cb-h">The case in brief</h2><dl class="c2c-brief">${rows.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl></section>`;
+}
 function casePage(id) {
   const c = T.CASES[id], f = figures(id), doc = f.doc, b = f.scen[0], ev = b.r.ev;
   const flows = tbl(`Cash flows by line item, ${b.label} (INR, illustrative)`, ["Line item", "Ledger", "Kind"].concat(Array.from({ length: ev.T + 1 }, (_, t) => `Year ${t}`)), ev.rows.map(x => [esc(x.label), esc(ledgerName(x.ledger)), esc(x.kind)].concat(x.values.map(v => v === null ? "blank" : F(v)))));
@@ -108,6 +141,7 @@ function casePage(id) {
   return `<article class="container br c2c" data-c2c-page="case" data-case="${id}">${head(c.title, c.short + ". " + c.choice.question, `${T.PAGE.eyebrow} / Case`)}${subnav("cases")}
     <p class="c2c-tag c2c-tag--fic">${esc(T.PAGE.modes.fixture)} · ${esc(T.PAGE.fictional)}</p>
     <p class="c2c-actions"><a class="btn btn--primary" href="${B}workspace/?case=${id}">Open this case in the workspace</a> <a class="btn btn--ghost" href="${B}downloads/#${id}">Download its files</a></p>
+    ${brief(id, c, f, doc)}
     <section class="br-s" aria-labelledby="sc-h"><h2 id="sc-h">The setting</h2><p>${esc(c.scene)}</p><p><strong>Who decides:</strong> ${esc(c.owner)}</p>
       <h3>Who is affected, and what they ask for</h3><ul class="he-list">${c.groups.map(g => `<li><strong>${esc(g.who)}:</strong> ${esc(g.priority)}</li>`).join("")}</ul>
       <h3>Alternatives</h3>${ul(c.alternatives)}<h3>Without the project</h3><p>${esc(c.counterfactual)}</p>
@@ -134,7 +168,7 @@ function weeksIndex() {
   const ins = T.WEEKS.reduce((n, w) => n + w.activities.filter(a => a.part === "instruction").reduce((s, a) => s + a.min, 0), 0);
   const app = T.WEEKS.reduce((n, w) => n + w.activities.filter(a => a.part === "application").reduce((s, a) => s + a.min, 0), 0);
   const rows = T.WEEKS.map(w => [`<a href="${B}weeks/${w.id}/">W${String(w.n).padStart(2, "0")}</a>`, esc(w.title), esc(w.mode), esc(T.CASES[w.case].short), w.gate ? `Gate ${w.gate.slice(1)}` : "", mins(w.activities.filter(a => a.part === "instruction").reduce((s, a) => s + a.min, 0)), mins(w.activities.filter(a => a.part === "application").reduce((s, a) => s + a.min, 0))]);
-  return `<article class="container br c2c" data-c2c-page="weeks">${head("Twelve weeks", `Twelve teaching weeks inside a four-month envelope: ${ins / 60} hours of structured instruction and ${app / 60} of application, ${(ins + app) / 60} learning hours in all. Every activity is counted once; nothing extra is hidden outside these hours.`)}${subnav("weeks")}
+  return `<article class="container br c2c" data-c2c-page="weeks">${head(T.PAGE.heads.weeks, `Twelve teaching weeks inside a four-month envelope: ${ins / 60} hours of structured instruction and ${app / 60} of application, ${(ins + app) / 60} learning hours in all. Every activity is counted once; nothing extra is hidden outside these hours.`)}${subnav("weeks")}
     ${tbl("The participant calendar", ["Week", "Question", "Mode", "Case", "Gate", "Instruction", "Application"], rows)}
     <p class="c2c-hint">Suggested schedule: ${esc(T.FACILITATOR.calendar)}</p>
     <section class="br-s" aria-labelledby="tt-h"><h2 id="tt-h">Transfer tasks</h2><p>Six tasks carry the method into another sector, and one optional extension. None reuses heat figures.</p>
@@ -171,7 +205,7 @@ function weekPage(w) {
 
 // ---------- workspace (the tool; c2c.js fills it) ----------
 function workspace() {
-  return `<article class="container br c2c c2c-ws" data-c2c-page="workspace">${head("Workspace", "Choose a case or start a clean project. Change any input and the results, the gap and the ledgers update beside it. Nothing leaves this browser.")}${subnav("workspace")}
+  return `<article class="container br c2c c2c-ws" data-c2c-page="workspace">${head(T.PAGE.heads.workspace, "Choose a case or start a clean project. Change any input and the results, the gap and the ledgers update beside it. Nothing leaves this browser.")}${subnav("workspace")}
     <noscript>${note("Without JavaScript", "The workspace needs JavaScript. Every case page shows its full tables, and the downloads page has the workbook, the memo and the pitch for each case, and a blank workbook.", "watch")}</noscript>
     <div id="c2c-app" class="c2c-app" aria-busy="true"><p class="c2c-hint">Loading the workspace…</p></div>
   </article>`;
@@ -185,7 +219,7 @@ function methods() {
   const loops = tbl("Six trigger, question and resolution loops", ["Trigger", "Question", "Resolution"], R.LOOPS.map(l => [esc(l.trigger), esc(l.question), esc(l.resolution.join("; "))]));
   const rub = tbl("Teaching rubric (weights total 100)", ["Component", "Weight"].concat(R.RUBRIC.levels), R.RUBRIC.rows.map(r => [esc(r.title), String(r.weight)].concat(r.anchors.map(esc))));
   const pl = R.PLANTED;
-  return `<article class="container br c2c" data-c2c-page="methods">${head("Methods and glossary", "The conventions every calculation follows, the words in plain language, how the committee rehearsal and AI register work, and how learning is assessed.")}${subnav("methods")}
+  return `<article class="container br c2c" data-c2c-page="methods">${head(T.PAGE.heads.methods, "The conventions every calculation follows, the words in plain language, how the committee rehearsal and AI register work, and how learning is assessed.")}${subnav("methods")}
     <section class="br-s" id="conventions" aria-labelledby="cv-h"><h2 id="cv-h">Calculation conventions</h2>${ul(R.METHOD.conventions)}<h3>Sources read for the conventions</h3><ul class="he-list">${src}</ul>${note("Limits", R.METHOD.limits)}</section>
     <section class="br-s" id="glossary" aria-labelledby="gl-h"><h2 id="gl-h">Glossary</h2><dl class="c2c-dl">${R.GLOSSARY.map(g => `<dt id="g-${g.id}">${esc(g.term)}</dt><dd>${esc(g.def)}</dd>`).join("")}</dl></section>
     <section class="br-s" id="committee" aria-labelledby="cm-h"><h2 id="cm-h">Committee rehearsal</h2><p>A rules-based rehearsal: each perspective asks its questions when the project shows its trigger. It is a rehearsal, not anyone's decision, and it never stands in for the people affected. Labels kept apart: ${esc(Object.values(R.REVIEW_KINDS).join("; "))}.</p>
@@ -210,8 +244,8 @@ function facilitator() {
   const R = T, FA = R.FACILITATOR, PR = R.PROGRAMME, VA = R.VALIDATION;
   const run = T.WEEKS.map(w => `<details class="c2c-run"><summary>W${String(w.n).padStart(2, "0")} · ${esc(w.title)} (${esc(w.mode)})</summary>${tbl(`Run sheet, week ${w.n}`, ["Activity", "Part", "Minutes", "Output", "Roles"], w.activities.map(a => [esc(a.medium + ": " + a.what), esc(a.part), String(a.min), esc(a.output), esc(a.roles)]))}<p><strong>Assessor guidance:</strong> ${esc(w.assessor)}</p></details>`).join("");
   const keys = T.ORDER.map(id => `<details class="c2c-run"><summary>${esc(T.CASES[id].title)}</summary>${ul(T.CASES[id].key)}</details>`).join("") + T.TRANSFER.map(t => `<details class="c2c-run"><summary>Transfer: ${esc(t.title)}</summary><p>${esc(t.key)}</p></details>`).join("");
-  const budget = tbl("Delivery budget for one cohort (USD, editable in the downloaded file)", ["Line", "Unit", "Quantity", "Rate (USD)", "Who pays", "Total"], PR.budget.map(b => [esc(b.line), esc(b.unit), String(b.qty), b.rate === null ? '<span class="c2c-na">Needs a quote</span>' : String(b.rate), b.payer === "host" ? "Host" : "Delivery partner", b.rate === null ? '<span class="c2c-na">Incomplete</span>' : F(b.qty * b.rate)]));
-  return `<article class="container br c2c" data-c2c-page="facilitator">${head("Facilitator guide", "Everything a facilitator needs to run a cohort of 20 to 30 people, including from downloaded files without internet. Answer keys are kept here, apart from the participant downloads.")}${subnav("facilitator")}
+  const budget = tbl("An illustrative delivery budget for one example cohort (USD, editable in the downloaded file)", ["Line", "Unit", "Quantity", "Rate (USD)", "Who pays", "Total"], PR.budget.map(b => [esc(b.line), esc(b.unit), String(b.qty), b.rate === null ? '<span class="c2c-na">Needs a quote</span>' : String(b.rate), b.payer === "host" ? "Host" : "Delivery partner", b.rate === null ? '<span class="c2c-na">Incomplete</span>' : F(b.qty * b.rate)]));
+  return `<article class="container br c2c" data-c2c-page="facilitator">${head(T.PAGE.heads.facilitator, "Everything a facilitator needs to run the programme with a group, including from downloaded files without internet. Answer keys are kept here, apart from the participant downloads.")}${subnav("facilitator")}
     <p class="c2c-actions"><a class="btn btn--primary" href="${B}downloads/facilitator-pack.docx" download>Download the facilitator pack (Word)</a> <a class="btn btn--ghost" href="${B}downloads/programme-pack.docx" download>Programme design pack (Word)</a> <button type="button" class="btn btn--ghost" data-c2c-print hidden>Print this guide</button></p>
     <section class="br-s" id="cohort" aria-labelledby="co-h"><h2 id="co-h">Organising the cohort</h2><p>${esc(FA.groups)}</p><p>${esc(FA.calendar)}</p>
       <h3>Coaching</h3><p>${esc(FA.coaching.note)}</p>${ul(FA.coaching.slots)}<h3>Accessibility</h3>${ul(FA.accessibility)}<p>${esc(FA.offline)}</p></section>
@@ -222,7 +256,7 @@ function facilitator() {
     <section class="br-s" id="keys" aria-labelledby="ky-h"><h2 id="ky-h">Answer keys, with defensible alternatives</h2>${keys}<details class="c2c-run"><summary>${esc(R.PLANTED.title)}</summary>${ul(R.PLANTED.errors.map(e => `${e.label}: ${e.answer}`))}</details></section>
     <section class="br-s" id="feedback" aria-labelledby="fb-h"><h2 id="fb-h">Feedback and follow-up</h2><h3>Weekly feedback (anonymous)</h3><ol>${FA.feedback.map(q => `<li>${esc(q)}</li>`).join("")}</ol><h3>Follow-up at 30 and 90 days</h3><ol>${R.MEASURES.followUp.questions.map(q => `<li>${esc(q)}</li>`).join("")}</ol></section>
     <section class="br-s" id="programme" aria-labelledby="pg-h"><h2 id="pg-h">Programme design pack</h2>${ul(PR.concept)}
-      ${tbl("Requirement to feature", ["Requirement", "Feature"], PR.matrix.map(m => [esc(m.need), esc(m.feature)]))}
+      ${tbl("What learners need, and where the Lab provides it", ["What learners need", "Where the Lab provides it"], PR.matrix.map(m => [esc(m.need), esc(m.feature)]))}
       ${tbl("Platform and AI tools", ["Tool", "Licence", "Cost basis", "No-cost substitute"], PR.tools.map(t => [esc(t.tool), esc(t.licence), esc(t.cost), esc(t.substitute)]))}
       ${tbl("Faculty roles and experience", ["Role", "Experience"], PR.roles.map(r => [esc(r.role), esc(r.experience)]))}
       <p>${esc(PR.budgetNote)}</p>${budget}<p class="c2c-hint">Cost per participant is shown only once every line has a rate. Travel lines are alternatives: a local or a travelling cohort.</p></section>
@@ -232,23 +266,24 @@ function facilitator() {
 
 // ---------- downloads (files written at build from the case documents) ----------
 function downloadsPage(made) {
-  const lis = id => made[id].map(f => `<li><a href="${B}downloads/${id}/${f.name}" download>${esc(f.name)}</a> <span class="c2c-hint">${esc(f.kind)}: ${esc(f.note)}</span></li>`).join("");
-  return `<article class="container br c2c" data-c2c-page="downloads">${head("Downloads", "Every file for every case, made from the same model as the pages. Real Word, Excel and PowerPoint files you can edit; no macros and no links to other files.")}${subnav("downloads")}
+  const dn = (id, name) => { const ext = name.slice(name.lastIndexOf(".")), stem = name.slice(0, name.lastIndexOf(".")).split("-").map(w => w[0].toUpperCase() + w.slice(1)).join("-"); return `${C.LAB.file}-${id === "" ? "" : (id === "blank" ? "Blank" : T.CASES[id].short.replace(/\W+/g, "-")) + "-"}${stem}${ext}`; };
+  const lis = id => made[id].map(f => `<li><a href="${B}downloads/${id}/${f.name}" download="${esc(dn(id, f.name))}">${esc(f.name)}</a> <span class="c2c-hint">${esc(f.kind)}: ${esc(f.note)}</span></li>`).join("");
+  return `<article class="container br c2c" data-c2c-page="downloads">${head(T.PAGE.heads.downloads, "Every file for every case, made from the same model as the pages. Real Word, Excel and PowerPoint files you can edit; no macros and no links to other files.")}${subnav("downloads")}
     <p class="c2c-hint">Your own project's files are made in your browser from the workspace (Download project pack). Nothing is uploaded.</p>
     <section class="br-s" id="blank" aria-labelledby="bl-h"><h2 id="bl-h">Blank project</h2><ul class="he-list">${lis("blank")}</ul></section>
-    ${T.ORDER.map(id => `<section class="br-s" id="${id}" aria-labelledby="dl-${id}"><h2 id="dl-${id}">${esc(T.CASES[id].title)}</h2><p class="c2c-tag c2c-tag--fic">${esc(T.PAGE.modes.fixture)}</p><p><a class="btn btn--primary" href="${B}downloads/${id}-pack.zip" download>Download the ${esc(T.CASES[id].short.toLowerCase())} pack (ZIP)</a></p><ul class="he-list">${lis(id)}</ul></section>`).join("")}
+    ${T.ORDER.map(id => `<section class="br-s" id="${id}" aria-labelledby="dl-${id}"><h2 id="dl-${id}">${esc(T.CASES[id].title)}</h2><p class="c2c-tag c2c-tag--fic">${esc(T.PAGE.modes.fixture)}</p><p><a class="btn btn--primary" href="${B}downloads/${id}-pack.zip" download="${esc(dn(id, "pack.zip"))}">Download the ${esc(T.CASES[id].short.toLowerCase())} pack (ZIP)</a></p><ul class="he-list">${lis(id)}</ul></section>`).join("")}
     <section class="br-s" id="facilitation" aria-labelledby="fa-h"><h2 id="fa-h">For facilitators and institutions</h2><ul class="he-list">
-      <li><a href="${B}downloads/facilitator-pack.docx" download>facilitator-pack.docx</a> <span class="c2c-hint">Schedule, run sheets, case briefs, answer keys, checklists, scripts, cards, rubric, feedback and follow-up forms.</span></li>
-      <li><a href="${B}downloads/facilitator-example.docx" download>facilitator-example.docx</a> <span class="c2c-hint">A filled synthetic example of a cohort's week 6 record.</span></li>
-      <li><a href="${B}downloads/programme-pack.docx" download>programme-pack.docx</a> <span class="c2c-hint">Programme concept, requirement matrix, delivery plan, tools, roles, validation pack.</span></li>
-      <li><a href="${B}downloads/delivery-budget.csv" download>delivery-budget.csv</a> <span class="c2c-hint">The USD delivery budget, rates blank where a quote is needed.</span></li>
-      <li><a href="${B}downloads/lessons.zip" download>lessons.zip</a> <span class="c2c-hint">All twelve lessons as plain HTML for low bandwidth and offline use, with a blank worksheet.</span></li></ul></section>
+      <li><a href="${B}downloads/facilitator-pack.docx" download="${esc(dn("", "facilitator-pack.docx"))}">facilitator-pack.docx</a> <span class="c2c-hint">Schedule, run sheets, case briefs, answer keys, checklists, scripts, cards, rubric, feedback and follow-up forms.</span></li>
+      <li><a href="${B}downloads/facilitator-example.docx" download="${esc(dn("", "facilitator-example.docx"))}">facilitator-example.docx</a> <span class="c2c-hint">A filled synthetic example of a cohort's week 6 record.</span></li>
+      <li><a href="${B}downloads/programme-pack.docx" download="${esc(dn("", "programme-pack.docx"))}">programme-pack.docx</a> <span class="c2c-hint">An adaptable teaching resource: a programme concept, an example delivery plan, tools, roles and a validation pack.</span></li>
+      <li><a href="${B}downloads/delivery-budget.csv" download="${esc(dn("", "delivery-budget.csv"))}">delivery-budget.csv</a> <span class="c2c-hint">An illustrative planning resource: a sample delivery budget in USD, with rates blank where a quote is needed.</span></li>
+      <li><a href="${B}downloads/lessons.zip" download="${esc(dn("", "lessons.zip"))}">lessons.zip</a> <span class="c2c-hint">All twelve lessons as plain HTML for low bandwidth and offline use, with a blank worksheet.</span></li></ul></section>
   </article>`;
 }
 
 // ---------- facilitator and programme documents ----------
 function facilitatorBlocks(filled) {
-  const b = [{ h: 1, text: filled ? "Climate to Capital: a filled synthetic example (week 6)" : "Climate to Capital: facilitator pack" }, { label: T.PAGE.pilot }];
+  const b = [{ h: 1, text: filled ? T.PAGE.full(T.PAGE.resources.example + " (week 6)") : T.PAGE.full(T.PAGE.resources.facilitator) }, { label: T.PAGE.pilot }];
   if (filled) {
     b.push({ label: "Synthetic: every role, answer and figure below is invented for the example. No real cohort or person." });
     b.push({ h: 2, text: "Week 6 record, group C (synthetic)" }, { table: [["Field", "Entry"], ["Case", "Cold storage (illustrative)"], ["Prediction before running", "Cover stays above 1 at 40% use"], ["Result", "Lowest cover ratio 0.60 at 40% use (from the model)"], ["Utilisation at cover 1", "About 52.1% (reverse stress)"], ["Economic benefit kept off the debt schedule", "Farmers' avoided spoilage"], ["Decision", "Proceed with conditions: one season of paid bookings first"], ["Dissent recorded", "Lender perspective: wants a reserve before drawing the full loan"], ["Gate 2 status", "Provisional: debt schedule reconciled; treasury months not yet checked"]], head: true });
@@ -274,9 +309,9 @@ function facilitatorBlocks(filled) {
   return b;
 }
 function programmeBlocks() {
-  const PR = T.PROGRAMME, VA = T.VALIDATION, b = [{ h: 1, text: "Climate to Capital: programme design pack" }, { label: T.PAGE.pilot }, { h: 2, text: "Programme concept" }];
+  const PR = T.PROGRAMME, VA = T.VALIDATION, b = [{ h: 1, text: T.PAGE.full(T.PAGE.resources.programmePack) }, { label: T.PAGE.pilot }, { h: 2, text: "Programme concept" }];
   PR.concept.forEach(p => b.push({ p }));
-  b.push({ h: 2, text: "Requirement to feature" }, { table: [["Requirement", "Feature"]].concat(PR.matrix.map(m => [m.need, m.feature])), head: true });
+  b.push({ h: 2, text: "What learners need, and where the Lab provides it" }, { table: [["What learners need", "Where the Lab provides it"]].concat(PR.matrix.map(m => [m.need, m.feature])), head: true });
   b.push({ h: 2, text: "Week-by-week delivery plan" }, { table: [["Week", "Question", "Mode", "Gate"]].concat(T.WEEKS.map(w => [`W${String(w.n).padStart(2, "0")}`, w.title, w.mode, w.gate || ""])), head: true });
   b.push({ h: 2, text: "Platform and AI tools" }, { table: [["Tool", "Licence", "Cost basis", "No-cost substitute"]].concat(PR.tools.map(t => [t.tool, t.licence, t.cost, t.substitute])), head: true });
   b.push({ h: 2, text: "Faculty roles" }, { table: [["Role", "Experience required"]].concat(PR.roles.map(r => [r.role, r.experience])), head: true }, { p: "Faculty CVs, track record and references come from the delivering institution; none are supplied here." });
@@ -296,7 +331,7 @@ function lessonHtml(w) {
 }
 function worksheetHtml() {
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Blank worksheet</title><style>body{font:16px/1.55 system-ui,sans-serif;max-width:42em;margin:1em auto;padding:0 1em}td,th{border:1px solid #999;padding:6px 8px;height:1.6em}table{border-collapse:collapse;width:100%}</style></head><body>
-<h1>Climate to Capital: blank worksheet</h1><p>${esc(T.PAGE.pilot)}</p>
+<h1>${esc(T.PAGE.full("Blank worksheet"))}</h1><p>${esc(T.PAGE.pilot)}</p>
 <h2>Decision</h2><table><tr><th>Owner</th><td></td></tr><tr><th>Decision and date</th><td></td></tr><tr><th>Alternatives (including improving current operations)</th><td></td></tr><tr><th>Without the project</th><td></td></tr></table>
 <h2>Cost book</h2><table><tr><th>Line</th><th>Quantity</th><th>Unit rate</th><th>Year(s)</th><th>Source and price date</th></tr>${"<tr><td></td><td></td><td></td><td></td><td></td></tr>".repeat(8)}</table>
 <h2>Annual gap</h2><table><tr><th>Running cost a year</th><td></td></tr><tr><th>Budget line or receipts</th><td></td></tr><tr><th>Gap = running cost − budget</th><td></td></tr></table>
@@ -306,7 +341,7 @@ function worksheetHtml() {
 }
 
 function makeDownloads() {
-  const dir = path.join(ROOT, "fund/climate-to-capital/downloads"), made = {};
+  const dir = path.join(ROOT, "fund/heat-finance-lab/downloads"), made = {};
   fs.mkdirSync(dir, { recursive: true });
   const put = (rel, data) => { const p = path.join(dir, rel); fs.mkdirSync(path.dirname(p), { recursive: true }); const buf = typeof data === "string" ? Buffer.from(data, "utf8") : Buffer.from(data); if (!fs.existsSync(p) || !fs.readFileSync(p).equals(buf)) fs.writeFileSync(p, buf); };
   for (const id of ["blank"].concat(T.ORDER)) {
@@ -317,9 +352,9 @@ function makeDownloads() {
     put(`${id}/registers.zip`, E.zip(files.filter(f => /^csv\//.test(f.name)).map(f => ({ name: f.name.slice(4), data: f.data }))));
     if (id !== "blank") put(`${id}-pack.zip`, P.pack(doc, words, "base"));
   }
-  put("facilitator-pack.docx", E.docx("Climate to Capital: facilitator pack", facilitatorBlocks(false)));
-  put("facilitator-example.docx", E.docx("Climate to Capital: filled synthetic example", facilitatorBlocks(true)));
-  put("programme-pack.docx", E.docx("Climate to Capital: programme design pack", programmeBlocks()));
+  put("facilitator-pack.docx", E.docx(T.PAGE.full(T.PAGE.resources.facilitator), facilitatorBlocks(false)));
+  put("facilitator-example.docx", E.docx(T.PAGE.full(T.PAGE.resources.example), facilitatorBlocks(true)));
+  put("programme-pack.docx", E.docx(T.PAGE.full(T.PAGE.resources.programmePack), programmeBlocks()));
   put("delivery-budget.csv", E.csv([["line", "unit", "quantity", "rate_usd", "needs_quote", "who_pays", "cohort", "total_usd"]].concat(T.PROGRAMME.budget.map(b => [b.line, b.unit, b.qty, b.rate === null ? "" : b.rate, b.quote ? "yes" : "no", b.payer, b.cohort || "both", b.rate === null ? "" : b.qty * b.rate]))));
   put("lessons.zip", E.zip(T.WEEKS.map(w => ({ name: `${w.id}.html`, data: lessonHtml(w) })).concat([{ name: "blank-worksheet.html", data: worksheetHtml() }])));
   // the words each case's files are made from, fetched only when a reader asks the workspace for a file
@@ -341,7 +376,7 @@ function wsSplit() {
   return { inline: { base: d.base, labels: d.labels, order: d.order, titles, memo: d.memo, kinds: d.kinds }, cases: d.cases, review: { perspectives: d.perspectives, loops: d.loops, ai: d.ai } };
 }
 function writeWorkspaceData() {
-  const dir = path.join(ROOT, "fund/climate-to-capital/workspace"), sp = wsSplit(), put = (f, o) => { const p = path.join(dir, f), b = Buffer.from(json(o), "utf8"); fs.mkdirSync(dir, { recursive: true }); if (!fs.existsSync(p) || !fs.readFileSync(p).equals(b)) fs.writeFileSync(p, b); };
+  const dir = path.join(ROOT, "fund/heat-finance-lab/workspace"), sp = wsSplit(), put = (f, o) => { const p = path.join(dir, f), b = Buffer.from(json(o), "utf8"); fs.mkdirSync(dir, { recursive: true }); if (!fs.existsSync(p) || !fs.readFileSync(p).equals(b)) fs.writeFileSync(p, b); };
   Object.keys(sp.cases).forEach(id => put(`case-${id}.json`, sp.cases[id]));
   put("review.json", sp.review);
   return sp;
@@ -352,17 +387,23 @@ function page({ page: pg, write }) {
   const js = `<script src="${B}c2c-pages.js?v=${v}" defer></script>`;
   const slug = p => (B + p).replace(/^\/|\/$/g, "");
   write(slug(""), pg(slug(""), T.PAGE.title, T.PAGE.description, start(), css + js));
-  write(slug("cases"), pg(slug("cases"), "The six cases · Climate to Capital", "Six fictional teaching cases for climate project finance: a market, a school, cold storage, a factory, rented housing and heat warnings with insurance.", casesIndex(), css));
-  T.ORDER.forEach(id => write(slug(`cases/${id}`), pg(slug(`cases/${id}`), `${T.CASES[id].title} · Climate to Capital`, `${T.CASES[id].choice.question} An illustrative teaching case with invented figures: the setting, the model, stress tests, ways to pay and who carries the cost.`, casePage(id), css + js)));
-  write(slug("weeks"), pg(slug("weeks"), "Twelve weeks · Climate to Capital", "Twelve teaching weeks, 60 learning hours, four gates and six transfer tasks: from a decision that needs money to a defended funding request.", weeksIndex(), css));
-  T.WEEKS.forEach(w => write(slug(`weeks/${w.id}`), pg(slug(`weeks/${w.id}`), `W${String(w.n).padStart(2, "0")} ${w.title} · Climate to Capital`, `${w.capability} Ninety minutes of instruction and 210 of application, in three views: understand it, try it in heat, apply it elsewhere.`, weekPage(w), css + js)));
-  write(slug("workspace"), pg(slug("workspace"), "Workspace · Climate to Capital", "An editable model for a climate project: cash flows, the annual gap, ledgers, stress tests, capital, unpaid time, a committee rehearsal and downloadable files. Nothing leaves your browser.",
+  write(slug("cases"), pg(slug("cases"), `${T.PAGE.heads.cases} · ${T.PAGE.title}`, "Six fictional teaching cases for climate project finance: a market, a school, cold storage, a factory, rented housing and heat warnings with insurance.", casesIndex(), css));
+  T.ORDER.forEach(id => write(slug(`cases/${id}`), pg(slug(`cases/${id}`), `${T.CASES[id].title} · ${T.PAGE.title}`, `${T.CASES[id].choice.question} An illustrative teaching case with invented figures: the setting, the model, stress tests, ways to pay and who carries the cost.`, casePage(id), css + js)));
+  write(slug("weeks"), pg(slug("weeks"), `${T.PAGE.heads.weeks} · ${T.PAGE.title}`, "Twelve teaching weeks, 60 learning hours, four gates and six transfer tasks: from a decision that needs money to a defended funding request.", weeksIndex(), css));
+  T.WEEKS.forEach(w => write(slug(`weeks/${w.id}`), pg(slug(`weeks/${w.id}`), `W${String(w.n).padStart(2, "0")} ${w.title} · ${T.PAGE.title}`, `${w.capability} Ninety minutes of instruction and 210 of application, in three views: understand it, try it in heat, apply it elsewhere.`, weekPage(w), css + js)));
+  write(slug("workspace"), pg(slug("workspace"), `${T.PAGE.heads.workspace} · ${T.PAGE.title}`, "An editable model for a climate project: cash flows, the annual gap, ledgers, stress tests, capital, unpaid time, a committee rehearsal and downloadable files. Nothing leaves your browser.",
     workspace(), css + `<script>window.C2C_DEF=${json(writeWorkspaceData().inline)}</script><script src="${B}c2c-core.js?v=${v}" defer></script><script src="${B}c2c.js?v=${v}" defer></script>`));
-  write(slug("methods"), pg(slug("methods"), "Methods and glossary · Climate to Capital", "Calculation conventions, a plain-language glossary, the committee rehearsal, optional AI use with a verification register, a planted-error exercise and the teaching rubric.", methods(), css + js));
-  write(slug("facilitator"), pg(slug("facilitator"), "Facilitator guide · Climate to Capital", "Run a cohort of 20 to 30: schedule, run sheets, answer keys, permissions checklist, clinic script, committee cards, rubric, programme design pack and validation pack.", facilitator(), css + js));
+  write(slug("methods"), pg(slug("methods"), `${T.PAGE.heads.methods} · ${T.PAGE.title}`, "Calculation conventions, a plain-language glossary, the committee rehearsal, optional AI use with a verification register, a planted-error exercise and the teaching rubric.", methods(), css + js));
+  write(slug("facilitator"), pg(slug("facilitator"), `${T.PAGE.heads.facilitator} · ${T.PAGE.title}`, "Run the programme with a group: an adaptable schedule, run sheets, answer keys, permissions checklist, clinic script, committee cards, rubric, programme design pack and validation pack.", facilitator(), css + js));
   const made = makeDownloads();
-  write(slug("downloads"), pg(slug("downloads"), "Downloads · Climate to Capital", "Editable Word, Excel and PowerPoint files for every teaching case and a blank project, the facilitator and programme packs, and plain HTML lessons for offline use.", downloadsPage(made), css));
-  console.log(`  climate to capital: ${T.PAGE.routes.length} routes, ${T.ORDER.length} cases, ${T.WEEKS.length} weeks, ${Object.values(made).reduce((n, a) => n + a.length, 0)} case files`);
+  write(slug("downloads"), pg(slug("downloads"), `${T.PAGE.heads.downloads} · ${T.PAGE.title}`, "Editable Word, Excel and PowerPoint files for every teaching case and a blank project, the facilitator and programme packs, and plain HTML lessons for offline use.", downloadsPage(made), css));
+  console.log(`  heat finance lab: ${T.PAGE.routes.length} routes, ${T.ORDER.length} cases, ${T.WEEKS.length} weeks, ${Object.values(made).reduce((n, a) => n + a.length, 0)} case files`);
+  // the earlier address: a hand-over for every page, a byte copy of every download (tools/moved.js), and the manifest
+  const MV = require("./moved.js"), man = [];
+  for (const old of Object.keys(MV.TREES)) if (MV.TREES[old] === B.slice(1)) man.push(...MV.writeTree(old));
+  const mf = path.join(ROOT, "research/2026-12/heat-finance-lab/migration.json");
+  fs.mkdirSync(path.dirname(mf), { recursive: true }); fs.writeFileSync(mf, JSON.stringify({ note: "Generated by tools/build-heat-finance-lab.js from the built pages; checked by tools/check-heat-finance-lab-pages.js.", pages: man.filter(m => m.kind === "page").length, files: man.filter(m => m.kind === "file").length, entries: man }, null, 1) + "\n");
+  console.log(`  heat finance lab: ${man.filter(m => m.kind === "page").length} hand-overs and ${man.filter(m => m.kind === "file").length} download copies at the earlier address`);
 }
 
 // ---------- links on other pages ----------
@@ -374,10 +415,10 @@ function context() {
   const rw = (rel, f) => { const file = path.join(ROOT, rel); if (!fs.existsSync(file)) return false; const a = fs.readFileSync(file, "utf8"), b = f(a); if (b !== a) fs.writeFileSync(file, b); return true; };
   const end = x => x.lastIndexOf("</main>"); let n = 0;
   const box = (h, t, href, link) => `<aside class="container cs-card c2c-link"><p class="cs-note__label">${esc(h)}</p><p>${esc(t)} <a href="${href}">${esc(link)}</a></p></aside>`;
-  if (rw("fund/index.html", h => put(strip(h, "c2c-fund"), "c2c-fund", box("Learn it with a case", "Climate to Capital takes a climate project from its first assumption to a funding decision, with six illustrative heat cases or your own project.", B, "Open Climate to Capital"), end))) n++;
-  if (rw("plan/investment/review/index.html", h => put(strip(h, "c2c-review"), "c2c-review", box("Practise the financial case", "Build the cash flows, the annual gap and the debt schedule behind a funding case, and rehearse a committee.", B + "workspace/?case=blank", "Open the Climate to Capital workspace"), end))) n++;
-  for (const [id, rels] of Object.entries(CASE_LINKS)) for (const rel of rels) if (rw(rel, h => put(strip(h, "c2c-case"), "c2c-case", box("A teaching case", `${T.CASES[id].title}: ${T.CASES[id].choice.question}`, `${B}cases/${id}/`, "Open the case"), end))) n++;
-  console.log(`  climate to capital: links on ${n} pages`);
+  if (rw("fund/index.html", h => put(strip(h, "c2c-fund"), "c2c-fund", box("Learn it with a case", `${T.PAGE.title} takes a climate project from its first assumption to a funding decision, with ${T.NCASES === 6 ? "six" : T.NCASES} illustrative heat cases or your own project.`, B, `Explore the ${T.PAGE.short}`), end))) n++;
+  if (rw("plan/investment/review/index.html", h => put(strip(h, "c2c-review"), "c2c-review", box("Practise the financial case", "Build the cash flows, the annual gap and the debt schedule behind a funding case, and rehearse a committee.", B + "workspace/?case=blank", `Open the ${T.PAGE.short} workspace`), end))) n++;
+  for (const [id, rels] of Object.entries(CASE_LINKS)) for (const rel of rels) if (rw(rel, h => put(strip(h, "c2c-case"), "c2c-case", box("A teaching case", `${T.CASES[id].title}: ${T.CASES[id].choice.question}`, `${B}cases/${id}/`, `Practise financing this intervention in the ${T.PAGE.short}`), end))) n++;
+  console.log(`  heat finance lab: links on ${n} pages`);
 }
 
 // ---------- llms-full.txt ----------

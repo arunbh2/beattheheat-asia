@@ -1,4 +1,4 @@
-/* Common Shade: Climate to Capital, the project pack (window.CS_C2C_DOCS; module.exports in Node for the checks).
+/* Common Shade: the Heat Finance Lab, the project pack (window.CS_C2C_DOCS; module.exports in Node for the checks).
    Builds every downloadable file for one project document from the engine's results, the reader's own words
    (doc.memo) and, for a teaching case, the case's illustrative words. Loaded only when a reader asks for a file.
      files(doc, words, scenario)  [{name, data, kind, note}] : proposition (DOCX and print HTML), memo (DOCX),
@@ -133,7 +133,7 @@
   }
 
   function manifest(doc, list, scenario) {
-    return JSON.stringify({ format: "common-shade-climate-to-capital-pack", version: 1, model: C.VERSION, project: { title: doc.title || "My project", mode: doc.mode, scenario: scenario, currency: doc.currency || "currency not stated", priceBasis: doc.priceDate || "", horizon: C.inputMap(doc).horizon || null },
+    return JSON.stringify({ format: C.FORMAT + "-pack", version: 1, model: C.VERSION, project: { title: doc.title || "My project", mode: doc.mode, scenario: scenario, currency: doc.currency || "currency not stated", priceBasis: doc.priceDate || "", horizon: C.inputMap(doc).horizon || null },
       files: list.map(function (f) { return { name: f.name, kind: f.kind, note: f.note, bytes: typeof f.data === "string" ? E.utf8(f.data).length : f.data.length, crc32: E.crc32(typeof f.data === "string" ? E.utf8(f.data) : f.data).toString(16) }; }),
       limitations: [E.LABEL, "Sections marked 'Not yet written.' are missing; nothing was invented to fill them.", "Text marked 'Illustrative teaching text' comes from a fictional case.", "Only accepted entries of the AI and evidence register appear as findings.", "Generated in the reader's browser; nothing was sent anywhere."] }, null, 2);
   }

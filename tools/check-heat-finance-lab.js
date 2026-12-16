@@ -1,14 +1,14 @@
-// Climate to Capital (/fund/climate-to-capital/): the calculation engine against independent expectations, then the
+// The Heat Finance Lab (/fund/heat-finance-lab/): the calculation engine against independent expectations, then the
 // built pages. Expectations never come from the function under test: the 72 benchmark rows are read from the supplied
 // CSV (research/2026-12/climate-to-capital/fixtures/benchmark.csv, written by check_cases.py) and recomputed here with
 // this file's own arithmetic; the edge cases are literal values from the specification.
-//   node tools/check-climate-to-capital.js            engine, fixtures, content, pages
-//   node tools/check-climate-to-capital.js --engine   engine and fixtures only (no built pages needed)
+//   node tools/check-heat-finance-lab.js            engine, fixtures, content, pages
+//   node tools/check-heat-finance-lab.js --engine   engine and fixtures only (no built pages needed)
 "use strict";
 const fs = require("fs"), path = require("path");
 const ROOT = path.join(__dirname, "..");
-const C = require("../fund/climate-to-capital/c2c-core.js");
-const K = require("../fund/climate-to-capital/c2c-cases.js");
+const C = require("../fund/heat-finance-lab/c2c-core.js");
+const K = require("../fund/heat-finance-lab/c2c-cases.js");
 const errs = [], notes = [];
 const fail = m => errs.push(m);
 const near = (a, b, tol) => typeof a === "number" && typeof b === "number" && Math.abs(a - b) <= tol;
@@ -168,12 +168,12 @@ for (const [k, v] of Object.entries(SPEC)) { const [c, s] = k.split("|"), r = C.
   if (twice.doc.inputs.find(i => i.id === "opex").value !== 180000) fail("import: an edited value was overwritten");
   if (C.cellText("=1+1") !== "'=1+1" || C.cellText("-5") !== "-5" || C.cellText("@SUM") !== "'@SUM") fail("import: spreadsheet text is not neutralised");
 }
-console.log(`  climate to capital engine: ${checked} benchmark rows within 0.01 INR and 1e-6 on ratios; ${Object.keys(SPEC).length} named NPVs; edge cases, debt, sources and uses, treasury, imports`);
+console.log(`  heat finance lab engine: ${checked} benchmark rows within 0.01 INR and 1e-6 on ratios; ${Object.keys(SPEC).length} named NPVs; edge cases, debt, sources and uses, treasury, imports`);
 
 // ---------- 5. content and pages (after a build) ----------
 if (!process.argv.includes("--engine")) {
-  try { require("./check-climate-to-capital-pages.js")(fail, notes); } catch (e) { if (e.code === "MODULE_NOT_FOUND" && /check-climate-to-capital-pages/.test(e.message)) notes.push("pages check not written yet"); else throw e; }
+  try { require("./check-heat-finance-lab-pages.js")(fail, notes); } catch (e) { if (e.code === "MODULE_NOT_FOUND" && /check-heat-finance-lab-pages/.test(e.message)) notes.push("pages check not written yet"); else throw e; }
 }
 notes.forEach(n => console.log(`  note: ${n}`));
-if (errs.length) { console.error(errs.map(e => "  ✗ " + e).join("\n")); console.error(`check-climate-to-capital: ${errs.length} problem(s)`); process.exit(1); }
-console.log("check-climate-to-capital: all good");
+if (errs.length) { console.error(errs.map(e => "  ✗ " + e).join("\n")); console.error(`check-heat-finance-lab: ${errs.length} problem(s)`); process.exit(1); }
+console.log("check-heat-finance-lab: all good");

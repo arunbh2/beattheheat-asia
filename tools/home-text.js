@@ -80,10 +80,10 @@ const DO = {
     ["invest", "/plan/investment/", "Assess a heat investment", "Compare options, see who can use them and choose what to measure."],
     ["review", "/plan/investment/review/", "Review a funding case", "Trace what the money would pay for, who benefits and what still needs evidence. Draft a one-page note."]],
   // one learning feature after the decisions: a fictional teaching case, never a real place. The number of cases is read
-  // from the course's own list and its status line is the course's own (tools/climate-to-capital-text.js PAGE.pilot)
-  c2c: { id: "climate-to-capital", k: "Climate to Capital", q: "A city can pay for shade in a market. Who pays to keep it working next summer?",
-    p: (n) => `Practise a funding decision with ${n} illustrative cases or bring your own project.`,
-    go: ["/fund/climate-to-capital/", "Explore Climate to Capital"], market: ["/fund/climate-to-capital/workspace/?case=market", "Try the market case"] },
+  // from the course's own list and its status line is the course's own (tools/heat-finance-lab-text.js PAGE.pilot)
+  c2c: { id: "heat-finance-lab", was: "climate-to-capital", k: "The Heat Finance Lab", q: "A city can pay for shade in a market. Who pays to keep it working next summer?",
+    p: (n) => `A good idea is only the beginning. Explore what it costs, who benefits, who pays, what could go wrong and whether the investment can sustain itself. Work through ${n} illustrative projects or bring one of your own.`,
+    go: ["/fund/heat-finance-lab/", "Explore the Heat Finance Lab"], market: ["/fund/heat-finance-lab/workspace/?case=market", "Try the market case"] },
   routes: (n) => [
     { id: "plan", h: "Plan a response", p: "Build a heat plan for a city, district or country. What you enter stays in your browser.",
       lead: ["/plan/", "Open the planning workbook"],

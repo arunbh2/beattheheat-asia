@@ -1,4 +1,4 @@
-/* Climate to Capital: the committee, AI register and memo panels, loaded with the review rules when a reader opens one of those tabs. */
+/* The Heat Finance Lab: the committee, AI register and memo panels, loaded with the review rules when a reader opens one of those tabs. */
 (function () {
   "use strict";
   window.C2C_MORE = function (S, D, R, L, C, esc, F, CASE, results, ctx, stamp, head, summary) {

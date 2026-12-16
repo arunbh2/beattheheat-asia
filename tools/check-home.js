@@ -77,7 +77,7 @@ for (const r of require("../data/core/HEATWAVE_DAY.json")) {
 //    (the fixtures below) fails the same way. Returns the problems found in one page's text.
 const T = require("./home-text.js"), D2 = Object.assign({}, require("./data-blocks.js")());
 const HI = require("./heat-investment-text.js"), CAPS = JSON.parse(fs.readFileSync(path.join(ROOT, "plan", "investment", "capabilities.json"), "utf8")).capabilities;
-const CT = require("./climate-to-capital-text.js");
+const CT = require("./heat-finance-lab-text.js");
 // a band runs from its own opening tag to the next band (bands hold sections of their own, so the first </section> is not its end)
 const bandOf = (m, id) => { const i = m.indexOf(`<section class="hp-band" id="${id}"`); if (i < 0) return ""; const j = m.indexOf('<section class="hp-band"', i + 1); return m.slice(i, j < 0 ? undefined : j); };
 // what a reader can reach without opening anything: scripts, and details closed in the markup, are left out
@@ -131,18 +131,19 @@ function contract(page) {
   const vis = visible(dob), routesAt = vis.indexOf('class="hp-routes"'), cAt = vis.indexOf(`id="${T.DO.c2c.id}"`);
   const hits = T.DO.decide.map(([id, u, t]) => { const l = linkTo(vis, u)[0]; if (!l) out.push(`#do has no visible link named "${t}" to ${u} (one inside a script or a closed disclosure does not count)`); return l ? l.at : -1; });
   if (hits.every(x => x >= 0) && hits.some((x, i) => i && x < hits[i - 1])) out.push("the three decisions in #do are not in the order field visit, investment, funding case");
-  if (hits.some(x => x > routesAt) || hits.some(x => x > cAt && cAt >= 0)) out.push("a decision in #do sits after Climate to Capital or the routes");
+  if (hits.some(x => x > routesAt) || hits.some(x => x > cAt && cAt >= 0)) out.push("a decision in #do sits after the Heat Finance Lab or the routes");
   // the course: its own section with its address, after the decisions and before the routes, both links named and seen,
   // its case count from its own list and its status line in its own words
   const K = T.DO.c2c, sec = (vis.match(new RegExp(`<section class="hp-c2c" id="${K.id}"[\\s\\S]*?</section>`)) || [""])[0];
-  if (!sec) out.push(`#do has no Climate to Capital section with id="${K.id}"`);
+  if (!sec) out.push(`#do has no Heat Finance Lab section with id="${K.id}"`);
   else {
-    if (!linkTo(sec, K.go[0]).length) out.push(`Climate to Capital has no visible link named "${K.go[1]}" to ${K.go[0]}`);
-    if (!linkTo(sec, K.market[0]).length) out.push(`Climate to Capital has no visible link named "${K.market[1]}" to ${K.market[0]} (the market case, ?case=market)`);
-    if (!sec.includes(CT.PAGE.pilot)) out.push(`Climate to Capital lost its status line: "${CT.PAGE.pilot}"`);
+    if (K.was && !sec.includes(`<span id="${K.was}"></span>`)) out.push(`the Heat Finance Lab lost its earlier anchor id="${K.was}", so old #${K.was} links no longer land`);
+    if (!linkTo(sec, K.go[0]).length) out.push(`the Heat Finance Lab has no visible link named "${K.go[1]}" to ${K.go[0]}`);
+    if (!linkTo(sec, K.market[0]).length) out.push(`the Heat Finance Lab has no visible link named "${K.market[1]}" to ${K.market[0]} (the market case, ?case=market)`);
+    if (!sec.includes(CT.PAGE.pilot)) out.push(`the Heat Finance Lab lost its status line: "${CT.PAGE.pilot}"`);
     const words = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"];
-    if (!sec.includes(K.p(words[CT.ORDER.length] || CT.ORDER.length))) out.push(`Climate to Capital does not count its ${CT.ORDER.length} cases from its own list`);
-    if (cAt < Math.max(...hits) || (routesAt >= 0 && cAt > routesAt)) out.push("Climate to Capital is not between the decisions and the routes");
+    if (!sec.includes(K.p(words[CT.ORDER.length] || CT.ORDER.length))) out.push(`the Heat Finance Lab does not count its ${CT.ORDER.length} cases from its own list`);
+    if (cAt < Math.max(...hits) || (routesAt >= 0 && cAt > routesAt)) out.push("the Heat Finance Lab is not between the decisions and the routes");
   }
   ["plan", "fund", "brief"].forEach(id => { if (!vis.includes(`id="hp-r-${id}"`)) out.push(`the route hp-r-${id} is missing from #do`); });
   if (jumps[0] !== "do") out.push("the first jump link does not reach #do");
@@ -175,7 +176,8 @@ const FIX = [
   ["a disabled link", h => h.replace('<div class="hp-routes">', '<div class="hp-routes"><a href="#" aria-disabled="true">Appraise</a>'), /announces or links/],
   ["the field visit missing", h => h.replace(/<li><h3><a class="hp-arrow" href="\/plan\/field-check\/"[\s\S]*?<\/li>/, ""), /Prepare a field visit/],
   ["the funding case sent to /fund/", h => h.replace('href="/plan/investment/review/" data-goatcounter-click="home-do-review"', 'href="/fund/" data-goatcounter-click="home-do-review"'), /Review a funding case/],
-  ["the market link without its case", h => h.replace('href="/fund/climate-to-capital/workspace/?case=market"', 'href="/fund/climate-to-capital/workspace/"'), /market case/],
+  ["the market link without its case", h => h.replace('href="/fund/heat-finance-lab/workspace/?case=market"', 'href="/fund/heat-finance-lab/workspace/"'), /market case/],
+  ["the earlier anchor removed", h => h.replace(/<span id="climate-to-capital"><\/span>/, ""), /earlier anchor/],
   ["the pilot status removed", h => h.replace(/<p class="hp-c2c__s">[^<]*<\/p>/, ""), /status line/],
   ["the field visit only in a script", h => h.replace(/<li><h3><a class="hp-arrow" href="\/plan\/field-check\/"[\s\S]*?<\/li>/, "").replace('<ul class="hp-dec">', '<script>/*<a href="/plan/field-check/">Prepare a field visit</a>*/</script><ul class="hp-dec">'), /Prepare a field visit/],
   ["the field visit only in a closed disclosure", h => h.replace(/<li><h3><a class="hp-arrow" href="\/plan\/field-check\/"[\s\S]*?<\/li>/, "").replace("<summary>Investment assessment tools</summary><ul>", '<summary>Investment assessment tools</summary><ul><li><a href="/plan/field-check/">Prepare a field visit</a></li>'), /Prepare a field visit/],

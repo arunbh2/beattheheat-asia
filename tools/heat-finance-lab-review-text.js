@@ -1,10 +1,10 @@
-// Climate to Capital: committee rehearsal, responsible AI, assessment, learning measures, glossary, method,
+// The Heat Finance Lab: committee rehearsal, responsible AI, assessment, learning measures, glossary, method,
 // facilitator and programme packs and the human validation pack, in words.
 // Nothing here simulates approval, consent or independent review: a rehearsal is labelled a rehearsal everywhere.
 "use strict";
 
 // Eight perspectives (5.5G). `on` names the project triggers (the same ids as LOOPS and the rule functions in
-// fund/climate-to-capital/c2c-review.js) that bring a perspective's questions forward; `cells` names the inputs or
+// fund/heat-finance-lab/c2c-review.js) that bring a perspective's questions forward; `cells` names the inputs or
 // results a question points at, so a question can cite them.
 const PERSPECTIVES = [
   { id: "devbank", title: "Development bank reviewer", right: "Recommends whether public development money goes in, and on what terms.",
@@ -43,7 +43,7 @@ const PERSPECTIVES = [
 ];
 
 // Six trigger → question → resolution loops (5.5G). Each trigger is a rule over the project document, written in
-// fund/climate-to-capital/c2c-review.js; the words here are what the rehearsal shows.
+// fund/heat-finance-lab/c2c-review.js; the words here are what the rehearsal shows.
 const LOOPS = [
   { id: "benefit-as-income", trigger: "A public benefit is counted as income.", question: "Who has signed a payment obligation?", resolution: ["Remove it", "Reclassify it as an economic benefit", "Document the obligation"] },
   { id: "gap-after-grant", trigger: "Operating cash is negative once the capital is spent or a grant ends.", question: "Who funds the next season?", resolution: ["Add a documented payer", "Redesign to lower running cost"] },
@@ -144,8 +144,8 @@ const GLOSSARY = [
   { id: "real-nominal", term: "Real and nominal", def: "Real figures are at constant prices; nominal figures include inflation. (1 + nominal) = (1 + real) × (1 + inflation)." }
 ];
 
-// Method: conventions and where each was checked. Sources are staged in data/inbox/2026-12-climate-to-capital/ and a
-// reference shows as checked only when the source check found its terms (tools/build-climate-to-capital.js).
+// Method: conventions and where each was checked. Sources are staged in data/inbox/2026-12-climate-to-capital/ (the batch keeps its first name) and a
+// reference shows as checked only when the source check found its terms (tools/build-heat-finance-lab.js).
 const METHOD = {
   conventions: [
     "Fixtures: five equal annual periods plus year zero, year-end receipts and payments, constant illustrative prices, an 8% real discount rate, no taxes, residual values, inflation or working capital, and no flows beyond those stated.",
@@ -168,7 +168,7 @@ const METHOD = {
 // Facilitator pack (5.5H).
 const FACILITATOR = {
   permissions: ["Written permission from the project owner to use the project in a cohort", "What may be shared with the cohort, and what stays with the team", "What may be shared with invited practitioners", "Whether the project may be named in any output", "How long materials are kept, and who deletes them", "A synthetic alternative for any learner who cannot use a live project"],
-  groups: "20–30 learners in groups of four to six, mixing sectors and roles. Every participant keeps one project, even when a case is discussed jointly. Rotate the roles of chair, modeller, advocate and note-taker each week.",
+  groups: "An example arrangement: 20–30 learners in groups of four to six, mixing sectors and roles; the materials work for other sizes. Every participant keeps one project, even when a case is discussed jointly. Rotate the roles of chair, modeller, advocate and note-taker each week.",
   coaching: { sessions: 4, minutes: 15, note: "Four 15-minute sessions per learner mean 20–30 coach-hours for 20–30 learners, before preparation. Stagger slots across the week after each gate. Coaching replaces the independent review activity in that week's application time, so no time is added.", slots: ["Gate 1 (week 3)", "Gate 2 (week 6)", "Gate 3 (week 9)", "Gate 4 follow-up (after week 12)"] },
   calendar: "Four months: weeks 1–3 in month one, 4–6 in month two, 7–9 in month three, 10–12 in month four, with a gap week after each block for preparation, site work and feedback. Edit the dates for your cohort.",
   accessibility: ["Materials as plain HTML, printable and readable by screen readers", "Captions or transcripts for any recorded session", "A choice of online or in-person for each in-person week where possible", "Extra time for gates on request, with no reason required", "Quiet space and breaks in person"],
@@ -181,7 +181,7 @@ const FACILITATOR = {
 // Programme design pack (5.5H). Rates are left blank (null) where a quote is required; the page sums only rows with
 // both a quantity and a rate, and says how many rows are incomplete. No figure here is a price.
 const PROGRAMME = {
-  concept: ["Purpose: to help mid-career professionals in Asia and the Pacific take a climate project from its first assumption to a defended funding decision.", "Who: 20–30 professionals with roughly 4–8 years of experience from NGOs, government, finance, investment, research and policy, in groups of four to six.", "How: twelve teaching weeks over four months, 60 learning hours (18 hours of instruction and 42 of application), four gates with one-to-one review, a live investor clinic and a final presentation.", "What participants leave with: an editable model, a one-page proposition, an investment memo, an eight-slide pitch, a risk register and a delivery plan for their own project.", "What it does not do: it does not raise money, certify anyone or judge whether a project will be funded."],
+  concept: ["Purpose: to help people who design, assess, finance and implement climate projects take a project from an observed problem to a financing proposition they can defend.", "Who, as one example arrangement: 20–30 people from NGOs, government, finance, investment, research and policy, in groups of four to six. Smaller groups, larger groups and people working alone can use the same materials.", "How: twelve teaching weeks over four months, 60 learning hours (18 hours of instruction and 42 of application), four gates with one-to-one review, a live investor clinic and a final presentation.", "What participants leave with: an editable model, a one-page proposition, an investment memo, an eight-slide pitch, a risk register and a delivery plan for their own project.", "What it does not do: it does not raise money, certify anyone or judge whether a project will be funded."],
   matrix: [
     { need: "First-principles finance for non-specialists", feature: "Three views in every lesson; glossary in context" },
     { need: "Practice on realistic cases", feature: "Six illustrative cases with editable models" },
@@ -205,7 +205,7 @@ const PROGRAMME = {
     { role: "Coaches", experience: "Can give structured one-to-one feedback on a model and memo." },
     { role: "Invited practitioners", experience: "Current or recent roles in lending, public finance, foundations or operations." }
   ],
-  budgetNote: "An editable delivery budget in US dollars for one cohort. Rates are blank where a quote is needed. Unknown costs stay incomplete. This budget is for delivering the programme; it is separate from any learner's climate project.",
+  budgetNote: "An illustrative planning resource: an editable delivery budget in US dollars for one example cohort. Rates are blank where a quote is needed. Unknown costs stay incomplete. This budget is for delivering the programme; it is separate from any learner's climate project.",
   budget: [
     { id: "design", line: "Programme design and adaptation", unit: "days", qty: 20, rate: null, quote: true, payer: "delivery" },
     { id: "faculty", line: "Faculty sessions", unit: "sessions", qty: 36, rate: null, quote: true, payer: "delivery" },
