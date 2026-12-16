@@ -22,3 +22,7 @@ research/2026-12/national-100x/costs/cache/raw/
 data/atlas-india/series/
 data/atlas-india/proj-prep/
 research/2026-12/solutions-500/.cache/
+
+# MotionSites skill: examples and media are (c) MotionSites and may not be redistributed (see its LICENSE), so they stay out of this public repository
+.claude/skills/motionsites-web-builder/examples/
+.claude/skills/motionsites-web-builder/media/
