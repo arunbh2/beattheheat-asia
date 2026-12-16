@@ -1,8 +1,18 @@
 {
- "updated": "2026-12-15T14:12:53.413Z",
+ "updated": "2026-12-16T08:44:03.931Z",
  "days": 120,
  "source": "Europe PMC",
  "items": [
+  {
+   "title": "Depth, Taxon, Heat Stress, and Habitat Heterogeneity Together Shape Coral Bleaching.",
+   "journal": "Ecology and evolution",
+   "date": "2026-12-14",
+   "doi": "10.1002/ece3.74642",
+   "pmid": "43189802",
+   "preprint": false,
+   "url": "https://doi.org/10.1002/ece3.74642",
+   "firstAuthor": "MacDonald C"
+  },
   {
    "title": "A city-level predictive model for heat-induced death risk using cumulative heat stress measures and geographic disease mapping.",
    "journal": "International journal of environmental health research",
@@ -592,16 +602,6 @@
    "preprint": false,
    "url": "https://doi.org/10.1016/j.marpolbul.2026.120443",
    "firstAuthor": "Hossen S"
-  },
-  {
-   "title": "Effect of occupation-related heat stress exposure on productivity among sugarcane workers in Thailand.",
-   "journal": "Scandinavian journal of work, environment & health",
-   "date": "2026-10-09",
-   "doi": "10.5271/sjweh.4336",
-   "pmid": "43042764",
-   "preprint": false,
-   "url": "https://doi.org/10.5271/sjweh.4336",
-   "firstAuthor": "Tantipanjaporn T"
   }
  ]
 }
