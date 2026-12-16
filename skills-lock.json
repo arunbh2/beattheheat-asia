@@ -149,6 +149,14 @@
       "skillPath": "skills/12-by-problem-type/motion-sickness/SKILL.md",
       "computedHash": "35f02b3aaaa932093e43b106148e133207bb2a843f43966edd9c32bedd85afb4"
     },
+    "motionsites-web-builder": {
+      "source": "Motionsites-AI/claude-skill",
+      "commit": "a57e6d245ec4982fd804db5ac38711569bdfd094",
+      "sourceType": "github",
+      "skillPath": "plugins/motionsites-web-builder/skills/motionsites-web-builder/SKILL.md",
+      "note": "Installed by the owner's request, 16 December 2026, unchanged. Instructions, references and scripts are MIT and committed with the LICENSE. The examples and media folders are (c) MotionSites and may not be redistributed, so they are git-ignored and live only in a local checkout; re-fetch them from the source at this commit. It advises on craft only: the site's own style, tokens, voice and rules win, and no MotionSites media, CDN library or third-party asset loads on a page without asking (hard rules 2 and 3).",
+      "computedHash": "d0db5a1a9306e30f29c41772585639757daaf04cd2b3a8413a12972fa66e62b5"
+    },
     "nudge": {
       "source": "https://shiftnudge.com/skill",
       "version": "1.0",
