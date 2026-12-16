@@ -118,7 +118,8 @@ refs.rounds.filter(r => r.programme).forEach(r => ok(prog[r.programme] && prog[r
   ok(h.includes(`href="/plan/#review-funding?ids=${id}"`), `${f}: no "Add to funding review"`);
   ok(/data-screen/.test(h) && /What the terms say/.test(h) && /What to check/.test(h), `${f}: the screening block is missing`);
 });
-ok(/View procurement notice/.test(rd("opportunities/opp-apcrda-district-cooling-seed-road-2026/index.html")), "APCRDA page: no \"View procurement notice\"");
+// while open the page offers the notice; once its deadline day has ended everywhere it is archived with the closed listing link (never "Apply")
+{ const h = rd("opportunities/opp-apcrda-district-cooling-seed-road-2026/index.html"); ok(/View procurement notice/.test(h) || (/Deadline passed/.test(h) && /View the official listing \(closed/.test(h)), "APCRDA page: neither \"View procurement notice\" nor the archived closed listing"); ok(!/>Apply</.test(h), "APCRDA page: offers Apply"); }
 // /fund/ opening
 const fund = rd("fund/index.html");
 ok(/Start with the cost you have to cover\./.test(fund), "/fund/: the opening line is missing");

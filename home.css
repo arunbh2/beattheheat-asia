@@ -119,23 +119,33 @@
 .hp-lens p { margin: var(--s-2) 0 0; font-size: var(--fs-14); line-height: 1.5; color: var(--grey-700); }
 .hp-lens__tag { display: block; margin-bottom: var(--s-1); font-size: var(--fs-12); font-weight: 700; letter-spacing: var(--label-track); text-transform: uppercase; color: var(--grey-500); }
 
-/* 4. what do you need to do: a decision first (the heat investment check, its five tasks, one school question), then three routes */
-.hp-inv { display: grid; gap: var(--s-4); margin: 0 0 var(--s-6); padding-bottom: var(--s-6); border-bottom: 1px solid var(--line); }
-.hp-inv__h { margin: 0; font-family: var(--font-serif); font-size: clamp(1.375rem, 1.2rem + .7vw, 1.75rem); line-height: 1.25; }
-.hp-inv__q > p:not(.hp-inv__h) { margin: var(--s-2) 0 0; font-size: var(--fs-16); line-height: 1.55; }
-.hp-inv__go { font-size: var(--fs-18); }
-.hp-inv__go a, .hp-school a { display: inline-flex; align-items: center; min-height: 44px; }
-.hp-inv__go small, .hp-school small { display: block; font-size: var(--fs-14); line-height: 1.5; color: var(--grey-700); }
+/* 4. what are you trying to decide? Three decisions as one list of rows on hairlines, each title a direct link; beside
+   them the investment's five tasks and one school question; then Climate to Capital, then three routes */
+.hp-inv { display: grid; gap: var(--s-5); margin: 0 0 var(--s-6); }
+.hp-dec { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+.hp-dec li { padding: var(--s-4) 0; border-bottom: 1px solid var(--line); }
+.hp-dec h3 { margin: 0; font-size: var(--fs-22); font-weight: 700; line-height: 1.15; }
+.hp-dec h3 a, .hp-school a, .hp-c2c a { display: inline-block; padding: 10px 0; }
+.hp-dec p { margin: var(--s-1) 0 0; max-width: 38rem; font-size: var(--fs-16); line-height: 1.55; color: var(--grey-700); }
+.hp-dec small, .hp-school small { display: block; margin-top: var(--s-1); font-size: var(--fs-14); line-height: 1.5; color: var(--grey-700); }
 .hp-school { margin: var(--s-4) 0 0; font-size: var(--fs-16); }
 .hp-inv__tasks summary { display: flex; align-items: center; min-height: 44px; font-size: var(--fs-16); font-weight: 700; cursor: pointer; }
 .hp-inv__tasks ul { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--line); }
 .hp-inv__tasks a { display: flex; align-items: center; justify-content: space-between; gap: var(--s-2); min-height: 48px; border-bottom: 1px solid var(--line); font-size: var(--fs-16); font-weight: 700; line-height: 1.4; text-decoration: none; }
 .hp-inv__tasks a:hover span { text-decoration: underline; text-decoration-color: var(--orange); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+/* Climate to Capital: one learning feature, a cream panel under one ink rule, its question in Newsreader */
+.hp-c2c { display: grid; gap: var(--s-3) var(--s-6); margin: 0 0 var(--s-7); padding: var(--pad-roomy); border-top: 1px solid var(--ink); background: var(--sand-50); }
+.hp-c2c .hp-k { margin: 0; }
+.hp-c2c__q { margin: 0; max-width: 34rem; font-family: var(--font-serif); font-style: italic; font-size: clamp(1.375rem, 1.2rem + .8vw, 1.875rem); line-height: 1.25; }
+.hp-c2c div p { margin: 0 0 var(--s-2); font-size: var(--fs-16); line-height: 1.55; }
+.hp-c2c div p:nth-child(2) { display: flex; flex-wrap: wrap; gap: 0 var(--s-5); }
+.hp-c2c a:not(.hp-arrow) { text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 4px; }
+.hp-c2c a:not(.hp-arrow):hover { text-decoration-color: var(--orange); }
+.hp-c2c .hp-c2c__s { margin: 0; font-size: var(--fs-14); line-height: 1.5; color: var(--grey-700); }
 .hp-routes { display: grid; gap: var(--s-4); grid-template-columns: minmax(0, 1fr); }
 .hp-my { margin: var(--s-5) 0 0; line-height: 1.55; }
 .hp-my a { display: inline-block; min-height: 24px; font-weight: 700; }
 .hp-route { display: flex; flex-direction: column; padding: var(--pad-roomy); border: 1px solid var(--line); border-radius: var(--r-md); background: var(--white); }
-.hp-route .hp-k { margin-bottom: var(--s-2); color: var(--ember); }
 .hp-route h3 { margin: 0; font-size: var(--fs-22); font-weight: 700; line-height: 1.15; }
 .hp-route > p { flex: 1 0 auto; margin: var(--s-2) 0 var(--s-4); font-size: var(--fs-16); line-height: 1.55; color: var(--grey-700); }
 .hp-route .btn { align-self: flex-start; }
@@ -200,7 +210,9 @@
   .hp-fig__map { width: min(100%, clamp(450px, calc(100vh - 306px), 720px)); width: min(100%, clamp(450px, calc(100svh - 306px), 720px)); }
   .hp-counts b { font-size: var(--fs-28); }
   .hp-tasks a { min-height: 50px; }
-  .hp-inv { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: var(--s-6); align-items: start; }
+  .hp-inv { grid-template-columns: minmax(0, 14fr) minmax(0, 11fr); column-gap: var(--s-7); align-items: start; }
+  .hp-c2c { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); align-items: start; }
+  .hp-c2c .hp-k { grid-column: 1 / -1; }
   .hm .hm-lb { display: inline; }
   .hp-groups { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .hp-lenses { grid-template-columns: repeat(3, minmax(0, 1fr)); }

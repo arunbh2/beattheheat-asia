@@ -77,6 +77,12 @@ for (const r of require("../data/core/HEATWAVE_DAY.json")) {
 //    (the fixtures below) fails the same way. Returns the problems found in one page's text.
 const T = require("./home-text.js"), D2 = Object.assign({}, require("./data-blocks.js")());
 const HI = require("./heat-investment-text.js"), CAPS = JSON.parse(fs.readFileSync(path.join(ROOT, "plan", "investment", "capabilities.json"), "utf8")).capabilities;
+const CT = require("./climate-to-capital-text.js");
+// a band runs from its own opening tag to the next band (bands hold sections of their own, so the first </section> is not its end)
+const bandOf = (m, id) => { const i = m.indexOf(`<section class="hp-band" id="${id}"`); if (i < 0) return ""; const j = m.indexOf('<section class="hp-band"', i + 1); return m.slice(i, j < 0 ? undefined : j); };
+// what a reader can reach without opening anything: scripts, and details closed in the markup, are left out
+const visible = h => h.replace(/<script[\s\S]*?<\/script>/g, "").replace(/<details(?![^>]*\sopen(?=[\s=>]))[^>]*>[\s\S]*?<\/details>/g, "");
+const linkTo = (h, href) => [...h.matchAll(/<a\b([^>]*)>([\s\S]*?)<\/a>/g)].map(x => ({ at: x.index, href: (x[1].match(/href="([^"]*)"/) || [])[1], name: x[2].replace(/<[^>]*>/g, "").replace(/→/g, "").trim() })).filter(x => x.href === href.replace(/&/g, "&amp;") && x.name);
 const SCHOOL = require("./solution-pathways.js").pathways.some(p => p.id === T.DO.school.group);
 const WANT = { cities: D2.CITY_PROFILES.length, solutions: C.solutions, studies: C.studies, sources: C.sources };
 function contract(page) {
@@ -112,7 +118,7 @@ function contract(page) {
   if (!jumps.length || jumps.some(id => at(id) < 0)) out.push("a jump link under the opening points at no band");
   if (!jumps.includes("sectors")) out.push("the jump links do not reach the sector lenses in one action");
   // the decision that opens #do: its five tasks are the capabilities' own routes, in their order
-  const dob = (m.match(/<section class="hp-band" id="do"[\s\S]*?<\/section>/) || [""])[0];
+  const dob = bandOf(m, "do");
   const inv = [...((dob.match(/<details class="hp-inv__tasks"[\s\S]*?<\/details>/) || [""])[0]).matchAll(/href="([^"]*)"/g)].map(x => x[1]);
   if (inv.join() !== CAPS.map(c => c.route).join()) out.push(`the investment tasks are ${inv.join(", ") || "missing"}, not the ${CAPS.length} routes in plan/investment/capabilities.json`);
   if (!dob.includes('href="/plan/investment/"') || dob.indexOf('href="/plan/investment/"') > dob.indexOf('class="hp-routes"')) out.push("#do does not open on Assess a heat investment");
@@ -120,6 +126,26 @@ function contract(page) {
   const sch = dob.includes(`href="${T.DO.school.href}"`);
   if (sch !== SCHOOL) out.push(SCHOOL ? "the school question is missing from #do" : `#do links ${T.DO.school.href}, but no schools group is published`);
   if (sch && !dob.includes(T.DO.school.note)) out.push("the school question lost its note that the grouping does not establish a combined effect");
+  // the decisions (Phase 5A.1): field visit, investment, funding case, each a named link a reader sees without opening
+  // anything, in that order, before the course and the routes
+  const vis = visible(dob), routesAt = vis.indexOf('class="hp-routes"'), cAt = vis.indexOf(`id="${T.DO.c2c.id}"`);
+  const hits = T.DO.decide.map(([id, u, t]) => { const l = linkTo(vis, u)[0]; if (!l) out.push(`#do has no visible link named "${t}" to ${u} (one inside a script or a closed disclosure does not count)`); return l ? l.at : -1; });
+  if (hits.every(x => x >= 0) && hits.some((x, i) => i && x < hits[i - 1])) out.push("the three decisions in #do are not in the order field visit, investment, funding case");
+  if (hits.some(x => x > routesAt) || hits.some(x => x > cAt && cAt >= 0)) out.push("a decision in #do sits after Climate to Capital or the routes");
+  // the course: its own section with its address, after the decisions and before the routes, both links named and seen,
+  // its case count from its own list and its status line in its own words
+  const K = T.DO.c2c, sec = (vis.match(new RegExp(`<section class="hp-c2c" id="${K.id}"[\\s\\S]*?</section>`)) || [""])[0];
+  if (!sec) out.push(`#do has no Climate to Capital section with id="${K.id}"`);
+  else {
+    if (!linkTo(sec, K.go[0]).length) out.push(`Climate to Capital has no visible link named "${K.go[1]}" to ${K.go[0]}`);
+    if (!linkTo(sec, K.market[0]).length) out.push(`Climate to Capital has no visible link named "${K.market[1]}" to ${K.market[0]} (the market case, ?case=market)`);
+    if (!sec.includes(CT.PAGE.pilot)) out.push(`Climate to Capital lost its status line: "${CT.PAGE.pilot}"`);
+    const words = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"];
+    if (!sec.includes(K.p(words[CT.ORDER.length] || CT.ORDER.length))) out.push(`Climate to Capital does not count its ${CT.ORDER.length} cases from its own list`);
+    if (cAt < Math.max(...hits) || (routesAt >= 0 && cAt > routesAt)) out.push("Climate to Capital is not between the decisions and the routes");
+  }
+  ["plan", "fund", "brief"].forEach(id => { if (!vis.includes(`id="hp-r-${id}"`)) out.push(`the route hp-r-${id} is missing from #do`); });
+  if (jumps[0] !== "do") out.push("the first jump link does not reach #do");
   // nothing heavy is fetched on a normal visit
   ["solutions/index.json", "solutions/equity.json", "city-options.json", "capabilities.json", "projection.json", "data.js", "script.js"].forEach(f => { if (page.includes(`"/${f}`) || page.includes(`'/${f}`) || page.includes(`/${f}"`)) out.push(`the homepage names /${f}, which it is not meant to load`); });
   // nothing announced before it exists (Phase 5A, for Phase 5.3 and after): no placeholder, disabled or empty link in the
@@ -147,6 +173,13 @@ const FIX = [
   ["an investment task missing", h => h.replace(/<li><a href="\/plan\/investment\/indicators\/"[^>]*><span>[^<]*<\/span><\/a><\/li>/, ""), /investment tasks/],
   ["a coming-soon card", h => h.replace('<div class="hp-routes">', '<div class="hp-routes"><p>Resilience finance: coming soon</p>'), /announces or links/],
   ["a disabled link", h => h.replace('<div class="hp-routes">', '<div class="hp-routes"><a href="#" aria-disabled="true">Appraise</a>'), /announces or links/],
+  ["the field visit missing", h => h.replace(/<li><h3><a class="hp-arrow" href="\/plan\/field-check\/"[\s\S]*?<\/li>/, ""), /Prepare a field visit/],
+  ["the funding case sent to /fund/", h => h.replace('href="/plan/investment/review/" data-goatcounter-click="home-do-review"', 'href="/fund/" data-goatcounter-click="home-do-review"'), /Review a funding case/],
+  ["the market link without its case", h => h.replace('href="/fund/climate-to-capital/workspace/?case=market"', 'href="/fund/climate-to-capital/workspace/"'), /market case/],
+  ["the pilot status removed", h => h.replace(/<p class="hp-c2c__s">[^<]*<\/p>/, ""), /status line/],
+  ["the field visit only in a script", h => h.replace(/<li><h3><a class="hp-arrow" href="\/plan\/field-check\/"[\s\S]*?<\/li>/, "").replace('<ul class="hp-dec">', '<script>/*<a href="/plan/field-check/">Prepare a field visit</a>*/</script><ul class="hp-dec">'), /Prepare a field visit/],
+  ["the field visit only in a closed disclosure", h => h.replace(/<li><h3><a class="hp-arrow" href="\/plan\/field-check\/"[\s\S]*?<\/li>/, "").replace("<summary>Investment assessment tools</summary><ul>", '<summary>Investment assessment tools</summary><ul><li><a href="/plan/field-check/">Prepare a field visit</a></li>'), /Prepare a field visit/],
+  ["the decisions out of order", h => h.replace(/(<li><h3><a class="hp-arrow" href="\/plan\/field-check\/"[\s\S]*?<\/li>)(<li>[\s\S]*?<\/li>)/, "$2$1"), /not in the order/],
   ["the full library index requested", h => h.replace("</body>", '<script>fetch("/solutions/index.json")</script></body>'), /solutions\/index\.json/],
 ];
 FIX.forEach(([what, f, re]) => { const broken = f(html); if (broken === html) { bad.push(`fixture "${what}" changed nothing: the contract or the page moved`); return; }

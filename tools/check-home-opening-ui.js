@@ -141,6 +141,10 @@ const quiet = ctx => ctx.addInitScript(() => { try { sessionStorage.setItem("bth
     await p.click('.hp-jump a[href="#do"]'); await p.waitForTimeout(500);
     const inv = await p.evaluate(() => { const l = document.querySelector('#do a[href="/plan/investment/"]'); const r = l.getBoundingClientRect(); return [r.top, innerHeight]; });
     ok(inv[0] > 0 && inv[0] < inv[1], `Assess a heat investment is not in view after the #do jump (${Math.round(inv[0])})`);
+    // the three decisions (Phase 5A.1): each a visible link with a tap area of 44px, the field visit in view after the jump
+    const dec = await p.evaluate(() => ["/plan/field-check/", "/plan/investment/", "/plan/investment/review/"].map(u => { const l = document.querySelector(`#do .hp-dec a[href="${u}"]`); if (!l) return null; const r = l.getBoundingClientRect(); return [Math.round(r.top), Math.round(r.height)]; }));
+    ok(dec.every(d => d && d[1] >= 44), `a decision link in #do is missing or under 44px tall (${JSON.stringify(dec)})`);
+    ok(dec[0] && dec[0][0] > 0 && dec[0][0] < 844, `Prepare a field visit is not in view after the #do jump (${dec[0] && dec[0][0]})`);
     await p.focus(".hp-inv__tasks summary"); await p.keyboard.press("Enter");
     const n = await p.evaluate(() => [...document.querySelectorAll(".hp-inv__tasks a")].filter(a => a.getBoundingClientRect().height > 0).length);
     const want = require("../plan/investment/capabilities.json").capabilities.length;
@@ -148,6 +152,14 @@ const quiet = ctx => ctx.addInitScript(() => { try { sessionStorage.setItem("bth
     await ctx.close(); }
   { const { ctx, p } = await page(1440, 900); await open(p);
     ok(await p.evaluate(() => document.querySelector("[data-hp-open]").open), "the five investment tasks are not open on a wide screen");
+    // the decisions and the tools side by side from 960px (about 56% and 44%), the decisions first
+    const cols = await p.evaluate(() => { const a = document.querySelector(".hp-dec").getBoundingClientRect(), b = document.querySelector(".hp-inv__more").getBoundingClientRect(); return [a.left, a.width, b.left, b.width]; });
+    ok(cols[0] < cols[2] && cols[1] / (cols[1] + cols[3]) > 0.5 && cols[1] / (cols[1] + cols[3]) < 0.62, `the decisions and the tools are not side by side at about 56/44 (${cols.map(Math.round).join(", ")})`);
+    await ctx.close(); }
+  // the course's own address stays on the homepage (it is not forwarded to /story/) and lands on the feature
+  { const { ctx, p } = await page(390, 844); await p.goto(BASE + "/#climate-to-capital", { waitUntil: "load" }); await p.waitForTimeout(600);
+    const at = await p.evaluate(() => [location.pathname, Math.round(document.getElementById("climate-to-capital").getBoundingClientRect().top)]);
+    ok(at[0] === "/" && at[1] > -10 && at[1] < 400, `/#climate-to-capital lands at ${at.join(" ")}, not on the homepage feature`);
     await ctx.close(); }
 
   // 8. nothing heavy on a normal visit: a fresh visit, counting only what the homepage itself asks for

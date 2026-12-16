@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Bhubaneswar: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/bhubaneswar/
-updated: 2026-12-15
+updated: 2026-12-16
 licence: CC BY 4.0
 ---
 
@@ -171,13 +171,13 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- Rain in the last 30 days79.2 mmModelled for one point; showers vary from street to street.
-- Reference evapotranspiration, last 7 days22.1 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Rain in the last 30 days79.5 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days21.3 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
 - Highest vapour pressure deficit, last 7 days2.34 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
-- Soil moisture in the top metre0.301 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- River flow at the nearest model river cell1.26 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
+- Soil moisture in the top metre0.302 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell1.22 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 13 December 2026; soil moisture for 13 December 2026 (it is published a few days behind); river flow for 14 December 2026.
+Weather to 14 December 2026; soil moisture for 14 December 2026 (it is published a few days behind); river flow for 15 December 2026.
 
 What these figures are not
 

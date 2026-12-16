@@ -1,11 +1,11 @@
 ---
 title: "Heat Opportunities"
 url: https://beattheheat.asia/opportunities/
-updated: 2026-12-15
+updated: 2026-12-16
 licence: CC BY 4.0
 ---
 
-> Find work, research and funding opportunities to help protect people from extreme heat. 18 open with direct or related heat relevance, each checked against its official listing.
+> Find work, research and funding opportunities to help protect people from extreme heat. 17 open with direct or related heat relevance, each checked against its official listing.
 
 Opportunities
 
@@ -16,36 +16,6 @@ Find work, research and funding opportunities to help protect people from extrem
 Checked 116 of 389 network organisations in the latest review cycle (9 December 2026 to 15 December 2026). [How complete is this?](https://beattheheat.asia/opportunities/coverage/)
 
 FundingEligibilityGeographyDeadline
-
-Opportunity
-
-### [APCRDA tender: district cooling system for business entities along Seed Access Road, Amaravati (PPP)](https://beattheheat.asia/opportunities/opp-apcrda-district-cooling-seed-road-2026/)
-
-Amaravati Capital Region Development Authority (APCRDA) · Tender
-
-Tenders and consulting contracts Deadline day Verified Verified open
-
-Funding
-
-Contract (procurement, not a grant)
-
-Contract value not published in the listing
-
-Eligibility
-
-Bidders through APCRDA's procurement; eligibility is set in the tender document.
-
-Geography
-
-Amaravati, Andhra Pradesh, India.
-
-Deadline
-
-15 December 2026 (cut-off time not published)
-
-Related to heat resilience Source checked 5 December 2026
-
-[Review details](https://beattheheat.asia/opportunities/opp-apcrda-district-cooling-seed-road-2026/)
 
 Opportunity
 
@@ -116,7 +86,7 @@ FellowshipFor individualsRelated to heat resilienceStatus unclearVerified
 
 Harvard Global Health Institute
 
-**Deadline**: 3 January 2027, 23:59 ET · 19 days leftAs published: “January 3, 2027”
+**Deadline**: 3 January 2027, 23:59 ET · 18 days leftAs published: “January 3, 2027”
 
 **Location**: Harvard University; applicants need a Harvard faculty mentor whose department hosts the fellow.
 
@@ -139,7 +109,7 @@ Eligibility and source details
 **Sources**: [Harvard Global Health Institute: HGHI Burke Fellowship](https://globalhealth.harvard.edu/fellowships/hghi-burke-fellowship/)
 
 [View official listing](https://globalhealth.harvard.edu/fellowships/hghi-burke-fellowship/)
-[Share on WhatsApp](https://wa.me/?text=HGHI-Salata%20Burke%20Climate%20and%20Health%20Research%20Fellowship%2C%202027%20to%202028%20cohort%2C%20Harvard%20Global%20Health%20Institute%0ALocation%3A%20Harvard%20University%3B%20applicants%20need%20a%20Harvard%20faculty%20mentor%20whose%20department%20hosts%20the%20fellow.%0ADeadline%3A%203%20January%202027%2C%2023%3A59%20ET%20%C2%B7%2019%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-hghi-burke-climate-2027%2F)
+[Share on WhatsApp](https://wa.me/?text=HGHI-Salata%20Burke%20Climate%20and%20Health%20Research%20Fellowship%2C%202027%20to%202028%20cohort%2C%20Harvard%20Global%20Health%20Institute%0ALocation%3A%20Harvard%20University%3B%20applicants%20need%20a%20Harvard%20faculty%20mentor%20whose%20department%20hosts%20the%20fellow.%0ADeadline%3A%203%20January%202027%2C%2023%3A59%20ET%20%C2%B7%2018%20days%20left%0ADetails%3A%20https%3A%2F%2Fbeattheheat.asia%2Fopportunities%2Fcar-hghi-burke-climate-2027%2F)
 
 Opportunity
 
@@ -716,13 +686,43 @@ Eligibility and source details
 
 Jobs, individual consultancies, fellowships and research posts for people; grants, research calls, tenders and challenges for organisations. Each links to the official listing, says why it matters for heat, and shows when its source was last checked.
 
-[Jobs and consultancies5 current · Paid roles and individual consultancies, each linked to the employer's own listing.](?view=jobs)[For organisations6 current · Grants, research calls, tenders, readiness support, challenges and unpaid calls for contributions, each with what kind of support it offers.](?view=funding)[Fellowships and research7 current · Fellowships, studentships, internships, research posts and research funding calls.](?view=research)
+[Jobs and consultancies5 current · Paid roles and individual consultancies, each linked to the employer's own listing.](?view=jobs)[For organisations5 current · Grants, research calls, tenders, readiness support, challenges and unpaid calls for contributions, each with what kind of support it offers.](?view=funding)[Fellowships and research7 current · Fellowships, studentships, internships, research posts and research funding calls.](?view=research)
 
 Checked 116 of 389 network organisations in the latest review cycle (9 December 2026 to 15 December 2026). [How complete is this?](https://beattheheat.asia/opportunities/coverage/)
 
 ## Archive
 
 Listings whose deadline has passed, or that the provider closed or withdrew. Kept for the record; not open.
+
+Opportunity
+
+### [APCRDA tender: district cooling system for business entities along Seed Access Road, Amaravati (PPP)](https://beattheheat.asia/opportunities/opp-apcrda-district-cooling-seed-road-2026/)
+
+Amaravati Capital Region Development Authority (APCRDA) · Tender
+
+Tenders and consulting contracts Deadline passed Verified
+
+Funding
+
+Contract (procurement, not a grant)
+
+Contract value not published in the listing
+
+Eligibility
+
+Bidders through APCRDA's procurement; eligibility is set in the tender document.
+
+Geography
+
+Amaravati, Andhra Pradesh, India.
+
+Deadline
+
+15 December 2026 (cut-off time not published)
+
+Related to heat resilience Source checked 5 December 2026
+
+[Review details](https://beattheheat.asia/opportunities/opp-apcrda-district-cooling-seed-road-2026/)
 
 Individual consultancyFor individualsDirect heat relevanceDeadline passedVerified
 

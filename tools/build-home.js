@@ -17,6 +17,30 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;",
 const n = x => Number(x).toLocaleString("en-GB");
 const exists = u => { const p = u.split(/[#?]/)[0]; const f = path.join(ROOT, p, p.endsWith("/") ? "index.html" : ""); return fs.existsSync(f); };
 
+// The captured map gives each link its arrowheads as attributes (marker-end="url(#arr-…)"), 212 of them. Every link of one
+// class has the same arrowheads, so they move into that class's one CSS rule: the same picture in fewer bytes (Phase 5A.1,
+// for the homepage limit). It stops when a class carries two sets of arrowheads, or when an element of that class carries
+// none, since the CSS would then draw arrows the capture did not.
+function hoistMarkers(svg) {
+  const set = new Map(), bare = new Set();
+  const out = svg.replace(/<path ([^>]*?)\/>/g, (m, at) => {
+    const c = (at.match(/class="([^" ]+)"/) || [])[1], mk = at.match(/ ?marker-(?:end|start)="[^"]*"/g);
+    if (!mk) { if (c) bare.add(c); return m; }
+    if (!c) throw new Error("build-home: a map link with arrowheads has no class. Rerun node tools/home-map/render.js.");
+    const css = mk.map(x => x.trim().replace(/="([^"]*)"/, ":$1")).sort().join(";");
+    if (set.has(c) && set.get(c) !== css) throw new Error(`build-home: map class ${c} carries two sets of arrowheads; cannot move them into CSS.`);
+    set.set(c, css); return "<path " + at.replace(/ ?marker-(?:end|start)="[^"]*"/g, "") + "/>";
+  });
+  let res = out;
+  set.forEach((css, c) => {
+    if (bare.has(c) || new RegExp(`<(?!path)[a-z]+ [^>]*class="${c}"`).test(out)) throw new Error(`build-home: map class ${c} is used with and without arrowheads.`);
+    const re = new RegExp(`(\\.hm \\.${c}\\{[^}]*)\\}`);
+    if (!re.test(res)) throw new Error(`build-home: no style rule for map class ${c}.`);
+    res = res.replace(re, `$1;${css}}`);
+  });
+  return res;
+}
+
 module.exports = function buildHome() {
   // the map's own data and the counts every builder records
   const ctx = {}; vm.createContext(ctx);
@@ -31,7 +55,7 @@ module.exports = function buildHome() {
   if (!V) throw new Error("build-home: story/index.html names no styles.css?v=N");
 
   // the map, captured from /story/; its ids are checked against the data by tools/check-home.js
-  const SVG = fs.readFileSync(path.join(__dirname, "home-map", "map.svg"), "utf8").replace(/^<!--home-map[^\n]*\n/, "").trim();
+  const SVG = hoistMarkers(fs.readFileSync(path.join(__dirname, "home-map", "map.svg"), "utf8").replace(/^<!--home-map[^\n]*\n/, "").trim());
   const SYS = D.SYSTEMS.map(s => ({ id: s.id, label: s.label.replace(/\s+/g, " "), color: s.color }));
   const nums = { systems: D.SYSTEMS.length, consequences: D.CONSEQUENCES.length, loops: D.LOOPS.length, levers: D.LEVERS.length };
 
@@ -105,22 +129,29 @@ module.exports = function buildHome() {
 </div></section>`;
   LENSES.cards.forEach(c => { if (!T.SECTORS.sys[c.u]) throw new Error(`build-home: lens ${c.u} has no system in SECTORS.sys (tools/home-text.js)`); });
 
-  // 4. what do you need to do
-  // the band opens on a decision: the heat investment check, its five tasks (one native disclosure, open on wide screens
-  // by a small script that respects the reader's own choice), and one school question while the schools group is published
+  // 4. what are you trying to decide? (Phase 5A.1): three decisions in one list, each a direct link (field visit,
+  // investment, funding case), with the investment's five tasks (one native disclosure, open on wide screens by a small
+  // script that respects the reader's own choice) and one school question beside them; then one learning feature, Climate
+  // to Capital, and the three routes. Every new link is static HTML; nothing here loads a course, model or workbook.
   const HI = require("./heat-investment-text.js"), L = T.DO.lead;
   const caps = HI.CAPS.map(c => { const r = HI.ROUTES.find(x => x.key === c.key); const w = L.label[c.key] || "action";
     if (!r) throw new Error(`build-home: capability ${c.key} has no route in tools/heat-investment-text.js ROUTES`); return [r.path, w === "h1" ? r.h1 : c.action]; });
   if (!HI.ROUTES.some(r => r.path === L.go[0])) throw new Error(`build-home: ${L.go[0]} is not an investment route`);
+  if (T.DO.decide.map(d => d[1]).join() !== ["/plan/field-check/", L.go[0], "/plan/investment/review/"].join()) throw new Error("build-home: DO.decide is not field visit, investment, funding case (tools/home-text.js)");
   const SCH = T.DO.school, schoolOn = require("./solution-pathways.js").pathways.some(p => p.id === SCH.group);
   const school = schoolOn ? `<p class="hp-school">${a(SCH.href, esc(SCH.q) + arrow, "hp-arrow", "do-school")}<small>${esc(SCH.note)}</small></p>` : "";
-  const lead = `<div class="hp-inv"><div class="hp-inv__q"><p class="hp-inv__h">${esc(L.q)}</p><p>${esc(L.p)}</p>
-<p class="hp-inv__go">${a(L.go[0], esc(L.go[1]) + arrow, "hp-arrow", "do-invest")} <small>${esc(L.note)}</small></p>${school}</div>
-<details class="hp-inv__tasks" data-hp-open><summary>${esc(L.more)}</summary><ul>${caps.map(([u, t]) => `<li>${a(u, `<span>${esc(t)}</span>`, "", "do-invest-task")}</li>`).join("")}</ul></details></div>`;
+  const decide = `<div class="hp-inv"><ul class="hp-dec">${T.DO.decide.map(([id, u, t, p]) => `<li><h3>${a(u, esc(t) + arrow, "hp-arrow", "do-" + id)}</h3><p>${esc(p)}</p>${u === L.go[0] ? `<small>${esc(L.note)}</small>` : ""}</li>`).join("")}</ul>
+<div class="hp-inv__more"><details class="hp-inv__tasks" data-hp-open><summary>${esc(L.more)}</summary><ul>${caps.map(([u, t]) => `<li>${a(u, `<span>${esc(t)}</span>`, "", "do-invest-task")}</li>`).join("")}</ul></details>${school}</div></div>`;
+  // the course: its case count from its own list, its status line in its own words
+  const CT = require("./climate-to-capital-text.js"), CC = T.DO.c2c, WORD = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"];
+  if (!CT.ORDER.includes("market")) throw new Error("build-home: Climate to Capital has no market case for DO.c2c.market");
+  const c2c = `<section class="hp-c2c" id="${CC.id}" aria-labelledby="hp-c2c-h"><h3 class="hp-k" id="hp-c2c-h">${esc(CC.k)}</h3><p class="hp-c2c__q">${esc(CC.q)}</p>
+<div><p>${esc(CC.p(WORD[CT.ORDER.length] || CT.ORDER.length))}</p><p>${a(CC.go[0], esc(CC.go[1]) + arrow, "hp-arrow", "do-capital")} ${a(CC.market[0], esc(CC.market[1]), "", "do-market")}</p><p class="hp-c2c__s">${esc(CT.PAGE.pilot)}</p></div></section>`;
   const routes = T.DO.routes({ solutions: n(C.solutions), heatTools: n(C.heatTools) });
-  const doBand = `<section class="hp-band" id="do" aria-labelledby="do-h"><div class="hp-in">${head("do", { ...T.DO, lede: T.DO.lede(routes.length) })}
-${lead}
-<div class="hp-routes">${routes.map(r => `<section class="hp-route" aria-labelledby="hp-r-${r.id}"><p class="hp-k">${esc(r.k)}</p><h3 id="hp-r-${r.id}">${esc(r.h)}</h3><p>${esc(r.p)}</p>
+  const doBand = `<section class="hp-band" id="do" aria-labelledby="do-h"><div class="hp-in">${head("do", T.DO)}
+${decide}
+${c2c}
+<div class="hp-routes">${routes.map(r => `<section class="hp-route" aria-labelledby="hp-r-${r.id}"><h3 id="hp-r-${r.id}">${esc(r.h)}</h3><p>${esc(r.p)}</p>
 ${a(r.lead[0], esc(r.lead[1]), "btn", "do-" + r.id)}<ul>${r.more.map(([u, t]) => `<li>${a(u, esc(t), "", "do-" + r.id)}</li>`).join("")}</ul></section>`).join("")}</div>
 <p class="hp-my">${a(T.DO.my.href, esc(T.DO.my.t), "", "do-my")}: ${esc(T.DO.my.p)}</p>
 </div></section>`;
@@ -169,7 +200,7 @@ ${goRow}
     const clock = require("./home-clock/build.js")({ D, K, esc, ROOT, V });
     links.push(...clock.links);
     day = `<section class="hp-band hp-day" id="day" aria-labelledby="day-h" data-invite-after><div class="hp-in">${head("day", Y)}
-<div class="hk" data-hk><p class="hk-ctl"><span class="hk-ctl__k">${esc(K.k)}</span><button type="button" class="hk-ctl__b" data-hk-motion hidden>${esc(K.motionOn)}</button></p>
+<div class="hk" data-hk><p class="hk-ctl"><span class="hk-ctl__k">${esc(CC.k)}</span><button type="button" class="hk-ctl__b" data-hk-motion hidden>${esc(K.motionOn)}</button></p>
 <div class="hk-scene" data-hk-scene>${clock.first}</div>
 <p class="hk-k" id="hk-stops">${esc(K.stops)}</p>
 <div class="hk-bar" aria-labelledby="hk-stops">${hours}</div></div>
@@ -194,7 +225,7 @@ ${goRow}
       distribution: [{ "@type": "DataDownload", encodingFormat: "text/plain", contentUrl: `${SITE}/llms-full.txt` }, { "@type": "DataDownload", encodingFormat: "text/csv", contentUrl: `${SITE}/evidence-map/studies.csv` }] }];
 
   // the homepage's ids: anything else in the address belonged to the old single-page homepage and now lives at /story/
-  const IDS = ["main", "scale", "sectors", "do", "evidence", "day"];
+  const IDS = ["main", "scale", "sectors", "do", "climate-to-capital", "evidence", "day"];
   // the saved-work question, written once in tools/home-my.js and inlined as text, so the check runs the same code
   const MYW = require("./home-my.js").work.toString().replace(/\n\s*/g, "");
   const GC = (D.SITE_ANALYTICS || {}).goatcounter || "";

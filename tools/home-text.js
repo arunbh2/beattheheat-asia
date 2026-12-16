@@ -38,7 +38,7 @@ const OPEN = {
   tasks: [["/cities/", "Find my city"], ["/solutions/", "Compare solutions"], ["/plan/", "Plan a response"], ["/fund/", "Find funding"], ["/evidence-map/", "Check the evidence"], ["/story/", "Read the story"]],
   // jump links to the bands below; the day band is the Heat Clock while CLOCK.on, otherwise A day in the heat
   jumpK: "On this page",
-  jump: (clock) => [["do", "Assessment & planning"], ["sectors", "Sectors"], ["scale", "Collections"], ["evidence", "Evidence checks"], ["day", clock ? "Heat Clock" : "A day in the heat"]],
+  jump: (clock) => [["do", "Fieldwork, planning & finance"], ["sectors", "Sectors"], ["scale", "Collections"], ["evidence", "Evidence checks"], ["day", clock ? "Heat Clock" : "A day in the heat"]],
 };
 
 const MAP = {
@@ -70,27 +70,36 @@ const SECTORS = {
 };
 
 const DO = {
-  k: "What you can do",
-  h: "What can you do with it?",
-  // the number is read from routes() at build time, so a route added there needs no change here
-  lede: (n) => `${["No", "One", "Two", "Three", "Four", "Five", "Six"][n] || n} route${n === 1 ? "" : "s"} from the evidence to a decision.`,
+  k: "Planning and finance",
+  h: "What are you trying to decide?",
+  // three decisions open the band (Phase 5A.1), in this order, each one direct link with a short explanation; the second
+  // is Assess a heat investment, whose five tasks and school question sit beside them (lead and school, below). [id,
+  // page, label, what it does]; the build stops when a page does not exist, and tools/check-home.js checks the order
+  decide: [
+    ["field", "/plan/field-check/", "Prepare a field visit", "Choose a place, who uses it and when. Print a sheet of questions to check locally."],
+    ["invest", "/plan/investment/", "Assess a heat investment", "Compare options, see who can use them and choose what to measure."],
+    ["review", "/plan/investment/review/", "Review a funding case", "Trace what the money would pay for, who benefits and what still needs evidence. Draft a one-page note."]],
+  // one learning feature after the decisions: a fictional teaching case, never a real place. The number of cases is read
+  // from the course's own list and its status line is the course's own (tools/climate-to-capital-text.js PAGE.pilot)
+  c2c: { id: "climate-to-capital", k: "Climate to Capital", q: "A city can pay for shade in a market. Who pays to keep it working next summer?",
+    p: (n) => `Practise a funding decision with ${n} illustrative cases or bring your own project.`,
+    go: ["/fund/climate-to-capital/", "Explore Climate to Capital"], market: ["/fund/climate-to-capital/workspace/?case=market", "Try the market case"] },
   routes: (n) => [
-    { id: "plan", k: "Plan", h: "Plan a response", p: "Turn the evidence into a heat plan for a city, a district or a country, step by step. What you enter stays in your browser.",
+    { id: "plan", h: "Plan a response", p: "Build a heat plan for a city, district or country. What you enter stays in your browser.",
       lead: ["/plan/", "Open the planning workbook"],
       more: [["/plan/national/", "National heat plan workbook"], ["/solutions/", `${n.solutions} solutions, each with its evidence and limits`], ["/heat-tools/", `${n.heatTools} tools in the Heat Tool Finder`]] },
-    { id: "fund", k: "Fund", h: "Find funding, or make the case", p: "See who funds heat work, which calls are open, and how protection is paid for when heat strikes.",
+    { id: "fund", h: "Find funding", p: "Explore calls, grants and the organisations paying for heat protection.",
       lead: ["/opportunities/", "Open calls, grants, tenders and jobs"],
       more: [["/heat-economy/money/#landscape", "The funding landscape"], ["/paying-when-heat-strikes/", "Paying when heat strikes"], ["/understand/csr/", "Company giving and heat"]] },
-    { id: "brief", k: "Brief", h: "Brief a colleague, a board or a minister", p: "Short, sourced material to carry into a meeting, ready to print, share or cite.",
+    { id: "brief", h: "Brief a colleague", p: "Take a sourced summary into a meeting.",
       lead: ["/whats-new/", "State of the field, the monthly briefing"],
       more: [["/print/", "Printable sheets"], ["/use-with-ai/", "Evidence packs for your own AI"], ["/cite/", "How to cite Common Shade"]] }],
   // one quiet text link back to what a reader kept in this browser (Phase 5)
   my: { href: "/my/", t: "My Common Shade", p: "Return to the places, evidence and decisions you saved in this browser." },
-  // the band opens on a decision (Phase 5A): the investment check, its five tasks and one school question. The five
-  // routes and their order come from tools/heat-investment-text.js (CAPS and ROUTES, which also write
+  // Assess a heat investment (Phase 5A), the second decision: its testing note, its five tasks and one school question.
+  // The five routes and their order come from tools/heat-investment-text.js (CAPS and ROUTES, which also write
   // plan/investment/capabilities.json); each label here names which of their own words to show ("action" or "h1")
-  lead: { q: "What needs to keep working during extreme heat?", p: "Check who can use a proposed investment, compare options and decide what to measure.",
-    go: ["/plan/investment/", "Assess a heat investment"], note: "Testing with practitioners is still pending.", more: "Choose a specific task",
+  lead: { go: ["/plan/investment/", "Assess a heat investment"], note: "Testing with practitioners is still pending.", more: "Investment assessment tools",
     label: { gender: "action", sectors: "action", compare: "h1", warnings: "h1", indicators: "action" } },
   // shown only while /solutions/together/ publishes a schools group (tools/solution-pathways.js)
   school: { q: "Which measures could work together at a school?", href: "/solutions/together/#schools", group: "schools",
