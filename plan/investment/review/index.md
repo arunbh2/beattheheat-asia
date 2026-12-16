@@ -1,7 +1,7 @@
 ---
 title: "What will this money change?"
 url: https://beattheheat.asia/plan/investment/review/
-updated: 2026-12-15
+updated: 2026-12-16
 licence: CC BY 4.0
 ---
 
@@ -490,7 +490,7 @@ Describe groups and parties by role or institution. Leave out names, contact det
 
 Practise the financial case
 
-Build the cash flows, the annual gap and the debt schedule behind a funding case, and rehearse a committee. [Open the Climate to Capital workspace](https://beattheheat.asia/fund/climate-to-capital/workspace/?case=blank)
+Build the cash flows, the annual gap and the debt schedule behind a funding case, and rehearse a committee. [Open the Heat Finance Lab workspace](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=blank)
 
 ---
 Human edition: https://beattheheat.asia/plan/investment/review/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

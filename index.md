@@ -69,13 +69,13 @@ Investment assessment tools
 
 [Which measures could work together at a school?](https://beattheheat.asia/solutions/together/#schools)The library groups these measures for comparison. It does not establish their combined effect.
 
-### Climate to Capital
+### The Heat Finance Lab
 
 A city can pay for shade in a market. Who pays to keep it working next summer?
 
-Practise a funding decision with six illustrative cases or bring your own project.
+A good idea is only the beginning. Explore what it costs, who benefits, who pays, what could go wrong and whether the investment can sustain itself. Work through six illustrative projects or bring one of your own.
 
-[Explore Climate to Capital](https://beattheheat.asia/fund/climate-to-capital/) [Try the market case](https://beattheheat.asia/fund/climate-to-capital/workspace/?case=market)
+[Explore the Heat Finance Lab](https://beattheheat.asia/fund/heat-finance-lab/) [Try the market case](https://beattheheat.asia/fund/heat-finance-lab/workspace/?case=market)
 
 Educational pilot. No independent professional review has taken place yet.
 
@@ -218,7 +218,7 @@ A day in the heat
 
 One hot day across the region, hour by hour. The people here are illustrative composites, not real individuals; the cycles they are caught in are on the map.
 
-Climate to Capital
+The Heat Finance Lab
 
 Choose an hour
 

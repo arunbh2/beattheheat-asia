@@ -1,0 +1,68 @@
+{
+  "format": "common-shade-heat-finance-lab",
+  "version": 1,
+  "id": "blank",
+  "mode": "own",
+  "title": "My project",
+  "caseId": null,
+  "currency": "",
+  "priceDate": "",
+  "jurisdiction": "",
+  "boundary": "",
+  "decision": "",
+  "entity": "entity",
+  "horizon": null,
+  "inputs": [
+    {
+      "id": "horizon",
+      "label": "Horizon",
+      "unit": "years",
+      "value": null,
+      "fictional": false,
+      "source": "",
+      "status": "draft",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "rate",
+      "label": "Discount rate (real)",
+      "unit": "per year",
+      "value": null,
+      "fictional": false,
+      "source": "",
+      "status": "draft",
+      "owner": "",
+      "period": "",
+      "note": ""
+    }
+  ],
+  "items": [],
+  "scenarios": [
+    {
+      "id": "base",
+      "label": "Base",
+      "overrides": {},
+      "rationale": "",
+      "plausibility": "",
+      "actor": "",
+      "timing": "",
+      "response": "",
+      "residual": "",
+      "frozen": false
+    }
+  ],
+  "actors": [],
+  "risks": [],
+  "indicators": [],
+  "ai": [],
+  "challenges": [],
+  "sources": [],
+  "uses": [],
+  "schedule": [],
+  "time": [],
+  "memo": {},
+  "revisions": [],
+  "appendix": []
+}

@@ -1,0 +1,194 @@
+{
+  "format": "common-shade-heat-finance-lab",
+  "version": 1,
+  "id": "factory",
+  "mode": "fixture",
+  "title": "Factory heat and productivity",
+  "caseId": "factory",
+  "currency": "INR",
+  "priceDate": "Constant illustrative prices",
+  "jurisdiction": "Fictional",
+  "boundary": "The factory's incremental cash from verified savings, as assumed for the exercise.",
+  "decision": "Envelope upgrade and ventilation, or a lower-cost shift and process redesign?",
+  "entity": "factory",
+  "horizon": null,
+  "inputs": [
+    {
+      "id": "horizon",
+      "label": "Horizon",
+      "unit": "years",
+      "value": 5,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": "Five equal annual periods after year zero."
+    },
+    {
+      "id": "rate",
+      "label": "Discount rate (real)",
+      "unit": "per year",
+      "value": 0.08,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": "An illustrative real rate for the exercise, not a recommended hurdle."
+    },
+    {
+      "id": "capex",
+      "label": "Envelope upgrade and ventilation",
+      "unit": "INR at t0",
+      "value": 1200000,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "savings",
+      "label": "Cash savings (verified as assumed)",
+      "unit": "INR a year",
+      "value": 300000,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "service",
+      "label": "Service costs",
+      "unit": "INR a year",
+      "value": 60000,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "replacement",
+      "label": "Fan and controller replacement",
+      "unit": "INR in year 3",
+      "value": 120000,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "replOn",
+      "label": "Replacement counted (1) or omitted (0)",
+      "unit": "switch",
+      "value": 1,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    }
+  ],
+  "items": [
+    {
+      "id": "build",
+      "label": "Envelope upgrade and ventilation",
+      "ledger": "factory",
+      "kind": "capex",
+      "f": [
+        "capex"
+      ],
+      "sign": -1,
+      "years": "t0",
+      "unit": ""
+    },
+    {
+      "id": "save",
+      "label": "Cash savings",
+      "ledger": "factory",
+      "kind": "saving",
+      "f": [
+        "savings"
+      ],
+      "sign": 1,
+      "years": "ops",
+      "unit": ""
+    },
+    {
+      "id": "serv",
+      "label": "Service costs",
+      "ledger": "factory",
+      "kind": "opex",
+      "f": [
+        "service"
+      ],
+      "sign": -1,
+      "years": "ops",
+      "unit": ""
+    },
+    {
+      "id": "repl",
+      "label": "Replacement at the end of year 3",
+      "ledger": "factory",
+      "kind": "replacement",
+      "f": [
+        "replacement",
+        "replOn"
+      ],
+      "sign": -1,
+      "years": [
+        3
+      ],
+      "unit": ""
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "base",
+      "label": "Replacement counted",
+      "overrides": {},
+      "rationale": "",
+      "plausibility": "",
+      "actor": "",
+      "timing": "",
+      "response": "",
+      "residual": "",
+      "frozen": true
+    },
+    {
+      "id": "norepl",
+      "label": "Replacement wrongly omitted",
+      "overrides": {
+        "replOn": 0
+      },
+      "rationale": "",
+      "plausibility": "",
+      "actor": "",
+      "timing": "",
+      "response": "",
+      "residual": "",
+      "frozen": true
+    }
+  ],
+  "actors": [],
+  "risks": [],
+  "indicators": [],
+  "ai": [],
+  "challenges": [],
+  "sources": [],
+  "uses": [],
+  "schedule": [],
+  "time": [],
+  "memo": {},
+  "revisions": [],
+  "appendix": []
+}

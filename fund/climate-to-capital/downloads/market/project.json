@@ -1,9 +1,9 @@
 {
-  "format": "common-shade-climate-to-capital",
+  "format": "common-shade-heat-finance-lab",
   "version": 1,
   "id": "market",
   "mode": "fixture",
-  "title": "Heat-resilient municipal market",
+  "title": "Heat-resilient municipal markets",
   "caseId": "market",
   "currency": "INR",
   "priceDate": "Constant illustrative prices",

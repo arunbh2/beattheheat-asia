@@ -1,7 +1,7 @@
 ---
 title: "Heat insurance and financial protection: Paying when heat strikes"
 url: https://beattheheat.asia/paying-when-heat-strikes/insurance/
-updated: 2026-12-15
+updated: 2026-12-16
 licence: CC BY 4.0
 ---
 
@@ -108,7 +108,7 @@ Common Shade's summary of the documented record, not a recommendation of any pro
 
 A teaching case
 
-Warning and income protection: What does the district fund first? [Open the case](https://beattheheat.asia/fund/climate-to-capital/cases/warning/)
+Heat early warning and income protection: What does the district fund first? [Practise financing this intervention in the Heat Finance Lab](https://beattheheat.asia/fund/heat-finance-lab/cases/warning/)
 
 ---
 Human edition: https://beattheheat.asia/paying-when-heat-strikes/insurance/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

@@ -1,0 +1,193 @@
+{
+  "format": "common-shade-heat-finance-lab",
+  "version": 1,
+  "id": "school",
+  "mode": "fixture",
+  "title": "Passive cooling in government schools",
+  "caseId": "school",
+  "currency": "INR",
+  "priceDate": "Constant illustrative prices",
+  "jurisdiction": "Fictional",
+  "boundary": "The school authority's incremental cash; pupil-hours counted in physical units, never as money.",
+  "decision": "Which mix of roof treatment, window shade and room changes is worth a public budget request?",
+  "entity": "authority",
+  "horizon": null,
+  "inputs": [
+    {
+      "id": "horizon",
+      "label": "Horizon",
+      "unit": "years",
+      "value": 5,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": "Five equal annual periods after year zero."
+    },
+    {
+      "id": "rate",
+      "label": "Discount rate (real)",
+      "unit": "per year",
+      "value": 0.08,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": "An illustrative real rate for the exercise, not a recommended hurdle."
+    },
+    {
+      "id": "capex",
+      "label": "Initial outlay",
+      "unit": "INR at t0",
+      "value": 900000,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "upkeep",
+      "label": "Incremental upkeep",
+      "unit": "INR a year",
+      "value": 30000,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "savings",
+      "label": "Avoided electricity bills",
+      "unit": "INR a year",
+      "value": 60000,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": "Only if baseline use and who pays the bill justify it."
+    },
+    {
+      "id": "savingsOn",
+      "label": "Bill savings counted (1) or not (0)",
+      "unit": "switch",
+      "value": 1,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "hours",
+      "label": "Additional pupil-hours meeting the project's comfort criterion",
+      "unit": "pupil-hours a year",
+      "value": 12000,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    }
+  ],
+  "items": [
+    {
+      "id": "build",
+      "label": "Roof treatment, window shade and room changes",
+      "ledger": "authority",
+      "kind": "capex",
+      "f": [
+        "capex"
+      ],
+      "sign": -1,
+      "years": "t0",
+      "unit": ""
+    },
+    {
+      "id": "upkeep",
+      "label": "Upkeep",
+      "ledger": "authority",
+      "kind": "opex",
+      "f": [
+        "upkeep"
+      ],
+      "sign": -1,
+      "years": "ops",
+      "unit": ""
+    },
+    {
+      "id": "bills",
+      "label": "Avoided electricity bills",
+      "ledger": "authority",
+      "kind": "saving",
+      "f": [
+        "savings",
+        "savingsOn"
+      ],
+      "sign": 1,
+      "years": "ops",
+      "unit": ""
+    },
+    {
+      "id": "pupilHours",
+      "label": "Additional pupil-hours",
+      "ledger": "authority",
+      "kind": "outcome",
+      "f": [
+        "hours"
+      ],
+      "sign": 1,
+      "years": "ops",
+      "unit": "pupil-hours"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "base",
+      "label": "Base: bill savings counted",
+      "overrides": {},
+      "rationale": "",
+      "plausibility": "",
+      "actor": "",
+      "timing": "",
+      "response": "",
+      "residual": "",
+      "frozen": true
+    },
+    {
+      "id": "nosave",
+      "label": "No bill savings",
+      "overrides": {
+        "savingsOn": 0
+      },
+      "rationale": "",
+      "plausibility": "",
+      "actor": "",
+      "timing": "",
+      "response": "",
+      "residual": "",
+      "frozen": true
+    }
+  ],
+  "actors": [],
+  "risks": [],
+  "indicators": [],
+  "ai": [],
+  "challenges": [],
+  "sources": [],
+  "uses": [],
+  "schedule": [],
+  "time": [],
+  "memo": {},
+  "revisions": [],
+  "appendix": [],
+  "outcome": "pupilHours"
+}
