@@ -13,9 +13,14 @@ const MOVED = {
   "heat-economy/money/opportunities/": ["/opportunities/?view=funding", "Open calls and tenders", "Funding and RFPs in Heat Opportunities"],
   "heat-economy/money/careers/": ["/opportunities/?view=jobs", "Careers in heat resilience", "Jobs and consultancies in Heat Opportunities"]
 };
+// Whole folders that moved to a new address (the Heat Finance Lab, December 2026). Every page under the old folder
+// becomes a hand-over to the same page under the new one, keeping the query (?case=market) and the #fragment;
+// download files are copied byte for byte, so an old link to a workbook still gets the workbook, never an HTML page.
+// rel old folder -> rel new folder (both without a leading slash, with a trailing slash)
+const TREES = { "fund/climate-to-capital/": "fund/heat-finance-lab/" };
 // accepts "heat-economy/money/careers/", "/heat-economy/money/careers/" or ".../careers/index.html"
 const norm = p => String(p).split(path.sep).join("/").replace(/^\/+/, "").replace(/index\.html$/, "").replace(/([^/])$/, "$1/");
-const isMoved = p => Object.prototype.hasOwnProperty.call(MOVED, norm(p));
+const isMoved = p => Object.prototype.hasOwnProperty.call(MOVED, norm(p)) || Object.keys(TREES).some(t => norm(p).startsWith(t));
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 // ids: the records that have their own page under /opportunities/<id>/, so an old anchor can follow its record
@@ -50,4 +55,51 @@ function write(rel, ids) {
   fs.writeFileSync(f, html);
 }
 
-module.exports = { MOVED, isMoved, write };
+// One hand-over page for a moved folder's page: a fixed same-origin destination, query and fragment kept, no chain.
+function stub(to) {
+  return `<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>This page has moved · Common Shade</title>
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="${SITE}${esc(to)}">
+<script>(function(){"use strict";location.replace(${JSON.stringify(to)}+location.search+location.hash);})();</script>
+<meta http-equiv="refresh" content="0; url=${esc(to)}">
+<style>body{margin:0;background:#fff;color:#16202B;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}main{max-width:40rem;margin:0 auto;padding:48px 16px}h1{font-size:22px;line-height:1.15;margin:0 0 12px}a{color:inherit;text-decoration:underline;text-decoration-color:#F26430;text-underline-offset:3px;display:inline-block;padding:10px 0}</style>
+</head>
+<body>
+<main>
+<h1>This page has moved</h1>
+<p><a href="${esc(to)}">Go to the page at its new address</a></p>
+</main>
+</body>
+</html>
+`;
+}
+// Writes the old folder from the new one: a hand-over for every index.html, a byte copy of every download file.
+// Returns the manifest [{ from, to, kind }] so a check can verify every entry.
+function writeTree(oldRel) {
+  const newRel = TREES[oldRel], out = [], src = path.join(ROOT, newRel), dst = path.join(ROOT, oldRel);
+  fs.rmSync(dst, { recursive: true, force: true });
+  (function walk(d) {
+    for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+      const p = path.join(d, e.name), r = path.relative(src, p).split(path.sep).join("/");
+      if (e.isDirectory()) { walk(p); continue; }
+      if (e.name === "index.html") {
+        const to = "/" + newRel + r.replace(/index\.html$/, "");
+        fs.mkdirSync(path.dirname(path.join(dst, r)), { recursive: true });
+        fs.writeFileSync(path.join(dst, r), stub(to));
+        out.push({ from: "/" + oldRel + r.replace(/index\.html$/, ""), to, kind: "page" });
+      } else if (/^downloads\//.test(r) && !/\.md$/.test(r)) {
+        fs.mkdirSync(path.dirname(path.join(dst, r)), { recursive: true });
+        fs.copyFileSync(p, path.join(dst, r));
+        out.push({ from: "/" + oldRel + r, to: "/" + newRel + r, kind: "file" });
+      }
+    }
+  })(src);
+  return out.sort((a, b) => a.from < b.from ? -1 : 1);
+}
+
+module.exports = { MOVED, TREES, isMoved, write, writeTree, stub };

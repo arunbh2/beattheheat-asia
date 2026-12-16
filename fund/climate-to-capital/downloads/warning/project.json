@@ -1,9 +1,9 @@
 {
-  "format": "common-shade-climate-to-capital",
+  "format": "common-shade-heat-finance-lab",
   "version": 1,
   "id": "warning",
   "mode": "fixture",
-  "title": "Warning and income protection",
+  "title": "Heat early warning and income protection",
   "caseId": "warning",
   "currency": "INR",
   "priceDate": "Constant illustrative prices",

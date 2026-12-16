@@ -1,7 +1,7 @@
 ---
 title: "From seed to plate: extreme heat across South and Southeast Asia's food system"
 url: https://beattheheat.asia/understand/food-and-agriculture/
-updated: 2026-12-15
+updated: 2026-12-16
 licence: CC BY 4.0
 ---
 
@@ -262,7 +262,7 @@ Every document behind this page, with its kind. A document is linked once it ope
 
 A teaching case
 
-Solar-powered agricultural cold storage: How will the cold room be paid for? [Open the case](https://beattheheat.asia/fund/climate-to-capital/cases/storage/)
+Solar-powered agricultural cold storage: How will the cold room be paid for? [Practise financing this intervention in the Heat Finance Lab](https://beattheheat.asia/fund/heat-finance-lab/cases/storage/)
 
 ---
 Human edition: https://beattheheat.asia/understand/food-and-agriculture/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

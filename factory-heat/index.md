@@ -1,7 +1,7 @@
 ---
 title: "Heat inside factories"
 url: https://beattheheat.asia/factory-heat/
-updated: 2026-12-15
+updated: 2026-12-16
 licence: CC BY 4.0
 ---
 
@@ -3247,7 +3247,7 @@ This library will keep growing as new interventions and evidence are checked. Fo
 
 A teaching case
 
-Factory heat and productivity: Which option goes forward? [Open the case](https://beattheheat.asia/fund/climate-to-capital/cases/factory/)
+Factory heat and productivity: Which option goes forward? [Practise financing this intervention in the Heat Finance Lab](https://beattheheat.asia/fund/heat-finance-lab/cases/factory/)
 
 ---
 Human edition: https://beattheheat.asia/factory-heat/ · Corrections: https://beattheheat.asia/corrections/ · All pages as one file: https://beattheheat.asia/llms-full.txt

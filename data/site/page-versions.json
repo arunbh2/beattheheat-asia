@@ -1,8 +1,8 @@
 {
  "/": {
-  "hash": "a002d6fe1665ee24",
+  "hash": "d3828a3743f2398f",
   "changed": "2026-12-16",
-  "t": "577c49c328e20c84"
+  "t": "2f97f3c1e33d68ba"
  },
  "/.agents/skills/stick-scene/site/": {
   "hash": "8f7caeca0429bc3f",
@@ -17010,7 +17010,7 @@
   "t": "4d170f49ef602dcf"
  },
  "/actions/": {
-  "hash": "ffe8c88ba066a353",
+  "hash": "6204ec8a3e7cd043",
   "changed": "2026-12-13",
   "t": "bf2f6071234dcb9f"
  },
@@ -17265,9 +17265,9 @@
   "t": "dbe07ecddaffed51"
  },
  "/cities/ahmedabad/": {
-  "hash": "ae962850bb43d5f1",
+  "hash": "93d31e822a8e38b9",
   "changed": "2026-12-16",
-  "t": "21ea5d2dc9d5603a"
+  "t": "04319b4de27206c3"
  },
  "/cities/ahmedabad/who-is-doing-what/": {
   "hash": "c61084188aa6d14c",
@@ -17275,14 +17275,14 @@
   "t": "9b2de936d1231cf2"
  },
  "/cities/akola/": {
-  "hash": "d115ee82e3cc4220",
+  "hash": "f979576234ed4046",
   "changed": "2026-12-16",
-  "t": "187a139dc04a4611"
+  "t": "6fc0aa8a0bfbf1a3"
  },
  "/cities/bangkok/": {
-  "hash": "15ee446aced9bcfc",
+  "hash": "7dca9239dc3084a0",
   "changed": "2026-12-16",
-  "t": "8d965ae6d15b3b88"
+  "t": "4f287738aeb35f12"
  },
  "/cities/bangkok/who-is-doing-what/": {
   "hash": "99bd6c843f5a8964",
@@ -17290,9 +17290,9 @@
   "t": "642b849028cd0bd6"
  },
  "/cities/bengaluru/": {
-  "hash": "b69f30dd5de0f007",
+  "hash": "74b3e3c685220c8d",
   "changed": "2026-12-16",
-  "t": "932139dc242c0156"
+  "t": "6ffecbe1ba5b973c"
  },
  "/cities/bengaluru/who-is-doing-what/": {
   "hash": "8f5b91f35e997bb5",
@@ -17300,9 +17300,9 @@
   "t": "e77034ec2caa6b87"
  },
  "/cities/bhubaneswar/": {
-  "hash": "ef7a6cc48c72aef3",
+  "hash": "d5c6e4e5feee9698",
   "changed": "2026-12-16",
-  "t": "11d76e34b29e22b4"
+  "t": "d7def37738202fbe"
  },
  "/cities/bhubaneswar/who-is-doing-what/": {
   "hash": "caa4eb2eac041438",
@@ -17310,14 +17310,14 @@
   "t": "93a22601be0a2d1d"
  },
  "/cities/chattogram/": {
-  "hash": "479086a225c03db1",
+  "hash": "f2f0a87f5fb8f22f",
   "changed": "2026-12-16",
-  "t": "63b0b8a92791fbc0"
+  "t": "9a67c295b332d45b"
  },
  "/cities/chennai/": {
-  "hash": "f784958add2b6b2f",
+  "hash": "a891b46882ebbb24",
   "changed": "2026-12-16",
-  "t": "6f4a351a04f1bb5f"
+  "t": "ef7001f4716eddf9"
  },
  "/cities/chennai/who-is-doing-what/": {
   "hash": "345653a8922cfb76",
@@ -17325,19 +17325,19 @@
   "t": "4700ee7006954750"
  },
  "/cities/chiangmai/": {
-  "hash": "beaf0f4dfb13ff3d",
+  "hash": "ddd6eb6adb474276",
   "changed": "2026-12-16",
-  "t": "7a55c6fc0fe69dda"
+  "t": "15c019047d4d1107"
  },
  "/cities/colombo/": {
-  "hash": "098e5240748a7309",
+  "hash": "e90722af4acf8a38",
   "changed": "2026-12-16",
-  "t": "f3156e184354d1c9"
+  "t": "f195c00e267b7c25"
  },
  "/cities/delhi/": {
-  "hash": "5a9646a2b7a8eba8",
+  "hash": "913e4bf4e21ca9ac",
   "changed": "2026-12-16",
-  "t": "6d1f0b88c3a46bdc"
+  "t": "46e2d64d99d7de34"
  },
  "/cities/delhi/who-is-doing-what/": {
   "hash": "73221c137555cc43",
@@ -17345,9 +17345,9 @@
   "t": "5320a7292d24d861"
  },
  "/cities/dhaka/": {
-  "hash": "980654dbbe672bfe",
+  "hash": "0848cfbf1efd91aa",
   "changed": "2026-12-16",
-  "t": "2b87448a3e570f72"
+  "t": "58f31dbbc0034788"
  },
  "/cities/dhaka/who-is-doing-what/": {
   "hash": "f895664fb0a29b62",
@@ -17355,19 +17355,19 @@
   "t": "875d3b06d71ec2f7"
  },
  "/cities/hanoi/": {
-  "hash": "bf13ca6a5640551b",
+  "hash": "118d9cea086429a8",
   "changed": "2026-12-16",
-  "t": "e62c749059287959"
+  "t": "3d4f7478b0d3ea97"
  },
  "/cities/hochiminh/": {
-  "hash": "bfc320c0f1720af2",
+  "hash": "bfa3b51d6edf6d10",
   "changed": "2026-12-16",
-  "t": "45f7b2a36efa7b20"
+  "t": "8d956f81871e859a"
  },
  "/cities/hyderabad/": {
-  "hash": "8469f1fda9b38a03",
+  "hash": "d6b5c0839bf37a80",
   "changed": "2026-12-16",
-  "t": "1d8b397001a1c7eb"
+  "t": "6255c7f6f8000124"
  },
  "/cities/hyderabad/who-is-doing-what/": {
   "hash": "44c6be62ded6e7ff",
@@ -17375,9 +17375,9 @@
   "t": "c6918584da488b46"
  },
  "/cities/jakarta/": {
-  "hash": "03133d1938c8d378",
+  "hash": "60bddda5dd8caa3d",
   "changed": "2026-12-16",
-  "t": "7f68324094a8ce47"
+  "t": "315f31d93a95fbf2"
  },
  "/cities/jakarta/who-is-doing-what/": {
   "hash": "77ed594af17049bd",
@@ -17385,14 +17385,14 @@
   "t": "d209f4f2423140d3"
  },
  "/cities/jalgaon/": {
-  "hash": "9ff996bb6f742a02",
+  "hash": "4b6222ac9f414097",
   "changed": "2026-12-16",
-  "t": "e9fa7e215fd3b6d7"
+  "t": "e8e71d1f5576e801"
  },
  "/cities/kathmandu/": {
-  "hash": "a415830dc967b6cf",
+  "hash": "71e2664d6f8e374a",
   "changed": "2026-12-16",
-  "t": "71ebe12b80c8a783"
+  "t": "f3b2d59b64d3b53e"
  },
  "/cities/kathmandu/who-is-doing-what/": {
   "hash": "60271a0f427a5ccf",
@@ -17400,9 +17400,9 @@
   "t": "6a9c1788aeaa6f16"
  },
  "/cities/kolkata/": {
-  "hash": "4231d2e7c6f12f02",
+  "hash": "b8ac17e95543019b",
   "changed": "2026-12-16",
-  "t": "0131c2470b1926c4"
+  "t": "22e2b6ad3351f4d6"
  },
  "/cities/kolkata/who-is-doing-what/": {
   "hash": "8f7e4aadbae6e59a",
@@ -17410,14 +17410,14 @@
   "t": "d900d319cb2a3b72"
  },
  "/cities/manila/": {
-  "hash": "3723ede186a2a7d1",
+  "hash": "a17536126165fbe2",
   "changed": "2026-12-16",
-  "t": "1324aba1544d0afa"
+  "t": "aeafc9b266443bc0"
  },
  "/cities/mumbai/": {
-  "hash": "d48d32e5a4463512",
+  "hash": "d7114ec6ce3a467b",
   "changed": "2026-12-16",
-  "t": "70c71ee23004e9fb"
+  "t": "c3b3268203e59523"
  },
  "/cities/mumbai/who-is-doing-what/": {
   "hash": "041df37632ffe738",
@@ -17425,24 +17425,24 @@
   "t": "50d7de6e6b50b1fb"
  },
  "/cities/nanded/": {
-  "hash": "7ab483dcac7942dc",
+  "hash": "65d258c6459b9b17",
   "changed": "2026-12-16",
-  "t": "69dac4ac405df86a"
+  "t": "d3fdadc50b136372"
  },
  "/cities/phnompenh/": {
-  "hash": "e44ee14e4e0d477a",
+  "hash": "3a0c9eb39798a13c",
   "changed": "2026-12-16",
-  "t": "8495c985a3aa4939"
+  "t": "5cdd90e03486d343"
  },
  "/cities/quezoncity/": {
-  "hash": "a639e4eba7d97be5",
+  "hash": "0e4cf2e3dfb83439",
   "changed": "2026-12-16",
-  "t": "caeff365135d6556"
+  "t": "0ec5d4a5d0f58e80"
  },
  "/cities/singapore/": {
-  "hash": "71bf3d3bcfb35d8e",
+  "hash": "b297adb0dd986613",
   "changed": "2026-12-16",
-  "t": "5e8c18c0c646ff1b"
+  "t": "f7e7358bccbdd472"
  },
  "/cities/singapore/who-is-doing-what/": {
   "hash": "67d2cfd2f7def236",
@@ -17450,9 +17450,9 @@
   "t": "faee6c472aa0ed4c"
  },
  "/cities/surabaya/": {
-  "hash": "58ae9d6f4e2f47d9",
+  "hash": "50ea6ce9eca413d7",
   "changed": "2026-12-16",
-  "t": "5a19f51c20a0e692"
+  "t": "561046029861aaf4"
  },
  "/community-cooling-spaces/": {
   "hash": "955d3f28f8193953",
@@ -17550,9 +17550,9 @@
   "t": "7a229bfb5e4615bf"
  },
  "/factory-heat/": {
-  "hash": "262fe73e2693356c",
-  "changed": "2026-12-15",
-  "t": "857ca26e507919fa"
+  "hash": "6f53780a80648389",
+  "changed": "2026-12-16",
+  "t": "638fdfe2c773af73"
  },
  "/factory-heat/worksheet/": {
   "hash": "0b6d8f6faa6b8005",
@@ -17570,139 +17570,139 @@
   "t": "166c54e67ba6786a"
  },
  "/fund/": {
-  "hash": "b5afc78b2de8c7b5",
-  "changed": "2026-12-15",
-  "t": "b5dacea609751c32"
+  "hash": "2d24ca56a0111483",
+  "changed": "2026-12-16",
+  "t": "5032c03f2f75b680"
  },
  "/fund/banks-regulators/": {
   "hash": "a4d7f3b62830400d",
   "changed": "2026-12-14",
   "t": "4992af0c1a37f37c"
  },
- "/fund/climate-to-capital/": {
-  "hash": "68ef5df304064505",
-  "changed": "2026-12-15",
-  "t": "da52b52bfad5fe70"
+ "/fund/heat-finance-lab/": {
+  "hash": "c379b93affb3822a",
+  "changed": "2026-12-16",
+  "t": "1d4a68be222b32a4"
  },
- "/fund/climate-to-capital/cases/": {
-  "hash": "7b04aa3bc7ef8323",
-  "changed": "2026-12-15",
-  "t": "036c0f765dcba334"
+ "/fund/heat-finance-lab/cases/": {
+  "hash": "2681fad0ebce3599",
+  "changed": "2026-12-16",
+  "t": "7f8cbb84f4afa1d9"
  },
- "/fund/climate-to-capital/cases/factory/": {
-  "hash": "66e919bf2aedbcf9",
-  "changed": "2026-10-01",
-  "t": "7c460346c9bb01f5"
+ "/fund/heat-finance-lab/cases/factory/": {
+  "hash": "a6a4a8cf31bb6890",
+  "changed": "2026-12-16",
+  "t": "8a3781ba69a1907b"
  },
- "/fund/climate-to-capital/cases/housing/": {
-  "hash": "92727b4c39f5830f",
-  "changed": "2026-10-01",
-  "t": "98d1492a32d65d04"
+ "/fund/heat-finance-lab/cases/housing/": {
+  "hash": "796e76b4845c7cef",
+  "changed": "2026-12-16",
+  "t": "1c66c5163ebd5064"
  },
- "/fund/climate-to-capital/cases/market/": {
-  "hash": "cf5c1543dec84a20",
-  "changed": "2026-12-15",
-  "t": "ae00e869b3df94d4"
+ "/fund/heat-finance-lab/cases/market/": {
+  "hash": "b606daf2fc311ba8",
+  "changed": "2026-12-16",
+  "t": "d32a660e59904835"
  },
- "/fund/climate-to-capital/cases/school/": {
-  "hash": "6b39cb2bbcc6c77f",
-  "changed": "2026-10-01",
-  "t": "afc435adb836dca3"
+ "/fund/heat-finance-lab/cases/school/": {
+  "hash": "e2516498e2568754",
+  "changed": "2026-12-16",
+  "t": "311becab55950d70"
  },
- "/fund/climate-to-capital/cases/storage/": {
-  "hash": "6953f8d076726d32",
-  "changed": "2026-12-15",
-  "t": "a8c635d2a97ec534"
+ "/fund/heat-finance-lab/cases/storage/": {
+  "hash": "e634711a20efbf24",
+  "changed": "2026-12-16",
+  "t": "affbc6f0d1d7a548"
  },
- "/fund/climate-to-capital/cases/warning/": {
-  "hash": "d699ac9242abc44a",
-  "changed": "2026-10-01",
-  "t": "cc8e11088a078e29"
+ "/fund/heat-finance-lab/cases/warning/": {
+  "hash": "a224245aaeabe832",
+  "changed": "2026-12-16",
+  "t": "9fe666d2658690fb"
  },
- "/fund/climate-to-capital/downloads/": {
-  "hash": "0f2f9591d56d76a8",
-  "changed": "2026-10-01",
-  "t": "2a70e967a5a86e21"
+ "/fund/heat-finance-lab/downloads/": {
+  "hash": "50033c978c7767b6",
+  "changed": "2026-12-16",
+  "t": "9d65c24fe5ec38fb"
  },
- "/fund/climate-to-capital/facilitator/": {
-  "hash": "ff21f401b51943ef",
-  "changed": "2026-10-01",
-  "t": "43b5139626d04ac0"
+ "/fund/heat-finance-lab/facilitator/": {
+  "hash": "e31df7a66bbc2791",
+  "changed": "2026-12-16",
+  "t": "7bf9ef845618069c"
  },
- "/fund/climate-to-capital/methods/": {
-  "hash": "eb9b1ab915ebddca",
-  "changed": "2026-12-15",
-  "t": "2a7488986f361a59"
+ "/fund/heat-finance-lab/methods/": {
+  "hash": "01d22b01cd435437",
+  "changed": "2026-12-16",
+  "t": "0541002c10dd729e"
  },
- "/fund/climate-to-capital/weeks/": {
-  "hash": "160acfc6d3a71e6c",
-  "changed": "2026-10-01",
-  "t": "dc5b6c1c92d80557"
+ "/fund/heat-finance-lab/weeks/": {
+  "hash": "34b7268b243dd4f1",
+  "changed": "2026-12-16",
+  "t": "5c3843b3209b30e5"
  },
- "/fund/climate-to-capital/weeks/w01/": {
-  "hash": "ec70b01893bd6ded",
-  "changed": "2026-10-01",
-  "t": "1d332197d098b568"
+ "/fund/heat-finance-lab/weeks/w01/": {
+  "hash": "c3c9fe667cb3aaef",
+  "changed": "2026-12-16",
+  "t": "0e9e1ed50d30c4d1"
  },
- "/fund/climate-to-capital/weeks/w02/": {
-  "hash": "f1489e67159ace96",
-  "changed": "2026-10-01",
-  "t": "4e750b2561cd1759"
+ "/fund/heat-finance-lab/weeks/w02/": {
+  "hash": "2f7d38a8fd0c91e3",
+  "changed": "2026-12-16",
+  "t": "d9ba89429bafaef6"
  },
- "/fund/climate-to-capital/weeks/w03/": {
-  "hash": "1b4d7fbf4954ee29",
-  "changed": "2026-10-01",
-  "t": "01006d96c669fee6"
+ "/fund/heat-finance-lab/weeks/w03/": {
+  "hash": "a96cb582f482c7ab",
+  "changed": "2026-12-16",
+  "t": "b93f5b207e2b5cef"
  },
- "/fund/climate-to-capital/weeks/w04/": {
-  "hash": "1cbcc0fea713f5a3",
-  "changed": "2026-10-01",
-  "t": "e6c03c096afb491e"
+ "/fund/heat-finance-lab/weeks/w04/": {
+  "hash": "67c16bdef44c0fe8",
+  "changed": "2026-12-16",
+  "t": "f33a74c127be9650"
  },
- "/fund/climate-to-capital/weeks/w05/": {
-  "hash": "84fc766834d541b6",
-  "changed": "2026-10-01",
-  "t": "0f6d56ce2b3c80b2"
+ "/fund/heat-finance-lab/weeks/w05/": {
+  "hash": "6f82de838736c763",
+  "changed": "2026-12-16",
+  "t": "0975d5b9b9c2d362"
  },
- "/fund/climate-to-capital/weeks/w06/": {
-  "hash": "5ef5caca2e594ce7",
-  "changed": "2026-10-01",
-  "t": "611c224558bdc42e"
+ "/fund/heat-finance-lab/weeks/w06/": {
+  "hash": "e3f564eb1415da0c",
+  "changed": "2026-12-16",
+  "t": "db200bcd9bf6de21"
  },
- "/fund/climate-to-capital/weeks/w07/": {
-  "hash": "a51974c0dd8d29ae",
-  "changed": "2026-10-01",
-  "t": "3b746805e3bdf28f"
+ "/fund/heat-finance-lab/weeks/w07/": {
+  "hash": "84a033274e3a5fb3",
+  "changed": "2026-12-16",
+  "t": "f56ee78acc8f6d12"
  },
- "/fund/climate-to-capital/weeks/w08/": {
-  "hash": "72c1745eeb2763fe",
-  "changed": "2026-10-01",
-  "t": "5486736227462b52"
+ "/fund/heat-finance-lab/weeks/w08/": {
+  "hash": "60b3e3a968f3cf61",
+  "changed": "2026-12-16",
+  "t": "8cbaa0e25de70230"
  },
- "/fund/climate-to-capital/weeks/w09/": {
-  "hash": "219dfb3ce7b24063",
-  "changed": "2026-10-01",
-  "t": "f8ed4a83ad890dbf"
+ "/fund/heat-finance-lab/weeks/w09/": {
+  "hash": "d1add4d55b697446",
+  "changed": "2026-12-16",
+  "t": "7ea5309cb3687686"
  },
- "/fund/climate-to-capital/weeks/w10/": {
-  "hash": "a71db23bcceb6932",
-  "changed": "2026-10-01",
-  "t": "1987b394f4fd0a17"
+ "/fund/heat-finance-lab/weeks/w10/": {
+  "hash": "868ac53b24f9dfd2",
+  "changed": "2026-12-16",
+  "t": "74e7c5642dc7046b"
  },
- "/fund/climate-to-capital/weeks/w11/": {
-  "hash": "343f8823caab2cad",
-  "changed": "2026-10-01",
-  "t": "3fe685970f3df43a"
+ "/fund/heat-finance-lab/weeks/w11/": {
+  "hash": "797e7f4088320d47",
+  "changed": "2026-12-16",
+  "t": "5957ad87ca285e09"
  },
- "/fund/climate-to-capital/weeks/w12/": {
-  "hash": "5a06dbf547a85f1c",
-  "changed": "2026-10-01",
-  "t": "d17e1acada3eef69"
+ "/fund/heat-finance-lab/weeks/w12/": {
+  "hash": "f9459193a27cc56e",
+  "changed": "2026-12-16",
+  "t": "745315a90fec37d1"
  },
- "/fund/climate-to-capital/workspace/": {
-  "hash": "602417114ac8ea4e",
-  "changed": "2026-10-01",
-  "t": "bf4f95a5b2ec187c"
+ "/fund/heat-finance-lab/workspace/": {
+  "hash": "0d8cf0515665985f",
+  "changed": "2026-12-16",
+  "t": "f13506bc28cd87f7"
  },
  "/fund/private-capital/": {
   "hash": "3c4952b6dbaf6116",
@@ -17745,7 +17745,7 @@
   "t": "c00b7972f68c75a3"
  },
  "/heat-assembly/": {
-  "hash": "c47c75d0f755a541",
+  "hash": "c80a1bf73249ae30",
   "changed": "2026-12-13",
   "t": "bce5c774ef498f47"
  },
@@ -18783,7 +18783,7 @@
   "t": "a11e352dc5da2317"
  },
  "/heat-network/": {
-  "hash": "c957bef3ad4acb48",
+  "hash": "5c8f53570a9881ed",
   "changed": "2026-12-15",
   "t": "b2dd3a3ca060f7b2"
  },
@@ -19043,7 +19043,7 @@
   "t": "e23ab9ced124e33d"
  },
  "/live-through-a-heatwave/": {
-  "hash": "03e1f3918b7ac8f0",
+  "hash": "c0a9508c7d911093",
   "changed": "2026-12-13",
   "t": "3c93f17a0283637b"
  },
@@ -19618,9 +19618,9 @@
   "t": "654f5a11e15d0ff4"
  },
  "/market-heat/": {
-  "hash": "074a1b36b95ac2e5",
-  "changed": "2026-12-15",
-  "t": "db0b77b8fa47ab69"
+  "hash": "251d89876e86bb49",
+  "changed": "2026-12-16",
+  "t": "258c44007668916a"
  },
  "/market-heat/worksheet/": {
   "hash": "9c04ebba32f8c5e0",
@@ -19907,9 +19907,9 @@
   "t": "0c93da5dbabf1842"
  },
  "/paying-when-heat-strikes/insurance/": {
-  "hash": "456e4d81e701afd5",
-  "changed": "2026-12-15",
-  "t": "14f9866ade8af432"
+  "hash": "758aea1cda6f3a20",
+  "changed": "2026-12-16",
+  "t": "03868e8f749a62da"
  },
  "/paying-when-heat-strikes/insurance/city-records/": {
   "hash": "01f0dd1416d3b4c8",
@@ -19982,9 +19982,9 @@
   "t": "98ced2c838a01467"
  },
  "/plan/investment/review/": {
-  "hash": "2e8f89756e10452d",
-  "changed": "2026-12-15",
-  "t": "b530b002b64ae413"
+  "hash": "0c322d4c65b06bd5",
+  "changed": "2026-12-16",
+  "t": "8756a6ffa7bd6416"
  },
  "/plan/investment/sectors/": {
   "hash": "942ec7e068b2e3c5",
@@ -20662,7 +20662,7 @@
   "t": "ab4ed29cddc4a4ab"
  },
  "/signals/": {
-  "hash": "121a826461bbeb93",
+  "hash": "dcf4af534305a5b1",
   "changed": "2026-12-13",
   "t": "8fd4d345b5a59042"
  },
@@ -21517,9 +21517,9 @@
   "t": "59888237f9e3379d"
  },
  "/understand/food-and-agriculture/": {
-  "hash": "5d910d2e3979e872",
-  "changed": "2026-12-15",
-  "t": "f006fc67f0d23be5"
+  "hash": "a4024bd4b8acd8d2",
+  "changed": "2026-12-16",
+  "t": "2ae672e3228aa5be"
  },
  "/use-with-ai/": {
   "hash": "6a0b73611039878b",

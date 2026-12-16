@@ -1,0 +1,261 @@
+{
+  "format": "common-shade-heat-finance-lab",
+  "version": 1,
+  "id": "storage",
+  "mode": "fixture",
+  "title": "Solar-powered agricultural cold storage",
+  "caseId": "storage",
+  "currency": "INR",
+  "priceDate": "Constant illustrative prices",
+  "jurisdiction": "Fictional",
+  "boundary": "The cooperative's unlevered operating cash; the loan is shown beside it.",
+  "decision": "Can the cooperative's storage service carry a loan, and at what use?",
+  "entity": "coop",
+  "horizon": null,
+  "inputs": [
+    {
+      "id": "horizon",
+      "label": "Horizon",
+      "unit": "years",
+      "value": 5,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": "Five equal annual periods after year zero."
+    },
+    {
+      "id": "rate",
+      "label": "Discount rate (real)",
+      "unit": "per year",
+      "value": 0.08,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": "An illustrative real rate for the exercise, not a recommended hurdle."
+    },
+    {
+      "id": "capex",
+      "label": "Cold room, solar and batteries",
+      "unit": "INR at t0",
+      "value": 2000000,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "capacity",
+      "label": "Billable capacity",
+      "unit": "crate-days a year",
+      "value": 20000,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "util",
+      "label": "Utilisation",
+      "unit": "share",
+      "value": 0.65,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "price",
+      "label": "Price",
+      "unit": "INR per crate-day",
+      "value": 100,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "varCost",
+      "label": "Variable cost",
+      "unit": "INR per used crate-day",
+      "value": 30,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "fixed",
+      "label": "Fixed cash costs",
+      "unit": "INR a year",
+      "value": 310000,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "loan",
+      "label": "Loan",
+      "unit": "INR",
+      "value": 1200000,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "loanRate",
+      "label": "Illustrative fixed interest rate",
+      "unit": "per year",
+      "value": 0.1,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "loanTerm",
+      "label": "Repayment term",
+      "unit": "years",
+      "value": 4,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    },
+    {
+      "id": "equity",
+      "label": "Members' equity",
+      "unit": "INR",
+      "value": 800000,
+      "fictional": true,
+      "source": "Check the maths fixture (invented)",
+      "status": "fixture",
+      "owner": "",
+      "period": "",
+      "note": ""
+    }
+  ],
+  "items": [
+    {
+      "id": "build",
+      "label": "Cold room, solar and batteries",
+      "ledger": "coop",
+      "kind": "capex",
+      "f": [
+        "capex"
+      ],
+      "sign": -1,
+      "years": "t0",
+      "unit": ""
+    },
+    {
+      "id": "sales",
+      "label": "Storage sales",
+      "ledger": "coop",
+      "kind": "revenue",
+      "f": [
+        "capacity",
+        "util",
+        "price"
+      ],
+      "sign": 1,
+      "years": "ops",
+      "unit": ""
+    },
+    {
+      "id": "variable",
+      "label": "Variable costs",
+      "ledger": "coop",
+      "kind": "opex",
+      "f": [
+        "capacity",
+        "util",
+        "varCost"
+      ],
+      "sign": -1,
+      "years": "ops",
+      "unit": ""
+    },
+    {
+      "id": "fixedCost",
+      "label": "Fixed cash costs",
+      "ledger": "coop",
+      "kind": "opex",
+      "f": [
+        "fixed"
+      ],
+      "sign": -1,
+      "years": "ops",
+      "unit": ""
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "base",
+      "label": "65% utilisation",
+      "overrides": {},
+      "rationale": "",
+      "plausibility": "",
+      "actor": "",
+      "timing": "",
+      "response": "",
+      "residual": "",
+      "frozen": true
+    },
+    {
+      "id": "low",
+      "label": "40% utilisation",
+      "overrides": {
+        "util": 0.4
+      },
+      "rationale": "",
+      "plausibility": "",
+      "actor": "",
+      "timing": "",
+      "response": "",
+      "residual": "",
+      "frozen": true
+    }
+  ],
+  "actors": [],
+  "risks": [],
+  "indicators": [],
+  "ai": [],
+  "challenges": [],
+  "sources": [],
+  "uses": [],
+  "schedule": [],
+  "time": [],
+  "memo": {},
+  "revisions": [],
+  "appendix": [],
+  "debt": {
+    "principal": "loan",
+    "rate": "loanRate",
+    "term": "loanTerm",
+    "method": "equal-principal"
+  }
+}

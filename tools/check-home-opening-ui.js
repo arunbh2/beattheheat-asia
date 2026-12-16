@@ -157,9 +157,13 @@ const quiet = ctx => ctx.addInitScript(() => { try { sessionStorage.setItem("bth
     ok(cols[0] < cols[2] && cols[1] / (cols[1] + cols[3]) > 0.5 && cols[1] / (cols[1] + cols[3]) < 0.62, `the decisions and the tools are not side by side at about 56/44 (${cols.map(Math.round).join(", ")})`);
     await ctx.close(); }
   // the course's own address stays on the homepage (it is not forwarded to /story/) and lands on the feature
+  { const { ctx, p } = await page(390, 844); await p.goto(BASE + "/#heat-finance-lab", { waitUntil: "load" }); await p.waitForTimeout(600);
+    const at = await p.evaluate(() => [location.pathname, Math.round(document.getElementById("heat-finance-lab").getBoundingClientRect().top)]);
+    ok(at[0] === "/" && at[1] > -10 && at[1] < 400, `/#heat-finance-lab lands at ${at.join(" ")}, not on the homepage feature`);
+    await ctx.close(); }
   { const { ctx, p } = await page(390, 844); await p.goto(BASE + "/#climate-to-capital", { waitUntil: "load" }); await p.waitForTimeout(600);
-    const at = await p.evaluate(() => [location.pathname, Math.round(document.getElementById("climate-to-capital").getBoundingClientRect().top)]);
-    ok(at[0] === "/" && at[1] > -10 && at[1] < 400, `/#climate-to-capital lands at ${at.join(" ")}, not on the homepage feature`);
+    const at = await p.evaluate(() => [location.pathname, Math.round(document.getElementById("heat-finance-lab").getBoundingClientRect().top)]);
+    ok(at[0] === "/" && at[1] > -10 && at[1] < 400, `the earlier /#climate-to-capital lands at ${at.join(" ")}, not on the Heat Finance Lab`);
     await ctx.close(); }
 
   // 8. nothing heavy on a normal visit: a fresh visit, counting only what the homepage itself asks for

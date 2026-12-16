@@ -143,10 +143,10 @@ module.exports = function buildHome() {
   const decide = `<div class="hp-inv"><ul class="hp-dec">${T.DO.decide.map(([id, u, t, p]) => `<li><h3>${a(u, esc(t) + arrow, "hp-arrow", "do-" + id)}</h3><p>${esc(p)}</p>${u === L.go[0] ? `<small>${esc(L.note)}</small>` : ""}</li>`).join("")}</ul>
 <div class="hp-inv__more"><details class="hp-inv__tasks" data-hp-open><summary>${esc(L.more)}</summary><ul>${caps.map(([u, t]) => `<li>${a(u, `<span>${esc(t)}</span>`, "", "do-invest-task")}</li>`).join("")}</ul></details>${school}</div></div>`;
   // the course: its case count from its own list, its status line in its own words
-  const CT = require("./climate-to-capital-text.js"), CC = T.DO.c2c, WORD = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"];
-  if (!CT.ORDER.includes("market")) throw new Error("build-home: Climate to Capital has no market case for DO.c2c.market");
-  const c2c = `<section class="hp-c2c" id="${CC.id}" aria-labelledby="hp-c2c-h"><h3 class="hp-k" id="hp-c2c-h">${esc(CC.k)}</h3><p class="hp-c2c__q">${esc(CC.q)}</p>
-<div><p>${esc(CC.p(WORD[CT.ORDER.length] || CT.ORDER.length))}</p><p>${a(CC.go[0], esc(CC.go[1]) + arrow, "hp-arrow", "do-capital")} ${a(CC.market[0], esc(CC.market[1]), "", "do-market")}</p><p class="hp-c2c__s">${esc(CT.PAGE.pilot)}</p></div></section>`;
+  const CT = require("./heat-finance-lab-text.js"), CC = T.DO.c2c, WORD = ["no", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"];
+  if (!CT.ORDER.includes("market")) throw new Error("build-home: the Heat Finance Lab has no market case for DO.c2c.market");
+  const c2c = `<section class="hp-c2c" id="${CC.id}" aria-labelledby="hp-c2c-h"><span id="${CC.was}"></span><h3 class="hp-k" id="hp-c2c-h">${esc(CC.k)}</h3><p class="hp-c2c__q">${esc(CC.q)}</p>
+<div><p>${esc(CC.p(WORD[CT.ORDER.length] || CT.ORDER.length))}</p><p>${a(CC.go[0], esc(CC.go[1]) + arrow, "hp-arrow", "do-capital")} ${a(CC.market[0], esc(CC.market[1]) + arrow, "", "do-market")}</p><p class="hp-c2c__s">${esc(CT.PAGE.pilot)}</p></div></section>`;
   const routes = T.DO.routes({ solutions: n(C.solutions), heatTools: n(C.heatTools) });
   const doBand = `<section class="hp-band" id="do" aria-labelledby="do-h"><div class="hp-in">${head("do", T.DO)}
 ${decide}
@@ -225,7 +225,7 @@ ${goRow}
       distribution: [{ "@type": "DataDownload", encodingFormat: "text/plain", contentUrl: `${SITE}/llms-full.txt` }, { "@type": "DataDownload", encodingFormat: "text/csv", contentUrl: `${SITE}/evidence-map/studies.csv` }] }];
 
   // the homepage's ids: anything else in the address belonged to the old single-page homepage and now lives at /story/
-  const IDS = ["main", "scale", "sectors", "do", "climate-to-capital", "evidence", "day"];
+  const IDS = ["main", "scale", "sectors", "do", "heat-finance-lab", "climate-to-capital", "evidence", "day"];
   // the saved-work question, written once in tools/home-my.js and inlined as text, so the check runs the same code
   const MYW = require("./home-my.js").work.toString().replace(/\n\s*/g, "");
   const GC = (D.SITE_ANALYTICS || {}).goatcounter || "";

@@ -698,8 +698,8 @@ require("./build-national-scaffold.js").page({ page, write });
 require("./build-heat-investment.js").page({ page, write });
 // ---- What to check on the ground. The field check tool (tools/build-field-check.js); its blocks on other pages run at the end of build-static.js ----
 require("./build-field-check.js").page({ page, write });
-// ---- Climate to Capital: a learning course on financing climate projects (tools/build-climate-to-capital.js) ----
-require("./build-climate-to-capital.js").page({ page, write });
+// ---- The Heat Finance Lab: a learning course on financing climate projects (tools/build-heat-finance-lab.js) ----
+require("./build-heat-finance-lab.js").page({ page, write });
 // ---- India's heat, district by district: the atlas pages for the country and each state (tools/build-atlas-india.js) ----
 require("./build-atlas-india.js").page({ page, write });
 // ---- The Institutional Lenses on money: public finance, banks and regulators, private capital (tools/build-fund-lenses.js) ----
@@ -779,10 +779,10 @@ function searchIndex() {
     add(HI.BASE, HI.OPEN.title, HI.OPEN.lede, "Pages", 3.25, "heat investment assessment appraisal investment note " + HI.CAPS.flatMap(c => c.aliases).join(" "));
     HI.ROUTES.filter(r => byKey[r.key]).forEach(r => add(r.path, r.title, byKey[r.key].question + " " + byKey[r.key].output, "Pages", 3, byKey[r.key].aliases.join(" ")));
     add(HI.BASE + "review/", HI.REVIEW.h1, HI.REVIEW.intro, "Pages", 3, HI.REVIEW.aliases.join(" ")); }
-  // the field check and the Climate to Capital course, found by the words the homepage and readers use for them (Phase 5A.1);
+  // the field check and the Heat Finance Lab, found by the words the homepage and readers use for them (Phase 5A.1);
   // title and description are each page's own
   [["plan/field-check", "field visit field sheet site visit ground check what to check on the ground printable sheet questions to check locally"],
-   ["fund/climate-to-capital", "climate finance course climate to capital learning course training project finance municipal market case"]].forEach(([slug, kw]) => {
+   ["fund/heat-finance-lab", "heat finance lab heat finance financing heat resilience climate finance adaptation finance project finance climate investment financial modelling investment readiness blended finance catalytic capital project economics financial appraisal investment memorandum cash flow npv irr dscr climate finance course learning training municipal market case climate to capital"]].forEach(([slug, kw]) => {
     const f = path.join(ROOT, slug, "index.html"), s = fs.existsSync(f) ? fs.readFileSync(f, "utf8") : "";
     if (s) add(`/${slug}/`, (s.match(/<title>([\s\S]*?)<\/title>/) || [, ""])[1].replace(/\s*[·|]\s*Common Shade\s*$/, "").replace(/&amp;/g, "&").trim(),
       (s.match(/name="description" content="([^"]*)"/) || [, ""])[1].replace(/&amp;/g, "&").replace(/&quot;/g, '"'), "Pages", 3, kw); });
