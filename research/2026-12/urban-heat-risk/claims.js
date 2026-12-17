@@ -171,12 +171,12 @@ const LINES = [
     text: "A news report says Ludhiana's municipal corporation will get Rs 5 crore from the ministry for cool and green roofs, hydration points, public toilets and weather monitoring.",
     place: "Ludhiana", period: "reported 23 June 2026", units: "INR", locator: "news text", limit: "A news report of an expected amount, not a sanction order or a release.", dest: ["/fund/public-finance/"] }, ["Rs 5 crore", "Ludhiana"]),
   // ---- Stream B: the ranking ----
-  L("r-edition", "B", "uhr-ambest-2026", "observation", { entity: "AM Best",
-    text: "AM Best's 2026 World's 50 Largest Reinsurers ranks groups in two lists that are not comparable: reinsurance revenue for groups reporting under IFRS 17 and gross premiums written for the rest.",
-    period: "financial year 2025", locator: "news release", limit: "The full table is a subscriber report; only the groups named in open releases are screened here.", dest: ["/paying-when-heat-strikes/insurance/"] }, ["50 Largest Reinsurers", "IFRS 17"]),
+  L("r-edition", "B", "uhr-ij-ambest", "observation", { entity: "AM Best",
+    text: "As Insurance Journal reports it, AM Best's 2026 World's 50 Largest Reinsurers sets out two lists that are not comparable: groups reporting reinsurance revenue under IFRS 17, and the rest by gross premiums written.",
+    period: "financial year 2025", locator: "article text", limit: "Trade press reporting AM Best's report; AM Best's own release opened but its text was not read by the source check, and the full table is a subscriber report. Only the groups named in open reporting are screened here.", dest: ["/paying-when-heat-strikes/insurance/"] }, ["50 Largest Global Reinsurers", "non-IFRS 17"]),
   L("r-named", "B", "uhr-ij-ambest", "observation", { entity: "AM Best",
-    text: "Open reporting names Munich Re, Swiss Re, Hannover Re and SCOR as the first four IFRS 17 groups, and Lloyd's, Berkshire Hathaway, RGA and Everest as the first four of the other list.",
-    period: "financial year 2025", locator: "article text", limit: "Order is AM Best's size order, not a judgment of heat work; Common Shade does not rank groups.", dest: ["/paying-when-heat-strikes/insurance/"] }, ["Hannover Re", "Berkshire Hathaway", "Everest"]),
+    text: "Open reporting names the first five of each list: Munich Re, Swiss Re, Hannover Re, SCOR and China Re among IFRS 17 reporters, and Lloyd's, Berkshire Hathaway, RGA, Everest and RenaissanceRe among the rest.",
+    period: "financial year 2025", locator: "article text", limit: "Order is AM Best's size order, not a judgment of heat work; Common Shade does not rank groups.", dest: ["/paying-when-heat-strikes/insurance/"] }, ["Hannover Re", "Berkshire Hathaway", "Everest", "China Re", "RenaissanceRe"]),
   // ---- Stream B: SEWA by policy year ----
   L("s-2023", "B", "hi-a-cgap-sewa", "delivery", { entity: "SEWA, ICICI Lombard, Zurich Re",
     text: "2023 policy: ICICI Lombard underwrote and Zurich Re reinsured cover for 21,000 women in five Gujarat districts, paying after three consecutive hot days, with a sum insured of INR 7,600 and a premium of USD 12.14 a member paid from a grant; it did not pay out in 2023.",

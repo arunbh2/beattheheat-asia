@@ -125,8 +125,7 @@
   "tier": 2,
   "url": "https://news.ambest.com/newscontent.aspx?refnum=276468",
   "expect": [
-   "50 Largest Reinsurers",
-   "IFRS 17"
+   "50 Largest Reinsurers"
   ],
   "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox."
  },
@@ -142,9 +141,13 @@
   "url": "https://www.insurancejournal.com/magazines/mag-features/2026/09/07/883948.htm",
   "expect": [
    "IFRS",
+   "50 Largest Global Reinsurers",
+   "non-IFRS 17",
    "Hannover Re",
    "Berkshire Hathaway",
-   "Everest"
+   "Everest",
+   "China Re",
+   "RenaissanceRe"
   ],
   "note": "Staged to check that the document opens and holds these terms before the site uses it. Not published from the inbox.",
   "archive": "https://web.archive.org/web/20260908133632/https://www.insurancejournal.com/magazines/mag-features/2026/09/07/883948.htm"
