@@ -49,14 +49,17 @@
    "Rs 5 crore": true
   },
   "https://news.ambest.com/newscontent.aspx?refnum=276468": {
-   "50 Largest Reinsurers": false,
-   "IFRS 17": false
+   "50 Largest Reinsurers": false
   },
   "https://www.insurancejournal.com/magazines/mag-features/2026/09/07/883948.htm": {
    "IFRS": true,
+   "50 Largest Global Reinsurers": true,
+   "non-IFRS 17": true,
    "Hannover Re": true,
    "Berkshire Hathaway": true,
-   "Everest": true
+   "Everest": true,
+   "China Re": true,
+   "RenaissanceRe": true
   },
   "https://www.swissre.com/our-business/public-sector-solutions/insights/parametric-structure-for-sewa-in-south-east-asia.html": {
    "reanalysis data set": true,
