@@ -1,0 +1,303 @@
+[
+  {
+    "type": "source",
+    "id": "tx-undrr-mh0501",
+    "title": "Hazard Information Profile MH0501: Heatwave",
+    "publisher": "UNDRR and ISC",
+    "year": 2025,
+    "kind": "Hazard definition (web page)",
+    "family": "hazard",
+    "url": "https://www.undrr.org/understanding-disaster-risk/terminology/hips/mh0501",
+    "expect": [
+      "subtle onset and cessation",
+      "a duration of at least two to three days",
+      "discernible impact on human activities",
+      "urban heat island"
+    ],
+    "note": "Staged for the Common Shade heat vocabulary (Phase 6.0): a definition or usage the vocabulary records."
+  },
+  {
+    "type": "source",
+    "id": "tx-pw-mh0501",
+    "title": "Hazard Information Profile MH0501: Heatwave (PreventionWeb copy)",
+    "publisher": "UNDRR via PreventionWeb",
+    "year": 2025,
+    "kind": "Hazard definition (web page)",
+    "family": "hazard",
+    "url": "https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0501",
+    "expect": [
+      "subtle onset and cessation",
+      "a duration of at least two to three days",
+      "discernible impact on human activities",
+      "urban heat island"
+    ],
+    "note": "Staged for the Common Shade heat vocabulary (Phase 6.0): a definition or usage the vocabulary records."
+  },
+  {
+    "type": "source",
+    "id": "tx-ipcc-ar6-wg2-gloss",
+    "title": "Annex II: Glossary, Climate Change 2022: Impacts, Adaptation and Vulnerability",
+    "publisher": "IPCC Working Group II",
+    "year": 2022,
+    "kind": "Glossary (PDF)",
+    "family": "hazard",
+    "url": "https://www.ipcc.ch/report/ar6/wg2/downloads/report/IPCC_AR6_WGII_Annex-II.pdf",
+    "expect": [
+      "The presence of people",
+      "The propensity or predisposition to be adversely affected",
+      "The potential for adverse consequences",
+      "Maladaptation",
+      "Residual risk",
+      "Urban heat island",
+      "Early warning system"
+    ],
+    "note": "Staged for the Common Shade heat vocabulary (Phase 6.0): a definition or usage the vocabulary records."
+  },
+  {
+    "type": "source",
+    "id": "tx-wmo-1310",
+    "title": "Guidelines on the Definition and Characterization of Extreme Weather and Climate Events (WMO-No. 1310)",
+    "publisher": "World Meteorological Organization",
+    "year": 2023,
+    "kind": "Guidelines (PDF)",
+    "family": "hazard",
+    "url": "https://digitallibrary.un.org/record/4012890/files/Guidelines.pdf",
+    "expect": [
+      "WMO-No. 1310",
+      "heatwave",
+      "extreme event"
+    ],
+    "note": "Staged for the Common Shade heat vocabulary (Phase 6.0): a definition or usage the vocabulary records."
+  },
+  {
+    "type": "source",
+    "id": "tx-iso-7243",
+    "title": "ISO 7243:2017 Ergonomics of the thermal environment: assessment of heat stress using the WBGT index",
+    "publisher": "International Organization for Standardization",
+    "year": 2017,
+    "kind": "Standard (public abstract)",
+    "family": "measure",
+    "url": "https://www.iso.org/standard/67188.html",
+    "expect": [
+      "ISO 7243:2017",
+      "WBGT",
+      "heat stress"
+    ],
+    "note": "Staged for the Common Shade heat vocabulary (Phase 6.0): a definition or usage the vocabulary records."
+  },
+  {
+    "type": "source",
+    "id": "ew-ilo-2024",
+    "title": "Heat at work: Implications for safety and health",
+    "publisher": "International Labour Organization",
+    "year": 2024,
+    "kind": "Report (PDF)",
+    "family": "measure",
+    "url": "https://www.ilo.org/sites/default/files/2024-07/ILO_OSH_Heatstress-R16.pdf",
+    "expect": [
+      "heat stress",
+      "heat strain",
+      "wet bulb globe temperature",
+      "informal economy"
+    ],
+    "note": "Staged earlier in 2026-12-esg-workplace at the same address; restaged to check the vocabulary's terms."
+  },
+  {
+    "type": "source",
+    "id": "tx-ghhin-hap-assess",
+    "title": "An Assessment of Heat Action Plans: Global standards, good practices and partnerships",
+    "publisher": "ClimaHealth (on the GHHIN library)",
+    "year": 2025,
+    "kind": "Report (PDF)",
+    "family": "measure",
+    "url": "https://heathealth.info/wp-content/uploads/Assessment-of-Heat-Action-Plans-3.pdf",
+    "expect": [
+      "Global standards, good practices and partnerships",
+      "Decision Support Package",
+      "metrics-based evaluation",
+      "vulnerability assessments"
+    ],
+    "note": "A lead the kit names. Its plan scores are not used: Common Shade does not rank plans."
+  },
+  {
+    "type": "source",
+    "id": "tx-ah-what-is-aa",
+    "title": "What Is Anticipatory Action?",
+    "publisher": "Anticipation Hub",
+    "year": 2026,
+    "kind": "Explainer (web page)",
+    "family": "humanitarian",
+    "url": "https://www.anticipation-hub.org/about/what-is-anticipatory-action",
+    "expect": [
+      "acting ahead of a predicted hazardous event",
+      "is based on forecasts or predictive analyses",
+      "threshold levels that are used to release the funds",
+      "core components are pre-agreed by stakeholders",
+      "should not be seen as a substitute"
+    ],
+    "note": "Staged for the Common Shade heat vocabulary (Phase 6.0): a definition or usage the vocabulary records."
+  },
+  {
+    "type": "source",
+    "id": "tx-mdb-adapt-method",
+    "title": "Joint Methodology for Tracking Climate Change Adaptation Finance (extract of the 2021 Joint Report on MDBs' Climate Finance)",
+    "publisher": "Multilateral development banks (ADB copy)",
+    "year": 2023,
+    "kind": "Methodology (PDF)",
+    "family": "finance",
+    "url": "https://www.adb.org/sites/default/files/institutional-document/913431/mdbs-joint-tracking-climate-change-adaptation-finance.pdf",
+    "expect": [
+      "context of vulnerability to climate change",
+      "explicit statement of intent",
+      "clear and direct link",
+      "incremental approach",
+      "proportional approach"
+    ],
+    "note": "Staged for the Common Shade heat vocabulary (Phase 6.0): a definition or usage the vocabulary records."
+  },
+  {
+    "type": "source",
+    "id": "tx-cbi-resilience-2024",
+    "title": "Climate Bonds Resilience Taxonomy Methodology",
+    "publisher": "Climate Bonds Initiative",
+    "year": 2024,
+    "kind": "Methodology (PDF)",
+    "family": "finance",
+    "url": "https://www.climatebonds.net/files/documents/publications/Climate-Bonds_Resilience-Methodology_2024.pdf",
+    "expect": [
+      "interim screening criteria",
+      "Adapting measure",
+      "enabling measure",
+      "maladaptation",
+      "maintain their essential function"
+    ],
+    "note": "Staged for the Common Shade heat vocabulary (Phase 6.0): a definition or usage the vocabulary records."
+  },
+  {
+    "type": "source",
+    "id": "tx-w3c-skos",
+    "title": "SKOS Simple Knowledge Organization System Reference",
+    "publisher": "W3C",
+    "year": 2009,
+    "kind": "Specification (web page)",
+    "family": "interop",
+    "url": "https://www.w3.org/TR/skos-reference/",
+    "expect": [
+      "skos:exactMatch",
+      "skos:closeMatch",
+      "skos:broadMatch",
+      "skos:related",
+      "skos:prefLabel",
+      "transitive",
+      "symmetric"
+    ],
+    "note": "Staged for the Common Shade heat vocabulary (Phase 6.0): a definition or usage the vocabulary records."
+  },
+  {
+    "type": "source",
+    "id": "tx-w3c-jsonld11",
+    "title": "JSON-LD 1.1",
+    "publisher": "W3C",
+    "year": 2020,
+    "kind": "Specification (web page)",
+    "family": "interop",
+    "url": "https://www.w3.org/TR/json-ld11/",
+    "expect": [
+      "JSON-LD is a lightweight syntax to serialize Linked Data in JSON",
+      "@context"
+    ],
+    "note": "Staged for the Common Shade heat vocabulary (Phase 6.0): a definition or usage the vocabulary records."
+  },
+  {
+    "type": "source",
+    "id": "tx-w3c-provo",
+    "title": "PROV-O: The PROV Ontology",
+    "publisher": "W3C",
+    "year": 2013,
+    "kind": "Specification (web page)",
+    "family": "interop",
+    "url": "https://www.w3.org/TR/prov-o/",
+    "expect": [
+      "A derivation is a transformation of one entity into another",
+      "with some fixed aspects",
+      "prov:wasDerivedFrom"
+    ],
+    "note": "Staged for the Common Shade heat vocabulary (Phase 6.0): a definition or usage the vocabulary records."
+  },
+  {
+    "type": "source",
+    "id": "tx-dcmi-terms",
+    "title": "DCMI Metadata Terms",
+    "publisher": "Dublin Core Metadata Initiative",
+    "year": 2020,
+    "kind": "Specification (web page)",
+    "family": "interop",
+    "url": "https://www.dublincore.org/specifications/dublin-core/dcmi-terms/",
+    "expect": [
+      "DCMI Metadata Terms",
+      "A related resource from which the described resource is derived"
+    ],
+    "note": "Staged for the Common Shade heat vocabulary (Phase 6.0): a definition or usage the vocabulary records."
+  },
+  {
+    "type": "source",
+    "id": "tx-json-schema-2020-12",
+    "title": "JSON Schema: A Media Type for Describing JSON Documents (draft 2020-12)",
+    "publisher": "JSON Schema",
+    "year": 2022,
+    "kind": "Specification (web page)",
+    "family": "interop",
+    "url": "https://json-schema.org/draft/2020-12/json-schema-core",
+    "expect": [
+      "A Media Type for Describing JSON Documents",
+      "$defs",
+      "$schema"
+    ],
+    "note": "Staged for the Common Shade heat vocabulary (Phase 6.0): a definition or usage the vocabulary records."
+  },
+  {
+    "type": "source",
+    "id": "ch-mh-plan",
+    "title": "Maharashtra State Heat Action Plan 2024 (Marathi)",
+    "publisher": "Government of Maharashtra",
+    "year": 2024,
+    "kind": "Government plan (PDF, Marathi)",
+    "family": "language",
+    "url": "https://cdnbbsr.s3waas.gov.in/s36143cc48107351648de16d8367dc5db4/uploads/2025/03/20250313742462885.pdf",
+    "expect": [
+      "उष्णतेची लाट",
+      "तीव्र उष्णतेची लाट",
+      "4.5°C ते 6.4°C"
+    ],
+    "note": "Staged earlier in 2026-11-city-heat at the same address; restaged to check the Marathi terms the vocabulary records."
+  },
+  {
+    "type": "source",
+    "id": "tx-imd-dos-hindi",
+    "title": "Heat wave: Dos and Don'ts (Hindi)",
+    "publisher": "India Meteorological Department (Agromet)",
+    "year": 2024,
+    "kind": "Advisory (PDF, Hindi)",
+    "family": "language",
+    "url": "https://imdagrimet.gov.in/Files/Dos_Donts/Dos_Donts_Hindi/Dos_Donts_HeatWave_Hindi.pdf",
+    "expect": [
+      "लू"
+    ],
+    "note": "A probe for the Hindi word IMD prints for a heat wave; Hindi PDFs set in older fonts may not extract, in which case nothing is recorded."
+  },
+  {
+    "type": "source",
+    "id": "tx-bd-ds-bn-heat",
+    "title": "দেশের বিভিন্ন স্থানে মৃদু তাপপ্রবাহ অব্যাহত থাকতে পারে",
+    "publisher": "The Daily Star (Bangla), reporting the Bangladesh Meteorological Department",
+    "year": 2026,
+    "kind": "News report (Bangla)",
+    "family": "language",
+    "url": "https://bangla.thedailystar.net/news/bangladesh/news-3930031",
+    "expect": [
+      "মৃদু তাপপ্রবাহ",
+      "আবহাওয়া অধিদপ্তর"
+    ],
+    "note": "A contextual reference for the Bangla word in use; it reports the meteorological department's wording and is not the department's own text."
+  }
+]
