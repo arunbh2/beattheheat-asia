@@ -1,607 +1,608 @@
 {
- "updated": "2026-12-17T06:11:09.820Z",
+ "updated": "2026-12-17T13:30:40.096Z",
  "days": 120,
- "source": "OpenAlex",
+ "source": "Europe PMC",
  "items": [
   {
-   "title": "Physiological strain and hydration responses to occupational heat exposure among male brick molders in eastern India",
-   "journal": "Journal of Occupational and Environmental Hygiene",
+   "title": "Extreme heat and health: addressing blind spots through a social equity lens.",
+   "journal": "The Lancet. Planetary health",
+   "date": "",
+   "doi": "10.1016/j.lanplh.2026.101575",
+   "pmid": "43198581",
+   "preprint": false,
+   "url": "https://doi.org/10.1016/j.lanplh.2026.101575",
+   "firstAuthor": "Baumgart N",
+   "issue": "2027-12-14"
+  },
+  {
+   "title": "Prenatal heatwave exposure and child wasting in rural Andhra Pradesh, India: evidence from NFHS-4 and ERA5-land data.",
+   "journal": "International journal of biometeorology",
+   "date": "2026-12-16",
+   "doi": "10.1007/s00484-026-03404-0",
+   "pmid": "43197249",
+   "preprint": false,
+   "url": "https://doi.org/10.1007/s00484-026-03404-0",
+   "firstAuthor": "Nisha"
+  },
+  {
+   "title": "Physiological strain and hydration responses to occupational heat exposure among male brick molders in eastern India.",
+   "journal": "Journal of occupational and environmental hygiene",
    "date": "2026-12-15",
    "doi": "10.1080/15459624.2026.2763468",
-   "pmid": "",
+   "pmid": "43191891",
    "preprint": false,
    "url": "https://doi.org/10.1080/15459624.2026.2763468",
-   "firstAuthor": "A.R.S. Badari Nath"
+   "firstAuthor": "Nath A"
   },
   {
-   "title": "Spatiotemporal dynamics of heatwaves, dangerous humid heat, and population exposure in Southeast Asia (1990–2025)",
-   "journal": "Scientific Reports",
-   "date": "2026-12-15",
-   "doi": "10.1038/s41598-026-84516-w",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.1038/s41598-026-84516-w",
-   "firstAuthor": "Ming Han Lim"
-  },
-  {
-   "title": "Suspected Critical Illness-Related Corticosteroid Insufficiency Complicating Severe Heat Stroke With Delayed Unexplained Hypothermia: A Case Report",
-   "journal": "American Journal of Case Reports",
-   "date": "2026-12-15",
-   "doi": "10.12659/ajcr.954774",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.12659/ajcr.954774",
-   "firstAuthor": "Aiko Tokushige"
-  },
-  {
-   "title": "Measuring Mental Health Awareness Through the Preparedness for Urban Heatwave: A Qualitative Comparative Analysis Approach",
-   "journal": "Cambridge Prisms Global Mental Health",
-   "date": "2026-12-15",
-   "doi": "10.1017/gmh.2026.10385",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.1017/gmh.2026.10385",
-   "firstAuthor": "Md. Mazaharul Hider Joy"
-  },
-  {
-   "title": "Machine Learning-Based Clustering and Spatiotemporal Analysis of Daytime, Nighttime, and Compound Heatwaves over Madhya Pradesh from Observations and CMIP6 Projections",
-   "journal": "Earth Systems and Environment",
+   "title": "Depth, Taxon, Heat Stress, and Habitat Heterogeneity Together Shape Coral Bleaching.",
+   "journal": "Ecology and evolution",
    "date": "2026-12-14",
-   "doi": "10.1007/s41748-026-01614-5",
-   "pmid": "",
+   "doi": "10.1002/ece3.74642",
+   "pmid": "43189802",
    "preprint": false,
-   "url": "https://doi.org/10.1007/s41748-026-01614-5",
-   "firstAuthor": "Joitree Mukherjee"
+   "url": "https://doi.org/10.1002/ece3.74642",
+   "firstAuthor": "MacDonald C"
   },
   {
-   "title": "Weaker Shamal winds and moister calm spells drove a tenfold rise in marine heatwaves in the world’s hottest sea",
-   "journal": "Preprint",
+   "title": "A city-level predictive model for heat-induced death risk using cumulative heat stress measures and geographic disease mapping.",
+   "journal": "International journal of environmental health research",
    "date": "2026-12-14",
-   "doi": "10.5194/egusphere-2026-7680",
-   "pmid": "",
-   "preprint": true,
-   "url": "https://doi.org/10.5194/egusphere-2026-7680",
-   "firstAuthor": "Zouhair Lachkar"
+   "doi": "10.1080/09603123.2026.2777924",
+   "pmid": "43187972",
+   "preprint": false,
+   "url": "https://doi.org/10.1080/09603123.2026.2777924",
+   "firstAuthor": "Wekalao J"
   },
   {
-   "title": "Chemical drivers and climate penalty of compound heatwave-surface ozone extremes in Europe",
-   "journal": "ESS Open Archive",
+   "title": "Road traffic deaths in relation to ambient temperature and urban heat: an exploratory longitudinal ecological study in Kolkata, India.",
+   "journal": "Journal of injury & violence research",
    "date": "2026-12-14",
-   "doi": "10.22541/essoar.15013952/v1",
-   "pmid": "",
-   "preprint": true,
-   "url": "https://doi.org/10.22541/essoar.15013952/v1",
-   "firstAuthor": "Gopalakrishna Pillai Gopikrishnan"
-  },
-  {
-   "title": "The Spatial Differential Correlation Between Urban Form and Somatosensory Heat Stress in Nanjing",
-   "journal": "Sustainability",
-   "date": "2026-12-14",
-   "doi": "10.3390/su182412801",
-   "pmid": "",
+   "doi": "",
+   "pmid": "43182658",
    "preprint": false,
-   "url": "https://doi.org/10.3390/su182412801",
-   "firstAuthor": "Hongjun Sui"
+   "url": "https://europepmc.org/article/MED/43182658",
+   "firstAuthor": "Roy S."
   },
   {
-   "title": "Moving without cooling: residential mobility and persistent heat exposure in Vienna",
-   "journal": "Ecological Economics",
-   "date": "2026-12-14",
-   "doi": "10.1016/j.ecolecon.2026.109353",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.1016/j.ecolecon.2026.109353",
-   "firstAuthor": "Michael Friesenecker"
-  },
-  {
-   "title": "The March 2026 North American heat wave was magnified by an unusual early-season atmospheric resonance event",
-   "journal": "Proceedings of the National Academy of Sciences",
-   "date": "2026-12-14",
-   "doi": "10.1073/pnas.2629360123",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.1073/pnas.2629360123",
-   "firstAuthor": "Xueke Li"
-  },
-  {
-   "title": "Non-renewable groundwater depletion triggers abrupt heatwave rebounds across global breadbaskets",
-   "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-   "date": "2026-12-13",
-   "doi": "10.5281/zenodo.25156758",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.5281/zenodo.25156758",
-   "firstAuthor": "Yuntong Li"
-  },
-  {
-   "title": "Heat exposure and adverse pregnancy outcomes: Evidence from humans and other viviparous species",
-   "journal": "One Health",
-   "date": "2026-12-12",
-   "doi": "10.1016/j.onehlt.2026.101691",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.1016/j.onehlt.2026.101691",
-   "firstAuthor": "Sofia Samoylova"
-  },
-  {
-   "title": "WRF cumulus schemes in four monsoon-season heatwaves over Bangladesh: configuration and analysis code",
-   "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-   "date": "2026-12-12",
-   "doi": "10.5281/zenodo.25120897",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.5281/zenodo.25120897",
-   "firstAuthor": "Rabiul Awal"
-  },
-  {
-   "title": "Heat stress drives contrasting redox shifts in temperate and tropical Drosophila melanogaster embryos",
-   "journal": "Journal of Experimental Biology",
+   "title": "Heat stress drives contrasting redox shifts in temperate and tropical Drosophila melanogaster embryos.",
+   "journal": "The Journal of experimental biology",
    "date": "2026-12-11",
    "doi": "10.1242/jeb.252622",
-   "pmid": "",
+   "pmid": "43055103",
    "preprint": false,
    "url": "https://doi.org/10.1242/jeb.252622",
-   "firstAuthor": "Thomas S. O’Leary"
+   "firstAuthor": "O'Leary TS"
   },
   {
-   "title": "Marine heatwaves and cold spells in southern Indonesian waters: impacts on chlorophyll- a, dissolved oxygen and coral reefs",
-   "journal": "Journal of Southern Hemisphere Earth System Science",
-   "date": "2026-12-11",
-   "doi": "10.1071/es26010",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.1071/es26010",
-   "firstAuthor": "Nining Sari Ningsih"
-  },
-  {
-   "title": "Spatial Convergence of Extreme Heat and Waterlogging Hotspots in Dhaka, Bangladesh (2011-2025)",
-   "journal": "",
-   "date": "2026-12-11",
-   "doi": "10.13140/rg.2.2.16393.07520",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.13140/rg.2.2.16393.07520",
-   "firstAuthor": "Mysha Nusrat"
-  },
-  {
-   "title": "Impact of multi-definition heatwaves on outpatient visits for mental and behavioral disorders: a time-stratified case-crossover study of over 10 years in Xinxiang, China",
-   "journal": "Frontiers in Public Health",
-   "date": "2026-12-11",
-   "doi": "10.3389/fpubh.2026.2005260",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.3389/fpubh.2026.2005260",
-   "firstAuthor": "Houyu Zhuang"
-  },
-  {
-   "title": "Advances in image-based monitoring of individual and combined drought and heat stress in plants",
-   "journal": "Frontiers in Plant Science",
-   "date": "2026-12-11",
-   "doi": "10.3389/fpls.2026.2036553",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.3389/fpls.2026.2036553",
-   "firstAuthor": "Eunji Lee"
-  },
-  {
-   "title": "Code and data for: Association of extreme Heat Index exposure with cardiovascular disease burden and its economic cost in India",
-   "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-   "date": "2026-12-11",
-   "doi": "10.5281/zenodo.25086344",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.5281/zenodo.25086344",
-   "firstAuthor": "Soundarya Soundararajan"
-  },
-  {
-   "title": "Divergent regimes of summer heatwaves over South Asia: drying in the west vs. moistening in the east and asynchronous onset",
-   "journal": "Environmental Research Letters",
-   "date": "2026-12-10",
-   "doi": "10.1088/1748-9326/aeccfa",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.1088/1748-9326/aeccfa",
-   "firstAuthor": "Sidra Syed"
-  },
-  {
-   "title": "Mediterranean Agroforestry: Orchard Type Shapes Wildlife Activity and Response to Heatwaves",
-   "journal": "Research Square",
-   "date": "2026-12-10",
-   "doi": "10.21203/rs.3.rs-11982012/v1",
-   "pmid": "",
-   "preprint": true,
-   "url": "https://doi.org/10.21203/rs.3.rs-11982012/v1",
-   "firstAuthor": "Zohar Barnett‐Itzhaki"
-  },
-  {
-   "title": "Dose, Duration and Rate Dependent Collapse of Phytoplankton Under Marine Heatwaves: A Stress Memory Plankton Model with Grazing Refuge, Backward Bifurcation, and the Limits of Early Warning Signals",
-   "journal": "British Journal of Contemporary Research",
-   "date": "2026-12-10",
-   "doi": "10.67693/bjcr-hkmav44y",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.67693/bjcr-hkmav44y",
-   "firstAuthor": "Henry Etaroghene Egbogho"
-  },
-  {
-   "title": "Quantifying the Roles of Large-Scale Circulation and Land–Atmosphere Feedbacks in the June 2024 Extreme Heatwave Event in North China",
-   "journal": "Atmosphere",
-   "date": "2026-12-10",
-   "doi": "10.3390/atmos17121233",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.3390/atmos17121233",
-   "firstAuthor": "Jingye Peng"
-  },
-  {
-   "title": "Technical note: Modelling the intensity and frequency of riverine heatwaves using a non-stationary Poisson-Generalized Pareto distribution",
-   "journal": "Preprint",
-   "date": "2026-12-10",
-   "doi": "10.5194/egusphere-2026-7460",
-   "pmid": "",
-   "preprint": true,
-   "url": "https://doi.org/10.5194/egusphere-2026-7460",
-   "firstAuthor": "Marion Moussay"
-  },
-  {
-   "title": "Extreme heat and the unequal capacity to rest during pregnancy and postpartum: A research agenda for maternity care",
-   "journal": "Women and Birth",
-   "date": "2026-12-10",
-   "doi": "10.1016/j.wombi.2026.102444",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.1016/j.wombi.2026.102444",
-   "firstAuthor": "Sadiq Bhanbhro"
-  },
-  {
-   "title": "Multi-scale spatiotemporal dynamics of human heat stress across north india using the india heat index (IHI)",
-   "journal": "GeoJournal",
+   "title": "Beetroot ameliorates heat-stress-induced brain dysfunction through an eNOS/NO-dependent mechanism.",
+   "journal": "International journal of biometeorology",
    "date": "2026-12-09",
-   "doi": "10.1007/s10708-026-11765-7",
-   "pmid": "",
+   "doi": "10.1007/s00484-026-03395-y",
+   "pmid": "43158896",
    "preprint": false,
-   "url": "https://doi.org/10.1007/s10708-026-11765-7",
-   "firstAuthor": "Tanmay S. Jadhav"
+   "url": "https://doi.org/10.1007/s00484-026-03395-y",
+   "firstAuthor": "Jaswal P"
   },
   {
-   "title": "Global Clean Economic Convergence and the Reduction of Human Exposure to Air Pollution and Heat Stress Throughout the 21st Century: How Clean Energy Transitions, Economic Development, Technological Diffusion, Infrastructure Modernization, and International Convergence Can Improve Human Environmental Conditions Through 2126",
-   "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-   "date": "2026-12-09",
-   "doi": "10.5281/zenodo.24994582",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.5281/zenodo.24994582",
-   "firstAuthor": "Hunter Hughes"
-  },
-  {
-   "title": "Code and data for 'Satellite Remote Sensing of Climate–Hydrological Extremes across the Southern Hemisphere: A Multi-Index Monitoring Framework for Drought, Heatwave and Flood from Open Public Data (Landsat / Sentinel-2 / MODIS / ERA5)' (JSHESS manuscript ES26082)",
-   "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-   "date": "2026-12-09",
-   "doi": "10.5281/zenodo.25010408",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.5281/zenodo.25010408",
-   "firstAuthor": "Duong Van Sinh"
-  },
-  {
-   "title": "Too Hot to Slow Down: Extreme Heat, Working Hours, and Constrained Adaptation in Punjab, Pakistan",
-   "journal": "Economics of Disasters and Climate Change",
-   "date": "2026-12-08",
-   "doi": "10.1007/s41885-026-00220-z",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.1007/s41885-026-00220-z",
-   "firstAuthor": "Muhammd Hasaan Haroon"
-  },
-  {
-   "title": "Supplementary materials for \"Heat Exposure, Flooding and Maternal Health in South Asia: A Systematic Review of Maternal Outcomes and Access to Maternity Care\"",
-   "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-   "date": "2026-12-08",
-   "doi": "10.5281/zenodo.24963447",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.5281/zenodo.24963447",
-   "firstAuthor": "Zainab Manzoor"
-  },
-  {
-   "title": "Supplementation of N-Carbamylglutamate Enhances Semen Quality, Supra-, Marginal, and Intra-Testicular Hemodynamics, Seminal Plasma Markers, and Hormonal Profile in Male Camels (Camelus dromedarius) Under Heat Stress Conditions",
-   "journal": "Veterinary Sciences",
-   "date": "2026-12-08",
-   "doi": "10.3390/vetsci13121351",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.3390/vetsci13121351",
-   "firstAuthor": "Elshymaa A. Abdelnaby"
-  },
-  {
-   "title": "A Link-Level Causal Audit of Causation and Shared Forcing in South Asian Heatwaves",
-   "journal": "ESS Open Archive",
-   "date": "2026-12-08",
-   "doi": "10.22541/essoar.15013564/v1",
-   "pmid": "",
-   "preprint": true,
-   "url": "https://doi.org/10.22541/essoar.15013564/v1",
-   "firstAuthor": "Samira Farzana"
-  },
-  {
-   "title": "The Economics of Affordable Cooling Access: Heat Exposure Reduction, Electricity Efficiency, Occupational Productivity, and Climate Adaptation Across Developing Economies",
-   "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-   "date": "2026-12-08",
-   "doi": "10.5281/zenodo.24969959",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.5281/zenodo.24969959",
-   "firstAuthor": "Hunter Hughes"
-  },
-  {
-   "title": "Analogue dates and metadata for \"Which Climate Modes Drive Heatwave Temperatures? Candidate Drivers for Conditional Attribution From Information Flow\"",
-   "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-   "date": "2026-12-08",
-   "doi": "10.5281/zenodo.24970117",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.5281/zenodo.24970117",
-   "firstAuthor": "Davide Faranda"
-  },
-  {
-   "title": "Regional Patterns of Coral Heat Exposure in Selected Coral Reef Regions",
-   "journal": "Applied and Computational Engineering",
-   "date": "2026-12-08",
-   "doi": "10.54254/2755-2721/2027.ma39904",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.54254/2755-2721/2027.ma39904",
-   "firstAuthor": "Yuetong Hong"
-  },
-  {
-   "title": "PERCEIVED HEAT STRESS AND MENTAL FATIGUE AMONG HIGH-RISE CONSTRUCTION WORKERS IN MALAYSIA",
-   "journal": "International Journal of Education Psychology and Counseling",
-   "date": "2026-12-08",
-   "doi": "10.35631/ijepc.1165030",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.35631/ijepc.1165030",
-   "firstAuthor": "Nurul Fairuz Buang"
-  },
-  {
-   "title": "Migrant Worker Protection in the Gulf and Lebanon: A Critical Analysis of Kafala, Extreme Heat, and Sexual Violence",
-   "journal": "Asian Journal of Qualitative Research",
-   "date": "2026-12-08",
-   "doi": "10.68745/ajqr.2026.015",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.68745/ajqr.2026.015",
-   "firstAuthor": "Yaseer Obady"
-  },
-  {
-   "title": "Marine heatwaves fuel Northern European heatwaves via atmospheric blocking",
-   "journal": "Nature Communications",
-   "date": "2026-12-07",
-   "doi": "10.1038/s41467-026-80276-3",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.1038/s41467-026-80276-3",
-   "firstAuthor": "Nan Lei"
-  },
-  {
-   "title": "Marine heatwave-induced stratification promoted subsurface heat storage and supported the rapid intensification of tropical cyclone Winston",
-   "journal": "Natural Hazards",
-   "date": "2026-12-05",
-   "doi": "10.1007/s11069-026-08533-8",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.1007/s11069-026-08533-8",
-   "firstAuthor": "Matthew Chinappa"
-  },
-  {
-   "title": "Roasting in nest boxes: physiological, behavioral and fitness consequences of extreme heat in cavity-nesting birds and mitigation strategies",
-   "journal": "Journal für Ornithologie",
-   "date": "2026-12-04",
-   "doi": "10.1007/s10336-026-02457-7",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.1007/s10336-026-02457-7",
-   "firstAuthor": "Simone Messina"
-  },
-  {
-   "title": "HeatCast: Cross-modality alignment for subseasonal prediction of temperature anomalies and heatwaves",
-   "journal": "PLOS Climate",
-   "date": "2026-12-04",
-   "doi": "10.1371/journal.pclm.0001125",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.1371/journal.pclm.0001125",
-   "firstAuthor": "Jannatul Ferdous Jerin"
-  },
-  {
-   "title": "Multi-seasonal analysis of children’s surface heat exposure in Nanjing based on block-scale LCZ framework and XGBoost-SHAP",
-   "journal": "Scientific Reports",
-   "date": "2026-12-04",
-   "doi": "10.1038/s41598-026-83041-0",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.1038/s41598-026-83041-0",
-   "firstAuthor": "Jingyuan Shao"
-  },
-  {
-   "title": "Temporal and Spatial Characteristics of Marine Heatwave Events off Alibag, Maharashtra, During 2025.",
-   "journal": "International Journal For Multidisciplinary Research",
-   "date": "2026-12-04",
-   "doi": "10.36948/ijfmr.2026.v08i06.93533",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.36948/ijfmr.2026.v08i06.93533",
-   "firstAuthor": "Advait Ghatpande"
-  },
-  {
-   "title": "Anthropogenic Aerosols Modulate Pre‐Monsoon Extreme Heat in South Asia",
-   "journal": "Geophysical Research Letters",
+   "title": "Heat Force: A new operational 0–10 scale for environmental heat stress",
+   "journal": "Temperature: Multidisciplinary Biomedical Journal",
    "date": "2026-12-03",
-   "doi": "10.1029/2026gl125548",
+   "doi": "",
    "pmid": "",
    "preprint": false,
-   "url": "https://doi.org/10.1029/2026gl125548",
-   "firstAuthor": "Yue Meng"
+   "url": "https://europepmc.org/article/PMC/PMC13826080",
+   "firstAuthor": "Pereira Marghidan C"
   },
   {
-   "title": "Earlier onset of extreme heat in India, 1951-2025: explainable machine-learning prediction and its uncertainty",
-   "journal": "Zenodo (CERN European Organization for Nuclear Research)",
-   "date": "2026-12-03",
-   "doi": "10.5281/zenodo.24771395",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.5281/zenodo.24771395",
-   "firstAuthor": "Vipin Chandra Lal"
-  },
-  {
-   "title": "Bangladesh-Heatwave-Variability-1979-2024:Research Code- v1.0.0",
-   "journal": "Zenodo (CERN European Organization for Nuclear Research)",
+   "title": "Ambient temperature and cancer risk: A global ecological inquiry across 155 countries.",
+   "journal": "PloS one",
    "date": "2026-12-02",
-   "doi": "10.5281/zenodo.24738482",
-   "pmid": "",
+   "doi": "10.1371/journal.pone.0361993",
+   "pmid": "43123816",
    "preprint": false,
-   "url": "https://doi.org/10.5281/zenodo.24738482",
-   "firstAuthor": "shabistayildiz"
+   "url": "https://doi.org/10.1371/journal.pone.0361993",
+   "firstAuthor": "Hatami Goloujeh M"
   },
   {
-   "title": "Characteristics and trends of heatwaves across Jammu division of Northwestern Himalayas",
-   "journal": "Environmental Monitoring and Assessment",
+   "title": "Characteristics and trends of heatwaves across Jammu division of Northwestern Himalayas.",
+   "journal": "Environmental monitoring and assessment",
    "date": "2026-12-02",
    "doi": "10.1007/s10661-026-16260-7",
-   "pmid": "",
+   "pmid": "43123374",
    "preprint": false,
    "url": "https://doi.org/10.1007/s10661-026-16260-7",
-   "firstAuthor": "Mandeep Singh"
-  },
-  {
-   "title": "Prediction of Heat-Related Illness Warning Periods Under Climate Change: Development of a Machine Learning–Based Method",
-   "journal": "JMIR Public Health and Surveillance",
-   "date": "2026-12-02",
-   "doi": "10.2196/102245",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.2196/102245",
-   "firstAuthor": "Geunsoo Jang"
-  },
-  {
-   "title": "Animal models of heat stress-induced kidney injury: a scoping review",
-   "journal": "Frontiers in Physiology",
-   "date": "2026-12-02",
-   "doi": "10.3389/fphys.2026.1975264",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.3389/fphys.2026.1975264",
-   "firstAuthor": "Lei Bai"
-  },
-  {
-   "title": "Climate Change, Extreme Heat Events, and the Heightened Vulnerability of People with Parkinson’s Disease",
-   "journal": "Healthcare",
-   "date": "2026-12-02",
-   "doi": "10.3390/healthcare14234158",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.3390/healthcare14234158",
-   "firstAuthor": "Seyed‐Mohammad Fereshtehnejad"
-  },
-  {
-   "title": "Heat stress and hydrodynamic exchange shape wasting disease severity in seagrass meadows",
-   "journal": "Frontiers in Marine Science",
-   "date": "2026-12-02",
-   "doi": "10.3389/fmars.2026.2020553",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.3389/fmars.2026.2020553",
-   "firstAuthor": "Kylor Kerns"
-  },
-  {
-   "title": "Bivariate copula-based framework for heatwave hazard analysis over India",
-   "journal": "Frontiers in Climate",
-   "date": "2026-12-01",
-   "doi": "10.3389/fclim.2026.1987751",
-   "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.3389/fclim.2026.1987751",
-   "firstAuthor": "Hardeep Kumar Maurya"
+   "firstAuthor": "Singh M"
   },
   {
    "title": "Depth, Taxon, Heat Stress, and Habitat Heterogeneity Together Shape Coral Bleaching",
-   "journal": "Ecology and Evolution",
+   "journal": "Ecology and evolution",
    "date": "2026-12-01",
-   "doi": "10.1002/ece3.74642",
+   "doi": "",
    "pmid": "",
    "preprint": false,
-   "url": "https://doi.org/10.1002/ece3.74642",
-   "firstAuthor": "Chancey MacDonald"
+   "url": "https://europepmc.org/article/PMC/PMC13865857",
+   "firstAuthor": "MacDonald C"
   },
   {
-   "title": "The Role of Subsurface Marine Heatwaves in Sustaining Favorable Oceanic Conditions During Tropical Cyclone Senyar",
-   "journal": "Dynamics of Atmospheres and Oceans",
+   "title": "P-1409. Association of Residential Greenness and Ambient Temperature With Pulmonary Cryptococcosis in HIV-Negative Adults: A Propensity Score-Matched Case-Control Study",
+   "journal": "Open forum infectious diseases",
    "date": "2026-12-01",
-   "doi": "10.1016/j.dynatmoce.2026.101729",
+   "doi": "",
    "pmid": "",
    "preprint": false,
-   "url": "https://doi.org/10.1016/j.dynatmoce.2026.101729",
-   "firstAuthor": "Erlin Beliyana"
+   "url": "https://europepmc.org/article/PMC/PMC13829786",
+   "firstAuthor": ""
   },
   {
-   "title": "Multimodal machine learning for comprehensive health monitoring in heat stress through digital biomarkers",
-   "journal": "Communications Medicine",
+   "title": "Effects of Dietary Intact and Fermented Green Cumin, &lt;i&gt;Cuminum cyminum&lt;/i&gt;, on Growth Performance, Antioxidant Responses, and Heat Stress Resistance in Common Carp, &lt;i&gt;Cyprinus carpio&lt;/i&gt;.",
+   "journal": "Aquaculture nutrition",
    "date": "2026-12-01",
-   "doi": "10.1038/s43856-026-02020-8",
-   "pmid": "",
+   "doi": "10.1155/anu/7738136",
+   "pmid": "43121843",
    "preprint": false,
-   "url": "https://doi.org/10.1038/s43856-026-02020-8",
-   "firstAuthor": "Lea Schuepfer"
+   "url": "https://doi.org/10.1155/anu/7738136",
+   "firstAuthor": "Hoseini SM"
   },
   {
-   "title": "Diagnostic analysis of the prolonged 2022 South Asia heatwave",
-   "journal": "Environmental Research Letters",
-   "date": "2026-12-01",
-   "doi": "10.1088/1748-9326/aec4f6",
-   "pmid": "",
+   "title": "Unequal exposure to sustained extreme heat amplifies life-related urban CO&lt;sub&gt;2&lt;/sub&gt; emissions worldwide.",
+   "journal": "Environmental science and ecotechnology",
+   "date": "2026-11-28",
+   "doi": "10.1016/j.ese.2026.100791",
+   "pmid": "43169259",
    "preprint": false,
-   "url": "https://doi.org/10.1088/1748-9326/aec4f6",
-   "firstAuthor": "Narayana Reddy Karrevula"
+   "url": "https://doi.org/10.1016/j.ese.2026.100791",
+   "firstAuthor": "Wu T"
   },
   {
-   "title": "Diagnosing heat sources and the transport history of the 2015 heatwave in India",
-   "journal": "University of Vienna",
-   "date": "2026-12-01",
-   "doi": "10.25365/thesis.82447",
+   "title": "Techno-Economic Assessment of Ambient-Temperature Hydrometallurgical Processing of Spent Lithium-Ion Batteries as a Secondary Resource in Bangladesh and Australia",
+   "journal": "Preprint",
+   "date": "2026-11-26",
+   "doi": "10.20944/preprints202611.2722.v1",
    "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.25365/thesis.82447",
-   "firstAuthor": "Lena Marie Predl"
+   "preprint": true,
+   "url": "https://doi.org/10.20944/preprints202611.2722.v1",
+   "firstAuthor": "Qadir MR"
   },
   {
-   "title": "Multi-decadal coupled environmental responses to marine heatwaves and biogeochemical stress in the strait of Malacca",
-   "journal": "Journal of Sea Research",
-   "date": "2026-12-01",
-   "doi": "10.1016/j.seares.2026.102784",
+   "title": "Uncertainty-aware heatwave hazard zoning for India from two gridded temperature records",
+   "journal": "Preprint",
+   "date": "2026-11-25",
+   "doi": "10.21203/rs.3.rs-11616642/v1",
    "pmid": "",
-   "preprint": false,
-   "url": "https://doi.org/10.1016/j.seares.2026.102784",
-   "firstAuthor": "Wiliam"
+   "preprint": true,
+   "url": "https://doi.org/10.21203/rs.3.rs-11616642/v1",
+   "firstAuthor": "Sharma A"
   },
   {
-   "title": "Using routine Health Information System (HIS) data to examine associations between extreme heat and maternal healthcare utilization in Zambia",
-   "journal": "SSM - Health Systems",
-   "date": "2026-12-01",
-   "doi": "10.1016/j.ssmhs.2026.100350",
-   "pmid": "",
+   "title": "Extreme heat and informal urban workers' health - lessons for Latin America and the Caribbean from South Asia.",
+   "journal": "Public health reviews",
+   "date": "2026-11-23",
+   "doi": "10.3389/phrs.2026.1610226",
+   "pmid": "43151705",
    "preprint": false,
-   "url": "https://doi.org/10.1016/j.ssmhs.2026.100350",
-   "firstAuthor": "Chris Mweemba"
+   "url": "https://doi.org/10.3389/phrs.2026.1610226",
+   "firstAuthor": "Saliva MS"
   },
   {
-   "title": "Comparative Assessment of Human Thermal Stress during the April 2020 Heatwave in Bangladesh Using BMD Observations, WRF Simulations, and ERA5 Reanalysis",
-   "journal": "Forum Geografi",
-   "date": "2026-12-01",
-   "doi": "10.23917/forgeo.20832",
+   "title": "Heatwave exposure and infant and young child feeding practices in Brazil: A nationwide study of 1.1 million children.",
+   "journal": "Environment international",
+   "date": "2026-11-23",
+   "doi": "10.1016/j.envint.2026.110621",
+   "pmid": "43111034",
+   "preprint": false,
+   "url": "https://doi.org/10.1016/j.envint.2026.110621",
+   "firstAuthor": "Ribeiro-Silva RC"
+  },
+  {
+   "title": "Health and occupational implications of heatwave exposure in Southern India",
+   "journal": "Preprint",
+   "date": "2026-11-23",
+   "doi": "10.21203/rs.3.rs-11611210/v1",
+   "pmid": "",
+   "preprint": true,
+   "url": "https://doi.org/10.21203/rs.3.rs-11611210/v1",
+   "firstAuthor": "Mariaselvam MA"
+  },
+  {
+   "title": "A brief self-report scale for screening heat illness risk in heat-exposed young men: development and multicentre validation in China.",
+   "journal": "Frontiers in public health",
+   "date": "2026-11-19",
+   "doi": "10.3389/fpubh.2026.2010351",
+   "pmid": "43135167",
+   "preprint": false,
+   "url": "https://doi.org/10.3389/fpubh.2026.2010351",
+   "firstAuthor": "Qiu Y"
+  },
+  {
+   "title": "Heatwaves spell to consequent heavy rainfall in a changing climate over Bangladesh.",
+   "journal": "PloS one",
+   "date": "2026-11-19",
+   "doi": "10.1371/journal.pone.0362951",
+   "pmid": "43056363",
+   "preprint": false,
+   "url": "https://doi.org/10.1371/journal.pone.0362951",
+   "firstAuthor": "Hossain A"
+  },
+  {
+   "title": "White-backed chalky grains of japonica rice caused by heat stress during maturation is associated with morphological and epigenetic regulation.",
+   "journal": "Annals of botany",
+   "date": "2026-11-19",
+   "doi": "10.1093/aob/mcag367",
+   "pmid": "43053588",
+   "preprint": false,
+   "url": "https://doi.org/10.1093/aob/mcag367",
+   "firstAuthor": "Kobayashi T"
+  },
+  {
+   "title": "The impact of a polyphenol rich sugarcane extract nutrition intervention on bacterial DNA in plasma in response to exertional-heat stress.",
+   "journal": "Frontiers in nutrition",
+   "date": "2026-11-18",
+   "doi": "10.3389/fnut.2026.1832197",
+   "pmid": "43129838",
+   "preprint": false,
+   "url": "https://doi.org/10.3389/fnut.2026.1832197",
+   "firstAuthor": "Henningsen K"
+  },
+  {
+   "title": "Effects of early and late heat stress during in vitro maturation on selected transcripts and embryo development in cattle.",
+   "journal": "Theriogenology",
+   "date": "2026-11-18",
+   "doi": "10.1016/j.theriogenology.2026.118346",
+   "pmid": "43057044",
+   "preprint": false,
+   "url": "https://doi.org/10.1016/j.theriogenology.2026.118346",
+   "firstAuthor": "Kunkitti P"
+  },
+  {
+   "title": "Too Hot to Slow Down: Extreme Heat, Working Hours, and Constrained Adaptation in Punjab, Pakistan",
+   "journal": "Preprint",
+   "date": "2026-11-18",
+   "doi": "10.21203/rs.3.rs-10514260/v1",
+   "pmid": "",
+   "preprint": true,
+   "url": "https://doi.org/10.21203/rs.3.rs-10514260/v1",
+   "firstAuthor": "Haroon MH"
+  },
+  {
+   "title": "Research progress in Guillain-Barré syndrome following heat stroke.",
+   "journal": "Frontiers in neurology",
+   "date": "2026-11-17",
+   "doi": "10.3389/fneur.2026.1944489",
+   "pmid": "43121751",
+   "preprint": false,
+   "url": "https://doi.org/10.3389/fneur.2026.1944489",
+   "firstAuthor": "Pang Y"
+  },
+  {
+   "title": "Genotype-dependent transcriptional trajectories during prolonged heat exposure in &lt;i&gt;Capsicum annuum&lt;/i&gt;.",
+   "journal": "Frontiers in plant science",
+   "date": "2026-11-17",
+   "doi": "10.3389/fpls.2026.1957068",
+   "pmid": "43121675",
+   "preprint": false,
+   "url": "https://doi.org/10.3389/fpls.2026.1957068",
+   "firstAuthor": "Martina M"
+  },
+  {
+   "title": "Quantitative trait loci mapping and candidate genes underlying heat stress tolerance in chickpea (&lt;i&gt;Cicer arietinum&lt;/i&gt; L.) using a SNP Linkage map.",
+   "journal": "Frontiers in plant science",
+   "date": "2026-11-16",
+   "doi": "10.3389/fpls.2026.1975808",
+   "pmid": "43115314",
+   "preprint": false,
+   "url": "https://doi.org/10.3389/fpls.2026.1975808",
+   "firstAuthor": "Puranam S"
+  },
+  {
+   "title": "Effects of Probiotic and Vitamin C Supplementation, Alone or Combined, on Nutrient Digestibility, Serum Biochemistry, Fatty Acid Profile, and Fecal Bacterial Counts in Adult Rabbits Under Naturally Occurring Heat-Stress Conditions.",
+   "journal": "Veterinary sciences",
+   "date": "2026-11-15",
+   "doi": "10.3390/vetsci13111230",
+   "pmid": "43094016",
+   "preprint": false,
+   "url": "https://doi.org/10.3390/vetsci13111230",
+   "firstAuthor": "Sayedahmed MM"
+  },
+  {
+   "title": "Decoupling of cryogenic N&lt;sub&gt;2&lt;/sub&gt; porosity and ambient-temperature CO&lt;sub&gt;2&lt;/sub&gt; uptake in PVA-GTMAC-functionalized biomass carbon.",
+   "journal": "RSC advances",
+   "date": "2026-11-13",
+   "doi": "10.1039/d6ra08327g",
+   "pmid": "43032311",
+   "preprint": false,
+   "url": "https://doi.org/10.1039/d6ra08327g",
+   "firstAuthor": "Ngo HL"
+  },
+  {
+   "title": "Pre-monsoon heatwave trends and ENSO-dryness associations in Rajshahi, Bangladesh",
+   "journal": "Preprint",
+   "date": "2026-11-13",
+   "doi": "10.21203/rs.3.rs-11397313/v1",
+   "pmid": "",
+   "preprint": true,
+   "url": "https://doi.org/10.21203/rs.3.rs-11397313/v1",
+   "firstAuthor": "Pranto FS"
+  },
+  {
+   "title": "Managing Chronic Conditions During Extreme Heat Among Older Women in China: An Interpretative Phenomenological Study to Inform Heat-Health Intervention Design.",
+   "journal": "Clinical interventions in aging",
+   "date": "2026-11-12",
+   "doi": "10.2147/cia.s645450",
+   "pmid": "43042308",
+   "preprint": false,
+   "url": "https://doi.org/10.2147/cia.s645450",
+   "firstAuthor": "Zhou H"
+  },
+  {
+   "title": "Data-driven estimation of the onset of heat-related mortality in five Indian cities",
+   "journal": "Preprint",
+   "date": "2026-11-10",
+   "doi": "10.64898/2026.11.08.26367540",
+   "pmid": "",
+   "preprint": true,
+   "url": "https://doi.org/10.64898/2026.11.08.26367540",
+   "firstAuthor": "Robles Fontán MM"
+  },
+  {
+   "title": "Three-way circulation-soil moisture-temperature feedbacks amplify the most extreme mid-latitudinal heat waves.",
+   "journal": "Science advances",
+   "date": "2026-11-06",
+   "doi": "10.1126/sciadv.aeh9111",
+   "pmid": "42993820",
+   "preprint": false,
+   "url": "https://doi.org/10.1126/sciadv.aeh9111",
+   "firstAuthor": "Tian Y"
+  },
+  {
+   "title": "Recent extreme heatwaves are no match for future events.",
+   "journal": "Nature communications",
+   "date": "2026-11-05",
+   "doi": "10.1038/s41467-026-76809-5",
+   "pmid": "42988795",
+   "preprint": false,
+   "url": "https://doi.org/10.1038/s41467-026-76809-5",
+   "firstAuthor": "Aglas-Leitner P"
+  },
+  {
+   "title": "Evaluating nursing performance during heatwave simulations: Protocol for a repeated measures cross-over study.",
+   "journal": "PloS one",
+   "date": "2026-11-05",
+   "doi": "10.1371/journal.pone.0359681",
+   "pmid": "42986848",
+   "preprint": false,
+   "url": "https://doi.org/10.1371/journal.pone.0359681",
+   "firstAuthor": "Blount H"
+  },
+  {
+   "title": "Occupational heat stress in nurses working in hot environments and wearing personal protective equipment: mechanisms, health and safety implications, and prevention.",
+   "journal": "Frontiers in public health",
+   "date": "2026-11-02",
+   "doi": "10.3389/fpubh.2026.1986823",
+   "pmid": "43042310",
+   "preprint": false,
+   "url": "https://doi.org/10.3389/fpubh.2026.1986823",
+   "firstAuthor": "Xu X"
+  },
+  {
+   "title": "500 years of May temperature variability in Balochistan reconstructed from Juniperus excelsa tree rings: heat stress, growth-collapse extremes, and implications for an endangered relict forest",
+   "journal": "Preprint",
+   "date": "2026-11-02",
+   "doi": "10.21203/rs.3.rs-10746072/v1",
+   "pmid": "",
+   "preprint": true,
+   "url": "https://doi.org/10.21203/rs.3.rs-10746072/v1",
+   "firstAuthor": "Majeed M"
+  },
+  {
+   "title": "Human Adaptation to Daytime Heat and Associated Heat-Related Symptoms Among Women.",
+   "journal": "American journal of human biology : the official journal of the Human Biology Council",
+   "date": "2026-11-01",
+   "doi": "10.1002/ajhb.70375",
+   "pmid": "42984285",
+   "preprint": false,
+   "url": "https://doi.org/10.1002/ajhb.70375",
+   "firstAuthor": "Hussain S"
+  },
+  {
+   "title": "Heat stress and coping strategies among older adults in 3 Sunbelt cities in the United States.",
+   "journal": "The journals of gerontology. Series A, Biological sciences and medical sciences",
+   "date": "2026-11-01",
+   "doi": "10.1093/gerona/glag239",
+   "pmid": "42841726",
+   "preprint": false,
+   "url": "https://doi.org/10.1093/gerona/glag239",
+   "firstAuthor": "Dassah C"
+  },
+  {
+   "title": "Identification of QTLs and candidate genes associated with seed germination capacity under heat stress in watermelon.",
+   "journal": "Frontiers in plant science",
+   "date": "2026-10-30",
+   "doi": "10.3389/fpls.2026.1932864",
+   "pmid": "43031766",
+   "preprint": false,
+   "url": "https://doi.org/10.3389/fpls.2026.1932864",
+   "firstAuthor": "Song J"
+  },
+  {
+   "title": "Combining ability and heat-stress response in rice hybrids derived from mutation-derived M₆ lines.",
+   "journal": "Journal of applied genetics",
+   "date": "2026-10-29",
+   "doi": "10.1007/s13353-026-01126-y",
+   "pmid": "42955562",
+   "preprint": false,
+   "url": "https://doi.org/10.1007/s13353-026-01126-y",
+   "firstAuthor": "Iqbal S"
+  },
+  {
+   "title": "Fractional restoration of heat stress induced mitochondrial dysfunction in thermotolerant HepG2 cells.",
+   "journal": "Current research in physiology",
+   "date": "2026-10-28",
+   "doi": "10.1016/j.crphys.2026.100193",
+   "pmid": "43036716",
+   "preprint": false,
+   "url": "https://doi.org/10.1016/j.crphys.2026.100193",
+   "firstAuthor": "Gupta A"
+  },
+  {
+   "title": "Ambient temperature and non-communicable disease presentations and mortality in a Pakistani ED.",
+   "journal": "The journal of climate change and health",
+   "date": "2026-10-28",
+   "doi": "10.1016/j.joclim.2026.100768",
+   "pmid": "42997553",
+   "preprint": false,
+   "url": "https://doi.org/10.1016/j.joclim.2026.100768",
+   "firstAuthor": "Saleem SG"
+  },
+  {
+   "title": "Heat exposure and perceived academic functioning among nursing students in a tropical higher education setting: a qualitative study.",
+   "journal": "Journal of research in nursing : JRN",
+   "date": "2026-10-28",
+   "doi": "10.1177/17449871261486792",
+   "pmid": "42964391",
+   "preprint": false,
+   "url": "https://doi.org/10.1177/17449871261486792",
+   "firstAuthor": "Costales KR"
+  },
+  {
+   "title": "Marine heat waves in vulnerable coral reef regions are skillfully predictable on multi-year timescales.",
+   "journal": "Nature communications",
+   "date": "2026-10-27",
+   "doi": "10.1038/s41467-026-78279-1",
+   "pmid": "43149586",
+   "preprint": false,
+   "url": "https://doi.org/10.1038/s41467-026-78279-1",
+   "firstAuthor": "Karwat A"
+  },
+  {
+   "title": "Integrating heat stress tolerance indices based on grain yield for the selection of resilient wheat genotypes.",
+   "journal": "Frontiers in plant science",
+   "date": "2026-10-27",
+   "doi": "10.3389/fpls.2026.1949670",
+   "pmid": "43011393",
+   "preprint": false,
+   "url": "https://doi.org/10.3389/fpls.2026.1949670",
+   "firstAuthor": "Dhar N"
+  },
+  {
+   "title": "Thermophysiological responses to occupational heat stress during simulated wildland firefighting in females and males: influence of fitness and body composition.",
+   "journal": "Frontiers in physiology",
+   "date": "2026-10-27",
+   "doi": "10.3389/fphys.2026.1936332",
+   "pmid": "43011004",
+   "preprint": false,
+   "url": "https://doi.org/10.3389/fphys.2026.1936332",
+   "firstAuthor": "Gutiérrez-Arroyo J"
+  },
+  {
+   "title": "Intraspecific competition modulates heatwave effects on male reproduction in Drosophila prolongata.",
+   "journal": "Oecologia",
+   "date": "2026-10-27",
+   "doi": "10.1007/s00442-026-06006-0",
+   "pmid": "42944882",
+   "preprint": false,
+   "url": "https://doi.org/10.1007/s00442-026-06006-0",
+   "firstAuthor": "Gupta S"
+  },
+  {
+   "title": "Genome-Wide Identification and In Silico Characterization of the Salt Overly Sensitive 3/Calcineurin B-like (&lt;i&gt;GhSOS3&lt;/i&gt;) Gene Family in Upland Cotton (&lt;i&gt;Gossypium hirsutum&lt;/i&gt; L.) and Expression Profiling of Two Members Under Drought, Salt and Heat Stress.",
+   "journal": "International journal of molecular sciences",
+   "date": "2026-10-26",
+   "doi": "10.3390/ijms27219561",
+   "pmid": "43027812",
+   "preprint": false,
+   "url": "https://doi.org/10.3390/ijms27219561",
+   "firstAuthor": "Iqra L"
+  },
+  {
+   "title": "Projected Exposure of Canadian Children to Rare, High-Severity Heatwaves Under Continued Warming.",
+   "journal": "GeoHealth",
+   "date": "2026-10-26",
+   "doi": "10.1029/2026gh001873",
+   "pmid": "42936684",
+   "preprint": false,
+   "url": "https://doi.org/10.1029/2026gh001873",
+   "firstAuthor": "Zaerpour M"
+  },
+  {
+   "title": "Prenatal extreme heat exposure and neonatal mortality in Bangladesh, 2015 to 2025: a national birth-history study",
+   "journal": "Preprint",
+   "date": "2026-10-26",
+   "doi": "10.64898/2026.10.23.26366352",
+   "pmid": "",
+   "preprint": true,
+   "url": "https://doi.org/10.64898/2026.10.23.26366352",
+   "firstAuthor": "Hoque SMAU"
+  },
+  {
+   "title": "Climate-induced extreme heat associated with suicide risk mediated by poor sleep and emotional dysregulation: A nationally representative panel study from Bangladesh.",
+   "journal": "Environmental research",
+   "date": "2026-10-24",
+   "doi": "10.1016/j.envres.2026.125991",
+   "pmid": "42925946",
+   "preprint": false,
+   "url": "https://doi.org/10.1016/j.envres.2026.125991",
+   "firstAuthor": "Wahid SS"
+  },
+  {
+   "title": "Estimating hourly outdoor WBGT from routine meteorological observations for heat-stress assessment in tropical Singapore.",
+   "journal": "International journal of biometeorology",
+   "date": "2026-10-22",
+   "doi": "10.1007/s00484-026-03349-4",
+   "pmid": "42911288",
+   "preprint": false,
+   "url": "https://doi.org/10.1007/s00484-026-03349-4",
+   "firstAuthor": "Lai PY"
+  },
+  {
+   "title": "Dynamic responses of antioxidants in Tharparkar and Sahiwal during heat stress.",
+   "journal": "Tropical animal health and production",
+   "date": "2026-10-20",
+   "doi": "10.1007/s11250-026-05414-x",
+   "pmid": "42902114",
+   "preprint": false,
+   "url": "https://doi.org/10.1007/s11250-026-05414-x",
+   "firstAuthor": "Anjali"
+  },
+  {
+   "title": "Integrating Heat Stress into Circular Livestock Production and Life Cycle Assessment: Toward a Heat-Stress Circularity Index.",
+   "journal": "Animals : an open access journal from MDPI",
+   "date": "2026-10-19",
+   "doi": "10.3390/ani16203290",
+   "pmid": "42939222",
+   "preprint": false,
+   "url": "https://doi.org/10.3390/ani16203290",
+   "firstAuthor": "Papatsiros VG"
+  },
+  {
+   "title": "The association between extreme heat and sperm quality in a chronically heat-exposed population: An observational study in Singapore.",
+   "journal": "Environmental epidemiology (Philadelphia, Pa.)",
+   "date": "2026-10-15",
+   "doi": "10.1097/ee9.0000000000000533",
+   "pmid": "42891456",
+   "preprint": false,
+   "url": "https://doi.org/10.1097/ee9.0000000000000533",
+   "firstAuthor": "Gunther SH"
+  },
+  {
+   "title": "The association between extreme heat and sperm quality in a chronically heat-exposed population : An observational study in Singapore",
+   "journal": "Environmental epidemiology (Philadelphia, Pa.)",
+   "date": "2026-10-15",
+   "doi": "",
    "pmid": "",
    "preprint": false,
-   "url": "https://doi.org/10.23917/forgeo.20832",
-   "firstAuthor": "Flora Rahman"
+   "url": "https://europepmc.org/article/PMC/PMC13674966",
+   "firstAuthor": "Gunther S"
+  },
+  {
+   "title": "Global expansion of compound drought-heatwave risk.",
+   "journal": "Nature communications",
+   "date": "2026-10-14",
+   "doi": "10.1038/s41467-026-78045-3",
+   "pmid": "43015277",
+   "preprint": false,
+   "url": "https://doi.org/10.1038/s41467-026-78045-3",
+   "firstAuthor": "Sabut A"
   }
  ]
 }

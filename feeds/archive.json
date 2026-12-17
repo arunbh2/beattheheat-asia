@@ -242,6 +242,14 @@
  ],
  "research": [
   {
+   "title": "Prenatal heatwave exposure and child wasting in rural Andhra Pradesh, India: evidence from NFHS-4 and ERA5-land data.",
+   "url": "https://doi.org/10.1007/s00484-026-03404-0",
+   "journal": "International journal of biometeorology",
+   "date": "2026-12-16",
+   "firstAuthor": "Nisha",
+   "preprint": false
+  },
+  {
    "title": "Physiological strain and hydration responses to occupational heat exposure among male brick molders in eastern India",
    "url": "https://doi.org/10.1080/15459624.2026.2763468",
    "journal": "Journal of Occupational and Environmental Hygiene",
@@ -839,6 +847,14 @@
    "journal": "Public health reviews",
    "date": "2026-11-23",
    "firstAuthor": "Saliva MS",
+   "preprint": false
+  },
+  {
+   "title": "Heatwave exposure and infant and young child feeding practices in Brazil: A nationwide study of 1.1 million children.",
+   "url": "https://doi.org/10.1016/j.envint.2026.110621",
+   "journal": "Environment international",
+   "date": "2026-11-23",
+   "firstAuthor": "Ribeiro-Silva RC",
    "preprint": false
   },
   {
@@ -2121,7 +2137,15 @@
    "firstAuthor": "Meade RD",
    "preprint": false,
    "issue": "2027-07-28"
+  },
+  {
+   "title": "Extreme heat and health: addressing blind spots through a social equity lens.",
+   "url": "https://doi.org/10.1016/j.lanplh.2026.101575",
+   "journal": "The Lancet. Planetary health",
+   "date": "",
+   "firstAuthor": "Baumgart N",
+   "preprint": false
   }
  ],
- "updated": "2026-12-16T21:17:13.571Z"
+ "updated": "2026-12-17T13:30:40.234Z"
 }
