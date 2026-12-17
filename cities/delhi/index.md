@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Delhi: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/delhi/
-updated: 2026-12-16
+updated: 2026-12-17
 licence: CC BY 4.0
 ---
 
@@ -191,12 +191,12 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 ### Modelled figures
 
 - Rain in the last 30 days4 mmModelled for one point; showers vary from street to street.
-- Reference evapotranspiration, last 7 days15 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
-- Highest vapour pressure deficit, last 7 days1.66 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
-- Soil moisture in the top metre0.329 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
-- River flow at the nearest model river cell176.83 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
+- Reference evapotranspiration, last 7 days14.7 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Highest vapour pressure deficit, last 7 days1.64 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
+- Soil moisture in the top metre0.328 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- River flow at the nearest model river cell153.17 m³/sThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 15 December 2026; soil moisture for 15 December 2026 (it is published a few days behind); river flow for 16 December 2026.
+Weather to 16 December 2026; soil moisture for 16 December 2026 (it is published a few days behind); river flow for 17 December 2026.
 
 What these figures are not
 
@@ -265,6 +265,100 @@ The table needs JavaScript. The figures are in the data file: [Delhi districts (
 - Today's heat-stress estimate above is for the city as a whole: the weather model's grid is wider than a district, so no district-level daily heat is shown.
 
 Sources: [geoBoundaries district outlines (ADM2)](https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/IND/ADM2/geoBoundaries-IND-ADM2.geojson) (2021, Open Data Commons Open Database License 1.0) · [WorldPop, Global2 constrained age and sex structures, release R2025A, 1 km, UN-adjusted: India - Age and Sex Structures](https://hub.worldpop.org/geodata/summary?id=97055) (2025, CC BY 4.0) · [ESA WorldCover 10 m 2021 v200 (built from Copernicus Sentinel-1 and Sentinel-2 data)](https://esa-worldcover.org/) (2021, CC BY 4.0) · [OpenStreetMap contributors, through the Overpass API](https://www.openstreetmap.org/copyright) (2026-11-15, ODbL 1.0). Generated 2026-11-15.
+
+## Delhi's heat map, read claim by claim
+
+The Centre for Science and Environment's 2026 roadmap maps where Delhi's ground runs hottest and overlays markets, construction sites and settlements. Each line below says what kind of statement it is and what it does not show.
+
+- Observation (measured or sensed) The report reads land surface temperature from Landsat 8 and 9 for April to June, 2015 to 2024, and calls an area heat-stressed where surface temperature passed 45°C in six or more of those years.
+
+**What it does not show.** Land surface temperature is the temperature of the ground and roofs seen from space at the satellite's pass, not the air temperature people breathe or the heat they feel. Pass times, compositing, cloud handling and the area denominator are not reported.
+
+**Read beside it.** The method text says 'more than six years'; the executive summary says 'six or more years'.
+
+Source: [Centre for Science and Environment, Making Delhi Heat-Resilient: A roadmap with the focus on vulnerable groups](https://www.cseindia.org/making-delhi-heat-resilient-13109), pp. 14 to 17 and executive summary.
+
+- Observation (measured or sensed) By that rule, 75.78 per cent of Delhi's area is recurrently heat-stressed, and 98.72 per cent passed the threshold at least once in the decade.
+
+**What it does not show.** A share of land, not of people, and of surface temperature, not air temperature.
+
+**Read beside it.** The same report says nearly 24 per cent of the area consistently remained below the threshold, which cannot sit beside 98.72 per cent passing it at least once unless the two use different rules; the report does not reconcile them.
+
+Source: [Centre for Science and Environment, Making Delhi Heat-Resilient: A roadmap with the focus on vulnerable groups](https://www.cseindia.org/making-delhi-heat-resilient-13109), pp. 20 to 21, Maps 2 and 3.
+
+- Observation (measured or sensed) The report finds green cover fell from 25.36 per cent to 14.14 per cent and water bodies from 1.25 per cent to 0.99 per cent of the area, read from vegetation and water indices.
+
+**What it does not show.** A change in percentage points of area, not a relative change.
+
+**Read beside it.** The text names 2014 as the base year; the method and maps use 2010. The index note says it may overestimate and counts crops, grass and shrubs.
+
+Source: [Centre for Science and Environment, Making Delhi Heat-Resilient: A roadmap with the focus on vulnerable groups](https://www.cseindia.org/making-delhi-heat-resilient-13109), p. 28, Maps 7 and 8.
+
+- Observation (measured or sensed) The report says Delhi's ability to cool down at night has reduced by 9 per cent, citing an earlier CSE analysis.
+
+**What it does not show.** The figure rests on CSE's 2024 report on urban heat stress in Indian cities; its period and method are in that report, not this one.
+
+Source: [Centre for Science and Environment, Making Delhi Heat-Resilient: A roadmap with the focus on vulnerable groups](https://www.cseindia.org/making-delhi-heat-resilient-13109), p. 21 box, endnote 10.
+
+- Common Shade's editorial reading The report's point that air-conditioner waste heat warms the street cites a study of Beirut; Common Shade has not found a Delhi measurement of that effect in the sources read.
+
+**What it does not show.** A mechanism measured in another city, not a Delhi figure.
+
+Source: [Centre for Science and Environment, Making Delhi Heat-Resilient: A roadmap with the focus on vulnerable groups](https://www.cseindia.org/making-delhi-heat-resilient-13109), p. 21 box, endnote 11.
+
+- Spatial overlay (two layers laid on each other, not a measurement of people) Of 79 active construction sites in the Real Estate Regulatory Authority database, 92 per cent lie in areas that passed the threshold at least once and 77 per cent in recurrently heat-stressed areas.
+
+**What it does not show.** A share of registered sites, not of workers; unregistered sites are not in the list. The report's estimate of workers on 43 sites rests on an assumed density.
+
+Source: [Centre for Science and Environment, Making Delhi Heat-Resilient: A roadmap with the focus on vulnerable groups](https://www.cseindia.org/making-delhi-heat-resilient-13109), pp. 33 to 35, Maps 10 and 11.
+
+- Spatial overlay (two layers laid on each other, not a measurement of people) Of 643 marketplaces mapped, about 84 per cent lie in recurrently heat-stressed areas.
+
+**What it does not show.** A share of markets, not of vendors or workers; the vendor counts in the report come from other sources and different years.
+
+Source: [Centre for Science and Environment, Making Delhi Heat-Resilient: A roadmap with the focus on vulnerable groups](https://www.cseindia.org/making-delhi-heat-resilient-13109), pp. 37 to 38, Map 12.
+
+- Spatial overlay (two layers laid on each other, not a measurement of people) Of the JJ bastis mapped from the shelter board's list, 516 (about 76 per cent, nearly 1.32 million people) lie in heat-stressed areas.
+
+**What it does not show.** Lying in a heat-stressed area is about the ground around a home, not the temperature inside it.
+
+Source: [Centre for Science and Environment, Making Delhi Heat-Resilient: A roadmap with the focus on vulnerable groups](https://www.cseindia.org/making-delhi-heat-resilient-13109), p. 45, Map 14.
+
+- Simulation (a model of a designed change, not a measurement) Microclimate simulations in three Delhi markets found that canopy trees combined with light artificial canopies can bring land surface temperature down by as much as 20°C.
+
+**What it does not show.** A modelled drop in surface temperature, not a measured drop in air temperature or in heat felt; simulated drops of different measures are never added together.
+
+Source: [Centre for Science and Environment, Making Delhi Heat-Resilient: A roadmap with the focus on vulnerable groups](https://www.cseindia.org/making-delhi-heat-resilient-13109), pp. 39 to 44 box.
+
+- Observation (measured or sensed) The toolkit explains that sun and hot surfaces act on people through mean radiant temperature (MRT), so a place can feel much hotter even when the air temperature is unchanged.
+
+**What it does not show.** An explanation of measures, not a finding about a place.
+
+Source: [Centre for Science and Environment, Reclaiming Heat-Resilient Public Spaces: A Simulation Toolkit for Urban Heat Mitigation](https://www.cseindia.org/reclaiming-heat-resilient-public-spaces-a-simulation-toolkit-for-urban-heat-mitigation-13135), section 2.2.
+
+- Simulation (a model of a designed change, not a measurement) The toolkit's figures come from ENVI-met, a three-dimensional microclimate model comparing existing conditions with proposed designs, which makes them simulations of a design, not measurements.
+
+**What it does not show.** Model results depend on the inputs and the day modelled.
+
+Source: [Centre for Science and Environment, Reclaiming Heat-Resilient Public Spaces: A Simulation Toolkit for Urban Heat Mitigation](https://www.cseindia.org/reclaiming-heat-resilient-public-spaces-a-simulation-toolkit-for-urban-heat-mitigation-13135), section 1.
+
+- Recommendation or proposal (not adopted) The report proposes that the construction workers' welfare cess fund, used in 2024 for an ex gratia payment of Rs 8,000 during the pollution ban, be made available for heat emergencies too.
+
+**What it does not show.** A proposal in the report, not a decision of the welfare board.
+
+Source: [Centre for Science and Environment, Making Delhi Heat-Resilient: A roadmap with the focus on vulnerable groups](https://www.cseindia.org/making-delhi-heat-resilient-13109), pp. 66 to 67.
+
+- Common Shade's editorial reading The report describes the SEWA heat cover as paying up to Rs 2,000 a year; the CGAP case study records a sum insured of INR 7,600 in 2023 and a separate one-time cash layer from 2025, so the figure depends on the policy year.
+
+**What it does not show.** Read the policy-year table below rather than one figure.
+
+**Read beside it.** CGAP's case study, policy years 2023 to 2026.
+
+Source: [Centre for Science and Environment, Making Delhi Heat-Resilient: A roadmap with the focus on vulnerable groups](https://www.cseindia.org/making-delhi-heat-resilient-13109), p. 67.
+
+Surface temperature, air temperature and heat felt are different measures. A share of markets or sites is not a share of vendors or workers, and a simulation is a model of a design, not a measurement. Terms: [land surface temperature](https://beattheheat.asia/glossary/#lst), [air temperature](https://beattheheat.asia/glossary/#airtemp), [recurrent hotspot](https://beattheheat.asia/glossary/#hotspot).
+
+Count shade at your own market in [Where does the shade fall when people need it?](https://beattheheat.asia/plan/field-check/#shade-time)
 
 ## Vicious cycles the evidence ties to Delhi
 
@@ -519,6 +613,8 @@ Show every source and credit
 - [geoBoundaries district outlines (ADM2)](https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/IND/ADM2/geoBoundaries-IND-ADM2.geojson) github.com
 - [WorldPop, Global2 constrained age and sex structures, release R2025A, 1 km, UN-adjusted: India - Age and Sex Structures](https://hub.worldpop.org/geodata/summary?id=97055) hub.worldpop.org
 - [ESA WorldCover 10 m 2021 v200 (built from Copernicus Sentinel-1 and Sentinel-2 data)](https://esa-worldcover.org/) esa-worldcover.org
+- [Centre for Science and Environment, Making Delhi Heat-Resilient: A roadmap with the focus on vulnerable groups](https://www.cseindia.org/making-delhi-heat-resilient-13109) cseindia.org
+- [Centre for Science and Environment, Reclaiming Heat-Resilient Public Spaces: A Simulation Toolkit for Urban Heat Mitigation](https://www.cseindia.org/reclaiming-heat-resilient-public-spaces-a-simulation-toolkit-for-urban-heat-mitigation-13135) cseindia.org
 - [National Disaster Management Authority, India](https://ndma.gov.in) ndma.gov.in
 - [India Meteorological Department and IITM Pune](https://wmo.int/node/38332) wmo.int
 - [National Centre for Disease Control, India](https://ncdc.mohfw.gov.in/includes/About/CentresAndDivision/CEOH.php) ncdc.mohfw.gov.in

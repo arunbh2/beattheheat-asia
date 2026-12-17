@@ -1102,5 +1102,65 @@
       "label": "Viet Nam News, 2024",
       "url": "https://vietnamnews.vn/environment/1656592/mekong-delta-faces-severe-drought-salinity-concerns.html"
     }
+  },
+  {
+    "id": "lst",
+    "group": "measure",
+    "term": "Land surface temperature (LST)",
+    "match": "land surface temperature",
+    "auto": false,
+    "text": "How hot the ground, roofs and roads are, as a satellite sees them when it passes overhead. It is not the air temperature people breathe, and a hot surface on a map does not tell you how hot it is inside a home or a stall.",
+    "source": {
+      "label": "Centre for Science and Environment, 2026: Making Delhi Heat-Resilient",
+      "url": "https://www.cseindia.org/content/downloadreports/13109"
+    }
+  },
+  {
+    "id": "airtemp",
+    "group": "measure",
+    "term": "Air temperature",
+    "match": "air temperature",
+    "auto": false,
+    "text": "The temperature of the air itself, measured in the shade by a thermometer. Sun and hot surfaces can make a place feel far hotter while the air temperature stays the same, which is why shade changes heat felt more than it changes air temperature.",
+    "source": {
+      "label": "Centre for Science and Environment, 2026: Reclaiming Heat-Resilient Public Spaces, a simulation toolkit",
+      "url": "https://www.cseindia.org/content/downloadreports/13135"
+    }
+  },
+  {
+    "id": "hotspot",
+    "group": "measure",
+    "term": "Recurrent hotspot",
+    "match": "recurrent hotspot|recurrently heat-stressed",
+    "auto": false,
+    "text": "A place that passes a heat threshold year after year, not just once. It describes the ground on a map over several years, so check the measure (surface or air), the threshold and the number of years before using one.",
+    "source": {
+      "label": "Centre for Science and Environment, 2026: Making Delhi Heat-Resilient",
+      "url": "https://www.cseindia.org/content/downloadreports/13109"
+    }
+  },
+  {
+    "id": "trigger",
+    "group": "money",
+    "term": "Trigger",
+    "match": "parametric trigger",
+    "auto": false,
+    "text": "The rule written into a contract or a protocol that releases money or action, such as a temperature above a set level for a set number of days. A trigger met is a contract term working, not proof that the people covered were harmed or helped.",
+    "source": {
+      "label": "CGAP, 2025: SEWA case study on heat insurance for women informal workers",
+      "url": "https://www.cgap.org/sites/default/files/publications/Case%20Study_SEWA_Final.pdf"
+    }
+  },
+  {
+    "id": "riskcarrier",
+    "group": "money",
+    "term": "Risk carrier",
+    "match": "risk carrier",
+    "auto": false,
+    "text": "The organisation that pays when a claim falls due: the insurer, and any reinsurer behind it. A broker, a platform, a funder of premiums or an organisation that enrols members is not a risk carrier.",
+    "source": {
+      "label": "CGAP, 2025: SEWA case study on heat insurance for women informal workers",
+      "url": "https://www.cgap.org/sites/default/files/publications/Case%20Study_SEWA_Final.pdf"
+    }
   }
 ]

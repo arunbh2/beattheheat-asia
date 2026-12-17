@@ -1,0 +1,218 @@
+{
+ "batch": "2026-12-urban-heat-risk",
+ "read_on": "2026-12-17",
+ "note": "Every search behind Phase 5.8, resumable: re-run a query, read what it finds, and record the disposition. A search snippet is discovery only; nothing reaches a page from a snippet. Disposition: used (staged and checked), not used (with why), not retrievable, or not yet examined.",
+ "searches": [
+  {
+   "date": "2026-12-17",
+   "lang": "en",
+   "where": "web search",
+   "query": "\"India's Heat Outlook: From Response to Resilience\"",
+   "urls": [],
+   "disposition": "not retrievable: no copy of the report found; the summary supplied with the brief is not published"
+  },
+  {
+   "date": "2026-12-17",
+   "lang": "en",
+   "where": "web search",
+   "query": "AMRUT 2.0 \"Building Heat Resilient Cities\" pilot 12 cities",
+   "urls": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2286772"
+   ],
+   "disposition": "used: uhr-pib-uhi (written answer, 20 July 2026)"
+  },
+  {
+   "date": "2026-12-17",
+   "lang": "hi",
+   "where": "web search",
+   "query": "अमृत 2.0 हीट रेज़िलिएंट सिटी पायलट 12 शहर",
+   "urls": [],
+   "disposition": "no further primary document found; news reprints of the same release only"
+  },
+  {
+   "date": "2026-12-17",
+   "lang": "en",
+   "where": "web search",
+   "query": "Ludhiana heat resilient city pilot Rs 5 crore",
+   "urls": [
+    "https://www.tribuneindia.com/news/ludhiana/ludhiana-selected-for-heat-resilient-city-pilot-project/"
+   ],
+   "disposition": "used as news only: uhr-tribune-ludhiana; no sanction or release order found"
+  },
+  {
+   "date": "2026-12-17",
+   "lang": "en",
+   "where": "web search",
+   "query": "Gurugram heat resilient city pilot AMRUT funding",
+   "urls": [],
+   "disposition": "aggregator reports only; discovery, not used"
+  },
+  {
+   "date": "2026-12-17",
+   "lang": "en",
+   "where": "cseindia.org",
+   "query": "Making Delhi Heat-Resilient; Reclaiming Heat-Resilient Public Spaces; Heat Shield training",
+   "urls": [
+    "https://www.cseindia.org/content/downloadreports/13109",
+    "https://www.cseindia.org/content/downloadreports/13135",
+    "https://www.cseindia.org/training-programme-heat-shield-13329"
+   ],
+   "disposition": "used: uhr-cse-delhi, uhr-cse-toolkit, uhr-cse-heatshield"
+  },
+  {
+   "date": "2026-12-17",
+   "lang": "en",
+   "where": "web search",
+   "query": "AM Best World's 50 Largest Reinsurers 2026",
+   "urls": [
+    "https://news.ambest.com/newscontent.aspx?refnum=276468",
+    "https://www.insurancejournal.com/magazines/mag-features/2026/09/07/883948.htm"
+   ],
+   "disposition": "AM Best's release opened but its terms were not found by the source check (kept staged, no line rests on it alone); Insurance Journal's report used: uhr-ij-ambest. The full table is a subscriber report and was not bought or bypassed"
+  },
+  {
+   "date": "2026-12-17",
+   "lang": "en",
+   "where": "web search",
+   "query": "China Re fifth IFRS 17 AM Best 2026",
+   "urls": [],
+   "disposition": "confirmed only in Insurance Journal's report (staged term China Re)"
+  },
+  {
+   "date": "2026-12-17",
+   "lang": "en",
+   "where": "web search",
+   "query": "Munich Re heat parametric insurance India South Asia",
+   "urls": [],
+   "disposition": "none located: a Nagaland cover read is not a heat cover"
+  },
+  {
+   "date": "2026-12-17",
+   "lang": "en",
+   "where": "web search",
+   "query": "Hannover Re heat insurance Asia parametric",
+   "urls": [],
+   "disposition": "none located: a Frontier Markets cover read is not a heat cover"
+  },
+  {
+   "date": "2026-12-17",
+   "lang": "en",
+   "where": "web search",
+   "query": "GIC Re heat insurance parametric India",
+   "urls": [],
+   "disposition": "none located"
+  },
+  {
+   "date": "2026-12-17",
+   "lang": "en",
+   "where": "scor.com",
+   "query": "SCOR heat mortality research",
+   "urls": [
+    "https://www.scor.com/en/article/news-uk/climate-change-and-mortality-risk"
+   ],
+   "disposition": "used: uhr-scor-mortality (United Kingdom; learning from elsewhere)"
+  },
+  {
+   "date": "2026-12-17",
+   "lang": "en",
+   "where": "web search",
+   "query": "RGA extreme heat mortality",
+   "urls": [],
+   "disposition": "articles located, not read in full: not yet examined"
+  },
+  {
+   "date": "2026-12-17",
+   "lang": "en",
+   "where": "lloyds.com",
+   "query": "Lloyd's systemic risk scenario heatwave",
+   "urls": [],
+   "disposition": "the page renders by script and its text could not be read: not yet examined"
+  },
+  {
+   "date": "2026-12-17",
+   "lang": "en",
+   "where": "reinsurancene.ws",
+   "query": "heat reinsurance Asia",
+   "urls": [],
+   "disposition": "refused automated reading (403); not bypassed"
+  },
+  {
+   "date": "2026-12-17",
+   "lang": "en",
+   "where": "swissre.com and cgap.org",
+   "query": "SEWA heat insurance Swiss Re ICICI Lombard",
+   "urls": [
+    "https://www.swissre.com/our-business/public-sector-solutions/insights/parametric-structure-for-sewa-in-south-east-asia.html",
+    "https://www.swissre.com/our-business/public-sector-solutions/insights/financial-solutions-for-women-workers-india.html",
+    "https://www.cgap.org/sites/default/files/publications/Case%20Study_SEWA_Final.pdf"
+   ],
+   "disposition": "used: hi-a-sr-structure, hi-a-sr-women-workers, hi-a-cgap-sewa (ids from the earlier heat insurance batch, staged again for new terms)"
+  },
+  {
+   "date": "2026-12-17",
+   "lang": "en",
+   "where": "IFRC GO API",
+   "query": "appeal/?dtype=19 (heat wave), by country",
+   "urls": [
+    "https://goadmin.ifrc.org/api/v2/appeal/?dtype=19&limit=500"
+   ],
+   "disposition": "used: uhr-go-heat-appeals; operations in Bangladesh, Nepal, Viet Nam and Myanmar (outside the country list)"
+  },
+  {
+   "date": "2026-12-17",
+   "lang": "en",
+   "where": "IFRC GO API",
+   "query": "event/?dtype=19 (heat events without an appeal)",
+   "urls": [],
+   "disposition": "Pakistan 2022 and Nepal 2023 events with no appeal; recorded, not published as operations"
+  },
+  {
+   "date": "2026-12-17",
+   "lang": "en",
+   "where": "IFRC GO API",
+   "query": "appeal_document/?appeal=<id> for MDRBD032, MDRBD034, MDRNP020, MDRVN022",
+   "urls": [
+    "https://go-api.ifrc.org/api/DownloadFile/85142/EAP2023BD05_MDRBD032",
+    "https://go-api.ifrc.org/api/DownloadFile/87645/MDRBD032eapa",
+    "https://go-api.ifrc.org/api/DownloadFile/87646/MDRBD032eapafr",
+    "https://go-api.ifrc.org/api/DownloadFile/87737/MDRBD034dfr",
+    "https://go-api.ifrc.org/api/DownloadFile/87651/MDRVN022eapfr",
+    "https://go-api.ifrc.org/api/downloadfile/93851/sEAP2025NP02_MDRNP020"
+   ],
+   "disposition": "used: the six documents staged; amendments to MDRBD032 beyond the activation and final report not found in GO"
+  },
+  {
+   "date": "2026-12-17",
+   "lang": "bn",
+   "where": "web search",
+   "query": "বাংলাদেশ রেড ক্রিসেন্ট তাপপ্রবাহ আগাম পদক্ষেপ",
+   "urls": [],
+   "disposition": "news of the 2024 activation only; the IFRC documents used instead"
+  }
+ ],
+ "not_yet_examined": [
+  "Anticipation Hub",
+  "Start Network",
+  "OCHA and CERF",
+  "WFP",
+  "FAO",
+  "UNDRR",
+  "WMO",
+  "WHO",
+  "GHHIN",
+  "ILO",
+  "UNICEF",
+  "UN-Habitat",
+  "C40",
+  "ICLEI",
+  "ICRC",
+  "Practical Action",
+  "China Re",
+  "Lloyd's",
+  "Berkshire Hathaway",
+  "RGA",
+  "Everest",
+  "RenaissanceRe",
+  "HERA's other heat covers beyond the SEWA years (read in wave F)"
+ ]
+}

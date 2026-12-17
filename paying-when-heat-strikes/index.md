@@ -1,7 +1,7 @@
 ---
 title: "Paying when heat strikes"
 url: https://beattheheat.asia/paying-when-heat-strikes/
-updated: 2026-12-06
+updated: 2026-12-17
 licence: CC BY 4.0
 ---
 
@@ -4380,6 +4380,84 @@ Much of what this research found pays people for lost income, or pays government
 - [A city under strain: power, water and clinics](https://beattheheat.asia/a-city-under-strain/)
 - [A night in the heat: care at home](https://beattheheat.asia/a-night-in-the-heat/)
 - [Who holds it up](https://beattheheat.asia/who-holds-it/)
+
+Before, during and after
+
+## Who carries the heat risk?
+
+Who decides, who pays, who delivers and who checks, for each kind of protection in the sources read. Search or filter by kind. Figures stay as each source states them, in their own currency, and are never added up.
+
+Kind of protection
+
+What | Kind | Who decides | Who pays | Who delivers | Who checks | Risk carrier | Money, as stated | Furthest step shown |
+Building Heat Resilient Cities pilot, India (12 cities) | Prevention (before summer) | Ministry of Housing and Urban Affairs | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not applicable (public budget) | Not found in the sources read | Announced: cities named for assessment |
+Construction workers' welfare cess fund for heat emergencies, Delhi | Financial protection (after a loss) | Construction workers' welfare board (proposal only) | The cess fund, if adopted | Not found in the sources read | Not found in the sources read | Not applicable (welfare fund) | Rs 8,000 was paid in 2024 for the pollution ban; no heat amount set | Recommendation, not adopted |
+SEWA heat cover, 2023 | Financial protection (after a loss) | Trigger written into the policy | ICICI Lombard (insurer) | SEWA (enrolment) | Not found in the sources read | ICICI Lombard; Zurich Re as reinsurer | Sum insured INR 7,600 a member | In force; no payout in 2023 |
+SEWA heat cover, 2024 to 2025 | Financial protection (after a loss) | Trigger written into the policy | ICICI Lombard (insurer) | SEWA (enrolment) | Not found in the sources read | ICICI Lombard; Swiss Re as reinsurer | Not found in the sources read | Paid in 17 of 22 districts |
+SEWA heat cover, 2025 to 2026 | Financial protection (after a loss) | Trigger written into the policy | United India Insurance (insurer) | SEWA (enrolment) | Not found in the sources read | United India Insurance; no reinsurer named | INR 36,13,607 paid in 2025 | Paid in 2025 |
+Dhaka heatwave Early Action Protocol (MDRBD032) | Forecast-based action (before the hottest day) | Trigger in the protocol (forecast of 38°C for two days, heat index 38) | IFRC DREF, anticipatory pillar | Bangladesh Red Crescent Society | Post-distribution survey by the implementer (households' own report) | Not applicable (a fund, not insurance) | CHF 249,271 allocated automatically at the trigger | Activated 21 April 2024; final report published |
+Bangladesh heatwave DREF response (MDRBD034) | Response (once the heat has arrived) | IFRC DREF approval after the event | IFRC DREF | Bangladesh Red Crescent Society | Implementer's final report | Not applicable (a fund, not insurance) | Not found in the sources read | Delivered as reported: an estimated 460,000 reached of 500,000 targeted |
+Viet Nam heat wave Early Action Protocol (MDRVN022) | Forecast-based action (before the hottest day) | Trigger in the protocol | IFRC DREF, anticipatory pillar | Viet Nam Red Cross Society | Not found in the sources read | Not applicable (a fund, not insurance) | Not found in the sources read | Never activated; thresholds not met |
+Nepal heatwave simplified Early Action Protocol (MDRNP020) | Forecast-based action (before the hottest day) | Trigger in the protocol | IFRC DREF, anticipatory pillar | Nepal Red Cross Society | Not found in the sources read | Not applicable (a fund, not insurance) | Not found in the sources read | Approved 28 November 2025; no activation listed |
+
+A risk carrier is the organisation that pays when a claim falls due; a fund, a budget or a welfare board is not insurance. An approval is not a release, an allocation is not a payment, and an activation is not an outcome.
+
+Download the rows: [CSV](https://beattheheat.asia/data/static/who-carries-heat-risk.csv) · [JSON](https://beattheheat.asia/data/static/who-carries-heat-risk.json) (with the sources and what each row does not show).
+
+### Red Cross Red Crescent heat operations, country by country
+
+The IFRC's Disaster Response Emergency Fund (DREF) pays for two different things: early action under a protocol agreed in advance, released when a forecast meets its trigger, and a response once the heat has arrived. A protocol on file is not an activation, and neither is insurance or compensation.
+
+- **Bangladesh.** MDRBD032, Early Action Protocol (forecast-based): Approved 2023; activated 21 April 2024. MDRBD034, DREF response (after the heat arrived): Response, May to August 2024.
+- **India.** No heat-wave operation listed in IFRC GO when read (17 December 2026).
+- **Indonesia.** No heat-wave operation listed in IFRC GO when read (17 December 2026).
+- **Nepal.** MDRNP020, Simplified Early Action Protocol (forecast-based): Approved 28 November 2025; no activation document listed.
+- **Pakistan.** No heat-wave operation listed in IFRC GO when read (17 December 2026).
+- **Philippines.** No heat-wave operation listed in IFRC GO when read (17 December 2026).
+- **Sri Lanka.** No heat-wave operation listed in IFRC GO when read (17 December 2026).
+- **Viet Nam.** MDRVN022, Early Action Protocol (forecast-based): Never activated in its validity period (April 2021 to August 2026).
+
+- Observation (measured or sensed) IFRC GO lists heat-wave operations for Bangladesh (MDRBD032 and MDRBD034), Nepal (MDRNP020) and Viet Nam (MDRVN022) among the covered countries, and none for India, Pakistan, Sri Lanka, the Philippines or Indonesia.
+
+**What it does not show.** A register of IFRC operations; heat work by governments, National Societies alone or other agencies is not in it.
+
+Source: [IFRC GO, IFRC GO: emergency appeals and DREF operations for heat waves](https://goadmin.ifrc.org/api/v2/appeal/?dtype=19&limit=500), API records.
+
+- Announcement or approval (not money released or spent) Bangladesh's heatwave Early Action Protocol for Dhaka was approved with CHF 499,930 from the DREF's anticipatory pillar, of which CHF 249,271 is automatically allocated to early actions once the trigger is met: a forecast of 38°C for two consecutive days with a heat index of 38, with a lead time of two to three days.
+
+**What it does not show.** An approved protocol and allocation; money is spent only when it is activated.
+
+Source: [IFRC and Bangladesh Red Crescent Society, Bangladesh: Heatwave Early Action Protocol (EAP2023BD05, MDRBD032)](https://go-api.ifrc.org/api/DownloadFile/85142/EAP2023BD05_MDRBD032), pp. 1 to 2.
+
+- Reported delivery (as the implementer reports it) The protocol was activated with a trigger date of 21 April 2024 and an early action lead time of seven days, for named thanas of Dhaka.
+
+Source: [IFRC and Bangladesh Red Crescent Society, Bangladesh: Heatwave Early Action Protocol activation (MDRBD032), 21 April 2024](https://go-api.ifrc.org/api/DownloadFile/87645/MDRBD032eapa), p. 1.
+
+- Reported delivery (as the implementer reports it) The final report says 4,000 households in Dhaka slums received a cash grant of BDT 5,000 each, and that 94 per cent of households took action after the warnings, as households told the post-distribution survey.
+
+**What it does not show.** Reported by the implementer; the 94 per cent is what households said, not an independently measured outcome.
+
+Source: [IFRC and Bangladesh Red Crescent Society, Bangladesh: Heatwave Early Action Protocol activation, final report (MDRBD032)](https://go-api.ifrc.org/api/DownloadFile/87646/MDRBD032eapafr), results section.
+
+- Reported delivery (as the implementer reports it) A separate DREF response to the 2024 heatwave aimed to support 500,000 people and reports an estimated 460,000 reached: a response after the heat arrived, distinct from the early action protocol.
+
+**What it does not show.** Reported by the implementer.
+
+Source: [IFRC and Bangladesh Red Crescent Society, Bangladesh: Heatwave DREF final report (MDRBD034)](https://go-api.ifrc.org/api/DownloadFile/87737/MDRBD034dfr), pp. 1 to 2.
+
+- Announcement or approval (not money released or spent) Nepal's simplified heatwave protocol was approved on 28 November 2025 for two years, with a lead time of three days for 8,000 people; no activation document was listed in IFRC GO when read.
+
+**What it does not show.** Approval, not activation.
+
+Source: [IFRC and Nepal Red Cross Society, Nepal: Heatwave simplified Early Action Protocol (sEAP2025NP02, MDRNP020)](https://go-api.ifrc.org/api/downloadfile/93851/sEAP2025NP02_MDRNP020), p. 1.
+
+- Reported delivery (as the implementer reports it) Viet Nam's heat wave Early Action Protocol, valid from April 2021 to August 2026, was never activated: its thresholds were not met, so none of the planned early actions took place, though items were pre-positioned and people trained.
+
+**What it does not show.** A protocol in place is not an activation.
+
+Source: [IFRC and Viet Nam Red Cross Society, Viet Nam: Heat Wave Early Action Protocol final report (EAP2021VN01, MDRVN022)](https://go-api.ifrc.org/api/DownloadFile/87651/MDRVN022eapfr), p. 1.
+
+IFRC GO lists IFRC operations only; heat work by governments, by National Societies on their own funds or by other agencies is not in it. Amounts stay in Swiss francs or local currency as reported. The heat early action of other agencies named in the brief (the Anticipation Hub, Start Network, OCHA and CERF, WFP, FAO, UNDRR, WMO, WHO, GHHIN, ILO, UNICEF, UN-Habitat, C40, ICLEI, ICRC and Practical Action) is not yet examined here.
 
 Place by place
 

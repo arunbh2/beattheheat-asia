@@ -1,7 +1,7 @@
 ---
 title: "Public finance and extreme heat: what budgets show, and what they do not yet see"
 url: https://beattheheat.asia/fund/public-finance/
-updated: 2026-12-14
+updated: 2026-12-17
 licence: CC BY 4.0
 ---
 
@@ -85,6 +85,52 @@ Money allocated is not money spent. Audits and reviews show where it slows.
 - Mercy Corps' 2025 policy brief on extreme heat in Nepal proposes that governments at all levels set aside pre-approved, dedicated resources for heat preparedness and response, and that the Disaster Management Fund, often used for floods, be expanded to heat-related hazards; it notes that local and provincial governments often lack staff to interpret weather information. [Mercy Corps, 2025](https://europe.mercycorps.org/sites/default/files/2025-09/extreme-heat-nepal-policy-brief.pdf)
 - For Thailand, an ADB report (June 2026) notes that climate finance for heat-specific measures such as cooling centres and green roofs remains scarce, and suggests consistent budget allocations written into five-year plans, added to by development, philanthropic and climate funds; it closes with a proposed road map toward a national heat action plan. [Asian Development Bank, 2026](https://www.adb.org/sites/default/files/publication/1155851/heat-crisis-thailand-southeast-asia.pdf)
 - In October 2026 HERA and the SEADRIF Insurance Company, part of a regional platform established and owned by ASEAN+3 countries, announced an Extreme Heat Insurance Accelerator to develop parametric insurance for extreme heat, drawing on HERA's HERInsura work and SEADRIF's experience placing parametric disaster insurance for ASEAN governments. An announcement describes intent; it is not a record of insurance placed. [HERA (Heat Resilience Action), 2026](https://heranow.org/hera-and-seadrif-partner-to-accelerate-solutions-to-extreme-heat-across-southeast-asia/)
+
+## India's heat resilient cities pilot, stage by stage
+
+Under AMRUT 2.0, the Ministry of Housing and Urban Affairs has named 12 cities for "Building Heat Resilient Cities: A Strategic Pilot for Urban India". Each stage of public money needs its own evidence; a city named is not a city funded.
+
+City | Named | Assessed | Plan approved | Sanctioned | Released | Contracted | Delivered | Maintained | Outcomes measured |
+Bengaluru | Found (ministry release) | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read |
+Bhopal | Found (ministry release) | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read |
+Dehradun | Found (ministry release) | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read |
+Ghaziabad | Found (ministry release) | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read |
+Gurugram | Found (ministry release) | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read |
+Guwahati | Found (ministry release) | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read |
+Gwalior | Found (ministry release) | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read |
+Jodhpur | Found (ministry release) | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read |
+Ludhiana | Found (ministry release) | Not found in the sources read | Not found in the sources read | Funding reported in the news (Rs 5 crore), not a sanction order | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read |
+Nashik | Found (ministry release) | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read |
+Vadodara | Found (ministry release) | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read |
+Visakhapatnam | Found (ministry release) | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read | Not found in the sources read |
+
+"Not found in the sources read" describes the documents read, not the city's progress. CSE's training page says the 12 cities are receiving funding; the ministry's release describes an assessment. No sanction, release or contract was found for any city.
+
+- Announcement or approval (not money released or spent) Under AMRUT 2.0, the ministry has started "Building Heat Resilient Cities: A Strategic Pilot for Urban India" for scientific assessment of urban heat mitigation in 12 named cities.
+
+**What it does not show.** Naming a city is not sanction, release or delivery; the release gives no amounts by city.
+
+**Read beside it.** The CSE training page says the 12 cities are receiving funding to implement pilot projects; the ministry's release describes an assessment.
+
+Source: [Press Information Bureau, Ministry of Housing and Urban Affairs, Mitigating the urban heat island effect in Indian cities](https://pib.gov.in/PressReleasePage.aspx?PRID=2286772), release text.
+
+- Announcement or approval (not money released or spent) CSE's training page says the 12 cities are receiving funding to implement pilot projects.
+
+**What it does not show.** CSE's description; no sanction or release order was found in the sources read.
+
+Source: [Centre for Science and Environment, Heat Shield: City Experiences and Strategies for Tackling Heat](https://www.cseindia.org/training-programme-heat-shield-13329), programme description.
+
+- Announcement or approval (not money released or spent) A news report says Ludhiana's municipal corporation will get Rs 5 crore from the ministry for cool and green roofs, hydration points, public toilets and weather monitoring.
+
+**What it does not show.** A news report of an expected amount, not a sanction order or a release.
+
+Source: [The Tribune, Ludhiana among 12 cities selected for heat-resilience pilot project](https://www.tribuneindia.com/news/ludhiana/ludhiana-selected-for-heat-resilient-city-pilot-project/), news text.
+
+- Announcement or approval (not money released or spent) The ministry told Parliament that heat action plans have been prepared by 23 states, 195 districts and 64 cities.
+
+**What it does not show.** Plans prepared, not plans funded or carried out.
+
+Source: [Press Information Bureau, Ministry of Housing and Urban Affairs, Mitigating the urban heat island effect in Indian cities](https://pib.gov.in/PressReleasePage.aspx?PRID=2286772), release text.
 
 ## Buying cooling at public scale
 

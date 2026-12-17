@@ -1,7 +1,7 @@
 ---
 title: "Can people act on a warning?"
 url: https://beattheheat.asia/plan/investment/warnings/
-updated: 2026-12-14
+updated: 2026-12-17
 licence: CC BY 4.0
 ---
 
@@ -178,6 +178,33 @@ When the warning reaches the people who act
 When the action has to be in place
 
 Minutes needed to prepare the action
+
+## Can anyone act before the heat arrives?
+
+Enter when a forecast is issued and when the heat is expected, each with its time zone, and the hours each step takes. The tool reports the hours available, the hours needed and the margin.
+
+Before summer. Before the hottest day. After a loss.
+
+Picture a vendor at her stall through one hot season. It is an illustrative situation, not a place where all three of these are known to work together. Three kinds of protection could reach her, at three different times, and each is a different question with its own evidence.
+
+- **Before summer.** Prevention: is there shade over the stall when the sun is hottest and people are there? [Where does the shade fall when people need it?](https://beattheheat.asia/plan/field-check/#shade-time)
+- **Before the hottest day.** Forecast-based action: once a forecast is out, can anyone authorise, release and deliver help before the heat arrives? (this page)
+- **After a loss.** Financial protection: if the heat costs her a week's takings, would the cover she holds pay, and when? [Would the protection pay when the loss occurs?](https://beattheheat.asia/paying-when-heat-strikes/insurance/tools/#pay-when)
+
+The three are kept apart on purpose: shade is not a payout, a payout is not early action, and early action is not compensation.
+
+- Each time carries a time zone offset, such as +05:30 or +06:00; a time without one is refused rather than guessed.
+- Steps that run at the same time share a group; a group counts its longest step, never the sum.
+- A blank step is unknown, not zero, so the margin is unknown too.
+- Flags: the heat before the forecast, a missing step, delivery after onset, no one to authorise, no one to release money or supplies, and no one to check delivery.
+
+Synthetic data: invented figures to show how the rules behave. Nothing is saved or sent; the figures stay on this page.
+
+**Worked example:** 36 hours available, 32 hours needed, a margin of 4 hours. With a 6-hour delay: delivery comes 2 hours after the heat arrives.
+
+Worked example (invented figures): a forecast 36 hours before the heat, then authorisation 4 hours, release 8 hours, and mobilisation and delivery 20 hours, one after another: 32 hours needed, a margin of 4 hours. Add a 6-hour delay and delivery comes 2 hours after the heat arrives.
+
+A planning exercise. It sends no alerts, reads no live forecast, and a margin on paper is not delivery on the day.
 
 ## Who was reached
 

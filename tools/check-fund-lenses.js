@@ -48,8 +48,8 @@ for (const p of T.PAGES) {
   ok(txt.includes(T.READ.advice.slice(0, 60)) && [1, 2, 3].every(k => txt.includes(T.TIERS[k].slice(0, 50))), `/${p.slug}/ carries the note on reading, the three kinds of document and the not-advice line`, BUILD);
   ok(H.includes('href="/understand/#lenses"') && /class="cs-kicker"><a href="\/understand\/#lenses">/.test(H), `/${p.slug}/ has the kicker back to Understand's lenses`, BUILD);
   ok(T.PAGES.filter(x => x !== p).every(x => H.includes(`href="/${x.slug}/"`)) && H.includes('href="/paying-when-heat-strikes/"'), `/${p.slug}/ links the other two lenses and Paying when heat strikes`, BUILD);
-  const tables = [...H.matchAll(/<table[\s\S]*?<\/table>/g)].map(m => m[0]), wraps = (H.match(/<div class="br-tablewrap" role="region" aria-label="[^"]+" tabindex="0">/g) || []).length;
-  ok(tables.every(t => /<th scope="col">/.test(t) && !/<th(?! scope="col")[ >]/.test(t)) && wraps === tables.length, `/${p.slug}/ tables have column headers with scope and a labelled, focusable scrolling region (${tables.length})`, BUILD);
+  const tables = [...H.matchAll(/<table[\s\S]*?<\/table>/g)].map(m => m[0]), wraps = (H.match(/<div class="(?:br-tablewrap|uhr-wrap)" role="region" aria-label="[^"]+" tabindex="0">/g) || []).length;
+  ok(tables.every(t => /<th scope="col">/.test(t) && !/<th(?! scope="(?:col|row)")[ >]/.test(t)) && wraps === tables.length, `/${p.slug}/ tables have column headers with scope and a labelled, focusable scrolling region (${tables.length})`, BUILD);
   ok(!/google\.com\/search/.test(H), `/${p.slug}/ has no search-engine links in place of pages`, "link the page itself");
 }
 
