@@ -16,7 +16,17 @@ for (const b of fs.readdirSync(IN)) {
   let S; try { S = JSON.parse(fs.readFileSync(sf, "utf8")); } catch (e) { continue; }
   if (!Array.isArray(S)) continue;
   const L = fs.existsSync(lf) ? JSON.parse(fs.readFileSync(lf, "utf8")) : {};
-  for (const s of S) if (s && s.id && !BY[s.id]) BY[s.id] = Object.assign({ batch: b, opened: /^(OK|REDIRECT)$/.test(L[s.url] || ""), terms: T[s.url] || {}, ok: (s.expect || []).length > 0 && (s.expect || []).every(e => (T[s.url] || {})[e] === true) }, s);
+  for (const s of S) {
+    if (!s || !s.id) continue;
+    const opened = /^(OK|REDIRECT)$/.test(L[s.url] || ""), terms = T[s.url] || {}, ok = (s.expect || []).length > 0 && (s.expect || []).every(e => terms[e] === true);
+    if (!BY[s.id]) { BY[s.id] = Object.assign({ batch: b, opened, terms, ok }, s); continue; }
+    // the same source staged again in a later batch at the same address, to check new terms (research/2026-12/urban-heat-risk):
+    // a term found there counts as found on that source; nothing found earlier is lost and the first record keeps its batch
+    const r = BY[s.id];
+    if (r.url !== s.url || r.batch === b) continue;
+    r.terms = Object.assign({}, r.terms, Object.fromEntries(Object.entries(terms).filter(([, v]) => v === true)));
+    r.opened = r.opened || opened;
+  }
 }
 const passed = id => !!(BY[id] && BY[id].ok), get = id => BY[id] || null;
 const found = (id, terms) => { const r = BY[id]; return !!(r && (r.opened || r.ok) && terms.length && terms.every(t => r.terms[t] === true)); };
