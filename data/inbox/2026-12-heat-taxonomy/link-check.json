@@ -1,0 +1,125 @@
+{
+ "_terms": {
+  "https://www.undrr.org/understanding-disaster-risk/terminology/hips/mh0501": {
+   "subtle onset and cessation": false,
+   "a duration of at least two to three days": false,
+   "discernible impact on human activities": false,
+   "urban heat island": false
+  },
+  "https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0501": {
+   "subtle onset and cessation": false,
+   "a duration of at least two to three days": false,
+   "discernible impact on human activities": false,
+   "urban heat island": false
+  },
+  "https://www.ipcc.ch/report/ar6/wg2/downloads/report/IPCC_AR6_WGII_Annex-II.pdf": {
+   "The presence of people": true,
+   "The propensity or predisposition to be adversely affected": true,
+   "The potential for adverse consequences": true,
+   "Maladaptation": true,
+   "Residual risk": true,
+   "Urban heat island": true,
+   "Early warning system": true
+  },
+  "https://digitallibrary.un.org/record/4012890/files/Guidelines.pdf": {
+   "WMO-No. 1310": true,
+   "heatwave": true,
+   "extreme event": true
+  },
+  "https://www.iso.org/standard/67188.html": {
+   "ISO 7243:2017": false,
+   "WBGT": false,
+   "heat stress": false
+  },
+  "https://www.ilo.org/sites/default/files/2024-07/ILO_OSH_Heatstress-R16.pdf": {
+   "heat stress": true,
+   "heat strain": true,
+   "wet bulb globe temperature": true,
+   "informal economy": false
+  },
+  "https://heathealth.info/wp-content/uploads/Assessment-of-Heat-Action-Plans-3.pdf": {
+   "Global standards, good practices and partnerships": true,
+   "Decision Support Package": true,
+   "metrics-based evaluation": true,
+   "vulnerability assessments": true
+  },
+  "https://www.anticipation-hub.org/about/what-is-anticipatory-action": {
+   "acting ahead of a predicted hazardous event": true,
+   "is based on forecasts or predictive analyses": true,
+   "threshold levels that are used to release the funds": true,
+   "core components are pre-agreed by stakeholders": true,
+   "should not be seen as a substitute": true
+  },
+  "https://www.adb.org/sites/default/files/institutional-document/913431/mdbs-joint-tracking-climate-change-adaptation-finance.pdf": {
+   "context of vulnerability to climate change": true,
+   "explicit statement of intent": true,
+   "clear and direct link": true,
+   "incremental approach": true,
+   "proportional approach": true
+  },
+  "https://www.climatebonds.net/files/documents/publications/Climate-Bonds_Resilience-Methodology_2024.pdf": {
+   "interim screening criteria": false,
+   "Adapting measure": false,
+   "enabling measure": false,
+   "maladaptation": false,
+   "maintain their essential function": false
+  },
+  "https://www.w3.org/TR/skos-reference/": {
+   "skos:exactMatch": false,
+   "skos:closeMatch": false,
+   "skos:broadMatch": false,
+   "skos:related": false,
+   "skos:prefLabel": false,
+   "transitive": false,
+   "symmetric": false
+  },
+  "https://www.w3.org/TR/json-ld11/": {
+   "JSON-LD is a lightweight syntax to serialize Linked Data in JSON": false,
+   "@context": false
+  },
+  "https://www.w3.org/TR/prov-o/": {
+   "A derivation is a transformation of one entity into another": false,
+   "with some fixed aspects": false,
+   "prov:wasDerivedFrom": false
+  },
+  "https://www.dublincore.org/specifications/dublin-core/dcmi-terms/": {
+   "DCMI Metadata Terms": true,
+   "A related resource from which the described resource is derived": true
+  },
+  "https://json-schema.org/draft/2020-12/json-schema-core": {
+   "A Media Type for Describing JSON Documents": true,
+   "$defs": true,
+   "$schema": true
+  },
+  "https://cdnbbsr.s3waas.gov.in/s36143cc48107351648de16d8367dc5db4/uploads/2025/03/20250313742462885.pdf": {
+   "उष्णतेची लाट": true,
+   "तीव्र उष्णतेची लाट": true,
+   "4.5°C ते 6.4°C": true
+  },
+  "https://imdagrimet.gov.in/Files/Dos_Donts/Dos_Donts_Hindi/Dos_Donts_HeatWave_Hindi.pdf": {
+   "लू": true
+  },
+  "https://bangla.thedailystar.net/news/bangladesh/news-3930031": {
+   "মৃদু তাপপ্রবাহ": true,
+   "আবহাওয়া অধিদপ্তর": false
+  }
+ },
+ "https://www.undrr.org/understanding-disaster-risk/terminology/hips/mh0501": "BLOCKED",
+ "https://www.preventionweb.net/understanding-disaster-risk/terminology/hips/mh0501": "BLOCKED",
+ "https://www.ipcc.ch/report/ar6/wg2/downloads/report/IPCC_AR6_WGII_Annex-II.pdf": "OK",
+ "https://digitallibrary.un.org/record/4012890/files/Guidelines.pdf": "OK",
+ "https://www.iso.org/standard/67188.html": "BLOCKED",
+ "https://www.ilo.org/sites/default/files/2024-07/ILO_OSH_Heatstress-R16.pdf": "OK",
+ "https://heathealth.info/wp-content/uploads/Assessment-of-Heat-Action-Plans-3.pdf": "OK",
+ "https://www.anticipation-hub.org/about/what-is-anticipatory-action": "OK",
+ "https://www.adb.org/sites/default/files/institutional-document/913431/mdbs-joint-tracking-climate-change-adaptation-finance.pdf": "OK",
+ "https://www.climatebonds.net/files/documents/publications/Climate-Bonds_Resilience-Methodology_2024.pdf": "BLOCKED",
+ "https://www.w3.org/TR/skos-reference/": "BLOCKED",
+ "https://www.w3.org/TR/json-ld11/": "BLOCKED",
+ "https://www.w3.org/TR/prov-o/": "BLOCKED",
+ "https://www.dublincore.org/specifications/dublin-core/dcmi-terms/": "OK",
+ "https://json-schema.org/draft/2020-12/json-schema-core": "OK",
+ "https://cdnbbsr.s3waas.gov.in/s36143cc48107351648de16d8367dc5db4/uploads/2025/03/20250313742462885.pdf": "OK",
+ "https://imdagrimet.gov.in/Files/Dos_Donts/Dos_Donts_Hindi/Dos_Donts_HeatWave_Hindi.pdf": "OK",
+ "https://bangla.thedailystar.net/news/bangladesh/news-3930031": "OK"
+}
