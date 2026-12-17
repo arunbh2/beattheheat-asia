@@ -1,7 +1,7 @@
 ---
 title: "Heat insurance and financial protection: Paying when heat strikes"
 url: https://beattheheat.asia/paying-when-heat-strikes/insurance/
-updated: 2026-12-16
+updated: 2026-12-17
 licence: CC BY 4.0
 ---
 
@@ -105,6 +105,62 @@ The report is clear that parametric insurance has limits: products can become fi
 [See every product record](https://beattheheat.asia/paying-when-heat-strikes/insurance/products/) · [Compare documented designs](https://beattheheat.asia/paying-when-heat-strikes/insurance/products/#compare) · [Organisations, rules, data and evaluations](https://beattheheat.asia/paying-when-heat-strikes/insurance/evidence/) (24 organisations, 3 rules, 3 datasets, 4 evaluations checked so far) · [How this was researched, and the gaps](https://beattheheat.asia/paying-when-heat-strikes/insurance/method/)
 
 Common Shade's summary of the documented record, not a recommendation of any product, provider or arrangement.
+
+## Reinsurers and heat: what the largest groups publish
+
+Reinsurers carry part of the risk behind many covers. AM Best's 2026 World's 50 Largest Reinsurers (financial year 2025) is the denominator: 50 groups in two lists that are not comparable, one for groups reporting under IFRS 17 and one for the rest. Open reporting names ten of them, five from each list; the full table is a subscriber report.
+
+- Observation (measured or sensed) As Insurance Journal reports it, AM Best's 2026 World's 50 Largest Reinsurers sets out two lists that are not comparable: groups reporting reinsurance revenue under IFRS 17, and the rest by gross premiums written.
+
+**What it does not show.** Trade press reporting AM Best's report; AM Best's own release opened but its text was not read by the source check, and the full table is a subscriber report. Only the groups named in open reporting are screened here.
+
+Source: [Insurance Journal, Munich Re, Lloyd's Top List of 50 Largest Global Reinsurers: AM Best](https://www.insurancejournal.com/magazines/mag-features/2026/09/07/883948.htm), article text.
+
+- Observation (measured or sensed) Open reporting names the first five of each list: Munich Re, Swiss Re, Hannover Re, SCOR and China Re among IFRS 17 reporters, and Lloyd's, Berkshire Hathaway, RGA, Everest and RenaissanceRe among the rest.
+
+**What it does not show.** Order is AM Best's size order, not a judgment of heat work; Common Shade does not rank groups.
+
+Source: [Insurance Journal, Munich Re, Lloyd's Top List of 50 Largest Global Reinsurers: AM Best](https://www.insurancejournal.com/magazines/mag-features/2026/09/07/883948.htm), article text.
+
+Group | AM Best list | Is it a risk carrier for a heat cover in South or Southeast Asia? | Which layer does it carry (insurer, reinsurer)? | Is the trigger and its data source published? | Is a payout record published? | Does it publish research or a model on heat? | Is there an independent evaluation? |
+Munich Re | IFRS 17 | No qualifying public heat-specific evidence located in the sources reviewed as of 17 December 2026. | No qualifying public heat-specific evidence located in the sources reviewed as of 17 December 2026. | No qualifying public heat-specific evidence located in the sources reviewed as of 17 December 2026. | No qualifying public heat-specific evidence located in the sources reviewed as of 17 December 2026. | No qualifying public heat-specific evidence located in the sources reviewed as of 17 December 2026. | No qualifying public heat-specific evidence located in the sources reviewed as of 17 December 2026. |
+Swiss Re | IFRS 17 | Yes: reinsurer of the SEWA heat cover, 2024 to 2025 | Reinsurer, behind ICICI Lombard | Percentile thresholds from a reanalysis data set | 92 percent of 50,000 paid after May 2024 (its own account) | Not yet examined | Not yet examined |
+Hannover Re | IFRS 17 | No qualifying public heat-specific evidence located in the sources reviewed as of 17 December 2026. | No qualifying public heat-specific evidence located in the sources reviewed as of 17 December 2026. | No qualifying public heat-specific evidence located in the sources reviewed as of 17 December 2026. | No qualifying public heat-specific evidence located in the sources reviewed as of 17 December 2026. | No qualifying public heat-specific evidence located in the sources reviewed as of 17 December 2026. | No qualifying public heat-specific evidence located in the sources reviewed as of 17 December 2026. |
+SCOR | IFRS 17 | No qualifying public heat-specific evidence located in the sources reviewed as of 17 December 2026. | No qualifying public heat-specific evidence located in the sources reviewed as of 17 December 2026. | No qualifying public heat-specific evidence located in the sources reviewed as of 17 December 2026. | No qualifying public heat-specific evidence located in the sources reviewed as of 17 December 2026. | Research on heat and insured lives (United Kingdom) | Not yet examined |
+China Re | IFRS 17 | Not yet examined | Not yet examined | Not yet examined | Not yet examined | Not yet examined | Not yet examined |
+Lloyd's | Other (not IFRS 17) | Not yet examined | Not yet examined | Not yet examined | Not yet examined | Not yet examined | Not yet examined |
+Berkshire Hathaway | Other (not IFRS 17) | Not yet examined | Not yet examined | Not yet examined | Not yet examined | Not yet examined | Not yet examined |
+RGA | Other (not IFRS 17) | Not yet examined | Not yet examined | Not yet examined | Not yet examined | Not yet examined | Not yet examined |
+Everest | Other (not IFRS 17) | Not yet examined | Not yet examined | Not yet examined | Not yet examined | Not yet examined | Not yet examined |
+RenaissanceRe | Other (not IFRS 17) | Not yet examined | Not yet examined | Not yet examined | Not yet examined | Not yet examined | Not yet examined |
+GIC Re (India; outside the ten named) | Not in the open lists | No qualifying public heat-specific evidence located in the sources reviewed as of 17 December 2026. | No qualifying public heat-specific evidence located in the sources reviewed as of 17 December 2026. | No qualifying public heat-specific evidence located in the sources reviewed as of 17 December 2026. | No qualifying public heat-specific evidence located in the sources reviewed as of 17 December 2026. | No qualifying public heat-specific evidence located in the sources reviewed as of 17 December 2026. | No qualifying public heat-specific evidence located in the sources reviewed as of 17 December 2026. |
+
+Listed in AM Best's own order within each list, which is a measure of size, not of heat work. Nothing here ranks a group. "No qualifying public heat-specific evidence located in the sources reviewed as of 17 December 2026." describes the sources reviewed, not the group's business; "Not yet examined" means the sources were not read.
+
+### One heat cover, three policy years
+
+The heat cover for women informal workers enrolled through SEWA changed carrier, trigger and scale from year to year, so a figure from one year does not describe another.
+
+Policy year | Insurer | Reinsurer | People covered | Trigger | Payout record | Who paid the premium |
+2023 | ICICI Lombard | Zurich Re | 21,000 women, five districts of Gujarat | Three consecutive hot days, district thresholds | Did not pay out in 2023 | A grant (USD 12.14 a member) |
+9 April 2024 to 31 March 2025 | ICICI Lombard | Swiss Re | 50,000 insured women, 22 districts | Two consecutive days above 41.6°C to 46.1°C by district | Payouts in 17 of 22 districts to about 92 percent | Not found in the sources read |
+15 April 2025 to 14 April 2026 | United India Insurance | None named | Over 225,000 women | District thresholds; a separate one-time cash layer above 38°C | INR 36,13,607 in 2025 (loss ratio about 3 percent) | Not found in the sources read |
+
+- Reported delivery (as the implementer reports it) The case study records delays in claims payouts as one of the largest challenges the programme faced.
+
+Source: [CGAP, SEWA case study: heat insurance for women informal workers](https://www.cgap.org/sites/default/files/publications/Case%20Study_SEWA_Final.pdf), p. 2.
+
+- Common Shade's editorial reading The report describes the SEWA heat cover as paying up to Rs 2,000 a year; the CGAP case study records a sum insured of INR 7,600 in 2023 and a separate one-time cash layer from 2025, so the figure depends on the policy year.
+
+**What it does not show.** Read the policy-year table below rather than one figure.
+
+**Read beside it.** CGAP's case study, policy years 2023 to 2026.
+
+Source: [Centre for Science and Environment, Making Delhi Heat-Resilient: A roadmap with the focus on vulnerable groups](https://www.cseindia.org/making-delhi-heat-resilient-13109), p. 67.
+
+A payout shows the contract worked as written, not that lost income was covered. Amounts stay in their own currency and year and are never added across years.
+
+Search the comparison of every mechanism in [Who carries the heat risk?](https://beattheheat.asia/paying-when-heat-strikes/#who-carries-heat-risk), or work through a trigger in [Would the protection pay when the loss occurs?](https://beattheheat.asia/paying-when-heat-strikes/insurance/tools/#pay-when)
 
 A teaching case
 

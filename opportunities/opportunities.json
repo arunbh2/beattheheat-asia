@@ -1,6 +1,6 @@
 {
  "about": "Heat Opportunities (Common Shade): every published listing, with its status as of the build. Statuses change with the clock; recompute from deadlines with opportunities/hub-core.js. Read the official listing before applying.",
- "built": "2026-12-16",
+ "built": "2026-12-17",
  "items": [
   {
    "id": "opp-ghhinsea-heritage-practices-2026",
@@ -106,7 +106,7 @@
    "programme_name": "",
    "purpose": "unpaid",
    "purpose_label": "Unpaid contributions",
-   "lifecycle": "open",
+   "lifecycle": "closing",
    "verification": "verified",
    "verified_open": true,
    "terms": {

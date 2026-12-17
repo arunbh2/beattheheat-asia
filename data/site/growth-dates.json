@@ -11358,6 +11358,15 @@
    "how": "record"
   },
   {
+   "url": "https://www.cgap.org/sites/default/files/publications/Case%20Study_SEWA_Final.pdf",
+   "label": "CGAP, 2025: SEWA case study on heat insurance for women informal workers",
+   "root": "evidence",
+   "org": false,
+   "date": "2025",
+   "precision": "year",
+   "how": "label"
+  },
+  {
    "url": "https://www.cgdev.org/blog/uk-aid-cuts-now-deeper-us-after-congress-pushes-back",
    "label": "",
    "root": "evidence",
@@ -11836,6 +11845,24 @@
    "label": "Crompton Greaves Consumer Electricals",
    "root": "financing",
    "org": false
+  },
+  {
+   "url": "https://www.cseindia.org/content/downloadreports/13109",
+   "label": "Centre for Science and Environment, 2026: Making Delhi Heat-Resilient",
+   "root": "evidence",
+   "org": false,
+   "date": "2026",
+   "precision": "year",
+   "how": "label"
+  },
+  {
+   "url": "https://www.cseindia.org/content/downloadreports/13135",
+   "label": "Centre for Science and Environment, 2026: Reclaiming Heat-Resilient Public Spaces, a simulation toolkit",
+   "root": "evidence",
+   "org": false,
+   "date": "2026",
+   "precision": "year",
+   "how": "label"
   },
   {
    "url": "https://www.cseindia.org/urban-heat-stress-Kolkata.pdf",

@@ -1,0 +1,38 @@
+/* Common Shade: Phase 5.8 parts read into existing pages (tools/build-urban-heat-risk.js). Tokens only; hairlines, no shadows. */
+.uhr .visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.uhr-lines { list-style: none; margin: var(--s-3, 12px) 0; padding: 0; display: grid; gap: var(--s-3, 12px); }
+.uhr-line { border: 1px solid var(--line); border-radius: var(--r-sm); padding: var(--pad-compact); background: #fff; }
+.uhr-line p { margin: 0 0 6px; overflow-wrap: break-word; }
+.uhr-line p:last-child { margin-bottom: 0; }
+.uhr-kind { display: inline-block; margin-right: 6px; font-size: var(--fs-12); font-weight: 700; letter-spacing: var(--label-track, .06em); text-transform: uppercase; color: var(--grey-700); }
+.uhr-limit, .uhr-src { font-size: var(--fs-14); line-height: 1.5; color: var(--grey-700); overflow-wrap: break-word; }
+.uhr-wrap { overflow-x: auto; margin: var(--s-3, 12px) 0; border: 1px solid var(--line); border-radius: var(--r-sm); background: #fff; }
+.uhr-tbl { border-collapse: collapse; width: 100%; font-size: var(--fs-14); line-height: 1.4; }
+.uhr-tbl th, .uhr-tbl td { border-bottom: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; min-width: 7rem; overflow-wrap: break-word; }
+.uhr-tbl thead th { font-size: var(--fs-12); text-transform: uppercase; letter-spacing: var(--label-track, .06em); color: var(--grey-700); }
+.uhr-tbl tbody tr:last-child > * { border-bottom: 0; }
+.uhr-tbl .uhr-nf, .uhr-none { color: var(--grey-700); }
+.uhr-in td { min-width: 5.5rem; }
+.uhr-in input, .uhr-in select, .uhr-form textarea { min-height: 44px; width: 100%; box-sizing: border-box; padding: 8px 10px; border: 1px solid var(--line-strong); border-radius: var(--r-sm); font: inherit; font-size: var(--fs-16); background: #fff; color: var(--ink); }
+.uhr-span { grid-column: 1 / -1; }
+.uhr-steps { margin: 6px 0; padding-left: 1.2rem; }
+.uhr-steps li { margin: 0 0 6px; }
+.uhr-here { color: var(--grey-700); }
+.uhr-rules { margin: var(--s-2, 8px) 0; padding-left: 1.2rem; }
+.uhr-steps-in { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: var(--s-3, 12px); margin: var(--s-3, 12px) 0; }
+.uhr-step { border: 1px solid var(--line); border-radius: var(--r-sm); padding: var(--pad-compact); margin: 0; display: grid; gap: 8px; min-width: 0; }
+.uhr-step legend { font-weight: 700; padding: 0 4px; }
+.uhr-check { display: flex; align-items: center; gap: 8px; }
+.uhr-check input { width: 24px; height: 24px; min-height: 0; }
+.uhr-filter { margin: var(--s-3, 12px) 0; }
+.uhr-count { grid-column: 1 / -1; margin: 0; font-size: var(--fs-14); }
+.uhr-co { padding-left: 1.2rem; }
+.uhr-co li { margin: 0 0 6px; }
+@media print {
+  body.uhr-print * { visibility: hidden; }
+  body.uhr-print .uhr-printing, body.uhr-print .uhr-printing * { visibility: visible; }
+  body.uhr-print .uhr-printing { position: absolute; left: 0; top: 0; width: 100%; }
+  body.uhr-print .uhr-printing .hx-actions, body.uhr-print .uhr-printing .uhr-passage { display: none; }
+}
+.uhr .hx-f { min-width: 0; }
+.uhr .hx-f input, .uhr .hx-f select, .uhr .hx-f textarea { max-width: 100%; min-width: 0; box-sizing: border-box; }

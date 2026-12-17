@@ -1,7 +1,7 @@
 ---
 title: "What to check on the ground"
 url: https://beattheheat.asia/plan/field-check/
-updated: 2026-12-15
+updated: 2026-12-17
 licence: CC BY 4.0
 ---
 
@@ -228,6 +228,39 @@ What we saw or heard that points the other way | |
 Who is responsible | |
 Next date | |
 Source keys | |
+
+## Where does the shade fall when people need it?
+
+Count people and shade in short intervals through the hot hours, then read the share of person-time spent in shade. Coverage = the sum of (people in shade × minutes) divided by the sum of (all people counted × minutes).
+
+Before summer. Before the hottest day. After a loss.
+
+Picture a vendor at her stall through one hot season. It is an illustrative situation, not a place where all three of these are known to work together. Three kinds of protection could reach her, at three different times, and each is a different question with its own evidence.
+
+- **Before summer.** Prevention: is there shade over the stall when the sun is hottest and people are there? (this page)
+- **Before the hottest day.** Forecast-based action: once a forecast is out, can anyone authorise, release and deliver help before the heat arrives? [Can anyone act before the heat arrives?](https://beattheheat.asia/plan/investment/warnings/#act-in-time)
+- **After a loss.** Financial protection: if the heat costs her a week's takings, would the cover she holds pay, and when? [Would the protection pay when the loss occurs?](https://beattheheat.asia/paying-when-heat-strikes/insurance/tools/#pay-when)
+
+The three are kept apart on purpose: shade is not a payout, a payout is not early action, and early action is not compensation.
+
+- Intervals of the same kind cannot overlap; the tool refuses ones that do.
+- A blank count is missing, never zero: the interval's minutes are reported as missing and left out of both sides.
+- With no people counted, coverage is unavailable, not 0%.
+- Observed, simulated and hypothetical counts are kept apart and never added together.
+
+Synthetic data: invented figures to show how the rules behave. Nothing is saved or sent; the figures stay on this page.
+
+**Observed:** 60% of person-time in shade (360 of 600 person-minutes).
+
+**Observation coverage:** 45 of 60 minutes in the window were counted (75%). This is how much of the window was watched, not how much was shaded.
+
+Worked example (invented figures): 10 people for 30 minutes with 4 in shade, then 20 people for 15 minutes with 16 in shade. Shaded person-minutes are 4 × 30 + 16 × 15 = 360; all person-minutes are 10 × 30 + 20 × 15 = 600; coverage is 360 ÷ 600 = 60%.
+
+**Before and after.** Before and after: record the same hours on a comparable day before a change (a canopy, trees, a moved stall) and after it, and compare like with like: observed against observed.
+
+**Using it elsewhere.** To use this in a smaller city in Maharashtra, such as a weekly market in a district town, count your own market on your own hottest afternoons. Delhi's figures describe Delhi's markets as a satellite overlay; they are not a starting value for anywhere else.
+
+Coverage describes the minutes you counted, not the whole day or the whole season, and shade changes the heat people feel more than it changes air temperature.
 
 ## After the visit
 

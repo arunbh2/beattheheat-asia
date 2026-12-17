@@ -1,0 +1,147 @@
+{
+ "_terms": {
+  "https://www.cseindia.org/content/downloadreports/13109": {
+   "Landsat": true,
+   "six or more years": true,
+   "45°C": true,
+   "75.78 per cent": true,
+   "98.72 per cent": true,
+   "nearly 24 per cent area": true,
+   "25.36 per cent": true,
+   "14.14 per cent": true,
+   "0.99 per cent": true,
+   "diurnal cooling": true,
+   "reduced by 9 per cent": true,
+   "Beirut": true,
+   "79 active construction sites": true,
+   "92 per cent": true,
+   "77 per cent": true,
+   "643 marketplaces": true,
+   "84 per cent": true,
+   "JJ bastis": true,
+   "1.32 million people": true,
+   "by as much as 20°C": true,
+   "Rs 8,000": true,
+   "heat-related emergencies": true,
+   "up to Rs 2,000": true
+  },
+  "https://www.cseindia.org/content/downloadreports/13135": {
+   "Simulation Toolkit": true,
+   "mean radiant temperature (MRT)": true,
+   "air temperature remains unchanged": true,
+   "ENVI-met": true,
+   "three-dimensional modelling tool": true
+  },
+  "https://www.cseindia.org/training-programme-heat-shield-13329": {
+   "Heat Shield": true,
+   "12 cities are receiving funding": true
+  },
+  "https://pib.gov.in/PressReleasePage.aspx?PRID=2286772": {
+   "AMRUT 2.0": true,
+   "23 states, 195 districts and 64 cities": true,
+   "Building Heat Resilient Cities": true,
+   "scientific assessment of urban heat mitigation in 12 cities": true,
+   "Visakhapatnam": true,
+   "Protecting Informal Workers during Heatwaves in Indian Cities": true
+  },
+  "https://www.tribuneindia.com/news/ludhiana/ludhiana-selected-for-heat-resilient-city-pilot-project/": {
+   "Ludhiana": true,
+   "Rs 5 crore": true
+  },
+  "https://news.ambest.com/newscontent.aspx?refnum=276468": {
+   "50 Largest Reinsurers": false
+  },
+  "https://www.insurancejournal.com/magazines/mag-features/2026/09/07/883948.htm": {
+   "IFRS": true,
+   "50 Largest Global Reinsurers": true,
+   "non-IFRS 17": true,
+   "Hannover Re": true,
+   "Berkshire Hathaway": true,
+   "Everest": true,
+   "China Re": true,
+   "RenaissanceRe": true
+  },
+  "https://www.swissre.com/our-business/public-sector-solutions/insights/parametric-structure-for-sewa-in-south-east-asia.html": {
+   "reanalysis data set": true,
+   "percentile": true
+  },
+  "https://www.swissre.com/our-business/public-sector-solutions/insights/financial-solutions-for-women-workers-india.html": {
+   "Ninety-two percent of the 50,000": true
+  },
+  "https://www.cgap.org/sites/default/files/publications/Case%20Study_SEWA_Final.pdf": {
+   "Zurich Re": true,
+   "21,000 women": true,
+   "INR 7,600": true,
+   "USD 12.14": true,
+   "did not pay out in 2023": true,
+   "41.6°C": true,
+   "17 of the 22 districts": true,
+   "donor funded": true,
+   "United India": true,
+   "225,000 women": true,
+   "INR 36,13,607": true,
+   "Delays in claims payouts": true
+  },
+  "https://www.scor.com/en/article/news-uk/climate-change-and-mortality-risk": {
+   "insured lives": true,
+   "Insured lives are generally less affected by extreme heat": true
+  },
+  "https://goadmin.ifrc.org/api/v2/appeal/?dtype=19&limit=500": {
+   "Heat Wave": true,
+   "MDRBD032": true,
+   "MDRBD034": true,
+   "MDRNP020": true,
+   "MDRVN022": true
+  },
+  "https://go-api.ifrc.org/api/DownloadFile/85142/EAP2023BD05_MDRBD032": {
+   "EAP2023BD05": true,
+   "CHF 249,271": true,
+   "2 consecutive days": true,
+   "2-3 days": true
+  },
+  "https://go-api.ifrc.org/api/DownloadFile/87645/MDRBD032eapa": {
+   "MDRBD032": true,
+   "21/04/2024": true,
+   "7 days": true
+  },
+  "https://go-api.ifrc.org/api/DownloadFile/87646/MDRBD032eapafr": {
+   "MDRBD032": true,
+   "BDT 5,000": true,
+   "4,000 slum dwellers": true,
+   "94 per cent of households": true
+  },
+  "https://go-api.ifrc.org/api/DownloadFile/87737/MDRBD034dfr": {
+   "MDRBD034": true,
+   "460,000 people": true,
+   "500,000 people": true
+  },
+  "https://go-api.ifrc.org/api/DownloadFile/87651/MDRVN022eapfr": {
+   "EAP2021VN01": true,
+   "Not triggered": true,
+   "was not activated during its validity period": true
+  },
+  "https://go-api.ifrc.org/api/downloadfile/93851/sEAP2025NP02_MDRNP020": {
+   "sEAP2025NP02": true,
+   "28/11/2025": true,
+   "3 days": true
+  }
+ },
+ "https://www.cseindia.org/content/downloadreports/13109": "OK",
+ "https://www.cseindia.org/content/downloadreports/13135": "OK",
+ "https://www.cseindia.org/training-programme-heat-shield-13329": "OK",
+ "https://pib.gov.in/PressReleasePage.aspx?PRID=2286772": "REDIRECT",
+ "https://www.tribuneindia.com/news/ludhiana/ludhiana-selected-for-heat-resilient-city-pilot-project/": "OK",
+ "https://news.ambest.com/newscontent.aspx?refnum=276468": "REDIRECT",
+ "https://www.insurancejournal.com/magazines/mag-features/2026/09/07/883948.htm": "OK",
+ "https://www.swissre.com/our-business/public-sector-solutions/insights/parametric-structure-for-sewa-in-south-east-asia.html": "OK",
+ "https://www.swissre.com/our-business/public-sector-solutions/insights/financial-solutions-for-women-workers-india.html": "OK",
+ "https://www.cgap.org/sites/default/files/publications/Case%20Study_SEWA_Final.pdf": "OK",
+ "https://www.scor.com/en/article/news-uk/climate-change-and-mortality-risk": "OK",
+ "https://goadmin.ifrc.org/api/v2/appeal/?dtype=19&limit=500": "OK",
+ "https://go-api.ifrc.org/api/DownloadFile/85142/EAP2023BD05_MDRBD032": "OK",
+ "https://go-api.ifrc.org/api/DownloadFile/87645/MDRBD032eapa": "OK",
+ "https://go-api.ifrc.org/api/DownloadFile/87646/MDRBD032eapafr": "OK",
+ "https://go-api.ifrc.org/api/DownloadFile/87737/MDRBD034dfr": "OK",
+ "https://go-api.ifrc.org/api/DownloadFile/87651/MDRVN022eapfr": "OK",
+ "https://go-api.ifrc.org/api/downloadfile/93851/sEAP2025NP02_MDRNP020": "OK"
+}

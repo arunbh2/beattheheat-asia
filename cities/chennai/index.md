@@ -1,7 +1,7 @@
 ---
 title: "Extreme heat in Chennai: plans, cycles and who is at work | Common Shade"
 url: https://beattheheat.asia/cities/chennai/
-updated: 2026-12-16
+updated: 2026-12-17
 licence: CC BY 4.0
 ---
 
@@ -182,13 +182,13 @@ Heat and dry spells often arrive together: rain stops, the air draws more water 
 
 ### Modelled figures
 
-- Rain in the last 30 days62.3 mmModelled for one point; showers vary from street to street.
-- Reference evapotranspiration, last 7 days28.4 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
+- Rain in the last 30 days63.2 mmModelled for one point; showers vary from street to street.
+- Reference evapotranspiration, last 7 days27.8 mmHow much water the air could draw from a well-watered grass surface; a measure of drying power, not of water used.
 - Highest vapour pressure deficit, last 7 days2.07 kPaHow dry the air was at its driest hour; higher means faster drying of soil and plants.
-- Soil moisture in the top metre0.218 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
+- Soil moisture in the top metre0.219 m³/m³Share of the soil volume holding water, from a reanalysis grid cell; not a well or groundwater level.
 - River flow at the nearest model river cellNot availableThe nearest cell in a global river model, which may not be the river a city draws its water from.
 
-Weather to 15 December 2026; soil moisture for 15 December 2026 (it is published a few days behind); river flow for 16 December 2026.
+Weather to 16 December 2026; soil moisture for 16 December 2026 (it is published a few days behind); river flow for 17 December 2026.
 
 What these figures are not
 

@@ -566,7 +566,7 @@
     "paths/index.html": 123,
     "paths/national/index.html": 124,
     "paying-for-protection/index.html": 41,
-    "paying-when-heat-strikes/index.html": 227,
+    "paying-when-heat-strikes/index.html": 240,
     "paying-when-heat-strikes/insurance/city-records/index.html": 128,
     "paying-when-heat-strikes/insurance/evidence/index.html": 131,
     "paying-when-heat-strikes/insurance/how-it-works/index.html": 128,
@@ -588,7 +588,7 @@
     "plan/investment/sectors/transport/index.html": 164,
     "plan/investment/sectors/urban-development/index.html": 164,
     "plan/investment/sectors/water/index.html": 164,
-    "plan/investment/warnings/index.html": 165,
+    "plan/investment/warnings/index.html": 178,
     "plan/national/index.html": 152,
     "practical-actions/index.html": 199,
     "practical/index.html": 541,
@@ -896,6 +896,7 @@
     "whats-new/index.html": 134,
     "who-holds-it/index.html": 168,
     "who-is-at-risk/index.html": 47,
-    "worked-plans/index.html": 183
+    "worked-plans/index.html": 183,
+    "plan/field-check/index.html": 167
   }
 }

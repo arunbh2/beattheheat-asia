@@ -1,7 +1,7 @@
 ---
 title: "News and evidence"
 url: https://beattheheat.asia/evidence/
-updated: 2026-12-13
+updated: 2026-12-17
 licence: CC BY 4.0
 ---
 
@@ -29,7 +29,7 @@ What the evidence says, how sure we are, and where every claim comes from.
 - [The Lancet Countdown 2026A decade of health evidence on heat, read for South and Southeast Asia.On the path for: Health, National, Research](https://beattheheat.asia/lancet-countdown-2026/)
 - [Watch Common Shade growWhat we are learning, what changed, and what it took](https://beattheheat.asia/growing/)
 - [How heat is reportedWhat the coverage shows, across 10 languagesOn the path for: Research](https://beattheheat.asia/how-heat-is-reported/)
-- [Glossary91 terms, 85 with a short film](https://beattheheat.asia/glossary/)
+- [Glossary96 terms, 85 with a short film](https://beattheheat.asia/glossary/)
 - [How Common Shade sees heatThe ideas and standards behind the site](https://beattheheat.asia/approach/)
 - [How heat harms health, read for action New since the November 2026 editionThe Lancet's 2021 review: the body, who carries more risk, work, sport and cities, with every reference checked](https://beattheheat.asia/heat-health-risks/)
 - [A Livable Future, read for action New since the November 2026 editionThe World Bank's 2026 report on heat and jobs in South Asia's cities: findings, its interventions and where to start](https://beattheheat.asia/a-livable-future/)

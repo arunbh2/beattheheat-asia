@@ -1,15 +1,15 @@
 ---
 title: "Plain-language glossary of extreme heat | Common Shade"
 url: https://beattheheat.asia/glossary/
-updated: 2026-12-12
+updated: 2026-12-17
 licence: CC BY 4.0
 ---
 
-> 91 terms that come up again and again in extreme heat, explained in a sentence or two.
+> 96 terms that come up again and again in extreme heat, explained in a sentence or two.
 
 # Plain-language glossary of extreme heat
 
-91 terms that come up again and again in extreme heat, explained in a sentence or two.
+96 terms that come up again and again in extreme heat, explained in a sentence or two.
 
 [Open the glossary with its films](https://beattheheat.asia/story/#glossary)
 
@@ -66,6 +66,12 @@ licence: CC BY 4.0
 ****Climate attribution****: Working out how much climate change has added to an event or its harm. The 2026 Lancet Countdown attributes 71.5% of 2023’s heat deaths to climate change, and 11.3 of 13.5 heatwave days per person in 2025. [Watch the explainer (0:34)](https://beattheheat.asia/media/glossary/attribution.mp4) Source: [The 2026 report of the Lancet Countdown on health and climate change](https://doi.org/10.1016/S0140-6736(26)01779-4)
 
 ****Undercounted heat deaths****: Heat deaths that are never recorded as heat deaths, because certificates name the immediate cause, such as a heart attack. In India in 2024, 185 heatstroke deaths were confirmed against 48,385 suspected heatstroke cases, up to 28 July. [Watch the explainer (0:41)](https://beattheheat.asia/media/glossary/undercount.mp4) Source: [Ministry of Health and Family Welfare, reply in India’s Rajya Sabha, 6 August 2024](https://rsdebate.nic.in/bitstream/123456789/750681/1/PQ_265_06082024_U1693_p358_p362.pdf)
+
+****Land surface temperature (LST)****: How hot the ground, roofs and roads are, as a satellite sees them when it passes overhead. It is not the air temperature people breathe, and a hot surface on a map does not tell you how hot it is inside a home or a stall. Source: [Centre for Science and Environment, 2026: Making Delhi Heat-Resilient](https://www.cseindia.org/content/downloadreports/13109)
+
+****Air temperature****: The temperature of the air itself, measured in the shade by a thermometer. Sun and hot surfaces can make a place feel far hotter while the air temperature stays the same, which is why shade changes heat felt more than it changes air temperature. Source: [Centre for Science and Environment, 2026: Reclaiming Heat-Resilient Public Spaces, a simulation toolkit](https://www.cseindia.org/content/downloadreports/13135)
+
+****Recurrent hotspot****: A place that passes a heat threshold year after year, not just once. It describes the ground on a map over several years, so check the measure (surface or air), the threshold and the number of years before using one. Source: [Centre for Science and Environment, 2026: Making Delhi Heat-Resilient](https://www.cseindia.org/content/downloadreports/13109)
 
 ## Acting before harm
 
@@ -130,6 +136,10 @@ licence: CC BY 4.0
 ****Adaptation finance gap****: The difference between what countries say they need to adapt to climate change and the money that arrives. Forty-eight countries put their health adaptation needs at about US$3.3 billion a year; international funding committed in 2024 covered about a third. [Watch the explainer (0:30)](https://beattheheat.asia/media/glossary/adaptfinance.mp4) Source: [The 2026 report of the Lancet Countdown on health and climate change](https://doi.org/10.1016/S0140-6736(26)01779-4)
 
 ****Heat and credit****: How heat travels from wages to lenders: lost working hours mean missed repayments, and lenders face a cash crunch. About 60% of India’s ₹3.81 trillion microfinance portfolio is in farming and allied work. [Watch the explainer (0:32)](https://beattheheat.asia/media/glossary/heatcredit.mp4) Source: [Mongabay India, commentary, 29 June 2026](https://india.mongabay.com/2026/06/indias-banks-are-sitting-on-a-heat-risk-they-have-barely-begun-to-price-commentary/)
+
+****Trigger****: The rule written into a contract or a protocol that releases money or action, such as a temperature above a set level for a set number of days. A trigger met is a contract term working, not proof that the people covered were harmed or helped. Source: [CGAP, 2025: SEWA case study on heat insurance for women informal workers](https://www.cgap.org/sites/default/files/publications/Case%20Study_SEWA_Final.pdf)
+
+****Risk carrier****: The organisation that pays when a claim falls due: the insurer, and any reinsurer behind it. A broker, a platform, a funder of premiums or an organisation that enrols members is not a risk carrier. Source: [CGAP, 2025: SEWA case study on heat insurance for women informal workers](https://www.cgap.org/sites/default/files/publications/Case%20Study_SEWA_Final.pdf)
 
 ## Cooling, land and systems
 
