@@ -1,0 +1,161 @@
+facet,candidate,disposition,concepts,reason
+T01,Heatwave,map,CS-C-000002,Kept as proposed.
+T01,Hot night,map,CS-C-000003,Kept as proposed.
+T01,Humid heat,map,CS-C-000004,Kept as proposed.
+T01,Dry heat,map,CS-C-000005,Kept as proposed.
+T01,Radiant heat,map,CS-C-000010,"Relabelled ""Radiant heat load"" (aliases keep the candidate wording where used): label follows site and source usage."
+T01,Occupational process heat,map,CS-C-000012,Kept as proposed.
+T01,Urban heat island,map,CS-C-000008,Kept as proposed.
+T01,Indoor overheating,map,CS-C-000009,Kept as proposed.
+T01,Concurrent heat and drought,map,CS-C-000006,Kept as proposed.
+T01,Heat during power failure,map,CS-C-000011,"Relabelled ""Heat during power outage"" (aliases keep the candidate wording where used): label follows site and source usage."
+T02,Air temperature,map,CS-C-000014,Kept as proposed. Narrower terms: Daily maximum temperature; Night minimum temperature.
+T02,Land surface temperature,map,CS-C-000018,Kept as proposed.
+T02,Mean radiant temperature,map,CS-C-000019,Kept as proposed.
+T02,Wet-bulb temperature,map,CS-C-000022,Kept as proposed.
+T02,WBGT,map,CS-C-000023,"Relabelled ""Wet bulb globe temperature (WBGT)"" (aliases keep the candidate wording where used): label follows site and source usage."
+T02,UTCI,map,CS-C-000024,"Relabelled ""Universal Thermal Climate Index (UTCI)"" (aliases keep the candidate wording where used): label follows site and source usage."
+T02,Heat index,map,CS-C-000025,Kept as proposed.
+T02,Indoor operative temperature,map,CS-C-000026,"Relabelled ""Indoor temperature"" (aliases keep the candidate wording where used): label follows site and source usage."
+T02,Cooling degree days,map,CS-C-000027,Kept as proposed. Concept quarantined until a reference resolves.
+T02,Exposure duration,map,CS-C-000028,Kept as proposed.
+T03,Home,map,CS-C-000030,"Relabelled ""Dwelling"" (aliases keep the candidate wording where used): label follows site and source usage. Narrower terms: Home-based workplace."
+T03,School,map,CS-C-000040,"Relabelled ""School and childcare"" (aliases keep the candidate wording where used): label follows site and source usage."
+T03,Municipal market,map,CS-C-000034,"Relabelled ""Market or vending area"" (aliases keep the candidate wording where used): label follows site and source usage."
+T03,Construction site,map,CS-C-000036,Kept as proposed.
+T03,Farm,map,CS-C-000037,"Relabelled ""Farm and field"" (aliases keep the candidate wording where used): label follows site and source usage."
+T03,Factory,map,CS-C-000038,Kept as proposed.
+T03,Brick kiln,map,CS-C-000039,Kept as proposed.
+T03,Clinic,map,CS-C-000041,"Relabelled ""Health facility"" (aliases keep the candidate wording where used): label follows site and source usage."
+T03,Bus stop,map,CS-C-000042,"Relabelled ""Transit stop and waiting area"" (aliases keep the candidate wording where used): label follows site and source usage."
+T03,Kitchen,map,CS-C-000031,"Relabelled ""Kitchen and cooking space"" (aliases keep the candidate wording where used): clearer plain-language label."
+T04,Children,map,CS-C-000044,Kept as proposed.
+T04,Older persons,map,CS-C-000045,Kept as proposed.
+T04,Pregnant people,map,CS-C-000046,"Relabelled ""Pregnant and postpartum women"" (aliases keep the candidate wording where used): label follows site and source usage."
+T04,Persons with disabilities,map,CS-C-000047,Kept as proposed.
+T04,Outdoor workers,map,CS-C-000049,Kept as proposed. Narrower terms: Street vendors.
+T04,Informal workers,map,CS-C-000050,Kept as proposed. Narrower terms: Street vendors; Home-based workers.
+T04,Street vendors,map,CS-C-000051,Kept as proposed.
+T04,Migrant workers,map,CS-C-000053,Kept as proposed.
+T04,Smallholder farmers,map,CS-C-000054,"Relabelled ""Smallholder farmers and farm workers"" (aliases keep the candidate wording where used): label follows site and source usage."
+T04,Unpaid carers,map,CS-C-000055,"Relabelled ""Carers"" (aliases keep the candidate wording where used): label follows site and source usage."
+T05,Energy poverty,map,CS-C-000059,Kept as proposed.
+T05,Water insecurity,map,CS-C-000060,"Relabelled ""Household water insecurity"" (aliases keep the candidate wording where used): label follows site and source usage."
+T05,Insecure tenure,map,CS-C-000061,Kept as proposed.
+T05,Unpaid care burden,map,CS-C-000062,Kept as proposed.
+T05,Income insecurity,map,CS-C-000063,Kept as proposed.
+T05,Restricted mobility,map,CS-C-000064,Kept as proposed.
+T05,Limited decision authority,map,CS-C-000065,Kept as proposed.
+T05,Unsafe housing,split,CS-C-000066 CS-C-000228,Split: heat-trapping housing is kept here (T05); structural danger is outside the heat vocabulary; informal or self-built housing is context (T16).
+T05,Information barriers,map,CS-C-000067,Kept as proposed.
+T05,Insecure work,map,CS-C-000068,Kept as proposed.
+T06,Illness,map,CS-C-000071,"Relabelled ""Heat-related illness"" (aliases keep the candidate wording where used): label follows site and source usage."
+T06,Mortality,map,CS-C-000072,"Relabelled ""Heat-related death"" (aliases keep the candidate wording where used): label follows site and source usage."
+T06,Sleep disruption,map,CS-C-000074,Kept as proposed.
+T06,Lost earnings,map,CS-C-000076,Kept as proposed.
+T06,Learning disruption,map,CS-C-000077,Kept as proposed.
+T06,Additional care,map,CS-C-000078,"Relabelled ""Added care work"" (aliases keep the candidate wording where used): label follows site and source usage."
+T06,Crop loss,map,CS-C-000079,Kept as proposed.
+T06,Service interruption,map,CS-C-000081,Kept as proposed.
+T06,Debt stress,map,CS-C-000082,"Relabelled ""Heat-related debt"" (aliases keep the candidate wording where used): label follows site and source usage."
+T06,Social isolation,map,CS-C-000083,"Relabelled ""Social isolation in heat"" (aliases keep the candidate wording where used): label follows site and source usage."
+T07,Electricity supply,map,CS-C-000085,Kept as proposed.
+T07,Water services,map,CS-C-000086,Kept as proposed.
+T07,Health services,map,CS-C-000087,Kept as proposed.
+T07,Education,map,CS-C-000088,Kept as proposed.
+T07,Food systems,map,CS-C-000089,"Relabelled ""Food system"" (aliases keep the candidate wording where used): label follows site and source usage."
+T07,Household economy,map,CS-C-000090,"Relabelled ""Work and household economy"" (aliases keep the candidate wording where used): label follows site and source usage."
+T07,Urban governance,map,CS-C-000091,"Relabelled ""Governance and public finance"" (aliases keep the candidate wording where used): label follows site and source usage."
+T07,Cooling demand feedback,map,CS-C-000093,Kept as proposed.
+T07,Heat and debt feedback,map,CS-C-000094,Kept as proposed.
+T07,Heat and care feedback,map,CS-C-000095,Kept as proposed. Concept quarantined until a reference resolves.
+T08,Reduce solar exposure,map,CS-C-000097,Kept as proposed.
+T08,Limit heat transfer,map,CS-C-000098,Kept as proposed.
+T08,Increase air movement,map,CS-C-000099,Kept as proposed.
+T08,Reduce internal heat gains,map,CS-C-000100,Kept as proposed.
+T08,Support recovery,map,CS-C-000102,"Relabelled ""Support body recovery"" (aliases keep the candidate wording where used): clearer plain-language label."
+T08,Shorten exposure,map,CS-C-000103,Kept as proposed.
+T08,Enable early action,map,CS-C-000104,Kept as proposed.
+T08,Maintain services,map,CS-C-000105,"Relabelled ""Keep services running"" (aliases keep the candidate wording where used): label follows site and source usage."
+T08,Stabilise income,map,CS-C-000106,Kept as proposed.
+T08,Transfer residual risk,map,CS-C-000107,Kept as proposed.
+T09,Urban trees,map,CS-C-000110,"Relabelled ""Urban trees and green cover"" (aliases keep the candidate wording where used): label follows site and source usage."
+T09,Shade structure,map,CS-C-000112,Kept as proposed.
+T09,Cool roof,map,CS-C-000113,Kept as proposed.
+T09,Roof insulation,map,CS-C-000114,Kept as proposed.
+T09,Fan,map,CS-C-000116,Kept as proposed.
+T09,Mechanical cooling,map,CS-C-000117,"Relabelled ""Air conditioning and mechanical cooling"" (aliases keep the candidate wording where used): label follows site and source usage."
+T09,Paid rest,map,CS-C-000119,"Relabelled ""Paid rest break"" (aliases keep the candidate wording where used): label follows site and source usage."
+T09,Heat warning,map,CS-C-000122,"Relabelled ""Heat early warning service"" (aliases keep the candidate wording where used): label follows site and source usage."
+T09,Social protection programme,map,CS-C-000127,Kept as proposed.
+T09,Building regulation,map,CS-C-000129,Kept as proposed.
+T10,Long-term prevention,merge,CS-C-000133,Merged with Long-term adaptation: the site and the sources read do not separate them in a way a reader could apply consistently.
+T10,Pre-season preparedness,map,CS-C-000134,Kept as proposed.
+T10,Forecast readiness,map,CS-C-000135,Kept as proposed.
+T10,Anticipatory action,map,CS-C-000136,Kept as proposed.
+T10,Immediate response,map,CS-C-000137,"Relabelled ""During-event response"" (aliases keep the candidate wording where used): label follows site and source usage."
+T10,Overnight recovery,map,CS-C-000138,Kept as proposed.
+T10,Post-event assistance,merge,CS-C-000139,Merged with Rehabilitation: the site and the sources read do not separate them in a way a reader could apply consistently.
+T10,Rehabilitation,merge,CS-C-000139,Merged with Post-event assistance: the site and the sources read do not separate them in a way a reader could apply consistently.
+T10,Maintenance cycle,map,CS-C-000140,Kept as proposed.
+T10,Long-term adaptation,merge,CS-C-000133,Merged with Long-term prevention: the site and the sources read do not separate them in a way a reader could apply consistently.
+T11,Rights holder,map,CS-C-000142,Kept as proposed.
+T11,Budget holder,map,CS-C-000144,Kept as proposed.
+T11,Regulator,map,CS-C-000146,Kept as proposed.
+T11,Implementer,map,CS-C-000147,Kept as proposed.
+T11,Research provider,map,CS-C-000150,"Relabelled ""Evidence provider"" (aliases keep the candidate wording where used): label follows site and source usage."
+T11,Convenor,map,CS-C-000151,Kept as proposed.
+T11,Risk carrier,map,CS-C-000152,Kept as proposed.
+T11,Maintenance authority,map,CS-C-000149,"Relabelled ""Maintainer"" (aliases keep the candidate wording where used): label follows site and source usage."
+T11,Service operator,map,CS-C-000148,Kept as proposed.
+T11,Accountability body,map,CS-C-000153,Kept as proposed.
+T12,Public expenditure,map,CS-C-000164,"Relabelled ""Public budget"" (aliases keep the candidate wording where used): label follows site and source usage."
+T12,Grant,map,CS-C-000155,Kept as proposed.
+T12,Concessional loan,map,CS-C-000156,Kept as proposed.
+T12,Guarantee,map,CS-C-000157,Kept as proposed.
+T12,Equity,map,CS-C-000158,"Relabelled ""Equity investment"" (aliases keep the candidate wording where used): label follows site and source usage."
+T12,Parametric insurance,map,CS-C-000160,Kept as proposed.
+T12,Reinsurance,map,CS-C-000161,Kept as proposed.
+T12,Anticipatory finance,map,CS-C-000162,"Relabelled ""Pre-arranged anticipatory finance"" (aliases keep the candidate wording where used): label follows site and source usage."
+T12,Capital expenditure,map,CS-C-000168,Kept as proposed.
+T12,Recurring expenditure,map,CS-C-000169,"Relabelled ""Operating and maintenance expenditure"" (aliases keep the candidate wording where used): label follows site and source usage."
+T13,Remote sensing,map,CS-C-000186,Kept as proposed.
+T13,Field observation,map,CS-C-000187,"Relabelled ""Field measurement and observation"" (aliases keep the candidate wording where used): label follows site and source usage."
+T13,Simulation,map,CS-C-000188,"Relabelled ""Simulation modelling"" (aliases keep the candidate wording where used): label follows site and source usage."
+T13,Administrative record,map,CS-C-000189,Kept as proposed.
+T13,Community knowledge,map,CS-C-000190,"Relabelled ""Community and local knowledge"" (aliases keep the candidate wording where used): label follows site and source usage."
+T13,Qualitative study,map,CS-C-000191,Kept as proposed.
+T13,Experiment,map,CS-C-000193,"Relabelled ""Controlled experiment"" (aliases keep the candidate wording where used): label follows site and source usage."
+T13,Quasi-experimental evaluation,map,CS-C-000194,Kept as proposed.
+T13,Systematic review,map,CS-C-000195,"Relabelled ""Evidence synthesis"" (aliases keep the candidate wording where used): label follows site and source usage."
+T13,Economic modelling,map,CS-C-000196,Kept as proposed.
+T14,Reduced exposure,map,CS-C-000198,Kept as proposed.
+T14,Thermal comfort,map,CS-C-000199,Kept as proposed.
+T14,Avoided illness,map,CS-C-000200,"Relabelled ""Avoided heat illness and death"" (aliases keep the candidate wording where used): label follows site and source usage."
+T14,Income continuity,map,CS-C-000201,Kept as proposed.
+T14,Service continuity,map,CS-C-000202,Kept as proposed.
+T14,Learning conditions,map,CS-C-000203,Kept as proposed.
+T14,Care time saved,map,CS-C-000204,"Relabelled ""Reduced care burden"" (aliases keep the candidate wording where used): label follows site and source usage."
+T14,Affordable cooling,map,CS-C-000205,"Relabelled ""Affordable access to cooling"" (aliases keep the candidate wording where used): label follows site and source usage."
+T14,Decision-making agency,map,CS-C-000206,Kept as proposed.
+T14,Equitable access,map,CS-C-000207,Kept as proposed.
+T15,Concept,map,CS-C-000209,Kept as proposed.
+T15,Designed,merge,CS-C-000211,Merged with Modelled: the site and the sources read do not separate them in a way a reader could apply consistently.
+T15,Modelled,merge,CS-C-000211,"Rejected as a status (a method, T13 simulation or economic modelling); a modelled scenario that is not built is merged into Designed."
+T15,Pilot,map,CS-C-000213,Kept as proposed.
+T15,Operational,map,CS-C-000214,Kept as proposed.
+T15,Expanded,map,CS-C-000215,"Relabelled ""Scaled up"" (aliases keep the candidate wording where used): label follows site and source usage."
+T15,Institutionalised,map,CS-C-000216,Kept as proposed.
+T15,Paused,map,CS-C-000217,Kept as proposed.
+T15,Discontinued,map,CS-C-000218,Kept as proposed.
+T15,Status unknown,map,CS-C-000219,Kept as a missing-data flag: never counted as any stage (classification rules).
+T16,Humid climate,map,CS-C-000221,Kept as proposed.
+T16,Dry climate,map,CS-C-000222,Kept as proposed.
+T16,Rural setting,map,CS-C-000226,Kept as proposed.
+T16,Peri-urban setting,map,CS-C-000225,Kept as proposed.
+T16,Urban setting,map,CS-C-000224,Kept as proposed.
+T16,Settlement density,map,CS-C-000227,"Relabelled ""Dense settlement"" (aliases keep the candidate wording where used): label follows site and source usage."
+T16,Building typology,split,CS-C-000228,"Split: building type is an attribute of an entity; the one value the site acts on, informal or self-built housing, is kept as context."
+T16,Water reliability,map,CS-C-000229,"Relabelled ""Unreliable water supply"" (aliases keep the candidate wording where used): label follows site and source usage."
+T16,Electricity reliability,map,CS-C-000230,"Relabelled ""Unreliable electricity supply"" (aliases keep the candidate wording where used): label follows site and source usage."
+T16,Local governance context,reject,,"Too broad to tag consistently: every place has one. The parts a decision turns on are kept as entity attributes (who holds the budget, which tier of government) and as T11 roles."

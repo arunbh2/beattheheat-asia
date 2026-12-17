@@ -20,7 +20,7 @@ How can one hot day lead to lost wages, power cuts or crowded clinics?
 - [25Cities](https://beattheheat.asia/cities/)
 - [151Solutions](https://beattheheat.asia/solutions/)
 - [200Studies](https://beattheheat.asia/evidence-map/)
-- [2,641Sources](https://beattheheat.asia/sources/)
+- [2,644Sources](https://beattheheat.asia/sources/)
 
 - [Find my city](https://beattheheat.asia/cities/)
 - [Compare solutions](https://beattheheat.asia/solutions/)
@@ -161,11 +161,11 @@ One open evidence base, built source by source. Every figure opens its collectio
 
 ### The evidence
 
-- [2,641sourcescited, every one listed](https://beattheheat.asia/sources/)
+- [2,644sourcescited, every one listed](https://beattheheat.asia/sources/)
 - [200studies gradedcycle by cycle, on the evidence map](https://beattheheat.asia/evidence-map/)
 - [63learning questionsnobody has answered yet](https://beattheheat.asia/evidence-map/#questions)
 - [397report referencesthe Lancet Countdown 2026, in plain language](https://beattheheat.asia/lancet-countdown-2026/)
-- [269news headlinesand 71 articles studied for how heat is reported](https://beattheheat.asia/news/)
+- [272news headlinesand 71 articles studied for how heat is reported](https://beattheheat.asia/news/)
 
 ### What helps
 
@@ -197,12 +197,12 @@ Studies on the evidence map, by kind, from each study's own description. It grad
 
 Source: Common Shade evidence map. [Download the studies (CSV)](https://beattheheat.asia/evidence-map/studies.csv) · [Open the evidence map](https://beattheheat.asia/evidence-map/)
 
-### 2,157 of the 3,351 sources put through an automated word-for-word check passed it
+### 2,165 of the 3,367 sources put through an automated word-for-word check passed it
 
-The automated check covers the sources staged for it, a part of all 2,641 sources cited. Each is read for the exact words a claim rests on; a page that only opened is not evidence.
+The automated check covers the sources staged for it, a part of all 2,644 sources cited. Each is read for the exact words a claim rests on; a page that only opened is not evidence.
 
-**2,157**
-- **Not every word found, or the page could not be opened automatically**1,194**
+**2,165**
+- **Not every word found, or the page could not be opened automatically**1,202**
 
 Lines resting on words not found stay off the pages until their source passes.
 
