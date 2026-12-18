@@ -1,0 +1,17 @@
+{
+ "_terms": {
+  "https://www.mdpi.com/2071-1050/14/8/4653": {
+   "physiological equivalent temperatures": true,
+   "RayMan 1.2": true,
+   "sky view factor": true,
+   "polycarbonate roofing": true,
+   "HDPE tarpaulin": true,
+   "galvanized steel": true
+  },
+  "https://raw.githubusercontent.com/w3c/json-ld-syntax/main/index.html": {
+   "lightweight syntax to serialize Linked Data": true
+  }
+ },
+ "https://www.mdpi.com/2071-1050/14/8/4653": "OK",
+ "https://raw.githubusercontent.com/w3c/json-ld-syntax/main/index.html": "OK"
+}
