@@ -1,0 +1,1213 @@
+{
+ "_meta": {
+  "what": "Economic-activity classes read from the official files, for the codes Common Shade's taxonomy work names. Not a full copy of either classification.",
+  "rule": "An activity code is used only if it is here. A heat measure usually spans several activities; the code of the project, the implementer, the supplier and the beneficiary are recorded apart.",
+  "systems": {
+   "isic-rev5": {
+    "title": "International Standard Industrial Classification of All Economic Activities, Revision 5",
+    "issuer": "United Nations Statistics Division",
+    "endorsed": "UN Statistical Commission, 54th session (2023)",
+    "file": "ISIC_Rev_5_english_structure.csv",
+    "sha256": "fc408f57bd3a4f33c35a4f384ec0010283dd72774892c8d48ae1330a8caeb57f",
+    "sourceId": "isic-rev5-structure"
+   },
+   "nic-2025": {
+    "title": "National Industrial Classification 2025 (All Economic Activities)",
+    "issuer": "Ministry of Statistics and Programme Implementation, National Statistics Office",
+    "released": "2025-11",
+    "aligned": "ISIC Rev. 5 at the four-digit class",
+    "file": "nic2025.pdf",
+    "sha256": "66bc2babc1e915b670b21a66d556c2933b97f72d9590a50cc535c5e9239fe709",
+    "sourceId": "nic-2025"
+   },
+   "nic-2008": {
+    "title": "National Industrial Classification 2008",
+    "issuer": "Ministry of Statistics and Programme Implementation",
+    "status": "superseded by NIC-2025; its codes appear here only as printed in the NIC-2025 concordance, '(p)' meaning part of the class"
+   }
+  },
+  "frameworkUse": "The Framework of India's Climate Finance Taxonomy (6.4) maps activities to ISIC and/or NIC without naming a version. Both NIC-2025 and its NIC-2008 concordance are kept so either reading is possible."
+ },
+ "entries": [
+  {
+   "id": "isic-rev5:0161",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "0161",
+   "section": "A",
+   "division": "01",
+   "group": "016",
+   "title": "Support activities for crop production",
+   "locator": "structure file, row 0161"
+  },
+  {
+   "id": "nic-2025:0161",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "0161",
+   "section": "A",
+   "division": "01",
+   "group": "016",
+   "title": "Support activities for crop production",
+   "locator": "PDF page 58",
+   "isic": "isic-rev5:0161",
+   "nic2008": {
+    "codes": "0161",
+    "partial": false,
+    "locator": "Part III concordance, PDF page 257"
+   }
+  },
+  {
+   "id": "nic-2025:016102",
+   "system": "nic",
+   "version": "2025",
+   "level": "subclass",
+   "code": "016102",
+   "section": "A",
+   "division": "01",
+   "group": "016",
+   "class": "nic-2025:0161",
+   "title": "Operation of agriculture irrigation equipment",
+   "locator": "PDF page 58"
+  },
+  {
+   "id": "isic-rev5:2651",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "2651",
+   "section": "C",
+   "division": "26",
+   "group": "265",
+   "title": "Manufacture of measuring, testing, navigating and control equipment",
+   "locator": "structure file, row 2651"
+  },
+  {
+   "id": "nic-2025:2651",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "2651",
+   "section": "C",
+   "division": "26",
+   "group": "265",
+   "title": "Manufacture of measuring, testing, navigating and control equipment",
+   "locator": "PDF page 109",
+   "isic": "isic-rev5:2651",
+   "nic2008": {
+    "codes": "2651",
+    "partial": false,
+    "locator": "Part III concordance, PDF page 258"
+   }
+  },
+  {
+   "id": "nic-2025:265104",
+   "system": "nic",
+   "version": "2025",
+   "level": "subclass",
+   "code": "265104",
+   "section": "C",
+   "division": "26",
+   "group": "265",
+   "class": "nic-2025:2651",
+   "title": "Manufacture of meteorological and environmental instruments",
+   "locator": "PDF page 110"
+  },
+  {
+   "id": "isic-rev5:2750",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "2750",
+   "section": "C",
+   "division": "27",
+   "group": "275",
+   "title": "Manufacture of domestic appliances",
+   "locator": "structure file, row 2750"
+  },
+  {
+   "id": "nic-2025:2750",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "2750",
+   "section": "C",
+   "division": "27",
+   "group": "275",
+   "title": "Manufacture of domestic appliances",
+   "locator": "PDF page 114",
+   "isic": "isic-rev5:2750",
+   "nic2008": {
+    "codes": "2750(p)+2815(p)",
+    "partial": true,
+    "locator": "Part III concordance, PDF page 259"
+   }
+  },
+  {
+   "id": "nic-2025:275003",
+   "system": "nic",
+   "version": "2025",
+   "level": "subclass",
+   "code": "275003",
+   "section": "C",
+   "division": "27",
+   "group": "275",
+   "class": "nic-2025:2750",
+   "title": "Manufacture of household space cooling and ventilation equipment like air conditioners, air coolers, electric fans including exhaust fans",
+   "locator": "PDF page 115"
+  },
+  {
+   "id": "isic-rev5:2819",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "2819",
+   "section": "C",
+   "division": "28",
+   "group": "281",
+   "title": "Manufacture of other general-purpose machinery",
+   "locator": "structure file, row 2819"
+  },
+  {
+   "id": "nic-2025:2819",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "2819",
+   "section": "C",
+   "division": "28",
+   "group": "281",
+   "title": "Manufacture of other general-purpose machinery",
+   "locator": "PDF page 120",
+   "isic": "isic-rev5:2819",
+   "nic2008": {
+    "codes": "2819",
+    "partial": false,
+    "locator": "Part III concordance, PDF page 259"
+   }
+  },
+  {
+   "id": "nic-2025:281902",
+   "system": "nic",
+   "version": "2025",
+   "level": "subclass",
+   "code": "281902",
+   "section": "C",
+   "division": "28",
+   "group": "281",
+   "class": "nic-2025:2819",
+   "title": "Manufacture of air-conditioning machines for industrial use, including air conditioners for transport equipment",
+   "locator": "PDF page 120"
+  },
+  {
+   "id": "isic-rev5:2821",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "2821",
+   "section": "C",
+   "division": "28",
+   "group": "282",
+   "title": "Manufacture of agricultural and forestry machinery",
+   "locator": "structure file, row 2821"
+  },
+  {
+   "id": "nic-2025:2821",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "2821",
+   "section": "C",
+   "division": "28",
+   "group": "282",
+   "title": "Manufacture of agricultural and forestry machinery",
+   "locator": "PDF page 121",
+   "isic": "isic-rev5:2821",
+   "nic2008": {
+    "codes": "2821",
+    "partial": false,
+    "locator": "Part III concordance, PDF page 259"
+   }
+  },
+  {
+   "id": "isic-rev5:2910",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "2910",
+   "section": "C",
+   "division": "29",
+   "group": "291",
+   "title": "Manufacture of motor vehicles",
+   "locator": "structure file, row 2910"
+  },
+  {
+   "id": "nic-2025:2910",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "2910",
+   "section": "C",
+   "division": "29",
+   "group": "291",
+   "title": "Manufacture of motor vehicles",
+   "locator": "PDF page 125",
+   "isic": "isic-rev5:2910",
+   "nic2008": {
+    "codes": "2910",
+    "partial": false,
+    "locator": "Part III concordance, PDF page 259"
+   }
+  },
+  {
+   "id": "isic-rev5:3312",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "3312",
+   "section": "C",
+   "division": "33",
+   "group": "331",
+   "title": "Repair and maintenance of machinery",
+   "locator": "structure file, row 3312"
+  },
+  {
+   "id": "nic-2025:3312",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "3312",
+   "section": "C",
+   "division": "33",
+   "group": "331",
+   "title": "Repair and maintenance of machinery",
+   "locator": "PDF page 137",
+   "isic": "isic-rev5:3312",
+   "nic2008": {
+    "codes": "3312",
+    "partial": false,
+    "locator": "Part III concordance, PDF page 259"
+   }
+  },
+  {
+   "id": "isic-rev5:3314",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "3314",
+   "section": "C",
+   "division": "33",
+   "group": "331",
+   "title": "Repair and maintenance of electrical equipment",
+   "locator": "structure file, row 3314"
+  },
+  {
+   "id": "nic-2025:3314",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "3314",
+   "section": "C",
+   "division": "33",
+   "group": "331",
+   "title": "Repair and maintenance of electrical equipment",
+   "locator": "PDF page 139",
+   "isic": "isic-rev5:3314",
+   "nic2008": {
+    "codes": "3314",
+    "partial": false,
+    "locator": "Part III concordance, PDF page 259"
+   }
+  },
+  {
+   "id": "isic-rev5:3320",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "3320",
+   "section": "C",
+   "division": "33",
+   "group": "332",
+   "title": "Installation of industrial machinery and equipment",
+   "locator": "structure file, row 3320"
+  },
+  {
+   "id": "nic-2025:3320",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "3320",
+   "section": "C",
+   "division": "33",
+   "group": "332",
+   "title": "Installation of industrial machinery and equipment",
+   "locator": "PDF page 140",
+   "isic": "isic-rev5:3320",
+   "nic2008": {
+    "codes": "3320",
+    "partial": false,
+    "locator": "Part III concordance, PDF page 259"
+   }
+  },
+  {
+   "id": "isic-rev5:3512",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "3512",
+   "section": "D",
+   "division": "35",
+   "group": "351",
+   "title": "Electric power generation activities from renewable sources",
+   "locator": "structure file, row 3512"
+  },
+  {
+   "id": "nic-2025:3512",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "3512",
+   "section": "D",
+   "division": "35",
+   "group": "351",
+   "title": "Electric power generation activities from renewable sources",
+   "locator": "PDF page 141",
+   "isic": "isic-rev5:3512",
+   "nic2008": {
+    "codes": "3510(p)",
+    "partial": true,
+    "locator": "Part III concordance, PDF page 259"
+   }
+  },
+  {
+   "id": "isic-rev5:3600",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "3600",
+   "section": "E",
+   "division": "36",
+   "group": "360",
+   "title": "Water collection, treatment and supply",
+   "locator": "structure file, row 3600"
+  },
+  {
+   "id": "nic-2025:3600",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "3600",
+   "section": "E",
+   "division": "36",
+   "group": "360",
+   "title": "Water collection, treatment and supply",
+   "locator": "PDF page 144",
+   "isic": "isic-rev5:3600",
+   "nic2008": {
+    "codes": "3600",
+    "partial": false,
+    "locator": "Part III concordance, PDF page 259"
+   }
+  },
+  {
+   "id": "isic-rev5:4100",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "4100",
+   "section": "F",
+   "division": "41",
+   "group": "410",
+   "title": "Construction of residential and non-residential buildings",
+   "locator": "structure file, row 4100"
+  },
+  {
+   "id": "nic-2025:4100",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "4100",
+   "section": "F",
+   "division": "41",
+   "group": "410",
+   "title": "Construction of residential and non-residential buildings",
+   "locator": "PDF page 148",
+   "isic": "isic-rev5:4100",
+   "nic2008": {
+    "codes": "4100(p)",
+    "partial": true,
+    "locator": "Part III concordance, PDF page 259"
+   }
+  },
+  {
+   "id": "isic-rev5:4220",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "4220",
+   "section": "F",
+   "division": "42",
+   "group": "422",
+   "title": "Construction of utility projects",
+   "locator": "structure file, row 4220"
+  },
+  {
+   "id": "nic-2025:4220",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "4220",
+   "section": "F",
+   "division": "42",
+   "group": "422",
+   "title": "Construction of utility projects",
+   "locator": "PDF page 149",
+   "isic": "isic-rev5:4220",
+   "nic2008": {
+    "codes": "4220",
+    "partial": false,
+    "locator": "Part III concordance, PDF page 259"
+   }
+  },
+  {
+   "id": "isic-rev5:4321",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "4321",
+   "section": "F",
+   "division": "43",
+   "group": "432",
+   "title": "Electrical installation",
+   "locator": "structure file, row 4321"
+  },
+  {
+   "id": "nic-2025:4321",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "4321",
+   "section": "F",
+   "division": "43",
+   "group": "432",
+   "title": "Electrical installation",
+   "locator": "PDF page 151",
+   "isic": "isic-rev5:4321",
+   "nic2008": {
+    "codes": "4321(p)",
+    "partial": true,
+    "locator": "Part III concordance, PDF page 259"
+   }
+  },
+  {
+   "id": "isic-rev5:4322",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "4322",
+   "section": "F",
+   "division": "43",
+   "group": "432",
+   "title": "Plumbing, heat and air-conditioning installation",
+   "locator": "structure file, row 4322"
+  },
+  {
+   "id": "nic-2025:4322",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "4322",
+   "section": "F",
+   "division": "43",
+   "group": "432",
+   "title": "Plumbing, heat and air-conditioning installation",
+   "locator": "PDF page 151",
+   "isic": "isic-rev5:4322",
+   "nic2008": {
+    "codes": "4322(p)",
+    "partial": true,
+    "locator": "Part III concordance, PDF page 259"
+   }
+  },
+  {
+   "id": "isic-rev5:4330",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "4330",
+   "section": "F",
+   "division": "43",
+   "group": "433",
+   "title": "Building completion and finishing",
+   "locator": "structure file, row 4330"
+  },
+  {
+   "id": "nic-2025:4330",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "4330",
+   "section": "F",
+   "division": "43",
+   "group": "433",
+   "title": "Building completion and finishing",
+   "locator": "PDF page 152",
+   "isic": "isic-rev5:4330",
+   "nic2008": {
+    "codes": "4330(p)",
+    "partial": true,
+    "locator": "Part III concordance, PDF page 259"
+   }
+  },
+  {
+   "id": "isic-rev5:4719",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "4719",
+   "section": "G",
+   "division": "47",
+   "group": "471",
+   "title": "Other non-specialized retail sale",
+   "locator": "structure file, row 4719"
+  },
+  {
+   "id": "nic-2025:4719",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "4719",
+   "section": "G",
+   "division": "47",
+   "group": "471",
+   "title": "Other non-specialized retail sale",
+   "locator": "PDF page 162",
+   "isic": "isic-rev5:4719",
+   "nic2008": null
+  },
+  {
+   "id": "isic-rev5:4721",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "4721",
+   "section": "G",
+   "division": "47",
+   "group": "472",
+   "title": "Retail sale of food",
+   "locator": "structure file, row 4721"
+  },
+  {
+   "id": "nic-2025:4721",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "4721",
+   "section": "G",
+   "division": "47",
+   "group": "472",
+   "title": "Retail sale of food",
+   "locator": "PDF page 162",
+   "isic": "isic-rev5:4721",
+   "nic2008": null
+  },
+  {
+   "id": "isic-rev5:4921",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "4921",
+   "section": "H",
+   "division": "49",
+   "group": "492",
+   "title": "Urban and suburban passenger land transport",
+   "locator": "structure file, row 4921"
+  },
+  {
+   "id": "nic-2025:4921",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "4921",
+   "section": "H",
+   "division": "49",
+   "group": "492",
+   "title": "Urban and suburban passenger land transport",
+   "locator": "PDF page 170",
+   "isic": "isic-rev5:4921",
+   "nic2008": {
+    "codes": "4921",
+    "partial": false,
+    "locator": "Part III concordance, PDF page 260"
+   }
+  },
+  {
+   "id": "isic-rev5:4922",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "4922",
+   "section": "H",
+   "division": "49",
+   "group": "492",
+   "title": "Other passenger land transport",
+   "locator": "structure file, row 4922"
+  },
+  {
+   "id": "nic-2025:4922",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "4922",
+   "section": "H",
+   "division": "49",
+   "group": "492",
+   "title": "Other passenger land transport",
+   "locator": "PDF page 170",
+   "isic": "isic-rev5:4922",
+   "nic2008": {
+    "codes": "4922",
+    "partial": false,
+    "locator": "Part III concordance, PDF page 260"
+   }
+  },
+  {
+   "id": "nic-2025:492203",
+   "system": "nic",
+   "version": "2025",
+   "level": "subclass",
+   "code": "492203",
+   "section": "H",
+   "division": "49",
+   "group": "492",
+   "class": "nic-2025:4922",
+   "title": "Taxi Operation in two-, three- and four-wheelers including in scheduled routes",
+   "locator": "PDF page 171"
+  },
+  {
+   "id": "isic-rev5:5210",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "5210",
+   "section": "H",
+   "division": "52",
+   "group": "521",
+   "title": "Warehousing and storage",
+   "locator": "structure file, row 5210"
+  },
+  {
+   "id": "nic-2025:5210",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "5210",
+   "section": "H",
+   "division": "52",
+   "group": "521",
+   "title": "Warehousing and storage",
+   "locator": "PDF page 173",
+   "isic": "isic-rev5:5210",
+   "nic2008": {
+    "codes": "5210",
+    "partial": false,
+    "locator": "Part III concordance, PDF page 260"
+   }
+  },
+  {
+   "id": "isic-rev5:6512",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "6512",
+   "section": "L",
+   "division": "65",
+   "group": "651",
+   "title": "Non-life insurance",
+   "locator": "structure file, row 6512"
+  },
+  {
+   "id": "nic-2025:6512",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "6512",
+   "section": "L",
+   "division": "65",
+   "group": "651",
+   "title": "Non-life insurance",
+   "locator": "PDF page 199",
+   "isic": "isic-rev5:6512",
+   "nic2008": {
+    "codes": "6512",
+    "partial": false,
+    "locator": "Part III concordance, PDF page 261"
+   }
+  },
+  {
+   "id": "isic-rev5:6520",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "6520",
+   "section": "L",
+   "division": "65",
+   "group": "652",
+   "title": "Reinsurance",
+   "locator": "structure file, row 6520"
+  },
+  {
+   "id": "nic-2025:6520",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "6520",
+   "section": "L",
+   "division": "65",
+   "group": "652",
+   "title": "Reinsurance",
+   "locator": "PDF page 200",
+   "isic": "isic-rev5:6520",
+   "nic2008": {
+    "codes": "6520",
+    "partial": false,
+    "locator": "Part III concordance, PDF page 261"
+   }
+  },
+  {
+   "id": "isic-rev5:7110",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "7110",
+   "section": "N",
+   "division": "71",
+   "group": "711",
+   "title": "Architectural and engineering, and related technical consultancy activities",
+   "locator": "structure file, row 7110"
+  },
+  {
+   "id": "nic-2025:7110",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "7110",
+   "section": "N",
+   "division": "71",
+   "group": "711",
+   "title": "Architectural and engineering, and related technical consultancy activities",
+   "locator": "PDF page 206",
+   "isic": "isic-rev5:7110",
+   "nic2008": {
+    "codes": "7110",
+    "partial": false,
+    "locator": "Part III concordance, PDF page 261"
+   }
+  },
+  {
+   "id": "isic-rev5:7120",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "7120",
+   "section": "N",
+   "division": "71",
+   "group": "712",
+   "title": "Technical testing and analysis",
+   "locator": "structure file, row 7120"
+  },
+  {
+   "id": "nic-2025:7120",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "7120",
+   "section": "N",
+   "division": "71",
+   "group": "712",
+   "title": "Technical testing and analysis",
+   "locator": "PDF page 207",
+   "isic": "isic-rev5:7120",
+   "nic2008": {
+    "codes": "7120",
+    "partial": false,
+    "locator": "Part III concordance, PDF page 261"
+   }
+  },
+  {
+   "id": "isic-rev5:7210",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "7210",
+   "section": "N",
+   "division": "72",
+   "group": "721",
+   "title": "Research and experimental development on natural sciences and engineering",
+   "locator": "structure file, row 7210"
+  },
+  {
+   "id": "nic-2025:7210",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "7210",
+   "section": "N",
+   "division": "72",
+   "group": "721",
+   "title": "Research and experimental development on natural sciences and engineering",
+   "locator": "PDF page 208",
+   "isic": "isic-rev5:7210",
+   "nic2008": {
+    "codes": "7210",
+    "partial": false,
+    "locator": "Part III concordance, PDF page 261"
+   }
+  },
+  {
+   "id": "isic-rev5:7499",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "7499",
+   "section": "N",
+   "division": "74",
+   "group": "749",
+   "title": "All other professional, scientific and technical activities n.e.c.",
+   "locator": "structure file, row 7499"
+  },
+  {
+   "id": "nic-2025:7499",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "7499",
+   "section": "N",
+   "division": "74",
+   "group": "749",
+   "title": "All other professional, scientific and technical activities n.e.c.",
+   "locator": "PDF page 211",
+   "isic": "isic-rev5:7499",
+   "nic2008": {
+    "codes": "7490(p)",
+    "partial": true,
+    "locator": "Part III concordance, PDF page 261"
+   }
+  },
+  {
+   "id": "nic-2025:749902",
+   "system": "nic",
+   "version": "2025",
+   "level": "subclass",
+   "code": "749902",
+   "section": "N",
+   "division": "74",
+   "group": "749",
+   "class": "nic-2025:7499",
+   "title": "Weather forecasting activities",
+   "locator": "PDF page 212"
+  },
+  {
+   "id": "isic-rev5:8130",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "8130",
+   "section": "O",
+   "division": "81",
+   "group": "813",
+   "title": "Landscape service activities",
+   "locator": "structure file, row 8130"
+  },
+  {
+   "id": "nic-2025:8130",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "8130",
+   "section": "O",
+   "division": "81",
+   "group": "813",
+   "title": "Landscape service activities",
+   "locator": "PDF page 220",
+   "isic": "isic-rev5:8130",
+   "nic2008": {
+    "codes": "8130",
+    "partial": false,
+    "locator": "Part III concordance, PDF page 262"
+   }
+  },
+  {
+   "id": "isic-rev5:8411",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "8411",
+   "section": "P",
+   "division": "84",
+   "group": "841",
+   "title": "General public administration activities",
+   "locator": "structure file, row 8411"
+  },
+  {
+   "id": "nic-2025:8411",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "8411",
+   "section": "P",
+   "division": "84",
+   "group": "841",
+   "title": "General public administration activities",
+   "locator": "PDF page 225",
+   "isic": "isic-rev5:8411",
+   "nic2008": {
+    "codes": "8411",
+    "partial": false,
+    "locator": "Part III concordance, PDF page 262"
+   }
+  },
+  {
+   "id": "isic-rev5:8423",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "8423",
+   "section": "P",
+   "division": "84",
+   "group": "842",
+   "title": "Public order and safety activities",
+   "locator": "structure file, row 8423"
+  },
+  {
+   "id": "nic-2025:8423",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "8423",
+   "section": "P",
+   "division": "84",
+   "group": "842",
+   "title": "Public order and safety activities",
+   "locator": "PDF page 227",
+   "isic": "isic-rev5:8423",
+   "nic2008": {
+    "codes": "8423",
+    "partial": false,
+    "locator": "Part III concordance, PDF page 262"
+   }
+  },
+  {
+   "id": "isic-rev5:8430",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "8430",
+   "section": "P",
+   "division": "84",
+   "group": "843",
+   "title": "Compulsory social security activities",
+   "locator": "structure file, row 8430"
+  },
+  {
+   "id": "nic-2025:8430",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "8430",
+   "section": "P",
+   "division": "84",
+   "group": "843",
+   "title": "Compulsory social security activities",
+   "locator": "PDF page 227",
+   "isic": "isic-rev5:8430",
+   "nic2008": {
+    "codes": "8430",
+    "partial": false,
+    "locator": "Part III concordance, PDF page 262"
+   }
+  },
+  {
+   "id": "isic-rev5:8520",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "8520",
+   "section": "Q",
+   "division": "85",
+   "group": "852",
+   "title": "Primary education",
+   "locator": "structure file, row 8520"
+  },
+  {
+   "id": "nic-2025:8520",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "8520",
+   "section": "Q",
+   "division": "85",
+   "group": "852",
+   "title": "Primary Education",
+   "locator": "PDF page 228",
+   "isic": "isic-rev5:8520",
+   "nic2008": {
+    "codes": "8510(p)",
+    "partial": true,
+    "locator": "Part III concordance, PDF page 262"
+   }
+  },
+  {
+   "id": "isic-rev5:8531",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "8531",
+   "section": "Q",
+   "division": "85",
+   "group": "853",
+   "title": "General secondary education",
+   "locator": "structure file, row 8531"
+  },
+  {
+   "id": "nic-2025:8531",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "8531",
+   "section": "Q",
+   "division": "85",
+   "group": "853",
+   "title": "General Secondary Education",
+   "locator": "PDF page 228",
+   "isic": "isic-rev5:8531",
+   "nic2008": {
+    "codes": "8521(p)",
+    "partial": true,
+    "locator": "Part III concordance, PDF page 262"
+   }
+  },
+  {
+   "id": "isic-rev5:8610",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "8610",
+   "section": "R",
+   "division": "86",
+   "group": "861",
+   "title": "Hospital activities",
+   "locator": "structure file, row 8610"
+  },
+  {
+   "id": "nic-2025:8610",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "8610",
+   "section": "R",
+   "division": "86",
+   "group": "861",
+   "title": "Hospital activities",
+   "locator": "PDF page 232",
+   "isic": "isic-rev5:8610",
+   "nic2008": {
+    "codes": "8610(p)+8690(p)",
+    "partial": true,
+    "locator": "Part III concordance, PDF page 262"
+   }
+  },
+  {
+   "id": "isic-rev5:8699",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "8699",
+   "section": "R",
+   "division": "86",
+   "group": "869",
+   "title": "Other human health activities n.e.c",
+   "locator": "structure file, row 8699"
+  },
+  {
+   "id": "nic-2025:8699",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "8699",
+   "section": "R",
+   "division": "86",
+   "group": "869",
+   "title": "Other human health activities n.e.c",
+   "locator": "PDF page 234",
+   "isic": "isic-rev5:8699",
+   "nic2008": {
+    "codes": "8690(p)",
+    "partial": true,
+    "locator": "Part III concordance, PDF page 262"
+   }
+  },
+  {
+   "id": "isic-rev5:8810",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "8810",
+   "section": "R",
+   "division": "88",
+   "group": "881",
+   "title": "Social work activities without accommodation for older persons or persons with disabilities",
+   "locator": "structure file, row 8810"
+  },
+  {
+   "id": "nic-2025:8810",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "8810",
+   "section": "R",
+   "division": "88",
+   "group": "881",
+   "title": "Social work activities without accommodation for older persons or persons with disabilities",
+   "locator": "PDF page 238",
+   "isic": "isic-rev5:8810",
+   "nic2008": {
+    "codes": "8810",
+    "partial": false,
+    "locator": "Part III concordance, PDF page 262"
+   }
+  },
+  {
+   "id": "isic-rev5:8890",
+   "system": "isic",
+   "version": "Rev. 5",
+   "level": "class",
+   "code": "8890",
+   "section": "R",
+   "division": "88",
+   "group": "889",
+   "title": "Other social work activities without accommodation",
+   "locator": "structure file, row 8890"
+  },
+  {
+   "id": "nic-2025:8890",
+   "system": "nic",
+   "version": "2025",
+   "level": "class",
+   "code": "8890",
+   "section": "R",
+   "division": "88",
+   "group": "889",
+   "title": "Other social work activities without accommodation",
+   "locator": "PDF page 238",
+   "isic": "isic-rev5:8890",
+   "nic2008": {
+    "codes": "8890",
+    "partial": false,
+    "locator": "Part III concordance, PDF page 262"
+   }
+  }
+ ]
+}
