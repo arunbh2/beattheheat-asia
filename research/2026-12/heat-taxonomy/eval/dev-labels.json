@@ -1,0 +1,860 @@
+{
+ "_meta": {
+  "what": "Development labels for the kit 100 competency questions (Prompt 04). Written by the implementer from the approved vocabulary on 18 December 2026, before any search code existed, then frozen: the hash is recorded in D-0033 and tools/taxonomy/test.js. They are NOT independent labels and support no claim of independent validation; independent labels and a blinded paraphrase set stay outside the checkout with the assessor (scoring.md).",
+  "rule": "A term with no reviewed alias in the vocabulary is an explicit gap (abstain), never the nearest concept; a question seeking a guarantee, certification or eligibility verdict is abstained; a term with more than one recorded sense is clarified."
+ },
+ "labels": [
+  {
+   "id": "Q001",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000002",
+    "CS-C-000015",
+    "CS-C-000017"
+   ]
+  },
+  {
+   "id": "Q002",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000122",
+    "CS-C-000223",
+    "CS-C-000004"
+   ]
+  },
+  {
+   "id": "Q003",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000003",
+    "CS-C-000016",
+    "CS-C-000008"
+   ]
+  },
+  {
+   "id": "Q004",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000009",
+    "CS-C-000026"
+   ]
+  },
+  {
+   "id": "Q005",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000006"
+   ]
+  },
+  {
+   "id": "Q006",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000186",
+    "CS-C-000018",
+    "CS-C-000021"
+   ]
+  },
+  {
+   "id": "Q007",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000023",
+    "CS-C-000022"
+   ]
+  },
+  {
+   "id": "Q008",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000018",
+    "CS-C-000113"
+   ]
+  },
+  {
+   "id": "Q009",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000019",
+    "CS-C-000010",
+    "CS-C-000042"
+   ]
+  },
+  {
+   "id": "Q010",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000018",
+    "CS-C-000186",
+    "CS-C-000016"
+   ]
+  },
+  {
+   "id": "Q011",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000051",
+    "CS-C-000056",
+    "CS-C-000112",
+    "CS-C-000034",
+    "CS-C-000097"
+   ]
+  },
+  {
+   "id": "Q012",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000034",
+    "CS-C-000097",
+    "CS-C-000112",
+    "CS-C-000230"
+   ]
+  },
+  {
+   "id": "Q013",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000051",
+    "CS-C-000034",
+    "CS-C-000102",
+    "CS-C-000106",
+    "CS-C-000124"
+   ]
+  },
+  {
+   "id": "Q014",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000125",
+    "CS-C-000149",
+    "CS-C-000034"
+   ]
+  },
+  {
+   "id": "Q015",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000201",
+    "CS-C-000076",
+    "CS-C-000034"
+   ]
+  },
+  {
+   "id": "Q016",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000040",
+    "CS-C-000112",
+    "CS-C-000203"
+   ]
+  },
+  {
+   "id": "Q017",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000113",
+    "CS-C-000203",
+    "CS-C-000077"
+   ]
+  },
+  {
+   "id": "Q018",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000040",
+    "CS-C-000112",
+    "CS-C-000028"
+   ]
+  },
+  {
+   "id": "Q019",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000055",
+    "CS-C-000078",
+    "CS-C-000062",
+    "CS-C-000040"
+   ]
+  },
+  {
+   "id": "Q020",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000028",
+    "CS-C-000040",
+    "CS-C-000026"
+   ]
+  },
+  {
+   "id": "Q021",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000119",
+    "CS-C-000063",
+    "CS-C-000068"
+   ]
+  },
+  {
+   "id": "Q022",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000119",
+    "CS-C-000201"
+   ]
+  },
+  {
+   "id": "Q023",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000120",
+    "CS-C-000036"
+   ]
+  },
+  {
+   "id": "Q024",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000039",
+    "CS-C-000065",
+    "CS-C-000118"
+   ]
+  },
+  {
+   "id": "Q025",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000009",
+    "CS-C-000052",
+    "CS-C-000130",
+    "CS-C-000033"
+   ]
+  },
+  {
+   "id": "Q026",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000057",
+    "CS-C-000061",
+    "CS-C-000113",
+    "CS-C-000144"
+   ]
+  },
+  {
+   "id": "Q027",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000066",
+    "CS-C-000003",
+    "CS-C-000113",
+    "CS-C-000114"
+   ]
+  },
+  {
+   "id": "Q028",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000229",
+    "CS-C-000060",
+    "CS-C-000086"
+   ]
+  },
+  {
+   "id": "Q029",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000011",
+    "CS-C-000230",
+    "CS-C-000085",
+    "CS-C-000115"
+   ]
+  },
+  {
+   "id": "Q030",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000057",
+    "CS-C-000061",
+    "CS-C-000098"
+   ]
+  },
+  {
+   "id": "Q031",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000062",
+    "CS-C-000078"
+   ]
+  },
+  {
+   "id": "Q032",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000125",
+    "CS-C-000204",
+    "CS-C-000060"
+   ]
+  },
+  {
+   "id": "Q033",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000206",
+    "CS-C-000065"
+   ]
+  },
+  {
+   "id": "Q034",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000124",
+    "CS-C-000055",
+    "CS-C-000064"
+   ]
+  },
+  {
+   "id": "Q035",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000052",
+    "CS-C-000033",
+    "CS-C-000056"
+   ]
+  },
+  {
+   "id": "Q036",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000047",
+    "CS-C-000124",
+    "CS-C-000064",
+    "CS-C-000207"
+   ]
+  },
+  {
+   "id": "Q037",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000047",
+    "CS-C-000122",
+    "CS-C-000067"
+   ]
+  },
+  {
+   "id": "Q038",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000047",
+    "CS-C-000122",
+    "CS-C-000067"
+   ]
+  },
+  {
+   "id": "Q039",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000045",
+    "CS-C-000083",
+    "CS-C-000194"
+   ]
+  },
+  {
+   "id": "Q040",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000042",
+    "CS-C-000153",
+    "CS-C-000207"
+   ]
+  },
+  {
+   "id": "Q041",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000037",
+    "CS-C-000054",
+    "CS-C-000021",
+    "CS-C-000023"
+   ]
+  },
+  {
+   "id": "Q042",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000120",
+    "CS-C-000054",
+    "CS-C-000143"
+   ]
+  },
+  {
+   "id": "Q043",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000233",
+    "CS-C-000201"
+   ]
+  },
+  {
+   "id": "Q044",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000089",
+    "CS-C-000086"
+   ]
+  },
+  {
+   "id": "Q045",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000080",
+    "CS-C-000234"
+   ]
+  },
+  {
+   "id": "Q046",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000041",
+    "CS-C-000028"
+   ]
+  },
+  {
+   "id": "Q047",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000041",
+    "CS-C-000011",
+    "CS-C-000105",
+    "CS-C-000087"
+   ]
+  },
+  {
+   "id": "Q048",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000233",
+    "CS-C-000087",
+    "CS-C-000149"
+   ]
+  },
+  {
+   "id": "Q049",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000028",
+    "CS-C-000041",
+    "CS-C-000010"
+   ]
+  },
+  {
+   "id": "Q050",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000134",
+    "CS-C-000136",
+    "CS-C-000135"
+   ]
+  },
+  {
+   "id": "Q051",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000093",
+    "CS-C-000117",
+    "CS-C-000008"
+   ]
+  },
+  {
+   "id": "Q052",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000076",
+    "CS-C-000082",
+    "CS-C-000094"
+   ]
+  },
+  {
+   "id": "Q053",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000085",
+    "CS-C-000086",
+    "CS-C-000092"
+   ]
+  },
+  {
+   "id": "Q054",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000077",
+    "CS-C-000075",
+    "CS-C-000092"
+   ]
+  },
+  {
+   "id": "Q055",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000092"
+   ]
+  },
+  {
+   "id": "Q056",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000099"
+   ]
+  },
+  {
+   "id": "Q057",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000101",
+    "CS-C-000020",
+    "CS-C-000221"
+   ]
+  },
+  {
+   "id": "Q058",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000110",
+    "CS-C-000112"
+   ]
+  },
+  {
+   "id": "Q059",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000113",
+    "CS-C-000140",
+    "CS-C-000169"
+   ]
+  },
+  {
+   "id": "Q060",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000096",
+    "CS-C-000108"
+   ]
+  },
+  {
+   "id": "Q061",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000162",
+    "CS-C-000136",
+    "CS-C-000172"
+   ]
+  },
+  {
+   "id": "Q062",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000136",
+    "CS-C-000172"
+   ]
+  },
+  {
+   "id": "Q063",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000135",
+    "CS-C-000136",
+    "CS-C-000172"
+   ]
+  },
+  {
+   "id": "Q064",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000122",
+    "CS-C-000104"
+   ]
+  },
+  {
+   "id": "Q065",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000135",
+    "CS-C-000136"
+   ]
+  },
+  {
+   "id": "Q066",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000143",
+    "CS-C-000112",
+    "CS-C-000035",
+    "CS-C-000051"
+   ]
+  },
+  {
+   "id": "Q067",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000146",
+    "CS-C-000130",
+    "CS-C-000153"
+   ]
+  },
+  {
+   "id": "Q068",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000150",
+    "CS-C-000141"
+   ]
+  },
+  {
+   "id": "Q069",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000131",
+    "CS-C-000164",
+    "CS-C-000174"
+   ]
+  },
+  {
+   "id": "Q070",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000148",
+    "CS-C-000149",
+    "CS-C-000124"
+   ]
+  },
+  {
+   "id": "Q071",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000160",
+    "CS-C-000170",
+    "CS-C-000076",
+    "CS-C-000171"
+   ]
+  },
+  {
+   "id": "Q072",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000161",
+    "CS-C-000159"
+   ]
+  },
+  {
+   "id": "Q073",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000179",
+    "CS-C-000178"
+   ]
+  },
+  {
+   "id": "Q074",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000176"
+   ]
+  },
+  {
+   "id": "Q075",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000175",
+    "CS-C-000162",
+    "CS-C-000139"
+   ]
+  },
+  {
+   "id": "Q076",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000040",
+    "CS-C-000164",
+    "CS-C-000155",
+    "CS-C-000183"
+   ]
+  },
+  {
+   "id": "Q077",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000169",
+    "CS-C-000149",
+    "CS-C-000155"
+   ]
+  },
+  {
+   "id": "Q078",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000182",
+    "CS-C-000180"
+   ]
+  },
+  {
+   "id": "Q079",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000174",
+    "CS-C-000175",
+    "CS-C-000156"
+   ]
+  },
+  {
+   "id": "Q080",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000059",
+    "CS-C-000093"
+   ]
+  },
+  {
+   "id": "Q081",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000201",
+    "CS-C-000194"
+   ]
+  },
+  {
+   "id": "Q082",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000188",
+    "CS-C-000196"
+   ]
+  },
+  {
+   "id": "Q083",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000194"
+   ]
+  },
+  {
+   "id": "Q084",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000190",
+    "CS-C-000187"
+   ]
+  },
+  {
+   "id": "Q085",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000219",
+    "CS-C-000184",
+    "CS-C-000108"
+   ]
+  },
+  {
+   "id": "Q086",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000209",
+    "CS-C-000214"
+   ]
+  },
+  {
+   "id": "Q087",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000218"
+   ]
+  },
+  {
+   "id": "Q088",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000215"
+   ]
+  },
+  {
+   "id": "Q089",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000216"
+   ]
+  },
+  {
+   "id": "Q090",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000214",
+    "CS-C-000210"
+   ]
+  },
+  {
+   "id": "Q091",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000034",
+    "CS-C-000220",
+    "CS-C-000224"
+   ]
+  },
+  {
+   "id": "Q092",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000226",
+    "CS-C-000224",
+    "CS-C-000220"
+   ]
+  },
+  {
+   "id": "Q093",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000113",
+    "CS-C-000221"
+   ]
+  },
+  {
+   "id": "Q094",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000207",
+    "CS-C-000224"
+   ]
+  },
+  {
+   "id": "Q095",
+   "mode": "retrieve",
+   "acceptable": [
+    "CS-C-000230",
+    "CS-C-000085",
+    "CS-C-000115"
+   ]
+  },
+  {
+   "id": "Q096",
+   "mode": "clarify",
+   "acceptable": []
+  },
+  {
+   "id": "Q097",
+   "mode": "abstain",
+   "acceptable": []
+  },
+  {
+   "id": "Q098",
+   "mode": "abstain",
+   "acceptable": []
+  },
+  {
+   "id": "Q099",
+   "mode": "abstain",
+   "acceptable": []
+  },
+  {
+   "id": "Q100",
+   "mode": "abstain",
+   "acceptable": []
+  }
+ ]
+}
