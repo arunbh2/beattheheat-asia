@@ -168,6 +168,83 @@ t("legacy records unchanged by a taxonomy build", !mig.changed.length, mig.chang
   t("Prompt 01 coverage and review queue unchanged", !histBad.length, `restore research/2026-12/heat-taxonomy/${histBad.join(", ")}; Prompt 03 writes its own files`);
 }
 
+// 13. Prompt 04: graph, discovery and explanation
+{
+  const GR = require("./graph.js"), SC = require("./search-core.js"), X = require("./explore.js");
+  const x1 = X.run(), x2 = X.run();
+  t("explore: two builds are identical", JSON.stringify(x1.files) === JSON.stringify(x2.files) && x1.evalFile === x2.evalFile, "the build is not deterministic");
+  const stale = Object.entries(x1.files).filter(([p, v]) => { const f = path.join(X.OUT, p); return !fs.existsSync(f) || fs.readFileSync(f, "utf8") !== v; }).map(([p]) => p);
+  t("explore: committed release files match a fresh build", !stale.length, `run node tools/taxonomy/explore.js (${stale.slice(0, 3).join(", ")})`);
+  t("explore: committed evaluation matches a fresh run", fs.readFileSync(path.join(X.EVAL, "dev-run.json"), "utf8") === x1.evalFile, "run node tools/taxonomy/explore.js");
+  // release: approved concepts and their hierarchy only; no draft concept, tag, candidate, statement or record
+  const rel = Object.values(x1.files).join("\n"), drafts = T.candidates.map(c => c.id);
+  const relG = x1.Gr, kinds = new Set(relG.edges.map(e => e.kind));
+  t("release: only approved concepts", [...relG.nodes.values()].every(n => n.type === "concept" && n.status === "approved") && relG.nodes.size === T.approved.filter(c => c.status === "approved").length, "an unapproved node is in the release graph");
+  t("release: no tag, candidate, site or draft statement edge", [...kinds].every(k => k === "hierarchy" || k === "related"), [...kinds].join(", "));
+  t("release: no draft concept id in any release file", drafts.every(id => !rel.includes(id)), drafts.filter(id => rel.includes(id)).join(", "));
+  t("release: no record id in any release file", !/"(solutions|lk_practices|organisations|cities|signals|levers|loops):/.test(rel), "a record id leaked into the release files");
+  t("release: no public route is built while integration is off", !fs.existsSync(path.join(L.ROOT, "evidence", "heat-taxonomy")) && T.config.integration === false && JSON.parse(x1.files["manifest.json"])._meta.publicRoute === null, "evidence/heat-taxonomy/ exists or the manifest names a route");
+  t("candidate preview is git-ignored", cp.spawnSync("git", ["check-ignore", "-q", "research/taxonomy-preview/explore/index.html"], { cwd: L.ROOT }).status === 0, "add research/taxonomy-preview/ to .gitignore");
+  // negative fixtures on a synthetic graph
+  const mk = (id, d, broader = []) => ({ id, dimension: d, label: id, definition: "", include: "", exclude: "", example: "", nearMiss: "", aliases: [], broader, related: [], replacedBy: [], status: "approved", refs: [], version: "0", reviewRef: "D-TEST" });
+  const ref = [{ sourceId: "fiction:test", locator: "synthetic" }];
+  const as = (id, s, p, o) => ({ id, subject: s, predicate: p, object: o, claim: "synthetic", period: "synthetic", certainty: "documented", limitation: "synthetic", status: "approved", refs: ref });
+  const TS = { approved: [mk("CS-C-990001", "T06"), mk("CS-C-990002", "T06"), mk("CS-C-990003", "T06"), mk("CS-C-990010", "T09"), mk("CS-C-990011", "T09", ["CS-C-990010"]), mk("CS-C-990020", "T08")], candidates: [], entities: [], predicates: T.predicates,
+    assertions: [as("s1", "CS-C-990001", "contributesTo", "CS-C-990002"), as("s2", "CS-C-990002", "contributesTo", "CS-C-990003"), as("s3", "CS-C-990011", "usesMechanism", "CS-C-990020"), as("s4", "CS-C-990020", "usesMechanism", "CS-C-990011")] };
+  const GS = GR.build(TS, { mode: "release" });
+  t("no predicate is transitive", T.predicates.every(p => p.transitive === false), "a predicate claims transitivity");
+  t("A->B and B->C never make A->C", !GS.edges.some(e => e.from === "CS-C-990001" && e.to === "CS-C-990003"), "an inferred edge appeared");
+  const two = GR.secondStep(GS, "CS-C-990001", "CS-C-990002");
+  t("the second step returns a path, labelled not evidence", two.rows.length === 1 && two.rows[0].other === "CS-C-990003" && /is not evidence of CS-C-990001 -> CS-C-990003/.test(two.rows[0].note), JSON.stringify(two.rows));
+  t("the second step needs a real first-step neighbour", !GR.secondStep(GS, "CS-C-990001", "CS-C-990003").rows.length, "traversed through a non-neighbour");
+  const sa = GR.statementsAbout(GS, "CS-C-990010");
+  t("a broader concept never inherits a narrower concept's statements", !sa.own.length && sa.narrower.some(n => n.id === "CS-C-990011"), JSON.stringify(sa));
+  const back = GR.neighbours(GS, "CS-C-990002").rows.find(r => r.other === "CS-C-990001");
+  t("an incoming statement is a labelled reverse view", back && back.view === "reverse view: not a new claim" && /^reverse view of/.test(back.label), JSON.stringify(back));
+  t("a statement with the wrong kinds is rejected", GS.rejected.some(r => r.id === "s4"), "usesMechanism from a mechanism was accepted");
+  t("statements carry sources, period, uncertainty and direction", GS.edges.filter(e => e.kind === "statement").every(e => e.statement.sources.length && e.statement.period && e.statement.uncertainty.limitation && /only$/.test(e.statement.direction) && e.statement.transitive === false), "a statement lacks a field");
+  let threw = false; try { GR.build(TS, { mode: "candidate", records: [{ id: "solutions:x", label: "x" }, { id: "solutions:x", label: "x" }] }); } catch (e) { threw = /repeated node id/.test(e.message); }
+  t("a repeated id is refused", threw, "duplicate record ids were accepted");
+  const star = { ...TS, approved: [mk("CS-C-990100", "T06"), mk("CS-C-990101", "T06"), ...Array.from({ length: 40 }, (_, i) => mk("CS-C-99020" + String(i).padStart(2, "0"), "T06"))], assertions: [as("h", "CS-C-990100", "contributesTo", "CS-C-990101"), ...Array.from({ length: 40 }, (_, i) => as("k" + i, "CS-C-990101", "contributesTo", "CS-C-99020" + String(i).padStart(2, "0")))] };
+  const capped = GR.secondStep(GR.build(star, { mode: "release" }), "CS-C-990100", "CS-C-990101", { cap: 10 });
+  t("the second step is capped and says so", capped.rows.length === 10 && capped.capped === true, `${capped.rows.length} rows`);
+  t("the graph module has no closure over statements", !/function\s+(closure|transitive|infer)\w*/i.test(fs.readFileSync(path.join(__dirname, "graph.js"), "utf8")), "a closure function exists");
+  // related records: explicit reasons, never "recommended"
+  const rr = [...x1.Gc.nodes.keys()].filter(id => id.startsWith("solutions:")).slice(0, 40).flatMap(id => GR.relatedRecords(x1.Gc, id));
+  t("related records give a reason for each link", rr.length && rr.every(r => r.because.length && r.because.every(b => /^Both (are linked to|concern) /.test(b.text))) && !/recommend/i.test(JSON.stringify(rr)), "a related record has no reason or says recommended");
+  // search core
+  const IX = SC.build(X.index(T, "release"));
+  t("normalising: case, width, punctuation, spaces", ["HEATWAVE", "ｈｅａｔｗａｖｅ", " heat-wave ", "heat   wave"].every(q => SC.search(IX, q).concepts[0] && SC.search(IX, q).concepts[0].id === "CS-C-000002"), "a variant missed the heatwave concept");
+  t("scripts are preserved: a Marathi term finds its concept", SC.norm("उष्णतेची लाट") === "उष्णतेची लाट" && SC.search(IX, "उष्णतेची लाट").concepts[0].id === "CS-C-000002", JSON.stringify(SC.search(IX, "उष्णतेची लाट").concepts.slice(0, 1)));
+  t("an id is matched first", SC.search(IX, "CS-C-000113 heatwave").concepts[0].id === "CS-C-000113", "id was not ranked first");
+  t("a label ranks before an alias", (() => { const r = SC.search(IX, "shade"); return r.concepts[0].id === "CS-C-000112" && /alias/.test(r.concepts[0].matched); })() && /preferred label/.test(SC.search(IX, "Shade structure").concepts[0].matched), "match order wrong");
+  t("a homonym alone asks to clarify, its senses selectable", (() => { const r = SC.search(IX, "trigger"); return r.mode === "clarify" && r.ambiguous.length === 3 && !r.concepts.length; })(), "trigger was resolved silently");
+  t("a homonym inside a question is held, not placed in results", (() => { const r = SC.search(IX, "when does the trigger pay out"); return r.ambiguous.length === 3 && !r.concepts.some(c => ["CS-C-000170", "CS-C-000171", "CS-C-000136"].includes(c.id) && c.tier > 3); })(), "a sense was picked");
+  t("an unknown term in a meaning question is an explicit gap", SC.search(IX, "What does zzqx mean?").mode === "abstain", "an unknown term was matched");
+  t("an unknown word in another script is an explicit gap", SC.search(IX, "ছায়া market").mode === "abstain", "matched to the nearest concept");
+  t("a guarantee is never answered with records", SC.search(IX, "which measures guarantee zero deaths").mode === "abstain", "a guarantee query retrieved");
+  t("zero results are not widened, and broader is labelled", (() => { const a = SC.search(IX, "qqqq"), b = SC.search(IX, "cool roof", { explore: "broader" }); return a.mode === "abstain" && !a.concepts.length && !a.broader.length && b.broader.length && b.broader.every(x => /not a match/.test(x.matched)) && !SC.search(IX, "cool roof").broader.length; })(), "results widened silently");
+  const PO = SC.postings(IX), tok = new Set(); for (const s of Object.values(PO)) for (const d of Object.values(s)) for (const k of Object.keys(d)) tok.add(k);
+  t("postings by script and dimension cover every indexed word", IX.forms.every(f => f.w.every(w => tok.has(w))) && PO.Deva && PO.Latn, "a word is missing from the postings");
+  t("the search core never makes a request", !/fetch\(|XMLHttpRequest|sendBeacon|navigator\./.test(fs.readFileSync(path.join(__dirname, "search-core.js"), "utf8")), "the core makes a request");
+  // filters
+  const recs = [{ id: "a", tags: { T03: ["CS-C-000034"], T09: ["CS-C-000112"] }, electricity: { state: "independent", quote: "None" } }, { id: "b", tags: { T03: ["CS-C-000034"], T09: ["CS-C-000112"] } },
+    { id: "c", tags: { T03: ["CS-C-000040"], T09: ["CS-C-000112"] }, electricity: { state: "dependent", quote: "needs a supply" } }, { id: "d", tags: { T03: ["CS-C-000034"], T09: ["CS-C-000117"] } }];
+  const f1 = SC.filter(recs, { dims: { T03: ["CS-C-000034", "CS-C-000040"], T09: ["CS-C-000112"] } });
+  t("filters: AND across dimensions, OR within one", f1.matched.map(r => r.id).join() === "a,b,c", JSON.stringify(f1.matched));
+  const f2 = SC.filter(recs, { dims: { T09: ["CS-C-000112"] }, electricity: "none" });
+  t("needs no electricity: affirmative evidence only, unknown apart, dependent excluded", f2.matched.map(r => r.id).join() === "a" && f2.uncertain.map(r => r.id).join() === "b" && f2.excluded.some(r => r.id === "c"), JSON.stringify(f2.counts));
+  const f3 = SC.filter(recs, { dims: { T03: ["CS-C-000041"] }, exclude: ["CS-C-000117"] });
+  t("an empty result offers a reset and explicit related searches", !f3.matched.length && f3.empty.reset && f3.empty.related.some(r => r.drop === "T03") && f3.empty.related.some(r => r.drop === "exclude") && f3.excluded.length === 1, JSON.stringify(f3));
+  t("electricity: the record's own words or unknown", X.electricity("lk_practices", { energy: "None" }).state === "independent" && X.electricity("lk_practices", {}).state === "unknown" && X.electricity("solutions", {}).state === "unknown" && X.electricity("solutions", { grid_dependence: { text: "Fans need a reliable electricity supply." } }).state === "dependent", "electricity reading wrong");
+  // evaluation
+  t("development labels are unchanged since frozen", L.sha(fs.readFileSync(path.join(L.ROOT, X.LABELS), "utf8")) === X.LABELS_SHA, "restore the frozen labels; never retune them");
+  if (fs.existsSync(X.KIT)) t("scorer and questions are the kit's own files", ["scripts/score.cjs", "acceptance-tests/competency-questions.json"].every(f => fs.readFileSync(path.join(X.KIT, f), "utf8") === fs.readFileSync(path.join(L.ROOT, "research/2026-12/heat-taxonomy/eval/kit", f), "utf8")), "copy the kit files unchanged");
+  const ev = JSON.parse(x1.evalFile);
+  t("evaluation: 100 questions, top five, reasons, exclusions, coverage, failures listed", ev.questions.length === 100 && ev.questions.every(q => q.top.length <= 5 && Array.isArray(q.matching) && q.exclusions && Array.isArray(q.unsupportedStatements) && q.coverage) && Array.isArray(ev.summary.result.misses), "the adapter output lacks a field");
+  t("evaluation: no unsafe result", ev.summary.result.unsafe === 0, `${ev.summary.result.unsafe} unsafe`);
+}
+
 console.log(`taxonomy tests: ${pass} passed, ${fails.length} failed`);
 if (fails.length) { console.log(fails.map(f => "  FAIL " + f).join("\n")); process.exit(1); }
 module.exports = {};

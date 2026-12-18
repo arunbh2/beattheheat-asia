@@ -1,0 +1,106 @@
+{
+ "system": [
+  "CS-C-000084",
+  "CS-C-000089"
+ ],
+ "affected": [
+  "CS-C-000084"
+ ],
+ "by": [
+  "CS-C-000084"
+ ],
+ "heat": [
+  "CS-C-000084",
+  "CS-C-000092",
+  "CS-C-000094"
+ ],
+ "electricity": [
+  "CS-C-000085"
+ ],
+ "supply": [
+  "CS-C-000085"
+ ],
+ "power": [
+  "CS-C-000085"
+ ],
+ "water": [
+  "CS-C-000086"
+ ],
+ "service": [
+  "CS-C-000086",
+  "CS-C-000087"
+ ],
+ "health": [
+  "CS-C-000087"
+ ],
+ "education": [
+  "CS-C-000088"
+ ],
+ "food": [
+  "CS-C-000089"
+ ],
+ "and": [
+  "CS-C-000089",
+  "CS-C-000090",
+  "CS-C-000091",
+  "CS-C-000094"
+ ],
+ "agriculture": [
+  "CS-C-000089"
+ ],
+ "work": [
+  "CS-C-000090"
+ ],
+ "household": [
+  "CS-C-000090"
+ ],
+ "economy": [
+  "CS-C-000090"
+ ],
+ "governance": [
+  "CS-C-000091"
+ ],
+ "public": [
+  "CS-C-000091"
+ ],
+ "finance": [
+  "CS-C-000091"
+ ],
+ "urban": [
+  "CS-C-000091"
+ ],
+ "feedback": [
+  "CS-C-000092",
+  "CS-C-000093",
+  "CS-C-000094"
+ ],
+ "loop": [
+  "CS-C-000092",
+  "CS-C-000094"
+ ],
+ "vicious": [
+  "CS-C-000092"
+ ],
+ "cycle": [
+  "CS-C-000092"
+ ],
+ "cooling": [
+  "CS-C-000093"
+ ],
+ "demand": [
+  "CS-C-000093"
+ ],
+ "trap": [
+  "CS-C-000093",
+  "CS-C-000094"
+ ],
+ "debt": [
+  "CS-C-000094"
+ ],
+ "medical": [
+  "CS-C-000094"
+ ],
+ "farm": [
+  "CS-C-000094"
+ ]
+}

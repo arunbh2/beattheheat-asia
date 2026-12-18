@@ -1,0 +1,253 @@
+{
+ "heat": [
+  "CS-C-000108",
+  "CS-C-000122",
+  "CS-C-000123",
+  "CS-C-000130",
+  "CS-C-000131",
+  "CS-C-000231",
+  "CS-C-000232",
+  "CS-C-000234"
+ ],
+ "intervention": [
+  "CS-C-000108"
+ ],
+ "measure": [
+  "CS-C-000108",
+  "CS-C-000109",
+  "CS-C-000111",
+  "CS-C-000126",
+  "CS-C-000231",
+  "CS-C-000234"
+ ],
+ "solution": [
+  "CS-C-000108",
+  "CS-C-000109"
+ ],
+ "nature": [
+  "CS-C-000109"
+ ],
+ "based": [
+  "CS-C-000109"
+ ],
+ "urban": [
+  "CS-C-000110"
+ ],
+ "tree": [
+  "CS-C-000110"
+ ],
+ "and": [
+  "CS-C-000110",
+  "CS-C-000117",
+  "CS-C-000121",
+  "CS-C-000123",
+  "CS-C-000126",
+  "CS-C-000128"
+ ],
+ "green": [
+  "CS-C-000110"
+ ],
+ "cover": [
+  "CS-C-000110"
+ ],
+ "greening": [
+  "CS-C-000110"
+ ],
+ "built": [
+  "CS-C-000111"
+ ],
+ "environment": [
+  "CS-C-000111"
+ ],
+ "shade": [
+  "CS-C-000112"
+ ],
+ "structure": [
+  "CS-C-000112"
+ ],
+ "cool": [
+  "CS-C-000113"
+ ],
+ "roof": [
+  "CS-C-000113",
+  "CS-C-000114"
+ ],
+ "reflective": [
+  "CS-C-000113"
+ ],
+ "insulation": [
+  "CS-C-000114"
+ ],
+ "cooling": [
+  "CS-C-000115",
+  "CS-C-000117",
+  "CS-C-000124",
+  "CS-C-000234"
+ ],
+ "equipment": [
+  "CS-C-000115"
+ ],
+ "fan": [
+  "CS-C-000116"
+ ],
+ "air": [
+  "CS-C-000117"
+ ],
+ "conditioning": [
+  "CS-C-000117"
+ ],
+ "mechanical": [
+  "CS-C-000117"
+ ],
+ "ac": [
+  "CS-C-000117"
+ ],
+ "work": [
+  "CS-C-000118"
+ ],
+ "arrangement": [
+  "CS-C-000118"
+ ],
+ "paid": [
+  "CS-C-000119"
+ ],
+ "rest": [
+  "CS-C-000119"
+ ],
+ "break": [
+  "CS-C-000119"
+ ],
+ "shifted": [
+  "CS-C-000120"
+ ],
+ "working": [
+  "CS-C-000120"
+ ],
+ "hour": [
+  "CS-C-000120"
+ ],
+ "information": [
+  "CS-C-000121"
+ ],
+ "warning": [
+  "CS-C-000121",
+  "CS-C-000122"
+ ],
+ "early": [
+  "CS-C-000122"
+ ],
+ "service": [
+  "CS-C-000122"
+ ],
+ "health": [
+  "CS-C-000122"
+ ],
+ "system": [
+  "CS-C-000122"
+ ],
+ "awareness": [
+  "CS-C-000123"
+ ],
+ "training": [
+  "CS-C-000123"
+ ],
+ "place": [
+  "CS-C-000124"
+ ],
+ "centre": [
+  "CS-C-000124"
+ ],
+ "center": [
+  "CS-C-000124"
+ ],
+ "drinking": [
+  "CS-C-000125"
+ ],
+ "water": [
+  "CS-C-000125"
+ ],
+ "provision": [
+  "CS-C-000125"
+ ],
+ "social": [
+  "CS-C-000126",
+  "CS-C-000127"
+ ],
+ "financial": [
+  "CS-C-000126"
+ ],
+ "protection": [
+  "CS-C-000126",
+  "CS-C-000127"
+ ],
+ "programme": [
+  "CS-C-000127"
+ ],
+ "shock": [
+  "CS-C-000127"
+ ],
+ "responsive": [
+  "CS-C-000127"
+ ],
+ "regulation": [
+  "CS-C-000128",
+  "CS-C-000129"
+ ],
+ "standard": [
+  "CS-C-000128"
+ ],
+ "building": [
+  "CS-C-000129"
+ ],
+ "code": [
+  "CS-C-000129"
+ ],
+ "workplace": [
+  "CS-C-000130"
+ ],
+ "rule": [
+  "CS-C-000130"
+ ],
+ "action": [
+  "CS-C-000131"
+ ],
+ "plan": [
+  "CS-C-000131"
+ ],
+ "hap": [
+  "CS-C-000131"
+ ],
+ "agricultural": [
+  "CS-C-000231"
+ ],
+ "tolerant": [
+  "CS-C-000232"
+ ],
+ "crop": [
+  "CS-C-000232"
+ ],
+ "variety": [
+  "CS-C-000232"
+ ],
+ "farm": [
+  "CS-C-000233"
+ ],
+ "gate": [
+  "CS-C-000233"
+ ],
+ "cold": [
+  "CS-C-000233"
+ ],
+ "storage": [
+  "CS-C-000233"
+ ],
+ "chain": [
+  "CS-C-000233"
+ ],
+ "livestock": [
+  "CS-C-000234"
+ ],
+ "animal": [
+  "CS-C-000234"
+ ]
+}

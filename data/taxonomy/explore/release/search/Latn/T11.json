@@ -1,0 +1,75 @@
+{
+ "institutional": [
+  "CS-C-000141"
+ ],
+ "role": [
+  "CS-C-000141"
+ ],
+ "right": [
+  "CS-C-000142"
+ ],
+ "holder": [
+  "CS-C-000142",
+  "CS-C-000144"
+ ],
+ "beneficiary": [
+  "CS-C-000142"
+ ],
+ "decision": [
+  "CS-C-000143"
+ ],
+ "maker": [
+  "CS-C-000143"
+ ],
+ "budget": [
+  "CS-C-000144"
+ ],
+ "funder": [
+  "CS-C-000145"
+ ],
+ "regulator": [
+  "CS-C-000146"
+ ],
+ "implementer": [
+  "CS-C-000147"
+ ],
+ "service": [
+  "CS-C-000148"
+ ],
+ "operator": [
+  "CS-C-000148"
+ ],
+ "maintainer": [
+  "CS-C-000149"
+ ],
+ "maintenance": [
+  "CS-C-000149"
+ ],
+ "authority": [
+  "CS-C-000149"
+ ],
+ "evidence": [
+  "CS-C-000150"
+ ],
+ "provider": [
+  "CS-C-000150"
+ ],
+ "research": [
+  "CS-C-000150"
+ ],
+ "convenor": [
+  "CS-C-000151"
+ ],
+ "risk": [
+  "CS-C-000152"
+ ],
+ "carrier": [
+  "CS-C-000152"
+ ],
+ "accountability": [
+  "CS-C-000153"
+ ],
+ "body": [
+  "CS-C-000153"
+ ]
+}

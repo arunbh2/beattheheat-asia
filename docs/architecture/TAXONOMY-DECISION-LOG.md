@@ -1,6 +1,6 @@
 # Heat vocabulary: decision log
 
-The decisions are recorded in `research/2026-12/heat-taxonomy/decision-log.csv` (kit columns). D-0001 to D-0012 and D-0014 to D-0031 are `proposed`; D-0013 is the owner's approval. D-0014 to D-0021 belong to the Phase 6.0A.1 amendment (`INDIA-CLIMATE-FINANCE-TAXONOMY-AMENDMENT.md`). Summary:
+The decisions are recorded in `research/2026-12/heat-taxonomy/decision-log.csv` (kit columns). D-0001 to D-0012 and D-0014 to D-0036 are `proposed`; D-0013 is the owner's approval. D-0014 to D-0021 belong to the Phase 6.0A.1 amendment (`INDIA-CLIMATE-FINANCE-TAXONOMY-AMENDMENT.md`). Summary:
 
 | Id | Decision |
 | --- | --- |
@@ -35,5 +35,10 @@ The decisions are recorded in `research/2026-12/heat-taxonomy/decision-log.csv` 
 | D-0029 | Records read against India's Climate Finance Taxonomy get an analytical state only; no official classification, no tier; unresolved readings stay unresolved. |
 | D-0030 | An approved tag whose record changed keeps its approval, is listed as stale and stays out of a release until reconciled. |
 | D-0031 | Every inferred, finance, status, contested and framework reading is queued for a person, with a fixed stratified sample of direct tags. |
+| D-0032 | Prompt 04 publishes nothing: a release-safe build from approved concepts only, a git-ignored candidate preview, no public route or link while integration is off. |
+| D-0033 | Development labels for the 100 questions frozen before search existed; the run is provisional, not independent validation. |
+| D-0034 | Matching order: id, label, alias, controlled synonym, part of a label, then definition words apart; ambiguity clarified or held; gaps explicit; nothing widened silently. |
+| D-0035 | Hierarchy, statements and tags kept apart; no transitivity, no parent inheritance, reverse views labelled, a capped deliberate second step, related records only with a stated reason. |
+| D-0036 | "Needs no electricity" only on the record's own affirmative words; silence is unknown. |
 
 Add a decision by appending a row with the next id, then a line here. A decision that replaces another names it in `supersedes`.

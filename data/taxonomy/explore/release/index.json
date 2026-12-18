@@ -1,0 +1,3064 @@
+{
+ "_meta": {
+  "what": "Concept index for the search core (tools/taxonomy/search-core.js). Synonyms are the solutions library's editorial dictionary."
+ },
+ "concepts": [
+  {
+   "id": "CS-C-000001",
+   "d": "T01",
+   "l": "Ambient extreme heat",
+   "a": [
+    "extreme heat"
+   ],
+   "b": [],
+   "def": "Outdoor weather conditions hotter than people in a place are used to, whether by day, by night or both.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000002",
+   "d": "T01",
+   "l": "Heatwave",
+   "a": [
+    "heat wave",
+    "heatwaves",
+    "उष्णतेची लाट (Marathi, as in the Maharashtra state heat action plan)"
+   ],
+   "b": [
+    "CS-C-000001"
+   ],
+   "def": "A spell of unusually hot weather lasting at least two to three days with a noticeable effect on people, measured against local thresholds rather than one universal number.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000003",
+   "d": "T01",
+   "l": "Hot night",
+   "a": [
+    "warm night",
+    "tropical night"
+   ],
+   "b": [
+    "CS-C-000001"
+   ],
+   "def": "A night when the air does not cool enough for bodies and rooms to recover from the day's heat.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000004",
+   "d": "T01",
+   "l": "Humid heat",
+   "a": [
+    "moist heat"
+   ],
+   "b": [
+    "CS-C-000001"
+   ],
+   "def": "Heat combined with high humidity, which limits how well sweat can cool the body.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000005",
+   "d": "T01",
+   "l": "Dry heat",
+   "a": [
+    "hot dry wind"
+   ],
+   "b": [
+    "CS-C-000001"
+   ],
+   "def": "Very high air temperature with low humidity, where hot air and sun are the main load on the body.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000006",
+   "d": "T01",
+   "l": "Concurrent heat and drought",
+   "a": [
+    "compound heat and drought"
+   ],
+   "b": [
+    "CS-C-000001"
+   ],
+   "def": "Extreme heat that arrives during a water shortage, so each makes the other worse.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000007",
+   "d": "T01",
+   "l": "Heat-amplifying condition",
+   "a": [],
+   "b": [],
+   "def": "A physical condition of a place or building that makes heat worse for the people in it.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000008",
+   "d": "T01",
+   "l": "Urban heat island",
+   "a": [
+    "UHI",
+    "urban heat island effect"
+   ],
+   "b": [
+    "CS-C-000007"
+   ],
+   "def": "The way built-up areas stay hotter than their surroundings, especially at night, because surfaces store heat and green cover is scarce.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000009",
+   "d": "T01",
+   "l": "Indoor overheating",
+   "a": [
+    "indoor heat"
+   ],
+   "b": [
+    "CS-C-000007"
+   ],
+   "def": "Rooms that become hotter than the air outside or stay hot long after it cools, because of the building, its roof and its use.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000010",
+   "d": "T01",
+   "l": "Radiant heat load",
+   "a": [
+    "radiant heat",
+    "solar load"
+   ],
+   "b": [
+    "CS-C-000007"
+   ],
+   "def": "Heat received from the sun and from hot surfaces such as roofs, walls and paving, on top of the air temperature.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000011",
+   "d": "T01",
+   "l": "Heat during power outage",
+   "a": [
+    "heat and blackout"
+   ],
+   "b": [
+    "CS-C-000007"
+   ],
+   "def": "Extreme heat at a time when electricity fails, so fans, cooling, water pumps and cold storage stop.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000012",
+   "d": "T01",
+   "l": "Occupational process heat",
+   "a": [
+    "process heat",
+    "industrial heat"
+   ],
+   "b": [],
+   "def": "Heat produced by work itself: furnaces, kilns, boilers, ovens, presses and engines.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000013",
+   "d": "T02",
+   "l": "Heat measure",
+   "a": [],
+   "b": [],
+   "def": "A quantity used to describe heat or how heat affects the body, with its own inputs, units and limits.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000014",
+   "d": "T02",
+   "l": "Air temperature",
+   "a": [
+    "shade temperature"
+   ],
+   "b": [
+    "CS-C-000013"
+   ],
+   "def": "The temperature of the air, measured in shade at a standard height.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000015",
+   "d": "T02",
+   "l": "Daily maximum temperature",
+   "a": [
+    "Tmax"
+   ],
+   "b": [
+    "CS-C-000014"
+   ],
+   "def": "The highest air temperature reached in a day.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000016",
+   "d": "T02",
+   "l": "Night minimum temperature",
+   "a": [
+    "Tmin",
+    "night-time minimum"
+   ],
+   "b": [
+    "CS-C-000014"
+   ],
+   "def": "The lowest air temperature reached overnight, used to judge whether people and rooms can cool down.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000017",
+   "d": "T02",
+   "l": "Departure from normal temperature",
+   "a": [
+    "anomaly"
+   ],
+   "b": [
+    "CS-C-000013"
+   ],
+   "def": "How far a temperature is above the long-term normal for that place and date.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000018",
+   "d": "T02",
+   "l": "Land surface temperature",
+   "a": [
+    "LST",
+    "surface temperature"
+   ],
+   "b": [
+    "CS-C-000013"
+   ],
+   "def": "The temperature of the ground, roofs and other surfaces, usually estimated from satellite images.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000019",
+   "d": "T02",
+   "l": "Mean radiant temperature",
+   "a": [
+    "MRT"
+   ],
+   "b": [
+    "CS-C-000013"
+   ],
+   "def": "A single temperature summarising the heat a person receives from the sun and surrounding surfaces.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000020",
+   "d": "T02",
+   "l": "Relative humidity",
+   "a": [
+    "RH"
+   ],
+   "b": [
+    "CS-C-000013"
+   ],
+   "def": "How much water vapour the air holds compared with the most it could hold at that temperature.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000021",
+   "d": "T02",
+   "l": "Heat stress index",
+   "a": [
+    "thermal index"
+   ],
+   "b": [
+    "CS-C-000013"
+   ],
+   "def": "A combined measure of how hot conditions are for the body, joining temperature with humidity, sun, wind or work.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000022",
+   "d": "T02",
+   "l": "Wet-bulb temperature",
+   "a": [
+    "Tw"
+   ],
+   "b": [
+    "CS-C-000021"
+   ],
+   "def": "The lowest temperature air can reach by evaporating water into it; it rises with both heat and humidity.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000023",
+   "d": "T02",
+   "l": "Wet bulb globe temperature (WBGT)",
+   "a": [
+    "WBGT"
+   ],
+   "b": [
+    "CS-C-000021"
+   ],
+   "def": "A workplace heat stress index that combines humidity, air temperature, sun and wind, set out in an international standard.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000024",
+   "d": "T02",
+   "l": "Universal Thermal Climate Index (UTCI)",
+   "a": [
+    "UTCI"
+   ],
+   "b": [
+    "CS-C-000021"
+   ],
+   "def": "An index of how outdoor conditions feel to a human body, built on a model of human heat balance.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000025",
+   "d": "T02",
+   "l": "Heat index",
+   "a": [
+    "apparent temperature (one family of indices)",
+    "feels-like temperature"
+   ],
+   "b": [
+    "CS-C-000021"
+   ],
+   "def": "A measure of how hot it feels in the shade, calculated from air temperature and relative humidity.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000026",
+   "d": "T02",
+   "l": "Indoor temperature",
+   "a": [
+    "indoor operative temperature (a stricter form)"
+   ],
+   "b": [
+    "CS-C-000013"
+   ],
+   "def": "Temperature measured inside a room, as a basis for judging indoor overheating.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000028",
+   "d": "T02",
+   "l": "Exposure duration",
+   "a": [
+    "time exposed",
+    "person-time"
+   ],
+   "b": [
+    "CS-C-000013"
+   ],
+   "def": "How long a person spends in a hot condition, counted in time.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000029",
+   "d": "T03",
+   "l": "Exposure setting",
+   "a": [],
+   "b": [],
+   "def": "The kind of place where people meet heat. A setting is a type of place, never a named location.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000030",
+   "d": "T03",
+   "l": "Dwelling",
+   "a": [
+    "home"
+   ],
+   "b": [
+    "CS-C-000029"
+   ],
+   "def": "A home where people sleep, rest and care for others.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000031",
+   "d": "T03",
+   "l": "Kitchen and cooking space",
+   "a": [],
+   "b": [
+    "CS-C-000029"
+   ],
+   "def": "A space where food is cooked, where stoves add heat to the weather.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000032",
+   "d": "T03",
+   "l": "Workplace",
+   "a": [],
+   "b": [
+    "CS-C-000029"
+   ],
+   "def": "Any place where people work, paid or unpaid.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000033",
+   "d": "T03",
+   "l": "Home-based workplace",
+   "a": [
+    "home as workplace"
+   ],
+   "b": [
+    "CS-C-000032",
+    "CS-C-000030"
+   ],
+   "def": "A dwelling where paid work is also done, such as stitching or food processing.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000034",
+   "d": "T03",
+   "l": "Market or vending area",
+   "a": [
+    "municipal market",
+    "bazaar",
+    "street market"
+   ],
+   "b": [
+    "CS-C-000032"
+   ],
+   "def": "A place where goods are sold in the open or under light cover, whoever owns it.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000035",
+   "d": "T03",
+   "l": "Street and open public space",
+   "a": [
+    "public space"
+   ],
+   "b": [
+    "CS-C-000029"
+   ],
+   "def": "Streets, pavements, squares and parks where people walk, wait or work.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000036",
+   "d": "T03",
+   "l": "Construction site",
+   "a": [],
+   "b": [
+    "CS-C-000032"
+   ],
+   "def": "A site where buildings or infrastructure are being built.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000037",
+   "d": "T03",
+   "l": "Farm and field",
+   "a": [
+    "field"
+   ],
+   "b": [
+    "CS-C-000032"
+   ],
+   "def": "Fields, orchards, pastures and farmyards where crops and animals are raised.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000038",
+   "d": "T03",
+   "l": "Factory",
+   "a": [],
+   "b": [
+    "CS-C-000032"
+   ],
+   "def": "An indoor industrial workplace such as a garment, food or engineering unit.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000039",
+   "d": "T03",
+   "l": "Brick kiln",
+   "a": [],
+   "b": [
+    "CS-C-000032"
+   ],
+   "def": "A site where bricks are moulded, dried and fired.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000040",
+   "d": "T03",
+   "l": "School and childcare",
+   "a": [
+    "school",
+    "anganwadi (India, childcare centre)"
+   ],
+   "b": [
+    "CS-C-000029"
+   ],
+   "def": "Places where children learn or are cared for.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000041",
+   "d": "T03",
+   "l": "Health facility",
+   "a": [
+    "clinic",
+    "hospital"
+   ],
+   "b": [
+    "CS-C-000029"
+   ],
+   "def": "A place where health care is given, from a small clinic to a hospital.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000042",
+   "d": "T03",
+   "l": "Transit stop and waiting area",
+   "a": [
+    "bus stop"
+   ],
+   "b": [
+    "CS-C-000029"
+   ],
+   "def": "Places where people wait for or ride public transport.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000043",
+   "d": "T04",
+   "l": "Population group",
+   "a": [],
+   "b": [],
+   "def": "People defined by age, condition or circumstance who may meet heat differently. A label describes; it never ranks groups.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000044",
+   "d": "T04",
+   "l": "Children",
+   "a": [
+    "newborns",
+    "infants"
+   ],
+   "b": [
+    "CS-C-000043"
+   ],
+   "def": "Newborns, infants and children.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000045",
+   "d": "T04",
+   "l": "Older persons",
+   "a": [
+    "older people",
+    "elderly"
+   ],
+   "b": [
+    "CS-C-000043"
+   ],
+   "def": "Older adults, by the age a source uses.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000046",
+   "d": "T04",
+   "l": "Pregnant and postpartum women",
+   "a": [
+    "pregnant people",
+    "maternal"
+   ],
+   "b": [
+    "CS-C-000043"
+   ],
+   "def": "People who are pregnant, have recently given birth or are breastfeeding.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000047",
+   "d": "T04",
+   "l": "Persons with disabilities",
+   "a": [
+    "disabled people (used in some sources)"
+   ],
+   "b": [
+    "CS-C-000043"
+   ],
+   "def": "Persons with long-term physical, mental, intellectual or sensory impairments who meet barriers in heat.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000048",
+   "d": "T04",
+   "l": "Heat-exposed workers",
+   "a": [],
+   "b": [
+    "CS-C-000043"
+   ],
+   "def": "People whose work places them in heat.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000049",
+   "d": "T04",
+   "l": "Outdoor workers",
+   "a": [],
+   "b": [
+    "CS-C-000048"
+   ],
+   "def": "People who work mainly outdoors.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000050",
+   "d": "T04",
+   "l": "Informal workers",
+   "a": [
+    "informal economy workers"
+   ],
+   "b": [
+    "CS-C-000048"
+   ],
+   "def": "People working without the social protection or legal coverage that formal employment usually brings, including contract and piece-rate work.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000051",
+   "d": "T04",
+   "l": "Street vendors",
+   "a": [
+    "hawkers"
+   ],
+   "b": [
+    "CS-C-000050",
+    "CS-C-000049"
+   ],
+   "def": "People selling goods or food in streets, pavements and open markets.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000052",
+   "d": "T04",
+   "l": "Home-based workers",
+   "a": [],
+   "b": [
+    "CS-C-000050"
+   ],
+   "def": "People doing paid work in their own homes.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000053",
+   "d": "T04",
+   "l": "Migrant workers",
+   "a": [],
+   "b": [
+    "CS-C-000048"
+   ],
+   "def": "People working away from their home district or country.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000054",
+   "d": "T04",
+   "l": "Smallholder farmers and farm workers",
+   "a": [
+    "smallholders"
+   ],
+   "b": [
+    "CS-C-000048"
+   ],
+   "def": "People who farm small plots or work on farms for wages.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000055",
+   "d": "T04",
+   "l": "Carers",
+   "a": [
+    "unpaid carers",
+    "caregivers"
+   ],
+   "b": [
+    "CS-C-000043"
+   ],
+   "def": "People who look after children, older persons, persons with disabilities or the sick, paid or unpaid.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000056",
+   "d": "T04",
+   "l": "Women and gender-excluded groups",
+   "a": [
+    "women"
+   ],
+   "b": [
+    "CS-C-000043"
+   ],
+   "def": "People whose gender shapes their exposure, their say over protection, or their access to it.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000057",
+   "d": "T04",
+   "l": "Tenants and informal settlement residents",
+   "a": [
+    "renters",
+    "slum residents"
+   ],
+   "b": [
+    "CS-C-000043"
+   ],
+   "def": "People who rent their home or live without secure title, so cannot easily change the building.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000058",
+   "d": "T05",
+   "l": "Driver of heat vulnerability",
+   "a": [
+    "vulnerability"
+   ],
+   "b": [],
+   "def": "A condition that makes it harder for people to avoid heat, cope with it or recover. It describes a structural constraint, never a fault of the people affected.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000059",
+   "d": "T05",
+   "l": "Energy poverty",
+   "a": [
+    "energy insecurity"
+   ],
+   "b": [
+    "CS-C-000058"
+   ],
+   "def": "Too little affordable, reliable energy to run fans, cooling or refrigeration when needed.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000060",
+   "d": "T05",
+   "l": "Household water insecurity",
+   "a": [
+    "water insecurity"
+   ],
+   "b": [
+    "CS-C-000058"
+   ],
+   "def": "Not enough safe water for drinking, washing and cooling at home or work.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000061",
+   "d": "T05",
+   "l": "Insecure tenure",
+   "a": [],
+   "b": [
+    "CS-C-000058"
+   ],
+   "def": "No secure right to stay in or alter a home or workplace.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000062",
+   "d": "T05",
+   "l": "Unpaid care burden",
+   "a": [],
+   "b": [
+    "CS-C-000058"
+   ],
+   "def": "Unpaid work caring for others that limits a person's own rest, cooling or income.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000063",
+   "d": "T05",
+   "l": "Income insecurity",
+   "a": [],
+   "b": [
+    "CS-C-000058"
+   ],
+   "def": "Earnings that stop when people protect themselves, so rest or shelter costs money.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000064",
+   "d": "T05",
+   "l": "Restricted mobility",
+   "a": [],
+   "b": [
+    "CS-C-000058"
+   ],
+   "def": "Difficulty reaching cooler places, water or care because of disability, illness, distance, cost or social rules.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000065",
+   "d": "T05",
+   "l": "Limited decision authority",
+   "a": [
+    "limited voice"
+   ],
+   "b": [
+    "CS-C-000058"
+   ],
+   "def": "Little say over work hours, household spending, building changes or plans that set exposure.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000066",
+   "d": "T05",
+   "l": "Heat-trapping housing",
+   "a": [
+    "unsafe housing (as used for heat)"
+   ],
+   "b": [
+    "CS-C-000058"
+   ],
+   "def": "Housing whose materials, roof, crowding or lack of ventilation keep it hot.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000067",
+   "d": "T05",
+   "l": "Information barriers",
+   "a": [],
+   "b": [
+    "CS-C-000058"
+   ],
+   "def": "Warnings and advice that do not reach people in a language, format or channel they can use, or in time.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000068",
+   "d": "T05",
+   "l": "Insecure work",
+   "a": [],
+   "b": [
+    "CS-C-000058"
+   ],
+   "def": "Work without contracts, rest rights or a safe way to raise concerns about heat.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000069",
+   "d": "T05",
+   "l": "Heat-sensitive health condition",
+   "a": [],
+   "b": [
+    "CS-C-000058"
+   ],
+   "def": "A health condition or treatment that reduces the body's ability to cope with heat. Named for planning only; never personal medical advice.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000070",
+   "d": "T06",
+   "l": "Heat consequence",
+   "a": [
+    "impact"
+   ],
+   "b": [],
+   "def": "A harm or loss that heat brings to people, services or livelihoods.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000071",
+   "d": "T06",
+   "l": "Heat-related illness",
+   "a": [
+    "heat illness",
+    "heat stress (health sense)"
+   ],
+   "b": [
+    "CS-C-000070"
+   ],
+   "def": "Illness caused or worsened by heat, from heat rash and exhaustion to heatstroke and worsened chronic disease.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000072",
+   "d": "T06",
+   "l": "Heat-related death",
+   "a": [
+    "mortality",
+    "excess deaths"
+   ],
+   "b": [
+    "CS-C-000070"
+   ],
+   "def": "Deaths caused or brought forward by heat, including those not recorded as heat deaths.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000073",
+   "d": "T06",
+   "l": "Mental health effects",
+   "a": [],
+   "b": [
+    "CS-C-000070"
+   ],
+   "def": "Effects of heat on mood, mental illness, distress and behaviour.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000074",
+   "d": "T06",
+   "l": "Sleep disruption",
+   "a": [],
+   "b": [
+    "CS-C-000070"
+   ],
+   "def": "Lost or poor sleep because nights and rooms stay hot.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000075",
+   "d": "T06",
+   "l": "Reduced work capacity",
+   "a": [
+    "labour productivity loss"
+   ],
+   "b": [
+    "CS-C-000070"
+   ],
+   "def": "Less work done per hour because bodies slow down or rest is needed in heat.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000076",
+   "d": "T06",
+   "l": "Lost earnings",
+   "a": [
+    "lost wages",
+    "income loss"
+   ],
+   "b": [
+    "CS-C-000070"
+   ],
+   "def": "Income that people lose because of heat: fewer hours, lower output, spoiled goods or days off sick.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000077",
+   "d": "T06",
+   "l": "Learning disruption",
+   "a": [
+    "learning loss"
+   ],
+   "b": [
+    "CS-C-000070"
+   ],
+   "def": "Lost or poorer learning because of heat: closures, absence or classrooms too hot to concentrate.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000078",
+   "d": "T06",
+   "l": "Added care work",
+   "a": [
+    "additional care"
+   ],
+   "b": [
+    "CS-C-000070"
+   ],
+   "def": "Extra caring that heat creates, such as tending the sick, fetching water or sitting up with children at night.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000079",
+   "d": "T06",
+   "l": "Crop loss",
+   "a": [],
+   "b": [
+    "CS-C-000070"
+   ],
+   "def": "Lower yield or quality of crops because of heat.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000080",
+   "d": "T06",
+   "l": "Livestock and fishery loss",
+   "a": [],
+   "b": [
+    "CS-C-000070"
+   ],
+   "def": "Animals and fish harmed by heat: lower milk, deaths, lower catch.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000081",
+   "d": "T06",
+   "l": "Service interruption",
+   "a": [
+    "service disruption"
+   ],
+   "b": [
+    "CS-C-000070"
+   ],
+   "def": "Essential services failing or slowing in heat: power, water, health, transport, telecoms.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000082",
+   "d": "T06",
+   "l": "Heat-related debt",
+   "a": [
+    "debt stress"
+   ],
+   "b": [
+    "CS-C-000070"
+   ],
+   "def": "Borrowing to cover costs or losses caused by heat, such as medical bills or lost harvests.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000083",
+   "d": "T06",
+   "l": "Social isolation in heat",
+   "a": [
+    "social isolation"
+   ],
+   "b": [
+    "CS-C-000070"
+   ],
+   "def": "People cut off from others during heat, so illness goes unnoticed and help does not come.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000084",
+   "d": "T07",
+   "l": "System affected by heat",
+   "a": [],
+   "b": [],
+   "def": "A system that heat strains and on which people depend.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000085",
+   "d": "T07",
+   "l": "Electricity supply",
+   "a": [
+    "power"
+   ],
+   "b": [
+    "CS-C-000084"
+   ],
+   "def": "Generation, grids and distribution that power cooling and services.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000086",
+   "d": "T07",
+   "l": "Water services",
+   "a": [],
+   "b": [
+    "CS-C-000084"
+   ],
+   "def": "Water supply, sanitation and drainage systems.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000087",
+   "d": "T07",
+   "l": "Health services",
+   "a": [],
+   "b": [
+    "CS-C-000084"
+   ],
+   "def": "The system of facilities, staff and supplies that care for people.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000088",
+   "d": "T07",
+   "l": "Education",
+   "a": [],
+   "b": [
+    "CS-C-000084"
+   ],
+   "def": "Schools, childcare and their calendars, staff and buildings as a system.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000089",
+   "d": "T07",
+   "l": "Food system",
+   "a": [
+    "food and agriculture"
+   ],
+   "b": [
+    "CS-C-000084"
+   ],
+   "def": "Growing, storing, moving and selling food.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000090",
+   "d": "T07",
+   "l": "Work and household economy",
+   "a": [
+    "household economy"
+   ],
+   "b": [
+    "CS-C-000084"
+   ],
+   "def": "Jobs, earnings and household budgets as a system that heat strains.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000091",
+   "d": "T07",
+   "l": "Governance and public finance",
+   "a": [
+    "urban governance"
+   ],
+   "b": [
+    "CS-C-000084"
+   ],
+   "def": "How public bodies plan, budget, coordinate and account for heat action.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000092",
+   "d": "T07",
+   "l": "Heat feedback loop",
+   "a": [
+    "vicious cycle"
+   ],
+   "b": [
+    "CS-C-000084"
+   ],
+   "def": "A cycle where heat causes a response that later makes heat or harm worse. A reading of mechanisms, each with sources, not a demonstrated causal chain.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000093",
+   "d": "T07",
+   "l": "Cooling demand feedback",
+   "a": [
+    "cooling trap"
+   ],
+   "b": [
+    "CS-C-000092"
+   ],
+   "def": "Heat drives demand for cooling; inefficient cooling releases heat and emissions that raise heat further.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000094",
+   "d": "T07",
+   "l": "Heat and debt feedback",
+   "a": [
+    "medical-debt trap",
+    "farm-debt loop"
+   ],
+   "b": [
+    "CS-C-000092"
+   ],
+   "def": "Heat creates costs or losses that are met by borrowing, and repaying leaves less for protection next season.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000096",
+   "d": "T08",
+   "l": "Protection mechanism",
+   "a": [],
+   "b": [],
+   "def": "How an action could reduce harm from heat. A mechanism explains the route; it is not evidence that an action works in a given place.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000097",
+   "d": "T08",
+   "l": "Reduce solar exposure",
+   "a": [],
+   "b": [
+    "CS-C-000096"
+   ],
+   "def": "Keeping sun off people, roofs and walls.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000098",
+   "d": "T08",
+   "l": "Limit heat transfer",
+   "a": [],
+   "b": [
+    "CS-C-000096"
+   ],
+   "def": "Slowing heat moving through roofs, walls and windows into a space.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000099",
+   "d": "T08",
+   "l": "Increase air movement",
+   "a": [
+    "ventilation"
+   ],
+   "b": [
+    "CS-C-000096"
+   ],
+   "def": "Moving air over people or through spaces to help cooling.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000100",
+   "d": "T08",
+   "l": "Reduce internal heat gains",
+   "a": [],
+   "b": [
+    "CS-C-000096"
+   ],
+   "def": "Cutting heat produced inside a space by stoves, machines, lights or crowding.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000101",
+   "d": "T08",
+   "l": "Lower air temperature",
+   "a": [
+    "active cooling"
+   ],
+   "b": [
+    "CS-C-000096"
+   ],
+   "def": "Removing heat from the air in a space, by machines or by evaporation.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000102",
+   "d": "T08",
+   "l": "Support body recovery",
+   "a": [],
+   "b": [
+    "CS-C-000096"
+   ],
+   "def": "Helping bodies recover through rest, water, cooler places and sleep.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000103",
+   "d": "T08",
+   "l": "Shorten exposure",
+   "a": [],
+   "b": [
+    "CS-C-000096"
+   ],
+   "def": "Reducing the time spent in heat, by changing hours, routes or tasks.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000104",
+   "d": "T08",
+   "l": "Enable early action",
+   "a": [],
+   "b": [
+    "CS-C-000096"
+   ],
+   "def": "Giving people and institutions warning and resources in time to act before harm.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000105",
+   "d": "T08",
+   "l": "Keep services running",
+   "a": [
+    "maintain services"
+   ],
+   "b": [
+    "CS-C-000096"
+   ],
+   "def": "Keeping power, water, health care and other services working through heat.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000106",
+   "d": "T08",
+   "l": "Stabilise income",
+   "a": [],
+   "b": [
+    "CS-C-000096"
+   ],
+   "def": "Keeping income steady so that protecting oneself does not cost a day's pay.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000107",
+   "d": "T08",
+   "l": "Transfer residual risk",
+   "a": [],
+   "b": [
+    "CS-C-000096"
+   ],
+   "def": "Moving the financial cost of losses that remain to another party, such as an insurer. It pays for loss; it does not reduce exposure.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000108",
+   "d": "T09",
+   "l": "Heat intervention",
+   "a": [
+    "measure",
+    "solution"
+   ],
+   "b": [],
+   "def": "A type of action intended to protect people from heat. The type says nothing about whether it was done in a place or whether it worked.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000109",
+   "d": "T09",
+   "l": "Nature-based measure",
+   "a": [
+    "nature-based solution"
+   ],
+   "b": [
+    "CS-C-000108"
+   ],
+   "def": "Using plants, soil and water to cool places.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000110",
+   "d": "T09",
+   "l": "Urban trees and green cover",
+   "a": [
+    "urban greening"
+   ],
+   "b": [
+    "CS-C-000109"
+   ],
+   "def": "Trees, parks and planted areas in towns.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000111",
+   "d": "T09",
+   "l": "Built-environment measure",
+   "a": [],
+   "b": [
+    "CS-C-000108"
+   ],
+   "def": "Changes to buildings, roofs, streets and public spaces.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000112",
+   "d": "T09",
+   "l": "Shade structure",
+   "a": [
+    "shade"
+   ],
+   "b": [
+    "CS-C-000111"
+   ],
+   "def": "Built cover that blocks sun over people or spaces.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000113",
+   "d": "T09",
+   "l": "Cool roof",
+   "a": [
+    "reflective roof"
+   ],
+   "b": [
+    "CS-C-000111"
+   ],
+   "def": "A roof that reflects sunlight and releases heat, often by a light coating.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000114",
+   "d": "T09",
+   "l": "Roof insulation",
+   "a": [],
+   "b": [
+    "CS-C-000111"
+   ],
+   "def": "Material that slows heat passing through a roof.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000115",
+   "d": "T09",
+   "l": "Cooling equipment",
+   "a": [],
+   "b": [
+    "CS-C-000108"
+   ],
+   "def": "Devices that move or cool air.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000116",
+   "d": "T09",
+   "l": "Fan",
+   "a": [],
+   "b": [
+    "CS-C-000115"
+   ],
+   "def": "A device that moves air.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000117",
+   "d": "T09",
+   "l": "Air conditioning and mechanical cooling",
+   "a": [
+    "mechanical cooling",
+    "AC"
+   ],
+   "b": [
+    "CS-C-000115"
+   ],
+   "def": "Compressor-based cooling that removes heat from indoor air.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000118",
+   "d": "T09",
+   "l": "Work arrangement",
+   "a": [],
+   "b": [
+    "CS-C-000108"
+   ],
+   "def": "Changes in how and when work is done.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000119",
+   "d": "T09",
+   "l": "Paid rest break",
+   "a": [
+    "paid rest"
+   ],
+   "b": [
+    "CS-C-000118"
+   ],
+   "def": "Rest time in heat that does not reduce pay.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000120",
+   "d": "T09",
+   "l": "Shifted working hours",
+   "a": [],
+   "b": [
+    "CS-C-000118"
+   ],
+   "def": "Moving work to cooler times of day.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000121",
+   "d": "T09",
+   "l": "Information and warning",
+   "a": [],
+   "b": [
+    "CS-C-000108"
+   ],
+   "def": "Telling people about heat and what to do, in time.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000122",
+   "d": "T09",
+   "l": "Heat early warning service",
+   "a": [
+    "heat warning",
+    "heat-health warning system"
+   ],
+   "b": [
+    "CS-C-000121"
+   ],
+   "def": "A standing service that forecasts heat and issues warnings with advice. A single warning issued is an event, recorded separately.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000123",
+   "d": "T09",
+   "l": "Heat awareness and training",
+   "a": [],
+   "b": [
+    "CS-C-000121"
+   ],
+   "def": "Teaching people to recognise heat illness and act.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000124",
+   "d": "T09",
+   "l": "Cooling place",
+   "a": [
+    "cooling centre",
+    "cooling center"
+   ],
+   "b": [
+    "CS-C-000108"
+   ],
+   "def": "A space opened for people to rest out of the heat, by day or night.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000125",
+   "d": "T09",
+   "l": "Drinking water provision",
+   "a": [],
+   "b": [
+    "CS-C-000108"
+   ],
+   "def": "Making safe drinking water available where people meet heat.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000126",
+   "d": "T09",
+   "l": "Social and financial protection measure",
+   "a": [],
+   "b": [
+    "CS-C-000108"
+   ],
+   "def": "Cash, insurance, benefits or services that protect incomes and access to care.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000127",
+   "d": "T09",
+   "l": "Social protection programme",
+   "a": [
+    "shock-responsive social protection (a form)"
+   ],
+   "b": [
+    "CS-C-000126"
+   ],
+   "def": "A public programme of cash, insurance or services that can protect households through heat.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000128",
+   "d": "T09",
+   "l": "Regulation and standard",
+   "a": [],
+   "b": [
+    "CS-C-000108"
+   ],
+   "def": "A binding rule or standard that changes how heat is managed.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000129",
+   "d": "T09",
+   "l": "Building regulation",
+   "a": [
+    "building code"
+   ],
+   "b": [
+    "CS-C-000128"
+   ],
+   "def": "Rules for building design that affect heat, such as roofs, windows and ventilation.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000130",
+   "d": "T09",
+   "l": "Workplace heat rule",
+   "a": [],
+   "b": [
+    "CS-C-000128"
+   ],
+   "def": "A rule that sets employer duties on heat, such as limits, breaks or water.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000131",
+   "d": "T09",
+   "l": "Heat action plan",
+   "a": [
+    "HAP"
+   ],
+   "b": [
+    "CS-C-000108"
+   ],
+   "def": "A plan that sets out who does what before, during and after heat. A plan is an instrument; adoption is not proof of delivery.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000231",
+   "d": "T09",
+   "l": "Agricultural heat measure",
+   "a": [],
+   "b": [
+    "CS-C-000108"
+   ],
+   "def": "A farm, livestock or food-chain measure that limits heat damage to crops, animals, produce or the people handling them.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000232",
+   "d": "T09",
+   "l": "Heat-tolerant crop variety",
+   "a": [],
+   "b": [
+    "CS-C-000231"
+   ],
+   "def": "Seeds bred or selected to yield under higher temperatures.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000233",
+   "d": "T09",
+   "l": "Farm-gate cold storage",
+   "a": [
+    "cold chain"
+   ],
+   "b": [
+    "CS-C-000231"
+   ],
+   "def": "Cooling and storage near the farm that keeps produce from spoiling in heat, so it need not be sold at once.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000234",
+   "d": "T09",
+   "l": "Livestock heat measure",
+   "a": [
+    "animal cooling"
+   ],
+   "b": [
+    "CS-C-000231"
+   ],
+   "def": "Shade, water, ventilation and feeding changes that reduce heat stress in animals.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000132",
+   "d": "T10",
+   "l": "Timing relative to heat",
+   "a": [],
+   "b": [],
+   "def": "When an action happens in relation to heat: years ahead, before the season, on a forecast, during, overnight or after.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000133",
+   "d": "T10",
+   "l": "Long-term risk reduction",
+   "a": [
+    "long-term prevention",
+    "long-term adaptation"
+   ],
+   "b": [
+    "CS-C-000132"
+   ],
+   "def": "Action over years that lowers heat risk, such as greening, building codes and housing.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000134",
+   "d": "T10",
+   "l": "Pre-season preparedness",
+   "a": [],
+   "b": [
+    "CS-C-000132"
+   ],
+   "def": "Getting ready before the hot season: plans, stocks, training, repairs.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000135",
+   "d": "T10",
+   "l": "Forecast readiness",
+   "a": [],
+   "b": [
+    "CS-C-000132"
+   ],
+   "def": "Having forecasts, triggers, roles and money agreed so action can start when a forecast arrives.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000136",
+   "d": "T10",
+   "l": "Anticipatory action",
+   "a": [
+    "early action"
+   ],
+   "b": [
+    "CS-C-000132"
+   ],
+   "def": "Action taken after a forecast and before the heat arrives or harm peaks.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000137",
+   "d": "T10",
+   "l": "During-event response",
+   "a": [
+    "immediate response"
+   ],
+   "b": [
+    "CS-C-000132"
+   ],
+   "def": "Action while heat is happening.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000138",
+   "d": "T10",
+   "l": "Overnight recovery",
+   "a": [],
+   "b": [
+    "CS-C-000132"
+   ],
+   "def": "The hours of night when bodies and buildings can cool, and actions that help them do so.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000139",
+   "d": "T10",
+   "l": "Post-event assistance and recovery",
+   "a": [
+    "post-event assistance",
+    "rehabilitation"
+   ],
+   "b": [
+    "CS-C-000132"
+   ],
+   "def": "Help after heat has caused harm: payouts, relief, rebuilding livelihoods.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000140",
+   "d": "T10",
+   "l": "Maintenance cycle",
+   "a": [],
+   "b": [
+    "CS-C-000132"
+   ],
+   "def": "Regular upkeep that keeps protection working across seasons.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000141",
+   "d": "T11",
+   "l": "Institutional role",
+   "a": [],
+   "b": [],
+   "def": "A part an actor plays in heat protection. A role depends on time and context: the same body can hold different roles in different projects.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000142",
+   "d": "T11",
+   "l": "Rights holder",
+   "a": [
+    "beneficiary (in some sources)"
+   ],
+   "b": [
+    "CS-C-000141"
+   ],
+   "def": "People entitled to protection, whose needs the action serves.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000143",
+   "d": "T11",
+   "l": "Decision maker",
+   "a": [],
+   "b": [
+    "CS-C-000141"
+   ],
+   "def": "The body that decides whether an action happens.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000144",
+   "d": "T11",
+   "l": "Budget holder",
+   "a": [],
+   "b": [
+    "CS-C-000141"
+   ],
+   "def": "The body that controls the money for an action.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000145",
+   "d": "T11",
+   "l": "Funder",
+   "a": [],
+   "b": [
+    "CS-C-000141"
+   ],
+   "def": "An external body that provides money for an action.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000146",
+   "d": "T11",
+   "l": "Regulator",
+   "a": [],
+   "b": [
+    "CS-C-000141"
+   ],
+   "def": "A body that sets and enforces rules.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000147",
+   "d": "T11",
+   "l": "Implementer",
+   "a": [],
+   "b": [
+    "CS-C-000141"
+   ],
+   "def": "The body that carries out an action.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000148",
+   "d": "T11",
+   "l": "Service operator",
+   "a": [],
+   "b": [
+    "CS-C-000141"
+   ],
+   "def": "The body that runs a service day to day.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000149",
+   "d": "T11",
+   "l": "Maintainer",
+   "a": [
+    "maintenance authority"
+   ],
+   "b": [
+    "CS-C-000141"
+   ],
+   "def": "The body responsible for upkeep and repair.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000150",
+   "d": "T11",
+   "l": "Evidence provider",
+   "a": [
+    "research provider"
+   ],
+   "b": [
+    "CS-C-000141"
+   ],
+   "def": "A body that produces data, research or evaluation.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000151",
+   "d": "T11",
+   "l": "Convenor",
+   "a": [],
+   "b": [
+    "CS-C-000141"
+   ],
+   "def": "A body that brings others together to coordinate.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000152",
+   "d": "T11",
+   "l": "Risk carrier",
+   "a": [],
+   "b": [
+    "CS-C-000141"
+   ],
+   "def": "The party that bears the financial cost of a loss if it happens.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000153",
+   "d": "T11",
+   "l": "Accountability body",
+   "a": [],
+   "b": [
+    "CS-C-000141"
+   ],
+   "def": "A body that checks whether others did what they committed to.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000154",
+   "d": "T12",
+   "l": "Finance instrument",
+   "a": [],
+   "b": [],
+   "def": "The form in which money is provided.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000155",
+   "d": "T12",
+   "l": "Grant",
+   "a": [],
+   "b": [
+    "CS-C-000154"
+   ],
+   "def": "Money given without repayment.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000156",
+   "d": "T12",
+   "l": "Concessional loan",
+   "a": [],
+   "b": [
+    "CS-C-000154"
+   ],
+   "def": "A loan on terms easier than the market's.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000157",
+   "d": "T12",
+   "l": "Guarantee",
+   "a": [],
+   "b": [
+    "CS-C-000154"
+   ],
+   "def": "A promise to cover a lender's loss if a borrower fails to repay.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000158",
+   "d": "T12",
+   "l": "Equity investment",
+   "a": [
+    "equity"
+   ],
+   "b": [
+    "CS-C-000154"
+   ],
+   "def": "Money invested for a share of ownership.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000159",
+   "d": "T12",
+   "l": "Insurance",
+   "a": [],
+   "b": [
+    "CS-C-000154"
+   ],
+   "def": "A contract that pays for defined losses in return for a premium.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000160",
+   "d": "T12",
+   "l": "Parametric insurance",
+   "a": [
+    "index insurance"
+   ],
+   "b": [
+    "CS-C-000159"
+   ],
+   "def": "Insurance that pays when a measured index, such as temperature, passes a set trigger, not on an assessment of each loss.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000161",
+   "d": "T12",
+   "l": "Reinsurance",
+   "a": [],
+   "b": [
+    "CS-C-000159"
+   ],
+   "def": "Insurance bought by insurers to pass on part of their risk.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000162",
+   "d": "T12",
+   "l": "Pre-arranged anticipatory finance",
+   "a": [
+    "anticipatory finance"
+   ],
+   "b": [
+    "CS-C-000154"
+   ],
+   "def": "Money set aside in advance and released by a trigger to fund early action.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000163",
+   "d": "T12",
+   "l": "Source of funds",
+   "a": [],
+   "b": [],
+   "def": "Where money comes from.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000164",
+   "d": "T12",
+   "l": "Public budget",
+   "a": [
+    "public expenditure"
+   ],
+   "b": [
+    "CS-C-000163"
+   ],
+   "def": "Money from government budgets at any level.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000165",
+   "d": "T12",
+   "l": "Development partner finance",
+   "a": [],
+   "b": [
+    "CS-C-000163"
+   ],
+   "def": "Money from bilateral agencies and development banks.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000166",
+   "d": "T12",
+   "l": "Private and philanthropic finance",
+   "a": [
+    "CSR",
+    "philanthropy"
+   ],
+   "b": [
+    "CS-C-000163"
+   ],
+   "def": "Money from companies, investors, foundations and company giving.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000167",
+   "d": "T12",
+   "l": "Cost purpose",
+   "a": [],
+   "b": [],
+   "def": "What money pays for.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000168",
+   "d": "T12",
+   "l": "Capital expenditure",
+   "a": [
+    "capex"
+   ],
+   "b": [
+    "CS-C-000167"
+   ],
+   "def": "Spending to build or buy lasting assets.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000169",
+   "d": "T12",
+   "l": "Operating and maintenance expenditure",
+   "a": [
+    "recurring expenditure",
+    "opex"
+   ],
+   "b": [
+    "CS-C-000167"
+   ],
+   "def": "Recurring spending to run, staff and maintain protection.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000170",
+   "d": "T12",
+   "l": "Payment trigger",
+   "a": [],
+   "b": [],
+   "def": "The condition that releases money.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000171",
+   "d": "T12",
+   "l": "Index trigger",
+   "a": [
+    "parametric trigger"
+   ],
+   "b": [
+    "CS-C-000170"
+   ],
+   "def": "A trigger based on a measured index, such as temperature over days. A contract term, not a medical limit.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000172",
+   "d": "T12",
+   "l": "Forecast trigger",
+   "a": [],
+   "b": [
+    "CS-C-000170"
+   ],
+   "def": "A trigger based on a forecast passing a threshold before the event.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000173",
+   "d": "T12",
+   "l": "Kind of amount",
+   "a": [],
+   "b": [],
+   "def": "What a money figure counts. Figures of different kinds are never added together.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000174",
+   "d": "T12",
+   "l": "Commitment",
+   "a": [],
+   "b": [
+    "CS-C-000173"
+   ],
+   "def": "Money promised or approved but not yet paid.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000175",
+   "d": "T12",
+   "l": "Disbursement",
+   "a": [],
+   "b": [
+    "CS-C-000173"
+   ],
+   "def": "Money actually paid out by a funder.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000176",
+   "d": "T12",
+   "l": "Premium",
+   "a": [],
+   "b": [
+    "CS-C-000173"
+   ],
+   "def": "The price paid for insurance cover.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000177",
+   "d": "T12",
+   "l": "Coverage limit",
+   "a": [
+    "sum insured"
+   ],
+   "b": [
+    "CS-C-000173"
+   ],
+   "def": "The most an insurance contract can pay.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000178",
+   "d": "T12",
+   "l": "Claim payout",
+   "a": [
+    "claim"
+   ],
+   "b": [
+    "CS-C-000173"
+   ],
+   "def": "Money an insurer or fund pays when a trigger or claim is met.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000179",
+   "d": "T12",
+   "l": "Household receipt",
+   "a": [],
+   "b": [
+    "CS-C-000173"
+   ],
+   "def": "Money documented as reaching a person or household.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000180",
+   "d": "T12",
+   "l": "Heat contribution of spending",
+   "a": [],
+   "b": [],
+   "def": "How spending relates to heat protection, read on its own axis apart from how strong the evidence is.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000181",
+   "d": "T12",
+   "l": "Direct protection",
+   "a": [
+    "adapting measure (Climate Bonds wording)"
+   ],
+   "b": [
+    "CS-C-000180"
+   ],
+   "def": "Spending whose stated purpose and mechanism reduce heat exposure or harm.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000182",
+   "d": "T12",
+   "l": "Enabling capability",
+   "a": [
+    "enabling measure"
+   ],
+   "b": [
+    "CS-C-000180"
+   ],
+   "def": "Spending that makes other protection possible, such as data, training or systems.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000183",
+   "d": "T12",
+   "l": "Ancillary benefit",
+   "a": [
+    "co-benefit"
+   ],
+   "b": [
+    "CS-C-000180"
+   ],
+   "def": "Spending for another purpose that also reduces heat as a side effect.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000184",
+   "d": "T12",
+   "l": "Unclear contribution",
+   "a": [],
+   "b": [
+    "CS-C-000180"
+   ],
+   "def": "The link between spending and heat protection cannot be read from the sources.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000185",
+   "d": "T13",
+   "l": "Evidence method",
+   "a": [],
+   "b": [],
+   "def": "How a finding was produced. The method shapes what a finding can show.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000186",
+   "d": "T13",
+   "l": "Remote sensing",
+   "a": [],
+   "b": [
+    "CS-C-000185"
+   ],
+   "def": "Measurement from satellites or aircraft.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000187",
+   "d": "T13",
+   "l": "Field measurement and observation",
+   "a": [
+    "field observation"
+   ],
+   "b": [
+    "CS-C-000185"
+   ],
+   "def": "Measurements or observations taken on the ground in the setting.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000188",
+   "d": "T13",
+   "l": "Simulation modelling",
+   "a": [
+    "simulation"
+   ],
+   "b": [
+    "CS-C-000185"
+   ],
+   "def": "Estimating conditions with a physical model rather than measuring them.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000189",
+   "d": "T13",
+   "l": "Administrative record",
+   "a": [],
+   "b": [
+    "CS-C-000185"
+   ],
+   "def": "Data from records kept for running services or budgets.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000190",
+   "d": "T13",
+   "l": "Community and local knowledge",
+   "a": [
+    "local knowledge",
+    "traditional knowledge"
+   ],
+   "b": [
+    "CS-C-000185"
+   ],
+   "def": "Knowledge held and reported by people in a place, recorded with its context and credit.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000191",
+   "d": "T13",
+   "l": "Qualitative study",
+   "a": [],
+   "b": [
+    "CS-C-000185"
+   ],
+   "def": "Interviews, focus groups or observation analysed for meaning rather than numbers.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000192",
+   "d": "T13",
+   "l": "Survey",
+   "a": [],
+   "b": [
+    "CS-C-000185"
+   ],
+   "def": "Structured questions asked of a sample, reported in numbers.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000193",
+   "d": "T13",
+   "l": "Controlled experiment",
+   "a": [
+    "randomised controlled trial",
+    "experiment"
+   ],
+   "b": [
+    "CS-C-000185"
+   ],
+   "def": "A study that assigns an intervention, often at random, and compares with a control.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000194",
+   "d": "T13",
+   "l": "Quasi-experimental evaluation",
+   "a": [],
+   "b": [
+    "CS-C-000185"
+   ],
+   "def": "A comparison that estimates an effect without random assignment.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000195",
+   "d": "T13",
+   "l": "Evidence synthesis",
+   "a": [
+    "systematic review"
+   ],
+   "b": [
+    "CS-C-000185"
+   ],
+   "def": "A review that brings together many studies.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000196",
+   "d": "T13",
+   "l": "Economic modelling",
+   "a": [],
+   "b": [
+    "CS-C-000185"
+   ],
+   "def": "Estimating costs, benefits or losses with an economic model.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000197",
+   "d": "T14",
+   "l": "Outcome",
+   "a": [],
+   "b": [],
+   "def": "A change that protection aims for or that a study measures. Intended and observed outcomes are kept apart.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000198",
+   "d": "T14",
+   "l": "Reduced exposure",
+   "a": [],
+   "b": [
+    "CS-C-000197"
+   ],
+   "def": "Less heat reaching people, in intensity or time.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000199",
+   "d": "T14",
+   "l": "Thermal comfort",
+   "a": [],
+   "b": [
+    "CS-C-000197"
+   ],
+   "def": "How people feel about the heat of a space.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000200",
+   "d": "T14",
+   "l": "Avoided heat illness and death",
+   "a": [
+    "avoided illness"
+   ],
+   "b": [
+    "CS-C-000197"
+   ],
+   "def": "Fewer people falling ill or dying from heat than otherwise expected.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000201",
+   "d": "T14",
+   "l": "Income continuity",
+   "a": [],
+   "b": [
+    "CS-C-000197"
+   ],
+   "def": "Earnings that continue through heat.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000202",
+   "d": "T14",
+   "l": "Service continuity",
+   "a": [],
+   "b": [
+    "CS-C-000197"
+   ],
+   "def": "Essential services keep working through heat.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000203",
+   "d": "T14",
+   "l": "Learning conditions",
+   "a": [],
+   "b": [
+    "CS-C-000197"
+   ],
+   "def": "Classrooms and school days that support learning through heat.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000204",
+   "d": "T14",
+   "l": "Reduced care burden",
+   "a": [
+    "care time saved"
+   ],
+   "b": [
+    "CS-C-000197"
+   ],
+   "def": "Less added care work during heat.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000205",
+   "d": "T14",
+   "l": "Affordable access to cooling",
+   "a": [
+    "affordable cooling"
+   ],
+   "b": [
+    "CS-C-000197"
+   ],
+   "def": "People can reach and pay for cooling that works for them.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000206",
+   "d": "T14",
+   "l": "Decision-making agency",
+   "a": [],
+   "b": [
+    "CS-C-000197"
+   ],
+   "def": "People affected have a say over decisions on their protection.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000207",
+   "d": "T14",
+   "l": "Equitable access",
+   "a": [],
+   "b": [
+    "CS-C-000197"
+   ],
+   "def": "Protection reaches the people who need it, including those often left out.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000208",
+   "d": "T15",
+   "l": "Implementation status",
+   "a": [],
+   "b": [],
+   "def": "How far an action has gone, as the sources show at a date. Status is separate from how strong the evidence is that it works.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000209",
+   "d": "T15",
+   "l": "Concept",
+   "a": [
+    "proposed"
+   ],
+   "b": [
+    "CS-C-000208"
+   ],
+   "def": "An idea described but not yet designed.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000210",
+   "d": "T15",
+   "l": "Announced",
+   "a": [],
+   "b": [
+    "CS-C-000208"
+   ],
+   "def": "Said in public by those responsible. A weak signal on its own.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000211",
+   "d": "T15",
+   "l": "Designed",
+   "a": [
+    "modelled (as a status)"
+   ],
+   "b": [
+    "CS-C-000208"
+   ],
+   "def": "Plans, specifications or models exist but nothing is built or running.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000212",
+   "d": "T15",
+   "l": "Adopted",
+   "a": [],
+   "b": [
+    "CS-C-000208"
+   ],
+   "def": "Made formal: a plan approved, a rule passed, an office set up.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000213",
+   "d": "T15",
+   "l": "Pilot",
+   "a": [],
+   "b": [
+    "CS-C-000208"
+   ],
+   "def": "Running at small scale to test it.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000214",
+   "d": "T15",
+   "l": "Operational",
+   "a": [
+    "delivered"
+   ],
+   "b": [
+    "CS-C-000208"
+   ],
+   "def": "Running as a regular service or programme.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000215",
+   "d": "T15",
+   "l": "Scaled up",
+   "a": [
+    "expanded"
+   ],
+   "b": [
+    "CS-C-000208"
+   ],
+   "def": "Extended to more places or people than at first.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000216",
+   "d": "T15",
+   "l": "Institutionalised",
+   "a": [],
+   "b": [
+    "CS-C-000208"
+   ],
+   "def": "Built into budgets, rules or routine so it continues without project funding.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000217",
+   "d": "T15",
+   "l": "Paused",
+   "a": [],
+   "b": [
+    "CS-C-000208"
+   ],
+   "def": "Stopped for now, with an intention stated to resume.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000218",
+   "d": "T15",
+   "l": "Discontinued",
+   "a": [
+    "ended",
+    "superseded"
+   ],
+   "b": [
+    "CS-C-000208"
+   ],
+   "def": "Ended or replaced.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000219",
+   "d": "T15",
+   "l": "Status not documented",
+   "a": [
+    "status unknown",
+    "not assessed"
+   ],
+   "b": [
+    "CS-C-000208"
+   ],
+   "def": "The sources read do not show the status. A missing-data flag, never counted as any stage.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000220",
+   "d": "T16",
+   "l": "Operating context",
+   "a": [],
+   "b": [],
+   "def": "Conditions of a place that shape whether an action fits. Context describes; it never ranks places.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000221",
+   "d": "T16",
+   "l": "Humid climate",
+   "a": [],
+   "b": [
+    "CS-C-000220"
+   ],
+   "def": "A climate where heat usually comes with high humidity.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000222",
+   "d": "T16",
+   "l": "Dry climate",
+   "a": [
+    "arid",
+    "semi-arid"
+   ],
+   "b": [
+    "CS-C-000220"
+   ],
+   "def": "An arid or semi-arid climate where heat is usually dry.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000223",
+   "d": "T16",
+   "l": "Coastal setting",
+   "a": [],
+   "b": [
+    "CS-C-000220"
+   ],
+   "def": "A place on or near a coast, as a source states.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000224",
+   "d": "T16",
+   "l": "Urban setting",
+   "a": [],
+   "b": [
+    "CS-C-000220"
+   ],
+   "def": "A city or town.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000225",
+   "d": "T16",
+   "l": "Peri-urban setting",
+   "a": [],
+   "b": [
+    "CS-C-000220"
+   ],
+   "def": "The fringe where city and countryside mix.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000226",
+   "d": "T16",
+   "l": "Rural setting",
+   "a": [],
+   "b": [
+    "CS-C-000220"
+   ],
+   "def": "Villages and countryside.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000227",
+   "d": "T16",
+   "l": "Dense settlement",
+   "a": [
+    "settlement density"
+   ],
+   "b": [
+    "CS-C-000220"
+   ],
+   "def": "Closely packed buildings and people, limiting airflow and green space.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000228",
+   "d": "T16",
+   "l": "Informal or self-built housing",
+   "a": [
+    "building typology (one value)"
+   ],
+   "b": [
+    "CS-C-000220"
+   ],
+   "def": "Housing built without formal planning approval or by residents, often with light roofs.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000229",
+   "d": "T16",
+   "l": "Unreliable water supply",
+   "a": [
+    "water reliability"
+   ],
+   "b": [
+    "CS-C-000220"
+   ],
+   "def": "Water services in the area are intermittent or short in the hot season.",
+   "status": "approved"
+  },
+  {
+   "id": "CS-C-000230",
+   "d": "T16",
+   "l": "Unreliable electricity supply",
+   "a": [
+    "electricity reliability",
+    "off-grid"
+   ],
+   "b": [
+    "CS-C-000220"
+   ],
+   "def": "Power in the area cuts out often, especially at peak demand.",
+   "status": "approved"
+  }
+ ],
+ "homonyms": [
+  {
+   "term": "trigger",
+   "senses": [
+    {
+     "concept": "CS-C-000170",
+     "sense": "Payment trigger: what releases money under a contract or plan"
+    },
+    {
+     "concept": "CS-C-000171",
+     "sense": "Index trigger: a measured index crossing a contract threshold"
+    },
+    {
+     "concept": "CS-C-000136",
+     "sense": "Anticipatory action: a forecast threshold that starts action before the hazard"
+    }
+   ]
+  },
+  {
+   "term": "protection",
+   "senses": [
+    {
+     "concept": "CS-C-000126",
+     "sense": "Social and financial protection measure"
+    },
+    {
+     "concept": "CS-C-000096",
+     "sense": "Protection mechanism: how a measure keeps heat from harming a person"
+    }
+   ]
+  },
+  {
+   "term": "enabling",
+   "senses": [
+    {
+     "concept": "CS-C-000182",
+     "sense": "Enabling capability (Common Shade)"
+    },
+    {
+     "framework": "icft-2026-12",
+     "sense": "Enabling activities, including R&D, in India's Climate Finance Taxonomy (a framework category, not a concept)"
+    }
+   ]
+  }
+ ],
+ "syn": {
+  "children": [
+   "child",
+   "school",
+   "pupil",
+   "student",
+   "infant"
+  ],
+  "child": [
+   "children",
+   "school",
+   "pupil"
+  ],
+  "kids": [
+   "children",
+   "school",
+   "child"
+  ],
+  "elderly": [
+   "older",
+   "aged"
+  ],
+  "old": [
+   "older",
+   "aged"
+  ],
+  "older": [
+   "elderly",
+   "aged"
+  ],
+  "cattle": [
+   "dairy",
+   "cow",
+   "livestock",
+   "heifer"
+  ],
+  "cows": [
+   "dairy",
+   "cow",
+   "cattle",
+   "livestock"
+  ],
+  "livestock": [
+   "cattle",
+   "dairy",
+   "poultry",
+   "goat",
+   "sheep",
+   "animal"
+  ],
+  "animal": [
+   "livestock",
+   "cattle",
+   "poultry"
+  ],
+  "chicken": [
+   "poultry",
+   "broiler",
+   "hen"
+  ],
+  "chickens": [
+   "poultry",
+   "broiler",
+   "hen"
+  ],
+  "poultry": [
+   "broiler",
+   "hen",
+   "chicken"
+  ],
+  "fish": [
+   "aquaculture",
+   "pond",
+   "shrimp",
+   "fisheries"
+  ],
+  "shrimp": [
+   "aquaculture",
+   "pond"
+  ],
+  "crop": [
+   "wheat",
+   "rice",
+   "maize",
+   "farm",
+   "seed"
+  ],
+  "farm": [
+   "crop",
+   "farmer",
+   "agriculture"
+  ],
+  "farmers": [
+   "farm",
+   "farmer",
+   "crop"
+  ],
+  "food": [
+   "produce",
+   "harvest",
+   "market",
+   "cold"
+  ],
+  "vegetables": [
+   "produce",
+   "vegetable"
+  ],
+  "fruit": [
+   "produce"
+  ],
+  "worker": [
+   "work",
+   "workplace",
+   "labour",
+   "employer"
+  ],
+  "job": [
+   "work",
+   "workplace",
+   "worker"
+  ],
+  "labour": [
+   "work",
+   "worker"
+  ],
+  "house": [
+   "home",
+   "housing",
+   "dwelling"
+  ],
+  "home": [
+   "house",
+   "housing",
+   "household"
+  ],
+  "slum": [
+   "informal",
+   "settlement"
+  ],
+  "hospital": [
+   "clinic",
+   "health",
+   "facility"
+  ],
+  "clinic": [
+   "health",
+   "hospital",
+   "facility"
+  ],
+  "sick": [
+   "illness",
+   "health",
+   "clinic"
+  ],
+  "stroke": [
+   "exertional",
+   "heatstroke"
+  ],
+  "heatstroke": [
+   "stroke",
+   "exertional"
+  ],
+  "money": [
+   "finance",
+   "insurance",
+   "cash",
+   "fund",
+   "payment"
+  ],
+  "insurance": [
+   "insurer",
+   "payout",
+   "parametric"
+  ],
+  "cash": [
+   "transfer",
+   "payment"
+  ],
+  "warning": [
+   "alert",
+   "early",
+   "forecast"
+  ],
+  "alert": [
+   "warning",
+   "early"
+  ],
+  "sms": [
+   "message",
+   "alert",
+   "warning"
+  ],
+  "shade": [
+   "shading",
+   "canopy",
+   "awning",
+   "tree"
+  ],
+  "trees": [
+   "tree",
+   "green",
+   "canopy"
+  ],
+  "power": [
+   "electricity",
+   "energy",
+   "grid",
+   "solar"
+  ],
+  "water": [
+   "drinking",
+   "hydration",
+   "wetting",
+   "spray"
+  ],
+  "ac": [
+   "air",
+   "conditioner",
+   "conditioning"
+  ],
+  "fan": [
+   "ventilation",
+   "air"
+  ]
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "protection": [
+  "CS-C-000096"
+ ],
+ "mechanism": [
+  "CS-C-000096"
+ ],
+ "reduce": [
+  "CS-C-000097",
+  "CS-C-000100"
+ ],
+ "solar": [
+  "CS-C-000097"
+ ],
+ "exposure": [
+  "CS-C-000097",
+  "CS-C-000103"
+ ],
+ "limit": [
+  "CS-C-000098"
+ ],
+ "heat": [
+  "CS-C-000098",
+  "CS-C-000100"
+ ],
+ "transfer": [
+  "CS-C-000098",
+  "CS-C-000107"
+ ],
+ "increase": [
+  "CS-C-000099"
+ ],
+ "air": [
+  "CS-C-000099",
+  "CS-C-000101"
+ ],
+ "movement": [
+  "CS-C-000099"
+ ],
+ "ventilation": [
+  "CS-C-000099"
+ ],
+ "internal": [
+  "CS-C-000100"
+ ],
+ "gain": [
+  "CS-C-000100"
+ ],
+ "lower": [
+  "CS-C-000101"
+ ],
+ "temperature": [
+  "CS-C-000101"
+ ],
+ "active": [
+  "CS-C-000101"
+ ],
+ "cooling": [
+  "CS-C-000101"
+ ],
+ "support": [
+  "CS-C-000102"
+ ],
+ "body": [
+  "CS-C-000102"
+ ],
+ "recovery": [
+  "CS-C-000102"
+ ],
+ "shorten": [
+  "CS-C-000103"
+ ],
+ "enable": [
+  "CS-C-000104"
+ ],
+ "early": [
+  "CS-C-000104"
+ ],
+ "action": [
+  "CS-C-000104"
+ ],
+ "keep": [
+  "CS-C-000105"
+ ],
+ "service": [
+  "CS-C-000105"
+ ],
+ "running": [
+  "CS-C-000105"
+ ],
+ "maintain": [
+  "CS-C-000105"
+ ],
+ "stabilise": [
+  "CS-C-000106"
+ ],
+ "income": [
+  "CS-C-000106"
+ ],
+ "residual": [
+  "CS-C-000107"
+ ],
+ "risk": [
+  "CS-C-000107"
+ ]
+}

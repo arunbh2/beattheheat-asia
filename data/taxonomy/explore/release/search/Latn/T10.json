@@ -1,0 +1,94 @@
+{
+ "timing": [
+  "CS-C-000132"
+ ],
+ "relative": [
+  "CS-C-000132"
+ ],
+ "to": [
+  "CS-C-000132"
+ ],
+ "heat": [
+  "CS-C-000132"
+ ],
+ "long": [
+  "CS-C-000133"
+ ],
+ "term": [
+  "CS-C-000133"
+ ],
+ "risk": [
+  "CS-C-000133"
+ ],
+ "reduction": [
+  "CS-C-000133"
+ ],
+ "prevention": [
+  "CS-C-000133"
+ ],
+ "adaptation": [
+  "CS-C-000133"
+ ],
+ "pre": [
+  "CS-C-000134"
+ ],
+ "season": [
+  "CS-C-000134"
+ ],
+ "preparedness": [
+  "CS-C-000134"
+ ],
+ "forecast": [
+  "CS-C-000135"
+ ],
+ "readiness": [
+  "CS-C-000135"
+ ],
+ "anticipatory": [
+  "CS-C-000136"
+ ],
+ "action": [
+  "CS-C-000136"
+ ],
+ "early": [
+  "CS-C-000136"
+ ],
+ "during": [
+  "CS-C-000137"
+ ],
+ "event": [
+  "CS-C-000137",
+  "CS-C-000139"
+ ],
+ "response": [
+  "CS-C-000137"
+ ],
+ "immediate": [
+  "CS-C-000137"
+ ],
+ "overnight": [
+  "CS-C-000138"
+ ],
+ "recovery": [
+  "CS-C-000138",
+  "CS-C-000139"
+ ],
+ "post": [
+  "CS-C-000139"
+ ],
+ "assistance": [
+  "CS-C-000139"
+ ],
+ "and": [
+  "CS-C-000139"
+ ],
+ "rehabilitation": [
+  "CS-C-000139"
+ ],
+ "maintenance": [
+  "CS-C-000140"
+ ],
+ "cycle": [
+  "CS-C-000140"
+ ]
+}

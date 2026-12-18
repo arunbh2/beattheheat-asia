@@ -1,0 +1,130 @@
+{
+ "heat": [
+  "CS-C-000070",
+  "CS-C-000071",
+  "CS-C-000072",
+  "CS-C-000082",
+  "CS-C-000083"
+ ],
+ "consequence": [
+  "CS-C-000070"
+ ],
+ "impact": [
+  "CS-C-000070"
+ ],
+ "related": [
+  "CS-C-000071",
+  "CS-C-000072",
+  "CS-C-000082"
+ ],
+ "illness": [
+  "CS-C-000071"
+ ],
+ "stress": [
+  "CS-C-000071",
+  "CS-C-000082"
+ ],
+ "death": [
+  "CS-C-000072"
+ ],
+ "mortality": [
+  "CS-C-000072"
+ ],
+ "excess": [
+  "CS-C-000072"
+ ],
+ "mental": [
+  "CS-C-000073"
+ ],
+ "health": [
+  "CS-C-000073"
+ ],
+ "effect": [
+  "CS-C-000073"
+ ],
+ "sleep": [
+  "CS-C-000074"
+ ],
+ "disruption": [
+  "CS-C-000074",
+  "CS-C-000077",
+  "CS-C-000081"
+ ],
+ "reduced": [
+  "CS-C-000075"
+ ],
+ "work": [
+  "CS-C-000075",
+  "CS-C-000078"
+ ],
+ "capacity": [
+  "CS-C-000075"
+ ],
+ "labour": [
+  "CS-C-000075"
+ ],
+ "productivity": [
+  "CS-C-000075"
+ ],
+ "loss": [
+  "CS-C-000075",
+  "CS-C-000076",
+  "CS-C-000077",
+  "CS-C-000079",
+  "CS-C-000080"
+ ],
+ "lost": [
+  "CS-C-000076"
+ ],
+ "earning": [
+  "CS-C-000076"
+ ],
+ "wage": [
+  "CS-C-000076"
+ ],
+ "income": [
+  "CS-C-000076"
+ ],
+ "learning": [
+  "CS-C-000077"
+ ],
+ "added": [
+  "CS-C-000078"
+ ],
+ "care": [
+  "CS-C-000078"
+ ],
+ "additional": [
+  "CS-C-000078"
+ ],
+ "crop": [
+  "CS-C-000079"
+ ],
+ "livestock": [
+  "CS-C-000080"
+ ],
+ "and": [
+  "CS-C-000080"
+ ],
+ "fishery": [
+  "CS-C-000080"
+ ],
+ "service": [
+  "CS-C-000081"
+ ],
+ "interruption": [
+  "CS-C-000081"
+ ],
+ "debt": [
+  "CS-C-000082"
+ ],
+ "social": [
+  "CS-C-000083"
+ ],
+ "isolation": [
+  "CS-C-000083"
+ ],
+ "in": [
+  "CS-C-000083"
+ ]
+}

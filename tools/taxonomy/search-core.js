@@ -1,0 +1,227 @@
+/* Heat taxonomy search core (Phase 6.0, Prompt 04). UMD, no dependencies, no network: the same file runs in the tests,
+   the build and (from Prompt 05) the Explorer page, so a query never leaves the reader's browser.
+   - norm(): NFKC, lower case, punctuation and symbols to spaces, whitespace collapsed. Letters, numbers and combining
+     marks are kept, so a Devanagari or Thai word keeps its vowel signs (scripts are preserved, never transliterated).
+   - Matching order: concept id, then preferred label, then alias, then a controlled synonym, then a partial label
+     match, then definition words (shown apart as uncertain). Broader concepts are added only when asked (explore:
+     "broader"), each labelled as broader exploration, never as a match.
+   - A term with more than one recorded sense is never resolved silently: alone it asks to clarify; inside a longer
+     question its senses are kept as selectable choices and none is placed in the results.
+   - A question asking what a term means looks the term up; an unknown term is an explicit gap. A word in a script
+     the vocabulary has no reviewed term in is an explicit gap. A question asking for a guarantee of an absolute
+     outcome is not answered with records.
+   - Filters: AND across dimensions, OR within one; exclusions are explicit and counted. "Needs no electricity" needs
+     affirmative evidence in the record; a record that says nothing is unknown, shown apart, never treated as yes.
+   - An empty result is never widened silently: it returns a reset and named, explicit related searches. */
+(function (root, factory) {
+  if (typeof module === "object" && module.exports) module.exports = factory();
+  else root.CS_TAXSEARCH = factory();
+})(typeof self !== "undefined" ? self : this, function () {
+  "use strict";
+  var SEP; try { SEP = new RegExp("[^\\p{L}\\p{N}\\p{M}]+", "gu"); } catch (e) { SEP = /[^0-9a-z\u00c0-\uffff]+/g; }
+  var ID = /\bcs-c-[0-9]{6}\b/gi;
+  var STOP = {};
+  ("a an and are as at be by can could do does for from had has have how i if in into is it its may might of on or " +
+   "than that the their them then there these they this those to was were what when where which while who whom whose " +
+   "why will with without would after before during about across between more most other some such only same so too very " +
+   "find get make makes made help helps keep use used using affect affects change changes happen happens show tell").split(" ").forEach(function (w) { STOP[w] = 1; });
+  // a short list of plurals read as the singular (shared spirit with the solutions library); plus a plain -s rule
+  var SAME = { women: "woman", people: "person", children: "child", nights: "night", lives: "life" };
+
+  function norm(s) {
+    s = String(s == null ? "" : s);
+    if (s.normalize) s = s.normalize("NFKC");
+    return s.toLowerCase().replace(SEP, " ").replace(/\s+/g, " ").trim();
+  }
+  function stem(w) {
+    if (SAME[w]) return SAME[w];
+    if (/^[a-z]+$/.test(w) && w.length > 3 && /s$/.test(w) && !/(ss|us|is)$/.test(w)) return w.replace(/ies$/, "y").replace(/s$/, "");
+    return w;
+  }
+  // same(): one word in two forms ("simulated", "simulation"; "proposals", "proposed"): Latin words of five letters or
+  // more sharing all but their last three letters. Used for partial and definition matches only, never for exact tiers.
+  function same(a, b) {
+    if (a === b) return true;
+    if (!/^[a-z]{5,}$/.test(a) || !/^[a-z]{5,}$/.test(b)) return false;
+    var n = 0, m = Math.min(a.length, b.length); while (n < m && a[n] === b[n]) n++;
+    return n >= Math.max(5, m - 3);
+  }
+  function words(s) { var n = norm(s); return n ? n.split(" ").map(stem) : []; }
+  function script(w) {
+    var c = w.codePointAt(0);
+    if (c < 0x250) return "Latn";
+    if (c >= 0x900 && c < 0x980) return "Deva"; if (c >= 0x980 && c < 0xa00) return "Beng"; if (c >= 0xb80 && c < 0xc00) return "Taml";
+    if (c >= 0xd80 && c < 0xe00) return "Sinh"; if (c >= 0xe00 && c < 0xe80) return "Thai"; if (c >= 0x600 && c < 0x700) return "Arab";
+    return "Other";
+  }
+  // An alias may carry a note in brackets ("उष्णतेची लाट (Marathi, as in ...)"); the note is not part of the term.
+  function cleanAlias(a) { return String(a).replace(/\s*\([^)]*\)\s*$/, "").trim(); }
+
+  // ---------- the index ----------
+  // concepts: [{ id, d, l, a: [aliases], b: [broader], def, status }]; homonyms: [{ term, senses: [{ concept|framework, sense }] }]
+  // syn: { word: [words] } (controlled synonyms, an editorial reading)
+  function build(opts) {
+    var concepts = opts.concepts.slice().sort(function (x, y) { return x.id < y.id ? -1 : 1; });
+    var by = {}, forms = [], df = {}, scripts = {}, children = {};
+    concepts.forEach(function (c) {
+      by[c.id] = c;
+      (c.b || []).forEach(function (p) { (children[p] = children[p] || []).push(c.id); });
+      var fs = [{ kind: "label", text: c.l }].concat((c.a || []).map(function (a) { return { kind: "alias", text: cleanAlias(a) }; }));
+      var seen = {};
+      fs.forEach(function (f) {
+        var w = words(f.text); if (!w.length) return;
+        forms.push({ id: c.id, kind: f.kind, text: f.text, w: w });
+        w.forEach(function (t) { if (!seen[t]) { seen[t] = 1; df[t] = (df[t] || 0) + 1; } scripts[script(t)] = 1; });
+      });
+    });
+    var defw = {};
+    concepts.forEach(function (c) { var s = {}; words(c.def || "").forEach(function (t) { if (!STOP[t]) s[t] = 1; }); defw[c.id] = s; });
+    var hom = {};
+    (opts.homonyms || []).forEach(function (h) { hom[words(h.term).join(" ")] = h; });
+    return { concepts: concepts, by: by, forms: forms, df: df, scripts: scripts, children: children, defw: defw, hom: hom, syn: opts.syn || {}, generic: opts.generic || 8 };
+  }
+
+  // postings: token -> concept ids, by script ("language") and facet (dimension). Deterministic.
+  function postings(ix) {
+    var out = {};
+    ix.forms.forEach(function (f) {
+      var d = ix.by[f.id].d;
+      f.w.forEach(function (t) {
+        var s = script(t); out[s] = out[s] || {}; out[s][d] = out[s][d] || {};
+        var p = out[s][d][t] = out[s][d][t] || []; if (p.indexOf(f.id) < 0) p.push(f.id);
+      });
+    });
+    Object.keys(out).forEach(function (s) { Object.keys(out[s]).forEach(function (d) { Object.keys(out[s][d]).forEach(function (t) { out[s][d][t].sort(); }); }); });
+    return out;
+  }
+
+  // phrase f.w occurs contiguously in q (each position may be one of alternatives alts[i])
+  function at(q, w, alts) {
+    for (var i = 0; i + w.length <= q.length; i++) {
+      var ok = true, viaSyn = false;
+      for (var j = 0; j < w.length; j++) {
+        if (q[i + j] === w[j]) continue;
+        if (alts && (alts[i + j] || []).indexOf(w[j]) >= 0) { viaSyn = true; continue; }
+        ok = false; break;
+      }
+      if (ok) return { pos: i, syn: viaSyn };
+    }
+    return null;
+  }
+
+  var TIER = { id: 1, label: 2, alias: 3, synonym: 4, partial: 5, definition: 6 };
+  var TIERNAME = { 1: "concept id", 2: "preferred label", 3: "alias", 4: "controlled synonym (editorial)", 5: "part of the label", 6: "definition words" };
+  var ABSOLUTE = /\b(zero|no)\s+(heat\s+)?(death|deaths|illness|illnesses|risk)\b|\b(guarantee|guarantees|guaranteed|ensure|ensures)\s+(zero|no|safety|full|that)\b|\b(certified|certify|eligible|eligibility)\b/;
+  var MEANS = /^(?:what does|does|what is meant by|what is the meaning of)\s+(.+?)\s+mean\b/;
+
+  function match(ix, q) {
+    var hits = {};
+    var add = function (id, tier, why, len) {
+      var h = hits[id];
+      if (!h || tier < h.tier || (tier === h.tier && len > h.len)) hits[id] = { id: id, tier: tier, why: why, len: len || 0 };
+    };
+    var raw = String(q || ""), m, re = new RegExp(ID.source, "gi");
+    while ((m = re.exec(raw))) { var cid = m[0].toUpperCase(); if (ix.by[cid]) add(cid, 1, cid, 9); }
+    var w = words(raw);
+    var alts = w.map(function (t) { return (ix.syn[t] || []).map(stem); });
+    ix.forms.forEach(function (f) {
+      var r = at(w, f.w, null);
+      if (r) { add(f.id, TIER[f.kind], f.text, f.w.length); return; }
+      r = at(w, f.w, alts);
+      if (r) add(f.id, 3.5 + 0.5, f.text, f.w.length);
+    });
+    // partial: at least half of a label's distinctive words (words shared by many concepts, like "heat", count for
+    // nothing either way), matched in any word form; ranked by how rare the matched words are
+    var N = ix.concepts.length, idf = function (t) { return Math.log(N / (1 + (ix.df[t] || 0))); };
+    var inQ = function (t) { for (var i = 0; i < w.length; i++) if (same(w[i], t)) return true; return false; };
+    ix.forms.forEach(function (f) {
+      if (f.kind !== "label" || hits[f.id]) return;
+      var content = f.w.filter(function (t) { return !STOP[t] && (ix.df[t] || 0) < ix.generic; });
+      var got = content.filter(inQ);
+      if (got.length && got.length * 2 >= content.length) add(f.id, 5, got.join(" "), got.reduce(function (s, t) { return s + idf(t); }, 0));
+    });
+    // definition words: rare words of the question found in a concept's definition (uncertain, shown apart)
+    var rare = w.filter(function (t) { return !STOP[t] && t.length > 3 && (ix.df[t] || 0) < ix.generic; });
+    ix.concepts.forEach(function (c) {
+      if (hits[c.id]) return;
+      var got = rare.filter(function (t) { return Object.keys(ix.defw[c.id]).some(function (d) { return same(d, t); }); });
+      if (got.length >= 2) add(c.id, 6, got.join(" "), got.length);
+    });
+    return Object.keys(hits).map(function (k) { return hits[k]; }).sort(function (a, b) {
+      return a.tier - b.tier || b.len - a.len || (a.id < b.id ? -1 : 1);
+    });
+  }
+
+  // search(): the whole question; returns a mode (retrieve, clarify, abstain) and the reasons
+  function search(ix, q, opts) {
+    opts = opts || {};
+    var n = norm(q), w = words(q), out = { query: String(q || ""), norm: n, mode: "retrieve", reason: "", concepts: [], uncertain: [], ambiguous: [], broader: [] };
+    if (!n) { out.mode = "abstain"; out.reason = "Empty query."; return out; }
+    if (ABSOLUTE.test(n)) { out.mode = "abstain"; out.reason = "The question asks for a guarantee, certification or eligibility verdict. Common Shade documents evidence and its limits; it does not promise outcomes."; return out; }
+    // a word in a script the vocabulary holds no reviewed term in, or an unknown word in a covered non-Latin script
+    var gap = w.filter(function (t) { var s = script(t); return s !== "Latn" && !ix.forms.some(function (f) { return f.w.indexOf(t) >= 0; }); });
+    if (gap.length) { out.mode = "abstain"; out.reason = "No reviewed term in the vocabulary for: " + gap.join(", ") + ". It is not matched to the nearest concept."; out.gap = gap; return out; }
+    var mm = MEANS.exec(n);
+    if (mm) {
+      var term = words(mm[1]).join(" ");
+      if (ix.hom[term]) { out.mode = "clarify"; out.reason = "\"" + term + "\" has more than one recorded sense."; out.ambiguous = ix.hom[term].senses; return out; }
+      var exact = ix.forms.filter(function (f) { return f.w.join(" ") === term; });
+      if (!exact.length) { out.mode = "abstain"; out.reason = "\"" + term + "\" is not a term in the vocabulary. It is not matched to the nearest concept."; out.gap = [term]; return out; }
+    }
+    if (ix.hom[w.join(" ")]) { out.mode = "clarify"; out.reason = "\"" + w.join(" ") + "\" has more than one recorded sense."; out.ambiguous = ix.hom[w.join(" ")].senses; return out; }
+    Object.keys(ix.hom).forEach(function (h) { if (at(w, h.split(" "), null)) out.ambiguous = out.ambiguous.concat(ix.hom[h].senses.map(function (s) { return Object.assign({ term: h }, s); })); });
+    var held = {}; out.ambiguous.forEach(function (s) { if (s.concept) held[s.concept] = 1; });
+    match(ix, q).forEach(function (h) {
+      var c = ix.by[h.id], row = { id: h.id, label: c.l, dimension: c.d, matched: TIERNAME[Math.floor(h.tier)] + ": " + h.why, tier: h.tier, status: c.status };
+      // a sense of an ambiguous term is held back unless the question names it another way (its label or alias)
+      if (held[h.id] && h.tier > 3) return;
+      (h.tier >= 6 ? out.uncertain : out.concepts).push(row);
+    });
+    if (opts.explore === "broader") {
+      var have = {}; out.concepts.forEach(function (r) { have[r.id] = 1; });
+      out.concepts.forEach(function (r) { (ix.by[r.id].b || []).forEach(function (p) { if (!have[p]) { have[p] = 1; out.broader.push({ id: p, label: ix.by[p].l, from: r.id, matched: "broader exploration, asked for: not a match" }); } }); });
+    }
+    if (!out.concepts.length) {
+      out.mode = "abstain";
+      out.reason = out.uncertain.length ? "Only definition words matched; those results are shown apart as uncertain." : "No concept matched. Nothing is widened without asking.";
+    }
+    return out;
+  }
+
+  // ---------- record filters ----------
+  // records: [{ id, label, tags: { T03: [ids] }, electricity: { state, quote, field } }]
+  // f: { dims: { T03: [ids] }, exclude: [ids], electricity: "none" }
+  function filter(records, f, ancestorsOf) {
+    f = f || {};
+    var dims = f.dims || {}, ex = f.exclude || [], res = { matched: [], uncertain: [], excluded: [], counts: {} };
+    var within = function (tagIds, want) {
+      for (var i = 0; i < tagIds.length; i++) { if (want.indexOf(tagIds[i]) >= 0) return tagIds[i]; var up = ancestorsOf ? ancestorsOf(tagIds[i]) : []; for (var j = 0; j < up.length; j++) if (want.indexOf(up[j]) >= 0) return tagIds[i]; }
+      return null;
+    };
+    records.forEach(function (r) {
+      var why = [], all = [];
+      Object.keys(r.tags || {}).forEach(function (d) { all = all.concat(r.tags[d]); });
+      var hitEx = ex.filter(function (x) { return all.indexOf(x) >= 0; });
+      if (hitEx.length) { res.excluded.push({ id: r.id, why: "excluded: tagged " + hitEx.join(", ") }); return; }
+      var ok = Object.keys(dims).sort().every(function (d) { var t = within((r.tags || {})[d] || [], dims[d]); if (t) why.push(d + ": " + t); return !!t; });
+      if (!ok) return;
+      if (f.electricity === "none") {
+        var e = r.electricity || { state: "unknown" };
+        if (e.state === "independent") why.push("needs no electricity: " + e.quote);
+        else if (e.state === "dependent") { res.excluded.push({ id: r.id, why: "excluded: the record says it needs electricity (" + e.quote + ")" }); return; }
+        else { res.uncertain.push({ id: r.id, label: r.label, why: why.concat(e.state === "unknown" ? "electricity need: not stated in the record (unknown)" : "electricity need: " + e.quote) }); return; }
+      }
+      res.matched.push({ id: r.id, label: r.label, why: why });
+    });
+    res.counts = { matched: res.matched.length, uncertain: res.uncertain.length, excluded: res.excluded.length };
+    if (!res.matched.length) {
+      res.empty = { reset: "Clear all filters", related: [] };
+      Object.keys(dims).sort().forEach(function (d) { res.empty.related.push({ label: "Search again without the " + d + " filter", drop: d }); });
+      if (f.electricity) res.empty.related.push({ label: "Search again without \"needs no electricity\" (records that say nothing are listed apart)", drop: "electricity" });
+      if (ex.length) res.empty.related.push({ label: "Search again without the exclusions", drop: "exclude" });
+    }
+    return res;
+  }
+
+  return { norm: norm, same: same, words: words, script: script, cleanAlias: cleanAlias, build: build, postings: postings, match: match, search: search, filter: filter, TIERNAME: TIERNAME, STOP: STOP };
+});

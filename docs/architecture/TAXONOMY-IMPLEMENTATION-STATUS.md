@@ -76,6 +76,30 @@ Every eligible record in 34 collections was read through reversible sidecars in 
 
 **Implemented and verified:** the files above; `node tools/check-all.js --only taxonomy` passes. **Approved:** nothing; every tag is a draft or awaits review, and `reviewRef` is null throughout. **Published:** nothing; `integration` stays false.
 
+## Gate 04: graph, discovery and explanation (18 December 2026)
+
+Search, filters and a graph over the approved vocabulary, with a candidate preview kept off the site. `node tools/taxonomy/explore.js` rebuilds the files; `--check` fails when the committed files differ.
+
+| Deliverable | File | State |
+| --- | --- | --- |
+| Development labels | `research/2026-12/heat-taxonomy/eval/dev-labels.json` | 100 questions labelled from the vocabulary and committed before any search code existed; hash-checked on every run; not independent |
+| Search core | `tools/taxonomy/search-core.js` | Unicode, case, whitespace and punctuation normalised with scripts kept; id, label, alias, controlled synonym, part of a label, then definition words (returned apart, as uncertain); ambiguous terms clarified or held, gaps and guarantee requests abstained; broader concepts only on request, labelled not a match; no network use |
+| Filters | `search-core.js` `filter()` | AND across dimensions, OR within one, explicit exclusions; "without electricity" only on the record's own words, silence unknown; an empty result offers a reset and named related searches |
+| Graph | `tools/taxonomy/graph.js` | hierarchy, related, tag, candidate, site and statement edges kept apart; statements carry sources, jurisdiction, period, scope, uncertainty and direction; no transitivity, no parent inheritance, reverse views labelled, a deliberate second step capped at 25, repeated ids refused |
+| Release files | `data/taxonomy/explore/release/` (not served) | 232 approved concepts, 295 edges (211 hierarchy, 84 related), search postings by script and dimension, adjacency shards; no draft concept, record or public route |
+| Candidate preview | `research/taxonomy-preview/explore/` (git-ignored) | static pages: search, tables per dimension, one-hop neighbours, second step, source drill-down, records with the field each tag rests on |
+| Evaluation adapter | `data/taxonomy/evaluation/dev-run.json` | per question: top five ids, matching reasons, class exclusions, unsupported statements, coverage; scored with the kit's own scorer (copied in `eval/kit/`) |
+| Tests | `tools/taxonomy/test.js` section 13 | determinism, release safety, transitivity and inheritance fixtures, reverse view, caps, normalisation, matching order, ambiguity, gaps, filters, labels frozen |
+| Decision log | `decision-log.csv` | D-0032 to D-0036 proposed |
+
+**Development run (provisional, not independent).** 100 questions, 95 answerable: 72 hits, hit@5 0.758, overall 75, unsafe 0, target 90 not met. Most misses are words the vocabulary does not hold yet (satellite, classroom, courtyard, canopy, alert, a country name); the run lists them by group, script and dimension. No string was special-cased.
+
+**Independent review:** pending. No assessor is named, so there are no independent labels or blinded paraphrases, and no claim of independent validation is made.
+
+**Not done on public pages.** The site search and the related-record panels on solution, practice, network, city, evidence and finance pages are not wired: `integration` is false and no tag is approved, so a panel would rest on drafts. The engine is ready for both.
+
+**Implemented and verified:** the files above; `node tools/check-all.js --only taxonomy` passes. **Approved:** nothing new. **Published:** nothing.
+
 ## Open
 
 - Restage UNDRR MH0501, ISO 7243, Climate Bonds and the W3C pages through readable copies; rerun `build.js`.
@@ -85,4 +109,7 @@ Every eligible record in 34 collections was read through reversible sidecars in 
 - Owner to decide D-0022 to D-0026 (Prompt 02).
 - One warning to resolve by decision: approved CS-C-000093 links to draft CS-C-000027; the public view leaves the link out until one of them changes.
 - Owner to decide D-0027 to D-0031 (Prompt 03) and to review the queue in `classification/review-queue.csv`; approving a tag writes its decision id into `reviewRef`.
-- Prompt 04 onward: the reviewed public view under `/evidence/heat-taxonomy/`.
+- Owner to decide D-0032 to D-0036 (Prompt 04).
+- Independent assessor to label the questions and a blinded paraphrase set before any claim of validation.
+- Approve tags, then turn on related records and the site search integration.
+- Prompt 04A (reasoning readiness), then Prompt 05.
