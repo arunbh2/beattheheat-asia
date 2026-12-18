@@ -1485,6 +1485,18 @@ A public programme of cash, insurance or services that can protect households th
 - Broader: Social and financial protection measure
 - References: site:data/core/GLOSSARY.json (id=shockresponsive); site:social-protection/index.html (page)
 
+### Heat-resilience design modification (CS-C-000235)
+
+A change to the design of a project whose main purpose is something else, made so that it keeps working and keeps people safe in heat.
+
+- Include: A design change added to a building, vehicle, plant or service project to cope with heat (shade, ventilation, cooler materials, backup power, heat-rated equipment).
+- Exclude: A project whose main purpose is protection from heat (record its own intervention type); an efficiency gain claimed only for lower emissions.
+- Example: Shaded waiting areas and ventilated cabins added to an electric bus contract.
+- Near miss: A more efficient air conditioner bought only to cut electricity use.
+- Aliases: climate-proofing for heat; resilience measure in a mitigation project
+- Broader: Heat intervention
+- References: icft-fw-2026 (term: "The activities will also need to incorporate measures/technologies/actions that enhance"); icft-fw-2026 (term: "Adaptation and Resilience building should be included in all mitigation actions")
+
 ### Regulation and standard (CS-C-000128) *approved, D-0013*
 
 A binding rule or standard that changes how heat is managed.
@@ -2305,6 +2317,30 @@ A review that brings together many studies.
 - Broader: Evidence method
 - References: dh-pwd-sysreview (term: "higher rates of injury, heat-related illness, functional impairment, heart disease, mental disorders, and mortality")
 
+### Physical heat risk screening (CS-C-000236)
+
+A documented check of whether a project or activity is exposed to heat and how it could be affected, done before money is committed.
+
+- Include: A screening or assessment of exposure and vulnerability to heat for a named activity.
+- Exclude: A city-wide heat vulnerability map (a study); a statement that a project is resilient without the assessment behind it.
+- Example: A hospital extension screened for indoor overheating and power cuts before design.
+- Near miss: A general climate risk disclosure for a whole company.
+- Aliases: physical climate risk assessment; heat risk screening
+- Broader: Evidence method
+- References: icft-fw-2026 (term: "not exposed to climate change impacts"); icft-fw-2026 (term: "Alternatively, provide information to the financial institution demonstrating")
+
+### Third-party verification (CS-C-000237)
+
+A check by an independent, accredited or authorised party that what a project reports is so.
+
+- Include: Verification or assurance by a party other than the one reporting.
+- Exclude: Self-reporting; Common Shade's own source check (which checks documents, not projects).
+- Example: An accredited verifier confirming the cooling measures in a building were installed as reported.
+- Near miss: A funder reading the project's own report.
+- Aliases: independent verification; assurance
+- Broader: Evidence method
+- References: icft-fw-2026 (term: "encourage third-party verification and assurances to avoid greenwashing"); icft-fw-2026 (term: "accredited or authorised third-party entities")
+
 ### Economic modelling (CS-C-000196) *approved, D-0013*
 
 Estimating costs, benefits or losses with an economic model.
@@ -2429,6 +2465,18 @@ People affected have a say over decisions on their protection.
 - Near miss: A consultation meeting with no change.
 - Broader: Outcome
 - References: site:data/site/equity-taxonomy.json (id=v-participation)
+
+### Maladaptive outcome (CS-C-000238)
+
+A result of an action meant to help with heat or climate that raises risk or harm for the same or other people, now or later.
+
+- Include: Documented or plausibly expected harm caused by the response itself (more heat outside, higher bills, water drawn away, people moved, care added).
+- Exclude: Heat harm the action did not cause; a measure that simply did not work (record as no change).
+- Example: Air conditioners that push hot air into a lane where vendors work.
+- Near miss: A cooling place that stayed empty.
+- Aliases: maladaptation
+- Broader: Outcome
+- References: tx-ipcc-ar6-wg2-gloss (term: "Maladaptation")
 
 ### Equitable access (CS-C-000207) *approved, D-0013*
 

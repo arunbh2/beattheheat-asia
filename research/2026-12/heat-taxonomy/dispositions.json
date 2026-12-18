@@ -1632,6 +1632,11 @@
    "label": "Social and financial protection measure"
   },
   {
+   "id": "CS-C-000235",
+   "facet": "T09",
+   "label": "Heat-resilience design modification"
+  },
+  {
    "id": "CS-C-000128",
    "facet": "T09",
    "label": "Regulation and standard"
@@ -1802,9 +1807,24 @@
    "label": "Survey"
   },
   {
+   "id": "CS-C-000236",
+   "facet": "T13",
+   "label": "Physical heat risk screening"
+  },
+  {
+   "id": "CS-C-000237",
+   "facet": "T13",
+   "label": "Third-party verification"
+  },
+  {
    "id": "CS-C-000197",
    "facet": "T14",
    "label": "Outcome"
+  },
+  {
+   "id": "CS-C-000238",
+   "facet": "T14",
+   "label": "Maladaptive outcome"
   },
   {
    "id": "CS-C-000208",

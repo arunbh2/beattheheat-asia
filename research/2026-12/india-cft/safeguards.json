@@ -1,0 +1,152 @@
+{
+ "_meta": {
+  "what": "Adverse-consequence checks. Official DNSH under India's framework covers other climate objectives only; every other entry is Common Shade's own safeguard and is never shown as a government requirement."
+ },
+ "safeguards": [
+  {
+   "id": "sg-ghg",
+   "label": "Greenhouse gas emissions",
+   "origin": "official DNSH (framework 5.1(b): other climate objectives)",
+   "provisions": [
+    "icft-p-dnsh"
+   ],
+   "note": "An adaptation activity is read against the mitigation objective. Thresholds are set in the sectoral context and are not published (icft-p-dnsh-threshold)."
+  },
+  {
+   "id": "sg-resilience",
+   "label": "Physical climate risk to the activity itself",
+   "origin": "official DNSH (framework 5.1(b): other climate objectives)",
+   "provisions": [
+    "icft-p-dnsh",
+    "icft-p-resilience-all"
+   ],
+   "note": "A mitigation activity is read against the adaptation objective (resilient or not exposed)."
+  },
+  {
+   "id": "sg-electricity",
+   "label": "Electricity consumption",
+   "origin": "Common Shade safeguard (not a government requirement)",
+   "provisions": [],
+   "note": "Read with sg-ghg where the grid is fossil-heavy; Common Shade's reading."
+  },
+  {
+   "id": "sg-peak",
+   "label": "Peak electricity demand",
+   "origin": "Common Shade safeguard (not a government requirement)",
+   "provisions": [],
+   "note": "Cooling loads coincide with heat peaks."
+  },
+  {
+   "id": "sg-refrigerant",
+   "label": "Refrigerant impacts",
+   "origin": "Common Shade safeguard (not a government requirement)",
+   "provisions": [],
+   "note": "Leakage and end of life; regulated by other rules than this framework."
+  },
+  {
+   "id": "sg-water-demand",
+   "label": "Additional water demand",
+   "origin": "Common Shade safeguard (not a government requirement)",
+   "provisions": [],
+   "note": ""
+  },
+  {
+   "id": "sg-water-stress",
+   "label": "Water stress",
+   "origin": "Common Shade safeguard (not a government requirement)",
+   "provisions": [],
+   "note": ""
+  },
+  {
+   "id": "sg-waste-heat",
+   "label": "Waste heat released to surroundings",
+   "origin": "Common Shade safeguard (not a government requirement)",
+   "provisions": [],
+   "note": "Not the framework's 'waste heat recovery' (an energy measure)."
+  },
+  {
+   "id": "sg-pollution",
+   "label": "Pollution",
+   "origin": "Common Shade safeguard (not a government requirement)",
+   "provisions": [],
+   "note": ""
+  },
+  {
+   "id": "sg-biodiversity",
+   "label": "Biodiversity impacts",
+   "origin": "Common Shade safeguard (not a government requirement)",
+   "provisions": [],
+   "note": ""
+  },
+  {
+   "id": "sg-materials",
+   "label": "Material demand",
+   "origin": "Common Shade safeguard (not a government requirement)",
+   "provisions": [],
+   "note": ""
+  },
+  {
+   "id": "sg-affordability",
+   "label": "Affordability",
+   "origin": "Common Shade safeguard (not a government requirement)",
+   "provisions": [],
+   "note": ""
+  },
+  {
+   "id": "sg-household",
+   "label": "Household expenditure",
+   "origin": "Common Shade safeguard (not a government requirement)",
+   "provisions": [],
+   "note": ""
+  },
+  {
+   "id": "sg-displacement",
+   "label": "Displacement",
+   "origin": "Common Shade safeguard (not a government requirement)",
+   "provisions": [],
+   "note": ""
+  },
+  {
+   "id": "sg-access",
+   "label": "Unequal access",
+   "origin": "Common Shade safeguard (not a government requirement)",
+   "provisions": [],
+   "note": ""
+  },
+  {
+   "id": "sg-gender",
+   "label": "Gendered impacts",
+   "origin": "Common Shade safeguard (not a government requirement)",
+   "provisions": [],
+   "note": ""
+  },
+  {
+   "id": "sg-care",
+   "label": "Unpaid care burdens",
+   "origin": "Common Shade safeguard (not a government requirement)",
+   "provisions": [],
+   "note": ""
+  },
+  {
+   "id": "sg-worker",
+   "label": "Worker safety",
+   "origin": "Common Shade safeguard (not a government requirement)",
+   "provisions": [],
+   "note": ""
+  },
+  {
+   "id": "sg-dependency",
+   "label": "Institutional dependency",
+   "origin": "Common Shade safeguard (not a government requirement)",
+   "provisions": [],
+   "note": ""
+  },
+  {
+   "id": "sg-maintenance",
+   "label": "Maintenance requirements",
+   "origin": "Common Shade safeguard (not a government requirement)",
+   "provisions": [],
+   "note": ""
+  }
+ ]
+}

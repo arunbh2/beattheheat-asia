@@ -1,6 +1,6 @@
 # Heat vocabulary: decision log
 
-The decisions are recorded in `research/2026-12/heat-taxonomy/decision-log.csv` (kit columns). D-0001 to D-0012 are `proposed`; D-0013 is the owner's approval. Summary:
+The decisions are recorded in `research/2026-12/heat-taxonomy/decision-log.csv` (kit columns). D-0001 to D-0012 and D-0014 to D-0021 are `proposed`; D-0013 is the owner's approval. D-0014 to D-0021 belong to the Phase 6.0A.1 amendment (`INDIA-CLIMATE-FINANCE-TAXONOMY-AMENDMENT.md`). Summary:
 
 | Id | Decision |
 | --- | --- |
@@ -17,5 +17,13 @@ The decisions are recorded in `research/2026-12/heat-taxonomy/decision-log.csv` 
 | D-0011 | Independent evaluation pending an assessor chosen by the owner. |
 | D-0012 | Staging the batch changes the counted sources at the next build (read from data); no page text changes. |
 | D-0013 | 18 December 2026: the site owner approved the 232 release candidates as drafted, without an item-by-item review. Bound to each concept's content: an edit returns it to draft. |
+| D-0014 | India's Climate Finance Taxonomy is an external, jurisdiction-specific framework; the 16 dimensions are unchanged. |
+| D-0015 | Four draft concepts from the delta: Heat-resilience design modification, Physical heat risk screening, Third-party verification, Maladaptive outcome. |
+| D-0016 | Six refinements to approved concepts are proposals (`proposed-revisions.json`), not applied, so D-0013 stays bound. |
+| D-0017 | Economic activity codes only from the official NIC-2025 and ISIC Rev. 5 files; four activity roles. |
+| D-0018 | Eight analytical states; no eligibility, tier, certification or verification is ever stated; `officialClassification` stays null. |
+| D-0019 | Official DNSH kept apart from Common Shade's safeguards, each labelled with its origin. |
+| D-0020 | Six framework relationships in their own vocabulary; the kit's predicates are unchanged. |
+| D-0021 | The amendment has its own receipt; the six-gate sequence is unchanged. |
 
 Add a decision by appending a row with the next id, then a line here. A decision that replaces another names it in `supersedes`.

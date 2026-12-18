@@ -1,5 +1,5 @@
 {
- "next": 235,
+ "next": 239,
  "keys": {
   "t01-ambient": "CS-C-000001",
   "t01-heatwave": "CS-C-000002",
@@ -234,6 +234,10 @@
   "t09-agri": "CS-C-000231",
   "t09-seed": "CS-C-000232",
   "t09-coldchain": "CS-C-000233",
-  "t09-livestock": "CS-C-000234"
+  "t09-livestock": "CS-C-000234",
+  "t09-resilience-design": "CS-C-000235",
+  "t13-risk-screening": "CS-C-000236",
+  "t13-verification": "CS-C-000237",
+  "t14-maladaptive": "CS-C-000238"
  }
 }
